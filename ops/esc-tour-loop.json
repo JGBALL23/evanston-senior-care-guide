@@ -691,26 +691,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-757",
-   "task": "R14 second round: re-read the six seniors resource pages ACQ-733 could not reach on 7 Dec (two Illinois Senate offices, Senate District 28, New Trier Township, Northbrook Park District, Winnetka Community House) with a browser user agent and the CA bundle; for each that lists outside agencies and lacks the statewide lines, prepare one tailored first contact (role address or form message) in ops/proposals plus a growth.json item (class resource-page), after the duplicate checks; give every unreachable or complete page a verdict in R14's note",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:r14-unreachable-six-recheck",
-   "map_item": "R14",
-   "evidence": "opportunity_map R14 note 7 Dec 2026 (ACQ-733): 54 offices read, 10 pages lacked the statewide lines, 8 contacts prepared; six sites unreachable, 'Recheck ... in a later round'. ops/state.json outreach.proofs: em-1207q produced a credit and link on a State representative's seniors page within about two hours of sending (7 Dec 2026).",
-   "expected_tour_acquisition_value": "Moves pages listing the guide (1 on 7 Dec) and referral visitors from North Shore public offices families consult; the class has the only measured placement yield so far.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "six verdicts in R14's note (page read date, statewide lines present or not, contact route); a proposal file and growth.json ready item for each qualifying page; growth.json log line",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-08T06:07Z"
   }
  ],
  "completed": [
@@ -20233,6 +20213,60 @@
     "ref": "234"
    },
    "done_utc": "2026-12-08T06:00Z"
+  },
+  {
+   "id": "ACQ-757",
+   "task": "R14 second round: re-read the six seniors resource pages ACQ-733 could not reach on 7 Dec (two Illinois Senate offices, Senate District 28, New Trier Township, Northbrook Park District, Winnetka Community House) with a browser user agent and the CA bundle; for each that lists outside agencies and lacks the statewide lines, prepare one tailored first contact (role address or form message) in ops/proposals plus a growth.json item (class resource-page), after the duplicate checks; give every unreachable or complete page a verdict in R14's note",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:r14-unreachable-six-recheck",
+   "map_item": "R14",
+   "evidence": "opportunity_map R14 note 7 Dec 2026 (ACQ-733): 54 offices read, 10 pages lacked the statewide lines, 8 contacts prepared; six sites unreachable, 'Recheck ... in a later round'. ops/state.json outreach.proofs: em-1207q produced a credit and link on a State representative's seniors page within about two hours of sending (7 Dec 2026).",
+   "expected_tour_acquisition_value": "Moves pages listing the guide (1 on 7 Dec) and referral visitors from North Shore public offices families consult; the class has the only measured placement yield so far.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "six verdicts in R14's note (page read date, statewide lines present or not, contact route); a proposal file and growth.json ready item for each qualifying page; growth.json log line",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-08T06:07Z",
+   "result": "Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch; New Trier Township returned 403 (bot protection). No page was read, so no content verdict and no contact prepared; refusals recorded, not retried. Verdict WATCH in R14's note: reopen when a session with a real browser can read them (supervising session's Chrome).",
+   "verdicts": [
+    {
+     "target": "senatorfine.com",
+     "verdict": "watch"
+    },
+    {
+     "target": "senatorram.com",
+     "verdict": "watch"
+    },
+    {
+     "target": "Senate 28 site",
+     "verdict": "watch"
+    },
+    {
+     "target": "New Trier Township senior services",
+     "verdict": "watch"
+    },
+    {
+     "target": "Northbrook Park District seniors",
+     "verdict": "watch"
+    },
+    {
+     "target": "Winnetka Community House",
+     "verdict": "watch"
+    }
+   ],
+   "lesson": "These six hosts refuse this environment's network path on two days running; only a real browser session can read them.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "R14"
+   },
+   "done_utc": "2026-12-08T06:09Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -20243,7 +20277,7 @@
   "picked": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
   "why": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step"
  },
- "last_verified_action": "ACQ-478 done 2026-12-08T06:00Z: PR #234 (claude/who-to-call-home-repair, 75e58d9 + 3ea56f9): evanston-who-to-call gains the City's Housing Rehabilitation Program (quoted, 80% AMI, 0% deferred…",
+ "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20885,8 +20919,8 @@
     "id": "R14",
     "class": "public offices' seniors resource pages near Evanston (village social-service pages, ward and township senior sections, library older-adult directories) that list outside agencies and lack the statewide lines",
     "status": "act",
-    "note": "2026-12-07 (SC6 / ACQ-733, ACQ-736): source: em-1207q produced a credit and link on a State representative's seniors page within about two hours (ops/state.json outreach.proofs). ACQ-733 read 54 offices: 10 such pages, none complete; 8 emails or form messages prepared (em-1210p01-08, growth.json, class resource-page); statewide page illinois-who-to-call built on drafts (ACQ-734) for offices outside Evanston. Measure: pages listing the guide (1 on 7 Dec). Recheck the six unreachable sites (two Senate offices, Senate 28, New Trier Township, Northbrook Park District, Winnetka Community House) in a later round.",
-    "checked_utc": "2026-12-07T21:36Z",
+    "note": "2026-12-08 (ACQ-757): the six sites unread on 7 Dec re-tried with a Chrome user agent and the CA bundle plus ops/certs: senatorfine.com, senatorram.com, senatorlauramurphy.com, nbparks.org/programs/seniors/ and winnetkacommunityhouse.org reset the connection on curl, and WebFetch got HTTP 503 for nbparks, senatorfine and Winnetka Community House; New Trier Township /senior-services returned 403 (bot protection). Nothing read, so no verdict on content and no contact written. WATCH: reopen when a session with a real browser (the supervising session's Chrome) can read them; refusals not retried. | 2026-12-07 (SC6 / ACQ-733, ACQ-736): source: em-1207q produced a credit and link on a State representative's seniors page within about two hours (ops/state.json outreach.proofs). ACQ-733 read 54 offices: 10 such pages, none complete; 8 emails or form messages prepared (em-1210p01-08, growth.json, class resource-page); statewide page illinois-who-to-call built on drafts (ACQ-734) for offices outside Evanston. Measure: pages listing the guide (1 on 7 Dec). Recheck the six unreachable sites (two Senate offices, Senate 28, New Trier Township, Northbrook Park District, Winnetka Community House) in a later round.",
+    "checked_utc": "2026-12-08T06:15Z",
     "source": "ACQ-733"
    }
   ],
@@ -21244,7 +21278,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-   "utc": "2026-12-08T06:07Z",
+   "utc": "2026-12-08T06:09Z",
    "since_utc": "2026-12-08T05:27Z",
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
@@ -21254,9 +21288,10 @@
     "pr:232",
     "pr:233",
     "pr:234",
-    "project:PJ10 investigate"
+    "project:PJ10 investigate",
+    "verdict:R14"
    ],
-   "productive_min": 12
+   "productive_min": 14
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
