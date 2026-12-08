@@ -71,3 +71,5 @@ Links (checked against main at e81f020, publish dir `_dist`): /guides/illinois-c
 Quotations checked: 0. Claims scope-checked: 25. Scope defects: 3. Corrections required: 3.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSei4FvHkWderEiyNbG
+
+Corrections applied: claude/accuracy-20261208 9b57c3e (PR #238), 8 Dec 2026, cse_014eaiSei4FvHkWderEiyNbG; all 3 corrections and 3 recommended additions in one commit.

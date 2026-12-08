@@ -654,40 +654,40 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-767",
-   "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-assisted-living-rate-increase.md (3 scope defects: copies and the 30-day notice belong to the resident or the resident's representative, if they have one, not to the adult child as such; plus the 3 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
+   "id": "ACQ-769",
+   "task": "Verify every sentence commit 9b57c3e (PR #238, claude/accuracy-20261208) changed in illinois-assisted-living-rate-increase against its sources, by an independent reader.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "correct:illinois-assisted-living-rate-increase:20261208",
+   "key": "verify-live:illinois-assisted-living-rate-increase:9b57c3e",
    "priority": 1,
-   "evidence": "Audit packet ops/reviews/live/illinois-assisted-living-rate-increase.md, 8 Dec 2026 (ACQ-766): 3 scope defects, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
-   "expected_tour_acquisition_value": "families acting on a rate increase get the right person to ask for papers and notice; wrong legal scope removed from a live page",
+   "evidence": "PR #238 commit 9b57c3e, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the corrections reach families",
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on claude/accuracy-20261208 in a review PR against main, suites pass, verify-live task finished with Corrections verified",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T17:47Z"
+   "found_utc": "2026-12-08T17:51Z"
   },
   {
-   "id": "ACQ-768",
-   "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-nursing-home-responsible-party.md (C1 scope defect: private-pay sentence limited to certified facilities; C2 comma moved outside the quotation; R1 and R2 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
+   "id": "ACQ-770",
+   "task": "Verify every sentence commit 60d8860 (PR #238, claude/accuracy-20261208) changed in illinois-nursing-home-responsible-party against its sources, by an independent reader.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "correct:illinois-nursing-home-responsible-party:20261208",
+   "key": "verify-live:illinois-nursing-home-responsible-party:60d8860",
    "priority": 1,
-   "evidence": "Audit packet ops/reviews/live/illinois-nursing-home-responsible-party.md, 8 Dec 2026 (ACQ-765): 1 scope defect and 1 wording correction, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
-   "expected_tour_acquisition_value": "a family member asked to sign as responsible party learns exactly when the protection applies; wrong legal scope removed from a live page",
+   "evidence": "PR #238 commit 60d8860, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the corrections reach families",
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on claude/accuracy-20261208 in a review PR against main, suites pass, verify-live task finished with Corrections verified",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T17:47Z"
+   "found_utc": "2026-12-08T17:51Z"
   }
  ],
  "completed": [
@@ -20546,6 +20546,55 @@
     "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
    },
    "done_utc": "2026-12-08T17:47Z"
+  },
+  {
+   "id": "ACQ-767",
+   "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-assisted-living-rate-increase.md (3 scope defects: copies and the 30-day notice belong to the resident or the resident's representative, if they have one, not to the adult child as such; plus the 3 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:illinois-assisted-living-rate-increase:20261208",
+   "priority": 1,
+   "evidence": "Audit packet ops/reviews/live/illinois-assisted-living-rate-increase.md, 8 Dec 2026 (ACQ-766): 3 scope defects, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
+   "expected_tour_acquisition_value": "families acting on a rate increase get the right person to ask for papers and notice; wrong legal scope removed from a live page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on claude/accuracy-20261208 in a review PR against main, suites pass, verify-live task finished with Corrections verified",
+   "status": "done",
+   "found_utc": "2026-12-08T17:47Z",
+   "result": "All corrections and recommended additions of ops/reviews/live/illinois-assisted-living-rate-increase.md applied in one commit 9b57c3e on claude/accuracy-20261208 (PR #238, new rolling accuracy PR); build and every suite pass; library date unchanged. Verify-live task queued for a fresh reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#238 9b57c3e"
+   },
+   "done_utc": "2026-12-08T17:51Z"
+  },
+  {
+   "id": "ACQ-768",
+   "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-nursing-home-responsible-party.md (C1 scope defect: private-pay sentence limited to certified facilities; C2 comma moved outside the quotation; R1 and R2 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:illinois-nursing-home-responsible-party:20261208",
+   "priority": 1,
+   "evidence": "Audit packet ops/reviews/live/illinois-nursing-home-responsible-party.md, 8 Dec 2026 (ACQ-765): 1 scope defect and 1 wording correction, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
+   "expected_tour_acquisition_value": "a family member asked to sign as responsible party learns exactly when the protection applies; wrong legal scope removed from a live page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on claude/accuracy-20261208 in a review PR against main, suites pass, verify-live task finished with Corrections verified",
+   "status": "done",
+   "found_utc": "2026-12-08T17:47Z",
+   "result": "All corrections and recommended additions of ops/reviews/live/illinois-nursing-home-responsible-party.md applied in one commit 60d8860 on claude/accuracy-20261208 (PR #238, new rolling accuracy PR); build and every suite pass; library date unchanged. Verify-live task queued for a fresh reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#238 60d8860"
+   },
+   "done_utc": "2026-12-08T17:51Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -20556,7 +20605,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-765 done 2026-12-08T17:47Z: Audit by a fresh-context reader agent of main e81f020: quotecheck 15/15 FOUND, 3 sources re-read (CMS QSO-25-14-NH, Medicare 12217, IDoA residents rights broch…",
+ "last_verified_action": "ACQ-768 done 2026-12-08T17:51Z: All corrections and recommended additions of ops/reviews/live/illinois-nursing-home-responsible-party.md applied in one commit 60d8860 on claude/accuracy-20261…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21556,9 +21605,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:47Z",
+   "utc": "2026-12-08T17:51Z",
    "since_utc": "2026-12-08T17:27Z",
-   "productive_min": 9,
+   "productive_min": 12,
    "deliverables": [
     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…",
     "pr:#236",
@@ -21570,7 +21619,9 @@
     "verification:ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md",
     "verification:ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md",
     "audit:ops/reviews/live/illinois-assisted-living-rate-increase.md",
-    "audit:ops/reviews/live/illinois-nursing-home-responsible-party.md"
+    "audit:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+    "correction:#238 9b57c3e",
+    "correction:#238 60d8860"
    ]
   },
   "monitor": {
@@ -25825,7 +25876,7 @@
     234
    ],
    "batch": 227,
-   "accuracy": null,
+   "accuracy": 238,
    "out": [],
    "excluded": [],
    "superseded": [
@@ -25995,9 +26046,10 @@
     "open_prs": [
      235,
      236,
-     237
+     237,
+     238
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-08T19:00Z",
     "last_planned_utc": "2026-12-05T19:00Z",
     "last_plan_result": "5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citations, 2 FAIL 403 (truleeevanston.com /floor-plans/ and /your-choice/: bot-refusal already named in #195, not a defect visitors see); internal …"

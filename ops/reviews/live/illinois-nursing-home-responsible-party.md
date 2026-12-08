@@ -49,3 +49,5 @@ R2. Whom to call if the agreement already contains such language or the home ins
 Quotations checked: 15. Claims scope-checked: 26. Scope defects: 1. Corrections required: 2.
 Verdict: publish-ready after corrections (one scope defect: the private-pay sentence drops the "certified facilities" limit; one comma inside a quotation that is not in the source).
 Reader: agent in cse_014eaiSei4FvHkWderEiyNbG
+
+Corrections applied: claude/accuracy-20261208 60d8860 (PR #238), 8 Dec 2026, cse_014eaiSei4FvHkWderEiyNbG; C1, C2, R1, R2 in one commit.
