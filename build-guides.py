@@ -787,6 +787,11 @@ SRC = {
                              'https://progresscil.org/services-and-advocacy/'),
     "progresscil_faq": ('Progress Center for Independent Living — FAQ',
                         'https://progresscil.org/faq/'),
+    # Corrections of 8 Dec 2026, made the day each office answered the guide's
+    # "is our line right?" email. IDPH's Hearing Instrument Consumer Protection
+    # Program page, read 2026-12-08 (the Chicago number is cited to idoa_crc2).
+    "idph_hearing_program": ('IDPH — Hearing Instrument Consumer Protection Program',
+                             'https://dph.illinois.gov/topics-services/prevention-wellness/vision-hearing/hearing-instrument-consumer-protection-program.html'),
     # Memory-evaluation guide, family support groups (ESCG worker ACQ-438), read 2026-12-07.
     "mesulam_care": ('Northwestern Mesulam Institute for Cognitive Neurology and Alzheimer’s Disease — Get Care & Support',
                      'https://www.brain.northwestern.edu/care-and-support/index.html'),
@@ -9038,7 +9043,7 @@ GUIDES = [
                    "parent in a nursing home, the guide to reporting elder abuse covers "
                    "the other hotline."),
         "sources": srcs("medicare_awv", "medicare_cog", "idoa_helpline",
-                        "idoa_aaa", "idoa_aaa_list", "idoa_ccp", "idoa_inhome", "idoa_aps_program"),
+                        "idoa_aaa", "idoa_aaa_list", "idoa_crc2", "idoa_ccp", "idoa_inhome", "idoa_aps_program"),
         "body": [
             ("Start with what you saw, in writing", [
                 "<p>If you do not see your parent every week, a holiday visit can "
@@ -9123,7 +9128,10 @@ GUIDES = [
                 "on Aging. For suburban Cook County, the Department&rsquo;s list names "
                 "AgeOptions, Inc., at 1-800-699-9043 (for the suburban Cook County "
                 "area only) or 708-383-0258; for a parent in the City of Chicago, it names "
-                "the Chicago Department of Family and Support Services, 312-746-5682. "
+                "the Chicago Department of Family and Support Services, 312-746-5682 "
+                "(the Department&rsquo;s page of Family and Caregiver Resource Centers "
+                "lists the same City department at 312-744-4016, the number its Senior "
+                "Services Division gave this guide on 8 December 2026). "
                 "The Department notes that Area Agencies "
                 "&ldquo;are not, as a rule, direct service providers&rdquo;: they "
                 "contract with local agencies that serve older people in their own "
@@ -11266,11 +11274,13 @@ GUIDES = [
                 "Will counties.&rdquo; Evanston and the North Shore towns of Cook "
                 "County are in that area. The third centre, at the Southern Illinois "
                 "University School of Medicine in Springfield, serves the remaining "
-                "93 counties. The Department on Aging&rsquo;s page gives the two "
-                "Chicago centres slightly different names: the Northwestern Mesulam "
-                "Center for Cognitive Neurology and Alzheimer&rsquo;s Disease, and "
-                "the Rush Alzheimer&rsquo;s Disease Assistance Center for Northern "
-                "Illinois.</p>",
+                "93 counties. The Department on Aging&rsquo;s page lists the two "
+                "Chicago centres under slightly different names. Northwestern&rsquo;s "
+                "is the Mesulam Institute for Cognitive Neurology and "
+                "Alzheimer&rsquo;s Disease, the name the Institute itself uses (the "
+                "Department&rsquo;s page still lists it as the Northwestern Mesulam "
+                "Center); Rush&rsquo;s is listed as the Rush Alzheimer&rsquo;s "
+                "Disease Assistance Center for Northern Illinois.</p>",
                 "<p>The plan says the Northwestern centre&rsquo;s clinic, the "
                 "Neurobehavior and Memory Clinic, was staffed in 2024 by "
                 "&ldquo;a multidisciplinary team of 6 behavioral neurologists, 6 "
@@ -14626,8 +14636,9 @@ GUIDES = [
                 "several days, at home or in a facility-based setting&rdquo;, and sends "
                 "families to their local Area Agency on Aging to learn more. It names "
                 "three Regional Alzheimer&rsquo;s Disease Assistance Centers in the "
-                "state, among them the Northwestern Mesulam Center for Cognitive "
-                "Neurology and Alzheimer&rsquo;s Disease and the Rush Alzheimer&rsquo;s "
+                "state, among them Northwestern&rsquo;s, now the Mesulam Institute "
+                "for Cognitive Neurology and Alzheimer&rsquo;s Disease (the page still "
+                "says Mesulam Center), and the Rush Alzheimer&rsquo;s "
                 "Disease Assistance Center for Northern Illinois. Its Senior HelpLine "
                 "is 1-800-252-8966.</p>",
                 "<p>For where a caregiver in Evanston can get a break, see "
@@ -14846,7 +14857,7 @@ GUIDES = [
                    "centres and other sites are arranged through the local Area Agency "
                    "on Aging, and Medicare Part B covers a yearly depression screening."),
         "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition",
-                        "idoa_aaa_list", "medicare_depression", "medicare_awv"),
+                        "idoa_aaa_list", "idoa_crc2", "medicare_depression", "medicare_awv"),
         "body": [
             ("Who to call first", [
                 "<p>The Department on Aging says its Senior HelpLine can help you "
@@ -14864,7 +14875,10 @@ GUIDES = [
                 "suburban Cook County, the Department&rsquo;s list names AgeOptions, "
                 "Inc., at 1-800-699-9043 (for the suburban Cook County area only) or "
                 "708-383-0258; for a parent in the City of Chicago, it names the "
-                "Chicago Department of Family and Support Services, 312-746-5682. The "
+                "Chicago Department of Family and Support Services, 312-746-5682 (the "
+                "Department&rsquo;s page of Family and Caregiver Resource Centers lists "
+                "the same City department at 312-744-4016, the number its Senior "
+                "Services Division gave this guide on 8 December 2026). The "
                 "same list names the agency for every other part of Illinois. If "
                 "your parent lives in another state, the HelpLine page points to the "
                 "Eldercare Locator.</p>",
@@ -15335,7 +15349,8 @@ GUIDES = [
                    "a veteran enrolled in VA health care can get hearing aids from VA "
                    "at no charge when a VA audiologist recommends them."),
         "sources": srcs("medicare_hearing_aids", "medicare_hearing_exams",
-                        "idhhc_hearing_aids", "hfs_audiology_handbook",
+                        "idhhc_hearing_aids", "idph_hearing_program",
+                        "hfs_audiology_handbook",
                         "va_audiology", "va_psas_hearing_aids"),
         "body": [
             ("What Original Medicare pays for", [
@@ -15465,6 +15480,19 @@ GUIDES = [
                 "in Illinois. For more information or to file a complaint, the Commission "
                 "points to the Illinois Department of Public Health at 217-524-2396 "
                 "or 800-547-0466 (TTY).</p>",
+                "<p>That Department line is a licensing and complaint line. The "
+                "Department&rsquo;s Hearing Instrument Consumer Protection Program "
+                "page says the law makes it responsible for &ldquo;the licensing of "
+                "dispensers, responding to consumer complaints/inquiries&rdquo; and "
+                "for dispensers&rsquo; continuing education, and it gives the address "
+                "DPH.Visionandhearing@illinois.gov. The program confirmed the two "
+                "numbers to this guide on 8 December 2026 and asked that families "
+                "know two things: it does not provide hearing aids or help pay for "
+                "them, and for an adjustment, cleaning or repair your parent calls "
+                "the seller the hearing aids came from, not the Department. Call or "
+                "write to the Department when there is a problem with hearing aids "
+                "your parent bought, or a question about whether a seller&rsquo;s "
+                "staff are licensed.</p>",
                 "<p>The same table says that since January 1, 2025 Illinois law "
                 "requires coverage of medically necessary hearing instruments and "
                 "related services for all individuals, regardless of age, but the "
