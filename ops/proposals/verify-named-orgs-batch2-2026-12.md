@@ -189,15 +189,15 @@ P.S. If you would rather I not write again, reply no.
 - Tag: em-1209vah; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 56
 
-Subject: Is this line still right?
+Subject: Families looking for respite: 866-ILL-RESP or the local agency?
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your respite help:
+Our guide page for families getting a parent evaluated for dementia passes on the Department on Aging's pointer to you when they need a break:
 
 "For respite in your area, it names your local Area Agency on Aging and the Illinois Respite Coalition."
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Your home page, updated November 2026, gives 866-ILL-RESP (866-455-7377) as the statewide respite line and mentions funding stipends. Should a family near Evanston call that line first, or is the Area Agency on Aging still the better first call? Tell me which and I will word the page that way.
 
 https://evanstonseniorcareguide.com/guides/dementia-evaluation-parent-illinois/?ref=em-1209vah
 
@@ -207,6 +207,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vai: Oak Park Township Senior Services (Volunteer Money Management Program Site (Oak Park and River Forest Townships))
 - Send to: seniors@oakparktownship.org (Senior & Disability Services general mailbox on same page as Money Management (program contact there is a personal address, not used); read on https://oakparktownship.org/senior-services/, 7 Dec 2026)
@@ -239,15 +241,15 @@ P.S. If you would rather I not write again, reply no.
 - Tag: em-1209vaj; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 73
 
-Subject: Is this line still right?
+Subject: IATP as the status contact for Illinois Care Connections referrals
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your Illinois Care Connections referral line:
+The Department on Aging's Illinois Care Connections page sends questions about a submitted referral to IATP. Families reading our page on a parent who keeps falling at home reach you through this line:
 
 "To find a provider that can refer your parent, use the Department’s service locator; for the status of a referral already sent, IDoA lists the Illinois Assistive Technology Program (IATP) at 217-522-7985."
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Is 217-522-7985 still the number you want families to use for status questions, or would you rather they write to iatp.care@iltech.org? I will make the page match.
 
 https://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=em-1209vaj
 
@@ -257,6 +259,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vak: U.S. Department of Veterans Affairs (Audiology and Speech Pathology Clinic (hearing evaluations, no referral))
 - Send to: vhaaspsprogramoffice@va.gov (Program office mailbox under 'Contact Information: Email inquiries to the VA audiology service'; read on https://www.rehab.va.gov/audiology/, 7 Dec 2026)
@@ -289,15 +293,15 @@ P.S. If you would rather I not write again, reply no.
 - Tag: em-1209val; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 80
 
-Subject: Is this line still right?
+Subject: Where families get the physician's report form for adult guardianship
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your physician's report form for guardianship:
+Our guide page for families weighing guardianship for a parent who refuses to move tells them where the physician's report comes from in Cook County:
 
 "For Cook County, the Commission notes that the rules are in Part 12 of the general rules of practice for the Circuit Court of Cook County, and that the Probate Court Clerk can usually supply the physician’s report form."
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Is the form still handed out at the Probate Division, Room 1202 of the Daley Center, or do families now download it? If there is a download, the link would let me send them straight to it.
 
 https://evanstonseniorcareguide.com/guides/illinois-parent-refuses-to-move-guardianship/?ref=em-1209val
 
@@ -308,21 +312,23 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+
 ### em-1209vam: Equip for Equality (Help for residents with developmental disability or mental illness)
 - Send to: ContactUs@equipforequality.org (General intake email listed under 'Get legal help'; an online intake form is also linked there; read on https://www.equipforequality.org/get-legal-help-from-efe/, 7 Dec 2026)
 - Page: /guides/illinois-nursing-home-resident-rights/, under "If a right is not being respected"
 - Tag: em-1209vam; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 65
 
-Subject: Is this line still right?
+Subject: Your 800-537-2632 intake line on a nursing home rights page
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your help line:
+Your Get Legal Help page lists 800-537-2632 for intake. Our guide page on nursing home residents' rights in Illinois repeats a state brochure's pointer to you:
 
 "If the problem concerns a person with a developmental disability or mental illness, the brochure adds that you may ask Equip for Equality for help at 800-537-2632."
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Does that still describe whom you can help when the person lives in a nursing home, or would you put it differently? A short reply is enough and I will change the page the same day.
 
 https://evanstonseniorcareguide.com/guides/illinois-nursing-home-resident-rights/?ref=em-1209vam
 
@@ -333,21 +339,23 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+
 ### em-1209van: Eldercare Locator (U.S. Administration for Community Living) (Services for a parent in another state)
 - Send to: eldercarelocator@usaging.org ('Email Us' program mailbox on the Eldercare Locator home page; read on https://eldercare.acl.gov/home, 7 Dec 2026)
 - Page: /guides/noticed-changes-in-parent-holiday-visit/, under "Make one call: the Senior HelpLine"
 - Tag: em-1209van; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 66
 
-Subject: Is this line still right?
+Subject: Sending families with a parent out of state to the Eldercare Locator
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your Eldercare Locator:
+Your Home for the Holidays 2026 campaign asks families to use holiday gatherings to talk with older relatives. Our page for adult children who noticed changes in a parent over the holidays sends anyone whose parent lives outside Illinois to you:
 
 "For a parent in another state, the HelpLine page says: “To get information about services in another state, please visit the Eldercare Locator for helpful resources and contacts.”"
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Should we also give 1-800-677-1116 there, with the call, text, chat and email options your home page lists? Reply with what you prefer and I will change the page that day.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1209van
 
@@ -358,21 +366,23 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+
 ### em-1209vao: U.S. Department of Housing and Urban Development (HECM Counselor Roster / reverse mortgage counsellor line (800) 569-4287)
 - Send to: answers@hud.gov (FHA Resource Center mailbox on the HECM page (counselor roster itself is phone/search only); read on https://www.hud.gov/hud-partners/single-family-hecmhome, 7 Dec 2026)
 - Page: /guides/reverse-mortgage-parent-assisted-living-nursing-home/, under "Who counsels for free or at low cost"
 - Tag: em-1209vao; not before 2026-12-08T14:30Z
 - Words before the disclosure (link included): 62
 
-Subject: Is this line still right?
+Subject: HECM Counselor Roster and (800) 569-4287 on a reverse mortgage guide
 
 Hello,
 
-One page of my free guide for families near Evanston says this about your reverse mortgage counselor line:
+Our page on reverse mortgages for a parent moving to assisted living or a nursing home takes its counselling step from your HECM page:
 
 "HUD’s reverse mortgage page tells families to find a reverse mortgage counsellor through its HECM Counselor Roster or by calling (800) 569-4287."
 
-Is that still correct? If anything has changed, reply with the fix and I will change it the same day.
+Is (800) 569-4287 still the number for the roster? Your page also lists intermediaries that counsel by telephone nationwide; if that list suits families better, I will add it.
 
 https://evanstonseniorcareguide.com/guides/reverse-mortgage-parent-assisted-living-nursing-home/?ref=em-1209vao
 
@@ -382,6 +392,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vap: Illinois Department of Public Health (Health Care Worker Registry)
 - Send to: dph.hcwr@illinois.gov ('Questions or Comments' mailbox on IDPH's Health Care Worker Registry public site; read on https://hcwrpub.dph.illinois.gov/Search.aspx, 7 Dec 2026)

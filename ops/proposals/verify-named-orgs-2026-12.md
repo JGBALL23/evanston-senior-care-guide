@@ -243,19 +243,17 @@ P.S. If you would rather I not write again, reply no.
 - Tag: em-1207vj; not before 2026-12-07T14:30Z; send first
 - Words before the disclosure (link excluded): 60
 
-Subject: Is our line about the Supportive Living Program right?
+Subject: Bureau of Long-Term Care numbers on your SLP Resident Fact Sheet
 
 Hello,
 
-I keep a free guide for Evanston families caring for an older parent. One page says this about the Supportive Living Program:
+Your Supportive Living Program Resident Fact Sheet ends with two numbers for the Bureau of Long-Term Care under "Additional Information". Families reading about supportive living on my free guide for the Evanston area are sent to them in this sentence:
 
 "HFS’s resident fact sheet points families to its Bureau of Long-Term Care: 217-782-0545, or 844-528-8444 toll free."
 
-Is that still correct?
+Are both numbers still the ones a family should call? If either has changed, a one-line reply is enough and I will update the page that day.
 
 https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?ref=em-1207vj
-
-If anything has changed, reply with the fix and I will change it the same day.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -263,6 +261,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ## 11. Illinois Department of Public Health (Nursing Home Complaint Hotline)
 

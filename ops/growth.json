@@ -1009,7 +1009,6 @@
   ]
  },
  "log": [
-  "2026-12-06T15:20Z worker ACQ-679: 15 held emails rewritten (em-1210r09 r11 r13 r14 r16 r19 r22 r24; em-1208p17 p20 p29 p35 p36 p39 p42); 4 doubles marked 'duplicate, not sent' (ACE em-1129c, Options for Aging untagged 29 Nov item, Dwelling em-1204d, Northfield Township em-1207w)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
   "2026-12-03T17:59Z worker F367: thank-you pattern for the first organization that replies or shares (ops/proposals/thank-you-first-referrer.md); used by the operator on the first reply, not before",
@@ -1048,7 +1047,8 @@
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
   "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
   "2026-12-07 worker ACQ-712: 5 home health first contacts ready (em-1211h01..h05, not before 11 Dec 14:00 UTC) from a CMS Care Compare pass; 41 agencies checked had no usable role address.",
-  "2026-12-07T23:13Z worker: reply_draft em-1208r ready in the 4th Ward thread (reply from a person to em-1207u)"
+  "2026-12-07T23:13Z worker: reply_draft em-1208r ready in the 4th Ward thread (reply from a person to em-1207u)",
+  "2026-12-08 worker ACQ-761: rewrote 9 held texts (em-1207vj, em-1209vah/vaj/val/vam/van/vao, em-1210p02/p08); guard passes 73 due by 9 Dec 14:30Z; VA audiology route (em-1209vak) closed after bounce."
  ],
  "ready": [
   {
@@ -3422,15 +3422,15 @@
    "org": "Illinois HFS, Supportive Living Program",
    "status": "ready",
    "tag": "em-1207vj",
-   "not_before_utc": "2026-12-07T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "6d7fc795fa393341",
    "page": "/guides/illinois-supportive-living-program/",
    "file": "ops/proposals/verify-named-orgs-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: Gmail in:sent to this domain and growth.json/state.json hashes. A reply with a fix becomes a same-day review PR against main, and the organisation is told it is fixed. Ends with the opt-out P.S. (floor rule revised 6 Dec 01:28Z).",
    "created_utc": "2026-12-06T01:50Z",
-   "chars": 672,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1207vi 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 837,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1207vi 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6588,15 +6588,15 @@
    "tag": "em-1209vah",
    "route": "email",
    "send_to": "ilrespitecoalition@gmail.com",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "591bfe88c880df96",
    "page": "/guides/dementia-evaluation-parent-illinois/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 622,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 870,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6629,15 +6629,15 @@
    "tag": "em-1209vaj",
    "route": "email",
    "send_to": "iatp.care@iltech.org",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "ffe3df9a22346946",
    "page": "/guides/parent-keeps-falling-at-home-illinois/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 753,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.74); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 902,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.74); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6663,7 +6663,8 @@
     "utc": "2026-12-08T14:45Z",
     "said": "the group address accepts mail from inside the agency only",
     "next": "route closed; not retried"
-   }
+   },
+   "route_closed": "8 Dec 2026: bounced; the group address on the VA audiology page accepts mail from inside VA only. Route closed; queue no other email to it."
   },
   {
    "type": "email_draft",
@@ -6675,15 +6676,15 @@
    "tag": "em-1209val",
    "route": "email",
    "send_to": "ProbateDivservices@cookcountycourt.com",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "b01fb9e83875f0b6",
    "page": "/guides/illinois-parent-refuses-to-move-guardianship/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 776,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.74); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 897,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.74); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6695,15 +6696,15 @@
    "tag": "em-1209vam",
    "route": "email",
    "send_to": "ContactUs@equipforequality.org",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "64fb269d7ea1d04e",
    "page": "/guides/illinois-nursing-home-resident-rights/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 682,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 837,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6715,15 +6716,15 @@
    "tag": "em-1209van",
    "route": "email",
    "send_to": "eldercarelocator@usaging.org",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "477e319ec993303a",
    "page": "/guides/noticed-changes-in-parent-holiday-visit/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 708,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 931,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6735,15 +6736,15 @@
    "tag": "em-1209vao",
    "route": "email",
    "send_to": "answers@hud.gov",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "75b8bc8384b2e4c3",
    "page": "/guides/reverse-mortgage-parent-assisted-living-nursing-home/",
    "file": "ops/proposals/verify-named-orgs-batch2-2026-12.md",
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
-   "chars": 700,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.77); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "chars": 802,
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.77); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round."
   },
   {
    "type": "email_draft",
@@ -6817,14 +6818,15 @@
    "route": "email",
    "send_to": "info@vok.org",
    "subject": "For your Senior Resources list",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "e5389eda58470b31",
    "page": "/downloads/evanston-who-to-call.pdf",
    "file": "ops/proposals/resource-page-offices-2026-12.md",
    "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. general address on the Village FAQ page (https://vok.org/m/faq?cat=48), read 7 Dec 2026; re-read at send time",
    "created_utc": "2026-12-07T22:00Z",
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1210p06 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1210p06 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round.",
+   "chars": 894
   },
   {
    "type": "email_draft",
@@ -6949,7 +6951,7 @@
    "tag": "em-1210p08",
    "route": "email",
    "subject": "Senior section: three hotlines",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "c420760c9568e1ea",
    "page": "/downloads/evanston-who-to-call.pdf",
@@ -6959,7 +6961,8 @@
    ],
    "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. general office address on https://www.mainetown.com/community/contact_us.php, read at send time; the queued em-1209m names the same route; REPLACES the unsent em-1209m: send one, never both",
    "created_utc": "2026-12-07T22:00Z",
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1210p06 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-08)."
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1210p06 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round.",
+   "chars": 915
   },
   {
    "type": "reply_draft",

@@ -55,14 +55,14 @@ P.S. If you would rather I not write again, reply no.
 - **Route:** email to info@vok.org. general address on the Village FAQ page (https://vok.org/m/faq?cat=48), read 7 Dec 2026; re-read at send time
 - **Tag and timing:** em-1210p02, not before 8 Dec 2026 14:30 UTC. Words before the link and disclosure: 81. Characters in the whole email: 890.
 
-Subject: For your Senior Resources list
+Subject: Senior Resources on the Police Department's resource page
 
 ```
 Hello Village of Kenilworth,
 
-On your Social & Youth Services Resources page, the Senior Resources section names North Shore Senior Center, next to listings such as New Trier Township. Three statewide numbers could sit beside it: the Illinois Senior HelpLine, 1-800-252-8966, Monday to Friday 8:30 to 5; Adult Protective Services, 1-866-800-1409, 24 hours; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All checked on the agency's own page; you are welcome to add them, with or without credit.
+Under the Police Department's Social / Youth Services Resources, the Senior Resources heading holds one entry, North Shore Senior Center in Northfield (847-784-6000). For an officer or resident worried about an older neighbor after hours, two state lines could sit beside it: Adult Protective Services, 1-866-800-1409, answered 24 hours, and the Illinois Senior HelpLine, 1-800-252-8966, weekdays 8:30 to 5; each is checked on the agency's own page, and you are welcome to add them, with or without credit.
 
-Our one-page sheet of these offices:
+A printable sheet with these and other numbers:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p02
 
@@ -73,6 +73,8 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1210p03: Skokie Public Library (Community Resources: Older Adults)
 
@@ -220,12 +222,12 @@ P.S. If you would rather I not write again, reply no.
 - **Replaces queued:** em-1209m (unsent first contact for the same office; send this one instead and mark those superseded, never both)
 - **Tag and timing:** em-1210p08, not before 8 Dec 2026 14:30 UTC. Words before the link and disclosure: 81. Characters in the whole email: 902.
 
-Subject: Senior section: three hotlines
+Subject: For your Senior Disabled Advocate's clearing house
 
 ```
 Hello Maine Township,
 
-The Senior section of your General Assistance page explains Benefit Access appointments and Senior and Disabled Services. Residents calling about a parent's care may also want three state numbers that are not there: the Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5), which connects to the Community Care Program; Adult Protective Services, 1-866-800-1409; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All checked on the agency's own page; you are welcome to add them, with or without credit.
+Your Senior and Disabled Services section says the Senior Disabled Advocate is a clearing house for township, state, county and local programs. For residents who call after office hours about an older parent, the state numbers to keep beside it are Adult Protective Services, 1-866-800-1409 (24 hours), the IDPH Nursing Home Complaint Hotline, 1-800-252-4343, and the Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5), which connects to the Community Care Program; all checked on the agency's own page, and you are welcome to add them, with or without credit.
 
 One printable page:
 
@@ -239,6 +241,7 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 Similarity check (similarity_guard.py, 0.72) over the eight texts, 7 Dec 2026: 28 pairs, none held.
 
