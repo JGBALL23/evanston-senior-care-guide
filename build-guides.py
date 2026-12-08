@@ -7442,10 +7442,12 @@ GUIDES = [
                 "prospective residents in all certified long term care "
                 "facilities, regardless of payment source.&rdquo; In a "
                 "Medicare- or Medicaid-certified nursing home, your parent's "
-                "paying privately does not remove this protection; none of the "
-                "three sources this guide read says what a nursing home that is "
-                "not certified may ask, so ask the home whether it is Medicare- "
-                "or Medicaid-certified before you sign.</p>",
+                "paying privately does not remove this protection. The federal "
+                "rule covers only certified homes; for any Illinois long-term "
+                "care facility, certified or not, the Illinois brochure quoted "
+                "below says the facility must not require anyone but a court "
+                "appointed guardian to sign to pay the bill. Ask the home whether "
+                "it is Medicare- or Medicaid-certified before you sign.</p>",
                 "<p>What is still allowed is narrow and specific. CMS's "
                 "guidance continues: &ldquo;the facility may request and "
                 "require a resident representative with legal access to the "
@@ -7538,7 +7540,8 @@ GUIDES = [
                 "payment, or the home insists, the Department on Aging&rsquo;s "
                 "residents&rsquo; rights brochure says to &ldquo;Seek assistance "
                 "from the Illinois Long-Term Care Ombudsman Program&rdquo; (for "
-                "Evanston it lists 1-847-448-8696) and to &ldquo;Call the Central "
+                "Evanston it lists 1-847-448-8696; the brochure says ombudsmen "
+                "work to resolve complaints at the resident&rsquo;s request) and to &ldquo;Call the Central "
                 "Complaint Registry at 800-252-4343.&rdquo; Medicare&rsquo;s guide "
                 "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
                 "complaint with the State Survey Agency&rdquo;.</p>",
