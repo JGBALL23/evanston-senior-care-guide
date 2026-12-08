@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-07T23:43Z",
-  "last_run_utc": "2026-12-07T23:43Z",
+  "updated_utc": "2026-12-08T01:46Z",
+  "last_run_utc": "2026-12-08T01:46Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -205,11 +205,11 @@
       "template": "test E2: a question members can answer (what they wish they had asked on the first tour); no link, no link card; disclosure; #employed",
       "experiment": "E2",
       "members_on_post_day": 1532,
-      "reactions": 3,
+      "reactions": 4,
       "comments": 3,
       "shares": 0,
-      "checked_utc": "2026-12-07T15:00Z",
-      "note": "published at once, no admin review; at +10 h: 3 likes and 2 comments from members (their tips: a meal and holiday meals, noise around the apartment, planned construction, parking lot security and plowing, how missing belongings are handled); one public thank-you reply posted 01:34Z, no link; at +23.5 h: 3 likes and 3 answers from members (the third: places announced a January price increase just before Thanksgiving, so ask about increases); second public reply 15:00Z with the checklist link (ref fb-re-1207), disclosure and #employed",
+      "checked_utc": "2026-12-08T01:44Z",
+      "note": "published at once, no admin review; at +10 h: 3 likes and 2 comments from members (their tips: a meal and holiday meals, noise around the apartment, planned construction, parking lot security and plowing, how missing belongings are handled); one public thank-you reply posted 01:34Z, no link; at +23.5 h: 3 likes and 3 answers from members (the third: places announced a January price increase just before Thanksgiving, so ask about increases); second public reply 15:00Z with the checklist link (ref fb-re-1207), disclosure and #employed; at +34 h: 4 likes, still 3 answers from members, nothing new to answer",
       "own_replies": 2
     },
     {
@@ -224,8 +224,8 @@
       "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "checked_utc": "2026-12-07T15:02Z",
-      "note": "published at once, no admin review; the group's ten rules were read again first and nothing of his was pending, posted or declined there",
+      "checked_utc": "2026-12-08T01:43Z",
+      "note": "published at once, no admin review; the group's ten rules were read again first and nothing of his was pending, posted or declined there; at +10.7 h: 0 reactions, 0 comments, still published, nothing pending or declined",
       "own_replies": 0
     }
   ],
@@ -589,7 +589,6 @@
     ]
   },
   "log": [
-    "2026-12-02T22:27Z Wed evening engagement: evsk-1202 0 reactions, no comment count shown; wnk/lkf/nsh/evsk-1125 0/0",
     "2026-12-02T23:46Z Wed evening lead scan 11 groups 242 posts 0 leads",
     "2026-12-03T01:31Z supervising session: 3 outreach emails sent from Gmail's own window (em-1203n, em-1201n, em-1204v), sent copies checked clean",
     "2026-12-03T02:27Z supervising session: 2 more emails sent (em-1128a RoundTable tip, em-1128c City Senior Services follow-up); 5 today",
@@ -628,11 +627,12 @@
     "2026-12-07T22:35Z supervising session: the site change for the owner's disclosure rule is merged (pull request 228, main 4d4a380, 22:34Z) and goes live with the next hourly publish. Footer of every page: the guide's own default line, the sentence that it is not a Westminster Place website, the consent sentence word for word. The worker's first version had kept the employment sentence in the footer of the 72 pages without a tour link; corrected on the branch before merging: the footer carries no employment sentence, each guide's footer links to 'Who made this guide' on the home page, and the checks now require the employment words on every page that names Westminster Place outside the footer and forbid them on pages that do not. Author description in the page data and the footers of the who-to-call sheet and the planner changed; tour asks, the list note, the result cards, the tour form, the consent wording and the privacy notice are untouched. All 16 suites passed on the exact merge tree; every changed line in the 86 changed pages is one of the intended changes. Open: the tour checklist printable keeps its earlier footer (it has no generator; the worker's task for it is blocked). The worker also added the opt-out line to 19 older unsent texts and closed one held text; 160 of 160 unsent messages pass the check.",
     "2026-12-07T22:39Z supervising session: one correction of my own. In the check added with the disclosure change I had written that 71 guides do not name Westminster Place outside the footer; it is 69 of 80 (71 pages when the guide index and the sourcing page are counted). Comment corrected in pull request 229 (merged 22:38Z, main cca2eb2, all suites on the merge tree) and in my review comment on pull request 228. No check, threshold or page changed.",
     "2026-12-07T22:57Z supervising session: the owner adjusted the disclosure rule at 22:47Z: general pages and general texts do not name Westminster Place at all; employment and non-endorsement are stated plainly wherever Westminster Place is named, recommended or a tour request is offered. Site: pull request 230 merged 22:53Z (main 8980e62, all 16 suites on the exact merge tree): 71 general pages carry the default line alone; the 13 pages that name Westminster Place keep the full footer with the opt-in line and state the employment where they name it; the form's consent sentence and the privacy notice are untouched. Texts: nothing to change; 160 of 160 unsent email and form messages pass the check and none names Westminster Place. The two counts reported earlier were reconciled by count: 211 = every unsent text of any kind rewritten in the first pass (166 email and form messages, 45 posts, newsletter items, templates and recipe texts); 160 = the email and form messages that can still go out (139 ready emails, 15 ready form messages, 6 held emails); the difference is the 45 other texts and 6 form messages that were skipped at the form pass. Worker rule, policy file, check and Facebook recipe updated. Nothing was sent or posted in this step.",
-    "2026-12-07T23:43Z supervising session: (1) LIVE CHECK. The disclosure changes are live: main 8980e62 was published at 23:30Z (pull requests 228, 229 and 230). Ten live pages fetched and compared with main: the home page, the assisted-living page and three guides that name Westminster Place carry the full footer and state the employment where they name it; four general pages carry the default line alone, do not mention Westminster Place and link 'Who made this guide'; the privacy notice is unchanged; the three printables are byte-identical to main. The only difference from the built files is the host's own rewriting of the privacy link. (2) REPLY. A ward office answered the handout email at 23:11Z: a very helpful resource for its office hours. Answered in the thread at 23:41Z from Gmail's own window: thanks, the page behind the sheet, welcome to link it in the ward newsletter, same-day fixes offered; default disclosure line. The worker had left a connector draft in the thread whose link was rewritten to a google.com/url address; its text was replaced in the reply box, the box and the quoted part were checked for such links, and the sent copy read back clean. Replies from a person: 4 (verify 2 of 10; own text 2 of 72, both from elected officials' offices, 3 written). Two worker tasks: reply drafts as text in the repo, never a mailbox draft; the rest of the elected-offices class first in the send order."
+    "2026-12-07T23:43Z supervising session: (1) LIVE CHECK. The disclosure changes are live: main 8980e62 was published at 23:30Z (pull requests 228, 229 and 230). Ten live pages fetched and compared with main: the home page, the assisted-living page and three guides that name Westminster Place carry the full footer and state the employment where they name it; four general pages carry the default line alone, do not mention Westminster Place and link 'Who made this guide'; the privacy notice is unchanged; the three printables are byte-identical to main. The only difference from the built files is the host's own rewriting of the privacy link. (2) REPLY. A ward office answered the handout email at 23:11Z: a very helpful resource for its office hours. Answered in the thread at 23:41Z from Gmail's own window: thanks, the page behind the sheet, welcome to link it in the ward newsletter, same-day fixes offered; default disclosure line. The worker had left a connector draft in the thread whose link was rewritten to a google.com/url address; its text was replaced in the reply box, the box and the quoted part were checked for such links, and the sent copy read back clean. Replies from a person: 4 (verify 2 of 10; own text 2 of 72, both from elected officials' offices, 3 written). Two worker tasks: reply drafts as text in the repo, never a mailbox draft; the rest of the elected-offices class first in the send order.",
+    "2026-12-08T01:46Z supervising session, Facebook evening pass: identity confirmed; 11 groups scanned (462 posts, 5 with a care word: 2 his own, 1 an ad, 0 requests for help); test E2b (Wilmette) at +10.7 h: 0 reactions and 0 comments, still published; test E2 (Lake Forest) at +34 h: 4 likes, 3 answers from members as before, nothing new to answer; the pending post in Everything Evanston and the participant review in Edgewater are unchanged, nothing declined. For tomorrow's Winnetka post the group's rules were read word for word: rule 6 asks that a relationship with a referred business be disclosed (hashtags #affiliated, #employed or #sponsored), so the post says he runs the guide, carries #affiliated and does not name Westminster Place. No reply posted, nothing posted."
   ],
   "next_actions": [
     "Tue 8 Dec 14:30Z: what is left of the verify emails (two a day to the State's domain), the registry emails r17 to r24, two ward offices, and whatever the worker has ready from verify batch 2 (ACQ-729). Wed 9 Dec: read replies and landings per version (ACQ-728) BEFORE batch 1; each batch 1 organisation gets one text, its alternate in the verify frame where the worker found a real service (ACQ-727). Every text passes ops/operator/disclosure_check.py first (owner's disclosure rule of 7 Dec).",
-    "Tue 8 Dec 15:21Z or later: question post E2c in the Winnetka group (1316163449754368) with a third question (what do you wish someone had told you before the move); read its rules and his lists there first. Text and closing in ops/operator/facebook-operator.md (default line, then the employment sentence and #employed because the network's rule asks for them). Then the North Shore group from Thu 10 Dec 15:20Z.",
+    "Tue 8 Dec 15:21Z or later: question post E2c in the Winnetka group (1316163449754368), a third question (what do you wish someone had told you before the move); his three lists there first. Text in ops/operator/facebook-operator.md: it closes with the default line and #affiliated and does not name Westminster Place (the group's rule 6 asks for disclosure of a relationship with a referred business; read 8 Dec 01:46Z). Then the North Shore group from Thu 10 Dec 15:20Z.",
     "Read test E2b (Wilmette, posted 7 Dec 15:02Z) at +10 h (8 Dec 01:30Z), +24 h and +48 h, and test E2 (Lake Forest) once more at +48 h (8 Dec 15:28Z); a new answer from a member gets one public reply; never a name written down",
     "Pending posts, leave them and never resubmit: Everything Evanston (13 Nov), Evanston/Skokie fb-evsk-1202 (2 Dec)",
     "Edgewater: participant review still pending; recheck weekly",
@@ -786,16 +786,23 @@
         "posts_scanned": 447,
         "leads": 0,
         "note": "morning scan; 8 posts used a care word: 3 his own, the rest no request for help"
+      },
+      {
+        "utc": "2026-12-08T01:46Z",
+        "groups": 11,
+        "posts_scanned": 462,
+        "leads": 0,
+        "note": "evening scan; 5 posts used a care word: 2 his own, 1 a business ad, the rest no request for help"
       }
     ],
     "method": "chronological feed of each member group, in-page keyword filter (senior-care terms + a request + not a business ad); about 2-4 days of posts per group on the first scan",
     "replied": [],
-    "last_scan_utc": "2026-12-07T14:55Z"
+    "last_scan_utc": "2026-12-08T01:46Z"
   },
   "due": {
-    "post_next": "2026-12-08T15:21Z (question post in the Winnetka group, test E2c)",
-    "fb_checks": "2026-12-08T01:30Z",
-    "lead_scan": "2026-12-08T01:30Z",
+    "post_next": "2026-12-08T15:21Z (question post in the Winnetka group, test E2c: default line and #affiliated, Westminster Place not named)",
+    "fb_checks": "2026-12-08T15:10Z",
+    "lead_scan": "2026-12-08T15:10Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
@@ -919,6 +926,13 @@
           "comments_by_members": 3,
           "own_replies": 2,
           "kept": true
+        },
+        {
+          "utc": "2026-12-08T01:44Z",
+          "at": "+34 h",
+          "reactions": 4,
+          "comments_by_members": 3,
+          "kept": true
         }
       ]
     },
@@ -930,7 +944,7 @@
       "baseline": "E2 in the Lake Forest group: 3 likes and 3 answers from members within a day; the link post of 18 Nov in this group is gone and drew nothing",
       "measure": "+10 h, +24 h and +48 h: comments by members, reactions, whether admins kept it",
       "decision": "answers from members here too = the form holds across venues: keep one question post a day wherever a group is open and put each lesson on the checklist; nothing here and nothing in Winnetka = the Lake Forest result was the venue, not the form",
-      "status": "posted 15:02Z, live at once",
+      "status": "posted 7 Dec 15:02Z, live at once; at +10.7 h: 0 reactions and 0 comments, still published (the Lake Forest post had 3 likes and 2 answers at +10 h). Next readings +24 h (8 Dec 15:02Z) and +48 h.",
       "posted_utc": "2026-12-07T15:02Z",
       "tag": "fb-wil-1207",
       "members_on_post_day": 3800,
@@ -938,6 +952,13 @@
         {
           "utc": "2026-12-07T15:15Z",
           "at": "+13 min",
+          "reactions": 0,
+          "comments": 0,
+          "kept": true
+        },
+        {
+          "utc": "2026-12-08T01:43Z",
+          "at": "+10.7 h",
           "reactions": 0,
           "comments": 0,
           "kept": true
@@ -952,8 +973,9 @@
       "baseline": "E2 (Lake Forest): 3 likes and 3 answers within a day; E2b (Wilmette): read at +10 h and +24 h",
       "measure": "+10 h, +24 h and +48 h: comments by members, reactions, whether admins kept it",
       "decision": "answers in two of the three venues = keep one question post a day wherever a group is open; nothing here and nothing in Wilmette = the Lake Forest result was the venue, not the form",
-      "confound": "the closing differs from E2 and E2b: from 7 Dec 22:00Z a post closes with the default line; whether the employment sentence stands beside it in this group is decided by the group's rule read word for word at posting (owner's adjustment of 22:47Z); record which form went out",
-      "status": "planned"
+      "confound": "the closing differs from E2 and E2b (those carried the earlier line with the employment sentence and #employed; this one carries the default line and #affiliated); weigh that when comparing",
+      "status": "planned",
+      "closing_decided": "8 Dec 01:46Z, after reading the group's ten rules word for word: rule 6 asks that an employment or business relationship with a REFERRED business be disclosed, for example with the hashtags #affiliated, #employed or #sponsored. The post refers to no business but his own free checklist, so it says that he runs the guide and carries #affiliated; Westminster Place is not a referred business in it and is not named (owner's adjustment of 7 Dec 22:47Z)."
     },
     {
       "id": "T1",
