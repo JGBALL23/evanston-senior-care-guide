@@ -7440,9 +7440,12 @@ GUIDES = [
                 "states plainly who that protects: &ldquo;The prohibition "
                 "against third-party guarantees applies to all residents and "
                 "prospective residents in all certified long term care "
-                "facilities, regardless of payment source.&rdquo; Your "
-                "parent's ability to private-pay does not remove this "
-                "protection.</p>",
+                "facilities, regardless of payment source.&rdquo; In a "
+                "Medicare- or Medicaid-certified nursing home, your parent's "
+                "paying privately does not remove this protection; none of the "
+                "three sources this guide read says what a nursing home that is "
+                "not certified may ask, so ask the home whether it is Medicare- "
+                "or Medicaid-certified before you sign.</p>",
                 "<p>What is still allowed is narrow and specific. CMS's "
                 "guidance continues: &ldquo;the facility may request and "
                 "require a resident representative with legal access to the "
@@ -7455,6 +7458,10 @@ GUIDES = [
                 "That is a promise to pay from <em>your parent's</em> money if "
                 "you control it &mdash; not a promise to pay from "
                 "<em>yours</em>.</p>",
+                "<p>If you do not control your parent's money, the same guidance "
+                "is direct: &ldquo;If an individual does not actually have legal "
+                "access to the resident&rsquo;s funds, the facility may not "
+                "request or require the individual to pay the facility.&rdquo;</p>",
             ]),
             ("Language that counts as noncompliant, even without the word &ldquo;guarantee&rdquo;", [
                 "<p>CMS's guidance is explicit that a facility cannot get "
@@ -7485,7 +7492,7 @@ GUIDES = [
                 "main admission agreement: noncompliant language is a problem "
                 "&ldquo;if it appears in the main document that a facility "
                 "uses as its admission agreement or in other documents that "
-                "are signed at admission,&rdquo; and a facility &ldquo;cannot "
+                "are signed at admission&rdquo;, and a facility &ldquo;cannot "
                 "use such language in agreements regarding a resident&rsquo;s "
                 "continued stay&rdquo; after admission either.</p>",
             ]),
@@ -7527,6 +7534,14 @@ GUIDES = [
                 "example, versus a court-appointed guardian) is a question for "
                 "the facility, the Long-Term Care Ombudsman, or an elder law "
                 "attorney, not something this guide will guess at.</p>",
+                "<p>If an admission agreement already asks you to guarantee "
+                "payment, or the home insists, the Department on Aging&rsquo;s "
+                "residents&rsquo; rights brochure says to &ldquo;Seek assistance "
+                "from the Illinois Long-Term Care Ombudsman Program&rdquo; (for "
+                "Evanston it lists 1-847-448-8696) and to &ldquo;Call the Central "
+                "Complaint Registry at 800-252-4343.&rdquo; Medicare&rsquo;s guide "
+                "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
+                "complaint with the State Survey Agency&rdquo;.</p>",
             ]),
             ("A gap this guide could not close: assisted living", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
