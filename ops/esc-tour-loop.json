@@ -757,24 +757,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-748",
-   "task": "ELECTED OFFICES: THE CLASS THAT ANSWERS. Of the 102 partner emails to 7 Dec, three went to elected officials' own offices with a printable for their constituent work (two State representatives' offices and one Evanston ward office, all sent 7 Dec 18:43-18:44Z). Two of the three answered within five hours, both warmly: one put a credit and a link on its seniors page the same afternoon, the other called the sheet 'a very helpful resource' for its office hours. Every other own-text email together: 0 replies of 69 (township departments among them: 2 written, 0 answers so far). DO TWO THINGS. (A) SEND ORDER: every elected-office email that is already prepared goes to the front of the send order from 8 Dec 14:30Z, the large-domain limit respected (at most 3 a day to cityofevanston.org, cityofchicago.org, ilga.gov, cookcountyil.gov): the 1st and 7th Evanston ward offices, Chicago's 40th, 48th and 49th ward offices (one text per office: choose between the batch 1 text, its verify-frame alternate and the resource-page text, and put the others on hold as alternates). Update the send_order item and say what moved. (B) THE REST OF THE CLASS, one email per office, ready from 9 Dec 14:30Z: list every elected office that serves families in Evanston, the North Shore and the north side of Chicago and does constituent service and has not been written: the remaining Evanston ward offices, the mayor's and city clerk's offices if they run resident services, State senators and representatives whose districts cover Evanston, Skokie, Wilmette, Winnetka, Glencoe, Northfield, Glenview, Lincolnwood, Rogers Park, Edgewater and West Ridge, the Cook County commissioner(s) for those areas, Chicago's 50th ward office, village trustees' or managers' constituent desks where a village has one. For each, read the office's own page today and take ONE true, specific fact that makes the sheet useful to it (office hours, a senior resource page, a newsletter, a resource fair); offices outside Evanston get the statewide numbers named (the Senior HelpLine, Adult Protective Services, the nursing home complaint hotline) and, once it is live, the statewide sheet. Write each in the frame that worked (em-1207q and em-1207u: their page's fact, what the sheet is, 'you're welcome to print or link it; nothing is asked in return', a question only where the office has a resource page or newsletter), with the default disclosure line, the two-line signature and the opt-out line; official office addresses only, read on the office's own page; duplicate check against everything sent; similarity guard per send day; ops/operator/disclosure_check.py on every text. Result: what moved in the send order; the list with counts by kind of office; how many emails are ready for which day; which offices have only a form (for the form pass).",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "elected-offices-class-2026-12-07",
-   "priority": 1,
-   "evidence": "ops/state.json actions and outreach (7 Dec): replies from a person: verify version 2 of 10; own text 2 of 72, and both of those are elected officials' offices (3 written). First public credit and link (a State representative's seniors page, read 21:04Z). Ward office reply 23:11Z, answered 23:41Z. growth.json: em-1207q and em-1207u answered, em-1207s not yet; townships em-1203n, em-1207n, em-1210r28 unanswered.",
-   "expected_tour_acquisition_value": "These offices reach thousands of households through newsletters, resource pages and office hours, and they publish quickly. Each listing is a standing local link and a trusted referral path to the guide, which is where tour requests start. This is the one class with a measured reply rate above half.",
-   "impact": 5,
-   "confidence": 4,
-   "effort": 3,
-   "executor": "worker; the supervising session sends",
-   "done_when": "The list exists with a page fact per office, the emails are in a proposal file with tags and not-before dates, every text passes ops/operator/disclosure_check.py and the similarity guard, and the count per day respects the large-domain limit.",
-   "status": "ready",
-   "found_utc": "2026-12-07T23:43Z"
-  },
-  {
    "id": "ACQ-749",
    "task": "REPLY DRAFTS ARE TEXT IN THE REPO, NEVER A GMAIL DRAFT. On 7 Dec 23:13Z the inspection (I07) answered a ward office's thank-you by creating a Gmail draft in the thread (growth item em-1208r, field gmail_draft). Two things went wrong with that draft, both known: (1) a draft made through the mail connector has its link rewritten to a google.com/url address, so it must never be sent; (2) it opens as a filled reply box in the thread, where the operator's reply recipe expects an empty one. The operator replaced the draft's text by hand, checked the box and the quoted part for google.com/url, and sent a clean reply at 23:41Z. CHANGE THE PROCEDURE, in the file where I07 and the reply handling are written down (and in any helper text that tells a session to prepare a reply): a proposed answer to a reply is written as plain text into ops/proposals/reply-<tag>.md (subject line, the text, the facts checked today, the thread's subject so the operator can find it) and as a growth item of type reply_draft WITHOUT a gmail_draft field; no session other than the operator creates, edits or deletes anything in the mailbox, drafts included. Never write a person's name or a personal mailbox into the repo: the greeting line in a reply text is written as 'Hi <first name as they signed>,' and the operator fills it in. Also list, from the connector's read-only view, every draft that sits in the mailbox today that the operator did not write (count and thread subjects only, no names) so the operator can clear them. Result: the file and lines changed, and the list.",
    "workstream": "outreach",
@@ -20014,6 +19996,42 @@
    },
    "done_utc": "2026-12-07T22:28Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-748",
+   "task": "ELECTED OFFICES: THE CLASS THAT ANSWERS. Of the 102 partner emails to 7 Dec, three went to elected officials' own offices with a printable for their constituent work (two State representatives' offices and one Evanston ward office, all sent 7 Dec 18:43-18:44Z). Two of the three answered within five hours, both warmly: one put a credit and a link on its seniors page the same afternoon, the other called the sheet 'a very helpful resource' for its office hours. Every other own-text email together: 0 replies of 69 (township departments among them: 2 written, 0 answers so far). DO TWO THINGS. (A) SEND ORDER: every elected-office email that is already prepared goes to the front of the send order from 8 Dec 14:30Z, the large-domain limit respected (at most 3 a day to cityofevanston.org, cityofchicago.org, ilga.gov, cookcountyil.gov): the 1st and 7th Evanston ward offices, Chicago's 40th, 48th and 49th ward offices (one text per office: choose between the batch 1 text, its verify-frame alternate and the resource-page text, and put the others on hold as alternates). Update the send_order item and say what moved. (B) THE REST OF THE CLASS, one email per office, ready from 9 Dec 14:30Z: list every elected office that serves families in Evanston, the North Shore and the north side of Chicago and does constituent service and has not been written: the remaining Evanston ward offices, the mayor's and city clerk's offices if they run resident services, State senators and representatives whose districts cover Evanston, Skokie, Wilmette, Winnetka, Glencoe, Northfield, Glenview, Lincolnwood, Rogers Park, Edgewater and West Ridge, the Cook County commissioner(s) for those areas, Chicago's 50th ward office, village trustees' or managers' constituent desks where a village has one. For each, read the office's own page today and take ONE true, specific fact that makes the sheet useful to it (office hours, a senior resource page, a newsletter, a resource fair); offices outside Evanston get the statewide numbers named (the Senior HelpLine, Adult Protective Services, the nursing home complaint hotline) and, once it is live, the statewide sheet. Write each in the frame that worked (em-1207q and em-1207u: their page's fact, what the sheet is, 'you're welcome to print or link it; nothing is asked in return', a question only where the office has a resource page or newsletter), with the default disclosure line, the two-line signature and the opt-out line; official office addresses only, read on the office's own page; duplicate check against everything sent; similarity guard per send day; ops/operator/disclosure_check.py on every text. Result: what moved in the send order; the list with counts by kind of office; how many emails are ready for which day; which offices have only a form (for the form pass).",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "elected-offices-class-2026-12-07",
+   "priority": 1,
+   "evidence": "ops/state.json actions and outreach (7 Dec): replies from a person: verify version 2 of 10; own text 2 of 72, and both of those are elected officials' offices (3 written). First public credit and link (a State representative's seniors page, read 21:04Z). Ward office reply 23:11Z, answered 23:41Z. growth.json: em-1207q and em-1207u answered, em-1207s not yet; townships em-1203n, em-1207n, em-1210r28 unanswered.",
+   "expected_tour_acquisition_value": "These offices reach thousands of households through newsletters, resource pages and office hours, and they publish quickly. Each listing is a standing local link and a trusted referral path to the guide, which is where tour requests start. This is the one class with a measured reply rate above half.",
+   "impact": 5,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker; the supervising session sends",
+   "done_when": "The list exists with a page fact per office, the emails are in a proposal file with tags and not-before dates, every text passes ops/operator/disclosure_check.py and the similarity guard, and the count per day respects the large-domain limit.",
+   "status": "done",
+   "found_utc": "2026-12-07T23:43Z",
+   "result": "(A) Moved to the front from 8 Dec 14:30Z (send_first, send_order 1-5): em-1207t 1st Ward, em-1207v 7th Ward, em-1210p06 40th (alternates em-1208p32, em-1209w04 hold), em-1210p07 49th (em-1208p30 hold; typo fixed), em-1208e 48th, new in the frame that answered (em-1208p31 and newsletter form N-48W-1 hold). send_order item order-f694 noted: elected offices go first. (B) 20 new texts in ops/proposals/elected-offices-2026-12.md and growth.json: Evanston wards 2,3,5,6,8,9 and City Clerk; State Reps HD13, 14, 15, 18, 58; State Sens SD7, SD9; County 13 and 14; Chicago 50th; Skokie mayor's office, Wilmette manager's office, Northfield board. Ready: 8 Dec 5, 9 Dec 9, 10 Dec 10, 11 Dec 1; cityofevanston.org at most 3/day, cookcountyil.gov 2. Every text: office page read 8 Dec, disclosure_check PASS, similarity guard passes per day and across all 25. Form only or no route: SD8, SD29, HD57, Glencoe. Not written: acting mayor (= 4th Ward), County 10 (officeholder unclear), Winnetka/Lincolnwood/Glenview (village already has an item or was emailed).",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/elected-offices-2026-12.md"
+   },
+   "sources": [
+    "cityofevanston.org ward and clerk pages",
+    "member sites of HD13/14/15/18/58, SD7/9",
+    "cookcountyil.gov commissioner pages",
+    "50thward.org",
+    "skokie.org",
+    "wilmette.gov",
+    "northfieldil.org",
+    "the48thward.org"
+   ],
+   "lesson": "Elected offices publish a page fact for almost every office (hours, newsletter, services list); the Chicago and suburban ones need the three statewide lines in the email because the sheet is Evanston-specific.",
+   "done_utc": "2026-12-08T00:12Z",
+   "minutes": 16
   }
  ],
  "blocked": [],
@@ -20024,7 +20042,7 @@
   "picked": "none",
   "why": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z"
  },
- "last_verified_action": "ACQ-746 done 2026-12-07T22:28Z: Done 7 Dec 2026. (1) Opt-out line 'P.S. If you would rather I not write again, reply no.' added last, after the two-line signature, in all 19 named texts (em-1…",
+ "last_verified_action": "ACQ-748 done 2026-12-08T00:12Z: (A) Moved to the front from 8 Dec 14:30Z (send_first, send_order 1-5): em-1207t 1st Ward, em-1207v 7th Ward, em-1210p06 40th (alternates em-1208p32, em-1209w04…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21010,12 +21028,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJjKADHfd5CnRM4ru",
-   "utc": "2026-12-08T00:02Z",
+   "utc": "2026-12-08T00:12Z",
    "since_utc": "2026-12-07T23:57Z",
-   "current": {
-    "what": "ACQ-748",
-    "since_utc": "2026-12-07T23:57Z"
-   }
+   "productive_min": 16,
+   "deliverables": [
+    "email_draft:ops/proposals/elected-offices-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
