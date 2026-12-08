@@ -20639,10 +20639,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T18:13Z",
+  "utc": "2026-12-08T18:49Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspected the 19 operator sends of 8 Dec and the inbox, all clean (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: 19:00Z planner cooldown ends"
+  "why": "Worked: technical lane planned, clean crawl of main@e81f020 and live site (+0); stopped: no-worthwhile-work; resume: monitor 01:28Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-771 done 2026-12-08T17:56Z: Second fresh reader checked every sentence 60d8860 and 0387b91 changed (git diff 9b57c3e..0387b91) against QSO-25-14-NH, IDoA brochure IL-402-1444 (9/25) and M…",
  "last_stop": {
@@ -21643,14 +21643,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSecFWjpRxF6QthtUJK",
-   "utc": "2026-12-08T18:42Z",
-   "since_utc": "2026-12-08T18:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSecFWjpRxF6QthtUJK",
+    "start_utc": "2026-12-08T18:42Z",
+    "end_utc": "2026-12-08T18:49Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: technical lane planned, clean crawl of main@e81f020 and live site (+0); stopped: no-worthwhile-work; resume: monitor 01:28Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 369,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 8.9,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Plan due for technical only: done +0 (86 live URLs 200, sitemap = main, 114 internal links 200, every suite passes, 363 citations: truleeevanston 403 known; legalaidchicago.org Am I Eligible 503 today, watch). PRs 235-238 open and clean. GSC read of 2 Dec already recorded. Monitor not due (01:28Z); package cut done today, next 05:00Z; sweep none due (search-console 05:22Z); frontier 0 open, not due; projects and project discovery none due; fallback resting to 12 Dec 01:46Z. Daily floor: ready tasks 0; partners 145 contacts ready against the 150 pool with sends running from today's order, inspected clean 18:13Z; today's local-search and study work done by the 17:57Z session (PRs 236-238).",
+    "resume_when": "Monitor 01:28Z; package cut 05:00Z; a merge, a reply from a person, a tour request or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbBm2CCwoieraU6gEj",
     "start_utc": "2026-12-08T18:12Z",
@@ -25801,66 +25850,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdvHw744VrD5KF8j6d",
-    "start_utc": "2026-12-06T02:28Z",
-    "end_utc": "2026-12-06T02:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (site 4/4, 0 genuine visitors, 0 tour requests, 0 replies, no merges); stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 150,
-    "next_due_utc": "2026-12-06T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 11.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Monitor due within grace: done (site 4/4 200; Netlify 14:58Z-02:30Z: 0 genuine, 1 Toronto cloud-bot beacon, distributed scraper on VA caregiver and SHIP guides, em-1207g PDF fetched by mail scanner and own check; Gmail Tour Inquiry 3d 0, inbox automated only; #192-#196, #198 open and clean; GSC read of 2 Dec already recorded; operator last run 01:41Z). Queue 0 ready (rest waiting on owner or data, ACQ-424/494/498 at 06:00Z). Plan and sweeps not due (search-console 06:03Z, draft-review 06:57Z); frontier 0 open, not due; projects and project discovery none due; fallback resting to 8 Dec 01:52Z; package window opens 05:00Z. Owner decisions without applied text all carry the supervisor's effect…",
-    "resume_when": "Package cut 05:00Z; ACQ-424/494/498 at 06:00Z; a merge, a reply from a person, a tour request or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T18:13Z",
+   "written_utc": "2026-12-08T18:49Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-08T19:00Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-09T01:28Z",
      "what": "monitor"
@@ -25872,6 +25867,10 @@
     {
      "utc": "2026-12-09T05:22Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-09T05:43Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-09T05:43Z",
@@ -25911,7 +25910,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Next: 19:00Z planner cooldown ends; 9 Dec 01:28Z monitor; 05:00Z package cut with #235, #236, #237 and #238 (all reader-verified). The 19 sends of 8 Dec were inspected clean at 18:13Z; the next send round is inspected the same day.",
+  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z, sweeps from 05:22Z; technical lane cools to 11 Dec 18:49Z (recheck legalaidchicago.org Am I Eligible, 503 on 8 Dec). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -26070,9 +26069,9 @@
      238
     ],
     "owner_open": 6,
-    "cooldown_until_utc": "2026-12-08T19:00Z",
-    "last_planned_utc": "2026-12-05T19:00Z",
-    "last_plan_result": "5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citations, 2 FAIL 403 (truleeevanston.com /floor-plans/ and /your-choice/: bot-refusal already named in #195, not a defect visitors see); internal …"
+    "cooldown_until_utc": "2026-12-11T18:49Z",
+    "last_planned_utc": "2026-12-08T18:49Z",
+    "last_plan_result": "8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and direct_inquiry_consistency pass; live sitemap = main's 86 URLs, all 200; 114 internal links and assets on live pages all 200; robots.txt fi…"
    },
    {
     "id": "conversion",
@@ -26375,6 +26374,7 @@
    }
   ],
   "log": [
+   "2026-12-08T18:49Z technical +0: 8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and…",
    "2026-12-08T17:43Z publish +0: 8 Dec 2026: 0 pages on drafts not on main and no open publish batch; review PRs #235, #236 (reader-verified) and #237 (re-verification running) go into the 9 D…",
    "2026-12-08T17:43Z build +0: 8 Dec 2026 17:45Z: evidence the lane names re-read: Make Search Console read of 2 Dec (no newer), DEMAND.md Open/Done on drafts, drafts vs main slugs (0 unpubl…",
    "2026-12-08T09:44Z demand +0: 8 Dec 2026 second pass: Google suggestions read 8 Dec for Illinois Medicaid spend down (10, covered by illinois-medicaid-long-term-care incl. monthly spenddown…",
@@ -26413,8 +26413,7 @@
    "2026-12-04T19:34Z publish +0: 4 Dec 2026: compared all 43 ops/reviews packets marked publish-ready with main (build-guides.py at clone of 209f38e) and batch #187 (head afe0627, open, mergea…",
    "2026-12-04T18:17Z build +0: 4 Dec 2026 18:2xZ: same evidence as this session's 18:0x pass and asset-gaps sweep (DEMAND.md Open, Search Console read of 2 Dec, guide index on main and draft…",
    "2026-12-04T17:58Z build +1: 4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not wri…",
-   "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
-   "2026-12-04T08:00Z publish +0: 4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-liv…"
+   "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
