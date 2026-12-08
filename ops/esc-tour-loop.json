@@ -20272,10 +20272,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T06:12Z",
+  "utc": "2026-12-08T06:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked all due work 2 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
+  "why": "Worked: rechecked all due work 30 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
  },
  "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
  "last_stop": {
@@ -21277,14 +21277,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSayaZ1kU4fz68BTBVP",
-   "utc": "2026-12-08T06:42Z",
-   "since_utc": "2026-12-08T06:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSayaZ1kU4fz68BTBVP",
+    "start_utc": "2026-12-08T06:42Z",
+    "end_utc": "2026-12-08T06:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked all due work 30 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T08:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Gmail Tour Inquiry 3d: 0; Search Console read 2 Dec 20:11Z in payload already recorded; plan not due (demand 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z; partners 156 ready emails (above 150 floor)",
+    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand plan 08:48Z; monitor 13:44Z; package cut 9 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 38,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbBX9Aha6z51tn7oFG",
     "start_utc": "2026-12-08T06:12Z",
@@ -25443,77 +25492,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
-    "start_utc": "2026-12-05T18:57Z",
-    "end_utc": "2026-12-05T19:02Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 265,
-    "next_due_utc": "2026-12-05T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 13.7,
-    "productive_min": 7,
-    "deliverables": [
-     "discovery:objectives no project",
-     "discovery:intermediaries no project",
-     "discovery:visitors no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweeps draft-review/publish-ready (home-modifications page reviewed, in batch #195), asset-gaps (GSC 2 Dec read fully mapped to live pages; memory care Evanston is PJ06's; housing/downsizing explored); plan technical (main suites pass, 2 known bot-403 citations, internal crawl clean; live curl crawl refused by permission check, not retried), build, publish +0; discovery lenses objectives, intermediaries, visitors: no project (every objective has a project; intermediary classes in PJ07/PJ08 with 30 ready emails; no source near 30 visitors, SHIP guide hits were one automated client); fallback resting to 00:35Z, frontier not due, GSC read of 2 Dec already recorded",
-    "resume_when": "sweep channel-yield 2026-12-05T23:57Z; backlog discovery 2026-12-06T00:35Z; package cut 2026-12-06T05:00Z; next Make Search Console read about 9 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "visitors",
-       "project": null
-      },
-      {
-       "lens": "intermediaries",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T06:12Z",
+   "written_utc": "2026-12-08T06:42Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25569,7 +25551,7 @@
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
    }
   },
-  "next_discovery": "08:28Z demand-questions sweep, then the demand lane's plan at 08:48Z; 9 Dec 05:00Z package cut; about 9 Dec the next Make Search Console read (PJ01, PJ04, PJ06). Waiting on Joseph only for the merge of package #231 (two new guides and #232-#234) and decision A (Westminster Place phone number).",
+  "next_discovery": "08:28Z demand-questions sweep, then the demand lane plan at 08:48Z; monitor 13:44Z; 9 Dec 05:00Z package cut; about 9 Dec the next Make Search Console read. Waiting on Joseph only for the merge of package #231 and decision A (Westminster Place phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
