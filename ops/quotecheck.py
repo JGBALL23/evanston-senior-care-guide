@@ -94,6 +94,7 @@ class Blocks(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.blocks, self.buf, self.links, self.skip, self.heading, self.tag = [], [], [], 0, "", ""
+        self.panels = []  # (title, markup) of expandable panels kept in data-content attributes (Medicare.gov)
 
     def flush(self, tag=""):
         text = re.sub(r"\s+", " ", "".join(self.buf)).strip()
@@ -104,6 +105,9 @@ class Blocks(HTMLParser):
         self.buf, self.links, self.tag = [], [], tag
 
     def handle_starttag(self, tag, attrs):
+        panel = dict(attrs).get("data-content")
+        if panel and not self.skip:
+            self.panels.append((dict(attrs).get("data-title") or "", panel))
         if tag in SKIP:
             self.skip += 1
         elif tag in BLOCK or tag == "br":
@@ -127,11 +131,19 @@ class Blocks(HTMLParser):
             self.buf.append(data)
 
 
-def blocks_of(markup):
+def blocks_of(markup, _depth=0):
     p = Blocks()
     p.feed(markup)
     p.flush()
-    return p.blocks
+    out = p.blocks
+    if _depth == 0:
+        # 8 Dec 2026: Medicare.gov keeps the text of its expandable panels in a
+        # data-content attribute; read each as blocks under the panel's title.
+        for title, content in p.panels:
+            for b in blocks_of(content, 1):
+                b["heading"] = re.sub(r"\s+", " ", title).strip() or b["heading"]
+                out.append(b)
+    return out
 
 
 def fetch(url, cache):
