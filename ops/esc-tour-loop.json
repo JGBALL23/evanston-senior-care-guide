@@ -20299,10 +20299,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T07:42Z",
+  "utc": "2026-12-08T09:44Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: rechecked all due work and Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
+  "picked": "ACQ-758 done",
+  "why": "Worked: Illinois Medicaid renewal topic added to DEMAND.md Open before today's drafts routine; stopped: no-worthwhile-work; resume: monitor 13:44Z"
  },
  "last_verified_action": "ACQ-758 done 2026-12-08T09:43Z: Added one topic under DEMAND.md ## Open on drafts (e921e63, pushed 8 Dec 2026 09:43 UTC, before the 10:45 UTC routine window): renewing a parent's Illinois Med…",
  "last_stop": {
@@ -21304,18 +21304,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdsBQLxvSJmDRa8o2a",
-   "utc": "2026-12-08T09:43Z",
-   "since_utc": "2026-12-08T09:42Z",
-   "productive_min": 1,
-   "deliverables": [
-    "demand_topic:drafts e921e63"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdsBQLxvSJmDRa8o2a",
+    "start_utc": "2026-12-08T09:42Z",
+    "end_utc": "2026-12-08T09:44Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Illinois Medicaid renewal topic added to DEMAND.md Open before today's drafts routine; stopped: no-worthwhile-work; resume: monitor 13:44Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-758 done",
+    "next": "no",
+    "wake_minutes": 210,
+    "next_due_utc": "2026-12-08T13:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 8.7,
+    "productive_min": 1,
+    "deliverables": [
+     "demand_topic:drafts e921e63"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Plan demand pass 1: +1 (ACQ-758, Illinois Medicaid renewal, autocomplete 8 Dec); pass 2: 0 (spend down and respite covered, medical alert no suggestions, Evanston transport generic; Illinois Veterans Homes is a section of va-nursing-home-and-respite-care; Cook County senior exemption no care-move evidence). Sweep demand-questions answered inside the pass. Other lanes cooling (build/publish 17:19Z, technical 19:00Z, search 9 Dec 08:36Z, conversion/distribution 9 Dec 06:4xZ, partnerships 11 Dec). Fallback resting to 12 Dec 01:46Z; frontier not due (0 open); projects and project discovery not due; package cut done today. GSC read 2 Dec 20:11Z in the launch already recorded. Gmail Tour Inquiry …",
+    "resume_when": "monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build/publish lanes 17:19Z; package cut 9 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf5kyXaiWy29gCsfaD",
     "start_utc": "2026-12-08T07:42Z",
@@ -25465,70 +25512,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdM4gHk6oFvC4DVLse",
-    "start_utc": "2026-12-05T21:57Z",
-    "end_utc": "2026-12-05T21:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked all due work 8 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 12.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 14:58Z); Search Console read 2 Dec 20:11Z already recorded (payload repeats it); Gmail Tour Inquiry 3d: 0; plan not due; sweep.due empty (channel-yield 23:57Z); fallback resting to 6 Dec 00:35Z; frontier not due (0 open); projects and project discovery none due; package cut done today, next 05:00Z; SPARE HOURS: partner emails 49 unsent ready (floor 30), listings ACQ-622 waiting on data, local pages: Evanston list (ACQ-444) waits on a browser re-read, INSPECT rota rows all within interval (weekly rows 3 Dec, daily I07 5 Dec, no new sends since 4 Dec per state.json); supervisor commit 2395cc9 (operator role moved, 0 leads) changes nothing for the worker",
-    "resume_when": "sweep channel-yield at 23:57Z, backlog discovery at 00:35Z, monitor 02:58Z, package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T07:42Z",
+   "written_utc": "2026-12-08T09:44Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-08T08:28Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-08T08:48Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-08T13:44Z",
      "what": "monitor"
@@ -25544,6 +25533,14 @@
     {
      "utc": "2026-12-08T15:00Z",
      "what": "ACQ-603"
+    },
+    {
+     "utc": "2026-12-08T15:00Z",
+     "what": "ACQ-730"
+    },
+    {
+     "utc": "2026-12-08T15:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -25574,7 +25571,7 @@
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
    }
   },
-  "next_discovery": "08:28Z demand-questions sweep, then the demand lane plan at 08:48Z; monitor 13:44Z; 9 Dec 05:00Z package cut; about 9 Dec the next Make Search Console read. Waiting on Joseph only for the merge of package #231 and decision A (Westminster Place phone number).",
+  "next_discovery": "Monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build and publish lanes plannable 17:19Z; 9 Dec 05:00Z package cut; the drafts routine should write the Illinois Medicaid renewal topic today. Waiting on Joseph only for package #231 and decision A.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -25700,9 +25697,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-08T09:43Z",
-    "last_plan_result": "8 Dec 2026: Google suggestions read 8 Dec. Passed: Illinois Medicaid renewal/redetermination for a parent in long-term care (10+10+6 suggestions; no guide covers it) -> ACQ-758. Failed: Illinois Veterans Homes (10 suggestions incl. application) is already a section of va-nursing-home-and-respite-ca…"
+    "cooldown_until_utc": "2026-12-09T09:44Z",
+    "last_planned_utc": "2026-12-08T09:44Z",
+    "last_plan_result": "8 Dec 2026 second pass: Google suggestions read 8 Dec for Illinois Medicaid spend down (10, covered by illinois-medicaid-long-term-care incl. monthly spenddown), respite care Illinois (covered: respite in 4+ guides), medical alert Medicaid Illinois (no suggestions), senior transportation Evanston (…"
    },
    {
     "id": "search",
@@ -26017,6 +26014,7 @@
    }
   ],
   "log": [
+   "2026-12-08T09:44Z demand +0: 8 Dec 2026 second pass: Google suggestions read 8 Dec for Illinois Medicaid spend down (10, covered by illinois-medicaid-long-term-care incl. monthly spenddown…",
    "2026-12-08T09:43Z demand +1: 8 Dec 2026: Google suggestions read 8 Dec. Passed: Illinois Medicaid renewal/redetermination for a parent in long-term care (10+10+6 suggestions; no guide cove…",
    "2026-12-08T06:09Z partnerships +0: 8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send ca…",
    "2026-12-08T06:07Z partnerships +1: 8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) ha…",
@@ -26055,8 +26053,7 @@
    "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
    "2026-12-04T08:00Z publish +0: 4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-liv…",
    "2026-12-04T07:50Z publish +1: 4 Dec 2026: drafts vs batch #169 (head 3e747bd): parent-living-alone-lonely-illinois is publish-ready after corrections with Corrections verified and not in th…",
-   "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…",
-   "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…"
+   "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
