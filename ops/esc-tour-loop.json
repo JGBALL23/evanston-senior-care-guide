@@ -691,25 +691,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-758",
-   "task": "Add one evidence-backed topic to DEMAND.md ## Open on drafts for the drafts routine: our parent's Illinois Medicaid pays for the nursing home, supportive living or in-home care; when and how must the coverage be renewed (redetermination), what happens if the renewal is missed, and who can do it for the parent?",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:illinois-medicaid-renewal-parent-long-term-care",
-   "evidence": "Search autocomplete, search engine, 2026-12-08: 'illinois medicaid redetermination' (10 suggestions incl. 'form pdf', 'phone number', 'online application'); 'medicaid renewal illinois' (10 incl. 'phone number', 'renewal date'); 'illinois medicaid renewal nursing home' (6 incl. 'how to renew medicaid illinois', 'does medicaid automatically renew'). Coverage check 2026-12-08: no guide slug or text on drafts mentions redetermination or Medicaid renewal; DEMAND.md Open empty, Done has no such topic.",
-   "expected_tour_acquisition_value": "Moves search impressions and clicks on an Illinois-answered question (topic_rule of 7 Dec: Illinois-named guides rising) asked by families already paying for care through Medicaid; links into the Medicaid long-term care and supportive living guides.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Topic line under DEMAND.md ## Open on drafts, pushed before 10:45 UTC; commit recorded.",
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-08T09:43Z"
   }
  ],
  "completed": [
@@ -20286,6 +20267,33 @@
    },
    "done_utc": "2026-12-08T06:09Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-758",
+   "task": "Add one evidence-backed topic to DEMAND.md ## Open on drafts for the drafts routine: our parent's Illinois Medicaid pays for the nursing home, supportive living or in-home care; when and how must the coverage be renewed (redetermination), what happens if the renewal is missed, and who can do it for the parent?",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:illinois-medicaid-renewal-parent-long-term-care",
+   "evidence": "Search autocomplete, search engine, 2026-12-08: 'illinois medicaid redetermination' (10 suggestions incl. 'form pdf', 'phone number', 'online application'); 'medicaid renewal illinois' (10 incl. 'phone number', 'renewal date'); 'illinois medicaid renewal nursing home' (6 incl. 'how to renew medicaid illinois', 'does medicaid automatically renew'). Coverage check 2026-12-08: no guide slug or text on drafts mentions redetermination or Medicaid renewal; DEMAND.md Open empty, Done has no such topic.",
+   "expected_tour_acquisition_value": "Moves search impressions and clicks on an Illinois-answered question (topic_rule of 7 Dec: Illinois-named guides rising) asked by families already paying for care through Medicaid; links into the Medicaid long-term care and supportive living guides.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Topic line under DEMAND.md ## Open on drafts, pushed before 10:45 UTC; commit recorded.",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-08T09:43Z",
+   "result": "Added one topic under DEMAND.md ## Open on drafts (e921e63, pushed 8 Dec 2026 09:43 UTC, before the 10:45 UTC routine window): renewing a parent's Illinois Medicaid (redetermination) when it pays for a nursing home, supportive living or in-home care; what happens if the renewal is missed; who can do it for the parent. Evidence: Google autocomplete 8 Dec 2026 (10, 10 and 6 suggestions). Not covered by any guide on drafts or main (no text mentions redetermination or Medicaid renewal).",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts e921e63"
+   },
+   "lesson": "Illinois-answered administrative questions (renewals, forms, phone numbers) still have open autocomplete demand after the big topics are built.",
+   "done_utc": "2026-12-08T09:43Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -20296,7 +20304,7 @@
   "picked": "none",
   "why": "Worked: rechecked all due work and Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
  },
- "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
+ "last_verified_action": "ACQ-758 done 2026-12-08T09:43Z: Added one topic under DEMAND.md ## Open on drafts (e921e63, pushed 8 Dec 2026 09:43 UTC, before the 10:45 UTC routine window): renewing a parent's Illinois Med…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21299,7 +21307,10 @@
    "holder": "cse_014eaiSdsBQLxvSJmDRa8o2a",
    "utc": "2026-12-08T09:43Z",
    "since_utc": "2026-12-08T09:42Z",
-   "productive_min": 0
+   "productive_min": 1,
+   "deliverables": [
+    "demand_topic:drafts e921e63"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
