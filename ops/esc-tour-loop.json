@@ -654,24 +654,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-776",
-   "task": "PROGRESS CENTER ASKED FOR ITS NUMBER ON THE PAGE. Its reply of 8 Dec to the verify email em-1209vaf says its information is correct and that its phone number, 708-209-1500, can be added. The number is on its own home page (read 8 Dec 21:05Z: main office, Forest Park). tools/test_who_to_call_pdf.py requires every number on the guide page to be on the printable sheet, so do both together: add the number to the Progress Center paragraph of /guides/evanston-who-to-call/ (an own-service sentence: its own number only), and add Progress Center with that number to the sheet (tools/who_to_call_sheet.mjs) if the sheet still fits on one page. If it does not fit, say so in the result and propose what gives way, without removing a line on your own. Rebuild the PDF and run the suites. The supervising session told the office on 8 Dec that the page and the sheet will show the number within the week, so this goes in the next package.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "progress-center-number-2026-12-08",
-   "priority": 1,
-   "evidence": "8 Dec 2026 18:39Z: reply from the organisation's general address to em-1209vaf. 8 Dec 21:08Z: adding the number to the page alone fails 'every number on the guide page is on the sheet' (pull request 240, first commit).",
-   "expected_tour_acquisition_value": "An office that answered within four hours and thanked us for including it gets what it offered; a partner whose own number is on the page and the sheet has a reason to hand the sheet to the families it serves in suburban Cook County.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker",
-   "done_when": "The live who-to-call page and the printable sheet both show 708-209-1500 for Progress Center, the who-to-call PDF test passes, and the change is in a package.",
-   "status": "ready",
-   "found_utc": "2026-12-08T21:11Z"
-  },
-  {
    "id": "ACQ-777",
    "task": "US SPELLING ON EVERY LIVE PAGE. The guides are written for Illinois families, but several pages use British spellings outside quotations (seen 8 Dec: 'centre' and 'centres' in the memory evaluation guide, 'counselling' in the who-to-call guide, 'organisations' in the PACE guide, 'counsellor' in the reverse mortgage guide). Change them to US spelling in body text, titles, descriptions, cards and printables on every page. Leave quotations and proper names exactly as the source prints them. Run the quotation checker and the suites. Then add one check to check-guides.js that fails on the commonest British forms outside quotations (centre, organis-, counsell-, ageing, programme, colour, favour, neighbour) so they do not return, and say in the pull request that a check was added. Emails and posts still to be sent get the same pass (the nine rewrites of key rewrite-held-2026-12-08 included). One pull request for the site.",
    "workstream": "partnerships",
@@ -20771,6 +20753,54 @@
    },
    "lesson": "A naming request against a sentence that reports a third party's wording keeps the third party's name and adds the current one beside it; replacing it would misquote the state.",
    "done_utc": "2026-12-08T21:09Z"
+  },
+  {
+   "id": "ACQ-778",
+   "task": "Verify the Progress Center number added to evanston-who-to-call and its printable sheet (PR 242, commit 3bfcd05)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:3bfcd05",
+   "priority": 1,
+   "evidence": "PR 242 commit 3bfcd05 on claude/progress-center-number-20261208",
+   "expected_tour_acquisition_value": "quality gate before the package: no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T21:15Z",
+   "result": "Two independent reader checks of PR 242. First (3bfcd05): number and guide sentence hold; reopened one citation: the sheet row said free and any age but cited only the home page. Fixed in dbc8cfe (FAQ added as source 11, PDF still one page, all suites pass). Second reader: Corrections verified. Packet ops/reviews/live/evanston-who-to-call.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 242 dbc8cfe"
+   },
+   "done_utc": "2026-12-08T21:19Z"
+  },
+  {
+   "id": "ACQ-776",
+   "task": "PROGRESS CENTER ASKED FOR ITS NUMBER ON THE PAGE. Its reply of 8 Dec to the verify email em-1209vaf says its information is correct and that its phone number, 708-209-1500, can be added. The number is on its own home page (read 8 Dec 21:05Z: main office, Forest Park). tools/test_who_to_call_pdf.py requires every number on the guide page to be on the printable sheet, so do both together: add the number to the Progress Center paragraph of /guides/evanston-who-to-call/ (an own-service sentence: its own number only), and add Progress Center with that number to the sheet (tools/who_to_call_sheet.mjs) if the sheet still fits on one page. If it does not fit, say so in the result and propose what gives way, without removing a line on your own. Rebuild the PDF and run the suites. The supervising session told the office on 8 Dec that the page and the sheet will show the number within the week, so this goes in the next package.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "progress-center-number-2026-12-08",
+   "priority": 1,
+   "evidence": "8 Dec 2026 18:39Z: reply from the organisation's general address to em-1209vaf. 8 Dec 21:08Z: adding the number to the page alone fails 'every number on the guide page is on the sheet' (pull request 240, first commit).",
+   "expected_tour_acquisition_value": "An office that answered within four hours and thanked us for including it gets what it offered; a partner whose own number is on the page and the sheet has a reason to hand the sheet to the families it serves in suburban Cook County.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "The live who-to-call page and the printable sheet both show 708-209-1500 for Progress Center, the who-to-call PDF test passes, and the change is in a package.",
+   "status": "done",
+   "found_utc": "2026-12-08T21:11Z",
+   "result": "PR 242 (claude/progress-center-number-20261208): 708-209-1500, read on progresscil.org home page 8 Dec, restored to the who-to-call guide sentence and added as a sheet row (sources: home page and FAQ). All other sheet numbers re-read 8 Dec, checked date moved to 8 December 2026. Sheet kept to one Letter page by tightening margins/line-height/row padding; no line removed. Suites: test.js 773/773, check-guides 6401/6401, paying_nav 381/381, direct_inquiry 29/29, all tools tests pass. Reader-verified (ACQ-778). Goes into the 9 Dec package; live after merge.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 242"
+   },
+   "done_utc": "2026-12-08T21:19Z"
   }
  ],
  "blocked": [],
@@ -20781,7 +20811,7 @@
   "picked": "ACQ-774 done, ACQ-775 done",
   "why": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
- "last_verified_action": "ACQ-774 done 2026-12-08T21:09Z: Mesulam Institute replied 20:54Z to verify email em-1209vag: support-group line correct; asked 'Mesulam Center' -> 'Mesulam Institute' in the Step two sentence…",
+ "last_verified_action": "ACQ-776 done 2026-12-08T21:19Z: PR 242 (claude/progress-center-number-20261208): 708-209-1500, read on progresscil.org home page 8 Dec, restored to the who-to-call guide sentence and added as…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21781,8 +21811,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezp5Z5paq5QsJBRPq",
-   "utc": "2026-12-08T21:12Z",
-   "since_utc": "2026-12-08T21:12Z"
+   "utc": "2026-12-08T21:19Z",
+   "since_utc": "2026-12-08T21:12Z",
+   "current": {
+    "what": "ACQ-777",
+    "since_utc": "2026-12-08T21:15Z"
+   },
+   "deliverables": [
+    "verification:PR 242 dbc8cfe",
+    "pr:PR 242"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -26245,8 +26283,10 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 8,
+    "open_prs": [
+     242
+    ],
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",
     "last_plan_result": "8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send cap (20-50 a weekday), so more drafts would only age; no other ACT item lacks a prepared contact. Nothing added."
