@@ -20876,10 +20876,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T21:49Z",
+  "utc": "2026-12-08T21:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-780 done",
-  "why": "Worked: ACQ-780 verify batch 3, 5 texts for 10 Dec (not 40: pool of named organisations with a general address exhausted); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
+  "picked": "none",
+  "why": "Worked: inbox inspection, 0 tour requests, 1 new partner reply (home care agency will share the guide; operator already answered) recorded; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-780 done 2026-12-08T21:48Z: 5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO …",
  "last_stop": {
@@ -21880,18 +21880,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScW4PhRmP6QELqkeVj",
-   "utc": "2026-12-08T21:58Z",
-   "since_utc": "2026-12-08T21:57Z",
-   "current": {
-    "what": "explore:inspect-i07-1208-2156",
-    "since_utc": "2026-12-08T21:57Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScW4PhRmP6QELqkeVj",
+    "start_utc": "2026-12-08T21:57Z",
+    "end_utc": "2026-12-08T21:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inbox inspection, 0 tour requests, 1 new partner reply (home care agency will share the guide; operator already answered) recorded; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 180,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.4,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z already recorded (no row added); plan and sweeps not due (search-console 9 Dec 05:22Z, planner/asset-gaps/draft-review 05:43Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z; NEVER IDLE inspect rota: I07 inbox and tour requests (1 new reply from a person, hashed), operator send em-1208r6 inspected clean; previous session 7 min earlier found the partner pool exhausted and floor otherwise met",
+    "resume_when": "monitor due 9 Dec 01:28Z; daily package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSckpPrpHbS9GCz8vrv",
     "start_utc": "2026-12-08T21:42Z",
@@ -26040,60 +26085,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf4EDCggdwd72e4Kyp",
-    "start_utc": "2026-12-06T06:57Z",
-    "end_utc": "2026-12-06T06:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: start check only, nothing due 10 min after the previous session's full sweep; stopped: no-worthwhile-work; resume: demand-questions sweep 08:13Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T08:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 10.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Timer start at 06:56Z, 10 min after cse_014eaiSamK6wFivh3GRAFJow closed no-worthwhile-work. work_now false; ready 0; event_waits ACQ-396/484/513/516/517/520 waiting on owner/package, ACQ-622 waiting_on_data; plan not due (cooldown ends 08:40Z); sweep none due (demand-questions 08:13Z); frontier 0 open, not due; backlog discovery resting until 8 Dec 01:52Z; projects and project discovery none due; package cut today, no recut due; monitor not due (02:30Z, next 14:30Z); Make GSC read 2 Dec 20:11Z already recorded. INSPECT rota: all rows within interval (6 Dec sends and I07 inspected). Daily floor: (1) no ready tasks; (2) partner email pool: held emails released by ACQ-668 this morning, form-on…",
-    "resume_when": "2026-12-06T08:13Z sweep demand-questions; 08:40Z planner cooldown ends; monitor 14:30Z; ACQ-030/595/602/603 at 15:00Z; or Joseph's merge of #199",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T21:49Z",
+   "written_utc": "2026-12-08T21:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -47119,5 +47114,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 9 Dec 01:28Z, then the 9 Dec package cut from 05:00Z (PR #239 joins it), sweeps and planner from 05:22Z. Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay."
+ "next_discovery": "Next: monitor 9 Dec 01:28Z, then the 9 Dec package cut from 05:00Z (PRs #239, #241-#243 go in), sweeps and planner from 05:22Z. New: a home care agency (em-1201c) said it will share the guide; watch em-1201c tagged visits. Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay."
 }
