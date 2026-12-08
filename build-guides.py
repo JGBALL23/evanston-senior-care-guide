@@ -10307,8 +10307,10 @@ GUIDES = [
                 "services are free of charge.&rdquo; Its services include information "
                 "and referral, personal assistant referrals, help working out and "
                 "applying for benefits, help with housing, and Medicare counselling "
-                "through the Senior Health Insurance Program (SHIP). Its "
-                '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
+                "through the Senior Health Insurance Program (SHIP). Its home page "
+                "gives its main office in Forest Park the phone number "
+                '<a href="tel:+17082091500">708-209-1500</a>, its '
+                '<a href="https://progresscil.org/faq/">FAQ</a> lists other ways to '
                 "reach it, and its home page says &ldquo;Progress Center recommends "
                 "you call or email ahead of time to set up an appointment.&rdquo;</p>",
                 "<p>If the home itself needs repairs to stay safe, the City of "

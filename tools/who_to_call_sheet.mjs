@@ -28,7 +28,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
-export const CHECKED = "3 December 2026";
+export const CHECKED = "8 December 2026";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -59,6 +59,9 @@ const SRC = {
          "https://ilaging.illinois.gov/programs/caregiver/crc2.html"],
   ea: ["City of Evanston, Emergency Assistance",
        "https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php"],
+  // Added 8 Dec 2026 (ESCG worker ACQ-772): Progress CIL confirmed the guide's line by reply
+  // and asked that its phone be added; number read on its own home page the same day.
+  pcil: ["Progress Center", "https://progresscil.org/"],
 };
 
 // [situation, [[office, number, tel, note, source key]]]
@@ -89,6 +92,8 @@ export const ROWS = [
      "The state’s Community Care Program (in-home services, adult day services, emergency home response) is coordinated by local Care Coordination Units, for people 60+ who meet its eligibility rules. The HelpLine connects you with local care coordination services.", ["ccp", "help"]],
     ["City of Evanston Emergency Assistance", "847-448-8112", "+18474488112",
      "If a bill cannot be paid in an emergency: short-term help for eligible residents facing eviction, a utility shutoff or lack of food; once in 12 months.", "ea"],
+    ["Progress Center for Independent Living", "708-209-1500", "+17082091500",
+     "A parent with a disability, any age: free services. Call or email ahead for an appointment.", "pcil"],
   ]],
   ["Help for you, the caregiver", [
     ["North Shore Senior Center – Niles", "847-864-3721", "+18478643721",
@@ -112,14 +117,14 @@ export function html() {
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
 <title>Who to Call in Evanston When an Older Parent Needs Help</title>
 <style>
-@page { size: Letter; margin: 0.5in 0.55in; }
+@page { size: Letter; margin: 0.42in 0.55in; }
 * { box-sizing: border-box; }
 body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.28; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 4pt; color: #3c4a55; }
-h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; margin: 7pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
-.row { display: flex; justify-content: space-between; gap: 14pt; padding: 2pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
+h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; margin: 5pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+.row { display: flex; justify-content: space-between; gap: 14pt; padding: 1.5pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
 .row:last-child { border-bottom: 0; }
 .who { flex: 1; } .who b, .site { font-weight: 600; }
 .note { color: #44525c; font-size: 8.4pt; }
