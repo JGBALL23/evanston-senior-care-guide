@@ -21010,8 +21010,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJjKADHfd5CnRM4ru",
-   "utc": "2026-12-07T23:57Z",
-   "since_utc": "2026-12-07T23:57Z"
+   "utc": "2026-12-08T00:02Z",
+   "since_utc": "2026-12-07T23:57Z",
+   "current": {
+    "what": "ACQ-748",
+    "since_utc": "2026-12-07T23:57Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
@@ -25484,7 +25488,7 @@
     "order": 7,
     "name": "Local referral partners",
     "evidence": "opportunity_map items in referral_partnerships with verdict ACT; channel_yield (11 referral emails and 0 replies as of 22 Nov; class R1 closed).",
-    "output": "One Gmail draft per ACT target for the outreach operator (step 8c limits apply).",
+    "output": "One prepared email per ACT target for the outreach operator: plain text in an ops/proposals file plus a growth.json email_draft item (step 8c limits apply). Never a Gmail draft: no session but the operator creates, edits or deletes anything in the mailbox (7 Dec 2026, ACQ-749).",
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
@@ -28551,7 +28555,7 @@
      "lever": "replies, bounces, auto-replies",
      "question": "INSPECT. Read the guide's inbox for everything that came back from outreach since 17 Nov: replies, bounces, out-of-office notes, and anything filed under spam or the Updates and Promotions tabs. Did an organization answer and go unanswered? Did an address bounce? Did a message of ours come back flagged?",
      "evidence": "Scoreboard totals on 1 Dec 2026: referral_emails_sent 11, org_replies 0. The reply count has not been checked against the inbox tabs and spam.",
-     "output": "A dated list by organization name, never an address: replied, bounced, auto-reply or nothing; a draft answer for the operator for any reply; corrected scoreboard totals.",
+     "output": "A dated list by organization name, never an address: replied, bounced, auto-reply or nothing; for any reply, a proposed answer as plain text in ops/proposals/reply-<tag>.md (subject, text, facts checked today, the thread subject; greeting written as Hi <first name as they signed>,) and a growth.json reply_draft item without a gmail_draft field, never a Gmail draft (7 Dec 2026, ACQ-749); corrected scoreboard totals.",
      "why": "A reply sitting unread in a side tab would be a lost referrer, and the opposite of the conclusion drawn so far.",
      "status": "explored",
      "added_utc": "2026-12-01T16:03Z",

@@ -33,6 +33,6 @@ Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's 
 1. Read ops/state.json (operator, next_actions, posts, actions, experiments) and ops/esc-tour-loop.json (owner_review_needed, controller/package, owner_decisions).
 2. Copy these files into the workspace.
 3. List the account's scheduled tasks: each pass's full text is stored there. A pass with no next run is scheduled again from its text.
-4. Rules that never bend: money is the only thing asked of the owner; nothing is sent through the Gmail connector (it rewrites links); one email per organisation, ever, plus one follow-up; no private messages on Facebook; no person's name or personal mailbox in this repository; the owner's phone number is never entered anywhere.
+4. Rules that never bend: money is the only thing asked of the owner; nothing is sent through the Gmail connector (it rewrites links); no session but the operator creates, edits or deletes anything in the mailbox, drafts included: a proposed reply is plain text in ops/proposals/reply-<tag>.md and a reply_draft item without a gmail_draft field (7 Dec 2026); one email per organisation, ever, plus one follow-up; no private messages on Facebook; no person's name or personal mailbox in this repository; the owner's phone number is never entered anywhere.
 - mkbatch_send.py: builds a send batch for Gmail's own window with the throwing guard (see the recipes at the end of send-pass.txt).
 - addrcheck.py: checks that each email's address is still on the organisation's own page (curl with a browser user agent).

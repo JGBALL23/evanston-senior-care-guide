@@ -2147,7 +2147,7 @@
    "action_id": "N-48W-1",
    "org": "Chicago 48th Ward office weekly newsletter (Edgewater/Andersonville/Uptown), content-submission form linked from the48thward.org/newsletter",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "channel": "web form (submit for consideration); a form is the operator's or Joseph's step, never the worker's",
    "not_before_utc": "2026-12-04T15:00Z",
    "tag_rule": "nl-48w-<MMDD> with the submission date; replace <MMDD> in the link",
@@ -2160,7 +2160,8 @@
    "text": "Helping an older parent decide on care? Evanston Senior Care Guide is a free, independent Illinois guide for families: a six-question check (about two minutes) of which kind of care fits, what senior care costs in Illinois, how families pay (Medicare, Illinois Medicaid, VA benefits, insurance, private pay), and questions to ask on a tour. No email or sign-up. https://evanstonseniorcareguide.com/?ref=nl-48w-<MMDD>\nEvanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place, and it includes an optional way to request a tour there.",
    "text_b": "Not sure what kind of help an older parent needs? A free six-question check from Evanston Senior Care Guide takes about two minutes and shows which kind of care fits and why, then what it costs in Illinois and how families pay. No name, no email, no account. https://evanstonseniorcareguide.com/?ref=nl-48w-<MMDD>#assessment\nEvanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place, and it includes an optional way to request a tour there.",
    "text_b_note": "F505, 3 Dec 2026 (Rory Sutherland, TED 'Perspective is everything', transcript on ted.com): 'people believe something that only does one thing is better at that thing'; a wait with a known length is less irritating than an uncertain one; a sense of control matters. Version B offers one thing (the six questions), its length (about two minutes) and the reader's control (no name, no email, no account) instead of a list of five; the original text is kept. Operator's choice; claims as checked on the live home page 3 Dec 2026 ('Answer 6 questions about daily life. About two minutes.'; 'See which kind of care fits, and why.'; 'See what it costs, and how people pay for it.'; 'No account, no name, no email and no phone number'). 80 words.",
-   "chars": 757
+   "chars": 757,
+   "note": " | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): on hold as an alternate; em-1208e is the one contact for the 48th Ward office."
   },
   {
    "type": "post_text",
@@ -2601,7 +2602,7 @@
    "tag": "order-f694",
    "not_before_utc": "2026-12-10T14:00Z",
    "file": "ops/proposals/F694-80-20-send-order.md",
-   "note": "Send the ready PJ08 drafts in this file's rank order within the existing daily limits; every item keeps its own duplicate check and gates. F592 follow-up arms, the veterans pair, em-1203p, press items and holds untouched. Metric: replies and em- visitors, Tier 1 vs Tier 3. Read 23 Dec 2026, kill 31 Dec 2026.",
+   "note": "Send the ready PJ08 drafts in this file's rank order within the existing daily limits; every item keeps its own duplicate check and gates. F592 follow-up arms, the veterans pair, em-1203p, press items and holds untouched. Metric: replies and em- visitors, Tier 1 vs Tier 3. Read 23 Dec 2026, kill 31 Dec 2026. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): ELECTED OFFICES FIRST: from 8 Dec 14:30Z the five elected-office emails (em-1207t, em-1207v, em-1210p06, em-1210p07, em-1208e, send_order 1-5) go before every item of this order; from 9 Dec 14:30Z the rest of the class (ops/proposals/elected-offices-2026-12.md section B) goes first the same way. Ranks below are unchanged.",
    "created_utc": "2026-12-04T07:11Z"
   },
   {
@@ -3080,10 +3081,12 @@
    "weekend_ok": false,
    "domain_sha256": "412e2fc2c04346ee",
    "file": "ops/proposals/evanston-ward-1-newsletter.md",
-   "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft. | 7 Dec 2026 ACQ-713 (worker cse_014eaiSbmFfeNH889n2EGXgB): rewritten from the organisation's own page read today; similarity guard passes the fourteen of round 3 together; new subject \"For the 1st Ward Newsletter\".",
+   "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft. | 7 Dec 2026 ACQ-713 (worker cse_014eaiSbmFfeNH889n2EGXgB): rewritten from the organisation's own page read today; similarity guard passes the fourteen of round 3 together; new subject \"For the 1st Ward Newsletter\". | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office class goes first on 8 Dec 14:30Z, send_order 1 of 5 (ops/proposals/elected-offices-2026-12.md).",
    "created_utc": "2026-12-05T21:44Z",
    "supervisor_note": "7 Dec 2026: at most 3 emails a day to one large domain; two verify emails and the 4th Ward office went to the city's domain on 7 Dec, so this one goes on Tue 8 Dec.",
-   "chars": 786
+   "chars": 786,
+   "send_first": true,
+   "send_order": 1
   },
   {
    "type": "email_draft",
@@ -3123,10 +3126,12 @@
    "weekend_ok": false,
    "domain_sha256": "412e2fc2c04346ee",
    "file": "ops/proposals/evanston-ward-7-newsletter.md",
-   "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft. | 7 Dec 2026 ACQ-713 (worker cse_014eaiSbmFfeNH889n2EGXgB): rewritten from the organisation's own page read today; similarity guard passes the fourteen of round 3 together; new subject \"Beside 311, for older residents\".",
+   "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft. | 7 Dec 2026 ACQ-713 (worker cse_014eaiSbmFfeNH889n2EGXgB): rewritten from the organisation's own page read today; similarity guard passes the fourteen of round 3 together; new subject \"Beside 311, for older residents\". | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office class goes first on 8 Dec 14:30Z, send_order 2 of 5 (ops/proposals/elected-offices-2026-12.md).",
    "created_utc": "2026-12-05T21:44Z",
    "supervisor_note": "7 Dec 2026: at most 3 emails a day to one large domain; two verify emails and the 4th Ward office went to the city's domain on 7 Dec, so this one goes on Tue 8 Dec.",
-   "chars": 760
+   "chars": 760,
+   "send_first": true,
+   "send_order": 2
   },
   {
    "type": "email_draft",
@@ -4056,14 +4061,14 @@
    "class": "neighbourhood / newsletter",
    "variant": "C",
    "org": "Chicago 49th Ward Service Office (Rogers Park), Chicago (Rogers Park)",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1208p30",
    "not_before_utc": "2026-12-08T14:00Z",
    "weekend_ok": false,
    "domain_sha256": "527489ffbfd139bd",
    "page": "/guides/evanston-who-to-call/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p07 is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
    "chars": 563
   },
@@ -4074,14 +4079,14 @@
    "class": "neighbourhood / newsletter",
    "variant": "A",
    "org": "Chicago 48th Ward Office (Edgewater), Chicago (Edgewater)",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1208p31",
    "not_before_utc": "2026-12-08T14:00Z",
    "weekend_ok": false,
    "domain_sha256": "dee393a7d43f8883",
    "page": "/guides/noticed-changes-in-parent-holiday-visit/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1208e is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
    "chars": 566
   },
@@ -4092,14 +4097,14 @@
    "class": "neighbourhood / newsletter",
    "variant": "B",
    "org": "Chicago 40th Ward Office (West Ridge and Edgewater areas), Chicago (West Ridge)",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1208p32",
    "not_before_utc": "2026-12-08T14:00Z",
    "weekend_ok": false,
    "domain_sha256": "c870b428b7561563",
    "page": "/guides/levels-of-senior-care-explained/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p06 is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
    "chars": 620
   },
@@ -6331,7 +6336,7 @@
    "source": "ACQ-727",
    "variant": "verify",
    "org": "Chicago 40th Ward Office (West Ridge and Edgewater areas)",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1209w04",
    "alt_of": "em-1208p32",
    "route": "email",
@@ -6341,7 +6346,7 @@
    "domain_sha256": "c870b428b7561563",
    "page": "/guides/parent-living-alone-lonely-illinois/",
    "file": "ops/proposals/pool-batch1-verify-frame-2026-12.md",
-   "note": "Alternate to em-1208p32 in the verify frame (the version that drew replies on 7 Dec); send exactly one of the two. Sentence goes on the page only after a yes or a fix.",
+   "note": "Alternate to em-1208p32 in the verify frame (the version that drew replies on 7 Dec); send exactly one of the two. Sentence goes on the page only after a yes or a fix. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p06 is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-07T18:10Z"
   },
   {
@@ -6838,8 +6843,10 @@
     "em-1208p32",
     "em-1209w04"
    ],
-   "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. ward office general address in the footer of the page; an elected office's published address, read at send time and never written into the repo; REPLACES the unsent em-1208p32, em-1209w04: send one, never both",
-   "created_utc": "2026-12-07T22:00Z"
+   "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. ward office general address in the footer of the page; an elected office's published address, read at send time and never written into the repo; REPLACES the unsent em-1208p32, em-1209w04: send one, never both | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office class goes first on 8 Dec 14:30Z, send_order 3 of 5 (ops/proposals/elected-offices-2026-12.md).",
+   "created_utc": "2026-12-07T22:00Z",
+   "send_first": true,
+   "send_order": 3
   },
   {
    "type": "email_draft",
@@ -6859,8 +6866,10 @@
    "replaces": [
     "em-1208p30"
    ],
-   "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. ward office general address in the header and footer of the page; an elected office's published address, read at send time and never written into the repo; REPLACES the unsent em-1208p30: send one, never both",
-   "created_utc": "2026-12-07T22:00Z"
+   "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. ward office general address in the header and footer of the page; an elected office's published address, read at send time and never written into the repo; REPLACES the unsent em-1208p30: send one, never both | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office class goes first on 8 Dec 14:30Z, send_order 4 of 5 (ops/proposals/elected-offices-2026-12.md).",
+   "created_utc": "2026-12-07T22:00Z",
+   "send_first": true,
+   "send_order": 4
   },
   {
    "type": "email_draft",
@@ -6898,6 +6907,31 @@
    "shipped_by": "supervising session (Gmail's own window, in the thread)",
    "msg_sha256": "9d8e8c39b5e95939",
    "shipped_note": "The mailbox draft was not sent as it stood: its link had been rewritten to a google.com/url address. Its text was replaced in the open reply box with the operator's own text (one sentence corrected to what the live page says: it gives the date the numbers were checked, not a date per number; no opt-out line in a reply), the box and the quoted part were checked for google.com/url, and the sent copy was read back: plain link, tag kept."
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-748",
+   "class": "elected office",
+   "org": "Chicago 48th Ward Office (Edgewater; general address on its Office Info page)",
+   "status": "ready",
+   "tag": "em-1208e",
+   "route": "email",
+   "subject": "Next to your Senior Well Being Check line",
+   "not_before_utc": "2026-12-08T14:30Z",
+   "weekend_ok": false,
+   "domain_sha256": "dee393a7d43f8883",
+   "page": "/downloads/evanston-who-to-call.pdf",
+   "file": "ops/proposals/elected-offices-2026-12.md",
+   "replaces": [
+    "em-1208p31",
+    "N-48W-1"
+   ],
+   "send_first": true,
+   "send_order": 5,
+   "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; Health & Safety page and Office Info read 8 Dec 2026; numbers as on the live who-to-call page; disclosure_check PASS; address read at send time, never written into the repo.",
+   "created_utc": "2026-12-08T00:20Z",
+   "chars": 945
   }
  ]
 }

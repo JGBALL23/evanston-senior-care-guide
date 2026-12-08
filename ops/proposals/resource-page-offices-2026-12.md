@@ -60,7 +60,7 @@ Subject: For your Senior Resources list
 ```
 Hello Village of Kenilworth,
 
-On your Social & Youth Services Resources page, the Senior Resources section names North Shore Senior Center, next to listings such as New Trier Township. Three statewide numbers could sit beside it: the Illinois Senior HelpLine, 1-800-252-8966, Monday to Friday 8:30 to 5; Adult Protective Services, 1-866-800-1409, 24 hours; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All each checked on the agency's own page; you are welcome to add them, with or without credit.
+On your Social & Youth Services Resources page, the Senior Resources section names North Shore Senior Center, next to listings such as New Trier Township. Three statewide numbers could sit beside it: the Illinois Senior HelpLine, 1-800-252-8966, Monday to Friday 8:30 to 5; Adult Protective Services, 1-866-800-1409, 24 hours; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All checked on the agency's own page; you are welcome to add them, with or without credit.
 
 Our one-page sheet of these offices:
 
@@ -197,7 +197,7 @@ Subject: Numbers for your Seniors page
 ```
 Hello 49th Ward office,
 
-I read your Seniors page, with the Senior Well-Being Check and the sewer exemption and rebate. A few statewide lines Rogers Park families end up needing are not on it: Adult Protective Services, 1-866-800-1409 (24 hours), the Senior HelpLine for help at home, 1-800-252-8966 (weekdays 8:30 to 5), and the nursing home complaint hotline, 1-800-252-4343. Each is each checked on the agency's own page; you are welcome to add them, with or without credit.
+I read your Seniors page, with the Senior Well-Being Check and the sewer exemption and rebate. A few statewide lines Rogers Park families end up needing are not on it: Adult Protective Services, 1-866-800-1409 (24 hours), the Senior HelpLine for help at home, 1-800-252-8966 (weekdays 8:30 to 5), and the nursing home complaint hotline, 1-800-252-4343. Each is checked on the agency's own page; you are welcome to add them, with or without credit.
 
 The sheet with sources:
 
@@ -225,7 +225,7 @@ Subject: Senior section: three hotlines
 ```
 Hello Maine Township,
 
-The Senior section of your General Assistance page explains Benefit Access appointments and Senior and Disabled Services. Residents calling about a parent's care may also want three state numbers that are not there: the Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5), which connects to the Community Care Program; Adult Protective Services, 1-866-800-1409; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All each checked on the agency's own page; you are welcome to add them, with or without credit.
+The Senior section of your General Assistance page explains Benefit Access appointments and Senior and Disabled Services. Residents calling about a parent's care may also want three state numbers that are not there: the Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5), which connects to the Community Care Program; Adult Protective Services, 1-866-800-1409; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. All checked on the agency's own page; you are welcome to add them, with or without credit.
 
 One printable page:
 
