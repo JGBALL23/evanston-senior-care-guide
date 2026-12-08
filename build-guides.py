@@ -10307,11 +10307,19 @@ GUIDES = [
                 "income and a property value cap. The City&rsquo;s "
                 '<a href="https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php">'
                 "Housing Rehab Loans page</a> has the pre-application, or call 311 "
-                "and ask for the Housing Loan Specialist.</p>",
-                "<p>For smaller jobs, the City&rsquo;s Senior Services page says "
+                "and ask for the Housing Loan Specialist. If your parent "
+                "rents, the same page says owners of rental buildings of one to four "
+                "units may also qualify if their units are mainly rented to "
+                "income-eligible tenants, so the landlord would be the one to "
+                "apply.</p>",
+                "<p>The City&rsquo;s Senior Services page says "
                 "that &ldquo;With just one in-person application, eligible seniors "
                 "can explore a variety of programs and benefits&rdquo;, including "
-                "&ldquo;assistance through the Handyman program&rdquo;. Many of "
+                "&ldquo;assistance through the Handyman program&rdquo;. Its Senior "
+                "Social Services page lists it as &ldquo;Handyman Program (when "
+                "available)&rdquo;, so ask the Levy Senior Center, "
+                '<a href="tel:+18474488250">847-448-8250</a>, whether it is running '
+                "before your parent applies. Many of "
                 "those programs have age and income requirements, typically 65 or "
                 "older, as described at the top of this page.</p>",
             ]),
