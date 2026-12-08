@@ -20876,10 +20876,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T22:27Z",
+  "utc": "2026-12-08T23:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inbox inspection I07 clean (0 tour requests, 0 new replies, no new send); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
+  "why": "Worked: inbox and sends inspection (0 tour requests, 0 new replies, 2 automatic 311 acknowledgements hashed, sends em-1208r3/r7 clean); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-780 done 2026-12-08T21:48Z: 5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO …",
  "last_stop": {
@@ -21880,14 +21880,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe8DHmdbZ1Maoq3WHV",
-   "utc": "2026-12-08T23:28Z",
-   "since_utc": "2026-12-08T23:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe8DHmdbZ1Maoq3WHV",
+    "start_utc": "2026-12-08T23:27Z",
+    "end_utc": "2026-12-08T23:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inbox and sends inspection (0 tour requests, 0 new replies, 2 automatic 311 acknowledgements hashed, sends em-1208r3/r7 clean); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 90,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no row added); plan and sweeps not due (search-console 9 Dec 05:22Z, planner/asset-gaps/draft-review 05:43Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z; NEVER IDLE inspect rota: I07 inbox and tour requests (2 automatic 311 acknowledgements, no reply from a person), the 2 new supervising-session sends of 22:47Z and 22:54Z read in full and their claims checked on the live hearing guide (clean), 49th Ward seniors page proof check (no link yet); other rota rows inspected earlier…",
+    "resume_when": "monitor due 9 Dec 01:28Z; daily package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaeteubNJLaa6Xooqh",
     "start_utc": "2026-12-08T22:27Z",
@@ -26036,60 +26085,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbPCrKCeT912vmsVg7",
-    "start_utc": "2026-12-06T08:27Z",
-    "end_utc": "2026-12-06T08:29Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none (plan:demand +0, angle:demand-questions +0)",
-    "next": "no",
-    "wake_minutes": 331,
-    "next_due_utc": "2026-12-06T14:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.9,
-    "budget_used_hours_7d": 10.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Event waits ACQ-396/484/513/516/517/520 (owner) and ACQ-622 (data) unchanged. Plan: demand lane planned, 0 passed (reverse mortgage: citation hosts not allowed; observation status, hospice in assisted living, Social Security in nursing homes, Medicaid assisted living, memory care timing: already on main; tour checklist: autocomplete only, forum page refused by permission check, not retried). Sweep demand-questions: same evidence, +0. Frontier 0 open, not due. Backlog fallback resting until 8 Dec 01:52Z. Projects and project discovery none due. Package 6 Dec cut (#199), next window 7 Dec 05:00Z. Monitor not due (02:30Z; next 14:30Z); Make GSC read of 2 Dec already recorded…",
-    "resume_when": "2026-12-06T14:30Z monitor and 15:00Z ACQ-030/ACQ-595/ACQ-602/ACQ-603 and project step; or a merge of #199, a new Search Console read, a reply or a tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T22:27Z",
+   "written_utc": "2026-12-08T23:28Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -47115,5 +47114,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 9 Dec 01:28Z, then the 9 Dec package cut from 05:00Z (PRs #239, #241-#243 go in), sweeps and planner from 05:22Z. New: a home care agency (em-1201c) said it will share the guide; watch em-1201c tagged visits. Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay."
+ "next_discovery": "Monitor due 9 Dec 01:28Z (recheck the 49th Ward seniors page for a link); daily package cut 9 Dec 05:00Z (PR #239 and later work go in); planner, search-console and asset-gaps sweeps from 05:22Z. Watch the em-1207ve thread for the Evanston Health and Human Services answer (311 ticket, 3 business days)."
 }
