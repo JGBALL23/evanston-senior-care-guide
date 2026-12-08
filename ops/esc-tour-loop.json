@@ -20045,10 +20045,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T23:14Z",
+  "utc": "2026-12-08T00:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z"
+  "picked": "ACQ-748 done, ACQ-749 done",
+  "why": "Worked: elected offices put first in the send order and 21 elected-office texts ready for 8-11 Dec; reply texts now repo files, never Gmail drafts; stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z"
  },
  "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
@@ -21035,19 +21035,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeJjKADHfd5CnRM4ru",
-   "utc": "2026-12-08T00:13Z",
-   "since_utc": "2026-12-07T23:57Z",
-   "productive_min": 17,
-   "deliverables": [
-    "email_draft:ops/proposals/elected-offices-2026-12.md",
-    "data:ops/operator/send-pass.txt"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeJjKADHfd5CnRM4ru",
+    "start_utc": "2026-12-07T23:57Z",
+    "end_utc": "2026-12-08T00:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: elected offices put first in the send order and 21 elected-office texts ready for 8-11 Dec; reply texts now repo files, never Gmail drafts; stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-748 done, ACQ-749 done",
+    "next": "no",
+    "wake_minutes": 75,
+    "next_due_utc": "2026-12-08T01:52Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 8.6,
+    "productive_min": 17,
+    "deliverables": [
+     "email_draft:ops/proposals/elected-offices-2026-12.md",
+     "data:ops/operator/send-pass.txt"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-748 and ACQ-749 done; sweep channel-yield +0 (Facebook slots already written and timed, elected-office channel served by ACQ-748); planning not due (cooldown until 05:27Z); backlog discovery resting until 01:52Z; frontier not due (0 open); projects none due; project discovery not due; package cut window opens 05:00Z; GSC read of 2 Dec already recorded; daily floor: partner stock 156 ready (>=150), local search 3 of 3 done 7 Dec, I07 inspect done 7 Dec; study block not checked this session",
+    "resume_when": "backlog discovery due 2026-12-08T01:52Z; monitor due 01:58Z; daily package cut 05:00Z; replies from the elected offices after the 8 Dec 14:30Z sends",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaT5k8ovfPSpigtBZ7",
     "start_utc": "2026-12-07T23:12Z",
@@ -25203,66 +25250,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc5p8FNE13xPzEmcLd",
-    "start_utc": "2026-12-05T12:12Z",
-    "end_utc": "2026-12-05T12:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 121,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 14.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails in growth.json (target met). Listings: 2-1-1 form waits on PR #192 being live. Local pages: drafts push window closed 10:45-13:15 UTC and no evidenced local topic newly due. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "monitor at 14:43Z; rechecks ACQ-007/076/510/511/526 at 15:00Z; package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T23:14Z",
+   "written_utc": "2026-12-08T00:13Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T23:57Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-08T01:52Z",
      "what": "backlog discovery"
@@ -25282,6 +25275,10 @@
     {
      "utc": "2026-12-08T05:27Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-08T05:28Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -46236,5 +46233,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angle channel-yield at 23:57Z, backlog discovery and monitor from 01:52Z, the daily package cut from 05:00Z (it should carry #228, the disclosure change, as a Look-at-these item). Waiting on the supervising session: ACQ-747 (tour checklist footer: the PDF tests forbid an added font and an incremental update; options written in the task)."
+ "next_discovery": "Backlog discovery due 8 Dec 01:52Z and monitor 01:58Z; daily package cut 05:00Z. The elected-office class goes first in the operator send from 8 Dec 14:30Z (5 that day, 9 on 9 Dec, 10 on 10 Dec, 1 on 11 Dec); form-only offices (SD8, SD29, HD57, Glencoe) wait for the form pass. The Airtable procedure steps 8a/8c still say create a Gmail draft: the supervising session should change them (ACQ-749)."
 }
