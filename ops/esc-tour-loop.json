@@ -283,28 +283,6 @@
    "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule."
   },
   {
-   "id": "ACQ-478",
-   "task": "Live sheet evanston-who-to-call, section 'Your parent needs help to keep living at home': add one sourced paragraph on the City of Evanston's Housing Rehabilitation Program (0% deferred loans for health, safety and accessibility repairs for owner-occupied homes under 80% of Area Median Income; pre-application on the City page, or call 311 for the Housing Loan Specialist) and the Senior Services Handyman program (one in-person Senior Services application; most programs 65+ with income rules). Quote only words on the two City pages as read that day; review PR against main from current main after PR #161 has merged (or is closed), with one in-session independent reader verifying every changed sentence. ALSO IN THE SAME COMMIT (from F294, 3 Dec 2026): beside the Senior HelpLine entry, one sourced line for families more at home in another language: Illinois Department on Aging, 'Language Accessibility' (ilaging.illinois.gov/language-accessibility.html, read 3 Dec 2026, allowed host): 'Language assistance services may be accessed through the Senior HelpLine at 1-800-252-8966, Monday through Friday from 8:30 to 5:00 pm.' Scope: the Department's language assistance through the HelpLine; the page names no particular language, so do not say Spanish. One task, one commit, one reader check for both additions (ONE CHECK rule).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:who-to-call-home-repair-help",
-   "evidence": "Read 3 Dec 2026: cityofevanston.org housing_rehab_loans.php ('Eligible homeowners may receive financial help to make eligible improvements to address health, safety, and accessibility challenges. In most cases, this help comes as 0% interest loans that are deferred'; '<80% Area Median Income'; pre-application link; 'call 311 and ask to speak to the Housing Loan Specialist'); Levy Senior Center senior_services/index.php ('With just one in-person application, eligible seniors can explore ... assistance through the Handyman program'; 'typically set at 65 years or older'). grep of build-guides.py on main b7e3a41 and on PR #161's branch: no 'handyman', 'housing rehab' or home repair help anywhere on the site. cityofevanston.org is already a cited host on this page. From frontier F265 (ops/strategy/F265-home-repair-programs.md). | F294 3 Dec 2026: IDoA Language Accessibility page.",
-   "expected_tour_acquisition_value": "Families weighing 'stay home or move' are at the decision stage; a complete, local answer on the sheet families print and share keeps them using the guide, whose next step is the tour checklist and tour request.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a review PR against main with the paragraph, build and every suite passing, quotation checker FOUND on evanston-who-to-call, and 'Corrections verified' from an independent reader in ops/reviews/live/evanston-who-to-call.md; or a verdict with the reason (for example the City pages changed)",
-   "not_before_utc": "2026-12-08T06:00Z",
-   "status": "ready",
-   "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
-   "score": 6.0,
-   "found_utc": "2026-12-03T08:43Z",
-   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot."
-  },
-  {
    "id": "ACQ-492",
    "task": "After the 28-day window (from 28 Dec 2026), if the Search Console reads show the first change did not lift clicks: (1) va-caregiver-support-program title: write out the acronym PCAFC (GOV.UK 'Write clear titles': 'If the abbreviation is not well known, write it out in full if you use it in a title'), using the searched words 'Comprehensive Assistance for Family Caregivers'; (2) illinois-advance-directive-power-of-attorney description: add the public's term 'medical power of attorney' (query 'medical power of attorney illinois', 13 impressions, position 23.6), within 160 characters, ending with a full stop. One small review PR against main, both checked by an independent reader.",
    "workstream": "search",
@@ -448,27 +426,6 @@
    "found_utc": "2026-12-03T10:35Z",
    "not_before_utc": "2026-12-15T15:00Z",
    "note": "Equipment guide reviewed 17 Nov; 28-day rule until 15 Dec."
-  },
-  {
-   "id": "ACQ-501",
-   "task": "Discharge-week next steps on the live guide hospital-discharge-not-safe-to-go-home: in its section 'Where this fits with the rest of this site', add the printable tour checklist (the existing TOUR_CHECKLIST block, as on two other guides) and one sentence linking the live guide evanston-who-to-call for the Evanston offices to call that week; small review pull request against main from claude/discharge-next-steps, then an independent reader checks the added sentence",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "frontier-F348-discharge-guide-next-steps",
-   "evidence": "F348 read 3 Dec 2026: main 8bf3790 _dist/guides/hospital-discharge-not-safe-to-go-home has 0 links to /guides/evanston-who-to-call/ and 0 to /downloads/senior-living-tour-checklist.pdf; its sections already cover the planning team, rehab or nursing home, Medicare rehab coverage and the fast appeal, so a new 72-hour page would be a near-duplicate (ROUTINE.md). The Chicago day's 3 live-page improvements were used on 3 Dec (PRs 160-167), so this waits for 4 Dec.",
-   "expected_tour_acquisition_value": "Families in discharge week, the fastest-deciding visitors, get the tour checklist and the Evanston who-to-call sheet from the page they already land on; measured as checklist opens and tour-form views from that guide.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the checklist block and the who-to-call sentence on that guide only, build and every suite pass, quotation checker clean on the slug, the added sentence verified by an independent reader, PR number in planner/lanes[id=conversion]/open_prs",
-   "not_before_utc": "2026-12-08T06:00Z",
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T16:51Z",
-   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot."
   },
   {
    "id": "ACQ-503",
@@ -616,27 +573,6 @@
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "package #168 must be merged and live on main first",
    "recheck_note": "7 Dec 2026 (cse_014eaiSd6XoPtRVbEkeucEna): package #168 (with #180) merged 4 Dec, so the page condition holds. The remaining blocker is the official Illinois basis: ilga.gov 210 ILCS 40 answered 503 to WebFetch and failed TLS via curl on 7 Dec, as on 6 Dec. naccra.com is still outside the citation gate. Next try 8 Dec; if ilga.gov still cannot be read or says nothing on actuarial soundness, drop the change (done_when allows)."
-  },
-  {
-   "id": "ACQ-609",
-   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): on /assisted-living-evanston/ add the date the CareScout 2025 median ($6,219) was read, next to the figure or in its source line, matching the senior care cost calculator's read of 30 November 2026 or a new read of the survey PDF that day.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:al-evanston-median-read-date",
-   "evidence": "Independent reader of PR #185, 4 Dec 2026 (ops/reviews/live/home.md): /assisted-living-evanston/ shows the $6,219 Illinois assisted living median with no read or review date, unlike every /guides/ page; F820 (O'Neill, trust follows claims a reader can check). Search Console 2 Dec read: /assisted-living-evanston/ 10 impressions, position 51.",
-   "expected_tour_acquisition_value": "The site's Evanston tour landing page states how fresh its cost figure is, so a family at the decision stage can check it before asking for a tour; measured as tour-form views from that page.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the read date, build and every suite pass, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "not_before_utc": "2026-12-08T06:00Z",
-   "score": 8.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-04T11:17Z",
-   "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot."
   },
   {
    "id": "ACQ-615",
@@ -20195,6 +20131,88 @@
    },
    "done_utc": "2026-12-08T05:42Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-501",
+   "task": "Discharge-week next steps on the live guide hospital-discharge-not-safe-to-go-home: in its section 'Where this fits with the rest of this site', add the printable tour checklist (the existing TOUR_CHECKLIST block, as on two other guides) and one sentence linking the live guide evanston-who-to-call for the Evanston offices to call that week; small review pull request against main from claude/discharge-next-steps, then an independent reader checks the added sentence",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F348-discharge-guide-next-steps",
+   "evidence": "F348 read 3 Dec 2026: main 8bf3790 _dist/guides/hospital-discharge-not-safe-to-go-home has 0 links to /guides/evanston-who-to-call/ and 0 to /downloads/senior-living-tour-checklist.pdf; its sections already cover the planning team, rehab or nursing home, Medicare rehab coverage and the fast appeal, so a new 72-hour page would be a near-duplicate (ROUTINE.md). The Chicago day's 3 live-page improvements were used on 3 Dec (PRs 160-167), so this waits for 4 Dec.",
+   "expected_tour_acquisition_value": "Families in discharge week, the fastest-deciding visitors, get the tour checklist and the Evanston who-to-call sheet from the page they already land on; measured as checklist opens and tour-form views from that guide.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the checklist block and the who-to-call sentence on that guide only, build and every suite pass, quotation checker clean on the slug, the added sentence verified by an independent reader, PR number in planner/lanes[id=conversion]/open_prs",
+   "not_before_utc": "2026-12-08T06:00Z",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-03T16:51Z",
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot.",
+   "result": "PR #232 (claude/discharge-next-steps, d2134c8): hospital-discharge-not-safe-to-go-home gains one sentence linking /guides/evanston-who-to-call/ and the existing TOUR_CHECKLIST block under 'Where this fits'. check-guides.js CL_SLUGS re-pinned with a dated comment (Tests changed in the PR body). Build and every suite pass; quotecheck 40/40; independent reader agent: Corrections verified (ACQ-753). Moves: checklist opens and tour-form views from discharge-week visitors.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "232"
+   },
+   "done_utc": "2026-12-08T06:00Z"
+  },
+  {
+   "id": "ACQ-609",
+   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): on /assisted-living-evanston/ add the date the CareScout 2025 median ($6,219) was read, next to the figure or in its source line, matching the senior care cost calculator's read of 30 November 2026 or a new read of the survey PDF that day.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:al-evanston-median-read-date",
+   "evidence": "Independent reader of PR #185, 4 Dec 2026 (ops/reviews/live/home.md): /assisted-living-evanston/ shows the $6,219 Illinois assisted living median with no read or review date, unlike every /guides/ page; F820 (O'Neill, trust follows claims a reader can check). Search Console 2 Dec read: /assisted-living-evanston/ 10 impressions, position 51.",
+   "expected_tour_acquisition_value": "The site's Evanston tour landing page states how fresh its cost figure is, so a family at the decision stage can check it before asking for a tour; measured as tour-form views from that page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the read date, build and every suite pass, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "not_before_utc": "2026-12-08T06:00Z",
+   "score": 8.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-04T11:17Z",
+   "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot.",
+   "result": "PR #233 (claude/al-evanston-median-read-date, a231793): /assisted-living-evanston/ cost sentence now says the CareScout Illinois median ($6,219, Assisted Living Community, survey July-November 2025) was read from the PDF on 8 December 2026; figure unchanged on re-read. Build and every suite pass; independent reader agent: Corrections verified (ACQ-754).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "233"
+   },
+   "done_utc": "2026-12-08T06:00Z"
+  },
+  {
+   "id": "ACQ-478",
+   "task": "Live sheet evanston-who-to-call, section 'Your parent needs help to keep living at home': add one sourced paragraph on the City of Evanston's Housing Rehabilitation Program (0% deferred loans for health, safety and accessibility repairs for owner-occupied homes under 80% of Area Median Income; pre-application on the City page, or call 311 for the Housing Loan Specialist) and the Senior Services Handyman program (one in-person Senior Services application; most programs 65+ with income rules). Quote only words on the two City pages as read that day; review PR against main from current main after PR #161 has merged (or is closed), with one in-session independent reader verifying every changed sentence. ALSO IN THE SAME COMMIT (from F294, 3 Dec 2026): beside the Senior HelpLine entry, one sourced line for families more at home in another language: Illinois Department on Aging, 'Language Accessibility' (ilaging.illinois.gov/language-accessibility.html, read 3 Dec 2026, allowed host): 'Language assistance services may be accessed through the Senior HelpLine at 1-800-252-8966, Monday through Friday from 8:30 to 5:00 pm.' Scope: the Department's language assistance through the HelpLine; the page names no particular language, so do not say Spanish. One task, one commit, one reader check for both additions (ONE CHECK rule).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:who-to-call-home-repair-help",
+   "evidence": "Read 3 Dec 2026: cityofevanston.org housing_rehab_loans.php ('Eligible homeowners may receive financial help to make eligible improvements to address health, safety, and accessibility challenges. In most cases, this help comes as 0% interest loans that are deferred'; '<80% Area Median Income'; pre-application link; 'call 311 and ask to speak to the Housing Loan Specialist'); Levy Senior Center senior_services/index.php ('With just one in-person application, eligible seniors can explore ... assistance through the Handyman program'; 'typically set at 65 years or older'). grep of build-guides.py on main b7e3a41 and on PR #161's branch: no 'handyman', 'housing rehab' or home repair help anywhere on the site. cityofevanston.org is already a cited host on this page. From frontier F265 (ops/strategy/F265-home-repair-programs.md). | F294 3 Dec 2026: IDoA Language Accessibility page.",
+   "expected_tour_acquisition_value": "Families weighing 'stay home or move' are at the decision stage; a complete, local answer on the sheet families print and share keeps them using the guide, whose next step is the tour checklist and tour request.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR against main with the paragraph, build and every suite passing, quotation checker FOUND on evanston-who-to-call, and 'Corrections verified' from an independent reader in ops/reviews/live/evanston-who-to-call.md; or a verdict with the reason (for example the City pages changed)",
+   "not_before_utc": "2026-12-08T06:00Z",
+   "status": "done",
+   "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
+   "score": 6.0,
+   "found_utc": "2026-12-03T08:43Z",
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot.",
+   "result": "PR #234 (claude/who-to-call-home-repair, 75e58d9 + 3ea56f9): evanston-who-to-call gains the City's Housing Rehabilitation Program (quoted, 80% AMI, 0% deferred loans, property value cap, pre-application or 311), the Handyman program as 'Handyman Program (when available)' with Levy Senior Center first, renters' landlords, and the IDoA HelpLine language assistance quote. Reviewed 2026-12-08, listed unchanged. First reader reopened the Handyman sentence; corrected; second reader: Corrections verified (ACQ-755, ACQ-756). (847) 448-4311 left out because test_who_to_call_pdf pins page numbers to the printed sheet. Every suite passes; quotecheck 14/14.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "234"
+   },
+   "done_utc": "2026-12-08T06:00Z"
   }
  ],
  "blocked": [],
@@ -20205,7 +20223,7 @@
   "picked": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
   "why": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step"
  },
- "last_verified_action": "ACQ-756 done 2026-12-08T05:42Z: Fresh independent reader agent checked commit 3ea56f9 (the Handyman correction and the renters addition): 14/14 quotations found, 20 cited pages read; Handyman…",
+ "last_verified_action": "ACQ-478 done 2026-12-08T06:00Z: PR #234 (claude/who-to-call-home-repair, 75e58d9 + 3ea56f9): evanston-who-to-call gains the City's Housing Rehabilitation Program (quoted, 80% AMI, 0% deferred…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21206,13 +21224,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-   "utc": "2026-12-08T05:42Z",
+   "utc": "2026-12-08T06:00Z",
    "since_utc": "2026-12-08T05:27Z",
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
     "verification:ops/reviews/live/assisted-living-evanston.md",
     "verification:ops/reviews/live/evanston-who-to-call.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "pr:232",
+    "pr:233",
+    "pr:234"
    ],
    "productive_min": 8
   },
@@ -25630,8 +25651,11 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 4,
+    "open_prs": [
+     233,
+     234
+    ],
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-09T08:36Z",
     "last_planned_utc": "2026-12-07T08:36Z",
     "last_plan_result": "7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main guides in the sitemap; only /privacy.html lacks a description and JSON-LD (no search demand, not a gap worth a PR). No new Search Console read …"
@@ -25660,8 +25684,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     232
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-09T06:44Z",
     "last_planned_utc": "2026-12-06T06:44Z",
     "last_plan_result": "6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment start, 1 tour-form view, 0 tour requests. No step is near the 30-visitor threshold for a conversion change; no tracking defect found in the…"
