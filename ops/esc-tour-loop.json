@@ -654,22 +654,22 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-777",
-   "task": "US SPELLING ON EVERY LIVE PAGE. The guides are written for Illinois families, but several pages use British spellings outside quotations (seen 8 Dec: 'centre' and 'centres' in the memory evaluation guide, 'counselling' in the who-to-call guide, 'organisations' in the PACE guide, 'counsellor' in the reverse mortgage guide). Change them to US spelling in body text, titles, descriptions, cards and printables on every page. Leave quotations and proper names exactly as the source prints them. Run the quotation checker and the suites. Then add one check to check-guides.js that fails on the commonest British forms outside quotations (centre, organis-, counsell-, ageing, programme, colour, favour, neighbour) so they do not return, and say in the pull request that a check was added. Emails and posts still to be sent get the same pass (the nine rewrites of key rewrite-held-2026-12-08 included). One pull request for the site.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "us-spelling-2026-12-08",
-   "priority": 2,
-   "evidence": "8 Dec 2026: built pages of main e81f020 read during the same-day corrections (pull request 240).",
-   "expected_tour_acquisition_value": "A page that reads as written somewhere else costs trust with the families and the Illinois offices we ask to share it; five offices read our lines closely this week and answered, and one asked for a wording change the same day.",
+   "id": "ACQ-779",
+   "task": "Verify the US spelling changes of PR 243 (commit 84f54ae) on every page they touch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:us-spelling:84f54ae",
+   "priority": 1,
+   "evidence": "PR 243 commit 84f54ae on claude/us-spelling-20261208",
+   "expected_tour_acquisition_value": "quality gate before the package: no sentence ships before a second reader verified it",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
-   "executor": "worker",
-   "done_when": "No British spelling outside quotations on any live page or printable, the new check is in check-guides.js and passes, and the change is in a package.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read: only spelling changed, no quotation, name, figure or link changed; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T21:11Z"
+   "found_utc": "2026-12-08T21:23Z"
   }
  ],
  "completed": [
@@ -20801,6 +20801,31 @@
     "ref": "PR 242"
    },
    "done_utc": "2026-12-08T21:19Z"
+  },
+  {
+   "id": "ACQ-777",
+   "task": "US SPELLING ON EVERY LIVE PAGE. The guides are written for Illinois families, but several pages use British spellings outside quotations (seen 8 Dec: 'centre' and 'centres' in the memory evaluation guide, 'counselling' in the who-to-call guide, 'organisations' in the PACE guide, 'counsellor' in the reverse mortgage guide). Change them to US spelling in body text, titles, descriptions, cards and printables on every page. Leave quotations and proper names exactly as the source prints them. Run the quotation checker and the suites. Then add one check to check-guides.js that fails on the commonest British forms outside quotations (centre, organis-, counsell-, ageing, programme, colour, favour, neighbour) so they do not return, and say in the pull request that a check was added. Emails and posts still to be sent get the same pass (the nine rewrites of key rewrite-held-2026-12-08 included). One pull request for the site.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "us-spelling-2026-12-08",
+   "priority": 2,
+   "evidence": "8 Dec 2026: built pages of main e81f020 read during the same-day corrections (pull request 240).",
+   "expected_tour_acquisition_value": "A page that reads as written somewhere else costs trust with the families and the Illinois offices we ask to share it; five offices read our lines closely this week and answered, and one asked for a wording change the same day.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "No British spelling outside quotations on any live page or printable, the new check is in check-guides.js and passes, and the change is in a package.",
+   "status": "done",
+   "found_utc": "2026-12-08T21:11Z",
+   "result": "PR 243 (claude/us-spelling-20261208, 84f54ae): US spelling in 339 source lines of build-guides.py plus index.html, /assisted-living-evanston/ and the planner printable (rebuilt). All 1,464 curly-quoted and all straight-quoted passages byte-identical before/after; SRC titles and links untouched; sitemap unchanged. check-guides.js: one IL assertion re-pinned (licence->license, dated) and one new check that fails on British forms outside quotations (proved to fail on an inserted programme centre). Left: privacy.html (owner wording) and the tour checklist PDF heading LICENCE (no generator in repo). All suites pass; #242+#243 merge needs only a rebuild. Unsent proposals: 37 words in 12 files changed; sent texts left as sent. Reader check queued as ACQ-779.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 243"
+   },
+   "lesson": "British forms entered via guide text written by sessions; the new check-guides.js check now blocks them at build time.",
+   "done_utc": "2026-12-08T21:23Z"
   }
  ],
  "blocked": [],
@@ -20811,7 +20836,7 @@
   "picked": "ACQ-774 done, ACQ-775 done",
   "why": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
- "last_verified_action": "ACQ-776 done 2026-12-08T21:19Z: PR 242 (claude/progress-center-number-20261208): 708-209-1500, read on progresscil.org home page 8 Dec, restored to the who-to-call guide sentence and added as…",
+ "last_verified_action": "ACQ-777 done 2026-12-08T21:23Z: PR 243 (claude/us-spelling-20261208, 84f54ae): US spelling in 339 source lines of build-guides.py plus index.html, /assisted-living-evanston/ and the planner p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21811,15 +21836,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezp5Z5paq5QsJBRPq",
-   "utc": "2026-12-08T21:22Z",
+   "utc": "2026-12-08T21:23Z",
    "since_utc": "2026-12-08T21:12Z",
    "current": {
-    "what": "ACQ-777",
-    "since_utc": "2026-12-08T21:15Z"
+    "what": "ACQ-779",
+    "since_utc": "2026-12-08T21:23Z"
    },
    "deliverables": [
     "verification:PR 242 dbc8cfe",
-    "pr:PR 242"
+    "pr:PR 242",
+    "pr:PR 243"
    ]
   },
   "monitor": {
@@ -26284,9 +26310,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     242
+     242,
+     243
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",
     "last_plan_result": "8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send cap (20-50 a weekday), so more drafts would only age; no other ACT item lacks a prepared contact. Nothing added."
