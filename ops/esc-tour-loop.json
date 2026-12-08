@@ -20045,10 +20045,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T00:28Z",
+  "utc": "2026-12-08T00:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspected Gmail 13 min after the last session: 0 tour requests, no unrecorded replies (SWANCC, HelpLine, ward and state-rep replies of 7 Dec already handled); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z"
+  "why": "Worked: inspected Gmail and confirmed #228-#230 live (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z"
  },
  "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
@@ -21035,14 +21035,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf1xGvX8K3TrNyGmD6",
-   "utc": "2026-12-08T00:57Z",
-   "since_utc": "2026-12-08T00:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf1xGvX8K3TrNyGmD6",
+    "start_utc": "2026-12-08T00:57Z",
+    "end_utc": "2026-12-08T00:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected Gmail and confirmed #228-#230 live (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 31,
+    "next_due_utc": "2026-12-08T01:52Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut window opens 05:00Z; INSPECT I07: tour-inquiry search 3d = 0, inbox since 7 Dec all already recorded; #228-#230 confirmed live (live.json 23:30Z, live /guides/ footer)",
+    "resume_when": "backlog discovery 2026-12-08T01:52Z; monitor 01:58Z; package cut 05:00Z; or a tour request or new reply",
+    "sweep_due_left": [],
+    "sessions_24h": 39,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSduq9bPTJvbv8SryDj",
     "start_utc": "2026-12-08T00:27Z",
@@ -25195,60 +25244,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdbSNMzFGnc2zJqRc1",
-    "start_utc": "2026-12-05T13:42Z",
-    "end_utc": "2026-12-05T13:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 15 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 31,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 14.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails in growth.json (target met). Listings: 2-1-1 form waits on PR #192 being live (#192-#195 open, clean, for the 6 Dec package). Local pages: drafts unchanged since the previous session reviewed the 5 Dec guide; no evidenced local topic newly due. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "monitor at 14:43Z; rechecks ACQ-007/076/510/511/526 at 15:00Z; package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T00:28Z",
+   "written_utc": "2026-12-08T00:57Z",
    "eligible_now": 0,
    "next_due": [
     {
