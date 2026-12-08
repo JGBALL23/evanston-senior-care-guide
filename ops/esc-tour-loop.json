@@ -652,24 +652,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-780",
-   "task": "VERIFY-OUR-LINE IS THE FORMAT THAT GETS ANSWERS: 6 of 20 answered by 8 Dec (three of the ten sent on 8 Dec answered the same day, each with something to add or correct), against 0 of 20 for the link-pitch versions A, B, C and D. Write a verify email for EVERY organisation, office or program that a live page names or cites and that has not been written to yet. Start from the sources registry in build-guides.py and the organisations named in the who-to-call, Illinois who-to-call, respite, belongings, hearing, memory evaluation, PACE and money-management guides; public offices, nonprofits and programs first; never a care community. One email per organisation, ever: check ops/state.json by domain hash first. Each email: one sentence of ours quoted exactly as the live page prints it; the one thing that could have changed asked plainly (the number, the hours, the name, the list or the date); the page link with its tag; the default closing line, the name, the P.S.; a subject of its own that names their service; framing sentences of its own (the similarity guard at 0.72 must pass over each day's batch together; never the shared frame of 8 Dec). Address by the route rule (a general or role address on the organisation's own page; a form only without a bot check, and remember a bot check can appear after the fields are filled). Aim: 40 texts, 20 ready for Thu 10 Dec and 20 for Fri 11 Dec, in ops/proposals/verify-batch3-2026-12.md with growth.json items (type email_draft, version verify, not_before dates). Put them first in the send order after the elected offices, ahead of batch 1 and the A, B, C and D batches.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "verify-batch3-2026-12-08",
-   "priority": 1,
-   "evidence": "8 Dec 2026 21:45Z, ops/state.json outreach.replies_by_version: verify-our-line 6 of 20; own text 5 of 81 (4 of them elected offices, of 8 written); versions A, B, C, D 0 of 20.",
-   "expected_tour_acquisition_value": "At three answers in ten, 40 verify emails should open about a dozen conversations with offices that serve the same families; three of the four answers so far improved a page the same day, and an office that has corrected its own line has a reason to keep the page and pass it on.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (text only); the supervising session checks each fact on the page and sends",
-   "done_when": "40 verify texts are in the proposal file with growth items and not_before dates, the guard passes over each day's batch, and the send order puts them after the elected offices.",
-   "status": "ready",
-   "found_utc": "2026-12-08T21:41Z"
   }
  ],
  "completed": [
@@ -20851,6 +20833,44 @@
    },
    "done_utc": "2026-12-08T21:31Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-780",
+   "task": "VERIFY-OUR-LINE IS THE FORMAT THAT GETS ANSWERS: 6 of 20 answered by 8 Dec (three of the ten sent on 8 Dec answered the same day, each with something to add or correct), against 0 of 20 for the link-pitch versions A, B, C and D. Write a verify email for EVERY organisation, office or program that a live page names or cites and that has not been written to yet. Start from the sources registry in build-guides.py and the organisations named in the who-to-call, Illinois who-to-call, respite, belongings, hearing, memory evaluation, PACE and money-management guides; public offices, nonprofits and programs first; never a care community. One email per organisation, ever: check ops/state.json by domain hash first. Each email: one sentence of ours quoted exactly as the live page prints it; the one thing that could have changed asked plainly (the number, the hours, the name, the list or the date); the page link with its tag; the default closing line, the name, the P.S.; a subject of its own that names their service; framing sentences of its own (the similarity guard at 0.72 must pass over each day's batch together; never the shared frame of 8 Dec). Address by the route rule (a general or role address on the organisation's own page; a form only without a bot check, and remember a bot check can appear after the fields are filled). Aim: 40 texts, 20 ready for Thu 10 Dec and 20 for Fri 11 Dec, in ops/proposals/verify-batch3-2026-12.md with growth.json items (type email_draft, version verify, not_before dates). Put them first in the send order after the elected offices, ahead of batch 1 and the A, B, C and D batches.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "verify-batch3-2026-12-08",
+   "priority": 1,
+   "evidence": "8 Dec 2026 21:45Z, ops/state.json outreach.replies_by_version: verify-our-line 6 of 20; own text 5 of 81 (4 of them elected offices, of 8 written); versions A, B, C, D 0 of 20.",
+   "expected_tour_acquisition_value": "At three answers in ten, 40 verify emails should open about a dozen conversations with offices that serve the same families; three of the four answers so far improved a page the same day, and an office that has corrected its own line has a reason to keep the page and pass it on.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session checks each fact on the page and sends",
+   "done_when": "40 verify texts are in the proposal file with growth items and not_before dates, the guard passes over each day's batch, and the send order puts them after the elected offices.",
+   "status": "done",
+   "found_utc": "2026-12-08T21:41Z",
+   "result": "5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO Gurnee site; Habitat Health PACE centres; CFPB Office for Older Americans, reverse mortgage 12-month rule). Each quotes one sentence read on the live site today, asks the one thing that could change, has its own subject and framing (not the 8 Dec frame), default closing line, P.S. Similarity guard: 5 ok, 0 held; disclosure check: 5 pass. Growth items added (version verify, not_before 10 Dec) and the send order note puts them right after the elected offices. The pool is exhausted: SRC registry (383 sources), 414 names extracted from main's pages and the pages published since 7 Dec were checked against every organisation already written to; the rest have no general address, only an anti-bot form, unreachable sites, a 311 mailbox already used, or are complaint lines (listed in the file's 'Why only five'). Number to move: replies from a person (verify class 6 of 20).",
+   "verdicts": [],
+   "sources": [
+    "https://veterans.illinois.gov/about-us/communications/contact-us.html",
+    "https://veterans.illinois.gov/services-benefits/homes/homes-faq.html",
+    "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html",
+    "https://swalco.org/152/Contact-Us",
+    "https://www.habitathealth.com/contact",
+    "https://www.consumerfinance.gov/about-us/contact-us/",
+    "https://www.esperanzachicago.org/contact",
+    "https://www.ihda.org/contact-us/",
+    "https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php"
+   ],
+   "lesson": "The named-organisation pool for verify emails is now used up; new verify targets come only from newly published sections. Each new guide or section that names an organisation with a general address should get its verify text the week it goes live.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/verify-batch3-2026-12.md"
+   },
+   "done_utc": "2026-12-08T21:48Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -20861,7 +20881,7 @@
   "picked": "ACQ-776 done, ACQ-778 done, ACQ-777 done, ACQ-779 done",
   "why": "Worked: Progress Center number on who-to-call page and sheet (PR 242) and US spelling on every live page with a guard check (PR 243), both reader-verified; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-779 done 2026-12-08T21:31Z: PR 243 verified by two independent reader agents. 84f54ae: 267 changed blocks are spelling only; 1,002 quotations identical; no link changed; quotecheck on 59 …",
+ "last_verified_action": "ACQ-780 done 2026-12-08T21:48Z: 5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21861,8 +21881,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSckpPrpHbS9GCz8vrv",
-   "utc": "2026-12-08T21:42Z",
-   "since_utc": "2026-12-08T21:42Z"
+   "utc": "2026-12-08T21:48Z",
+   "since_utc": "2026-12-08T21:42Z",
+   "productive_min": 1,
+   "deliverables": [
+    "email_draft:ops/proposals/verify-batch3-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
