@@ -20689,10 +20689,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T18:49Z",
+  "utc": "2026-12-08T20:11Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: technical lane planned, clean crawl of main@e81f020 and live site (+0); stopped: no-worthwhile-work; resume: monitor 01:28Z, package cut 05:00Z"
+  "picked": "ACQ-772 done, ACQ-773 done",
+  "why": "Worked: Progress CIL reply turned into PR #239 (phone on who-to-call guide and sheet), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
  "last_verified_action": "ACQ-772 done 2026-12-08T20:11Z: Progress CIL replied 18:39Z to verify email em-1209vaf (line correct, phone may be added). Phone 708-209-1500 read on progresscil.org home page (Main Office, F…",
  "last_stop": {
@@ -21693,19 +21693,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdnPvduuzuHBGacZwP",
-   "utc": "2026-12-08T20:11Z",
-   "since_utc": "2026-12-08T19:57Z",
-   "productive_min": 3,
-   "deliverables": [
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "pr:#239"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdnPvduuzuHBGacZwP",
+    "start_utc": "2026-12-08T19:57Z",
+    "end_utc": "2026-12-08T20:11Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Progress CIL reply turned into PR #239 (phone on who-to-call guide and sheet), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z",
+    "done": 2,
+    "changed": 3,
+    "tasks": "ACQ-772 done, ACQ-773 done",
+    "next": "no",
+    "wake_minutes": 287,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.4,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 3,
+    "deliverables": [
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "pr:#239"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "NEVER IDLE inspect rota: I07 replies/tour requests (1 new reply acted on, 1 delay notice recorded), sends (no new since 14:46Z), other rota rows within interval (Google prints/not-shown weekly from 10 Dec); GSC read 2 Dec already recorded; plan not due (cooldown to 9 Dec 05:43Z); sweep none due; fallback resting until 12 Dec 01:46Z; frontier not due; projects none due; package cut done today, window closed (PR #239 goes into 9 Dec cut)",
+    "resume_when": "monitor 9 Dec 01:28Z; package cut 9 Dec 05:00Z; a new reply or tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSecFWjpRxF6QthtUJK",
     "start_utc": "2026-12-08T18:42Z",
@@ -25856,60 +25903,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScUJDqkgK4kqRcZTM4",
-    "start_utc": "2026-12-06T03:27Z",
-    "end_utc": "2026-12-06T03:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: never-idle check (no tour request, inbox automated only, #192-#196 and #198 open and clean, no merge); stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 93,
-    "next_due_utc": "2026-12-06T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 11.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Queue 0 ready (rest waiting on owner or data; ACQ-424/494/498 at 06:00Z). Monitor not due (02:30Z). Make GSC read of 2 Dec already recorded. Plan and sweeps not due (search-console 06:03Z, draft-review 06:57Z). Frontier 0 open, not due. Projects and project discovery none due. Fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z. Gmail 1d: no tour request, inbox automated only. PRs #192-#196, #198 open, clean, none merged. Floor: (2) email-reachable pool exhausted per 01:52Z session; (3) blocked by 28-day rule (#198); (4) study running via verification cells; (5) inspect done 01:57Z, no sends since.",
-    "resume_when": "Package cut 05:00Z; ACQ-424/494/498 at 06:00Z; a merge, a reply from a person, a tour request or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T18:49Z",
+   "written_utc": "2026-12-08T20:11Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25966,7 +25963,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z, sweeps from 05:22Z; technical lane cools to 11 Dec 18:49Z (recheck legalaidchicago.org Am I Eligible, 503 on 8 Dec). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
+  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z (include PR #239, reader-verified: Progress CIL phone on who-to-call guide and sheet), sweeps from 05:22Z; technical lane cools to 11 Dec 18:49Z. Operator: Progress CIL reply text in ops/proposals (send the after-live version once #239 is live). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
