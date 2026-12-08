@@ -674,6 +674,24 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-762",
+   "task": "Verify the corrections in PR #236 (commit 6c52ecd on claude/medicare-2027-figures): every sentence changed in does-medicare-pay-for-senior-care, rehab-hospital-or-nursing-home-rehab-medicare, hospital-discharge-not-safe-to-go-home, nursing-homes-evanston, medicare-hospice-benefit-explained, medicare-durable-medical-equipment-coverage, medicare-home-health-care, the home page cost note and the assessment note, re-read against Medicare.gov by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-2027:6c52ecd",
+   "priority": 1,
+   "evidence": "PR #236, commit 6c52ecd, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the 2027 figures reach families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-08T17:35Z"
   }
  ],
  "completed": [
@@ -21388,12 +21406,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:31Z",
+   "utc": "2026-12-08T17:35Z",
    "since_utc": "2026-12-08T17:27Z",
    "productive_min": 4,
    "deliverables": [
     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-762",
+    "since_utc": "2026-12-08T17:35Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -25815,9 +25837,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     235
+     235,
+     236
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-08T19:00Z",
     "last_planned_utc": "2026-12-05T19:00Z",
     "last_plan_result": "5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citations, 2 FAIL 403 (truleeevanston.com /floor-plans/ and /your-choice/: bot-refusal already named in #195, not a defect visitors see); internal …"
