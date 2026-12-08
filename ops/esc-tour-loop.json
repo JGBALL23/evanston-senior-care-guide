@@ -50,28 +50,6 @@
    "note": "2026-11-28 ACQ-017: second baseline marker: the four guide links to /assisted-living-evanston/ went live 2026-11-28T21:30Z (main 86b8b6a). Make Search Console read of 25 Nov (period to 22 Nov) has no row for /assisted-living-evanston/ (0 impressions recorded)."
   },
   {
-   "id": "ACQ-043",
-   "task": "Prepare a review pull request against main (claude/medicare-2027-figures) that moves the live Medicare figures to 2027 for 1 January 2027: Part A deductible $1,736 -> $1,776, SNF days 21-100 $217 -> $222 a day (80-day total recomputed from the source figure), Part B deductible $283 -> $292, with the year words changed. Touches the F block in build-guides.py, diagrams.py, index.html and assessment.js notes; run main's build and all checks; re-read medicare.gov costs and SNF pages first. ALSO in the same commit (added 3 Dec 2026, F189 quotation check): in does-medicare-pay-for-senior-care, the cost list line 'Days 1-20: $0 coinsurance each day ... “$0 coinsurance” is not “free”' puts quotation marks around '$0 coinsurance', which no cited page says (quotecheck 3 Dec: short term, only '0% coinsurance' on another page; medicare.gov SNF page reads 'Days 1–20: You pay $0 each day after you pay the $1,736 deductible'). Rewrite that line from the SNF page's own words, with quotation marks only around copied words. ALSO (added 3 Dec 2026, F305): rehab-hospital-or-nursing-home-rehab-medicare lists the 2026 inpatient rehabilitation facility amounts (days 61-90 $434 a day; days 91-150 $868 a day; deductible $1,736); Medicare.gov 'Inpatient rehabilitation care' (read 3 Dec 2026) already prints the 2027 amounts beside them: '$1,776 in 2027', '$444 in 2027', '$888 in 2027'. Move that guide's year and three figures in the same commit; grep main for 434 and 868 in other guides too.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "technical:medicare-2027-figures",
-   "evidence": "medicare.gov Medicare costs page and SNF coverage page fetched 2026-11-23 state 2027 figures: Part A deductible $1,776, SNF days 21-100 $222/day, Part B deductible $292, Part B premium $209.40. Live guides label $1,736/$217/$283 as 2026, so they are correct until 31 Dec 2026 and stale from 1 Jan 2027 (does-medicare-pay-for-senior-care answer and desc, home page and assessment note).; quotecheck on does-medicare-pay-for-senior-care 3 Dec 2026: 22 of 22 quotations FOUND, one short term in quotation marks not on any cited page ('$0 coinsurance')",
-   "expected_tour_acquisition_value": "Keeps the most-visited Medicare figures on the site correct on 1 January; a stale cost figure on the guide that leads to the tour path costs trust with families comparing care.",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A tested review PR against main with each figure's medicare.gov source sentence in its body, opened in December so Joseph can merge it on or just before 1 Jan 2027; or a verdict that the figures changed again.",
-   "score": 7.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-11-23T17:43Z",
-   "not_before_utc": "2026-12-08T15:00Z",
-   "not_before": "Timing, not data: 2027 figures are already on medicare.gov (read 2026-11-23). Prepare the PR in December so it is fresh when Joseph merges it for 1 Jan 2027.",
-   "note": "8 Dec 2026 recheck: medicare.gov costs and SNF pages now print the 2027 figures ($1,776 Part A deductible; $222 a day for days 21-100; $292 Part B deductible). Ready."
-  },
-  {
    "id": "ACQ-076",
    "task": "When VA.gov posts the Veterans and Survivors Pension rates effective 1 December 2026: prepare a review pull request against main (claude/va-pension-dec2026-rates) moving the 12 MAPR figures, the net worth limit and its period, and the derived monthly comparison in va-aid-and-attendance-benefit (and any other live page holding those generator figures) to the new table, each with its VA.gov source sentence; check-guides.js requires twelve VA rate figures in the generator.",
    "workstream": "technical",
@@ -20396,6 +20374,35 @@
    },
    "done_utc": "2026-12-08T17:30Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-043",
+   "task": "Prepare a review pull request against main (claude/medicare-2027-figures) that moves the live Medicare figures to 2027 for 1 January 2027: Part A deductible $1,736 -> $1,776, SNF days 21-100 $217 -> $222 a day (80-day total recomputed from the source figure), Part B deductible $283 -> $292, with the year words changed. Touches the F block in build-guides.py, diagrams.py, index.html and assessment.js notes; run main's build and all checks; re-read medicare.gov costs and SNF pages first. ALSO in the same commit (added 3 Dec 2026, F189 quotation check): in does-medicare-pay-for-senior-care, the cost list line 'Days 1-20: $0 coinsurance each day ... “$0 coinsurance” is not “free”' puts quotation marks around '$0 coinsurance', which no cited page says (quotecheck 3 Dec: short term, only '0% coinsurance' on another page; medicare.gov SNF page reads 'Days 1–20: You pay $0 each day after you pay the $1,736 deductible'). Rewrite that line from the SNF page's own words, with quotation marks only around copied words. ALSO (added 3 Dec 2026, F305): rehab-hospital-or-nursing-home-rehab-medicare lists the 2026 inpatient rehabilitation facility amounts (days 61-90 $434 a day; days 91-150 $868 a day; deductible $1,736); Medicare.gov 'Inpatient rehabilitation care' (read 3 Dec 2026) already prints the 2027 amounts beside them: '$1,776 in 2027', '$444 in 2027', '$888 in 2027'. Move that guide's year and three figures in the same commit; grep main for 434 and 868 in other guides too.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:medicare-2027-figures",
+   "evidence": "medicare.gov Medicare costs page and SNF coverage page fetched 2026-11-23 state 2027 figures: Part A deductible $1,776, SNF days 21-100 $222/day, Part B deductible $292, Part B premium $209.40. Live guides label $1,736/$217/$283 as 2026, so they are correct until 31 Dec 2026 and stale from 1 Jan 2027 (does-medicare-pay-for-senior-care answer and desc, home page and assessment note).; quotecheck on does-medicare-pay-for-senior-care 3 Dec 2026: 22 of 22 quotations FOUND, one short term in quotation marks not on any cited page ('$0 coinsurance')",
+   "expected_tour_acquisition_value": "Keeps the most-visited Medicare figures on the site correct on 1 January; a stale cost figure on the guide that leads to the tour path costs trust with families comparing care.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A tested review PR against main with each figure's medicare.gov source sentence in its body, opened in December so Joseph can merge it on or just before 1 Jan 2027; or a verdict that the figures changed again.",
+   "score": 7.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-23T17:43Z",
+   "not_before_utc": "2026-12-08T15:00Z",
+   "not_before": "Timing, not data: 2027 figures are already on medicare.gov (read 2026-11-23). Prepare the PR in December so it is fresh when Joseph merges it for 1 Jan 2027.",
+   "note": "8 Dec 2026 recheck: medicare.gov costs and SNF pages now print the 2027 figures ($1,776 Part A deductible; $222 a day for days 21-100; $292 Part B deductible). Ready.",
+   "result": "Medicare.gov (costs, SNF, inpatient rehabilitation pages, read 8 Dec 2026) prints the 2027 amounts beside the 2026 ones. PR #236 (claude/medicare-2027-figures, 6c52ecd) adds them beside every 2026 figure instead of replacing it, so the pages are right on either side of 1 Jan whenever the package is merged: Part A deductible $1,776, SNF days 21-100 $222 (80-day total $17,760, computed), Part B deductible $292, IRF days 61-90 $444 and 91-150 $888; seven guides, home page cost note, assessment note, diagram. F189: the days 1-20 line now quotes the SNF page instead of quoting '$0 coinsurance'. All suites pass (check-mobile-nav not run: websockets missing); quotecheck 138/138 FOUND. No test changed; library dates unchanged. Independent reader: ACQ-762.",
+   "lesson": "Show both years in December, as Medicare.gov does: a daily-merged package would otherwise put January figures live in December.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#236"
+   },
+   "done_utc": "2026-12-08T17:35Z"
   }
  ],
  "blocked": [],
@@ -20406,7 +20413,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-761 done 2026-12-08T17:30Z: Rewrote the nine held texts: em-1207vj (HFS SLP Resident Fact Sheet), em-1209vah (Illinois Respite Coalition, 866-ILL-RESP), em-1209vaj (IATP referral status),…",
+ "last_verified_action": "ACQ-043 done 2026-12-08T17:35Z: Medicare.gov (costs, SNF, inpatient rehabilitation pages, read 8 Dec 2026) prints the 2027 amounts beside the 2026 ones. PR #236 (claude/medicare-2027-figures,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21410,7 +21417,8 @@
    "since_utc": "2026-12-08T17:27Z",
    "productive_min": 4,
    "deliverables": [
-    "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…"
+    "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…",
+    "pr:#236"
    ],
    "current": {
     "what": "ACQ-762",
