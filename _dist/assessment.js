@@ -244,7 +244,7 @@ const CARE_LEVELS = {
       basis: "No statewide price is shown here, because what a family actually pays depends on insurance, Medicare eligibility, length of stay and which services are delivered. Long-stay nursing home medians do not describe a short rehabilitation stay and are not used as a substitute.",
       survey: null,
       url: null,
-      note: "Under Original Medicare, a qualifying stay may carry $0 daily coinsurance for days 1–20, then $217 a day for days 21–100 in 2026, after the applicable Part A deductible. Eligibility rules apply, and Medicare Advantage plans may have different requirements and cost-sharing. Confirm with the hospital discharge planner and your plan."
+      note: "Under Original Medicare, a qualifying stay may carry $0 daily coinsurance for days 1–20, then $217 a day for days 21–100 in 2026 ($222 in 2027), after the applicable Part A deductible. Eligibility rules apply, and Medicare Advantage plans may have different requirements and cost-sharing. Confirm with the hospital discharge planner and your plan."
     },
     nextSteps: [
       "Talk to the hospital discharge planner TODAY — this window is short and it closes",

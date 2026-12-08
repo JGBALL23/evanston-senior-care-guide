@@ -122,6 +122,15 @@ F = {
     "va_survivor_aa_1dep": "$22,304",
     # 2026 Part B deductible, Medicare.gov costs page, read 17 Nov 2026.
     "partB_deductible": "$283",
+    # 2027 amounts, printed in brackets beside the 2026 ones on Medicare.gov's
+    # costs page, skilled nursing facility page and inpatient rehabilitation
+    # page, read 8 Dec 2026 ("$1,736 ($1,776 in 2027)", "$217 each day ($222
+    # in 2027)", "$283 ($292 in 2027)"). Shown beside the 2026 figures so the
+    # pages are right on either side of 1 January 2027 (ESCG worker, ACQ-043).
+    "partA_deductible_2027": "$1,776",
+    "snf_coins_2027": "$222",
+    "snf_total_80_2027": "$17,760",
+    "partB_deductible_2027": "$292",
     # CareScout 2025 Cost of Care Survey, Illinois rows of the state tables
     # (PDF 298701), read 30 Nov 2026 for the care cost calculator (ESCG
     # worker, project PJ09): the annual medians and the bases the tables'
@@ -1447,9 +1456,9 @@ GUIDES = [
                    "care while they live there. For nursing home care, Original Medicare "
                    "pays only for short-term <em>skilled</em> nursing care after a "
                    "qualifying hospital stay: days 1&ndash;20 cost <strong>$0</strong> "
-                   "after the Part A deductible (" + F["partA_deductible"] + " in 2026, "
+                   "after the Part A deductible (" + F["partA_deductible"] + " in 2026 and " + F["partA_deductible_2027"] + " in 2027, "
                    "unless already paid in the same benefit period), days 21&ndash;100 "
-                   "cost <strong>" + F["snf_coins"] + " each day</strong> in 2026, and "
+                   "cost <strong>" + F["snf_coins"] + " each day</strong> in 2026 (" + F["snf_coins_2027"] + " in 2027), and "
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
                    "a copayment during the first 20 days, so check with the plan. "
                    "<strong>In Illinois</strong>, for a parent who qualifies for Illinois "
@@ -1635,18 +1644,20 @@ GUIDES = [
                 "memory care, where the Medicare share is zero. On a covered stay, Part A "
                 "pays on this schedule:</p>",
                 "<ul class=\"res__list\">"
-                "<li><strong>Days 1&ndash;20:</strong> $0 coinsurance each day. The Part A "
-                "deductible of " + F["partA_deductible"] + " may still apply for the "
-                "benefit period &mdash; &ldquo;$0 coinsurance&rdquo; is not "
-                "&ldquo;free&rdquo;</li>"
+                "<li><strong>Days 1&ndash;20:</strong> Medicare.gov&rsquo;s skilled "
+                "nursing facility page says &ldquo;You pay $0 each day after you pay "
+                "the " + F["partA_deductible"] + " deductible (" + F["partA_deductible_2027"] +
+                " in 2027)&rdquo;, so these days are not free while the Part A "
+                "deductible for the benefit period is still owed</li>"
                 "<li><strong>Days 21&ndash;100:</strong> " + F["snf_coins"] +
-                " each day</li>"
+                " each day in 2026 (" + F["snf_coins_2027"] + " in 2027)</li>"
                 "<li><strong>Day 101 and beyond:</strong> you pay all costs</li></ul>",
                 "<p>You do not pay the Part A deductible twice. If it was already paid "
                 "during the hospital stay in the same benefit period, it is not charged "
                 "again for the skilled nursing stay.</p>",
                 "<p>Run the arithmetic before you rely on the 100 days. A full run of "
-                "days 21 to 100 is <strong>" + F["snf_total_80"] + " out of pocket</strong>, "
+                "days 21 to 100 is <strong>" + F["snf_total_80"] + " out of pocket</strong> in "
+                "2026 (80 &times; " + F["snf_coins_2027"] + " = " + F["snf_total_80_2027"] + " in 2027), "
                 "and coverage stops entirely at day 101.</p>",
                 "<p>If your parent has a Medicare Advantage plan rather than Original "
                 "Medicare, the rules differ — some plans charge copayments during the "
@@ -3150,7 +3161,8 @@ GUIDES = [
                 "Medicare states that for inpatient respite care, <q>your copayment "
                 "can&rsquo;t be more than the inpatient deductible amount</q>. The Part A "
                 "inpatient hospital deductible is <strong>" + F["partA_deductible"] +
-                "</strong> for each benefit period, so that is the most 5% can add up to "
+                "</strong> for each benefit period in 2026 (" + F["partA_deductible_2027"] +
+                " in 2027), so that is the most 5% can add up to "
                 "&mdash; not a figure most respite stays will come near, but a real limit "
                 "rather than an open bill.</p>",
                 "<p><strong>A figure this guide will not publish.</strong> Secondary sites "
@@ -5555,7 +5567,7 @@ GUIDES = [
                 "medical equipment supplied as part of home health, you pay <strong>20% "
                 "of the Medicare-approved amount</strong> after you meet the Part B "
                 "deductible, which is <strong>" + F["partB_deductible"] +
-                "</strong> for 2026.</p>",
+                "</strong> for 2026 (" + F["partB_deductible_2027"] + " for 2027).</p>",
                 "<p>Before giving your parent a service Medicare won&rsquo;t cover, the agency should give an Advance Beneficiary Notice (ABN) saying so. Ask for it in writing before agreeing to "
                 "anything the agency describes as extra.</p>",
                 "<p>These are the terms of Original Medicare. If your parent gets "
@@ -6225,7 +6237,7 @@ GUIDES = [
                    "walkers, hospital beds, canes and commode chairs — when a "
                    "doctor or other health care provider orders it for use in your "
                    "parent's home. After the Part B deductible (" +
-                   F["partB_deductible"] + " in 2026), you pay 20% of the "
+                   F["partB_deductible"] + " in 2026, " + F["partB_deductible_2027"] + " in 2027), you pay 20% of the "
                    "Medicare-approved amount, and only if the supplier is enrolled "
                    "in Medicare and accepts assignment. Power wheelchairs and "
                    "scooters need a face-to-face exam and a written prescription "
@@ -6243,7 +6255,7 @@ GUIDES = [
                 "across every item: &ldquo;After you meet the Part B deductible, "
                 "you pay 20% of the Medicare-approved amount (if your supplier "
                 "accepts assignment).&rdquo; The Part B deductible is " +
-                F["partB_deductible"] + " for 2026. That last clause &mdash; "
+                F["partB_deductible"] + " for 2026 and " + F["partB_deductible_2027"] + " for 2027. That last clause &mdash; "
                 "&ldquo;if your supplier accepts assignment&rdquo; &mdash; is not "
                 "a formality, which is why it gets its own section below.</p>",
                 "<p>These are the terms of Original Medicare. If your parent gets "
@@ -8917,7 +8929,7 @@ GUIDES = [
                 "to acknowledge receiving it.</p>",
                 "<p>What Original Medicare&rsquo;s Part A charges for SNF care in "
                 "each benefit period in 2026, on the same page: days 1 to 20, &ldquo;You pay $0 each day "
-                "after you pay the $1,736&rdquo; deductible (none if it was already "
+                "after you pay the $1,736 deductible ($1,776 in 2027)&rdquo; (none if it was already "
                 "paid for a hospital stay in the same benefit period); days 21 to "
                 "100, &ldquo;You pay $217 each day ($222 in 2027).&rdquo; From day "
                 "101, &ldquo;You pay all costs.&rdquo; The page adds: &ldquo;Part A "
@@ -10002,7 +10014,7 @@ GUIDES = [
                    "Medicare Part A can cover care in a Medicare-certified skilled "
                    "nursing facility for up to 100 days in each benefit period: in "
                    "2026, under Original Medicare, $0 a day for days 1 to 20 after "
-                   "the Part A deductible, and $217 a day for days 21 to 100; a "
+                   "the Part A deductible, and $217 a day for days 21 to 100 ($222 in 2027); a "
                    "Medicare Advantage Plan may charge copayments in the first 20 "
                    "days, so check with the plan. Medicare Part A "
                    "doesn&rsquo;t cover long-term or custodial care in a nursing "
@@ -11683,10 +11695,10 @@ GUIDES = [
                    "nursing homes also offer, is for daily skilled nursing or therapy, and under "
                    "Original Medicare it needs a qualifying inpatient hospital stay of "
                    "at least 3 days in a row. What your parent pays differs too: under "
-                   "Original Medicare in 2026, after the $1,736 Part A deductible, a "
+                   "Original Medicare in 2026, after the $1,736 Part A deductible ($1,776 in 2027), a "
                    "rehab hospital stay costs $0 a day for days 1 to 60, while skilled "
                    "nursing facility care costs $0 a day for days 1 to 20 and $217 a day "
-                   "for days 21 to 100; a Medicare Advantage Plan may charge different "
+                   "($222 in 2027) for days 21 to 100; a Medicare Advantage Plan may charge different "
                    "amounts, so ask the plan."),
         "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist",
                         "mappeal_status_change"),
@@ -11804,8 +11816,8 @@ GUIDES = [
             ("What Original Medicare pays in each, 2026", [
                 "<p><strong>Inpatient rehabilitation facility.</strong> For each "
                 "benefit period in 2026, Medicare.gov lists: days 1 to 60, $0 a day "
-                "after the $1,736 deductible; days 61 to 90, $434 a day; days 91 to "
-                "150, $868 a day while using lifetime reserve days (60 in a "
+                "after the $1,736 deductible ($1,776 in 2027); days 61 to 90, $434 a day ($444 in 2027); days 91 to "
+                "150, $868 a day ($888 in 2027) while using lifetime reserve days (60 in a "
                 "lifetime); after day 150, all costs. No deductible is owed for the "
                 "rehab stay if one was already charged in the same benefit period, "
                 "for example when &ldquo;You&rsquo;re transferred to an inpatient "
@@ -11815,10 +11827,10 @@ GUIDES = [
                 "hospital.&rdquo; "
                 "Part B covers doctors&rsquo; services during the stay.</p>",
                 "<p><strong>Skilled nursing facility.</strong> For each benefit "
-                "period in 2026: days 1 to 20, $0 a day after the $1,736 deductible, "
+                "period in 2026: days 1 to 20, $0 a day after the $1,736 deductible ($1,776 in 2027), "
                 "which is not charged again if your parent already paid it for a "
                 "hospital stay in the same benefit period; days 21 to 100, $217 a "
-                "day; from day 101, all costs. Medicare.gov adds: &ldquo;Part A "
+                "day ($222 in 2027); from day 101, all costs. Medicare.gov adds: &ldquo;Part A "
                 "limits SNF coverage to 100 days in each benefit period.&rdquo;</p>",
                 "<p>Medicare.gov already gives the 2027 amounts on both pages: a "
                 "$1,776 deductible, $444 and $888 a day for the later rehab hospital "
