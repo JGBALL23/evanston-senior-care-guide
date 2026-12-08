@@ -20045,10 +20045,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T01:46Z",
+  "utc": "2026-12-08T03:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: monitor recorded (3 genuine visitors 7 Dec, 0 tour requests, 4 person replies hashed, #228 live); backlog discovery 3 avenues added 0; stopped: no-worthwhile-work; resume: 05:00Z package cut and sweeps"
+  "why": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep"
  },
  "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
@@ -21035,14 +21035,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSas48mwS4yYvAwMqnf",
-   "utc": "2026-12-08T03:57Z",
-   "since_utc": "2026-12-08T03:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSas48mwS4yYvAwMqnf",
+    "start_utc": "2026-12-08T03:57Z",
+    "end_utc": "2026-12-08T03:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 63,
+    "next_due_utc": "2026-12-08T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (last 01:44Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 12 Dec 01:46Z after 3 empty avenues at 01:46Z; frontier 0 open, not due; projects and project discovery not due; package window opens 05:00Z; INSPECT: tour-inquiry search 3d = 0",
+    "resume_when": "2026-12-08T05:00Z daily package cut and search-presence sweep; planner cooldown end 05:27Z; or a tour request, reply or merge",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
     "start_utc": "2026-12-08T01:42Z",
@@ -25204,67 +25253,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSepAd2utNdhF7wqbY3",
-    "start_utc": "2026-12-05T14:57Z",
-    "end_utc": "2026-12-05T15:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (0 genuine visitors, 0 tour requests), PR #196 meals and snow shoveling on who-to-call (2 reader checks), ACQ-007 verdict, ACQ-526 blocked, PJ08 first tagged PDF open; stopped: no-worthwhile-work; resume: 17:38Z planner",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-007 done, ACQ-510 done, ACQ-511 done, ACQ-647 done, ACQ-526 blocked, ACQ-076 waiting_on_data (12 Dec)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T17:38Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 14.2,
-    "productive_min": 8,
-    "deliverables": [
-     "verdict:ops/cloud.json scoreboard.daily",
-     "pr:PR #196",
-     "pr:PR #196",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "project:PJ08 build",
-     "project:PJ09 build"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done; recheck_due 5 (4 ready and worked, ACQ-076 postponed: VA Dec 2026 pension table not posted); projects PJ08 and PJ09 stepped (PJ09 nothing to measure: fb-hp-1204 not posted); plan not due (cooldown until 17:38Z); sweep none due (asset-gaps, publish-ready 18:03Z); frontier not due; backlog fallback resting until 6 Dec 00:35Z; project discovery lenses due from 17:45Z; package cut done today, next 6 Dec 05:00Z; partners: 30 unsent ready emails (target met); listings ACQ-622 waiting_on_data; strategy review not due",
-    "resume_when": "2026-12-05T17:38Z planner cooldown ends and project discovery lenses come due 17:45-18:09Z; or a merge of #192-#196, a tour request, an org reply or the fb-hp-1204 post",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T01:46Z",
+   "written_utc": "2026-12-08T03:57Z",
    "eligible_now": 0,
    "next_due": [
     {
