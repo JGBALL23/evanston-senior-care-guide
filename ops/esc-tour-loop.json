@@ -691,6 +691,26 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-757",
+   "task": "R14 second round: re-read the six seniors resource pages ACQ-733 could not reach on 7 Dec (two Illinois Senate offices, Senate District 28, New Trier Township, Northbrook Park District, Winnetka Community House) with a browser user agent and the CA bundle; for each that lists outside agencies and lacks the statewide lines, prepare one tailored first contact (role address or form message) in ops/proposals plus a growth.json item (class resource-page), after the duplicate checks; give every unreachable or complete page a verdict in R14's note",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:r14-unreachable-six-recheck",
+   "map_item": "R14",
+   "evidence": "opportunity_map R14 note 7 Dec 2026 (ACQ-733): 54 offices read, 10 pages lacked the statewide lines, 8 contacts prepared; six sites unreachable, 'Recheck ... in a later round'. ops/state.json outreach.proofs: em-1207q produced a credit and link on a State representative's seniors page within about two hours of sending (7 Dec 2026).",
+   "expected_tour_acquisition_value": "Moves pages listing the guide (1 on 7 Dec) and referral visitors from North Shore public offices families consult; the class has the only measured placement yield so far.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "six verdicts in R14's note (page read date, statewide lines present or not, contact route); a proposal file and growth.json ready item for each qualifying page; growth.json log line",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-08T06:07Z"
   }
  ],
  "completed": [
@@ -25717,9 +25737,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [],
     "owner_open": 8,
-    "cooldown_until_utc": "2026-12-08T06:09Z",
-    "last_planned_utc": "2026-12-05T06:09Z",
-    "last_plan_result": "5 Dec 2026 third look: unsent ready email stock is at the supervisor's 30; no ACT target lacks a draft; further drafts would only age (PJ08 next step: next offers after a reply or under a class limit). Nothing added."
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-08T06:07Z",
+    "last_plan_result": "8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) has six offices left unread in ACQ-733 -> ACQ-757; D-weak-ties and W1 handled by their own projects or ONLY YOU line; nothing else passed."
    }
   ],
   "outcomes": [
@@ -25959,6 +25979,7 @@
    }
   ],
   "log": [
+   "2026-12-08T06:07Z partnerships +1: 8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) ha…",
    "2026-12-08T05:19Z publish +0: 8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
    "2026-12-08T05:19Z build +0: 8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No …",
    "2026-12-07T17:27Z publish +0: 7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for pa…",
@@ -25997,8 +26018,7 @@
    "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…",
    "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…",
    "2026-12-03T18:17Z build +0: 3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every M…",
-   "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…",
-   "2026-12-03T08:51Z demand +0: Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by mai…"
+   "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
