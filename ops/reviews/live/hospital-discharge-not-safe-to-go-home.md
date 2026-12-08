@@ -67,3 +67,13 @@ Reader: second independent reader, 4 Dec 2026. Clone: /tmp/reader-hospital-disch
 Corrections verified
 Reader: agent in cse_014eaiSeWDNF54YnvzpCaLdm
 Corrections verified: 2026-12-04, agent in cse_014eaiSeWDNF54YnvzpCaLdm (2de33e0 and 6ca0917, PR #179)
+
+## Reader check 2026-12-08
+
+Reader: independent reader, 8 Dec 2026. Clone: /tmp/reader-hospital-discharge-not-safe-to-go-home (branch claude/discharge-next-steps, commit d2134c8). No repository file changed (build-guides.py rerun reproduces the committed page byte for byte; tree restored clean). Checker: 40 quotations, 40 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 6 cited pages, 0 unreadable. The commit changes no quotation, figure, deadline or eligibility rule; it adds two items under "Where this fits with the rest of this site". Every internal link on the built page (17) exists on origin/main.
+
+- "For the public offices in Evanston a family can call during discharge week, see who to call in Evanston when an older parent needs help." Behind it: the linked page on main, /guides/evanston-who-to-call/ (title "Who to Call in Evanston When a Parent Needs Help"; description: "The public offices that help Evanston families with an older parent: City senior services, the state Senior HelpLine, abuse reporting and the ombudsman."). Link resolves on main and live (HTTP 200). Same scope: an Evanston family, no payer or setting limit; the linked page itself dates its numbers ("as printed on each office's own page on 3 or 5 December 2026"). Optional polish, not a defect: some offices on that page are state offices serving Evanston (Senior HelpLine, Adult Protective Services), so "public offices for Evanston" would be the more exact wording.
+- Tour checklist block: "Download Free Tour Checklist" / "A one-page PDF to print and take on every tour. No email or sign-up." Behind it: /downloads/senior-living-tour-checklist.pdf on main (1 page, 35,526 bytes, HTTP 200 live; a direct download, no form). Same block, character for character, as the seven pages already in CL_SLUGS. Same scope: a family choosing a new setting after discharge.
+
+Corrections verified
+Reader: agent in cse_014eaiSeFd2pehBaaTAD6Rzw

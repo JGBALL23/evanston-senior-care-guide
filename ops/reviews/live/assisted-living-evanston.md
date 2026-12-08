@@ -72,3 +72,13 @@ Commit 8cfea0f on claude/al-evanston-memory-care, cloned at /tmp/reader-assisted
 Corrections verified
 Corrections verified: 2026-11-28, agent in cse_014eaiSciSmPDNJW5sH6Zuua (commit 8cfea0f)
 Reader: agent in cse_014eaiSciSmPDNJW5sH6Zuua
+
+## Reader check 2026-12-08
+
+Commit a231793 on claude/al-evanston-median-read-date, cloned at /tmp/reader-assisted-living-evanston. The commit changes one sentence under "What does assisted living cost in Evanston?" and its _dist copy: it adds "(read from the survey PDF on 8 December 2026)". It adds or changes no quotation and no link. quotecheck reads only _dist/guides/<slug>/, so it was run on a scratch copy of _dist/assisted-living-evanston/index.html placed at that path. Result: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable (all 7 are in the memory care section, unchanged by this commit). I fetched the CareScout PDF myself (HTTP 200, 284,906 bytes, 8 Dec 2026) because the changed sentence has no quotation for the checker to test.
+
+- "The CareScout 2025 Cost of Care Survey, published in 2026, reports an Illinois statewide median of $6,219 per month for assisted living (read from the survey PDF on 8 December 2026)." Source: CareScout "Cost of Care Survey 2025, Ranked Median Costs by State Data Tables" (© 2026, document 298701 dated 03/06/26; data "Cost of Care Survey, July through November 2025"), table "Assisted Living Community*", row "26 Illinois $74,628 $6,219 $204" (Monthly column: "Based on annual rate divided by 12 months"). The figure $6,219 matches the PDF as it reads today, and so do the year 2025 and "published in 2026". The source gives a statewide median for one care type, and the guide says it is a statewide Illinois median for assisted living, and in the next sentence that it is not an Evanston quote. The read date is true: I read the PDF on the same day. Scope: same.
+- Links (d): the paragraph's links are the CareScout PDF (HTTP 200, same URL that main cites in the same sentence and in its sources list), /guides/assisted-living-cost-illinois/ and /guides/does-medicare-pay-for-senior-care/ (both on main at _dist/guides/<slug>/index.html, both HTTP 200 live). The commit changes no link. The changed text has no "could not find" sentence.
+
+Corrections verified
+Reader: agent in cse_014eaiSeFd2pehBaaTAD6Rzw
