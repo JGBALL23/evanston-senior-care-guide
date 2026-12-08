@@ -671,6 +671,24 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-761",
+   "task": "REWRITE NINE EMAILS THE SIMILARITY GUARD HELD (round of Tue 8 Dec, sent 14:38 to 14:47 UTC). Run over the day's 29 due texts together, ops/operator/similarity_guard.py (threshold 0.72) holds: em-1207vj like em-1207vi 0.75; em-1209vah, em-1209vaj, em-1209val, em-1209vam, em-1209van, em-1209vao like em-1209vac 0.74 to 0.78; em-1210p02 and em-1210p08 like em-1210p06 0.73. The verify emails share one frame word for word ('One page of my free guide for families near Evanston says this about your ...' and 'Is that still correct? If anything has changed, reply with the fix and I will change it the same day.'): only the quoted line differs, and sixteen share the subject 'Is this line still right?'. For each held verify email: write the framing sentences fresh for that organisation (name the page or service of theirs that the line comes from, as read this session; ask about the one thing that could have changed: the number, the hours, the list or the date) and give it a subject of its own that names the service. For em-1210p02 and em-1210p08: two sentences only that office's own page could receive. Keep each quoted line exactly as the live page prints it (em-1209vam: the sentence as the page has it), the link with its tag, the default closing line, the name and the P.S. Then run the guard over the nine together with em-1207vk, em-1207vm, em-1209vad and every other text with not_before up to 9 Dec 14:30 UTC until none is held, and write the result line into each proposal file. For verify emails still to be written or queued for 10 Dec onward: never the shared frame again. The supervising session sends what passes on Wed 9 Dec in its 15:10 UTC run. ALSO RECORD: em-1209vak bounced (the group address published on the VA audiology page accepts mail from inside VA only): that route is closed; queue no other email to it.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-held-2026-12-08",
+   "priority": 1,
+   "evidence": "8 Dec 2026 14:33Z: similarity_guard.py (threshold 0.72) over the 29 texts due today: 20 ok, 9 held, 318 pairs. 19 were sent (the 20 that passed less em-1209vad, which waits for the three-a-day limit on the State's domain); 1 bounced.",
+   "expected_tour_acquisition_value": "Nine more organisations (seven public offices and nonprofits asked to confirm our line about them, the reply class with 2 answers in the first 10, and two village and township resource pages) get an email written for them instead of a near-copy; a near-copy is not sent at all, so without the rewrite these nine routes stay unused, and the verify emails queued for 10 Dec onward would be held the same way.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session checks each fact on the page and sends",
+   "done_when": "The proposal files hold the nine rewritten texts, the guard passes them together with every other text due by 9 Dec 14:30Z, each growth.json item stays ready with not_before 2026-12-09T14:30Z, and the VA route is marked closed.",
+   "status": "ready",
+   "found_utc": "2026-12-08T14:49Z"
   }
  ],
  "completed": [
