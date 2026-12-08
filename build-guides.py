@@ -1407,7 +1407,7 @@ GUIDES = [
                 "record</a> explains how to look up each one&rsquo;s record.</p>",
             ]),
             ("If paying privately is not realistic", [
-                "<p>Illinois runs a Medicaid programme called the Supportive Living "
+                "<p>Illinois runs a Medicaid program called the Supportive Living "
                 "Program, which the Illinois Department of Healthcare and Family "
                 "Services (HFS) describes as an affordable assisted living model "
                 "for people 65 or older, or 22 to 64 with physical disabilities, who "
@@ -1631,7 +1631,7 @@ GUIDES = [
                 "<p>If your parent did not have a 3-day qualifying inpatient hospital "
                 "stay and needs care after leaving the hospital, Medicare.gov says to "
                 "ask whether care can be given in another setting, such as home health "
-                "care, or whether another programme, such as Medicaid or veterans&rsquo; "
+                "care, or whether another program, such as Medicaid or veterans&rsquo; "
                 "benefits, can cover the skilled nursing stay.</p>",
             ]),
             ("What a covered skilled nursing stay costs in 2026", [
@@ -1713,7 +1713,7 @@ GUIDES = [
                 "Original Medicare within the first year of joining the Medicare "
                 "Advantage Plan&rdquo;; it does not say what any other parent who "
                 "never had a Medigap policy could buy. Before your parent "
-                "drops a plan, ask the free Illinois counsellors in the guide linked "
+                "drops a plan, ask the free Illinois counselors in the guide linked "
                 "at the end of this section what Medigap policy, if any, they could "
                 "get.</p>",
                 "<p>Some moves open their own window. Medicare.gov lists a Special "
@@ -1768,7 +1768,7 @@ GUIDES = [
                 "when they need that stay is the one whose rules apply. For questions about enrollment "
                 "changes, Medicare.gov gives 1-800-MEDICARE (1-800-633-4227). In "
                 "Illinois, free one-to-one help comparing plans comes from the "
-                "state&rsquo;s counsellors: see "
+                "state&rsquo;s counselors: see "
                 '<a href="/guides/illinois-senior-health-insurance-program/">Who '
                 "helps my parent choose a Medicare plan for free in Illinois?</a>.</p>",
             ]),
@@ -1814,7 +1814,7 @@ GUIDES = [
                 "<p>No. Medicare.gov&rsquo;s long-term care page gives its answer with no "
                 "state exception, and points instead to Medicaid, &ldquo;if you meet "
                 "eligibility requirements in your state&rdquo;, or to private long-term "
-                "care insurance. In Illinois, these are the programmes to look at:</p>",
+                "care insurance. In Illinois, these are the programs to look at:</p>",
                 "<ul class=\"res__list\">"
                 "<li><strong>Illinois Medicaid&rsquo;s Supportive Living Program</strong> "
                 "is for people 65 or older, or 22 to 64 with a physical disability, who "
@@ -1828,10 +1828,10 @@ GUIDES = [
                 '<a href="/guides/illinois-supportive-living-program/">Illinois Supportive '
                 "Living Program, explained</a></li>"
                 "<li><strong>PACE</strong>, which Medicare.gov describes as a Medicare "
-                "and/or Medicaid programme, available in some states, that helps eligible "
+                "and/or Medicaid program, available in some states, that helps eligible "
                 "older adults who need nursing home-level care meet their health care "
                 "needs in the community. Your parent must live in the service area of a "
-                "PACE organisation, and HFS&rsquo;s PACE zip code list, read on 28 "
+                "PACE organization, and HFS&rsquo;s PACE zip code list, read on 28 "
                 "November 2026, includes none of Evanston&rsquo;s residential zip codes "
                 "(60201, 60202, 60203, 60208), so a parent living in Evanston cannot "
                 "join yet. See "
@@ -1851,14 +1851,14 @@ GUIDES = [
     {
         "slug": "illinois-supportive-living-program",
         "bridge": ("Supportive Living is one setting among several, and it only helps "
-               "if it is the setting your parent needs. The programme cannot tell "
+               "if it is the setting your parent needs. The program cannot tell "
                "you whether it is."),
         "title": "Illinois Supportive Living: Medicaid for Assisted-Living-Style Care",
         "h1": "Illinois Supportive Living Program, explained",
         "desc": ("Illinois Medicaid pays for care, not room and board, in approved "
                  "Supportive Living facilities. Expect two charges, and a " + F["pna"] +
                  " monthly personal needs allowance."),
-        "intent": "Illinois Medicaid programme",
+        "intent": "Illinois Medicaid program",
         "answer": ("The Supportive Living Program is how Illinois Medicaid pays for "
                    "assisted-living-style care. It covers the <strong>cost of "
                    "services</strong> in an approved Supportive Living facility. The "
@@ -1873,7 +1873,7 @@ GUIDES = [
                 "assisted living community, and it is not a nursing home. It is a "
                 "separate category of setting, approved by the state, where Medicaid pays "
                 "for the care a resident receives.</p>",
-                "<p>HFS&rsquo;s resident fact sheet says the programme "
+                "<p>HFS&rsquo;s resident fact sheet says the program "
                 "&ldquo;offers older persons (65 +) or persons with physical "
                 "disabilities (ages 22-64) services to remain in a community "
                 "setting.&rdquo; It adds that the aim is to serve &ldquo;persons "
@@ -1905,7 +1905,7 @@ GUIDES = [
                 "non-emergency ambulance transportation if you have a written order "
                 "from your doctor or other health care provider that says the "
                 "ambulance transportation is medically necessary&rdquo;; its example "
-                "is someone with End-Stage Renal Disease (ESRD) travelling to and "
+                "is someone with End-Stage Renal Disease (ESRD) traveling to and "
                 "from a dialysis facility. That page does not describe ordinary rides "
                 "to appointments as covered, and it does not say what Medicare "
                 "Advantage plans cover. Medicare.gov&rsquo;s comparison page says "
@@ -2004,8 +2004,8 @@ GUIDES = [
                 "Program at HFS.SLF@illinois.gov.</p>",
                 "<p>Eligibility rules, income tests and asset limits change, and they "
                 "are decided by the state rather than by any community. Confirm current "
-                "figures with Illinois HFS or a benefits counsellor before making any "
-                "financial decision. This guide explains how the programme works; it is "
+                "figures with Illinois HFS or a benefits counselor before making any "
+                "financial decision. This guide explains how the program works; it is "
                 "not an eligibility determination.</p>",
             ]),
             ("How this fits the rest of the picture", [
@@ -2058,7 +2058,7 @@ GUIDES = [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
                 "different laws. Their records are kept in different places. One "
-                "campus can hold more than one licence. So first ask what each part "
+                "campus can hold more than one license. So first ask what each part "
                 "of a community is licensed as. The answer tells you where to "
                 "look.</p>",
                 "<p>What you are looking for is not a perfect record — almost nobody has "
@@ -2143,7 +2143,7 @@ GUIDES = [
                 "The rule is written for residents, so a community may not have to "
                 "show a family before move-in. Ask anyway, and ask how each finding "
                 "was corrected.</li>"
-                "<li><strong>Memory care.</strong> Ask which licence it operates under, "
+                "<li><strong>Memory care.</strong> Ask which license it operates under, "
                 "and check that record as above. Then ask for the written dementia-care "
                 "disclosure. Illinois requires a facility with an Alzheimer&rsquo;s "
                 "special care unit to set out certain facts in writing for a potential "
@@ -2151,7 +2151,7 @@ GUIDES = [
                 "discharge procedures, its minimum and maximum staffing ratios, its "
                 "activities, the family&rsquo;s role and its costs.</li>"
                 "<li><strong>Independent living.</strong> This site found no Illinois "
-                "care licence for it, so it has no state inspection record of this "
+                "care license for it, so it has no state inspection record of this "
                 "kind. If the campus also has assisted living or nursing care your "
                 "parent might need later, check those records now. The "
                 '<a href="/guides/independent-living-evanston/">independent living '
@@ -2250,7 +2250,7 @@ GUIDES = [
                 "<p>Structured support for significant memory or cognitive change, "
                 "usually in a secured area with staff trained in dementia care. The "
                 "deciding question is not how much help someone needs but whether they "
-                "are safe — wandering, leaving the stove on, not recognising where they "
+                "are safe — wandering, leaving the stove on, not recognizing where they "
                 "are.</p>",
                 "<p>CareScout does not publish a separate Illinois memory care median, "
                 "so this guide does not state one. In practice it is generally priced "
@@ -2282,7 +2282,7 @@ GUIDES = [
                 "for assisted living or nursing home care?</a></p>",
             ]),
             ("Two options beside these four", [
-                "<p>Two Illinois programmes sit beside these four levels. One is "
+                "<p>Two Illinois programs sit beside these four levels. One is "
                 "paid help at home: the Illinois Department on "
                 "Aging&rsquo;s Community Care Program &ldquo;helps older adults who "
                 "might otherwise need nursing home care to remain in their homes by "
@@ -2326,7 +2326,7 @@ GUIDES = [
 
     {
         "slug": "illinois-community-care-program",
-        "bridge": ("This programme is built around staying at home, which is the right "
+        "bridge": ("This program is built around staying at home, which is the right "
                "answer right up until it is not. The hard part is noticing which "
                "side of that line your parent is on."),
         # Researched on this date, not on the library's original review date.
@@ -2348,7 +2348,7 @@ GUIDES = [
                    + F["ccp_line"] + "</a></strong>."),
         "sources": srcs("idoa_ccp", "hfs_elderly"),
         "body": [
-            ("What the programme actually provides", [
+            ("What the program actually provides", [
                 "<p>The Community Care Program was established in 1979 by Public Act "
                 "81-202. The Illinois Department on Aging lists five services under it: "
                 "comprehensive care coordination, in-home service, adult day service, "
@@ -2374,7 +2374,7 @@ GUIDES = [
                 "60 years old or older; a resident of Illinois; either a U.S. citizen or "
                 "an eligible non-citizen within the specific categories; have non-exempt "
                 "assets of <strong>" + F["ccp_assets"] + " or less</strong>; have an "
-                "assessed need for long-term care; and apply for Medicaid and enrol if "
+                "assessed need for long-term care; and apply for Medicaid and enroll if "
                 "eligible.</p>",
                 "<p>The asset figure is narrower than it sounds. The state states "
                 "plainly that a home, a car and personal furnishings are classified as "
@@ -2387,10 +2387,10 @@ GUIDES = [
                 "copied off a website is not the number that will decide your parent's "
                 "case. Ask the assessor what the current threshold is.</p>",
             ]),
-            ("The part that confuses everyone: two agencies, one programme", [
+            ("The part that confuses everyone: two agencies, one program", [
                 "<p>You will see this called the Community Care Program in one place and "
                 "the <strong>Persons who are Elderly waiver</strong> in another. They are "
-                "not two programmes. Illinois HFS — the state Medicaid agency — states "
+                "not two programs. Illinois HFS — the state Medicaid agency — states "
                 "that the Persons who are Elderly waiver &ldquo;is a component of the "
                 "Community Care Program (CCP) provided through the Illinois Department on "
                 "Aging.&rdquo; HFS administers and oversees it; the Department on Aging "
@@ -2402,7 +2402,7 @@ GUIDES = [
                 "cost of institutional care, and that the person can be safely maintained "
                 "at home with the services in the plan of care.</p>",
                 "<p>Read that second condition carefully, because it is the honest limit "
-                "of this programme. It pays for help at home while home is still safe. It "
+                "of this program. It pays for help at home while home is still safe. It "
                 "is not a promise that home will always be the answer.</p>",
             ]),
             ("How to start", [
@@ -2412,7 +2412,7 @@ GUIDES = [
                 "and then press 4. Office hours are Monday to Friday, 8:30 to 5:00. For "
                 "deaf and speech-impaired callers, Illinois Relay is <strong>711</strong>."
                 "</p>",
-                "<p>Assessments are carried out locally by organisations the state calls "
+                "<p>Assessments are carried out locally by organizations the state calls "
                 "<strong>Care Coordination Units</strong>. The Department on Aging "
                 "publishes a map tool for finding the one that covers your area, and that "
                 "unit is who actually visits and scores the assessment. If your parent is "
@@ -2422,20 +2422,20 @@ GUIDES = [
                 "have the identification number ready.</p>",
                 "<p>One thing to know before you plan around any of this: HFS lists a "
                 "proposed amendment to the waiver with an effective date of 1 January "
-                "2027. Rules in this programme change. Confirm the current ones on the "
+                "2027. Rules in this program change. Confirm the current ones on the "
                 "call rather than trusting a page — including this one.</p>",
             ]),
             ("When home help is not enough", [
-                "<p>This programme and a move are not rivals, and plenty of families use "
+                "<p>This program and a move are not rivals, and plenty of families use "
                 "one then the other. If the concern has shifted from <em>help</em> to "
-                "<em>safety</em> — wandering, the stove, not recognising the house — "
+                "<em>safety</em> — wandering, the stove, not recognizing the house — "
                 "homemaker hours are not the tool. "
                 '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
                 "memory care, skilled nursing and rehabilitation &mdash; what is the "
                 "difference?</a> sets out what each setting actually provides.</p>",
                 "<p>If the money is the obstacle rather than the care level, Illinois also "
                 "pays for assisted-living-style care in approved buildings through a "
-                "separate programme, explained in "
+                "separate program, explained in "
                 '<a href="/guides/illinois-supportive-living-program/">Illinois '
                 "Supportive Living Program, explained</a>.</p>",
                 "<p>If you are not sure which of those two sentences describes your "
@@ -2749,7 +2749,7 @@ GUIDES = [
                 "difference matters. One is an <strong>advocate</strong> who works for "
                 "the resident and tries to resolve the problem informally. The other is "
                 "a <strong>regulator</strong> who investigates and can act against the "
-                "facility's licence. Neither replaces the other, and you can use both at "
+                "facility's license. Neither replaces the other, and you can use both at "
                 "once.</p>",
             ]),
             ("The Long-Term Care Ombudsman Program", [
@@ -2809,7 +2809,7 @@ GUIDES = [
             ("If your parent is in a supportive living facility", [
                 "<p>A supportive living facility under Illinois&rsquo;s Supportive "
                 "Living Program has its own complaint line, run by the Department of "
-                "Healthcare and Family Services rather than IDPH. The programme&rsquo;s "
+                "Healthcare and Family Services rather than IDPH. The program&rsquo;s "
                 "resident fact sheet states: &ldquo;Complaints concerning a Supportive "
                 "Living Program provider may be directed to the SLP complaint hotline: "
                 "1-844-528-8444&rdquo;. "
@@ -3262,7 +3262,7 @@ GUIDES = [
                    "floor</strong>. Nobody has to need anything to move in, which is "
                    "the point: most people who do it are well, and they do it while "
                    "they still get to choose. Unlike assisted living, which Illinois "
-                   "licenses, it has no state care licence that this guide could find. "
+                   "licenses, it has no state care license that this guide could find. "
                    "This guide does not list or rank communities: it sets out what to ask "
                    "and the local help worth knowing, and the state&rsquo;s list of "
                    "licensed assisted living in Evanston has "
@@ -3283,7 +3283,7 @@ GUIDES = [
                 "the roof, the gutters, the lawn, the snow, the driving. For most "
                 "people this is the real purchase.</li>"
                 "<li><strong>The people.</strong> A dining room, a calendar, and "
-                "neighbours on the other side of the door. Easy to dismiss from a "
+                "neighbors on the other side of the door. Easy to dismiss from a "
                 "brochure, and the thing residents mention first.</li></ul>",
                 "<p>What you are <em>not</em> buying is care. If someone needs help "
                 "getting dressed, or medications handed to them, or a nurse within "
@@ -3299,8 +3299,8 @@ GUIDES = [
                 "Shared Housing establishments&rdquo;, and has licensed them since "
                 "July 2002, under regulations adopted in December 2001. IDPH "
                 "publishes the list of licensed establishments.</p>",
-                "<p><strong>Independent living does not appear on that licence list, "
-                "and this guide found no state care-licence category for it in "
+                "<p><strong>Independent living does not appear on that license list, "
+                "and this guide found no state care-license category for it in "
                 "Illinois.</strong> That is not a loophole and not a warning &mdash; "
                 "it follows from no personal care being provided. It does mean the "
                 "state inspection records that exist for assisted living and nursing "
@@ -3439,7 +3439,7 @@ GUIDES = [
                 "reach, independent living is the wrong setting. If care needs "
                 "change later, ask now what triggers a move.</li>"
                 "<li><strong>No state care inspection record for the independent "
-                "living itself.</strong> This guide found no state care-licence "
+                "living itself.</strong> This guide found no state care-license "
                 "category for independent living in Illinois, so the inspection "
                 "records that exist for assisted living and nursing facilities do "
                 "not exist in the same form for it, and the usual way of checking "
@@ -3506,7 +3506,7 @@ GUIDES = [
                 "so long as the facility has a license from a state or other "
                 "political entity to care for people with your condition.&rdquo; "
                 "That sentence names a licensed care facility. It does not say how "
-                "time in housing without a care licence, such as independent "
+                "time in housing without a care license, such as independent "
                 "living, is treated, so ask a tax professional before timing a sale "
                 "around it.</p>",
                 "<p><strong>If a parent is widowed.</strong> For a surviving spouse "
@@ -3562,7 +3562,7 @@ GUIDES = [
                 "they were worked out. Ask each community for the written fee "
                 "schedule described above.</li>"
                 "<li><strong>No list can be complete.</strong> This guide found no "
-                "state licence for independent living as such, so no state register "
+                "state license for independent living as such, so no state register "
                 "lists every community.</li></ul>",
                 "<p>Three kinds of help are worth knowing about before a "
                 "move.</p>"
@@ -3648,7 +3648,7 @@ GUIDES = [
                 "care law requires, including the 14-day right to cancel and the "
                 "refund notice. How an entrance fee interacts with Medicaid "
                 "eligibility later is not answered on this site &mdash; ask a lawyer "
-                "who practises elder law in Illinois before signing anything carrying "
+                "who practices elder law in Illinois before signing anything carrying "
                 "an entrance fee.</p>"
             ])
         ]
@@ -3674,7 +3674,7 @@ GUIDES = [
                    "patient because of a disability, or has severely limited eyesight. "
                    "The published figure is a <strong>maximum annual rate for the whole "
                    "pension at that level</strong> &mdash; not an amount paid on top of "
-                   "the pension, and not a flat cheque: VA pays the difference between "
+                   "the pension, and not a flat check: VA pays the difference between "
                    "that ceiling and the person&rsquo;s own countable income, so this "
                    "guide will not calculate what any one family would actually "
                    "receive."),
@@ -3712,7 +3712,7 @@ GUIDES = [
                 "the discharge, and the bar is lower than most families assume: VA.gov "
                 "requires only that the veteran &ldquo;didn&rsquo;t receive a "
                 "dishonorable discharge&rdquo; &mdash; <strong>not</strong> that the "
-                "discharge was honourable. An other-than-honorable or bad-conduct "
+                "discharge was honorable. An other-than-honorable or bad-conduct "
                 "discharge may still make a claim ineligible, and VA.gov describes two "
                 "routes in that case: asking for a discharge upgrade, or requesting a "
                 "Character of Discharge review. Do not rule a parent out because the "
@@ -3728,7 +3728,7 @@ GUIDES = [
                 "day.</li>"
                 "<li><strong>An officer who started after 16 October 1981:</strong> had "
                 "not previously served at least 24 months on active duty.</li></ul>",
-                "<p>The wartime periods VA recognises include:</p>"
+                "<p>The wartime periods VA recognizes include:</p>"
                 "<ul class=\"res__list\">"
                 "<li>World War II &mdash; 7 December 1941 to 31 December 1946</li>"
                 "<li>Korean conflict &mdash; 27 June 1950 to 31 January 1955</li>"
@@ -3742,7 +3742,7 @@ GUIDES = [
                 "of a disability; or already receiving Social Security Disability Insurance "
                 "or Supplemental Security Income.</p>",
             ]),
-            ("The published rate is a ceiling, not a cheque", [
+            ("The published rate is a ceiling, not a check", [
                 "<p>VA.gov&rsquo;s rate tables (current as of the cost-of-living increase "
                 "effective 1 December 2025) give the <strong>Maximum Annual Pension "
                 "Rate</strong>, or MAPR &mdash; the most a veteran with no dependents can "
@@ -3775,7 +3775,7 @@ GUIDES = [
                 "<a href=\"/guides/assisted-living-cost-illinois/\">this site&rsquo;s "
                 "cost guide</a>. At the ceiling it covers a useful share of the bill, "
                 "not the bill. Aid and Attendance is a contribution toward care costs, "
-                "and it is not a programme that pays for assisted living.</p>",
+                "and it is not a program that pays for assisted living.</p>",
                 "<p>Net worth is capped separately, at <strong>" + F["va_networth_limit"] +
                 "</strong> for the period running 1 December 2025 through 30 November "
                 "2026, and it includes a spouse&rsquo;s net worth too. A house, a car and "
@@ -3847,7 +3847,7 @@ GUIDES = [
                 "same time.</p>",
                 "<p>This guide has not verified how a VA pension interacts with eligibility "
                 "for <a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois "
-                "Medicaid&rsquo;s long-term care programme</a> &mdash; that depends on "
+                "Medicaid&rsquo;s long-term care program</a> &mdash; that depends on "
                 "income counting rules this guide did not read, so it will not guess at "
                 "the answer. Ask Illinois HFS directly if your parent may need both.</p>",
                 "<p>If the open question in your family is which level of care your "
@@ -3876,7 +3876,7 @@ GUIDES = [
                  "and hire their own help at home, including family. Who qualifies, "
                  "how to start, per VA.gov."),
         "intent": "benefits question",
-        "answer": ("<strong>Sometimes, through a programme called Veteran "
+        "answer": ("<strong>Sometimes, through a program called Veteran "
                    "Directed Care, which is separate from the VA pension this "
                    "site covers elsewhere.</strong> VA.gov describes it as giving "
                    "&ldquo;Veterans of all ages the opportunity to receive the "
@@ -3884,7 +3884,7 @@ GUIDES = [
                    "consumer-directed way.&rdquo; A veteran who qualifies gets a "
                    "budget and help building a spending plan, then hires their "
                    "own workers &mdash; who can include a family member or a "
-                   "neighbour &mdash; rather than being assigned an agency "
+                   "neighbor &mdash; rather than being assigned an agency "
                    "worker. It depends on clinical need, enrollment in VA health "
                    "care, and whether the local VA offers it at all."),
         "sources": srcs("va_vdc", "va_cc_elig", "va_health_apply", "va_aa"),
@@ -3907,7 +3907,7 @@ GUIDES = [
                 "<p>VA.gov lists examples of the daily activities the hired help "
                 "can cover: eating, getting dressed, personal grooming, bathing, "
                 "using the bathroom, moving from one place to another, and "
-                "grocery shopping. It also names who the programme is aimed at: "
+                "grocery shopping. It also names who the program is aimed at: "
                 "veterans who need personal care and help with daily activities, "
                 "and veterans who are isolated or whose caregiver is under "
                 "strain.</p>",
@@ -3919,7 +3919,7 @@ GUIDES = [
                 "criteria for the service, and it is available&rdquo; where they "
                 "live. That is three separate gates, and the page is explicit "
                 "that services vary by location &mdash; this is not a benefit "
-                "every VA medical centre necessarily offers.</p>",
+                "every VA medical center necessarily offers.</p>",
                 "<p>The Veteran Directed Care page does not itself spell out what "
                 "&ldquo;eligible for community care&rdquo; means, so this guide "
                 "read VA.gov's own community care eligibility page rather than "
@@ -3940,7 +3940,7 @@ GUIDES = [
                 "&ldquo;eligible for community care&rdquo; without cross-linking "
                 "the detail. Rather than assume the two pages mean exactly the "
                 "same thing in every case, ask a VA social worker whether your "
-                "veteran parent clears this gate before ruling the programme in "
+                "veteran parent clears this gate before ruling the program in "
                 "or out.</p>",
             ]),
             ("This is not Aid and Attendance", [
@@ -3953,7 +3953,7 @@ GUIDES = [
                 "administered on the benefits side of VA, that a family can put "
                 "toward care in any setting. Veteran Directed Care is a health "
                 "care service, administered through VA's geriatrics and "
-                "extended-care programme, that pays for a defined package of "
+                "extended-care program, that pays for a defined package of "
                 "in-home help rather than handing the veteran cash. One pays a "
                 "monthly amount against the veteran's own countable income; the "
                 "other funds a spending plan for specific hired help. This guide "
@@ -3977,7 +3977,7 @@ GUIDES = [
                 "</strong> (Monday&ndash;Friday, 8:00 a.m. to 8:00 p.m. ET), by "
                 "mailing a signed VA Form 10-10EZ to the Health Eligibility Center, "
                 "PO Box 5207, Janesville, WI 53547-5207, in person at the nearest "
-                "VA medical centre or clinic with the same signed form in hand, or "
+                "VA medical center or clinic with the same signed form in hand, or "
                 "with the help of an accredited attorney, claims agent or Veterans "
                 "Service Organization representative.</p>",
             ]),
@@ -3994,13 +3994,13 @@ GUIDES = [
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If the money question is the pension itself rather than this "
-                'programme, see <a href="/guides/va-aid-and-attendance-benefit/">'
+                'program, see <a href="/guides/va-aid-and-attendance-benefit/">'
                 "Does the VA pay for senior care? Aid and Attendance, "
                 "explained</a>, which covers the " + F["va_mapr_aa_single"] +
                 " ceiling &mdash; the whole pension at the Aid and Attendance rate, "
                 "not an amount added to it &mdash; and who qualifies for the pension "
                 "underneath it. "
-                "Illinois runs its own, separate in-home programme funded "
+                "Illinois runs its own, separate in-home program funded "
                 'through Medicaid rather than VA &mdash; see <a '
                 'href="/guides/illinois-community-care-program/">Can my parent '
                 "get paid help at home in Illinois?</a> A veteran parent could "
@@ -4008,7 +4008,7 @@ GUIDES = [
                 "help at home; this guide has not researched how the two "
                 "interact and will not guess.</p>",
                 "<p>If the open question is whether your parent needs help at "
-                "home at all, rather than how any particular programme pays for "
+                "home at all, rather than how any particular program pays for "
                 'it, the <a href="/">free six-question assessment</a> on this '
                 "site walks through that separately. It asks for no name, no "
                 "email and no phone number, and your answers never leave your "
@@ -4026,8 +4026,8 @@ GUIDES = [
         "title": "Illinois Family Caregiver Support Program, Explained",
         "h1": "Is there help for the caregiver, not just the parent, in Illinois?",
         "desc": ("Illinois&rsquo;s Family Caregiver Support Program serves the person "
-                 "doing the caring: respite, counselling, training and a local "
-                 "resource centre. What it covers."),
+                 "doing the caring: respite, counseling, training and a local "
+                 "resource center. What it covers."),
         "intent": "caregiver support",
         "answer": ("<strong>Yes &mdash; Illinois funds a Family Caregiver "
                    "Support Program aimed at the caregiver rather than the "
@@ -4035,8 +4035,8 @@ GUIDES = [
                    "describes a family caregiver as &ldquo;an adult family "
                    "member or another individual who is an informal provider "
                    "of in-home and community care&rdquo; to an older person, "
-                   "and says the programme can connect that caregiver to "
-                   "counselling, support groups, training, <strong>respite "
+                   "and says the program can connect that caregiver to "
+                   "counseling, support groups, training, <strong>respite "
                    "care</strong> and limited supplemental services. It is "
                    "delivered locally through a network of Caregiver Resource "
                    "Centers and the 13 Area Agencies on Aging, not a single "
@@ -4045,8 +4045,8 @@ GUIDES = [
         "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_caregiver_links",
                         "ageoptions_trualta"),
         "body": [
-            ("What the programme actually is", [
-                "<p>The Illinois Department on Aging says this programme grew "
+            ("What the program actually is", [
+                "<p>The Illinois Department on Aging says this program grew "
                 "out of 2000 amendments to the federal Older Americans Act, "
                 "which created a National Family Caregiver Support Program; "
                 "Illinois &ldquo;was given $4.7 million to develop&rdquo; its "
@@ -4066,10 +4066,10 @@ GUIDES = [
                 "with a chronic illness or disability.</p>",
             ]),
             ("What it can connect you to", [
-                "<p>The Department lists five things the programme does for a "
+                "<p>The Department lists five things the program does for a "
                 "caregiver: provides information about available services; "
                 "helps a caregiver get access to those services; connects a "
-                "caregiver to individual counselling, support groups or "
+                "caregiver to individual counseling, support groups or "
                 "caregiver training; connects a caregiver to <strong>respite "
                 "care</strong>, so that caregivers can be &ldquo;temporarily "
                 "relieved from their caregiving responsibilities&rdquo;; and "
@@ -4077,12 +4077,12 @@ GUIDES = [
                 "basis&rdquo; to complement the care a family already "
                 "gives.</p>",
                 "<p>A separate Department page on its Family and Caregiver "
-                "Resource Centers adds detail to that list: each centre can "
+                "Resource Centers adds detail to that list: each center can "
                 "help locate adult day service, home-delivered meals, "
                 "housekeeping assistance, home modification and assistive "
                 "device help, transportation, financial and legal "
                 "information, caregiver training, case management assistance "
-                "and employment programmes &mdash; on top of the counselling "
+                "and employment programs &mdash; on top of the counseling "
                 "and respite already named.</p>",
                 "<p>For training you can do at home, AgeOptions offers Trualta, "
                 "which its page describes as &ldquo;an interactive eLearning "
@@ -4103,9 +4103,9 @@ GUIDES = [
                 "<p>The same page says Area Agencies on Aging assess a "
                 "caregiver's own needs using an assessment tool it calls "
                 "TCARE, and may refer a caregiver on from there to named "
-                "programmes such as Savvy Caregiver or the Stress-Busting "
+                "programs such as Savvy Caregiver or the Stress-Busting "
                 "Program for Family Caregivers, as well as support groups, "
-                "counselling and what it calls &ldquo;gap-filling "
+                "counseling and what it calls &ldquo;gap-filling "
                 "services.&rdquo;</p>",
             ]),
             ("What this guide could not pin down", [
@@ -4134,7 +4134,7 @@ GUIDES = [
                 "speech-impaired callers). The Department also publishes a "
                 "provider search tool for finding the Caregiver Resource "
                 "Center or Area Agency on Aging that covers your parent's "
-                "address, since services are organised locally rather than "
+                "address, since services are organized locally rather than "
                 "from one statewide office.</p>",
                 "<p>If <em>you</em> live outside Illinois and your parent lives "
                 "here, the Department's own guidance is to contact a "
@@ -4143,7 +4143,7 @@ GUIDES = [
                 "adult's location.</p>",
             ]),
             ("Where this fits with the rest of this site", [
-                "<p>This programme supports the person doing the caring. It "
+                "<p>This program supports the person doing the caring. It "
                 "is not the same thing as Illinois paying for help at home "
                 "for the older adult through the Community Care Program, which "
                 "the Department describes as helping frail older people who "
@@ -4172,16 +4172,16 @@ GUIDES = [
         "reviewed": "2026-10-29",
         "title": "Who Helps My Parent Choose a Medicare Plan for Free in Illinois?",
         "h1": "Who can help my parent choose a Medicare plan for free in Illinois?",
-        "desc": ("SHIP is Illinois's free, unbiased Medicare counselling service. "
+        "desc": ("SHIP is Illinois's free, unbiased Medicare counseling service. "
                  "What the Department on Aging says it does, what it does not say, "
-                 "and how to reach a counsellor."),
+                 "and how to reach a counselor."),
         "intent": "how-to / free local help",
         "answer": ("<strong>Call the Illinois Senior Health Insurance Program "
                    "(SHIP) on 1-800-252-8966 (711 TRS).</strong> It is a free, "
-                   "statewide counselling service for Medicare beneficiaries "
+                   "statewide counseling service for Medicare beneficiaries "
                    "and their caregivers, run by the Illinois Department on "
                    "Aging. SHIP is not affiliated with any insurance company, "
-                   "and its counsellors do not sell or solicit insurance of "
+                   "and its counselors do not sell or solicit insurance of "
                    "any kind &mdash; the advice is not trying to sell your "
                    "parent anything."),
         "sources": srcs("idoa_ship", "idoa_ship_about", "mtools", "idoa_medicare_choices_2026", "evanston_levy_ship"),
@@ -4192,7 +4192,7 @@ GUIDES = [
                 "health insurance counseling service for Medicare "
                 "beneficiaries and their caregivers.&rdquo; It moved to the "
                 "Department on Aging from the Illinois Department of "
-                "Insurance in April 2013, and the programme itself dates back "
+                "Insurance in April 2013, and the program itself dates back "
                 "to 1988.</p>",
                 "<p>The Department states plainly that &ldquo;SHIP is not "
                 "affiliated with any insurance company&rdquo; and that "
@@ -4201,29 +4201,29 @@ GUIDES = [
                 "about the national SHIP network: &ldquo;SHIPs aren't "
                 "connected to any insurance companies or health plans.&rdquo; "
                 "That independence is the whole reason to call a SHIP "
-                "counsellor before calling a plan's own sales line.</p>",
+                "counselor before calling a plan's own sales line.</p>",
             ]),
-            ("What a SHIP counsellor actually does", [
-                "<p>The Department's SHIP pages describe volunteer counsellors "
-                "as the programme's &ldquo;backbone,&rdquo; trained and "
+            ("What a SHIP counselor actually does", [
+                "<p>The Department's SHIP pages describe volunteer counselors "
+                "as the program's &ldquo;backbone,&rdquo; trained and "
                 "supported by the Department, with local sponsoring "
-                "organisations providing office space, and reached "
+                "organizations providing office space, and reached "
                 "&ldquo;through the Area Agency on Aging network of offices "
-                "throughout the state.&rdquo; What a counsellor can help "
+                "throughout the state.&rdquo; What a counselor can help "
                 "with, in the Department's own words, includes: educating "
                 "consumers and answering questions about Medicare, Medicare "
                 "Supplement insurance, long-term care insurance, Medicare "
-                "HMOs and other health insurance; analysing Medicare "
-                "Supplement and long-term care policies; organising and "
+                "HMOs and other health insurance; analyzing Medicare "
+                "Supplement and long-term care policies; organizing and "
                 "assisting with Medicare and Medicare Supplement claims; and "
-                "one-on-one confidential counselling, with advocacy and "
+                "one-on-one confidential counseling, with advocacy and "
                 "referrals where appropriate. The Department also publishes "
                 "an annual Medicare Choices Guide.</p>",
                 "<p>The SHIP page also lists related Department resources a "
-                "counsellor can point a caller toward, without stating "
+                "counselor can point a caller toward, without stating "
                 "figures here: a Medicare Savings Programs chart, an Extra "
                 "Help chart, and information on Medicaid income and asset "
-                "limits. Ask the counsellor directly whether your parent's "
+                "limits. Ask the counselor directly whether your parent's "
                 "situation fits any of those &mdash; this guide is not going "
                 "to estimate an income limit on the Department's behalf.</p>",
             ]),
@@ -4253,13 +4253,13 @@ GUIDES = [
                 "of health status, claims experience or a medical condition. The booklet "
                 "describes this only for people who already hold a Medicare supplement "
                 "policy, and notes: &ldquo;Public Act 103-0747 revised with new updates "
-                "starting 1/1/2026.&rdquo; A SHIP counsellor can go through the plans "
+                "starting 1/1/2026.&rdquo; A SHIP counselor can go through the plans "
                 "with your parent before the 45 days run out.</p>",
                 "<p>The same Medicare.gov page names SHIP directly as the "
                 "free, no-strings-attached help for using those tools: "
                 "&ldquo;Get free personalized health insurance counseling. "
                 "SHIPs aren't connected to any insurance companies or health "
-                "plans,&rdquo; and says SHIP counsellors can help with "
+                "plans,&rdquo; and says SHIP counselors can help with "
                 "comparing and joining plans. In other words, the self-serve "
                 "comparison lives on Medicare.gov; the person who will sit "
                 "with your parent and go through it is SHIP.</p>",
@@ -4267,31 +4267,31 @@ GUIDES = [
                 "TTY 1-877-486-2048) as a federal line available around the "
                 "clock except some holidays, and a live-chat option for "
                 "finding local help. Neither replaces SHIP &mdash; they are "
-                "simply other doors into the same federal programme.</p>",
+                "simply other doors into the same federal program.</p>",
             ]),
             ("What this guide could not pin down", [
                 "<p>Neither Department on Aging SHIP page this guide read "
-                "states the counselling programme's hours, a typical wait "
-                "for an appointment, or a list of named local counsellors by "
+                "states the counseling program's hours, a typical wait "
+                "for an appointment, or a list of named local counselors by "
                 "address. The Department instead points callers to a "
                 "&ldquo;Volunteers in Your Area by County&rdquo; listing and "
                 "a service locator rather than publishing that detail on the "
                 "page itself. For Evanston, the one local appointment line this "
                 "guide found is the Levy Senior Center&rsquo;s, under How to reach "
-                "a counsellor below.</p>",
+                "a counselor below.</p>",
                 "<p>This guide also will not quote a dollar figure for the "
                 "Medicare Savings Programs or Extra Help, since doing so "
                 "would mean reading it off a chart this guide did not open. "
-                "Ask a SHIP counsellor directly whether either applies to "
+                "Ask a SHIP counselor directly whether either applies to "
                 "your parent's income.</p>",
             ]),
-            ("How to reach a counsellor", [
+            ("How to reach a counselor", [
                 "<p>Call the <strong>Senior HelpLine</strong> on "
                 "<strong>1-800-252-8966</strong> (711 TRS for deaf and "
                 "speech-impaired callers), or email "
                 "<strong>Aging.SHIP@illinois.gov</strong>. That is the same "
                 "statewide number the Department publishes for its other "
-                "aging programmes, so one call can also raise anything else "
+                "aging programs, so one call can also raise anything else "
                 "covered on this site, from home care to caregiver "
                 "support.</p>",
                 "<p><strong>In Evanston.</strong> The City of Evanston&rsquo;s Levy "
@@ -4301,7 +4301,7 @@ GUIDES = [
                 "hours or a typical wait.</p>",
             ]),
             ("Where this fits with the rest of this site", [
-                "<p>A SHIP counsellor can help your parent pick the right "
+                "<p>A SHIP counselor can help your parent pick the right "
                 "Medicare plan. It cannot tell you whether Medicare will pay "
                 "for the care your parent eventually needs &mdash; for that "
                 'distinction, see <a '
@@ -4439,7 +4439,7 @@ GUIDES = [
                 "lists the right to vote, to take part in social and "
                 "community activities, to participate in the facility's "
                 "Resident Council, and to meet with the Long-Term Care "
-                "Ombudsman, community organisations, legal advocates and "
+                "Ombudsman, community organizations, legal advocates and "
                 "members of the public who visit. A resident has the right "
                 "to present grievances and get a prompt response, and the "
                 "brochure states the facility &ldquo;may not threaten or "
@@ -4848,7 +4848,7 @@ GUIDES = [
         "intent": "how-to / advocacy",
         "answer": ("If your parent is enrolled in a Dual Eligible Special Needs "
                    "Plan (D-SNP) and gets services from its managed care "
-                   "organisation, or gets home care through one of four Home and Community "
+                   "organization, or gets home care through one of four Home and Community "
                    "Based Services waivers &mdash; Persons who are Elderly, Persons "
                    "with Disabilities, Persons with Brain Injury, or Persons with "
                    "HIV or AIDS &mdash; the Illinois Department on Aging's "
@@ -4878,7 +4878,7 @@ GUIDES = [
                 "&mdash; its page describes two specific routes in. The first is "
                 "anyone enrolled in a <strong>Dual Eligible Special Needs Plan "
                 "(D-SNP)</strong> and receiving services through a managed care "
-                "organisation. The second is anyone receiving services through "
+                "organization. The second is anyone receiving services through "
                 "one of four Illinois Home and Community Based Services (HCBS) "
                 "Waiver Programs: <strong>Persons who are Elderly</strong>, "
                 "<strong>Persons with Disabilities</strong>, <strong>Persons with "
@@ -4957,7 +4957,7 @@ GUIDES = [
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible"),
         "body": [
-            ("The four advance directives Illinois recognises", [
+            ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
                 "separate documents, each answering a different question, and "
                 "each with its own state law behind it:</p>",
@@ -4975,7 +4975,7 @@ GUIDES = [
                 "Declaration Act)</li>"
                 "<li><strong>Practitioner Orders for Life-Sustaining Treatment "
                 "(POLST)</strong> &mdash; a medical order, signed by your parent "
-                "(or an authorised representative) and by their attending "
+                "(or an authorized representative) and by their attending "
                 "practitioner, setting out which life-sustaining "
                 "treatments to use or withhold</li>"
                 "</ul>",
@@ -5079,7 +5079,7 @@ GUIDES = [
                 "only governs if that agent is unavailable.</p>",
                 "<p>A <strong>POLST</strong> is different in kind, not just in "
                 "name: it is a medical order, not only a statement of wishes. It "
-                "needs your parent&rsquo;s signature (or an authorised "
+                "needs your parent&rsquo;s signature (or an authorized "
                 "representative&rsquo;s) <em>and</em> the attending "
                 "practitioner&rsquo;s, and the Illinois Department of Public "
                 "Health states it will not be entered into the medical record "
@@ -5173,25 +5173,25 @@ GUIDES = [
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
         "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m"),
         "body": [
-            ("Three programmes that pay Medicare costs through Medicaid", [
+            ("Three programs that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
                 "Medicare Savings Program plainly: it &ldquo;is a State Medicaid program that can help to pay Medicare premiums&rdquo; and, depending on the program, deductibles and coinsurance for Medicare beneficiaries who qualify. It is not a separate pension or a "
                 "new Medicare benefit &mdash; it is Medicaid money covering part of "
                 "what Medicare already charges.</p>",
                 "<p>Medicare.gov describes three tiers a state runs: the "
-                "<strong>Qualified Medicare Beneficiary (QMB)</strong> programme, "
+                "<strong>Qualified Medicare Beneficiary (QMB)</strong> program, "
                 "the <strong>Specified Low-Income Medicare Beneficiary (SLMB)</strong> "
-                "programme, and the <strong>Qualifying Individual (QI)</strong> "
-                "programme. QMB has the widest coverage and the lowest income limit; "
+                "program, and the <strong>Qualifying Individual (QI)</strong> "
+                "program. QMB has the widest coverage and the lowest income limit; "
                 "SLMB and QI pay for less but allow higher income. Medicare.gov also "
-                "lists a fourth, narrower programme called Qualified Disabled and "
+                "lists a fourth, narrower program called Qualified Disabled and "
                 "Working Individual (QDWI), limited to a specific group of people "
                 "with disabilities who returned to work and lost premium-free Part "
                 "A. The Illinois chart this guide relied on for state figures does "
                 "not cover QDWI, so neither does this guide.</p>",
             ]),
-            ("What each programme actually pays for", [
-                "<p>Illinois's own QMB brochure states that the programme covers "
+            ("What each program actually pays for", [
+                "<p>Illinois's own QMB brochure states that the program covers "
                 "&ldquo;payment of Medicare Part A monthly premiums when "
                 "applicable,&rdquo; the Part A deductible and coinsurance, the Part "
                 "B monthly premium and annual deductible, and the Part B 20 percent "
@@ -5207,10 +5207,10 @@ GUIDES = [
                 "page.</p>",
                 "<p>Families who know about Medicaid estate recovery often ask whether "
                 "this help is paid back after a parent dies. HFS's brochure on these "
-                "programmes (HFS 3757) answers it: &ldquo;The State of Illinois will "
+                "programs (HFS 3757) answers it: &ldquo;The State of Illinois will "
                 "not place a claim on your estate for the amount of Medicare "
                 "cost-sharing expenses paid by the state.&rdquo; That covers the "
-                "Medicare costs these programmes pay; it does not cover other "
+                "Medicare costs these programs pay; it does not cover other "
                 "Medicaid services, such as long-term care, which "
                 '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois '
                 "Medicaid estate recovery</a> explains. The same brochure's income "
@@ -5249,7 +5249,7 @@ GUIDES = [
             ]),
             ("The extra benefit that comes bundled in: Extra Help", [
                 "<p>Medicare.gov says people in QMB, SLMB or QI also get <strong>Extra Help</strong>, the "
-                "federal programme that caps what a beneficiary pays toward Part D "
+                "federal program that caps what a beneficiary pays toward Part D "
                 "prescription drug costs. For 2026, Medicare.gov gives that cap as "
                 "<strong>no more than $12.65 for each covered drug</strong>. So a parent approved for one of the three also gets help with prescription drug costs.</p>",
             ]),
@@ -5325,13 +5325,13 @@ GUIDES = [
         "intent": "benefits availability question",
         "answer": ("<strong>Not yet, if the question is Evanston specifically.</strong> "
                    "PACE &mdash; the <strong>Program of All-Inclusive Care for the "
-                   "Elderly</strong> &mdash; is a joint Medicare and Medicaid programme "
+                   "Elderly</strong> &mdash; is a joint Medicare and Medicaid program "
                    "that pays for full medical care, prescription drugs, adult day "
                    "service and more so that an older adult who would otherwise need a "
                    "nursing home can stay in the community. Illinois HFS runs it in five "
                    "regions, and its own zip-code tool for finding a local PACE "
-                   "organisation does not list any of Evanston's residential zip codes "
-                   "(60201, 60202, 60203, 60208) as of this review. The programme is "
+                   "organization does not list any of Evanston's residential zip codes "
+                   "(60201, 60202, 60203, 60208) as of this review. The program is "
                    "still rolling out, so this guide shows where it operates today and "
                    "how to check again yourself."),
         "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace"),
@@ -5341,28 +5341,28 @@ GUIDES = [
                 "services for seniors living in the community&rdquo; who &ldquo;would "
                 "otherwise qualify to live in a nursing facility.&rdquo; Medicare.gov "
                 "sets out four conditions a person has to meet: be <strong>at least "
-                "55</strong>; live in the service area of a PACE organisation, since "
+                "55</strong>; live in the service area of a PACE organization, since "
                 "PACE is only available in some states that offer it under Medicaid, "
-                "and then only in the specific local areas a PACE organisation actually "
+                "and then only in the specific local areas a PACE organization actually "
                 "covers; need a <strong>nursing-home level of care</strong>, which the "
                 "state certifies; and be able to <strong>live safely in the "
                 "community</strong> with PACE's help.</p>",
-                "<p>Each PACE organisation runs a physical centre &mdash; HFS describes "
+                "<p>Each PACE organization runs a physical center &mdash; HFS describes "
                 "a primary care clinic together with space for recreation, therapy, "
                 "socialising, personal care and dining &mdash; and is responsible for "
                 "coordinating a participant's care everywhere it happens: at that "
-                "centre, at home, or in a hospital or long-term care admission when one "
+                "center, at home, or in a hospital or long-term care admission when one "
                 "is needed. That round-the-clock coordination, not any single service on "
                 "the list, is what makes PACE different from the home-care and "
-                "day-service programmes this site already covers.</p>",
+                "day-service programs this site already covers.</p>",
             ]),
             ("What it covers, and what it costs", [
                 "<p>Medicare.gov says PACE covers all Medicare- and Medicaid-covered "
                 "care, plus anything else a participant's own PACE care team decides "
-                "they need. The page names prescription drugs, adult day primary care (including meals and recreational therapy), and transportation to the PACE centre "
+                "they need. The page names prescription drugs, adult day primary care (including meals and recreational therapy), and transportation to the PACE center "
                 "and to medical appointments among the services included.</p>",
                 "<p>Cost depends on what the participant already has. With Medicaid, there is <strong>no monthly premium</strong> for PACE. With Medicare but no Medicaid, a participant pays a monthly premium for the long-term-care part of the benefit plus a premium for Part D drugs. "
-                "With neither, a person can pay the PACE organisation's premium "
+                "With neither, a person can pay the PACE organization's premium "
                 "directly. Whichever of those applies, Medicare.gov states that "
                 "<strong>no participant pays a deductible, copayment or coinsurance</strong> "
                 "for any drug, service or care their PACE team approves.</p>",
@@ -5377,8 +5377,8 @@ GUIDES = [
                 "Chicago, Southern Cook County, Peoria and East St. Louis</strong>. Its "
                 "own page says PACE services &ldquo;began becoming available in some "
                 "regions beginning mid-2024&rdquo; &mdash; this is a recent, rolling "
-                "launch, not a programme that has covered the whole state for years.</p>",
-                "<p>HFS's designated-organisations page names who runs each region: "
+                "launch, not a program that has covered the whole state for years.</p>",
+                "<p>HFS's designated-organizations page names who runs each region: "
                 "Kinship PACE of Illinois, LLC and Lawndale Christian Health Center for "
                 "West Side Chicago; Habitat Health at Annie's Place and Esperanza "
                 "Health Centers for South Side Chicago; BoldAge PACE Illinois for "
@@ -5397,19 +5397,19 @@ GUIDES = [
             ("A figure this guide will not guess at", [
                 "<p>Families will want to know what the Medicare-only premium actually "
                 "costs. Medicare.gov says a Medicare-only participant pays a monthly premium for the long-term-care part plus a Part D premium, but gives no dollar figure or formula for either one. A premium that varies by "
-                "organisation and by an individual's own Medicare status is not a "
+                "organization and by an individual's own Medicare status is not a "
                 "number this guide can publish responsibly, so it will not estimate "
-                "one. Ask the specific PACE organisation "
+                "one. Ask the specific PACE organization "
                 "covering your area, before assuming a cost in either direction.</p>",
             ]),
             ("If PACE is not reachable from Evanston yet", [
                 "<p>Because the zip-code tool above is literally how the state keeps "
-                "this current, and the programme is explicitly still expanding region "
+                "this current, and the program is explicitly still expanding region "
                 "by region, it is worth re-checking that page yourself every so often "
                 "rather than treating today's answer as permanent &mdash; a page "
                 "written this month can be out of date by next year in a way a static "
                 "fact rarely is.</p>",
-                "<p>In the meantime, two Illinois programmes already reach Evanston. "
+                "<p>In the meantime, two Illinois programs already reach Evanston. "
                 "For paid help at home &mdash; homemaker service, adult day service, "
                 "emergency response &mdash; see "
                 '<a href="/guides/illinois-community-care-program/">Can my parent get '
@@ -5547,7 +5547,7 @@ GUIDES = [
                 "a therapy goal is met &mdash; the aide visits built around it generally "
                 "end too, even if the bathing or dressing help your parent needs has "
                 "not gone anywhere. Ongoing, non-medical personal care at home in "
-                "Illinois is a different programme with a different eligibility test: "
+                "Illinois is a different program with a different eligibility test: "
                 'see <a href="/guides/illinois-community-care-program/">Can my parent '
                 "get paid help at home in Illinois?</a></p>",
             ]),
@@ -5701,7 +5701,7 @@ GUIDES = [
                 "QMB, SLMB and QI it states, &ldquo;You'll also get Extra "
                 "Help paying for your prescription drugs,&rdquo; framed as "
                 "something that comes with qualifying for the premium "
-                "programme rather than a second application to fill out.</p>",
+                "program rather than a second application to fill out.</p>",
             ]),
             ("The 2026 income and resource limits", [
                 "<p>For someone applying on income and resources rather than "
@@ -5830,12 +5830,12 @@ GUIDES = [
                 "main services. <strong>Home-delivered meals</strong> are "
                 "brought to an older adult's home, largely by volunteers. "
                 "<strong>Group, or congregate, dining</strong> happens at "
-                "around 400 sites statewide &mdash; senior centres, churches, "
+                "around 400 sites statewide &mdash; senior centers, churches, "
                 "senior housing, community buildings, and in some areas "
                 "restaurants and food trucks.</p>",
                 "<p>The department states that every meal served under the "
-                "programme must provide at least one-third of the daily "
-                "recommended dietary allowances. The department also links a nutrition screening, available in Spanish too, and lists education, counselling, cooking classes and other nutrition-related activities.</p>",
+                "program must provide at least one-third of the daily "
+                "recommended dietary allowances. The department also links a nutrition screening, available in Spanish too, and lists education, counseling, cooking classes and other nutrition-related activities.</p>",
                 "<p>A related benefit on the same page is the "
                 "<strong>Senior Farmers Market Nutrition Program</strong>: "
                 "in 37 counties, eligible seniors receive checks, distributed "
@@ -5862,7 +5862,7 @@ GUIDES = [
                 "directly when you call.</p>",
             ]),
             ("Finding the agency that covers Evanston", [
-                "<p>Illinois delivers this programme through a network of "
+                "<p>Illinois delivers this program through a network of "
                 "<strong>Area Agencies on Aging</strong>, each covering a "
                 "Planning and Service Area the department has drawn across "
                 "the state. The department's own Area Agencies on Aging page "
@@ -5877,13 +5877,13 @@ GUIDES = [
                 "that it did not itself verify on the page. The department&rsquo;s nutrition page says to contact your Area Agency on Aging or a nutrition provider in your area, and it also lists the <strong>Senior HelpLine</strong> at <strong>1-800-252-8966 (711 TRS)</strong> if you would rather ask by phone.</p>",
             ]),
             ("Where this fits with the rest of this site", [
-                "<p>This is a different programme from the one most families "
+                "<p>This is a different program from the one most families "
                 "find first. "
                 '<a href="/guides/illinois-community-care-program/">Can my '
                 "parent get paid help at home in Illinois?</a> covers "
                 "homemaker help, adult day service and emergency response "
                 "through the Community Care Program, which runs on its own "
-                "asset and need test. The nutrition programme described here is a separate programme, and its page states no income test, unlike the Community Care Program.</p>",
+                "asset and need test. The nutrition program described here is a separate program, and its page states no income test, unlike the Community Care Program.</p>",
                 "<p>If the person who needs support is the one doing the "
                 "caring rather than the one being cared for, see "
                 '<a href="/guides/illinois-family-caregiver-support-program/">Is '
@@ -5940,7 +5940,7 @@ GUIDES = [
                 "Aging&rsquo;s brochure adds that &ldquo;The resident may choose "
                 "to work with the APS Program and/or the Ombudsman Program in "
                 "this situation.&rdquo;). "
-                "Its own programme page states it &ldquo;investigates reports "
+                "Its own program page states it &ldquo;investigates reports "
                 "of abuse, neglect, exploitation, and self-neglect of adults "
                 "age 60 or older, and adults age 18-59 with disabilities "
                 "living in the community.&rdquo;</p>",
@@ -6001,7 +6001,7 @@ GUIDES = [
                 "the case,&rdquo; then talks with the older adult about the "
                 "risks and what services in the community could lower them "
                 "&mdash; naming caregiver support, housing help and training "
-                "as examples. The programme page adds that APS is &ldquo;"
+                "as examples. The program page adds that APS is &ldquo;"
                 "locally coordinated through 36 provider agencies,&rdquo; with "
                 "caseworkers &ldquo;trained and certified by the Illinois "
                 "Department on Aging.&rdquo;</p>",
@@ -6085,7 +6085,7 @@ GUIDES = [
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
                         "idoa_benefit_access_ridefree"),
         "body": [
-            ("What the programme actually gives you", [
+            ("What the program actually gives you", [
                 "<p>The Illinois Department on Aging describes Benefit "
                 "Access as two separate benefits bundled under one "
                 "application. The first is a <strong>Ride Free Transit "
@@ -6096,7 +6096,7 @@ GUIDES = [
                 "presented there.</p>",
                 "<p>The Department&rsquo;s pages describe no separate cash payment or rebate &mdash; the benefit is the "
                 "transit ride and the plate discount themselves, not a "
-                "cheque.</p>",
+                "check.</p>",
             ]),
             ("Who qualifies", [
                 "<p>Age or disability: the Department&rsquo;s main Benefit "
@@ -6189,7 +6189,7 @@ GUIDES = [
                 "State, not the Department on Aging, and this guide will "
                 "not borrow a figure from a page it did not read. The pages "
                 "also do not describe how the Ride Free transit benefit "
-                "interacts with any separate paratransit programme a county "
+                "interacts with any separate paratransit program a county "
                 "or transit district might run; the only instruction given "
                 "is to ask the local transit system directly.</p>",
             ]),
@@ -6390,7 +6390,7 @@ GUIDES = [
         "body": [
             ("Three nursing home settings VA describes", [
                 "<p>Many families assume VA help with long-term care means a "
-                "pension cheque. VA.gov&rsquo;s long-term care page describes "
+                "pension check. VA.gov&rsquo;s long-term care page describes "
                 "three nursing home settings a veteran may be able to use: a "
                 "VA <strong>Community Living Center</strong>, one of the "
                 "&ldquo;VA nursing centers that are designed to feel like "
@@ -6425,15 +6425,15 @@ GUIDES = [
                 "&ldquo;may be able to get a service called respite care as "
                 "part of your VA healthcare benefits.&rdquo; It pays for a "
                 "person to come into the home, or for the veteran to go to a "
-                "programme outside the home, while the family caregiver takes "
+                "program outside the home, while the family caregiver takes "
                 "a break. VA&rsquo;s Geriatrics and Extended Care page says "
-                "the programme is for veterans who need help with activities "
+                "the program is for veterans who need help with activities "
                 "of daily living, and also for veterans who are isolated or "
                 "whose caregiver is experiencing burden.</p>",
                 "<p>It comes in two forms. <strong>Home Respite "
                 "Care</strong> &ldquo;pays for a person to come to a "
                 "Veteran&rsquo;s home,&rdquo; or for the veteran to attend an "
-                "adult day health care programme while the family caregiver "
+                "adult day health care program while the family caregiver "
                 "takes a break or runs errands. <strong>Nursing Home Respite "
                 "Care</strong> &ldquo;pays for a Veteran to go to a nursing "
                 "home&rdquo; while the family is away for a few days, and "
@@ -6444,7 +6444,7 @@ GUIDES = [
                 "clinical criteria for the service and it is "
                 "available.&rdquo; Services vary by location, and if the "
                 "respite is provided by a community agency, an adult day "
-                "health care centre or a nursing home rather than by VA "
+                "health care center or a nursing home rather than by VA "
                 "itself, the veteran also needs to meet community care "
                 "eligibility.</p>",
                 "<p>A copay may apply: &ldquo;A copay for Respite Care may be "
@@ -6474,7 +6474,7 @@ GUIDES = [
                 "who qualify: it is money a family can put toward care costs "
                 'such as the <a href="/guides/assisted-living-cost-illinois/">'
                 "cost of assisted living</a>. As that guide explains, it is a "
-                "contribution toward care costs, not a programme that pays for "
+                "contribution toward care costs, not a program that pays for "
                 "assisted living.</p>",
             ]),
             ("Help at home that VA names", [
@@ -6485,7 +6485,7 @@ GUIDES = [
                 "services.&rdquo; To get one, the veteran must have a clinical "
                 "need for it and it must be available where they live.</p>",
                 "<p>VA.gov&rsquo;s newer page describes several of them. "
-                "<strong>Adult Day Health Care</strong> is a programme a "
+                "<strong>Adult Day Health Care</strong> is a program a "
                 "veteran can go to during the day for &ldquo;social "
                 "activities, companionship, and recreation&rdquo; as well as "
                 "care and support. A <strong>homemaker or home health "
@@ -6660,7 +6660,7 @@ GUIDES = [
                 "third: care VA provides or pays for itself, under its own "
                 "eligibility rules rather than a pension calculation.</p>",
                 "<p>If the open question in your family is which level of "
-                "care your parent needs, rather than which VA programme pays "
+                "care your parent needs, rather than which VA program pays "
                 'for it, the <a href="/">free six-question assessment</a> on '
                 "this site walks through that separately. It asks for no name, "
                 "no email and no phone number, and your answers never leave "
@@ -6775,7 +6775,7 @@ GUIDES = [
                 "&ldquo;Home Services Directory&rdquo; on the state&rsquo;s "
                 "open data portal. This guide has not checked what that "
                 "directory contains or how current it is, so also ask the "
-                "agency for its licence details.</p>",
+                "agency for its license details.</p>",
             ]),
             ("If something goes wrong after you hire someone", [
                 "<p>IDPH&rsquo;s complaint page lists the Central Complaint "
@@ -6838,11 +6838,11 @@ GUIDES = [
                         "va_csp_pgcss", "va_caregiver_teams",
                         "va_lovell_caregiver"),
         "body": [
-            ("Two programmes, and only one of them pays the caregiver", [
+            ("Two programs, and only one of them pays the caregiver", [
                 "<p>Families researching VA help often find "
                 '<a href="/guides/va-aid-and-attendance-benefit/">Aid and '
                 "Attendance</a> first, an increased rate of a VA pension. "
-                "VA&rsquo;s caregiver programmes are different. The "
+                "VA&rsquo;s caregiver programs are different. The "
                 "<strong>Program of Comprehensive Assistance for Family "
                 "Caregivers (PCAFC)</strong> is the one with a monthly "
                 "stipend, and it has requirements for both the veteran and "
@@ -6907,7 +6907,7 @@ GUIDES = [
                 "legal and financial planning assistance related to the needs "
                 "of the injured Veteran.&rdquo;</li><li>&ldquo;At least 30 days "
                 "of respite care per year.&rdquo;</li><li>Telehealth therapy "
-                "sessions through VA&rsquo;s virtual psychotherapy programme "
+                "sessions through VA&rsquo;s virtual psychotherapy program "
                 "for caregivers</li><li>Access to military commissaries, "
                 "exchanges and recreation retail facilities</li></ul>",
                 "<p>VA.gov adds: &ldquo;You must be enrolled in direct deposit "
@@ -6943,7 +6943,7 @@ GUIDES = [
                 "Veteran to be considered a general caregiver.&rdquo; The page "
                 "lists no disability-rating requirement and no stipend.</p>",
                 "<p>What it offers: peer support mentoring, skills training, "
-                "coaching, telephone support, online programmes, and referrals "
+                "coaching, telephone support, online programs, and referrals "
                 "to available resources. To start, VA.gov says to contact the "
                 "caregiver support team or caregiver support coordinator at "
                 "your nearest VA facility, or to ask the veteran&rsquo;s VA "
@@ -6989,7 +6989,7 @@ GUIDES = [
                 "with 1 annual visit to the Veteran&rsquo;s home.&rdquo; If you "
                 "disagree with a decision, &ldquo;you have options to appeal or "
                 "request a review of the decision.&rdquo;</p>",
-                "<p>For questions about either programme, VA&rsquo;s Caregiver "
+                "<p>For questions about either program, VA&rsquo;s Caregiver "
                 "Support Line is 1-855-260-3274 (TTY: 711), Monday to Friday, "
                 "8:00 a.m. to 8:00 p.m. Eastern time.</p>",
             ]),
@@ -7004,11 +7004,11 @@ GUIDES = [
                 "budget to hire their own help at home. "
                 '<a href="/guides/va-nursing-home-and-respite-care/">VA nursing '
                 "home and respite care</a> is care VA provides or pays for "
-                "itself. This guide covers the programme that can pay a family "
+                "itself. This guide covers the program that can pay a family "
                 "caregiver directly. It has not verified whether a household "
                 "can use more than one of these at once, so ask a VA social "
                 "worker about your situation.</p>",
-                "<p>Illinois also runs a caregiver support programme that is "
+                "<p>Illinois also runs a caregiver support program that is "
                 "not limited to veterans&rsquo; families: see "
                 '<a href="/guides/illinois-family-caregiver-support-program/">'
                 "Is there help for the caregiver, not just the parent, in "
@@ -7071,7 +7071,7 @@ GUIDES = [
                 "services and supports (LTSS).&rdquo;</p>",
             ]),
             ("What happened to MMAI members", [
-                "<p>HFS&rsquo;s enrolment page says that for &ldquo;Members of "
+                "<p>HFS&rsquo;s enrollment page says that for &ldquo;Members of "
                 "an MMAI plan offered by Aetna, Humana, Meridian, and "
                 "Molina,&rdquo; &ldquo;CMS will automatically enroll these "
                 "members in the Illinois FIDE SNP offered by these "
@@ -7094,7 +7094,7 @@ GUIDES = [
                 "<p>HFS&rsquo;s eligibility list requires &ldquo;Receiving full "
                 "Illinois Medicaid benefits&rdquo; in the Aid to the Aged, "
                 "Blind, and Disabled (AABD) or FamilyCare category, being 21 or "
-                "older at enrolment, having Medicare Part A and Part B, living "
+                "older at enrollment, having Medicare Part A and Part B, living "
                 "in the plan&rsquo;s service area, and being a United States "
                 "citizen or lawfully present in the United States.</p>",
                 "<p>Medicare itself is one of those conditions, and the 2025 "
@@ -7148,7 +7148,7 @@ GUIDES = [
                 "If your parent is in a FIDE SNP, those Medicaid services come "
                 "through that one plan, which HFS says provides both Medicare "
                 "and Medicaid benefits. For dually eligible members who do not "
-                "choose a FIDE SNP, HFS&rsquo;s enrolment page says members "
+                "choose a FIDE SNP, HFS&rsquo;s enrollment page says members "
                 "receiving LTSS &ldquo;must be enrolled in a HealthChoice IL "
                 "Managed Long-Term Services and Support (MLTSS) plan&rdquo; for "
                 "those services, and adds: &ldquo;Currently, to switch plans, "
@@ -7159,8 +7159,8 @@ GUIDES = [
                 "or the HFS Client Enrollment Broker, which plan your parent is "
                 "in now and what changing it would mean.</p>",
             ]),
-            ("How and when to enrol or switch", [
-                "<p>HFS&rsquo;s enrolment page names three ways to enrol in a "
+            ("How and when to enroll or switch", [
+                "<p>HFS&rsquo;s enrollment page names three ways to enroll in a "
                 "FIDE SNP: use the &ldquo;Find Plans Now&rdquo; tool on "
                 "Medicare.gov and select &ldquo;Medicaid&rdquo; when asked if "
                 "you get help with your Medicare health or drug costs; call "
@@ -7174,10 +7174,10 @@ GUIDES = [
                 "once-per-month in a FIDE SNP using the Integrated Care "
                 "SEP,&rdquo; with coverage starting the first of the month "
                 "after the plan gets the request. A separate Dual/LIS special "
-                "enrolment period lets a dually eligible member go back to "
+                "enrollment period lets a dually eligible member go back to "
                 "Original Medicare with a standalone prescription drug plan, or "
                 "switch drug plans, once a month. HFS says these special "
-                "enrolment periods &ldquo;won&rsquo;t allow enrollment into "
+                "enrollment periods &ldquo;won&rsquo;t allow enrollment into "
                 "non-D-SNP Medicare Advantage Plans.&rdquo;</p>",
                 "<p>For free help choosing a plan, see "
                 '<a href="/guides/illinois-senior-health-insurance-program/">'
@@ -7265,7 +7265,7 @@ GUIDES = [
                 "not a private matter between the resident "
                 "and the establishment; the state is notified too.</p>",
                 "<p>The form itself has a line the establishment must fill in, "
-                "labelled &ldquo;Reason for Residency Termination&rdquo;. "
+                "labeled &ldquo;Reason for Residency Termination&rdquo;. "
                 "The Department on Aging&rsquo;s residents&rsquo; rights brochure "
                 "adds that the written notice must include why the resident is "
                 "being asked to move.</p>",
@@ -7309,7 +7309,7 @@ GUIDES = [
                 "the specific reason it wrote on your parent's notice, and call "
                 "IDPH's Division of Assisted Living (217-782-2448) or the "
                 "Long-Term Care Ombudsman Program to ask whether that reason "
-                "matches a recognised ground for termination before deciding "
+                "matches a recognized ground for termination before deciding "
                 "whether to appeal.</p>",
             ]),
             ("What the Act itself says, as amended on 1 January 2026", [
@@ -7777,7 +7777,7 @@ GUIDES = [
                  "older adults budget and pay bills, but only on two "
                  "eligibility paths and where a Program Site reaches."),
         "intent": "benefits question",
-        "answer": ("<strong>Yes, through a specific state programme</strong> "
+        "answer": ("<strong>Yes, through a specific state program</strong> "
                    "&mdash; but only for two groups: a parent already approved "
                    "for the Community Care Program, or one with a "
                    "<strong>substantiated Adult Protective Services case</strong>, "
@@ -7807,12 +7807,12 @@ GUIDES = [
                 "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
                 "a power of attorney</a> or a guardianship. Local Program Sites "
                 "recruit, select, train, match and monitor the volunteers; the "
-                "department administers the programme and monitors the Program "
+                "department administers the program and monitors the Program "
                 "Sites.</p>",
             ]),
             ("Who qualifies &mdash; and where", [
                 "<p>The department's page gives exactly two eligibility paths. "
-                "The programme is &ldquo;available to Community Care Program "
+                "The program is &ldquo;available to Community Care Program "
                 "(CCP) participants&rdquo; &mdash; see "
                 '<a href="/guides/illinois-community-care-program/">Can my '
                 "parent get paid help at home in Illinois?</a> for what CCP "
@@ -7824,7 +7824,7 @@ GUIDES = [
                 "Illinois</a>.</p>",
                 "<p>Both paths carry the same catch: &ldquo;in certain areas of "
                 "the State&rdquo; is doing real work in that sentence. This is "
-                "not a programme every Illinois county runs &mdash; it operates through contracted local Program Sites, and whether "
+                "not a program every Illinois county runs &mdash; it operates through contracted local Program Sites, and whether "
                 "one serves your parent's township decides whether any of this "
                 "is actually available to them.</p>",
             ]),
@@ -7845,10 +7845,10 @@ GUIDES = [
                 "of certain beneficiaries.&rdquo; That is the same role the "
                 "Illinois Department on Aging's own resident-rights brochure "
                 "warns a long-term care facility may not take on &ldquo;without your "
-                "permission&rdquo; &mdash; this programme is one way to have that role filled by a trained volunteer from a Program Site the department monitors.</p>",
+                "permission&rdquo; &mdash; this program is one way to have that role filled by a trained volunteer from a Program Site the department monitors.</p>",
             ]),
             ("What this guide could not verify, and will not guess at", [
-                "<p>The department's page does not state what the programme "
+                "<p>The department's page does not state what the program "
                 "costs a family, does not describe how a volunteer is screened beyond saying Program Sites &ldquo;recruit, select, train, match and monitor the volunteers&rdquo;, and does not explain what "
                 "happens if a volunteer mishandles money beyond saying the "
                 "department &ldquo;monitors&rdquo; Program Sites. This guide "
@@ -7859,7 +7859,7 @@ GUIDES = [
             ]),
             ("Is a Program Site actually near Evanston?", [
                 "<p>The department publishes the current roster as a PDF, "
-                "&ldquo;Find Your Local Program Site/Agency&rdquo;, organised by numbered PSA. The copy this "
+                "&ldquo;Find Your Local Program Site/Agency&rdquo;, organized by numbered PSA. The copy this "
                 "guide read, dated 22 October 2026, lists two Program Sites under PSA 13: Kenneth W. Young Centers "
                 "for Elk Grove and Schaumburg Townships, and Oak Park Township "
                 "Senior Services for Oak Park and River Forest Townships. "
@@ -7875,7 +7875,7 @@ GUIDES = [
             ("How to find out, for your specific parent", [
                 "<p>Start with your parent's local Care Coordination Unit, "
                 "found through the department's map tool: the department's page "
-                "says to contact it to learn more about this programme and find "
+                "says to contact it to learn more about this program and find "
                 "out if you are eligible. Ask there whether your parent's "
                 "situation &mdash; already on CCP, or with a substantiated APS "
                 "case &mdash; qualifies, and whether a Program Site reaches "
@@ -7883,7 +7883,7 @@ GUIDES = [
                 "<strong>1-800-252-8966 (711 TRS)</strong>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
-                "<p>This is a narrow tool for a narrow problem: bills going unpaid or a benefit cheque with nobody to manage it. If the honest picture "
+                "<p>This is a narrow tool for a narrow problem: bills going unpaid or a benefit check with nobody to manage it. If the honest picture "
                 "is bigger than that &mdash; your parent can no longer manage "
                 "daily life safely on their own &mdash; see "
                 '<a href="/guides/levels-of-senior-care-explained/">Assisted '
@@ -7959,8 +7959,8 @@ GUIDES = [
                 "<p>The Commission states: &ldquo;All possible alternatives "
                 "should be explored before instituting guardianship "
                 "proceedings.&rdquo; It names representative or protective payees, "
-                "financial counselling and bill-paying assistance programmes, "
-                "living trusts, and homemaker and other in-home support programmes "
+                "financial counseling and bill-paying assistance programs, "
+                "living trusts, and homemaker and other in-home support programs "
                 "as ways that may avoid the need for guardianship.</p>",
                 "<p>It also points to arrangements a parent can make while they "
                 "still can. Under the Illinois Power of Attorney Act, the page "
@@ -7976,7 +7976,7 @@ GUIDES = [
             ("If you are worried about self-neglect", [
                 "<p>When a parent living at home is not managing food, medicine or "
                 "safety, the Illinois Department on Aging&rsquo;s Adult Protective "
-                "Services programme is another route. Its page states that it "
+                "Services program is another route. Its page states that it "
                 "&ldquo;investigates reports of abuse, neglect, exploitation, and "
                 "self-neglect of adults age 60 or older, and adults age 18-59 with "
                 "disabilities living in the community,&rdquo; and gives a "
@@ -8279,24 +8279,24 @@ GUIDES = [
     },
     {
         "slug": "va-home-based-primary-care-and-aide",
-        "bridge": ("Knowing which VA programme sends help to the house is a "
+        "bridge": ("Knowing which VA program sends help to the house is a "
                "different question from knowing whether a house, even with "
                "help, is still the safest place for your veteran parent."),
         "reviewed": "2026-12-01",
         "listed": "2026-11-23",
         "title": "VA Home-Based Primary Care and Home Health Aide Care, Explained",
         "h1": "Can the VA send a doctor or a home health aide to your veteran&rsquo;s house?",
-        "desc": ("VA.gov names two separate home programmes for an eligible "
+        "desc": ("VA.gov names two separate home programs for an eligible "
                  "veteran: a medical team that visits for ongoing care, and "
                  "a trained aide for daily activities."),
         "intent": "benefits question",
-        "answer": ("<strong>Yes &mdash; VA runs two separate home programmes, "
+        "answer": ("<strong>Yes &mdash; VA runs two separate home programs, "
                    "and they are not the same thing.</strong> <strong>Home "
                    "Based Primary Care</strong> sends a VA team of health care professionals to the veteran's own home, including primary care visits by a physician, nurse practitioner or physician assistant. "
                    "<strong>Homemaker and Home Health Aide Care</strong> "
                    "sends a trained aide, supervised by a registered nurse, "
                    "to help with daily activities such as bathing, dressing "
-                   "and grocery shopping. For both, the veteran must be enrolled in VA health care, meet the clinical need or criteria for the service, and the service must be available. The aide programme adds one more condition: the veteran must also be eligible for community care."),
+                   "and grocery shopping. For both, the veteran must be enrolled in VA health care, meet the clinical need or criteria for the service, and the service must be available. The aide program adds one more condition: the veteran must also be eligible for community care."),
         "sources": srcs("va_hbpc", "va_hhha", "va_ltc_overview", "va_phcbs_notice", "va_vdc", "va_caregiver_compare"),
         "body": [
             ("Two different kinds of help, not one", [
@@ -8323,7 +8323,7 @@ GUIDES = [
                 "page is explicit that a veteran does not have to be "
                 "homebound to qualify &mdash; it also names veterans who are "
                 "isolated, or whose caregiver is under strain, as people the "
-                "programme is meant to serve.</p>",
+                "program is meant to serve.</p>",
                 "<p>A team reviews the veteran's needs and provides care for "
                 "the veteran and the caregiver together. The page lists "
                 "in-home primary care visits from a physician, nurse "
@@ -8356,14 +8356,14 @@ GUIDES = [
                 "<p>A copay &ldquo;may be charged based on your VA "
                 "service-connected disability status&rdquo;, again with no "
                 "dollar figure published. The page does not compare this "
-                "programme with hiring a caregiver privately; it only says "
-                "the aide works for an organisation that holds a contract "
+                "program with hiring a caregiver privately; it only says "
+                "the aide works for an organization that holds a contract "
                 "with VA, which is the one fact this guide found distinguishing "
                 "it from a family hiring someone itself.</p>",
             ]),
             ("Similar gates, with one real difference", [
                 "<p>Both pages require enrollment in VA health care, a clinical need for the specific service, and local availability; the aide page adds a fourth condition. Neither page "
-                "promises the service exists at every VA medical centre "
+                "promises the service exists at every VA medical center "
                 "&mdash; both say availability depends on where the veteran "
                 "lives, and point to a VA social worker or physician to "
                 "confirm it locally rather than assuming a name found on a "
@@ -8375,7 +8375,7 @@ GUIDES = [
                 "not use. VA&rsquo;s own policy notice on purchased home and community-based services (VHA Notice 2024-01), linked from the aide page, explains it: homemaker and home health aide care is one of the purchased home and community-based services (PHCBS) it covers, and &ldquo;To receive PHCBS care, Veterans must satisfy one of the eligibility criteria for the Veterans Community Care Program established by the VA MISSION Act of 2018&rdquo;. Home Based Primary Care visits are made by VA&rsquo;s own staff team. Ask the VA social worker handling the case whether the veteran meets the community care criteria.</p>",
             ]),
             ("Not Veteran Directed Care, and not the caregiver stipend", [
-                "<p>Two other VA programmes, covered separately on this site, also involve help at home, and "
+                "<p>Two other VA programs, covered separately on this site, also involve help at home, and "
                 "it is worth being precise about how all four differ. "
                 '<a href="/guides/va-veteran-directed-care-program/">Veteran '
                 "Directed Care</a> hands the veteran a budget and lets them "
@@ -8386,7 +8386,7 @@ GUIDES = [
                 "veteran directing their own hire.</p>",
                 "<p>Separately again, "
                 '<a href="/guides/va-caregiver-support-program/">the VA '
-                "caregiver programmes</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. For an eligible primary family caregiver, VA.gov also lists &ldquo;At least 30 days of respite care per year&rdquo;, which it describes as &ldquo;a period of rest or a break from caregiving&rdquo;; ask the VA caregiver support team how that respite would be arranged. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
+                "caregiver programs</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. For an eligible primary family caregiver, VA.gov also lists &ldquo;At least 30 days of respite care per year&rdquo;, which it describes as &ldquo;a period of rest or a break from caregiving&rdquo;; ask the VA caregiver support team how that respite would be arranged. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>Neither VA.gov page this guide read gives a dollar "
@@ -8400,18 +8400,18 @@ GUIDES = [
             ]),
             ("How to start", [
                 "<p>Both pages point to the same first step: talk to a VA "
-                "social worker or case manager. For Home Based Primary Care, the page says to contact a VA social worker or case manager to complete the Application for Extended Care Benefits, VA Form 10-10EC, to learn the amount of the copay, and that a VA physician or social worker can say whether the programme is available locally. For Homemaker and "
+                "social worker or case manager. For Home Based Primary Care, the page says to contact a VA social worker or case manager to complete the Application for Extended Care Benefits, VA Form 10-10EC, to learn the amount of the copay, and that a VA physician or social worker can say whether the program is available locally. For Homemaker and "
                 "Home Health Aide Care, VA.gov simply says: &ldquo;Talk "
                 "with a VA social worker to find out what specific help you "
                 "may be able to receive&rdquo;, and mentions a Veteran "
                 "Decision Aid and a Caregiver Self-Assessment as tools that "
                 "can help weigh the options first.</p>",
                 "<p>A veteran who is not yet enrolled in VA health care has "
-                "to clear that step before either programme applies. "
+                "to clear that step before either program applies. "
                 '<a href="/guides/va-veteran-directed-care-program/">This '
                 "site's guide to Veteran Directed Care</a> sets out the ways "
                 "to apply for VA health care itself, since the enrollment "
-                "step is identical across all of VA's home programmes.</p>",
+                "step is identical across all of VA's home programs.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If the open question is money rather than who shows up "
@@ -8487,7 +8487,7 @@ GUIDES = [
                 "license or certification from a government agency.</p>",
                 "<p>Before a move, ask the insurer in writing whether the "
                 "community you are considering meets the policy&rsquo;s "
-                "definition, and ask the community for its Illinois licence "
+                "definition, and ask the community for its Illinois license "
                 "details to send with the question. The guide advises checking "
                 "with the insurance company before making plans for care.</p>",
             ]),
@@ -8637,7 +8637,7 @@ GUIDES = [
                 "&ldquo;responsible for all state licensure and survey processes for "
                 "Assisted Living and Shared Housing establishments.&rdquo; Every "
                 "establishment must send IDPH an annual renewal application with its "
-                "licence fee.</p>",
+                "license fee.</p>",
                 "<p>IDPH&rsquo;s Alzheimer&rsquo;s plan describes the same division as "
                 "conducting annual and complaint surveys, incident report "
                 "investigations and follow-up surveys, and adds why there is no "
@@ -8648,7 +8648,7 @@ GUIDES = [
                 "basic dementia provisions in the regulations for ALFs&rdquo;. The "
                 "more detailed Special Care Unit regulations it names apply to "
                 "skilled nursing and intermediate care facilities, not to assisted "
-                "living. This guide does not summarise the assisted living dementia "
+                "living. This guide does not summarize the assisted living dementia "
                 "provisions themselves, because their text is published outside the "
                 "state agency pages this library cites; IDPH&rsquo;s Assisted Living "
                 "page links to it under Laws &amp; Rules.</p>",
@@ -8676,7 +8676,7 @@ GUIDES = [
                 "dementia care is, in other words, required to have disclosed "
                 "information about its program to the state.</p>",
             ]),
-            ("Check the licence and the record before you visit", [
+            ("Check the license and the record before you visit", [
                 "<p>IDPH&rsquo;s Assisted Living page links to its list of licensed "
                 "Assisted Living and Shared Housing establishments "
                 "(<a href=\"https://llcs.dph.illinois.gov/s/?language=en_US\">IDPH "
@@ -8708,7 +8708,7 @@ GUIDES = [
                 "<p>Each of these follows from a rule above, so a community should be "
                 "able to answer it plainly:</p>",
                 "<ul class=\"res__list\">"
-                "<li>Is this memory care area part of a licence from IDPH&rsquo;s "
+                "<li>Is this memory care area part of a license from IDPH&rsquo;s "
                 "Division of Assisted Living, and under what name is it listed?</li>"
                 "<li>May we see the description of your dementia program that you "
                 "disclosed to the state?</li>"
@@ -8744,7 +8744,7 @@ GUIDES = [
                 "Resources page lists a weekly virtual memory caf&eacute; on Thursday "
                 "afternoons that needs no registration, a monthly in-person memory "
                 "caf&eacute; on the third Saturday at the Robert Crown Community "
-                "Center (register by calling 847-448-8630), adult day programmes, "
+                "Center (register by calling 847-448-8630), adult day programs, "
                 "and caregiver and family "
                 "support groups, which it says are held virtually for now. If you "
                 "need a break while you look, "
@@ -8980,7 +8980,7 @@ GUIDES = [
                 "you.&rdquo;</p>",
                 "<p>For a parent in a Medicare Advantage plan, the page says that "
                 "if the BFCC-QIO decides the stay should continue, Medicare keeps "
-                "covering it if the plan had previously authorised the inpatient "
+                "covering it if the plan had previously authorized the inpatient "
                 "admission, or if the admission was for emergency care or for "
                 "other care needed right away; "
                 "otherwise, it says, you may need to appeal the plan&rsquo;s "
@@ -9493,7 +9493,7 @@ GUIDES = [
                 "1-877-486-2048), the number the Special Enrollment Periods page "
                 "gives. Once your parent lives in Illinois, "
                 '<a href="/guides/illinois-senior-health-insurance-program/">the '
-                "guide to SHIP, Illinois&rsquo;s free Medicare counselling</a> "
+                "guide to SHIP, Illinois&rsquo;s free Medicare counseling</a> "
                 "explains where to get unbiased help comparing plans.</p>",
             ]),
             ("A Medigap policy", [
@@ -9526,7 +9526,7 @@ GUIDES = [
                 "coverage ends.&rdquo;</p>",
             ]),
             ("Medicaid does not move: Illinois needs its own application", [
-                "<p>HFS describes Medicaid as the health coverage programmes managed "
+                "<p>HFS describes Medicaid as the health coverage programs managed "
                 "by the State of Illinois, and says: &ldquo;Medicaid "
                 "provides health coverage for Illinois residents who meet certain "
                 "eligibility criteria including income limits and immigration "
@@ -9601,10 +9601,10 @@ GUIDES = [
     },
     {
         "slug": "medicare-guide-model-dementia-care",
-        "bridge": ("Knowing what a dementia care programme pays for is a different "
+        "bridge": ("Knowing what a dementia care program pays for is a different "
                    "question from knowing how much care your parent needs now."),
         "reviewed": "2026-11-28",
-        "title": "Medicare's GUIDE Dementia Programme: Respite and Support",
+        "title": "Medicare's GUIDE Dementia Program: Respite and Support",
         "h1": "Does Medicare help with dementia care and respite for a parent at home?",
         "desc": ("Medicare's GUIDE Model: care navigation, caregiver support and "
                  "respite for dementia, who qualifies, and what changes "
@@ -9620,7 +9620,7 @@ GUIDES = [
                    "$2,625 for the year that began on 1 July 2026. Your parent "
                    "must have Medicare Parts A and B and not be in a Medicare "
                    "Advantage plan, PACE or hospice, and must get the services from a "
-                   "participating programme. CMS&rsquo;s overview says outside the "
+                   "participating program. CMS&rsquo;s overview says outside the "
                    "hospice benefit respite &ldquo;is not currently a Medicare-covered "
                    "service&rdquo;. GUIDE respite is not available to a parent living in "
                    "an assisted living community, and since July 2026 a parent "
@@ -9631,18 +9631,18 @@ GUIDES = [
         "body": [
             ("What the GUIDE Model is", [
                 "<p>The Guiding an Improved Dementia Experience (GUIDE) Model is a "
-                "programme run by the Centers for Medicare &amp; Medicaid Services "
+                "program run by the Centers for Medicare &amp; Medicaid Services "
                 "(CMS). CMS describes it as &ldquo;a voluntary, nationwide model "
                 "testing the impact of providing comprehensive services and supports "
                 "for people with dementia and their caregivers.&rdquo; It adds: "
                 "&ldquo;The model began on July 1, 2024, and will run for 8 "
                 "years.&rdquo;</p>",
                 "<p>The services come from a participating doctor&rsquo;s practice or "
-                "care organisation, not from Medicare directly. CMS lists them as "
+                "care organization, not from Medicare directly. CMS lists them as "
                 "&ldquo;care navigation, 24/7 access to a support line, caregiver "
                 "training and education, respite services up to $2,500 annually, and "
                 "connections to community resources.&rdquo; Medicare.gov&rsquo;s page "
-                "on cognitive assessment mentions the programme too, and says: "
+                "on cognitive assessment mentions the program too, and says: "
                 "&ldquo;Talk to your provider for more information about this program "
                 "and to find out if they&rsquo;re participating.&rdquo;</p>",
                 "<p>Families are not charged for it. CMS&rsquo;s questions and answers "
@@ -9656,7 +9656,7 @@ GUIDES = [
             ("Who qualifies", [
                 "<p>CMS&rsquo;s questions and answers set out who can receive GUIDE "
                 "services. Your parent must have dementia, confirmed by a clinician "
-                "of the participating programme, and must have Medicare Parts A and "
+                "of the participating program, and must have Medicare Parts A and "
                 "B: the page says the patient &ldquo;Is enrolled in Medicare Parts A "
                 "and B (not enrolled in Medicare Advantage, including Special Needs "
                 "Plans, or PACE programs) and has Medicare as their primary "
@@ -9665,11 +9665,11 @@ GUIDES = [
                 "plan.</p>",
                 "<p>Where your parent lives matters. The page lists a private "
                 "residence or an approved residential care community that has agreed "
-                "to partner with a GUIDE programme, and adds in brackets: "
+                "to partner with a GUIDE program, and adds in brackets: "
                 "&ldquo;not a long-term nursing home resident and not residing in a "
                 "Memory Care Unit&rdquo;. Your "
                 "parent must also not have elected the Medicare hospice benefit, and "
-                "must not already be with another GUIDE programme. The page adds: "
+                "must not already be with another GUIDE program. The page adds: "
                 "&ldquo;A patient will not be disqualified from the model based on "
                 "other Alzheimer&rsquo;s treatment and/or medications.&rdquo;</p>",
             ]),
@@ -9686,9 +9686,9 @@ GUIDES = [
                 "an unpaid nonrelative, who helps the patient with daily activities "
                 "and is named when the patient joins. A parent with mild dementia, or "
                 "whose only regular help is a paid aide who is not a relative, is "
-                "placed in a tier without GUIDE respite. Ask the programme which tier "
+                "placed in a tier without GUIDE respite. Ask the program which tier "
                 "your parent is in.</p>",
-                "<p>Respite can be given at home, at an adult day centre or in a "
+                "<p>Respite can be given at home, at an adult day center or in a "
                 "24-hour facility; the model page describes it as covering services "
                 "&ldquo;including in-home care, adult day center programs, and "
                 "facility-based respite&rdquo;. The yearly limit moves with "
@@ -9698,11 +9698,11 @@ GUIDES = [
                 "update for the performance year that began on 1 July 2026, says: "
                 "&ldquo;The annual respite cap is $2,625.&rdquo; The paper says the "
                 "cap resets at the start of each performance year and that unused "
-                "money does not carry over. It also says a participating programme is not "
+                "money does not carry over. It also says a participating program is not "
                 "required to keep providing GUIDE respite after a patient reaches "
                 "the cap, and cannot make the patient pay for additional respite; a "
                 "family may still choose to pay for more respite itself. "
-                "Ask the programme how much of the year&rsquo;s respite your parent "
+                "Ask the program how much of the year&rsquo;s respite your parent "
                 "has left.</p>",
             ]),
             ("If your parent moves to assisted living or memory care", [
@@ -9727,15 +9727,15 @@ GUIDES = [
                 "considered duplicative of GUIDE Model services. If your parent is "
                 "in GUIDE now and you are looking at communities, ask each one "
                 "whether your parent would live in its assisted living or in a "
-                "memory care unit, and ask your parent&rsquo;s GUIDE programme whether "
+                "memory care unit, and ask your parent&rsquo;s GUIDE program whether "
                 "it has an approved partnership with that community.</p>",
             ]),
-            ("How to find a GUIDE programme in Illinois", [
+            ("How to find a GUIDE program in Illinois", [
                 "<p>CMS&rsquo;s questions and answers give three steps: check "
                 "eligibility; &ldquo;Find a provider serving your area&rdquo;, using "
                 "its participant list, and contact a GUIDE doctor or care team to "
                 "schedule a comprehensive assessment, in person or virtually; then "
-                "the programme submits your parent&rsquo;s information to CMS to "
+                "the program submits your parent&rsquo;s information to CMS to "
                 "confirm eligibility. Joining is voluntary: the same answer says "
                 "&ldquo;you can stop at any time, and your regular Medicare benefits "
                 "continue as usual.&rdquo; The questions and answers also say: &ldquo;You "
@@ -9744,13 +9744,13 @@ GUIDES = [
                 "<p>The participant list is a spreadsheet, last updated October "
                 "2026, with a column for the states in which each participant "
                 "provides services. Filter that column for IL. It lists states, not "
-                "neighbourhoods, and notes that participants may offer GUIDE "
-                "services in multiple locations or virtually, so ask a programme "
+                "neighborhoods, and notes that participants may offer GUIDE "
+                "services in multiple locations or virtually, so ask a program "
                 "whether it serves your parent&rsquo;s address. Your parent&rsquo;s "
                 "own doctor is the other route: the patient fact sheet says "
                 "&ldquo;Your doctor or care team may be participating in a new "
                 "program called GUIDE.&rdquo; The list will not grow with new "
-                "organisations: CMS says the model &ldquo;had only one application "
+                "organizations: CMS says the model &ldquo;had only one application "
                 "cycle for health care organizations to participate, which closed in "
                 "early 2024.&rdquo;</p>",
             ]),
@@ -10053,7 +10053,7 @@ GUIDES = [
                 "before discharge.</p>",
                 "<p>Without a qualifying 3-day inpatient stay, Medicare.gov says to "
                 "ask whether care can be given in another setting, such as home "
-                "health care, or whether another programme, such as Medicaid or "
+                "health care, or whether another program, such as Medicaid or "
                 "veterans&rsquo; benefits, can cover the skilled nursing facility "
                 "stay. If the hospital changed your parent from inpatient to "
                 "observation, "
@@ -10105,7 +10105,7 @@ GUIDES = [
                 "Medicare never does. A skilled nursing facility makes "
                 "round-the-clock nursing available, and in Illinois, for someone "
                 "eligible for Medicaid, Medicaid pays for it if a physician says "
-                "such care is needed and the programme approves. The booklet adds "
+                "such care is needed and the program approves. The booklet adds "
                 "that Medicaid usually picks up the charges after 100 days for "
                 "people eligible for both Medicare and Medicaid who continue to "
                 "need the care.</p>",
@@ -10132,7 +10132,7 @@ GUIDES = [
                 "Department of Public Health licenses and inspects nursing homes, "
                 "publishes a listing of Illinois nursing homes by county with the "
                 "type of payment accepted, the number of beds and the type of "
-                "licence, and a quarterly report of nursing home violations. "
+                "license, and a quarterly report of nursing home violations. "
                 '<a href="/guides/check-illinois-inspection-records/">How to check '
                 "an Illinois care community&rsquo;s inspection record</a> walks "
                 "through both.</li>"
@@ -10145,7 +10145,7 @@ GUIDES = [
                 "when it ends.</p>"
             ]),
             ("Evanston has its own long-term care ombudsman", [
-                "<p>Illinois&rsquo; long-term care ombudsman programme is run "
+                "<p>Illinois&rsquo; long-term care ombudsman program is run "
                 "through regional offices. The Department on Aging&rsquo;s list "
                 "shows that, for the City of Evanston, the regional ombudsman is "
                 "the City of Evanston&rsquo;s Health and Human Services department "
@@ -10314,7 +10314,7 @@ GUIDES = [
                 "by people with disabilities&rdquo; and that &ldquo;All Progress Center "
                 "services are free of charge.&rdquo; Its services include information "
                 "and referral, personal assistant referrals, help working out and "
-                "applying for benefits, help with housing, and Medicare counselling "
+                "applying for benefits, help with housing, and Medicare counseling "
                 "through the Senior Health Insurance Program (SHIP). Its "
                 '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
                 "reach it, and its home page says &ldquo;Progress Center recommends "
@@ -10383,7 +10383,7 @@ GUIDES = [
                 'Niles, <a href="tel:+18478643721">847-864-3721</a>. '
                 '<a href="/guides/illinois-family-caregiver-support-program/">The '
                 "Illinois family caregiver support guide</a> explains the "
-                "programme, and "
+                "program, and "
                 '<a href="/guides/evanston-respite-care/">respite care in '
                 "Evanston</a> covers the other ways to get a break.</p>"
             ]),
@@ -10481,7 +10481,7 @@ GUIDES = [
         "h1": "Respite care in Evanston: where a family caregiver can get a break",
         "desc": ("Respite for Evanston family caregivers: the state's local "
                  "Caregiver Resource Center, adult day, hospice and VA respite, "
-                 "and the City's dementia programmes."),
+                 "and the City's dementia programs."),
         "intent": "local / caregiver relief",
         "answer": ("<strong>For a family caregiver in Evanston, the first call is "
                    "the local Caregiver Resource Center.</strong> The Illinois "
@@ -10518,7 +10518,7 @@ GUIDES = [
                 "older person stay at home. For care during evenings or weekends, "
                 "its caregiver page says to ask your local resource center about "
                 "respite care.</p>",
-                "<p>More on the programme itself is in "
+                "<p>More on the program itself is in "
                 '<a href="/guides/illinois-family-caregiver-support-program/">the '
                 "Illinois family caregiver support guide</a>.</p>"
             ]),
@@ -10527,7 +10527,7 @@ GUIDES = [
                 "service as designed for older adults who cannot be home alone "
                 "during the day, and says it provides respite for family "
                 "caregivers, especially those who work outside the home. The "
-                "programme has eligibility rules: age 60 or older, Illinois "
+                "program has eligibility rules: age 60 or older, Illinois "
                 "residence, U.S. citizenship or eligible non-citizen status, "
                 "non-exempt assets of $17,500 or less, an assessed need for "
                 "long-term care, and applying for Medicaid and enrolling if "
@@ -10569,13 +10569,13 @@ GUIDES = [
             ]),
             ("If your parent has dementia", [
                 "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston "
-                "Resources page lists two adult day programmes, caregiver and family "
+                "Resources page lists two adult day programs, caregiver and family "
                 "support groups, a weekly virtual memory caf&eacute; on Thursday "
                 "afternoons and a monthly in-person memory caf&eacute; at the "
                 "Robert Crown Community Center. For a parent with dementia on "
                 "Original Medicare, "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Medicare&rsquo;s '
-                "GUIDE dementia programme</a> can include some respite for "
+                "GUIDE dementia program</a> can include some respite for "
                 "eligible families.</p>"
             ]),
             ("Where this fits with the rest of this site", [
@@ -10587,7 +10587,7 @@ GUIDES = [
                 "device. For the other public offices in Evanston, see "
                 '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
                 "when an older parent needs help</a>.</p>",
-                "<p>Numbers and details are as printed on each programme&rsquo;s "
+                "<p>Numbers and details are as printed on each program&rsquo;s "
                 "own page on 29 November 2026. This page does not rate or "
                 "recommend any provider.</p>"
             ]),
@@ -11161,7 +11161,7 @@ GUIDES = [
         "h1": "How do we get our parent evaluated for dementia near Evanston?",
         "desc": ("The Medicare visits that check memory and their cost, why "
                  "Illinois says to see a provider first, and the regional "
-                 "Alzheimer&rsquo;s centres serving Cook County."),
+                 "Alzheimer&rsquo;s centers serving Cook County."),
         "intent": "getting a dementia evaluation for a parent",
         "answer": ("<strong>Start with your parent&rsquo;s own doctor, and ask for "
                    "an appointment about the memory changes.</strong> For a parent "
@@ -11175,7 +11175,7 @@ GUIDES = [
                    "describes as &ldquo;the top tier of dementia care providing "
                    "diagnostic evaluation, treatment, referral and research.&rdquo; "
                    "The state&rsquo;s Alzheimer&rsquo;s Disease Plan says the "
-                   "Northwestern and Rush centres, both in Chicago, serve the Chicago "
+                   "Northwestern and Rush centers, both in Chicago, serve the Chicago "
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
                         "idph_alz_programs", "idph_alz_plan", "evanston_dementia",
@@ -11197,7 +11197,7 @@ GUIDES = [
                 "dementia requires impairment in two (2) or more core mental "
                 "functions: memory, language skills, visual perception, ability to "
                 "focus and pay attention, ability to reason and solve "
-                "problems.&rdquo; Only a clinician can make that judgement. What a "
+                "problems.&rdquo; Only a clinician can make that judgment. What a "
                 "family can do is write down what it has seen and when, and bring "
                 'that to the appointment; <a href="/guides/noticed-changes-in-parent-holiday-visit/">the '
                 "guide to changes noticed during a visit</a> covers those first "
@@ -11254,7 +11254,7 @@ GUIDES = [
                 "in 2023 (P.A. 103-0102).&rdquo; Ask the provider whether that "
                 "service is what they will bill.</p>",
             ]),
-            ("Step two, if needed: a regional Alzheimer&rsquo;s centre", [
+            ("Step two, if needed: a regional Alzheimer&rsquo;s center", [
                 "<p>The Illinois Department of Public Health oversees three Regional "
                 "Alzheimer&rsquo;s Disease Assistance Centers, and says an ADA center "
                 "&ldquo;is considered the top tier of dementia care providing "
@@ -11272,16 +11272,16 @@ GUIDES = [
                 "Northwestern serve the Chicago metropolitan area, which includes "
                 "Cook, DuPage, Grundy, Kane, Kankakee, Lake, McHenry, Kendall, and "
                 "Will counties.&rdquo; Evanston and the North Shore towns of Cook "
-                "County are in that area. The third centre, at the Southern Illinois "
+                "County are in that area. The third center, at the Southern Illinois "
                 "University School of Medicine in Springfield, serves the remaining "
                 "93 counties. The Department on Aging&rsquo;s page lists the two "
-                "Chicago centres under slightly different names. Northwestern&rsquo;s "
+                "Chicago centers under slightly different names. Northwestern&rsquo;s "
                 "is the Mesulam Institute for Cognitive Neurology and "
                 "Alzheimer&rsquo;s Disease, the name the Institute itself uses (the "
                 "Department&rsquo;s page still lists it as the Northwestern Mesulam "
                 "Center); Rush&rsquo;s is listed as the Rush Alzheimer&rsquo;s "
                 "Disease Assistance Center for Northern Illinois.</p>",
-                "<p>The plan says the Northwestern centre&rsquo;s clinic, the "
+                "<p>The plan says the Northwestern center&rsquo;s clinic, the "
                 "Neurobehavior and Memory Clinic, was staffed in 2024 by "
                 "&ldquo;a multidisciplinary team of 6 behavioral neurologists, 6 "
                 "neuropsychologists, 2 neuropsychiatrists, 3 social workers, 1 social "
@@ -11293,7 +11293,7 @@ GUIDES = [
                 "patients with dementia symptoms, and to provide supportive services "
                 "to their families.&rdquo;</p>",
                 "<p>The state pages read for this guide do not give the "
-                "centres&rsquo; telephone numbers, say whether a referral is needed, "
+                "centers&rsquo; telephone numbers, say whether a referral is needed, "
                 "or say which insurance plans they accept. Ask your parent&rsquo;s "
                 "doctor about a referral, and ask the clinic and your parent&rsquo;s "
                 "plan about coverage before the visit. This guide does not compare "
@@ -11317,7 +11317,7 @@ GUIDES = [
                 "may be able to get additional support through the Guiding an "
                 "Improved Dementia Experience (GUIDE) Model pilot program.&rdquo; "
                 '<a href="/guides/medicare-guide-model-dementia-care/">The guide to '
-                "Medicare&rsquo;s GUIDE dementia programme</a> explains who "
+                "Medicare&rsquo;s GUIDE dementia program</a> explains who "
                 "qualifies.</p>",
                 "<p><strong>Free groups for families facing a rarer "
                 "dementia.</strong> Northwestern&rsquo;s Mesulam Institute for "
@@ -11388,7 +11388,7 @@ GUIDES = [
                 "nursing home care to help them remain in their own homes.&rdquo; "
                 "To learn more about it, the page says to find your local Care "
                 "Coordination Unit with the Department&rsquo;s map tool. That page "
-                "does not give the programme&rsquo;s eligibility rules; "
+                "does not give the program&rsquo;s eligibility rules; "
                 '<a href="/guides/illinois-community-care-program/">the guide to the '
                 "Community Care Program</a> sets them out.</p>",
             ]),
@@ -11734,11 +11734,11 @@ GUIDES = [
                 "<li>needs the active and ongoing help of more than one therapy "
                 "discipline, one of which must be physical or occupational "
                 "therapy;</li>"
-                "<li>generally needs an intensive therapy programme; the manual says "
+                "<li>generally needs an intensive therapy program; the manual says "
                 "it &ldquo;generally consists of at least 3 hours of therapy per day "
                 "at least 5 days per week&rdquo;, or in certain well-documented cases "
                 "at least 15 hours within 7 consecutive days from admission;</li>"
-                "<li>can actively take part in that programme and benefit "
+                "<li>can actively take part in that program and benefit "
                 "significantly from it, which the manual ties to being expected to "
                 "make measurable improvement of practical value within a set period "
                 "(not necessarily full independence or a return to the earlier level "
@@ -11751,7 +11751,7 @@ GUIDES = [
                 "<p>The manual also says the 3-hours-a-day measure is not the only "
                 "way the intensity of therapy can be shown, and that CMS does not "
                 "intend it as a rule of thumb for whether a stay is covered. Whether "
-                "your parent meets these criteria is a judgement for the doctors; "
+                "your parent meets these criteria is a judgment for the doctors; "
                 "you can ask them how they made it. The manual is CMS&rsquo;s "
                 "guidance for Original Medicare; it does not set out how a Medicare "
                 "Advantage Plan decides, so if your parent is in one, ask the plan "
@@ -11881,7 +11881,7 @@ GUIDES = [
     {
         "slug": "adult-day-care-medicare-illinois-va",
         "bridge": ("Whether a few hours of supervision a day is still enough for "
-                   "your parent, or they now need more care than a day programme "
+                   "your parent, or they now need more care than a day program "
                    "gives, is a different question from who pays for it."),
         "reviewed": "2026-11-30",
         "title": "Adult Day Care: What Medicare, Illinois & the VA Pay",
@@ -11901,9 +11901,9 @@ GUIDES = [
                    "Aging&rsquo;s Community Care Program for Illinois residents 60 or "
                    "older who have non-exempt assets of $17,500 or less, are "
                    "assessed as at risk of nursing facility placement, and apply "
-                   "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care programme is "
+                   "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care program is "
                    "open to any enrolled veteran who is eligible for community care "
-                   "and meets the clinical criteria, where a programme is available, "
+                   "and meets the clinical criteria, where a program is available, "
                    "though a copay may apply."),
         "sources": srcs("medicare_ltc_cov", "cms_adultday_keymsg", "idoa_adult_day",
                         "idoa_ccp", "hfs_elderly", "idoa_cacfp_2526", "va_adhc",
@@ -11937,14 +11937,14 @@ GUIDES = [
                 "community&rdquo; who &ldquo;cannot be home alone during the day "
                 "due to a physical, social and/or mental impairment&rdquo;, and "
                 "that it also gives respite to family caregivers and social "
-                "contact to isolated older adults. It lists the services centres "
+                "contact to isolated older adults. It lists the services centers "
                 "offer as health monitoring, medication supervision, personal "
                 "care, recreational/therapeutic activities and community "
                 "outings, and separately says: &ldquo;Nutritious lunches and "
                 "snacks are served, and special diets are provided.&rdquo; The "
                 "page states plainly: &ldquo;ADS is a service available under "
                 "IDoA&rsquo;s Community Care Program (CCP).&rdquo;</p>",
-                "<p>To use CCP, the Department&rsquo;s programme page lists: being "
+                "<p>To use CCP, the Department&rsquo;s program page lists: being "
                 "60 years old or older; a U.S. citizen or an eligible non-citizen; "
                 "an Illinois resident; having non-exempt assets of $17,500 or less "
                 "(a home, car and personal furnishings do not count); an assessed "
@@ -11952,7 +11952,7 @@ GUIDES = [
                 "assessment, that puts your parent at risk of nursing facility "
                 "placement; and applying for, and if eligible enrolling in, "
                 "Medicaid. Separately, Illinois HFS &mdash; which the page names "
-                "as the state Medicaid agency for the programme &mdash; lists "
+                "as the state Medicaid agency for the program &mdash; lists "
                 "Adult Day Service as one of four services under its waiver for "
                 "&ldquo;Individuals 60 years of age or older who are at risk of "
                 "nursing facility placement&rdquo;, whose target groups it gives "
@@ -11972,7 +11972,7 @@ GUIDES = [
                 "(ADHC). Its geriatrics page says: &ldquo;All enrolled Veterans "
                 "are eligible for Adult Day Health Care IF they are eligible for "
                 "community care&rdquo;, meet the clinical criteria for the "
-                "service, and it is available where they live. Programmes run "
+                "service, and it is available where they live. Programs run "
                 "&ldquo;at VA medical centers, State Veterans Homes, or community "
                 "organizations&rdquo;, offering &ldquo;social activities, peer "
                 "support, companionship, and recreation&rdquo;, and the page adds "
@@ -11987,7 +11987,7 @@ GUIDES = [
                 "information, with the exact amount worked out through the "
                 "application for extended care benefits (VA Form 10-10EC). The "
                 "way in, the page says, is to talk to a VA social worker or case "
-                "manager, who can confirm whether a centre is available near your "
+                "manager, who can confirm whether a center is available near your "
                 "parent and help with the application.</p>",
             ]),
             ("Finding a program near Evanston", [
@@ -11999,14 +11999,14 @@ GUIDES = [
                 "<p><strong>CJE SeniorLife</strong><br>"
                 "1015 West Howard Street, Evanston, IL 60202<br>"
                 "(847) 492-1400</p>",
-                "<p>That list names only the organizations in the meal programme, not "
+                "<p>That list names only the organizations in the meal program, not "
                 "every adult day provider. The Department on Aging&rsquo;s Adult "
                 "Day Service page says: &ldquo;To find an ADS provider that "
                 "participates in CCP in your area, use IDoA&rsquo;s map "
                 "tool&rdquo;, its <a href=\"https://webapps.illinois.gov/AGE/ProviderProfileSearch\">"
                 "Find a Provider</a> search.</p>",
                 "<p>Call ahead to confirm current availability, cost and whether "
-                "the programme fits your parent&rsquo;s needs &mdash; a published "
+                "the program fits your parent&rsquo;s needs &mdash; a published "
                 "list can go out of date between one release and the next. If "
                 "your parent is not yet enrolled in CCP, or you want other "
                 "options nearby, the Senior HelpLine (1-800-252-8966) can connect "
@@ -12021,7 +12021,7 @@ GUIDES = [
                 "get paid help at home in Illinois?</a> for the other Community "
                 "Care Program services, including in-home help and the emergency "
                 "response system. If the real question is whether your parent "
-                "needs more supervision than a day programme can give, the free "
+                "needs more supervision than a day program can give, the free "
                 '<a href="/">six-question assessment</a> on this site is a place '
                 "to start &mdash; it asks for no name, no email and no phone "
                 "number, and your answers never leave your device.</p>",
@@ -12612,7 +12612,7 @@ GUIDES = [
                 "Medicaid. For help with Medicare questions, "
                 '<a href="/guides/illinois-senior-health-insurance-program/">the guide '
                 "to Illinois&rsquo; Senior Health Insurance Program</a> explains how "
-                "to reach a counsellor.</p>",
+                "to reach a counselor.</p>",
                 "<p>For free help any time, the Alzheimer&rsquo;s Association says its "
                 "24/7 Helpline, 800.272.3900, &ldquo;is a free service offering support "
                 "for people living with dementia, caregivers, families and the "
@@ -12906,7 +12906,7 @@ GUIDES = [
     {
         "slug": "illinois-hire-family-member-caregiver",
         "bridge": ("Knowing a relative can be the paid aide is a different question "
-                   "from knowing whether your parent will qualify for the programme "
+                   "from knowing whether your parent will qualify for the program "
                    "that pays for one."),
         "reviewed": "2026-12-01",
         "title": "Can a Family Member Get Paid to Care for My Parent in Illinois?",
@@ -12979,10 +12979,10 @@ GUIDES = [
                 "your plan &mdash; a relative cannot start providing paid hours on "
                 "day one.</p>",
             ]),
-            ("Your parent still has to qualify for the programme itself", [
+            ("Your parent still has to qualify for the program itself", [
                 "<p>Hiring a relative is a feature of the Community Care Program; "
                 "it is not a separate benefit your parent can get on its own. Your "
-                "parent still has to meet the programme&rsquo;s own eligibility "
+                "parent still has to meet the program&rsquo;s own eligibility "
                 "rules: 60 or older, a U.S. citizen or eligible non-citizen, an "
                 "Illinois resident, non-exempt assets of $17,500 or less, an "
                 "assessed need for long-term care measured by the state&rsquo;s "
@@ -13226,7 +13226,7 @@ GUIDES = [
                 "for it through Medicaid if they meet their state&rsquo;s "
                 "eligibility requirements, or they can buy private long-term care "
                 "insurance. In Illinois, Medicaid reaches assisted-living-style care "
-                "through one programme in particular.</p>",
+                "through one program in particular.</p>",
                 "<p>Short stays are a different matter. The same page says: "
                 "&ldquo;Long-term care is different from skilled nursing facility "
                 "care.&rdquo; What Medicare can pay for a skilled nursing stay, for "
@@ -13344,7 +13344,7 @@ GUIDES = [
                 "&ldquo;Dementia care setting that serves residents age 65+&rdquo;, so "
                 "read the note beside a site before you call it. "
                 '<a href="/guides/illinois-supportive-living-program/">The '
-                "Supportive Living Program guide</a> explains how the programme "
+                "Supportive Living Program guide</a> explains how the program "
                 "works.</p>",
                 "<p>For the full list of what a quote and contract should state, see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
@@ -13417,7 +13417,7 @@ GUIDES = [
                 "home is one, though the Act adds: &ldquo;However, a facility licensed "
                 "under any of those Acts may convert distinct parts of the facility to "
                 "assisted living.&rdquo; So one campus can hold both a nursing home "
-                "licence and an assisted living licence; ask whether a campus you are "
+                "license and an assisted living license; ask whether a campus you are "
                 "considering does, because that can keep a couple on one site when "
                 "their needs differ. The same list says that &ldquo;a life care facility "
                 "may apply under this Act to convert sections of the community to "
@@ -13425,7 +13425,7 @@ GUIDES = [
                 '<a href="/guides/illinois-life-plan-contracts/">the life plan contracts '
                 "guide</a>. The other building that matters here is &ldquo;A supportive living facility as described "
                 "in Section 5-5.01a of the Illinois Public Aid Code.&rdquo; Settings in "
-                "Illinois&rsquo; Supportive Living Program follow that programme&rsquo;s "
+                "Illinois&rsquo; Supportive Living Program follow that program&rsquo;s "
                 "own rules, explained in "
                 '<a href="/guides/illinois-supportive-living-program/">the Supportive '
                 "Living Program guide</a>; ask the setting directly how it handles a "
@@ -13494,7 +13494,7 @@ GUIDES = [
                 "<p>There is one narrow exception. The ending of residency for the "
                 "listed conditions does not apply to terminally ill residents who "
                 "receive or would qualify for hospice care coordinated by a licensed "
-                "hospice programme or by a licensed health care professional employed "
+                "hospice program or by a licensed health care professional employed "
                 "by a licensed home health agency, where the establishment and all "
                 "parties agree to the continued residency. The Act states that "
                 "exception for the listed conditions only.</p>",
@@ -13510,13 +13510,13 @@ GUIDES = [
             ]),
             ("If one parent has dementia", [
                 "<p>An assisted living or shared housing establishment that runs an "
-                "Alzheimer and dementia programme follows an extra section of the "
+                "Alzheimer and dementia program follows an extra section of the "
                 "Act. It says: &ldquo;No person shall be accepted for residency or "
                 "remain in residence if the person's mental or physical condition has "
                 "so deteriorated to render residency in such a program to be "
                 "detrimental to the health, welfare or safety of the person or of "
                 "other residents of the establishment.&rdquo; Each resident in such a "
-                "programme is assessed with a dementia-specific tool, and the "
+                "program is assessed with a dementia-specific tool, and the "
                 "assessment &ldquo;shall occur prior to acceptance for residency, "
                 "annually, and at such time that a change in the resident's condition "
                 "is identified by a family member&rdquo;, staff or the resident&rsquo;s "
@@ -13632,19 +13632,19 @@ GUIDES = [
                 "&ldquo;which shall be based on the driving behavior specified by "
                 "the immediate family member.&rdquo; Your parent is sent three dates "
                 "to choose from at a Driver Services facility near the address on "
-                "their licence, with a 10-day grace period after the last one. If your "
+                "their license, with a 10-day grace period after the last one. If your "
                 "parent tells the state before the last day of that grace period that they "
                 "cannot attend for a medical reason, and sends a statement on "
                 "official letterhead signed by a medical specialist, the state gives "
                 "three more dates; this can happen twice, and after the final set "
                 "no more dates are given. A parent who does not appear loses the "
-                "licence. &ldquo;Drivers cited "
+                "license. &ldquo;Drivers cited "
                 "for any portion of the test shall receive only one opportunity to "
-                "pass the test.&rdquo; Failing a required part cancels the licence; "
+                "pass the test.&rdquo; Failing a required part cancels the license; "
                 "passing every part keeps it. &ldquo;A driver involved in an "
                 "at-fault motor vehicle crash during the road exam is deemed to have "
                 "failed the road test.&rdquo; That driver must also send a medical "
-                "report, and the licence stays cancelled until the chair of the "
+                "report, and the license stays canceled until the chair of the "
                 "state&rsquo;s Driver&rsquo;s License Medical Advisory Board advises "
                 "that the driver is medically fit. The rules add: &ldquo;Driver&rsquo;s "
                 "license tests shall be administered to the cited driver at no "
@@ -13659,13 +13659,13 @@ GUIDES = [
                 "operate a motor vehicle.&rdquo; The state sends the form for the "
                 "doctor to complete. &ldquo;The driver must resubmit the completed "
                 "medical report or requested information to the Department within "
-                "20 days.&rdquo; If no report arrives in that time, the licence is "
-                "cancelled or driving privileges are medically denied; if a favourable "
+                "20 days.&rdquo; If no report arrives in that time, the license is "
+                "canceled or driving privileges are medically denied; if a favorable "
                 "medical report arrives later, the cancellation is rescinded, "
-                "provided no unfavourable report has been received. A favourable "
-                "report means the state allows the licence, unless your parent is "
-                "ineligible for another reason; an unfavourable one means it is "
-                "cancelled or denied. A questionable report can go to the "
+                "provided no unfavorable report has been received. A favorable "
+                "report means the state allows the license, unless your parent is "
+                "ineligible for another reason; an unfavorable one means it is "
+                "canceled or denied. A questionable report can go to the "
                 "state&rsquo;s Driver&rsquo;s License Medical Advisory Board, whose "
                 "members may ask for further examinations or a driving assessment "
                 "by a driver rehabilitation specialist, at the driver&rsquo;s own "
@@ -13679,7 +13679,7 @@ GUIDES = [
                 "a hearing. The pages read for this guide do not say how to contest "
                 "a cancellation for failing the driving test.</p>",
             ]),
-            ("Renewing a licence at 79, 81 and 87", [
+            ("Renewing a license at 79, 81 and 87", [
                 "<p>Public Act 104-0169 also changed the renewal rules. For a driver "
                 "who renews with a record free of traffic convictions, section "
                 "6-109(c) now says that &ldquo;every applicant for the renewal of a "
@@ -13687,12 +13687,12 @@ GUIDES = [
                 "in person&rdquo;, and that a driving test (in the law&rsquo;s words, "
                 "proof &ldquo;by an actual demonstration&rdquo;) is required at "
                 "renewal from age 87, or from 75 for a driver who holds a commercial "
-                "licence. For other applicants, section 6-109(b) still says the "
+                "license. For other applicants, section 6-109(b) still says the "
                 "examination of an applicant aged 75 or older, or of an older age "
                 "the Secretary sets by rule, includes a driving test. The same "
                 "section lets the Secretary of State examine or re-examine any "
                 "licensed driver, so a younger parent can be tested too.</p>",
-                "<p>Under section 6-115, a licence issued to someone aged 81 to 86 "
+                "<p>Under section 6-115, a license issued to someone aged 81 to 86 "
                 "expires two years after it is issued, and one issued to someone "
                 "aged 87 or older expires after 12 months, in each case unless the "
                 "Secretary sets a later date by rule, of no more than 12 further "
@@ -13705,8 +13705,8 @@ GUIDES = [
                 "condition that is likely to cause loss of consciousness or any loss "
                 "of ability to drive safely, &ldquo;within 10 days of the driver "
                 "becoming aware of the condition.&rdquo; The rules allow the state "
-                "to cancel a licence when a driver did not report such a condition, "
-                "and say the cancellation is rescinded if a favourable medical "
+                "to cancel a license when a driver did not report such a condition, "
+                "and say the cancellation is rescinded if a favorable medical "
                 "report is later received. If a doctor has just given your parent a "
                 "diagnosis, ask the doctor whether it is a condition the driver must "
                 "report.</p>",
@@ -13715,11 +13715,11 @@ GUIDES = [
                 "<p>Section 1030.16 says the state shall cancel or medically deny "
                 "driving privileges when it receives a court order that appoints a "
                 "plenary guardian for the person, or a limited guardian with a "
-                "finding that the person could not keep a driver&rsquo;s licence. "
+                "finding that the person could not keep a driver&rsquo;s license. "
                 "The cancellation lasts until a court ends the guardianship; the "
-                "state then asks for a favourable medical report before your parent "
+                "state then asks for a favorable medical report before your parent "
                 "may apply again. A court order that appoints a guardian only for "
-                "a person&rsquo;s money or estate does not cancel the licence by "
+                "a person&rsquo;s money or estate does not cancel the license by "
                 "itself; under the same section it leads the state to ask for a "
                 "medical report. Guardianship is a court "
                 "process with its own rules, and it is not a way to deal with "
@@ -14496,9 +14496,9 @@ GUIDES = [
             ]),
             ("Free help choosing or checking a plan", [
                 "<p>Medicare.gov&rsquo;s Talk to someone page lists the State Health "
-                "Insurance Assistance Programs (SHIP) for free counselling on choosing "
+                "Insurance Assistance Programs (SHIP) for free counseling on choosing "
                 "a plan, reviewing coverage, costs, appeals and complaints. In "
-                "Illinois that programme is described in "
+                "Illinois that program is described in "
                 '<a href="/guides/illinois-senior-health-insurance-program/">who can '
                 "help your parent choose a Medicare plan for free</a>.</p>",
                 "<p>If the calls to Medicare are part of a larger change, such as a "
@@ -14605,7 +14605,7 @@ GUIDES = [
                 "<ul>"
                 "<li>your parent&rsquo;s full name, including other names they use, "
                 "and date of birth;</li>"
-                "<li>height, weight, hair and eye colour, and identifying marks such as "
+                "<li>height, weight, hair and eye color, and identifying marks such as "
                 "birthmarks, moles, tattoos and scars;</li>"
                 "<li>a photograph. The Act says &ldquo;recent photographs are "
                 "preferable&rdquo;;</li>"
@@ -14615,12 +14615,12 @@ GUIDES = [
                 "<li>their mobile phone number;</li>"
                 "<li>the name and location of their dentist or primary care physician "
                 "or provider;</li>"
-                "<li>any car they might be using: make, model, colour and licence "
+                "<li>any car they might be using: make, model, color and license "
                 "number;</li>"
                 "<li>the date of last contact.</li>"
                 "</ul>",
                 "<p>The same list includes the missing person&rsquo;s driving "
-                "licence number and Social Security number, each &ldquo;if "
+                "license number and Social Security number, each &ldquo;if "
                 "known&rdquo;. Keep that sheet somewhere safe, not on the "
                 "fridge.</p>",
             ]),
@@ -14851,10 +14851,10 @@ GUIDES = [
                    "caregivers &ldquo;to local resources and support services in their "
                    "communities.&rdquo; It is open Monday to Friday, 8:30 a.m. to 5:00 "
                    "p.m. A parent of 60 or more who is isolated can also be referred to "
-                   "Illinois Care Connections, a state programme that provides "
+                   "Illinois Care Connections, a state program that provides "
                    "technology and assistive devices, such as a tablet or a video "
                    "doorbell, with no income or asset test. Group meals at senior "
-                   "centres and other sites are arranged through the local Area Agency "
+                   "centers and other sites are arranged through the local Area Agency "
                    "on Aging, and Medicare Part B covers a yearly depression screening."),
         "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition",
                         "idoa_aaa_list", "idoa_crc2", "medicare_depression", "medicare_awv"),
@@ -14925,7 +14925,7 @@ GUIDES = [
                 '<a href="/guides/illinois-home-delivered-meals/">Can my parent get '
                 "home-delivered meals in Illinois?</a> For company during the day, "
                 '<a href="/guides/adult-day-care-medicare-illinois-va/">adult day '
-                "programmes</a> are another option, with what Illinois and the VA "
+                "programs</a> are another option, with what Illinois and the VA "
                 "pay towards them.</p>",
             ]),
             ("What Medicare covers that bears on it", [
@@ -14958,7 +14958,7 @@ GUIDES = [
                 "week, and to call 911 in an immediate medical crisis.</p>",
             ]),
             ("Staying at home, or a move", [
-                "<p>None of the programmes above asks a parent to move. If the family is also wondering "
+                "<p>None of the programs above asks a parent to move. If the family is also wondering "
                 "whether living alone still works, two guides set out the choices "
                 "without pressure: "
                 '<a href="/guides/independent-living-evanston/">independent living '
@@ -15114,7 +15114,7 @@ GUIDES = [
                 "VA.gov says to &ldquo;contact the Visual Impairment Services Team "
                 "(VIST) coordinator at your nearest VA medical center.&rdquo;</p>",
                 "<p><strong>The Hines Blind Rehabilitation Center.</strong> One "
-                "inpatient centre is in Illinois, on the Edward Hines, Jr. VA "
+                "inpatient center is in Illinois, on the Edward Hines, Jr. VA "
                 "Hospital campus in Hines, Illinois. Its page describes itself as the "
                 "&ldquo;first and largest Blind Rehabilitation Center within the "
                 "VA&rsquo;s nationwide healthcare system&rdquo; and says: &ldquo;All "
@@ -15122,11 +15122,11 @@ GUIDES = [
                 "are eligible for blind rehabilitation services. The cause of vision "
                 "loss need not be related to a Veteran&rsquo;s active duty "
                 "service.&rdquo; Besides inpatient training it lists outpatient "
-                "training for local veterans who travel to the centre each day, "
+                "training for local veterans who travel to the center each day, "
                 "in-home training and remote training by telephone or video. To "
                 "apply, the page says to contact the veteran&rsquo;s VIST "
                 "coordinator; to find out who that is, it says to contact the local "
-                "VA hospital or the centre itself.</p>",
+                "VA hospital or the center itself.</p>",
             ]),
             ("Help in Illinois for people 55 and older", [
                 "<p>Illinois runs an Older Blind (OIB) Program through the Illinois "
@@ -15138,9 +15138,9 @@ GUIDES = [
                 "lists include assistive technology devices and training, low vision "
                 "therapy related to optical aids, orientation and mobility training, "
                 "daily living skills training, and counseling and support groups.</p>",
-                "<p>That listing is written for the organisations the state funds to "
-                "deliver the programme, not for families: it does not say which "
-                "organisation serves Evanston or how a family applies. Ask the "
+                "<p>That listing is written for the organizations the state funds to "
+                "deliver the program, not for families: it does not say which "
+                "organization serves Evanston or how a family applies. Ask the "
                 "Division of Rehabilitation Services which provider covers your "
                 "parent&rsquo;s area.</p>",
             ]),
@@ -15157,7 +15157,7 @@ GUIDES = [
             ("What this guide could not verify", [
                 "<p>The pages read for this guide do not say whether Original "
                 "Medicare pays for low-vision aids or low-vision rehabilitation, "
-                "which organisation delivers Illinois&rsquo;s Older Blind Program "
+                "which organization delivers Illinois&rsquo;s Older Blind Program "
                 "near Evanston, or what a given Medicare Advantage plan covers. "
                 "They say who pays, not what causes vision loss or how it is "
                 "treated: ask your parent&rsquo;s eye doctor about that.</p>",
@@ -15459,7 +15459,7 @@ GUIDES = [
                 "repairs, and future batteries will all be at no charge to you, as "
                 "long as you maintain VA eligibility for care.&rdquo; If your parent "
                 "is not yet enrolled, VA&rsquo;s hearing aids page says a veteran can "
-                "enrol online or by mail with Form 10-10EZ as well as in person, and "
+                "enroll online or by mail with Form 10-10EZ as well as in person, and "
                 "that the documents "
                 "usually needed at registration are a copy of the veteran&rsquo;s "
                 "DD214, a driver&rsquo;s license and health insurance information, if "
@@ -15508,8 +15508,8 @@ GUIDES = [
                 "Consumer Assistance Hotline at 1-866-445-5364.</p>",
                 "<p>For financial help or donated hearing aids, the Commission&rsquo;s "
                 "page names the Chicago Hearing Society, which relies on donations to "
-                "provide hearing aids, and two national organisations that list "
-                "possible financial assistance programmes; its page gives the "
+                "provide hearing aids, and two national organizations that list "
+                "possible financial assistance programs; its page gives the "
                 "details.</p>",
             ]),
             ("When hearing loss changes how your parent manages", [
@@ -15839,7 +15839,7 @@ GUIDES = [
                "into assisted living or a nursing home?"),
         "desc": ("The federal 12-month rule for a Home Equity Conversion Mortgage, "
                  "what a spouse at home can do, what heirs face, and where to get "
-                 "HUD-approved counselling."),
+                 "HUD-approved counseling."),
         "intent": "reverse mortgage move to assisted living / nursing home — when is it due",
         "answer": ("<strong>For a Home Equity Conversion Mortgage (HECM), the most "
                    "common reverse mortgage, a stay of more than 12 consecutive months "
@@ -15967,7 +15967,7 @@ GUIDES = [
                 "value.&rdquo; Those terms are written for heirs after a death. The "
                 "CFPB pages we read do not say whether the same 30-day and 95 percent "
                 "terms apply when the loan comes due because a living parent has "
-                "moved into care, so ask the servicer and a HUD-approved counsellor "
+                "moved into care, so ask the servicer and a HUD-approved counselor "
                 "before you plan on them.</p>",
                 "<p>If the house is also how your parent will pay for care, "
                 '<a href="/guides/assisted-living-money-runs-out-illinois/">what '
@@ -15978,15 +15978,15 @@ GUIDES = [
             ]),
             ("Who counsels for free or at low cost", [
                 "<p>HUD&rsquo;s reverse mortgage page tells families to find a "
-                "reverse mortgage counsellor through its HECM Counselor Roster or by "
-                "calling (800) 569-4287. The CFPB says HUD-approved counselling "
+                "reverse mortgage counselor through its HECM Counselor Roster or by "
+                "calling (800) 569-4287. The CFPB says HUD-approved counseling "
                 "agencies can give independent advice, &ldquo;often at little or no "
-                "cost to you&rdquo;, and its counsellor search takes a ZIP code. Have "
+                "cost to you&rdquo;, and its counselor search takes a ZIP code. Have "
                 "the loan statement in hand: the servicer&rsquo;s name and phone "
                 "number are on it. Know whether the spouse is a co-borrower and when "
                 "the loan was taken out, because the CFPB says what happens depends "
                 "on both.</p>",
-                "<p>This guide names no lender, product or counsellor. It is general "
+                "<p>This guide names no lender, product or counselor. It is general "
                 "information from the federal pages listed below, not financial or "
                 "legal advice.</p>",
             ]),
@@ -16017,7 +16017,7 @@ GUIDES = [
         "intent": "elderly parent keeps getting scammed what to do Illinois report scam",
         "answer": ("<strong>Who you report to depends on who took the money.</strong> "
                    "The Illinois Department on Aging says its Adult Protective "
-                   "Services (APS) programme investigates financial exploitation by "
+                   "Services (APS) program investigates financial exploitation by "
                    "someone the older person knows, but &ldquo;does not have the "
                    "authority to investigate fraud or scams (perpetrated by a "
                    "stranger).&rdquo; For a scam by a stranger, the Department says to "
@@ -16038,7 +16038,7 @@ GUIDES = [
         "body": [
             ("First: a stranger, or someone your parent knows?", [
                 "<p>The Department on Aging separates two cases. Its "
-                "Adult Protective Services programme has authority to investigate "
+                "Adult Protective Services program has authority to investigate "
                 "financial exploitation perpetrated by someone known to the victim, "
                 "in certain situations, but it &ldquo;does not have the authority to "
                 "investigate fraud or scams (perpetrated by a stranger).&rdquo; So "
@@ -16105,7 +16105,7 @@ GUIDES = [
                 "Medicare Summary Notices and Explanations of Benefits every month "
                 "for anything your parent did not request or receive, and it names "
                 "AgeOptions as the administrator of the statewide Senior Medicare "
-                "Patrol (SMP) programme. For calling Medicare on your parent&rsquo;s "
+                "Patrol (SMP) program. For calling Medicare on your parent&rsquo;s "
                 "behalf, see <a href=\"/guides/call-medicare-for-parent-"
                 "authorization/\">our guide on calling Medicare for a "
                 "parent</a>.</p>",
@@ -16163,7 +16163,7 @@ GUIDES = [
                 "Illinois Power of Attorney for Property</a>, which lets your parent "
                 "name someone to handle money matters, and "
                 "<a href=\"/guides/illinois-money-management-program/\">the Illinois "
-                "programme that helps older people pay their bills</a>. Whether a "
+                "program that helps older people pay their bills</a>. Whether a "
                 "parent needs more help at home or a different place to live is a "
                 "separate question; the <a href=\"/\">six-question assessment</a> is "
                 "a place to start.</p>",
@@ -16356,7 +16356,7 @@ GUIDES = [
         "h1": "Who to call in Illinois when an older parent needs help",
         "desc": ("The statewide public lines for an older parent in Illinois: the "
                  "Senior HelpLine, abuse reporting, care facility complaints, "
-                 "help at home and caregiver centres."),
+                 "help at home and caregiver centers."),
         "intent": "statewide / first call",
         "answer": ("<strong>For most first questions, anywhere in Illinois, call "
                    "the Senior HelpLine.</strong> The Illinois Department on "
@@ -16401,7 +16401,7 @@ GUIDES = [
                 "Medicare beneficiaries and their caregivers&rdquo;. Its page gives "
                 "the same number, 1-800-252-8966. "
                 '<a href="/guides/illinois-senior-health-insurance-program/">The '
-                "SHIP guide</a> explains what a counsellor can help with.</p>"
+                "SHIP guide</a> explains what a counselor can help with.</p>"
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>To report suspected abuse, neglect, financial exploitation or "
@@ -16498,7 +16498,7 @@ GUIDES = [
                 "Care Program guide</a> covers the rest.</p>"
             ]),
             ("Lower costs: Benefit Access", [
-                "<p>The Benefit Access Program gives two benefits: a licence plate "
+                "<p>The Benefit Access Program gives two benefits: a license plate "
                 "discount and free rides on public transit. The Department on Aging "
                 "lists who can apply: someone 65 or older before 1 January of the "
                 "current year, someone turning 65 this year, or someone 16 or older "
@@ -16522,10 +16522,10 @@ GUIDES = [
                 '&ndash; Niles, <a href="tel:+18478643721">847-864-3721</a>; and '
                 "for the City of Chicago, the Chicago Department of Family and "
                 'Support Services, <a href="tel:+13127444016">312-744-4016</a>. '
-                "Its pages list the centres for the rest of the state. "
+                "Its pages list the centers for the rest of the state. "
                 '<a href="/guides/illinois-family-caregiver-support-program/">The '
                 "Illinois family caregiver support guide</a> explains the "
-                "programme.</p>"
+                "program.</p>"
             ]),
             ("If your parent lives in Evanston", [
                 "<p>Evanston has its own senior services division and its own "
@@ -17643,24 +17643,24 @@ CARDS = {
         "Does the VA pay for senior care? Aid and Attendance, explained",
         "Who actually qualifies for a VA pension and its Aid and "
         "Attendance or Housebound add-on, and why the published rate is "
-        "a ceiling, not a cheque."),
+        "a ceiling, not a check."),
     "va-veteran-directed-care-program": (
         "Veterans' benefits",
         "Can a veteran get paid in-home care through the VA?",
         "A consumer-directed VA budget that can hire a family member or "
-        "neighbour, not a pension cheque — who qualifies and how to "
+        "neighbor, not a pension check — who qualifies and how to "
         "start."),
     "illinois-family-caregiver-support-program": (
         "Staying at home",
         "Is there help for the caregiver, not just the parent?",
-        "Illinois funds respite, counselling and training for the person "
+        "Illinois funds respite, counseling and training for the person "
         "doing the caring, delivered through a local Caregiver Resource "
         "Center — what it covers, and what it does not say."),
     "illinois-senior-health-insurance-program": (
         "Medicare",
         "Free help choosing a Medicare plan in Illinois",
-        "SHIP is a free, unbiased state counselling service for Medicare "
-        "beneficiaries — what counsellors actually do, and how to reach "
+        "SHIP is a free, unbiased state counseling service for Medicare "
+        "beneficiaries — what counselors actually do, and how to reach "
         "one."),
     "illinois-nursing-home-resident-rights": (
         "Checking a community",
@@ -17701,7 +17701,7 @@ CARDS = {
     "illinois-pace-program": (
         "Staying at home",
         "Is PACE available for a parent in Evanston?",
-        "A joint Medicare and Medicaid programme pays for full medical and "
+        "A joint Medicare and Medicaid program pays for full medical and "
         "personal care so an older adult can avoid a nursing home — but "
         "Illinois runs it in only five regions, and this guide checked "
         "whether Evanston is one of them."),
@@ -17722,7 +17722,7 @@ CARDS = {
     "illinois-home-delivered-meals": (
         "Staying at home",
         "Can my parent get home-delivered meals in Illinois?",
-        "A state-funded nutrition programme delivers meals to adults "
+        "A state-funded nutrition program delivers meals to adults "
         "60 and over at home — what it covers, and who to call."),
     "illinois-elder-abuse-reporting": (
         "Staying at home",
@@ -17733,7 +17733,7 @@ CARDS = {
     "illinois-benefit-access-program": (
         "Costs",
         "Free transit and a cheaper license plate for seniors",
-        "A state programme gives income-eligible seniors free public "
+        "A state program gives income-eligible seniors free public "
         "transit rides and a discounted vehicle registration — the "
         "income limits and how to apply, read off the Department on "
         "Aging's own page."),
@@ -17746,7 +17746,7 @@ CARDS = {
     "va-nursing-home-and-respite-care": (
         "Veterans' benefits",
         'Can the VA provide nursing home care, or give a caregiver a break?',
-        'VA nursing homes, respite stays and help at home that VA provides or pays for directly, not a pension cheque, and the room and board VA.gov says it does not pay.'),
+        'VA nursing homes, respite stays and help at home that VA provides or pays for directly, not a pension check, and the room and board VA.gov says it does not pay.'),
     "illinois-home-caregiver-background-check": (
         'Staying at home',
         'Is it safe to hire a caregiver directly in Illinois?',
@@ -17798,7 +17798,7 @@ CARDS = {
     "va-home-based-primary-care-and-aide": (
         "Veterans' benefits",
         "Can the VA send a doctor or an aide to your veteran's house?",
-        "Two separate VA home programmes, in VA.gov's own words — a "
+        "Two separate VA home programs, in VA.gov's own words — a "
         "medical team, and a trained aide — and how each differs from "
         "Veteran Directed Care and the caregiver stipend."),
     "long-term-care-insurance-assisted-living-illinois": (
@@ -17834,7 +17834,7 @@ CARDS = {
         "parent moves to Illinois, read off Medicare.gov and HFS."),
     "medicare-guide-model-dementia-care": (
         "Medicare",
-        "Medicare's GUIDE programme for dementia care",
+        "Medicare's GUIDE program for dementia care",
         "Care navigation, caregiver support and up to a yearly cap of respite, "
         "who qualifies, and what changes in assisted living or memory care, "
         "read off CMS."),
@@ -17859,7 +17859,7 @@ CARDS = {
         "Getting oriented",
         "How do we get our parent evaluated for dementia?",
         "The Medicare memory visits and their cost, why Illinois says to see "
-        "a provider first, and the regional Alzheimer's centres serving Cook "
+        "a provider first, and the regional Alzheimer's centers serving Cook "
         "County."),
     "life-insurance-pay-for-assisted-living-illinois": (
         "Costs",
@@ -17995,7 +17995,7 @@ CARDS = {
         "Costs",
         "Our parent has a reverse mortgage and needs care: when is it due?",
         "The federal 12-month rule for a HECM, what a spouse at home can do, "
-        "what heirs face, and where to find HUD-approved counselling."),
+        "what heirs face, and where to find HUD-approved counseling."),
     "elderly-parent-scammed-illinois": (
         "Staying at home",
         "Our parent keeps getting scammed: what do we do?",
@@ -18011,7 +18011,7 @@ CARDS = {
         "Getting oriented",
         "Who to call in Illinois when an older parent needs help",
         "The statewide lines: the Senior HelpLine, abuse reporting, care "
-        "facility complaints, help at home and caregiver centres."),
+        "facility complaints, help at home and caregiver centers."),
 }
 
 
@@ -18150,7 +18150,7 @@ SOURCING_BODY = [
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "
         "page that was opened and read, never from a search result or from "
-        "memory. The sources are the bodies that run the programme or set the "
+        "memory. The sources are the bodies that run the program or set the "
         "rule: Medicare.gov and the Centers for Medicare &amp; Medicaid "
         "Services, Illinois state agencies, the U.S. Department of Veterans "
         "Affairs, the Illinois statutes, the City of Evanston and the Housing "
@@ -18182,7 +18182,7 @@ SOURCING_BODY = [
     ]),
     ("Dates and corrections", [
         "<p>Each guide shows the date its figures were read from their sources "
-        "and the date it was last reviewed. Programmes change their figures, "
+        "and the date it was last reviewed. Programs change their figures, "
         "so the date tells you how current the page is.</p>",
         "<p>Guides already on the site are re-checked against their sources "
         "one at a time. When a check finds a sentence that no longer matches "

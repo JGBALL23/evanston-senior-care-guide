@@ -492,8 +492,11 @@ check("IL guide: no listing-site price is printed",
        transportation help; its $60,000-for-two figure is the wheel-tax
        discount's. Re-pinned to the corrected sentence. */
     .replace("income must be $35,000 or less for a one-person household", "")));
+/* 2026-12-08 (ACQ-777, US spelling on every live page): re-pinned from
+   "licence" to "license"; the sentence is the guide's own, not a quotation,
+   and is otherwise unchanged. */
 check("IL guide: no list can be complete, worded as this guide's own finding",
-  ilEvLc.indexOf("this guide found no state licence for independent living as such, so no state register lists every community") !== -1);
+  ilEvLc.indexOf("this guide found no state license for independent living as such, so no state register lists every community") !== -1);
 check("IL guide: transport help is stated as the agencies state it",
   ilEvLc.indexOf("riders 65 or older can get a reduced-fare permit for cta, metra and pace from the northern illinois transit authority, formerly the rta") !== -1 &&
   /* Second fact-check, 2026-11-06: Ride Free is not automatic. */
@@ -1947,6 +1950,27 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     (h.match(/ id="main"/g) || []).length === 1 &&
     /<main class="band" id="main">/.test(h), firstFocusable);
 });
+
+/* 2026-12-08 (ACQ-777): the guides are written for Illinois families, so the
+   site's own words use US spelling. Fails on the commonest British forms in
+   the visible text of every built page outside quotation marks (quotations
+   copy their source exactly) and outside link targets. privacy.html is left
+   out: its wording is the owner's and is changed only by him. */
+(function () {
+  const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*)\b/gi;
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
+  const ent = { "&ldquo;": "\u201c", "&rdquo;": "\u201d", "&quot;": '"', "&amp;": "&", "&rsquo;": "\u2019", "&nbsp;": " " };
+  const hits = [];
+  walk(DIST).filter((f) => path.basename(f) !== "privacy.html").forEach((f) => {
+    let h = read(f).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ");
+    const attrs = (h.match(/\b(?:content|alt|aria-label|title)="[^"]*"/g) || []).join(" ");
+    let t = (h.replace(/<[^>]+>/g, " ") + " " + attrs).replace(/&[a-z]+;/g, (m) => ent[m] || " ");
+    t = t.replace(/\u201c[^\u201d]*\u201d/g, " ").replace(/https?:\/\/\S+/g, " ");
+    (t.match(BRIT) || []).forEach((w) => hits.push(path.relative(DIST, f) + ": " + w));
+  });
+  check("US spelling: no British form outside quotations on any built page", hits.length === 0, hits.slice(0, 8).join("; "));
+})();
 
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");
 process.exit(fail === 0 ? 0 : 1);
