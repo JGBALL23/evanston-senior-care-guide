@@ -755,24 +755,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-749",
-   "task": "REPLY DRAFTS ARE TEXT IN THE REPO, NEVER A GMAIL DRAFT. On 7 Dec 23:13Z the inspection (I07) answered a ward office's thank-you by creating a Gmail draft in the thread (growth item em-1208r, field gmail_draft). Two things went wrong with that draft, both known: (1) a draft made through the mail connector has its link rewritten to a google.com/url address, so it must never be sent; (2) it opens as a filled reply box in the thread, where the operator's reply recipe expects an empty one. The operator replaced the draft's text by hand, checked the box and the quoted part for google.com/url, and sent a clean reply at 23:41Z. CHANGE THE PROCEDURE, in the file where I07 and the reply handling are written down (and in any helper text that tells a session to prepare a reply): a proposed answer to a reply is written as plain text into ops/proposals/reply-<tag>.md (subject line, the text, the facts checked today, the thread's subject so the operator can find it) and as a growth item of type reply_draft WITHOUT a gmail_draft field; no session other than the operator creates, edits or deletes anything in the mailbox, drafts included. Never write a person's name or a personal mailbox into the repo: the greeting line in a reply text is written as 'Hi <first name as they signed>,' and the operator fills it in. Also list, from the connector's read-only view, every draft that sits in the mailbox today that the operator did not write (count and thread subjects only, no names) so the operator can clear them. Result: the file and lines changed, and the list.",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "reply-drafts-as-text-2026-12-07",
-   "priority": 2,
-   "evidence": "Gmail draft r-3299... in the thread 'A handout for Saturday office hours' (created 23:13Z by the inspection session): its body carried https://www.google.com/url?q=... in place of the page link. Operator's send recipe (ops/operator/send-pass.txt): OLD CONNECTOR DRAFTS, never send one; REPLY IN A THREAD expects an empty reply box.",
-   "expected_tour_acquisition_value": "A reply to an elected office is the most valuable email of the day; a broken tracking-style link in it, or a reply typed into the wrong box, would cost that relationship. Keeping drafts as text removes both risks and a manual clean-up each time.",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker",
-   "done_when": "The procedure text says it, no helper creates Gmail drafts, and the list of foreign drafts is in the result.",
-   "status": "ready",
-   "found_utc": "2026-12-07T23:43Z"
   }
  ],
  "completed": [
@@ -20032,6 +20014,32 @@
    "lesson": "Elected offices publish a page fact for almost every office (hours, newsletter, services list); the Chicago and suburban ones need the three statewide lines in the email because the sheet is Evanston-specific.",
    "done_utc": "2026-12-08T00:12Z",
    "minutes": 16
+  },
+  {
+   "id": "ACQ-749",
+   "task": "REPLY DRAFTS ARE TEXT IN THE REPO, NEVER A GMAIL DRAFT. On 7 Dec 23:13Z the inspection (I07) answered a ward office's thank-you by creating a Gmail draft in the thread (growth item em-1208r, field gmail_draft). Two things went wrong with that draft, both known: (1) a draft made through the mail connector has its link rewritten to a google.com/url address, so it must never be sent; (2) it opens as a filled reply box in the thread, where the operator's reply recipe expects an empty one. The operator replaced the draft's text by hand, checked the box and the quoted part for google.com/url, and sent a clean reply at 23:41Z. CHANGE THE PROCEDURE, in the file where I07 and the reply handling are written down (and in any helper text that tells a session to prepare a reply): a proposed answer to a reply is written as plain text into ops/proposals/reply-<tag>.md (subject line, the text, the facts checked today, the thread's subject so the operator can find it) and as a growth item of type reply_draft WITHOUT a gmail_draft field; no session other than the operator creates, edits or deletes anything in the mailbox, drafts included. Never write a person's name or a personal mailbox into the repo: the greeting line in a reply text is written as 'Hi <first name as they signed>,' and the operator fills it in. Also list, from the connector's read-only view, every draft that sits in the mailbox today that the operator did not write (count and thread subjects only, no names) so the operator can clear them. Result: the file and lines changed, and the list.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "reply-drafts-as-text-2026-12-07",
+   "priority": 2,
+   "evidence": "Gmail draft r-3299... in the thread 'A handout for Saturday office hours' (created 23:13Z by the inspection session): its body carried https://www.google.com/url?q=... in place of the page link. Operator's send recipe (ops/operator/send-pass.txt): OLD CONNECTOR DRAFTS, never send one; REPLY IN A THREAD expects an empty reply box.",
+   "expected_tour_acquisition_value": "A reply to an elected office is the most valuable email of the day; a broken tracking-style link in it, or a reply typed into the wrong box, would cost that relationship. Keeping drafts as text removes both risks and a manual clean-up each time.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "The procedure text says it, no helper creates Gmail drafts, and the list of foreign drafts is in the result.",
+   "status": "done",
+   "found_utc": "2026-12-07T23:43Z",
+   "result": "Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS), ops/operator/README.md (rules that never bend), planner/frontier/questions[id=I07]/output and planner/lanes[id=partnerships]/output in the loop file: a proposed reply is plain text in ops/proposals/reply-<tag>.md (subject, text, facts checked today, thread subject; greeting 'Hi <first name as they signed>,') plus a reply_draft item WITHOUT gmail_draft; only the operator touches the mailbox. loopctl.py has no Gmail text (checked). NOT changeable by the worker: the Airtable Procedure steps 8a and 8c still say 'create a Gmail draft'; the supervising session should rewrite them (this worker never writes Airtable). Drafts in the mailbox today (connector, read only): 6, none written by the operator, all with google.com/url links and the old disclosure line: 'A free Medicare dementia-care explainer for your families' (1 Dec), 'A free guide for families weighing an agency or a private hire' (1 Dec), 'Re: Free tour checklist for North Shore families comparing senior living' (30 Nov, reply in thread), 'A free guide for families after a holiday visit' (29 Nov), 'Two free Illinois senior care guides for your Housing resources page' (29 Nov), 'A free senior-living tour checklist for your older adult resources list' (23 Nov). The em-1208r draft is no longer there.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/operator/send-pass.txt"
+   },
+   "lesson": "A rule that lives in Airtable (procedure step 8) can only be changed by the supervising session; the worker records the change everywhere else and names the Airtable line.",
+   "done_utc": "2026-12-08T00:12Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -20042,7 +20050,7 @@
   "picked": "none",
   "why": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z"
  },
- "last_verified_action": "ACQ-748 done 2026-12-08T00:12Z: (A) Moved to the front from 8 Dec 14:30Z (send_first, send_order 1-5): em-1207t 1st Ward, em-1207v 7th Ward, em-1210p06 40th (alternates em-1208p32, em-1209w04…",
+ "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21030,9 +21038,10 @@
    "holder": "cse_014eaiSeJjKADHfd5CnRM4ru",
    "utc": "2026-12-08T00:12Z",
    "since_utc": "2026-12-07T23:57Z",
-   "productive_min": 16,
+   "productive_min": 17,
    "deliverables": [
-    "email_draft:ops/proposals/elected-offices-2026-12.md"
+    "email_draft:ops/proposals/elected-offices-2026-12.md",
+    "data:ops/operator/send-pass.txt"
    ]
   },
   "monitor": {
