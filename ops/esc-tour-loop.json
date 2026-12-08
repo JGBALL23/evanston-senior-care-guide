@@ -757,19 +757,19 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-755",
-   "task": "Verify the sentences commit 75e58d9 on claude/who-to-call-home-repair changed in evanston-who-to-call",
+   "id": "ACQ-756",
+   "task": "Verify the sentences commit 3ea56f9 on claude/who-to-call-home-repair changed in evanston-who-to-call",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:evanston-who-to-call:75e58d9",
+   "key": "verify-live:evanston-who-to-call:3ea56f9",
    "priority": 1,
-   "evidence": "commit 75e58d9 on claude/who-to-call-home-repair (ACQ-478)",
+   "evidence": "commit 3ea56f9 on claude/who-to-call-home-repair (ACQ-478)",
    "expected_tour_acquisition_value": "quality gate before the change reaches families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T05:35Z"
+   "found_utc": "2026-12-08T05:40Z"
   }
  ],
  "completed": [
@@ -20166,6 +20166,28 @@
     "ref": "ops/reviews/live/assisted-living-evanston.md"
    },
    "done_utc": "2026-12-08T05:35Z"
+  },
+  {
+   "id": "ACQ-755",
+   "task": "Verify the sentences commit 75e58d9 on claude/who-to-call-home-repair changed in evanston-who-to-call",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:75e58d9",
+   "priority": 1,
+   "evidence": "commit 75e58d9 on claude/who-to-call-home-repair (ACQ-478)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T05:35Z",
+   "result": "Independent reader agent checked commit 75e58d9: 13/13 quotations found, 20 cited pages read, HelpLine language sentence and the four Housing Rehabilitation sentences same scope. Reopened one sentence: the Handyman line said 'For smaller jobs' (unsupported) and left out that the City lists it as 'Handyman Program (when available)'. Recommended additions: renters' landlords may qualify; (847) 448-4311. Corrections applied in 3ea56f9 (renters added; outside number left out because test_who_to_call_pdf pins page numbers to the printed sheet); re-check queued as a separate verify task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-08T05:40Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -20176,7 +20198,7 @@
   "picked": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
   "why": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step"
  },
- "last_verified_action": "ACQ-754 done 2026-12-08T05:35Z: Independent reader agent (fresh context) checked commit a231793 on claude/al-evanston-median-read-date: the read date added beside the CareScout figure. Reader…",
+ "last_verified_action": "ACQ-755 done 2026-12-08T05:40Z: Independent reader agent checked commit 75e58d9: 13/13 quotations found, 20 cited pages read, HelpLine language sentence and the four Housing Rehabilitation se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21177,16 +21199,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-   "utc": "2026-12-08T05:35Z",
+   "utc": "2026-12-08T05:41Z",
    "since_utc": "2026-12-08T05:27Z",
-   "current": {
-    "what": "ACQ-755",
-    "since_utc": "2026-12-08T05:35Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
-    "verification:ops/reviews/live/assisted-living-evanston.md"
-   ]
+    "verification:ops/reviews/live/assisted-living-evanston.md",
+    "verification:ops/reviews/live/evanston-who-to-call.md"
+   ],
+   "productive_min": 6,
+   "current": {
+    "what": "ACQ-756",
+    "since_utc": "2026-12-08T05:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
