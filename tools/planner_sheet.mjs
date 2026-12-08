@@ -64,7 +64,7 @@ export const SECTIONS = [
   ], [["illinois-life-plan-contracts", "Life Plan contracts and entrance fees"]]],
   ["4. Get these answers in writing", [
     ["The price", "The base rate and what it includes; the care level your parent was assessed at and what it adds each month; services charged separately; any move-in or community fee and whether part is refundable; what a second person pays."],
-    ["The care and the bill", "When the written care plan is written, and whether its services match the quote; whether each statement will be itemised."],
+    ["The care and the bill", "When the written care plan is written, and whether its services match the quote; whether each statement will be itemized."],
     ["Later", "How much notice before a rate goes up (Illinois licensed assisted living must give at least 30 days’ written notice of a fee change, except an increase for a resident whose service needs change, as documented in the service plan); who decides a move to a higher care level; what happens if your parent’s needs grow beyond what the community can provide."],
   ], [["assisted-living-quote-checklist-illinois", "Is this assisted living quote complete?"]]],
   ["5. What sets the pace of an assisted living move", [

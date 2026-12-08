@@ -1957,7 +1957,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
    copy their source exactly) and outside link targets. privacy.html is left
    out: its wording is the owner's and is changed only by him. */
 (function () {
-  const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*)\b/gi;
+  const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*|(?:itemis|penalis|specialis|socialis)(?:e|es|ed|ing))\b/gi;
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
   const ent = { "&ldquo;": "\u201c", "&rdquo;": "\u201d", "&quot;": '"', "&amp;": "&", "&rsquo;": "\u2019", "&nbsp;": " " };

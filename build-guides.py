@@ -1398,7 +1398,7 @@ GUIDES = [
                 "community fee is due.</p>",
                 "<p>The statewide median is only a rough check against that total. "
                 "The survey used a midpoint wherever a community quoted a range of "
-                "care prices, and it does not itemise charges.</p>",
+                "care prices, and it does not itemize charges.</p>",
                 "<p>A listing website&rsquo;s results are not an official list. The "
                 "Illinois Department of Public Health licenses assisted living and "
                 "publishes a list of assisted living and shared housing "
@@ -4717,7 +4717,7 @@ GUIDES = [
                 "thinking about a nursing home can still surface the first time "
                 "your parent applies.</p>",
             ]),
-            ("What counts as a penalised transfer", [
+            ("What counts as a penalized transfer", [
                 "<p>HFS states plainly that &ldquo;giving away or selling your resources for less than what they are worth may affect your eligibility,&rdquo; and that the penalty period is &ldquo;the length of time the state will not pay for your long term care services in a nursing home, SLF or home and community-based services.&rdquo; "
                 "The brochure illustrates this with an example: Joe gave $80,000 "
                 "to his grandchildren for college within the 60-month window, and "
@@ -4732,7 +4732,7 @@ GUIDES = [
                 "question to judgment call:</p>",
                 "<ul class=\"res__list\">"
                 "<li><strong>Small, consistent gifts.</strong> The brochure's own "
-                "example: Martha's $15 birthday gift was not penalised because it "
+                "example: Martha's $15 birthday gift was not penalized because it "
                 "was &ldquo;a minimal amount consistent with her past "
                 "behavior.&rdquo; A pattern of modest giving kept up over years "
                 "reads differently from a gift that appears only once, near an "
@@ -4754,7 +4754,7 @@ GUIDES = [
                 "HFS states the penalty lasts while &ldquo;the uncompensated "
                 "value of the transferred property would meet the monthly cost "
                 "of nursing care at the private rate.&rdquo; If a second, "
-                "separate transfer is found and penalised while an earlier "
+                "separate transfer is found and penalized while an earlier "
                 "penalty is still running, HFS states the new penalty &ldquo;begins with the month following the month the previous penalty period ends&rdquo; rather than running at the same time. HFS also states: &ldquo;You will still be entitled to other medical services during the penalty period, if you are eligible&rdquo; "
                 "&mdash; it is specifically long-term-care payment that stops, "
                 "not all of Medicaid. Your local Family Community Resource Center "
@@ -5349,7 +5349,7 @@ GUIDES = [
                 "community</strong> with PACE's help.</p>",
                 "<p>Each PACE organization runs a physical center &mdash; HFS describes "
                 "a primary care clinic together with space for recreation, therapy, "
-                "socialising, personal care and dining &mdash; and is responsible for "
+                "socializing, personal care and dining &mdash; and is responsible for "
                 "coordinating a participant's care everywhere it happens: at that "
                 "center, at home, or in a hospital or long-term care admission when one "
                 "is needed. That round-the-clock coordination, not any single service on "
@@ -8626,7 +8626,7 @@ GUIDES = [
                    "Alzheimer&rsquo;s or dementia services must take "
                    "&ldquo;six hours of initial dementia training and three hours of "
                    "annual dementia training thereafter&rdquo;, and that settings "
-                   "offering specialised dementia care must disclose information "
+                   "offering specialized dementia care must disclose information "
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
@@ -8672,7 +8672,7 @@ GUIDES = [
                 "&ldquo;requires licensed residential care settings that provide "
                 "specialized care to individuals with dementia to disclose information "
                 "about their program to the state agency responsible for licensing of "
-                "that setting&rdquo;. A licensed community that provides specialised "
+                "that setting&rdquo;. A licensed community that provides specialized "
                 "dementia care is, in other words, required to have disclosed "
                 "information about its program to the state.</p>",
             ]),
@@ -12040,7 +12040,7 @@ GUIDES = [
                  "can claim the cost."),
         "intent": "deducting a parent's assisted living, memory care or nursing home costs as a medical expense on federal taxes",
         "answer": ("<strong>Part or all of the cost can count as a medical expense, "
-                   "but only on an itemised return and only above a floor.</strong> "
+                   "but only on an itemized return and only above a floor.</strong> "
                    "IRS Publication 502 (the edition for 2025 returns) says: "
                    "&ldquo;You can deduct on Schedule A (Form 1040) only the part of "
                    "your medical and dental expenses that is more than 7.5% of your "
@@ -12060,7 +12060,7 @@ GUIDES = [
                 "<strong>2025 returns</strong> (the returns filed in 2026). Figures "
                 "such as the income limit below belong to that year; check the "
                 "edition for the year you are filing.</p>",
-                "<p>Medical expenses are an itemised deduction claimed on Schedule A "
+                "<p>Medical expenses are an itemized deduction claimed on Schedule A "
                 "of Form 1040. IRS Topic 502 puts it this way: you may be able to "
                 "deduct the medical and dental expenses you paid for yourself, your "
                 "spouse and your dependents during the year, to the extent they "
@@ -12141,7 +12141,7 @@ GUIDES = [
             ("Who claims it: your parent, or the child who pays", [
                 "<p><strong>If your parent pays from their own money,</strong> the "
                 "expense belongs on your parent&rsquo;s own return, and only helps if "
-                "your parent itemises and the total is above 7.5% of their adjusted "
+                "your parent itemizes and the total is above 7.5% of their adjusted "
                 "gross income. If your parent is married and files a joint return, "
                 "the medical expenses both spouses paid during the year are used; if "
                 "they file separate returns and live in a noncommunity property "
@@ -12342,7 +12342,7 @@ GUIDES = [
                 "apartment, what does the second person pay?</li>"
                 "<li><strong>The written care plan.</strong> When will it be written, "
                 "and do the services in it match the services in the quote?</li>"
-                "<li><strong>The bill.</strong> Will each statement be itemised, so "
+                "<li><strong>The bill.</strong> Will each statement be itemized, so "
                 "you can match every charge to a line of the contract?</li>"
                 "</ul>"
                 "<p>If you are considering more than one community, ask each one the "
@@ -12710,7 +12710,7 @@ GUIDES = [
                 "later be refunded is treated, so ask a tax preparer about a "
                 "refundable entrance fee.</p>",
                 "<p>The publication speaks to the person who pays the fee. Whether it "
-                "lowers anyone&rsquo;s federal income tax depends on itemising, a "
+                "lowers anyone&rsquo;s federal income tax depends on itemizing, a "
                 "floor based on income, and whose medical expenses a return can "
                 "include; "
                 '<a href="/guides/assisted-living-tax-deduction-parent/">who can '
