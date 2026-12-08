@@ -11268,7 +11268,9 @@ GUIDES = [
                 "University School of Medicine in Springfield, serves the remaining "
                 "93 counties. The Department on Aging&rsquo;s page gives the two "
                 "Chicago centres slightly different names: the Northwestern Mesulam "
-                "Center for Cognitive Neurology and Alzheimer&rsquo;s Disease, and "
+                "Center for Cognitive Neurology and Alzheimer&rsquo;s Disease, a "
+                "name the institute&rsquo;s own website now gives as the Mesulam "
+                "Institute for Cognitive Neurology and Alzheimer&rsquo;s Disease, and "
                 "the Rush Alzheimer&rsquo;s Disease Assistance Center for Northern "
                 "Illinois.</p>",
                 "<p>The plan says the Northwestern centre&rsquo;s clinic, the "
