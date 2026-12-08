@@ -20114,10 +20114,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T03:57Z",
+  "utc": "2026-12-08T05:22Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep"
+  "picked": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
+  "why": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step"
  },
  "last_verified_action": "ACQ-751 done 2026-12-08T05:22Z: Ported illinois-who-to-call (drafts 3173bcd) into open publish batch #227 (113e7c95): GUIDES dict, CARDS, SRC idph_nursing_homes (idoa_crc2 and idoa_hco alread…",
  "last_stop": {
@@ -21119,20 +21119,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeV1grdaCxS7XYTG3q",
-   "utc": "2026-12-08T05:22Z",
-   "since_utc": "2026-12-08T05:11Z",
-   "productive_min": 3,
-   "deliverables": [
-    "publish_pr:#231",
-    "verification:ops/reviews/illinois-who-to-call.md",
-    "publish_pr:#227 / #231"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeV1grdaCxS7XYTG3q",
+    "start_utc": "2026-12-08T05:11Z",
+    "end_utc": "2026-12-08T05:22Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 3,
+    "deliverables": [
+     "publish_pr:#231",
+     "verification:ops/reviews/illinois-who-to-call.md",
+     "publish_pr:#227 / #231"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package: cut 05:14Z as #231 (#227), second cut after ACQ-751; plan build +0 and publish +0 (no new evidence since 7 Dec; same 2 Dec Search Console read); sweeps publish-ready +1, draft-review +0, asset-gaps +0, search-presence +0 (web index 8 Dec: guide appears for none of 3; fitting pages exist, hub description inside 28-day window), search-console +0 (no read newer than 2 Dec); fallback resting until 12 Dec 01:46Z; frontier not due (open 0); project discovery not due; projects: next step due 06:00Z; monitor not due (last 01:44Z); daily floor parts 2-5 (partner first contacts, local-search improvement, study block, inspect) not worked here: left to the 06:00Z project-step session",
+    "resume_when": "06:00Z: rechecks ACQ-478, ACQ-501, ACQ-609 and the next project step; 06:03Z site-health sweep; Joseph's merge of #231",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSas48mwS4yYvAwMqnf",
     "start_utc": "2026-12-08T03:57Z",
@@ -25294,85 +25341,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdj51DZtkf14Jqanm1",
-    "start_utc": "2026-12-05T15:27Z",
-    "end_utc": "2026-12-05T15:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 10 min after the last session, none had work; stopped: no-worthwhile-work; resume: planner 17:38Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T17:38Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 14.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan (cooldown to 17:38Z), sweep (asset-gaps, publish-ready 18:03Z), frontier question, project-discovery lens (from 17:45Z), monitor (done 14:58Z) or package cut (5 Dec done; next 6 Dec 05:00Z) due. GSC read of 2 Dec in the payload already recorded (no commit). Partners: 30 unsent ready emails (target met; stock hold). Listings: ACQ-622 waiting_on_data, 2-1-1 waits on #192 live. Local pages: drafts head 1cccaae unchanged. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "planner cooldown ends 17:38Z; project discovery lenses from 17:45Z; sweeps 18:03Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T03:57Z",
+   "written_utc": "2026-12-08T05:22Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-08T05:00Z",
-     "what": "sweep angle search-presence"
+     "utc": "2026-12-08T06:00Z",
+     "what": "ACQ-478"
     },
     {
-     "utc": "2026-12-08T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-08T06:00Z",
+     "what": "ACQ-501"
     },
     {
-     "utc": "2026-12-08T05:27Z",
+     "utc": "2026-12-08T06:00Z",
+     "what": "ACQ-609"
+    },
+    {
+     "utc": "2026-12-08T06:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-08T06:03Z",
+     "what": "sweep angle site-health"
+    },
+    {
+     "utc": "2026-12-08T06:09Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-08T05:28Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-08T05:41Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-08T05:43Z",
-     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -25400,7 +25397,7 @@
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
    }
   },
-  "next_discovery": "Next: 05:00Z daily package cut (PR #227 publish batch, clean) with the search-presence sweep, then planner cooldown end 05:27Z and the draft-review, asset-gaps and publish-ready sweeps. Backlog discovery rests 96 hours after three empty avenues on 8 Dec. Waiting on Joseph: decision A (fallback phone number).",
+  "next_discovery": "06:00Z: rechecks of ACQ-478, ACQ-501, ACQ-609 and the next project step; 06:03Z site-health sweep. Waiting on Joseph only for the merge of package #231 (palliative care and Illinois who-to-call guides) and decision A (Westminster Place phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
