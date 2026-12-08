@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-08T21:40Z",
-  "last_run_utc": "2026-12-08T21:40Z",
+  "updated_utc": "2026-12-08T22:47Z",
+  "last_run_utc": "2026-12-08T22:47Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -605,7 +605,6 @@
     ]
   },
   "log": [
-    "2026-12-03T15:13Z Thu: submitted fb-nsh-1203 (template B costs, North Shore) - pending admin approval; nsh-1126 0/0",
     "2026-12-03T15:18Z Thu morning lead scan 11 groups 264 posts 0 leads; Edgewater review still pending; inbox: 2 auto-replies (out of office) to supervising-session emails, no real org replies",
     "2026-12-03T17:23Z fb-nsh-1203 2h check: still pending admin approval (not declined/removed)",
     "2026-12-03T19:27Z Thu afternoon lead scan 11 groups 247 posts 0 leads; fb-nsh-1203 still pending",
@@ -644,7 +643,8 @@
     "2026-12-08T14:48Z supervising session, partner emails: 19 first contacts sent 14:38 to 14:46Z from Gmail's own window, each after the guard and a checksum of recipient, subject and body, one click each, 19 copies in Sent: five elected offices first (two Evanston ward offices, three Chicago ward offices), ten verify-our-line emails, two resource-page offices, two own-text emails. Before the round: every text passed the disclosure check; every address was read today on the organisation's own page; no earlier email to any of them in Sent; every quoted line matched the live page; the facts stated about each office's page were checked on that page. The similarity guard held 9 of the day's 29 due texts (near-same frame): a rewrite task is with the worker. One more waits for the three-a-day limit on the State's domain. 1 bounce (a federal group address that takes internal mail only), 1 automatic acknowledgment. Counts: 121 partner emails sent in all, 4 replies from a person, 6 automatic replies, 1 bounce, 0 tour requests.",
     "2026-12-08T15:29Z supervising session, day run: (1) FACEBOOK. Identity confirmed. Test E2c posted in the Winnetka group at 15:22Z, live at once: a question members can answer, no link, the default line and #affiliated (the group's rule was read word for word again first; nothing of his was pending or declined there; the group shows 4.7K members). Test E2b (Wilmette) at +24.2 h: 0 reactions and 0 comments, still published. Test E2 (Lake Forest) at +48 h: 4 likes, 3 answers from members and his 2 replies, nothing new since the first day. No lead scan in this run (one a day from today, in the evening). (2) SITE. Package pull request 231 is live since 13:30Z: six pages fetched equal the main build apart from the privacy link, sitemap 86. Search Console: indexing requested for both new guides, sitemap resubmitted (86 pages read). Next post: Wed 10 Dec in the North Shore group, only if the Wilmette or the Winnetka post draws an answer.",
     "2026-12-08T15:34Z supervising session, contact forms (done inside the day run, ahead of the 16:15Z reminder): 1 submitted (a home health agency's general contact form: 'Thank you!'; his name, the guide's address, a subject and the prepared message; no phone; the hidden trap field left empty; no bot check before or after filling). 2 not submitted because of a bot check (a funeral home's form shows a reCAPTCHA once its fields are filled; a library's contact form carries one): both closed, no email route. 4 older form items closed as no route (bot check and no published address, per the route check of 7 Dec). 2 go by email with the next round instead (a library that publishes an 'email us' address on its About page; a home health agency whose contact page publishes an address). Counts: 8 contact forms submitted in all, plus 1 listing.",
-    "2026-12-08T21:40Z supervising session, reply check: SEVEN replies from a person since the last check (11 in all). Four are answers to verify-our-line emails (a State hearing program, a City senior services division, a center for independent living, a university institute), each confirming the line and three asking for a change; two are Chicago ward offices (one will keep the sheet on hand, one says it updated resources on its website: nothing of ours is visible on its seniors page yet, no proof recorded); one is a home care agency that will share the guide with families. The changes asked for went live the same day (pull request 240, merged 21:10Z, live 21:30Z, 16 suites pass); one more waits for the printable sheet (worker task). Four replies sent in the threads 21:33 to 21:39Z, after the live check. One thread is left to the owner: his own unsent draft is in it. Also: 1 delivery-delay notice for an email of 7 Dec (not a bounce). Counts: 121 partner emails, 11 replies from a person, 6 automatic replies, 1 bounce, 1 proof, 0 tour requests."
+    "2026-12-08T21:40Z supervising session, reply check: SEVEN replies from a person since the last check (11 in all). Four are answers to verify-our-line emails (a State hearing program, a City senior services division, a center for independent living, a university institute), each confirming the line and three asking for a change; two are Chicago ward offices (one will keep the sheet on hand, one says it updated resources on its website: nothing of ours is visible on its seniors page yet, no proof recorded); one is a home care agency that will share the guide with families. The changes asked for went live the same day (pull request 240, merged 21:10Z, live 21:30Z, 16 suites pass); one more waits for the printable sheet (worker task). Four replies sent in the threads 21:33 to 21:39Z, after the live check. One thread is left to the owner: his own unsent draft is in it. Also: 1 delivery-delay notice for an email of 7 Dec (not a bounce). Counts: 121 partner emails, 11 replies from a person, 6 automatic replies, 1 bounce, 1 proof, 0 tour requests.",
+    "2026-12-08T22:47Z supervising session: the fifth answer of the day went out at 22:47Z, the owner's own reply to the State hearing program, sent on his word in chat after the page change was live. All seven replies of 8 Dec are now answered or need no answer."
   ],
   "next_actions": [
     "Tue 8 Dec 14:30Z: what is left of the verify emails (two a day to the State's domain), the registry emails r17 to r24, two ward offices, and whatever the worker has ready from verify batch 2 (ACQ-729). Wed 9 Dec: read replies and landings per version (ACQ-728) BEFORE batch 1; each batch 1 organisation gets one text, its alternate in the verify frame where the worker found a real service (ACQ-727). Every text passes ops/operator/disclosure_check.py first (owner's disclosure rule of 7 Dec).",
@@ -3388,6 +3388,18 @@
       "msg_sha256": "31165f67568b9d82",
       "kind": "thank-you in the thread with the one-page printable for families; the default line; nothing asked",
       "by": "supervising session, Gmail's own window, reply in the thread, text and recipient checked before the one click"
+    },
+    {
+      "id": "A-em-1208r3",
+      "type": "email_reply",
+      "status": "completed",
+      "utc": "2026-12-08T22:47Z",
+      "tag": "em-1208r3",
+      "in_reply_to": "em-1209vac",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "fff42a695fbe0a02",
+      "kind": "the owner's own reply, written by him in the mailbox that morning and sent on his word in chat with one phrase brought up to date (the page had been changed): thanks, the program's address is on the page, the text now explains what the line is for; nothing asked",
+      "by": "supervising session, Gmail's own window, reply in the thread, text and recipient checked before sending"
     }
   ],
   "measurement_notes": [
