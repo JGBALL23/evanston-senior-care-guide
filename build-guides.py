@@ -13051,7 +13051,8 @@ GUIDES = [
                    "before admission, at least once a year, and again when a "
                    "significant change in your parent&rsquo;s condition is identified. "
                    "The service plan built from it is agreed between the community, "
-                   "your parent and their representative, and you can ask for a copy "
+                   "your parent and their representative, if they have one, and your "
+                   "parent, or you if you are their representative, can ask for a copy "
                    "of the latest assessment and service plan."),
         "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030", "iac_al_4000",
                         "idph_al_div"),
@@ -13072,7 +13073,8 @@ GUIDES = [
                 "physician, a physician assistant or an advanced practice registered "
                 "nurse:</p>"
                 '<ul class="res__list">'
-                "<li>before admission;</li>"
+                "<li>before admission (IDPH&rsquo;s rule says no more than 120 days "
+                "before);</li>"
                 "<li>at least once a year;</li>"
                 "<li>and again when a significant change in your parent&rsquo;s "
                 "condition is identified, including a diagnosis of Alzheimer&rsquo;s "
@@ -13125,21 +13127,27 @@ GUIDES = [
                 "<li>the community&rsquo;s complaint resolution process, and notice "
                 "that the Illinois Department on Aging&rsquo;s Senior Helpline takes "
                 "complaints;</li>"
-                "<li>the amount and purpose of every fee, charge and deposit, and the "
-                "refund policy for them.</li></ul>",
+                "<li>whether the community charges a community fee and, if so, how "
+                "much it is and whether it is refundable;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, "
+                "including any charge for days your parent is away from the "
+                "community, and the refund policy for them.</li></ul>",
                 "<p>Your parent or their representative must be given a copy of the "
                 "contract. IDPH&rsquo;s rule also says that any modifications to the "
                 "contract are made in writing and signed by both parties.</p>"
             ]),
             ("What to do when a new charge arrives", [
                 '<ol class="res__list">'
-                "<li><strong>Ask for the papers.</strong> Request a copy of the most "
-                "recent assessment and the updated service plan, and the fee schedule "
-                "in your parent&rsquo;s contract.</li>"
+                "<li><strong>Ask for the papers.</strong> Your parent, or you if you "
+                "are their representative, can request a copy of the most recent "
+                "assessment and the updated service plan; the contract with its fee "
+                "schedule was to be given to your parent or their "
+                "representative.</li>"
                 "<li><strong>Check the reason.</strong> Does the updated service plan "
                 "record a change in your parent&rsquo;s service needs? Ask in writing "
-                "which part of the new charge comes from that change, and when you "
-                "were given 30 days&rsquo; written notice of the rest.</li>"
+                "which part of the new charge comes from that change, and when your "
+                "parent (or their representative) was given 30 days&rsquo; written "
+                "notice of the rest.</li>"
                 "<li><strong>Check the price.</strong> Is the new charge the amount "
                 "the fee schedule gives for the new level or service?</li>"
                 "<li><strong>Ask about the plan.</strong> The service plan is meant "
