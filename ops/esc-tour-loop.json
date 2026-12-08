@@ -20740,10 +20740,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T20:27Z",
+  "utc": "2026-12-08T21:10Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: I07 inspection (0 tour requests, 0 new replies, no new sends); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
+  "picked": "ACQ-774 done, ACQ-775 done",
+  "why": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
  "last_verified_action": "ACQ-774 done 2026-12-08T21:09Z: Mesulam Institute replied 20:54Z to verify email em-1209vag: support-group line correct; asked 'Mesulam Center' -> 'Mesulam Institute' in the Step two sentence…",
  "last_stop": {
@@ -21744,19 +21744,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScTGDVNpFrnw1gfrSu",
-   "utc": "2026-12-08T21:05Z",
-   "since_utc": "2026-12-08T20:57Z",
-   "productive_min": 5,
-   "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "pr:#241"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScTGDVNpFrnw1gfrSu",
+    "start_utc": "2026-12-08T20:57Z",
+    "end_utc": "2026-12-08T21:10Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z",
+    "done": 2,
+    "changed": 3,
+    "tasks": "ACQ-774 done, ACQ-775 done",
+    "next": "no",
+    "wake_minutes": 228,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 9.3,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "pr:#241"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0 at start; monitor not due (last 13:28Z); Make GSC read of 2 Dec 20:11Z already recorded (skipped); plan and sweeps cooling to 9 Dec 05:22Z/05:43Z; fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z; inbox check found 1 new reply from a person (worked as ACQ-774/775), 0 tour requests; wandering-guide mention of the same name left (source check forbids the institute's site there, not requested)",
+    "resume_when": "monitor 9 Dec 01:28Z; package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc59C79pmYoKWRvsfz",
     "start_utc": "2026-12-08T20:27Z",
@@ -25897,71 +25944,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd29tRrEZAdBSZuA2E",
-    "start_utc": "2026-12-06T05:27Z",
-    "end_utc": "2026-12-06T06:01Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 live-guide additions opened as review PRs #200-#202 (6 Dec slots), 7 reader checks, package #199 second cut; stopped: no-worthwhile-work; resume: sweeps due 06:57Z",
-    "done": 10,
-    "changed": 6,
-    "tasks": "ACQ-498 done (#200), ACQ-494 done (#201), ACQ-424 done (#202), ACQ-661..667 done (reader checks)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T06:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 11.3,
-    "productive_min": 16,
-    "deliverables": [
-     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
-     "verification:ops/reviews/live/",
-     "verification:ops/reviews/live/",
-     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-     "pr:PR #200",
-     "pr:PR #201",
-     "pr:PR #202"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks ACQ-424/494/498 (held for the 6 Dec Chicago live-page slots) worked and opened at 06:00Z as #200-#202; all three slots for 6 Dec now used. Package: second cut done 06:01Z (#199 now 9 PRs, head f108b7d, every suite passes). Sweep search-console: no Search Console read newer than 2 Dec (0 added). Sweeps draft-review, publish-ready, asset-gaps not due until 06:57Z; planner cooldown ends 06:59Z. Frontier 0 open, not due. Backlog discovery resting until 8 Dec 01:52Z (three avenues found nothing at 01:52Z). Projects and project discovery none due. Monitor done 02:30Z (next 14:30Z). Daily floor: (1) ready tasks done; (2) partner emails: the email-reachable pool was found exhausted by t…",
-    "resume_when": "2026-12-06T06:57Z: sweeps draft-review, publish-ready and asset-gaps due; planner cooldown ends 06:59Z; or Joseph's merge of #199",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T20:27Z",
+   "written_utc": "2026-12-08T21:10Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26018,7 +26004,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z (include PR #239, reader-verified: Progress CIL phone on who-to-call guide and sheet), sweeps from 05:22Z; technical lane cools to 11 Dec 18:49Z. Operator: Progress CIL reply text in ops/proposals (send the after-live version once #239 is live). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
+  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z (include PR #239 and PR #241, both reader-verified: Progress CIL phone; Mesulam Institute name on the dementia-evaluation guide), sweeps from 05:22Z. Operator: reply texts for Progress CIL and the Mesulam Institute in ops/proposals (send the after-live versions once #239 and #241 are live). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -26178,7 +26164,7 @@
      239,
      241
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",
     "last_plan_result": "8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and direct_inquiry_consistency pass; live sitemap = main's 86 URLs, all 200; 114 internal links and assets on live pages all 200; robots.txt fi…"
