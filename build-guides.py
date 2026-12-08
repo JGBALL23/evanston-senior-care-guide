@@ -747,6 +747,12 @@ SRC = {
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
+    # City of Evanston Housing Rehab Loans page and the Illinois Department on
+    # Aging Language Accessibility page, both read 2026-12-08 (ESCG worker ACQ-478).
+    "evanston_housing_rehab": ('City of Evanston — Housing Rehab Loans',
+                               'https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php'),
+    "idoa_language": ('Illinois Department on Aging — Language Accessibility',
+                      'https://ilaging.illinois.gov/language-accessibility.html'),
     "evanston_senior_services": ('City of Evanston — Senior Services',
                                  'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php'),
     "evanston_senior_resources": ('City of Evanston — Levy Senior Center, Senior Resources',
@@ -1086,6 +1092,17 @@ SRC = {
                          'https://ilaging.illinois.gov/protectionadvocacy/what-is-abuse-neglect-or-financial-exploitation.html'),
     "medicare_report_fraud": ('Medicare.gov — Reporting Medicare fraud & abuse',
                               'https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse'),
+    "cms_palliative_synthesis": ('CMS Innovation Center — Palliative Care: Synthesizing Evidence and Experience, 2012–2021',
+                                 'https://www.cms.gov/priorities/innovation/data-and-reports/2022/palliative-care-synthesis-2012-2021'),
+    "va_palliative": ('VA.gov — Palliative Care',
+                      'https://www.va.gov/geriatrics/pages/Palliative_Care.asp'),
+    "mccm": ('Medicare.gov — Chronic care management services',
+             'https://www.medicare.gov/coverage/chronic-care-management-services'),
+    "macp": ('Medicare.gov — Advance care planning',
+             'https://www.medicare.gov/coverage/advance-care-planning'),
+    # Who to call in Illinois, ported 2026-12-08 (ESCG worker ACQ-751). Read 7 December 2026.
+    "idph_nursing_homes": ('Illinois Department of Public Health — Nursing Homes',
+                           'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
 }
 
 
@@ -8750,6 +8767,7 @@ GUIDES = [
     },
     {
         "slug": "hospital-discharge-not-safe-to-go-home",
+        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST},
         "bridge": ("Getting through the discharge itself is a different question "
                    "from knowing which level of care your parent needs once "
                    "they leave the hospital."),
@@ -8985,6 +9003,10 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It asks "
                 "for no name, no email and no phone number, and your answers never "
                 "leave your device.</p>",
+                "<p>For the public offices in Evanston a family can call during "
+                "discharge week, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
+                "when an older parent needs help</a>.</p>",
             ]),
         ],
     },
@@ -10167,7 +10189,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-06",
+        "reviewed": "2026-12-08",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -10201,7 +10223,8 @@ GUIDES = [
                         "evanston_emergency_assistance",
                         "evanston_premise_alert",
                         "evanston_senior_social_services",
-                        "evanston_snow_shoveling"),
+                        "evanston_snow_shoveling",
+                        "evanston_housing_rehab", "idoa_language"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -10224,7 +10247,11 @@ GUIDES = [
                 "on Aging says its staff can help you locate services, evaluate "
                 "needs, answer questions and connect you with local care "
                 "coordination services, for people 60 and older and their "
-                "caregivers.</p>"
+                "caregivers.</p>",
+                "<p>For a parent more at home in another language, the "
+                "Department&rsquo;s Language Accessibility page says: &ldquo;Language "
+                "assistance services may be accessed through the Senior HelpLine at "
+                "1-800-252-8966, Monday through Friday from 8:30 to 5:00 pm.&rdquo;</p>"
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -10284,6 +10311,33 @@ GUIDES = [
                 '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
                 "reach it, and its home page says &ldquo;Progress Center recommends "
                 "you call or email ahead of time to set up an appointment.&rdquo;</p>",
+                "<p>If the home itself needs repairs to stay safe, the City of "
+                "Evanston&rsquo;s Housing Rehabilitation Program helps improve "
+                "homes in Evanston lived in by low- and moderate-income households "
+                "(below 80% of Area Median Income; the City&rsquo;s page lists the "
+                "limits by household size). The City says &ldquo;Eligible homeowners "
+                "may receive financial help to make eligible improvements to address "
+                "health, safety, and accessibility challenges&rdquo; and that "
+                "&ldquo;In most cases, this help comes as 0% interest loans that are "
+                "deferred&rdquo;. Households must meet several criteria, including "
+                "income and a property value cap. The City&rsquo;s "
+                '<a href="https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php">'
+                "Housing Rehab Loans page</a> has the pre-application, or call 311 "
+                "and ask for the Housing Loan Specialist. If your parent "
+                "rents, the same page says owners of rental buildings of one to four "
+                "units may also qualify if their units are mainly rented to "
+                "income-eligible tenants, so the landlord would be the one to "
+                "apply.</p>",
+                "<p>The City&rsquo;s Senior Services page says "
+                "that &ldquo;With just one in-person application, eligible seniors "
+                "can explore a variety of programs and benefits&rdquo;, including "
+                "&ldquo;assistance through the Handyman program&rdquo;. Its Senior "
+                "Social Services page lists it as &ldquo;Handyman Program (when "
+                "available)&rdquo;, so ask the Levy Senior Center, "
+                '<a href="tel:+18474488250">847-448-8250</a>, whether it is running '
+                "before your parent applies. Many of "
+                "those programs have age and income requirements, typically 65 or "
+                "older, as described at the top of this page.</p>",
             ]),
             ("Meals, and snow on the sidewalk", [
                 "<p>The City&rsquo;s Senior Social Services page says: "
@@ -10396,7 +10450,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3 or 5 December 2026; offices can change them, so the "
+                "page on 3, 5 or 8 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
@@ -16088,6 +16142,373 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "does-medicare-pay-for-palliative-care",
+        "bridge": ("Palliative care answers how your parent is cared for through a "
+                   "serious illness right now, not whether where they live still "
+                   "fits that illness."),
+        "reviewed": "2026-12-07",
+        "title": "Does Medicare Pay for Palliative Care?",
+        "h1": "Does Medicare pay for palliative care?",
+        "desc": ("Medicare may cover palliative care through home health or regular "
+                 "doctor visits, with no separate benefit. How it differs from "
+                 "hospice, and what the VA offers."),
+        "intent": "coverage question",
+        "answer": ("<strong>Often, yes, but not as a separate benefit to sign up "
+                   "for.</strong> Medicare.gov says &ldquo;Medicare may cover "
+                   "services that are part of palliative care, even if you "
+                   "don&rsquo;t choose hospice. For example, Medicare may cover "
+                   "these services through the home health benefit if you&rsquo;re "
+                   "eligible.&rdquo; For a parent on Original Medicare who "
+                   "qualifies for home health (homebound and needing part-time or "
+                   "intermittent skilled care), Medicare.gov names &ldquo;Medically "
+                   "necessary comfort care (palliative care) to help manage "
+                   "symptoms and improve your quality of life, even if you "
+                   "aren&rsquo;t terminally ill or your condition isn&rsquo;t "
+                   "expected to improve&rdquo; as a covered home health service "
+                   "under Parts A and B. In a Medicare Advantage or other Medicare "
+                   "health plan, Medicare.gov says to &ldquo;check with your plan "
+                   "for more information about your home health benefits.&rdquo; "
+                   "For a parent on Original Medicare, outside home health, "
+                   "CMS&rsquo;s Innovation Center wrote in its 2022 report: "
+                   "&ldquo;Currently, CMS covers palliative care by paying "
+                   "physicians and licensed practitioners on a fee-for-service "
+                   "basis&rdquo;, using the ordinary codes for evaluation and "
+                   "management, chronic care management, transitional care "
+                   "management and advance care planning. A Medicare Advantage "
+                   "plan may add more as an optional supplemental benefit, but "
+                   "CMS&rsquo;s 2022 report says &ldquo;not all providers offer "
+                   "these programs&rdquo;, so ask the plan directly what it offers "
+                   "this year. None of this requires the six-month prognosis, or "
+                   "the giving up of curative treatment, that hospice requires."),
+        "sources": srcs("mhha", "cms_palliative_synthesis", "mhospice", "va_palliative",
+                        "mccm", "macp"),
+        "body": [
+            ("What Medicare means by &ldquo;palliative care&rdquo;", [
+                "<p>There is no Medicare.gov page titled &ldquo;palliative care&rdquo; "
+                "the way there is for hospice. The clearest official description of "
+                "what it actually is comes from the CMS Innovation Center&rsquo;s own "
+                "review of its palliative care demonstration projects: &ldquo;Palliative "
+                "care focuses on the reduction of distressing symptoms such as pain and "
+                "dyspnea to improve the quality of life of persons with serious illness "
+                "and their unpaid caregivers.&rdquo; The same page adds that &ldquo;It "
+                "involves symptom management and care coordination whether or not the "
+                "beneficiary is receiving curative treatment or hospice care.&rdquo;</p>",
+                "<p>That last point is the one families most often get backwards. "
+                "Palliative care is not a waiting room before hospice, and it is not "
+                "only for a terminal diagnosis. It can start at diagnosis of a serious "
+                "illness and run alongside treatment meant to cure or control it.</p>",
+            ]),
+            ("How it differs from hospice", [
+                "<p>CMS draws the line directly: &ldquo;the Medicare hospice benefit "
+                "requires enrollees to waive payment for treatment of their terminal "
+                "condition&rdquo; &mdash; palliative care never requires that trade-off. "
+                "Hospice is a formal election: Medicare.gov says your parent&rsquo;s "
+                "hospice doctor and regular doctor (if they have one) certify that your "
+                "parent is terminally ill, with a life expectancy of 6 months or less, "
+                "and your parent signs a statement choosing hospice care instead of "
+                "other Medicare-covered treatments for the terminal illness. Palliative "
+                "care carries no such certification and no such prognosis "
+                "requirement.</p>",
+                "<p>If your parent is in a Medicare Advantage or other Medicare health "
+                "plan and later chooses hospice, Medicare.gov says: &ldquo;Original "
+                "Medicare will cover everything you need related to your terminal "
+                "illness once your hospice benefit starts, even if you stay in your "
+                "plan.&rdquo;</p>",
+                "<p>CMS also describes how the two usually relate in practice: because "
+                "palliative care &ldquo;includes advance care planning and support for "
+                "the patient&rsquo;s goals of care&rdquo;, it &ldquo;often serves as a "
+                "bridge between curative treatment and hospice care&rdquo;. Our guide to "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">the hospice "
+                "benefit</a> covers what changes once that later election is made, and "
+                "what it costs.</p>",
+            ]),
+            ("Who actually pays, and how", [
+                "<p>For a parent on Original Medicare, Medicare.gov lists home health "
+                "services as covered by Part A and Part B, and names palliative care "
+                "directly among what is covered: &ldquo;Medically necessary comfort "
+                "care (palliative care) to help manage symptoms and improve your "
+                "quality of life, even if you aren&rsquo;t terminally ill or your "
+                "condition isn&rsquo;t expected to improve&rdquo;. If your parent is in "
+                "a Medicare Advantage Plan or other Medicare health plan, Medicare.gov "
+                "says to &ldquo;check with your plan for more information about your "
+                "home health benefits.&rdquo; Like every home health service, it still "
+                "has to meet home health&rsquo;s own rules: your parent must need "
+                "part-time or intermittent skilled care and be homebound.</p>",
+                "<p>On Original Medicare, Medicare.gov says &ldquo;You pay nothing for "
+                "covered home health services.&rdquo; Before it starts, &ldquo;a doctor "
+                "or health care provider (like a nurse practitioner) must see you in "
+                "person and confirm you need home health care&rdquo;, and a "
+                "Medicare-certified home health agency must provide the care. For an "
+                "agency in Illinois, Medicare.gov adds that &ldquo;you may be affected "
+                "by a Medicare demonstration program&rdquo;, under which the home "
+                "health agency may ask Medicare for a pre-claim review of coverage for "
+                "the care.</p>",
+                "<p>Away from home health, a parent on Original Medicare has no "
+                "separate sign-up. CMS&rsquo;s 2022 report says: &ldquo;Currently, CMS "
+                "covers palliative care by paying physicians and licensed practitioners "
+                "on a fee-for-service basis&rdquo;, using Medicare claims codes for "
+                "evaluation and management, chronic care management, transitional care "
+                "management and advance care planning. These are the same physician fee "
+                "schedule codes that pay for other visits to your parent&rsquo;s "
+                "doctor.</p>",
+                "<p>Those visits carry Part B costs. For chronic care management, "
+                "Medicare.gov says that after your parent meets the Part B deductible, "
+                "they pay coinsurance. For advance care planning, Medicare.gov says "
+                "your parent pays nothing if the provider accepts assignment and the "
+                "planning is part of the Welcome to Medicare visit or the yearly "
+                "Wellness visit; as part of other medical treatment, the Part B "
+                "deductible and coinsurance apply.</p>",
+                "<p>A Medicare Advantage plan can offer more than that. CMS said in its 2022 report that it "
+                "&ldquo;also covers palliative care optionally through Medicare "
+                "Advantage supplemental benefits, but not all providers offer these "
+                "programs&rdquo;. Whether a specific Illinois plan offers it, and what "
+                "it includes, is not something this guide can verify from a federal "
+                "page &mdash; ask the plan directly, or check its Summary of "
+                "Benefits, before counting on it.</p>",
+            ]),
+            ("What the VA offers a veteran", [
+                "<p>VA.gov describes its own palliative care the same way: &ldquo;"
+                "Palliative Care uses comfort care with a focus on relieving suffering "
+                "and controlling symptoms&rdquo;, and &ldquo;Palliative Care can be "
+                "combined with treatment that is aimed at curing or controlling your "
+                "illness.&rdquo; It is delivered by an interdisciplinary team that "
+                "VA.gov says includes a medical provider, social worker, nurse, "
+                "chaplain and mental health provider.</p>",
+                "<p>On who qualifies, VA.gov says: &ldquo;Since Palliative Care is part "
+                "of the VHA Standard Medical Benefits Package, all enrolled Veterans "
+                "are eligible IF they meet the clinical need for the service.&rdquo; "
+                "VA.gov adds: &ldquo;Copays may be charged for Palliative Care.&rdquo; It "
+                "does not give amounts, so ask the VA what your parent would pay.</p>",
+            ]),
+            ("How to actually ask for it", [
+                "<p>For a parent on Original Medicare, there is nothing to apply for "
+                "separately: raise it with your parent&rsquo;s own doctor at a regular "
+                "visit, because CMS&rsquo;s 2022 report says it pays for palliative care "
+                "through physicians&rsquo; fee-for-service billing. If your parent is in "
+                "a Medicare Advantage plan, the sources cited here do not say how the "
+                "plan pays for these visits or which doctors it covers. Call the plan "
+                "by name, ask whether it offers palliative care as a supplemental "
+                "benefit, and ask about its home health benefits; Medicare.gov tells "
+                "plan members to &ldquo;check with your plan for more information about "
+                "your home health benefits.&rdquo;</p>",
+                "<p>For a veteran, VA.gov gives a direct starting point: &ldquo;If "
+                "Palliative Care seems right for you, talk with your primary care "
+                "provider.&rdquo; It adds: &ldquo;You can also talk with your VA social "
+                "worker about Palliative Care.&rdquo;</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Palliative care is about symptom relief and support through a "
+                "serious illness. On its own it says nothing about whether your "
+                "parent&rsquo;s current home still works, or whether hospice has become "
+                "the better fit &mdash; see "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">our guide to "
+                "the hospice benefit</a> for that later stage. If the open question in "
+                "your family is which level of care your parent needs day to day, the "
+                "<a href=\"/\">free six-question assessment</a> on this site looks at "
+                "that separately. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    # ----------------------------------------------------------------------
+    # Who to call in Illinois, 2026-12-07 (ESCG worker, task ACQ-734). The
+    # statewide public offices a family anywhere in Illinois can call, each
+    # number and hour as printed on the agency's own page on 7 Dec 2026.
+    # Evidence: public-office senior resource pages near Evanston lacked
+    # these lines (ops/proposals/resource-page-offices-2026-12.md). No
+    # private agency, facility or community named.
+    # ----------------------------------------------------------------------
+    {
+        "slug": "illinois-who-to-call",
+        "bridge": ("A phone number tells you who can help; it does not tell you "
+                   "how much help your parent now needs."),
+        "reviewed": "2026-12-07",
+        "title": "Who to Call in Illinois When an Older Parent Needs Help",
+        "h1": "Who to call in Illinois when an older parent needs help",
+        "desc": ("The statewide public lines for an older parent in Illinois: the "
+                 "Senior HelpLine, abuse reporting, care facility complaints, "
+                 "help at home and caregiver centres."),
+        "intent": "statewide / first call",
+        "answer": ("<strong>For most first questions, anywhere in Illinois, call "
+                   "the Senior HelpLine.</strong> The Illinois Department on "
+                   "Aging&rsquo;s Senior HelpLine is 1-800-252-8966, Monday to "
+                   "Friday, 8:30 a.m. to 5:00 p.m.; dial 711 for Illinois Relay. "
+                   "To report suspected abuse, neglect or exploitation of a parent "
+                   "60 or older living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409. For a "
+                   "parent living in a nursing facility, the Department points to "
+                   "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343, and for a parent in a "
+                   "Supportive Living Program setting to the Department of "
+                   "Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                   "1-844-528-8444."),
+        "sources": srcs("idoa_helpline", "idoa_ship", "idoa_aps_program",
+                        "idoa_aps_reporting", "idph_ccr", "hfs_slp_complaint",
+                        "idoa_ombudsman", "idoa_ccp", "idoa_benefit_access",
+                        "idoa_crc", "idoa_crc2", "idph_al_div",
+                        "idph_nursing_homes", "idoa_hco"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 for Illinois '
+                "Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m. The Department "
+                "on Aging says: &ldquo;We can help you locate services in your "
+                "community, evaluate your needs and answer your questions, connect "
+                "you with local care coordination services, and provide helpful "
+                "information, assistance, and literature.&rdquo; It describes the "
+                "HelpLine as a connection point for people 60 and older and their "
+                "caregivers, whose staff write referrals for care coordination, "
+                "the Long-Term Care Ombudsman program, legal services, "
+                "transportation, employment and nutrition services, and also take "
+                "abuse reports, and appeals and service questions from people "
+                "enrolled in the Community Care Program. For a parent who lives in "
+                "another state, the Department points to the Eldercare Locator.</p>",
+                "<p>Before you call, the Department suggests having your "
+                "parent&rsquo;s name, age and address, the services they receive "
+                "now, and daytime telephone numbers to hand.</p>",
+                "<p><strong>Medicare questions.</strong> The Senior Health "
+                "Insurance Program (SHIP) is, in the Department&rsquo;s words, "
+                "&ldquo;a free statewide health insurance counseling service for "
+                "Medicare beneficiaries and their caregivers&rdquo;. Its page gives "
+                "the same number, 1-800-252-8966. "
+                '<a href="/guides/illinois-senior-health-insurance-program/">The '
+                "SHIP guide</a> explains what a counsellor can help with.</p>"
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>To report suspected abuse, neglect, financial exploitation or "
+                "self-neglect of someone 60 or older, or of an adult aged 18 to 59 "
+                "with a disability, living in the community, call the statewide, "
+                "24-hour Adult Protective Services Hotline, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>. The Department on '
+                "Aging says &ldquo;Anyone can report a case of abuse.&rdquo; and "
+                "&ldquo;Anonymous reports are accepted.&rdquo; It also says the "
+                "reporter&rsquo;s identity is not disclosed except with the "
+                "reporter&rsquo;s written permission or by order of a court. For "
+                "more information you can also call the local Adult Protective "
+                "Services provider agency for your parent&rsquo;s area, which the "
+                "Department&rsquo;s map tool finds.</p>",
+                "<p>For someone living in a nursing facility, the same page points "
+                "to the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>, '
+                "and for someone in a Supportive Living Program setting to the "
+                "Department of Healthcare and Family Services&rsquo; SLP Complaint "
+                'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>"
+            ]),
+            ("A care facility is not treating your parent right", [
+                "<p><strong>Illinois Department of Public Health.</strong> Its "
+                "complaints page gives the Central Complaint Registry Hotline, "
+                "800-252-4343, the same number the Department on Aging lists as the "
+                "Nursing Home Complaint Hotline, with the hours Monday to Friday, "
+                "8:30 a.m. to 4:30 p.m.; IDPH&rsquo;s Nursing Homes page describes "
+                "the same number as a 24-hour hotline. Complaints can also be filed "
+                "by mail, e-mail, fax or online through IDPH&rsquo;s portal, and "
+                "the same office takes complaints about hospitals, home health "
+                "agencies and hospices. IDPH also licenses assisted living and "
+                "shared housing establishments, and its Assisted Living page links "
+                "to a complaint form. Family members may file, and "
+                "&ldquo;Complaints may be filed anonymously.&rdquo; The page says "
+                "the Department does not disclose the complainant&rsquo;s identity "
+                "to the facility, but that you must give your name, address and "
+                "phone number if you want written notice that the complaint was "
+                "received and of the outcome of the investigation. Complaints are "
+                "investigated on a "
+                "priority basis, which may take from a few days or weeks to several "
+                "months. To check on a long-term care complaint, it gives the "
+                "Bureau of Long-Term Care at the same number.</p>",
+                "<p><strong>Supportive Living Program.</strong> The Department of "
+                "Healthcare and Family Services takes complaints about a Supportive "
+                "Living Program provider, its staff, a lack of service or the "
+                "quality of care at 1-844-528-8444 or HFS.SLF@illinois.gov. It "
+                "says a denied, reduced or terminated service is not a complaint "
+                "but goes through its appeal process, and that residents may have "
+                "someone represent them or act on their behalf at any time during "
+                "the complaint process.</p>",
+                "<p><strong>Long-Term Care Ombudsman.</strong> The Department on "
+                "Aging describes its Long-Term Care Ombudsman Program as a "
+                "resident-directed advocacy program for people in long-term care "
+                "settings, free of charge, for current, prospective and former "
+                "residents and their friends and relatives. "
+                "&ldquo;Ombudsman work is directed by the resident.&rdquo; The "
+                "Department lists involuntary transfers or discharges among the "
+                "reasons to contact an ombudsman. To reach one, call the Senior "
+                "HelpLine, e-mail Aging.SLTCOProgram@illinois.gov, or find the "
+                "regional program for your area. For a parent living at home, the "
+                "Department&rsquo;s Home Care Ombudsman Program serves older people "
+                "and adults with disabilities who are enrolled in a Dual Eligible "
+                "Special Needs Plan and receive services from a managed care "
+                "organization, or who receive services from one of the four Home "
+                "and Community Based Services waiver programs its page names (for "
+                "Persons who are Elderly, Persons with Disabilities, Persons with "
+                "Brain Injury, and Persons with HIV or AIDS); its page does not "
+                "offer it for "
+                "home care paid privately. Reach it through the Senior HelpLine "
+                "(press 4, &ldquo;other services&rdquo;) or "
+                "Aging.HCOProgram@illinois.gov. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file '
+                "a complaint about an Illinois care facility</a> covers the routes "
+                "in more detail.</p>"
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p>The Department on Aging&rsquo;s Community Care Program helps "
+                "older adults who might otherwise need nursing home care to stay "
+                "at home, with care coordination, adult day services, in-home "
+                "services, emergency home response and an automated medication "
+                "dispenser service. The Department lists these eligibility rules: "
+                "60 or older; living in Illinois; a U.S. citizen or an eligible "
+                "non-citizen; non-exempt assets of $17,500 or less (the home, car "
+                "and personal furnishings are exempt); an assessed need for "
+                "long-term care, measured by the Determination of Need assessment; "
+                "and applying for Medicaid and enrolling if eligible.</p>",
+                "<p>The program is coordinated locally by Care Coordination Units; "
+                "the Department&rsquo;s map tool finds yours, and the Senior "
+                "HelpLine can connect you. "
+                '<a href="/guides/illinois-community-care-program/">The Community '
+                "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Lower costs: Benefit Access", [
+                "<p>The Benefit Access Program gives two benefits: a licence plate "
+                "discount and free rides on public transit. The Department on Aging "
+                "lists who can apply: someone 65 or older before 1 January of the "
+                "current year, someone turning 65 this year, or someone 16 or older "
+                "before 1 January who qualifies as disabled; all must live in Illinois. Total gross income "
+                "for the last closed tax year must be less than $33,562 for one "
+                "person, $44,533 for two and $55,500 for three; a married parent "
+                "living with a spouse on 31 December of last year includes the "
+                "spouse&rsquo;s income. Applications are made online: &ldquo;Paper "
+                "applications are not available.&rdquo; For help applying, the "
+                "Department names a local Senior Health Assistance Program site or "
+                "Area Agency on Aging, or 1-800-252-8966 (have the Social Security "
+                "number ready). "
+                '<a href="/guides/illinois-benefit-access-program/">The Benefit '
+                "Access guide</a> explains how the household is counted.</p>"
+            ]),
+            ("Help for you, the caregiver", [
+                "<p>The Department on Aging lists a Family and Caregiver Resource "
+                "Center for each area. For all of suburban Cook County it gives "
+                'AgeOptions, Oak Park, <a href="tel:+17083830258">708-383-0258</a>; '
+                "for Evanston and Niles Townships, North Shore Senior Center "
+                '&ndash; Niles, <a href="tel:+18478643721">847-864-3721</a>; and '
+                "for the City of Chicago, the Chicago Department of Family and "
+                'Support Services, <a href="tel:+13127444016">312-744-4016</a>. '
+                "Its pages list the centres for the rest of the state. "
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "Illinois family caregiver support guide</a> explains the "
+                "programme.</p>"
+            ]),
+            ("If your parent lives in Evanston", [
+                "<p>Evanston has its own senior services division and its own "
+                "long-term care ombudsman; this site&rsquo;s guide library has a "
+                '<a href="/guides/evanston-who-to-call/">separate page for the City&rsquo;s offices</a>, alongside these '
+                "statewide lines. Which kind of care your "
+                "parent needs is a separate question; the "
+                '<a href="/">six-question assessment</a> is a place to start.</p>'
+            ]),
+        ],
+    },
 ]
 
 
@@ -16416,7 +16837,7 @@ RELATED = {
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
         "parent-belongings-moving-assisted-living-evanston",
-        "nursing-homes-evanston"],
+        "illinois-who-to-call"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
         "check-illinois-inspection-records",
@@ -16470,7 +16891,7 @@ RELATED = {
         "life-insurance-pay-for-assisted-living-illinois",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-care-facility-complaint": [
-        "check-illinois-inspection-records",
+        "illinois-who-to-call",
         "illinois-elder-abuse-reporting",
         "illinois-nursing-home-resident-rights"],
     "illinois-medicaid-estate-recovery": [
@@ -16480,7 +16901,7 @@ RELATED = {
     "medicare-hospice-benefit-explained": [
         "illinois-advance-directive-power-of-attorney",
         "illinois-family-caregiver-support-program",
-        "illinois-senior-health-insurance-program"],
+        "does-medicare-pay-for-palliative-care"],
     "independent-living-evanston": [
         "levels-of-senior-care-explained",
         "assisted-living-cost-illinois",
@@ -16536,7 +16957,7 @@ RELATED = {
         "illinois-home-delivered-meals"],
     "medicare-home-health-care": [
         "medicare-fast-appeal-hospital-rehab-discharge",
-        "medicare-durable-medical-equipment-coverage",
+        "does-medicare-pay-for-palliative-care",
         "illinois-home-caregiver-background-check"],
     "medicare-extra-help-prescription-drug-costs": [
         "illinois-medicare-savings-program",
@@ -16789,6 +17210,16 @@ RELATED = {
         "assisted-living-money-runs-out-illinois",
         "selling-parents-house-illinois-medicaid",
         "life-insurance-pay-for-assisted-living-illinois"],
+    "does-medicare-pay-for-palliative-care": [
+        "medicare-hospice-benefit-explained",
+        "medicare-home-health-care",
+        "does-medicare-pay-for-senior-care"],
+    # Who to call in Illinois, ported 2026-12-08 (ESCG worker ACQ-751): named
+    # from the Evanston who-to-call page and the care facility complaint guide.
+    "illinois-who-to-call": [
+        "evanston-who-to-call",
+        "illinois-elder-abuse-reporting",
+        "illinois-care-facility-complaint"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -17542,6 +17973,17 @@ CARDS = {
         "Our parent keeps getting scammed: what do we do?",
         "Where Illinois says to report a scam by a stranger, Medicare fraud and "
         "money taken by someone your parent knows."),
+    "does-medicare-pay-for-palliative-care": (
+        "Medicare",
+        "Does Medicare pay for palliative care?",
+        "Medicare may cover palliative care through home health or regular "
+        "doctor visits, with no separate benefit. How it differs from hospice, "
+        "and what the VA offers."),
+    "illinois-who-to-call": (
+        "Getting oriented",
+        "Who to call in Illinois when an older parent needs help",
+        "The statewide lines: the Senior HelpLine, abuse reporting, care "
+        "facility complaints, help at home and caregiver centres."),
 }
 
 

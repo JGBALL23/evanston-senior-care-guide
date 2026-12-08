@@ -1871,7 +1871,10 @@ check("tour checklist: small enough for a phone (< 200 KB)", clBuf.length > 0 &&
 const CL_OPEN = '<a class="dl-link" href="/downloads/senior-living-tour-checklist.pdf" download="Senior-Living-Tour-Checklist.pdf">';
 /* 2026-11-30 (ESCG worker, project PJ09): the care cost calculator joins the
    pages that offer the checklist, beside its result, with the same block. */
-const CL_SLUGS = ["independent-living-evanston", "assisted-living-cost-illinois", "check-illinois-inspection-records", "illinois-care-facility-complaint", "does-medicare-pay-for-senior-care", "illinois-medicaid-estate-recovery", "senior-care-cost-calculator"];
+/* 2026-12-08 (ESCG worker, task ACQ-501): the hospital discharge guide joins
+   them, under its "Where this fits with the rest of this site" section, for
+   families choosing a new setting during discharge week. Same block, same checks. */
+const CL_SLUGS = ["independent-living-evanston", "assisted-living-cost-illinois", "check-illinois-inspection-records", "illinois-care-facility-complaint", "does-medicare-pay-for-senior-care", "illinois-medicaid-estate-recovery", "senior-care-cost-calculator", "hospital-discharge-not-safe-to-go-home"];
 /* The homepage link alone carries data-beacon="checklist": guides load
    nav.js only, so the attribute would do nothing there. Comparisons strip
    it so the visible block stays identical everywhere. */
