@@ -654,25 +654,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-765",
-   "task": "Accuracy audit of the live guide illinois-nursing-home-responsible-party (procedure step 7 Improve, ACCURACY AUDIT): in a clone of main run quotecheck, then apply the review rules (scope rule included) to the page as its sources read today; packet to ops/reviews/live/illinois-nursing-home-responsible-party.md ending 'Verdict: holds' or listing each correction with its source sentence.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:illinois-nursing-home-responsible-party",
-   "priority": 2,
-   "evidence": "8 Dec 2026: 30 of 82 live guides have no audit packet in ops/reviews/live; this one is chosen by risk (it tells families about legal or financial obligations and limits). quotecheck --all on 8 Dec found no NOT FOUND quotation, so scope and figures are what remain to check.",
-   "expected_tour_acquisition_value": "a wrong obligation, deadline or figure on a page families act on costs trust and inquiries; a verified page can be offered to partners",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/illinois-nursing-home-responsible-party.md with counts line and verdict; corrections, if any, in a review PR against main with a verify-live task",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-08T17:43Z"
-  },
-  {
    "id": "ACQ-767",
    "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-assisted-living-rate-increase.md (3 scope defects: copies and the 30-day notice belong to the resident or the resident's representative, if they have one, not to the adult child as such; plus the 3 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
    "workstream": "technical",
@@ -682,6 +663,24 @@
    "priority": 1,
    "evidence": "Audit packet ops/reviews/live/illinois-assisted-living-rate-increase.md, 8 Dec 2026 (ACQ-766): 3 scope defects, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
    "expected_tour_acquisition_value": "families acting on a rate increase get the right person to ask for papers and notice; wrong legal scope removed from a live page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on claude/accuracy-20261208 in a review PR against main, suites pass, verify-live task finished with Corrections verified",
+   "status": "ready",
+   "found_utc": "2026-12-08T17:47Z"
+  },
+  {
+   "id": "ACQ-768",
+   "task": "Apply every correction and recommended addition in ops/reviews/live/illinois-nursing-home-responsible-party.md (C1 scope defect: private-pay sentence limited to certified facilities; C2 comma moved outside the quotation; R1 and R2 recommended additions, each from its source sentence) in ONE commit on the rolling accuracy branch claude/accuracy-20261208 cut from main (open the accuracy review PR against main if none is open), keep the library date (listed), run the build and every suite, then ONE verify-live task by a fresh reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:illinois-nursing-home-responsible-party:20261208",
+   "priority": 1,
+   "evidence": "Audit packet ops/reviews/live/illinois-nursing-home-responsible-party.md, 8 Dec 2026 (ACQ-765): 1 scope defect and 1 wording correction, verdict publish-ready after corrections. ilga.gov reads need the Sectigo intermediate (ops/certs).",
+   "expected_tour_acquisition_value": "a family member asked to sign as responsible party learns exactly when the protection applies; wrong legal scope removed from a live page",
    "impact": 3,
    "confidence": 4,
    "effort": 2,
@@ -20522,6 +20521,31 @@
    },
    "done_utc": "2026-12-08T17:47Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-765",
+   "task": "Accuracy audit of the live guide illinois-nursing-home-responsible-party (procedure step 7 Improve, ACCURACY AUDIT): in a clone of main run quotecheck, then apply the review rules (scope rule included) to the page as its sources read today; packet to ops/reviews/live/illinois-nursing-home-responsible-party.md ending 'Verdict: holds' or listing each correction with its source sentence.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-nursing-home-responsible-party",
+   "priority": 2,
+   "evidence": "8 Dec 2026: 30 of 82 live guides have no audit packet in ops/reviews/live; this one is chosen by risk (it tells families about legal or financial obligations and limits). quotecheck --all on 8 Dec found no NOT FOUND quotation, so scope and figures are what remain to check.",
+   "expected_tour_acquisition_value": "a wrong obligation, deadline or figure on a page families act on costs trust and inquiries; a verified page can be offered to partners",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-nursing-home-responsible-party.md with counts line and verdict; corrections, if any, in a review PR against main with a verify-live task",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-08T17:43Z",
+   "result": "Audit by a fresh-context reader agent of main e81f020: quotecheck 15/15 FOUND, 3 sources re-read (CMS QSO-25-14-NH, Medicare 12217, IDoA residents rights brochure 9/25); links hold; assisted-living could-not-find sentence holds. C1 SCOPE DEFECT: the private-pay sentence drops CMS limit to certified long term care facilities. C2 wording: a comma inside a closing quotation mark. Recommended: CMS sentence on no legal access to funds; ombudsman and IDPH complaint numbers. Corrections queued as ACQ-768.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   },
+   "done_utc": "2026-12-08T17:47Z"
   }
  ],
  "blocked": [],
@@ -20532,7 +20556,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-766 done 2026-12-08T17:47Z: Audit by a fresh-context reader agent of main e81f020: quotecheck found 0 quotations (page paraphrases); the 5 ilga.gov sources read with the Sectigo intermedi…",
+ "last_verified_action": "ACQ-765 done 2026-12-08T17:47Z: Audit by a fresh-context reader agent of main e81f020: quotecheck 15/15 FOUND, 3 sources re-read (CMS QSO-25-14-NH, Medicare 12217, IDoA residents rights broch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21545,7 +21569,8 @@
     "project:PJ11 investigate",
     "verification:ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md",
     "verification:ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md",
-    "audit:ops/reviews/live/illinois-assisted-living-rate-increase.md"
+    "audit:ops/reviews/live/illinois-assisted-living-rate-increase.md",
+    "audit:ops/reviews/live/illinois-nursing-home-responsible-party.md"
    ]
   },
   "monitor": {
