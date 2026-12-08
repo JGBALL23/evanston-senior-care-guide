@@ -20272,10 +20272,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T05:22Z",
+  "utc": "2026-12-08T06:09Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
-  "why": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step"
+  "picked": "ACQ-501 done, ACQ-609 done, ACQ-478 done, ACQ-753 done, ACQ-754 done, ACQ-755 done (reopened, corrected), ACQ-756 done, ACQ-757 done (watch)",
+  "why": "Worked: 3 live-page review PRs (#232 discharge guide checklist and who-to-call link, #233 AL Evanston cost read date, #234 who-to-call home repair and language help), each reader-verified, recut into package #231; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
  },
  "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
  "last_stop": {
@@ -21277,26 +21277,73 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-   "utc": "2026-12-08T06:09Z",
-   "since_utc": "2026-12-08T05:27Z",
-   "deliverables": [
-    "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
-    "verification:ops/reviews/live/assisted-living-evanston.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "pr:232",
-    "pr:233",
-    "pr:234",
-    "project:PJ10 investigate",
-    "verdict:R14"
-   ],
-   "productive_min": 14
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeFd2pehBaaTAD6Rzw",
+    "start_utc": "2026-12-08T05:27Z",
+    "end_utc": "2026-12-08T06:09Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 live-page review PRs (#232 discharge guide checklist and who-to-call link, #233 AL Evanston cost read date, #234 who-to-call home repair and language help), each reader-verified, recut into package #231; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
+    "done": 10,
+    "changed": 14,
+    "tasks": "ACQ-501 done, ACQ-609 done, ACQ-478 done, ACQ-753 done, ACQ-754 done, ACQ-755 done (reopened, corrected), ACQ-756 done, ACQ-757 done (watch)",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T08:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 14,
+    "deliverables": [
+     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
+     "verification:ops/reviews/live/assisted-living-evanston.md",
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "pr:232",
+     "pr:233",
+     "pr:234",
+     "project:PJ10 investigate",
+     "verdict:R14"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: ACQ-478/501/609 worked as the 8 Dec Chicago live-page slots (PRs after 06:00Z); package second cut done (#231 now #227+#232-#234, every suite passes); project PJ10 stepped (0 genuine .ics, 0 cal-jan); sweeps site-health (84 sitemap URLs 200, main suites pass) and live-accuracy (80 guides, every quotation found with the CA bundle) +0; plan partnerships +1 then +0 (R14 six sites refused: watch; 156 ready emails above the 150 floor); other lanes cooling (demand 08:48Z, build/publish 17:19Z, technical 19:00Z, search 9 Dec 08:36Z, conversion/distribution 9 Dec 06:4xZ); frontier 0 open; fallback resting until 12 Dec 01:46Z; project discovery not due; monitor not due (13:44Z); Make GS…",
+    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand lane cooldown ends 08:48Z; merge of package #231; monitor 13:44Z",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeV1grdaCxS7XYTG3q",
     "start_utc": "2026-12-08T05:11Z",
@@ -25462,85 +25509,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbaYEYQ33AGoS6pYoq",
-    "start_utc": "2026-12-05T15:57Z",
-    "end_utc": "2026-12-05T15:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: planner 17:38Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T17:38Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 14.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan (cooldown to 17:38Z), sweep (asset-gaps, publish-ready 18:03Z), frontier question, project-discovery lens (from 17:45Z), monitor (done 14:58Z, next due later) or package cut (5 Dec done; next 6 Dec 05:00Z) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails (target met). Listings: ACQ-622 waiting_on_data, 2-1-1 waits on #192 live. Local pages: drafts head 1cccaae unchanged. PRs #192-#196 open and clean. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "planner cooldown ends 17:38Z; project discovery lenses from 17:45Z; sweeps asset-gaps and publish-ready 18:03Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T05:22Z",
+   "written_utc": "2026-12-08T06:09Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-08T06:00Z",
-     "what": "ACQ-478"
+     "utc": "2026-12-08T08:28Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-08T06:00Z",
-     "what": "ACQ-501"
-    },
-    {
-     "utc": "2026-12-08T06:00Z",
-     "what": "ACQ-609"
-    },
-    {
-     "utc": "2026-12-08T06:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-08T06:03Z",
-     "what": "sweep angle site-health"
-    },
-    {
-     "utc": "2026-12-08T06:09Z",
+     "utc": "2026-12-08T08:48Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-08T13:44Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-08T15:00Z",
+     "what": "ACQ-043"
+    },
+    {
+     "utc": "2026-12-08T15:00Z",
+     "what": "ACQ-213"
+    },
+    {
+     "utc": "2026-12-08T15:00Z",
+     "what": "ACQ-603"
     }
    ]
   },
@@ -25571,7 +25568,7 @@
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
    }
   },
-  "next_discovery": "06:00Z: rechecks of ACQ-478, ACQ-501, ACQ-609 and the next project step; 06:03Z site-health sweep. Waiting on Joseph only for the merge of package #231 (palliative care and Illinois who-to-call guides) and decision A (Westminster Place phone number).",
+  "next_discovery": "08:28Z demand-questions sweep, then the demand lane's plan at 08:48Z; 9 Dec 05:00Z package cut; about 9 Dec the next Make Search Console read (PJ01, PJ04, PJ06). Waiting on Joseph only for the merge of package #231 (two new guides and #232-#234) and decision A (Westminster Place phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
