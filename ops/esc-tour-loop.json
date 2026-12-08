@@ -20634,6 +20634,56 @@
    },
    "done_utc": "2026-12-08T17:56Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-773",
+   "task": "Verify every sentence commit 4287b7b (PR #239, claude/progresscil-phone-1208) changed in evanston-who-to-call (guide and printable sheet) against its sources, by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:4287b7b",
+   "priority": 1,
+   "evidence": "PR #239 commit 4287b7b, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T20:08Z",
+   "result": "Reader agent (fresh context) checked every sentence 4287b7b changed in evanston-who-to-call (guide sentence, sheet row, sheet checked date) against progresscil.org home, FAQ and the sheet's cited office pages, read 8 Dec 2026: quotecheck 14/14 FOUND, 0 scope defects, 0 corrections. Corrections verified; PR #239 head 4287b7b ready for the 9 Dec package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-08T20:11Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-772",
+   "task": "Add Progress Center for Independent Living's main-office phone (708-209-1500) to the evanston-who-to-call guide, as its reply to the verify email em-1209vaf asked, in a small tested review PR against main.",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "reply-fix:progresscil-phone",
+   "priority": 1,
+   "evidence": "Reply from a person at Progress CIL to em-1209vaf, 8 Dec 2026 18:39Z (hash 6177926b57620952): line correct, phone may be added; progresscil.org home page read 8 Dec 2026: 'Main Office: ... Forest Park ... Phone: 708-209-1500'",
+   "expected_tour_acquisition_value": "moves replies from a person into a visible change the partner asked for (partner trust, a page they may link); gives families a number to dial",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced phone line, all suites run, reply text in ops/proposals, independent reader check queued or done",
+   "status": "done",
+   "found_utc": "2026-12-08T19:58Z",
+   "result": "Progress CIL replied 18:39Z to verify email em-1209vaf (line correct, phone may be added). Phone 708-209-1500 read on progresscil.org home page (Main Office, Forest Park), 8 Dec 2026. PR #239 (claude/progresscil-phone-1208, 4287b7b): one sentence in evanston-who-to-call gains the number with a tel link; the printable sheet gains one row (its test requires every guide number on the sheet); all 10 other sheet numbers re-read on their offices' pages today, checked date 3->8 Dec; spacing tightened to stay one page. All suites pass, quotecheck 14/14 FOUND. Reader agent verified (0 defects). Reply text for the operator: ops/proposals/reply-progresscil-phone-2026-12-08.md (disclosure_check PASS).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#239"
+   },
+   "lesson": "A verify-email reply that offers a fact becomes a same-day sourced change; the who-to-call sheet must move with the guide (test_who_to_call_pdf).",
+   "done_utc": "2026-12-08T20:11Z"
   }
  ],
  "blocked": [],
@@ -20644,7 +20694,7 @@
   "picked": "none",
   "why": "Worked: technical lane planned, clean crawl of main@e81f020 and live site (+0); stopped: no-worthwhile-work; resume: monitor 01:28Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-771 done 2026-12-08T17:56Z: Second fresh reader checked every sentence 60d8860 and 0387b91 changed (git diff 9b57c3e..0387b91) against QSO-25-14-NH, IDoA brochure IL-402-1444 (9/25) and M…",
+ "last_verified_action": "ACQ-772 done 2026-12-08T20:11Z: Progress CIL replied 18:39Z to verify email em-1209vaf (line correct, phone may be added). Phone 708-209-1500 read on progresscil.org home page (Main Office, F…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21644,8 +21694,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdnPvduuzuHBGacZwP",
-   "utc": "2026-12-08T19:57Z",
-   "since_utc": "2026-12-08T19:57Z"
+   "utc": "2026-12-08T20:11Z",
+   "since_utc": "2026-12-08T19:57Z",
+   "productive_min": 3,
+   "deliverables": [
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "pr:#239"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -26067,9 +26122,10 @@
      235,
      236,
      237,
-     238
+     238,
+     239
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",
     "last_plan_result": "8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and direct_inquiry_consistency pass; live sitemap = main's 86 URLs, all 200; 114 internal links and assets on live pages all 200; robots.txt fi…"

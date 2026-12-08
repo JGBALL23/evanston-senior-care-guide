@@ -159,3 +159,16 @@ Commit 3ea56f9 on claude/who-to-call-home-repair (build-guides.py and rebuilt _d
 Quotations checked: 3. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSeFd2pehBaaTAD6Rzw
+
+## Reader check 2026-12-08 (Progress CIL phone)
+
+Commit 4287b7b on claude/progresscil-phone-1208 (build-guides.py and the rebuilt _dist page: one sentence in the Progress Center paragraph changed; tools/who_to_call_sheet.mjs and the rebuilt PDF: one row added and the checked date moved to 8 December 2026; the _dist text matches build-guides.py). Independent reader, fresh clone at /tmp/reader-evanston-who-to-call. quotecheck: 14 quotations, 14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 20 cited pages, 0 unreadable. The reader fetched progresscil.org/, /faq/ and /about-us/ fresh on 8 Dec 2026. The new link tel:+17082091500 matches the number in the text. The FAQ link is unchanged and resolves.
+
+- "Its home page gives its main office in Forest Park the phone number 708-209-1500, its FAQ lists other ways to reach it, and its home page says "Progress Center recommends you call or email ahead of time to set up an appointment."" | Source (progresscil.org home page, footer "Contact Info"): "Main Office: 7521 Madison Street Forest Park, IL 60130 • Phone: 708-209-1500 • Fax: 464-247-0323 • Email: info@progresscil.org"; header: "CALL NOW +1 708-209-1500". FAQ (heading "What other questions do you have?"): "Please feel free to contact Progress Center at 708-209-1500 or info@progresscil.org". Quotation FOUND word for word (home page, heading "Proudly Serving Suburban Cook County"). | Same scope: the number belongs to the Forest Park main office, as the guide says. The FAQ also gives an email address, so "other ways to reach it" holds. The center serves Suburban Cook County, which includes Evanston, and the guide already says so.
+- Printable sheet row: "Progress Center for Independent Living 708-209-1500. A parent with a disability, any age: free services. Call or email ahead for an appointment." | Source (FAQ, "Who is eligible for services?"): "Programs and services at Progress Center are open to people with any type of disability, and people with disabilities of all ages."; ("Is there a fee for services?"): "No. All Progress Center services are free of charge."; home page: "Progress Center recommends you call or email ahead of time to set up an appointment." | Same scope (people with a disability of any age, served by the Suburban Cook County center). The PDF text shows the row and is still one page.
+- Sheet line "Sources (checked 8 December 2026)" | The reader re-read today every number printed on the sheet on its cited page: 847-866-2919 (Senior Resources list), 1-800-252-8966 (HelpLine and CCP pages), 847-448-8250 (Levy Senior Center), 1-866-800-1409 (APS and Report Abuse), 1-800-252-4343 and 1-844-528-8444 (Report Abuse), 847-448-8696 (Senior Services and Ombudsman), 847-448-8112 (Emergency Assistance), 847-864-3721 (Caregiver Resource Centers page crc2), 708-209-1500 (Progress Center). All found. | Same. The date holds.
+
+Quotations checked: 1. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSdnPvduuzuHBGacZwP
