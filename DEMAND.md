@@ -10,6 +10,8 @@ When a draft is written for a topic, move it to **Done** with the date.
 
 ## Open
 
+- Our parent's Illinois Medicaid pays for the nursing home, supportive living or in-home care: when and how must the coverage be renewed (redetermination), what happens if the renewal is missed, and who can do it for the parent? Evidence: search autocomplete, search engine, 2026-12-08 ('illinois medicaid redetermination': 10 suggestions incl. 'form pdf', 'phone number'; 'medicaid renewal illinois': 10 incl. 'renewal date'; 'illinois medicaid renewal nursing home': 6 incl. 'how to renew medicaid illinois', 'does medicaid automatically renew'). Not covered by: illinois-medicaid-long-term-care (applying and eligibility; nothing on renewal). Added by the ESCG worker 2026-12-08.
+
 ## Done
 
 - Our parent is seriously ill: does Medicare pay for palliative care (what Part A and Part B cover, how it differs from hospice, what a Medicare Advantage plan may add), and how does a family near Evanston ask for it? Evidence: search autocomplete, search engine, 2026-12-07 ('palliative care medicare' with 10 suggestions, incl. 'palliative care medicare coverage', 'palliative care medicare part b', 'palliative care medicare advantage'). Not covered by: medicare-hospice-benefit-explained (hospice only; mentions palliative care once). Added by the ESCG worker 2026-12-07. Built by the ESCG worker 2026-12-07 as does-medicare-pay-for-palliative-care.
