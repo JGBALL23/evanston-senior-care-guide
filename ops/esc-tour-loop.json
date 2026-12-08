@@ -20062,6 +20062,53 @@
    },
    "done_utc": "2026-12-08T05:14Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-752",
+   "task": "Verify the port change to illinois-who-to-call in publish batch #227 (R10 link)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify-live:illinois-who-to-call:113e7c95",
+   "priority": 1,
+   "evidence": "batch commit 113e7c95 on claude/publish-batch-20261207-2",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T05:18Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit 113e7c95 on claude/publish-batch-20261207-2: only the Evanston paragraph link to /guides/evanston-who-to-call/ (R10) and the three related cards changed in the guide's text; quotecheck 7/7 FOUND, 14 cited pages readable; every internal link exists on main; 5 claims same scope, 0 scope defects, 0 corrections. Corrections verified. It also flagged a stray .ilga-bundle.pem (check-citations.sh temp file) in the commit; removed in 1479371f.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-who-to-call.md"
+   },
+   "done_utc": "2026-12-08T05:22Z"
+  },
+  {
+   "id": "ACQ-751",
+   "task": "Add illinois-who-to-call to the open publish batch #227 (packet publish-ready, corrections verified 7 Dec at drafts 3173bcd; R10 link to /guides/evanston-who-to-call/ at the port) and refresh the 8 Dec package #231",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261208-1",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-who-to-call.md: Verdict publish-ready (counts line), Corrections verified 2026-12-07 (drafts 3173bcd); page on drafts, not on main, not in open batch #227 (checked 8 Dec 2026)",
+   "expected_tour_acquisition_value": "a statewide who-to-call guide goes live with today's merge, earning search visitors for helpline and complaint queries and linking families to the Evanston who-to-call page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported into #227 with build, every suite and quotecheck passing; #227 body updated; #231 re-cut with the updated batch",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-08T05:14Z",
+   "result": "Ported illinois-who-to-call (drafts 3173bcd) into open publish batch #227 (113e7c95): GUIDES dict, CARDS, SRC idph_nursing_homes (idoa_crc2 and idoa_hco already on main), RELATED with inbound from evanston-who-to-call and illinois-care-facility-complaint, and the packet's R10 link to /guides/evanston-who-to-call/; stray .ilga-bundle.pem removed (1479371f). Checks: build 86 URLs, test.js 768/768, check-guides 6298/0, all tools suites pass; check-citations.sh did not finish here; quotecheck 7/7. Reader verified the port (ACQ-752). #227 retitled 'Publish batch: 2 guides'. Second cut of the 8 Dec package: #231 re-merged with #227 at 1479371f plus a built-files rebuild (head d3b318ed): build clean, test.js 773/773, check-guides 6399/0, paying_nav 381/381, all suites pass; body and title rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#227 / #231"
+   },
+   "done_utc": "2026-12-08T05:22Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -20072,7 +20119,7 @@
   "picked": "none",
   "why": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep"
  },
- "last_verified_action": "ACQ-750 done 2026-12-08T05:14Z: Cut the 8 Dec package as PR #231 (claude/package-20261208 from main 8980e62, head 28b720ef): merged #227 (publish batch, palliative care guide; mergeable clean…",
+ "last_verified_action": "ACQ-751 done 2026-12-08T05:22Z: Ported illinois-who-to-call (drafts 3173bcd) into open publish batch #227 (113e7c95): GUIDES dict, CARDS, SRC idph_nursing_homes (idoa_crc2 and idoa_hco alread…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20107,7 +20154,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 8 Dec (one merge, 2 minutes): merge #231. It holds #227, one new guide: Does Medicare Pay for Palliative Care? (Google suggests 10 palliative-care Medicare searches; packet verified by an independent reader on 7 Dec), plus a related-guide link from the hospice and home health guides. Every suite passes on the exact tree; tour form, consent and privacy text untouched. After the merge nothing else is needed: the hourly publish task takes it live and tells you once.",
+  "PACKAGE 8 Dec (one merge, 2 minutes): merge #231. It holds #227, two new guides: Does Medicare Pay for Palliative Care? (Google suggests 10 palliative-care Medicare searches) and Who to Call in Illinois When an Older Parent Needs Help (the statewide helpline, abuse, complaint and home care lines that 54 public offices near Evanston do not list together), each checked by an independent reader. Every suite passes on the exact tree; tour form, consent and privacy text untouched; neither page names Westminster Place. After the merge nothing else is needed: the hourly publish task takes it live and tells you once.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the marked end-to-end test announced for 6 Dec 21:10Z was NOT run. The test plan (INQUIRY-E2E-TEST-PLAN.md) and the inspection rota both say each test needs the owner's own yes; he was asked once in the supervising chat on 6 Dec and is not asked again. Until he says yes, the weekly inspection keeps checking everything short of a submission. If a test is run later, its notification (name TEST DO-NOT-CONTACT) is a test, NOT a tour request: do not count it in I07, the monitor or the proof numbers."
@@ -20914,7 +20961,7 @@
    "gate": "A candidate becomes a map item only if all five hold. 1 New: it is not on the map and is not a variation of a dropped class (the same audience by the same route). 2 Observed: a source URL or a row in the site's own data shows it exists; no source, no candidate; never add something because it sounds plausible. 3 A path to families: it names how Evanston or North Shore families at or near a senior-living decision would come to see the guide. 4 Legitimate and free: inside the platform's or organization's own rules, disclosed, $0, no unsolicited private messages, nothing in bulk. 5 A first step exists: for the loop (research and preparation), for the designated operator (inside its existing authority) or for Joseph (an owner item with the minutes it takes). A run that finds nothing passes nothing: record the run and its next due date and stop; that record is its result.",
    "cadence": "Effort follows yield. When a scout run adds or reopens at least one item, halve that scout's interval_days, not below 3. After two runs in a row that add and reopen nothing, double it, not above 60. Set next_due_utc to the run time plus interval_days.",
    "search_presence": {
-    "as_of_utc": "2026-12-06T22:29Z",
+    "as_of_utc": "2026-12-08T05:19Z",
     "queries_checked": 20,
     "guide_appears_for": 0,
     "index": "research web-search index (not Google); Google data comes from Search Console (S2)",
@@ -20972,7 +21019,22 @@
       "does medicare pay for assisted living in illinois": "guides/does-medicare-pay-for-senior-care (1239 GSC impressions, 0 clicks, pos 32.4; title rule ACQ-492 waits to 28 Dec, addition ACQ-423 queued)"
      }
     },
-    "note_2026_12_06": "SC2 (ACQ-683): 20 decision-stage searches (research index, not Google); guide in 0 of 20; location and cost searches 9-10 of 10 referral directories; informational searches show state agencies, legal aid, the library and operator blogs."
+    "note_2026_12_06": "SC2 (ACQ-683): 20 decision-stage searches (research index, not Google); guide in 0 of 20; location and cost searches 9-10 of 10 referral directories; informational searches show state agencies, legal aid, the library and operator blogs.",
+    "web_2026_12_08": {
+     "source": "research web-search index, read 8 Dec 2026 (not Google)",
+     "checked": [
+      "assisted living cost evanston il",
+      "who to call illinois elderly parent needs help senior helpline",
+      "does medicare pay for assisted living in illinois"
+     ],
+     "guide_appears_for": 0,
+     "owners": "directories (seniorliving.org, Caring, Seniorly, A Place for Mom, Mirador) for the local cost search; IDoA helpline page, illinois.gov, epl.org, AARP for who-to-call; Caring, Nolo, Illinois Legal Aid, Humana, Healthline, AARP for Medicare and assisted living",
+     "fitting_pages": {
+      "assisted living cost evanston il": "guides/assisted-living-cost-illinois and /assisted-living-evanston/",
+      "who to call illinois": "guides/illinois-who-to-call (in package #231 from 8 Dec) and guides/evanston-who-to-call",
+      "does medicare pay for assisted living in illinois": "guides/does-medicare-pay-for-senior-care (description and Illinois sentence changed 5 Dec in #198; inside the 28-day measuring window)"
+     }
+    }
    },
    "log": [
     "2026-12-06T22:29Z SC2 what families find (ACQ-683): 20 queries, guide in 0 results; 1 submission route found (BBB Evanston category, already not applicable 5 Dec), 0 passed the gate, 0 reopened; interval 14->28 days (two empty runs in a row), next due 2027-01-03.",
@@ -21058,11 +21120,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeV1grdaCxS7XYTG3q",
-   "utc": "2026-12-08T05:14Z",
+   "utc": "2026-12-08T05:22Z",
    "since_utc": "2026-12-08T05:11Z",
-   "productive_min": 0,
+   "productive_min": 3,
    "deliverables": [
-    "publish_pr:#231"
+    "publish_pr:#231",
+    "verification:ops/reviews/illinois-who-to-call.md",
+    "publish_pr:#227 / #231"
    ]
   },
   "monitor": {
@@ -25316,8 +25380,8 @@
   "package": {
    "pr": 231,
    "branch": "claude/package-20261208",
-   "head": "28b720ef",
-   "cut_utc": "2026-12-08T05:14Z",
+   "head": "d3b318ed",
+   "cut_utc": "2026-12-08T05:22Z",
    "contains": [
     227
    ],
@@ -25425,9 +25489,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 2,
-    "cooldown_until_utc": "2026-12-08T05:27Z",
-    "last_planned_utc": "2026-12-07T17:27Z",
-    "last_plan_result": "7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z) and the Make Search Console read of 2 Dec (no newer read). No new evidence since the 05:55Z pass; every query with impressions still maps …",
+    "cooldown_until_utc": "2026-12-08T17:19Z",
+    "last_planned_utc": "2026-12-08T05:19Z",
+    "last_plan_result": "8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No new evidence; every query with impressions maps to an existing guide.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -25444,9 +25508,9 @@
      231
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-08T05:27Z",
-    "last_planned_utc": "2026-12-07T17:27Z",
-    "last_plan_result": "7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for packaging; its review is queued by the draft-review sweep this session.",
+    "cooldown_until_utc": "2026-12-08T17:19Z",
+    "last_planned_utc": "2026-12-08T05:19Z",
+    "last_plan_result": "8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -25779,6 +25843,8 @@
    }
   ],
   "log": [
+   "2026-12-08T05:19Z publish +0: 8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
+   "2026-12-08T05:19Z build +0: 8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No …",
    "2026-12-07T17:27Z publish +0: 7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for pa…",
    "2026-12-07T17:27Z build +0: 7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z…",
    "2026-12-07T08:48Z demand +0: 7 Dec 2026 second pass: Google suggestions read 7 Dec for when to move a parent to memory care (3), respite stay in assisted living (3), Parkinson's assisted l…",
@@ -25816,9 +25882,7 @@
    "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…",
    "2026-12-03T18:17Z build +0: 3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every M…",
    "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…",
-   "2026-12-03T08:51Z demand +0: Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by mai…",
-   "2026-12-03T07:33Z publish +0: 3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a …",
-   "2026-12-03T06:59Z conversion +0: Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries…"
+   "2026-12-03T08:51Z demand +0: Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by mai…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -25833,9 +25897,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-07T17:41Z",
-    "next_check_utc": "2026-12-08T05:41Z",
-    "last_result": "7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under correction and verification this session); DEMAND.md Open empty; the demand lane read fresh Google suggestions twice today (08:28Z, 08:48Z: memor…",
+    "last_checked_utc": "2026-12-08T05:19Z",
+    "next_check_utc": "2026-12-08T17:19Z",
+    "last_result": "8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medicare and assisted living / nursing home -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; advance directiv…",
     "last_added": 0
    },
    {
@@ -25848,9 +25912,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-07T17:43Z",
-    "next_check_utc": "2026-12-08T05:43Z",
-    "last_result": "7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); no publish batch open (#90 superseded). Batch task added.",
+    "last_checked_utc": "2026-12-08T05:14Z",
+    "next_check_utc": "2026-12-08T17:14Z",
+    "last_result": "8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #227; palliative already in #227 and unchanged on drafts since its port (783b83b). Batch task added.",
     "last_added": 1
    },
    {
@@ -25863,10 +25927,10 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-07T17:28Z",
-    "next_check_utc": "2026-12-08T05:28Z",
-    "last_result": "7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review task ACQ-721 added.",
-    "last_added": 1
+    "last_checked_utc": "2026-12-08T05:19Z",
+    "next_check_utc": "2026-12-08T17:19Z",
+    "last_result": "8 Dec 2026: drafts 3173bcd has one guide not on main, illinois-who-to-call, which has a packet (publish-ready, corrections verified 7 Dec) and is ported into batch #227 this session; no page without a packet.",
+    "last_added": 0
    },
    {
     "id": "live-accuracy",
@@ -25939,9 +26003,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-05T05:00Z",
-    "next_check_utc": "2026-12-08T05:00Z",
-    "last_result": "Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medicare pay for assisted living in illinois'. The guide appears for none; directories own the local ones, IDPH/IDoA the choosing one, insurers …",
+    "last_checked_utc": "2026-12-08T05:19Z",
+    "next_check_utc": "2026-12-11T05:19Z",
+    "last_result": "8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does medicare pay for assisted living in illinois'. Guide appears for none; directories own the local cost search, IDoA/AARP/epl.org the helplin…",
     "last_added": 0
    },
    {
@@ -26021,6 +26085,10 @@
    }
   ],
   "sweep_log": [
+   "2026-12-08T05:19Z asset-gaps +0: 8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medi…",
+   "2026-12-08T05:19Z draft-review +0: 8 Dec 2026: drafts 3173bcd has one guide not on main, illinois-who-to-call, which has a packet (publish-ready, corrections verified 7 Dec) and is ported into b…",
+   "2026-12-08T05:19Z search-presence +0: 8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does…",
+   "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…",
    "2026-12-08T00:13Z channel-yield +0: Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec:…",
    "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
    "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
@@ -26076,11 +26144,7 @@
    "2026-12-02T17:38Z asset-gaps +0: Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-fo…",
    "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…",
    "2026-12-02T08:58Z demand-questions +0: Read 2 Dec 2026: drafts DEMAND.md (1 Open: couples with different care needs; 23 Done) and build-guides.py (57 slugs); Make Search Console read of 25 Nov (alre…",
-   "2026-12-02T08:12Z draft-review +0: Read 2 Dec 2026 drafts@6babc78 vs main@4983546 build-guides.py: one draft not on main (assisted-living-money-runs-out-illinois); it has ops/reviews packet with…",
-   "2026-12-02T06:04Z site-health +0: 2 Dec 2026: live sitemap 67 URLs all HTTP 200; tour checklist PDF, who-to-call PDF and /?tour=form 200. On main 4983546: rebuild leaves git status clean; test.…",
-   "2026-12-02T05:37Z search-console +0: Checked 2 Dec 2026: this start's launch payload carries no Search Console read; newest in cloud.json is 2026-11-25T20:35Z and state.json's is 18 Nov, both alre…",
-   "2026-12-02T05:09Z search-presence +0: Checked 2 Dec 2026 in the research web-search index (not Google): 'assisted living cost evanston il', 'respite care evanston il elderly parent' and the domain.…",
-   "2026-12-02T05:00Z asset-gaps +0: Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does…"
+   "2026-12-02T08:12Z draft-review +0: Read 2 Dec 2026 drafts@6babc78 vs main@4983546 build-guides.py: one draft not on main (assisted-living-money-runs-out-illinois); it has ops/reviews packet with…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
