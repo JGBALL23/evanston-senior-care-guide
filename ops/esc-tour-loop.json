@@ -652,6 +652,24 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-780",
+   "task": "VERIFY-OUR-LINE IS THE FORMAT THAT GETS ANSWERS: 6 of 20 answered by 8 Dec (three of the ten sent on 8 Dec answered the same day, each with something to add or correct), against 0 of 20 for the link-pitch versions A, B, C and D. Write a verify email for EVERY organisation, office or program that a live page names or cites and that has not been written to yet. Start from the sources registry in build-guides.py and the organisations named in the who-to-call, Illinois who-to-call, respite, belongings, hearing, memory evaluation, PACE and money-management guides; public offices, nonprofits and programs first; never a care community. One email per organisation, ever: check ops/state.json by domain hash first. Each email: one sentence of ours quoted exactly as the live page prints it; the one thing that could have changed asked plainly (the number, the hours, the name, the list or the date); the page link with its tag; the default closing line, the name, the P.S.; a subject of its own that names their service; framing sentences of its own (the similarity guard at 0.72 must pass over each day's batch together; never the shared frame of 8 Dec). Address by the route rule (a general or role address on the organisation's own page; a form only without a bot check, and remember a bot check can appear after the fields are filled). Aim: 40 texts, 20 ready for Thu 10 Dec and 20 for Fri 11 Dec, in ops/proposals/verify-batch3-2026-12.md with growth.json items (type email_draft, version verify, not_before dates). Put them first in the send order after the elected offices, ahead of batch 1 and the A, B, C and D batches.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "verify-batch3-2026-12-08",
+   "priority": 1,
+   "evidence": "8 Dec 2026 21:45Z, ops/state.json outreach.replies_by_version: verify-our-line 6 of 20; own text 5 of 81 (4 of them elected offices, of 8 written); versions A, B, C, D 0 of 20.",
+   "expected_tour_acquisition_value": "At three answers in ten, 40 verify emails should open about a dozen conversations with offices that serve the same families; three of the four answers so far improved a page the same day, and an office that has corrected its own line has a reason to keep the page and pass it on.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session checks each fact on the page and sends",
+   "done_when": "40 verify texts are in the proposal file with growth items and not_before dates, the guard passes over each day's batch, and the send order puts them after the elected offices.",
+   "status": "ready",
+   "found_utc": "2026-12-08T21:41Z"
   }
  ],
  "completed": [
