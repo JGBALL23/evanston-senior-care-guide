@@ -20321,10 +20321,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T11:27Z",
+  "utc": "2026-12-08T13:29Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: rechecked due work and the inbox (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: monitor 13:44Z"
+  "picked": "ACQ-759 done",
+  "why": "Worked: monitor (site ok, 0 genuine visitors, 0 tour requests, no new replies) and after-merge check of package #231 (merged 12:30Z, not live yet at 13:29Z); stopped: no-worthwhile-work; resume: 15:00Z due tasks"
  },
  "last_verified_action": "ACQ-759 done 2026-12-08T13:29Z: gh api 8 Dec 2026 ~13:29Z: package #231 and every PR it contained (#227, #232, #233, #234) show merged (12:30Z); none open, so nothing to merge forward and non…",
  "last_stop": {
@@ -21325,18 +21325,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbdgzRirKRWkVzgBfA",
-   "utc": "2026-12-08T13:29Z",
-   "since_utc": "2026-12-08T13:27Z",
-   "productive_min": 0,
-   "deliverables": [
-    "verification:231"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbdgzRirKRWkVzgBfA",
+    "start_utc": "2026-12-08T13:27Z",
+    "end_utc": "2026-12-08T13:29Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (site ok, 0 genuine visitors, 0 tour requests, no new replies) and after-merge check of package #231 (merged 12:30Z, not live yet at 13:29Z); stopped: no-worthwhile-work; resume: 15:00Z due tasks",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-759 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 8.6,
+    "productive_min": 0,
+    "deliverables": [
+     "verification:231"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done; ready queue empty after ACQ-759; plan not due, sweep.due empty, frontier not due (1 answered in 24h), fallback resting until 2026-12-12T01:46Z after the 01:46Z session found avenues exhausted; projects and project discovery not due; package cut done today (next 2026-12-09T05:00Z); ACQ-730 waits until #227 is live; ACQ-043, ACQ-213, ACQ-603, ACQ-730 and a project step fall due 15:00Z; daily floor parts 2-5 (partner first contacts, local-search improvement, study block, inspect) not assessed this short session beyond the empty helper queues",
+    "resume_when": "2026-12-08T15:00Z due tasks and project step, or the publish task putting #231 live (unblocks ACQ-730)",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdRAEwoP2yZqbZrBDH",
     "start_utc": "2026-12-08T11:27Z",
@@ -25485,66 +25532,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdS4ZbpVaSYMdzsHE8",
-    "start_utc": "2026-12-05T22:57Z",
-    "end_utc": "2026-12-05T22:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Nothing new since the session that closed at 22:27Z; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 11.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Timer start 30 min after cse_014eaiSbN39eptDAoeUv8sac closed no-worthwhile-work; status unchanged: ready 0, project steps and project discovery not due, plan not due, sweep.due empty (channel-yield 23:57Z), fallback resting to 6 Dec 00:35Z, frontier not due (0 open), package done today (next 05:00Z), monitor next 02:58Z. Search Console read 2 Dec 20:11Z in the launch already recorded. Gmail Tour Inquiry 3d: 0. SPARE HOURS: partner email stock 43 ready (target 30); listings ACQ-622 waiting_on_data; local pages: ACQ-444 in batch #195; event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "sweep channel-yield at 23:57Z; backlog discovery 6 Dec 00:35Z; monitor 02:58Z; package cut 05:00Z with #195 inside",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T11:27Z",
+   "written_utc": "2026-12-08T13:29Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-08T13:44Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-08T15:00Z",
      "what": "ACQ-043"
@@ -25564,6 +25557,10 @@
     {
      "utc": "2026-12-08T15:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-08T17:14Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -25595,7 +25592,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build and publish lanes plannable 17:19Z; 9 Dec 05:00Z package cut. Waiting on Joseph only for package #231 and decision A.",
+  "next_discovery": "Next due 15:00Z: ACQ-043, ACQ-213, ACQ-603 rechecks, a project step; ACQ-730 (palliative guide additions) once #231/#227 is live. Nothing waits on Joseph beyond decision A, the Evanston Now essay and the operator line.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
