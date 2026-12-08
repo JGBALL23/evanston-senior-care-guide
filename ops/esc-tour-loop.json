@@ -20045,10 +20045,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T00:13Z",
+  "utc": "2026-12-08T00:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-748 done, ACQ-749 done",
-  "why": "Worked: elected offices put first in the send order and 21 elected-office texts ready for 8-11 Dec; reply texts now repo files, never Gmail drafts; stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z"
+  "picked": "none",
+  "why": "Worked: inspected Gmail 13 min after the last session: 0 tour requests, no unrecorded replies (SWANCC, HelpLine, ward and state-rep replies of 7 Dec already handled); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z"
  },
  "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
@@ -21035,14 +21035,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSduq9bPTJvbv8SryDj",
-   "utc": "2026-12-08T00:27Z",
-   "since_utc": "2026-12-08T00:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSduq9bPTJvbv8SryDj",
+    "start_utc": "2026-12-08T00:27Z",
+    "end_utc": "2026-12-08T00:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected Gmail 13 min after the last session: 0 tour requests, no unrecorded replies (SWANCC, HelpLine, ward and state-rep replies of 7 Dec already handled); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 60,
+    "next_due_utc": "2026-12-08T01:52Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 8.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (13:58Z, next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut window opens 05:00Z; INSPECT I07: tour-inquiry search 3d = 0; inbox 1d: 7 non-system messages, all in threads already recorded by the operator or the previous session (4 replies from people incl. 4th Ward, 3 automatic replies), mercury correction PR #225 already built; daily floor per previous session (partner stock 156, local search 3/3, study F936)",
+    "resume_when": "backlog discovery 2026-12-08T01:52Z; monitor 01:58Z; package cut 05:00Z; or a tour request or new reply",
+    "sweep_due_left": [],
+    "sessions_24h": 38,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeJjKADHfd5CnRM4ru",
     "start_utc": "2026-12-07T23:57Z",
@@ -25195,66 +25244,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
-    "start_utc": "2026-12-05T13:12Z",
-    "end_utc": "2026-12-05T13:26Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: reviewed, corrected and reader-verified the new home-modifications guide (2 scope defects fixed), opened publish batch PR #195; stopped: no-worthwhile-work; resume: monitor 14:43Z",
-    "done": 5,
-    "changed": 6,
-    "tasks": "ACQ-642 done (review packet), ACQ-643 done (drafts b812ad1), ACQ-644 done (verified), ACQ-645 done (PR #195), ACQ-646 done (verified 1cccaae)",
-    "next": "no",
-    "wake_minutes": 47,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 14.6,
-    "productive_min": 8,
-    "deliverables": [
-     "review_packet:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-     "correction:drafts b812ad1",
-     "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-     "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-     "publish_pr:#195"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Found the drafts routine's 5 Dec guide home-modifications-stair-lift-ramp-illinois with no review packet: reviewed (14/14 quotations, 20 claims, 2 scope defects on the ramp claim, 1 spacing), corrected on drafts, reader-verified, title/description shortened for main's gates and reader-verified, ported into publish batch PR #195. Then: no ready task, plan/sweep/frontier/project/package not due; backlog discovery resting until 6 Dec 00:35Z; partners 30 ready emails (target met); listings unchanged (2-1-1 waits on #192 live); GSC read of 2 Dec already recorded; DEMAND Open holds 1 topic blocked on citation host.",
-    "resume_when": "monitor 14:43Z; rechecks ACQ-007/076/510/511/526 15:00Z; package cut 6 Dec 05:00Z takes #192, #193, #194, #195",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T00:13Z",
+   "written_utc": "2026-12-08T00:28Z",
    "eligible_now": 0,
    "next_due": [
     {
