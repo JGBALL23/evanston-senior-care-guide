@@ -21224,7 +21224,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-   "utc": "2026-12-08T06:03Z",
+   "utc": "2026-12-08T06:04Z",
    "since_utc": "2026-12-08T05:27Z",
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
@@ -21236,7 +21236,7 @@
     "pr:234",
     "project:PJ10 investigate"
    ],
-   "productive_min": 8
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
@@ -26164,9 +26164,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-12-05T06:03Z",
-    "next_check_utc": "2026-12-08T06:03Z",
-    "last_result": "Checked 5 Dec 2026: live sitemap 77 URLs, all HTTP 200; checklist PDF and January .ics 200. Package branch c411e17 (main 209f38e plus #181-#191): build clean, test.js 768/768, check-guides 5721/0, paying_nav 373/373, direct_inquiry 29/29, all tools .mjs and .py suites pass; check-mobile-nav.py cann…",
+    "last_checked_utc": "2026-12-08T06:04Z",
+    "next_check_utc": "2026-12-11T06:04Z",
+    "last_result": "Checked 8 Dec 2026: live sitemap 84 URLs, all HTTP 200 with a phone agent; tour checklist PDF, who-to-call PDF, January .ics and /?tour=form 200. live.json main 8980e62 (published 7 Dec 23:30Z). Main 8980e62: build leaves git status empty, test.js 773/773, check-guides 6255/0, checklist PDF test 0 …",
     "last_added": 0
    },
    {
@@ -26201,6 +26201,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-08T06:04Z site-health +0: Checked 8 Dec 2026: live sitemap 84 URLs, all HTTP 200 with a phone agent; tour checklist PDF, who-to-call PDF, January .ics and /?tour=form 200. live.json mai…",
    "2026-12-08T05:22Z search-console +0: Checked 8 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-08T05:19Z asset-gaps +0: 8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medi…",
    "2026-12-08T05:19Z draft-review +0: 8 Dec 2026: drafts 3173bcd has one guide not on main, illinois-who-to-call, which has a packet (publish-ready, corrections verified 7 Dec) and is ported into b…",
@@ -26259,8 +26260,7 @@
    "2026-12-03T06:47Z publish-ready +0: Checked 3 Dec 2026: drafts e13ac4e has 58 guide slugs, main b7e3a41 has 65; no slug on drafts is missing from main, so no page to port. Package #159 (cut 06:41…",
    "2026-12-02T19:57Z draft-review +0: Read 2 Dec 2026 drafts@e13ac4e vs main build-guides.py slugs: every drafts slug is on main (main has 6 more); no draft awaits a review packet. Nothing to add.",
    "2026-12-02T17:38Z asset-gaps +0: Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-fo…",
-   "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…",
-   "2026-12-02T08:58Z demand-questions +0: Read 2 Dec 2026: drafts DEMAND.md (1 Open: couples with different care needs; 23 Done) and build-guides.py (57 slugs); Make Search Console read of 25 Nov (alre…"
+   "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
