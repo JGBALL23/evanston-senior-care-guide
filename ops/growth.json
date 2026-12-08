@@ -4756,7 +4756,7 @@
    "source": "ACQ-669",
    "class": "funeral home",
    "org": "Mitzvah Memorial Funerals",
-   "status": "ready",
+   "status": "skipped",
    "route": "form",
    "form_url": "https://www.mitzvahfunerals.com/contact-us",
    "tag": "fm-1208-17",
@@ -4765,7 +4765,9 @@
    "fields_checked": true,
    "created_utc": "2026-12-06T10:17Z",
    "not_before_utc": "2026-12-08T16:15Z",
-   "note": "7 Dec 2026: rewritten by the worker (ACQ-715) from the Pre-Need page. Route decided by the supervising session: the contact form (plain form, no bot check, no length limit), because the page publishes only named persons' addresses; it goes with the form pass of Tue 8 Dec."
+   "note": "7 Dec 2026: rewritten by the worker (ACQ-715) from the Pre-Need page. Route decided by the supervising session: the contact form (plain form, no bot check, no length limit), because the page publishes only named persons' addresses; it goes with the form pass of Tue 8 Dec.",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "a reCAPTCHA bot check appears on the form once its fields are filled (8 Dec, seen in Chrome); the pages publish only named persons' mailboxes; not pursued"
   },
   {
    "type": "email_draft",
@@ -5438,14 +5440,16 @@
    "source": "ACQ-670",
    "class": "care manager",
    "org": "Creative Care Management, LLC",
-   "status": "ready",
+   "status": "skipped",
    "route": "form",
    "form_url": "https://www.creativecaremanagement.com/contact",
    "tag": "fm-1210-01",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": true,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "no route (route check of 7 Dec): bot check on the form and no address on the contact page"
   },
   {
    "type": "form_message",
@@ -5453,14 +5457,16 @@
    "source": "ACQ-670",
    "class": "elder law and estate planning",
    "org": "Zivkovich Law Offices LLC",
-   "status": "ready",
+   "status": "skipped",
    "route": "form",
    "form_url": "https://www.serblaw.com/contact.html",
    "tag": "fm-1210-02",
    "page": "/guides/illinois-medicaid-look-back-period/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": true,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "no route (route check of 7 Dec): bot check on the form and no address on the contact page"
   },
   {
    "type": "form_message",
@@ -5468,14 +5474,17 @@
    "source": "ACQ-670",
    "class": "home health",
    "org": "Access Life Care",
-   "status": "ready",
+   "status": "shipped",
    "route": "form",
    "form_url": "https://www.accesslifecare.com/#contactusintro",
    "tag": "fm-1210-03",
    "page": "/guides/medicare-home-health-care/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": true,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "shipped_utc": "2026-12-08T15:34Z",
+   "shipped_by": "supervising session",
+   "result": "the form showed 'Thank you!'"
   },
   {
    "type": "form_message",
@@ -5484,13 +5493,15 @@
    "class": "home health",
    "org": "@Home Healthcare (At HomeHealth, Inc.)",
    "status": "ready",
-   "route": "form",
+   "route": "email",
    "form_url": "https://www.athomehealthchicago.com/contact",
    "tag": "fm-1210-04",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": true,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "supervisor_note": "8 Dec 2026: route is EMAIL (the worker's route check of 7 Dec: the contact page publishes one address); goes with the 9 Dec round, address read at send time and kept out of the repo.",
+   "not_before_utc": "2026-12-09T14:30Z"
   },
   {
    "type": "form_message",
@@ -5498,14 +5509,16 @@
    "source": "ACQ-670",
    "class": "home health",
    "org": "Better Choice Home Health",
-   "status": "ready",
+   "status": "skipped",
    "route": "form",
    "form_url": "https://betterchoicehomehealthinc.com/contact-us/",
    "tag": "fm-1210-05",
    "page": "/guides/medicare-home-health-care/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": false,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "no route (route check of 7 Dec): bot check on the form and no address on the contact page"
   },
   {
    "type": "form_message",
@@ -5513,14 +5526,16 @@
    "source": "ACQ-670",
    "class": "home care",
    "org": "Lunar Home Care",
-   "status": "ready",
+   "status": "skipped",
    "route": "form",
    "form_url": "https://lunarhomecare.com/pages/contact",
    "tag": "fm-1210-06",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "fields_checked": true,
-   "created_utc": "2026-12-06T10:32Z"
+   "created_utc": "2026-12-06T10:32Z",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "no route (route check of 7 Dec): bot check on the form and no address on the contact page"
   },
   {
    "type": "email_draft",
@@ -6840,16 +6855,17 @@
    "org": "Lincolnwood Public Library (Community Resources: Senior Citizen Social Services)",
    "status": "ready",
    "tag": "em-1210p04",
-   "route": "form",
+   "route": "email",
    "form_url": "https://www.lincolnwoodlibrary.org/contact-us",
    "subject": "Numbers for your senior listings",
-   "not_before_utc": "2026-12-08T14:30Z",
+   "not_before_utc": "2026-12-09T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "39c1c7dcc6a8fc9c",
    "page": "/downloads/evanston-who-to-call.pdf",
    "file": "ops/proposals/resource-page-offices-2026-12.md",
    "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. no general address on the pages read 7 Dec 2026; contact form only, under the form pass rules (route first, no bot checks)",
-   "created_utc": "2026-12-07T22:00Z"
+   "created_utc": "2026-12-07T22:00Z",
+   "supervisor_note": "8 Dec 2026: the contact form carries a reCAPTCHA, so no form. ROUTE = EMAIL to the library's own 'email us' address on its About page (read 8 Dec; read again at send time); goes with the 9 Dec round."
   },
   {
    "type": "form_message",
@@ -6857,7 +6873,7 @@
    "source": "ACQ-733",
    "class": "resource-page",
    "org": "Glenview Public Library (Resources for Older Adults post)",
-   "status": "ready",
+   "status": "skipped",
    "tag": "em-1210p05",
    "route": "form",
    "form_url": "https://glenviewpl.org/contact-us/",
@@ -6868,7 +6884,9 @@
    "page": "/downloads/evanston-who-to-call.pdf",
    "file": "ops/proposals/resource-page-offices-2026-12.md",
    "note": "Resource-page office: its seniors page read 7 Dec 2026; the email names what it lists and the statewide lines it lacks, numbers as on the live who-to-call page. no general address on the pages read 7 Dec 2026; contact form only, under the form pass rules",
-   "created_utc": "2026-12-07T22:00Z"
+   "created_utc": "2026-12-07T22:00Z",
+   "skipped_utc": "2026-12-08T15:34Z",
+   "skip_reason": "the library's contact form carries a reCAPTCHA bot check and no general address is published on its contact or about page (8 Dec)"
   },
   {
    "type": "email_draft",
