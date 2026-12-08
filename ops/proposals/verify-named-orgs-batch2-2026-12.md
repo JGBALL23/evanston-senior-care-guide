@@ -208,7 +208,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vai: Oak Park Township Senior Services (Volunteer Money Management Program Site (Oak Park and River Forest Townships))
 - Send to: seniors@oakparktownship.org (Senior & Disability Services general mailbox on same page as Money Management (program contact there is a personal address, not used); read on https://oakparktownship.org/senior-services/, 7 Dec 2026)
@@ -260,7 +260,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vak: U.S. Department of Veterans Affairs (Audiology and Speech Pathology Clinic (hearing evaluations, no referral))
 - Send to: vhaaspsprogramoffice@va.gov (Program office mailbox under 'Contact Information: Email inquiries to the VA audiology service'; read on https://www.rehab.va.gov/audiology/, 7 Dec 2026)
@@ -312,7 +312,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vam: Equip for Equality (Help for residents with developmental disability or mental illness)
 - Send to: ContactUs@equipforequality.org (General intake email listed under 'Get legal help'; an online intake form is also linked there; read on https://www.equipforequality.org/get-legal-help-from-efe/, 7 Dec 2026)
@@ -339,7 +339,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209van: Eldercare Locator (U.S. Administration for Community Living) (Services for a parent in another state)
 - Send to: eldercarelocator@usaging.org ('Email Us' program mailbox on the Eldercare Locator home page; read on https://eldercare.acl.gov/home, 7 Dec 2026)
@@ -366,9 +366,9 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
-### em-1209vao: U.S. Department of Housing and Urban Development (HECM Counselor Roster / reverse mortgage counsellor line (800) 569-4287)
+### em-1209vao: U.S. Department of Housing and Urban Development (HECM Counselor Roster / reverse mortgage counselor line (800) 569-4287)
 - Send to: answers@hud.gov (FHA Resource Center mailbox on the HECM page (counselor roster itself is phone/search only); read on https://www.hud.gov/hud-partners/single-family-hecmhome, 7 Dec 2026)
 - Page: /guides/reverse-mortgage-parent-assisted-living-nursing-home/, under "Who counsels for free or at low cost"
 - Tag: em-1209vao; not before 2026-12-08T14:30Z
@@ -378,7 +378,7 @@ Subject: HECM Counselor Roster and (800) 569-4287 on a reverse mortgage guide
 
 Hello,
 
-Our page on reverse mortgages for a parent moving to assisted living or a nursing home takes its counselling step from your HECM page:
+Our page on reverse mortgages for a parent moving to assisted living or a nursing home takes its counseling step from your HECM page:
 
 "HUD’s reverse mortgage page tells families to find a reverse mortgage counsellor through its HECM Counselor Roster or by calling (800) 569-4287."
 
@@ -393,7 +393,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1209vap: Illinois Department of Public Health (Health Care Worker Registry)
 - Send to: dph.hcwr@illinois.gov ('Questions or Comments' mailbox on IDPH's Health Care Worker Registry public site; read on https://hcwrpub.dph.illinois.gov/Search.aspx, 7 Dec 2026)

@@ -13,7 +13,7 @@ Autocomplete on 4 Dec 2026 completes "problems with independent living" to "disa
 ### The drawbacks, stated plainly
 
 - **It is not care.** If your parent needs help getting dressed, medications handed to them or a nurse within reach, independent living is the wrong setting. A need that grows later can mean a second move.
-- **There is no state inspection record to look up.** Illinois licenses assisted living and nursing facilities. This guide found no state care licence for independent living, so the usual check of a care community does not apply. Ask the community what it is licensed as, and for which parts of the campus.
+- **There is no state inspection record to look up.** Illinois licenses assisted living and nursing facilities. This guide found no state care license for independent living, so the usual check of a care community does not apply. Ask the community what it is licensed as, and for which parts of the campus.
 - **No published Illinois figure to compare against.** The survey this site uses reports no Illinois median for independent living. Comparing means getting each community's written fee schedule.
 - **The monthly fee can rise, and some things are billed on top.** Ask how the fee moved in each of the last five years, and what costs extra: a second meal, a guest room, parking, transport beyond a set radius.
 - **Medicare pays none of it.** Independent living is housing, not health care.

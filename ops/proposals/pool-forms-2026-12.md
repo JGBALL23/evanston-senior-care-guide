@@ -1,10 +1,10 @@
 # Form messages for the form-only pool (ACQ-669)
 
-Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSeCnNP3fRrQMf9NbQ5) for the supervising session, which submits from the owner's Chrome, signed with the owner's name and the guide's address, inside the day's first-contact ceiling. Nothing here was submitted. Every form page was opened by a headless browser on 6 Dec 2026 to read its fields and whether a CAPTCHA or bot check shows; facts come from ops/research/pool-2026-12.csv (read on each organisation's own page on 6 Dec 2026). Duplicate check on 6 Dec 2026: Gmail in:sent for each domain, state.json domain hashes and growth.json: no earlier contact for any organisation given a message.
+Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSeCnNP3fRrQMf9NbQ5) for the supervising session, which submits from the owner's Chrome, signed with the owner's name and the guide's address, inside the day's first-contact ceiling. Nothing here was submitted. Every form page was opened by a headless browser on 6 Dec 2026 to read its fields and whether a CAPTCHA or bot check shows; facts come from ops/research/pool-2026-12.csv (read on each organization's own page on 6 Dec 2026). Duplicate check on 6 Dec 2026: Gmail in:sent for each domain, state.json domain hashes and growth.json: no earlier contact for any organization given a message.
 
-**Count: 51 form-only organisations. 23 messages: 21 ready with fields read, 2 ready but the form did not render for an automated read (check fields at submit). 28 skipped with a reason: phone required 15, CAPTCHA or bot check 8, no usable form or unreachable 8 (some skips have two reasons).**
+**Count: 51 form-only organizations. 23 messages: 21 ready with fields read, 2 ready but the form did not render for an automated read (check fields at submit). 28 skipped with a reason: phone required 15, CAPTCHA or bot check 8, no usable form or unreachable 8 (some skips have two reasons).**
 
-Rules kept: the owner's phone number is never entered (a required phone field is a skip); one link per message with ?ref=<tag>; two sentences only that organisation could receive; the employment disclosure in one sentence; the last line is the opt-out P.S. Order: elder law, home care, home health, senior move, financial, then the rest in the pool's order.
+Rules kept: the owner's phone number is never entered (a required phone field is a skip); one link per message with ?ref=<tag>; two sentences only that organization could receive; the employment disclosure in one sentence; the last line is the opt-out P.S. Order: elder law, home care, home health, senior move, financial, then the rest in the pool's order.
 
 ## Dutton Casey & Mesoloras, PC (elder law and estate planning, Skokie)
 

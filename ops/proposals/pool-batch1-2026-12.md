@@ -1,6 +1,6 @@
 # Pool emails, first batch (ACQ-658)
 
-Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSasnXyPbDVvesHxTFK) for the supervising session, which sends. Not sent; no Gmail draft. Compose in Gmail's own window. Not before Tue 8 Dec 2026 14:00 UTC, after the verification batch. Variants: A asks 'useful to the people you see?', B asks 'which question does it not answer yet?', C offers it to share with nothing asked; cells of about 10 each, so reply rates per variant can be read by Fri 11 Dec. Facts were read on each organisation's own site on 6 Dec 2026 by research agents of this session (ops/research/pool-2026-12.csv, fact_url).
+Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSasnXyPbDVvesHxTFK) for the supervising session, which sends. Not sent; no Gmail draft. Compose in Gmail's own window. Not before Tue 8 Dec 2026 14:00 UTC, after the verification batch. Variants: A asks 'useful to the people you see?', B asks 'which question does it not answer yet?', C offers it to share with nothing asked; cells of about 10 each, so reply rates per variant can be read by Fri 11 Dec. Facts were read on each organization's own site on 6 Dec 2026 by research agents of this session (ops/research/pool-2026-12.csv, fact_url).
 
 ## 1. Franklin, Greenswag, Channon & Capilla, LLC (FGCC Law) (variant A)
 
@@ -358,7 +358,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@firstchurchevanston.org (general address on https://www.firstchurchevanston.org/ministries, read 6 Dec 2026)
 - Tag: em-1208p17; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
@@ -425,7 +425,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@jrctogether.org (general address on https://jrctogether.org/about-us/faq/, read 6 Dec 2026)
 - Tag: em-1208p20; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
@@ -624,7 +624,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@rtfunerals.com (general address on https://www.rtfunerals.com/, read 6 Dec 2026)
 - Tag: em-1208p29; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
@@ -759,7 +759,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: communications@firstpresevanston.org (role address on https://firstpresevanston.org/care-and-support/pastoral-care/, read 6 Dec 2026)
 - Tag: em-1208p35; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
@@ -782,7 +782,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: office@steglencoe.org (general address on https://www.steglencoe.org/pastoral-care, read 6 Dec 2026)
 - Tag: em-1208p36; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
@@ -849,7 +849,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@bhbe.org (general address on https://www.bhbe.org/jewish-life/lifecycles/, read 6 Dec 2026)
 - Tag: em-1208p39; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
@@ -916,7 +916,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: editorial@makeitbetter.com (role address on https://better.net/contact-us/, read 6 Dec 2026)
 - Tag: em-1208p42; not before 2026-12-08T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 

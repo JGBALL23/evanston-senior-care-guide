@@ -41,7 +41,7 @@ That's completely fine, and nothing is passed on unless you say so. If it helps 
 
 If the care they asked about may not be what Westminster Place offers, or they are looking at another community:
 
-Thanks for telling me. The guide is meant for comparing, so please use the checklist on every visit, wherever you go. If it would help, I can point you to the state's public pages for checking any community's licence and inspection record (https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/).
+Thanks for telling me. The guide is meant for comparing, so please use the checklist on every visit, wherever you go. If it would help, I can point you to the state's public pages for checking any community's license and inspection record (https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/).
 
 If something went wrong (a late reply, a wrong detail):
 

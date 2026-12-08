@@ -7,7 +7,7 @@ Send only after that change is live (ops/live.json main contains it), so "now gi
 
 ## After the change is live
 
-Thank you for confirming the support groups, and for the note about the name. That sentence describes how the Illinois Department on Aging's page lists the regional centres, and the state's page still says "Mesulam Center", so the guide now gives your current name, the Mesulam Institute for Cognitive Neurology and Alzheimer's Disease, right beside it:
+Thank you for confirming the support groups, and for the note about the name. That sentence describes how the Illinois Department on Aging's page lists the regional centers, and the state's page still says "Mesulam Center", so the guide now gives your current name, the Mesulam Institute for Cognitive Neurology and Alzheimer's Disease, right beside it:
 https://evanstonseniorcareguide.com/guides/dementia-evaluation-parent-illinois/?ref=em-1209vag
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
@@ -19,7 +19,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## Before the change is live
 
-Thank you for confirming the support groups, and for the note about the name. That sentence describes how the Illinois Department on Aging's page lists the regional centres, and the state's page still says "Mesulam Center", so I have prepared a change that gives your current name, the Mesulam Institute for Cognitive Neurology and Alzheimer's Disease, right beside it; it will be on the page shortly.
+Thank you for confirming the support groups, and for the note about the name. That sentence describes how the Illinois Department on Aging's page lists the regional centers, and the state's page still says "Mesulam Center", so I have prepared a change that gives your current name, the Mesulam Institute for Cognitive Neurology and Alzheimer's Disease, right beside it; it will be on the page shortly.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

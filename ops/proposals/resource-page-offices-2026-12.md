@@ -74,7 +74,7 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 ### em-1210p03: Skokie Public Library (Community Resources: Older Adults)
 
@@ -241,7 +241,7 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
-- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organisation from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
+- Rewritten 8 Dec 2026 by the ESCG worker (ACQ-761, session cse_014eaiSei4FvHkWderEiyNbG) after the similarity guard held the earlier text; framing written for this organization from its own page, read 8 Dec 2026. Guard result 8 Dec 2026: similarity_guard.py (0.72) over this text, the other eight rewrites, every text due by 9 Dec 14:30 UTC (73) and the 54 texts sent 7 and 8 Dec: not held. disclosure_check.py: PASS.
 
 Similarity check (similarity_guard.py, 0.72) over the eight texts, 7 Dec 2026: 28 pairs, none held.
 

@@ -1,6 +1,6 @@
 # 2-1-1 Metro Chicago: Resource Listing Application (ACQ-622, prepared by ACQ-637)
 
-ESCG worker, session cse_014eaiScfXtqwcpwF49Fazrt, 5 Dec 2026. Organisations only; no personal data.
+ESCG worker, session cse_014eaiScfXtqwcpwF49Fazrt, 5 Dec 2026. Organizations only; no personal data.
 
 ## The form
 - Address: https://211metrochicago.org/database-application/ (linked as "Resource Listing Application" from https://211metrochicago.org/for-service-providers/; both opened 5 Dec 2026, 200).

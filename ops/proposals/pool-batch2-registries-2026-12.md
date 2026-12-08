@@ -384,7 +384,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: inquiry@genesiscaregiving.com (role address on https://www.genesiscaregiving.com/, read 6 Dec 2026)
 - Tag: em-1210r19; not before 2026-12-10T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
@@ -451,7 +451,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@pavelyhomecare.com (general address on https://pavelyhomecare.com/, read 6 Dec 2026)
 - Tag: em-1210r22; not before 2026-12-10T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
@@ -496,7 +496,7 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@toptierhcs.com (general address on https://toptierhomecareservices.com/, read 6 Dec 2026)
 - Tag: em-1210r24; not before 2026-12-10T14:00Z
-- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organization page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
