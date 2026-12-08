@@ -1055,6 +1055,11 @@ SRC = {
                            'https://idhhc.illinois.gov/resources/hearing-aids-resources.html'),
     "hfs_audiology_handbook": ('Illinois HFS \u2014 Handbook for Providers of Audiology Services (issued January 11, 2019)',
                                'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/e200.pdf'),
+    # 8 Dec 2026 (ESCG worker): IDPH's own program page, added after the
+    # program answered a verify email (em-1209vac) asking that the guide say
+    # more clearly what it does.
+    "idph_hearing_instrument": ('Illinois Department of Public Health \u2014 Hearing Instrument Consumer Protection Program',
+                                'https://dph.illinois.gov/topics-services/prevention-wellness/vision-hearing/hearing-instrument-consumer-protection-program.html'),
     "va_audiology": ('VA Rehabilitation and Prosthetic Services \u2014 VHA Audiology Services',
                      'https://www.rehab.va.gov/audiology/'),
     "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
@@ -15336,6 +15341,7 @@ GUIDES = [
                    "at no charge when a VA audiologist recommends them."),
         "sources": srcs("medicare_hearing_aids", "medicare_hearing_exams",
                         "idhhc_hearing_aids", "hfs_audiology_handbook",
+                        "idph_hearing_instrument",
                         "va_audiology", "va_psas_hearing_aids"),
         "body": [
             ("What Original Medicare pays for", [
@@ -15464,7 +15470,19 @@ GUIDES = [
                 "30-business-day return privilege for all hearing instruments sold "
                 "in Illinois. For more information or to file a complaint, the Commission "
                 "points to the Illinois Department of Public Health at 217-524-2396 "
-                "or 800-547-0466 (TTY).</p>",
+                "or 800-547-0466 (TTY). IDPH&rsquo;s own program page says the Act "
+                "makes the Department responsible for &ldquo;the licensing of "
+                "dispensers, responding to consumer complaints/inquiries&rdquo;, and "
+                "links a written "
+                '<a href="https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/complaint-form-050216.pdf">'
+                "Hearing Instrument Complaint Form</a>. That is the route for a "
+                "problem with a hearing aid bought from a licensed hearing instrument "
+                "dispenser; the same page says audiologists are licensed by the "
+                "Illinois Department of Financial and Professional Regulation, and it "
+                "does not say where a complaint about an audiologist goes. The page "
+                "does not describe free hearing aids or help paying for them; for "
+                "those, see the rest of this guide, including the donated hearing aids "
+                "below.</p>",
                 "<p>The same table says that since January 1, 2025 Illinois law "
                 "requires coverage of medically necessary hearing instruments and "
                 "related services for all individuals, regardless of age, but the "
