@@ -1009,7 +1009,6 @@
   ]
  },
  "log": [
-  "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
   "2026-12-03T17:59Z worker F367: thank-you pattern for the first organization that replies or shares (ops/proposals/thank-you-first-referrer.md); used by the operator on the first reply, not before",
   "2026-12-03 worker F390: em-1205c text ends with a question to the recipient (keyed test); re-read before sending",
@@ -1048,7 +1047,8 @@
   "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
   "2026-12-07 worker ACQ-712: 5 home health first contacts ready (em-1211h01..h05, not before 11 Dec 14:00 UTC) from a CMS Care Compare pass; 41 agencies checked had no usable role address.",
   "2026-12-07T23:13Z worker: reply_draft em-1208r ready in the 4th Ward thread (reply from a person to em-1207u)",
-  "2026-12-08 worker ACQ-761: rewrote 9 held texts (em-1207vj, em-1209vah/vaj/val/vam/van/vao, em-1210p02/p08); guard passes 73 due by 9 Dec 14:30Z; VA audiology route (em-1209vak) closed after bounce."
+  "2026-12-08 worker ACQ-761: rewrote 9 held texts (em-1207vj, em-1209vah/vaj/val/vam/van/vao, em-1210p02/p08); guard passes 73 due by 9 Dec 14:30Z; VA audiology route (em-1209vak) closed after bounce.",
+  "2026-12-08 worker: reply_draft em-1209vac-r ready (IDPH hearing program reply; PR #237)."
  ],
  "ready": [
   {
@@ -7430,6 +7430,17 @@
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
    "chars": 872
+  },
+  {
+   "type": "reply_draft",
+   "for": "operator",
+   "status": "ready",
+   "tag": "em-1209vac-r",
+   "org": "Illinois Department of Public Health, Hearing Instrument Program",
+   "file": "ops/proposals/reply-idph-hearing-2026-12-08.md",
+   "not_before_utc": "2026-12-09T14:30Z",
+   "note": "Reply in the existing thread after PR #237 is live (or by 10 Dec with the fallback sentence). Prepared 8 Dec 2026 by the worker.",
+   "created_utc": "2026-12-08T17:45Z"
   }
  ]
 }
