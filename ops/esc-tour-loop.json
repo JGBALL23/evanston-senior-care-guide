@@ -20876,10 +20876,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T21:58Z",
+  "utc": "2026-12-08T22:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inbox inspection, 0 tour requests, 1 new partner reply (home care agency will share the guide; operator already answered) recorded; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
+  "why": "Worked: inbox inspection I07 clean (0 tour requests, 0 new replies, no new send); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-780 done 2026-12-08T21:48Z: 5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO …",
  "last_stop": {
@@ -21880,14 +21880,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaeteubNJLaa6Xooqh",
-   "utc": "2026-12-08T22:27Z",
-   "since_utc": "2026-12-08T22:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaeteubNJLaa6Xooqh",
+    "start_utc": "2026-12-08T22:27Z",
+    "end_utc": "2026-12-08T22:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inbox inspection I07 clean (0 tour requests, 0 new replies, no new send); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 151,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no row added); plan and sweeps not due (search-console 9 Dec 05:22Z, planner/asset-gaps/draft-review 05:43Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z; NEVER IDLE inspect rota: I07 inbox, tour requests and sends clean; other rota rows inspected earlier today or due 10 Dec",
+    "resume_when": "monitor due 9 Dec 01:28Z; daily package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScW4PhRmP6QELqkeVj",
     "start_utc": "2026-12-08T21:57Z",
@@ -26036,60 +26085,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf9kLunbfZESotka3i",
-    "start_utc": "2026-12-06T07:27Z",
-    "end_utc": "2026-12-06T07:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: start check only (0 ready, no plan, sweep or frontier due, GSC read of 2 Dec already recorded, 0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:13Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T08:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 10.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Queue 0 ready; 7 event waits unchanged (owner/data); plan cooling until 08:40Z; sweep demand-questions due 08:13Z; frontier not due (0 open); backlog fallback resting until 2026-12-08T01:52Z; package 6 Dec already cut (#199), next window 7 Dec 05:00Z; monitor due 14:30Z; Gmail Tour Inquiry newer_than:3d = 0; payload GSC read 2026-12-02T20:11Z already in scoreboard (skipped).",
-    "resume_when": "demand-questions sweep due 08:13Z, planner cooldown ends 08:40Z",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T21:58Z",
+   "written_utc": "2026-12-08T22:27Z",
    "eligible_now": 0,
    "next_due": [
     {
