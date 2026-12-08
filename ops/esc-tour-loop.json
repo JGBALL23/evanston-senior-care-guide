@@ -654,22 +654,22 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-762",
-   "task": "Verify the corrections in PR #236 (commit 6c52ecd on claude/medicare-2027-figures): every sentence changed in does-medicare-pay-for-senior-care, rehab-hospital-or-nursing-home-rehab-medicare, hospital-discharge-not-safe-to-go-home, nursing-homes-evanston, medicare-hospice-benefit-explained, medicare-durable-medical-equipment-coverage, medicare-home-health-care, the home page cost note and the assessment note, re-read against Medicare.gov by an independent reader.",
+   "id": "ACQ-763",
+   "task": "Verify the sentences commit cff571a (PR #237, claude/hearing-idph-complaint-role) added to parent-hearing-loss-hearing-aids-illinois, against IDPH's Hearing Instrument Consumer Protection Program page, by an independent reader.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:medicare-2027:6c52ecd",
+   "key": "verify-live:parent-hearing-loss-hearing-aids-illinois:cff571a",
    "priority": 1,
-   "evidence": "PR #236, commit 6c52ecd, 8 Dec 2026",
-   "expected_tour_acquisition_value": "quality gate before the 2027 figures reach families",
-   "impact": 3,
+   "evidence": "PR #237, commit cff571a, 8 Dec 2026; IDPH reply to em-1209vac",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T17:35Z"
+   "found_utc": "2026-12-08T17:39Z"
   }
  ],
  "completed": [
@@ -20403,6 +20403,31 @@
     "ref": "#236"
    },
    "done_utc": "2026-12-08T17:35Z"
+  },
+  {
+   "id": "ACQ-762",
+   "task": "Verify the corrections in PR #236 (commit 6c52ecd on claude/medicare-2027-figures): every sentence changed in does-medicare-pay-for-senior-care, rehab-hospital-or-nursing-home-rehab-medicare, hospital-discharge-not-safe-to-go-home, nursing-homes-evanston, medicare-hospice-benefit-explained, medicare-durable-medical-equipment-coverage, medicare-home-health-care, the home page cost note and the assessment note, re-read against Medicare.gov by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-2027:6c52ecd",
+   "priority": 1,
+   "evidence": "PR #236, commit 6c52ecd, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the 2027 figures reach families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T17:35Z",
+   "result": "Independent reader agent checked every sentence 6c52ecd changed (7 guides, index.html, assessment.js) against Medicare.gov costs, SNF, IRF and hospice pages read 8 Dec 2026: quotecheck 138/138 FOUND, 15 claims scope-checked, 0 scope defects, 0 corrections. Note (not a defect): the does-medicare diagram still puts $0 coinsurance in quotation marks as the guide's own term. Corrections verified; PR #236 ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-2027-figures.md"
+   },
+   "done_utc": "2026-12-08T17:39Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -20413,7 +20438,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-043 done 2026-12-08T17:35Z: Medicare.gov (costs, SNF, inpatient rehabilitation pages, read 8 Dec 2026) prints the 2027 amounts beside the 2026 ones. PR #236 (claude/medicare-2027-figures,…",
+ "last_verified_action": "ACQ-762 done 2026-12-08T17:39Z: Independent reader agent checked every sentence 6c52ecd changed (7 guides, index.html, assessment.js) against Medicare.gov costs, SNF, IRF and hospice pages re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21413,17 +21438,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:35Z",
+   "utc": "2026-12-08T17:39Z",
    "since_utc": "2026-12-08T17:27Z",
-   "productive_min": 4,
+   "productive_min": 8,
    "deliverables": [
     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…",
-    "pr:#236"
-   ],
-   "current": {
-    "what": "ACQ-762",
-    "since_utc": "2026-12-08T17:35Z"
-   }
+    "pr:#236",
+    "verification:ops/reviews/live/medicare-2027-figures.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -25846,9 +25868,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      235,
-     236
+     236,
+     237
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-08T19:00Z",
     "last_planned_utc": "2026-12-05T19:00Z",
     "last_plan_result": "5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citations, 2 FAIL 403 (truleeevanston.com /floor-plans/ and /your-choice/: bot-refusal already named in #195, not a defect visitors see); internal …"
