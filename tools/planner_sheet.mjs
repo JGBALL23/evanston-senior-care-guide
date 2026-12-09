@@ -42,7 +42,7 @@ export const TOUR_LINE = "Want a tour of Westminster Place, where the author wor
 // [heading, [[lead, text]], [[guide slug, guide title]]]
 export const SECTIONS = [
   ["1. Which kind of setting?", [
-    ["Independent living", "Housing with services, not care. Our guide found no Illinois state care-licence category for it, so ask any community exactly what it is licensed as."],
+    ["Independent living", "Housing with services, not care. Our guide found no Illinois state care-license category for it, so ask any community exactly what it is licensed as."],
     ["Assisted living", "Daily help with bathing, dressing and medication, in a resident’s own apartment. Licensed by the Illinois Department of Public Health."],
     ["Memory care", "Usually a secured setting with dementia-trained staff, where the question is safety rather than help."],
     ["Skilled nursing", "Licensed nursing care around the clock. Short-term rehabilitation after a hospital stay is often delivered in a skilled nursing setting, with going home as the goal."],
@@ -52,7 +52,7 @@ export const SECTIONS = [
     ["Assisted living", "Illinois median $6,219 a month for a private one-bedroom unit, private pay (CareScout 2025 Cost of Care Survey). A statewide figure, not an Evanston one, and not a quote. Medicare does not cover it."],
     ["Nursing home", "Illinois median $8,304 a month semi-private, $9,216 private (same survey)."],
     ["No median", "The CareScout 2025 Cost of Care Survey gives no Illinois median for memory care or independent living; ask for the figure in writing."],
-    ["If paying privately is not realistic", "Illinois runs a Medicaid programme, the Supportive Living Program, for people 65 or older, or 22 to 64 with a physical disability, who would otherwise need nursing home care. For a resident who qualifies for Medicaid it pays the rest of the cost of care after the resident’s own share: most residents pay a state-set room and board charge and also a share of the cost of care calculated from their income (any excess savings count too), and keep $120 a month for personal needs. It is not the same as private-pay assisted living, and not every community participates."],
+    ["If paying privately is not realistic", "Illinois runs a Medicaid program, the Supportive Living Program, for people 65 or older, or 22 to 64 with a physical disability, who would otherwise need nursing home care. For a resident who qualifies for Medicaid it pays the rest of the cost of care after the resident’s own share: most residents pay a state-set room and board charge and also a share of the cost of care calculated from their income (any excess savings count too), and keep $120 a month for personal needs. It is not the same as private-pay assisted living, and not every community participates."],
     ["Four costs that surprise families", "A one-time community fee; care levels billed on top of the base rate; a second-occupant fee; the annual increase (ask what the rate rose by in each of the last three years)."],
   ], [["assisted-living-cost-illinois", "What assisted living actually costs"],
       ["levels-of-senior-care-explained", "Levels of care"],
@@ -64,7 +64,7 @@ export const SECTIONS = [
   ], [["illinois-life-plan-contracts", "Life Plan contracts and entrance fees"]]],
   ["4. Get these answers in writing", [
     ["The price", "The base rate and what it includes; the care level your parent was assessed at and what it adds each month; services charged separately; any move-in or community fee and whether part is refundable; what a second person pays."],
-    ["The care and the bill", "When the written care plan is written, and whether its services match the quote; whether each statement will be itemised."],
+    ["The care and the bill", "When the written care plan is written, and whether its services match the quote; whether each statement will be itemized."],
     ["Later", "How much notice before a rate goes up (Illinois licensed assisted living must give at least 30 days’ written notice of a fee change, except an increase for a resident whose service needs change, as documented in the service plan); who decides a move to a higher care level; what happens if your parent’s needs grow beyond what the community can provide."],
   ], [["assisted-living-quote-checklist-illinois", "Is this assisted living quote complete?"]]],
   ["5. What sets the pace of an assisted living move", [
