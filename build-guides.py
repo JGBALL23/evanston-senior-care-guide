@@ -10348,7 +10348,8 @@ GUIDES = [
                 "through the Senior Health Insurance Program (SHIP). Its "
                 '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
                 "reach it, and its home page says &ldquo;Progress Center recommends "
-                "you call or email ahead of time to set up an appointment.&rdquo;</p>",
+                "you call or email ahead of time to set up an appointment.&rdquo; "
+                "The home page gives its main office number as 708-209-1500.</p>",
                 "<p>If the home itself needs repairs to stay safe, the City of "
                 "Evanston&rsquo;s Housing Rehabilitation Program helps improve "
                 "homes in Evanston lived in by low- and moderate-income households "
