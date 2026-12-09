@@ -21253,6 +21253,30 @@
     "ref": "drafts 64008d9"
    },
    "done_utc": "2026-12-09T17:46Z"
+  },
+  {
+   "id": "ACQ-796",
+   "task": "Publish batch: port illinois-medicaid-redetermination-renewal (packet: publish-ready after corrections, Corrections verified 9 Dec 2026) from drafts to a review PR against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish-batch:20261209-1",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-medicaid-redetermination-renewal.md (counts line, verdict publish-ready after corrections, Corrections verified 9 Dec 2026); drafts 64008d9",
+   "expected_tour_acquisition_value": "puts the Medicaid renewal guide (autocomplete demand for 'illinois medicaid redetermination', 'medicaid renewal illinois') in front of families with one merge",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR 'Publish batch: 1 guides' against main with the page ported, all suites and the quotation checker passing; controller/package/batch set",
+   "status": "done",
+   "found_utc": "2026-12-09T17:46Z",
+   "result": "Publish batch PR #248 (claude/publish-batch-20261209-1, b2bef52, from main c38fd31) ports illinois-medicaid-redetermination-renewal: the GUIDES dict, CARDS, the SRC entries (incl. the 2023 reinstatement notice), and RELATED links from illinois-medicaid-long-term-care and illinois-nursing-home-responsible-party (inbound minimum met). Title and description were shortened to main's limits; the PR body says so. Checks: test.js 811/811, check-guides 6474/0, paying_nav 382/382, all tools tests pass, direct_inquiry 29/29, quotecheck 16/16. controller/package/batch = 248. It goes into the 10 Dec package.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#248"
+   },
+   "done_utc": "2026-12-09T17:51Z"
   }
  ],
  "blocked": [],
@@ -21263,7 +21287,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-794 done 2026-12-09T17:46Z: Two reader rounds in cse_014eaiSenuDNLEYpGioZdARu. Round 1 (4dc70fa): all 11 corrections and 5 additions applied correctly; 2 new scope defects. The status/rei…",
+ "last_verified_action": "ACQ-796 done 2026-12-09T17:51Z: Publish batch PR #248 (claude/publish-batch-20261209-1, b2bef52, from main c38fd31) ports illinois-medicaid-redetermination-renewal: the GUIDES dict, CARDS, th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22263,7 +22287,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:46Z",
+   "utc": "2026-12-09T17:51Z",
    "since_utc": "2026-12-09T17:11Z",
    "productive_min": 27,
    "deliverables": [
@@ -22273,11 +22297,12 @@
     "correction:drafts 4dc70fa",
     "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
     "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md",
-    "verification:drafts 64008d9"
+    "verification:drafts 64008d9",
+    "publish_pr:#248"
    ],
    "current": {
     "what": "ACQ-795",
-    "since_utc": "2026-12-09T17:43Z"
+    "since_utc": "2026-12-09T17:46Z"
    }
   },
   "monitor": {
@@ -26516,7 +26541,7 @@
     243,
     246
    ],
-   "batch": null,
+   "batch": 248,
    "accuracy": null,
    "out": [
     {
@@ -26649,7 +26674,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     248
+    ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-10T05:32Z",
     "last_planned_utc": "2026-12-09T17:32Z",

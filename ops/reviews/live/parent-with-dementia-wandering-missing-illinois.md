@@ -50,3 +50,14 @@ Quotations checked: 11. Claims scope-checked: 26. Scope defects: 0. Corrections 
 Verdict: holds
 
 Audit: agent in cse_014eaiSenuDNLEYpGioZdARu
+
+## Reader check 9 Dec 2026
+
+Independent reader, branch claude/accuracy-20261209 at f4284da (build-guides.py and the built page _dist/guides/parent-with-dementia-wandering-missing-illinois/index.html both carry the four changed sentences). quotecheck.py: same result as the audit (2 FOUND, 8 NOT FOUND, 3 www.ilga.gov pages unreadable); the changed sentences add no quotation. 50 ILCS 722/5 and 722/10 were read on ftp.ilga.gov and the CMS GUIDE FAQ on cms.gov (HTTP 200) on 9 Dec 2026.
+
+- "The Missing Persons Identification Act also tells local police to use the Endangered Missing Person Advisory in appropriate cases where the person is at high risk, so tell the officer about the dementia." Source: 50 ILCS 722/10(c)(4), heading "(c) Law enforcement reporting": "Pursuant to any applicable State criteria, local law enforcement agencies shall also provide for the prompt use of an Amber Alert in cases involving abducted children; or use of the Endangered Missing Person Advisory in appropriate high-risk missing person cases." (same text before and after P.A. 104-650). Same scope: Illinois local law enforcement, appropriate high-risk cases; the "State criteria" are the ISP criteria the paragraph has just listed, and dementia ties to high risk through 722/10(a)(1)(G)(i), already cited on the page.
+- "a description of what they were believed to be wearing, and of items that might be with them, such as jewelry, shoes or boots;" Source: 50 ILCS 722/5(c)(16), heading "(c) Contents of report": "... jewelry, accessories, and shoes or boots;". Same scope; spelling now matches the statute (outside quotation marks).
+- "The same list includes the missing person's driver's license number and Social Security number, each "if known"." Source: 722/5(c)(12) "the missing person's driver's license number, if known;" and (c)(13) "the missing person's social security number, if known;". Same scope; the term is now the statute's own.
+- "For a Medicare program that can include respite for a parent with dementia who lives at home and has Original Medicare (Parts A and B with Medicare as the primary payer, not a Medicare Advantage plan or PACE, and not in hospice), see ..." Source: CMS GUIDE Model FAQs, "Patients and Caregivers", patient eligibility: "Is enrolled in Medicare Parts A and B (not enrolled in Medicare Advantage, including Special Needs Plans, or PACE programs) and has Medicare as their primary payer;" and "Has not elected the Medicare hospice benefit". Same scope: every GUIDE patient; the remaining conditions (clinician attestation of dementia, private residence or approved residential care community, not aligned to another GUIDE participant) are carried by the linked guide, which exists on main. Recommended addition 1 applied.
+
+Corrections verified
