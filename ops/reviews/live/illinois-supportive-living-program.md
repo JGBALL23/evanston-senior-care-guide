@@ -138,3 +138,21 @@ Recommended additions from the 2ec24dc check: 1 (MCO enrolment, live agent) and 
 Quotations checked: 4. Claims scope-checked: 7. Scope defects: 0. Corrections required: 0.
 Reader: independent agent, 2026-12-06
 Corrections verified
+
+## Reader check 9 Dec 2026
+
+Independent reader (did not write the text), commit 4462f0a on claude/jan-2027-slp-msp-figures, fresh clone at /tmp/reader-illinois-supportive-living-program; no repository file changed. The commit changes, on this page, one sentence under "How the money actually works", the note in the room-and-board card of the diagram (diagrams.py SLP), and adds Sources key hfs_rb_2027 (prn261207a). quotecheck: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 11 cited pages, 0 unreadable; whole output read (no changed sentence holds a quotation). Fetched today: HFS Provider Notice prn261207a (200), read in full. Links: the new Sources link is not on main (new source); it resolves 200 and its title matches the notice; no internal link changed.
+
+- "From 1 January 2027 it rises to $909 a month for single occupancy and $652 for double occupancy, according to the state's notice of 7 December 2026." Source, HFS Provider Notice issued 12/07/2026, "Supportive Living Program Room and Board Amounts for 2027" (To: SLP Providers; Date: December 7, 2026): "effective January 1, 2027, the Room and Board amounts will change based on the 2027 Social Security Income (SSI) increases." "The Room and Board amounts for a single occupancy apartment will increase from $874.00 per resident per month to $909.00 per resident per month." "The Room and Board amounts for a double occupancy apartment will increase from $625.50 per resident per month to $652.00 per resident per month." Figures, date and notice date correct. Same scope (Illinois Supportive Living Program residents, room and board, 2027, by occupancy type).
+- Diagram note "Set by the state, effective 1 January 2026; $909 and $652 from 1 January 2027. The same for everyone." Same source and headings as above. Same scope: the amounts are statewide per resident per month for every SLP resident of that occupancy type.
+- Sources entry "Illinois HFS Provider Notice, 7 December 2026 — Supportive Living room and board from 1 January 2027": title and date match the notice; 200. Same scope.
+- Unchanged sentences now made untrue by this commit: the diagram caption "Figures from Illinois HFS, read 18 October 2026." and the Sources line "Every figure on this page was read from the source listed above on 18 October 2026." The $909 and $652 figures come from a notice dated 7 December 2026 and cannot have been read on 18 October 2026 (rule c: each date against its source as it reads today). Required correction: caption "Figures from Illinois HFS: 2026 amounts read 18 October 2026, 2027 amounts read 9 December 2026."; and either give this guide its own "reviewed" key only after the whole page is re-read, or add after the Sources fine print "The 2027 room and board amounts were read from the HFS notice of 7 December 2026 on 9 December 2026."
+- Recommended addition (not a defect): the notice says both amounts are "per resident per month"; for double occupancy the guide's "$652 for double occupancy" (and "$625.50") could be read as per apartment. Suggested: "$652 a month per resident for double occupancy". Scope: SLP double-occupancy residents, Illinois.
+
+Quotations checked: 0. Claims scope-checked: 3. Scope defects: 0. Corrections required: 1.
+Reader: independent agent, 2026-12-09
+Reopened: the diagram caption "read 18 October 2026" and the Sources line "Every figure on this page was read ... on 18 October 2026" are now false for the 2027 figures from the 7 December 2026 notice; correct them as above.
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
+
+Corrections applied: claude/jan-2027-slp-msp-figures 5abf163 (caption, Sources fine print via figures_except, "a month per resident" for double occupancy) and cca3f95 (check-guides.js re-pinned: footnote-exception list), 9 Dec 2026, cse_014eaiSenuDNLEYpGioZdARu

@@ -23,3 +23,15 @@ Recommended additions: none from a source. Note, not a defect: /assisted-living-
 Quotations checked: 0. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiScnpCojct6EnJRuXbJ
+
+## Reader check 9 Dec 2026
+
+Commit 4462f0a on claude/jan-2027-slp-msp-figures (home page, index.html and _dist/index.html, identical changes). quotecheck.py looks for _dist/guides/home/index.html, which does not exist for the home page; I ran it on a scratch copy of _dist/index.html: 0 quotations, 10 cited pages, 0 unreadable. I fetched both HFS notices myself (both HTTP 200 on 9 Dec 2026). The changed text quotes nothing, so the check is figures, scope and links.
+
+- "From 1 January 2027 the amounts rise to $909 single and $652 double (HFS Provider Notice, 7 December 2026)." | HFS Provider Notice prn261207a, issued 12/07/2026, heading "Supportive Living Program Room and Board Amounts for 2027": "effective January 1, 2027, the Room and Board amounts will change based on the 2027 Social Security Income (SSI) increases. The Room and Board amounts for a single occupancy apartment will increase from $874.00 per resident per month to $909.00 per resident per month. The Room and Board amounts for a double occupancy apartment will increase from $625.50 per resident per month to $652.00 per resident per month." | same scope: Illinois Supportive Living Program, room and board paid by the resident, per resident per month, single vs double occupancy apartment, from 1 January 2027; the preceding sentence of the guide sets the SLP, the resident and "a month", and the 2026 starting amounts ($874, $625.50) match the notice's "from" figures. Link resolves to that notice.
+- Sources list entry: "Illinois HFS Provider Notice, 7 December 2026 - Supportive Living room and board from 1 January 2027 ... $909 a month for a single-occupancy apartment and $652 for double occupancy, effective 1 January 2027." | same notice and sentences as above | same scope; date, title and figures match the notice.
+- Advice a family acts on: the page now gives the right room-and-board charge on either side of 1 January 2027 for an Illinois SLP resident; the 2026 entry's "check for a newer notice" remains true. No recommended additions.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
