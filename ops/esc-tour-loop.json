@@ -21337,10 +21337,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T19:13Z",
+  "utc": "2026-12-09T20:15Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start, inspected inbox; 0 tour requests, 1 new partner reply (library declines listing, out-of-area service) recorded; stopped: no-worthwhile-work; resume: 20:35Z project measure steps"
+  "picked": "none (project steps PJ01, PJ04, PJ06 waiting; discovery search-demand recorded)",
+  "why": "Worked: recorded the 9 Dec Search Console read (3807 impr, 13 clicks); measured PJ01 (Medicare page est. position ~48 in its first week after #96, down), PJ04, PJ06; search-demand lens: no project; stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
  "last_verified_action": "ACQ-797 done 2026-12-09T18:21Z: Fifth pool pass: 12 new first-contact texts (em-1211q01-q12) in ops/proposals/pool-batch5-2026-12.md, growth.json items ready, not before 11 Dec 14:30Z. 9 are …",
  "last_stop": {
@@ -22341,21 +22341,73 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScYF6njhHa9SDP12JC",
-   "utc": "2026-12-09T20:15Z",
-   "since_utc": "2026-12-09T20:12Z",
-   "productive_min": 1,
-   "deliverables": [
-    "project:PJ01 measure",
-    "project:PJ04 measure",
-    "project:PJ06 measure",
-    "discovery:search-demand no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScYF6njhHa9SDP12JC",
+    "start_utc": "2026-12-09T20:12Z",
+    "end_utc": "2026-12-09T20:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: recorded the 9 Dec Search Console read (3807 impr, 13 clicks); measured PJ01 (Medicare page est. position ~48 in its first week after #96, down), PJ04, PJ06; search-demand lens: no project; stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none (project steps PJ01, PJ04, PJ06 waiting; discovery search-demand recorded)",
+    "next": "no",
+    "wake_minutes": 208,
+    "next_due_utc": "2026-12-10T00:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 9.4,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ01 measure",
+     "project:PJ04 measure",
+     "project:PJ06 measure",
+     "discovery:search-demand no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready 0; recheck_due 0; event waits none. GSC read 9 Dec recorded (step 5e). Projects: PJ01, PJ04 (due 20:35Z) and PJ06 (21:00Z, in grace) measured; others not due (PJ02/07 10 Dec 14:00Z, PJ03/08 15:00Z, PJ10 06:00Z, PJ11 20:35Z 10 Dec, PJ05 12 Dec, PJ09 11 Dec). Project discovery search-demand: no project (5 candidates, each covered, in a 28-day window, national or tiny). Plan not due; sweeps none due (channel-yield 00:13Z, search-console 04:57Z); frontier not due (0 open); fallback resting until 12 Dec 01:46Z; package cut done today, next window 10 Dec 05:00Z; monitor done 13:28Z, inbox inspected 19:13Z by the previous session.",
+    "resume_when": "2026-12-10T00:13Z channel-yield sweep; 01:28Z monitor; 05:00Z package cut; Make's next weekly Search Console read (about 16 Dec) for PJ01/PJ06 decisions",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe1CMYhyyqiMtak7xV",
     "start_utc": "2026-12-09T19:12Z",
@@ -26495,70 +26547,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdowT7cxXATM1jjznR",
-    "start_utc": "2026-12-07T03:57Z",
-    "end_utc": "2026-12-07T03:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-12-07T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 59 min after cse_014eaiScp85fMgpGD8qX7SJa closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous checks would be padding.",
-    "resume_when": "daily package cut 7 Dec 05:00Z; live-page tasks 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T19:13Z",
+   "written_utc": "2026-12-09T20:15Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-09T20:35Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-09T23:59Z",
-     "what": "project discovery: lens search-demand"
-    },
     {
      "utc": "2026-12-10T00:13Z",
      "what": "sweep angle channel-yield"
@@ -26574,6 +26568,14 @@
     {
      "utc": "2026-12-10T05:00Z",
      "what": "ACQ-798"
+    },
+    {
+     "utc": "2026-12-10T05:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-10T05:32Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -26620,7 +26622,7 @@
    "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
    "merged_utc": "2026-12-09T09:46Z"
   },
-  "next_discovery": "Next: project measure steps PJ01/PJ04 at 20:35Z when Make s next weekly Search Console read arrives; project discovery (search-demand) 23:59Z; channel-yield sweep 00:13Z; monitor 01:28Z; the 10 Dec 05:00Z package cut takes PR #247, #248 and #249. ACQ-798 waits for the supervising session s gate line; ACQ-213 rechecks 12 Dec.",
+  "next_discovery": "Next: channel-yield sweep 10 Dec 00:13Z; monitor 01:28Z; search-console sweep 04:57Z; 10 Dec 05:00Z package cut (PRs #247, #248, #249). PJ01/PJ06 decide at Make s next weekly read (about 16 Dec): PJ01 page fell to about position 48 in its first week after #96. ACQ-798 waits for the supervising session s gate line; ACQ-213 rechecks 12 Dec.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
