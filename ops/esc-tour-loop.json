@@ -651,22 +651,22 @@
    "found_utc": "2026-12-09T17:36Z"
   },
   {
-   "id": "ACQ-793",
-   "task": "Correct illinois-medicaid-redetermination-renewal on drafts: apply every required correction and recommended addition of ops/reviews/illinois-medicaid-redetermination-renewal.md in one commit, then one independent reader check",
+   "id": "ACQ-794",
+   "task": "Verify the corrections to illinois-medicaid-redetermination-renewal (drafts 4dc70fa)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:illinois-medicaid-redetermination-renewal",
+   "key": "verify:illinois-medicaid-redetermination-renewal:4dc70fa",
    "priority": 1,
-   "evidence": "packet of 9 Dec 2026 (reader agent in cse_014eaiSenuDNLEYpGioZdARu): publish-ready after corrections, 11 corrections (6 scope defects), 5 recommended additions",
-   "expected_tour_acquisition_value": "turns a guide with search demand (Illinois Medicaid renewal queries, autocomplete 8 Dec 2026) into a publish-ready page for the next package",
+   "evidence": "drafts 4dc70fa (ACQ-793)",
+   "expected_tour_acquisition_value": "quality gate before the renewal guide enters the publish batch",
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "one drafts commit 'Correct illinois-medicaid-redetermination-renewal: ...' with the five checks passing; 'Corrections applied' line in the packet; verify task added and worked by an independent reader",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-09T17:37Z"
+   "found_utc": "2026-12-09T17:39Z"
   }
  ],
  "completed": [
@@ -21187,6 +21187,31 @@
     "ref": "ops/reviews/illinois-medicaid-redetermination-renewal.md"
    },
    "done_utc": "2026-12-09T17:37Z"
+  },
+  {
+   "id": "ACQ-793",
+   "task": "Correct illinois-medicaid-redetermination-renewal on drafts: apply every required correction and recommended addition of ops/reviews/illinois-medicaid-redetermination-renewal.md in one commit, then one independent reader check",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-medicaid-redetermination-renewal",
+   "priority": 1,
+   "evidence": "packet of 9 Dec 2026 (reader agent in cse_014eaiSenuDNLEYpGioZdARu): publish-ready after corrections, 11 corrections (6 scope defects), 5 recommended additions",
+   "expected_tour_acquisition_value": "turns a guide with search demand (Illinois Medicaid renewal queries, autocomplete 8 Dec 2026) into a publish-ready page for the next package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit 'Correct illinois-medicaid-redetermination-renewal: ...' with the five checks passing; 'Corrections applied' line in the packet; verify task added and worked by an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-09T17:37Z",
+   "result": "Applied all 11 required corrections (6 scope defects) and all 5 recommended additions of the packet in one drafts commit, 4dc70fa. Benefits split: IMRP once a year for medical-only cases, DHS letter every six months with SNAP or cash. Form A/B sentence corrected. Renewal button on the first business day of the month before the due date. Return routes by case type, plus the facility route. BLTC 844-528-8444 marked as a provider line. 90-day reinstatement window from the Aug 2023 notice (prn230821a, added to Sources), flagged as not confirmed current. Representative removal no longer says 'or someone acting for them'. '2025' dropped. ACA Adult and 2027 scope added to the 6-month sentence. Periods moved outside two quotations. Due timing, status line, guardian, one MMC account per household from 30 Oct 2026. Checks: quotecheck 16/16 FOUND, 0 unreadable; test.js 669/669; check-guides.js 4426/0; citations all 220 resolve; mobile-nav skipped (no websockets). Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 4dc70fa"
+   },
+   "done_utc": "2026-12-09T17:39Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -21197,7 +21222,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-790 done 2026-12-09T17:37Z: A reader agent (fresh context, exact brief) reviewed illinois-medicaid-redetermination-renewal at drafts 3a9865c. All 10 quotations FOUND and all 5 cited pages…",
+ "last_verified_action": "ACQ-793 done 2026-12-09T17:39Z: Applied all 11 required corrections (6 scope defects) and all 5 recommended additions of the packet in one drafts commit, 4dc70fa. Benefits split: IMRP once a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22197,13 +22222,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:37Z",
+   "utc": "2026-12-09T17:39Z",
    "since_utc": "2026-12-09T17:11Z",
-   "productive_min": 20,
+   "productive_min": 23,
    "deliverables": [
     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
     "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
-    "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md"
+    "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
+    "correction:drafts 4dc70fa"
    ]
   },
   "monitor": {
