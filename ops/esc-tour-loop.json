@@ -21337,10 +21337,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T18:21Z",
+  "utc": "2026-12-09T18:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-788 done, ACQ-213 waiting_on_data, ACQ-789 done, ACQ-790 done, ACQ-793 done, ACQ-794 done, ACQ-791 done, ACQ-792 done, ACQ-795 done, ACQ-796 done, ACQ-797 done",
-  "why": "Worked: 14 held partner texts rewritten + 12 new; 2027 SLP figures PR #247; Medicaid renewal guide reviewed, corrected, verified, publish batch #248; 2 live audits hold, additions PR #249. stopped: no-worthwhile-work; resume: 10 Dec 05:00Z package cut"
+  "picked": "ACQ-798 waiting_on_data",
+  "why": "Worked: inspected 49 sends of 9 Dec (clean) and found 5 unrecorded replies from a person (park district yes to listing, 2 state confirmations, rep office thanks, 211 record built); ACQ-798 prepared, waits on one gate line; stopped: no-worthwhile-work; resume: 20:35Z project step"
  },
  "last_verified_action": "ACQ-797 done 2026-12-09T18:21Z: Fifth pool pass: 12 new first-contact texts (em-1211q01-q12) in ops/proposals/pool-batch5-2026-12.md, growth.json items ready, not before 11 Dec 14:30Z. 9 are …",
  "last_stop": {
@@ -22341,18 +22341,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdHjkfsxHCuFdW1G84",
-   "utc": "2026-12-09T18:30Z",
-   "since_utc": "2026-12-09T18:27Z",
-   "current": {
-    "what": "ACQ-798",
-    "since_utc": "2026-12-09T18:29Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdHjkfsxHCuFdW1G84",
+    "start_utc": "2026-12-09T18:27Z",
+    "end_utc": "2026-12-09T18:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected 49 sends of 9 Dec (clean) and found 5 unrecorded replies from a person (park district yes to listing, 2 state confirmations, rep office thanks, 211 record built); ACQ-798 prepared, waits on one gate line; stopped: no-worthwhile-work; resume: 20:35Z project step",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-798 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 125,
+    "next_due_utc": "2026-12-09T20:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 9.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready 0, recheck 0, event waits 0 at start. Monitor not due (13:28Z). Make Search Console read of 2 Dec already recorded, skipped. Package 9 Dec cut done, next 10 Dec 05:00Z. Plan, sweeps, frontier (0 open), projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z. NEVER IDLE inspect: same-day sends rota (49 sends, clean) and I07 inbox: 5 new replies from a person, 4 automatic, 1 bounce, all hashed; ACQ-798 added for the park district's yes, built as far as the gate allows; HCO program email offered is already on its guide; SLP numbers confirmed, no change; 211 sign-off is a web form for the supervising session.",
+    "resume_when": "2026-12-09T20:35Z project step; 23:59Z project discovery; 10 Dec 05:00Z package cut; or the gate line for ACQ-798, a tour request, a reply or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSenuDNLEYpGioZdARu",
     "start_utc": "2026-12-09T17:11Z",
@@ -26492,60 +26537,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSedEoDp1SyHRBfZvgi",
-    "start_utc": "2026-12-07T02:27Z",
-    "end_utc": "2026-12-07T02:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 153,
-    "next_due_utc": "2026-12-07T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.4,
-    "budget_used_hours_7d": 9.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 8 min after cse_014eaiSeaCEQ2BiB9b2sM4vi closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous session's checks would be padding.",
-    "resume_when": "2026-12-07T05:00Z package cut; 06:00Z live-page tasks; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T18:21Z",
+   "written_utc": "2026-12-09T18:30Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26570,7 +26565,7 @@
     },
     {
      "utc": "2026-12-10T05:00Z",
-     "what": "daily package cut"
+     "what": "ACQ-798"
     }
    ]
   },
@@ -47631,5 +47626,5 @@
    ]
   }
  },
- "next_discovery": "ACQ-213 recheck 17:00Z; planner and sweep angles draft-review, publish-ready, asset-gaps, live-accuracy 17:50Z; F-1208-01 48h check 10 Dec 15:22Z; next package cut 10 Dec 05:00Z. Waiting on Joseph: decision A (fallback phone number)."
+ "next_discovery": "Next: 20:35Z project step, 23:59Z project discovery (search-demand), 10 Dec 05:00Z package cut. Waiting on the supervising session: one OWN_SERVICE_SOURCES line for ACQ-798 (park district listing) and the 2-1-1 record sign-off."
 }
