@@ -594,26 +594,6 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-728",
-   "task": "READ CLICKS PER EMAIL VERSION BEFORE WEDNESDAY'S SEND. The supervising session reads replies per version on Wed 9 Dec before it sends batch 1; replies are few, so it also needs landings. From the site's own visit records, for every partner email sent on Mon 7 Dec and Tue 8 Dec (send times and tags are the actions with type email in ops/state.json: the verify version em-1207v.., the older drafts and follow-ups, versions A, B and C of the registry batch em-1210r.., the round 3 items em-1207a.. and fm-1208-.., and whatever Tuesday adds), count genuine landings carrying each ref tag. Version D carries no link, so it has no landings by design: report it as replies only. A landing within 15 minutes of that email's send time is a mail-security link scanner and is not counted (ops/state.json measurement_notes); crawlers, link previews and harness tests are excluded as usual. For each genuine landing say what the visitor did next (pages, printable or checklist opened, assessment start, tour-form view, tour request). Write ops/strategy/F-email-landings-2026-12-09.md with one table (version, sent, genuine landings, organisations that landed as a count not a name, next actions) and two plain sentences on what the numbers do and do not show at this size. No names of people, no addresses.",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "email-landings-per-version-2026-12-09",
-   "priority": 2,
-   "evidence": "Send-pass rule for Wed 9 Dec: read replies per version (verify, A, B, C, D) first. On 7 Dec the only replies came from the verify version (2 of 10); the linked versions may be opened and used without a reply, and only the visit records can show that.",
-   "expected_tour_acquisition_value": "Tells whether a partner who does not answer still opens the page, which decides whether the linked versions are worth sending to the remaining pool or whether only the question versions are.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (read only)",
-   "done_when": "The file exists with the table and the supervising session can read counts per version before 14:30Z on Wed 9 Dec.",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-09T11:00Z",
-   "note": "needs at least a day and a half after the 7 Dec sends",
-   "found_utc": "2026-12-07T17:49Z"
-  },
-  {
    "id": "ACQ-747",
    "task": "Tour checklist printable (senior-living-tour-checklist.pdf): set its footer to the 7 Dec 2026 default line ('Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.') while keeping 'It ranks no community ...', the educational line and the tour line 'where the author works' word for word. The PDF has no generator in the repository: rebuild it from an HTML source (as tools/who_to_call_sheet.mjs does for the who-to-call sheet) that reproduces every other line, item and link of the current file exactly, re-run tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py (or their equivalent in the new generator), re-pin tools/test_checklist_pdf.py (line 92) with a dated comment, and offer it as a small review PR against main (or on top of #228 while it is open). Independent reader over every changed line.",
    "workstream": "site",
@@ -20994,6 +20974,39 @@
    },
    "lesson": "check-citations.sh leaves .ilga-bundle.pem while it runs; commit named files only.",
    "done_utc": "2026-12-09T05:54Z"
+  },
+  {
+   "id": "ACQ-728",
+   "task": "READ CLICKS PER EMAIL VERSION BEFORE WEDNESDAY'S SEND. The supervising session reads replies per version on Wed 9 Dec before it sends batch 1; replies are few, so it also needs landings. From the site's own visit records, for every partner email sent on Mon 7 Dec and Tue 8 Dec (send times and tags are the actions with type email in ops/state.json: the verify version em-1207v.., the older drafts and follow-ups, versions A, B and C of the registry batch em-1210r.., the round 3 items em-1207a.. and fm-1208-.., and whatever Tuesday adds), count genuine landings carrying each ref tag. Version D carries no link, so it has no landings by design: report it as replies only. A landing within 15 minutes of that email's send time is a mail-security link scanner and is not counted (ops/state.json measurement_notes); crawlers, link previews and harness tests are excluded as usual. For each genuine landing say what the visitor did next (pages, printable or checklist opened, assessment start, tour-form view, tour request). Write ops/strategy/F-email-landings-2026-12-09.md with one table (version, sent, genuine landings, organisations that landed as a count not a name, next actions) and two plain sentences on what the numbers do and do not show at this size. No names of people, no addresses.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "email-landings-per-version-2026-12-09",
+   "priority": 2,
+   "evidence": "Send-pass rule for Wed 9 Dec: read replies per version (verify, A, B, C, D) first. On 7 Dec the only replies came from the verify version (2 of 10); the linked versions may be opened and used without a reply, and only the visit records can show that.",
+   "expected_tour_acquisition_value": "Tells whether a partner who does not answer still opens the page, which decides whether the linked versions are worth sending to the remaining pool or whether only the question versions are.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (read only)",
+   "done_when": "The file exists with the table and the supervising session can read counts per version before 14:30Z on Wed 9 Dec.",
+   "status": "done",
+   "not_before_utc": "2026-12-09T11:00Z",
+   "note": "recheck 9 Dec 11:56Z: sends of 7 and 8 Dec are 1.5+ days old; data window reached",
+   "found_utc": "2026-12-07T17:49Z",
+   "result": "ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec 2 of 10 (em-1207vb, em-1207vn; tour questions viewed), verify 8 Dec 0 of 10, registry A 0/4, B 0/3, C 0/3, D no link (replies only), round 3 own text 1 org of 11 (em-1207q: tour questions, 2 plan-visit form views, assessment start; second iPhone visit 9 Dec 08:02Z), fm form-style 0/9, older drafts 0/9, office round 8 Dec 1 of 9 (em-1207v ward office: who-to-call PDF opened from Evanston 9 Dec 04:40Z). 0 tour requests; the only Gmail tour notice is the supervisor's marked test. Sizes far too small to rank versions; 7 Dec rests on monitor records (Netlify keeps 24h).",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/strategy/F-email-landings-2026-12-09.md"
+   },
+   "sources": [
+    "ops/state.json actions (email, 7-8 Dec)",
+    "ops/cloud.json metrics and log",
+    "Netlify request log 9 Dec 01:12Z-11:58Z"
+   ],
+   "lesson": "Landings without a beacon (in-app browsers, PDFs) are only visible in the 24-hour request log: a monitor that reads topk urls_with_query catches them, one that reads beacons alone does not.",
+   "done_utc": "2026-12-09T11:58Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -21004,7 +21017,7 @@
   "picked": "none",
   "why": "Worked: planned demand and search (+0 each) and swept demand-questions (+0); stopped: no-worthwhile-work; resume: ACQ-728 at 11:00Z or monitor 13:14Z"
  },
- "last_verified_action": "ACQ-615 done 2026-12-09T05:54Z: Review PR #246 (claude/falls-footwear-1209, head 09daf31) against main: the live falls guide parent-keeps-falling-at-home-illinois gains a 'Shoes and feet' par…",
+ "last_verified_action": "ACQ-728 done 2026-12-09T11:58Z: ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22005,8 +22018,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbr6NgPLVUDhwMMPcH",
-   "utc": "2026-12-09T11:57Z",
-   "since_utc": "2026-12-09T11:57Z"
+   "utc": "2026-12-09T11:58Z",
+   "since_utc": "2026-12-09T11:57Z",
+   "productive_min": 2,
+   "deliverables": [
+    "data:ops/strategy/F-email-landings-2026-12-09.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
