@@ -86,3 +86,6 @@ Commit f4284da on claude/accuracy-20261209 (applies Recommended additions 1 to 4
 
 Quotations checked: 2. Claims scope-checked: 4. Scope defects: 1. Corrections required: 2.
 Reopened: sentence 1 presents the Board chair's scope-of-licensure determination as covering every outcome (scope defect; say "when a case goes to the Board" and cite 1030.16(t) for specialist-recommended restrictions); sentence 3 leaves "the notice" undefined (it is the state's confirmation of the panel request) and says "not testimony" where the rule bars only oral testimony.
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
+Corrections applied: claude/accuracy-20261209 (see next commit), 9 Dec 2026, cse_014eaiSenuDNLEYpGioZdARu

@@ -61,3 +61,6 @@ Independent reader, branch claude/accuracy-20261209 at f4284da (build-guides.py 
 - "For a Medicare program that can include respite for a parent with dementia who lives at home and has Original Medicare (Parts A and B with Medicare as the primary payer, not a Medicare Advantage plan or PACE, and not in hospice), see ..." Source: CMS GUIDE Model FAQs, "Patients and Caregivers", patient eligibility: "Is enrolled in Medicare Parts A and B (not enrolled in Medicare Advantage, including Special Needs Plans, or PACE programs) and has Medicare as their primary payer;" and "Has not elected the Medicare hospice benefit". Same scope: every GUIDE patient; the remaining conditions (clinician attestation of dementia, private residence or approved residential care community, not aligned to another GUIDE participant) are carried by the linked guide, which exists on main. Recommended addition 1 applied.
 
 Corrections verified
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
+Corrections verified: 9 Dec 2026, agent in cse_014eaiSenuDNLEYpGioZdARu (claude/accuracy-20261209 f4284da)
