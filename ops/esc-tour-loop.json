@@ -652,6 +652,36 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-781",
+   "task": "Keep PR #237 mergeable: merge origin/main into its branch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:237",
+   "priority": 1,
+   "evidence": "gh api 9 Dec 2026 01:13Z: #237 mergeable_state dirty",
+   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
+   "status": "ready",
+   "found_utc": "2026-12-09T01:14Z"
+  },
+  {
+   "id": "ACQ-782",
+   "task": "Keep PR #241 mergeable: merge origin/main into its branch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:241",
+   "priority": 1,
+   "evidence": "gh api 9 Dec 2026 01:13Z: #241 mergeable_state dirty",
+   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
+   "status": "ready",
+   "found_utc": "2026-12-09T01:14Z"
   }
  ],
  "completed": [
@@ -21881,11 +21911,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeUxDefCw8Cej3khWq",
-   "utc": "2026-12-09T01:12Z",
+   "utc": "2026-12-09T01:14Z",
    "since_utc": "2026-12-09T01:12Z"
   },
   "monitor": {
-   "last_utc": "2026-12-08T13:28Z"
+   "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
    {
