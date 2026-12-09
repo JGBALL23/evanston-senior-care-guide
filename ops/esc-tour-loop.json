@@ -20916,6 +20916,28 @@
    },
    "done_utc": "2026-12-09T01:15Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-783",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261209",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-09T05:00Z",
+   "result": "Package #245 (claude/package-20261209, 3d56b31) cut 9 Dec from main 9018392: merges #235, #236, #238 (all 3 commits verified), #242, #243. Only conflict was a built file (who-to-call HTML), resolved by rebuild; second build leaves git status clean. All suites pass: test.js 811/811, check-guides 6402/0, paying_nav 381/381, all tools tests, direct_inquiry 29/29. OUT: #237 and #241 superseded by merged #240 (source conflict), #239 superseded by #242. Tests changed: one check-guides assertion re-pinned by #243 plus a new US-spelling check. owner_review_needed line 1 and controller/package rewritten; publish lane open_prs [245].",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #245"
+   },
+   "done_utc": "2026-12-09T05:00Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -20926,7 +20948,7 @@
   "picked": "none ready; inspections I07 and tour path after #244",
   "why": "Worked: I07 clean (0 tour requests, 0 new replies); marked tour-path test notification recorded as excluded so no false alert; #244 on main checked (5 suites pass, consent/privacy unchanged); stopped: no-worthwhile-work; resume: #244 live check after 03:27Z publish, package 05:00Z"
  },
- "last_verified_action": "ACQ-782 done 2026-12-09T01:15Z: 9 Dec 01:21Z: git merge origin/main (3b5f473) into claude/mesulam-name-1208 conflicts in a source file: build-guides.py, the dementia-evaluation guide's senten…",
+ "last_verified_action": "ACQ-783 done 2026-12-09T05:00Z: Package #245 (claude/package-20261209, 3d56b31) cut 9 Dec from main 9018392: merges #235, #236, #238 (all 3 commits verified), #242, #243. Only conflict was a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20961,6 +20983,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 9 Dec (one merge, 3 minutes): merge #245. It holds #235, #236, #238, #242 and #243: Medicare 2027 figures beside the 2026 ones on seven guides, the home page and the assessment note; corrections to the assisted-living rate-increase and nursing-home responsible-party guides; palliative care additions; Progress Center's number on the who-to-call guide and sheet; US spelling site-wide with a check (one test re-pinned). No change to the tour form, consent, privacy, tracking or how Westminster Place appears. Families see the 2027 Medicare amounts before January. After the merge nothing else is needed: it publishes automatically.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -21926,9 +21949,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeaCUhmPS4bnd3meJL",
-   "utc": "2026-12-09T04:57Z",
+   "utc": "2026-12-09T05:00Z",
    "since_utc": "2026-12-09T04:57Z",
-   "productive_min": 0
+   "productive_min": 1,
+   "deliverables": [
+    "publish_pr:PR #245"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
@@ -26159,19 +26185,33 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 231,
-   "branch": "claude/package-20261208",
-   "head": "4b4527d6",
-   "cut_utc": "2026-12-08T06:02Z",
+   "pr": 245,
+   "branch": "claude/package-20261209",
+   "head": "3d56b31a",
+   "cut_utc": "2026-12-09T05:00Z",
    "contains": [
-    227,
-    232,
-    233,
-    234
+    235,
+    236,
+    238,
+    242,
+    243
    ],
-   "batch": 227,
+   "batch": null,
    "accuracy": 238,
-   "out": [],
+   "out": [
+    {
+     "n": 237,
+     "why": "collides in build-guides.py with merged #240, which already put the IDPH hearing correction on main; superseded in substance"
+    },
+    {
+     "n": 241,
+     "why": "collides with merged #240, which already carries the Mesulam Institute name on main; superseded in substance"
+    },
+    {
+     "n": 239,
+     "why": "superseded by #242 (same Progress CIL number on guide and sheet from current main); the two conflict on the sheet"
+    }
+   ],
    "excluded": [],
    "superseded": [
     90
@@ -26179,11 +26219,9 @@
    "owner_actions": [],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "previous": {
-    "pr": 214,
-    "merged_utc": "2026-12-07T09:49Z",
-    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
-   },
-   "merged_utc": "2026-12-08T12:30Z"
+    "pr": 231,
+    "merged_utc": "2026-12-08T12:30Z"
+   }
   },
   "next_discovery": "Next: package cut 9 Dec 05:00Z (name #237 and #241 under OUT: both collide with merged #240), sweeps search-console 05:22Z and asset-gaps/draft-review/live-accuracy 05:43Z, planner 05:43Z; F-1207 post visibility 15:02Z (outcomes for F-1206/1207/1208 missing in state.json: FOR THE OPERATOR); I01 again after the 9 Dec package merges. Backlog fallback rests until 12 Dec 01:46Z. Decision A (Westminster Place phone number) still waits on Joseph.",
   "addenda": [
@@ -26289,8 +26327,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     245
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T05:43Z",
     "last_planned_utc": "2026-12-08T17:43Z",
     "last_plan_result": "8 Dec 2026: 0 pages on drafts not on main and no open publish batch; review PRs #235, #236 (reader-verified) and #237 (re-verification running) go into the 9 Dec package cut. Nothing to plan.",
