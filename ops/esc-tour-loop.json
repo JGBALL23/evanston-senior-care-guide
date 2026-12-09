@@ -20921,10 +20921,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T23:28Z",
+  "utc": "2026-12-09T01:15Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: inbox and sends inspection (0 tour requests, 0 new replies, 2 automatic 311 acknowledgements hashed, sends em-1208r3/r7 clean); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
+  "picked": "ACQ-781 done, ACQ-782 done",
+  "why": "Worked: monitor (site OK, 4 genuine visitors, 0 tour requests, 0 new replies); PRs #237 and #241 collide with merged #240 in source sentences, named for OUT; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-782 done 2026-12-09T01:15Z: 9 Dec 01:21Z: git merge origin/main (3b5f473) into claude/mesulam-name-1208 conflicts in a source file: build-guides.py, the dementia-evaluation guide's senten…",
  "last_stop": {
@@ -21925,19 +21925,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeUxDefCw8Cej3khWq",
-   "utc": "2026-12-09T01:15Z",
-   "since_utc": "2026-12-09T01:12Z",
-   "productive_min": 1,
-   "deliverables": [
-    "verdict:PR #237",
-    "verdict:PR #241"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeUxDefCw8Cej3khWq",
+    "start_utc": "2026-12-09T01:12Z",
+    "end_utc": "2026-12-09T01:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (site OK, 4 genuine visitors, 0 tour requests, 0 new replies); PRs #237 and #241 collide with merged #240 in source sentences, named for OUT; stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 2,
+    "changed": 2,
+    "tasks": "ACQ-781 done, ACQ-782 done",
+    "next": "no",
+    "wake_minutes": 217,
+    "next_due_utc": "2026-12-09T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 1,
+    "deliverables": [
+     "verdict:PR #237",
+     "verdict:PR #241"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Monitor done (Make GSC read 2026-12-02T20:11Z already recorded, skipped). Ready: only the two refresh-pr tasks this session added, both done. Recheck and event waits: none due. Plan: not due (cooldown ends 05:43Z). Sweeps: none due (search-console 05:22Z; asset-gaps, draft-review, live-accuracy 05:43Z). Backlog fallback: resting until 2026-12-12T01:46Z after the 8 Dec exhausted conclusion. Frontier: not due, list empty. Projects: 11 active, no step due; project discovery not due. Package: cut window opens 05:00Z (8 Dec package #231 merged and live, checked 01:15Z). Daily floor: partner pool 150 ready (142 email, 8 form) so no new first contacts; sends are the operator's; local-search improv…",
+    "resume_when": "2026-12-09T05:00Z daily package cut (put #237 and #241 under OUT: superseded by #240), then the 05:22Z and 05:43Z sweeps and planner",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe8DHmdbZ1Maoq3WHV",
     "start_utc": "2026-12-08T23:27Z",
@@ -26074,78 +26121,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-    "start_utc": "2026-12-06T10:12Z",
-    "end_utc": "2026-12-06T10:52Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 51 form-only orgs handled (23 messages), registry pass +65 orgs (28 emails, 6 forms), PRs #204 #206 #207 #208 all reader-verified, second package #205; stopped: no-worthwhile-work; resume: 7 Dec package cut",
-    "done": 10,
-    "changed": 16,
-    "tasks": "ACQ-669 done, ACQ-670 done, ACQ-396 done, ACQ-671 done, ACQ-484 done, ACQ-672 done, ACQ-513 done, ACQ-516 done, ACQ-673 done, ACQ-674 done, ACQ-675 done, ACQ-517 waiting_on_data, ACQ-520 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 188,
-    "next_due_utc": "2026-12-06T14:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.2,
-    "budget_used_hours_7d": 11.1,
-    "productive_min": 17,
-    "deliverables": [
-     "email_draft:ops/proposals/pool-forms-2026-12.md",
-     "pr:#204",
-     "verification:#204 e42c3fe",
-     "email_draft:ops/proposals/pool-batch2-registries-2026-12.md",
-     "guide:#206",
-     "pr:#207",
-     "pr:#208",
-     "review_packet:ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md",
-     "verification:#207 dbcebdc",
-     "verification:#208 7d46444",
-     "verification:#206 6078b0b"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: all 11 done. ACQ-517 and ACQ-520 held to 7 Dec 06:00Z because the day's 3 live-page improvements are used (#204, #207, #208). Package: first cut #199 merged 09:47Z; second cut #205 (#204) at 10:31Z; window closed, so #206-#208 go into the 7 Dec package. Plan, sweep and projects: not due. Backlog discovery: resting until 8 Dec 01:52Z. Frontier: none open. Monitor: next 14:30Z. GSC read 2026-12-02T20:11Z was already recorded (no new read). Daily floor: partners 57 new first contacts written today (28 emails + 29 form messages), local-search improvement done (#204/#207/#208); study block not run.",
-    "resume_when": "Monitor at 2026-12-06T14:30Z; ACQ-517/520 at 2026-12-07T06:00Z; package cut 2026-12-07T05:00Z with #206 #207 #208",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T23:28Z",
+   "written_utc": "2026-12-09T01:15Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-09T01:28Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-09T05:00Z",
      "what": "daily package cut"
@@ -26165,6 +26146,10 @@
     {
      "utc": "2026-12-09T05:43Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-09T05:43Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -26196,7 +26181,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Next: monitor 9 Dec 01:28Z, package cut 05:00Z, sweeps search-console 05:22Z and asset-gaps/draft-review 05:43Z. Verify batch 3 (5 texts) waits for the operator on 10 Dec; the named-organisation verify pool is exhausted until new sections go live.",
+  "next_discovery": "Next: package cut 9 Dec 05:00Z (name #237 and #241 under OUT: both collide with merged #240, which already carries their corrections), sweeps search-console 05:22Z and asset-gaps/draft-review/live-accuracy 05:43Z, planner 05:43Z. Backlog fallback rests until 12 Dec 01:46Z. Decision A (Westminster Place phone number) still waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
