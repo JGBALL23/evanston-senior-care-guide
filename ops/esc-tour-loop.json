@@ -21058,10 +21058,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T12:43Z",
+  "utc": "2026-12-09T13:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: start 30 min after the last close; Gmail tour check clean (only the marked 9 Dec test), site 4 x 200; stopped: no-worthwhile-work; resume: monitor 13:14Z"
+  "picked": "ACQ-786 done, ACQ-787 done",
+  "why": "Worked: monitor (2 genuine visitors, 0 tour requests), package #245 merged and live, after-merge check, #239 found superseded by #242; stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
  "last_verified_action": "ACQ-787 done 2026-12-09T13:29Z: 9 Dec 13:31Z: git merge origin/main (c38fd31) into claude/progresscil-phone-1208 conflicts in two source files: build-guides.py (the who-to-call guide's Progre…",
  "last_stop": {
@@ -22062,19 +22062,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaXC3PKJjyGPQQ2xPf",
-   "utc": "2026-12-09T13:29Z",
-   "since_utc": "2026-12-09T13:27Z",
-   "productive_min": 1,
-   "deliverables": [
-    "verification:c38fd31",
-    "verdict:PR #239"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaXC3PKJjyGPQQ2xPf",
+    "start_utc": "2026-12-09T13:27Z",
+    "end_utc": "2026-12-09T13:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (2 genuine visitors, 0 tour requests), package #245 merged and live, after-merge check, #239 found superseded by #242; stopped: no-worthwhile-work; resume: 17:00Z ACQ-213",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-786 done, ACQ-787 done",
+    "next": "no",
+    "wake_minutes": 180,
+    "next_due_utc": "2026-12-09T17:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 1,
+    "deliverables": [
+     "verification:c38fd31",
+     "verdict:PR #239"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done (site OK, Netlify 01:12Z-13:27Z, Gmail tour and reply checks, PR states, outcomes recorded); Search Console read of 2 Dec already recorded (skipped); plan not due (cooldown to 17:50Z); sweep angles none due (next 17:50Z); backlog discovery resting until 12 Dec 01:46Z; frontier not due (0 open questions); projects and project discovery not due; package cut done today (next 10 Dec 05:00Z); ACQ-213 waits until 17:00Z; daily floor met today (partner pool over 150 ready, local-search PR #246, study ACQ-728); #237/#241 already recorded as source conflicts (ACQ-781/782)",
+    "resume_when": "2026-12-09T17:00Z ACQ-213 recheck, then 17:50Z planner and sweep angles",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe8NDsyX4v6X6T3w5G",
     "start_utc": "2026-12-09T12:42Z",
@@ -26208,69 +26255,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdAnYijYbeDx5VwN7t",
-    "start_utc": "2026-12-06T22:27Z",
-    "end_utc": "2026-12-06T22:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: scouts SC2 (guide in 0 of 20 searches, 0 passed) and SC4 (0 dated openings passed), intervals doubled; stopped: no-worthwhile-work; resume: 7 Dec 01:24Z project discovery",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-683 done, ACQ-684 done",
-    "next": "no",
-    "wake_minutes": 174,
-    "next_due_utc": "2026-12-07T01:24Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.5,
-    "budget_used_hours_7d": 9.6,
-    "productive_min": 2,
-    "deliverables": [
-     "verdict:opportunity_map/discovery/scouts SC4",
-     "verdict:opportunity_map/discovery/scouts SC2"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "SC2 and SC4 scouts worked (0 passed the gate); ACQ-622 event wait not met (1 of 10 listings); plan, sweeps, frontier, projects not due; backlog discovery resting until 8 Dec 01:52Z; package cut done today (next 7 Dec 05:00Z); monitor next 02:43Z; Search Console read of 2 Dec already recorded; daily floor met earlier today (152 partner first contacts ready, PRs #211/#212, study F990, inspections I01/I07)",
-    "resume_when": "7 Dec 01:24Z project discovery lens channels, then monitor 02:43Z and package cut 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T12:43Z",
+   "written_utc": "2026-12-09T13:30Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-09T13:14Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-09T17:00Z",
      "what": "ACQ-213"
@@ -26290,6 +26280,10 @@
     {
      "utc": "2026-12-09T17:57Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-09T17:57Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -47340,5 +47334,5 @@
    ]
   }
  },
- "next_discovery": "Monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles draft-review, publish-ready, asset-gaps at 17:50Z; package 10 Dec cut from 05:00Z. Waits on Joseph: package #245 merge and decision A (Westminster Place phone line)."
+ "next_discovery": "ACQ-213 (January 2027 SLP/MSP figures) at 17:00Z; planner cooldown and sweep angles draft-review, publish-ready, asset-gaps, live-accuracy at 17:50-17:57Z; package 10 Dec cut from 05:00Z, whose OUT should name #237, #239 and #241 (source conflicts with main; their content is already live via #240 and #242). Waits on Joseph: decision A (Westminster Place phone line). Package #245 merged and live."
 }
