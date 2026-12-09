@@ -276,7 +276,7 @@ Hello,
 
 I keep a free guide for Evanston families caring for an older parent. One page says this about the Nursing Home Complaint Hotline:
 
-"For a parent living in a nursing facility, the Illinois Department of Public Health’s Nursing Home Complaint Hotline is 1-800-252-4343."
+"for a parent living in a nursing facility, the Illinois Department of Public Health’s Nursing Home Complaint Hotline is 1-800-252-4343"
 
 Is that still the number a family should call about a nursing home today?
 
@@ -290,6 +290,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Quote now copied from the live page as it reads on 9 Dec 2026 (part of a longer sentence, so it starts lower case). Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 12. Solid Waste Agency of Northern Cook County (SWANCC)
 

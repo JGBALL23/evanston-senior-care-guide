@@ -71,13 +71,13 @@ P.S. If you would rather I not write again, reply no.
 ## 4. GoldenCare at Home (variant A)
 
 - Send to: info@goldencareathome.org (general address on https://goldencareathome.org/, read 6 Dec 2026)
-- Tag: em-1208p04; not before 2026-12-08T14:00Z
+- Tag: em-1208p04; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: Respite bookings and the next question
 
 Hello,
 
-You provide in-home support and respite in Evanston, Skokie, Wilmette, Glenview and Lake Forest. Our page on what home care and assisted living each cost in Illinois, and what pays for them, is for the families weighing the two:
+Your home page leads with booking respite care, and your 24/7 line checks coverage for towns it does not list. When a family has leaned on respite for a while, the next question is often whether staying home still works. Our page puts home care and assisted living in Illinois side by side, with what each costs and what can pay for it:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1208p04
 
@@ -90,16 +90,18 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
+
 ## 5. Homeward Bound Inc. (variant B)
 
 - Send to: info@homewardboundinc.com (general address on https://www.homewardboundinc.com/, read 6 Dec 2026)
-- Tag: em-1208p05; not before 2026-12-08T14:00Z
+- Tag: em-1208p05; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: One question about a page for families
+Subject: When a hospital refers a family to you
 
 Hello,
 
-Your site mentions a Northbrook family who came to you through Evanston Hospital. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for families at exactly that point:
+Several families quoted on your site came to you on a hospital's referral, Highland Park Hospital and Evanston Hospital among them, and one practice quoted there says yours is the agency it refers its patients to. Our page is for the family told that a parent is ready to leave the hospital when home no longer looks safe:
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p05
 
@@ -111,6 +113,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 6. ASPIRE Internal Medicine (variant C)
 
@@ -159,13 +163,13 @@ P.S. If you would rather I not write again, reply no.
 ## 8. Dawson Relocation Services (variant B)
 
 - Send to: info@dawsonrelocation.com (general address on https://dawsonrelocation.com/, read 6 Dec 2026)
-- Tag: em-1208p08; not before 2026-12-08T14:00Z
+- Tag: em-1208p08; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: One question about a page for families
+Subject: Rehoming a parent's things in Evanston
 
 Hello,
 
-You offer senior move management and give talks for families with an aging parent. Our page on what to do in Evanston with the belongings that will not fit after a move could be a handout at those talks:
+Since 2008 you have helped families downsize, and your founder talks about rehoming belongings in meaningful ways rather than just clearing a house. Our page covers the Evanston side of that: the City's special pick-ups after a move-out, and where medicines, sharps and electronics can be dropped off instead:
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1208p08
 
@@ -178,16 +182,18 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
+
 ## 9. Top Tier Transitions (variant C)
 
 - Send to: info@toptiertransitions.com (general address on https://www.toptiertransitions.com/, read 6 Dec 2026)
-- Tag: em-1208p09; not before 2026-12-08T14:00Z
+- Tag: em-1208p09; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page you are welcome to share
+Subject: After the floor plan: what happens to the rest
 
 Hello,
 
-Your team handled nearly 100 senior moves last year across Chicagoland and the North Shore. Our page on what to do in Evanston with the furniture and belongings that will not fit is written for the families before you arrive:
+Your in-house designer lays out the new home before moving day, so a family learns early what will not fit. Our page picks up from there for Evanston homes: how to book the City's special pick-up after a move-out, and which drop-off points take old medicines, sharps and laptops:
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1208p09
 
@@ -199,6 +205,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 10. Magnolia Transitions (variant A)
 
@@ -291,13 +299,13 @@ P.S. If you would rather I not write again, reply no.
 ## 14. Beth Emet The Free Synagogue (variant B)
 
 - Send to: office@bethemet.org (general address on https://bethemet.org/about/clergy-and-staff/contact-us/, read 6 Dec 2026)
-- Tag: em-1208p14; not before 2026-12-08T14:00Z
+- Tag: em-1208p14; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: One question about a page for families
+Subject: After the Chanukah visits
 
 Hello,
 
-Beth Emet keeps a pastoral line open for families in a hard moment. Many of those calls start after a holiday visit, and our page on what to do after noticing changes in a parent is written for that week:
+Beth Emet calls itself a community rooted in care, and this week brings the Chanukah lighting with Beit Sefer and the JCC. Holiday visits are often when grown children first notice a parent struggling. Our page is for the week after, on what an Evanston family can do next:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p14
 
@@ -310,16 +318,18 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
+
 ## 15. First Presbyterian Church of Lake Forest, Care and Support (variant C)
 
 - Send to: pastoralcare@firstchurchlf.org (role address on https://www.firstchurchlf.org/care-support, read 6 Dec 2026)
-- Tag: em-1208p15; not before 2026-12-08T14:00Z
+- Tag: em-1208p15; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page you are welcome to share
+Subject: For Meal Train and home communion households
 
 Hello,
 
-Your pastors make hospital visits and offer support in difficult seasons in Lake Forest. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for families in that season:
+Your Meal Train brings dinner to members through an illness, and your elders and deacons take communion to members who are home-bound. Some of those households are facing a hospital discharge when going home no longer looks safe, and our page is written for that decision:
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p15
 
@@ -331,6 +341,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 16. Northbrook United Methodist Church, Caregivers Support Group (variant A)
 
@@ -402,13 +414,13 @@ P.S. If you would rather I not write again, reply no.
 ## 19. Northbrook Community Synagogue (variant A)
 
 - Send to: office@northbrookcommunitysynagogue.org (general address on https://ncshul.squarespace.com/, read 6 Dec 2026)
-- Tag: em-1208p19; not before 2026-12-08T14:00Z
+- Tag: em-1208p19; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: Whom to call when a member's parent needs help
 
 Hello,
 
-NCS says it is dedicated to the elderly and the home-bound. Our page on whom to call in Evanston and nearby when an older parent needs help is written for those members' families:
+NCS commits itself to the emotional, physical and spiritual health of the whole community, from teen programs to members with developmental challenges. When a member's parent starts to need help, the first hurdle is knowing which office to call. Our page lists them by situation for Evanston and nearby, from the Senior HelpLine to Adult Protective Services:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208p19
 
@@ -420,6 +432,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 20. Jewish Reconstructionist Congregation (JRC) (variant B)
 
@@ -446,14 +460,14 @@ P.S. If you would rather I not write again, reply no.
 
 ## 21. Moller Wealth Partners (variant C)
 
-- Send to: info@mollerwealthpartners.com (general address on https://www.mollerwealthpartners.com/, read 6 Dec 2026)
-- Tag: em-1208p21; not before 2026-12-08T14:00Z
+- Send to: info@mollerwealth.com (general address in the footer of https://www.mollerwealthpartners.com/, read 9 Dec 2026; MX records present 9 Dec 2026. The earlier address info@mollerwealthpartners.com has no mail records.)
+- Tag: em-1208p21; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page you are welcome to share
+Subject: For the fourth-quarter tax review
 
 Hello,
 
-Your Northfield office does financial planning for people whose next big expense is often a parent's care. Our page on whether a family can deduct a parent's assisted living costs, and who claims them, answers a question those clients ask in tax season:
+Your fourth-quarter client review is about tax strategy, and you often work with clients' tax preparers before returns are filed. A client paying for a parent's assisted living will ask whether any of it is deductible and who may claim it. Our page answers that question with its sources:
 
 https://evanstonseniorcareguide.com/guides/assisted-living-tax-deduction-parent/?ref=em-1208p21
 
@@ -465,6 +479,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Address changed to the one in the footer of the firm's home page (MX records present); the old domain has none. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 22. Legends Therapy (variant A)
 
@@ -513,13 +529,13 @@ P.S. If you would rather I not write again, reply no.
 ## 24. Donnellan Family Funeral Services (variant C)
 
 - Send to: staff@donnellanfuneral.com (general address on https://www.donnellanfuneral.com/resources/grief-support, read 6 Dec 2026)
-- Tag: em-1208p24; not before 2026-12-08T14:00Z
+- Tag: em-1208p24; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page you are welcome to share
+Subject: When the surviving parent is alone in the house
 
 Hello,
 
-Your 365 Days of Healing emails stay with families after the funeral. Often a surviving parent is now living alone, and our page on what help there is in Illinois for a parent who is lonely is written for their children:
+Your Skokie Boulevard funeral home has been family owned since 1913, and its grief page sends families to GriefShare and to AARP for caregiving help. After the funeral, a surviving mother or father is often left alone at home. Our page tells their children what Illinois offers, from the Senior HelpLine to group meals:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p24
 
@@ -532,16 +548,18 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
+
 ## 25. N.H. Scott & Hanekamp Funeral Home (variant A)
 
 - Send to: info@nhscotthanekamp.com (general address on https://www.nhscotthanekamp.com/resources/grief-support, read 6 Dec 2026)
-- Tag: em-1208p25; not before 2026-12-08T14:00Z
+- Tag: em-1208p25; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: A page for the children of a widowed parent
 
 Hello,
 
-Your daily grief emails say grieving does not end with the funeral. Often a surviving parent is now living alone, and our page on what help there is in Illinois for a lonely parent is written for their children:
+Four generations of your family have served Glenview and Northbrook, and your grief support page offers counseling, support groups and online resources. Some who use them are a widow or widower newly on their own. Our page is for their grown children: the tablets and other devices Illinois Care Connections can provide, and where to find meals in company:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p25
 
@@ -553,6 +571,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 26. Simkins Funeral Home (variant B)
 
@@ -601,13 +621,13 @@ P.S. If you would rather I not write again, reply no.
 ## 28. Wenban Funeral Home (variant A)
 
 - Send to: info@lakeforestfuneralhome.com (general address on https://www.wenbanfh.com/, read 6 Dec 2026)
-- Tag: em-1208p28; not before 2026-12-08T14:00Z
+- Tag: em-1208p28; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: One more resource for your Lake Forest families
 
 Hello,
 
-Wenban has served Lake Forest and Lake Bluff since 1889 and points families to grief support resources. Our page on what help there is in Illinois for a surviving parent who now lives alone is written for their children:
+Your grief support page asks families to call you about resources beyond the ones it lists, so the plan fits them. One need that follows a loss is a father or mother who now lives alone and has gone quiet. Our page sets out the state's help for that, starting with one call to the Illinois Senior HelpLine:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p28
 
@@ -619,6 +639,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 29. Reuland & Turnbough Funeral Directors (variant B)
 
@@ -734,13 +756,13 @@ P.S. If you would rather I not write again, reply no.
 ## 34. Evanston Now (variant A)
 
 - Send to: staff@evanstonnow.com (general address on https://evanstonnow.com/contact/, read 6 Dec 2026)
-- Tag: em-1208p34; not before 2026-12-08T14:00Z
+- Tag: em-1208p34; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: Background for a January Health item
 
 Hello,
 
-Evanston Now takes guest essays and community items. Our page on what to do after noticing changes in a parent during a holiday visit is free and local, and may suit a January item:
+Evanston Now runs a Health section and takes story tips through its Got news? page. In January many readers will be thinking about a parent who seemed to struggle over the holidays. Our free page sets out what an Evanston family can do next, and could serve as background for a Health item:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p34
 
@@ -752,6 +774,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 # Second pass (ACQ-659), same rules
 
@@ -804,13 +828,13 @@ P.S. If you would rather I not write again, reply no.
 ## 37. Church of St. Mary, Ministers of Care (variant A)
 
 - Send to: receptionist@churchofstmary.org (role address on https://www.churchofstmary.org/ministers-of-care, read 6 Dec 2026)
-- Tag: em-1208p37; not before 2026-12-08T14:00Z
+- Tag: em-1208p37; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: A free page for the families you see
+Subject: For the homebound parishioners your ministers visit
 
 Hello,
 
-Your Ministers of Care take Communion to the sick and homebound in Lake Forest. Our page on what help there is in Illinois for a parent who lives alone is written for the families of the people they visit:
+Your Ministers of Care visit Lake Forest Hospital, local nursing homes and parishioners' homes, and your page calls them a sign that St. Mary's has not forgotten the elderly who are out of sight. For the parishioners still living alone at home, our page tells their adult children what Illinois offers a lonely parent, from the Senior HelpLine to tablets through Illinois Care Connections:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p37
 
@@ -822,6 +846,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 38. St. Luke's Episcopal Church (variant B)
 
@@ -893,13 +919,13 @@ P.S. If you would rather I not write again, reply no.
 ## 41. Southeast Evanston Association (variant B)
 
 - Send to: info@southeastevanston.org (general address on https://www.southeastevanston.org/, read 6 Dec 2026)
-- Tag: em-1208p41; not before 2026-12-08T14:00Z
+- Tag: em-1208p41; not before 2026-12-10T14:30Z (moved 9 Dec 2026 after the rewrite)
 
-Subject: One question about a page for families
+Subject: A local list for members caring for a parent
 
 Hello,
 
-The Southeast Evanston Association aims to be a clearinghouse for information on community affairs. Our page on whom to call in Evanston when an older parent needs help is a free local list your members could use:
+Since 1960 the Southeast Evanston Association has brought neighbors together on land use, the parks and the lakefront. Quality of life there also means residents growing older in their own homes. Our page is a free list of which Evanston office to call in each situation, from the City's Senior Services to the long-term care ombudsman:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208p41
 
@@ -911,6 +937,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 42. Make It Better (Better Magazine and Make It Better Foundation) (variant C)
 

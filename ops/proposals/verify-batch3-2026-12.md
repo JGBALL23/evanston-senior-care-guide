@@ -68,11 +68,11 @@ Subject: Your Gurnee collection facility, as our moving guide lists it
 
 Hello,
 
-A page of my free guide for families near Evanston walks adult children through emptying a parent's home before a move, including the oil-based paint, cleaning products and other household chemicals the City of Evanston does not collect. It sends Lake County readers to your Gurnee facility in this sentence:
+Your Contact Us page says household chemical drop-off in Gurnee is by appointment only and lists 847-377-4950 for the agency. A page of my free guide for families clearing out a parent's home near Evanston gives a different number for that site, taken from the Illinois EPA's list:
 
-"Its list of long-term collection sites, which it calls ongoing locations for area residents, includes the City of Chicago’s at Goose Island, 1150 North Branch (312-744-3060; Tuesdays 7 a.m. to noon, Thursdays 2 to 7 p.m., and the first Saturday of every month 8 a.m. to 3 p.m.), and the Solid Waste Agency of Lake County’s in Gurnee (847-336-9340), which keeps its own collection schedule."
+"the Solid Waste Agency of Lake County’s in Gurnee (847-336-9340), which keeps its own collection schedule"
 
-Is 847-336-9340 still the number for the Gurnee site, and is it still taking household chemicals from residents? If either has changed, send me the right detail and the page will carry it.
+Which number should a resident call to book a drop-off, and does the facility take household chemicals from residents outside Lake County? If anything has changed, send me the right detail and the page will carry it.
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1210w03
 
@@ -82,6 +82,8 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Mended: the earlier text repeated em-1209vae's long quotation (0.75); it now quotes only the Gurnee clause and names the phone number and appointment rule on SWALCO's Contact Us page, read 9 Dec 2026. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ### em-1210w04: Habitat Health (PACE at Annie's Place, South Side Chicago, and Stella's Place, East St. Louis)
 - Send to: info@habitathealth.com (general address on Habitat Health's Contact page; read on https://www.habitathealth.com/contact, 8 Dec 2026)

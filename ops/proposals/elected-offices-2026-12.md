@@ -57,16 +57,16 @@ Offices outside Evanston are given the three statewide lines in the email itself
 - **Send to:** the office's published official address on its own site, read at send time (not written here)
 - **Tag and timing:** em-1209e03, not before 2026-12-09T14:30Z; order on its day 1
 
-Subject: For your coffee-shop office hours
+Subject: A sheet to hand out at Brothers K and Hoosier Mama
 
 ```
 Hello 3rd Ward office,
 
-Your ward page lists office hours on the first Thursday at Brothers K and the third Wednesday at Hoosier Mama Pie Company. Residents who bring a question about an aging parent to those tables could leave with this free one-page sheet: the City and state office for each situation, from the Senior Services first call and the Senior HelpLine to the long-term care ombudsman and Adult Protective Services, with sources:
+Twice a month the 3rd Ward meets residents over coffee or pie: first Thursdays at Brothers K on Main Street in the morning, third Wednesdays at Hoosier Mama on Chicago Avenue in the evening. When someone at the table is worried about an aging mother or father, this free one-page sheet names the right public office for each case, with sources:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1209e03
 
-You're welcome to print copies for office hours or link it in the 3rd Ward Newsletter; nothing is asked in return.
+You're welcome to bring printed copies or add it to the 3rd Ward Newsletter; nothing is asked in return.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -75,6 +75,8 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ### em-1209e09: Evanston 9th Ward office
 
