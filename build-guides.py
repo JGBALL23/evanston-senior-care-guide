@@ -840,6 +840,13 @@ SRC = {
                               'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php'),
     "idoa_icc_program": ('Illinois Department on Aging — Illinois Care Connections (ICC)',
                          'https://ilaging.illinois.gov/programs/illinois-care-connections.html'),
+    # Falls guide, shoes and feet (ESCG worker ACQ-615), read 2026-12-09.
+    "idph_falls_footwear": ('Illinois Department of Public Health — Falls (Disability and Health Program)',
+                            'https://dph.illinois.gov/topics-services/life-stages-populations/disability-health-program/falls.html'),
+    "mfootcare": ('Medicare.gov — Foot care (other)',
+                  'https://www.medicare.gov/coverage/foot-care'),
+    "mfootcare_diabetes": ('Medicare.gov — Foot care (for diabetes)',
+                           'https://www.medicare.gov/coverage/foot-care-for-diabetes'),
     "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
@@ -10630,7 +10637,7 @@ GUIDES = [
         "bridge": ("Knowing what Medicare pays for after a fall is a different "
                    "question from knowing whether your parent can still live "
                    "safely with the help they have now."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-09",
         "listed": "2026-11-29",
         "title": "My Parent Keeps Falling at Home: Next Steps in Illinois",
         "h1": "My parent keeps falling at home. What does Medicare pay for after a fall, and where do we get help in Illinois?",
@@ -10658,7 +10665,8 @@ GUIDES = [
                    "1-800-252-8966."),
         "sources": srcs("mambulance", "msnf", "mappeal_status_change",
                         "mappeal_status_past", "mirf", "mpt", "mhha",
-                        "mdme_walkers", "mdme_canes", "medicare_awv",
+                        "mdme_walkers", "mdme_canes", "idph_falls_footwear",
+                        "mfootcare", "mfootcare_diabetes", "medicare_awv",
                         "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
                         "idoa_ehrs_2023", "idoa_icc_program", "evanston_file_of_life",
                         "evanston_levy_fitness"),
@@ -10793,6 +10801,33 @@ GUIDES = [
                 "plan. See "
                 '<a href="/guides/medicare-durable-medical-equipment-coverage/">'
                 "what Medicare pays for medical equipment at home</a>.</p>",
+                "<p><strong>Shoes and feet.</strong> The Illinois Department of "
+                "Public Health&rsquo;s falls page (part of its Disability and "
+                "Health Program) lists &ldquo;Poorly fitting footwear&rdquo; among "
+                "the things that make a fall more likely, and advises: "
+                "&ldquo;Wear rubber-soled, supportive, low-heeled shoes, even at "
+                "home, to avoid slipping. Do not walk in socks, stockings or "
+                "backless slippers.&rdquo; If a foot problem is part of why your "
+                "parent is unsteady, Medicare.gov says &ldquo;Part B covers "
+                "podiatrist (foot doctor) foot exams or treatment if you need "
+                "medically necessary treatment for foot injuries or diseases "
+                "(like hammer toe, bunion deformities, and heel spurs).&rdquo; The "
+                "same page says Medicare doesn&rsquo;t usually cover routine foot "
+                "care such as trimming nails or removing corns and calluses, and "
+                "that &ldquo;In most cases, you pay all costs for non-covered "
+                "services, like routine foot care.&rdquo; If your parent has "
+                "diabetes, a separate Medicare.gov page says &ldquo;Part B covers "
+                "foot exams or treatment if you have diabetes-related lower leg "
+                "nerve damage that can increase the risk of limb loss&rdquo;; your "
+                "parent must have diabetic peripheral neuropathy and loss of "
+                "protective sensation, and the page says the exam is covered every "
+                "6 months, as long as your parent hasn&rsquo;t seen a foot care "
+                "professional for another reason between visits. For covered "
+                "treatment under Original Medicare, both pages say your parent "
+                "pays 20% of the Medicare-approved amount after the Part B "
+                "deductible, plus a copayment in a hospital outpatient setting; "
+                "neither page gives a Medicare Advantage Plan&rsquo;s costs, so if "
+                "your parent is in one, check with the plan.</p>",
                 "<p><strong>What Medicare home health does not pay for.</strong> "
                 "Medicare.gov lists &ldquo;24-hour-a-day care at your home&rdquo; "
                 "and &ldquo;Custodial or personal care that helps you with daily "
