@@ -1415,6 +1415,9 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   color: var(--ink);
   margin: 0 0 10px;
 }
+/* Focus is moved here after a save so the confirmation is announced. It is
+   a headline, not a control, so it carries no focus ring. */
+.plan__done-h:focus { outline: none; }
 .plan__done { font-size: 17.5px; line-height: 1.6; color: var(--ink-soft); margin: 0 0 12px; }
 .plan__ref { font-size: 16px; color: var(--ink-soft); margin: 0 0 16px; }
 .plan__ref code {
@@ -2616,6 +2619,10 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 .res__limit { font-size: 16.5px; color: var(--ink-faint); margin: 0 0 8px; max-width: 52ch; }
 .res__next { margin: clamp(24px, 3vw, 32px) 0 6px; }
 .res__next-btn { min-height: 64px; font-size: 20px; width: 100%; max-width: 420px; }
+/* The second way on from a result: straight to the tour form further down
+   the same page. Same size as the button above it so neither reads as
+   the lesser choice of the two for a thumb. */
+.res__next-tour { margin-top: 10px; }
 .res__next-sub { font-size: 16.5px; color: var(--ink-soft); margin: 14px 0 0; max-width: 48ch; }
 .res__next-sub a { color: var(--sage-deep); text-underline-offset: 3px; }
 .res__next + .res__block { margin-top: clamp(26px, 3vw, 34px); padding-top: clamp(22px, 3vw, 30px); border-top: 1px solid var(--line-soft); }

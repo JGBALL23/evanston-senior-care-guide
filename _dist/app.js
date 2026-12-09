@@ -201,7 +201,9 @@ function renderDirectInquiry() {
      ?tour=form instead: it opens the same form but is not a guide choice,
      so only the form-view count moves. */
   if (INTERESTS.some((o) => o.id === TOUR_PARAM)) beacon(FUNNEL.guideTour);
-  beacon(FUNNEL.directFormView);
+  /* The form-view mark is no longer made here. Rendering a form is not
+     seeing one; wirePlanForm() makes the mark when the first field is on
+     screen (corrected 2026-12-09). */
   quizEl.innerHTML = `
     <div class="res">
       <p class="res__label">Asking about a tour</p>
@@ -258,6 +260,43 @@ function keepTopVisible(el) {
     const top = el.getBoundingClientRect().top;
     if (top < navH + 8) window.scrollBy({ top: top - navH - 16, left: 0 });
   } catch (err) { /* layout queries are best-effort */ }
+}
+
+/* ---------- COUNT WHEN SEEN, NOT WHEN RENDERED -------------
+   A result page is long. The tour form sits two to three screens below
+   the result on a phone and the Westminster card further down again, so
+   a mark made when the page RENDERS says "seen" about things nobody has
+   scrolled to. A marked end-to-end test on 2026-12-09 showed both marks
+   firing the instant a result appeared, which made "form views" a second
+   count of results.
+
+   whenSeen() calls back once, the first time at least half of the
+   element is on screen BELOW the fixed bar (the bar covers the top of the
+   viewport, and something behind it has not been seen either). For an
+   element taller than the screen, half of the screen is enough. Where the
+   browser has no IntersectionObserver the callback is simply never made
+   from here: an honest zero is better than the old over-count, and the
+   form has its own backstop (using a field counts as seeing it). */
+function whenSeen(el, fn) {
+  if (!el || !("IntersectionObserver" in window)) return;
+  let navH = 0;
+  try {
+    const nav = document.getElementById("nav");
+    navH = nav ? Math.round(nav.getBoundingClientRect().height) : 0;
+  } catch (err) { navH = 0; }
+  const io = new IntersectionObserver((entries) => {
+    const seen = entries.some((entry) => {
+      if (!entry.isIntersecting) return false;
+      const room = entry.rootBounds ? entry.rootBounds.height : window.innerHeight;
+      const need = Math.min(entry.boundingClientRect.height, room) * 0.5;
+      return need > 0 && entry.intersectionRect.height >= need;
+    });
+    if (!seen) return;
+    io.disconnect();
+    fn();
+  }, { rootMargin: "-" + navH + "px 0px 0px 0px",
+       threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1] });
+  io.observe(el);
 }
 
 /* ---------- WESTMINSTER PHONE ROUTING -----------------------
@@ -691,6 +730,11 @@ function renderResult() {
 
   if (result.status === "no_need") {
     resultLevelId = "no_need";
+    /* Every other result has made this mark since launch and the file
+       has always existed; this branch returned before reaching it, so
+       the one outcome that describes no need was never counted
+       (found 2026-12-09). */
+    beacon(FUNNEL.result + "no_need.txt");
     quizEl.innerHTML = `
       <p class="res__label">Your result</p>
       <h3 class="res__name">No significant care needs identified</h3>
@@ -821,6 +865,9 @@ function renderResult() {
       <div class="res__next">
         <a class="btn btn--primary res__next-btn" href="#costs"
            data-beacon="costs">See what it costs</a>
+        ${COLLECTING ? `
+        <a class="btn btn--ghost res__next-btn res__next-tour"
+           href="#plan-visit">Ask about a tour</a>` : ""}
         <p class="res__next-sub">Then how people pay for it, and an optional
           tour. <a href="#evaluating" data-beacon="tour">Questions to ask
           when you look at places</a></p>
@@ -973,11 +1020,15 @@ function renderResult() {
     </div>
   `;
   keepTopVisible(quizEl);
-  beacon(FUNNEL.wpView);
   wireResult();
 }
 
 function wireResult() {
+  /* "Seeing the Westminster Place card" is what the privacy notice says
+     is counted, so it is counted when the card is on screen. It used to
+     be marked as each matched result rendered, with the card a long
+     scroll below. */
+  whenSeen(quizEl.querySelector(".wp"), () => beacon(FUNNEL.wpView));
   const restart = document.getElementById("restart");
   if (restart) {
     restart.addEventListener("click", () => {
@@ -1007,7 +1058,22 @@ function wirePlanForm() {
   const form = document.getElementById("plan-form");
   if (!form) return;
 
-  beacon(FUNNEL.planView);
+  /* A form view is the FORM ON SCREEN, not the form in the page. Until
+     2026-12-09 this mark was made here unconditionally, so every finished
+     assessment counted as a form view although the form starts about
+     three phone screens below the result. It is made once, the first time
+     half of the first field is visible below the fixed bar. Using a field
+     or sending the form makes it too, so the order form view -> submitted
+     -> saved holds even where the observer is missing.
+     A visitor who came by a tour link also gets the direct-inquiry mark,
+     at the same moment and for the same reason. */
+  const direct = resultLevelId === NO_ASSESSMENT_LEVEL;
+  const formSeen = () => {
+    if (direct) beacon(FUNNEL.directFormView);
+    beacon(FUNNEL.planView);
+  };
+  whenSeen(form.elements.firstName || form, formSeen);
+  form.addEventListener("focusin", formSeen);
 
   const status = document.getElementById("plan-status");
   const button = form.querySelector(".plan__submit");
@@ -1106,6 +1172,7 @@ function wirePlanForm() {
 
     button.disabled = true;
     say("Saving…");
+    formSeen();
     beacon(FUNNEL.planSubmit + "?s=" + SOURCE);
 
     try {
@@ -1131,7 +1198,7 @@ function wirePlanForm() {
         const lead = document.querySelector(".plan__lead");
         if (lead) lead.remove();
         form.innerHTML = `
-          <p class="plan__done-h">Your interest has been recorded.</p>
+          <p class="plan__done-h" tabindex="-1">Your interest has been recorded.</p>
           <p class="plan__done">Thanks. Your details have been saved with the
             date and time you asked. This does not schedule an appointment with
             Westminster Place and does not guarantee a tour. I read every
@@ -1144,6 +1211,20 @@ function wirePlanForm() {
           <p class="plan__done-fine">If someone from Westminster Place gets in
             touch, deal with them in the normal way. Keep the reference number
             above for your records.</p>`;
+        /* The confirmation replaces a form that is taller than it is, and
+           the visitor has just pressed a button at the BOTTOM of that
+           form. On a 390x844 phone the headline landed 236px above the
+           visible screen: the request was saved and the page looked as
+           if nothing had happened except a reference number appearing
+           (measured 2026-12-09). Bring the headline to the top of the
+           screen, below the fixed bar, and move focus to it so a screen
+           reader announces it -- the live region that would have done so
+           was inside the form that has just been replaced. */
+        const done = form.querySelector(".plan__done-h");
+        if (done) {
+          try { done.focus({ preventScroll: true }); } catch (err) { /* moving focus is optional; the scroll below is not */ }
+          keepTopVisible(done);
+        }
         return;
       }
 
@@ -1203,6 +1284,30 @@ if (TOUR_PARAM) {
   if (FROM_GUIDE) beacon(FUNNEL.guideAssessment);
   renderAudience();
 }
+
+/* ---------- A TOUR LINK NEVER THROWS A RESULT AWAY -----------
+   "Ask about a tour" in the hero and in the tour section are /?tour=...
+   links: they reload the page into the form with no assessment. That is
+   right for someone who has not answered the six questions. For someone
+   who has just finished them it silently discarded the result, and the
+   inquiry then reached the owner marked "assessment not taken" -- from a
+   person who had taken it (found 2026-12-09).
+
+   When a result with its form is on this page, the link scrolls to that
+   form instead of reloading. The result, the care level that travels
+   with the inquiry and the pre-filled interest all stay as they are.
+   A modified click (new tab, new window) is left to the browser. */
+document.addEventListener("click", (event) => {
+  const link = event.target.closest && event.target.closest('a[href^="/?tour="]');
+  if (!link) return;
+  if (event.defaultPrevented || event.button !== 0 ||
+      event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  if (!resultLevelId || resultLevelId === NO_ASSESSMENT_LEVEL) return;
+  const target = document.getElementById("plan-visit");
+  if (!target || !quizEl.contains(target)) return;
+  event.preventDefault();
+  target.scrollIntoView({ block: "start" });
+});
 
 /* ---------- SECTION BEACONS + REVEAL ------------------------ */
 document.addEventListener("click", (event) => {

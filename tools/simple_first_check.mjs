@@ -372,7 +372,11 @@ async function main() {
       check("the shortcut opens the form with no assessment", await ev(`!!document.getElementById('plan-visit') && document.querySelectorAll('#quiz .opt[data-i]').length === 0`));
       const hint = await ev(`(function(){ var s=document.getElementById('plan-interest'); var h=s && s.closest('label').querySelector('.plan__hint'); return h ? h.textContent.replace(/\\s+/g,' ').trim() : ''; }())`);
       check("the shortcut says nothing was pre-filled, and credits no guide", hint.includes("nothing here was pre-filled") && !hint.includes("guide link"), hint.slice(0, 80));
-      check("the shortcut counts as a form view, not as a guide pathway", seen().includes("/t/direct-inquiry-form-view.txt") && !seen().includes("/t/guide-choice-tour.txt"), seen().join(" "));
+      /* A form view is counted when the first field is on screen, no longer when
+         the form renders (corrected 2026-12-09): show the field, then read the marks. */
+      await ev(`(function(){ var f=document.querySelector('#plan-form [name="firstName"]'); if (f) f.scrollIntoView({ block: 'center' }); }())`);
+      await sleep(500);
+      check("the shortcut counts as a form view once the form is on screen, not as a guide pathway", seen().includes("/t/direct-inquiry-form-view.txt") && !seen().includes("/t/guide-choice-tour.txt"), seen().join(" "));
       check("a guide's own link still counts as the guide pathway", await (async () => { await goto("/?tour=independent#plan-visit"); return seen().includes("/t/guide-choice-tour.txt"); })());
       await shot("04-direct-form");
 

@@ -54,3 +54,24 @@ owner.
 
 That a family would do the same, that Admissions received anything, or that
 a tour happened. It proves the machine works.
+
+## Runs
+
+- **2026-11-05.** A submission named `TEST DO-NOT-CONTACT` was made and its
+  notification arrived (seen in the mailbox on 9 December). Nothing else
+  about that run is recorded here.
+- **2026-12-09 (UTC), on the owner's word.** From a desktop browser, arrival
+  tag `test-do-not-count`, name `TEST-DO-NOT-CONTACT E2E-TEST`, reference
+  beginning `e8a32a23`. Points 1 to 3 above held: the page showed the
+  confirmation with the reference; the notification arrived one second after
+  the server's timestamp, carrying the same name, contact details, care
+  level, team line, time and reference; and the log showed each beacon once
+  from a `browser`-class agent. Point 4 (the export) and the clean-up need
+  the owner's token or his sign-in and were left to him.
+  The run also found four faults AROUND the chain, none in it: the
+  rehabilitation rule could not fire for the lowest medical answer; a
+  matched result had no way to the form but scrolling, and the tour links
+  discarded a finished result; the confirmation headline landed above the
+  screen on a phone; and three marks were counted at render. All four are
+  corrected, with regression tests in `test.js` (section "9 DECEMBER 2026")
+  and `tools/test_tour_reach.mjs`.
