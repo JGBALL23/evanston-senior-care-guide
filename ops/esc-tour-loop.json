@@ -22342,8 +22342,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScYF6njhHa9SDP12JC",
-   "utc": "2026-12-09T20:13Z",
-   "since_utc": "2026-12-09T20:12Z"
+   "utc": "2026-12-09T20:14Z",
+   "since_utc": "2026-12-09T20:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ01 measure",
+    "project:PJ04 measure"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -45935,7 +45940,7 @@
     "metric": "Search Console: position and clicks of that page and of its 20 biggest queries (weekly Make read); genuine search visitors to it; checklist opens from it.",
     "why": "Search Console read of 25 Nov 2026 (28 days): this page had 781 of the site's 1,242 impressions at position 32.5 and 0 clicks; 'does medicare cover assisted living' alone 87 impressions. It is the site's largest search asset by far.",
     "plan": "1 Investigate: read the top 5 results for the 10 biggest queries; what they answer that this page does not, how they are structured, their titles and opening lines. 2 Strategy: one written plan (title, description, the first 100 words answering the question directly, sections that match the searches, internal links from the 32 live guides, a related cluster page only if a query group has no answer). 3 Build: one review pull request with the restructured page, sourced to the review rules, independent reader. 4 After his merge: watch position weekly; second iteration from what moved.",
-    "next_step": "Wait for the next weekly Make read (about 9 Dec) whose period covers at least 7 days after 28 Nov; compare the page's position and clicks with this read (32.4, 0).",
+    "next_step": "Make's next weekly Search Console read (about 16 Dec, period to about 13 Dec): if the page's 30 Nov-onward position stays near 48 and impressions near 34 a day for a second week, plan iteration 2 (title and first lines matched to 'does medicare cover assisted living' and the cost-worded queries; Rec 4 internal links from live guides held back so far)",
     "kill_when": "Two iterations live for 6 weeks each with no position gain on the main queries: write down why and move effort elsewhere.",
     "stage": "measure",
     "status": "waiting",
@@ -45977,10 +45982,16 @@
       "run": "cse_014eaiSefhcnKu5jfAwCB111",
       "result": "Make's read of 2 Dec 2026 (period 2-29 Nov) is recorded: does-medicare-pay-for-senior-care 1239 impressions, 0 clicks, position 32.4 over the period. Page figures are period totals, and only 29 Nov falls after #96 went live (28 Nov), so the read cannot measure the change. Site-wide 29 Nov: 220 impressions, 0 clicks, position 34.2 (one day; no conclusion).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-09T20:13Z",
+      "run": "cse_014eaiScYF6njhHa9SDP12JC",
+      "result": "Measured 9 Dec 2026 from Make's Search Console read of 9 Dec (period 9 Nov-6 Dec) against the read of 2 Dec (period 2-29 Nov); both start at 16 Nov, so the difference is 30 Nov-6 Dec, the first full week after #96 went live (28 Nov). does-medicare-pay-for-senior-care: 30 Nov-6 Dec about 240 impressions (about 34 a day, against about 88 a day over 16-29 Nov) at an estimated average position of 47.8 (32.4 before), 0 clicks. Main queries in that week: 'does medicare cover assisted living' 8 impressions (about 39), 'medicare assisted living' 19 (about 38), 'how much does medicare pay for assisted living' 19 (about 78), 'does medicare pay for assisted living in illinois' 14 (about 84). The site as a whole held (1,346 impressions that week against 1,219 over 23-29 Nov), and other pages grew (va-caregiver-support-program +258, illinois-benefit-access-program +145 with 1 click, illinois-fide-snp-explained +132). Live page checked 9 Dec: HTTP 200, indexable (robots max-image-preview:large, canonical to itself, robots.txt allows), title and $0 description as built. One week after a restructure is too early to judge (kill rule: two iterations of 6 weeks each); the direction is down, so the next read decides whether to plan iteration 2. Estimates are differences of cumulative period figures, not daily page data.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-09T20:35Z",
-    "updated_utc": "2026-12-02T23:59Z"
+    "not_before_utc": "2026-12-16T20:35Z",
+    "updated_utc": "2026-12-09T20:13Z"
    },
    {
     "id": "PJ02",
@@ -46149,7 +46160,7 @@
     "metric": "Search impressions for the change's queries; use by local outlets or agencies.",
     "why": "Frontier F12 act (27 Nov 2026): a federal change to retroactive Medicaid coverage takes effect in 2027 and the live guides need a correction; families who apply late for nursing-home Medicaid are the ones it affects.",
     "plan": "1 Investigate: the official rule text and Illinois HFS guidance, dates, who it affects. 2 Build: the correction (already queued) and a short dedicated page if searches exist; reader-reviewed. 3 Execute: hand it to PJ02 as an angle.",
-    "next_step": "Wait for the next weekly Make read (about 9 Dec); look for retroactive/backdating queries and the guide's impressions.",
+    "next_step": "Make's weekly Search Console reads in January 2027 (first one covering days after 1 Jan): any retroactive/backdating query, and impressions of illinois-medicaid-long-term-care and illinois-medicaid-pending-nursing-home; kill rule unchanged",
     "kill_when": "No official Illinois guidance by the time it takes effect and no searches: keep only the correction.",
     "stage": "measure",
     "status": "waiting",
@@ -46191,10 +46202,16 @@
       "run": "cse_014eaiSefhcnKu5jfAwCB111",
       "result": "Make's read of 2 Dec 2026 (period 2-29 Nov) recorded: no query with 3 or more impressions mentions retroactive or backdated Medicaid, and the read covers only one day after #95 went live (28 Nov).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-09T20:14Z",
+      "run": "cse_014eaiScYF6njhHa9SDP12JC",
+      "result": "Measured 9 Dec 2026 from Make's Search Console read of 9 Dec (period 9 Nov-6 Dec; 30 Nov-6 Dec is new against the 2 Dec read): no query with 3 or more impressions mentions retroactive, backdated or three-month Medicaid coverage. illinois-medicaid-long-term-care (carries the sourced 2027 retroactive sentence since #95, live 28 Nov): 22 impressions over the period, 9 of them in 30 Nov-6 Dec, at about position 9.6, 0 clicks; illinois-medicaid-pending-nursing-home 12 impressions at 5.4. Related Medicaid queries with impressions: 'medicaid penalty period' 5 (75.6). No search demand for the change yet; the change starts 1 Jan 2027, so January is when searches would appear.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-09T20:35Z",
-    "updated_utc": "2026-12-02T23:59Z"
+    "not_before_utc": "2027-01-13T20:35Z",
+    "updated_utc": "2026-12-09T20:14Z"
    },
    {
     "id": "PJ05",
