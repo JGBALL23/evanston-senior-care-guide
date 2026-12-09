@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-09T02:08Z",
-  "last_run_utc": "2026-12-09T02:08Z",
+  "updated_utc": "2026-12-09T02:47Z",
+  "last_run_utc": "2026-12-09T02:47Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -605,7 +605,6 @@
     ]
   },
   "log": [
-    "2026-12-03T22:23Z operator: fb-nsh-1203 approved+live (post 1686672792833402); Joseph notified. Engagement wnk/lkf/evsk-1125/evsk-1202 0/0. Next: evening lead scan + nsh 2h check 23:36Z.",
     "2026-12-03T23:42Z operator: evening lead scan 11 groups 255 posts 0 leads; fb-nsh-1203 0/0 at ~1h live. Outreach: Niles senior center + Niles Township already in Sent (no repeat); Skokie Human Services not yet contacted but today's 5 first-contact cap is used (supervising session) -> Fri. 1 new auto-reply: a 1202 recipient has left her org (bounce-equivalent); org's general line offered, no human reply yet.",
     "2026-12-04T03:50Z operator: late lead scan 11 groups 202 posts 0 leads; fb-nsh-1203 0/0; no new org replies. Next wake Fri 15:10Z (morning scan, Skokie outreach).",
     "2026-12-04T14:45Z supervising session: 13 partner emails sent from Gmail's own window (em-1204e, em-1203l, em-1203v, em-1203g, em-1205h, em-1205c, em-1210j, em-1210i, em-1208x, em-1209s, em-1210u, em-1130y, em-1130z); planner live (main 209f38e60); held: em-1203p (needs Joseph's yes to be a guest), em-1204d (route in NASMM directory only), em-1208y (no published address found).",
@@ -644,7 +643,8 @@
     "2026-12-08T22:47Z supervising session: the fifth answer of the day went out at 22:47Z, the owner's own reply to the State hearing program, sent on his word in chat after the page change was live. All seven replies of 8 Dec are now answered or need no answer.",
     "2026-12-08T22:54Z supervising session: one more answer at 22:54Z, a short thank-you to the ward office that says it updated its resources, asked for by the owner in chat. Six answers sent on 8 Dec; the seventh reply (a ward office that will keep the sheet on hand) needs none.",
     "2026-12-09T01:43Z supervising session, evening run: identity confirmed. Test E2c (Winnetka) at +10.2 h: 0 reactions and 0 comments, still published. Test E2b (Wilmette) at +34.6 h: 0 and 0, still published (last reading +48 h, 9 Dec 15:02Z). The post in Everything Evanston is still pending with the admins. Lead scan of the 11 groups: 490 posts, 5 used a care word (4 his own, 1 with no request for help), no lead; no reply posted. Next: readings in the 9 Dec 15:10Z block (Wilmette +48 h, Winnetka +24 h); the next lead scan in the 22:00Z evening block.",
-    "2026-12-09T02:08Z supervising session: MARKED TEST, NOT A TOUR REQUEST. The owner asked in chat for one end-to-end test of the assessment and tour request path. It ran from his own Chrome at 02:04 to 02:06Z with the arrival tag test-do-not-count: result Assisted Living, one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), server answer stored and verified, notification delivered to his own address one second later with matching details. Do not count its notification, POST or beacons as a visitor or a tour request (action T-tourpath-1208 lists them). Tour requests stay 0."
+    "2026-12-09T02:08Z supervising session: MARKED TEST, NOT A TOUR REQUEST. The owner asked in chat for one end-to-end test of the assessment and tour request path. It ran from his own Chrome at 02:04 to 02:06Z with the arrival tag test-do-not-count: result Assisted Living, one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), server answer stored and verified, notification delivered to his own address one second later with matching details. Do not count its notification, POST or beacons as a visitor or a tour request (action T-tourpath-1208 lists them). Tour requests stay 0.",
+    "2026-12-09T02:47Z supervising session: pull request 244 merged at 02:45Z on the owner's word (main 90183925): the four faults the marked test found are corrected, with regression tests (rehabilitation rule; a button from each result to the tour form and tour links that keep a finished result; the confirmation brought on screen after a save; form view and card view marked when on screen, the no-need result marked). 17 of 17 suites on the exact tree. FOR THE MONITOR: from the publish of 9 Dec 03:27Z plan-visit-form-view means a form actually on screen, and direct-inquiry-form-view is a subset of it (never add the two); westminster-card-view means the card on screen; result-no_need now exists."
   ],
   "next_actions": [
     "Tue 8 Dec 14:30Z: what is left of the verify emails (two a day to the State's domain), the registry emails r17 to r24, two ward offices, and whatever the worker has ready from verify batch 2 (ACQ-729). Wed 9 Dec: read replies and landings per version (ACQ-728) BEFORE batch 1; each batch 1 organisation gets one text, its alternate in the verify frame where the worker found a real service (ACQ-727). Every text passes ops/operator/disclosure_check.py first (owner's disclosure rule of 7 Dec).",
@@ -922,6 +922,16 @@
       "counts_as_tour_request": false,
       "record_deleted": false,
       "findings": "see the supervising chat of 8 Dec (Chicago): one logic defect in the rehabilitation rule and tracking and layout notes, reported to the owner before any change"
+    },
+    "e2e_fixes_1209": {
+      "pr": 244,
+      "merged_utc": "2026-12-09T02:45Z",
+      "main": "90183925",
+      "tree": "09e15fa0",
+      "asked_by": "the owner, in chat, after the marked end-to-end test of 9 Dec",
+      "what": "rehabilitation rule corrected (356 of 5,120 answer combinations now lead with rehabilitation; 4 with nothing else described stay no need); an 'Ask about a tour' button on every matched result; tour links keep a finished result; the confirmation is brought on screen after a save; form view, direct-inquiry form view and Westminster card view are marked when on screen; the no-need result is marked; regression tests",
+      "suites": "17 of 17 on the exact tree (test.js 811, check-guides 6401, tools/test_tour_reach.mjs 47)",
+      "untouched": "form fields, consent sentence, stored consent statement and version, privacy notice, staged files, index.html, guides, both footers"
     }
   },
   "automation": {
