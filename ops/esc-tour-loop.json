@@ -556,27 +556,6 @@
    "note": "8 Dec 2026 recheck: #168 (with #180) merged 4 Dec 2026, so the illinois-life-plan-contracts checklist changed within 28 days; the one-change-per-element rule holds this addition until 1 Jan 2027. Not a data delay."
   },
   {
-   "id": "ACQ-615",
-   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): in parent-keeps-falling-at-home-illinois add one short passage on feet and shoes: IDPH's falls page quoted exactly (\"Wear rubber-soled, supportive, low-heeled shoes, even at home, to avoid slipping. Do not walk in socks, stockings or backless slippers.\"), and Medicare.gov's foot-care page with its Part B scope (\"Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)\"; routine care such as nail trimming usually not covered; 20% after the Part B deductible); SRC entries for both; reviewed date under the LIBRARY DATE rule.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:falls-guide-footwear-idph",
-   "evidence": "F880 (4 Dec 2026): live falls guide has no word on feet or footwear; CDC STEADI (not an allowed host) names foot problems and unsafe shoes as fall-risk factors and advises seeing a podiatrist. Allowed-host sources read 4 Dec 2026 with curl 200: dph.illinois.gov .../disability-health-program/falls.html ('Poorly fitting footwear' among risk factors; the shoe advice quoted) and medicare.gov/coverage/foot-care (Part B podiatrist coverage for medically necessary treatment; routine foot care usually not covered). F883 found the coverage page uncited anywhere in build-guides.py.",
-   "expected_tour_acquisition_value": "The falls guide answers a step a family can take this week, so families at the 'keeps falling' moment (one of the commonest triggers for an assisted living search) stay on the guide that offers the tour; measured as tour-form views from that guide.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the passage and its source, build and every suite pass, quotation checker FOUND, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "not_before_utc": "2026-12-09T06:00Z",
-   "status": "ready",
-   "priority": 2,
-   "note": "4 Dec 2026 (cse_014eaiSegAf9EyefZ9M7HRWh): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z. Not on drafts' copy (drafts is behind main). | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot. | 9 Dec (cse_014eaiSdXBdYCWesXy2ppwF2): 9 Dec Chicago day opens 06:00Z (30-min grace); no live-page slot of that day used yet; ready.",
-   "score": 8.0,
-   "found_utc": "2026-12-04T18:29Z"
-  },
-  {
    "id": "ACQ-620",
    "task": "Recommended additions from the reader check of 5 Dec 2026 (ops/reviews/live/does-medicare-pay-for-senior-care.md, check of 879d1b2) to the live guide does-medicare-pay-for-senior-care, GUIDE sentence: CMS GUIDE FAQ 'however, caregivers are still eligible for GUIDE Caregiver Education and Support' (after the respite exclusion) and the eligibility line 'Has not elected the Medicare hospice benefit'. One commit, one reader check; review PR from current main after the caregiver-training PR merges and outside the element's 28-day window",
    "workstream": "search",
@@ -652,24 +631,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-785",
-   "task": "Verify every sentence commit 09daf31 (claude/falls-footwear-1209, PR #246) changed in parent-keeps-falling-at-home-illinois",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:parent-keeps-falling-at-home-illinois:09daf31",
-   "priority": 1,
-   "evidence": "commit 09daf31 applies the 9 Dec reader check's two recommended additions",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-09T05:52Z"
   }
  ],
  "completed": [
@@ -20981,6 +20942,58 @@
    },
    "lesson": "Run check-citations.sh to completion (it deletes .ilga-bundle.pem at the end) or git add only named files before committing on a site branch.",
    "done_utc": "2026-12-09T05:52Z"
+  },
+  {
+   "id": "ACQ-785",
+   "task": "Verify every sentence commit 09daf31 (claude/falls-footwear-1209, PR #246) changed in parent-keeps-falling-at-home-illinois",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:parent-keeps-falling-at-home-illinois:09daf31",
+   "priority": 1,
+   "evidence": "commit 09daf31 applies the 9 Dec reader check's two recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-09T05:52Z",
+   "result": "Independent reader agent (fresh context) checked every sentence 09daf31 changed (the two recommended additions: routine foot care paid by the family; Medicare's diabetic foot-care rule, every 6 months, neuropathy plus loss of protective sensation): quotecheck 37/37 FOUND, 20 cited pages readable; 6 claims scope-checked, 0 scope defects, 0 corrections, 0 further additions. Last line: Corrections verified. PR #246 head dd0b39f..09daf31 is fully reader-verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-keeps-falling-at-home-illinois.md"
+   },
+   "done_utc": "2026-12-09T05:54Z"
+  },
+  {
+   "id": "ACQ-615",
+   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): in parent-keeps-falling-at-home-illinois add one short passage on feet and shoes: IDPH's falls page quoted exactly (\"Wear rubber-soled, supportive, low-heeled shoes, even at home, to avoid slipping. Do not walk in socks, stockings or backless slippers.\"), and Medicare.gov's foot-care page with its Part B scope (\"Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)\"; routine care such as nail trimming usually not covered; 20% after the Part B deductible); SRC entries for both; reviewed date under the LIBRARY DATE rule.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:falls-guide-footwear-idph",
+   "evidence": "F880 (4 Dec 2026): live falls guide has no word on feet or footwear; CDC STEADI (not an allowed host) names foot problems and unsafe shoes as fall-risk factors and advises seeing a podiatrist. Allowed-host sources read 4 Dec 2026 with curl 200: dph.illinois.gov .../disability-health-program/falls.html ('Poorly fitting footwear' among risk factors; the shoe advice quoted) and medicare.gov/coverage/foot-care (Part B podiatrist coverage for medically necessary treatment; routine foot care usually not covered). F883 found the coverage page uncited anywhere in build-guides.py.",
+   "expected_tour_acquisition_value": "The falls guide answers a step a family can take this week, so families at the 'keeps falling' moment (one of the commonest triggers for an assisted living search) stay on the guide that offers the tour; measured as tour-form views from that guide.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage and its source, build and every suite pass, quotation checker FOUND, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "not_before_utc": "2026-12-09T06:00Z",
+   "status": "done",
+   "priority": 2,
+   "note": "4 Dec 2026 (cse_014eaiSegAf9EyefZ9M7HRWh): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z. Not on drafts' copy (drafts is behind main). | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot. | 9 Dec (cse_014eaiSdXBdYCWesXy2ppwF2): 9 Dec Chicago day opens 06:00Z (30-min grace); no live-page slot of that day used yet; ready.",
+   "score": 8.0,
+   "found_utc": "2026-12-04T18:29Z",
+   "result": "Review PR #246 (claude/falls-footwear-1209, head 09daf31) against main: the live falls guide parent-keeps-falling-at-home-illinois gains a 'Shoes and feet' paragraph: IDPH falls page footwear risk and advice quoted exactly; Medicare.gov foot care (Part B medically necessary podiatry; routine care usually not covered and paid by the family) and diabetic foot care (every 6 months with neuropathy and loss of protective sensation); costs scoped to Original Medicare, Medicare Advantage told to check the plan. 3 SRC entries; reviewed 2026-12-09 with listed kept (only this guide's lastmod moves). Build clean; test.js 811/811, check-guides 6401/0, test_paying_nav 381/381, direct_inquiry 29/29, all tools/test_* pass; quotecheck 37/37. Two reader rounds (ACQ-784, ACQ-785): Corrections verified. Number to move: tour-form views from the falls guide (Netlify: 10 requests for the page 8-9 Dec, before bot filtering). Enters the 10 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "246"
+   },
+   "lesson": "check-citations.sh leaves .ilga-bundle.pem while it runs; commit named files only.",
+   "done_utc": "2026-12-09T05:54Z"
   }
  ],
  "blocked": [],
@@ -20991,7 +21004,7 @@
   "picked": "none ready; inspection #244 live",
   "why": "Worked: #244 live check clean (app.js, assessment.js, styles.css equal main); stopped: no-worthwhile-work; resume: planner and sweeps 05:43Z"
  },
- "last_verified_action": "ACQ-784 done 2026-12-09T05:52Z: Independent reader agent (fresh context) checked every sentence 6d212bc changed in parent-keeps-falling-at-home-illinois: quotecheck 35/35 FOUND, 19 cited page…",
+ "last_verified_action": "ACQ-615 done 2026-12-09T05:54Z: Review PR #246 (claude/falls-footwear-1209, head 09daf31) against main: the live falls guide parent-keeps-falling-at-home-illinois gains a 'Shoes and feet' par…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21997,7 +22010,9 @@
    "productive_min": 1,
    "deliverables": [
     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
-    "project:PJ10 investigate"
+    "project:PJ10 investigate",
+    "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
+    "pr:246"
    ]
   },
   "monitor": {
