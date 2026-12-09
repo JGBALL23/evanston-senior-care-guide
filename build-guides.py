@@ -16175,7 +16175,8 @@ GUIDES = [
         "bridge": ("Palliative care answers how your parent is cared for through a "
                    "serious illness right now, not whether where they live still "
                    "fits that illness."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-08",
+        "listed": "2026-12-07",
         "title": "Does Medicare Pay for Palliative Care?",
         "h1": "Does Medicare pay for palliative care?",
         "desc": ("Medicare may cover palliative care through home health or regular "
@@ -16264,7 +16265,9 @@ GUIDES = [
                 "has to meet home health&rsquo;s own rules: your parent must need "
                 "part-time or intermittent skilled care and be homebound.</p>",
                 "<p>On Original Medicare, Medicare.gov says &ldquo;You pay nothing for "
-                "covered home health services.&rdquo; Before it starts, &ldquo;a doctor "
+                "covered home health services.&rdquo; It adds: &ldquo;After you meet "
+                "the Part B deductible, you pay 20% of the Medicare-approved amount "
+                "for Medicare-covered medical equipment.&rdquo; Before it starts, &ldquo;a doctor "
                 "or health care provider (like a nurse practitioner) must see you in "
                 "person and confirm you need home health care&rdquo;, and a "
                 "Medicare-certified home health agency must provide the care. For an "
@@ -16280,9 +16283,11 @@ GUIDES = [
                 "management and advance care planning. These are the same physician fee "
                 "schedule codes that pay for other visits to your parent&rsquo;s "
                 "doctor.</p>",
-                "<p>Those visits carry Part B costs. For chronic care management, "
-                "Medicare.gov says that after your parent meets the Part B deductible, "
-                "they pay coinsurance. For advance care planning, Medicare.gov says "
+                "<p>Those visits carry Part B costs. Chronic care management has its "
+                "own condition: Medicare.gov says &ldquo;You must have 2 or more "
+                "serious chronic conditions (like arthritis and diabetes) that you "
+                "expect to last at least a year&rdquo;. After your parent meets the "
+                "Part B deductible, Medicare.gov says, they pay coinsurance for it. For advance care planning, Medicare.gov says "
                 "your parent pays nothing if the provider accepts assignment and the "
                 "planning is part of the Welcome to Medicare visit or the yearly "
                 "Wellness visit; as part of other medical treatment, the Part B "
