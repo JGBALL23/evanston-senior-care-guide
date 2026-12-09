@@ -22005,7 +22005,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdXBdYCWesXy2ppwF2",
-   "utc": "2026-12-09T05:56Z",
+   "utc": "2026-12-09T05:57Z",
    "since_utc": "2026-12-09T05:41Z",
    "productive_min": 1,
    "deliverables": [
@@ -26810,9 +26810,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-08T17:43Z",
-    "next_check_utc": "2026-12-09T05:43Z",
-    "last_result": "8 Dec 2026 17:45Z: no newer evidence since this angle's 05:19Z run: the only Search Console read is still Make's of 2 Dec (repeated in this start's payload); its queries map to existing guides (Medicare/assisted living and nursing home -> does-medicare-pay-for-senior-care, whose title and descripti…",
+    "last_checked_utc": "2026-12-09T05:57Z",
+    "next_check_utc": "2026-12-09T17:57Z",
+    "last_result": "9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides, worked 6 Dec), DEMAND.md Open holds one worker topic (Medicaid renewal, the 6 AM routine's until 15:43Z), no new family or partner questio…",
     "last_added": 0
    },
    {
@@ -26855,10 +26855,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-08T17:43Z",
-    "next_check_utc": "2026-12-09T05:43Z",
-    "last_result": "8 Dec 2026: the morning's quotecheck --all on main (80 guides) found 0 NOT FOUND, so no mandatory audits; 30 of 82 live guides have no packet in ops/reviews/live. Two chosen by risk (legal or financial obligations families act on): illinois-nursing-home-responsible-party, illinois-assisted-living-r…",
-    "last_added": 2
+    "last_checked_utc": "2026-12-09T05:57Z",
+    "next_check_utc": "2026-12-09T17:57Z",
+    "last_result": "9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules HTTP 000 from this environment today, e.g. all 7 pages of illinois-parent-unsafe-driving-family-report; same pattern for couple-different-c…",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -26998,6 +26998,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…",
+   "2026-12-09T05:57Z live-accuracy +0: 9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules…",
    "2026-12-09T05:50Z publish-ready +0: 9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package.",
    "2026-12-09T05:50Z draft-review +0: 9 Dec 2026: drafts e921e63 vs main 9018392 slugs: 0 pages on drafts not on main; nothing needs a packet.",
    "2026-12-09T04:57Z search-console +0: Checked 9 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
@@ -27055,9 +27057,7 @@
    "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…",
    "2026-12-04T06:03Z asset-gaps +0: 4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable he…",
    "2026-12-04T06:02Z publish-ready +0: 4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 draf…",
-   "2026-12-03T23:57Z channel-yield +0: Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel wit…",
-   "2026-12-03T20:18Z draft-review +0: 3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169.…",
-   "2026-12-03T18:23Z asset-gaps +0: 3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 A…"
+   "2026-12-03T23:57Z channel-yield +0: Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel wit…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
