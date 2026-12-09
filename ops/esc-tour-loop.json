@@ -20943,10 +20943,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T02:59Z",
+  "utc": "2026-12-09T05:01Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none ready; inspections I07 and tour path after #244",
-  "why": "Worked: I07 clean (0 tour requests, 0 new replies); marked tour-path test notification recorded as excluded so no false alert; #244 on main checked (5 suites pass, consent/privacy unchanged); stopped: no-worthwhile-work; resume: #244 live check after 03:27Z publish, package 05:00Z"
+  "picked": "ACQ-783 done",
+  "why": "Worked: cut package #245 (5 PRs, 3 out as superseded); stopped: no-worthwhile-work; resume: sweeps and planner at 05:43Z"
  },
  "last_verified_action": "ACQ-783 done 2026-12-09T05:00Z: Package #245 (claude/package-20261209, 3d56b31) cut 9 Dec from main 9018392: merges #235, #236, #238 (all 3 commits verified), #242, #243. Only conflict was a …",
  "last_stop": {
@@ -21948,18 +21948,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeaCUhmPS4bnd3meJL",
-   "utc": "2026-12-09T05:00Z",
-   "since_utc": "2026-12-09T04:57Z",
-   "productive_min": 1,
-   "deliverables": [
-    "publish_pr:PR #245"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeaCUhmPS4bnd3meJL",
+    "start_utc": "2026-12-09T04:57Z",
+    "end_utc": "2026-12-09T05:01Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: cut package #245 (5 PRs, 3 out as superseded); stopped: no-worthwhile-work; resume: sweeps and planner at 05:43Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-783 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-09T05:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 1,
+    "deliverables": [
+     "publish_pr:PR #245"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep search-console: no Search Console read newer than Make 2 Dec 20:11Z, +0; package cut done (#245); planner and angles asset-gaps, draft-review, live-accuracy, publish-ready cooling until 05:43Z; ACQ-615 due 06:00Z; backlog discovery resting until 12 Dec 01:46Z; frontier list empty (none open); no project step or project discovery due; monitor not due (last 01:14Z)",
+    "resume_when": "2026-12-09T05:43Z planner cooldown and four sweep angles end; ACQ-615 at 06:00Z; Joseph's merge of #245",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSayijby6xJ3qRT6Myg",
     "start_utc": "2026-12-09T02:57Z",
@@ -26098,73 +26145,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdEkujE3LgQgjb9eeu",
-    "start_utc": "2026-12-06T13:12Z",
-    "end_utc": "2026-12-06T13:16Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-677 PR #210 adds CFPB same-sex spouse condition to the reverse mortgage guide, reader-verified (ACQ-678); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z",
-    "done": 2,
-    "changed": 2,
-    "tasks": "ACQ-677 done, ACQ-678 done",
-    "next": "no",
-    "wake_minutes": 44,
-    "next_due_utc": "2026-12-06T14:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 10.8,
-    "productive_min": 3,
-    "deliverables": [
-     "verification:ops/reviews/live/reverse-mortgage-parent-assisted-living-nursing-home.md",
-     "pr:PR #210"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-677 done (PR #210), verify ACQ-678 done by reader agent. Rechecks, sweeps, planning, projects, project discovery, frontier: none due. Package 6 Dec done (#209 merged per supervisor); #210 goes in the 7 Dec cut (05:00Z). Monitor not due (next 14:30Z). Make GSC read 2 Dec already recorded. Backlog discovery resting until 8 Dec 01:52Z. Daily floor: partner pool 127 email + 29 form ready (>=150); local-search and study block per earlier sessions today. Event wait ACQ-622 unchanged.",
-    "resume_when": "monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step at 15:00Z; next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T02:59Z",
+   "written_utc": "2026-12-09T05:01Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-09T05:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-09T05:22Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-09T05:43Z",
      "what": "planner cooldown ends"
@@ -26180,6 +26166,14 @@
     {
      "utc": "2026-12-09T05:43Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-09T05:43Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-09T06:00Z",
+     "what": "ACQ-615"
     }
    ]
   },
@@ -47211,5 +47205,5 @@
    ]
   }
  },
- "next_discovery": "Next: live check of #244 after the 03:27Z publish run; daily package cut 05:00Z; sweeps search-console 05:22Z and asset-gaps/draft-review/live-accuracy plus planner 05:43Z. Waiting on Joseph: decision A (the fallback phone number)."
+ "next_discovery": "Next due: planner cooldown and sweep angles asset-gaps, draft-review, live-accuracy and publish-ready at 05:43Z 9 Dec; ACQ-615 at 06:00Z. Package #245 (9 Dec) waits for Joseph's merge; decision A (phone number) still open."
 }
