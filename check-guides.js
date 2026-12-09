@@ -479,8 +479,14 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:
    these two guides and no other. */
-check("only the IL guide and the cost guide carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,independent-living-evanston");
+/* Re-pinned 2026-12-09 (ACQ-213; reader check in ops/reviews/live/illinois-supportive-living-program.md):
+   the Supportive Living guide now prints the 2027 room and board amounts from the
+   HFS notice of 7 Dec 2026, read on 9 Dec 2026, not on its 18 Oct review date, so its
+   footnote names that exception. Still exact: these three guides and no other. */
+check("only the IL guide, the cost guide and the SLP guide carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-supportive-living-program,independent-living-evanston");
+check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
+  /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
 check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
   /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026\./.test(flat(page["assisted-living-cost-illinois"])));
 /* The only dollar figures allowed in the section are the City's own:
