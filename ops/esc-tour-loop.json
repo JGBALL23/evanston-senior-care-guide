@@ -613,25 +613,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-790",
-   "task": "Review illinois-medicaid-redetermination-renewal under the review rules",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "review:illinois-medicaid-redetermination-renewal",
-   "priority": 1,
-   "evidence": "drafts 3a9865c (built 9 Dec 2026 12:14Z by the ESCG worker); no packet in ops/reviews/",
-   "expected_tour_acquisition_value": "quality gate before publication: a verified packet lets the renewal guide (search demand: 'illinois medicaid redetermination', 'medicaid renewal illinois', 'illinois medicaid renewal nursing home', autocomplete 8 Dec 2026) enter the next package",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-medicaid-redetermination-renewal.md with its counts and verdict",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-09T17:32Z"
-  },
-  {
    "id": "ACQ-791",
    "task": "Accuracy audit of the live guide illinois-parent-unsafe-driving-family-report (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
    "workstream": "technical",
@@ -668,6 +649,24 @@
    "score": 4.5,
    "status": "ready",
    "found_utc": "2026-12-09T17:36Z"
+  },
+  {
+   "id": "ACQ-793",
+   "task": "Correct illinois-medicaid-redetermination-renewal on drafts: apply every required correction and recommended addition of ops/reviews/illinois-medicaid-redetermination-renewal.md in one commit, then one independent reader check",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-medicaid-redetermination-renewal",
+   "priority": 1,
+   "evidence": "packet of 9 Dec 2026 (reader agent in cse_014eaiSenuDNLEYpGioZdARu): publish-ready after corrections, 11 corrections (6 scope defects), 5 recommended additions",
+   "expected_tour_acquisition_value": "turns a guide with search demand (Illinois Medicaid renewal queries, autocomplete 8 Dec 2026) into a publish-ready page for the next package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit 'Correct illinois-medicaid-redetermination-renewal: ...' with the five checks passing; 'Corrections applied' line in the packet; verify task added and worked by an independent reader",
+   "status": "ready",
+   "found_utc": "2026-12-09T17:37Z"
   }
  ],
  "completed": [
@@ -21162,6 +21161,32 @@
    },
    "done_utc": "2026-12-09T17:32Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-790",
+   "task": "Review illinois-medicaid-redetermination-renewal under the review rules",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "review:illinois-medicaid-redetermination-renewal",
+   "priority": 1,
+   "evidence": "drafts 3a9865c (built 9 Dec 2026 12:14Z by the ESCG worker); no packet in ops/reviews/",
+   "expected_tour_acquisition_value": "quality gate before publication: a verified packet lets the renewal guide (search demand: 'illinois medicaid redetermination', 'medicaid renewal illinois', 'illinois medicaid renewal nursing home', autocomplete 8 Dec 2026) enter the next package",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-medicaid-redetermination-renewal.md with its counts and verdict",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-09T17:32Z",
+   "result": "A reader agent (fresh context, exact brief) reviewed illinois-medicaid-redetermination-renewal at drafts 3a9865c. All 10 quotations FOUND and all 5 cited pages read. Verdict: publish-ready after corrections. 11 corrections are required, 6 of them scope defects. The annual IMRP form, the 'same annual cycle' and the three return routes are HFS's rules for Medicaid-only cases; a parent who also gets SNAP or cash gets a DHS letter every 6 months. The 844-528-8444 number is for facilities. The 6-month reviews apply to ACA Adults from 2027. Five more need fixing: an unsourced Form A/B sentence; the timing of the renewal button; the 'no grace period found' sentence, against an Aug 2023 HFS notice describing 90-day reinstatement; '2025' missing from the HR 1 page; and two periods inside quotation marks. The packet also lists 5 recommended additions. Correction task added.",
+   "verdicts": "Verdict: publish-ready after corrections",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-medicaid-redetermination-renewal.md"
+   },
+   "done_utc": "2026-12-09T17:37Z"
   }
  ],
  "blocked": [],
@@ -21172,7 +21197,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-789 done 2026-12-09T17:32Z: Independent readers (agents in cse_014eaiSenuDNLEYpGioZdARu, fresh context, exact brief). Home page, commit 4462f0a: Corrections verified (ops/reviews/live/hom…",
+ "last_verified_action": "ACQ-790 done 2026-12-09T17:37Z: A reader agent (fresh context, exact brief) reviewed illinois-medicaid-redetermination-renewal at drafts 3a9865c. All 10 quotations FOUND and all 5 cited pages…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22172,12 +22197,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:36Z",
+   "utc": "2026-12-09T17:37Z",
    "since_utc": "2026-12-09T17:11Z",
    "productive_min": 20,
    "deliverables": [
     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
-    "verification:PR #247 (4462f0a, 5abf163, cca3f95)"
+    "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
+    "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md"
    ]
   },
   "monitor": {
