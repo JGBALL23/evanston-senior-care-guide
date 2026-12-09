@@ -21316,10 +21316,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T15:12Z",
+  "utc": "2026-12-09T18:21Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
+  "picked": "ACQ-788 done, ACQ-213 waiting_on_data, ACQ-789 done, ACQ-790 done, ACQ-793 done, ACQ-794 done, ACQ-791 done, ACQ-792 done, ACQ-795 done, ACQ-796 done, ACQ-797 done",
+  "why": "Worked: 14 held partner texts rewritten + 12 new; 2027 SLP figures PR #247; Medicaid renewal guide reviewed, corrected, verified, publish batch #248; 2 live audits hold, additions PR #249. stopped: no-worthwhile-work; resume: 10 Dec 05:00Z package cut"
  },
  "last_verified_action": "ACQ-797 done 2026-12-09T18:21Z: Fifth pool pass: 12 new first-contact texts (em-1211q01-q12) in ops/proposals/pool-batch5-2026-12.md, growth.json items ready, not before 11 Dec 14:30Z. 9 are …",
  "last_stop": {
@@ -22320,27 +22320,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T18:21Z",
-   "since_utc": "2026-12-09T17:11Z",
-   "productive_min": 55,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
-    "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
-    "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
-    "correction:drafts 4dc70fa",
-    "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
-    "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md",
-    "verification:drafts 64008d9",
-    "publish_pr:#248",
-    "pr:#249",
-    "email_draft:ops/proposals/pool-batch5-2026-12.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSenuDNLEYpGioZdARu",
+    "start_utc": "2026-12-09T17:11Z",
+    "end_utc": "2026-12-09T18:21Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 14 held partner texts rewritten + 12 new; 2027 SLP figures PR #247; Medicaid renewal guide reviewed, corrected, verified, publish batch #248; 2 live audits hold, additions PR #249. stopped: no-worthwhile-work; resume: 10 Dec 05:00Z package cut",
+    "done": 10,
+    "changed": 22,
+    "tasks": "ACQ-788 done, ACQ-213 waiting_on_data, ACQ-789 done, ACQ-790 done, ACQ-793 done, ACQ-794 done, ACQ-791 done, ACQ-792 done, ACQ-795 done, ACQ-796 done, ACQ-797 done",
+    "next": "no",
+    "wake_minutes": 134,
+    "next_due_utc": "2026-12-09T20:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.6,
+    "productive_min": 56,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
+     "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
+     "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
+     "correction:drafts 4dc70fa",
+     "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
+     "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md",
+     "verification:drafts 64008d9",
+     "publish_pr:#248",
+     "pr:#249",
+     "email_draft:ops/proposals/pool-batch5-2026-12.md",
+     "project:PJ11 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: ACQ-788 done; ACQ-213 recheck: HFS 2027 SLP notice found, PR #247; Extra Help and home equity not posted. Plan: build +0, publish +0 (no new evidence; GSC still 2 Dec read). Sweeps: asset-gaps +0, draft-review +1, live-accuracy +2, publish-ready +0. Package: cut done today, window closed (next 10 Dec 05:00Z). Floor: (1) ready tasks done; (2) 12 new first contacts written, pool of role-email routes exhausted (243 rows form/phone only; ~60 candidates rejected); (3) local-search: search lane cooling to 11 Dec, crawl 9 Dec clean, no new GSC read; (4) study block and (5) INSPECT not run: no new reply data since the 15:30Z sends. Frontier not due (0 open). Fallback resting until 12 Dec 01:…",
+    "resume_when": "10 Dec 05:00Z package cut (PRs #247, #248, #249), or a new Search Console read, a reply, or the 23:59Z project discovery",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbLok5DPJMZkEPmXXf",
     "start_utc": "2026-12-09T15:12Z",
@@ -26468,94 +26516,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
-    "start_utc": "2026-12-07T01:57Z",
-    "end_utc": "2026-12-07T02:18Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #213 adds five family-suggested tour questions (reader-verified); channels lens no project; monitor clean, 0 tour requests. stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-685 done (PR #213), ACQ-686 done (reader verified)",
-    "next": "no",
-    "wake_minutes": 162,
-    "next_due_utc": "2026-12-07T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.4,
-    "budget_used_hours_7d": 9.3,
-    "productive_min": 5,
-    "deliverables": [
-     "verification:66be440",
-     "pr:#213",
-     "discovery:channels no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-685 done, ACQ-686 done; project discovery channels: no project (GBP DROP by Google policy, library boards DROP by EPL policy, event calendars WATCH); projects PJ01-PJ11 none due (measurement waits ~9 Dec GSC read, 7-12 Dec tags); frontier none open (987 explored); sweeps none due; plan not due (no plannable lane); fallback resting until 8 Dec 01:52Z; monitor done (GSC read of 2 Dec already recorded); ACQ-622 still waits on a public contact address (none on main); live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z (next Chicago day's live-page limits); step 8: no reply to help, every near post slot already has text; daily floor: (1) ready done, (2) partner pool 152 ready (>=1…",
-    "resume_when": "2026-12-07T05:00Z daily package cut (PR #213 and #210-#212 go in), then 06:00Z live-page tasks",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T15:12Z",
+   "written_utc": "2026-12-09T18:21Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-09T17:00Z",
-     "what": "ACQ-213"
+     "utc": "2026-12-09T20:35Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-09T17:50Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-09T23:59Z",
+     "what": "project discovery: lens search-demand"
     },
     {
-     "utc": "2026-12-09T17:50Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-10T00:13Z",
+     "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-09T17:50Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-10T01:28Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-09T17:57Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-10T04:57Z",
+     "what": "sweep angle search-console"
     },
     {
-     "utc": "2026-12-09T17:57Z",
-     "what": "sweep angle live-accuracy"
+     "utc": "2026-12-10T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
@@ -26602,7 +26591,7 @@
    "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
    "merged_utc": "2026-12-09T09:46Z"
   },
-  "next_discovery": "F-1207-01 post check 15:02Z; ACQ-213 recheck 17:00Z; planner and sweep angles draft-review, publish-ready, asset-gaps, live-accuracy 17:50Z; next package cut 10 Dec 05:00Z. Waiting on Joseph: decision A (fallback phone number).",
+  "next_discovery": "Next: the 10 Dec 05:00Z package cut takes PR #247 (2027 SLP room and board), #248 (publish batch: Medicaid renewal guide) and #249 (accuracy: driving and wandering additions), all reader-verified. Due after that: project discovery (search-demand lens) at 23:59Z, the channel-yield sweep at 00:13Z and the monitor at 01:28Z. ACQ-213 waits for the 2027 Extra Help cap and Home Equity Limit (recheck 12 Dec).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -46531,7 +46520,7 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "When state.json or growth.json shows fb-lf-1207b or fb-edg-1205b shipped: read its tag at +24h and +48h from the shipped time. Until then the step waits on the operator (FOR THE OPERATOR line).",
+    "next_step": "fb-edg-1205b or fb-lf-1207b shipped with a time in growth.json or state.json",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
     "status": "waiting",
@@ -46562,10 +46551,16 @@
       "run": "cse_014eaiSei4FvHkWderEiyNbG",
       "result": "Step 8 Dec 2026 17:45Z: nothing to measure. growth.json shows both form-B posts (fb-edg-1205b, slot 5 Dec; fb-lf-1207b, slot 7 Dec 15:20Z) still status ready, not shipped; state.json has no action for either. The measurement clock starts only at the operator's ship time. Artifact: this check.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-09T18:21Z",
+      "run": "cse_014eaiSenuDNLEYpGioZdARu",
+      "result": "9 Dec 2026 18:2xZ: growth.json shows fb-edg-1205b and fb-lf-1207b still status ready (not shipped); state.json has neither tag. Nothing to measure; the step waits on the operator posting them (FOR THE OPERATOR line).",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-09T18:00Z",
-    "updated_utc": "2026-12-08T17:40Z"
+    "not_before_utc": "2026-12-10T20:35Z",
+    "updated_utc": "2026-12-09T18:21Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
