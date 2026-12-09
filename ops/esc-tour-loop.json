@@ -22342,12 +22342,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScYF6njhHa9SDP12JC",
-   "utc": "2026-12-09T20:14Z",
+   "utc": "2026-12-09T20:15Z",
    "since_utc": "2026-12-09T20:12Z",
    "productive_min": 1,
    "deliverables": [
     "project:PJ01 measure",
-    "project:PJ04 measure"
+    "project:PJ04 measure",
+    "project:PJ06 measure",
+    "discovery:search-demand no project"
    ]
   },
   "monitor": {
@@ -46252,11 +46254,11 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "the first Make Search Console read whose period ends on or after 13 Dec 2026 (Make reads weekly; next about 9 Dec, the one after about 16 Dec)",
+    "next_step": "First Make Search Console read whose period ends on or after 13 Dec (expected read about 16 Dec): Evanston memory-care/dementia queries and the Evanston pages' rows; apply the F731 rule",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
     "stage": "measure",
     "id": "PJ06",
-    "status": "active",
+    "status": "waiting",
     "added_utc": "2026-11-28T17:45Z",
     "added_by": "cse_014eaiSciSmPDNJW5sH6Zuua",
     "log": [
@@ -46294,11 +46296,17 @@
       "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
       "result": "Measure step, 4 Dec 2026. Newest Search Console read (Make, read 2 Dec, period 2-29 Nov) ends before #105 (merged 30 Nov) and #106 (merged 1 Dec) went live, and covers only the first day after #97 (merged 29 Nov 09:44Z), so it cannot measure them. Baseline recorded from it: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51.0; independent-living-evanston 1 impression; nursing-homes-evanston and evanston-who-to-call have no row; Evanston queries: only 'assisted living cost evanston il' (14 impressions, position 74.2); no memory-care, dementia, nursing-home-Evanston or senior-housing-Evanston query with 3+ impressions. Checked live 4 Dec: all four Evanston pages answer 200 and the memory-care section is on /assisted-living-evanston/. Decision for the next step: at the first Make read whose period ends on or after 13 Dec (14 days after #97), compare these rows; if no Evanston memory-care or dementia query appears, apply F731's rule (a dedicated Evanston memory-care page as a review PR against main). Until then nothing to build: a page now would be built without the measurement the plan asks for.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-09T20:15Z",
+      "run": "cse_014eaiScYF6njhHa9SDP12JC",
+      "result": "Measure step, 9 Dec 2026. Make's Search Console read of 9 Dec (period 9 Nov-6 Dec) ends before 13 Dec, so it is not the decision read the plan names (14 days after #97). Its Evanston rows: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51.0 (unchanged from the 2 Dec read: no new impressions 30 Nov-6 Dec); nursing-homes-evanston 1 (18.0); evanston-who-to-call 3 (23.3); evanston-respite-care 6 (13.8); independent-living-evanston 1 (5.0). Evanston queries with 3+ impressions: 'assisted living cost evanston il' 14 (74.2, no new impressions since the 2 Dec read) and, new, 'respite care evanston' 3 (13.0). No memory-care, dementia or nursing-home Evanston query yet. Decision rule unchanged: at the first read whose period ends on or after 13 Dec, if no Evanston memory-care or dementia query appears, the next step is a dedicated Evanston memory-care page (F731).",
+      "stage": "measure"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-12-09T21:00Z",
-    "updated_utc": "2026-12-04T14:58Z"
+    "not_before_utc": "2026-12-16T20:35Z",
+    "updated_utc": "2026-12-09T20:15Z"
    },
    {
     "priority": 3,
@@ -46622,11 +46630,11 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-02T23:59Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "last_utc": "2026-12-09T20:15Z",
+     "run": "cse_014eaiScYF6njhHa9SDP12JC",
      "project": null,
-     "result": "Lens search-demand, 2 Dec 2026. No project today. Read this session: ops/cloud.json scoreboard.search_console_queries and search_console_pages (Make read of 2 Dec 2026, period 2-29 Nov: 2461 impressions, 8 clicks, average position 32.3); planner/projects PJ01-PJ11 with their logs; project_discovery.recent; the dupes list; today's first results page for \"assisted living cost evanston il\" and \"what is a uai screening\" (web search, 2 Dec 2026); main _dist titles and descriptions of the preadmission-screening, estate-recovery and benefit-access guides. Candidates: 1. Medicare and assisted living …",
-     "marker": "2026-12-02T20:11Z"
+     "result": "Lens search-demand, 9 Dec 2026. No new project today. Read this session: Make's Search Console read of 9 Dec (period 9 Nov-6 Dec: 3807 impressions, 13 clicks, average position 32.6; 180 queries with 3+ impressions, 73 pages), compared with the 2 Dec read so that 30 Nov-6 Dec stands alone; planner/projects PJ01-PJ11 with their logs; project_discovery.recent (search-demand 2 Dec and 28 Nov); queue and completed search tasks (ACQ-235, ACQ-320, ACQ-492, ACQ-648, ACQ-651, ACQ-703 to ACQ-707); the live Medicare guide (HTTP 200, indexable, title and $0 description as built); today's first results pa…",
+     "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
      "last_utc": "2026-11-28T18:07Z",
@@ -46672,6 +46680,14 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-09T20:15Z",
+     "run": "cse_014eaiScYF6njhHa9SDP12JC",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "result": "Lens search-demand, 9 Dec 2026. No new project today. Read this session: Make's Search Console read of 9 Dec (period 9 Nov-6 Dec: 3807 impressions, 13 clicks, average position 32.6; 180 queries with 3+ impressions, 73 pages), compared with the 2 Dec read so that 30 Nov-6 Dec stands alone; planner/projects PJ01-PJ11 with their logs; project_discovery.recent (search-demand 2 Dec and 28 Nov); queue and completed search tasks (ACQ-235, ACQ-320, ACQ-492, ACQ-648, ACQ-651, ACQ-703 to ACQ-707); the live Medicare guide (HTTP 200, indexable, title and $0 description as built); today's first results pages for 'respite care evanston' and 'illinois fide snp' (web search, 9 Dec 2026). Candidates: (1) Medicare and assisted-living cluster (does-medicare-pay-for-senior-care 1479 impressions; 30 Nov-6 Dec about 240 at an estimated position 47.8, down from 32.4): owned by PJ01, measured today; the next read decides iteration 2. Not new. (2) VA caregiver cluster (va-caregiver-support-program 548, +258 that week, position about 53, 0 clicks; national queries such as 'va comprehensive assistance for family caregivers' 33 at 43.5): outside the 8-40 band, national, its title change (ACQ-235) is measured from 28 Dec by ACQ-492. Not a project today. (3) FIDE SNP cluster (illinois-fide-snp-explained 200, +132 that week, position about 18, 0 clicks): inside the band and growing, but its title and description changed in PR #198 (ACQ-651, verified) inside the last 28 days, so the rule is to measure that change first; statewide plan-choice readers, and the first results page is led by insurer plan pages (Humana Illinois D-SNP). Not a project now; recheck at the first read 28 days after #198. (4) 'respite care evanston' (3 impressions, position 13.0) with evanston-respite-care (6, 13.8): the only new Evanston query, too small; its first results page is care.com, seniorhousingnet and home-care agency pages; the page exists and is covered by PJ06's measurement. (5) illinois-advance-directive-power-of-attorney (149, about 47) and illinois-elder-abuse-reporting (124, about 33-37): statewide, not decision-stage for senior living, titles changed (ACQ-320) or explored 28 Nov. Why none: every cluster with real impressions is either owned by a live project, inside the 28-day measurement window of a change, national, or too small; the only Evanston demand is 3 impressions."
+    },
     {
      "utc": "2026-12-07T02:16Z",
      "run": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
