@@ -20921,10 +20921,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T01:28Z",
+  "utc": "2026-12-09T01:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspection of the 7 Dec reply link fb-re-1207 (clean, six family questions live) and F-1206 visibility (seen; outcome fields missing for 3 no-link posts, for the operator); stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "why": "Worked: I01 outside-link inspection after #231 and #240 (53 links, clean; live sitemap equals main); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-782 done 2026-12-09T01:15Z: 9 Dec 01:21Z: git merge origin/main (3b5f473) into claude/mesulam-name-1208 conflicts in a source file: build-guides.py, the dementia-evaluation guide's senten…",
  "last_stop": {
@@ -21925,15 +21925,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdEYWPP4mojxSpAEWN",
-   "utc": "2026-12-09T01:58Z",
-   "since_utc": "2026-12-09T01:57Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdEYWPP4mojxSpAEWN",
+    "start_utc": "2026-12-09T01:57Z",
+    "end_utc": "2026-12-09T01:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: I01 outside-link inspection after #231 and #240 (53 links, clean; live sitemap equals main); stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 174,
+    "next_due_utc": "2026-12-09T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 01:14Z); Make GSC read of 2 Dec 20:11Z already recorded; plan not due (cooldown to 05:43Z); sweeps none due (search-console 05:22Z; asset-gaps, draft-review, live-accuracy 05:43Z); fallback resting until 12 Dec 01:46Z; projects and project discovery none due; package next 05:00Z; NEVER IDLE inspect rota: I01 was past interval after the 8 Dec deploys e81f020 and 3b5f473, opened as F937 and answered (clean); other rows within interval (I07 and post links 01:27Z, tour path 7 Dec, Google prints/not-shown wait for the next Search Console read, monthly rows 3-4 Dec)",
+    "resume_when": "daily package cut 9 Dec 05:00Z; sweeps and planner 05:22-05:43Z; a new Search Console read; a merge of the 9 Dec package (I01 again)",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f937"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaknbyQqQExWXq5eYy",
     "start_utc": "2026-12-09T01:27Z",
@@ -26071,62 +26123,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaui88KWwWRi1WC5W4",
-    "start_utc": "2026-12-06T12:27Z",
-    "end_utc": "2026-12-06T12:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: third package #209 cut (#206 reverse mortgage guide, #207, #208; union-resolved SRC, 15 suites pass); stopped: no-worthwhile-work; resume: 14:30Z monitor",
-    "done": 1,
-    "changed": 2,
-    "tasks": "ACQ-676 done",
-    "next": "no",
-    "wake_minutes": 90,
-    "next_due_utc": "2026-12-06T14:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 10.9,
-    "productive_min": 3,
-    "deliverables": [
-     "publish_pr:#209"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-676 (supervisor) done as package #209, cut outside the 05:00-10:30 window on the supervisor's explicit task. Event wait ACQ-622 unchanged. Monitor not due (02:30Z; next 14:30Z); Make GSC read 2026-12-02T20:11Z already recorded. Package: done today, #209 recorded. Plan, sweeps, projects (next 15:00Z), project discovery, frontier (0 open): not due. Backlog fallback resting until 8 Dec 01:52Z. Daily floor met earlier today per cse_014eaiSeyNWMCcGCcXKnGj9D: partners 57 first contacts (127 drafts ready), 3 live-page changes used (#204/#207/#208), study block held (email arms mid-test).",
-    "resume_when": "2026-12-06T14:30Z monitor; 15:00Z ACQ-030/ACQ-595/ACQ-602/ACQ-603 and project step; or the merge of #209, a human reply or a tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T01:28Z",
+   "written_utc": "2026-12-09T01:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26183,7 +26183,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Next: package cut 9 Dec 05:00Z (name #237 and #241 under OUT: both collide with merged #240), sweeps search-console 05:22Z and asset-gaps/draft-review/live-accuracy 05:43Z, planner 05:43Z; F-1207 post visibility 15:02Z (outcomes for F-1206/1207/1208 missing in state.json: FOR THE OPERATOR). Backlog fallback rests until 12 Dec 01:46Z. Decision A (Westminster Place phone number) still waits on Joseph.",
+  "next_discovery": "Next: package cut 9 Dec 05:00Z (name #237 and #241 under OUT: both collide with merged #240), sweeps search-console 05:22Z and asset-gaps/draft-review/live-accuracy 05:43Z, planner 05:43Z; F-1207 post visibility 15:02Z (outcomes for F-1206/1207/1208 missing in state.json: FOR THE OPERATOR); I01 again after the 9 Dec package merges. Backlog fallback rests until 12 Dec 01:46Z. Decision A (Westminster Place phone number) still waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
