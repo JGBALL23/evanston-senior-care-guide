@@ -7457,9 +7457,14 @@ GUIDES = [
                 "states plainly who that protects: &ldquo;The prohibition "
                 "against third-party guarantees applies to all residents and "
                 "prospective residents in all certified long term care "
-                "facilities, regardless of payment source.&rdquo; Your "
-                "parent's ability to private-pay does not remove this "
-                "protection.</p>",
+                "facilities, regardless of payment source.&rdquo; In a "
+                "Medicare- or Medicaid-certified nursing home, your parent's "
+                "paying privately does not remove this protection. The federal "
+                "rule covers only certified homes; for any Illinois long-term "
+                "care facility, certified or not, the Illinois brochure quoted "
+                "below says the facility must not require anyone but a court "
+                "appointed guardian to sign to pay the bill. Ask the home whether "
+                "it is Medicare- or Medicaid-certified before you sign.</p>",
                 "<p>What is still allowed is narrow and specific. CMS's "
                 "guidance continues: &ldquo;the facility may request and "
                 "require a resident representative with legal access to the "
@@ -7472,6 +7477,10 @@ GUIDES = [
                 "That is a promise to pay from <em>your parent's</em> money if "
                 "you control it &mdash; not a promise to pay from "
                 "<em>yours</em>.</p>",
+                "<p>If you do not control your parent's money, the same guidance "
+                "is direct: &ldquo;If an individual does not actually have legal "
+                "access to the resident&rsquo;s funds, the facility may not "
+                "request or require the individual to pay the facility.&rdquo;</p>",
             ]),
             ("Language that counts as noncompliant, even without the word &ldquo;guarantee&rdquo;", [
                 "<p>CMS's guidance is explicit that a facility cannot get "
@@ -7502,7 +7511,7 @@ GUIDES = [
                 "main admission agreement: noncompliant language is a problem "
                 "&ldquo;if it appears in the main document that a facility "
                 "uses as its admission agreement or in other documents that "
-                "are signed at admission,&rdquo; and a facility &ldquo;cannot "
+                "are signed at admission&rdquo;, and a facility &ldquo;cannot "
                 "use such language in agreements regarding a resident&rsquo;s "
                 "continued stay&rdquo; after admission either.</p>",
             ]),
@@ -7544,6 +7553,15 @@ GUIDES = [
                 "example, versus a court-appointed guardian) is a question for "
                 "the facility, the Long-Term Care Ombudsman, or an elder law "
                 "attorney, not something this guide will guess at.</p>",
+                "<p>If an admission agreement already asks you to guarantee "
+                "payment, or the home insists, the Department on Aging&rsquo;s "
+                "residents&rsquo; rights brochure says to &ldquo;Seek assistance "
+                "from the Illinois Long-Term Care Ombudsman Program&rdquo; (for "
+                "Evanston it lists 1-847-448-8696; the brochure says ombudsmen "
+                "work to resolve complaints at the resident&rsquo;s request) and to &ldquo;Call the Central "
+                "Complaint Registry at 800-252-4343.&rdquo; Medicare&rsquo;s guide "
+                "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
+                "complaint with the State Survey Agency&rdquo;.</p>",
             ]),
             ("A gap this guide could not close: assisted living", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
@@ -13073,7 +13091,8 @@ GUIDES = [
                    "before admission, at least once a year, and again when a "
                    "significant change in your parent&rsquo;s condition is identified. "
                    "The service plan built from it is agreed between the community, "
-                   "your parent and their representative, and you can ask for a copy "
+                   "your parent and their representative, if they have one, and your "
+                   "parent, or you if you are their representative, can ask for a copy "
                    "of the latest assessment and service plan."),
         "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030", "iac_al_4000",
                         "idph_al_div"),
@@ -13094,7 +13113,8 @@ GUIDES = [
                 "physician, a physician assistant or an advanced practice registered "
                 "nurse:</p>"
                 '<ul class="res__list">'
-                "<li>before admission;</li>"
+                "<li>before admission (IDPH&rsquo;s rule says no more than 120 days "
+                "before);</li>"
                 "<li>at least once a year;</li>"
                 "<li>and again when a significant change in your parent&rsquo;s "
                 "condition is identified, including a diagnosis of Alzheimer&rsquo;s "
@@ -13147,21 +13167,27 @@ GUIDES = [
                 "<li>the community&rsquo;s complaint resolution process, and notice "
                 "that the Illinois Department on Aging&rsquo;s Senior Helpline takes "
                 "complaints;</li>"
-                "<li>the amount and purpose of every fee, charge and deposit, and the "
-                "refund policy for them.</li></ul>",
+                "<li>whether the community charges a community fee and, if so, how "
+                "much it is and whether it is refundable;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, "
+                "including any charge for days your parent is away from the "
+                "community, and the refund policy for them.</li></ul>",
                 "<p>Your parent or their representative must be given a copy of the "
                 "contract. IDPH&rsquo;s rule also says that any modifications to the "
                 "contract are made in writing and signed by both parties.</p>"
             ]),
             ("What to do when a new charge arrives", [
                 '<ol class="res__list">'
-                "<li><strong>Ask for the papers.</strong> Request a copy of the most "
-                "recent assessment and the updated service plan, and the fee schedule "
-                "in your parent&rsquo;s contract.</li>"
+                "<li><strong>Ask for the papers.</strong> Your parent, or you if you "
+                "are their representative, can request a copy of the most recent "
+                "assessment and the updated service plan; the contract with its fee "
+                "schedule was to be given to your parent or their "
+                "representative.</li>"
                 "<li><strong>Check the reason.</strong> Does the updated service plan "
                 "record a change in your parent&rsquo;s service needs? Ask in writing "
-                "which part of the new charge comes from that change, and when you "
-                "were given 30 days&rsquo; written notice of the rest.</li>"
+                "which part of the new charge comes from that change, and when your "
+                "parent (or their representative) was given 30 days&rsquo; written "
+                "notice of the rest.</li>"
                 "<li><strong>Check the price.</strong> Is the new charge the amount "
                 "the fee schedule gives for the new level or service?</li>"
                 "<li><strong>Ask about the plan.</strong> The service plan is meant "
