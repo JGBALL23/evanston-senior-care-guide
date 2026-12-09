@@ -307,7 +307,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-20T13:25Z run: 0 tour requests; site OK; 0 genuine visitors 12:24Z-13:25Z; no org replies; no new loop task (reactivation conditions unmet)",
   "2026-11-20T14:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PR #78 open, loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
   "2026-11-20T15:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PR #78 open, loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
   "2026-11-20T16:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
@@ -366,7 +365,8 @@
   "2026-12-08T01:44Z worker monitor: site 4/4 200; genuine visitors 3 on 7 Dec (em-1207vb Glenview, Google Skokie, direct Skokie; 7 bot beacons); tour requests 0; org replies: 4 person replies 7 Dec hashed (already counted by supervisor), 3 auto-replies; #228 merged 22:34Z and live (live.json 8980e62); #227 open and clean",
   "2026-12-09T18:50Z worker inspect: 49 sends of 9 Dec clean (search checks), 5 new replies from a person, 4 automatic, 1 bounce; 0 tour requests",
   "2026-12-09T19:05Z worker FOR THE OPERATOR at the 10 Dec cut: (1) 2-1-1 Metro Chicago: the database coordinator built a preliminary record of the guide (reply 16:48Z, ls-1205a) and emailed a verification link; it goes live only after someone opens the link, reviews and signs off (a web form: supervising session). On review, bring the record's disclosure to the 7 Dec policy wording (it carries the old 5 Dec line). (2) ACQ-798: the park district said yes to listing its Mallinckrodt drop-in groups; one gate line opens it (OWN_SERVICE_SOURCES for parent-living-alone-lonely-illinois: wilmettepark.org/mallinckrodt-center/), prepared in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md; the reply text there is sent only after the page is live. (3) No answer needed: state representative office thanks; state SLP team and Home Care Ombudsman program confirmations (the program email it offers is already on the guide). (4) Bounce: a home care agency domain does not exist; route closed.",
-  "2026-12-09T19:13Z worker inspect (I07): 0 tour requests (only the excluded marked test), 1 new reply from a person (em-1209w01, library declines listing; out-of-area service), recorded by hash"
+  "2026-12-09T19:13Z worker inspect (I07): 0 tour requests (only the excluded marked test), 1 new reply from a person (em-1209w01, library declines listing; out-of-area service), recorded by hash",
+  "2026-12-09T20:20Z worker: Search Console read of 2026-12-09T19:41Z (Make; 2026-11-09..2026-12-06) recorded: 3807 impressions, 13 clicks, avg position 32.6"
  ],
  "facebook_interruptions_past": [
   {
@@ -898,6 +898,15 @@
   },
   "search_console": [
    {
+    "read_utc": "2026-12-09T19:41Z",
+    "period": "2026-11-09..2026-12-06",
+    "impressions": 3807,
+    "clicks": 13,
+    "average_position": 32.6,
+    "source": "make",
+    "note": "Make read; rows only from 2026-11-16"
+   },
+   {
     "read_utc": "2026-12-02T20:11Z",
     "period": "2026-11-02..2026-11-29",
     "impressions": 2461,
@@ -924,67 +933,79 @@
    }
   ],
   "search_console_queries": {
-   "read_utc": "2026-12-02T20:11Z",
+   "read_utc": "2026-12-09T19:41Z",
    "queries": [
     {
      "query": "does medicare cover assisted living",
-     "impressions": 140,
+     "impressions": 148,
      "clicks": 0,
-     "position": 33.4
+     "position": 33.7
     },
     {
      "query": "medicare assisted living",
-     "impressions": 78,
+     "impressions": 97,
      "clicks": 0,
-     "position": 28.5
+     "position": 30.4
     },
     {
      "query": "how much does medicare pay for assisted living",
-     "impressions": 74,
+     "impressions": 93,
      "clicks": 0,
-     "position": 52.2
-    },
-    {
-     "query": "does medicare pay for assisted living",
-     "impressions": 71,
-     "clicks": 0,
-     "position": 30.1
+     "position": 57.4
     },
     {
      "query": "does medicare cover assisted living costs",
-     "impressions": 70,
+     "impressions": 81,
      "clicks": 0,
-     "position": 27.4
+     "position": 29.7
+    },
+    {
+     "query": "does medicare pay for assisted living",
+     "impressions": 77,
+     "clicks": 0,
+     "position": 31.2
     },
     {
      "query": "does medicare cover assisted living facilities",
-     "impressions": 44,
+     "impressions": 50,
      "clicks": 0,
-     "position": 22.0
-    },
-    {
-     "query": "medicare senior living",
-     "impressions": 37,
-     "clicks": 0,
-     "position": 13.9
+     "position": 20.5
     },
     {
      "query": "how much does medicare pay for assisted living facility",
-     "impressions": 36,
+     "impressions": 47,
      "clicks": 0,
-     "position": 65.3
+     "position": 65.8
     },
     {
      "query": "how to pay for assisted living with medicare",
-     "impressions": 35,
+     "impressions": 45,
      "clicks": 0,
-     "position": 39.8
+     "position": 49.3
+    },
+    {
+     "query": "medicare senior living",
+     "impressions": 43,
+     "clicks": 0,
+     "position": 15.3
+    },
+    {
+     "query": "nursing home costs medicare",
+     "impressions": 42,
+     "clicks": 0,
+     "position": 27.1
     },
     {
      "query": "medicare and assisted living costs",
+     "impressions": 34,
+     "clicks": 0,
+     "position": 18.5
+    },
+    {
+     "query": "va comprehensive assistance for family caregivers",
      "impressions": 33,
      "clicks": 0,
-     "position": 16.3
+     "position": 43.5
     },
     {
      "query": "assisted living medicare",
@@ -993,10 +1014,16 @@
      "position": 31.5
     },
     {
-     "query": "nursing home costs medicare",
-     "impressions": 30,
+     "query": "assisted living with medicare",
+     "impressions": 29,
      "clicks": 0,
-     "position": 29.4
+     "position": 28.3
+    },
+    {
+     "query": "does medicare pay for nursing home care for the elderly",
+     "impressions": 28,
+     "clicks": 0,
+     "position": 31.6
     },
     {
      "query": "medicare pay for assisted living",
@@ -1005,76 +1032,112 @@
      "position": 24.3
     },
     {
-     "query": "assisted living with medicare",
+     "query": "does medicare pay for nursing home care",
      "impressions": 27,
      "clicks": 0,
-     "position": 29.3
+     "position": 33.1
     },
     {
-     "query": "does medicare pay for nursing home care",
-     "impressions": 24,
+     "query": "does medicare pay for assisted living in illinois",
+     "impressions": 26,
      "clicks": 0,
-     "position": 28.3
-    },
-    {
-     "query": "does medicare pay for nursing home care for the elderly",
-     "impressions": 23,
-     "clicks": 0,
-     "position": 28.7
+     "position": 71.3
     },
     {
      "query": "does medicare assist with assisted living",
-     "impressions": 22,
+     "impressions": 24,
      "clicks": 0,
-     "position": 15.5
+     "position": 15.7
     },
     {
-     "query": "va comprehensive assistance for family caregivers",
+     "query": "va home caregiver",
+     "impressions": 24,
+     "clicks": 0,
+     "position": 34.0
+    },
+    {
+     "query": "advance directive form illinois",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 49.3
+    },
+    {
+     "query": "does medicare pay for nursing home",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 28.4
+    },
+    {
+     "query": "va caregiver program",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 71.2
+    },
+    {
+     "query": "does medicare cover any assisted living costs",
      "impressions": 22,
+     "clicks": 0,
+     "position": 26.2
+    },
+    {
+     "query": "does medicare cover assisted living facility",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 19.5
+    },
+    {
+     "query": "va home caregiver program",
+     "impressions": 20,
+     "clicks": 0,
+     "position": 77.0
+    },
+    {
+     "query": "va family caregiver",
+     "impressions": 19,
+     "clicks": 0,
+     "position": 56.8
+    },
+    {
+     "query": "assisted living on medicare",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 44.4
+    },
+    {
+     "query": "fide-snp",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 42.4
+    },
+    {
+     "query": "illinois advance directive",
+     "impressions": 16,
+     "clicks": 0,
+     "position": 92.5
+    },
+    {
+     "query": "assisted living covered by medicare",
+     "impressions": 15,
+     "clicks": 0,
+     "position": 26.5
+    },
+    {
+     "query": "how much does medicare pay for long-term nursing home care",
+     "impressions": 15,
+     "clicks": 0,
+     "position": 56.2
+    },
+    {
+     "query": "illinois assisted living ombudsman",
+     "impressions": 15,
      "clicks": 0,
      "position": 44.2
     },
     {
-     "query": "does medicare cover any assisted living costs",
-     "impressions": 21,
-     "clicks": 0,
-     "position": 27.0
-    },
-    {
-     "query": "will medicare pay for assisted living",
-     "impressions": 21,
-     "clicks": 0,
-     "position": 29.6
-    },
-    {
-     "query": "does medicare cover assisted living facility",
-     "impressions": 18,
-     "clicks": 0,
-     "position": 19.6
-    },
-    {
-     "query": "assisted living on medicare",
-     "impressions": 17,
-     "clicks": 0,
-     "position": 41.3
-    },
-    {
-     "query": "what is a uai screening",
-     "impressions": 17,
-     "clicks": 0,
-     "position": 10.3
-    },
-    {
-     "query": "va caregiver program",
+     "query": "paying for assisted living with medicare",
      "impressions": 15,
      "clicks": 0,
-     "position": 70.5
-    },
-    {
-     "query": "va home caregiver",
-     "impressions": 15,
-     "clicks": 0,
-     "position": 31.6
+     "position": 68.1
     },
     {
      "query": "assisted living cost evanston il",
@@ -1083,46 +1146,16 @@
      "position": 74.2
     },
     {
-     "query": "assisted living covered by medicare",
+     "query": "medical power of attorney illinois",
      "impressions": 14,
      "clicks": 0,
-     "position": 24.0
+     "position": 25.5
     },
     {
      "query": "does medicare cover nursing home costs",
      "impressions": 13,
      "clicks": 0,
      "position": 43.2
-    },
-    {
-     "query": "medical power of attorney illinois",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 23.6
-    },
-    {
-     "query": "va home caregiver program",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 80.4
-    },
-    {
-     "query": "does medicare pay for assisted living in illinois",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 56.9
-    },
-    {
-     "query": "paying for assisted living with medicare",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 67.3
-    },
-    {
-     "query": "va family caregiver",
-     "impressions": 12,
-     "clicks": 0,
-     "position": 53.3
     },
     {
      "query": "does medicare part b pay for assisted living",
@@ -1141,197 +1174,59 @@
      "impressions": 11,
      "clicks": 0,
      "position": 58.8
-    },
-    {
-     "query": "how much does medicare cover for assisted living",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 21.0
-    },
-    {
-     "query": "how much does medicare pay for long-term nursing home care",
-     "impressions": 11,
-     "clicks": 0,
-     "position": 48.2
-    },
-    {
-     "query": "advance directive form illinois",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 66.9
-    },
-    {
-     "query": "illinois advance directive",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 92.0
     }
    ]
   },
   "search_console_pages": {
-   "read_utc": "2026-12-02T20:11Z",
+   "read_utc": "2026-12-09T19:41Z",
    "pages": [
     {
-     "page": "/guides/illinois-benefit-access-program/",
-     "impressions": 145,
-     "clicks": 3,
-     "position": 13.6
-    },
-    {
-     "page": "/",
-     "impressions": 23,
-     "clicks": 2,
-     "position": 35.3
-    },
-    {
-     "page": "/guides/illinois-medicaid-estate-recovery/",
-     "impressions": 86,
-     "clicks": 1,
-     "position": 7.6
-    },
-    {
-     "page": "/guides/illinois-nursing-home-preadmission-screening/",
-     "impressions": 113,
-     "clicks": 1,
-     "position": 13.8
-    },
-    {
-     "page": "/guides/illinois-supportive-living-program/",
-     "impressions": 22,
-     "clicks": 1,
-     "position": 7.0
-    },
-    {
-     "page": "/assisted-living-evanston/",
-     "impressions": 10,
-     "clicks": 0,
-     "position": 51.0
-    },
-    {
-     "page": "/guides/",
-     "impressions": 9,
-     "clicks": 0,
-     "position": 2.8
-    },
-    {
-     "page": "/guides/assisted-living-cost-illinois/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 54.0
-    },
-    {
-     "page": "/guides/check-illinois-inspection-records/",
-     "impressions": 3,
-     "clicks": 0,
-     "position": 11.3
-    },
-    {
      "page": "/guides/does-medicare-pay-for-senior-care/",
-     "impressions": 1239,
+     "impressions": 1479,
      "clicks": 0,
-     "position": 32.4
+     "position": 34.9
     },
     {
-     "page": "/guides/illinois-advance-directive-power-of-attorney/",
-     "impressions": 94,
+     "page": "/guides/va-caregiver-support-program/",
+     "impressions": 548,
      "clicks": 0,
-     "position": 46.5
+     "position": 52.1
     },
     {
-     "page": "/guides/illinois-care-facility-complaint/",
-     "impressions": 27,
-     "clicks": 0,
-     "position": 13.7
-    },
-    {
-     "page": "/guides/illinois-community-care-program/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 7.0
-    },
-    {
-     "page": "/guides/illinois-elder-abuse-reporting/",
-     "impressions": 69,
-     "clicks": 0,
-     "position": 30.1
+     "page": "/guides/illinois-benefit-access-program/",
+     "impressions": 290,
+     "clicks": 4,
+     "position": 15.2
     },
     {
      "page": "/guides/illinois-fide-snp-explained/",
-     "impressions": 68,
+     "impressions": 200,
      "clicks": 0,
-     "position": 22.0
+     "position": 19.5
     },
     {
-     "page": "/guides/illinois-home-care-ombudsman-program/",
-     "impressions": 25,
-     "clicks": 0,
-     "position": 25.2
+     "page": "/guides/illinois-nursing-home-preadmission-screening/",
+     "impressions": 184,
+     "clicks": 1,
+     "position": 11.7
     },
     {
-     "page": "/guides/illinois-home-caregiver-background-check/",
-     "impressions": 13,
+     "page": "/guides/illinois-advance-directive-power-of-attorney/",
+     "impressions": 149,
      "clicks": 0,
-     "position": 41.9
+     "position": 47.0
     },
     {
-     "page": "/guides/illinois-home-delivered-meals/",
-     "impressions": 17,
+     "page": "/guides/illinois-elder-abuse-reporting/",
+     "impressions": 124,
      "clicks": 0,
-     "position": 42.4
+     "position": 33.1
     },
     {
-     "page": "/guides/illinois-medicaid-long-term-care/",
-     "impressions": 13,
-     "clicks": 0,
-     "position": 6.9
-    },
-    {
-     "page": "/guides/illinois-medicaid-look-back-period/",
-     "impressions": 28,
-     "clicks": 0,
-     "position": 21.5
-    },
-    {
-     "page": "/guides/illinois-medicare-savings-program/",
-     "impressions": 47,
-     "clicks": 0,
-     "position": 40.9
-    },
-    {
-     "page": "/guides/illinois-nursing-home-resident-rights/",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 26.8
-    },
-    {
-     "page": "/guides/illinois-pace-program/",
-     "impressions": 6,
-     "clicks": 0,
-     "position": 26.2
-    },
-    {
-     "page": "/guides/illinois-senior-health-insurance-program/",
-     "impressions": 1,
-     "clicks": 0,
+     "page": "/guides/illinois-medicaid-estate-recovery/",
+     "impressions": 122,
+     "clicks": 1,
      "position": 8.0
-    },
-    {
-     "page": "/guides/independent-living-evanston/",
-     "impressions": 1,
-     "clicks": 0,
-     "position": 5.0
-    },
-    {
-     "page": "/guides/medicare-durable-medical-equipment-coverage/",
-     "impressions": 25,
-     "clicks": 0,
-     "position": 40.5
-    },
-    {
-     "page": "/guides/medicare-extra-help-prescription-drug-costs/",
-     "impressions": 2,
-     "clicks": 0,
-     "position": 64.5
     },
     {
      "page": "/guides/medicare-home-health-care/",
@@ -1340,22 +1235,364 @@
      "position": 47.9
     },
     {
+     "page": "/guides/illinois-home-care-ombudsman-program/",
+     "impressions": 51,
+     "clicks": 0,
+     "position": 29.0
+    },
+    {
+     "page": "/guides/illinois-care-facility-complaint/",
+     "impressions": 49,
+     "clicks": 0,
+     "position": 11.4
+    },
+    {
+     "page": "/guides/illinois-medicaid-look-back-period/",
+     "impressions": 49,
+     "clicks": 0,
+     "position": 20.8
+    },
+    {
+     "page": "/guides/illinois-medicare-savings-program/",
+     "impressions": 47,
+     "clicks": 0,
+     "position": 40.9
+    },
+    {
+     "page": "/guides/illinois-supportive-living-program/",
+     "impressions": 35,
+     "clicks": 1,
+     "position": 9.5
+    },
+    {
+     "page": "/",
+     "impressions": 29,
+     "clicks": 2,
+     "position": 33.1
+    },
+    {
+     "page": "/guides/va-home-based-primary-care-and-aide/",
+     "impressions": 28,
+     "clicks": 0,
+     "position": 30.2
+    },
+    {
+     "page": "/guides/medicare-durable-medical-equipment-coverage/",
+     "impressions": 26,
+     "clicks": 0,
+     "position": 39.1
+    },
+    {
+     "page": "/guides/illinois-home-caregiver-background-check/",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 27.5
+    },
+    {
+     "page": "/guides/va-nursing-home-and-respite-care/",
+     "impressions": 23,
+     "clicks": 0,
+     "position": 39.9
+    },
+    {
+     "page": "/guides/illinois-medicaid-long-term-care/",
+     "impressions": 22,
+     "clicks": 0,
+     "position": 8.0
+    },
+    {
+     "page": "/guides/senior-care-cost-calculator/",
+     "impressions": 19,
+     "clicks": 0,
+     "position": 61.1
+    },
+    {
+     "page": "/guides/illinois-home-delivered-meals/",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 40.6
+    },
+    {
+     "page": "/guides/pay-for-memory-care-illinois/",
+     "impressions": 18,
+     "clicks": 0,
+     "position": 40.3
+    },
+    {
+     "page": "/guides/",
+     "impressions": 15,
+     "clicks": 1,
+     "position": 27.9
+    },
+    {
+     "page": "/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
+     "impressions": 14,
+     "clicks": 0,
+     "position": 36.1
+    },
+    {
+     "page": "/guides/illinois-power-of-attorney-for-property/",
+     "impressions": 13,
+     "clicks": 0,
+     "position": 54.2
+    },
+    {
+     "page": "/guides/illinois-assisted-living-involuntary-move-out/",
+     "impressions": 12,
+     "clicks": 0,
+     "position": 15.0
+    },
+    {
+     "page": "/guides/illinois-medicaid-pending-nursing-home/",
+     "impressions": 12,
+     "clicks": 0,
+     "position": 5.4
+    },
+    {
+     "page": "/assisted-living-evanston/",
+     "impressions": 10,
+     "clicks": 0,
+     "position": 51.0
+    },
+    {
+     "page": "/guides/assisted-living-money-runs-out-illinois/",
+     "impressions": 9,
+     "clicks": 1,
+     "position": 36.7
+    },
+    {
+     "page": "/guides/illinois-nursing-home-responsible-party/",
+     "impressions": 9,
+     "clicks": 0,
+     "position": 23.7
+    },
+    {
+     "page": "/guides/illinois-pace-program/",
+     "impressions": 8,
+     "clicks": 0,
+     "position": 21.8
+    },
+    {
+     "page": "/guides/check-illinois-inspection-records/",
+     "impressions": 7,
+     "clicks": 0,
+     "position": 9.6
+    },
+    {
+     "page": "/guides/illinois-nursing-home-resident-rights/",
+     "impressions": 7,
+     "clicks": 0,
+     "position": 24.3
+    },
+    {
+     "page": "/guides/medicare-fast-appeal-hospital-rehab-discharge/",
+     "impressions": 7,
+     "clicks": 0,
+     "position": 5.9
+    },
+    {
+     "page": "/guides/evanston-respite-care/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 13.8
+    },
+    {
+     "page": "/guides/illinois-memory-care-assisted-living/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 44.7
+    },
+    {
+     "page": "/guides/illinois-nursing-home-bed-hold-hospitalization/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 10.7
+    },
+    {
+     "page": "/guides/parent-dental-dentures-medicare-medicaid-illinois/",
+     "impressions": 6,
+     "clicks": 0,
+     "position": 28.8
+    },
+    {
+     "page": "/guides/adult-day-care-medicare-illinois-va/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 29.0
+    },
+    {
+     "page": "/guides/home-care-or-assisted-living-illinois/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 70.4
+    },
+    {
+     "page": "/guides/illinois-community-care-program/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 8.0
+    },
+    {
+     "page": "/guides/illinois-parent-unsafe-driving-family-report/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 5.6
+    },
+    {
+     "page": "/guides/medicare-guide-model-dementia-care/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 19.6
+    },
+    {
+     "page": "/guides/moving-parent-to-illinois-from-another-state/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 23.0
+    },
+    {
+     "page": "/guides/parent-with-dementia-wandering-missing-illinois/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 4.4
+    },
+    {
+     "page": "/guides/selling-parents-house-illinois-medicaid/",
+     "impressions": 5,
+     "clicks": 0,
+     "position": 3.8
+    },
+    {
+     "page": "/guides/illinois-money-management-program/",
+     "impressions": 4,
+     "clicks": 1,
+     "position": 28.8
+    },
+    {
+     "page": "/guides/couple-different-care-needs-assisted-living-illinois/",
+     "impressions": 4,
+     "clicks": 0,
+     "position": 5.5
+    },
+    {
+     "page": "/guides/assisted-living-cost-illinois/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 54.0
+    },
+    {
+     "page": "/guides/evanston-who-to-call/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 23.3
+    },
+    {
+     "page": "/guides/hospital-discharge-not-safe-to-go-home/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 23.7
+    },
+    {
+     "page": "/guides/illinois-family-caregiver-support-program/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 7.3
+    },
+    {
+     "page": "/guides/illinois-hire-family-member-caregiver/",
+     "impressions": 3,
+     "clicks": 0,
+     "position": 59.7
+    },
+    {
+     "page": "/guides/illinois-assisted-living-rate-increase/",
+     "impressions": 2,
+     "clicks": 1,
+     "position": 2.5
+    },
+    {
+     "page": "/guides/call-medicare-for-parent-authorization/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 7.0
+    },
+    {
+     "page": "/guides/dementia-evaluation-parent-illinois/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 42.5
+    },
+    {
+     "page": "/guides/long-term-care-insurance-assisted-living-illinois/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 43.0
+    },
+    {
+     "page": "/guides/medicare-extra-help-prescription-drug-costs/",
+     "impressions": 2,
+     "clicks": 0,
+     "position": 64.5
+    },
+    {
+     "page": "/guides/illinois-life-plan-contracts/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 1.0
+    },
+    {
+     "page": "/guides/illinois-senior-health-insurance-program/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 8.0
+    },
+    {
+     "page": "/guides/incontinence-supplies-medicare-medicaid-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 1.0
+    },
+    {
+     "page": "/guides/independent-living-evanston/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 5.0
+    },
+    {
+     "page": "/guides/life-insurance-pay-for-assisted-living-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 81.0
+    },
+    {
      "page": "/guides/medicare-hospice-benefit-explained/",
      "impressions": 1,
      "clicks": 0,
      "position": 1.0
     },
     {
-     "page": "/guides/va-caregiver-support-program/",
-     "impressions": 290,
+     "page": "/guides/nursing-homes-evanston/",
+     "impressions": 1,
      "clicks": 0,
-     "position": 51.0
+     "position": 18.0
     },
     {
-     "page": "/guides/va-nursing-home-and-respite-care/",
-     "impressions": 20,
+     "page": "/guides/parent-hearing-loss-hearing-aids-illinois/",
+     "impressions": 1,
      "clicks": 0,
-     "position": 45.0
+     "position": 1.0
+    },
+    {
+     "page": "/guides/parent-keeps-falling-at-home-illinois/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 1.0
+    },
+    {
+     "page": "/guides/va-aid-and-attendance-benefit/",
+     "impressions": 1,
+     "clicks": 0,
+     "position": 60.0
     },
     {
      "page": "/privacy.html",
