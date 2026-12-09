@@ -611,36 +611,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-786",
-   "task": "After-merge check of package #245: sort out the pull requests it contained and confirm the merged pages are live",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:245",
-   "priority": 1,
-   "evidence": "PR #245 merged 2026-12-09T09:46Z (c38fd31); ops/live.json main c38fd31 published 12:31Z",
-   "expected_tour_acquisition_value": "keeps the package record true so the next package holds only unmerged work",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each contained PR's state recorded, superseded list updated if needed, one changed page compared live against main's _dist",
-   "status": "ready",
-   "found_utc": "2026-12-09T13:29Z"
-  },
-  {
-   "id": "ACQ-787",
-   "task": "Refresh PR #239 (Progress CIL phone on who-to-call): merge origin/main into its branch or record why it cannot be",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:239",
-   "priority": 1,
-   "evidence": "gh api pulls/239 mergeable_state dirty on 2026-12-09 13:30Z, after package #245 (with #242 Progress Center's number on who-to-call) merged",
-   "expected_tour_acquisition_value": "keeps review PRs mergeable so verified fixes reach families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with main and checks pass and pushed, or conflict/supersession recorded for the next package's OUT",
-   "status": "ready",
-   "found_utc": "2026-12-09T13:29Z"
   }
  ],
  "completed": [
@@ -21037,6 +21007,52 @@
    "lesson": "Landings without a beacon (in-app browsers, PDFs) are only visible in the 24-hour request log: a monitor that reads topk urls_with_query catches them, one that reads beacons alone does not.",
    "done_utc": "2026-12-09T11:58Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-786",
+   "task": "After-merge check of package #245: sort out the pull requests it contained and confirm the merged pages are live",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:245",
+   "priority": 1,
+   "evidence": "PR #245 merged 2026-12-09T09:46Z (c38fd31); ops/live.json main c38fd31 published 12:31Z",
+   "expected_tour_acquisition_value": "keeps the package record true so the next package holds only unmerged work",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR's state recorded, superseded list updated if needed, one changed page compared live against main's _dist",
+   "status": "done",
+   "found_utc": "2026-12-09T13:29Z",
+   "result": "Package #245 merged 2026-12-09T09:46Z as c38fd31; ops/live.json shows c38fd31 published 12:31Z (ESCG publish after merge). Every pull request it contained (#235, #236, #238, #242, #243, #246) reads state closed, merged true on GitHub, so none holds commits after the cut and none is superseded-open; controller/package/accuracy (#238) and the lanes' open_prs no longer list them. Live check: /guides/evanston-who-to-call/ (changed by the package) is identical to main's _dist except Netlify's pretty-URL rewrite of the privacy link. Still open and conflicting with main: #237, #241 (source conflicts recorded by ACQ-781/782 for OUT) and #239 (ACQ-787).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "c38fd31"
+   },
+   "lesson": "All contained PRs closed as merged with the package; nothing to re-merge.",
+   "done_utc": "2026-12-09T13:29Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-787",
+   "task": "Refresh PR #239 (Progress CIL phone on who-to-call): merge origin/main into its branch or record why it cannot be",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:239",
+   "priority": 1,
+   "evidence": "gh api pulls/239 mergeable_state dirty on 2026-12-09 13:30Z, after package #245 (with #242 Progress Center's number on who-to-call) merged",
+   "expected_tour_acquisition_value": "keeps review PRs mergeable so verified fixes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with main and checks pass and pushed, or conflict/supersession recorded for the next package's OUT",
+   "status": "done",
+   "found_utc": "2026-12-09T13:29Z",
+   "result": "9 Dec 13:31Z: git merge origin/main (c38fd31) into claude/progresscil-phone-1208 conflicts in two source files: build-guides.py (the who-to-call guide's Progress Center paragraph) and tools/who_to_call_sheet.mjs (the Progress Center row and its sources). Package #245 (via #242, merged 09:46Z) already put Progress Center's main-office number 708-209-1500 on main in its own wording, with sources pc and pcfaq, so #239's substance is live; what differs is only wording (counselling vs counseling, the appointment note on the sheet). A source conflict that changes sentences is not the worker's to resolve: merge aborted, nothing pushed. For the next package's OUT: #239 collides with #242 (same paragraph and sheet row); its content is already live, so it can be closed unmerged.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #239"
+   },
+   "lesson": "A reply-driven fix queued as its own PR was re-done inside a partnerships PR the same day; check the package for the same element before opening a second PR.",
+   "done_utc": "2026-12-09T13:29Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -21047,7 +21063,7 @@
   "picked": "none",
   "why": "Worked: start 30 min after the last close; Gmail tour check clean (only the marked 9 Dec test), site 4 x 200; stopped: no-worthwhile-work; resume: monitor 13:14Z"
  },
- "last_verified_action": "ACQ-728 done 2026-12-09T11:58Z: ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec …",
+ "last_verified_action": "ACQ-787 done 2026-12-09T13:29Z: 9 Dec 13:31Z: git merge origin/main (c38fd31) into claude/progresscil-phone-1208 conflicts in two source files: build-guides.py (the who-to-call guide's Progre…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22048,7 +22064,12 @@
   "lock": {
    "holder": "cse_014eaiSaXC3PKJjyGPQQ2xPf",
    "utc": "2026-12-09T13:29Z",
-   "since_utc": "2026-12-09T13:27Z"
+   "since_utc": "2026-12-09T13:27Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:c38fd31",
+    "verdict:PR #239"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -26287,7 +26308,7 @@
     246
    ],
    "batch": null,
-   "accuracy": 238,
+   "accuracy": null,
    "out": [
     {
      "n": 237,
