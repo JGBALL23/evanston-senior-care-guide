@@ -13744,11 +13744,21 @@ GUIDES = [
                 "members may ask for further examinations or a driving assessment "
                 "by a driver rehabilitation specialist, at the driver&rsquo;s own "
                 "expense.</p>",
+                "<p>The outcome is not only yes or no. Section 1030.16 says the "
+                "determination covers &ldquo;the scope of licensure, if any, "
+                "including the use of mechanical devices and/or other conditions "
+                "for driving&rdquo;, so a parent may keep a restricted license. "
+                "After a medical case, unless a specialist reports that the "
+                "condition no longer exists, the state &ldquo;shall require the "
+                "driver to submit a medical report at each driver&rsquo;s license "
+                "renewal.&rdquo;</p>",
                 "<p>A driver who disagrees with a restriction, cancellation or "
                 "denial made on medical grounds under section 1030.16 can ask for a "
                 "review of the medical case by a panel of three Board members; the "
                 "state must receive the written request within 30 days of its "
-                "action. The same section says a driver who wants to contest a "
+                "action. The driver then has 45 days from the date of the notice "
+                "to send further medical reports, and the panel considers only "
+                "written evidence, not testimony. The same section says a driver who wants to contest a "
                 "cancellation or medical denial for medical reasons is entitled to "
                 "a hearing. The pages read for this guide do not say how to contest "
                 "a cancellation for failing the driving test.</p>",
@@ -13783,7 +13793,8 @@ GUIDES = [
                 "and say the cancellation is rescinded if a favorable medical "
                 "report is later received. If a doctor has just given your parent a "
                 "diagnosis, ask the doctor whether it is a condition the driver must "
-                "report.</p>",
+                "report; the law leaves certain temporary conditions out of the "
+                "duty to report, as set by rule.</p>",
             ]),
             ("If a court has appointed a guardian", [
                 "<p>Section 1030.16 says the state shall cancel or medically deny "
@@ -14670,7 +14681,10 @@ GUIDES = [
                 "among other factors; that public information is available that could "
                 "help bring the person home safely; and that the case does not fit "
                 "the criteria of an AMBER Alert. You can ask the officer taking your "
-                "report whether an advisory will go out.</p>",
+                "report whether an advisory will go out. The Missing Persons "
+                "Identification Act also tells local police to use the Endangered "
+                "Missing Person Advisory in appropriate cases where the person is at "
+                "high risk, so tell the officer about the dementia.</p>",
             ]),
             ("What the police will ask for: write it down now", [
                 "<p>The Act lists information the agency &ldquo;shall attempt to gather "
@@ -14684,7 +14698,7 @@ GUIDES = [
                 "<li>a photograph. The Act says &ldquo;recent photographs are "
                 "preferable&rdquo;;</li>"
                 "<li>a description of what they were believed to be wearing, and of "
-                "items that might be with them, such as jewellery, shoes or "
+                "items that might be with them, such as jewelry, shoes or "
                 "boots;</li>"
                 "<li>their mobile phone number;</li>"
                 "<li>the name and location of their dentist or primary care physician "
@@ -14693,7 +14707,7 @@ GUIDES = [
                 "number;</li>"
                 "<li>the date of last contact.</li>"
                 "</ul>",
-                "<p>The same list includes the missing person&rsquo;s driving "
+                "<p>The same list includes the missing person&rsquo;s driver&rsquo;s "
                 "license number and Social Security number, each &ldquo;if "
                 "known&rdquo;. Keep that sheet somewhere safe, not on the "
                 "fridge.</p>",
@@ -14719,8 +14733,8 @@ GUIDES = [
                 '<a href="/guides/evanston-respite-care/">respite care in '
                 "Evanston</a>. For a Medicare program that can include respite for a "
                 "parent with dementia who lives at home and has Original Medicare "
-                "(Parts A and B, not a Medicare Advantage plan or PACE, and not in "
-                "hospice), see "
+                "(Parts A and B with Medicare as the primary payer, not a Medicare "
+                "Advantage plan or PACE, and not in hospice), see "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
             ]),
