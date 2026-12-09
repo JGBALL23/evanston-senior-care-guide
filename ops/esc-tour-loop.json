@@ -654,22 +654,22 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-784",
-   "task": "Verify every sentence commit 6d212bc (claude/falls-footwear-1209) changed in parent-keeps-falling-at-home-illinois",
+   "id": "ACQ-785",
+   "task": "Verify every sentence commit 09daf31 (claude/falls-footwear-1209, PR #246) changed in parent-keeps-falling-at-home-illinois",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:parent-keeps-falling-at-home-illinois:6d212bc",
+   "key": "verify-live:parent-keeps-falling-at-home-illinois:09daf31",
    "priority": 1,
-   "evidence": "commit 6d212bc on claude/falls-footwear-1209 (ACQ-615)",
+   "evidence": "commit 09daf31 applies the 9 Dec reader check's two recommended additions",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-09T05:47Z"
+   "found_utc": "2026-12-09T05:52Z"
   }
  ],
  "completed": [
@@ -20956,6 +20956,31 @@
    },
    "done_utc": "2026-12-09T05:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-784",
+   "task": "Verify every sentence commit 6d212bc (claude/falls-footwear-1209) changed in parent-keeps-falling-at-home-illinois",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:parent-keeps-falling-at-home-illinois:6d212bc",
+   "priority": 1,
+   "evidence": "commit 6d212bc on claude/falls-footwear-1209 (ACQ-615)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-09T05:47Z",
+   "result": "Independent reader agent (fresh context) checked every sentence 6d212bc changed in parent-keeps-falling-at-home-illinois: quotecheck 35/35 FOUND, 19 cited pages readable; 6 claims scope-checked, 0 scope defects, 0 corrections; 2 recommended additions (routine foot care paid in full; diabetic foot-care rule). Last line: Corrections verified. Reader also flagged .ilga-bundle.pem (a temp file check-citations.sh writes) committed by mistake: removed in dd0b39f. Additions applied in 09daf31 and sent to one more reader check.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-keeps-falling-at-home-illinois.md"
+   },
+   "lesson": "Run check-citations.sh to completion (it deletes .ilga-bundle.pem at the end) or git add only named files before committing on a site branch.",
+   "done_utc": "2026-12-09T05:52Z"
   }
  ],
  "blocked": [],
@@ -20966,7 +20991,7 @@
   "picked": "none ready; inspection #244 live",
   "why": "Worked: #244 live check clean (app.js, assessment.js, styles.css equal main); stopped: no-worthwhile-work; resume: planner and sweeps 05:43Z"
  },
- "last_verified_action": "ACQ-783 done 2026-12-09T05:00Z: Package #245 (claude/package-20261209, 3d56b31) cut 9 Dec from main 9018392: merges #235, #236, #238 (all 3 commits verified), #242, #243. Only conflict was a …",
+ "last_verified_action": "ACQ-784 done 2026-12-09T05:52Z: Independent reader agent (fresh context) checked every sentence 6d212bc changed in parent-keeps-falling-at-home-illinois: quotecheck 35/35 FOUND, 19 cited page…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21967,12 +21992,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdXBdYCWesXy2ppwF2",
-   "utc": "2026-12-09T05:50Z",
+   "utc": "2026-12-09T05:53Z",
    "since_utc": "2026-12-09T05:41Z",
+   "productive_min": 1,
    "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-09T05:50Z"
-   }
+    "what": "ACQ-785",
+    "since_utc": "2026-12-09T05:53Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
@@ -26782,9 +26811,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-08T17:43Z",
-    "next_check_utc": "2026-12-09T05:43Z",
-    "last_result": "8 Dec 2026: 0 pages on drafts not on main; no publish batch open (#227 merged in #231). Nothing to package.",
+    "last_checked_utc": "2026-12-09T05:50Z",
+    "next_check_utc": "2026-12-09T17:50Z",
+    "last_result": "9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package.",
     "last_added": 0
    },
    {
@@ -26797,9 +26826,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-08T17:43Z",
-    "next_check_utc": "2026-12-09T05:43Z",
-    "last_result": "8 Dec 2026: slugs in drafts build-guides.py vs main: 0 pages on drafts not on main, so nothing needs a review packet. DEMAND.md Open holds one worker topic (Medicaid redetermination, added 8 Dec; belongs to the 6 AM routine until 30h old).",
+    "last_checked_utc": "2026-12-09T05:50Z",
+    "next_check_utc": "2026-12-09T17:50Z",
+    "last_result": "9 Dec 2026: drafts e921e63 vs main 9018392 slugs: 0 pages on drafts not on main; nothing needs a packet.",
     "last_added": 0
    },
    {
@@ -26955,6 +26984,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-09T05:50Z publish-ready +0: 9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package.",
+   "2026-12-09T05:50Z draft-review +0: 9 Dec 2026: drafts e921e63 vs main 9018392 slugs: 0 pages on drafts not on main; nothing needs a packet.",
    "2026-12-09T04:57Z search-console +0: Checked 9 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-08T17:43Z live-accuracy +2: 8 Dec 2026: the morning's quotecheck --all on main (80 guides) found 0 NOT FOUND, so no mandatory audits; 30 of 82 live guides have no packet in ops/reviews/li…",
    "2026-12-08T17:43Z asset-gaps +0: 8 Dec 2026 17:45Z: no newer evidence since this angle's 05:19Z run: the only Search Console read is still Make's of 2 Dec (repeated in this start's payload); i…",
@@ -27012,9 +27043,7 @@
    "2026-12-04T06:02Z publish-ready +0: 4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 draf…",
    "2026-12-03T23:57Z channel-yield +0: Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel wit…",
    "2026-12-03T20:18Z draft-review +0: 3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169.…",
-   "2026-12-03T18:23Z asset-gaps +0: 3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 A…",
-   "2026-12-03T18:17Z publish-ready +1: 3 Dec 2026: drafts e09c8d4 has 60 slugs, main 8bf3790 67; two drafts slugs not on main. incontinence-supplies-medicare-medicaid-illinois: packet with counts, p…",
-   "2026-12-03T08:35Z demand-questions +0: 3 Dec 2026: read drafts DEMAND.md (2 Open: couples, selling the house; 24 Done), slugs on main (65) and drafts (58), Make Search Console read of 2 Dec (queries…"
+   "2026-12-03T18:23Z asset-gaps +0: 3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 A…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
