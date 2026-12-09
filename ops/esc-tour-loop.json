@@ -21012,10 +21012,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T12:12Z",
+  "utc": "2026-12-09T12:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: nothing due 12 min after the last session; Gmail tour check clean (only the marked 9 Dec test); stopped: no-worthwhile-work; resume: monitor 13:14Z"
+  "why": "Worked: start 30 min after the last close; Gmail tour check clean (only the marked 9 Dec test), site 4 x 200; stopped: no-worthwhile-work; resume: monitor 13:14Z"
  },
  "last_verified_action": "ACQ-728 done 2026-12-09T11:58Z: ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec …",
  "last_stop": {
@@ -22017,14 +22017,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe8NDsyX4v6X6T3w5G",
-   "utc": "2026-12-09T12:42Z",
-   "since_utc": "2026-12-09T12:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe8NDsyX4v6X6T3w5G",
+    "start_utc": "2026-12-09T12:42Z",
+    "end_utc": "2026-12-09T12:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: start 30 min after the last close; Gmail tour check clean (only the marked 9 Dec test), site 4 x 200; stopped: no-worthwhile-work; resume: monitor 13:14Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-09T13:14Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready none; monitor not due (last 01:14Z, next 13:14Z); Make GSC read 2026-12-02T20:11Z already recorded (no row); package 9 Dec cut done (#245), no recut; plan and angles draft-review, publish-ready, asset-gaps cooling to 17:50Z; fallback resting to 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; INSPECT I07: Tour Inquiry newer_than:3d = 1, the excluded marked test (hash matched), inbox 1d 11 org/delivery messages all already recorded by hash, no ALERT; site home, ?tour=form, /assisted-living-evanston/, checklist PDF all 200; drafts pushes barred 10:45-13:15Z; partner sends are the supervising session's 14:30Z pass",
+    "resume_when": "monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles at 17:50Z",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbZBPKpMm7NRTw2RyD",
     "start_utc": "2026-12-09T12:12Z",
@@ -26161,60 +26210,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbXQiU6c3LAPYD32D9",
-    "start_utc": "2026-12-06T20:12Z",
-    "end_utc": "2026-12-06T20:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 human replies in 1 day; stopped: no-worthwhile-work; resume: 21:30Z SC2 recheck",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T21:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.9,
-    "budget_used_hours_7d": 9.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (14:43Z). Make Search Console read 2 Dec 20:11Z already recorded, skipped. Package 6 Dec cut done, recut not due, next 7 Dec 05:00Z. Plan, sweeps, projects, project discovery, frontier not due. Backlog fallback resting to 8 Dec 01:52Z. INSPECT I07 done here: clean. Same state as 17:12Z close; repeating its checks would be padding.",
-    "resume_when": "2026-12-06T21:30Z SC2 and 21:48Z SC4 scout rechecks; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T12:12Z",
+   "written_utc": "2026-12-09T12:43Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -47281,5 +47280,5 @@
    ]
   }
  },
- "next_discovery": "Monitor due 13:14Z; ACQ-213 at 17:00Z; planner cooldown and sweep angles draft-review, publish-ready, asset-gaps at 17:50Z. ACQ-728 landings file is ready for the supervising session before its 14:30Z send pass."
+ "next_discovery": "Monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles draft-review, publish-ready, asset-gaps at 17:50Z; package 10 Dec cut from 05:00Z. Waits on Joseph: package #245 merge and decision A (Westminster Place phone line)."
 }
