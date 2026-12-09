@@ -611,6 +611,25 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-797",
+   "task": "Fifth pool pass (daily floor, part 2): find up to 25 new decision-close organisations near Evanston (elder law and estate attorneys, home care and home health agencies, senior move managers, congregations with care ministries, geriatric care managers) that are in neither ops/research/pool-2026-12.csv nor growth.json/state.json. For each: a role or general address on its own site, MX records, Gmail in:sent clean, and one fact read today on its own page. Write a first-contact text for each under the floor rules: two sentences only that organisation could receive, link with an em- tag, default closing line, opt-out P.S. Then run the similarity guard and disclosure_check over them together with every ready text",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partners:pool-fifth-pass-20261209",
+   "priority": 2,
+   "evidence": "9 Dec 2026: 94 ready texts after 49 sent today, under the addendum floor of 150; pool-2026-12.csv has no unwritten row with an email address (243 phone/form only, 122 written, 4 held as too thin)",
+   "expected_tour_acquisition_value": "replies from a person (verify class 6 of 28, own text 5 of 96 so far) turn into listings and referrals that reach families at a decision; the floor keeps the send cap fed",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (text only); the supervising session checks each address and sends",
+   "done_when": "proposal file ops/proposals/pool-batch5-2026-12.md with the new texts, growth.json items ready (not before 2026-12-11T14:30Z), guard and disclosure check pass, or a verdict that no qualifying organisation was found",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-09T17:56Z"
   }
  ],
  "completed": [
@@ -22294,7 +22313,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:55Z",
+   "utc": "2026-12-09T17:56Z",
    "since_utc": "2026-12-09T17:11Z",
    "productive_min": 30,
    "deliverables": [
@@ -22307,7 +22326,11 @@
     "verification:drafts 64008d9",
     "publish_pr:#248",
     "pr:#249"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-797",
+    "since_utc": "2026-12-09T17:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
