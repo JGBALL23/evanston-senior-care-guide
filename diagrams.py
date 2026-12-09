@@ -95,7 +95,7 @@ SLP = """<figure class="dia" aria-labelledby="diaSlpH">
     both charges; the group care credit is avoided only when income equals the SSI
     amount.</li>
 </ul>
-<figcaption class="dia__cap">Figures from Illinois HFS, read 18 October 2026.</figcaption>
+<figcaption class="dia__cap">Figures from Illinois HFS: 2026 amounts read 18 October 2026, 2027 amounts read 9 December 2026.</figcaption>
 </figure>"""
 
 DIAGRAMS = {

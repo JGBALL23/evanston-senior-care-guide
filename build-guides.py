@@ -1877,6 +1877,10 @@ GUIDES = [
 
     {
         "slug": "illinois-supportive-living-program",
+        # The 2027 amounts were added on 9 Dec 2026 without a full re-read of the
+        # page, so the review date stays and this names the exception (ACQ-213).
+        "figures_except": ("the 2027 room and board amounts, read from the HFS "
+                           "notice of 7 December 2026 on 9 December 2026"),
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The program cannot tell "
                "you whether it is."),
@@ -1952,7 +1956,7 @@ GUIDES = [
                 "</strong> for double occupancy, effective 1 January 2026. From "
                 "1 January 2027 it rises to <strong>" + F["hfs_room_board_2027"] +
                 " a month</strong> for single occupancy and <strong>" +
-                F["hfs_double_2027"] + "</strong> for double occupancy, according "
+                F["hfs_double_2027"] + "</strong> a month per resident for double occupancy, according "
                 "to the state's notice of 7 December 2026.</p>",
                 "<p>The second is the <strong>group care credit</strong>, also called "
                 "patient liability. It is not a fixed price and it is not the same for "
