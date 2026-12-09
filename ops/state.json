@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-09T03:36Z",
-  "last_run_utc": "2026-12-09T03:36Z",
+  "updated_utc": "2026-12-09T09:54Z",
+  "last_run_utc": "2026-12-09T09:54Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -605,8 +605,6 @@
     ]
   },
   "log": [
-    "2026-12-04T03:50Z operator: late lead scan 11 groups 202 posts 0 leads; fb-nsh-1203 0/0; no new org replies. Next wake Fri 15:10Z (morning scan, Skokie outreach).",
-    "2026-12-04T14:45Z supervising session: 13 partner emails sent from Gmail's own window (em-1204e, em-1203l, em-1203v, em-1203g, em-1205h, em-1205c, em-1210j, em-1210i, em-1208x, em-1209s, em-1210u, em-1130y, em-1130z); planner live (main 209f38e60); held: em-1203p (needs Joseph's yes to be a guest), em-1204d (route in NASMM directory only), em-1208y (no published address found).",
     "2026-12-04T15:17Z operator: Fri morning lead scan 11 groups 300 posts 0 leads; engagement nsh-1203/evsk-1202/wnk-1201/lkf-1129 all 0 reactions 0 comments; Edgewater still pending review. Outreach: supervising session sent 13 today (14:33-14:41Z), so no operator sends today; Skokie Human Services deferred to Mon 7 Dec (not yet in Sent). No post (5-in-7 cap until 6 Dec 15:19Z).",
     "2026-12-05T21:54Z ROLE MOVED: since 21:26Z the supervising session is the one operator (owner's yes of 5 Dec 15:26 Chicago in the supervising chat); the old operator chat is retired and must not post, scan or send. First pass here: identity ok; lead scan 11 groups 439 posts 0 leads; nsh-1203 0 reactions 0 comments after 54 h; Everything Evanston post still pending; Edgewater participant review still pending; 'What's Happening in Evanston' page not available. No post today (next: Lake Forest test post Sun 6 Dec after 15:19Z).",
     "2026-12-05T22:13Z supervising session: 6 partner emails sent 22:10-22:11Z (new class: people who see a move coming - 3 senior move and relocation firms, 1 estate sale firm, 2 seniors real estate specialists); addresses read on each organisation's own page first; Gmail sent search for all six domains empty before; sent copies plain. Emails on record: 48, replies from a person: 0.",
@@ -644,7 +642,9 @@
     "2026-12-09T01:43Z supervising session, evening run: identity confirmed. Test E2c (Winnetka) at +10.2 h: 0 reactions and 0 comments, still published. Test E2b (Wilmette) at +34.6 h: 0 and 0, still published (last reading +48 h, 9 Dec 15:02Z). The post in Everything Evanston is still pending with the admins. Lead scan of the 11 groups: 490 posts, 5 used a care word (4 his own, 1 with no request for help), no lead; no reply posted. Next: readings in the 9 Dec 15:10Z block (Wilmette +48 h, Winnetka +24 h); the next lead scan in the 22:00Z evening block.",
     "2026-12-09T02:08Z supervising session: MARKED TEST, NOT A TOUR REQUEST. The owner asked in chat for one end-to-end test of the assessment and tour request path. It ran from his own Chrome at 02:04 to 02:06Z with the arrival tag test-do-not-count: result Assisted Living, one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), server answer stored and verified, notification delivered to his own address one second later with matching details. Do not count its notification, POST or beacons as a visitor or a tour request (action T-tourpath-1208 lists them). Tour requests stay 0.",
     "2026-12-09T02:47Z supervising session: pull request 244 merged at 02:45Z on the owner's word (main 90183925): the four faults the marked test found are corrected, with regression tests (rehabilitation rule; a button from each result to the tour form and tour links that keep a finished result; the confirmation brought on screen after a save; form view and card view marked when on screen, the no-need result marked). 17 of 17 suites on the exact tree. FOR THE MONITOR: from the publish of 9 Dec 03:27Z plan-visit-form-view means a form actually on screen, and direct-inquiry-form-view is a subset of it (never add the two); westminster-card-view means the card on screen; result-no_need now exists.",
-    "2026-12-09T03:36Z supervising session: pull request 244 is live since the 03:27Z publish and checked at 2026-12-09T03:36Z: app.js, assessment.js and styles.css on the live site equal the main build 90183925 (the home page differs only by the host's privacy link); the 47 regression checks and 23 result walks pass against the live site from a labelled test browser whose tally requests and form posts are answered inside the browser; the live assessment file gives the frozen table for all 5,120 combinations."
+    "2026-12-09T03:36Z supervising session: pull request 244 is live since the 03:27Z publish and checked at 2026-12-09T03:36Z: app.js, assessment.js and styles.css on the live site equal the main build 90183925 (the home page differs only by the host's privacy link); the 47 regression checks and 23 result walks pass against the live site from a labelled test browser whose tally requests and form posts are answered inside the browser; the live assessment file gives the frozen table for all 5,120 combinations.",
+    "2026-12-09T09:54Z supervising session: the test record of 9 Dec was deleted from the store on the owner's word; nothing of the test is left there.",
+    "2026-12-09T09:54Z supervising session, DAILY CHECK: package pull request 245 merged 09:46Z (main c38fd313; the merged tree 5a8113eb equals the tested tree; all 17 suites pass, test.js 811 checks; every quotation on the five pages with changed passages matched against my own fetch of the cited pages): the worker's pull requests 235, 236, 238, 242, 243 and 246, no new pages (Medicare 2027 figures read on Medicare.gov, accuracy corrections, a shoes-and-feet paragraph in the falls guide, palliative care additions, the Progress Center number on the page and the printable, US spelling with a spelling check; 76 built files differ, most by spelling alone). Live after the 12:27Z publish run; the live check belongs to the 15:10Z day block. Pull requests 237, 239 and 241 stay open (superseded by 240). TEST RECORD: the owner signed in to Netlify, so the one marked test record of 9 Dec (reference e8a32a23) was deleted from the store at about 09:52Z on his word of 8 Dec, and the store was read again after a reload: it is gone. Four older test records remain there (references 578f2a19 of 18 Oct, d68c7e39 and d1b5e790 of 22 Oct, 25e41e31 of 5 Nov; each matched to its notification by reference and stored time; none is a visitor and none counts as a tour request). They were listed to the owner and are deleted only on his word. Worker: 26 sessions and 2.2 hours of work in the last 24 hours, most sessions closed with no worthwhile work; ACQ-761, 776, 777 and 780 done. The usage meter can no longer be read from his Chrome (the browser tool now refuses the Claude settings pages); not retried. Counts: 121 partner emails sent, 8 contact forms and 1 listing, 11 replies from a person, 0 tour requests."
   ],
   "next_actions": [
     "Tue 8 Dec 14:30Z: what is left of the verify emails (two a day to the State's domain), the registry emails r17 to r24, two ward offices, and whatever the worker has ready from verify batch 2 (ACQ-729). Wed 9 Dec: read replies and landings per version (ACQ-728) BEFORE batch 1; each batch 1 organisation gets one text, its alternate in the verify frame where the worker found a real service (ACQ-727). Every text passes ops/operator/disclosure_check.py first (owner's disclosure rule of 7 Dec).",
@@ -889,23 +889,15 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
-      "pr": 231,
-      "merged_utc": "2026-12-08T12:30Z",
-      "main": "e81f020",
-      "tree": "10ff631",
-      "new_guides": [
-        "does-medicare-pay-for-palliative-care",
-        "illinois-who-to-call"
-      ],
-      "changed_pages": [
-        "evanston-who-to-call",
-        "hospital-discharge-not-safe-to-go-home",
-        "assisted-living-evanston"
-      ],
-      "live_utc": "2026-12-08T13:30Z",
-      "live_check_utc": "2026-12-08T14:49Z",
-      "live_check": "six pages fetched (both new guides, the two changed guides, /assisted-living-evanston/, the guide index) equal the main build apart from the privacy link; sitemap 86 URLs with both new guides; general pages carry the default line alone",
-      "search_console": "both new guides: 'URL is not on Google', indexing requested 14:50 to 14:53Z; sitemap resubmitted and read the same day with 86 pages"
+      "pr": 245,
+      "merged_utc": "2026-12-09T09:46Z",
+      "main": "c38fd313",
+      "tree": "5a8113eb",
+      "suites": "17 of 17",
+      "new_guides": [],
+      "built_files_changed": 76,
+      "content": "Medicare 2027 figures, accuracy corrections, falls guide shoes-and-feet paragraph, palliative care additions, Progress Center number (page and printable), US spelling with a spelling check",
+      "live_check_due": "2026-12-09T15:10Z"
     },
     "corrections_1208": {
       "pr": 240,
@@ -920,8 +912,28 @@
       "result": "the chain works: page, server record with read-back, notification, beacons",
       "tag": "test-do-not-count",
       "counts_as_tour_request": false,
-      "record_deleted": false,
-      "findings": "see the supervising chat of 8 Dec (Chicago): one logic defect in the rehabilitation rule and tracking and layout notes, reported to the owner before any change"
+      "record_deleted": true,
+      "findings": "see the supervising chat of 8 Dec (Chicago): one logic defect in the rehabilitation rule and tracking and layout notes, reported to the owner before any change",
+      "record_deleted_utc": "2026-12-09T09:52Z",
+      "record_deleted_how": "by the supervising session in the owner's signed-in Netlify dashboard, that one record alone, on his word in chat of 8 Dec (Chicago); the store listing was read again after a reload",
+      "older_test_records_in_store": {
+        "count": 4,
+        "references_first8": [
+          "578f2a19",
+          "d68c7e39",
+          "d1b5e790",
+          "25e41e31"
+        ],
+        "stored_utc": [
+          "2026-10-18T18:54Z",
+          "2026-10-22T15:40Z",
+          "2026-10-22T19:00Z",
+          "2026-11-05T16:07Z"
+        ],
+        "identified": "each matched to its notification by reference and stored time; all four are tests, none is a visitor",
+        "status": "listed to the owner on 9 Dec; deleted only on his word",
+        "counts_as_tour_request": false
+      }
     },
     "e2e_fixes_1209": {
       "pr": 244,
@@ -3471,8 +3483,9 @@
         "harness": "page loads with the User-Agent ESCG-harness/1 between 01:56Z and 02:03Z (its beacons and POSTs were answered inside the test browser and never reached the site)",
         "curl": "curl checks of the endpoint at 01:52Z and 02:02:32Z to 02:02:40Z (refused on purpose, nothing stored) and one curl GET of each beacon file at 02:02:40Z, including inquiry-submitted"
       },
-      "record_deleted": false,
-      "next_test": "only on the owner's word"
+      "record_deleted": true,
+      "next_test": "only on the owner's word",
+      "record_deleted_utc": "2026-12-09T09:52Z"
     }
   ],
   "measurement_notes": [
