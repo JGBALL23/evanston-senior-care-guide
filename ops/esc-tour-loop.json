@@ -611,6 +611,24 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-788",
+   "task": "REWRITE FOURTEEN EMAILS THE SIMILARITY GUARD HELD (round of Wed 9 Dec: 49 sent 15:30 to 15:52 UTC) AND MEND THREE MORE. Run over the day's 65 due texts together, ops/operator/similarity_guard.py (threshold 0.72) holds: em-1209e03 like em-1209g01 0.77; and thirteen of batch 1: em-1208p04 (like fm-1210-04 0.72), p05 and p14 (like em-1209p44 0.73, 0.76), p08 and p19 (like p07 0.73, 0.74), p09 (like p03 0.73), p15 and p24 (like p06 0.78, 0.72), p25, p28 and p37 (like p13 0.76 to 0.78), p34 (like p33 0.75), p41 (like p38 0.80). Since 7 Dec every text ends with the same three closing lines, so the sentences before them must differ more than before: for each held text write the two or three sentences before the link fresh from that organisation's own page, read this session (a fact only that organisation has, and what the page gives its families), and give it a subject of its own (three subjects are shared by 20 batch 1 texts). Keep the link with its tag, the closing line, the name and the P.S. ALSO: (a) em-1207vk was not sent: its quoted line is no longer on the live page since package 245; quote the line as the live page prints it now. (b) em-1208p21: the domain of its address has no mail records (MX lookup 9 Dec); find another published general address or close the route. (c) em-1208p03 bounced (domain not found): route closed, nothing to do. FROM NOW ON a route check includes an MX lookup of the address's domain (https://dns.google/resolve?name=DOMAIN&type=MX answers from this environment). US usage in every text ('in the hospital', 'leave the hospital', 'counselor'): six texts were corrected by hand today. Then run the guard over the fourteen together with every other text with not_before up to 10 Dec 14:30 UTC until none is held, and write the result line into each proposal file.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-held-2026-12-09",
+   "priority": 1,
+   "evidence": "9 Dec 2026 15:20Z: similarity_guard.py (threshold 0.72) over the 65 texts due today: 51 ok, 14 held, 1814 pairs. 49 were sent; 1 bounced (domain not found). Replies so far by version: verify 6 of 28, own text 5 of 96, linked A, B, C 0 of 30, no-link D 0 of 10.",
+   "expected_tour_acquisition_value": "Fourteen organisations close to a family's decision (congregations with care ministries, funeral homes, home care, a ward office, a local news site) get an email written for them instead of a near-copy; a near-copy is not sent at all, so without the rewrite they are never written.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (text only); the supervising session checks each address and fact on the page and sends",
+   "done_when": "The proposal files hold the fourteen rewritten texts and the refreshed em-1207vk, the guard passes them together with every other text due by 10 Dec 14:30Z, each growth.json item stays ready with not_before 2026-12-10T14:30Z, and em-1208p21 has a working address or is closed.",
+   "status": "ready",
+   "found_utc": "2026-12-09T15:54Z"
   }
  ],
  "completed": [
