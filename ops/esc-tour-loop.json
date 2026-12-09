@@ -630,6 +630,44 @@
    "score": 6.0,
    "status": "ready",
    "found_utc": "2026-12-09T17:32Z"
+  },
+  {
+   "id": "ACQ-791",
+   "task": "Accuracy audit of the live guide illinois-parent-unsafe-driving-family-report (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-parent-unsafe-driving-family-report",
+   "priority": 2,
+   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: illinois-parent-unsafe-driving-family-report has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
+   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-parent-unsafe-driving-family-report.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-09T17:36Z"
+  },
+  {
+   "id": "ACQ-792",
+   "task": "Accuracy audit of the live guide parent-with-dementia-wandering-missing-illinois (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:parent-with-dementia-wandering-missing-illinois",
+   "priority": 2,
+   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: parent-with-dementia-wandering-missing-illinois has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
+   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-09T17:36Z"
   }
  ],
  "completed": [
@@ -22134,17 +22172,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:32Z",
+   "utc": "2026-12-09T17:36Z",
    "since_utc": "2026-12-09T17:11Z",
-   "productive_min": 16,
+   "productive_min": 20,
    "deliverables": [
     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
     "verification:PR #247 (4462f0a, 5abf163, cca3f95)"
-   ],
-   "current": {
-    "what": "ACQ-790",
-    "since_utc": "2026-12-09T17:32Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -26992,10 +27026,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-09T05:57Z",
-    "next_check_utc": "2026-12-09T17:57Z",
-    "last_result": "9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules HTTP 000 from this environment today, e.g. all 7 pages of illinois-parent-unsafe-driving-family-report; same pattern for couple-different-c…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-09T17:36Z",
+    "next_check_utc": "2026-12-10T05:36Z",
+    "last_result": "9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 000) or, for independent-living-evanston, a section name quoted in the footnote (false positive). Among guides with no live packet, the two hi…",
+    "last_added": 2
    },
    {
     "id": "demand-questions",
@@ -27135,6 +27169,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
    "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…",
    "2026-12-09T17:32Z asset-gaps +0: 9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to exis…",
    "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…",
@@ -27193,8 +27228,7 @@
    "2026-12-04T08:10Z demand-questions +0: 4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open alread…",
    "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…",
    "2026-12-04T06:31Z page-ladder +0: Second ladder pass on Make's 2 Dec read (period 2-29 Nov, 2461 impressions, 8 clicks, 31 pages). Rungs recorded in strategy/ladder/pages: up to rung 5 (a click…",
-   "2026-12-04T06:27Z seasonal +0: Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec …",
-   "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…"
+   "2026-12-04T06:27Z seasonal +0: Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
