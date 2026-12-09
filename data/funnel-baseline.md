@@ -80,3 +80,30 @@ remaining traffic is.
 The free hosting plan keeps 24 hours of log, so a row must be taken at least
 daily or the window is lost. Until a scheduled snapshot exists (proposed,
 not approved), rows are taken by hand during a working session.
+
+## 2026-12-09: what three marks mean from now on, and one labelled test
+
+A marked end-to-end test on the live site (one labelled submission, on the
+owner's word) showed three counting faults. They are corrected in the same
+change that added this section, so rows taken before and after it are not
+comparable for these marks:
+
+- `plan-visit-form-view` was requested when a result RENDERED, with the form
+  two to four screens further down. Every row above therefore counts
+  finished assessments (plus direct arrivals) in its "form views" column,
+  not forms anyone saw. From this change it is requested once, when half of
+  the form's first field is on screen below the fixed bar, or when a field
+  is used. `direct-inquiry-form-view` follows the same rule and is a subset
+  of it (arrivals by a tour link), so the two are never added together.
+- `westminster-card-view` was requested when a matched result rendered. It
+  is now requested when half of the card is on screen.
+- `result-no_need` was never requested although its file existed; the
+  no-need result is now counted like the other five.
+
+The test itself, for anyone reading that day's log: 2026-12-09 02:04:55 to
+02:06:15 UTC, twelve `browser`-class beacon requests whose tagged ones carry
+`s=test-do-not-count`, one accepted POST to `/api/plan-visit` at 02:06:14,
+and ten refused POSTs (400 and 422, sent on purpose with consent off) at
+01:52 and 02:02 UTC. None of it is a visitor or an inquiry. The harness runs
+of that night used the harness User-Agent and answered their own beacons
+and POSTs inside the test browser, so they left page requests only.

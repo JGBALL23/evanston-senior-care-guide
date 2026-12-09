@@ -1620,8 +1620,15 @@ check("the one live consent is required on the server",
       const got = A(mk(picks)).level.id;
       check("routing: " + label, got === want, got);
     });
+  /* This used to look for the text `s.medical < 3`, which is the defect
+     itself (see section "9 December 2026" below) and which still appears
+     in the comment that explains it. Assert the rule, not a string. */
   check("the rehab rule excludes the top medical answer",
-    fs.readFileSync("assessment.js", "utf8").indexOf("s.medical < 3") !== -1);
+    require("./assessment.js").RULES[0].level === "rehab" &&
+    require("./assessment.js").RULES[0].when(
+      { recent: 1, recovering: 1, adl: 2, medical: 3 }) === false &&
+    require("./assessment.js").RULES[0].when(
+      { recent: 1, recovering: 1, adl: 2, medical: 2 }) === true);
   /* The result must still explain itself — that is the point of the
      assessment, and a routing fix must not cost the explanation. */
   check("the reassigned case still quotes the family's own answer",
@@ -1917,9 +1924,24 @@ check("still no persistent identifier storage",
    mistake this repo has already paid for twice. */
 const BASE = require("./fixtures/assessment-baseline-2026-10-26.json");
 const IDS = BASE.ids;
-let drift = 0, firstDrift = "";
+/* ONE CORRECTION SINCE, NAMED HERE RATHER THAN ABSORBED (2026-12-09).
+   The rehabilitation rule compared a signal with `<`, so it could never
+   fire for the lowest medical answer (see assessment.js). The baseline
+   below recorded that defect faithfully, because it records what the
+   engine DID, not what it should have done. The file stays frozen. What
+   changed is that this check now knows exactly which rows the correction
+   may move, stated in the fixture's own raw indices and without calling
+   the engine: a stay with signs of recovery (hospital 1 or 3), the lowest
+   medical answer (0), nothing unsafe (memory and alone below 3), and at
+   least one other described need. Those rows must now read rehab. Every
+   other row must read exactly what it read on 26 October. */
+const corrected20261209 = (p) =>
+  (p[4] === 1 || p[4] === 3) && p[2] === 0 && p[1] < 3 && p[3] < 3 &&
+  (p[0] > 0 || p[1] > 0 || p[3] > 0 || p[5] > 0);
+let drift = 0, firstDrift = "", corrected = 0, uncorrected = 0, firstUncorrected = "";
 BASE.cases.forEach((row) => {
   const [picks, was] = row.split(":");
+  const p = picks.split("").map(Number);
   const answers = {};
   IDS.forEach((id, k) => {
     const v = Number(picks[k]);
@@ -1927,13 +1949,24 @@ BASE.cases.forEach((row) => {
   });
   const r = assess(answers);
   const now = r.level ? r.level.id : "none";
+  if (corrected20261209(p)) {
+    if (now === "rehab" && was !== "rehab" && !r.variant) corrected++;
+    else {
+      uncorrected++;
+      if (!firstUncorrected) firstUncorrected = picks + " was " + was + ", now " + now;
+    }
+    return;
+  }
   if (now !== was || r.variant) {
     drift++;
     if (!firstDrift) firstDrift = picks + " was " + was + ", now " + now;
   }
 });
-check("all 4096 pre-existing answer combinations route exactly as before",
+check("every pre-existing combination outside the 9 Dec correction routes as before",
   drift === 0, drift ? drift + " changed; first: " + firstDrift : "0 changed");
+check("the 9 Dec correction moves exactly 286 of the 4096 to rehabilitation",
+  corrected === 286 && uncorrected === 0,
+  corrected + " corrected" + (uncorrected ? "; " + uncorrected + " not: " + firstUncorrected : ""));
 
 /* ---- THE LIFESTYLE ANSWER NEVER OVERRIDES A CARE SIGNAL -------------
    Re-run all 4096 baseline combinations with household forced to the new
@@ -2527,6 +2560,189 @@ check("the two notification tails are mutually exclusive",
   check("confirmation: drops 'nothing to show anyone' and 'nothing to mention'",
     doneBlock.indexOf("nothing to show anyone") === -1 &&
     doneBlock.indexOf("nothing to mention") === -1);
+}
+
+/* ====================================================================
+   9 DECEMBER 2026 -- REGRESSIONS FROM THE MARKED END-TO-END TEST
+   One labelled submission was put through the live site on the owner's
+   word. The chain worked; four things around it did not, and each is
+   pinned here so it cannot come back unnoticed:
+
+     A. the rehabilitation rule could not fire for the lowest medical
+        answer (360 of 5,120 combinations misrouted);
+     B. a matched result had no way to the tour form but scrolling, and
+        the "Ask about a tour" links threw a finished result away;
+     C. after a save on a phone the confirmation headline was above the
+        visible screen;
+     D. "form view" and "Westminster card view" were marked when a result
+        rendered, and the no-need result was not marked at all.
+
+   This file reads source. What the page DOES in a browser for B, C and D
+   is asserted by tools/test_tour_reach.mjs.
+   ==================================================================== */
+{
+  const ENGINE = require("./assessment.js");
+  const SIZES = ENGINE.QUESTIONS.map((q) => q.options.length);
+  const QID = ENGINE.QUESTIONS.map((q) => q.id);
+  const run = (p) => {
+    const a = {}; QID.forEach((id, k) => { a[id] = p[k]; });
+    const r = ENGINE.assess(a);
+    return (r.status === "no_need" ? "none" : r.level.id) + (r.variant ? ":" + r.variant : "");
+  };
+  const ALL = [];
+  (function walk(i, p) {
+    if (i === SIZES.length) { ALL.push(p); return; }
+    for (let v = 0; v < SIZES[i]; v++) walk(i + 1, p.concat(v));
+  })(0, []);
+  check("the six questions still span 5,120 answer combinations",
+    ALL.length === 5120 && SIZES.join("x") === "4x4x4x4x4x5", SIZES.join("x") + " = " + ALL.length);
+
+  /* A1. THE CLASS OF MISTAKE. An answer that carries no signal leaves the
+     signal undefined, and `undefined < 3` is false. No rule may ask
+     "less than" of a signal; "not at least" says the same and is safe. */
+  const lessThan = ENGINE.RULES.filter((r) => /\bs\.[A-Za-z]+\s*<=?/.test(String(r.when)));
+  check("no rule compares a signal with < or <= (an absent signal is undefined)",
+    lessThan.length === 0, lessThan.map((r) => r.level).join(","));
+
+  /* A2. The cases the test found, by name. */
+  [["in hospital now, a little help, alone a few hours", [1, 0, 0, 1, 3, 0], "rehab"],
+   ["getting stronger, hands-on help, no medical need",  [2, 0, 0, 1, 1, 0], "rehab"],
+   ["in hospital now, forgetful, meals slipping",        [0, 1, 0, 0, 3, 2], "rehab"],
+   ["getting stronger, confused and not safe alone",     [0, 2, 0, 2, 1, 0], "rehab"],
+   ["same answers with medication help (was right)",     [1, 0, 1, 1, 3, 0], "rehab"],
+   ["a stay and nothing else described",                 [0, 0, 0, 0, 1, 0], "none"],
+   ["in hospital now and nothing else described",        [0, 0, 0, 0, 3, 0], "none"],
+   ["a stay, and only wanting less house",               [0, 0, 0, 0, 1, 1], "none"],
+   ["not bouncing back is not signs of recovery",        [2, 0, 0, 1, 2, 0], "skilled"],
+   ["wandering is never sent to rehabilitation",         [1, 3, 0, 1, 1, 0], "memory"],
+   ["a nurse around the clock is never rehabilitation",  [1, 0, 3, 1, 3, 0], "skilled"]
+  ].forEach(([label, picks, want]) => {
+    check("9 Dec: " + label, run(picks) === want, run(picks));
+  });
+
+  /* A3. A SECOND IMPLEMENTATION, written from the rules as a family would
+     read them and from the raw option indices -- no signals object, no
+     RULES array, nothing shared with assessment.js but the question
+     order. If the two ever disagree on any of the 5,120, one is wrong. */
+  const restated = ([adl, mem, med, alone, hosp, house]) => {
+    const everyday = house >= 2 ? house - 1 : 0;      /* slipping, most, all */
+    const lessHouse = house === 1;                    /* a want, not a need */
+    const unsafe = mem === 3 || alone === 3;
+    const recovering = hosp === 1 || hosp === 3;      /* stronger, or still in */
+    const notBouncingBack = hosp === 2;
+    const somethingElse = adl > 0 || mem > 0 || med > 0 || alone > 0 || everyday > 0;
+    if (recovering && !unsafe && med !== 3 && somethingElse) return "rehab";
+    if (mem === 3 || (mem >= 2 && alone >= 2)) return "memory";
+    if (med === 3 || (med >= 2 && adl >= 2) || (notBouncingBack && adl >= 2)) return "skilled";
+    if (adl >= 2 || alone >= 2 || (adl >= 1 && everyday >= 2)) return "assisted";
+    if (med >= 1 && adl >= 1) return "assisted";
+    if (everyday >= 1 || mem >= 1) return "independent";
+    if (lessHouse && !adl && !mem && !med && !alone && hosp === 0) return "independent:lifestyle";
+    return "none";
+  };
+  const disagree = ALL.filter((p) => run(p) !== restated(p));
+  check("all 5,120 combinations match a second, independent statement of the rules",
+    disagree.length === 0,
+    disagree.length ? disagree.length + " differ; first " + disagree[0].join("") + " " +
+      run(disagree[0]) + " vs " + restated(disagree[0]) : "0 differ");
+
+  /* A4. THE FROZEN TABLE. All 5,120 outcomes as corrected, verified before
+     it was written (see the fixture's note). Any later change to any
+     outcome fails here and has to be explained, not regenerated. */
+  const TABLE = require("./fixtures/assessment-outcomes-2026-12-09.json");
+  const frozen = new Map(TABLE.cases.map((row) => {
+    const i = row.indexOf(":"); return [row.slice(0, i), row.slice(i + 1)];
+  }));
+  const moved = ALL.filter((p) => frozen.get(p.join("")) !== run(p));
+  check("the frozen table holds all 5,120 outcomes", frozen.size === 5120, String(frozen.size));
+  check("all 5,120 combinations read exactly what the 9 Dec table records",
+    moved.length === 0,
+    moved.length ? moved.length + " moved; first " + moved[0].join("") + " " +
+      frozen.get(moved[0].join("")) + " -> " + run(moved[0]) : "0 moved");
+
+  /* A5. What must be true of the whole table, whatever the rules say. */
+  const where = (f) => ALL.filter(f);
+  const recoveringStay = (p) => (p[4] === 1 || p[4] === 3) && p[1] < 3 && p[3] < 3 && p[2] < 3;
+  const described = (p) => p[0] > 0 || p[1] > 0 || p[2] > 0 || p[3] > 0 || p[5] >= 2;
+  const offRehab = where((p) => recoveringStay(p) && described(p) && run(p) !== "rehab");
+  check("a recovering stay with any described need always leads with rehabilitation",
+    offRehab.length === 0, offRehab.length ? offRehab[0].join("") + " -> " + run(offRehab[0]) : "1,076 of 1,076");
+  check("rehabilitation is reached by exactly those 1,076 combinations",
+    where((p) => run(p) === "rehab").length === 1076 &&
+    where((p) => recoveringStay(p) && described(p)).length === 1076,
+    String(where((p) => run(p) === "rehab").length));
+  const bare = where((p) => recoveringStay(p) && !described(p));
+  check("a stay with nothing else described is not a care need",
+    bare.length === 4 && bare.every((p) => run(p) === "none"),
+    bare.map((p) => p.join("") + ":" + run(p)).join(" "));
+  /* The defect, stated as the property it broke: among the three lower
+     medical answers, the answer chosen must not decide whether recovery
+     leads. Only something ELSE being described may. */
+  const medicalDecides = where((p) => recoveringStay(p) && p[2] === 0 &&
+    (p[0] > 0 || p[1] > 0 || p[3] > 0 || p[5] >= 2) &&
+    !(run(p) === "rehab" && run([p[0], p[1], 1, p[3], p[4], p[5]]) === "rehab" &&
+      run([p[0], p[1], 2, p[3], p[4], p[5]]) === "rehab"));
+  check("the lowest medical answer no longer switches the rehabilitation rule off",
+    medicalDecides.length === 0, medicalDecides.length
+      ? medicalDecides.length + " still do; first " + medicalDecides[0].join("")
+      : "0 of " + where((p) => recoveringStay(p) && p[2] === 0 &&
+          (p[0] > 0 || p[1] > 0 || p[3] > 0 || p[5] >= 2)).length);
+  check("a nurse around the clock never reads rehabilitation",
+    where((p) => p[2] === 3 && run(p) === "rehab").length === 0);
+  check("wandering or never-alone never reads rehab, independent living or no need",
+    where((p) => (p[1] === 3 || p[3] === 3) &&
+      ["rehab", "independent", "independent:lifestyle", "none"].indexOf(run(p)) !== -1).length === 0);
+  check("the by-choice result is reached by one combination only",
+    where((p) => run(p) === "independent:lifestyle").map((p) => p.join("")).join(",") === "000001");
+
+  /* B. THE WAY FROM A RESULT TO THE FORM. */
+  const src = appSrcRaw;
+  const matchedResult = src.slice(src.indexOf('<p class="res__label">Your starting point</p>'),
+                                  src.indexOf('id="why-this-result"'));
+  check("a matched result carries a button straight to the tour form",
+    /<a class="btn btn--ghost res__next-btn res__next-tour"\s+href="#plan-visit">Ask about a tour<\/a>/
+      .test(matchedResult));
+  check("that button only renders while the form does",
+    /\$\{COLLECTING \? `\s*<a class="btn btn--ghost res__next-btn res__next-tour"/.test(matchedResult));
+  const tourClick = (src.match(/closest\('a\[href\^="\/\?tour="\]'\)[\s\S]{0,700}?\}\);/) || [""])[0];
+  check("a tour link on a page with a finished result scrolls instead of reloading",
+    tourClick.indexOf("event.preventDefault()") !== -1 &&
+    tourClick.indexOf('getElementById("plan-visit")') !== -1 &&
+    tourClick.indexOf("scrollIntoView") !== -1);
+  check("the tour link is left alone when there is no result to keep",
+    tourClick.indexOf("resultLevelId === NO_ASSESSMENT_LEVEL") !== -1 &&
+    tourClick.indexOf("quizEl.contains(target)") !== -1);
+  check("a modified click on a tour link is left to the browser",
+    /event\.metaKey \|\| event\.ctrlKey \|\| event\.shiftKey \|\| event\.altKey/.test(tourClick));
+
+  /* C. THE CONFIRMATION IS PUT WHERE THE VISITOR IS LOOKING. */
+  const afterSave = src.slice(src.indexOf('<p class="plan__done-h"'), src.indexOf("Array.isArray(data.problems)"));
+  check("the confirmation headline can take focus", /<p class="plan__done-h" tabindex="-1">/.test(afterSave));
+  check("after a save the headline is focused and brought below the fixed bar",
+    /done\.focus\(\{ preventScroll: true \}\)/.test(afterSave) && /keepTopVisible\(done\)/.test(afterSave));
+
+  /* D. COUNTED WHEN SEEN. */
+  const count = (needle) => src.split(needle).length - 1;
+  const formSeen = (src.match(/const formSeen = \(\) => \{[\s\S]*?\n  \};/) || [""])[0];
+  check("the form-view mark is made in one place only, the seen-callback",
+    count("beacon(FUNNEL.planView)") === 1 && formSeen.indexOf("beacon(FUNNEL.planView)") !== -1);
+  check("the direct-inquiry mark is made there too, never at render",
+    count("beacon(FUNNEL.directFormView)") === 1 && formSeen.indexOf("beacon(FUNNEL.directFormView)") !== -1 &&
+    !/function renderDirectInquiry\(\) \{[\s\S]*?beacon\(FUNNEL\.directFormView\)[\s\S]*?\n\}/.test(
+      src.slice(src.indexOf("function renderDirectInquiry()"), src.indexOf("function renderQuestion()"))));
+  check("the form counts as seen when its first field is on screen",
+    /whenSeen\(form\.elements\.firstName \|\| form, formSeen\)/.test(src));
+  check("using or sending the form counts as seeing it (no observer needed)",
+    /form\.addEventListener\("focusin", formSeen\)/.test(src) &&
+    /formSeen\(\);\s+beacon\(FUNNEL\.planSubmit/.test(src));
+  check("the Westminster card is counted when on screen, not when rendered",
+    count("beacon(FUNNEL.wpView)") === 1 &&
+    /whenSeen\(quizEl\.querySelector\("\.wp"\), \(\) => beacon\(FUNNEL\.wpView\)\)/.test(src));
+  check("whenSeen measures below the fixed bar and asks for half the element",
+    /function whenSeen\(el, fn\)[\s\S]*?rootMargin: "-" \+ navH \+ "px 0px 0px 0px"/.test(src) &&
+    /Math\.min\(entry\.boundingClientRect\.height, room\) \* 0\.5/.test(src));
+  check("the no-need result is counted like every other result",
+    /resultLevelId = "no_need";[\s\S]{0,400}?beacon\(FUNNEL\.result \+ "no_need\.txt"\)/.test(src));
 }
 
 const total = checks.length;

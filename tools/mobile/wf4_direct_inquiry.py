@@ -279,7 +279,16 @@ async def main():
                "if I took the assessment" in
                (await js("(document.querySelector('.plan__check')||{})"
                          ".textContent") or ""))
+            # A form view is counted when the first field is on screen, no longer
+            # when the form renders (corrected 2026-12-09): show the field, read
+            # the marks, then put the page back where the visitor landed.
+            y0 = await js("window.scrollY")
+            await js("(function(){var f=document.querySelector('#plan-form [name=\"firstName\"]');"
+                     " if(f) f.scrollIntoView({block:'center'});}())")
+            await asyncio.sleep(0.5)
             b = await js("window.__beacons.join(' ')")
+            await js("window.scrollTo(0, %d)" % int(y0 or 0))
+            await asyncio.sleep(0.25)
             ck("%s: guide-tour and direct-form-view beacons fired" % label,
                "guide-choice-tour.txt" in (b or "") and
                "direct-inquiry-form-view.txt" in (b or ""),

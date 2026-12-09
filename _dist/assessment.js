@@ -274,11 +274,53 @@ const RULES = [
        the skilled rule, which is also where rehabilitation is
        delivered — so the family still reads about recovery, and the
        explanation quotes the answer they actually gave. Lower
-       medical answers are unaffected: recovery still leads. */
+       medical answers are unaffected: recovery still leads.
+
+       CORRECTED 2026-12-09, after a marked end-to-end test of the live
+       site. Two things, and the second is narrower than the first.
+
+       1. THE DEFECT. The 17 October narrowing was written as
+          `s.medical < 3`. An answer that carries no signal leaves that
+          signal ABSENT, and in JavaScript `undefined < 3` is false. So
+          "lower medical answers are unaffected" was true for two of the
+          three lower answers and false for the lowest one, "Nothing
+          beyond normal check-ups": with that answer the rule could
+          never fire. 360 of the 5,120 answer combinations fell through
+          to a permanent level or to "no need". A parent who is in the
+          hospital right now, needs a little help bathing and can be
+          left alone only for a few hours was shown "No significant care
+          needs identified". The comparison is now written so that an
+          absent signal cannot decide it, and test.js refuses any rule
+          that compares a signal with `<` or `<=`.
+
+       2. A HOSPITAL STAY BY ITSELF IS NOT A CARE NEED. Short-term
+          rehabilitation is delivered as skilled nursing facility care,
+          and Medicare describes that care as being for someone whose
+          doctor has decided they need skilled nursing or therapy every
+          day. Answers that describe no need of any kind give that rule
+          nothing to stand on, so the rule now asks for at least one
+          described need besides the stay itself. Four combinations are
+          affected (a stay, and "no" or the lifestyle answer to
+          everything else); they read "no need" today and still do.
+          Every other combination with a recent stay and signs of
+          recovery leads with rehabilitation, which is what this rule
+          has claimed to do since October.
+
+          Sources read 2026-12-09: medicare.gov/coverage/
+          skilled-nursing-facility-care; CMS, Medicare Benefit Policy
+          Manual, chapter 8, section 30 (daily skilled nursing or
+          rehabilitation services); nia.nih.gov, "Long-Term Care
+          Facilities: Assisted Living, Nursing Homes, and Other
+          Residential Care" (rehabilitation services in nursing homes).
+
+       What this rule still does NOT do is judge whether a particular
+       person would qualify for a covered rehabilitation stay. Only the
+       hospital's own team can; the result says so. */
     level: "rehab",
     cites: ["hospital", "adl", "medical"],
     when: (s) => s.recent && (s.recovering || s.inHospital) &&
-                 !s.unsafe && s.medical < 3,
+                 !s.unsafe && !(s.medical >= 3) &&
+                 Boolean(s.adl || s.memory || s.medical || s.supervision || s.iadl),
     because: (a) => 'a hospital stay in the last 30 days with signs of recovery — "' +
       a.hospital + '" — usually points to rehabilitation first, before any permanent decision'
   },
