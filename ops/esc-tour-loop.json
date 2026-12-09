@@ -613,25 +613,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-791",
-   "task": "Accuracy audit of the live guide illinois-parent-unsafe-driving-family-report (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:illinois-parent-unsafe-driving-family-report",
-   "priority": 2,
-   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: illinois-parent-unsafe-driving-family-report has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
-   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/illinois-parent-unsafe-driving-family-report.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-09T17:36Z"
-  },
-  {
    "id": "ACQ-792",
    "task": "Accuracy audit of the live guide parent-with-dementia-wandering-missing-illinois (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
    "workstream": "technical",
@@ -21212,6 +21193,34 @@
    },
    "done_utc": "2026-12-09T17:39Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-791",
+   "task": "Accuracy audit of the live guide illinois-parent-unsafe-driving-family-report (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-parent-unsafe-driving-family-report",
+   "priority": 2,
+   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: illinois-parent-unsafe-driving-family-report has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
+   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-parent-unsafe-driving-family-report.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-09T17:36Z",
+   "result": "Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. All 7 cited ftp.ilga.gov pages were fetched with the ILGA intermediate added to the CA bundle; quotecheck could not read them (HTTP 000). 17 quotations match character for character, apart from curly vs straight apostrophes. 35 claims scope-checked, 0 scope defects, 0 corrections. Verdict: holds. Five recommended additions are recorded in the packet: the license can be restricted instead of cancelled; medical reports are due at renewals after a medical case; temporary conditions are exempt from the duty to report; 45 days and written evidence only in a panel review; P.A. 104-818 driving tests at driver-training schools once rules exist. They are not defects; a later improvement can take them.",
+   "lesson": "quotecheck reads ftp.ilga.gov when the Sectigo OV R40 intermediate in certs/ is appended to the CA bundle (curl --cacert); worth folding into quotecheck.py.",
+   "verdicts": "Verdict: holds",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-parent-unsafe-driving-family-report.md"
+   },
+   "done_utc": "2026-12-09T17:43Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -21222,7 +21231,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-793 done 2026-12-09T17:39Z: Applied all 11 required corrections (6 scope defects) and all 5 recommended additions of the packet in one drafts commit, 4dc70fa. Benefits split: IMRP once a …",
+ "last_verified_action": "ACQ-791 done 2026-12-09T17:43Z: Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. All 7 cited ftp.ilga.gov pages were fetched with the ILGA intermediate added to the CA …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22222,14 +22231,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:39Z",
+   "utc": "2026-12-09T17:43Z",
    "since_utc": "2026-12-09T17:11Z",
-   "productive_min": 23,
+   "productive_min": 27,
    "deliverables": [
     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
     "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
     "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
-    "correction:drafts 4dc70fa"
+    "correction:drafts 4dc70fa",
+    "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md"
    ]
   },
   "monitor": {
