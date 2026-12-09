@@ -21337,10 +21337,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T18:30Z",
+  "utc": "2026-12-09T19:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-798 waiting_on_data",
-  "why": "Worked: inspected 49 sends of 9 Dec (clean) and found 5 unrecorded replies from a person (park district yes to listing, 2 state confirmations, rep office thanks, 211 record built); ACQ-798 prepared, waits on one gate line; stopped: no-worthwhile-work; resume: 20:35Z project step"
+  "picked": "none",
+  "why": "Worked: idle start, inspected inbox; 0 tour requests, 1 new partner reply (library declines listing, out-of-area service) recorded; stopped: no-worthwhile-work; resume: 20:35Z project measure steps"
  },
  "last_verified_action": "ACQ-797 done 2026-12-09T18:21Z: Fifth pool pass: 12 new first-contact texts (em-1211q01-q12) in ops/proposals/pool-batch5-2026-12.md, growth.json items ready, not before 11 Dec 14:30Z. 9 are …",
  "last_stop": {
@@ -22341,14 +22341,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe1CMYhyyqiMtak7xV",
-   "utc": "2026-12-09T19:13Z",
-   "since_utc": "2026-12-09T19:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe1CMYhyyqiMtak7xV",
+    "start_utc": "2026-12-09T19:12Z",
+    "end_utc": "2026-12-09T19:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, inspected inbox; 0 tour requests, 1 new partner reply (library declines listing, out-of-area service) recorded; stopped: no-worthwhile-work; resume: 20:35Z project measure steps",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-09T20:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started 42 min after cse_014eaiSdHjkfsxHCuFdW1G84 closed. Ready 0; recheck_due 0; event waits 0 (ACQ-798 waits on a gate line from the supervising session). Monitor not due (13:28Z, next 01:28Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, frontier (0 open), project discovery (23:59Z) not due; backlog fallback resting to 12 Dec 01:46Z. Package cut done today; next window 10 Dec 05:00Z. NEVER IDLE inspect rota: I07 run (1 new reply recorded); I01 waits for the 10 Dec package; I05/I06 weekly from 10 Dec after a new read; monthly rows within interval. Project steps PJ01/PJ04 (20:35Z) measure against Make's next weekly read, which has not arrived, so wor…",
+    "resume_when": "2026-12-09T20:35Z project measure steps (with Make's next Search Console read); 23:59Z project discovery; 10 Dec 05:00Z package cut; or a tour request, a reply or the ACQ-798 gate line",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdHjkfsxHCuFdW1G84",
     "start_utc": "2026-12-09T18:27Z",
@@ -26488,60 +26537,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScp85fMgpGD8qX7SJa",
-    "start_utc": "2026-12-07T02:57Z",
-    "end_utc": "2026-12-07T02:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 123,
-    "next_due_utc": "2026-12-07T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 29 min after cse_014eaiSedEoDp1SyHRBfZvgi closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous checks would be padding.",
-    "resume_when": "2026-12-07T05:00Z package cut; 06:00Z live-page tasks; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T18:30Z",
+   "written_utc": "2026-12-09T19:13Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26613,7 +26612,7 @@
    "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
    "merged_utc": "2026-12-09T09:46Z"
   },
-  "next_discovery": "Next: the 10 Dec 05:00Z package cut takes PR #247 (2027 SLP room and board), #248 (publish batch: Medicaid renewal guide) and #249 (accuracy: driving and wandering additions), all reader-verified. Due after that: project discovery (search-demand lens) at 23:59Z, the channel-yield sweep at 00:13Z and the monitor at 01:28Z. ACQ-213 waits for the 2027 Extra Help cap and Home Equity Limit (recheck 12 Dec).",
+  "next_discovery": "Next: project measure steps PJ01/PJ04 at 20:35Z when Make s next weekly Search Console read arrives; project discovery (search-demand) 23:59Z; channel-yield sweep 00:13Z; monitor 01:28Z; the 10 Dec 05:00Z package cut takes PR #247, #248 and #249. ACQ-798 waits for the supervising session s gate line; ACQ-213 rechecks 12 Dec.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
