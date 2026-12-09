@@ -75,8 +75,8 @@ SLP = """<figure class="dia" aria-labelledby="diaSlpH">
     <p class="slp__h">1 &middot; Room and board</p>
     <p class="slp__fig">$874 <span>single occupancy</span></p>
     <p class="slp__fig slp__fig--s">$625.50 <span>double occupancy</span></p>
-    <p class="slp__note">Set by the state, effective 1 January 2026. The same for
-      everyone.</p>
+    <p class="slp__note">Set by the state, effective 1 January 2026; $909 and $652
+      from 1 January 2027. The same for everyone.</p>
   </div>
   <div class="slp__card slp__card--b">
     <p class="slp__h">2 &middot; Group care credit</p>

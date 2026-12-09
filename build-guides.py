@@ -99,6 +99,13 @@ F = {
     "pna": "$120",
     "hfs_room_board": "$874",
     "hfs_double": "$625.50",
+    # 2027 room and board, from HFS Provider Notice prn261207a (7 Dec 2026):
+    # "will increase from $874.00 per resident per month to $909.00" (single) and
+    # "from $625.50 per resident per month to $652.00" (double), "effective
+    # January 1, 2027". Shown beside the 2026 amounts so the pages are right on
+    # either side of 1 January 2027 (ESCG worker, ACQ-213).
+    "hfs_room_board_2027": "$909",
+    "hfs_double_2027": "$652",
     "ccp_assets": "$17,500",
     "ccp_line": "1-800-252-8966",
     "csra_2026": "$143,172",
@@ -187,6 +194,8 @@ SRC = {
                                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260508a.html'),
     "hfs_rb": ('Illinois HFS Provider Notice, 26 November 2025 — Supportive Living room and board',
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
+    "hfs_rb_2027": ('Illinois HFS Provider Notice, 7 December 2026 — Supportive Living room and board from 1 January 2027',
+                    'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
     "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
@@ -1884,7 +1893,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1940,7 +1949,11 @@ GUIDES = [
                 "statewide and adjusts it each year with the Social Security "
                 "cost-of-living increase: <strong>" + F["hfs_room_board"] + " a month"
                 "</strong> for single occupancy and <strong>" + F["hfs_double"] +
-                "</strong> for double occupancy, effective 1 January 2026.</p>",
+                "</strong> for double occupancy, effective 1 January 2026. From "
+                "1 January 2027 it rises to <strong>" + F["hfs_room_board_2027"] +
+                " a month</strong> for single occupancy and <strong>" +
+                F["hfs_double_2027"] + "</strong> for double occupancy, according "
+                "to the state's notice of 7 December 2026.</p>",
                 "<p>The second is the <strong>group care credit</strong>, also called "
                 "patient liability. It is not a fixed price and it is not the same for "
                 "two residents of the same building. The state calculates it from that "
