@@ -611,6 +611,36 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-786",
+   "task": "After-merge check of package #245: sort out the pull requests it contained and confirm the merged pages are live",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:245",
+   "priority": 1,
+   "evidence": "PR #245 merged 2026-12-09T09:46Z (c38fd31); ops/live.json main c38fd31 published 12:31Z",
+   "expected_tour_acquisition_value": "keeps the package record true so the next package holds only unmerged work",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR's state recorded, superseded list updated if needed, one changed page compared live against main's _dist",
+   "status": "ready",
+   "found_utc": "2026-12-09T13:29Z"
+  },
+  {
+   "id": "ACQ-787",
+   "task": "Refresh PR #239 (Progress CIL phone on who-to-call): merge origin/main into its branch or record why it cannot be",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:239",
+   "priority": 1,
+   "evidence": "gh api pulls/239 mergeable_state dirty on 2026-12-09 13:30Z, after package #245 (with #242 Progress Center's number on who-to-call) merged",
+   "expected_tour_acquisition_value": "keeps review PRs mergeable so verified fixes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with main and checks pass and pushed, or conflict/supersession recorded for the next package's OUT",
+   "status": "ready",
+   "found_utc": "2026-12-09T13:29Z"
   }
  ],
  "completed": [
@@ -21052,7 +21082,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 9 Dec (one merge, 3 minutes): merge #245. It holds #235, #236, #238, #242, #243 and #246: Medicare 2027 figures beside the 2026 ones on seven guides, the home page and the assessment note; corrections to the assisted-living rate-increase and nursing-home responsible-party guides; palliative care additions; Progress Center's number on the who-to-call guide and sheet; US spelling site-wide with a check (one test re-pinned); a shoes-and-feet paragraph on the falls guide (IDPH footwear advice, Medicare podiatry and diabetic foot-care rules). No change to the tour form, consent, privacy, tracking or how Westminster Place appears. Families see the 2027 Medicare amounts before January. After the merge nothing else is needed: it publishes automatically.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -22018,11 +22047,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaXC3PKJjyGPQQ2xPf",
-   "utc": "2026-12-09T13:27Z",
+   "utc": "2026-12-09T13:29Z",
    "since_utc": "2026-12-09T13:27Z"
   },
   "monitor": {
-   "last_utc": "2026-12-09T01:14Z"
+   "last_utc": "2026-12-09T13:28Z"
   },
   "sessions": [
    {
@@ -26283,7 +26312,8 @@
     "pr": 231,
     "merged_utc": "2026-12-08T12:30Z"
    },
-   "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass."
+   "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
+   "merged_utc": "2026-12-09T09:46Z"
   },
   "next_discovery": "Monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles draft-review, publish-ready, asset-gaps at 17:50Z; next package cut 10 Dec 05:00Z.",
   "addenda": [
@@ -26389,9 +26419,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     245
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T17:50Z",
     "last_planned_utc": "2026-12-09T05:50Z",
@@ -26424,9 +26452,7 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     246
-    ],
+    "open_prs": [],
     "owner_open": 5,
     "cooldown_until_utc": "2026-12-11T09:43Z",
     "last_planned_utc": "2026-12-09T09:43Z",
@@ -26442,10 +26468,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     235,
-     236,
      237,
-     238,
      239,
      241
     ],
@@ -26493,10 +26516,7 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     242,
-     243
-    ],
+    "open_prs": [],
     "owner_open": 10,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",
@@ -26504,6 +26524,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-09",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 10,
+    "by_source": {
+     "facebook": 1,
+     "referral": 4,
+     "search": 2,
+     "other": 3
+    },
+    "inquiries": 0,
+    "tour_form_views": 3,
+    "org_replies_total": 9,
+    "placements_live_total": 0,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-09T13:28Z"
+   },
    {
     "to": "2026-12-08",
     "days": 7,
