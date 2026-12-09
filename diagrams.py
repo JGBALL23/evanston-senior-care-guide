@@ -7,7 +7,7 @@ screen reader - and zero bytes of image to download.
 """
 
 MEDICARE = """<figure class="dia" aria-labelledby="diaMedH">
-<p class="dia__eyebrow" id="diaMedH">A qualifying skilled stay, 2026</p>
+<p class="dia__eyebrow" id="diaMedH">A qualifying skilled stay, 2026 (2027 in brackets)</p>
 <div class="mbar">
   <div class="mbar__seg mbar__seg--free" style="flex-grow:20">
     <span class="mbar__d">Days 1&ndash;20</span>
@@ -15,18 +15,19 @@ MEDICARE = """<figure class="dia" aria-labelledby="diaMedH">
   </div>
   <div class="mbar__seg mbar__seg--pay" style="flex-grow:80">
     <span class="mbar__d">Days 21&ndash;100</span>
-    <span class="mbar__v">$217 each day</span>
+    <span class="mbar__v">$217 each day ($222)</span>
   </div>
   <div class="mbar__seg mbar__seg--none" style="flex-grow:34">
     <span class="mbar__d">Day 101 onward</span>
     <span class="mbar__v">You pay everything</span>
   </div>
 </div>
-<p class="dia__sum">80 days &times; $217 = <strong>$17,360</strong> in coinsurance</p>
+<p class="dia__sum">80 days &times; $217 = <strong>$17,360</strong> in coinsurance (80 &times; $222 = $17,760 in 2027)</p>
 <ul class="dia__notes">
   <li><strong>&ldquo;$0 coinsurance&rdquo; is not &ldquo;free&rdquo;.</strong> Days
     1&ndash;20 carry no daily coinsurance on a covered stay, but the Part A
-    deductible of <strong>$1,736</strong> may still apply for the benefit period.
+    deductible of <strong>$1,736</strong> may still apply for the benefit period
+    ($1,776 in 2027).
     You do not pay it twice if the hospital stay already did.</li>
   <li>This applies only to a <strong>qualifying skilled</strong> stay. <strong>Usually</strong>
     that means a hospital stay of <strong>3 days in a row as an inpatient</strong>,
