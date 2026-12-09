@@ -11926,9 +11926,11 @@ GUIDES = [
                 "the ABE Partner Portal or the Central Scanning Unit&rdquo;, so "
                 "ask the business office whether it is on file and whether it "
                 "will return the form.</p>",
-                "<p>For questions about a Medicaid-only case, or to check on the "
-                "status of the renewal, HFS lists <strong>1-866-255-5437</strong> "
-                "(TTY 1-877-204-1012), and it says that if you only have "
+                "<p>For questions about a Medicaid-only renewal, or to check its "
+                "status, HFS lists <strong>1-866-255-5437</strong> "
+                "(TTY 1-877-204-1012); if your parent also gets SNAP or cash "
+                "assistance, HFS says to check the status with the DHS helpline "
+                "at <strong>1-800-843-6154</strong>. HFS also says that if you only have "
                 "Medicaid, you should not take your information to the local DHS "
                 "office. The 2023 notice tells long-term care providers to look up "
                 "a resident&rsquo;s renewal due date in the state&rsquo;s MEDI "
@@ -11955,7 +11957,9 @@ GUIDES = [
                 "in coverage&rdquo;. This guide did not find a current HFS page "
                 "confirming that this window still applies. If your "
                 "parent&rsquo;s Medicaid lapses, return the renewal at once, call "
-                "HFS at 1-866-255-5437 to ask whether the case can be reinstated, "
+                "HFS at 1-866-255-5437 (or, if your parent also gets SNAP or cash "
+                "assistance, the DHS helpline at 1-800-843-6154) to ask whether "
+                "the case can be reinstated, "
                 "and tell the facility&rsquo;s business office.</p>",
             ]),
             ("Who can renew it for your parent", [
@@ -11970,11 +11974,15 @@ GUIDES = [
                 "linked, the representative can see the case in Manage My Case "
                 "and handle a renewal directly, rather than relying on paperwork "
                 "reaching your parent at the right time.</p>",
-                "<p>Families who simply share a parent&rsquo;s login should know "
-                "about a change: &ldquo;Beginning October 30, 2026, only one ABE "
-                "MMC account will be allowed per household.&rdquo; An Approved "
-                "Representative or guardian can still create their own linked "
-                "account.</p>",
+                "<p>A family member who has a separate Manage My Case account of "
+                "their own linked to the parent&rsquo;s case, without an Approved "
+                "Representative or guardian form on file, should know about a "
+                "change: &ldquo;Beginning October 30, 2026, only one ABE MMC "
+                "account will be allowed per household.&rdquo; Where more than one "
+                "account is linked to a case, HFS says it will keep the one with "
+                "the most recent login activity and unlink and disable the "
+                "others. An Approved Representative or guardian with the form on "
+                "file can still create their own linked account.</p>",
                 "<p>HFS says a case can have more than one Approved "
                 "Representative, and a customer can ask to have a representative "
                 "removed &ldquo;at any time&rdquo;, either in Manage My Case "
