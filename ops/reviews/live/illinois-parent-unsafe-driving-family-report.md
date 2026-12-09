@@ -89,3 +89,17 @@ Reopened: sentence 1 presents the Board chair's scope-of-licensure determination
 
 Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
 Corrections applied: claude/accuracy-20261209 (see next commit), 9 Dec 2026, cse_014eaiSenuDNLEYpGioZdARu
+
+## Reader check 9 Dec 2026
+
+Commit 4dc9ddf on claude/accuracy-20261209 (applies the two corrections reopened above). quotecheck.py could read none of the 7 cited pages (HTTP 000, TLS: unable to get local issuer certificate); S4 (92 IAC 1030.16, https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000160R.html) was read by web fetch today and each quoted phrase confirmed in it. The changed lines add no links; the page's links are unchanged from the earlier check against main. Built page in _dist matches build-guides.py.
+
+1. "The outcome is not only yes or no. When a case goes to the Board, section 1030.16 says the chair's formal determination covers "the scope of licensure, if any, including the use of mechanical devices and/or other conditions for driving", and the state also issues a restricted license when "a competent medical specialist or the Board recommends a driver's license restriction", so a parent may keep a restricted license." Source: S4 1030.16(m), under (l) "When a case is referred by the Department to the Board for review": "the Chairperson shall make a formal determination to the Department regarding the driver's medical fitness ... and the scope of licensure, if any, including the use of mechanical devices and/or other conditions for driving." and S4 1030.16(t): "The Department shall require a driver to appear at a Driver Services Facility to receive a corrected driver's license if a competent medical specialist or the Board recommends a driver's license restriction pursuant to Section 1030.92." Both quotations FOUND; same scope (Board-referred cases for (m); any 1030.16 driver with a specialist or Board restriction recommendation for (t)). Scope defect closed.
+2. "The state confirms the request in writing, and the driver then has 45 days from the date of that notice to send further medical reports; the panel considers only evidence in written form, and no oral testimony is allowed." Source: S4 1030.16(o)(1): "The Department shall notify the driver immediately and confirm the driver's request for panel review within seven working days after receipt of the written request."; (o)(2): "The driver has 45 days from the date of the notice to submit all additional medical reports to the Department for consideration by the panel."; (o)(3) refers to "the address on the confirmation notice" (so the confirmation is a written notice); (o)(5): "The panel shall only consider evidence in written form. No oral testimony shall be allowed during this type of review." Same scope (a driver who has requested a panel review under 1030.16(o)); "that notice" now points to the confirmation, and the testimony bar is limited to oral testimony as in the source. Paraphrase, no quotation marks.
+
+Quotations checked: 2. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Reader: agent (independent reader), 9 Dec 2026
+Corrections verified
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
+Corrections verified: 9 Dec 2026, agent in cse_014eaiSenuDNLEYpGioZdARu (claude/accuracy-20261209 4dc9ddf, PR #249)
