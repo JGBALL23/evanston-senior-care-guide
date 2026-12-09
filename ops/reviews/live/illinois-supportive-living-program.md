@@ -156,3 +156,19 @@ Reopened: the diagram caption "read 18 October 2026" and the Sources line "Every
 Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
 
 Corrections applied: claude/jan-2027-slp-msp-figures 5abf163 (caption, Sources fine print via figures_except, "a month per resident" for double occupancy) and cca3f95 (check-guides.js re-pinned: footnote-exception list), 9 Dec 2026, cse_014eaiSenuDNLEYpGioZdARu
+
+## Reader check 9 Dec 2026
+
+Independent reader (did not write the text), commit 5abf163 on claude/jan-2027-slp-msp-figures, fresh clone at /tmp/reader-illinois-supportive-living-program; no repository file changed. quotecheck: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 11 cited pages, 0 unreadable; whole output read (no changed sentence holds a quotation). Fetched today: HFS Provider Notice prn261207a, read in full. Rebuilt with build-guides.py in a separate copy: output identical to the committed _dist page; check-guides.js 6403 passed, 0 failed. Links: no link changed by this commit.
+
+- "From 1 January 2027 it rises to $909 a month for single occupancy and $652 a month per resident for double occupancy, according to the state's notice of 7 December 2026." Source, HFS Provider Notice issued 12/07/2026, "Supportive Living Program Room and Board Amounts for 2027": "The Room and Board amounts for a single occupancy apartment will increase from $874.00 per resident per month to $909.00 per resident per month." "The Room and Board amounts for a double occupancy apartment will increase from $625.50 per resident per month to $652.00 per resident per month." Same scope (Illinois SLP residents, room and board, from 1 January 2027, per resident per month by occupancy type).
+- Diagram caption "Figures from Illinois HFS: 2026 amounts read 18 October 2026, 2027 amounts read 9 December 2026." Source: the 2027 amounts come from the notice dated December 7, 2026 (above), read 9 Dec 2026; the 2026 amounts are unchanged from the 18 Oct 2026 reading. Same scope; the earlier date defect is corrected.
+- Sources fine print "Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026." Same source and heading as above (Provider Notice issued 12/07/2026). Same scope; true as of today.
+- Note (not a defect): the 2026 double-occupancy figure "$625.50 for double occupancy" is also "per resident per month" in the notice; adding "a month per resident" there too would match the 2027 sentence. Optional.
+
+Quotations checked: 0. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, 2026-12-09
+Corrections verified
+
+Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
+Corrections verified: 9 Dec 2026, agent in cse_014eaiSenuDNLEYpGioZdARu (commits 4462f0a home page, 5abf163 guide; PR #247)

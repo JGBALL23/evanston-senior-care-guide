@@ -611,24 +611,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-789",
-   "task": "Verify the corrections to illinois-supportive-living-program and the home page (2027 SLP room and board, commit 4462f0a on claude/jan-2027-slp-msp-figures)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-supportive-living-program:4462f0a",
-   "priority": 1,
-   "evidence": "commit 4462f0a on claude/jan-2027-slp-msp-figures (ACQ-213)",
-   "expected_tour_acquisition_value": "quality gate before the 2027 figures reach the home page and the SLP guide",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-09T17:26Z"
   }
  ],
  "completed": [
@@ -21097,6 +21079,32 @@
    },
    "done_utc": "2026-12-09T17:20Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-789",
+   "task": "Verify the corrections to illinois-supportive-living-program and the home page (2027 SLP room and board, commit 4462f0a on claude/jan-2027-slp-msp-figures)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:4462f0a",
+   "priority": 1,
+   "evidence": "commit 4462f0a on claude/jan-2027-slp-msp-figures (ACQ-213)",
+   "expected_tour_acquisition_value": "quality gate before the 2027 figures reach the home page and the SLP guide",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-09T17:26Z",
+   "result": "Independent readers (agents in cse_014eaiSenuDNLEYpGioZdARu, fresh context, exact brief). Home page, commit 4462f0a: Corrections verified (ops/reviews/live/home.md). SLP guide, 4462f0a: reopened. The diagram caption and Sources footnote still said every figure was read 18 Oct 2026, and 'per resident' was recommended for the double-occupancy figure. All of it was fixed together in 5abf163; cca3f95 re-pinned the footnote-exception check in check-guides.js. A second reader checked 5abf163: Corrections verified, 3 claims scope-checked, 0 defects. PR #247 is ready for the next package (10 Dec cut). Optional note from the reader: '$625.50' (2026) is also per resident; it was left as is because the live sentence predates this PR.",
+   "verdicts": "home: Corrections verified; illinois-supportive-living-program: Corrections verified after one round",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #247 (4462f0a, 5abf163, cca3f95)"
+   },
+   "done_utc": "2026-12-09T17:32Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -21107,7 +21115,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-788 done 2026-12-09T17:20Z: Rewrote the 14 held texts (13 of pool batch 1 and em-1209e03) from each organisation's own page read 9 Dec 2026 (curl, or a rendered browser read for the JS si…",
+ "last_verified_action": "ACQ-789 done 2026-12-09T17:32Z: Independent readers (agents in cse_014eaiSenuDNLEYpGioZdARu, fresh context, exact brief). Home page, commit 4462f0a: Corrections verified (ops/reviews/live/hom…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22107,16 +22115,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:31Z",
+   "utc": "2026-12-09T17:32Z",
    "since_utc": "2026-12-09T17:11Z",
-   "productive_min": 8,
+   "productive_min": 14,
    "deliverables": [
-    "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…"
-   ],
-   "current": {
-    "what": "ACQ-789",
-    "since_utc": "2026-12-09T17:26Z"
-   }
+    "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
+    "verification:PR #247 (4462f0a, 5abf163, cca3f95)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
