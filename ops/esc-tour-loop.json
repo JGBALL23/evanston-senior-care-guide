@@ -652,36 +652,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-781",
-   "task": "Keep PR #237 mergeable: merge origin/main into its branch",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:237",
-   "priority": 1,
-   "evidence": "gh api 9 Dec 2026 01:13Z: #237 mergeable_state dirty",
-   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-09T01:14Z"
-  },
-  {
-   "id": "ACQ-782",
-   "task": "Keep PR #241 mergeable: merge origin/main into its branch",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:241",
-   "priority": 1,
-   "evidence": "gh api 9 Dec 2026 01:13Z: #241 mergeable_state dirty",
-   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
-   "status": "ready",
-   "found_utc": "2026-12-09T01:14Z"
   }
  ],
  "completed": [
@@ -20901,6 +20871,51 @@
    },
    "done_utc": "2026-12-08T21:48Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-781",
+   "task": "Keep PR #237 mergeable: merge origin/main into its branch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:237",
+   "priority": 1,
+   "evidence": "gh api 9 Dec 2026 01:13Z: #237 mergeable_state dirty",
+   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-09T01:14Z",
+   "result": "9 Dec 01:20Z: git merge origin/main (3b5f473) into claude/hearing-idph-complaint-role conflicts in a source file: build-guides.py, the hearing guide's IDPH paragraph and its sources list. Merged PR #240 (supervising session, 8 Dec 21:10Z, 'IDPH hearing line scope') already put a reworded version of the same correction on main (program confirmed the numbers; does not supply hearing aids; call the seller for repairs). A sentence conflict is not the worker's to resolve: merge aborted, nothing pushed. For the next package's OUT: #237 collides with #240 (merged) in the hearing guide's IDPH paragraph; main already carries the correction, so #237 is probably superseded (the only extra on #237 is the link to IDPH's written complaint form and the audiologist-licensing note).",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #237"
+   },
+   "lesson": "Corrections made by the supervising session straight from partner replies can overtake the worker's review PRs on the same sentence; check main's log for the page before preparing a second PR.",
+   "done_utc": "2026-12-09T01:15Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-782",
+   "task": "Keep PR #241 mergeable: merge origin/main into its branch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:241",
+   "priority": 1,
+   "evidence": "gh api 9 Dec 2026 01:13Z: #241 mergeable_state dirty",
+   "expected_tour_acquisition_value": "the improvement stays ready for one merge in the next package instead of dropping out",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with checks passing, or the source-file conflict named for OUT in the next package",
+   "status": "done",
+   "found_utc": "2026-12-09T01:14Z",
+   "result": "9 Dec 01:21Z: git merge origin/main (3b5f473) into claude/mesulam-name-1208 conflicts in a source file: build-guides.py, the dementia-evaluation guide's sentence naming the two Chicago centres. Merged PR #240 (8 Dec 21:10Z) already states the Mesulam Institute's current name on main in its own wording, which is what #241 asked for. Sentence conflict, so not resolved here: merge aborted, nothing pushed. For the next package's OUT: #241 collides with #240 (merged); its correction is already live, so #241 is superseded in substance.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #241"
+   },
+   "done_utc": "2026-12-09T01:15Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -20911,7 +20926,7 @@
   "picked": "none",
   "why": "Worked: inbox and sends inspection (0 tour requests, 0 new replies, 2 automatic 311 acknowledgements hashed, sends em-1208r3/r7 clean); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-780 done 2026-12-08T21:48Z: 5 verify-our-line texts, not the 40 aimed for: em-1210w01-w05 for Thu 10 Dec 14:30Z (IDVA Veterans' Homes $1,659 maximum; IDPH Toxicology mercury line; SWALCO …",
+ "last_verified_action": "ACQ-782 done 2026-12-09T01:15Z: 9 Dec 01:21Z: git merge origin/main (3b5f473) into claude/mesulam-name-1208 conflicts in a source file: build-guides.py, the dementia-evaluation guide's senten…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21911,8 +21926,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeUxDefCw8Cej3khWq",
-   "utc": "2026-12-09T01:14Z",
-   "since_utc": "2026-12-09T01:12Z"
+   "utc": "2026-12-09T01:15Z",
+   "since_utc": "2026-12-09T01:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verdict:PR #237",
+    "verdict:PR #241"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
