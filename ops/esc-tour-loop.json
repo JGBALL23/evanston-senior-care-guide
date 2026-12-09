@@ -613,25 +613,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-792",
-   "task": "Accuracy audit of the live guide parent-with-dementia-wandering-missing-illinois (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:parent-with-dementia-wandering-missing-illinois",
-   "priority": 2,
-   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: parent-with-dementia-wandering-missing-illinois has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
-   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-09T17:36Z"
-  },
-  {
    "id": "ACQ-794",
    "task": "Verify the corrections to illinois-medicaid-redetermination-renewal (drafts 4dc70fa)",
    "workstream": "build",
@@ -648,6 +629,24 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-09T17:39Z"
+  },
+  {
+   "id": "ACQ-795",
+   "task": "Improve two live guides from their 9 Dec 2026 audit packets: apply the recommended additions of ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md (Medicare as primary payer in the GUIDE sentence; 50 ILCS 722/10(c)(4) advisory; US spelling 'jewelry', 'driver's license number') and of ops/reviews/live/illinois-parent-unsafe-driving-family-report.md (restriction instead of cancellation; medical reports at renewal; 45-day panel window), each with its source sentence, as one review PR against main (claude/accuracy-20261210), then one independent reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:audit-additions-20261209",
+   "priority": 2,
+   "evidence": "audit packets of 9 Dec 2026 (both 'Verdict: holds' with recommended additions)",
+   "expected_tour_acquisition_value": "families acting on the driving and wandering guides get the options the law gives them (a restricted license instead of none; the missing-person advisory), keeping trust in the guide that carries the tour path",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with each addition and its source sentence, all suites passing, reader check 'Corrections verified' in both packets",
+   "status": "ready",
+   "found_utc": "2026-12-09T17:43Z"
   }
  ],
  "completed": [
@@ -21221,6 +21220,32 @@
    },
    "done_utc": "2026-12-09T17:43Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-792",
+   "task": "Accuracy audit of the live guide parent-with-dementia-wandering-missing-illinois (quotation checker, then the review rules including scope, against its sources as they read today; ilga.gov pages fetched with curl --cacert /root/.ccr/ca-bundle.crt or a web fetch tool)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:parent-with-dementia-wandering-missing-illinois",
+   "priority": 2,
+   "evidence": "quotecheck --all on main c38fd31, 9 Dec 2026: parent-with-dementia-wandering-missing-illinois has NOT FOUND quotations only because its cited ilga.gov pages were unreadable to the checker (HTTP 000); no live packet in ops/reviews/live/; the page states Illinois law, eligibility rules and whom to call",
+   "expected_tour_acquisition_value": "a family acting on a wrong legal rule or number loses trust in the guide that also carries the tour path; the audit keeps live pages right",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, in one rolling review PR claude/accuracy-20261209 with an independent reader's check",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-09T17:36Z",
+   "result": "Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. quotecheck could not read the 3 www.ilga.gov statute links (50 ILCS 722/5, 722/10, 20 ILCS 2605/2605-485). All 8 quotations it could not confirm were found word for word in the ftp.ilga.gov copies. P.A. 104-650 amends 722/5 and 722/10 from 1 Jan 2027 but does not change the quoted words or the rules the guide relies on. 26 claims scope-checked, 0 defects; phone numbers, ages and centers confirmed today. Verdict: holds. Recommended additions: 'with Medicare as the primary payer' in the GUIDE eligibility sentence (CMS FAQ); 50 ILCS 722/10(c)(4) Endangered Missing Person Advisory. Spelling to tidy: 'jewellery' and 'driving license number' to US usage.",
+   "verdicts": "Verdict: holds",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md"
+   },
+   "done_utc": "2026-12-09T17:43Z"
   }
  ],
  "blocked": [],
@@ -21231,7 +21256,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-791 done 2026-12-09T17:43Z: Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. All 7 cited ftp.ilga.gov pages were fetched with the ILGA intermediate added to the CA …",
+ "last_verified_action": "ACQ-792 done 2026-12-09T17:43Z: Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. quotecheck could not read the 3 www.ilga.gov statute links (50 ILCS 722/5, 722/10, 20 I…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22239,7 +22264,8 @@
     "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
     "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
     "correction:drafts 4dc70fa",
-    "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md"
+    "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
+    "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md"
    ]
   },
   "monitor": {
