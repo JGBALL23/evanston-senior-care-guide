@@ -21012,10 +21012,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-09T09:43Z",
+  "utc": "2026-12-09T11:59Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: planned demand and search (+0 each) and swept demand-questions (+0); stopped: no-worthwhile-work; resume: ACQ-728 at 11:00Z or monitor 13:14Z"
+  "picked": "ACQ-728 done",
+  "why": "Worked: ACQ-728 landings per email version written before the 14:30Z send pass (4 orgs landed of 68 linked sends, 0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:14Z"
  },
  "last_verified_action": "ACQ-728 done 2026-12-09T11:58Z: ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec …",
  "last_stop": {
@@ -22017,18 +22017,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbr6NgPLVUDhwMMPcH",
-   "utc": "2026-12-09T11:58Z",
-   "since_utc": "2026-12-09T11:57Z",
-   "productive_min": 2,
-   "deliverables": [
-    "data:ops/strategy/F-email-landings-2026-12-09.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbr6NgPLVUDhwMMPcH",
+    "start_utc": "2026-12-09T11:57Z",
+    "end_utc": "2026-12-09T11:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-728 landings per email version written before the 14:30Z send pass (4 orgs landed of 68 linked sends, 0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:14Z",
+    "done": 1,
+    "changed": 1,
+    "tasks": "ACQ-728 done",
+    "next": "no",
+    "wake_minutes": 45,
+    "next_due_utc": "2026-12-09T13:14Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 2,
+    "deliverables": [
+     "data:ops/strategy/F-email-landings-2026-12-09.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-728 recheck due -> worked and done. Monitor not due (next 13:14Z); GSC read 2026-12-02T20:11Z in launch already recorded. Package cut done today, no recut due. Plan and sweeps: no lane due, planner cooldown and angles draft-review, publish-ready, asset-gaps until 17:50Z. Backlog fallback rested until 12 Dec 01:46Z after the 8 Dec exhausted conclusion; frontier none open; projects and project discovery none due. Daily floor: partner first contacts and sends are the supervising session's (it reads this file before its 14:30Z pass); drafts pushes are barred 10:45-13:15Z. Tour notice in Gmail 9 Dec is the marked test, not alerted.",
+    "resume_when": "monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles at 17:50Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScE7CPJLMmCYZ4WpV8",
     "start_utc": "2026-12-09T09:42Z",
@@ -26163,66 +26210,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScUpU5WB9LMmnwH438",
-    "start_utc": "2026-12-06T17:12Z",
-    "end_utc": "2026-12-06T17:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 29 min after the last close; Gmail 0 tour requests in 3 days, 0 human replies in 1 day; stopped: no-worthwhile-work; resume: 18:43Z sweeps and planner",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T18:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 9.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (14:43Z). Make Search Console read 2 Dec 20:11Z already recorded, skipped. Package 6 Dec cut done, recut not due, next 7 Dec 05:00Z. Plan cooling to 18:44Z; sweeps draft-review, publish-ready, asset-gaps 18:43Z; SC2 21:30Z, SC4 21:48Z. Projects, project discovery, frontier not due. Backlog fallback resting to 8 Dec 01:52Z. Daily floor met earlier today per 14:41Z session. INSPECT I07 done here: clean. Same state as 16:42Z close; repeating its checks would be padding.",
-    "resume_when": "2026-12-06T18:43Z sweep angles and planner cooldown end; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-09T09:43Z",
+   "written_utc": "2026-12-09T11:59Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-09T11:00Z",
-     "what": "ACQ-728"
-    },
     {
      "utc": "2026-12-09T13:14Z",
      "what": "monitor"
@@ -26242,6 +26235,10 @@
     {
      "utc": "2026-12-09T17:50Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-09T17:57Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -47283,5 +47280,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-728 (email-version clicks) due 11:00Z, monitor 13:14Z, build/publish sweeps 17:50Z, demand plan after 10 Dec 09:43Z. The open DEMAND topic (Medicaid renewal) partly overlaps the renewal section main gained 8 Dec."
+ "next_discovery": "Monitor due 13:14Z; ACQ-213 at 17:00Z; planner cooldown and sweep angles draft-review, publish-ready, asset-gaps at 17:50Z. ACQ-728 landings file is ready for the supervising session before its 14:30Z send pass."
 }
