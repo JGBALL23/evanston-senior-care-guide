@@ -836,6 +836,8 @@ SRC = {
                             'https://dph.illinois.gov/topics-services/life-stages-populations/disability-health-program/falls.html'),
     "mfootcare": ('Medicare.gov — Foot care (other)',
                   'https://www.medicare.gov/coverage/foot-care'),
+    "mfootcare_diabetes": ('Medicare.gov — Foot care (for diabetes)',
+                           'https://www.medicare.gov/coverage/foot-care-for-diabetes'),
     "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
@@ -10633,7 +10635,7 @@ GUIDES = [
         "sources": srcs("mambulance", "msnf", "mappeal_status_change",
                         "mappeal_status_past", "mirf", "mpt", "mhha",
                         "mdme_walkers", "mdme_canes", "idph_falls_footwear",
-                        "mfootcare", "medicare_awv",
+                        "mfootcare", "mfootcare_diabetes", "medicare_awv",
                         "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
                         "idoa_ehrs_2023", "idoa_icc_program", "evanston_file_of_life",
                         "evanston_levy_fitness"),
@@ -10780,12 +10782,21 @@ GUIDES = [
                 "medically necessary treatment for foot injuries or diseases "
                 "(like hammer toe, bunion deformities, and heel spurs).&rdquo; The "
                 "same page says Medicare doesn&rsquo;t usually cover routine foot "
-                "care such as trimming nails or removing corns and calluses. For "
-                "covered treatment under Original Medicare, your parent pays 20% "
-                "of the Medicare-approved amount after the Part B deductible, plus "
-                "a copayment in a hospital outpatient setting; the page does not "
-                "give a Medicare Advantage Plan&rsquo;s costs, so if your parent "
-                "is in one, check with the plan.</p>",
+                "care such as trimming nails or removing corns and calluses, and "
+                "that &ldquo;In most cases, you pay all costs for non-covered "
+                "services, like routine foot care.&rdquo; If your parent has "
+                "diabetes, a separate Medicare.gov page says &ldquo;Part B covers "
+                "foot exams or treatment if you have diabetes-related lower leg "
+                "nerve damage that can increase the risk of limb loss&rdquo;; your "
+                "parent must have diabetic peripheral neuropathy and loss of "
+                "protective sensation, and the page says the exam is covered every "
+                "6 months, as long as your parent hasn&rsquo;t seen a foot care "
+                "professional for another reason between visits. For covered "
+                "treatment under Original Medicare, both pages say your parent "
+                "pays 20% of the Medicare-approved amount after the Part B "
+                "deductible, plus a copayment in a hospital outpatient setting; "
+                "neither page gives a Medicare Advantage Plan&rsquo;s costs, so if "
+                "your parent is in one, check with the plan.</p>",
                 "<p><strong>What Medicare home health does not pay for.</strong> "
                 "Medicare.gov lists &ldquo;24-hour-a-day care at your home&rdquo; "
                 "and &ldquo;Custodial or personal care that helps you with daily "
