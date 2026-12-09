@@ -613,24 +613,6 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-794",
-   "task": "Verify the corrections to illinois-medicaid-redetermination-renewal (drafts 4dc70fa)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-medicaid-redetermination-renewal:4dc70fa",
-   "priority": 1,
-   "evidence": "drafts 4dc70fa (ACQ-793)",
-   "expected_tour_acquisition_value": "quality gate before the renewal guide enters the publish batch",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-09T17:39Z"
-  },
-  {
    "id": "ACQ-795",
    "task": "Improve two live guides from their 9 Dec 2026 audit packets: apply the recommended additions of ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md (Medicare as primary payer in the GUIDE sentence; 50 ILCS 722/10(c)(4) advisory; US spelling 'jewelry', 'driver's license number') and of ops/reviews/live/illinois-parent-unsafe-driving-family-report.md (restriction instead of cancellation; medical reports at renewal; 45-day panel window), each with its source sentence, as one review PR against main (claude/accuracy-20261210), then one independent reader check",
    "workstream": "technical",
@@ -21246,6 +21228,31 @@
     "ref": "ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md"
    },
    "done_utc": "2026-12-09T17:43Z"
+  },
+  {
+   "id": "ACQ-794",
+   "task": "Verify the corrections to illinois-medicaid-redetermination-renewal (drafts 4dc70fa)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-medicaid-redetermination-renewal:4dc70fa",
+   "priority": 1,
+   "evidence": "drafts 4dc70fa (ACQ-793)",
+   "expected_tour_acquisition_value": "quality gate before the renewal guide enters the publish batch",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-09T17:39Z",
+   "result": "Two reader rounds in cse_014eaiSenuDNLEYpGioZdARu. Round 1 (4dc70fa): all 11 corrections and 5 additions applied correctly; 2 new scope defects. The status/reinstatement line 1-866-255-5437 is Medicaid-only (SNAP or cash cases: DHS helpline 1-800-843-6154), and the 30 Oct 2026 one-account rule had been aimed at the wrong family members. Both fixed together in 64008d9. Round 2: Corrections verified (16/16 quotations, 0 defects). Packet: publish-ready after corrections + Corrections verified, so the page qualifies for a publish batch. Optional addition noted: the FAQ's 1-800-843-6154 option 1, option 8 route if the wrong account was kept.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "drafts 64008d9"
+   },
+   "done_utc": "2026-12-09T17:46Z"
   }
  ],
  "blocked": [],
@@ -21256,7 +21263,7 @@
   "picked": "none",
   "why": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213"
  },
- "last_verified_action": "ACQ-792 done 2026-12-09T17:43Z: Audit by an agent in cse_014eaiSenuDNLEYpGioZdARu against main c38fd31. quotecheck could not read the 3 www.ilga.gov statute links (50 ILCS 722/5, 722/10, 20 I…",
+ "last_verified_action": "ACQ-794 done 2026-12-09T17:46Z: Two reader rounds in cse_014eaiSenuDNLEYpGioZdARu. Round 1 (4dc70fa): all 11 corrections and 5 additions applied correctly; 2 new scope defects. The status/rei…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22256,7 +22263,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSenuDNLEYpGioZdARu",
-   "utc": "2026-12-09T17:43Z",
+   "utc": "2026-12-09T17:46Z",
    "since_utc": "2026-12-09T17:11Z",
    "productive_min": 27,
    "deliverables": [
@@ -22265,8 +22272,13 @@
     "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
     "correction:drafts 4dc70fa",
     "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
-    "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md"
-   ]
+    "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md",
+    "verification:drafts 64008d9"
+   ],
+   "current": {
+    "what": "ACQ-795",
+    "since_utc": "2026-12-09T17:43Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
