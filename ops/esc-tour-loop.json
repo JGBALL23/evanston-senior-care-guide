@@ -611,6 +611,27 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-798",
+   "task": "Add the Wilmette Park District's Mallinckrodt Center drop-in groups sentence to the live guide parent-living-alone-lonely-illinois, as the park district's reply to the verify email em-1209w07 allowed, in a small tested review PR against main; reply text for the operator in ops/proposals.",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "reply-fix:wilpark-mallinckrodt-dropins",
+   "priority": 1,
+   "evidence": "Reply from a person at the Wilmette Park District to em-1209w07, 9 Dec 2026 16:25Z ('Looks good'; hash recorded in cloud.json); sentence and source in ops/proposals/pool-batch1-verify-frame-2026-12.md #43 (wilmettepark.org Mallinckrodt membership page read 7 Dec 2026); proposal note: 'Sentence goes on the page only after a yes or a fix.'",
+   "expected_tour_acquisition_value": "turns a partner's yes into a visible listing (partner trust, a page the park district may link; North Shore families with a lonely parent get a concrete place to go); number moved: pages listing the guide and visits tagged em-1209w07",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced sentence re-read on the park district's page today, all suites run, quotecheck clean, reply text in ops/proposals, independent reader check done",
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-09T18:29Z",
+   "not_before_utc": "2026-12-10T05:00Z",
+   "wait_for": "the supervising session opens OWN_SERVICE_SOURCES in check-guides.js for parent-living-alone-lonely-illinois: [\"wilmettepark.org/mallinckrodt-center/\"] (as #203/#219 did); the worker does not edit gates",
+   "progress": "9 Dec 2026: partner yes recorded (em-1209w07, 16:25Z); source page re-read today (curl 200; fee, three groups, days, hours and main office phone all on the page); exact paragraph, SRC entry, gate line and post-live reply text prepared in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md. Tried: building against main's gate; stopped by: wilmettepark.org is not a PRIMARY_HOSTS or OWN_SERVICE_SOURCES host for this guide, and opening one is the supervising session's step. Goes on the FOR THE OPERATOR line at the 10 Dec cut."
   }
  ],
  "completed": [
@@ -22321,8 +22342,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdHjkfsxHCuFdW1G84",
-   "utc": "2026-12-09T18:28Z",
-   "since_utc": "2026-12-09T18:27Z"
+   "utc": "2026-12-09T18:30Z",
+   "since_utc": "2026-12-09T18:27Z",
+   "current": {
+    "what": "ACQ-798",
+    "since_utc": "2026-12-09T18:29Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
