@@ -21926,8 +21926,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdEYWPP4mojxSpAEWN",
-   "utc": "2026-12-09T01:57Z",
-   "since_utc": "2026-12-09T01:57Z"
+   "utc": "2026-12-09T01:58Z",
+   "since_utc": "2026-12-09T01:57Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-09T01:14Z"
@@ -26967,6 +26968,17 @@
    "empty_streak": 4,
    "log": [
     {
+     "utc": "2026-12-09T01:58Z",
+     "run": "cse_014eaiSdEYWPP4mojxSpAEWN",
+     "key": "frontier-f937",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "F937 9 Dec 2026. I01 after #231 and #240 (main 8980e62 to 3b5f473): 53 outside hrefs added in _dist curled with a browser agent; 51 answer 200 with matching titles or h1, 2 are font preconnect hints; 2 redirects land on the named program; live sitemap identical to main's. Clean, nothing to fix; logged in ops/strategy/…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-08T01:46Z",
      "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
      "key": "quality-swancc-reply-mercury-correction-live",
@@ -28596,17 +28608,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 4 Dec 2026: hbr.org 'Stop Trying to Delight Your Customers' (introduction only; findings behind subscription), Gartner press release and effort pages (HTTP 403 to curl and WebFetch); search gave only vendor summaries. Watch: reopens with a readable author copy (HBR full text or the book's sample chapter). Note op…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:40Z",
-     "run": "cse_014eaiSdeccYrbwzQERki5ME",
-     "key": "frontier-f796",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web search (no Evanston BNI chapter named); bnichicago.com and bni-northernillinois.com chapter lists with curl and Playwright: both showed the site's own search error, 0 entries; BNI Global blog teasers. Route is paid membership with weekly in-person meetings (money and Joseph's presence). Watch: reo…",
      "verdict": "watch"
     }
    ],
@@ -45457,6 +45458,23 @@
      "run": "cse_014eaiSbQbSd5WiF9yfb5rs2",
      "added": 0,
      "result": "F936 7 Dec 2026. Read Hunter.io's 34M-email word-count study and Gong Labs' 28M-email analysis at the source. Measured our 113 ready first-contact bodies (77-143 words, median 91; individual part 3-4 sentences, no pitch) and 158 subjects (2 with digits, both names). Nothing to apply: the batch already meets both studies' rules; the ask is under test by the A/B/C variants and the verify frame until 11 Dec, and a 0.4-point length effect on sales email does not justify disturbing it. Note ops/strategy/F936-cold-email-reply-data.md."
+    },
+    {
+     "id": "F937",
+     "priority": 2,
+     "lever": "trust: source links on live guides",
+     "question": "INSPECT (I01, links that leave the site; after every package). Main moved 8980e62 -> e81f020 (live 8 Dec 13:30Z) -> 3b5f473 (PR #240, live 21:29Z) with no I01 row since. Curl with a browser agent every absolute outside href added in _dist between 8980e62 and 3b5f473, read each title against its label, and compare the live sitemap with main's build. Any dead, moved or mislabelled link?",
+     "evidence": "ops/live.json (main 3b5f473 published 8 Dec 21:29Z, history e81f020 13:30Z); ops/strategy/inspect-log.md last I01 row 7 Dec (cca2eb2/3f9b145).",
+     "output": "One inspect-log line; a broken link fixed by a small review PR against main (BUILD WHAT YOU FIND).",
+     "why": "INSPECT.md rota: links that leave the site are checked after every package; two deploys on 8 Dec are unchecked.",
+     "status": "explored",
+     "added_utc": "2026-12-09T01:57Z",
+     "added_by": "cse_014eaiSdEYWPP4mojxSpAEWN",
+     "verdict": "drop",
+     "explored_utc": "2026-12-09T01:58Z",
+     "run": "cse_014eaiSdEYWPP4mojxSpAEWN",
+     "added": 0,
+     "result": "F937 9 Dec 2026. I01 after #231 and #240 (main 8980e62 to 3b5f473): 53 outside hrefs added in _dist curled with a browser agent; 51 answer 200 with matching titles or h1, 2 are font preconnect hints; 2 redirects land on the named program; live sitemap identical to main's. Clean, nothing to fix; logged in ops/strategy/inspect-log.md. Next I01 after the 9 Dec package merges."
     }
    ],
    "per_day_note": "36 since 2026-12-05 (was 400): room for the day's inspections and two deep study blocks, no more. The refill that forced six open questions is off (loopctl LEARN_MIN_OPEN 0): about 190 LEARN answers a day, most within minutes, shipped almost nothing. | Earlier: 36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
