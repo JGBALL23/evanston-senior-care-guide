@@ -3,7 +3,17 @@
  "about": "State of the ESCG cloud operator (hourly scheduled task trig_01HX7n6gwbDtXj9zXHabtQu4). Public: counts, times, tags and hashes only.",
  "inquiries": {
   "alerted": [],
-  "note": "tour-request alerts: sha256(message id) and time only"
+  "note": "tour-request alerts: sha256(message id) and time only. excluded_tests: notifications of marked tests (same hash rule); a monitor skips them without an ALERT and never counts them.",
+  "excluded_tests": [
+   {
+    "sha256": "583513d10b7483b17edd09b4be1afc4b00636bd760da66845a0a932bed069057",
+    "utc": "2026-12-09T02:06Z",
+    "marked_test": true,
+    "alerted": false,
+    "counts_as_tour_request": false,
+    "note": "owner-requested marked end-to-end test by the supervising session (state.json actions T-tourpath-1208, tag test-do-not-count); never ALERT for it and never count it"
+   }
+  ]
  },
  "metrics": {
   "last_utc": "2026-12-09T01:12Z",
