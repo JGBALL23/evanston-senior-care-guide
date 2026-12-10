@@ -21758,10 +21758,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T12:45Z",
+  "utc": "2026-12-10T15:02Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-815 done",
-  "why": "Worked: monitor (site OK, 1 genuine visitor, 0 tour requests, 0 new replies) and after-merge check of package #254 (all six PRs merged, live 12:30Z); stopped: no-worthwhile-work; resume: project step 14:00Z"
+  "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
+  "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
  },
  "last_verified_action": "ACQ-522 done 2026-12-10T14:36Z: Review PR #256 (branch claude/assessment-back-button, edb9b46, app.js and _dist/app.js only): each assessment step pushes one history entry holding only the st…",
  "last_stop": {
@@ -22762,22 +22762,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdv7GtkDy2WvZVcBnF",
-   "utc": "2026-12-10T15:01Z",
-   "since_utc": "2026-12-10T14:12Z",
-   "productive_min": 9,
-   "deliverables": [
-    "project:PJ07 measure",
-    "project:PJ02 execute",
-    "pr:#256",
-    "project:PJ08 measure",
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
+    "start_utc": "2026-12-10T14:12Z",
+    "end_utc": "2026-12-10T15:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps",
+    "done": 1,
+    "changed": 5,
+    "tasks": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-10T17:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 9.9,
+    "productive_min": 9,
+    "deliverables": [
+     "project:PJ07 measure",
+     "project:PJ02 execute",
+     "pr:#256",
+     "project:PJ08 measure",
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package: cut today, no recut due. Projects PJ02 and PJ07 at +72h: nothing moved; PJ03 and PJ08 at 15:00Z: nothing moved, move-manager class held at four offers. ACQ-515 recheck: 4 assessment starts since 26 Nov (needs 30), postponed. ACQ-522 released under the 1 Dec 'a fix is not a test' addendum and done. Frontier not due (2 answered in 24h). Backlog fallback resting until 12 Dec 01:46Z. Planner cooling until 17:17Z; sweep angles asset-gaps, draft-review 17:18Z, live-accuracy 17:26Z. Monitor done 12:44Z (next due by 00:44Z). Search Console read of 9 Dec already recorded. Daily floor: partner first contacts come from the pool passes (ACQ-807; 4 written today, 104 email drafts ready); no poo…",
+    "resume_when": "2026-12-10T17:17Z planner cooldown ends and sweep angles asset-gaps/draft-review/live-accuracy fall due",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScF3W83RGmMbQx77bB",
     "start_utc": "2026-12-10T12:42Z",
@@ -26915,77 +26962,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd6XoPtRVbEkeucEna",
-    "start_utc": "2026-12-07T14:12Z",
-    "end_utc": "2026-12-07T14:26Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rewrote held email em-1210r06 and added 5 home health first contacts from CMS Care Compare (141 ready); stopped: no-worthwhile-work; resume: project steps PJ07-PJ09 at 15:00 UTC",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-711 done, ACQ-712 done, ACQ-603 waiting_on_data (ilga.gov 503, next 8 Dec 15:00Z)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 13,
-    "deliverables": [
-     "email_draft:ops/proposals/pool-batch2-registries-2026-12.md#6",
-     "email_draft:ops/proposals/pool-batch4-cms-home-health-2026-12.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-711 done; ACQ-603 tried early (package #168 merged; ilga.gov 503/TLS fail; recheck 8 Dec); daily floor partners: pool CSV had 1 unwritten role address (out of area), ran CMS Care Compare home health pass, 46 checked, 5 written, 141 of 150 ready, home health class near Evanston exhausted; local search improvements done today (ACQ-706/707); plan not due (cooldown to 17:55Z); sweeps competitor-gaps/freshness/asset-gaps due 17:44-17:56Z; backlog fallback resting until 8 Dec 01:52Z; frontier not due (0 open); projects PJ07-PJ09 steps not before 15:00Z, PJ06 9 Dec; package cut done today, next 8 Dec 05:00Z; monitor done 13:58Z",
-    "resume_when": "15:00 UTC: project steps PJ07, PJ08, PJ09 (tagged-link reads and replies)",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T12:45Z",
+   "written_utc": "2026-12-10T15:02Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-10T14:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-10T15:00Z",
-     "what": "ACQ-515"
-    },
-    {
-     "utc": "2026-12-10T15:00Z",
-     "what": "ACQ-522"
-    },
     {
      "utc": "2026-12-10T17:17Z",
      "what": "planner cooldown ends"
@@ -26997,6 +26979,18 @@
     {
      "utc": "2026-12-10T17:18Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-10T17:26Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-10T17:30Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-10T20:35Z",
+     "what": "project step"
     }
    ]
   },
@@ -48180,5 +48174,5 @@
    ]
   }
  },
- "next_discovery": "Monitor due 13:01Z, a project step 14:00Z, ACQ-515 and ACQ-522 15:00Z, asset-gaps and draft-review angles 17:18Z, package cut 11 Dec 05:00Z. ACQ-814 (Medicaid and prepaid funeral guide) waits until 11 Dec 13:30Z for IDHS and ilga.gov to be readable. Nothing waits on Joseph from this session."
+ "next_discovery": "Planner cooldown ends 17:17Z with sweep angles asset-gaps and draft-review (17:18Z) and live-accuracy (17:26Z); monitor due by 00:44Z; package cut 11 Dec 05:00Z (PR #256, the assessment Back-button fix, goes in it under Look at these). Projects: PJ03 11 Dec 15:00Z, PJ08 12 Dec 15:00Z, PJ02 and PJ07 14 Dec 15:00Z; ACQ-515 recheck 12 Dec 07:00Z; ACQ-814 waits until 11 Dec 13:30Z. Nothing waits on Joseph from this session."
 }
