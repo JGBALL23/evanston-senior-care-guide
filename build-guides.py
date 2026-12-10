@@ -1124,6 +1124,25 @@ SRC = {
     # Who to call in Illinois, ported 2026-12-08 (ESCG worker ACQ-751). Read 7 December 2026.
     "idph_nursing_homes": ('Illinois Department of Public Health — Nursing Homes',
                            'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
+    # Illinois Medicaid redetermination/renewal, 2026-12-09 (DEMAND.md Open item,
+    # ESCG worker). Read 9 December 2026.
+    "hfs_renewingmymedicaid": ('Illinois HFS — Understanding the Renewal Process (Renewing my Medicaid)',
+                              'https://hfs.illinois.gov/healthchoice/renewingmymedicaid.html'),
+    "hfs_staying_system": ('Illinois HFS — Illinois Medicaid Customer Guide: Staying In The System',
+                          'https://hfs.illinois.gov/medicalclients/medicaidguide/stayinginthesystem.html'),
+    "hfs_ltc_renewal_notice": ('Illinois HFS Provider Notice, 4 April 2023 — Resuming Medicaid '
+                              'Renewals (Long Term Care providers)',
+                              'https://hfs.illinois.gov/medicalproviders/notices/notice.prn230404a.html'),
+    "hfs_guide_faqs": ('Illinois HFS — Illinois Medicaid Customer Guide: Frequently Asked Questions',
+                       'https://hfs.illinois.gov/medicalclients/medicaidguide/medicaidguidefaqs.html'),
+    "hfs_hr1_notices": ('Illinois HFS — Illinois Medicaid Customer Guide: HR 1 Customer Notices',
+                        'https://hfs.illinois.gov/medicalclients/medicaidguide/hr1customernotices.html'),
+    # 2023 reinstatement notice, cited for the 90-day window it described (review
+    # packet ops/reviews/illinois-medicaid-redetermination-renewal.md, 9 Dec 2026).
+    "hfs_reinstatement_2023": ('Illinois HFS Provider Notice, 21 August 2023 — Medicaid Redetermination: Extended 30-Day Grace Period',
+                               'https://hfs.illinois.gov/medicalproviders/notices/notice.prn230821a.html'),
+    "hfs_manage_case": ('Illinois HFS — Illinois Medicaid Customer Guide: Manage My Case',
+                        'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
 }
 
 
@@ -16616,6 +16635,210 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-medicaid-redetermination-renewal",
+        "bridge": ("Renewing Medicaid is a different task from qualifying for it "
+                   "the first time, and it comes around again at least once a year "
+                   "whether or not anything in your parent's situation has changed."),
+        "reviewed": "2026-12-09",
+        "title": "Renewing Illinois Medicaid for Long-Term Care: Forms and Deadlines",
+        "h1": "How to renew Illinois Medicaid for long-term care, and what happens if you miss it",
+        "desc": ("How Illinois Medicaid renewal (redetermination) works for a parent in a "
+                 "nursing home, Supportive Living or on a waiver, and what happens if it is missed."),
+        "intent": "paying for care",
+        "answer": ("Illinois Medicaid is not a one-time approval. Illinois HFS "
+                   "says plainly: &ldquo;You will need to renew your Medicaid "
+                   "every year through a process called a redetermination.&rdquo; "
+                   "HFS sends one of two forms &mdash; an automatic-renewal notice "
+                   "that needs no action if the information on it is correct, or a "
+                   "notice that asks you to supply missing information and return "
+                   "it by a stated date. You can renew online through "
+                   "<strong>Manage My Case</strong> at ABE.Illinois.gov, and a "
+                   "family member can be set up as the resident&rsquo;s "
+                   "<strong>Approved Representative</strong> so they can see the "
+                   "case and handle the renewal directly."),
+        "sources": srcs("hfs_renewingmymedicaid", "hfs_staying_system",
+                        "hfs_ltc_renewal_notice", "hfs_guide_faqs", "hfs_hr1_notices",
+                        "hfs_reinstatement_2023"),
+        "body": [
+            ("Renewal happens every year, and HFS calls it a redetermination", [
+                "<p>Getting approved for Illinois Medicaid is not the end of the "
+                "paperwork. Illinois HFS states it directly in its Medicaid "
+                "customer guide: &ldquo;You will need to renew your Medicaid "
+                "every year through a process called a redetermination.&rdquo; "
+                "HFS&rsquo;s guide does not treat nursing home, Supportive Living "
+                "and home care waiver cases differently. It separates cases by "
+                "the benefits your parent gets.</p>",
+                "<p>If your parent has only medical benefits (no SNAP or cash "
+                "assistance), HFS says that &ldquo;Once a year, or if your "
+                "Medicaid coverage group changes, you will get a redetermination "
+                "form in the mail from the Illinois Medicaid Redetermination "
+                "Project (IMRP)&rdquo;. If your parent also gets SNAP (food "
+                "stamps) or cash assistance, HFS says instead: &ldquo;Every six "
+                "months you will get a redetermination letter in the mail from "
+                "the Department of Human Services (DHS) for all of your "
+                "benefits, including Medicaid.&rdquo;</p>",
+                "<p>For long-term care customers, the 2023 HFS notice described "
+                "below gives the timing: &ldquo;Medicaid customers will get their "
+                "renewal forms one month before they are due. All renewals are "
+                "due by the first day of the following month.&rdquo;</p>",
+            ]),
+            ("Two different forms, and only one of them needs a reply", [
+                "<p>For long-term care specifically, HFS sends one of two forms, "
+                "and a 2023 HFS provider notice addressed to nursing facilities, "
+                "ICF/IID facilities, the Supportive Living Program, MC/DD and "
+                "SMHRF providers spells out the difference. The first is the "
+                "&ldquo;Medical Benefits Redetermination Notice&rdquo; &mdash; "
+                "what the notice calls Form A. HFS has already verified enough "
+                "information to renew your parent&rsquo;s case automatically, and "
+                "the form only needs a response if something on it is wrong.</p>",
+                "<p>The second is the &ldquo;Medical Benefits: Time to Renew "
+                "Notice&rdquo; &mdash; Form B. This one means HFS could not renew "
+                "the case automatically and needs more information from you, and "
+                "it <strong>does</strong> have to be completed and returned.</p>",
+                "<p>Read whichever letter arrives carefully before assuming which "
+                "kind it is. Form A goes back only if something on it is wrong. "
+                "Form B has to be completed and returned, and not returning it "
+                "can end your parent&rsquo;s coverage (see below).</p>",
+            ]),
+            ("How to actually renew it", [
+                "<p>HFS points customers first to <strong>Manage My Case</strong> "
+                "at ABE.Illinois.gov, where a renewal button appears on the first "
+                "business day of the month before the renewal is due. For a "
+                "Medicaid-only case (no SNAP or cash assistance), HFS gives three "
+                "ways to return the redetermination form and proof: scan and "
+                "upload it at <strong>www.medredes.hfs.illinois.gov</strong>; fax "
+                "it to <strong>1-866-661-7025</strong>, keeping the fax "
+                "confirmation; or mail it to <strong>Illinois Redetermination "
+                "Project, PO Box 1242, Chicago, IL 60690</strong>. If your parent "
+                "also gets SNAP or cash assistance, return it to the DHS address "
+                "printed on the letter instead. Write your parent&rsquo;s name "
+                "and case number on every page, and never send original "
+                "documents &mdash; copies only.</p>",
+                "<p>If the nursing facility or Supportive Living provider is the "
+                "approved representative on your parent&rsquo;s case, the 2023 "
+                "notice says &ldquo;Providers may return renewal forms through "
+                "the ABE Partner Portal or the Central Scanning Unit&rdquo;, so "
+                "ask the business office whether it is on file and whether it "
+                "will return the form.</p>",
+                "<p>For questions about a Medicaid-only renewal, or to check its "
+                "status, HFS lists <strong>1-866-255-5437</strong> "
+                "(TTY 1-877-204-1012); if your parent also gets SNAP or cash "
+                "assistance, HFS says to check the status with the DHS helpline "
+                "at <strong>1-800-843-6154</strong>. HFS also says that if you only have "
+                "Medicaid, you should not take your information to the local DHS "
+                "office. The 2023 notice tells long-term care providers to look up "
+                "a resident&rsquo;s renewal due date in the state&rsquo;s MEDI "
+                "system, and gives providers the Bureau of Long Term Care, "
+                "844-528-8444, for questions about the notice. That is a line for "
+                "providers, not a family helpline.</p>",
+            ]),
+            ("What happens if the renewal is missed", [
+                "<p>HFS does not soften this. Its own customer guide says that if "
+                "the required letter and proof are not sent back, &ldquo;your "
+                "redetermination may be denied and you will lose your "
+                "benefits.&rdquo; For a medical-only case specifically, HFS "
+                "separately says &ldquo;If the letter is not completed and "
+                "returned with any necessary proof, you may lose your medical "
+                "benefits&rdquo;. For a parent whose Medicaid is paying a nursing "
+                "home or Supportive Living bill, a lapse is not an abstract "
+                "risk &mdash; it can mean the facility is no longer being paid "
+                "for that resident&rsquo;s care.</p>",
+                "<p>An HFS provider notice from August 2023, written as renewals "
+                "restarted after the pandemic, describes &ldquo;a reinstatement "
+                "period of 90 days from the date they lose coverage&rdquo;, "
+                "during which a customer who sends in the redetermination or "
+                "verifications can be reinstated &ldquo;if eligible, with no loss "
+                "in coverage&rdquo;. This guide did not find a current HFS page "
+                "confirming that this window still applies. If your "
+                "parent&rsquo;s Medicaid lapses, return the renewal at once, call "
+                "HFS at 1-866-255-5437 (or, if your parent also gets SNAP or cash "
+                "assistance, the DHS helpline at 1-800-843-6154) to ask whether "
+                "the case can be reinstated, "
+                "and tell the facility&rsquo;s business office.</p>",
+            ]),
+            ("Who can renew it for your parent", [
+                "<p>A family member does not have to wait for a crisis to get "
+                "access to a parent&rsquo;s Medicaid case. HFS&rsquo;s own "
+                "Medicaid Guide FAQ describes the <strong>Approved "
+                "Representative</strong> &mdash; a role assigned with a signed "
+                "consent form. If an Approved Representative or a guardian has "
+                "been assigned to the case and the form is on file, HFS says, "
+                "&ldquo;that individual will be able to create their own ABE MMC "
+                "account and link it to the customer&rsquo;s case.&rdquo; Once "
+                "linked, the representative can see the case in Manage My Case "
+                "and handle a renewal directly, rather than relying on paperwork "
+                "reaching your parent at the right time.</p>",
+                "<p>A family member who has a separate Manage My Case account of "
+                "their own linked to the parent&rsquo;s case, without an Approved "
+                "Representative or guardian form on file, should know about a "
+                "change: &ldquo;Beginning October 30, 2026, only one ABE MMC "
+                "account will be allowed per household.&rdquo; Where more than one "
+                "account is linked to a case, HFS says it will keep the one with "
+                "the most recent login activity and unlink and disable the "
+                "others. An Approved Representative or guardian with the form on "
+                "file can still create their own linked account.</p>",
+                "<p>HFS says a case can have more than one Approved "
+                "Representative, and a customer can ask to have a representative "
+                "removed &ldquo;at any time&rdquo;, either in Manage My Case "
+                "(Report My Changes) or by submitting a new Approved "
+                "Representative Consent Form (IL 444-2998) asking for "
+                "cancellation. Separately, the 2023 long-term care renewal notice "
+                "also lets the nursing facility or Supportive Living provider "
+                "itself act as an approved representative on file, which is why "
+                "HFS tells those providers to keep the address on the case "
+                "current.</p>",
+                "<p>This guide did not find an HFS page describing a specific "
+                "intake step for a family member who is not already an Approved "
+                "Representative and whose parent can no longer complete that "
+                "paperwork themselves &mdash; for example, because of advanced "
+                "dementia. Ask HFS what the case needs in that situation, and see "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">who '
+                "can pay your parent&rsquo;s bills and sign for money matters</a> "
+                "if no Approved Representative is on file yet.</p>",
+            ]),
+            ("A new federal rule, and who it does not appear to touch", [
+                "<p>HFS&rsquo;s notice to people enrolled in Medicaid as an "
+                "&ldquo;ACA Adult&rdquo; under a new federal law it calls "
+                "&ldquo;HR 1&rdquo; says that, after their first redetermination in 2027, "
+                "&ldquo;your case will be reviewed for eligibility every 6 months "
+                "instead of every 12 months now&rdquo;. Read that page carefully, "
+                "though, before assuming it applies to your parent&rsquo;s "
+                "long-term care case.</p>",
+                "<p>HFS limits that page explicitly to people &ldquo;enrolled in "
+                "Medicaid as an &lsquo;ACA Adult,&rsquo;&rdquo; which it defines "
+                "as someone aged 19&ndash;64 with no related child under 18 at "
+                "home and, critically, someone who is &ldquo;not receiving (or "
+                "entitled to) Medicare Part A or Part B.&rdquo; Most parents whose "
+                "Medicaid pays for a nursing home, Supportive Living placement or "
+                "a home care waiver are 65 or older and already have Medicare, "
+                "which puts them outside the group this particular page "
+                "describes. The page itself says nothing about nursing homes, "
+                "Supportive Living or home and community-based waivers one way or "
+                "the other, so this guide is not claiming the standard "
+                "redetermination above has changed for that group &mdash; only "
+                "that the 6-month change it found documented is scoped to a "
+                "different population. Ask HFS which cycle applies to your "
+                "parent&rsquo;s case.</p>",
+            ]),
+            ("Where to go from here", [
+                "<p>If you have not yet worked through how Illinois Medicaid pays "
+                "for long-term care in the first place, start with "
+                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
+                "Medicaid pays for long-term care, and what spend-down "
+                "means</a>. If the Medicaid application itself is still pending "
+                "while your parent is already in a nursing home, see "
+                '<a href="/guides/illinois-medicaid-pending-nursing-home/">what '
+                "happens while a Medicaid application is pending</a>.</p>",
+                "<p>If the real question underneath this one is what kind of "
+                "care your parent needs in the first place, rather than how to "
+                "keep paying for the care they already have, the "
+                '<a href="/">free six-question assessment</a> on this site asks '
+                "for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -16999,7 +17222,7 @@ RELATED = {
         "adult-day-care-medicare-illinois-va"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
-        "life-insurance-pay-for-assisted-living-illinois",
+        "illinois-medicaid-redetermination-renewal",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-care-facility-complaint": [
         "illinois-who-to-call",
@@ -17113,7 +17336,7 @@ RELATED = {
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
         "illinois-nursing-home-bed-hold-hospitalization",
-        "illinois-medicaid-pending-nursing-home"],
+        "illinois-medicaid-redetermination-renewal"],
     "illinois-medicaid-pending-nursing-home": [
         "illinois-medicaid-long-term-care",
         "moving-parent-to-illinois-from-another-state",
@@ -17331,6 +17554,12 @@ RELATED = {
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting",
         "illinois-care-facility-complaint"],
+    # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
+    # Medicaid long-term care and pending-application guides.
+    "illinois-medicaid-redetermination-renewal": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-pending-nursing-home",
+        "illinois-supportive-living-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -18099,6 +18328,12 @@ CARDS = {
         "Who to call in Illinois when an older parent needs help",
         "The statewide lines: the Senior HelpLine, abuse reporting, care "
         "facility complaints, help at home and caregiver centers."),
+    "illinois-medicaid-redetermination-renewal": (
+        "Paying with Medicaid",
+        "How to renew Illinois Medicaid for long-term care",
+        "The annual redetermination: the two forms HFS sends, what happens "
+        "if one is missed, and how a family member can be set up to handle "
+        "it."),
 }
 
 
