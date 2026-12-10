@@ -425,29 +425,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T19:24Z",
-   "not_before_utc": "2026-12-10T15:00Z",
-   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
-  },
-  {
-   "id": "ACQ-522",
-   "task": "Assessment back-button fix (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; can share a PR with ACQ-515 if both are due): make the browser/phone Back button step back one question inside the six-question assessment instead of leaving the site, e.g. history.pushState with the step number on each answer and a popstate handler that re-renders the previous step with earlier answers kept; no answers stored beyond the page's memory (privacy text unchanged), no change to questions, result, tour form, consent or privacy text. Test on a phone viewport: start, answer two questions, press Back: question 1 shows with its answer kept.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "frontier-F472-assessment-back-button",
-   "evidence": "Frontier F472, 3 Dec 2026: W3C 'Making Content Usable for People with Cognitive and Learning Disabilities' (w3.org/TR/coga-usable, curl), pattern 4.5.2 'Let Users Go Back': 'The standard back button is the best way to do this as it is familiar to the user. Many users will try the back button first. The user should never lose their work if they press back.' Live test (Playwright, iPhone 13, ref=walk-1203f): arriving at /?ref=walk-1203f#assessment from another page, choosing 'I'm helping a parent', answering question 1 (Question 2 of 6 shown), then pressing Back left the site entirely (URL returned to the previous site); live app.js has no pushState/popstate handling (grep 3 Dec 2026). The in-page '← Previous question' button exists but the phone's Back does not use it.",
-   "expected_tour_acquisition_value": "fewer families lose their answers and abandon the assessment, the last step before the result and the optional tour request",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a review PR makes Back step through the assessment with answers kept, tested on a phone viewport, build and suites pass, before-numbers of started vs result shown recorded",
-   "score": 3.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-03T19:58Z",
-   "not_before_utc": "2026-12-10T15:00Z",
-   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
+   "not_before_utc": "2026-12-12T07:00Z",
+   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging. Recheck 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF), postponement 1: scoreboard.daily 26 Nov-10 Dec shows 4 assessment starts (38 genuine visitors), far from 30; this is an optimisation chosen by measurement, not a fault, so the 1 Dec 'a fix is not a test' addendum does not apply. Next read after PJ05's 12 Dec measure."
   },
   {
    "id": "ACQ-526",
@@ -21741,6 +21720,39 @@
    "lesson": "A package merged by the supervising session leaves controller/package/merged_utc set without an after-merge task; the first monitor after the merge adds it.",
    "done_utc": "2026-12-10T12:44Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-522",
+   "task": "Assessment back-button fix (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; can share a PR with ACQ-515 if both are due): make the browser/phone Back button step back one question inside the six-question assessment instead of leaving the site, e.g. history.pushState with the step number on each answer and a popstate handler that re-renders the previous step with earlier answers kept; no answers stored beyond the page's memory (privacy text unchanged), no change to questions, result, tour form, consent or privacy text. Test on a phone viewport: start, answer two questions, press Back: question 1 shows with its answer kept.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F472-assessment-back-button",
+   "evidence": "Frontier F472, 3 Dec 2026: W3C 'Making Content Usable for People with Cognitive and Learning Disabilities' (w3.org/TR/coga-usable, curl), pattern 4.5.2 'Let Users Go Back': 'The standard back button is the best way to do this as it is familiar to the user. Many users will try the back button first. The user should never lose their work if they press back.' Live test (Playwright, iPhone 13, ref=walk-1203f): arriving at /?ref=walk-1203f#assessment from another page, choosing 'I'm helping a parent', answering question 1 (Question 2 of 6 shown), then pressing Back left the site entirely (URL returned to the previous site); live app.js has no pushState/popstate handling (grep 3 Dec 2026). The in-page '← Previous question' button exists but the phone's Back does not use it.",
+   "expected_tour_acquisition_value": "fewer families lose their answers and abandon the assessment, the last step before the result and the optional tour request",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR makes Back step through the assessment with answers kept, tested on a phone viewport, build and suites pass, before-numbers of started vs result shown recorded",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:58Z",
+   "not_before_utc": null,
+   "note": "Released 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF) under addendum BUILD WHAT YOU FIND (1 Dec 2026): 'A FIX IS NOT A TEST ... The 30-visitor wait applies only to choosing between two versions by measurement.' Back leaving the site and losing the answers is a reproducible fault (live test 3 Dec, W3C COGA 4.5.2), not a variant to measure. Any change to the assessment is named under Look at these before merging.",
+   "result": "Review PR #256 (branch claude/assessment-back-button, edb9b46, app.js and _dist/app.js only): each assessment step pushes one history entry holding only the step number; popstate re-renders the previous question with answers kept in page memory; address unchanged, nothing new sent or counted; the in-page Previous button takes the same history step. Built from main dcd6d84. Before-numbers in the PR: 26 Nov-10 Dec 38 genuine visitors, 4 assessment starts, 1 recorded completion. Released from the 30-visitor hold under addendum BUILD WHAT YOU FIND (a fix is not a test). Named as an assessment change ('Look at this before merging') for the next package.",
+   "verdicts": "done_when met: Back steps through the assessment with answers kept, tested on a phone viewport; build and every suite pass; before-numbers recorded.",
+   "sources": "app.js on main dcd6d84; W3C COGA pattern 4.5.2 as quoted in the task evidence (3 Dec); cloud.json scoreboard.daily 26 Nov-10 Dec",
+   "lesson": "A test that slices app.js from '<div class=\"wp\">' to a marker absent from the file reads to the end of the file: a code comment containing 'unavailable' failed 'the card still promises no availability'. Keep words like available/openings out of new app.js comments.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#256"
+   },
+   "measure": "Number it should move: assessment completions per start (result shown vs started), 28 days before vs after merge.",
+   "checks": "test.js 821/821; check-guides.js 6840/0; test_paying_nav 382/382; direct_inquiry_consistency 29/29; all tools/test_*.mjs and *.py pass; simple_first_check 371/371; Playwright iPhone 13 Back/Forward walk, 0 page errors",
+   "done_utc": "2026-12-10T14:36Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -21751,7 +21763,7 @@
   "picked": "ACQ-815 done",
   "why": "Worked: monitor (site OK, 1 genuine visitor, 0 tour requests, 0 new replies) and after-merge check of package #254 (all six PRs merged, live 12:30Z); stopped: no-worthwhile-work; resume: project step 14:00Z"
  },
- "last_verified_action": "ACQ-815 done 2026-12-10T12:44Z: Package #254 merged 10 Dec 09:48Z (main dcd6d84), published 12:30Z by the publish-after-merge task (ops/live.json). GitHub compare main...<branch> shows ahead_…",
+ "last_verified_action": "ACQ-522 done 2026-12-10T14:36Z: Review PR #256 (branch claude/assessment-back-button, edb9b46, app.js and _dist/app.js only): each assessment step pushes one history entry holding only the st…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22751,12 +22763,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdv7GtkDy2WvZVcBnF",
-   "utc": "2026-12-10T14:13Z",
+   "utc": "2026-12-10T14:36Z",
    "since_utc": "2026-12-10T14:12Z",
-   "productive_min": 1,
+   "productive_min": 7,
    "deliverables": [
     "project:PJ07 measure",
-    "project:PJ02 execute"
+    "project:PJ02 execute",
+    "pr:#256"
    ]
   },
   "monitor": {
@@ -27204,8 +27217,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     256
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-12T06:43Z",
     "last_planned_utc": "2026-12-09T06:43Z",
     "last_plan_result": "9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one Evanston desktop completed the assessment and viewed the plan-visit form without submitting, one Skokie desktop went direct to the tour form…"
