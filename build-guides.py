@@ -1884,7 +1884,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1991,7 +1991,9 @@ GUIDES = [
                 "<p>Lists change, so confirm the current one before ruling a "
                 "setting in or out. HFS&rsquo;s resident fact sheet points "
                 "families to its Bureau of Long-Term Care: 217-782-0545, or "
-                "844-528-8444 toll free.</p>",
+                "844-528-8444 toll free. HFS&rsquo;s Supportive Living Program "
+                "page also gives the program&rsquo;s email address, "
+                "HFS.SLF@illinois.gov.</p>",
             ]),
             ("Questions worth asking before you apply", [
                 "<ul class=\"res__list\">"
