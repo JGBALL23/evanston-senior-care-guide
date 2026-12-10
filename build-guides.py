@@ -688,6 +688,8 @@ SRC = {
                           'https://hfs.illinois.gov/medicalprograms/slf/complaintprocess.html'),
     "hfs_slp": ('Illinois HFS — Supportive Living Program',
                 'https://hfs.illinois.gov/medicalprograms/slf.html'),
+    "wilpark_mallinckrodt": ('Wilmette Park District — Mallinckrodt Membership (for 50 & up)',
+                             'https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/'),
     "idph_alz_plan": ('Illinois Department of Public Health \u2014 State of Illinois Alzheimer\u2019s Disease Plan 2026\u20132029',
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf'),
     "medicare_awv": ('Medicare.gov — Yearly "Wellness" visits',
@@ -14947,7 +14949,7 @@ GUIDES = [
                    "doorbell, with no income or asset test. Group meals at senior "
                    "centers and other sites are arranged through the local Area Agency "
                    "on Aging, and Medicare Part B covers a yearly depression screening."),
-        "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition",
+        "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition", "wilpark_mallinckrodt",
                         "idoa_aaa_list", "idoa_crc2", "medicare_depression", "medicare_awv"),
         "body": [
             ("Who to call first", [
@@ -15018,6 +15020,12 @@ GUIDES = [
                 '<a href="/guides/adult-day-care-medicare-illinois-va/">adult day '
                 "programs</a> are another option, with what Illinois and the VA "
                 "pay towards them.</p>",
+                "<p>Near Evanston, the Wilmette Park District&rsquo;s Mallinckrodt Center has a "
+                "membership for adults 50 and over ($51 for 2026) that includes free "
+                "drop-in groups: humanities discussion and canasta on Wednesdays, and mah "
+                "jongg on Fridays, each 10 a.m. to noon; the park district says the "
+                "humanities group meets in person and virtually. The center is at 1041A "
+                "Ridge Road in Wilmette; call (847) 256-9623.</p>",
             ]),
             ("What Medicare covers that bears on it", [
                 "<p>Medicare Part B covers a depression screening once a year; in "
