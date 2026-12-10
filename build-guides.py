@@ -6859,7 +6859,13 @@ GUIDES = [
                 "rel=\"noopener\" target=\"_blank\">hcwrpub.dph.illinois.gov</a>. "
                 "The search page says &ldquo;Last name is required&rdquo; and "
                 "tells you to type &ldquo;just the first few letters of the last "
-                "name and the first few letters of the first name&rdquo;.</p>",
+                "name and the first few letters of the first name&rdquo;. Once "
+                "you select a worker, it says you may type in their Social "
+                "Security number to confirm it is the correct one, and that "
+                "anyone checking a worker &ldquo;for employment purposes&rdquo; "
+                "should print the screen showing the verified number and keep it "
+                "in that worker&rsquo;s employment file. A family hiring a "
+                "caregiver directly is checking for that purpose.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>IDPH&rsquo;s registry page describes what the registry "
@@ -14984,7 +14990,7 @@ GUIDES = [
                 "as 847-377-4950 and says household chemical waste drop-off is by "
                 "appointment only. Its household chemical waste page says the program "
                 "&ldquo;provides Illinois residents with the opportunity to responsibly "
-                "manage these materials,&rdquo; that it is for residential waste only, "
+                "manage these materials&rdquo;, that it is for residential waste only, "
                 "and that the year-round drop-off at the Gurnee facility offers "
                 "collections twice a month &ldquo;(except December)&rdquo;; book the "
                 "appointment through that page. Its list of accepted items includes "
