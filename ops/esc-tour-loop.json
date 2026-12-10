@@ -629,6 +629,44 @@
    "done_when": "For five weekdays in a row at least 40 new texts of kinds 1 to 3 are ready for the next send with the address care of point 4 recorded, or the close record shows how many organisations were read and why no more qualified; the list of organisations named in the guides exists as a file.",
    "status": "ready",
    "found_utc": "2026-12-10T17:02Z"
+  },
+  {
+   "id": "ACQ-823",
+   "task": "Accuracy audit of the live guide couple-different-care-needs-assisted-living-illinois (no live packet yet)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:couple-different-care-needs-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
+   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md with table, counts line and verdict",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-10T17:08Z"
+  },
+  {
+   "id": "ACQ-824",
+   "task": "Accuracy audit of the live guide how-long-to-move-into-assisted-living-illinois (no live packet yet)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:how-long-to-move-into-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
+   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md with table, counts line and verdict",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-10T17:08Z"
   }
  ],
  "completed": [
@@ -22930,7 +22968,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T17:07Z",
+   "utc": "2026-12-10T17:09Z",
    "since_utc": "2026-12-10T16:42Z",
    "deliverables": [
     "pr:257",
@@ -22940,10 +22978,10 @@
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "pr:256"
    ],
-   "productive_min": 8,
+   "productive_min": 10,
    "current": {
-    "what": "ACQ-822",
-    "since_utc": "2026-12-10T17:07Z"
+    "what": "ACQ-823",
+    "since_utc": "2026-12-10T17:08Z"
    }
   },
   "monitor": {
@@ -27780,9 +27818,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-10T05:18Z",
-    "next_check_utc": "2026-12-10T17:18Z",
-    "last_result": "10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND.md Open is empty; no uncovered decision-stage need with evidence. The one gap found (no dollar figure for the VA caregiver stipend) is a li…",
+    "last_checked_utc": "2026-12-10T17:07Z",
+    "next_check_utc": "2026-12-11T05:07Z",
+    "last_result": "10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/nursing homes, VA caregiver and pay chart, advance directive and medical POA, Benefit Access, FIDE-SNP, MSP/QMB, preadmission screening, eld…",
     "last_added": 0
    },
    {
@@ -27795,9 +27833,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-10T05:30Z",
-    "next_check_utc": "2026-12-10T17:30Z",
-    "last_result": "10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verified; #253 checks pass). Drafts has no page outside main or the batch. Nothing more to port.",
+    "last_checked_utc": "2026-12-10T17:07Z",
+    "next_check_utc": "2026-12-11T05:07Z",
+    "last_result": "10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
     "last_added": 0
    },
    {
@@ -27810,9 +27848,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-10T05:18Z",
-    "next_check_utc": "2026-12-10T17:18Z",
-    "last_result": "10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-renewal) has its packet, verified corrections and is in batch #248. Nothing to review.",
+    "last_checked_utc": "2026-12-10T17:07Z",
+    "next_check_utc": "2026-12-11T05:07Z",
+    "last_result": "10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review.",
     "last_added": 0
    },
    {
@@ -27825,10 +27863,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-10T05:26Z",
-    "next_check_utc": "2026-12-10T17:26Z",
-    "last_result": "10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presence. Audit: 28/28 FOUND, 1 scope defect, 1 recommended addition; applied in 5ed44a7d, reader-verified, PR #255.",
-    "last_added": 3
+    "last_checked_utc": "2026-12-10T17:08Z",
+    "next_check_utc": "2026-12-11T05:08Z",
+    "last_result": "10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page this environment cannot read (ftp.ilga.gov certificate, legalaidchicago.org, ilsos.gov) or is a section-name false positive (independent-livin…",
+    "last_added": 2
    },
    {
     "id": "demand-questions",
@@ -27968,6 +28006,10 @@
    }
   ],
   "sweep_log": [
+   "2026-12-10T17:08Z live-accuracy +2: 10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page th…",
+   "2026-12-10T17:07Z asset-gaps +0: 10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/…",
+   "2026-12-10T17:07Z publish-ready +0: 10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
+   "2026-12-10T17:07Z draft-review +0: 10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review.",
    "2026-12-10T11:28Z demand-questions +0: 10 Dec 2026: answered by this session's demand plan pass (same evidence: Google suggestions for 27 probes and the 9 Dec Search Console read); its one survivor …",
    "2026-12-10T05:30Z publish-ready +0: 10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verifi…",
    "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…",
@@ -28023,11 +28065,7 @@
    "2026-12-05T18:57Z publish-ready +0: 5 Dec 2026: package #188 merged 09:47Z. Drafts head 1cccaae; its only page not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #…",
    "2026-12-05T18:57Z draft-review +0: 5 Dec 2026: drafts@1cccaae vs main@396d0e0 build-guides.py slugs: 1 draft not on main (home-modifications-stair-lift-ramp-illinois); its packet ops/reviews/hom…",
    "2026-12-05T08:13Z demand-questions +0: 5 Dec 2026: answered within the demand plan pass of the same session (same evidence: Google suggestions read 5 Dec); its one survivor is ACQ-626.",
-   "2026-12-05T07:27Z draft-review +0: 5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent…",
-   "2026-12-05T06:03Z asset-gaps +0: Checked 5 Dec 2026: DEMAND.md Open on drafts 9888e8b holds the stair-lift/home-modification topic (worker, 4 Dec 06:16Z: the 6 AM routine's until 12:16Z 5 Dec,…",
-   "2026-12-05T06:03Z site-health +0: Checked 5 Dec 2026: live sitemap 77 URLs, all HTTP 200; checklist PDF and January .ics 200. Package branch c411e17 (main 209f38e plus #181-#191): build clean, …",
-   "2026-12-05T06:03Z publish-ready +0: Checked 5 Dec 2026: drafts head 9888e8b (no drafts commit since 4 Dec 18:xx); its only page not on main, parent-losing-sight-medicare-va-illinois, is in publis…",
-   "2026-12-05T06:03Z search-console +0: Checked 5 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already recorded in cloud.json and worked; this session's LAUNCH c…"
+   "2026-12-05T07:27Z draft-review +0: 5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
