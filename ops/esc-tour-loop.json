@@ -613,24 +613,6 @@
    "progress": "9 Dec 2026: partner yes recorded (em-1209w07, 16:25Z); source page re-read today (curl 200; fee, three groups, days, hours and main office phone all on the page); exact paragraph, SRC entry, gate line and post-live reply text prepared in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md. Tried: building against main's gate; stopped by: wilmettepark.org is not a PRIMARY_HOSTS or OWN_SERVICE_SOURCES host for this guide, and opening one is the supervising session's step. Goes on the FOR THE OPERATOR line at the 10 Dec cut."
   },
   {
-   "id": "ACQ-799",
-   "task": "ACT ON THE REPLIES OF WED 9 DEC (eight from a person; six answered by the supervising session the same evening). (1) ADD the Wilmette Park District's line to /guides/parent-living-alone-lonely-illinois/, where the page names places to be with people, word for word as sent in em-1209w07; the district approved it on 9 Dec ('Looks good') and was told: within the week. Cite the district's own membership page; if its host is not in PRIMARY_HOSTS, name that in the pull request as a check change. (2) /guides/illinois-supportive-living-program/: the HFS program team confirmed both Bureau of Long-Term Care numbers (one is toll free) and says families can also write to HFS.SLF@illinois.gov, which hfs.illinois.gov/medicalprograms/slf.html prints: add the address to the line. (3) /guides/illinois-home-care-ombudsman-program/: the program confirmed the line and says families can also write to Aging.HCOProgram@illinois.gov: add it, cited to the department page that prints it; look on ilaging.illinois.gov for the 2026 Home Care Ombudsman fact sheet and the Home Care Consumer Bill of Rights (both came as flyers) and cite them where they fit; only a published official page or file is cited. (4) The City's department confirmed the General Assistance line (em-1207ve: 'The information on the website is correct'): nothing to change. (5) TWO NO: Morton Grove Public Library (em-1209w01) and Moraine Township (em-1209w02) say their service is for their own residents only: closed for good, never listed, never written again. LESSON for the new-listing frame: propose a listing only where a family in or near Evanston can use the service; read the residency rule on the organisation's page first. em-1209w06 (a village's drop-box for its own residents) will likely be a no: no follow-up there. (6) 2-1-1 Metro Chicago's record of the guide was reviewed and verified on 9 Dec (legal status corrected: not a nonprofit); when the monitor finds the public record, record it as a proof.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "replies-2026-12-09",
-   "priority": 1,
-   "evidence": "9 Dec 2026: 49 first contacts went out 15:30 to 15:52Z; by 21:00Z eight people had answered (19 replies from a person in all). Verify-our-line 9 of 28 answered; the new-listing frame 3 of 6 on the day (1 yes, 2 no).",
-   "expected_tour_acquisition_value": "Three organisations that answered get what they were promised within the week (a park district's listing, two State programs' email addresses on the pages they confirmed); each kept promise is a relationship with an office that families already call, and the pages get more exact.",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (site text through the package and the merge rule); the supervising session answers the organisations",
-   "done_when": "The three page changes are in a pull request that passes every suite with any check change named in it, the two organisations that said no are marked closed in the pool files, and the new-listing proposals still unsent have been re-read for residency limits.",
-   "status": "ready",
-   "found_utc": "2026-12-09T22:24Z"
-  },
-  {
    "id": "ACQ-800",
    "task": "OWNER'S INSTRUCTION OF WED 9 DEC 2026 (18:02 Chicago), ON MAIN ec06420a SINCE 10 DEC 00:30Z (PR #250): THE BYLINE AND THE METHODOLOGY PAGE CHANGED. READ THIS BEFORE ANY SITE WORK. (A) WHAT CHANGED. (1) The byline of every guide now reads 'By Joseph Gonzales. Last reviewed <the guide's own date>. Sources are listed at the end of this guide.' followed by the link 'How these guides are researched, written and checked' to /sourcing/. It comes from byline(g) in build-guides.py, so a new guide gets it by itself. The sentence about AI tools and the sentence 'every quotation and figure is checked against its official source before publication' are gone from every guide. (2) /sourcing/ is the one place that says how the guides are made. Its first section, 'Who writes the guides, and how AI tools are used', says that the guides are researched and drafted with AI tools and that the checks are automated (software in the site's build and AI tools, not a person reading each line against its source). 'Where the facts come from' now names the IRS, HUD and the CFPB and both exceptions (community prices in the cost guide; an organization's own website for its own service): the page had not been updated when those were added to check-guides.js. The address /sourcing/ is unchanged; its title is new. (3) The footer of every generated page links /sourcing/. (4) check-guides.js has one new block at the end (360 checks) that pins all of this; no existing check was changed. (B) RULES FROM NOW ON. 1. Nothing about AI, automation, tools or how the guides are made goes into a guide, a byline, a printable, a page title or description, an email, a form message or a post. That disclosure lives on /sourcing/ and nowhere else. 2. Never write that a person checked, reviewed, verified, fact-checked or approved a guide, a line or a figure, anywhere (site, printables, emails, posts): the checks are automated and the site says so. What may be said is what /sourcing/ says: every guide lists its sources and the date they were read, and quotations are matched against the source page. 3. The byline, the first section of SOURCING_BODY and the new block in check-guides.js are the owner's: never change them in a package. If one of them seems wrong, write that into owner_review_needed and leave it. 4. A new host for PRIMARY_HOSTS needs, in the same pull request, its name in 'Where the facts come from' and in NAMED in the new block. A new entry in OWN_SERVICE_SOURCES of the same kind needs nothing more (the exception is stated on the page). (C) DO NOW. 1. Bring every open branch that will still be used onto main ec06420a or later and rebuild it with python3 build-guides.py before it goes into a package: #247, #248 and #249 (and #237, #239, #241 if anything from them is still wanted). A guide page built by the old generator carries the old byline, the old title and no footer link, and the new checks fail on it. Cut the 10 Dec package from the new main. 2. ACQ-493 (review date into the byline from 29 Dec) is done by this change and has been closed by the supervising session: do not build it. 3. Map item F28a: the byline is one line shorter than before (iPhone 13 width: 108 px against 134; 320 px wide: 134 against 161), so the short answer starts 27 px higher. Measure again before proposing to move the byline. 4. Measurement: the byline changed on 10 Dec inside the 28-day window that began on 1 Dec. It is the owner's instruction and not a test of ours. Write that into the note for T1, and read the 4 Jan Search Console figures without a before-and-after claim for the byline across 10 Dec. 5. Scan every unsent text in ops/growth.json and ops/proposals for wording that B.1 or B.2 forbids and rewrite what you find. The supervising session's scan of 9 Dec found no text that says AI; fb-hp-1211 says 'every quotation in it is checked against the official page it comes from', which /sourcing/ supports, so it may stay.",
    "workstream": "search",
@@ -647,21 +629,6 @@
    "done_when": "Every open branch that will still be used is rebuilt on main ec06420a or later with every suite passing; the notes for T1 and F28a carry the 10 Dec change; the scan of unsent texts is recorded with its result.",
    "status": "ready",
    "found_utc": "2026-12-10T00:33Z"
-  },
-  {
-   "id": "ACQ-806",
-   "task": "Verify the sentences commit 0b4e4b0 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-living-alone-lonely-illinois:0b4e4b0",
-   "priority": 1,
-   "evidence": "commit 0b4e4b0 on branch claude/replies-1209-partner-lines (ACQ-799)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T00:42Z"
   }
  ],
  "completed": [
@@ -21495,6 +21462,55 @@
     "ref": "ops/reviews/live/parent-living-alone-lonely-illinois.md"
    },
    "done_utc": "2026-12-10T00:42Z"
+  },
+  {
+   "id": "ACQ-806",
+   "task": "Verify the sentences commit 0b4e4b0 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-living-alone-lonely-illinois:0b4e4b0",
+   "priority": 1,
+   "evidence": "commit 0b4e4b0 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:42Z",
+   "result": "Reader agent checked 0b4e4b0: the fee sentence now matches the park district page (2026 and 2025 fees listed, no 2027 fee); scope same; quotecheck 11/11; check-guides 6763/0. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-living-alone-lonely-illinois.md"
+   },
+   "done_utc": "2026-12-10T00:44Z"
+  },
+  {
+   "id": "ACQ-799",
+   "task": "ACT ON THE REPLIES OF WED 9 DEC (eight from a person; six answered by the supervising session the same evening). (1) ADD the Wilmette Park District's line to /guides/parent-living-alone-lonely-illinois/, where the page names places to be with people, word for word as sent in em-1209w07; the district approved it on 9 Dec ('Looks good') and was told: within the week. Cite the district's own membership page; if its host is not in PRIMARY_HOSTS, name that in the pull request as a check change. (2) /guides/illinois-supportive-living-program/: the HFS program team confirmed both Bureau of Long-Term Care numbers (one is toll free) and says families can also write to HFS.SLF@illinois.gov, which hfs.illinois.gov/medicalprograms/slf.html prints: add the address to the line. (3) /guides/illinois-home-care-ombudsman-program/: the program confirmed the line and says families can also write to Aging.HCOProgram@illinois.gov: add it, cited to the department page that prints it; look on ilaging.illinois.gov for the 2026 Home Care Ombudsman fact sheet and the Home Care Consumer Bill of Rights (both came as flyers) and cite them where they fit; only a published official page or file is cited. (4) The City's department confirmed the General Assistance line (em-1207ve: 'The information on the website is correct'): nothing to change. (5) TWO NO: Morton Grove Public Library (em-1209w01) and Moraine Township (em-1209w02) say their service is for their own residents only: closed for good, never listed, never written again. LESSON for the new-listing frame: propose a listing only where a family in or near Evanston can use the service; read the residency rule on the organisation's page first. em-1209w06 (a village's drop-box for its own residents) will likely be a no: no follow-up there. (6) 2-1-1 Metro Chicago's record of the guide was reviewed and verified on 9 Dec (legal status corrected: not a nonprofit); when the monitor finds the public record, record it as a proof.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "replies-2026-12-09",
+   "priority": 1,
+   "evidence": "9 Dec 2026: 49 first contacts went out 15:30 to 15:52Z; by 21:00Z eight people had answered (19 replies from a person in all). Verify-our-line 9 of 28 answered; the new-listing frame 3 of 6 on the day (1 yes, 2 no).",
+   "expected_tour_acquisition_value": "Three organisations that answered get what they were promised within the week (a park district's listing, two State programs' email addresses on the pages they confirmed); each kept promise is a relationship with an office that families already call, and the pages get more exact.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (site text through the package and the merge rule); the supervising session answers the organisations",
+   "done_when": "The three page changes are in a pull request that passes every suite with any check change named in it, the two organisations that said no are marked closed in the pool files, and the new-listing proposals still unsent have been re-read for residency limits.",
+   "status": "done",
+   "found_utc": "2026-12-09T22:24Z",
+   "result": "Review PR #251 (claude/replies-1209-partner-lines, on main ec06420a) carries the three page changes promised to partners on 9 Dec: Wilmette Park District Mallinckrodt 50+ drop-in groups on the lonely-parent guide (OWN_SERVICE_SOURCES entry named in the PR as a check change, allowed by ACQ-800 B.4), the SLP program email HFS.SLF@illinois.gov, and on the Home Care Ombudsman guide the 2026 fact sheet (fax) and the Home Care Consumer Bill of Rights with its scope and HelpLine hours (the email was already there). Every suite passes; quotecheck clean; every commit verified by reader agents (ACQ-801..806). City GA line: nothing to change. Morton Grove Public Library and Moraine Township closed in pool CSV and growth.json orgs (DROP). Unsent new-listing texts re-read for residency: the only one left (em-1209w04, 40th Ward) is on hold and serves West Ridge next to Evanston; em-1209w06 no follow-up. 2-1-1 proof waits for the monitor.",
+   "verdicts": [
+    "PR #251 ready for the 10 Dec package"
+   ],
+   "lesson": "Propose a listing only where a family in or near Evanston can use the service; read the residency rule first.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #251"
+   },
+   "done_utc": "2026-12-10T00:44Z"
   }
  ],
  "blocked": [],
@@ -21505,7 +21521,7 @@
   "picked": "none",
   "why": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
- "last_verified_action": "ACQ-805 done 2026-12-10T00:42Z: Reader agent checked 8e27380 on the lonely-parent guide: dates right; reopened one sentence (the page also lists the 2025 fee, so not the 2026 fee only). Fixed…",
+ "last_verified_action": "ACQ-799 done 2026-12-10T00:44Z: Review PR #251 (claude/replies-1209-partner-lines, on main ec06420a) carries the three page changes promised to partners on 9 Dec: Wilmette Park District Malli…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22505,7 +22521,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
-   "utc": "2026-12-10T00:43Z",
+   "utc": "2026-12-10T00:44Z",
    "since_utc": "2026-12-10T00:27Z",
    "deliverables": [
     "site_change:PR #250, main ec06420a",
@@ -22513,7 +22529,9 @@
     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
-    "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md"
+    "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
+    "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
+    "pr:PR #251"
    ],
    "productive_min": 4,
    "current": {

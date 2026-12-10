@@ -26,3 +26,12 @@ Second reader, commit 8e27380 on claude/replies-1209-partner-lines. The commit c
 Reopened: "The park district's page lists the 2026 fee only" is inaccurate, because the source also lists the 2025 fee ($50). Change it to "The park district's page does not list a 2027 fee yet, so ask the center what membership costs for 2027." (build-guides.py and _dist).
 Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
 Corrections applied: claude/replies-1209-partner-lines 0b4e4b0, 2026-12-10, cse_014eaiSebKSxU92fsHNTFeKD
+
+## Reader check 2026-12-10
+
+Third reader, commit 0b4e4b0 on claude/replies-1209-partner-lines. The commit changes one sentence under "Meals in company, and meals at home" (build-guides.py and _dist match). It adds no quotation and no link. quotecheck.py today: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable. node check-guides.js: 6763 passed, 0 failed. I fetched https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/ myself today. Internal links in the paragraph (/guides/illinois-home-delivered-meals/, /guides/adult-day-care-medicare-illinois-va/) exist on main.
+
+- "The park district's page does not list a 2027 fee yet, so ask the center what membership costs for 2027." | Source, under "Mallinckrodt Membership (for 50 & up)": "2026 Membership Fee: $51 2025 Membership Fee: $50". The page shows no 2027 membership fee (the only 2027 mentions are the site menu's "WINTER 2027 Program Guide" and "2027 Consolidated Election"). | Same scope: members aged 50 and up, Wilmette Park District. The sentence is accurate today, matches the correction the previous reader asked for word for word, and asking the center (1041A Ridge Rd, (847) 256-9623, both confirmed on the page) is the right step for a family joining now.
+
+Corrections verified
+Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
