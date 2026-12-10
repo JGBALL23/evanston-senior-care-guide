@@ -1972,5 +1972,165 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
   check("US spelling: no British form outside quotations on any built page", hits.length === 0, hits.slice(0, 8).join("; "));
 })();
 
+/* ---- 9 Dec 2026, owner's instruction: the byline and the methodology page ----
+   Until this day the byline of every guide carried a sentence about the AI
+   tools the guides are drafted with. The owner asked for that sentence to
+   leave the bylines and for the disclosure to stand in one place, the
+   methodology page (/sourcing/), within easy reach of every guide; for the
+   author, the review date, the sources and the citations to stay visible on
+   every guide; and for nothing on the site to suggest that a person verified
+   what software and AI tools verified.
+
+   These checks hold all of that, so that a stale build, an old branch or a
+   later edit cannot bring the old byline back, drop the disclosure, or let
+   the methodology page fall behind the source gate at the top of this file.
+   It had fallen behind: until this day it did not name irs.gov, hud.gov or
+   consumerfinance.gov, or say that an organization's own website may be
+   cited for its own service.
+
+   The byline is one constant in build-guides.py, not something a new guide
+   writes, so pinning its words here does not ask the daily routine to edit
+   its own gate. A change to the byline or to the disclosure is the owner's
+   to make, and it changes the generator and this block together. */
+(function bylineAndMethodology() {
+  const TITLE = "How these guides are researched, written and checked";
+  const LINK = '<a href="/sourcing/">' + TITLE + "</a>";
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
+  const ENT = { "&rsquo;": "’", "&lsquo;": "‘", "&ldquo;": "“", "&rdquo;": "”",
+    "&amp;": "&", "&middot;": "·", "&nbsp;": " ", "&mdash;": "—", "&quot;": '"' };
+  const text = (h) => flat(h.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")
+    .replace(/&[a-z]+;/g, (m) => (ENT[m] !== undefined ? ENT[m] : m)));
+  const footerOf = (h) => flat((h.match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0]);
+  const htmlFiles = walk(DIST);
+  const rel = (f) => path.relative(DIST, f).split(path.sep).join("/");
+  const method = read(path.join(DIST, "sourcing", "index.html"));
+  const mt = text(method);
+
+  /* 1. Every guide keeps its author, its own review date, its sources and
+        its citations in view, and links the methodology page. */
+  SLUGS.forEach((s) => {
+    const h = page[s];
+    const bylines = h.match(/<p class="[^"]*guide__byline[^"]*">[\s\S]*?<\/p>/g) || [];
+    const b = flat(bylines[0] || "");
+    const reviewed = (h.match(/<p class="visit__fine">Last reviewed ([0-9]{1,2} [A-Za-z]+ [0-9]{4})\.<\/p>/) || [])[1];
+    check("byline: one, straight under the title: " + s,
+      bylines.length === 1 && /<\/h1>\s*<p class="visit__fine guide__byline">/.test(h), String(bylines.length));
+    /* Exact words. The byline states facts about the guide and nothing else:
+       no word about tools, and no claim about who or what checked it. */
+    check("byline: the author, the guide's own review date, its sources and the methodology link: " + s,
+      !!reviewed && b === '<p class="visit__fine guide__byline">By Joseph Gonzales. Last reviewed ' + reviewed +
+        ". Sources are listed at the end of this guide. " + LINK + "</p>", b.slice(0, 220));
+    const block = flat((h.match(/<h2 class="res__h">Sources<\/h2>[\s\S]*?<\/section>/) || [""])[0]);
+    check("sources: one dated list after the byline, linking the methodology page: " + s,
+      (h.match(/<h2 class="res__h">Sources<\/h2>/g) || []).length === 1 &&
+      h.indexOf('<h2 class="res__h">Sources</h2>') > h.indexOf("guide__byline") &&
+      /Every figure on this page was read from the source listed above on [0-9]{1,2} [A-Za-z]+ [0-9]{4}/.test(block) &&
+      block.indexOf('<p class="visit__fine">' + LINK + "</p>") !== -1);
+    check("structured data: the same author, and the methodology page as publishing principles: " + s,
+      /"author": \{\s*"@type": "Person",\s*"name": "Joseph Gonzales"/.test(h) &&
+      h.indexOf('"publishingPrinciples": "https://evanstonseniorcareguide.com/sourcing/"') !== -1);
+  });
+
+  /* 2. The disclosure stands in one place. No other page says the guides
+        are drafted, written or generated with AI, in the old words or in
+        new ones. (A guide may still speak of AI as a subject, as the scam
+        guide does when it quotes a warning about cloned voices.) */
+  const MADE_WITH = /\bAI tools?\b|\bAI[- ](?:assisted|generated|written|drafted)\b|(?:drafted|written|researched|generated|produced|created) (?:with|by|using) (?:an? )?AI\b/i;
+  const withTools = htmlFiles.filter((f) => MADE_WITH.test(text(read(f)))).map(rel);
+  check("the AI disclosure stands on the methodology page and on no other page",
+    withTools.length === 1 && withTools[0] === "sourcing/index.html", withTools.slice(0, 6).join(" "));
+
+  /* 3. Within easy reach: the page goes by one name everywhere, and every
+        guide links it three times (byline, sources, footer). */
+  const oldName = htmlFiles.filter((f) => flat(read(f)).indexOf("sourced and checked") !== -1).map(rel);
+  check("the methodology page's old name appears on no page", oldName.length === 0, oldName.slice(0, 6).join(" "));
+  const linkTexts = (h) => (h.match(/<a\b[^>]*href="\/sourcing\/"[^>]*>[\s\S]*?<\/a>/g) || [])
+    .map((a) => flat(a.replace(/<[^>]+>/g, "")).trim());
+  const misnamed = htmlFiles.filter((f) => linkTexts(read(f)).some((t) => t !== TITLE)).map(rel);
+  check("every link to the methodology page carries its title", misnamed.length === 0, misnamed.slice(0, 6).join(" "));
+  check("every guide links the methodology page from its byline, its sources and its footer",
+    SLUGS.every((s) => linkTexts(page[s]).length === 3), SLUGS.filter((s) => linkTexts(page[s]).length !== 3).slice(0, 6).join(" "));
+  const FOOT_LINK = '<a class="foot__link" href="/sourcing/">' + TITLE + "</a>";
+  check("the footer of every generated page links the methodology page",
+    SLUGS.map((s) => page[s]).concat([indexPage, method]).every((h) => footerOf(h).indexOf(FOOT_LINK) !== -1));
+  ["index.html", "assisted-living-evanston/index.html"].forEach((f) => {
+    check("links the methodology page: " + f, linkTexts(read(path.join(DIST, f))).length >= 1);
+  });
+
+  /* 4. The methodology page itself. */
+  check("methodology page: title and heading",
+    method.indexOf("<title>" + TITLE + " | Evanston Senior Care Guide</title>") !== -1 &&
+    method.indexOf('<h1 class="h2">' + TITLE + "</h1>") !== -1);
+  const heads = (method.match(/<h2 class="res__h">[^<]*<\/h2>/g) || []).map((x) => text(x).trim());
+  check("methodology page: who writes the guides and how AI tools are used comes first",
+    heads[0] === "Who writes the guides, and how AI tools are used" && heads[1] === "Where the facts come from",
+    heads.join(" | "));
+  check("methodology page: names the author as the person responsible",
+    mt.indexOf("Joseph Gonzales is the author and publisher of Evanston Senior Care Guide.") !== -1 &&
+    mt.indexOf("is responsible for what the guides say") !== -1);
+  check("methodology page: says the guides are researched and drafted with AI tools",
+    mt.indexOf("The guides are researched and drafted with AI tools") !== -1);
+  check("methodology page: says the checks are automated and not a person reading each line",
+    mt.indexOf("The checks described on this page are automated as well") !== -1 &&
+    mt.indexOf("by software in the site’s build and by AI tools, not by a person reading each line against its source") !== -1);
+  const HUMAN_CLAIM = /(?:fact[- ]?checked|checked|reviewed|verified|approved|edited|read) by (?:a |an |our |the |his |her )?(?:person|human|people|editor|editors|expert|experts|team|staff|professional|professionals|nurse|doctor|attorney|lawyer|clinician)|human[- ]review|verified by hand|checked by hand|manually (?:checked|verified|reviewed)|personally (?:checks|checked|verifies|verified|reviews|reviewed)/i;
+  check("methodology page: no claim that a person verified a guide",
+    !HUMAN_CLAIM.test(mt), (mt.match(HUMAN_CLAIM) || [""])[0]);
+  /* The byline is pinned above; the same claim must not appear in the
+     fine print of a guide or on the guide index either. */
+  const fine = (h) => text((h.match(/<p class="visit__fine[^"]*">[\s\S]*?<\/p>/g) || []).join(" "));
+  const claimed = SLUGS.filter((s) => HUMAN_CLAIM.test(fine(page[s])));
+  check("no guide's fine print claims that a person verified it", claimed.length === 0, claimed.slice(0, 6).join(" "));
+  check("the guide index does not claim that a person verified the guides",
+    !HUMAN_CLAIM.test(text(indexPage.slice(0, indexPage.indexOf('<ul class="topics">')))));
+  /* Every rule the page stated before this day is still on it. */
+  [
+    "comes from a page that was opened and read, never from a search result or from memory",
+    "A check in the site’s build refuses any other website in a guide’s list of sources",
+    "If a figure cannot be read on one of those pages, it is left out.",
+    "A published maximum or standard is not presented as the amount a family will receive.",
+    "Words inside quotation marks are copied exactly from the source page.",
+    "every quotation is matched word for word against the source page",
+    "checked again for whom it applies to",
+    "Every link in a guide’s list of sources is checked to open before the guide is published.",
+    "Each guide shows the date its figures were read from their sources and the date it was last reviewed.",
+    "Guides already on the site are re-checked against their sources one at a time.",
+    "the sentence is corrected and the guide’s review date changes",
+    "The guides do not rank or recommend senior living communities.",
+    "not medical, legal or financial advice",
+  ].forEach((rule) => {
+    check("methodology page keeps its rule: " + rule.slice(0, 58), mt.indexOf(rule) !== -1);
+  });
+  check("methodology page: says what a review date means and where to report an error",
+    mt.indexOf("“Last reviewed” is the date a guide was last checked against its sources in the way this page describes.") !== -1 &&
+    method.indexOf('To report an error, write to <a href="mailto:evanstonseniorcareguide@gmail.com">') !== -1);
+
+  /* 5. The page keeps up with the source gate. A host added to
+        PRIMARY_HOSTS needs a name here and on the page, in the same change. */
+  const NAMED = {
+    "medicare.gov": "Medicare.gov",
+    "cms.gov": "Centers for Medicare & Medicaid Services",
+    "illinois.gov": "Illinois state agencies",
+    "va.gov": "U.S. Department of Veterans Affairs",
+    "assets.carescout.com": "CareScout Cost of Care Survey",
+    "ilga.gov": "Illinois statutes",
+    "cityofevanston.org": "City of Evanston",
+    "thehacc.org": "Housing Authority of Cook County",
+    "irs.gov": "Internal Revenue Service",
+    "consumerfinance.gov": "Consumer Financial Protection Bureau",
+    "hud.gov": "U.S. Department of Housing and Urban Development",
+  };
+  const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
+  check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
+  check("methodology page: the community-price exception is stated, and is still the cost guide's alone",
+    Object.keys(COMMUNITY_PRICE_PAGES).join(",") === "assisted-living-cost-illinois" &&
+    mt.indexOf("only in the cost guide: a community’s own website is used for that community’s own advertised prices") !== -1);
+  check("methodology page: the own-service exception is stated while the gate has one",
+    Object.keys(OWN_SERVICE_SOURCES).length === 0 ||
+    (mt.indexOf("an organization’s own website is used for that organization’s own service") !== -1 &&
+     mt.indexOf("It is never used for a rule, a statistic or a statement of law.") !== -1));
+})();
+
 console.log("\n  " + pass + " passed, " + fail + " failed   (" + (pass + fail) + " checks)");
 process.exit(fail === 0 ? 0 : 1);
