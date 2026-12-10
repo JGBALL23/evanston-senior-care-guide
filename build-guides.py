@@ -449,6 +449,10 @@ SRC = {
                                 'https://hfs.illinois.gov/medicalproviders/notices/notice.prn170404a.html'),
     "idoa_hco": ('Illinois Department on Aging — The Home Care Ombudsman Program',
                 'https://ilaging.illinois.gov/programs/ltcombudsman/the-home-care-ombudsman-program.html'),
+    "idoa_hco_factsheet": ('Illinois Department on Aging — Illinois Home Care Ombudsman Program Fact Sheet (PDF)',
+                           'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/ltcombudsman/documents/homecareombudsman-programfactsheet.pdf'),
+    "idoa_home_care_bor": ('Illinois Department on Aging — Home Care Consumer Bill of Rights (PDF)',
+                           'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/newsandpublications/publications/documents/home-care-bill-of-rights-brochure.pdf'),
     "idph_adv_directives": ('Illinois Department of Public Health — Advance Directives',
                             'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html'),
     "ilaging_adv_directives": ('Illinois Department on Aging — Advance Directives',
@@ -693,6 +697,8 @@ SRC = {
                           'https://hfs.illinois.gov/medicalprograms/slf/complaintprocess.html'),
     "hfs_slp": ('Illinois HFS — Supportive Living Program',
                 'https://hfs.illinois.gov/medicalprograms/slf.html'),
+    "wilpark_mallinckrodt": ('Wilmette Park District — Mallinckrodt Membership (for 50 & up)',
+                             'https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/'),
     "idph_alz_plan": ('Illinois Department of Public Health \u2014 State of Illinois Alzheimer\u2019s Disease Plan 2026\u20132029',
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf'),
     "medicare_awv": ('Medicare.gov — Yearly "Wellness" visits',
@@ -1916,7 +1922,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -2027,7 +2033,9 @@ GUIDES = [
                 "<p>Lists change, so confirm the current one before ruling a "
                 "setting in or out. HFS&rsquo;s resident fact sheet points "
                 "families to its Bureau of Long-Term Care: 217-782-0545, or "
-                "844-528-8444 toll free.</p>",
+                "844-528-8444 toll free. HFS&rsquo;s Supportive Living Program "
+                "page also gives the program&rsquo;s email address, "
+                "HFS.SLF@illinois.gov.</p>",
             ]),
             ("Questions worth asking before you apply", [
                 "<ul class=\"res__list\">"
@@ -4894,7 +4902,8 @@ GUIDES = [
         "bridge": ("Knowing who to call when a paid home-care plan is going wrong "
                "is a different question from knowing whether your parent should "
                "still be living at home at all."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-10",
+        "listed": "2026-11-17",
         "title": "Illinois Home Care Ombudsman: Help When Home Care Isn't Working",
         "h1": "What to do when your parent's in-home care isn't working in Illinois",
         "desc": ("Illinois has an ombudsman for people getting paid help at home "
@@ -4913,7 +4922,7 @@ GUIDES = [
                    "Senior HelpLine at <strong>1-800-252-8966 (711 TRS)</strong>, "
                    "press 4 for &ldquo;other services,&rdquo; and ask for a Home "
                    "Care Ombudsman."),
-        "sources": srcs("idoa_hco", "idoa_ombudsman"),
+        "sources": srcs("idoa_hco", "idoa_hco_factsheet", "idoa_home_care_bor", "idoa_ombudsman"),
         "body": [
             ("An ombudsman for people who never left home", [
                 "<p>Most families who search for an Illinois &ldquo;ombudsman&rdquo; "
@@ -4960,6 +4969,21 @@ GUIDES = [
                 "department's page also lists a direct email, "
                 "<strong>Aging.HCOProgram@illinois.gov</strong>, for the program "
                 "itself.</p>",
+                "<p>The program&rsquo;s fact sheet, printed in 2026, gives the same "
+                "HelpLine number and email address, says to ask for the Home Care "
+                "Ombudsman Program, and also lists a fax number, (217) 524-2048.</p>",
+                "<p>The department&rsquo;s Home Care Consumer Bill of Rights gives the "
+                "HelpLine&rsquo;s hours as &ldquo;Monday &ndash; Friday 8:30am - 5:00pm "
+                "CST&rdquo; and says the number is &ldquo;Toll-free within "
+                "Illinois&rdquo;.</p>",
+                "<p>The department&rsquo;s Home Care Consumer Bill of Rights is "
+                "written for a senior or an adult with a disability who lives in their "
+                "own home and receives home care or is under a managed care plan. "
+                "Among the rights it lists are to &ldquo;Complain about the services "
+                "or treatment you receive&rdquo; and to be helped to explain a "
+                "complaint to someone of your choice; it says &ldquo;You must not be "
+                "harmed in any way for telling someone your concerns.&rdquo; Its "
+                "back page gives the same HelpLine number and email address.</p>",
             ]),
             ("What this program is not", [
                 "<p>Three limits are worth knowing before you call. It is built "
@@ -14967,7 +14991,8 @@ GUIDES = [
         "bridge": ("Finding company and support for a parent who lives alone is a "
                    "different question from knowing what kind of care, if any, they "
                    "need now."),
-        "reviewed": "2026-12-04",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-04",
         "title": "A Parent Living Alone and Lonely in Illinois: Who Helps, What It Costs",
         "h1": "My parent lives alone and is lonely: what help is there in Illinois?",
         "desc": ("After a spouse dies, a parent can be left alone. The Senior HelpLine, "
@@ -14984,7 +15009,7 @@ GUIDES = [
                    "doorbell, with no income or asset test. Group meals at senior "
                    "centers and other sites are arranged through the local Area Agency "
                    "on Aging, and Medicare Part B covers a yearly depression screening."),
-        "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition",
+        "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition", "wilpark_mallinckrodt",
                         "idoa_aaa_list", "idoa_crc2", "medicare_depression", "medicare_awv"),
         "body": [
             ("Who to call first", [
@@ -15055,6 +15080,14 @@ GUIDES = [
                 '<a href="/guides/adult-day-care-medicare-illinois-va/">adult day '
                 "programs</a> are another option, with what Illinois and the VA "
                 "pay towards them.</p>",
+                "<p>Near Evanston, the Wilmette Park District&rsquo;s Mallinckrodt Center has a "
+                "membership for adults 50 and over ($51 for 2026) that includes free "
+                "drop-in groups: humanities discussion and canasta on Wednesdays, and mah "
+                "jongg on Fridays, each 10 a.m. to noon; the park district says the "
+                "humanities group meets in person and virtually. The center is at 1041A "
+                "Ridge Road in Wilmette; call (847) 256-9623. The park district&rsquo;s "
+                "page does not list a 2027 fee yet, so ask the center what membership "
+                "costs for 2027.</p>",
             ]),
             ("What Medicare covers that bears on it", [
                 "<p>Medicare Part B covers a depression screening once a year; in "

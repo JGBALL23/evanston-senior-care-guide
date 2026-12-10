@@ -136,6 +136,13 @@ const OWN_SERVICE_SOURCES = {
   // 2 Dec 2026 to no-cost work for the business, answering the worker's host
   // question on ACQ-438; the pages were fetched and read first.
   "dementia-evaluation-parent-illinois": ["brain.northwestern.edu/care-and-support/"],
+  // Wilmette Park District: its own Mallinckrodt Center 50+ membership and
+  // drop-in groups (what they are, what they cost, how to reach it), never
+  // anything else. The park district said yes to the listing on 9 Dec 2026
+  // (em-1209w07). Proposed by the ESCG worker (ACQ-799) as a named check
+  // change in its review pull request; drop this entry and the commit that
+  // adds the paragraph to leave it out.
+  "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
