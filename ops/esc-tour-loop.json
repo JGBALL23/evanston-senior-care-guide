@@ -21619,6 +21619,81 @@
    },
    "done_utc": "2026-12-10T05:16Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-811",
+   "task": "Accuracy audit of the live guide illinois-power-of-attorney-for-property under the review rules (scope rule included), packet ops/reviews/live/illinois-power-of-attorney-for-property.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-power-of-attorney-for-property",
+   "evidence": "Angle live-accuracy, 10 Dec 2026: 26 live guides on main have no packet in ops/reviews/live/; this one states Illinois legal rules (statutory short form, agent duties) and shows for 'estate power of attorney' (10 impressions) and its own page 13 impressions in Make's Search Console read of 9 Dec 2026.",
+   "expected_tour_acquisition_value": "Number to move: search clicks on the guide (0 of 13); a wrong legal rule on a live page costs families and the guide's trust.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-power-of-attorney-for-property.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, queued for the rolling accuracy PR",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-10T05:18Z",
+   "result": "Audit of illinois-power-of-attorney-for-property against main 7a383d1d by a reader agent (fresh context, exact brief). quotecheck 28/28 FOUND; all 6 cited pages read today. 56 claims scope-checked; 1 scope defect: 'Either way, the notice says' applied the form's 'Unless you specifically limit the period' sentence to powers limited in paragraph 6 or 7. One recommended addition: the GAC FAQ's 'All possible alternatives should be explored before instituting guardianship proceedings' and the alternatives it names. Verdict: publish-ready after corrections. Correction and addition applied together (ACQ-812).",
+   "verdicts": [
+    "illinois-power-of-attorney-for-property: publish-ready after corrections (1 scope defect)"
+   ],
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-power-of-attorney-for-property.md"
+   },
+   "done_utc": "2026-12-10T05:25Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-812",
+   "task": "Apply the audit's correction (Q13 scope) and recommended addition (GAC alternatives to guardianship) to illinois-power-of-attorney-for-property in one commit on the rolling accuracy PR claude/accuracy-20261210",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:illinois-power-of-attorney-for-property:20261210",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-power-of-attorney-for-property.md (audit ACQ-811, 10 Dec 2026)",
+   "expected_tour_acquisition_value": "a correct legal rule on a live page that families act on",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/accuracy-20261210, all suites pass, quotecheck FOUND, review PR open",
+   "status": "done",
+   "found_utc": "2026-12-10T05:25Z",
+   "result": "Commit 5ed44a7d on claude/accuracy-20261210 (review PR #255 against main 7a383d1d): Q13 scope fix and the GAC alternatives-to-guardianship sentence on illinois-power-of-attorney-for-property, one commit. All suites pass; quotecheck 29/29 FOUND; review and library dates unchanged.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #255, 5ed44a7d"
+   },
+   "done_utc": "2026-12-10T05:26Z"
+  },
+  {
+   "id": "ACQ-813",
+   "task": "Verify the corrections to illinois-power-of-attorney-for-property (commit 5ed44a7d on claude/accuracy-20261210)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-power-of-attorney-for-property:5ed44a7d",
+   "priority": 1,
+   "evidence": "commit 5ed44a7d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T05:25Z",
+   "result": "Reader agent (fresh context, exact brief) checked 5ed44a7d: both changed sentences match their sources in wording and scope (DoA form NOTE before paragraph 6; GAC FAQ section 7); quotecheck 29/29 FOUND, 6 pages read. Corrections verified. PR #255 enters the 10 Dec package by a second cut.",
+   "verdicts": [
+    "illinois-power-of-attorney-for-property 5ed44a7d: Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-power-of-attorney-for-property.md"
+   },
+   "done_utc": "2026-12-10T05:26Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -21629,7 +21704,7 @@
   "picked": "none",
   "why": "Worked: idle start 59 min after the last close; I07 inbox: 0 new tour requests, no new replies (16 threads, all already hashed); stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-809 done 2026-12-10T05:16Z: Cut the 10 Dec package: PR #254 (claude/package-20261210, 4ec4b60c, from main 7a383d1d) merges #248 (Medicaid renewal guide), #249 (driving and wandering addit…",
+ "last_verified_action": "ACQ-813 done 2026-12-10T05:26Z: Reader agent (fresh context, exact brief) checked 5ed44a7d: both changed sentences match their sources in wording and scope (DoA form NOTE before paragraph 6; …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22630,16 +22705,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7QCW3uNHiw831Nks",
-   "utc": "2026-12-10T05:17Z",
+   "utc": "2026-12-10T05:26Z",
    "since_utc": "2026-12-10T05:12Z",
    "productive_min": 5,
    "deliverables": [
-    "publish_pr:254"
-   ],
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-10T05:17Z"
-   }
+    "publish_pr:254",
+    "audit:ops/reviews/live/illinois-power-of-attorney-for-property.md",
+    "correction:PR #255, 5ed44a7d",
+    "verification:ops/reviews/live/illinois-power-of-attorney-for-property.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
@@ -27070,7 +27144,8 @@
      239,
      241,
      247,
-     249
+     249,
+     255
     ],
     "owner_open": 10,
     "cooldown_until_utc": "2026-12-11T18:49Z",
@@ -27454,9 +27529,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-09T17:32Z",
-    "next_check_utc": "2026-12-10T05:32Z",
-    "last_result": "9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to existing guides (does-medicare-pay-for-senior-care 1,239 impressions at 32.4; va-caregiver-support-program 290; advance directive 94), worked 6 …",
+    "last_checked_utc": "2026-12-10T05:18Z",
+    "next_check_utc": "2026-12-10T17:18Z",
+    "last_result": "10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND.md Open is empty; no uncovered decision-stage need with evidence. The one gap found (no dollar figure for the VA caregiver stipend) is a li…",
     "last_added": 0
    },
    {
@@ -27484,10 +27559,10 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-09T17:32Z",
-    "next_check_utc": "2026-12-10T05:32Z",
-    "last_result": "9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker session) with no packet; review task ACQ-790 added.",
-    "last_added": 1
+    "last_checked_utc": "2026-12-10T05:18Z",
+    "next_check_utc": "2026-12-10T17:18Z",
+    "last_result": "10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-renewal) has its packet, verified corrections and is in batch #248. Nothing to review.",
+    "last_added": 0
    },
    {
     "id": "live-accuracy",
@@ -27499,10 +27574,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-09T17:36Z",
-    "next_check_utc": "2026-12-10T05:36Z",
-    "last_result": "9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 000) or, for independent-living-evanston, a section name quoted in the footnote (false positive). Among guides with no live packet, the two hi…",
-    "last_added": 2
+    "last_checked_utc": "2026-12-10T05:26Z",
+    "next_check_utc": "2026-12-10T17:26Z",
+    "last_result": "10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presence. Audit: 28/28 FOUND, 1 scope defect, 1 recommended addition; applied in 5ed44a7d, reader-verified, PR #255.",
+    "last_added": 3
    },
    {
     "id": "demand-questions",
@@ -27545,9 +27620,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-09T04:57Z",
-    "next_check_utc": "2026-12-10T04:57Z",
-    "last_result": "Checked 9 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read; operator state.json search_console is from 18 Nov. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-10T05:18Z",
+    "next_check_utc": "2026-12-11T05:18Z",
+    "last_result": "10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-medicare-pay-for-senior-care 1479/0, va-caregiver-support-program 548/0, illinois-fide-snp-explained 200/0, nursing-home-preadmission 184/1,…",
     "last_added": 0
    },
    {
@@ -27642,6 +27717,10 @@
    }
   ],
   "sweep_log": [
+   "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…",
+   "2026-12-10T05:18Z search-console +0: 10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-…",
+   "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…",
+   "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…",
    "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…",
    "2026-12-09T17:53Z publish-ready +0: 9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this sess…",
    "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
@@ -27697,11 +27776,7 @@
    "2026-12-05T06:03Z publish-ready +0: Checked 5 Dec 2026: drafts head 9888e8b (no drafts commit since 4 Dec 18:xx); its only page not on main, parent-losing-sight-medicare-va-illinois, is in publis…",
    "2026-12-05T06:03Z search-console +0: Checked 5 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already recorded in cloud.json and worked; this session's LAUNCH c…",
    "2026-12-05T05:00Z search-presence +0: Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medi…",
-   "2026-12-04T19:27Z draft-review +0: 4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Correctio…",
-   "2026-12-04T18:10Z publish-ready +1: 4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after …",
-   "2026-12-04T18:05Z asset-gaps +0: 4 Dec 2026 18:1xZ: DEMAND.md Open on drafts after this session's build: two topics left, stair-lift/home-modification (worker, 4 Dec 06:16Z, under 30 h, the 6 …",
-   "2026-12-04T08:10Z demand-questions +0: 4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open alread…",
-   "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…"
+   "2026-12-04T19:27Z draft-review +0: 4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Correctio…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
