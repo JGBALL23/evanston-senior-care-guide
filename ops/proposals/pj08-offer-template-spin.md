@@ -41,3 +41,5 @@ Joseph Gonzales
 Evanston Senior Care Guide
 
 _ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of the unsent text(s) in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md)._
+
+_Supervising session, 10 Dec 2026 (owner's instruction of 9 Dec 2026; ops/operator/disclosure-policy.md, section 9): the credibility line. After filling this template, set the item's "credibility" to true or false by section 9: true only for a FIRST contact to a business that serves older adults, a healthcare organization, a community organization, a library or a senior center; false for an elected official's office, the general office of a city, village, township or county, a verification request, a follow-up, and any text that names Westminster Place or links a tour path. Where it is true, run add_credibility(text) from ops/operator/disclosure_check.py: the approved line and its link go directly under the signature, before the P.S. Never typed by hand, never reworded, never in the subject or the body._
