@@ -79,3 +79,14 @@ Reopened: Step 1 timeline advice says "catheter insertion, irrigation or replace
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
 
 Corrections applied: claude/accuracy-20261210-2 c42fb69, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (timeline advice: sterile irrigation; routine urinary catheter maintenance excluded).
+
+## Reader check 2026-12-10
+
+Checked commit c42fb69 on claude/accuracy-20261210-2 (clone at /tmp/reader2-how-long-to-move-into-assisted-living-illinois). The commit changes one sentence, identically in build-guides.py and the built page. quotecheck: 3 quotations, 1 FOUND, 2 NOT FOUND only because the five ftp.ilga.gov pages were unreadable to it (HTTP 000). I read 9/15, 9/75 and 295.2030 by web fetch today, and both NOT FOUND quotations are on the cited pages word for word: 9/15 "...interests and preferences, dislikes, and any known triggers for behavior that endangers the resident or others, a written service plan shall be..."; 295.2030(a)(16) "...medical assistance under Article V or Article VI of the Illinois Public Aid Code is not available for payment for services provided in an establishment;". The changed sentence has no links and no figures.
+
+- Step 1 timeline advice (changed): "For intravenous therapy or feedings, gastrostomy feedings, sterile wound care, or catheter insertion, sterile irrigation or replacement (not routine maintenance of a urinary catheter) that your parent does not do themselves, ask who outside the community will give it, unless your parent is moving in under a life care contract at a campus with both assisted living and a skilled nursing facility." Source 210 ILCS 9/75, "Sec. 75. Residency requirements" (Source: P.A. 103-444, 103-844, 104-191), (c)(9): "the person requires insertion, sterile irrigation, and replacement of catheter, except for routine maintenance of urinary catheters, unless the catheter care is self-administered or administered by a licensed health care professional or a nurse ..."; (h): "For the purposes of items (7) through (10) of subsection (c), a licensed health care professional may not be employed by the owner or operator of the establishment, its parent entity, or any other entity with ownership common to ..."; (i): (h) does not apply to residents admitted under a life care contract where the life care facility has both an assisted living establishment and a skilled nursing facility. Same scope (person seeking residency in a licensed establishment; "sterile irrigation" and the routine urinary catheter exclusion now match (c)(9); insulin, item (12), correctly left out of the outside-provider advice). Matches the corrected sentence the earlier reader check required.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+Corrections verified: 2026-12-10, agent in cse_014eaiScvqeZQZAHyVC7tviE (commits 6426f79 and c42fb69 on claude/accuracy-20261210-2, PR #258).
