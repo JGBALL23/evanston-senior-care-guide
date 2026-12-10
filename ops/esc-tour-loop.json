@@ -23110,8 +23110,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWbBod1KCju8Fsy6R",
-   "utc": "2026-12-10T17:44Z",
-   "since_utc": "2026-12-10T17:44Z"
+   "utc": "2026-12-10T17:49Z",
+   "since_utc": "2026-12-10T17:44Z",
+   "productive_min": 5,
+   "deliverables": [
+    "project:PJ14 found (lens retrospective)",
+    "project:PJ14 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
@@ -47617,6 +47622,32 @@
     "lens": "local-seo",
     "not_before_utc": "2026-12-11T18:00Z",
     "updated_utc": "2026-12-10T17:42Z"
+   },
+   {
+    "name": "From a kind reply to a listing: offices that keep a residents' resource page",
+    "goal": "Offices that hand out resources to older residents near Evanston (ward offices, villages, township, libraries, a State representative) name or link the guide on their own pages, so families who start there find it.",
+    "metric": "Replies from a person to the nine follow-ups em-1214q01 to em-1216q09 (baseline: 3 replies to the 9 first emails, all 'thanks'); outside pages that name or link the guide among these nine offices (baseline 0 at the 10 Dec reading; 1 elsewhere, em-1207q); genuine visits with these ref tags.",
+    "why": "Read 10 Dec 2026: ops/state.json outreach.replies_by_version (elected and village offices 5 of 25 own-text emails answered; all other own-text emails about 1 of 80; verify frame 11 of 35; listing frame 3 of 6) and outreach.proofs (em-1207q credit and link present at the 10 Dec reading, the guide's only outside placement); growth.json: 18 replies recorded, office replies answered 'nothing asked', none ever asked a second question; nine office pages read today, none names or links the guide, two changed since 7 Dec without a credit. The answered forms ask something the recipient can answer from their own work; the resource-page emails that drew one reply in seven offered numbers and asked nothing.",
+    "plan": "1 (10 Dec, done): nine follow-ups written, one per office, each a question about the office's own page or service with one tagged link, checks passed: ops/proposals/office-question-followups-2026-12.md; growth.json ready items for the supervising session (send 14-16 Dec). 2 The supervising session sends in its weekday passes. 3 Each answer: a fact about the office's service is checked on its own page and corrected on ours through both readers; a placement is read on the page and added to outreach.proofs. 4 Read 24 Dec: replies, placements, tagged visits; decide by the stop rule.",
+    "next_step": "Supervising session sends em-1214q01/q03/q05 on 14 Dec, q02/q04/q06/q07/q08 on 15 Dec, q09 on 16 Dec; read replies, the nine pages and em-121?q visits on 24 Dec",
+    "kill_when": "24 Dec 2026: 0 replies of 9 and no placement: the question frame does not carry to this class as a follow-up; stop office follow-ups in this form. 2 or more answers or 1 placement: use the own-page question as the first contact for the remaining resource-page offices.",
+    "stage": "execute",
+    "priority": 2,
+    "id": "PJ14",
+    "status": "waiting",
+    "added_utc": "2026-12-10T17:49Z",
+    "added_by": "cse_014eaiSeWbBod1KCju8Fsy6R",
+    "log": [
+     {
+      "utc": "2026-12-10T17:49Z",
+      "run": "cse_014eaiSeWbBod1KCju8Fsy6R",
+      "result": "Step 1 done 10 Dec 2026: nine follow-ups written, one per office that keeps a residents' resource page (Lincolnwood, Kenilworth, Skokie PL, Lincolnwood PL, 40th Ward, 49th Ward, Maine Township, 48th Ward, Rep. Gabel's district office), each a question about the office's own page or service read today, with one tagged link to /guides/evanston-who-to-call/. File ops/proposals/office-question-followups-2026-12.md; growth.json ready items em-1214q01 to em-1216q09 for the supervising session (not before 14, 15 or 16 Dec 14:30Z; held texts on the same domains stay unsent). disclosure_check 9 PASS; similarity_guard 120 pairs with em-1211f01-f07, none held. Placement reading of the nine pages today: none names or links the guide. Experiment X10 in ops/experiments.md, read 24 Dec.",
+      "stage": "execute"
+     }
+    ],
+    "lens": "retrospective",
+    "not_before_utc": "2026-12-24T15:00Z",
+    "updated_utc": "2026-12-10T17:49Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -47728,9 +47759,24 @@
      "project": "PJ13",
      "result": "Lens local-seo, 10 Dec 2026. Project found: get the guide into Bing's index. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md (the Bing and DuckDuckGo idea); ops/cloud.json scoreboard.outside_links (27 Nov: 0 placements) and search_console_queries/pages (Make read of 9 Dec); map items S8 and S10 with the F17 (27 Nov) and F380 (3 Dec) evidence; bing.com results for site:evanstonseniorcareguide.com (unrelated results only, no page of the site) and for \"Evanston Senior Care Guide\" (\"There are no results\"); DuckDuckGo (not reachable from here); main robots.txt (allows all, names the sitemap), …",
      "marker": null
+    },
+    "retrospective": {
+     "last_utc": "2026-12-10T17:49Z",
+     "run": "cse_014eaiSeWbBod1KCju8Fsy6R",
+     "project": "PJ14",
+     "result": "Lens retrospective, 10 Dec 2026. Project found (PJ14): from a kind reply to a listing, offices that keep a residents' resource page. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; ops/experiments.md (X01-X09, E1-E2c, R1); planner/projects PJ01-PJ13 with their last log entries; ops/state.json outreach.replies_by_version, proofs, closed_for_good; ops/growth.json ready items (404; 18 with a recorded reply, each read); ops/cloud.json scoreboard totals and outside_links (last read 27 Nov: 0); ops/proposals rep-olickal-senior-services.md, resource-page-offices-2026-12.md, elected-offices-2026…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-10T17:49Z",
+     "run": "cse_014eaiSeWbBod1KCju8Fsy6R",
+     "lens": "retrospective",
+     "added": 1,
+     "project": "PJ14",
+     "result": "Lens retrospective, 10 Dec 2026. Project found (PJ14): from a kind reply to a listing, offices that keep a residents' resource page. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; ops/experiments.md (X01-X09, E1-E2c, R1); planner/projects PJ01-PJ13 with their last log entries; ops/state.json outreach.replies_by_version, proofs, closed_for_good; ops/growth.json ready items (404; 18 with a recorded reply, each read); ops/cloud.json scoreboard totals and outside_links (last read 27 Nov: 0); ops/proposals rep-olickal-senior-services.md, resource-page-offices-2026-12.md, elected-offices-2026-12.md, widen-pool-2026-12-10.md. Pages read today: Lincolnwood Social Service Resources, Kenilworth Social & Youth Services Resources, Skokie PL Older Adults, Lincolnwood PL Senior Citizen Social Services, 40th Ward Seniors, 49th Ward Seniors (web fetch; curl 403), Maine Township General Assistance, 48th Ward Health & Safety, Evanston 4th Ward page, Rep. Gabel home (/resources/ 404). None names or links the guide; Lincolnwood and the 49th Ward added agency entries since 7 Dec without a credit. Grouped by form: verify-our-line 11 of 35 answered, listing frame 3 of 6, elected and village offices 5 of 25 (all positive, one live credit and link within hours), every other own-text offer about 1 of 80; Facebook link posts 30 of 57 genuine visitors 22 Nov-10 Dec, none reached the tour path; question posts answered in 1 group of 3, no visitors. Winners ask something the recipient can answer from its own work; losers offer a page. Placements: 1 in all, and no warm reply was ever asked a second question. Candidates: (a) one follow-up to nine offices that keep a resource page, asked as a question about their own page or service (chosen: highest record of local reply and the only placement class; first step ships today; no merge needed); (b) question frame on first contacts for all classes: already a waiting idea after X01's read on 18 Dec, not repeated; (c) Facebook link posts rebuilt: waits on the operator posting (PJ09, PJ11 texts unshipped since 4-7 Dec), nothing that can leave this session. Step 1 done: ops/proposals/office-question-followups-2026-12.md (9 texts, disclosure_check 9 PASS, similarity_guard 120 pairs none held). Number: replies from a person per follow-up, baseline 3 of 9 first emails; placements 0. Read 24 Dec. For the supervising session: cloud.json scoreboard.totals.placements_live reads 0 and outside_links was last read 27 Nov, while outreach.proofs holds one live credit and link (em-1207q, read 10 Dec): the scoreboard understates placements. A 4 Dec link-building finding said no North Shore resource list links an independent guide; em-1207q contradicts it."
+    },
     {
      "utc": "2026-12-10T17:42Z",
      "run": "cse_014eaiSd7cJYrryEnfBb3PGK",

@@ -4,7 +4,7 @@ The register the growth loop asks for (ops/GROWTH-LOOP.md, "Experiments"). Start
 
 Rules: at most twelve running; one change each; a number, its baseline, a read date (within 14 days, 28 for search) and a stop rule; never started if it cannot be read. A fix of a clear fault is not an experiment: it ships. Each lens run reads the rows whose read date has come, writes the result and the lesson, and keeps, changes or stops the experiment.
 
-## Running (9)
+## Running (10)
 
 | ID | Change | Number | Baseline | Read on | Stop rule | Where recorded |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Rules: at most twelve running; one change each; a number, its baseline, a read d
 | X07 | "Remind me in January" calendar file and Google Calendar link beside the tour checklist | Genuine .ics requests and ?ref=cal-jan landings | 0 genuine (requests so far were data-centre and centroid addresses) | Daily Netlify read; decision by 28 Feb 2027 | Fewer than 5 reminder clicks and sign-ups, or no return visit with the tag | PJ10 |
 | X08 | Listing proposal to aging-in-place villages on Evanston's south border (em-1129a, sent 7 Dec) | Listing live, em-1129a visitors, reply | None | 14 Dec 2026; kill clock to 28 Dec | No reply, listing or tagged visitor 21 days after the send | PJ07 |
 | X09 | Who-to-call sheet offered to referrers (em-1209g*, em-1209n, em-1210p*, fz-4532*) | Replies, placements, genuine tagged sheet opens | Planner offers to move managers: 4 offers, 1 repeat opener, 0 replies | 12 Dec 2026 (+48-72 h of the 9-10 Dec sends) | By 31 Dec: 20 offers, no reply, placement or tagged visitor | PJ08 |
+| X10 | One follow-up to nine offices that keep a residents' resource page, asked as a question about the office's own page or service with one tagged link (em-1214q01 to em-1216q09, sends 14-16 Dec) | Replies from a person per follow-up; placements on the nine pages; em-121?q visits | Same nine threads: 3 replies of 9 first emails (all 'thanks'), 0 placements at the 10 Dec reading | 24 Dec 2026 | 0 replies and no placement: stop office follow-ups in this form; 2+ answers or 1 placement: own-page question as first contact for the remaining resource-page offices | PJ14 |
 
 Not counted as running because they cannot be read yet: PJ09 (calculator as a post hook) and PJ11 (form B posts) wait for posts that have not shipped (fb-hp-1204, fb-edg-1205b, fb-lf-1207b ready, no shipped time). PJ02 (two press tips) and PJ04 (2027 retroactive Medicaid) are watched by their projects with their own clocks.
 
