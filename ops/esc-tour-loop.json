@@ -26979,7 +26979,8 @@
     "pr": 245,
     "merged_utc": "2026-12-09T09:46Z"
    },
-   "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass."
+   "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
+   "merged_utc": "2026-12-10T09:48Z"
   },
   "next_discovery": "Planner cooldown and the demand-questions sweep come due 09:43Z, monitor 13:01Z, project steps 14:00Z. Package #254 (with #255) waits on the supervising session merge.",
   "addenda": [
@@ -27044,6 +27045,11 @@
     "utc": "2026-12-07T22:55Z",
     "by": "supervisor",
     "rule": "DISCLOSURE AND BRAND (owner, 7 Dec 2026, adjusted 22:47Z; full text ops/operator/disclosure-policy.md; check ops/operator/disclosure_check.py). DEFAULT LINE under every email, form message, reply, post and printable: \"Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.\" A GENERAL text or page does not name Westminster Place at all: no employment, no \"not a Westminster Place website\". Where a text or page names or recommends Westminster Place or leads to a tour request (home page, /assisted-living-evanston/, licensed list, tour checklist, any tour link), or someone asks who runs the guide, or a law or group rule requires it: state BOTH, the employment and that the guide is not Westminster Place's. Site: full footer only on pages that name it; general pages the default line alone. Form consent and privacy text unchanged."
+   },
+   {
+    "utc": "2026-12-10T09:51Z",
+    "by": "supervisor",
+    "rule": "BROWSER GATE AT THE PACKAGE CUT (supervisor, 10 Dec 2026; ACQ-808, pull request 253). At every package cut run `node tools/simple_first_check.mjs` on the package branch, after the suites. It needs Chrome: exit 2 with SKIP means not run here, and the package body says so. A failure blocks the cut like a failing suite: fix it in a review pull request or leave the offending pull request out. Its budgets (home page 860 words, the way to the six questions 225) change only in a pull request that names the change under 'Tests changed'. The supervising session runs the gate again before merging. PUBLIC WORDING: in pull requests and review files write 'checked by an independent automated reader', not 'reader-verified': nothing in the repository may read as a person having verified a guide (owner, 9 Dec)."
    }
   ]
  },
