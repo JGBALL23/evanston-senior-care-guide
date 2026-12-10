@@ -590,45 +590,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-798",
-   "task": "Add the Wilmette Park District's Mallinckrodt Center drop-in groups sentence to the live guide parent-living-alone-lonely-illinois, as the park district's reply to the verify email em-1209w07 allowed, in a small tested review PR against main; reply text for the operator in ops/proposals.",
-   "workstream": "search",
-   "lane": "technical",
-   "source": "followup",
-   "key": "reply-fix:wilpark-mallinckrodt-dropins",
-   "priority": 1,
-   "evidence": "Reply from a person at the Wilmette Park District to em-1209w07, 9 Dec 2026 16:25Z ('Looks good'; hash recorded in cloud.json); sentence and source in ops/proposals/pool-batch1-verify-frame-2026-12.md #43 (wilmettepark.org Mallinckrodt membership page read 7 Dec 2026); proposal note: 'Sentence goes on the page only after a yes or a fix.'",
-   "expected_tour_acquisition_value": "turns a partner's yes into a visible listing (partner trust, a page the park district may link; North Shore families with a lonely parent get a concrete place to go); number moved: pages listing the guide and visits tagged em-1209w07",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open with the sourced sentence re-read on the park district's page today, all suites run, quotecheck clean, reply text in ops/proposals, independent reader check done",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-09T18:29Z",
-   "not_before_utc": "2026-12-10T05:00Z",
-   "wait_for": "the supervising session opens OWN_SERVICE_SOURCES in check-guides.js for parent-living-alone-lonely-illinois: [\"wilmettepark.org/mallinckrodt-center/\"] (as #203/#219 did); the worker does not edit gates",
-   "progress": "9 Dec 2026: partner yes recorded (em-1209w07, 16:25Z); source page re-read today (curl 200; fee, three groups, days, hours and main office phone all on the page); exact paragraph, SRC entry, gate line and post-live reply text prepared in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md. Tried: building against main's gate; stopped by: wilmettepark.org is not a PRIMARY_HOSTS or OWN_SERVICE_SOURCES host for this guide, and opening one is the supervising session's step. Goes on the FOR THE OPERATOR line at the 10 Dec cut."
-  },
-  {
-   "id": "ACQ-800",
-   "task": "OWNER'S INSTRUCTION OF WED 9 DEC 2026 (18:02 Chicago), ON MAIN ec06420a SINCE 10 DEC 00:30Z (PR #250): THE BYLINE AND THE METHODOLOGY PAGE CHANGED. READ THIS BEFORE ANY SITE WORK. (A) WHAT CHANGED. (1) The byline of every guide now reads 'By Joseph Gonzales. Last reviewed <the guide's own date>. Sources are listed at the end of this guide.' followed by the link 'How these guides are researched, written and checked' to /sourcing/. It comes from byline(g) in build-guides.py, so a new guide gets it by itself. The sentence about AI tools and the sentence 'every quotation and figure is checked against its official source before publication' are gone from every guide. (2) /sourcing/ is the one place that says how the guides are made. Its first section, 'Who writes the guides, and how AI tools are used', says that the guides are researched and drafted with AI tools and that the checks are automated (software in the site's build and AI tools, not a person reading each line against its source). 'Where the facts come from' now names the IRS, HUD and the CFPB and both exceptions (community prices in the cost guide; an organization's own website for its own service): the page had not been updated when those were added to check-guides.js. The address /sourcing/ is unchanged; its title is new. (3) The footer of every generated page links /sourcing/. (4) check-guides.js has one new block at the end (360 checks) that pins all of this; no existing check was changed. (B) RULES FROM NOW ON. 1. Nothing about AI, automation, tools or how the guides are made goes into a guide, a byline, a printable, a page title or description, an email, a form message or a post. That disclosure lives on /sourcing/ and nowhere else. 2. Never write that a person checked, reviewed, verified, fact-checked or approved a guide, a line or a figure, anywhere (site, printables, emails, posts): the checks are automated and the site says so. What may be said is what /sourcing/ says: every guide lists its sources and the date they were read, and quotations are matched against the source page. 3. The byline, the first section of SOURCING_BODY and the new block in check-guides.js are the owner's: never change them in a package. If one of them seems wrong, write that into owner_review_needed and leave it. 4. A new host for PRIMARY_HOSTS needs, in the same pull request, its name in 'Where the facts come from' and in NAMED in the new block. A new entry in OWN_SERVICE_SOURCES of the same kind needs nothing more (the exception is stated on the page). (C) DO NOW. 1. Bring every open branch that will still be used onto main ec06420a or later and rebuild it with python3 build-guides.py before it goes into a package: #247, #248 and #249 (and #237, #239, #241 if anything from them is still wanted). A guide page built by the old generator carries the old byline, the old title and no footer link, and the new checks fail on it. Cut the 10 Dec package from the new main. 2. ACQ-493 (review date into the byline from 29 Dec) is done by this change and has been closed by the supervising session: do not build it. 3. Map item F28a: the byline is one line shorter than before (iPhone 13 width: 108 px against 134; 320 px wide: 134 against 161), so the short answer starts 27 px higher. Measure again before proposing to move the byline. 4. Measurement: the byline changed on 10 Dec inside the 28-day window that began on 1 Dec. It is the owner's instruction and not a test of ours. Write that into the note for T1, and read the 4 Jan Search Console figures without a before-and-after claim for the byline across 10 Dec. 5. Scan every unsent text in ops/growth.json and ops/proposals for wording that B.1 or B.2 forbids and rewrite what you find. The supervising session's scan of 9 Dec found no text that says AI; fb-hp-1211 says 'every quotation in it is checked against the official page it comes from', which /sourcing/ supports, so it may stay.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "supervisor",
-   "key": "byline-methodology-2026-12-09",
-   "priority": 1,
-   "evidence": "Owner's message in the supervising chat, Wed 9 Dec 2026, 18:02 Chicago (owner_decisions 2026-12-10T00:02Z). PR #250 merged 10 Dec 00:30Z as main ec06420a: all 17 suites pass on tree 3b91a46f; check-guides.js 6,762 checks (6,402 before). The new block fails where it should: 177 failures against the site as it stood on main, and each of nine deliberate breakages of the new build is caught. For each of the 82 guide pages the built file equals the old one with three replacements (byline, the link line in Sources, the footer link). Disclosure paragraphs of both footers byte for byte unchanged (73 general pages, 13 full).",
-   "expected_tour_acquisition_value": "An office, a clinic or a family that opens a guide from an email sees an author, a review date and where the sources are before anything else; how the guides are made is one click away and stated plainly. The rules keep a later package from bringing the old byline back or from claiming a check by a person.",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (rebuild its open branches, notes, scan of unsent texts); the supervising session made the site change and merges by the merge rule",
-   "done_when": "Every open branch that will still be used is rebuilt on main ec06420a or later with every suite passing; the notes for T1 and F28a carry the 10 Dec change; the scan of unsent texts is recorded with its result.",
-   "status": "ready",
-   "found_utc": "2026-12-10T00:33Z"
   }
  ],
  "completed": [
@@ -21511,6 +21472,58 @@
     "ref": "PR #251"
    },
    "done_utc": "2026-12-10T00:44Z"
+  },
+  {
+   "id": "ACQ-798",
+   "task": "Add the Wilmette Park District's Mallinckrodt Center drop-in groups sentence to the live guide parent-living-alone-lonely-illinois, as the park district's reply to the verify email em-1209w07 allowed, in a small tested review PR against main; reply text for the operator in ops/proposals.",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "reply-fix:wilpark-mallinckrodt-dropins",
+   "priority": 1,
+   "evidence": "Reply from a person at the Wilmette Park District to em-1209w07, 9 Dec 2026 16:25Z ('Looks good'; hash recorded in cloud.json); sentence and source in ops/proposals/pool-batch1-verify-frame-2026-12.md #43 (wilmettepark.org Mallinckrodt membership page read 7 Dec 2026); proposal note: 'Sentence goes on the page only after a yes or a fix.'",
+   "expected_tour_acquisition_value": "turns a partner's yes into a visible listing (partner trust, a page the park district may link; North Shore families with a lonely parent get a concrete place to go); number moved: pages listing the guide and visits tagged em-1209w07",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced sentence re-read on the park district's page today, all suites run, quotecheck clean, reply text in ops/proposals, independent reader check done",
+   "status": "done",
+   "found_utc": "2026-12-09T18:29Z",
+   "not_before_utc": "2026-12-10T05:00Z",
+   "wait_for": "the supervising session opens OWN_SERVICE_SOURCES in check-guides.js for parent-living-alone-lonely-illinois: [\"wilmettepark.org/mallinckrodt-center/\"] (as #203/#219 did); the worker does not edit gates",
+   "progress": "9 Dec 2026: partner yes recorded (em-1209w07, 16:25Z); source page re-read today (curl 200; fee, three groups, days, hours and main office phone all on the page); exact paragraph, SRC entry, gate line and post-live reply text prepared in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md. Tried: building against main's gate; stopped by: wilmettepark.org is not a PRIMARY_HOSTS or OWN_SERVICE_SOURCES host for this guide, and opening one is the supervising session's step. Goes on the FOR THE OPERATOR line at the 10 Dec cut.",
+   "result": "Done inside ACQ-799: PR #251 adds the Mallinckrodt paragraph (source re-read 10 Dec, curl 200) with the OWN_SERVICE_SOURCES entry named as a check change, which the owner rules of 9 Dec (ACQ-800 B.4) allow without more. Reader-verified (e0e502b, 8e27380, 0b4e4b0). Reply text for the operator stays in ops/proposals/wilpark-mallinckrodt-listing-2026-12-09.md, to send after the page is live.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #251"
+   },
+   "done_utc": "2026-12-10T00:44Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-800",
+   "task": "OWNER'S INSTRUCTION OF WED 9 DEC 2026 (18:02 Chicago), ON MAIN ec06420a SINCE 10 DEC 00:30Z (PR #250): THE BYLINE AND THE METHODOLOGY PAGE CHANGED. READ THIS BEFORE ANY SITE WORK. (A) WHAT CHANGED. (1) The byline of every guide now reads 'By Joseph Gonzales. Last reviewed <the guide's own date>. Sources are listed at the end of this guide.' followed by the link 'How these guides are researched, written and checked' to /sourcing/. It comes from byline(g) in build-guides.py, so a new guide gets it by itself. The sentence about AI tools and the sentence 'every quotation and figure is checked against its official source before publication' are gone from every guide. (2) /sourcing/ is the one place that says how the guides are made. Its first section, 'Who writes the guides, and how AI tools are used', says that the guides are researched and drafted with AI tools and that the checks are automated (software in the site's build and AI tools, not a person reading each line against its source). 'Where the facts come from' now names the IRS, HUD and the CFPB and both exceptions (community prices in the cost guide; an organization's own website for its own service): the page had not been updated when those were added to check-guides.js. The address /sourcing/ is unchanged; its title is new. (3) The footer of every generated page links /sourcing/. (4) check-guides.js has one new block at the end (360 checks) that pins all of this; no existing check was changed. (B) RULES FROM NOW ON. 1. Nothing about AI, automation, tools or how the guides are made goes into a guide, a byline, a printable, a page title or description, an email, a form message or a post. That disclosure lives on /sourcing/ and nowhere else. 2. Never write that a person checked, reviewed, verified, fact-checked or approved a guide, a line or a figure, anywhere (site, printables, emails, posts): the checks are automated and the site says so. What may be said is what /sourcing/ says: every guide lists its sources and the date they were read, and quotations are matched against the source page. 3. The byline, the first section of SOURCING_BODY and the new block in check-guides.js are the owner's: never change them in a package. If one of them seems wrong, write that into owner_review_needed and leave it. 4. A new host for PRIMARY_HOSTS needs, in the same pull request, its name in 'Where the facts come from' and in NAMED in the new block. A new entry in OWN_SERVICE_SOURCES of the same kind needs nothing more (the exception is stated on the page). (C) DO NOW. 1. Bring every open branch that will still be used onto main ec06420a or later and rebuild it with python3 build-guides.py before it goes into a package: #247, #248 and #249 (and #237, #239, #241 if anything from them is still wanted). A guide page built by the old generator carries the old byline, the old title and no footer link, and the new checks fail on it. Cut the 10 Dec package from the new main. 2. ACQ-493 (review date into the byline from 29 Dec) is done by this change and has been closed by the supervising session: do not build it. 3. Map item F28a: the byline is one line shorter than before (iPhone 13 width: 108 px against 134; 320 px wide: 134 against 161), so the short answer starts 27 px higher. Measure again before proposing to move the byline. 4. Measurement: the byline changed on 10 Dec inside the 28-day window that began on 1 Dec. It is the owner's instruction and not a test of ours. Write that into the note for T1, and read the 4 Jan Search Console figures without a before-and-after claim for the byline across 10 Dec. 5. Scan every unsent text in ops/growth.json and ops/proposals for wording that B.1 or B.2 forbids and rewrite what you find. The supervising session's scan of 9 Dec found no text that says AI; fb-hp-1211 says 'every quotation in it is checked against the official page it comes from', which /sourcing/ supports, so it may stay.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "byline-methodology-2026-12-09",
+   "priority": 1,
+   "evidence": "Owner's message in the supervising chat, Wed 9 Dec 2026, 18:02 Chicago (owner_decisions 2026-12-10T00:02Z). PR #250 merged 10 Dec 00:30Z as main ec06420a: all 17 suites pass on tree 3b91a46f; check-guides.js 6,762 checks (6,402 before). The new block fails where it should: 177 failures against the site as it stood on main, and each of nine deliberate breakages of the new build is caught. For each of the 82 guide pages the built file equals the old one with three replacements (byline, the link line in Sources, the footer link). Disclosure paragraphs of both footers byte for byte unchanged (73 general pages, 13 full).",
+   "expected_tour_acquisition_value": "An office, a clinic or a family that opens a guide from an email sees an author, a review date and where the sources are before anything else; how the guides are made is one click away and stated plainly. The rules keep a later package from bringing the old byline back or from claiming a check by a person.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (rebuild its open branches, notes, scan of unsent texts); the supervising session made the site change and merges by the merge rule",
+   "done_when": "Every open branch that will still be used is rebuilt on main ec06420a or later with every suite passing; the notes for T1 and F28a carry the 10 Dec change; the scan of unsent texts is recorded with its result.",
+   "status": "done",
+   "found_utc": "2026-12-10T00:33Z",
+   "result": "Open branches brought onto main ec06420a and rebuilt, every suite passing (test.js 811/811, check-guides 6762-6838/0, paying_nav, all tools/test_*, direct_inquiry): #247 b2bec4f (built-file conflict taken from main and regenerated), #248 88047ef, #249 bcbb612; #251 (new, this session) built on ec06420a. #237, #239, #241 not rebuilt: the 9 Dec package marked them superseded in substance by #240/#242. Notes added to map items T1 (byline change of 10 Dec inside the 28-day window; no before-and-after claim on 4 Jan) and F28a (byline 27 px shorter; measure again). Scan of unsent texts (growth.json ready/hold/banked items and their proposal sections) for B.1/B.2 wording: nothing about AI or automation; 5 unsent elected-office texts said figures were checked (em-1210e08, g07, c13, c14, c62) and now say read on the agency page; sent texts left as recorded.",
+   "deliverable": {
+    "type": "data",
+    "ref": "branches 247/248/249 rebuilt; ops/proposals/elected-offices-2026-12.md"
+   },
+   "done_utc": "2026-12-10T00:45Z"
   }
  ],
  "blocked": [],
@@ -21521,7 +21534,7 @@
   "picked": "none",
   "why": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
- "last_verified_action": "ACQ-799 done 2026-12-10T00:44Z: Review PR #251 (claude/replies-1209-partner-lines, on main ec06420a) carries the three page changes promised to partners on 9 Dec: Wilmette Park District Malli…",
+ "last_verified_action": "ACQ-800 done 2026-12-10T00:45Z: Open branches brought onto main ec06420a and rebuilt, every suite passing (test.js 811/811, check-guides 6762-6838/0, paying_nav, all tools/test_*, direct_inqu…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22521,7 +22534,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
-   "utc": "2026-12-10T00:44Z",
+   "utc": "2026-12-10T00:45Z",
    "since_utc": "2026-12-10T00:27Z",
    "deliverables": [
     "site_change:PR #250, main ec06420a",
@@ -22531,13 +22544,11 @@
     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
-    "pr:PR #251"
+    "pr:PR #251",
+    "pr:PR #251",
+    "data:branches 247/248/249 rebuilt; ops/proposals/elected-offices-2026-12.md"
    ],
-   "productive_min": 4,
-   "current": {
-    "what": "ACQ-800",
-    "since_utc": "2026-12-10T00:40Z"
-   }
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -27432,9 +27443,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-08T00:13Z",
-    "next_check_utc": "2026-12-10T00:13Z",
-    "last_result": "Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec: Facebook 7 from fb-wnk-1201, other 3; 3 Dec: search 1); 2-7 Dec: 0 apart from that search visit; 0 tour-form views, 0 inquiries. Channels w…",
+    "last_checked_utc": "2026-12-10T00:44Z",
+    "next_check_utc": "2026-12-12T00:44Z",
+    "last_result": "Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready posts. 7-day genuine visitors 10: 3 Dec search 1; 7 Dec 3 (em-1207vb partner email, Google, direct); 8 Dec 6 (em-1207vn and em-1207q partner …",
     "last_added": 0
    },
    {
@@ -27544,6 +27555,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…",
    "2026-12-09T17:53Z publish-ready +0: 9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this sess…",
    "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
    "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…",
@@ -27602,8 +27614,7 @@
    "2026-12-04T18:10Z publish-ready +1: 4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after …",
    "2026-12-04T18:05Z asset-gaps +0: 4 Dec 2026 18:1xZ: DEMAND.md Open on drafts after this session's build: two topics left, stair-lift/home-modification (worker, 4 Dec 06:16Z, under 30 h, the 6 …",
    "2026-12-04T08:10Z demand-questions +0: 4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open alread…",
-   "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…",
-   "2026-12-04T06:31Z page-ladder +0: Second ladder pass on Make's 2 Dec read (period 2-29 Nov, 2461 impressions, 8 clicks, 31 pages). Rungs recorded in strategy/ladder/pages: up to rung 5 (a click…"
+   "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
