@@ -1335,7 +1335,31 @@ function openMoreFor(id) {
     row.open = true;
     row = row.parentElement ? row.parentElement.closest("details") : null;
   }
+  const opened = target.querySelector("details[data-open-on-jump]");
   target.querySelectorAll("details[data-open-on-jump]").forEach((d) => { d.open = true; });
+  if (opened) bringIntoView(target, opened);
+}
+/* 10 Dec 2026: a jump to #tour opened the twelve questions but left them
+   under the bottom of the screen, because the checklist, the reminder and
+   the tour line sit between the heading and the row (first question at
+   931px on an 800px desktop, 861px on an 844px phone). When the opened row
+   would not show its first lines, the page settles on the row itself, just
+   under the sticky bar; when it fits, the heading stays in view as before.
+   It runs after the browser's own jump, which it then replaces. */
+function bringIntoView(target, row) {
+  if (document.readyState !== "complete") {
+    window.addEventListener("load", () => bringIntoView(target, row), { once: true });
+    return;
+  }
+  setTimeout(() => {
+    const nav = document.getElementById("nav");
+    const navH = nav ? nav.getBoundingClientRect().height : 0;
+    const rowTop = row.getBoundingClientRect().top + window.scrollY;
+    const targetTop = target.getBoundingClientRect().top + window.scrollY;
+    const room = window.innerHeight - navH - 14;
+    if (rowTop - targetTop + 140 <= room) return;
+    window.scrollTo({ top: Math.max(0, rowTop - navH - 14) });
+  }, 0);
 }
 document.addEventListener("click", (event) => {
   const link = event.target.closest('a[href^="#"]');
