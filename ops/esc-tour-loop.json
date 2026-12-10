@@ -21581,10 +21581,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T01:02Z",
+  "utc": "2026-12-10T02:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F938 watch, F939 watch; monitor)",
-  "why": "Worked: inspect rota I06 and I05 on the 9 Dec Search Console read (both watch, no fault; 2 silent pages for the operator's URL Inspection), monitor (2 genuine visitors, 0 tour requests), same-day sends clean; stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "picked": "ACQ-807 done, ACQ-808 done",
+  "why": "Worked: ACQ-807 (reply-rate note, batch 6: 4 first contacts with the credibility line) and ACQ-808 (PR #253: tour questions in view after a jump, gate budgets); I01 clean; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-808 done 2026-12-10T02:12Z: PR #253 (claude/home-gate-1210, 148f7b75). When each failure began, measured on every main merge since 30 Oct: words 724/708 (#5) -> 761 desktop on 21 Nov (#83…",
  "last_stop": {
@@ -22585,19 +22585,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSafjziPi92yNi321Le",
-   "utc": "2026-12-10T02:13Z",
-   "since_utc": "2026-12-10T01:42Z",
-   "productive_min": 32,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-batch6-2026-12.md",
-    "pr:#253"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSafjziPi92yNi321Le",
+    "start_utc": "2026-12-10T01:42Z",
+    "end_utc": "2026-12-10T02:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-807 (reply-rate note, batch 6: 4 first contacts with the credibility line) and ACQ-808 (PR #253: tour questions in view after a jump, gate budgets); I01 clean; stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 2,
+    "changed": 5,
+    "tasks": "ACQ-807 done, ACQ-808 done",
+    "next": "no",
+    "wake_minutes": 134,
+    "next_due_utc": "2026-12-10T04:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.8,
+    "productive_min": 32,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-batch6-2026-12.md",
+     "pr:#253"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at start; two supervisor tasks arrived at lock time and were worked: ACQ-807 (measurement note in ops/research/pool-2026-12.md; batch 6 by one research agent, ~35 candidates, 4 qualified, disclosure_check 4 PASS, similarity guard 0 held) and ACQ-808 (bisected every main merge since 30 Oct; PR #253 opened, gate 371/371, 17 suites green). INSPECT: I01 after #250/#252 clean; I05/I06/I07 done 40 min earlier by cse_014eaiScWDZpbr1HqpzmyqPk. Daily floor: (1) ready tasks done; (2) partners 16 of 50 today: blocked by the email pool's residue (about 4 qualified per research hour; sixth-pass section); (3)-(4) not started for time-to-value; plan cooling to 05:32Z; sweeps none due (searc…",
+    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut (#251, #253 and rebuilt #247-#249)",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScWDZpbr1HqpzmyqPk",
     "start_utc": "2026-12-10T00:57Z",
@@ -26745,62 +26792,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSacv61K8HyxKdmLpRK",
-    "start_utc": "2026-12-07T06:42Z",
-    "end_utc": "2026-12-07T06:48Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-622 closed (2-1-1 listing submitted 6 Dec); distribution plan +0; live-accuracy sweep +0, all 1,183 live quotations found with ilga CA fix; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-622 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T08:29Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 5,
-    "deliverables": [
-     "verdict:ops/growth.json form_listing ls-1205a"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event wait ACQ-622: met (2-1-1 form shipped 6 Dec 13:12Z), finished; plan: distribution +0 (19 post texts ready to 16 Dec, 14 banked; operator pace is the limit), other lanes cooling (demand 08:29Z, search 08:58Z, build/publish 17:55Z, partnerships 8 Dec 06:09Z, technical 8 Dec 19:00Z, conversion 9 Dec); sweep live-accuracy +0 (79 guides, every quotation FOUND once ilga.gov read with ops/certs Sectigo CA; 2027 figures already queued ACQ-043/213); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open; projects 11 active, none due (next 15:00Z); project discovery not due; package #214 cut and recut, next 8 Dec 05:00Z; monitor not due (02:17Z; GSC read of 2 Dec already recorded); daily…",
-    "resume_when": "2026-12-07T08:29Z demand-questions sweep and planner cooldown end; 14:17Z monitor; 15:00Z ACQ-603 and project step",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T01:02Z",
+   "written_utc": "2026-12-10T02:13Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26872,7 +26867,7 @@
    "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
    "merged_utc": "2026-12-09T09:46Z"
   },
-  "next_discovery": "Package cut 10 Dec 05:00Z: #251 (partner replies, verified) and rebuilt #247/#248/#249. #250 merged 00:30Z, live after the 01:27Z publish run, then I01. Two October guides still silent in Search Console (map I06a, operator URL Inspection). Nothing waits on Joseph.",
+  "next_discovery": "Package cut 10 Dec 05:00Z: #251 (partner replies), #253 (tour questions in view after a jump; gate budgets) and rebuilt #247/#248/#249; #252 goes live at the next publish run. Batch 6 (4 first contacts with the credibility line) is ready for Mon 14 Dec. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
