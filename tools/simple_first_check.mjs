@@ -49,7 +49,23 @@ const ROOT = resolve(HERE, "..");
    homepage count includes the navigator's six explained choices. The
    budgets sit just above those figures so a paragraph added above the fold
    fails here before anyone sees it. */
-const BUDGET = { home: 760, result: 760 };
+/* 10 Dec 2026: the homepage total was raised from 760 to 860, and a new,
+   tighter budget now holds the part the total existed to protect: the
+   words a visitor meets before and inside the six questions (the bar, the
+   hero, how it works and the assessment card). History of the total on
+   main, desktop/phone: 724/708 on 30 Oct (#5); 742 on 11 Nov (#14, tour
+   checklist); 756 on 17 Nov (#35, the tour line); 761/745 on 21 Nov (#83,
+   the Evanston shortcut); 805/789 on 30 Nov (#114, the January calendar
+   reminder); 812/796 on 7 Dec (#228, the guide's disclosure line in the
+   footer); 853/837 on 9 Dec (#252, the Community recognition block the
+   owner asked for). Every addition sits below the assessment, and each was
+   an owner-approved package; the gate is not one of the merge suites, so
+   nothing flagged them. 860 is the 9 Dec count plus a few words, so the
+   next paragraph added anywhere fails here again. PATH is the measured
+   count before the costs section (214 desktop, 198 phone on 10 Dec) plus
+   about ten words: the first screen and the questions may not grow. */
+const BUDGET = { home: 860, result: 760, path: 225 };
+const PATH_PARTS = ["#nav", "#top", "#how", "#assessment"];
 
 /* ---------- browser ---------- */
 function findBrowser() {
@@ -266,6 +282,9 @@ async function main() {
       check("every More row starts closed", (await ev(OPEN_ROWS)) === 0, String(await ev(OPEN_ROWS)));
       const homeWords = await ev(VISIBLE_WORDS);
       check(`homepage shows ${homeWords} words before any tap (budget ${BUDGET.home})`, homeWords <= BUDGET.home);
+      let pathWords = 0;
+      for (const part of PATH_PARTS) pathWords += Math.max(0, await ev(VISIBLE_WORDS_IN(part)));
+      check(`the way to the six questions shows ${pathWords} words before any tap (budget ${BUDGET.path})`, pathWords <= BUDGET.path);
       check("the one question is the h1", (await ev(`document.querySelector('h1').textContent`)).replace(/\s+/g, " ").includes("Not sure what kind of help"));
       check("the h1 is inclusive, not parent-only", (await ev(`document.querySelector('h1').textContent`)).includes("you or someone you love"));
       check("the h1 is on the first screen", (await ev(IN_VIEW("h1"))) === "in", await ev(IN_VIEW("h1")));
