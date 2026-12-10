@@ -16,8 +16,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-10T01:01Z",
-  "window_utc": "2026-12-09T13:27Z/2026-12-10T01:01Z",
+  "last_utc": "2026-12-10T12:44Z",
+  "window_utc": "2026-12-10T01:01Z/2026-12-10T12:44Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -198,7 +198,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "9 Dec 13:27Z-10 Dec 01:01Z: 2 genuine visitors by landed beacon: Chicago iPhone (Chrome) direct to the home page 15:28Z (landed twice, nothing further); ls-1205a (211 directory tag) Chicago desktop 15:41Z, viewed the tour questions. Not genuine: 7 landed beacons 15:39-15:57Z and 20:54Z from Windows desktop Chrome on datacenter addresses (Boydton, Seattle, San Jose, Phoenix, Des Moines) and an old Mac Chrome 121 from Toronto, during and after the 15:30-15:48Z email round: mail link scanners; the San Jose one also fired plan-visit-form-view and direct-inquiry-form-view (scanner, excluded). 0 checklist-click, 0 assessment, 0 inquiry-submitted beacons from visitors.",
+  "genuine_detail": "10 Dec 01:01Z-12:44Z: 1 genuine visitor by landed beacon: Chicago iPhone (Chrome) direct to the home page 03:25Z (9 Dec 21:25 Chicago), nothing further. 0 checklist-click, assessment, form-view, viewed-tour-questions or inquiry-submitted beacons. Other browser-labelled page fetches (home page, guides, a ?ref=g-cost fetch) fired no beacon and WordPress/probe paths returned 404: crawlers and scanners, not counted.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null. CHANGED 9 Dec 2026 (pull request 244, live from the 03:27Z publish): plan-visit-form-view is now requested only when the form's first field is on screen (or a field is used), no longer when a result renders; direct-inquiry-form-view follows the same rule and is a SUBSET of it (arrivals by a tour link). So tour_form_views = plan-visit-form-view ALONE from that publish on; never add direct-inquiry-form-view to it. Counts before the change are finished assessments plus direct arrivals, not forms seen, and are not comparable. westminster-card-view likewise means the card on screen. result-no_need.txt is now requested for the no-need result (it never was before). The owner's marked test of 9 Dec 02:04-02:06Z (tag test-do-not-count, one inquiry-submitted) is not a visitor and not a tour request.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors with the note 'from the request log (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome).",
   "pdf_tag_read": "5 Dec 2026 (worker): tagged PDF opens (?ref=em-... on /downloads/*.pdf) fire no beacon; read them with get-topk urls_with_query (page 2 holds the count-1 rows) and get-request-detail for the user agent. curl user agents are our own link checks."
@@ -210,8 +210,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-10T01:01Z",
-  "last_check_method": "curl (loop worker cse_014eaiScWDZpbr1HqpzmyqPk): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (application/pdf, 35526 bytes)"
+  "last_check_utc": "2026-12-10T12:44Z",
+  "last_check_method": "curl (loop worker cse_014eaiScF3W83RGmMbQx77bB): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (application/pdf, 35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -307,7 +307,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-20T16:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
   "2026-11-20T17:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; loop head 29ae465 unchanged; no reactivation trigger fired (E1 +48h due 17:44Z, next run); no new loop task",
   "2026-11-20T18:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; E1 17:24-17:44Z window 0 tagged landings (confirms tour engine verdict); reactivation trigger fired (P-1120-01 Winnetka post text ready) -> ACQ-008 pre-post tour-path landing check committed to automation/esc-tour-loop 38c28a3",
   "2026-11-20T21:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PRs #78-#81 unmerged; P-1120-01/P-1122-01 not yet live (only loop landing checks on their tags); loop head 01e619b, queue has no ready item; no reactivation trigger fired; no new loop task",
@@ -366,7 +365,8 @@
   "2026-12-09T19:13Z worker inspect (I07): 0 tour requests (only the excluded marked test), 1 new reply from a person (em-1209w01, library declines listing; out-of-area service), recorded by hash",
   "2026-12-09T20:20Z worker: Search Console read of 2026-12-09T19:41Z (Make; 2026-11-09..2026-12-06) recorded: 3807 impressions, 13 clicks, avg position 32.6",
   "2026-12-10T01:01Z worker monitor: site 200 x4; 2 genuine visitors (Chicago iPhone direct; ls-1205a desktop, tour questions), 8 scanner beacons excluded; 0 tour requests; 0 new replies from a person, 2 automatic (FHA templated answer, delivery delay); merges: #250 merged (main ec06420), #251 clean, #237/#239/#241 dirty and already OUT as superseded; referral_emails_sent raised to the operator's 170",
-  "2026-12-10T02:57Z worker inspect (I07): 0 tour requests in 24h; 15 inbox messages already recorded by hash, 1 unrelated vendor mailing; nothing new"
+  "2026-12-10T02:57Z worker inspect (I07): 0 tour requests in 24h; 15 inbox messages already recorded by hash, 1 unrelated vendor mailing; nothing new",
+  "2026-12-10T12:44Z worker monitor: site 200 x4; 1 genuine visitor (Chicago iPhone direct, 9 Dec 21:25 Chicago); 0 tour requests; 0 new org replies (all 33 inbox messages of 3 days already hashed); merges: package #254 and its #247/#248/#249/#251/#253/#255 merged, live from the 12:30Z publish (dcd6d84); #237/#239/#241 still open, dirty, OUT as superseded; Search Console read of 9 Dec already recorded"
  ],
  "facebook_interruptions_past": [
   {
@@ -901,18 +901,33 @@
    },
    {
     "date_chicago": "2026-12-09",
-    "genuine_visitors": 2,
+    "genuine_visitors": 3,
     "by_source": {
      "facebook": 0,
      "referral": 1,
      "search": 0,
-     "other": 1
+     "other": 2
     },
     "checklist_opens": 0,
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-07:27 Chicago (worker 13:27Z): 0 genuine visitors (no visitor beacons); 0 tour requests (Gmail: the only Tour Inquiry is the marked test of 02:06Z, already excluded); 0 new organization replies | 07:27-19:10 Chicago (worker 2026-12-10T01:01Z): 2 genuine visitors by beacon (Chicago iPhone direct to the home page; ls-1205a Chicago desktop, tour questions viewed); 8 scanner beacons on datacenter addresses during the email round excluded, including 1 plan-visit form view; 0 checklist opens, 0 assessment starts, 0 tour form views, 0 tour requests (Gmail: only the excluded marked test)"
+    "note": "00:00-07:27 Chicago (worker 13:27Z): 0 genuine visitors (no visitor beacons); 0 tour requests (Gmail: the only Tour Inquiry is the marked test of 02:06Z, already excluded); 0 new organization replies | 07:27-19:10 Chicago (worker 2026-12-10T01:01Z): 2 genuine visitors by beacon (Chicago iPhone direct to the home page; ls-1205a Chicago desktop, tour questions viewed); 8 scanner beacons on datacenter addresses during the email round excluded, including 1 plan-visit form view; 0 checklist opens, 0 assessment starts, 0 tour form views, 0 tour requests (Gmail: only the excluded marked test) | 19:10-24:00 Chicago (worker 10 Dec 12:44Z): 1 genuine visitor by beacon (Chicago iPhone direct to the home page, 21:25); 0 checklist opens, 0 assessment starts, 0 tour form views, 0 tour requests"
+   },
+   {
+    "date_chicago": "2026-12-10",
+    "genuine_visitors": 0,
+    "by_source": {
+     "facebook": 0,
+     "referral": 0,
+     "search": 0,
+     "other": 0
+    },
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
+    "tour_requests": 0,
+    "note": "00:00-06:44 Chicago (worker 12:44Z): 0 genuine visitors (no visitor beacons); 0 tour requests (Gmail: only the excluded marked test of 9 Dec)"
    }
   ],
   "totals": {
