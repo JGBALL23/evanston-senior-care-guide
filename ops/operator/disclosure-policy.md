@@ -202,3 +202,22 @@ A new public citation, credit or directory listing is used only after the superv
 ### 8. Measurement
 
 From 10 Dec 2026 every eligible first contact carries the line, variant D included (D still carries no link of the guide's own). Reply rates before and after that day are not compared version by version without this note.
+
+## 10. Conversations with organisations that reply (owner's instruction of 10 Dec 2026)
+
+The owner's words, 10 Dec 2026, 20:31 UTC:
+
+- "For [the home-care agency that replied on 10 Dec] and any future organizations interested in learning more about us, I'd prefer to keep communication through email for now."
+- "Please build genuine professional relationships, explain what Evanston Senior Care Guide does, understand their needs, and explore mutually beneficial opportunities."
+- "Keep the conversations natural, personalized, warm, and professional. Be transparent about our current stage of development, and don't overpromise anything."
+- "You have my permission to continue these email conversations independently, but don't commit me to phone calls, meetings, financial arrangements, or partnerships without my approval."
+- "If a particularly valuable business opportunity comes up, notify me and explain why it's worth pursuing."
+
+How the operator applies it:
+
+- Email only. A request for a call or a meeting is answered warmly in the email itself: email is the best way to reach the guide for now. No phone number is given or used, and none is written into this repository.
+- Each answer is written for that person: what the guide is (free, educational, sourced, for families in Evanston, the North Shore and north Chicago), its stage said plainly (new, small, independent, run by the owner), and one or two questions about the families they serve and what those families ask.
+- Nothing is promised: no listing, ranking, recommendation, referral, page, date, call, meeting, payment or partnership. "I'd like to hear it" is fine; "we will" is not, unless the thing is already done or already decided by the owner.
+- The default line under every answer; no credibility line and no P.S. in replies (section 9 and section 1).
+- An opportunity that needs the owner (a call, a meeting, money in either direction, a partnership, a co-branded or paid arrangement, anything that names Westminster Place) goes to him in one message with what it is and why it is worth pursuing, and the email says only that the operator will come back to them.
+- Names of the people who write and their direct contact details stay out of this repository.
