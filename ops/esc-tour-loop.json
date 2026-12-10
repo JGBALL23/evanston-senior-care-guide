@@ -590,6 +590,27 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-810",
+   "task": "Live-page improvement (review PR against main) on va-caregiver-support-program: once OPM publishes the 2027 General Schedule locality tables, add one worked example under the stipend formula: the monthly PCAFC stipend at Level One and Level Two for a veteran who lives in the Chicago-Naperville locality pay area (Evanston), computed exactly as VA's stipend fact sheet says (GS-4 step 1 annual rate for that locality / 12 x 0.625 or x 1.00), citing the OPM table and the VA fact sheet, scoped as 'for a veteran living in the Chicago locality; VA sets the actual amount', with the effective date. Keep 'does not calculate an amount for any family'. Reader-verified before the package.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:va-caregiver-stipend-chicago-example",
+   "map_item": null,
+   "evidence": "Make's Search Console read of 9 Dec 2026 (period 9 Nov-6 Dec): the page has 548 impressions, 0 clicks, position 52.1; queries asking for the amount have impressions and no click: 'va caregiver pay chart' 7 (pos 77.4), 'va caregiver pay chart 2022' 6, '... 2025' 3, 'va caregiver pay' 5 (86.0), 'va caregiver pay calculator' 4, 'va caregivers pay chart' 4, 'va family caregiver stipend' 4, 'family caregiver stipend va' 3, 'va caregiver stipend pay chart 2022' 3 (about 39 impressions). The live page (read 10 Dec 2026) explains the formula but prints no dollar figure.",
+   "expected_tour_acquisition_value": "Number to move: search clicks on va-caregiver-support-program (0 of 548 impressions in 28 days). A figure for the Chicago locality answers the 'pay chart' searcher and is local to Evanston families; the page keeps its tour-path links.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the worked example from the 2027 OPM Chicago table and the VA fact sheet, all suites pass, quotecheck FOUND, an independent reader's 'Corrections verified', and the PR in lanes search open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-28T15:00Z",
+   "score": 3.0,
+   "priority": 2,
+   "found_utc": "2026-12-10T05:17Z"
   }
  ],
  "completed": [
@@ -22609,12 +22630,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7QCW3uNHiw831Nks",
-   "utc": "2026-12-10T05:16Z",
+   "utc": "2026-12-10T05:17Z",
    "since_utc": "2026-12-10T05:12Z",
    "productive_min": 5,
    "deliverables": [
     "publish_pr:254"
-   ]
+   ],
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-10T05:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
@@ -26975,9 +27000,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 2,
-    "cooldown_until_utc": "2026-12-10T05:32Z",
-    "last_planned_utc": "2026-12-09T17:32Z",
-    "last_plan_result": "9 Dec 2026 17:41Z: evidence re-read: the newest Search Console read is still Make's of 2 Dec (in this session's fire payload; already recorded, and worked on 6 Dec by needs-gsc-1202-query-coverage and search-gsc-1202-unaddressed-queries, both +0); DEMAND.md Open is empty (Medicaid renewal moved to …",
+    "cooldown_until_utc": "2026-12-10T17:17Z",
+    "last_planned_utc": "2026-12-10T05:17Z",
+    "last_plan_result": "10 Dec 2026: Make's Search Console read of 9 Dec (180 queries, 73 pages) checked query by query against main's and drafts' slugs: every query with impressions maps to a live guide (Medicare/assisted living, VA caregiver, advance directive, BAP, FIDE-SNP, elder abuse, preadmission, MSP, POA, meals, …",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -26994,9 +27019,9 @@
      254
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-10T05:32Z",
-    "last_planned_utc": "2026-12-09T17:32Z",
-    "last_plan_result": "9 Dec 2026 17:40Z: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z) with no review packet yet, so nothing is publish-ready; the draft-review sweep takes its review. Open review PR #247 (2027 SLP room and board) is reader-ve…",
+    "cooldown_until_utc": "2026-12-10T17:17Z",
+    "last_planned_utc": "2026-12-10T05:17Z",
+    "last_plan_result": "10 Dec 2026: drafts 64008d9 vs package #254 (main 7a383d1d + 5 PRs): no page on drafts that is not in main or the batch; the batch #248 is inside package #254. Nothing to port.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -27375,6 +27400,8 @@
    }
   ],
   "log": [
+   "2026-12-10T05:17Z publish +0: 10 Dec 2026: drafts 64008d9 vs package #254 (main 7a383d1d + 5 PRs): no page on drafts that is not in main or the batch; the batch #248 is inside package #254.…",
+   "2026-12-10T05:17Z build +0: 10 Dec 2026: Make's Search Console read of 9 Dec (180 queries, 73 pages) checked query by query against main's and drafts' slugs: every query with impressions …",
    "2026-12-09T17:32Z build +0: 9 Dec 2026 17:41Z: evidence re-read: the newest Search Console read is still Make's of 2 Dec (in this session's fire payload; already recorded, and worked on 6…",
    "2026-12-09T17:32Z publish +0: 9 Dec 2026 17:40Z: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z) with no review …",
    "2026-12-09T09:43Z search +0: 9 Dec 2026: crawl of the live sitemap (86 URLs: home, /guides/, /assisted-living-evanston/, privacy and 82 guides, matching main 9018392): every page 200, self…",
@@ -27412,9 +27439,7 @@
    "2026-12-05T08:58Z search +0: 5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 2…",
    "2026-12-05T08:40Z demand +0: 5 Dec 2026 third pass: Google suggestions read 5 Dec for Evanston, Skokie, Wilmette and North Shore senior living, apartments, downsizing and affordable housin…",
    "2026-12-05T08:21Z demand +1: 5 Dec 2026 second pass: Google suggestions read 5 Dec for dental, dentures, transportation, hospice in assisted living, nursing home dental. Passed: Illinois M…",
-   "2026-12-05T08:13Z demand +1: 5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, n…",
-   "2026-12-05T07:27Z publish +0: 5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head …",
-   "2026-12-05T06:42Z distribution +0: 5 Dec 2026: read growth.json ready (21 post texts ready, dated slots 4-16 Dec in 9 groups plus warm/profile items; 14 banked incl. 26 Dec and January), state.j…"
+   "2026-12-05T08:13Z demand +1: 5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, n…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
