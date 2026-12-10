@@ -21699,10 +21699,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T03:57Z",
+  "utc": "2026-12-10T05:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start 59 min after the last close; I07 inbox: 0 new tour requests, no new replies (16 threads, all already hashed); stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z"
+  "picked": "ACQ-809 done, ACQ-811 done, ACQ-812 done, ACQ-813 done, ACQ-810 added waiting_on_data",
+  "why": "Worked: package #254 cut (6 PRs incl. new Medicaid renewal guide) and second cut with audit fix #255; stopped: no-worthwhile-work; resume: project step 06:00Z, demand-questions sweep 09:43Z"
  },
  "last_verified_action": "ACQ-813 done 2026-12-10T05:26Z: Reader agent (fresh context, exact brief) checked 5ed44a7d: both changed sentences match their sources in wording and scope (DoA form NOTE before paragraph 6; …",
  "last_stop": {
@@ -22704,21 +22704,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf7QCW3uNHiw831Nks",
-   "utc": "2026-12-10T05:30Z",
-   "since_utc": "2026-12-10T05:12Z",
-   "productive_min": 5,
-   "deliverables": [
-    "publish_pr:254",
-    "audit:ops/reviews/live/illinois-power-of-attorney-for-property.md",
-    "correction:PR #255, 5ed44a7d",
-    "verification:ops/reviews/live/illinois-power-of-attorney-for-property.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf7QCW3uNHiw831Nks",
+    "start_utc": "2026-12-10T05:12Z",
+    "end_utc": "2026-12-10T05:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package #254 cut (6 PRs incl. new Medicaid renewal guide) and second cut with audit fix #255; stopped: no-worthwhile-work; resume: project step 06:00Z, demand-questions sweep 09:43Z",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-809 done, ACQ-811 done, ACQ-812 done, ACQ-813 done, ACQ-810 added waiting_on_data",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-10T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 9.6,
+    "productive_min": 5,
+    "deliverables": [
+     "publish_pr:254",
+     "audit:ops/reviews/live/illinois-power-of-attorney-for-property.md",
+     "correction:PR #255, 5ed44a7d",
+     "verification:ops/reviews/live/illinois-power-of-attorney-for-property.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package cut (done, #254) and second cut (+#255); plan build +0 and publish +0 (9 Dec Search Console read maps every query to a live guide; one live-page gap queued as ACQ-810 in search, waiting on OPM 2027 tables); sweeps asset-gaps 0, draft-review 0, search-console 0 (read of 9 Dec already used), live-accuracy +3 (POA property audit, fix, verify), publish-ready 0; demand and search lanes cooling to 09:43Z / 11 Dec; fallback resting until 12 Dec 01:46Z; frontier not due (2 answered in 24h); no project step due; monitor next 13:01Z. Daily floor: (1) ready tasks done; (2) partners: 104 email + 6 form texts ready vs 150, pool research of 6-9 Dec found the reachable email pool near Evanston nea…",
+    "resume_when": "project step due 06:00Z; demand-questions sweep and planner cooldown 09:43Z; monitor 13:01Z; Joseph's merge of #254",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdj5FosivRzYbYo2pV",
     "start_utc": "2026-12-10T03:57Z",
@@ -26863,85 +26910,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeyE5734Aivvwrdpb8",
-    "start_utc": "2026-12-07T08:57Z",
-    "end_utc": "2026-12-07T08:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: nothing due; I07 inspection clean (0 tour requests, 0 human replies); stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 290,
-    "next_due_utc": "2026-12-07T14:17Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 8.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "status: no ready tasks, plan not due (cooldown ends 17:55Z), sweep none due (competitor-gaps, freshness 17:44Z), fallback resting until 2026-12-08T01:52Z, frontier not due, project discovery not due, package done for 20261207, monitor last 02:17Z (next 14:17Z); GSC read 2026-12-02 already recorded; inspection rota: weekly rows checked 3-6 Dec within interval, daily I07 done (clean)",
-    "resume_when": "monitor due 2026-12-07T14:17Z; ACQ-603 and project step 15:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T03:57Z",
+   "written_utc": "2026-12-10T05:30Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-10T04:57Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-12-10T06:00Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-10T05:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-10T05:32Z",
+     "utc": "2026-12-10T09:43Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-10T05:32Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-10T09:43Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-10T05:32Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-10T13:01Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-10T05:36Z",
-     "what": "sweep angle live-accuracy"
+     "utc": "2026-12-10T15:00Z",
+     "what": "ACQ-515"
+    },
+    {
+     "utc": "2026-12-10T15:00Z",
+     "what": "ACQ-522"
     }
    ]
   },
@@ -27546,9 +27543,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-09T17:53Z",
-    "next_check_utc": "2026-12-10T05:53Z",
-    "last_result": "9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this session as publish batch #248 (ACQ-796). No other drafts page is off main; nothing more to package.",
+    "last_checked_utc": "2026-12-10T05:30Z",
+    "next_check_utc": "2026-12-10T17:30Z",
+    "last_result": "10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verified; #253 checks pass). Drafts has no page outside main or the batch. Nothing more to port.",
     "last_added": 0
    },
    {
@@ -27719,6 +27716,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-10T05:30Z publish-ready +0: 10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verifi…",
    "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…",
    "2026-12-10T05:18Z search-console +0: 10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-…",
    "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…",
@@ -27777,8 +27775,7 @@
    "2026-12-05T06:03Z site-health +0: Checked 5 Dec 2026: live sitemap 77 URLs, all HTTP 200; checklist PDF and January .ics 200. Package branch c411e17 (main 209f38e plus #181-#191): build clean, …",
    "2026-12-05T06:03Z publish-ready +0: Checked 5 Dec 2026: drafts head 9888e8b (no drafts commit since 4 Dec 18:xx); its only page not on main, parent-losing-sight-medicare-va-illinois, is in publis…",
    "2026-12-05T06:03Z search-console +0: Checked 5 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already recorded in cloud.json and worked; this session's LAUNCH c…",
-   "2026-12-05T05:00Z search-presence +0: Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medi…",
-   "2026-12-04T19:27Z draft-review +0: 4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Correctio…"
+   "2026-12-05T05:00Z search-presence +0: Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medi…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -48078,5 +48075,5 @@
    ]
   }
  },
- "next_discovery": "Package cut 10 Dec 05:00Z: #251 (partner replies, verified) and rebuilt #247/#248/#249. #250 merged 00:30Z, live after the 01:27Z publish run, then I01. Two October guides still silent in Search Console (map I06a, operator URL Inspection). Nothing waits on Joseph."
+ "next_discovery": "Next: project step at 06:00Z, demand-questions sweep and planner cooldown at 09:43Z, monitor at 13:01Z. Waiting on Joseph (via the supervising session): merge of package #254 (6 PRs incl. #255) and decision A (fallback phone number)."
 }
