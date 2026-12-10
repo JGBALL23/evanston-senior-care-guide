@@ -355,6 +355,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -377,6 +379,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -400,6 +404,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -422,6 +428,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -444,6 +452,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -467,6 +477,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -489,6 +501,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 
@@ -512,6 +526,8 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 
 Joseph Gonzales
 Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 

@@ -15,10 +15,39 @@ import json
 import re
 import sys
 
+# 9 Dec 2026 (owner's instruction; ops/operator/disclosure-policy.md, section 9). The credibility line under the
+# signature is one standard sentence with one standard link. It is a shared part, like the disclosure line and the
+# signature, so it is taken out before two emails are compared: otherwise every pair of emails that carries it
+# would look more alike than their own words are. Nothing else about the guard changes: the part of each email
+# that is written for one organisation is compared exactly as before, at the same threshold.
+# The same sentences and links stand in disclosure_check.py; test_disclosure_check.py holds the two files equal.
+CREDIBILITY_LINES = (
+    "Publicly cited by the Office of Illinois State Representative Kevin Olickal.",
+)
+CREDIBILITY_URLS = (
+    "https://staterepkevinolickal.com/seniors-older-adults/",
+)
+
+
+def without_credibility(body: str) -> str:
+    """the body with every standard credibility line and its link line taken out (whole lines only)"""
+    known = {c.rstrip(".").lower() for c in CREDIBILITY_LINES}
+    urls = {u.rstrip("/").lower() for u in CREDIBILITY_URLS}
+    kept = []
+    for line in body.replace("\r", "").split("\n"):
+        probe = line.strip().lower()
+        for u in urls:                      # the sentence and its link may share a line
+            probe = probe.replace(u + "/", " ").replace(u, " ")
+        probe = probe.strip().rstrip(".:").strip()
+        if line.strip() and (probe in known or probe == ""):
+            continue
+        kept.append(line)
+    return "\n".join(kept)
+
 
 def core(body: str) -> str:
     """The part of the body that should be individual: greeting, links, disclosure, signature and P.S. removed."""
-    t = body.replace("\r", "")
+    t = without_credibility(body.replace("\r", ""))
     t = re.sub(r"https?://\S+", " ", t)
     paras = [p.strip() for p in re.split(r"\n\s*\n", t) if p.strip()]
     keep = []

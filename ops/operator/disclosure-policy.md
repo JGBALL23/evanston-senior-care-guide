@@ -112,3 +112,93 @@ What follows from it, on the site since main ec06420a (pull request 250):
 5. Sections 1 to 7 are unchanged. The default line, the employment sentence where it applies and both footers stand as they were.
 
 `check-guides.js` holds points 1 to 3 for the site (the block added on 9 Dec). For emails, form messages and posts, whoever sends reads the text for points 3 and 4 before sending.
+
+## 9. The credibility line and public recognition (owner's instruction of 9 Dec 2026)
+
+The owner's instruction, 10 Dec 2026, 01:17 UTC, in his words where they set a rule:
+
+- Website: add "a subtle, professional 'Community Recognition' section to the homepage stating: 'Our resources have been adapted and publicly cited by the Office of Illinois State Representative Kevin Olickal.'", with "a direct link to the source", designed "without distracting from the assessment or primary calls to action".
+- Emails: "Add the following credibility line beneath my signature in relevant initial outreach emails: 'Publicly cited by the Office of Illinois State Representative Kevin Olickal.'" and "Link this statement directly to the representative's resource page."
+- "Include it strategically in: Senior living facility outreach; Potential business partnerships; Healthcare organization outreach; Relevant community organization outreach; Resource distribution opportunities."
+- "Do not include it in routine thank-you replies, resource verification requests, family correspondence, or unrelated communications. Use discretion when contacting other elected officials to maintain political neutrality."
+- "Do not resend previously sent emails."
+- "Never imply government endorsement, approval, sponsorship, or affiliation."
+- "Maintain all existing disclosures and opt-out language."
+- "Verify that the public attribution remains live before implementation and periodically thereafter." "Remove or update the credibility statement if the attribution is removed."
+- "Incorporate future verified public recognition and directory listings when appropriate, but only after confirming they are publicly accessible."
+
+### The fact behind it
+
+The office's page "Seniors & Older Adults" (https://staterepkevinolickal.com/seniors-older-adults/) carries the sentence "Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource.", with the guide's name linked to the guides. First seen on 7 Dec 2026, read again on 10 Dec 2026 at 01:21 UTC before anything was changed. The site is the office's own, not a campaign's. Every reading is recorded in `ops/state.json`, `outreach.proofs`.
+
+Everything below says a citation and nothing more, because a citation is all the page shows.
+
+### 1. The words
+
+On the site, in one block at the end of the home page's About section and nowhere else:
+
+> Our resources have been adapted and publicly cited by the Office of Illinois State Representative Kevin Olickal.
+
+with one link to the office's page and the line "This is a citation, not an endorsement or an affiliation; the guide is independent."
+
+In an email, directly under the signature and before the P.S.:
+
+> Joseph Gonzales
+> Evanston Senior Care Guide
+> Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+> https://staterepkevinolickal.com/seniors-older-adults/
+
+A prepared text always has these two lines in this form. Whoever sends may make the sentence itself the link and leave the address line out, where the mail window lets that be checked before sending; the words do not change.
+
+### 2. Where the line goes
+
+Only into a FIRST contact, and only to:
+
+1. a senior living community;
+2. a business that serves older adults (home care, home health, hospice, care management, elder law, financial and tax, senior moves, funeral homes);
+3. a healthcare organization;
+4. a community organization (a congregation or its care ministry, a nonprofit, a club, a neighborhood group, local news or a newsletter);
+5. a place that hands resources to the public (a library, a senior center).
+
+### 3. Where it does not go
+
+- A reply of any kind: a thank-you, an answer, a correction.
+- A verification request ("is our line about you right?").
+- A follow-up or a corrected re-send.
+- Anything to a family, and anything about a tour.
+- Any text that names Westminster Place or links a tour path. A public office's name never stands beside a tour request.
+- An elected official, an elected official's office or staff, a candidate, a party, a legislative body, and the general office of a city, village, township or county. Naming one office-holder to another is left out so that the guide takes no side. In doubt, leave it out.
+- Contact-form messages, posts, comments and printables.
+
+### 4. Never
+
+- "Endorsed", "approved", "recommended", "sponsored", "partner", "official", "works with", "on behalf of", or any other wording that makes a citation more than a citation.
+- The office's name anywhere but in the line: not in a subject, not in the body, not in a post.
+- A previously sent email sent again because of the line.
+
+### 5. Reading the page again, and removal
+
+The supervising session reads the office's page in a browser (the site answers automated requests with 429) every day in its daily check and before the first send of a day that carries the line, and records the reading in `outreach.proofs`.
+
+If the sentence, the link or the page is gone, on that same day:
+
+1. the home page block is deleted (one deletion; `test.js` passes without a change and then holds that the office is named nowhere on the site);
+2. `remove_credibility` runs over every unsent text and the items are set to `"credibility": false`;
+3. the line leaves `CREDIBILITY_LINES` in `disclosure_check.py` and `similarity_guard.py`;
+4. the owner is told once.
+
+If the office's wording changes, the site's sentence is changed to say only what the page then shows, and the owner is told. Nothing already sent is corrected or resent.
+
+### 6. Future recognition and listings
+
+A new public citation, credit or directory listing is used only after the supervising session has opened it on the public web without a login and recorded it in `outreach.proofs` (page address, exact words, time of reading). It is described in words its own page supports: a listing is "Listed in ...", never a recommendation. At most one line stands under a signature.
+
+### 7. The tools
+
+- `disclosure_check.py`: `check(text, kind, cred)`, `add_credibility`, `remove_credibility`; in `items` mode an item says `"credibility": true` or `false`.
+- `similarity_guard.py` takes the line and its link out before two emails are compared, so that the standard line does not make two emails look more alike than their own words are. Nothing else about the guard changed.
+- `python3 ops/operator/test_disclosure_check.py` covers both.
+
+### 8. Measurement
+
+From 10 Dec 2026 every eligible first contact carries the line, variant D included (D still carries no link of the guide's own). Reply rates before and after that day are not compared version by version without this note.

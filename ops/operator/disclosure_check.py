@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
 """The disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md), applied to one prepared text.
 
-  check(text, kind) -> list of problems (empty list = the text passes)
+  check(text, kind, cred=None) -> list of problems (empty list = the text passes)
   fix(text, kind)   -> (new text, list of what was changed)
+  add_credibility(text) / remove_credibility(text) -> the text with the credibility line put under, or taken
+                       from under, the signature (policy, section 9)
   kind: 'email', 'form' (a contact-form message: it closes like an email) or 'fb' (a Facebook post or public reply)
 
 Command line:
   python3 ops/operator/disclosure_check.py check [--kind email|form|fb] FILE     (FILE '-' reads the text from standard input)
   python3 ops/operator/disclosure_check.py fix   [--kind email|form|fb] FILE     (prints the corrected text)
-  python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each)
+  python3 ops/operator/disclosure_check.py items ITEMS.json [--fix OUT.json]     (a list of objects with "tag" and "body"; one line each;
+                                                                                 an item may say "credibility": true or false, see below)
 
 The rule in one paragraph: every text ends with the default line. The employment sentence stands next to it
 only where the text itself names Westminster Place or links a page whose next step is the Westminster Place
 tour request; nowhere else. A general text does not name Westminster Place at all: the sentence that the guide
 is "not a Westminster Place website" belongs to the employment sentence and never stands alone (owner's
 adjustment of 7 Dec 2026). The old closing line is never sent again.
+
+The credibility line (owner's instruction of 9 Dec 2026; policy, section 9) is one approved sentence with one
+link, directly under the signature of a first-contact email to an organisation the rule names. cred=True: the
+line must be there. cred=False: it must not be (a verification request, a reply, an elected official's office,
+a family, a form message, a post). cred=None: it may be there. Wherever it stands it must be the approved
+sentence, once, with its link on the next line, and the office is named nowhere else in the text.
 """
 import json
 import re
@@ -30,6 +39,28 @@ EMPLOY_TOUR = EMPLOY[:-1] + ", and it includes an optional way to request a tour
 SIGN = "Joseph Gonzales"
 BRAND = "Evanston Senior Care Guide"
 OPT_OUT_END = "reply no."
+
+# The credibility line. One entry per verified public citation; the first is the one in use.
+# The same sentences and links stand in similarity_guard.py (test_disclosure_check.py holds the two files equal).
+CREDIBILITY_LINES = (
+    "Publicly cited by the Office of Illinois State Representative Kevin Olickal.",
+)
+CREDIBILITY_URLS = (
+    "https://staterepkevinolickal.com/seniors-older-adults/",
+)
+CRED = CREDIBILITY_LINES[0]
+CRED_URL = CREDIBILITY_URLS[0]
+CRED_BLOCK = CRED + "\n" + CRED_URL
+# any mention of the office (its name, or its site in a link)
+CRED_NAME = re.compile(r"olickal", re.I)
+# with the line in the text, wording that would turn a citation into an endorsement by a public office
+CRED_IMPLIES = re.compile(
+    r"(?:endors\w+|approved|recommended|sponsored|backed|certified|vetted|supported)\s+by\s+(?:the\s+|a\s+|an\s+)?"
+    r"(?:state|office|representative|rep\.|legislat\w+|lawmaker\w*|government|public office|elected)"
+    r"|(?:state representative|rep\.|representative|legislat\w+|lawmaker\w*|his office|the office of)[^.\n]{0,60}"
+    r"(?:endors\w+|approves?|approved|recommends?|recommended|sponsors?|sponsored|backs|backed|partners?\b|partnered|vouch\w*)"
+    r"|official(?:ly)?\s+(?:partner|resource|guide|recognition|recognized)|in partnership with|on behalf of (?:the )?(?:state|office|representative)",
+    re.I)
 
 # every form the old closing line took in the prepared texts: one paragraph that says "I work at Westminster Place
 # in Evanston" and is NOT the policy's sentence (which says "does not speak for Westminster Place")
@@ -95,7 +126,63 @@ def needs_employment(text):
     return bool(reasons), reasons
 
 
-def check(text, kind="email"):
+def has_credibility(text):
+    return CRED in _norm(text)
+
+
+def add_credibility(text):
+    """Put the credibility line and its link directly under the signature. Nothing else in the text changes."""
+    t = _norm(text)
+    if CRED_NAME.search(t):
+        return t, ["office already named in the text: place the line by hand"]
+    new, n = re.subn(r"^(" + SIGN + r"[ \t]*\n" + BRAND + r")[ \t]*$", lambda m: m.group(1) + "\n" + CRED_BLOCK, t, flags=re.M)
+    if n != 1:
+        return t, ["SIGNATURE WITH THE GUIDE'S NAME FOUND %d TIMES: place the line by hand" % n]
+    return new, ["credibility line added under the signature"]
+
+
+def remove_credibility(text):
+    """Take every credibility line and its link line out (the day a citation is gone, or where the rule leaves it out)."""
+    t = _norm(text)
+    out, n = [], 0
+    for line in t.split("\n"):
+        s = line.strip()
+        if s in CREDIBILITY_LINES or s in CREDIBILITY_URLS or any(s == c.rstrip(".") + ": " + u for c in CREDIBILITY_LINES for u in CREDIBILITY_URLS):
+            n += 1
+            continue
+        out.append(line)
+    return "\n".join(out), (["credibility line removed (%d lines)" % n] if n else [])
+
+
+def check_credibility(t, kind, cred):
+    problems = []
+    named = len(CRED_NAME.findall(t))
+    if kind != "email":
+        if named:
+            problems.append("credibility line or the office's name in a %s: it belongs to first-contact emails only" % ("post" if kind == "fb" else "form message"))
+        return problems
+    if cred is True and CRED not in t:
+        problems.append("credibility line required and missing")
+    if cred is False and named:
+        problems.append("credibility line present where the rule leaves it out (verification request, reply, "
+                        "elected official's office, family, unrelated)")
+    if named and cred is not False:
+        block = re.search(r"^" + SIGN + r"[ \t]*\n" + BRAND + r"[ \t]*\n" + re.escape(CRED) + r"[ \t]*\n" + re.escape(CRED_URL) + r"[ \t]*$", t, re.M)
+        if not block:
+            problems.append("credibility line is not the approved sentence with its link on the next line, directly under the signature")
+        if t.count(CRED) > 1 or named != 2:
+            problems.append("the office is named outside the credibility line (it is named there once, and nowhere else)")
+        m = CRED_IMPLIES.search(t)
+        if m:
+            problems.append("wording that could turn the citation into an endorsement by a public office: " + m.group(0)[:80])
+        need, reasons = needs_employment(t)
+        if need:
+            problems.append("credibility line in a text that names Westminster Place or links a tour path: leave the line out "
+                            "(a public office's name never stands beside a tour request)")
+    return problems
+
+
+def check(text, kind="email", cred=None):
     t = _norm(text)
     problems = []
     default = DEFAULT_FB if kind == "fb" else DEFAULT
@@ -132,6 +219,7 @@ def check(text, kind="email"):
         s = t.find("\n" + SIGN)
         if k != -1 and s != -1 and k > s:
             problems.append("default line stands after the signature")
+    problems += check_credibility(t, kind, cred)
     return problems
 
 
@@ -210,11 +298,18 @@ def _main(argv):
         bad = 0
         for it in items:
             k = it.get("kind", kind)
+            cred = it.get("credibility")
             if out:
                 it["body"], ch = fix(it["body"], k)
+                if cred is True and not has_credibility(it["body"]):
+                    it["body"], c2 = add_credibility(it["body"])
+                    ch += c2
+                if cred is False and CRED_NAME.search(it["body"]):
+                    it["body"], c2 = remove_credibility(it["body"])
+                    ch += c2
             else:
                 ch = []
-            pr = check(it["body"], k)
+            pr = check(it["body"], k, cred)
             bad += bool(pr)
             print("%-12s %s%s" % (it.get("tag", "?"), "PASS" if not pr else "FAIL: " + " | ".join(pr),
                                   (" [" + "; ".join(ch) + "]") if ch else ""))

@@ -1352,7 +1352,9 @@
    "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft",
    "revised": "4 Dec 2026 (F673): use the 'Revised 4 Dec 2026' version in ops/proposals/followup-north-shore-senior-center.md, to the intake-team role address on NSSC's Support & Resources page, with a new tag letter; still on hold until the operator clears the sender/link audit.",
    "released_utc": "2026-12-05T05:16Z",
-   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used."
+   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used.",
+   "credibility": false,
+   "credibility_rule": "follow-up, not a first contact"
   },
   {
    "type": "post_text",
@@ -1926,7 +1928,9 @@
    "revised_utc": "2026-12-04T08:40Z",
    "revised_note": "F708: subject and opening rewritten (Harry Dry tests); link now the home page, which carries the tour checklist (the levels guide does not link it).",
    "duplicate_of": "em-1210r25",
-   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r25 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r25 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -1967,7 +1971,9 @@
    "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)",
    "hold_reason": "no published email address on its page (phone and form only); not sent",
    "chars": 750,
-   "words": 110
+   "words": 110,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -1981,7 +1987,9 @@
    "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)",
    "hold_reason": "site down on 3 Dec (error page); retry later",
    "chars": 778,
-   "words": 112
+   "words": 112,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2099,7 +2107,9 @@
    "note": "F284 (3 Dec): Evanston parents' podcast with no episode on aging parents; asks Joseph to be a guest, so send only after his one yes (ONLY YOU line); dup-checked 3 Dec (Gmail in:sent, growth.json, state.json); send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit",
    "hold_reason": "owner, 5 Dec 2026: no podcast for now (owner_decisions 2026-12-06T00:42Z). Not to be sent. Nobody reopens it; he will say when.",
    "chars": 992,
-   "words": 157
+   "words": 157,
+   "credibility": false,
+   "credibility_rule": "on hold for good (guest pitch)"
   },
   {
    "type": "email_draft",
@@ -2408,7 +2418,9 @@
    "note": "Prepared 30 Nov (ACQ-292/295) and rewritten 1 Dec (ACQ-379) as the corrected re-send of a defective 18 Nov email (other identity, google.com/url link), but never entered growth.json ready, so no sender saw it (found 4 Dec, F610). Landing guide answers 200 with its tag (4 Dec). Compose in Gmail's own window from the guide's address, never a connector draft; the only follow-up for this organization.",
    "hold_reason": "F601 (4 Dec) holds the municipal senior-services class at about eight sends and no reply (step 8 closes a class at eight). Those 18 Nov sends were defective (wrong identity, wrapped link), and INSPECT.md says a zero from a defective send is no verdict on a channel. The supervising session decides whether the defective sends count; ready on its word.",
    "chars": 876,
-   "words": 136
+   "words": 136,
+   "credibility": false,
+   "credibility_rule": "follow-up, not a first contact"
   },
   {
    "type": "email_draft",
@@ -2423,7 +2435,9 @@
    "note": "Prepared 30 Nov (ACQ-292/295) and rewritten 1 Dec (ACQ-379) as the corrected re-send of a defective 18 Nov email (other identity, google.com/url link), but never entered growth.json ready, so no sender saw it (found 4 Dec, F610). Landing guide answers 200 with its tag (4 Dec). Compose in Gmail's own window from the guide's address, never a connector draft; the only follow-up for this organization.",
    "hold_reason": "F601 (4 Dec) holds the municipal senior-services class at about eight sends and no reply (step 8 closes a class at eight). Those 18 Nov sends were defective (wrong identity, wrapped link), and INSPECT.md says a zero from a defective send is no verdict on a channel. The supervising session decides whether the defective sends count; ready on its word.",
    "chars": 835,
-   "words": 130
+   "words": 130,
+   "credibility": false,
+   "credibility_rule": "follow-up, not a first contact"
   },
   {
    "type": "email_draft",
@@ -2487,7 +2501,9 @@
    "chars": 818,
    "words": 123,
    "duplicate_of": "em-1210p08",
-   "duplicate_note": "replaced by em-1210p08 (the same office, its Senior section), which was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "replaced by em-1210p08 (the same office, its Senior section), which was sent on 9 Dec 2026; this one was never sent",
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "template",
@@ -2593,8 +2609,10 @@
    "file": "ops/proposals/turning-point-skokie-who-to-call.md",
    "note": "Duplicate check 4 Dec 2026: 'Turning Point' and 'tpoint' absent from growth.json, state.json and ops/proposals; esc-tour-loop.json names it only as an Evanston Public Library partner, with no contact; sha256 prefix 47ff212bad50b4ca for tpoint.org not in state.json. Gmail not checked, so check Gmail in:sent for tpoint.org first. Route: info at tpoint.org (schema.org email on every page; visible contact page is a form, so confirm before sending). First proposal in the new community mental health center class; resource-list fit only. Compose in Gmail's own window from the guide's address, never a connector draft.",
    "created_utc": "2026-12-04T07:10Z",
-   "chars": 930,
-   "words": 144
+   "chars": 1062,
+   "words": 144,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "post_text",
@@ -2625,8 +2643,10 @@
    "file": "ops/proposals/parse-home-independent-living.md",
    "note": "Duplicate check 4 Dec 2026: 'Parse Home', 'parsehome' and domain hash 26c3efc8d76e04d9 absent from growth.json, state.json, esc-tour-loop.json, ops/proposals and ops/strategy; Gmail not checked, so check in:sent for parsehome.com first. Route: info at parsehome.com (contact page, general inbox). First proposal in the new professional-organizer class, separate from senior move managers (at limit); NAPO membership unconfirmed (directory 403) and not mentioned in the email. Compose in Gmail's own window from the guide's address, never a connector draft.",
    "created_utc": "2026-12-04T07:11Z",
-   "chars": 914,
-   "words": 127
+   "chars": 1046,
+   "words": 127,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "send_order",
@@ -2653,8 +2673,10 @@
    "file": "ops/proposals/patty-turner-center-social-services.md",
    "note": "Duplicate check 4 Dec 2026: 'deerfieldparks', 'Patty Turner' and domain hash 02707569ff62bc87 absent from growth.json, state.json, esc-tour-loop.json and ops/proposals; Gmail not checked, so check in:sent for deerfieldparks.org first. Route: info at deerfieldparks.org (district general inbox), asking it be passed to PTC Social Services. Statewide guides only (Deerfield is outside Evanston). Compose in Gmail's own window from the guide's address, never a connector draft.",
    "created_utc": "2026-12-04T07:45Z",
-   "chars": 963,
-   "words": 124
+   "chars": 1095,
+   "words": 124,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2668,8 +2690,10 @@
    "file": "ops/proposals/sounds-good-good-memories-choir.md",
    "note": "Duplicate check 4 Dec 2026: 'Sounds Good', 'soundsgoodchoir', 'Good Memories' and domain hash 91821f47948e56f1 absent from growth.json, state.json, esc-tour-loop.json, ops/proposals and ops/strategy; Gmail in:sent soundsgoodchoir: none. First proposal in the new older-adult music and arts class. Compose in Gmail's own window from the guide's address; never a connector draft.",
    "created_utc": "2026-12-04T08:40Z",
-   "chars": 838,
-   "words": 110
+   "chars": 970,
+   "words": 110,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2740,8 +2764,10 @@
    "file": "ops/proposals/advocate-memory-center-lbd-group.md",
    "note": "Duplicate check 4 Dec 2026: Gmail in:sent aah.org/sralab.org/rush.edu/lbda.org none; absent from growth.json and state.json. New class: disease-specific dementia care partner groups. Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-04T12:05Z",
-   "chars": 821,
-   "words": 104
+   "chars": 953,
+   "words": 104,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2756,8 +2782,10 @@
    "file": "ops/proposals/apda-illinois-chapter-care-partners.md",
    "note": "Duplicate check 4 Dec 2026: Gmail in:sent apdaparkinson.org/parkinson.org/'parkinson' none; absent from growth.json and state.json. Statewide guides only. Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-04T12:15Z",
-   "chars": 1089,
-   "words": 148
+   "chars": 1221,
+   "words": 148,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "post_text",
@@ -2808,8 +2836,10 @@
    "file": "ops/proposals/hppl-social-services.md",
    "note": "Duplicate check 5 Dec 2026: Gmail in:sent hplibrary.org / 'Highland Park Public Library' none; hash absent from state.json and growth.json. City of Highland Park Senior Services has its own 18 Nov thread (held re-send). Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-05T06:07Z",
-   "chars": 978,
-   "words": 135
+   "chars": 1110,
+   "words": 135,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2824,8 +2854,10 @@
    "file": "ops/proposals/christ-church-winnetka-care.md",
    "note": "Duplicate check 5 Dec 2026: Gmail in:sent christchurchwinnetka / 'Christ Church' none; hash absent from state.json and growth.json. Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-05T06:07Z",
-   "chars": 925,
-   "words": 127
+   "chars": 1057,
+   "words": 127,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -2840,8 +2872,10 @@
    "file": "ops/proposals/kenilworth-union-care.md",
    "note": "Duplicate check 5 Dec 2026: Gmail in:sent kuc.org / Kenilworth none; hash absent from state.json and growth.json. Space from em-1215b (co-hosted grief group). Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-05T06:08Z",
-   "chars": 915,
-   "words": 123
+   "chars": 1047,
+   "words": 123,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "form_listing",
@@ -3196,7 +3230,9 @@
    "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft.",
    "created_utc": "2026-12-05T21:44Z",
    "duplicate_of": "em-1210r28",
-   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r28 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r28 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent.",
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -3516,7 +3552,9 @@
    "created_utc": "2026-12-06T01:50Z",
    "chars": 733,
    "supervisor_note": "9 Dec 2026: not sent: its quoted line is no longer on the live page (the page changed with package 245); the worker refreshes the quote (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -3613,7 +3651,9 @@
    "file": "ops/proposals/verify-named-orgs-2026-12.md",
    "domain_sha256": "412e2fc2c04346ee",
    "note": "Hold: written to 18 Nov and followed up 3 Dec (em-1128c); one follow-up rule. Release only if that thread gets a reply. Ends with the opt-out P.S. (floor rule revised 6 Dec 01:28Z).",
-   "created_utc": "2026-12-06T01:50Z"
+   "created_utc": "2026-12-06T01:50Z",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -3697,9 +3737,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 707,
+   "chars": 839,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as fm-1210-04 0.72); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3717,9 +3759,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 720,
+   "chars": 852,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1209p44 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3778,9 +3822,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 718,
+   "chars": 850,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p07 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3798,9 +3844,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 690,
+   "chars": 822,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p03 0.73); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3840,7 +3888,9 @@
    "created_utc": "2026-12-06T02:00Z",
    "chars": 597,
    "duplicate_of": "em-1209w01",
-   "duplicate_note": "its alternate in the verify frame, em-1209w01, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w01, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3860,7 +3910,9 @@
    "created_utc": "2026-12-06T02:00Z",
    "chars": 610,
    "duplicate_of": "em-1209w02",
-   "duplicate_note": "its alternate in the verify frame, em-1209w02, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w02, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -3898,9 +3950,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. 7 Dec 2026 ACQ-727: Beth Emet's contact page lists info@bethemet.org, not office@bethemet.org; check the address before sending.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 672,
+   "chars": 804,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1209p44 0.76); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3918,9 +3972,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 672,
+   "chars": 804,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p06 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3940,7 +3996,9 @@
    "created_utc": "2026-12-06T02:00Z",
    "chars": 570,
    "duplicate_of": "em-1209w03",
-   "duplicate_note": "its alternate in the verify frame, em-1209w03, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w03, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3980,7 +4038,9 @@
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
    "hold_note": "7 Dec 2026 ACQ-727: hppres.org is Highland Park Presbyterian Church in Dallas, Texas (3821 University Blvd, Dallas, TX; (214) number), not near Evanston. Do not send.",
-   "chars": 603
+   "chars": 603,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -3998,9 +4058,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 712,
+   "chars": 844,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p07 0.74); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4040,9 +4102,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. 9 Dec 2026: address moved to the domain in the site footer (MX present); Gmail in:sent to that domain: none; hash absent from growth.json and state.json.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 686,
+   "chars": 818,
    "supervisor_note": "9 Dec 2026: not sent: the domain of its address has no mail records (MX lookup 9 Dec); find another published general address or close the route (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4100,9 +4164,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 716,
+   "chars": 848,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p06 0.72); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4120,9 +4186,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 725,
+   "chars": 857,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p13 0.76); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4180,9 +4248,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 675,
+   "chars": 807,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p13 0.76); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4221,7 +4291,9 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p07 is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 563
+   "chars": 563,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -4239,7 +4311,9 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1208e is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 566
+   "chars": 566,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -4257,7 +4331,9 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p06 is the one text for this office. Send one, never both.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 620
+   "chars": 620,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -4295,9 +4371,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:00Z",
-   "chars": 657,
+   "chars": 789,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p33 0.75); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4426,7 +4504,9 @@
    "rewritten_utc": "2026-12-06T15:20Z",
    "chars": 772,
    "duplicate_of": "em-1209w05",
-   "duplicate_note": "its alternate in the verify frame, em-1209w05, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w05, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4466,9 +4546,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:20Z",
-   "chars": 758,
+   "chars": 890,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p13 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4529,7 +4611,9 @@
    "created_utc": "2026-12-06T02:20Z",
    "chars": 592,
    "duplicate_of": "em-1209w06",
-   "duplicate_note": "its alternate in the verify frame, em-1209w06, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w06, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -4547,9 +4631,11 @@
    "file": "ops/proposals/pool-batch1-2026-12.md",
    "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T02:20Z",
-   "chars": 716,
+   "chars": 848,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1208p38 0.80); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -4611,7 +4697,9 @@
    "page": "/guides/levels-of-senior-care-explained/",
    "chars": 669,
    "duplicate_of": "em-1209w07",
-   "duplicate_note": "its alternate in the verify frame, em-1209w07, was sent on 9 Dec 2026; this one was never sent"
+   "duplicate_note": "its alternate in the verify frame, em-1209w07, was sent on 9 Dec 2026; this one was never sent",
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5393,7 +5481,9 @@
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T10:32Z",
-   "chars": 607
+   "chars": 739,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5411,7 +5501,9 @@
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T10:32Z",
-   "chars": 622
+   "chars": 754,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5430,7 +5522,9 @@
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
    "created_utc": "2026-12-06T10:32Z",
    "rewritten_utc": "2026-12-06T15:20Z",
-   "chars": 682
+   "chars": 814,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5448,7 +5542,9 @@
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T10:32Z",
-   "chars": 633
+   "chars": 765,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5466,7 +5562,9 @@
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T10:32Z",
-   "chars": 593
+   "chars": 725,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5485,7 +5583,9 @@
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
    "created_utc": "2026-12-06T10:32Z",
    "rewritten_utc": "2026-12-06T15:20Z",
-   "chars": 696
+   "chars": 828,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5503,7 +5603,9 @@
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
    "created_utc": "2026-12-06T10:32Z",
-   "chars": 591
+   "chars": 723,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5522,7 +5624,9 @@
    "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
    "created_utc": "2026-12-06T10:32Z",
    "rewritten_utc": "2026-12-06T15:20Z",
-   "chars": 702
+   "chars": 834,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5722,7 +5826,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 551
+   "chars": 683,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5740,7 +5846,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 627
+   "chars": 759,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5758,7 +5866,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 655
+   "chars": 787,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5776,7 +5886,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 630
+   "chars": 762,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5794,7 +5906,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 508
+   "chars": 640,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5812,7 +5926,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 624
+   "chars": 756,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5830,7 +5946,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 631
+   "chars": 763,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5848,7 +5966,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 663
+   "chars": 795,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5866,7 +5986,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 515
+   "chars": 647,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5884,7 +6006,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 618
+   "chars": 750,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5902,7 +6026,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 654
+   "chars": 786,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5920,7 +6046,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 637
+   "chars": 769,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5938,7 +6066,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 512
+   "chars": 644,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5956,7 +6086,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 616
+   "chars": 748,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5974,7 +6106,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 623
+   "chars": 755,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -5992,7 +6126,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 640
+   "chars": 772,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6010,7 +6146,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 518
+   "chars": 650,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6028,7 +6166,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 616
+   "chars": 748,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6046,7 +6186,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 634
+   "chars": 766,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6064,7 +6206,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 651
+   "chars": 783,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6082,7 +6226,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 488
+   "chars": 620,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6100,7 +6246,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 601
+   "chars": 733,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6118,7 +6266,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 610
+   "chars": 742,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6136,7 +6286,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 616
+   "chars": 748,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6154,7 +6306,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 535
+   "chars": 667,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6172,7 +6326,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 653
+   "chars": 785,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6190,7 +6346,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 637
+   "chars": 769,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6208,7 +6366,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 638
+   "chars": 770,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6226,7 +6386,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 497
+   "chars": 629,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6244,7 +6406,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 633
+   "chars": 765,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6262,7 +6426,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 663
+   "chars": 795,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6280,7 +6446,9 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "note": "Fourth pass 7 Dec 2026; fact read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T10:31Z",
-   "chars": 678
+   "chars": 810,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "form_message",
@@ -6394,7 +6562,9 @@
    "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
    "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T14:40Z",
-   "chars": 640
+   "chars": 772,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6412,7 +6582,9 @@
    "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
    "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T14:40Z",
-   "chars": 657
+   "chars": 789,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6430,7 +6602,9 @@
    "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
    "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T14:40Z",
-   "chars": 684
+   "chars": 816,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6448,7 +6622,9 @@
    "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
    "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T14:40Z",
-   "chars": 696
+   "chars": 828,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6466,7 +6642,9 @@
    "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
    "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
    "created_utc": "2026-12-07T14:40Z",
-   "chars": 566
+   "chars": 698,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -6571,7 +6749,9 @@
    "page": "/guides/parent-living-alone-lonely-illinois/",
    "file": "ops/proposals/pool-batch1-verify-frame-2026-12.md",
    "note": "Alternate to em-1208p32 in the verify frame (the version that drew replies on 7 Dec); send exactly one of the two. Sentence goes on the page only after a yes or a fix. | ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): alternate on hold; em-1210p06 is the one text for this office. Send one, never both.",
-   "created_utc": "2026-12-07T18:10Z"
+   "created_utc": "2026-12-07T18:10Z",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -6832,7 +7012,9 @@
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
    "chars": 870,
-   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round. | 9 Dec 2026: passed the guard; not sent because the organisation's own page could not be read that day (curl is reset; the fetch tool needs the owner's approval): read the address on its page in the owner's Chrome on 10 Dec, then send."
+   "supervisor_note": "8 Dec 2026: held by the similarity guard in the day's batch (near-same as em-1209vac 0.78); waits for the worker's rewrite (key rewrite-held-2026-12-08). | 8 Dec 2026 (worker, ACQ-761): rewritten for this organisation with its own subject; guard and disclosure check pass with every text due by 9 Dec 14:30Z; ready for the 9 Dec round. | 9 Dec 2026: passed the guard; not sent because the organisation's own page could not be read that day (curl is reset; the fetch tool needs the owner's approval): read the address on its page in the owner's Chrome on 10 Dec, then send.",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7019,7 +7201,9 @@
    "note": "Verify frame; quoted sentence checked on the live page 7 Dec 2026; address read on the organization's own page 7 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-07T19:00Z",
    "chars": 687,
-   "supervisor_note": "9 Dec 2026: passed the checks; waits for the three-a-day limit on the State's domain (10 Dec)."
+   "supervisor_note": "9 Dec 2026: passed the checks; waits for the three-a-day limit on the State's domain (10 Dec).",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7309,7 +7493,9 @@
    "created_utc": "2026-12-08T00:45Z",
    "chars": 783,
    "supervisor_note": "9 Dec 2026: held by the similarity guard in the day's batch of 65 (near-same as em-1209g01 0.77); waits for the worker's rewrite (key rewrite-held-2026-12-09).",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7380,7 +7566,9 @@
    "send_order": 1,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 819
+   "chars": 819,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7401,7 +7589,9 @@
    "send_order": 2,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 759
+   "chars": 759,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7422,7 +7612,9 @@
    "send_order": 3,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 750
+   "chars": 750,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7443,7 +7635,9 @@
    "send_order": 1,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 786
+   "chars": 786,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7609,7 +7803,9 @@
    "send_order": 4,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 842
+   "chars": 842,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7630,7 +7826,9 @@
    "send_order": 5,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 811
+   "chars": 811,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7651,7 +7849,9 @@
    "send_order": 6,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 883
+   "chars": 883,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7672,7 +7872,9 @@
    "send_order": 7,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 902
+   "chars": 902,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7693,7 +7895,9 @@
    "send_order": 8,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 901
+   "chars": 901,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7714,7 +7918,9 @@
    "send_order": 9,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 864
+   "chars": 864,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "email_draft",
@@ -7735,7 +7941,9 @@
    "send_order": 10,
    "note": "ACQ-748 (worker cse_014eaiSeJjKADHfd5CnRM4ru, 8 Dec 2026): elected-office frame; office page read 8 Dec 2026; duplicate check clean (Gmail in:sent, state.json, growth.json); similarity guard and disclosure_check PASS; official address read at send time, never written into the repo.",
    "created_utc": "2026-12-08T00:45Z",
-   "chars": 872
+   "chars": 872,
+   "credibility": false,
+   "credibility_rule": "elected official's office or a local government's general office (political neutrality)"
   },
   {
    "type": "reply_draft",
@@ -7808,7 +8016,9 @@
    "note": "Verify frame with its own subject and framing; quoted sentence checked on the live page 8 Dec 2026; address read on the organisation's own page 8 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-08T22:00Z",
    "chars": 1003,
-   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches"
+   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7829,7 +8039,9 @@
    "note": "Verify frame with its own subject and framing; quoted sentence checked on the live page 8 Dec 2026; address read on the organisation's own page 8 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-08T22:00Z",
    "chars": 1060,
-   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches"
+   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7851,7 +8063,9 @@
    "created_utc": "2026-12-08T22:00Z",
    "chars": 948,
    "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z."
+   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7872,7 +8086,9 @@
    "note": "Verify frame with its own subject and framing; quoted sentence checked on the live page 8 Dec 2026; address read on the organisation's own page 8 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-08T22:00Z",
    "chars": 1098,
-   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches"
+   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "email_draft",
@@ -7893,7 +8109,9 @@
    "note": "Verify frame with its own subject and framing; quoted sentence checked on the live page 8 Dec 2026; address read on the organisation's own page 8 Dec 2026. A reply with a fix becomes a same-day review PR.",
    "created_utc": "2026-12-08T22:00Z",
    "chars": 1189,
-   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches"
+   "order_note": "after the elected offices, ahead of batch 1 and the A, B, C and D batches",
+   "credibility": false,
+   "credibility_rule": "resource verification request"
   },
   {
    "type": "reply_draft",
@@ -7931,7 +8149,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 701
+   "chars": 833,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -7949,7 +8169,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 679
+   "chars": 811,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -7967,7 +8189,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 706
+   "chars": 838,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -7985,7 +8209,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 676
+   "chars": 808,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8003,7 +8229,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 657
+   "chars": 789,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8021,7 +8249,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 691
+   "chars": 823,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8039,7 +8269,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 693
+   "chars": 825,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8057,7 +8289,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 687
+   "chars": 819,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8075,7 +8309,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 707
+   "chars": 839,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8093,7 +8329,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 674
+   "chars": 806,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8111,7 +8349,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 721
+   "chars": 853,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   },
   {
    "type": "email_draft",
@@ -8129,7 +8369,9 @@
    "file": "ops/proposals/pool-batch5-2026-12.md",
    "note": "Fifth pass 9 Dec 2026 (cse_014eaiSenuDNLEYpGioZdARu): fact read on the organization's own site today; role or general address on its own site, MX present; duplicate check clean (Gmail in:sent by domain, growth.json and pool CSV). Ends with the opt-out P.S.",
    "created_utc": "2026-12-09T18:00Z",
-   "chars": 660
+   "chars": 792,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
   }
  ]
 }

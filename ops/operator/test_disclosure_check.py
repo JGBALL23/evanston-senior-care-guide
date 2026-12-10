@@ -75,5 +75,55 @@ t, ch = D.fix(lone); expect('lone not-a-WP sentence removed', 'Westminster' not 
 withtour = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT + "\n\n" + D.EMPLOY_TOUR, sign="Joseph Gonzales\nEvanston Senior Care Guide")
 expect('employment sentence with its not-a-WP words still passes at a tour link', D.check(withtour) == [])
 t, ch = D.fix(withtour); expect('and is left alone by fix', t == withtour)
+# 12 the credibility line (owner's instruction of 9 Dec 2026; policy, section 9)
+import difflib
+import similarity_guard as S
+expect('credibility: the guard and the checker hold the same sentences and links',
+       S.CREDIBILITY_LINES == D.CREDIBILITY_LINES and S.CREDIBILITY_URLS == D.CREDIBILITY_URLS)
+NEW_SIGN = "Joseph Gonzales\nEvanston Senior Care Guide"
+plain = email(G, closing=D.DEFAULT, sign=NEW_SIGN)
+expect('credibility: a text without the line passes when the line is optional or left out',
+       D.check(plain) == [] and D.check(plain, 'email', False) == [])
+expect('credibility: required and missing is flagged', any('required and missing' in p for p in D.check(plain, 'email', True)))
+withc, ch = D.add_credibility(plain)
+expect('credibility: added directly under the signature, link on the next line',
+       (NEW_SIGN + "\n" + D.CRED + "\n" + D.CRED_URL + "\n\n" + PS) in withc and withc.count(D.CRED) == 1)
+expect('credibility: the text with the line passes', D.check(withc, 'email', True) == [] and D.check(withc) == [])
+expect('credibility: disclosure, signature and opt-out are where they were',
+       withc.endswith('reply no.') and withc.index(D.DEFAULT) < withc.index("\nJoseph Gonzales") and withc.replace("\n" + D.CRED_BLOCK, "") == plain)
+again, ch2 = D.add_credibility(withc)
+expect('credibility: never added twice', again == withc and 'by hand' in ch2[0])
+expect('credibility: flagged where the rule leaves it out', any('leaves it out' in p for p in D.check(withc, 'email', False)))
+back, ch3 = D.remove_credibility(withc)
+expect('credibility: removal gives the text back unchanged', back == plain and D.check(back, 'email', False) == [])
+bad1 = withc.replace("Publicly cited by", "Endorsed by")
+expect('credibility: an altered sentence is flagged', any('not the approved sentence' in p for p in D.check(bad1)))
+bad2 = plain.replace("A page.", "A page. " + D.CRED)
+expect('credibility: the sentence in the body is flagged', any('not the approved sentence' in p for p in D.check(bad2)))
+bad3 = withc.replace("A page.", "A page. Representative Olickal's staff use it.")
+expect('credibility: the office named a second time is flagged', any('named outside' in p for p in D.check(bad3)))
+bad4 = withc.replace("A page.", "A page recommended by a state representative.")
+expect('credibility: endorsement wording next to the line is flagged', any('endorsement by a public office' in p for p in D.check(bad4)))
+bad5 = withc.replace(D.CRED_URL, "https://staterepkevinolickal.com/")
+expect('credibility: another link is flagged', any('not the approved sentence' in p for p in D.check(bad5)))
+bad6 = withc.replace("\n" + D.CRED_URL, "")
+expect('credibility: the sentence without its link is flagged', any('not the approved sentence' in p for p in D.check(bad6)))
+expect('credibility: never in a form message', any('first-contact emails only' in p for p in D.check(withc, 'form')))
+expect('credibility: never in a post', any('first-contact emails only' in p for p in D.check("Text.\n\n" + D.DEFAULT_FB + "\n" + D.CRED, 'fb')))
+wp = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT + "\n\n" + D.EMPLOY_TOUR, sign=NEW_SIGN)
+wpc, _ = D.add_credibility(wp)
+expect('credibility: never beside a tour link or the name Westminster Place', any('tour path' in p for p in D.check(wpc, 'email', True)) and D.check(wp, 'email', False) == [])
+# the similarity guard takes the line out and nothing else
+other = plain.replace("A page.", "Your pantry opens on Tuesdays; a sheet of public numbers may help the people in line.")
+otherc, _ = D.add_credibility(other)
+expect('guard: the line does not change what is compared', S.core(withc) == S.core(plain) and S.core(otherc) == S.core(other))
+expect('guard: sentence and link on one line are taken out too',
+       S.core(plain.replace(NEW_SIGN, NEW_SIGN + "\n" + D.CRED.rstrip(".") + ": " + D.CRED_URL)) == S.core(plain))
+r0 = difflib.SequenceMatcher(None, S.core(plain), S.core(other), autojunk=False).ratio()
+r1 = difflib.SequenceMatcher(None, S.core(withc), S.core(otherc), autojunk=False).ratio()
+expect('guard: two emails are exactly as alike with the line as without it', r0 == r1)
+expect('guard: the same body twice is still caught with the line', S.core(withc) == S.core(D.add_credibility(plain)[0]))
+expect('guard: a sentence of the body that only resembles the line stays in',
+       "cited by the office" in S.core(plain.replace("A page.", "A page that was cited by the office of a local library.")))
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)
