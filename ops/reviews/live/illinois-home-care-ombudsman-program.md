@@ -51,3 +51,16 @@ Independent reader, branch claude/replies-1209-partner-lines commit 8103e9b (two
 Reopened: the page's review date and "Every figure on this page was read ... on 17 November 2026" line were not updated for the new fax number and brochure text read on 9 Dec; bump "reviewed" and rebuild. The changed sentences themselves hold (wording exact, scope same).
 Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
 Corrections applied: claude/replies-1209-partner-lines 8e27380, 2026-12-10, cse_014eaiSebKSxU92fsHNTFeKD
+
+## Reader check 2026-12-10
+
+Independent reader (second), branch claude/replies-1209-partner-lines commit 8e27380 (this page: one sentence added under "How to reach one"; review date, dateModified and the "Every figure ... read on" line set to 10 December 2026, "listed" kept at 2026-11-17). quotecheck rerun: 6 quotations, 6 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 4 cited pages, 0 unreadable. The department page and both PDFs fetched by this reader today (10 Dec) and read.
+
+- Sentence: "The department's Home Care Consumer Bill of Rights gives the HelpLine's hours as "Monday – Friday 8:30am - 5:00pm CST" and says the number is "Toll-free within Illinois"." Source, Home Care Consumer Bill of Rights (PDF), back panel after "For free publications and additional information about aging services, call the Illinois Department on Aging Senior HelpLine:": "Monday – Friday 8:30am - 5:00pm CST / Toll-free within Illinois: 1-800-252-8966, 711 (TRS)". Characters exact (en dash U+2013 between Monday and Friday in both source and guide, hyphen before 5:00pm in both). Same scope: the hours belong to the same Senior HelpLine the guide tells readers to call (press 4 for a Home Care Ombudsman, per the department page); "Toll-free within Illinois" is quoted with its limit, so a family member calling from another state is not told the call is free.
+- Sentence (byline): "By Joseph Gonzales. Last reviewed 10 December 2026." Same: build-guides.py "reviewed": "2026-12-10"; dateModified 2026-12-10 in the page data; no 17 November date remains on the page.
+- Sentence: "Every figure on this page was read from the source listed above on 10 December 2026." Same as of today: re-read on 10 Dec, the department page gives 1-800-252-8966 or 711 (TRS), "Please press 4, "other services", and ask for a Home Care Ombudsman", Aging.HCOProgram@illinois.gov, the 2013 Act on Aging authorization and 2014 start, D-SNP enrolment with MCO services and the four HCBS waivers; the fact sheet gives (217) 524-2048 (Fax) and "IL-402-1436 5,000 copies (2/26)"; the brochure gives the hours and number above. The earlier reopening (stale 17 November read date) is closed.
+- Sentence (footer): "Last reviewed 10 December 2026." Same.
+- Links: no link changed by the commit; internal links (/guides/, illinois-care-facility-complaint, illinois-community-care-program, illinois-elder-abuse-reporting, medicare-home-health-care, evanston-who-to-call, /sourcing/) all exist on main; the four source URLs return 200.
+
+Corrections verified
+Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD

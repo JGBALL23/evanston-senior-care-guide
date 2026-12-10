@@ -649,34 +649,19 @@
    "found_utc": "2026-12-10T00:33Z"
   },
   {
-   "id": "ACQ-804",
-   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
+   "id": "ACQ-806",
+   "task": "Verify the sentences commit 0b4e4b0 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-home-care-ombudsman-program:8e27380",
+   "key": "verify-live:parent-living-alone-lonely-illinois:0b4e4b0",
    "priority": 1,
-   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "evidence": "commit 0b4e4b0 on branch claude/replies-1209-partner-lines (ACQ-799)",
    "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-10T00:39Z"
-  },
-  {
-   "id": "ACQ-805",
-   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-living-alone-lonely-illinois:8e27380",
-   "priority": 1,
-   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T00:39Z"
+   "found_utc": "2026-12-10T00:42Z"
   }
  ],
  "completed": [
@@ -21468,6 +21453,48 @@
    },
    "done_utc": "2026-12-10T00:39Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-804",
+   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-care-ombudsman-program:8e27380",
+   "priority": 1,
+   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:39Z",
+   "result": "Reader agent checked 8e27380 on the HCO guide: HelpLine hours and toll-free quotations exact against the Bill of Rights back panel; review date 10 Dec with listed 17 Nov; all figures match today; links open. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-care-ombudsman-program.md"
+   },
+   "done_utc": "2026-12-10T00:42Z"
+  },
+  {
+   "id": "ACQ-805",
+   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-living-alone-lonely-illinois:8e27380",
+   "priority": 1,
+   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:39Z",
+   "result": "Reader agent checked 8e27380 on the lonely-parent guide: dates right; reopened one sentence (the page also lists the 2025 fee, so not the 2026 fee only). Fixed in 0b4e4b0 with the reader wording; its own verify task follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-living-alone-lonely-illinois.md"
+   },
+   "done_utc": "2026-12-10T00:42Z"
   }
  ],
  "blocked": [],
@@ -21478,7 +21505,7 @@
   "picked": "none",
   "why": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
- "last_verified_action": "ACQ-803 done 2026-12-10T00:39Z: Reader agent checked e0e502b: Mallinckrodt paragraph matches the park district page (50+, $51 for 2026, groups, days, hours, address, phone); quotecheck 11/11.…",
+ "last_verified_action": "ACQ-805 done 2026-12-10T00:42Z: Reader agent checked 8e27380 on the lonely-parent guide: dates right; reopened one sentence (the page also lists the 2025 fee, so not the 2026 fee only). Fixed…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21864,7 +21891,7 @@
     "lane": "search",
     "class": "visible byline and review line on guides (trust signal for money and health queries)",
     "status": "done",
-    "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026 (owner_decisions 2026-12-01T01:19Z). Review PR #122 (claude/guide-byline) adds the approved line under every guide title, linked to /sourcing/, which gains a 'Who writes the guides' section; structured data and footer unchanged and consistent; every suite passed (check-mobile-nav.py not run here: websockets missing). Enters the next daily package. Measure: CTR of /guides/does-medicare-pay-for-senior-care/ (781 impressions, 0 clicks in the 25 Nov read) in the first Search Console read 28 days after it is live. Earlier: 27 Nov frontier F04 found every result above ours shows a writer line.",
+    "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026 (owner_decisions 2026-12-01T01:19Z). Review PR #122 (claude/guide-byline) adds the approved line under every guide title, linked to /sourcing/, which gains a 'Who writes the guides' section; structured data and footer unchanged and consistent; every suite passed (check-mobile-nav.py not run here: websockets missing). Enters the next daily package. Measure: CTR of /guides/does-medicare-pay-for-senior-care/ (781 impressions, 0 clicks in the 25 Nov read) in the first Search Console read 28 days after it is live. Earlier: 27 Nov frontier F04 found every result above ours shows a writer line. | 2026-12-10 (ACQ-800): the byline changed on 10 Dec (PR #250, main ec06420a, owner's instruction of 9 Dec) inside the 28-day window that began 1 Dec. Not a test of ours: read the 4 Jan Search Console figures without a before-and-after claim for the byline across 10 Dec.",
     "checked_utc": "2026-12-01T01:31Z"
    },
    {
@@ -21991,7 +22018,7 @@
     "lane": "conversion",
     "class": "guide byline pushes the short answer below the first phone screen",
     "status": "watch",
-    "note": "2026-12-01T17:27Z (frontier F28, CDC Clear Communication Index items 2 and 10: the main message section must be fully visible without scrolling): measured on the live site 1 Dec with Playwright. iPhone 13 (664 px): the 'Written by ...' byline (134 px, from 278 px) puts the short answer at 492-1051 px on the Medicare guide, 492-962 px on the VA caregiver and estate recovery guides: about four lines visible. iPhone SE (568 px): the answer starts at 519-553 px, almost entirely below the fold. The byline went live today (8c020a0, package #123), so the 28-day rule forbids a second change before 29 Dec; measure meanwhile (guide landings to assessment and tour-form steps). The fix that keeps every word: move the byline below the short answer. For the package cut: may be offered as one lettered decision, since Joseph merged the byline today.",
+    "note": "2026-12-01T17:27Z (frontier F28, CDC Clear Communication Index items 2 and 10: the main message section must be fully visible without scrolling): measured on the live site 1 Dec with Playwright. iPhone 13 (664 px): the 'Written by ...' byline (134 px, from 278 px) puts the short answer at 492-1051 px on the Medicare guide, 492-962 px on the VA caregiver and estate recovery guides: about four lines visible. iPhone SE (568 px): the answer starts at 519-553 px, almost entirely below the fold. The byline went live today (8c020a0, package #123), so the 28-day rule forbids a second change before 29 Dec; measure meanwhile (guide landings to assessment and tour-form steps). The fix that keeps every word: move the byline below the short answer. For the package cut: may be offered as one lettered decision, since Joseph merged the byline today. | 2026-12-10 (ACQ-800): since PR #250 (10 Dec) the byline is one line shorter (iPhone 13: 108 px against 134; 320 px wide: 134 against 161), so the short answer starts 27 px higher. Measure again before proposing to move the byline.",
     "checked_utc": "2026-12-01T17:27Z"
    },
    {
@@ -22478,18 +22505,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
-   "utc": "2026-12-10T00:39Z",
+   "utc": "2026-12-10T00:43Z",
    "since_utc": "2026-12-10T00:27Z",
    "deliverables": [
     "site_change:PR #250, main ec06420a",
     "verification:ops/reviews/live/illinois-supportive-living-program.md",
     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
+    "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
+    "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md"
    ],
    "productive_min": 4,
    "current": {
-    "what": "ACQ-805",
-    "since_utc": "2026-12-10T00:39Z"
+    "what": "ACQ-800",
+    "since_utc": "2026-12-10T00:40Z"
    }
   },
   "monitor": {
@@ -26973,7 +27002,9 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
+    "open_prs": [
+     251
+    ],
     "owner_open": 10,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",

@@ -199,7 +199,7 @@ Subject: When the question is for the state, not 311
 ```
 Hello 8th Ward office,
 
-The 8th Ward page sends residents to 311 for City questions and offers the 8th Ward Newsletter. Questions about an older parent often reach a state office instead, such as Adult Protective Services or the nursing home complaint hotline. This free one-page sheet lists both kinds side by side, with the date each number was checked:
+The 8th Ward page sends residents to 311 for City questions and offers the 8th Ward Newsletter. Questions about an older parent often reach a state office instead, such as Adult Protective Services or the nursing home complaint hotline. This free one-page sheet lists both kinds side by side, with the date each number was read on the agency's own page:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210e08
 
@@ -415,7 +415,7 @@ Subject: For constituents asking about a parent
 ```
 Hello Representative Kelly's office,
 
-Your contact page lists district office hours on Lawrence Avenue every weekday. For constituents in West Ridge and the Northwest Side whose question is a parent's care, this free one-page sheet names the statewide offices to call: the Senior HelpLine, 1-800-252-8966, Adult Protective Services, 1-866-800-1409, and the nursing home complaint hotline, 1-800-252-4343, each checked on the agency's own page:
+Your contact page lists district office hours on Lawrence Avenue every weekday. For constituents in West Ridge and the Northwest Side whose question is a parent's care, this free one-page sheet names the statewide offices to call: the Senior HelpLine, 1-800-252-8966, Adult Protective Services, 1-866-800-1409, and the nursing home complaint hotline, 1-800-252-4343, each as the agency's own page gives it:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210g07
 
@@ -442,7 +442,7 @@ Subject: A sheet for the Sherman Avenue office
 ```
 Hello Commissioner Morita's office,
 
-The 13th District runs from Evanston and Skokie to Lincolnwood, Rogers Park and West Ridge, with your district office on Sherman Avenue in Evanston. A question about a parent's care usually ends at one of a handful of public offices; this free sheet lists them by situation (first call, help at home, a care facility problem, someone unsafe) with the date each number was checked:
+The 13th District runs from Evanston and Skokie to Lincolnwood, Rogers Park and West Ridge, with your district office on Sherman Avenue in Evanston. A question about a parent's care usually ends at one of a handful of public offices; this free sheet lists them by situation (first call, help at home, a care facility problem, someone unsafe) with the date each number was read on the agency's own page:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210c13
 
@@ -469,7 +469,7 @@ Subject: Three state lines for 14th District families
 ```
 Hello Commissioner Britton's office,
 
-Your district office on Waukegan Road in Glenview serves Wilmette, Winnetka, Glencoe, Northfield and the towns to the west. When a constituent's question is about a parent's care, three statewide lines usually come first: the Illinois Senior HelpLine, 1-800-252-8966, weekdays 8:30 to 5; Adult Protective Services, 1-866-800-1409, 24 hours; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. This free printable has them, each checked on the agency's own page:
+Your district office on Waukegan Road in Glenview serves Wilmette, Winnetka, Glencoe, Northfield and the towns to the west. When a constituent's question is about a parent's care, three statewide lines usually come first: the Illinois Senior HelpLine, 1-800-252-8966, weekdays 8:30 to 5; Adult Protective Services, 1-866-800-1409, 24 hours; and the IDPH Nursing Home Complaint Hotline, 1-800-252-4343. This free printable has them, each as the agency's own page gives it:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210c14
 
@@ -550,7 +550,7 @@ Subject: State numbers beside the Senior Call-In Program
 ```
 Hello Village Manager's Office,
 
-Wilmette's Senior Services page describes the Police Senior Call-In Program, a daily check on residents who enroll. Families looking after a parent in Wilmette also need the state offices: the Illinois Senior HelpLine, 1-800-252-8966, Adult Protective Services, 1-866-800-1409, and the nursing home complaint hotline, 1-800-252-4343. This free one-page sheet lists them, each checked on the agency's own page:
+Wilmette's Senior Services page describes the Police Senior Call-In Program, a daily check on residents who enroll. Families looking after a parent in Wilmette also need the state offices: the Illinois Senior HelpLine, 1-800-252-8966, Adult Protective Services, 1-866-800-1409, and the nursing home complaint hotline, 1-800-252-4343. This free one-page sheet lists them, each as the agency's own page gives it:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210c62
 

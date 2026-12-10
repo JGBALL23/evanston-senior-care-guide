@@ -14,3 +14,15 @@ Commit e0e502b on claude/replies-1209-partner-lines. The changed text is one new
 Corrections verified
 Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
 Corrections applied: claude/replies-1209-partner-lines 8e27380, 2026-12-10, cse_014eaiSebKSxU92fsHNTFeKD
+
+## Reader check 2026-12-10
+
+Second reader, commit 8e27380 on claude/replies-1209-partner-lines. The commit changes four date lines and adds one sentence in this guide (built from build-guides.py, where "reviewed" is now 2026-12-10 and "listed" is 2026-12-04). It adds no quotation and no link. quotecheck.py today: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable. I fetched https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/ myself today (HTTP 200).
+
+- "The park district's page lists the 2026 fee only, so ask the center what membership costs for 2027." | Source, under "Mallinckrodt Membership (for 50 & up)": "2026 Membership Fee: $51 2025 Membership Fee: $50". The page gives no 2027 fee. | Same scope (members aged 50 and up, Wilmette Park District), and asking for the 2027 fee is the right advice for a family joining now. Still wrong: "lists the 2026 fee only" is not accurate, because the page also lists the 2025 fee ($50). Corrected sentence: "The park district's page does not list a 2027 fee yet, so ask the center what membership costs for 2027."
+- "By Joseph Gonzales. Last reviewed 10 December 2026." (byline), "Last reviewed 10 December 2026." (footer), JSON-LD "dateModified": "2026-12-10", and sitemap lastmod 2026-12-10 | No outside source. The page was reread against every cited page today (11/11 quotations found, Mallinckrodt figures match). | Same: the dates are accurate.
+- "Every figure on this page was read from the source listed above on 10 December 2026." | Today's quotecheck read all 8 cited pages. The HelpLine hours and number (helpline-main.html, "How Can We Help"), the ~400 sites (nutrition.html), ICC age 60+ (referrals-to-il-care-connections.html, "Determining Eligibility"), depression screening once a year / pay nothing if the provider accepts assignment (medicare.gov/coverage/depression-screening), and $51 for 2026, the 10 am-Noon groups, 1041A Ridge Rd and (847) 256-9623 (Mallinckrodt membership page) all match today. | Same: the statement is true as of today.
+
+Reopened: "The park district's page lists the 2026 fee only" is inaccurate, because the source also lists the 2025 fee ($50). Change it to "The park district's page does not list a 2027 fee yet, so ask the center what membership costs for 2027." (build-guides.py and _dist).
+Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
+Corrections applied: claude/replies-1209-partner-lines 0b4e4b0, 2026-12-10, cse_014eaiSebKSxU92fsHNTFeKD
