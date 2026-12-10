@@ -22751,8 +22751,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdv7GtkDy2WvZVcBnF",
-   "utc": "2026-12-10T14:12Z",
-   "since_utc": "2026-12-10T14:12Z"
+   "utc": "2026-12-10T14:13Z",
+   "since_utc": "2026-12-10T14:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ07 measure",
+    "project:PJ02 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
@@ -46459,7 +46464,7 @@
     "metric": "Mentions or links in local outlets (search and referral visitors with those referrers); replies to pitches.",
     "why": "Frontier F12 (27 Nov 2026): about 190 items in the last 12 months on senior-care terms in the two outlets' archives; recurring story types include state enforcement at a local long-term-care facility (7 stories Jan-Nov 2026) and benefit changes. The 2027 change to retroactive Medicaid found the same day is a fresh, checkable story.",
     "plan": "1 Investigate: which reporters cover these beats, how each outlet takes tips and community contributions (published routes only), what explainer readers lacked in the last stories. 2 Strategy: two or three story angles with the guide's sourced page behind each. 3 Build: the explainer pages (drafts, reader-reviewed) and short pitch drafts for the outreach operator to the outlets' published tip or newsroom addresses, with the standard disclosure. 4 Execute through the operator; follow up once; measure.",
-    "next_step": "At +72h (10 Dec 13:40Z): Netlify per_tag em-1128a/em-1128b and local-paper referrers, Gmail reply check; no mention or reply by 14 Dec closes the tip route for 2026 (both tips used).",
+    "next_step": "On 14 Dec: Netlify per_tag em-1128a/em-1128b and local-paper referrers, Gmail reply check, search both outlets' sites for a mention of the 2027 retroactive-Medicaid change; none: record the tip route closed for 2026 (both tips used) and judge the project against kill_when.",
     "kill_when": "Three well-founded pitches with no reply or use within 6 weeks.",
     "stage": "execute",
     "status": "waiting",
@@ -46525,10 +46530,16 @@
       "run": "cse_014eaiSei4FvHkWderEiyNbG",
       "result": "Measure step 8 Dec 2026 17:45Z: em-1128b shipped 7 Dec 13:40Z (state.json E-em-1128b). Netlify top-40 referrers for the last 24h: no local-paper referrer and no ?ref=em-1128a or em-1128b; Gmail in:inbox newer_than:2d: no reply from the paper. Nothing moved at +28h. Artifact: this reading.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-10T14:13Z",
+      "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
+      "result": "Measure step at +72h of tip B (shipped 7 Dec 13:40Z), 10 Dec 2026 14:15Z. Netlify observability for the 24h to 14:12Z, read this session: top-40 referrers and top-50 URLs with query show no RoundTable or Evanston Now referrer and no ?ref=em-1128a or em-1128b. Gmail in:inbox newer_than:3d (30 threads, metadata only): nothing from either paper's domain. Tip A (3 Dec) at +7 days and tip B at +3 days: no reply, no use, no tagged visitor. Artifact: this reading. Decision date unchanged: no mention or reply by 14 Dec closes the tip route for 2026.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-10T14:00Z",
-    "updated_utc": "2026-12-08T17:40Z",
+    "not_before_utc": "2026-12-14T15:00Z",
+    "updated_utc": "2026-12-10T14:13Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
@@ -46772,7 +46783,7 @@
     "metric": "Listing live on evchicago.org (curl of /housing or /social-services-support shows an evanstonseniorcareguide.com link: scoreboard placements_live); genuine visitors with the em- tag of the draft and referrers from evchicago.org (Netlify monitor); a reply recorded by hash in outreach_watch.",
     "why": "Read 28 Nov 2026: (1) evchicago.org/resources, /housing and /social-services-support (Edgewater Village Chicago, a volunteer-led 501(c)(3) aging-in-place village, free, open to any Chicago resident, office at the Edgewater senior satellite center): the Housing page lists CHA senior housing, the Jane Addams Senior Caucus and Google-doc lists of senior and affordable buildings in Edgewater, Rogers Park and Uptown, and nothing on assisted living, supportive living or paying for care; the Social Services page and the Health page link outside informational sites (Solo-Agers guides from soa.org, AgeRight.org, BenefitsCheckUp, WebMD 'Medicare parts explained', AARP), so a free informational guide fits its listing practice; published general address info@evchicago.org ('Website questions'). (2) Gmail in:sent evchicago.org: none; sha256 domain 4411ded0c91f1cf3 not in state.json or growth.json; no map item names it. (3) R8 (aging-in-place villages and housing counselors) has two shipped proposals (North Shore Village Network 18 Nov, Open Communities 25 Nov) and no reply: under the three-before-a-response rule one more is allowed; it is not a closed class. (4) cloud.json/state.json: Rogers Park News (49.5K) post fb-rp-1122 brought the best measured yield (7 genuine visitors); Edgewater and Rogers Park border Evanston and its communities. (5) Live on main and checked 28 Nov (HTTP 200): /guides/illinois-supportive-living-program/ (reviewed 18 Oct 2026) and /guides/levels-of-senior-care-explained/ (reviewed 18 Oct 2026), so nothing waits for Joseph's merge.",
     "plan": "1 Prepare (28 Nov, done in discovery): verdict ACT for evchicago.org Housing page, proposal text below. 2 Execute: at the first session on 29 Nov Chicago (after 06:00Z; 28 Nov already holds two drafts, the daily cap), step 8c: re-run the Gmail in:sent duplicate check, create one Gmail draft to the published address with the text below and tag em-<MMDD><letter>, add the growth.json ready item (type email_draft, for operator, status ready, ref the tag, domain_sha256 4411ded0c91f1cf3). 3 Measure: monitor per_tag for the tag and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly for a link. 4 Extend: only on a reply or a listing, look for the next village with a public resource list (The Village Chicago has no resources page today: /resources/ 404 on 28 Nov). Proposal text (operator replaces <TAG>):\nHello Edgewater Village Chicago team,\n\nYour Resources page on Housing lists CHA senior housing, the Jane Addams Senior Caucus and senior buildings in Edgewater, Rogers Park and Uptown. When a member needs more help than an apartment gives, families ask what assisted living costs and whether Illinois Medicaid can pay. Two free pages may help there:\n\nIllinois Supportive Living Program explained (Medicaid-funded assisted living and what a resident still pays): https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?ref=<TAG>\nAssisted living, memory care, skilled nursing and rehab, side by side: https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=<TAG>\n\nEach figure links to its Illinois or federal source; no sign-up and no ads. Home page: https://evanstonseniorcareguide.com/?ref=<TAG>\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\nJoseph Gonzales\n",
-    "next_step": "Read ?ref=em-1129a and evchicago.org referrers at +72h (10 Dec 13:39Z) in Netlify, Gmail for a reply; curl evchicago.org/housing for a link on 14 Dec; kill clock to 28 Dec.",
+    "next_step": "On 14 Dec: curl evchicago.org/housing and /social-services-support for a link, Netlify ?ref=em-1129a and evchicago.org referrers, Gmail reply check; kill clock to 28 Dec 13:39Z.",
     "kill_when": "No reply, no listing and no tagged visitor 21 days after the operator ships the proposal: record it, count R8 at three proposals without response, and send nothing more of this kind.",
     "stage": "measure",
     "id": "PJ07",
@@ -46803,11 +46814,17 @@
       "run": "cse_014eaiSei4FvHkWderEiyNbG",
       "result": "Measure step 8 Dec 2026 17:45Z (+28h of the 7 Dec 13:39Z send): Netlify top-40 referrers for the last 24h (7 Dec 17:40Z to 8 Dec 17:45Z) show no evchicago.org referrer and no ?ref=em-1129a; Gmail in:inbox newer_than:2d has no message from that organisation. Nothing moved yet. Artifact: this reading.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-10T14:13Z",
+      "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
+      "result": "Measure step at +72h, 10 Dec 2026 14:15Z (send 7 Dec 13:39Z). Netlify observability for the 24h to 14:12Z, read this session: top-40 referrers and top-50 URLs with query show no evchicago.org referrer and no ?ref=em-1129a. Gmail in:inbox newer_than:3d (30 threads, metadata only): nothing from the evchicago.org domain. curl today of evchicago.org /housing, /social-services-support and /resources (all HTTP 200): no link to evanstonseniorcareguide.com. Nothing moved at +72h. Artifact: this reading. Kill clock unchanged (28 Dec).",
+      "stage": "measure"
      }
     ],
     "lens": "intermediaries",
-    "not_before_utc": "2026-12-10T14:00Z",
-    "updated_utc": "2026-12-08T17:40Z",
+    "not_before_utc": "2026-12-14T15:00Z",
+    "updated_utc": "2026-12-10T14:13Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ07: the Edgewater Village draft (em-1129a, unsent) has three broken links; send only a version composed in Gmail's own window."
    },
    {
