@@ -22705,8 +22705,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScaTJn3ktFMBHes7GQ",
-   "utc": "2026-12-10T05:42Z",
-   "since_utc": "2026-12-10T05:42Z"
+   "utc": "2026-12-10T05:43Z",
+   "since_utc": "2026-12-10T05:42Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ10 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
@@ -46959,10 +46963,16 @@
       "run": "cse_014eaiSdXBdYCWesXy2ppwF2",
       "result": "9 Dec 2026, Netlify request logs 8 Dec 06:03Z to 9 Dec 05:53Z (site e25a95a5): /downloads/remind-me-january.ics requested 6 times, none genuine: 06:04Z an iPhone agent with no Safari version from 160.79.x (the previous session's own check, one minute after its read), 10:11Z Chrome 154 (a version ahead of any released Chrome), 10:58Z KeenableBot, 18:44Z curl/8.5.0 (a check), 19:52Z Chrome 153 (same pattern, no referrer, country-centroid location), 02:17Z Firefox 52 on OS X 10.11 (a 2017 agent). None had a referrer. /?ref=cal-jan landings: 0 (URL filter, no rows). Genuine .ics requests 0 and cal-jan landings 0 for the third day running. No change made; the kill rule (after 11 Jan 2027 remove or redate the line; by 28 Feb 2027 fewer than 5 reminder uses kills it) stands. Artifact: this measurement in the project log.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-10T05:43Z",
+      "run": "cse_014eaiScaTJn3ktFMBHes7GQ",
+      "result": "10 Dec 2026, Netlify request logs 9 Dec 05:53Z to 10 Dec 05:43Z (site e25a95a5): /downloads/remind-me-january.ics requested twice, neither genuine: 9 Dec 11:36Z Chrome 149 on Windows from a UK address at the country-centroid location, and 10 Dec 02:12Z Chrome 135 on macOS from a Barueri (Sao Paulo) data-centre address; both with the home page as referrer and no surrounding visit, the same pattern as the earlier non-genuine requests. /?ref=cal-jan landings: 0 (URL filter, no rows). Genuine .ics requests 0 and cal-jan landings 0 for the fourth day running. No change made; the kill rule (after 11 Jan 2027 remove or redate the line; by 28 Feb 2027 fewer than 5 reminder uses kills it) stands. Artifact: this measurement in the project log.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-10T06:00Z",
-    "updated_utc": "2026-12-09T05:54Z"
+    "not_before_utc": "2026-12-11T06:00Z",
+    "updated_utc": "2026-12-10T05:43Z"
    },
    {
     "name": "Same groups, more reach: test how a post is built",
