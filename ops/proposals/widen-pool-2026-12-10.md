@@ -6,7 +6,7 @@ Prepared by the ESCG worker on 10 Dec 2026 (session cse_014eaiScvqeZQZAHyVC7tviE
 
 - Kind 1, verify: every number printed on the 83 live guides was listed (ops/research/named-in-guides-2026-12-10.csv: 65 distinct numbers, 21 never quoted in a text). The 9 Dec sweep (verify-named-orgs-batch2) had already closed the rest as report lines, phone-only or intake mailboxes. One new route found: HFS's estate recovery FAQ prints a Cook County lien and estate inquiry address and says to email it about a waiver; the live page prints two different numbers for that office, so one real question (em-1211v01).
 - Kind 2, offices that point residents to help: two research passes on 10 Dec read 40 organisations in north and northwest Cook (22 government offices, 18 libraries and senior centers); 19 texts were written, 4 dropped here as the same office written twice (Mount Prospect, Wheeling, Elk Grove Township, Palatine Township), leaving 15. Not written, with reasons, in the agents' notes: offices printing only named mailboxes (Wheeling Township, Arlington Heights Memorial Library), no seniors page, campaign sites, 403 or bot checks (Glencoe, Norridge, Harwood Heights, Buffalo Grove Park District, Palatine Township Senior Citizens Council), generic county pages.
-- Kind 3, follow-ups: 7 first contacts sent 4 Dec with no answer (Gmail: each thread holds one message; no message from those domains since 4 Dec), each with one new page since then. The two November contacts to named staff mailboxes are not followed up (role addresses only).
+- Kind 3, follow-ups (rewritten the same day as ONE QUESTION about a line of ours, project 'Ask, don't offer': question emails were answered 11 of 35, page offers 6 of 105): 7 first contacts sent 4 Dec with no answer (Gmail: each thread holds one message; no message from those domains since 4 Dec), each with one new page since then. The two November contacts to named staff mailboxes are not followed up (role addresses only).
 - Address care: every address is a role or general mailbox printed on the organisation's own page read 10 Dec; every domain has MX records (dns.google); the one address on a different domain from the site (em-1211G05) is marked to go last. Duplicates: domain hashes in state.json and growth.json, organisations in the pool and growth.json.
 - Checks over all 23: disclosure_check PASS (credibility line on the five libraries and senior centers only; none on government offices, verify or follow-ups); similarity_guard 0.72 with the 48 distinct sent texts ahead of them: none held after one rewrite (em-1211L09 was 0.74 like em-1211L08).
 
@@ -354,7 +354,7 @@ Subject: Re: VA caregiver pages for families
 ```
 Hello Post 7186,
 
-A short follow-up to my note of 4 Dec about your Long Term Care links. Since then the guide has added a page on hearing aids for an older parent; it quotes VA's audiology service and explains that a veteran enrolled in VA health care can get hearing aids at no charge when a VA audiologist recommends them. If it fits your Benefits & Assistance page, you are welcome to add it.
+A short follow-up to my note of 4 Dec. One of our pages now says: "a veteran enrolled in VA health care can get hearing aids from VA at no charge when a VA audiologist recommends them." From what your members have found, is that how it works for them at Hines or the Chicago clinics, or is there a first step we should add?
 
 https://evanstonseniorcareguide.com/guides/parent-hearing-loss-hearing-aids-illinois/?ref=em-1211f01
 
@@ -375,7 +375,7 @@ Subject: Re: For The Shrapnel: VA caregiving
 ```
 Hello Post 42,
 
-A short follow-up to my note of 4 Dec for The Shrapnel. A newer page of the guide covers an older veteran who is losing their sight: VA blind and low-vision rehabilitation, including the Hines VA Blind Rehabilitation Center, set beside what Medicare and Illinois cover. If a line about it would help members caring for a parent or spouse, you are welcome to use it in an issue.
+A short follow-up to my note of 4 Dec. One of our pages now says: "A parent who is a veteran may qualify for VA blind and low-vision rehabilitation, including at the Hines VA Blind Rehabilitation Center in Hines, Illinois." Would your members tell a family to start there, or with someone else first?
 
 https://evanstonseniorcareguide.com/guides/parent-losing-sight-medicare-va-illinois/?ref=em-1211f02
 
@@ -396,7 +396,7 @@ Subject: Re: A printable planner for families
 ```
 Hello,
 
-A short follow-up to my note of 4 Dec about the printable planner. Caregivers in the home are often the first to hear about a caller asking an older client for money, so the guide's new page sets out where Illinois says to report a stranger's scam, and why exploitation by someone the parent knows goes to Adult Protective Services instead. You are welcome to share it with your caregivers or client families.
+A short follow-up to my note of 4 Dec. Our page on scams says the Department on Aging's Adult Protective Services program "does not have the authority to investigate fraud or scams (perpetrated by a stranger)." When one of your caregivers sees a client being scammed by a stranger, what do you tell the family to do first?
 
 https://evanstonseniorcareguide.com/guides/elderly-parent-scammed-illinois/?ref=em-1211f03
 
@@ -417,7 +417,7 @@ Subject: Re: Who-to-call sheet for Pastoral Care
 ```
 Hello Pastoral Care Team,
 
-A short follow-up to my note of 4 Dec about the Evanston who-to-call sheet. For members whose parent lives elsewhere in Illinois, where the City's numbers do not apply, the guide now has a statewide page: the Senior HelpLine with its hours, Adult Protective Services, the complaint lines and the ombudsman, each from the agency's own page. You are welcome to share it with the team or the Caregiver Support Group.
+A short follow-up to my note of 4 Dec. Our statewide page tells families: "For most first questions, anywhere in Illinois, call the Senior HelpLine." When someone in the Caregiver Support Group needs help for a parent outside Evanston, is that where your team would send them, or is there a better first call?
 
 https://evanstonseniorcareguide.com/guides/illinois-who-to-call/?ref=em-1211f04
 
@@ -438,7 +438,7 @@ Subject: Re: A planner for client families
 ```
 Hello,
 
-A short follow-up to my note of 4 Dec about the planner. The guide's page on what to do with a parent's furniture and belongings after a move to assisted living covers Evanston's special pick-ups, where medicines, sharps and electronics go, and the IRS rule on donated household goods, each from the official page. You are welcome to share it with client families who are sorting a house.
+A short follow-up to my note of 4 Dec. Our page on a parent's belongings says that in the City's residential program "a pick-up of up to 3 cubic yards is scheduled through 311 at no extra charge". In the Evanston moves you manage, is that pick-up usually enough for what is left, or should the page tell families to plan for more?
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1211f05
 
@@ -459,7 +459,7 @@ Subject: Re: Evanston resource sheet for caregivers
 ```
 Hello AARP Illinois,
 
-A short follow-up to my note of 4 Dec about the Evanston resource sheet. Because AARP Illinois serves caregivers across the state, the guide now has a statewide version: the Senior HelpLine with its hours, Adult Protective Services, the complaint lines, the ombudsman and the Eldercare Locator for a parent in another state, each from the agency's own page. You are welcome to point Careversations participants to it.
+A short follow-up to my note of 4 Dec. Our statewide page tells caregivers: "For most first questions, anywhere in Illinois, call the Senior HelpLine." Is that the first call AARP Illinois would point a caregiver to, or is there one you would put ahead of it?
 
 https://evanstonseniorcareguide.com/guides/illinois-who-to-call/?ref=em-1211f06
 
@@ -480,7 +480,7 @@ Subject: Re: Who-to-call sheet for volunteers
 ```
 Hello Senior Connections,
 
-A short follow-up to my note of 4 Dec about the who-to-call sheet for volunteers. A friendly visitor may be the first to hear about a caller asking for gift cards or a new online friend who needs money, so the guide's new page sets out where Illinois says to report a stranger's scam and when Adult Protective Services is the place to call. You are welcome to share it with your volunteers.
+A short follow-up to my note of 4 Dec. Our page on scams quotes this warning: "An online love interest who asks for money, including gift cards or cryptocurrency, is almost certainly a scam artist." When a volunteer hears something like that on a visit, what does Senior Connections ask them to do first?
 
 https://evanstonseniorcareguide.com/guides/elderly-parent-scammed-illinois/?ref=em-1211f07
 
