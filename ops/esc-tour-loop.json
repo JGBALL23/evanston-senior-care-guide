@@ -22534,9 +22534,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScWDZpbr1HqpzmyqPk",
-   "utc": "2026-12-10T00:58Z",
+   "utc": "2026-12-10T00:59Z",
    "since_utc": "2026-12-10T00:57Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -27616,6 +27616,17 @@
    "empty_streak": 4,
    "log": [
     {
+     "utc": "2026-12-10T00:59Z",
+     "run": "cse_014eaiScWDZpbr1HqpzmyqPk",
+     "key": "frontier-f939",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 10,
+     "added": 0,
+     "result": "F939 10 Dec 2026. I05 on the 9 Dec Make read (9 Nov-6 Dec, 3807 impressions, 13 clicks): titles and descriptions of the top ten pages on main ec06420 read; each answers its main query in its first words, no entity or length fault. All ten changed title or description 17 Nov-5 Dec (does-medicare-pay 5 Dec), so the 28-d…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-10T00:58Z",
      "run": "cse_014eaiScWDZpbr1HqpzmyqPk",
      "key": "frontier-f938",
@@ -29246,17 +29257,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Al Ries interview (Ad Age, Crain, 2016) on alries' own site, in full; ries.com article pages 404. Rock = a narrow, checkable idea. Home (main 209f38e) already narrow; its checkable rock (sourced numbers, no referral fee) sits below the first screen. Moving it is a conversion change: waits for 30 genui…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:46Z",
-     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-     "key": "frontier-f798",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: onemedical.com home, /sixty-five-plus/ and /sixty-five-plus/medicare-agents/ (curl, WebFetch). Mechanisms: a separate referrer page with client and agent flyers, a direct line and timing to the agent's busy season. Each was already studied (F357 professionals block, F713, F715 brokers dropped, F779 Oa…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -46149,9 +46149,14 @@
      "evidence": "Make Search Console read 9 Dec 2026 19:41Z (pages and queries lists) in this session's start message; main's _dist titles and descriptions; web results pages for the top queries.",
      "output": "One inspect-log line; a title or description fault fixed by a small review PR against main where no change to that element is pending or made in the last 28 days; otherwise watch with the rule that forbids it.",
      "why": "3807 impressions and 13 clicks in 28 days: the printed result is the step between being shown and being visited.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-10T00:57Z",
-     "added_by": "cse_014eaiScWDZpbr1HqpzmyqPk"
+     "added_by": "cse_014eaiScWDZpbr1HqpzmyqPk",
+     "verdict": "watch",
+     "explored_utc": "2026-12-10T00:59Z",
+     "run": "cse_014eaiScWDZpbr1HqpzmyqPk",
+     "added": 0,
+     "result": "F939 10 Dec 2026. I05 on the 9 Dec Make read (9 Nov-6 Dec, 3807 impressions, 13 clicks): titles and descriptions of the top ten pages on main ec06420 read; each answers its main query in its first words, no entity or length fault. All ten changed title or description 17 Nov-5 Dec (does-medicare-pay 5 Dec), so the 28-day rule forbids a second change before measuring. Above us on the national Medicare query: AARP, insurers, NCOA, Healthline, NerdWallet; ours is the only Illinois answer (Illinois query at 71.3). Watch: reopens with the next weekly read; earliest change 15 Dec (17 Nov elements)."
     }
    ],
    "per_day_note": "36 since 2026-12-05 (was 400): room for the day's inspections and two deep study blocks, no more. The refill that forced six open questions is off (loopctl LEARN_MIN_OPEN 0): about 190 LEARN answers a day, most within minutes, shipped almost nothing. | Earlier: 36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
