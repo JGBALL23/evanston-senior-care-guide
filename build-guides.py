@@ -15032,8 +15032,8 @@ GUIDES = [
                 "jongg on Fridays, each 10 a.m. to noon; the park district says the "
                 "humanities group meets in person and virtually. The center is at 1041A "
                 "Ridge Road in Wilmette; call (847) 256-9623. The park district&rsquo;s "
-                "page lists the 2026 fee only, so ask the center what membership costs "
-                "for 2027.</p>",
+                "page does not list a 2027 fee yet, so ask the center what membership "
+                "costs for 2027.</p>",
             ]),
             ("What Medicare covers that bears on it", [
                 "<p>Medicare Part B covers a depression screening once a year; in "
