@@ -92,3 +92,23 @@ It cannot judge a conversation (rule 2, point 4) or a group's rules (point 5): t
 
 - The supervising session: every email, form message, reply, post and comment it sends from 7 Dec 22:00 UTC on; it rewrites the line in a prepared text before sending if the worker has not yet done so, and reviews the site change by the merge rule, checking that every place in rule 2 still carries the employment sentence.
 - The worker: every new text; the rewrite of every unsent text; the site and printables change as one review pull request with a before-and-after table and the changed checks named.
+
+## 8. How the guides are made (owner's instruction of 9 Dec 2026)
+
+The owner's instruction, 10 Dec 2026, 00:02 UTC, in his words where they set a rule:
+
+- "Keep the author, review date, official sources, and citations visible on every guide."
+- "Consolidate the AI usage disclosure into our editorial methodology page and make it easily accessible."
+- "Maintain transparency about how the content is researched, drafted, and verified. Do not imply human verification where verification was automated."
+- "Keep our existing independent resource and referral fee disclosures unchanged."
+- "Preserve all accuracy checks, sourcing requirements, and verification safeguards."
+
+What follows from it, on the site since main ec06420a (pull request 250):
+
+1. The byline of every guide names the author, the guide's own review date and where its sources are, and links the methodology page. It says nothing about tools and makes no claim about who or what checked the guide.
+2. The methodology page (/sourcing/, "How these guides are researched, written and checked") is the one place that says how the guides are made: who is responsible, that they are researched and drafted with AI tools, and that the checks are automated, carried out by software and AI tools and not by a person reading each line. Every guide links it from its byline, its Sources block and its footer.
+3. Nowhere else: no guide, printable, page title, email, form message, post or comment says anything about AI, automation or tools. Asked directly how the guides are made, the answer is the plain one, at once, with the link to that page.
+4. Never, anywhere: a statement that a person checked, reviewed, verified, fact-checked or approved a guide, a line or a figure. What may be said is what the page says: every guide lists its sources and the date they were read, and quotations are matched against the source page.
+5. Sections 1 to 7 are unchanged. The default line, the employment sentence where it applies and both footers stand as they were.
+
+`check-guides.js` holds points 1 to 3 for the site (the block added on 9 Dec). For emails, form messages and posts, whoever sends reads the text for points 3 and 4 before sending.

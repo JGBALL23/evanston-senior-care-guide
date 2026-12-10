@@ -284,27 +284,6 @@
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
-   "id": "ACQ-493",
-   "task": "From 29 Dec 2026 (the byline added by 8c020a0 on 1 Dec is then out of its 28-day window): put the guide's reviewed date into the byline line on the first screen of every guide ('Last reviewed <date>' next to 'Written by Joseph Gonzales'), in the guide template of build-guides.py, keeping it equal to the footer date and to dateModified; one small review PR from current main with the before-number (arrivals and onward clicks on guide pages over 28 days); reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F293-review-date-first-screen",
-   "evidence": "Google Search Central 'Help Google Search know the best date for your web page' read 3 Dec 2026: 'Add a user-visible date to the page and feature it prominently.' MedlinePlus 'Evaluating Health Information' (F125, 3 Dec): 'Is the information up to date?'. Main 8bf3790: all 67 guides show 'Last reviewed' only at 98% of the page; dates equal dateModified on all 67 (checked 3 Dec). F125 parked the same fix to 29 Dec under the 28-day rule; no task held it.",
-   "expected_tour_acquisition_value": "A family sees at once that a Medicare or Medicaid figure is current, which earns the trust that precedes a tour request; Google is told the same date it reads in the markup.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the date in the byline on every guide, build and all suites pass, reader verified, PR number in planner/lanes[id=search]/open_prs",
-   "score": 8.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-03T10:13Z",
-   "not_before_utc": "2026-12-29T15:00Z",
-   "note": "Byline element changed 1 Dec (8c020a0); 28-day rule until 29 Dec."
-  },
-  {
    "id": "ACQ-495",
    "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md): in va-nursing-home-and-respite-care, beside the IDVA FAQ sentence on leaves ('Leaves are limited to 30 consecutive days and up to 60 days per year. Monthly fees will apply regardless of length of absence.'), add that 'Skilled care residents may request a daily or an overnight leave pass with a physician's order' (IDVA Homes FAQ Q12, re-read the same day). Scope: skilled care residents of the Illinois Veterans' Homes. Small review PR from current main, reader-verified.",
    "workstream": "search",
@@ -650,6 +629,24 @@
    "done_when": "The three page changes are in a pull request that passes every suite with any check change named in it, the two organisations that said no are marked closed in the pool files, and the new-listing proposals still unsent have been re-read for residency limits.",
    "status": "ready",
    "found_utc": "2026-12-09T22:24Z"
+  },
+  {
+   "id": "ACQ-800",
+   "task": "OWNER'S INSTRUCTION OF WED 9 DEC 2026 (18:02 Chicago), ON MAIN ec06420a SINCE 10 DEC 00:30Z (PR #250): THE BYLINE AND THE METHODOLOGY PAGE CHANGED. READ THIS BEFORE ANY SITE WORK. (A) WHAT CHANGED. (1) The byline of every guide now reads 'By Joseph Gonzales. Last reviewed <the guide's own date>. Sources are listed at the end of this guide.' followed by the link 'How these guides are researched, written and checked' to /sourcing/. It comes from byline(g) in build-guides.py, so a new guide gets it by itself. The sentence about AI tools and the sentence 'every quotation and figure is checked against its official source before publication' are gone from every guide. (2) /sourcing/ is the one place that says how the guides are made. Its first section, 'Who writes the guides, and how AI tools are used', says that the guides are researched and drafted with AI tools and that the checks are automated (software in the site's build and AI tools, not a person reading each line against its source). 'Where the facts come from' now names the IRS, HUD and the CFPB and both exceptions (community prices in the cost guide; an organization's own website for its own service): the page had not been updated when those were added to check-guides.js. The address /sourcing/ is unchanged; its title is new. (3) The footer of every generated page links /sourcing/. (4) check-guides.js has one new block at the end (360 checks) that pins all of this; no existing check was changed. (B) RULES FROM NOW ON. 1. Nothing about AI, automation, tools or how the guides are made goes into a guide, a byline, a printable, a page title or description, an email, a form message or a post. That disclosure lives on /sourcing/ and nowhere else. 2. Never write that a person checked, reviewed, verified, fact-checked or approved a guide, a line or a figure, anywhere (site, printables, emails, posts): the checks are automated and the site says so. What may be said is what /sourcing/ says: every guide lists its sources and the date they were read, and quotations are matched against the source page. 3. The byline, the first section of SOURCING_BODY and the new block in check-guides.js are the owner's: never change them in a package. If one of them seems wrong, write that into owner_review_needed and leave it. 4. A new host for PRIMARY_HOSTS needs, in the same pull request, its name in 'Where the facts come from' and in NAMED in the new block. A new entry in OWN_SERVICE_SOURCES of the same kind needs nothing more (the exception is stated on the page). (C) DO NOW. 1. Bring every open branch that will still be used onto main ec06420a or later and rebuild it with python3 build-guides.py before it goes into a package: #247, #248 and #249 (and #237, #239, #241 if anything from them is still wanted). A guide page built by the old generator carries the old byline, the old title and no footer link, and the new checks fail on it. Cut the 10 Dec package from the new main. 2. ACQ-493 (review date into the byline from 29 Dec) is done by this change and has been closed by the supervising session: do not build it. 3. Map item F28a: the byline is one line shorter than before (iPhone 13 width: 108 px against 134; 320 px wide: 134 against 161), so the short answer starts 27 px higher. Measure again before proposing to move the byline. 4. Measurement: the byline changed on 10 Dec inside the 28-day window that began on 1 Dec. It is the owner's instruction and not a test of ours. Write that into the note for T1, and read the 4 Jan Search Console figures without a before-and-after claim for the byline across 10 Dec. 5. Scan every unsent text in ops/growth.json and ops/proposals for wording that B.1 or B.2 forbids and rewrite what you find. The supervising session's scan of 9 Dec found no text that says AI; fb-hp-1211 says 'every quotation in it is checked against the official page it comes from', which /sourcing/ supports, so it may stay.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "byline-methodology-2026-12-09",
+   "priority": 1,
+   "evidence": "Owner's message in the supervising chat, Wed 9 Dec 2026, 18:02 Chicago (owner_decisions 2026-12-10T00:02Z). PR #250 merged 10 Dec 00:30Z as main ec06420a: all 17 suites pass on tree 3b91a46f; check-guides.js 6,762 checks (6,402 before). The new block fails where it should: 177 failures against the site as it stood on main, and each of nine deliberate breakages of the new build is caught. For each of the 82 guide pages the built file equals the old one with three replacements (byline, the link line in Sources, the footer link). Disclosure paragraphs of both footers byte for byte unchanged (73 general pages, 13 full).",
+   "expected_tour_acquisition_value": "An office, a clinic or a family that opens a guide from an email sees an author, a review date and where the sources are before anything else; how the guides are made is one click away and stated plainly. The rules keep a later package from bringing the old byline back or from claiming a check by a person.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (rebuild its open branches, notes, scan of unsent texts); the supervising session made the site change and merges by the merge rule",
+   "done_when": "Every open branch that will still be used is rebuilt on main ec06420a or later with every suite passing; the notes for T1 and F28a carry the 10 Dec change; the scan of unsent texts is recorded with its result.",
+   "status": "ready",
+   "found_utc": "2026-12-10T00:33Z"
   }
  ],
  "completed": [
@@ -21350,6 +21347,33 @@
    },
    "done_utc": "2026-12-09T18:21Z",
    "minutes": 25
+  },
+  {
+   "id": "ACQ-493",
+   "task": "From 29 Dec 2026 (the byline added by 8c020a0 on 1 Dec is then out of its 28-day window): put the guide's reviewed date into the byline line on the first screen of every guide ('Last reviewed <date>' next to 'Written by Joseph Gonzales'), in the guide template of build-guides.py, keeping it equal to the footer date and to dateModified; one small review PR from current main with the before-number (arrivals and onward clicks on guide pages over 28 days); reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F293-review-date-first-screen",
+   "evidence": "Google Search Central 'Help Google Search know the best date for your web page' read 3 Dec 2026: 'Add a user-visible date to the page and feature it prominently.' MedlinePlus 'Evaluating Health Information' (F125, 3 Dec): 'Is the information up to date?'. Main 8bf3790: all 67 guides show 'Last reviewed' only at 98% of the page; dates equal dateModified on all 67 (checked 3 Dec). F125 parked the same fix to 29 Dec under the 28-day rule; no task held it.",
+   "expected_tour_acquisition_value": "A family sees at once that a Medicare or Medicaid figure is current, which earns the trust that precedes a tour request; Google is told the same date it reads in the markup.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the date in the byline on every guide, build and all suites pass, reader verified, PR number in planner/lanes[id=search]/open_prs",
+   "score": 8.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:13Z",
+   "not_before_utc": "2026-12-29T15:00Z",
+   "note": "Byline element changed 1 Dec (8c020a0); 28-day rule until 29 Dec.",
+   "result": "Done by the owner's instruction of 9 Dec 2026, not by the planned pull request: PR #250 (main ec06420a, merged 10 Dec 00:30Z by the supervising session) put 'Last reviewed <the guide's own date>' into the byline on the first screen of every guide. It equals the date at the foot of the page and dateModified on all 82 (checked by script before the merge; check-guides.js now holds the byline date to the foot date). No before-number was taken: this was not a test of ours (see the task with key byline-methodology-2026-12-09).",
+   "deliverable": {
+    "type": "site_change",
+    "ref": "PR #250, main ec06420a"
+   },
+   "done_utc": "2026-12-10T00:33Z"
   }
  ],
  "blocked": [],
@@ -21360,7 +21384,7 @@
   "picked": "none",
   "why": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
- "last_verified_action": "ACQ-797 done 2026-12-09T18:21Z: Fifth pool pass: 12 new first-contact texts (em-1211q01-q12) in ops/proposals/pool-batch5-2026-12.md, growth.json items ready, not before 11 Dec 14:30Z. 9 are …",
+ "last_verified_action": "ACQ-493 done 2026-12-10T00:33Z: Done by the owner's instruction of 9 Dec 2026, not by the planned pull request: PR #250 (main ec06420a, merged 10 Dec 00:30Z by the supervising session) put 'L…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22361,7 +22385,10 @@
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
    "utc": "2026-12-10T00:27Z",
-   "since_utc": "2026-12-10T00:27Z"
+   "since_utc": "2026-12-10T00:27Z",
+   "deliverables": [
+    "site_change:PR #250, main ec06420a"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
@@ -47079,6 +47106,12 @@
    "by": "owner (in the supervising chat, Sat 5 Dec 2026 18:42 Chicago)",
    "decision": "No to the podcast for now (said in the supervising chat, Sat 5 Dec 2026, 18:42 Chicago; his own wording is kept in the supervising session's notes, not in this public file).",
    "effect": "The 602 guest pitch (em-1203p) is on hold and will not be sent. The Aging Well Series presenter form, the Rotary talk form and the optional phone call are off the ONLY YOU line. Map items F284a, L22a and F138a are 'watch'. STANDING RULE, sharpened the same evening (18:47 Chicago): nothing in this system asks him to appear, speak, present, be interviewed, be recorded or phone anyone, and nobody raises it with him again, not at a date and not at a number. He will say when. Earlier answers on talks: 25 Nov 'C: Not yet.'; 29 Nov, no time for a 30-minute talk. Written pieces under his name (the Evanston Now essay) are not covered. Controller addendum 5 carries the rule."
+  },
+  {
+   "utc": "2026-12-10T00:02Z",
+   "by": "owner (in the supervising chat, Wed 9 Dec 2026 18:02 Chicago)",
+   "decision": "Branding, before the outreach of 10 Dec: remove the wording 'Researched and drafted with AI tools' from the individual guide bylines. Keep the author, the review date, the official sources and the citations visible on every guide. Consolidate the AI usage disclosure on the editorial methodology page and make it easy to reach. Stay transparent about how the content is researched, drafted and verified, and do not imply human verification where verification was automated. Keep the independent-resource and referral-fee disclosures unchanged. Preserve every accuracy check, sourcing requirement and verification safeguard. Review the whole website and the downloads for consistency, as part of the existing workflow.",
+   "effect": "PR #250, merged 10 Dec 00:30Z as main ec06420a by the supervising session after all 17 suites passed. Byline of all 82 guides: 'By Joseph Gonzales. Last reviewed <the guide's own date>. Sources are listed at the end of this guide.' and the link to /sourcing/. /sourcing/ (new title 'How these guides are researched, written and checked', same address) opens with who is responsible, that the guides are researched and drafted with AI tools, and that the checks are automated and not a person reading each line; it also names every kind of source the gate allows. Every generated page links it from the footer. The three PDFs needed no change (no byline, nothing about AI). Footers' disclosure paragraphs, employment notes, tour form, consent and privacy texts unchanged. 360 new checks in check-guides.js hold it. STANDING RULES for the worker: queue task with key byline-methodology-2026-12-09 and ops/operator/disclosure-policy.md section 8."
   }
  ],
  "strategy": {
