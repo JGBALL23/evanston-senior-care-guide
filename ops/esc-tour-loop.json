@@ -21699,7 +21699,7 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T07:12Z",
+  "utc": "2026-12-10T09:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
   "why": "Worked: idle start, I07 inbox clean (0 tour requests, 0 new replies); stopped: no-worthwhile-work; resume: planner and demand-questions sweep 09:43Z"
@@ -22704,14 +22704,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbSbWCQQhB5JSw6Kep",
-   "utc": "2026-12-10T09:12Z",
-   "since_utc": "2026-12-10T09:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbSbWCQQhB5JSw6Kep",
+    "start_utc": "2026-12-10T09:12Z",
+    "end_utc": "2026-12-10T09:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, I07 inbox clean (0 tour requests, 0 new replies); stopped: no-worthwhile-work; resume: planner and demand-questions sweep 09:43Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-10T09:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 9.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at start (09:11Z); ready none; recheck and event waits none; plan cooling to 09:43Z; sweeps none due (demand-questions 09:43Z); monitor not due (01:01Z, next 13:01Z); payload GSC read 2026-12-09T19:41Z already recorded; package 10 Dec cut, recut not due; frontier 0 open, not due; projects and project discovery not due (next 14:00Z); backlog fallback resting to 12 Dec 01:46Z. NEVER IDLE inspect: I07 run (clean); other rota rows within interval. Daily floor: partner pool exhausted per 05:12Z close; local-search and study blocks fall to sessions after 09:43Z when search and demand lanes reopen.",
+    "resume_when": "planner cooldown and demand-questions sweep 09:43Z; monitor 13:01Z; project steps 14:00Z; a merge of #254, a reply from a person or a tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSduyqjnphPNZNG1km4",
     "start_utc": "2026-12-10T07:12Z",
@@ -26858,60 +26907,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdEZzjknLhESiTyhyL",
-    "start_utc": "2026-12-07T11:12Z",
-    "end_utc": "2026-12-07T11:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 30 min after the last session, nothing due, no new evidence; stopped: no-worthwhile-work; resume: monitor 14:17Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 155,
-    "next_due_utc": "2026-12-07T14:17Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; plan not due (cooldown ends 17:55Z); sweeps none due (competitor-gaps, freshness 17:44Z); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open; projects none due (next 15:00Z); project discovery not due; package 20261207 cut and #214 merged 09:49Z, publish run 12:27Z; monitor not due (next 14:17Z); payload GSC read 2026-12-02T20:11Z already recorded; open PRs unchanged since last session (#220 for the 8 Dec package); daily floor met per sessions of 10:12Z and 10:42Z; drafts push window closed 10:45-13:15Z; repeating inspections now would be blind polling",
-    "resume_when": "monitor 14:17Z; ACQ-603 and project step 15:00Z; sweeps 17:44Z; planner 17:55Z; a new Search Console read or a reply/tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T07:12Z",
+   "written_utc": "2026-12-10T09:12Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26982,7 +26981,7 @@
    },
    "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass."
   },
-  "next_discovery": "Next: planner cooldown and demand-questions sweep 09:43Z, monitor 13:01Z, project steps 14:00Z. Nothing waits on Joseph beyond the 10 Dec package (#254).",
+  "next_discovery": "Planner cooldown and the demand-questions sweep come due 09:43Z, monitor 13:01Z, project steps 14:00Z. Package #254 (with #255) waits on the supervising session merge.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
