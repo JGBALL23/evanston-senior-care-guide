@@ -16933,7 +16933,9 @@ FOOT = """  </div>
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
       <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a>
-      &middot; <a class="foot__link" href="/#about">Who made this guide</a></p>
+      &middot; <a class="foot__link" href="/#about">Who made this guide</a>
+      &middot; <a class="foot__link" href="/sourcing/">How these guides are
+      researched, written and checked</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
@@ -16964,7 +16966,9 @@ FOOT = """  </div>
 #   and its own consent sentence live on the home page and are unchanged.
 #
 # "Who made this guide" in every guide footer leads to the section of the
-# home page that says who is behind the guide.
+# home page that says who is behind the guide. Next to it, since 9 Dec 2026,
+# the footer of every generated page links the methodology page, where the
+# use of AI tools is stated.
 FOOT_FULL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
              "      and currently receives no referral fees or commissions. It is not a\n"
              "      Westminster Place website and does not speak for Westminster Place.\n"
@@ -17616,13 +17620,13 @@ def sources_block(g):
             '<p class="visit__fine">Every figure on this page was read from the '
             'source listed above on %s%s. Figures change; the review date tells you '
             'how fresh this page is.</p>\n'
-            '<p class="visit__fine"><a href="/sourcing/">How these guides are '
-            'sourced and checked</a></p>\n</section>'
+            '<p class="visit__fine">%s</p>\n</section>'
             % (items, reviewed_human(g),
                # Optional (independent living, 2026-11-06): names any figures
                # that did NOT come from the listed sources. Without the key the
                # sentence renders exactly as before.
-               (", except " + g["figures_except"]) if g.get("figures_except") else ""))
+               (", except " + g["figures_except"]) if g.get("figures_except") else "",
+               METHOD_LINK))
 
 
 BRIDGE_MISSING = """
@@ -17726,13 +17730,17 @@ def build_guide(g):
     parts.append('<p class="eyebrow"><a href="/">Evanston Senior Care Guide</a>'
                  ' &middot; <a href="/guides/">Care Guides</a></p>\n')
     parts.append('<h1 class="h2">%s</h1>\n' % g["h1"])
-    # BYLINE (added 2026-12-01 on Joseph's yes of 30 Nov 2026 to the line
-    # proposed on 27 Nov): who writes the guide and how it is made, visible
-    # under the title as on the results that rank above ours. It names the
-    # same person as the Article structured data and links to the sourcing
-    # page that structured data names as publishingPrinciples. Nothing about
-    # Westminster Place is said here; the footer disclosure covers that.
-    parts.append(BYLINE + "\n")
+    # BYLINE (added 2026-12-01; reworded 2026-12-09 on the owner's
+    # instruction of that day): the author, the guide's own review date,
+    # where its sources are, and a link to the methodology page, visible
+    # under the title. It names the same person as the Article structured
+    # data and links to the page that structured data names as
+    # publishingPrinciples. How the guides are made, the use of AI tools
+    # included, is stated on that page and not here. The byline states facts
+    # about the guide only: it makes no claim about who or what checked it.
+    # Nothing about Westminster Place is said here; the footer disclosure
+    # covers that.
+    parts.append(byline(g) + "\n")
     parts.append('<div class="res__why">\n<p class="res__why-label">Short answer</p>\n'
                  '<p>%s</p>\n</div>\n' % g["answer"])
     # Optional, one guide only so far (independent living, 2026-11-06): a
@@ -18449,31 +18457,79 @@ def build_index():
 # SOURCING PAGE (added 2026-11-27). /sourcing/ states the rules every guide
 # is held to, so a family can see how a figure got onto the page. It says
 # only what ROUTINE.md and the gates in check-guides.js and
-# check-citations.sh already enforce. Every guide's Sources block links to
-# it and its Article structured data names it as publishingPrinciples. It
-# is not a guide: no GUIDES entry, no card, and the sitemap is unchanged.
+# check-citations.sh already enforce. Every guide's byline and Sources block
+# link to it and its Article structured data names it as publishingPrinciples.
+# It is not a guide: no GUIDES entry, no card, and the sitemap is unchanged.
 # --------------------------------------------------------------------------
 SOURCING_URL = SITE + "/sourcing/"
 
-BYLINE = ('<p class="visit__fine guide__byline">Written by Joseph Gonzales. '
-          'Researched and drafted with AI tools; every quotation and figure is '
-          'checked against its official source before publication. '
-          '<a href="/sourcing/">How these guides are sourced and checked</a></p>')
+# 9 Dec 2026, on the owner's instruction of that day. The page is the site's
+# editorial methodology page and the ONE place that says how the guides are
+# made:
+# - The sentence about AI tools left the byline of every guide and stands
+#   here, in the first section of the page, with a plain statement that the
+#   checks are automated. Nothing on the site may suggest that a person
+#   verified what software and AI tools verified.
+# - The byline keeps the author, the guide's review date and a pointer to
+#   its sources, and links this page; so do each guide's Sources block and
+#   the footer of every generated page.
+# - "Where the facts come from" now names every kind of source the gate in
+#   check-guides.js lets through (PRIMARY_HOSTS gained irs.gov on 29 Nov and
+#   consumerfinance.gov and hud.gov on 6 Dec; OWN_SERVICE_SOURCES was added
+#   on 6 Dec). The page had not kept up with the gate. check-guides.js now
+#   fails if a host is allowed there and not named here.
+# The title changed from "How these guides are sourced and checked" so that
+# the link under every title says the page covers how the guides are
+# written; the address /sourcing/ is unchanged.
+METHOD_TITLE = "How these guides are researched, written and checked"
+METHOD_LINK = '<a href="/sourcing/">%s</a>' % METHOD_TITLE
+
+
+def byline(g):
+    return ('<p class="visit__fine guide__byline">By Joseph Gonzales. '
+            'Last reviewed %s. Sources are listed at the end of this guide. '
+            '%s</p>' % (reviewed_human(g), METHOD_LINK))
+
 
 SOURCING_BODY = [
+    ("Who writes the guides, and how AI tools are used", [
+        "<p>Joseph Gonzales is the author and publisher of Evanston Senior "
+        "Care Guide. He is named on every guide and is responsible for what "
+        "the guides say.</p>",
+        "<p>The guides are researched and drafted with AI tools, following "
+        "the rules on this page. The checks described on this page are "
+        "automated as well: they are carried out by software in the "
+        "site&rsquo;s build and by AI tools, not by a person reading each "
+        "line against its source. A guide or a correction that does not pass "
+        "them is not published.</p>",
+        "<p>So that anyone can check a guide for themselves, every guide "
+        "lists its sources, with links, and shows the date its figures were "
+        "read from them.</p>",
+        "<p>Some of the organizations described in the guides are also asked "
+        "by email to confirm what a guide says about their own service. When "
+        "one replies with a correction, the guide is corrected.</p>",
+    ]),
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "
         "page that was opened and read, never from a search result or from "
         "memory. The sources are the bodies that run the program or set the "
         "rule: Medicare.gov and the Centers for Medicare &amp; Medicaid "
         "Services, Illinois state agencies, the U.S. Department of Veterans "
-        "Affairs, the Illinois statutes, the City of Evanston and the Housing "
-        "Authority of Cook County, plus the CareScout Cost of Care Survey for "
-        "typical prices. A check in the site&rsquo;s build refuses any other "
-        "website in a guide&rsquo;s list of sources.</p>",
-        "<p>One exception, and only in the cost guide: a community&rsquo;s own "
+        "Affairs, the Internal Revenue Service for federal tax rules, the "
+        "U.S. Department of Housing and Urban Development and the Consumer "
+        "Financial Protection Bureau for federal housing-loan rules, the "
+        "Illinois statutes, the City of Evanston and the Housing Authority of "
+        "Cook County, plus the CareScout Cost of Care Survey for typical "
+        "prices. A check in the site&rsquo;s build refuses any other website "
+        "in a guide&rsquo;s list of sources, with two exceptions.</p>",
+        "<p>The first, and only in the cost guide: a community&rsquo;s own "
         "website is used for that community&rsquo;s own advertised prices, "
         "and the guide says so where the figures appear.</p>",
+        "<p>The second, in a small number of named guides: an "
+        "organization&rsquo;s own website is used for that "
+        "organization&rsquo;s own service, meaning what it offers, whom it "
+        "serves, what it costs and how to reach it. It is never used for a "
+        "rule, a statistic or a statement of law.</p>",
     ]),
     ("When a figure cannot be confirmed", [
         "<p>If a figure cannot be read on one of those pages, it is left out. "
@@ -18497,17 +18553,15 @@ SOURCING_BODY = [
     ("Dates and corrections", [
         "<p>Each guide shows the date its figures were read from their sources "
         "and the date it was last reviewed. Programs change their figures, "
-        "so the date tells you how current the page is.</p>",
+        "so the date tells you how current the page is. &ldquo;Last "
+        "reviewed&rdquo; is the date a guide was last checked against its "
+        "sources in the way this page describes.</p>",
         "<p>Guides already on the site are re-checked against their sources "
         "one at a time. When a check finds a sentence that no longer matches "
         "its source, the sentence is corrected and the guide&rsquo;s review "
         "date changes.</p>",
-    ]),
-    ("Who writes the guides", [
-        "<p>The guides are written by Joseph Gonzales. They are researched and "
-        "drafted with AI tools, and every quotation and figure is checked "
-        "against its official source, as described on this page, before "
-        "publication.</p>",
+        "<p>To report an error, write to "
+        "<a href=\"mailto:evanstonseniorcareguide@gmail.com\">evanstonseniorcareguide@gmail.com</a>.</p>",
     ]),
     ("What the guides do not do", [
         "<p>The guides do not rank or recommend senior living communities. "
@@ -18523,18 +18577,19 @@ def build_sourcing():
     jsonld = ('<script type="application/ld+json">\n{\n'
               '  "@context": "https://schema.org",\n'
               '  "@type": "WebPage",\n'
-              '  "name": "How these guides are sourced and checked",\n'
+              '  "name": %s,\n'
               '  "url": %s,\n'
               '  "inLanguage": "en-US",\n'
-              '  "isAccessibleForFree": true\n}\n</script>') % js(canon)
+              '  "isAccessibleForFree": true\n}\n</script>') % (js(METHOD_TITLE), js(canon))
     parts = [HEAD.format(
-        title="How these guides are sourced and checked",
-        desc=("Where the figures in the Evanston Senior Care Guide come from, how "
-              "quotations and eligibility rules are checked, and what the dates "
-              "on each guide mean."),
+        title=METHOD_TITLE,
+        desc=("Who writes the Evanston Senior Care Guide, how AI tools are used, "
+              "where its figures come from, how they are checked, and what the "
+              "dates on each guide mean."),
         canon=canon, site=SITE, jsonld=jsonld, wrapcls="narrow")]
-    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a></p>\n')
-    parts.append('<h1 class="h2">How these guides are sourced and checked</h1>\n')
+    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a>'
+                 ' &middot; Editorial methodology</p>\n')
+    parts.append('<h1 class="h2">%s</h1>\n' % METHOD_TITLE)
     for heading, paras in SOURCING_BODY:
         parts.append('<section class="res__block">\n<h2 class="res__h">%s</h2>\n%s\n</section>\n'
                      % (heading, "\n".join(paras)))
