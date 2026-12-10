@@ -4866,7 +4866,8 @@ GUIDES = [
         "bridge": ("Knowing who to call when a paid home-care plan is going wrong "
                "is a different question from knowing whether your parent should "
                "still be living at home at all."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-10",
+        "listed": "2026-11-17",
         "title": "Illinois Home Care Ombudsman: Help When Home Care Isn't Working",
         "h1": "What to do when your parent's in-home care isn't working in Illinois",
         "desc": ("Illinois has an ombudsman for people getting paid help at home "
@@ -4935,6 +4936,10 @@ GUIDES = [
                 "<p>The program&rsquo;s fact sheet, printed in 2026, gives the same "
                 "HelpLine number and email address, says to ask for the Home Care "
                 "Ombudsman Program, and also lists a fax number, (217) 524-2048.</p>",
+                "<p>The department&rsquo;s Home Care Consumer Bill of Rights gives the "
+                "HelpLine&rsquo;s hours as &ldquo;Monday &ndash; Friday 8:30am - 5:00pm "
+                "CST&rdquo; and says the number is &ldquo;Toll-free within "
+                "Illinois&rdquo;.</p>",
                 "<p>The department&rsquo;s Home Care Consumer Bill of Rights is "
                 "written for a senior or an adult with a disability who lives in their "
                 "own home and receives home care or is under a managed care plan. "
@@ -14932,7 +14937,8 @@ GUIDES = [
         "bridge": ("Finding company and support for a parent who lives alone is a "
                    "different question from knowing what kind of care, if any, they "
                    "need now."),
-        "reviewed": "2026-12-04",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-04",
         "title": "A Parent Living Alone and Lonely in Illinois: Who Helps, What It Costs",
         "h1": "My parent lives alone and is lonely: what help is there in Illinois?",
         "desc": ("After a spouse dies, a parent can be left alone. The Senior HelpLine, "
@@ -15025,7 +15031,9 @@ GUIDES = [
                 "drop-in groups: humanities discussion and canasta on Wednesdays, and mah "
                 "jongg on Fridays, each 10 a.m. to noon; the park district says the "
                 "humanities group meets in person and virtually. The center is at 1041A "
-                "Ridge Road in Wilmette; call (847) 256-9623.</p>",
+                "Ridge Road in Wilmette; call (847) 256-9623. The park district&rsquo;s "
+                "page lists the 2026 fee only, so ask the center what membership costs "
+                "for 2027.</p>",
             ]),
             ("What Medicare covers that bears on it", [
                 "<p>Medicare Part B covers a depression screening once a year; in "
