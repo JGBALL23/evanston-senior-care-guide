@@ -13510,7 +13510,8 @@ GUIDES = [
         "bridge": ("Knowing whether your parents can stay together is a different "
                    "question from knowing what level of care each of them needs "
                    "now."),
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-02",
         "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
         "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
         "desc": ("What Illinois law says about two residents sharing a unit, why each "
@@ -13585,7 +13586,12 @@ GUIDES = [
                 "significant change in the resident's physical, cognitive, or "
                 "functional condition&rdquo;. A significant change in one parent&rsquo;s "
                 "health means that parent&rsquo;s plan is reviewed, and revised if "
-                "necessary; the other parent&rsquo;s plan is not part of that review.</p>",
+                "necessary; the other parent&rsquo;s plan is not part of that review. "
+                "If the change means the other parent now needs help their spouse used "
+                "to give, the same rules say each plan is reviewed at least once a year "
+                "&ldquo;or more often as the resident's condition, preferences, or "
+                "service needs change&rdquo;, so ask the community to review that "
+                "parent&rsquo;s plan too.</p>",
             ]),
             ("How a second person is priced", [
                 "<p>No Illinois law or rule read for this guide sets what a second "
@@ -13602,6 +13608,13 @@ GUIDES = [
                 "provided in an establishment&rdquo;: in a licensed assisted living or "
                 "shared housing establishment, Illinois Medicaid will not pay either "
                 "parent&rsquo;s bill.</p>",
+                "<p>Section 295.2030 also makes each contract state &ldquo;The "
+                "establishment's responsibility to provide at least 30 days written "
+                "notice before the effective date of any change in a fee or "
+                "charge.&rdquo; The rule adds that this notice is not required for an "
+                "increase to a resident whose service needs change, as documented in "
+                "that resident&rsquo;s service plan. Each parent has their own "
+                "contract, so this applies to each parent&rsquo;s fees separately.</p>",
                 "<p>Ask each building, and ask for the answers in writing:</p>"
                 '<ul class="res__list">'
                 "<li>What is the base rate for each of them, and is there a separate "
