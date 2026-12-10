@@ -590,24 +590,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-808",
-   "task": "THE HOME PAGE IS OVER ITS OWN WORD BUDGET AND THE BROWSER GATE IS NOT IN THE SUITES. Found by the supervising session on 10 Dec while adding the recognition block; not caused by it. tools/simple_first_check.mjs fails on main: 'homepage shows N words before any tap (budget 760)' with 812 on a desktop and 796 on a phone on main c38fd313 and ec06420a (853 and 837 on main 7a383d1d, which adds the 41-word recognition block the owner asked for), and 'the opened questions are in view' fails on both sizes. 365 of 369 checks pass. The gate is not one of the 17 suites the merge rule runs, so nothing stopped the drift. Do: (1) find with git which merges took the home page over 760 and what made 'the opened questions are in view' fail; (2) propose in ONE review pull request either trims that bring the visible words back under the budget (never the tour form, the consent sentence, the privacy text, a disclosure, the employment sentences or the recognition block), or a reasoned new budget with the count that the owner's own additions need; fix the questions-in-view fault if it is a real fault for a visitor; (3) say in the pull request whether the browser gate can join the suites (it needs Chrome; publish_after_merge.suites runs without one) or should run in the daily check instead.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "key": "simple-first-gate-drift-2026-12-10",
-   "priority": 2,
-   "evidence": "10 Dec 2026, supervising session, node tools/simple_first_check.mjs against _dist of main c38fd313 (before the byline change), ec06420a and 7a383d1d: the same four failures each time, word counts 812/796, 812/796 and 853/837. SIMPLE-FIRST.md sets the rule ('One question, one answer, one next step'; details one tap away).",
-   "expected_tour_acquisition_value": "The first screen and the page's length are what a tired family meets before the assessment; the budget exists to keep the path to the six questions short. A gate that fails silently protects nothing.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and one review pull request); the supervising session merges by the merge rule",
-   "done_when": "One review pull request states when each failure began and either brings the home page under its budget or sets a reasoned new one, with the browser gate passing on its tree; and it says where the gate will run from now on.",
-   "status": "ready",
-   "found_utc": "2026-12-10T01:41Z"
   }
  ],
  "completed": [
@@ -21568,6 +21550,32 @@
    "lesson": "The daily floor of 50 new first contacts cannot be met by email from the residue of the pool: about 4 per research hour; forms and follow-ups with new value are the remaining route.",
    "done_utc": "2026-12-10T01:57Z",
    "minutes": 16
+  },
+  {
+   "id": "ACQ-808",
+   "task": "THE HOME PAGE IS OVER ITS OWN WORD BUDGET AND THE BROWSER GATE IS NOT IN THE SUITES. Found by the supervising session on 10 Dec while adding the recognition block; not caused by it. tools/simple_first_check.mjs fails on main: 'homepage shows N words before any tap (budget 760)' with 812 on a desktop and 796 on a phone on main c38fd313 and ec06420a (853 and 837 on main 7a383d1d, which adds the 41-word recognition block the owner asked for), and 'the opened questions are in view' fails on both sizes. 365 of 369 checks pass. The gate is not one of the 17 suites the merge rule runs, so nothing stopped the drift. Do: (1) find with git which merges took the home page over 760 and what made 'the opened questions are in view' fail; (2) propose in ONE review pull request either trims that bring the visible words back under the budget (never the tour form, the consent sentence, the privacy text, a disclosure, the employment sentences or the recognition block), or a reasoned new budget with the count that the owner's own additions need; fix the questions-in-view fault if it is a real fault for a visitor; (3) say in the pull request whether the browser gate can join the suites (it needs Chrome; publish_after_merge.suites runs without one) or should run in the daily check instead.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "simple-first-gate-drift-2026-12-10",
+   "priority": 2,
+   "evidence": "10 Dec 2026, supervising session, node tools/simple_first_check.mjs against _dist of main c38fd313 (before the byline change), ec06420a and 7a383d1d: the same four failures each time, word counts 812/796, 812/796 and 853/837. SIMPLE-FIRST.md sets the rule ('One question, one answer, one next step'; details one tap away).",
+   "expected_tour_acquisition_value": "The first screen and the page's length are what a tired family meets before the assessment; the budget exists to keep the path to the six questions short. A gate that fails silently protects nothing.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and one review pull request); the supervising session merges by the merge rule",
+   "done_when": "One review pull request states when each failure began and either brings the home page under its budget or sets a reasoned new one, with the browser gate passing on its tree; and it says where the gate will run from now on.",
+   "status": "done",
+   "found_utc": "2026-12-10T01:41Z",
+   "result": "PR #253 (claude/home-gate-1210, 148f7b75). When each failure began, measured on every main merge since 30 Oct: words 724/708 (#5) -> 761 desktop on 21 Nov (#83, first over 760) -> 805/789 on 30 Nov (#114, January calendar reminder) -> 812/796 on 7 Dec (#228) -> 853/837 on 9 Dec (#252, owner's block). The tour questions fell below the screen with #114 (first question 931/861 px on 800/844 screens). Fix: app.js settles a jump on an opened data-open-on-jump row when its first lines would not fit (now 202/176 px); other jumps unchanged. Budget: total 760 -> 860 with its history (all additions below the assessment, all owner-approved), plus a new tighter path budget of 225 words for bar, hero, how-it-works and assessment (214/198 measured). Gate 371/371; all 17 suites green. Where it runs: not in publish.py (no browser guaranteed); recommended as one more suite at the daily package cut (Chrome is in worker sessions), for the supervising session.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#253"
+   },
+   "lesson": "A gate outside the merge suites drifts silently: 4 owner-approved packages took the home page over its budget and pushed the tour questions off-screen without anyone seeing a red line.",
+   "done_utc": "2026-12-10T02:12Z",
+   "minutes": 16
   }
  ],
  "blocked": [],
@@ -21578,7 +21586,7 @@
   "picked": "none (frontier F938 watch, F939 watch; monitor)",
   "why": "Worked: inspect rota I06 and I05 on the 9 Dec Search Console read (both watch, no fault; 2 silent pages for the operator's URL Inspection), monitor (2 genuine visitors, 0 tour requests), same-day sends clean; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-807 done 2026-12-10T01:57Z: Done on 10 Dec 2026. (1) Reply-rate note: ops/research/pool-2026-12.md 'Measurement note, 10 Dec 2026' says first contacts from 10 Dec carry the line in every …",
+ "last_verified_action": "ACQ-808 done 2026-12-10T02:12Z: PR #253 (claude/home-gate-1210, 148f7b75). When each failure began, measured on every main merge since 30 Oct: words 724/708 (#5) -> 761 desktop on 21 Nov (#83…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22578,11 +22586,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSafjziPi92yNi321Le",
-   "utc": "2026-12-10T01:57Z",
+   "utc": "2026-12-10T02:12Z",
    "since_utc": "2026-12-10T01:42Z",
-   "productive_min": 16,
+   "productive_min": 32,
    "deliverables": [
-    "email_draft:ops/proposals/pool-batch6-2026-12.md"
+    "email_draft:ops/proposals/pool-batch6-2026-12.md",
+    "pr:#253"
    ]
   },
   "monitor": {
@@ -27038,8 +27047,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     253
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-12T06:43Z",
     "last_planned_utc": "2026-12-09T06:43Z",
     "last_plan_result": "9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one Evanston desktop completed the assessment and viewed the plan-visit form without submitting, one Skokie desktop went direct to the tour form…"
