@@ -27,3 +27,17 @@ Quotations checked: 14. Claims scope-checked: 12. Scope defects: 0. Corrections 
 Verdict: holds.
 
 Corrections applied: claude/partner-fixes-20261210 3a7e0c8, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (ACQ-816, from a partner reply: the registry search page, em-1209vap).
+
+## Reader check 2026-12-10
+
+Independent reader, branch claude/partner-fixes-20261210 at 3a7e0c8. quotecheck: 16 quotations, 16 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. The changed text is one paragraph under "If you hire directly, the check is yours to make" (sources list gains dph_hcwr_search; reviewed date 2026-12-10). I read both pages myself today (200).
+
+- "IDPH says the check can be made by contacting the department or through its website, where the link reads "Search the Health Care Worker Registry." That link opens the registry's public search page, hcwrpub.dph.illinois.gov." / IDPH Health Care Worker Registry, Resources: the link text "Search the Health Care Worker Registry" has href https://hcwrpub.dph.illinois.gov/Search.aspx (same page as the guide's https://hcwrpub.dph.illinois.gov/search.aspx, which returns 200); under "Health Care Worker Registry": "Verifications can be made by contacting us or this Web site." Same scope (anyone checking a worker; IDPH, Illinois).
+- "The search page says "Last name is required" and tells you to type "just the first few letters of the last name and the first few letters of the first name"." / hcwrpub.dph.illinois.gov/search.aspx (no heading; under "Worker Registry Home"): "To see information on a specific person: type just the first few letters of the last name and the first few letters of the first name, then click on the "Search" button. ... Last name is required." Both quotations exact. Same scope (any person searching the public registry). Ending the quotation without the source's ", then click..." drops no limit.
+- Link: the one new link (hcwrpub.dph.illinois.gov/search.aspx) is external and live; no internal link changed, and the guide's internal links are unchanged from the audited main version.
+- Recommended addition (not a defect): the same search page says "The ability to search by social security number has been removed in an effort to prevent identity theft. However, once the individual is selected you may type in their social security number and verify that it is the correct number. If you are accessing this site to verify a health care worker for employment purposes, please print the screen with that individual's specific information, showing that the social security number has been verified." Scope: anyone verifying a worker "for employment purposes", which includes a family hiring a caregiver directly; the guide could add that step in that sentence's scope.
+- Outside this page (not a correction to it): the same commit adds a 3,032-line certificate bundle, .ilga-bundle.pem, at the repository root. It is not under the publish directory (_dist), so it does not reach the site, but it is a stray file in a review pull request against main and should be dropped from the branch before packaging.
+
+Corrections verified
+
+Corrections applied: claude/partner-fixes-20261210 87ce5ca, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (the recommended addition: verify the number and print the screen for an employment check).
