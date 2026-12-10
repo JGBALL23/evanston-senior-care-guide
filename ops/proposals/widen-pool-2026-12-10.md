@@ -492,3 +492,214 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
+
+## Second round, 10 Dec 2026 (same task): Lake County and older adults' own groups
+
+- Lake County libraries, senior centers and township/village offices: 26 examined, 16 read, 7 written (reasons for the rest in the agent notes: named-staff mailboxes only, 404 or unreadable pages, no website). Older adults' own groups (lifelong learning, civic clubs, women's clubs) near Evanston: 14 read, 2 written (OLLI at Northwestern skipped: its domain is already written; several club sites unreadable here). Not before Mon 14 Dec 14:30 UTC (11 Dec already holds 23).
+- Checks: disclosure_check PASS for all 9 (credibility line on libraries and community groups only); similarity_guard 0.72 with the 48 sent texts and the 23 of 11 Dec ahead: none held after rewrites of em-1211K05 and em-1211K06 (0.77 and 0.75 like em-1211K04).
+
+## em-1211K01: Vernon Area Public Library District, Senior Connections (Lincolnshire)
+
+- Class: library. Route: senior@vapld.info (https://www.vapld.info/seniors.html). Not before 2026-12-14T14:30Z. Credibility line: yes.
+
+Subject: Senior Connections and assisted living residents
+
+```
+Hello Senior Connections team,
+
+Your Senior Connections page says library staff select and deliver books, movies, audiobooks and magazines every three weeks to anyone in the district who cannot visit, whether at home, in a retirement center or in an assisted living facility. Some of those readers' families will at some point have a concern about care in the building, so our guide has a short page on when to call the Long-Term Care Ombudsman and when to use the IDPH complaint line:
+
+https://evanstonseniorcareguide.com/guides/illinois-care-facility-complaint/?ref=em-1211K01
+
+You are welcome to share it or add it to your resources, with or without credit.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K02: Village of Buffalo Grove, Police Department Social Services
+
+- Class: village. Route: PDSocialServices@vbg.org (https://vbg.org/190/Senior-Resources). Not before 2026-12-14T14:30Z. Credibility line: no.
+
+Subject: Senior Handyman page: home modification coverage
+
+```
+Hello Social Services team,
+
+The Village's Senior Resources page describes the Senior Handyman Program with the North West Housing Partnership, including grab bar installation for residents 65 and older, and the CAPABLE pilot that sends an occupational therapist, nurse and handyman to a senior's home. Families planning larger changes often ask what insurance will pay for, so our guide has a page on Medicare's own rules for grab bars and stairway lifts, when a Medicare Advantage plan may cover a home modification, and the VA's HISA grant:
+
+https://evanstonseniorcareguide.com/guides/home-modifications-stair-lift-ramp-illinois/?ref=em-1211K02
+
+You are welcome to share it or add it to your resources, with or without credit.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K03: Libertyville Township
+
+- Class: township. Route: info@libertyvilletownship.us (https://www.libertyvilletownship.us/services/rta-reduced-fare-program). Not before 2026-12-14T14:30Z. Credibility line: no.
+
+Subject: Benefit Access page for Ride Free applicants
+
+```
+Hello Libertyville Township office,
+
+Your RTA Reduced Fare Program page explains that the Township is an application site for the Reduced Fare Permit for seniors 65 and older, and that the Senior Ride Free Permit requires enrollment in the state's Benefit Access Program. For residents who ask what Benefit Access involves, our guide has a plain-language page on the program: the free-ride benefit, the license plate sticker discount, and who qualifies:
+
+https://evanstonseniorcareguide.com/guides/illinois-benefit-access-program/?ref=em-1211K03
+
+You are welcome to share it or add it to your resources, with or without credit.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K04: Fremont Township, Mundelein
+
+- Class: township. Route: caseworker@fremonttownship.com (https://fremonttownship.com/resident-services/for-seniors/). Not before 2026-12-14T14:30Z. Credibility line: no.
+
+Subject: Statewide hotlines for your For Seniors list
+
+```
+Hello Fremont Township caseworker team,
+
+Your For Seniors page lists referrals for Meals on Wheels, the Community Care Program, Benefit Access and elder abuse reporting through Lifescape. Our guide keeps a one-page printable sheet with four statewide lines that could sit alongside that list: Illinois Senior HelpLine 1-800-252-8966 (Monday to Friday 8:30 a.m. to 5:00 p.m.; 711 for Illinois Relay); Adult Protective Services Hotline 1-866-800-1409 (24 hours); IDPH Nursing Home Complaint Hotline 1-800-252-4343; HFS Supportive Living Program Complaint Hotline 1-844-528-8444.
+
+https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1211K04
+
+You are welcome to share it or add it to your resources, with or without credit.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K05: Warren Township Senior Center, Gurnee (Social Services)
+
+- Class: senior center. Route: info@warrentownship.net (https://www.warrentownship.net/Directory.aspx). Not before 2026-12-14T14:30Z. Credibility line: no.
+
+Subject: Two hotlines beside your elder abuse information
+
+```
+Hello Warren Township Senior Center,
+
+Your Social Services page lists a lending closet, discount taxi, SHIP counselors and information on elder abuse. A family who suspects a parent is being harmed or exploited at home can call the Adult Protective Services Hotline, 1-866-800-1409, at any hour; for a problem in a nursing home, the IDPH Nursing Home Complaint Hotline is 1-800-252-4343. Both are checked on the agency's own page. A free one-page sheet prints them with the Senior HelpLine, if your staff want something to hand over, with or without credit:
+https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1211K05
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K06: Ela Area Public Library, Outreach Services (Lake Zurich)
+
+- Class: library. Route: outreach@eapl.org (https://www.eapl.org/services/older-adults). Not before 2026-12-14T14:30Z. Credibility line: yes.
+
+Subject: A handout for your older adults kiosk
+
+```
+Hello Outreach Services team,
+
+The Older Adults page describes a kiosk of informational materials near the first-floor DVDs, and book discussions your outreach staff lead at two senior residences. For that kiosk, a free one-page sheet may help: it puts the Illinois Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5; 711 relay), first, then the lines for suspected abuse and for complaints about a nursing home or a Supportive Living residence, each checked on the agency's page. Print and stock it if it fits, with or without credit:
+https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1211K06
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211K07: Ela Township, Senior Resource Services (Ela 50+, Lake Zurich)
+
+- Class: township. Route: info@elatownship.gov (https://elatownship.gov/directory). Not before 2026-12-14T14:30Z. Credibility line: no.
+
+Subject: Inspection records page for Senior Resource Services
+
+```
+Hello Ela Township Senior Resource Services,
+
+Your Senior Resource Services page says the Senior Resource Specialist answers questions on Medicare, Medicaid and prescription coverage and offers information and referrals for assisted living and nursing homes, along with Alzheimer's and dementia support. For families comparing buildings, our guide has a page on finding Illinois nursing home and assisted living inspection records, what the violation types mean, and what to ask a community to show you:
+
+https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/?ref=em-1211K07
+
+You are welcome to share it or add it to your resources, with or without credit.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211C01: Levy Senior Center Foundation (Evanston)
+
+- Class: senior center foundation (older adults' program sponsor). Route: contact@lscfevanston.org (https://www.lscfevanston.org/levy-longevity-series). Not before 2026-12-14T14:30Z. Credibility line: yes.
+
+Subject: Levy Longevity Series: independent living page
+
+```
+Hello Levy Senior Center Foundation team,
+
+Your Levy Longevity Series page lists the free session "The Gift of Planning: Advance Care Planning & Conversations with the Family" on December 17, and its archive includes "Navigating Changing Care Needs and Anticipating Future Needs." For members weighing a move of their own, our free guide has a page on independent living in Evanston: how it differs from licensed assisted living, what the fee covers, and what to ask before choosing. You are welcome to share it with Levy members or add it to a newsletter, with or without credit.
+
+https://evanstonseniorcareguide.com/guides/independent-living-evanston/?ref=em-1211C01
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## em-1211C02: National Council of Jewish Women, Chicago North Shore Section (Northbrook)
+
+- Class: civic and service club. Route: info@ncjwcns.org (https://ncjwcns.org/events/spotlight-salon-jan2027/). Not before 2026-12-14T14:30Z. Credibility line: yes.
+
+Subject: For your January 11 dementia salon
+
+```
+Hello NCJW Chicago North Shore,
+
+Your events page lists the January 11 Spotlight Salon, "Destigmatizing Dementia: Developing a Dementia Friendly Community," co-sponsored with Skyline Village Chicago. For members who leave it thinking about their own future care, our free guide has a page comparing in-home care, adult day and assisted living in Illinois, with what Medicare and the state's Community Care Program pay for and the questions that decide it. You are welcome to share it with members or include a short item in your newsletter, with or without credit.
+
+https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1211C02
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
+
+P.S. If you would rather I not write again, reply no.
+```
+
