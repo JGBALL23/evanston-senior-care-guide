@@ -22105,10 +22105,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T15:02Z",
+  "utc": "2026-12-10T17:33Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
-  "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
+  "picked": "ACQ-816 done, ACQ-817 done, ACQ-818..821 done, ACQ-822 waiting_on_data (day 1 of 5), ACQ-823/824 done, ACQ-825/826 done, ACQ-827 reopened then fixed, ACQ-828 done, ACQ-829 done",
+  "why": "Worked: PR #257 partner corrections and #258 accuracy additions (all checked by an independent automated reader); PR #256 Back keeps the tour form; 32 partner texts; project PJ12. stopped: project found, remaining lenses to next session; resume: next lens now"
  },
  "last_verified_action": "ACQ-829 done 2026-12-10T17:22Z: Reader agent re-read the corrected timeline sentence of c42fb69 against 9/75(c)(9), (h), (i): same scope; quotations on ilga pages read by web fetch. Correctio…",
  "last_stop": {
@@ -23109,33 +23109,98 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T17:32Z",
-   "since_utc": "2026-12-10T16:42Z",
-   "deliverables": [
-    "pr:257",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "pr:256",
-    "audit:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
-    "audit:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-    "correction:258",
-    "correction:258",
-    "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-    "verification:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
-    "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-    "discovery:channels no project",
-    "project:PJ12 found (lens partners)",
-    "project:PJ12 investigate"
-   ],
-   "productive_min": 38
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScvqeZQZAHyVC7tviE",
+    "start_utc": "2026-12-10T16:42Z",
+    "end_utc": "2026-12-10T17:33Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #257 partner corrections and #258 accuracy additions (all checked by an independent automated reader); PR #256 Back keeps the tour form; 32 partner texts; project PJ12. stopped: project found, remaining lenses to next session; resume: next lens now",
+    "done": 14,
+    "changed": 16,
+    "tasks": "ACQ-816 done, ACQ-817 done, ACQ-818..821 done, ACQ-822 waiting_on_data (day 1 of 5), ACQ-823/824 done, ACQ-825/826 done, ACQ-827 reopened then fixed, ACQ-828 done, ACQ-829 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-10T20:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 10.6,
+    "productive_min": 38,
+    "deliverables": [
+     "pr:257",
+     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "pr:256",
+     "audit:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
+     "audit:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+     "correction:258",
+     "correction:258",
+     "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+     "verification:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
+     "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+     "discovery:channels no project",
+     "project:PJ12 found (lens partners)",
+     "project:PJ12 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks all worked. plan publish +0 and build +0 (same 9 Dec Search Console read, drafts = main). Sweeps: draft-review +0, publish-ready +0, asset-gaps +0, live-accuracy +2 (two audits, both hold, additions applied in #258). Lens channels: no project (older adults' own groups: 2 of 14 qualified, no reach figures). Lens partners: project PJ12, first step shipped. Lenses conversion, competitors, experiments, local-seo, markets, retrospective left for the next session per the discovery rule. Monitor not due (next 00:44Z). Package cut window closed (next 05:00Z).",
+    "resume_when": "next due lens (conversion) at once; PJ12 read 18 Dec; ACQ-822 day 2 from 11 Dec 12:00Z; monitor 11 Dec 00:44Z; package cut 11 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": "PJ12"
+      },
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion",
+      "competitors",
+      "experiments",
+      "local-seo",
+      "markets",
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "project discovery: lens conversion, competitors, experiments, local-seo, markets, retrospective"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
     "start_utc": "2026-12-10T14:12Z",
@@ -27277,87 +27342,35 @@
     "projects_stepped": 3,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbmFfeNH889n2EGXgB",
-    "start_utc": "2026-12-07T14:42Z",
-    "end_utc": "2026-12-07T14:45Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-713 done, seven held round-3 emails rewritten (Cummings fact flagged for a page check, 403 here); guard passes all 14; stopped: no-worthwhile-work; resume: project steps 15:00Z",
-    "done": 1,
-    "changed": 1,
-    "tasks": "ACQ-713 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 3,
-    "deliverables": [
-     "email_draft:ops/proposals (7 files) and ops/growth.json em-1207b,f,t,u,v,y,z"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-713 done; monitor not due (last 13:58Z); payload GSC read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 17:55Z, pipeline 0, no lane plannable); sweeps competitor-gaps/freshness/asset-gaps/draft-review due 17:44-17:56Z; backlog fallback resting until 8 Dec 01:52Z; frontier 0 open, not due; projects PJ07-PJ09 steps not before 15:00Z (reads of today's 14:30Z sends, premature at 14:50Z); project discovery not due; package 20261207 cut, next 8 Dec 05:00Z; floor: (1) ready done, (2) 141 of 150 first contacts ready, previous session found the near-Evanston pool exhausted, (3) local-search improvements done today (ACQ-706/707); ACQ-705 waits on D-009 answer",
-    "resume_when": "15:00Z project steps PJ07-PJ09; 17:44Z sweeps; 17:55Z planner; a reply, tour request or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T15:02Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-10T17:33Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-10T17:17Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-10T17:18Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-10T17:18Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-10T17:26Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-10T17:30Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-10T20:35Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-11T00:44Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-11T05:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-11T05:07Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-11T05:07Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-11T05:07Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -48664,5 +48677,5 @@
    ]
   }
  },
- "next_discovery": "Planner cooldown ends 17:17Z with sweep angles asset-gaps and draft-review (17:18Z) and live-accuracy (17:26Z); monitor due by 00:44Z; package cut 11 Dec 05:00Z (PR #256, the assessment Back-button fix, goes in it under Look at these). Projects: PJ03 11 Dec 15:00Z, PJ08 12 Dec 15:00Z, PJ02 and PJ07 14 Dec 15:00Z; ACQ-515 recheck 12 Dec 07:00Z; ACQ-814 waits until 11 Dec 13:30Z. Nothing waits on Joseph from this session."
+ "next_discovery": "Next session: lens conversion (then competitors, experiments, local-seo, markets, retrospective). ACQ-822 day 2 from 11 Dec 12:00Z. PR #256, #257, #258 wait for the package cut of 11 Dec 05:00Z. PJ12 read 18 Dec."
 }
