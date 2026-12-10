@@ -21581,10 +21581,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T02:28Z",
+  "utc": "2026-12-10T02:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: idle start 13 min after the last close; I07 inbox clean (0 tour requests, 1 automatic FHA survey recorded by hash); stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z"
+  "why": "Worked: idle start 30 min after the last close; I07 inbox: 0 tour requests, no new replies; stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-808 done 2026-12-10T02:12Z: PR #253 (claude/home-gate-1210, 148f7b75). When each failure began, measured on every main merge since 30 Oct: words 724/708 (#5) -> 761 desktop on 21 Nov (#83…",
  "last_stop": {
@@ -22585,14 +22585,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdcDF8EUKXovnU51jW",
-   "utc": "2026-12-10T02:57Z",
-   "since_utc": "2026-12-10T02:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdcDF8EUKXovnU51jW",
+    "start_utc": "2026-12-10T02:57Z",
+    "end_utc": "2026-12-10T02:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start 30 min after the last close; I07 inbox: 0 tour requests, no new replies; stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-10T04:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at start; ready none; plan cooling to 05:32Z; sweeps none due (search-console 04:57Z); monitor not due (last 01:01Z); payload GSC read 2026-12-09T19:41Z already recorded; frontier 0 open, not due; projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z; package cut window opens 05:00Z. Idle-start check: I07 inbox run (clean, nothing new since 02:27Z). Daily floor for Chicago 9 Dec met per earlier closes.",
+    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut; or a tour request or reply",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSckc14krKzzq8ZBFha",
     "start_utc": "2026-12-10T02:27Z",
@@ -26743,60 +26792,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSapy8atcURcYVaHHW2",
-    "start_utc": "2026-12-07T07:27Z",
-    "end_utc": "2026-12-07T07:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T08:29Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 7.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; plan cooling (demand 08:29Z, search 08:58Z, others later); sweeps none due (demand-questions 08:29Z); monitor not due (02:17Z, next 14:17Z; payload GSC read 2026-12-02T20:11Z already in scoreboard); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open, not due; projects none due (next 15:00Z); project discovery not due; package cut today, next 8 Dec 05:00Z; daily floor: 123 email drafts + 29 form messages ready (>=150 pool); INSPECT rota current (I07 06:12Z, I01 after 6 Dec merges): repeating now would be blind polling",
-    "resume_when": "2026-12-07T08:29Z demand-questions sweep and planner cooldown end; 14:17Z monitor; 15:00Z ACQ-603 and project step; or the merge of #214",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T02:28Z",
+   "written_utc": "2026-12-10T02:57Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26868,7 +26867,7 @@
    "second_cut_note": "9 Dec second cut (cse_014eaiSdXBdYCWesXy2ppwF2): #246 falls guide shoes and feet, reader-verified, merged cleanly; all suites pass.",
    "merged_utc": "2026-12-09T09:46Z"
   },
-  "next_discovery": "Package cut 10 Dec 05:00Z: #251 (partner replies), #253 (tour questions in view after a jump; gate budgets) and rebuilt #247/#248/#249; #252 goes live at the next publish run. Batch 6 (4 first contacts with the credibility line) is ready for Mon 14 Dec. Nothing waits on Joseph.",
+  "next_discovery": "Search-console sweep due 04:57Z and the daily package cut 05:00Z (#251, #253, rebuilt #247-#249); planner cooldown and asset-gaps, draft-review, live-accuracy sweeps 05:32-05:36Z. Nothing waits on Joseph beyond the package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
