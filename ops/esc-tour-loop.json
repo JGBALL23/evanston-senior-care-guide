@@ -633,14 +633,14 @@
    "note": "Day 1 of 5 (10 Dec): 23 texts ready for 11 Dec in ops/proposals/widen-pool-2026-12-10.md (verify 1, offices and libraries 15, follow-ups 7); list of organisation numbers on live guides at ops/research/named-in-guides-2026-12-10.csv. 40 organisations read; below the 40-a-day aim because north and northwest Cook libraries, senior centers and offices near Evanston are already written (known orgs 703) and the 9 Dec verify sweep had closed nearly every named organisation; reasons per organisation in the proposals file's Result. Next day: Chicago north-side libraries and senior centers, then Lake County offices and libraries; follow-ups for the 7 Dec round fall due 11 Dec."
   },
   {
-   "id": "ACQ-827",
-   "task": "Verify the corrections to how-long-to-move-into-assisted-living-illinois (commit 6426f79 on claude/accuracy-20261210-2)",
+   "id": "ACQ-829",
+   "task": "Verify the corrections to how-long-to-move-into-assisted-living-illinois (commit c42fb69 on claude/accuracy-20261210-2)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:6426f79",
+   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:c42fb69",
    "priority": 1,
-   "evidence": "commit 6426f79, PR #258",
+   "evidence": "commit c42fb69, PR #258",
    "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
    "impact": 2,
    "confidence": 4,
@@ -648,25 +648,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-10T17:18Z"
-  },
-  {
-   "id": "ACQ-828",
-   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (commit 5776dbb on claude/accuracy-20261210-2)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:couple-different-care-needs-assisted-living-illinois:5776dbb",
-   "priority": 1,
-   "evidence": "commit 5776dbb, PR #258",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T17:18Z"
+   "found_utc": "2026-12-10T17:20Z"
   }
  ],
  "completed": [
@@ -22061,6 +22043,56 @@
    },
    "done_utc": "2026-12-10T17:18Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-827",
+   "task": "Verify the corrections to how-long-to-move-into-assisted-living-illinois (commit 6426f79 on claude/accuracy-20261210-2)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:6426f79",
+   "priority": 1,
+   "evidence": "commit 6426f79, PR #258",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T17:18Z",
+   "result": "Reader agent checked the sentences of 6426f79: all hold except the timeline advice (dropped sterile and the routine urinary catheter exception of 9/75(c)(9)). Reopened; corrected in c42fb69 with the reader-s sentence; one re-check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-10T17:20Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-828",
+   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (commit 5776dbb on claude/accuracy-20261210-2)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:couple-different-care-needs-assisted-living-illinois:5776dbb",
+   "priority": 1,
+   "evidence": "commit 5776dbb, PR #258",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T17:18Z",
+   "result": "Reader agent: the four changed sentences of 5776dbb quote 295.4010(d) and 295.2030(b)(4) exactly, same scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-10T17:20Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -22071,7 +22103,7 @@
   "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
   "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
  },
- "last_verified_action": "ACQ-825 done 2026-12-10T17:18Z: Commit 5776dbb on claude/accuracy-20261210-2, PR #258: additions 1 (295.4010(d) review as service needs change) and 3 (295.2030(b)(4) 30-day fee notice) applie…",
+ "last_verified_action": "ACQ-828 done 2026-12-10T17:20Z: Reader agent: the four changed sentences of 5776dbb quote 295.4010(d) and 295.2030(b)(4) exactly, same scope. Corrections verified.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23071,7 +23103,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T17:18Z",
+   "utc": "2026-12-10T17:20Z",
    "since_utc": "2026-12-10T16:42Z",
    "deliverables": [
     "pr:257",
@@ -23083,9 +23115,15 @@
     "audit:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
     "audit:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
     "correction:258",
-    "correction:258"
+    "correction:258",
+    "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+    "verification:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md"
    ],
-   "productive_min": 20
+   "productive_min": 24,
+   "current": {
+    "what": "ACQ-829",
+    "since_utc": "2026-12-10T17:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"

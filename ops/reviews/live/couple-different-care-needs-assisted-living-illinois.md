@@ -63,3 +63,17 @@ Verdict: publish-ready
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
 
 Corrections applied: claude/accuracy-20261210-2 5776dbb, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (additions 1 and 3; addition 2 not applied: its only source, 42 U.S.C. 1396r-5, is on a host the citation gate does not allow; PR #258).
+
+## Reader check 2026-12-10
+
+Commit 5776dbb on claude/accuracy-20261210-2, read in a fresh clone. quotecheck.py again could not read the 7 ftp.ilga.gov pages (HTTP 000, incomplete TLS chain); I read 295.4010 and 295.2030 myself over HTTPS with the proxy CA bundle plus ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem, verification on. Both new quotations are FOUND character for character. The commit adds no links; the other changes are only dates (byline, "read ... on 10 December 2026", footer, dateModified, sitemap lastmod).
+
+- "If the change means the other parent now needs help their spouse used to give, the same rules say each plan is reviewed at least once a year "or more often as the resident's condition, preferences, or service needs change", so ask the community to review that parent's plan too." Source: 77 Ill. Adm. Code 295.4010(d), Section 295.4010 Service Plan: "The service plan, which shall be reviewed annually, or more often as the resident's condition, preferences, or service needs change, shall serve as a basis for the service delivery contract between the provider and the resident". Same scope: each resident of an Illinois assisted living or shared housing establishment; the guide applies it to the other parent as a resident. "At least once a year" is a fair rendering of "annually, or more often", and "the same rules" correctly points to 295.4010.
+- "Section 295.2030 also makes each contract state "The establishment's responsibility to provide at least 30 days written notice before the effective date of any change in a fee or charge."" Source: 77 Ill. Adm. Code 295.2030(b)(4), Section 295.2030 Establishment Contracts, (b) "The establishment contract shall also include: ... 4) The establishment's responsibility to provide at least 30 days written notice before the effective date of any change in a fee or charge." Same scope: each Illinois AL/SH contract; the guide correctly says it is a contract term.
+- "The rule adds that this notice is not required for an increase to a resident whose service needs change, as documented in that resident's service plan." Source: same item: "A licensee is not required to provide 30 days written notice of increase to a resident whose service needs change, as documented in the resident's service plan". Same scope: the resident whose own service needs changed.
+- "Each parent has their own contract, so this applies to each parent's fees separately." Source: 295.2030(a): "A contract between an establishment and a resident ..."; the exception in (b)(4) is tied to "the resident's service plan". Same scope: per resident, so one parent's needs-based increase does not lift the notice for the other parent's fees.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+Corrections verified: 2026-12-10, agent in cse_014eaiScvqeZQZAHyVC7tviE (commit 5776dbb on claude/accuracy-20261210-2, PR #258).
