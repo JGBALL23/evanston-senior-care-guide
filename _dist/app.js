@@ -1037,6 +1037,7 @@ function wireResult() {
       beacon(FUNNEL.restarted);
       audience = null;
       renderAudience();
+      rewindAssessHistory();
       document.getElementById("assessment").scrollIntoView({ block: "start" });
     });
   }
@@ -1297,14 +1298,80 @@ quizEl.addEventListener("click", (event) => {
    page as before. */
 let assessPushed = false;
 let assessBaseHref = "";
+/* How many of this page's own entries sit above the one it started on
+   (esgI on each entry), so that "Start over" can return to it in one
+   move instead of leaving up to seven entries where Back changes nothing. */
+let assessIndex = 0;
+let assessRewinding = false;
+/* 10 Dec 2026 (pull request 256, review): the tour form sits inside the
+   result, so drawing the result again empties it. What a visitor has
+   typed into its text boxes and its one list is kept HERE, in this page's
+   memory only, while Back or Forward shows another step, and put back
+   when the result is drawn again. Nothing is stored or sent, and the
+   consent box is never kept: after a redraw it is unticked and the
+   visitor ticks it again. */
+let keptTourValues = null;
 
 function pushAssessStep(at) {
   if (!window.history || typeof history.pushState !== "function") return;
   try {
-    if (!assessPushed) assessBaseHref = window.location.href;
-    history.pushState({ esgAssess: at }, "");
+    if (!assessPushed) { assessBaseHref = window.location.href; assessIndex = 0; }
+    assessIndex += 1;
+    history.pushState({ esgAssess: at, esgI: assessIndex }, "");
     assessPushed = true;
   } catch (err) { /* no history support: the in-page buttons still work */ }
+}
+
+/* The step on screen, in the same terms as the history entries. */
+function shownAssessView() {
+  if (quizEl.querySelector("#plan-form") || quizEl.querySelector("#restart")) return "result";
+  if (quizEl.querySelector(".aud")) return "audience";
+  return step;
+}
+
+function keepTourValues() {
+  const form = quizEl.querySelector("#plan-form");
+  if (!form) return;
+  const kept = {};
+  document.querySelectorAll('#plan-form input, #plan-form select, #plan-form textarea, [form="plan-form"]').forEach((el) => {
+    if (!el.name || el.type === "checkbox" || el.type === "radio" ||
+        el.type === "hidden" || el.type === "submit" || el.type === "button") return;
+    if (el.value) kept[el.name] = el.value;
+  });
+  keptTourValues = Object.keys(kept).length ? kept : null;
+}
+
+function restoreTourValues() {
+  if (!keptTourValues || !quizEl.querySelector("#plan-form")) return;
+  document.querySelectorAll('#plan-form input, #plan-form select, #plan-form textarea, [form="plan-form"]').forEach((el) => {
+    if (!el.name || el.type === "checkbox" || el.type === "radio" ||
+        el.type === "hidden" || el.type === "submit" || el.type === "button") return;
+    if (Object.prototype.hasOwnProperty.call(keptTourValues, el.name) && !el.value) {
+      el.value = keptTourValues[el.name];
+    }
+  });
+}
+
+/* A #section link (Ask about a tour, the tour questions) adds an entry of
+   the browser's own with no state. It is marked as belonging to the step
+   on screen, so that Back from it to that step changes nothing. */
+window.addEventListener("hashchange", () => {
+  if (!assessPushed || history.state) return;
+  try {
+    assessIndex += 1;
+    history.replaceState({ esgAssess: shownAssessView(), esgI: assessIndex }, "");
+  } catch (err) { /* leave the entry as it is */ }
+});
+
+/* "Start over": return to the entry the page started on, in one move. */
+function rewindAssessHistory() {
+  const st = window.history && history.state;
+  const depth = st && typeof st.esgI === "number" ? st.esgI : 0;
+  keptTourValues = null;
+  if (!assessPushed || depth < 1) return;
+  assessRewinding = true;
+  assessIndex = 0;
+  history.go(-depth);
 }
 
 function onTopAssessEntry() {
@@ -1320,7 +1387,21 @@ function answeredCount() {
 
 window.addEventListener("popstate", (event) => {
   if (!assessPushed) return;
+  if (assessRewinding) {
+    /* The move "Start over" asked for: the questions are already on screen. */
+    assessRewinding = false;
+    assessIndex = 0;
+    return;
+  }
   const at = event.state && event.state.esgAssess;
+  assessIndex = (event.state && typeof event.state.esgI === "number") ? event.state.esgI : 0;
+  /* Never draw again what is already on screen: coming back from a
+     #section entry to the step being shown changes nothing. */
+  const shown = shownAssessView();
+  if ((at === undefined || at === null) && assessBaseHref === window.location.href && shown === "audience") return;
+  if (at !== undefined && at !== null && at === shown) return;
+  if (shown === "result") keepTourValues();
+  if (at === "audience") { step = 0; renderAudience(); return; }
   if (at === undefined || at === null) {
     /* An entry that is not ours (a #section link visited in between)
        is left to the browser. */
@@ -1333,7 +1414,7 @@ window.addEventListener("popstate", (event) => {
   if (!audience) { renderAudience(); return; }
   const done = answeredCount();
   if (at === "result") {
-    if (done >= QUESTIONS.length) { renderResult(); return; }
+    if (done >= QUESTIONS.length) { renderResult(); restoreTourValues(); return; }
     step = done;
   } else {
     step = Math.min(Number(at) || 0, done);
