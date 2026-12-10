@@ -21699,10 +21699,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T05:30Z",
+  "utc": "2026-12-10T05:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-809 done, ACQ-811 done, ACQ-812 done, ACQ-813 done, ACQ-810 added waiting_on_data",
-  "why": "Worked: package #254 cut (6 PRs incl. new Medicaid renewal guide) and second cut with audit fix #255; stopped: no-worthwhile-work; resume: project step 06:00Z, demand-questions sweep 09:43Z"
+  "picked": "none (project step PJ10)",
+  "why": "Worked: PJ10 daily read (0 genuine .ics, 0 cal-jan landings); tour-inquiry check clean (only the marked test); stopped: no-worthwhile-work; resume: planner and demand-questions sweep 09:43Z"
  },
  "last_verified_action": "ACQ-813 done 2026-12-10T05:26Z: Reader agent (fresh context, exact brief) checked 5ed44a7d: both changed sentences match their sources in wording and scope (DoA form NOTE before paragraph 6; …",
  "last_stop": {
@@ -22704,18 +22704,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScaTJn3ktFMBHes7GQ",
-   "utc": "2026-12-10T05:43Z",
-   "since_utc": "2026-12-10T05:42Z",
-   "productive_min": 1,
-   "deliverables": [
-    "project:PJ10 investigate"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScaTJn3ktFMBHes7GQ",
+    "start_utc": "2026-12-10T05:42Z",
+    "end_utc": "2026-12-10T05:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ10 daily read (0 genuine .ics, 0 cal-jan landings); tour-inquiry check clean (only the marked test); stopped: no-worthwhile-work; resume: planner and demand-questions sweep 09:43Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (project step PJ10)",
+    "next": "no",
+    "wake_minutes": 210,
+    "next_due_utc": "2026-12-10T09:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 9.7,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ10 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; PJ10 step done (Netlify 9 Dec 05:53Z-10 Dec 05:43Z); package 20261210 cut (#254 with #255), recut not due; plan not due (cooldown ends 09:43Z); sweeps none due (demand-questions 09:43Z); frontier 0 open, not due; project discovery not due; other projects not before 14:00Z; backlog discovery resting until 12 Dec 01:46Z; monitor not due (13:01Z); payload GSC read 2026-12-09T19:41Z already recorded; Gmail Tour Inquiry newer_than:3d: 1 message, the excluded marked test, no alert",
+    "resume_when": "planner cooldown and demand-questions sweep 09:43Z; monitor 13:01Z; PJ02/PJ07 steps 14:00Z; a merge of #254, a reply from a person or a tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf7QCW3uNHiw831Nks",
     "start_utc": "2026-12-10T05:12Z",
@@ -26865,66 +26912,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScXXSsXy1QfRR2ry3h",
-    "start_utc": "2026-12-07T09:27Z",
-    "end_utc": "2026-12-07T09:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 260,
-    "next_due_utc": "2026-12-07T14:17Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 7.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; plan not due (cooldown ends 17:55Z); sweep none due (competitor-gaps, freshness 17:44Z); fallback resting until 8 Dec 01:52Z; frontier not due (0 open); projects none due (next 15:00Z); project discovery not due; package 20261207 cut, next 8 Dec 05:00Z; monitor not due (02:17Z, next 14:17Z); payload GSC read 2026-12-02T20:11Z already in scoreboard; daily floor met (123 email drafts + 29 form messages ready, local-search improvements shipped today); I07 inspection done 08:57Z, repeating now would be blind polling",
-    "resume_when": "monitor 14:17Z; ACQ-603 and project step 15:00Z; sweep angles from 17:44Z; a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T05:30Z",
+   "written_utc": "2026-12-10T05:43Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-10T06:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-10T09:43Z",
      "what": "planner cooldown ends"
@@ -26936,6 +26929,10 @@
     {
      "utc": "2026-12-10T13:01Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-10T14:00Z",
+     "what": "project step"
     },
     {
      "utc": "2026-12-10T15:00Z",
@@ -48086,5 +48083,5 @@
    ]
   }
  },
- "next_discovery": "Next: project step at 06:00Z, demand-questions sweep and planner cooldown at 09:43Z, monitor at 13:01Z. Waiting on Joseph (via the supervising session): merge of package #254 (6 PRs incl. #255) and decision A (fallback phone number)."
+ "next_discovery": "Next: planner cooldown and the demand-questions sweep at 09:43Z, monitor 13:01Z, PJ02 and PJ07 steps 14:00Z, PJ10 read 11 Dec 06:00Z. Waiting on Joseph: package #254 (with #255) and decision A (fallback phone number)."
 }
