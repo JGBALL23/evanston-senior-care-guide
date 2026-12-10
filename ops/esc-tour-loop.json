@@ -22763,13 +22763,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdv7GtkDy2WvZVcBnF",
-   "utc": "2026-12-10T14:36Z",
+   "utc": "2026-12-10T15:01Z",
    "since_utc": "2026-12-10T14:12Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "project:PJ07 measure",
     "project:PJ02 execute",
-    "pr:#256"
+    "pr:#256",
+    "project:PJ08 measure",
+    "project:PJ03 execute"
    ]
   },
   "monitor": {
@@ -46565,7 +46567,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Cap 7 a week since 1 Dec (L1). Measure each new tag (warm-*, fb-hp-1204, fb-wnk-1206, fb-wil-1208, fb-nsh-1210, fb-hp-1211, fb-edg-1212, fb-wnk-1213, fb-rp-1214, fb-lf-1215, fb-evsk-1216). Texts ready for every slot to Wed 16 Dec; next to prepare: Thu 17 Dec slot (by 15 Dec 15:00Z), preferring the hook with the most measured visitors that the group has not seen.",
+    "next_step": "On 11 Dec after 15:00Z: Netlify fb-nsh-1210 landings and facebook.com referrers at +24h if it shipped (growth.json shipped time or state.json action); member comments on the E2 question posts as counts only (supervising session's record); next text to prepare: Thu 17 Dec slot by 15 Dec 15:00Z.",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -46631,10 +46633,16 @@
       "run": "cse_014eaiSchXTRRkxkUqzLuygY",
       "result": "Prepared P-EVSK-1216-AS in growth.json (ready, Evanston/Skokie group, Wed 16 Dec, tag fb-evsk-1216): the six-question assessment hook (6 genuine visitors as fb-wnk-1201), never yet posted in this group; every claim read on the live home page 1 Dec 2026; disclosure before the link, link last. Texts now cover every slot to Wed 16 Dec.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-10T15:01Z",
+      "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
+      "result": "Measure step, 10 Dec 2026 15:01Z. Facebook state (state.json actions, read this session): since 3 Dec the posts have been no-link question posts (fb-lkf-1206 on 6 Dec, fb-wil-1207 on 7 Dec, fb-win-1208 on 8 Dec, each test E2/E2b/E2c by the supervising session). No linked post has shipped since fb-nsh-1203. growth.json still shows fb-wil-1208 and fb-evsk-1209a as ready with no shipped time; fb-nsh-1210 is due today at 15:08Z. Netlify for the 24 hours to 15:01Z (top-40 referrers, urls_with_query pages 1-2, landed-beacon filter for the three E2 tags): no facebook.com referrer, no fb- tagged landing and no beacon for fb-lkf-1206, fb-wil-1207 or fb-win-1208 (expected, since the posts have no link). scoreboard.daily facebook visitors: 7 Dec 0, 8 Dec 1 (fb-wnk-1120), 9 Dec 0, 10 Dec to 06:44 Chicago 0. Artifact: this reading.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-10T15:00Z",
-    "updated_utc": "2026-12-01T19:45Z"
+    "not_before_utc": "2026-12-11T15:00Z",
+    "updated_utc": "2026-12-10T15:01Z"
    },
    {
     "id": "PJ04",
@@ -46848,11 +46856,11 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "On 10 Dec after 15:00Z: if still no reply or tagged open from a second move manager, keep the class at four offers and move the step to the next referrer class in the plan.",
+    "next_step": "On 12 Dec after 15:00Z (+48-72h of the 9-10 Dec sends): classify the who-to-call PDF fetches tagged em-1209g*, em-1209n, em-1210p* and fz-4532* with get-request-detail (datacenter scanner within minutes of the send vs residential or mobile later); tally replies, genuine tagged opens and placements per referrer class; count offers toward the 20-offer kill mark; choose the next offers' class from the class with a genuine open (move managers stay at four).",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
-    "stage": "build",
+    "stage": "measure",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
     "log": [
@@ -46944,10 +46952,16 @@
       "run": "cse_014eaiSei4FvHkWderEiyNbG",
       "result": "Measure step 8 Dec 2026 17:45Z (after 15:00Z): Netlify top-40 referrers for the last 24h show no ?ref=em-1207g, em-1207h, em-1207i, em-1210i or em-1205h; Gmail in:inbox newer_than:2d has no reply from a move manager (2 replies from a person today were a state agency and a ward office, other classes). Nothing moved. Artifact: this reading.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-10T15:01Z",
+      "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
+      "result": "Step at 10 Dec 15:01Z, +6 days after the 4-5 Dec planner offers. Netlify request logs for the 24 hours to 15:01Z (read this session; filter: senior-living-planner.pdf with ?ref=em-1210i, em-1207g, em-1207h, em-1207i or no query): one untagged planner open (9 Dec 15:12Z) and no tagged open. Gmail in:inbox newer_than:1d and 3d (metadata only): no move-manager reply. So no second move manager has replied or opened the offer. The rule applies: the move-manager class stays at four offers (em-1207g/h/i, em-1210i: one repeat-open recipient, 0 replies) and the next offers go to the next referrer class. The same Netlify read (urls_with_query pages 1-2) shows tagged fetches of the who-to-call sheet PDF from the 9-10 Dec pool sends (em-1209g01-g06, em-1209n, em-1210p02/p04/p08, fz-4532a/b). These are still unclassified: fetches within minutes of a send are usually mail-link scanners. Artifact: this reading.",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-08T17:40Z",
-    "not_before_utc": "2026-12-10T15:00Z",
+    "updated_utc": "2026-12-10T15:01Z",
+    "not_before_utc": "2026-12-12T15:00Z",
     "priority": 1
    },
    {
