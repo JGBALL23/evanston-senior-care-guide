@@ -143,6 +143,14 @@ const OWN_SERVICE_SOURCES = {
   // change in its review pull request; drop this entry and the commit that
   // adds the paragraph to leave it out.
   "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
+  // Solid Waste Agency of Lake County: its own Gurnee household chemical
+  // waste service (how to reach it, how to book, whom and what it takes),
+  // never anything else. The agency wrote on 10 Dec 2026 (em-1210w03) that
+  // the number the State's list gives for its site is out of date. Proposed
+  // by the ESCG worker (ACQ-816) as a named check change in its review pull
+  // request; drop this entry and the commit that adds the paragraph to leave
+  // it out.
+  "parent-belongings-moving-assisted-living-evanston": ["swalco.org/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));

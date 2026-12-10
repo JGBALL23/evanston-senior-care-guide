@@ -547,6 +547,8 @@ SRC = {
                             'https://www.va.gov/geriatrics/pages/Making_Decisions.asp'),
     "dph_hcwr": ('Illinois Department of Public Health — Health Care Worker Registry',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-worker-registry.html'),
+    "dph_hcwr_search": ('Illinois Department of Public Health — Health Care Worker Registry public search, read 10 Dec 2026',
+                        'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
@@ -1042,6 +1044,15 @@ SRC = {
                  'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste.html'),
     "iepa_hhw_collections": ('Illinois EPA \u2014 Household Hazardous Waste Collections (long-term collection locations), read 7 Dec 2026',
                              'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/collections.html'),
+    # The Solid Waste Agency of Lake County's own pages, for its own Gurnee
+    # household chemical waste service only (own-service source). Read 10 Dec
+    # 2026 after the agency wrote that the State's listed number was out of date.
+    "swalco_hcw": ('Solid Waste Agency of Lake County \u2014 Household Chemical Waste (HCW), read 10 Dec 2026',
+                   'https://www.swalco.org/165/Household-Chemical-Waste-HCW'),
+    "swalco_accepted": ('Solid Waste Agency of Lake County \u2014 HCW Accepted & Unacceptable Items, read 10 Dec 2026',
+                        'https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items'),
+    "swalco_contact": ('Solid Waste Agency of Lake County \u2014 Contact Us, read 10 Dec 2026',
+                       'https://www.swalco.org/152/Contact-Us'),
     "irs_p526": ('IRS \u2014 Publication 526 (2025), Charitable Contributions',
                  'https://www.irs.gov/publications/p526'),
     "idoa_icc": ('Illinois Department on Aging — Illinois Care Connections (ICC) Referrals',
@@ -6752,7 +6763,8 @@ GUIDES = [
         "bridge": ("Checking that a worker is eligible for this work is a "
                    "different question from knowing whether paid help at home "
                    "is the right level of care for your parent at all."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-10",
+        "listed": "2026-11-17",
         "title": "Is It Safe to Hire a Caregiver Directly for Your Parent in Illinois?",
         "h1": "Is it safe to hire a caregiver directly for your parent in Illinois?",
         "desc": ("An Illinois home care agency runs the background check for "
@@ -6772,7 +6784,7 @@ GUIDES = [
                    "Worker Background Check Act and displays administrative "
                    "findings of abuse, neglect or misappropriation of "
                    "property."),
-        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_home_services",
+        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
                         "dph_home_services_faq", "idph_ccr"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
@@ -6841,7 +6853,13 @@ GUIDES = [
                 "same registry check.</p>",
                 "<p>IDPH says the check can be made by contacting the "
                 "department or through its website, where the link reads "
-                "&ldquo;Search the Health Care Worker Registry.&rdquo;</p>",
+                "&ldquo;Search the Health Care Worker Registry.&rdquo; That link "
+                "opens the registry&rsquo;s public search page, "
+                "<a href=\"https://hcwrpub.dph.illinois.gov/search.aspx\" "
+                "rel=\"noopener\" target=\"_blank\">hcwrpub.dph.illinois.gov</a>. "
+                "The search page says &ldquo;Last name is required&rdquo; and "
+                "tells you to type &ldquo;just the first few letters of the last "
+                "name and the first few letters of the first name&rdquo;.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>IDPH&rsquo;s registry page describes what the registry "
@@ -14830,7 +14848,7 @@ GUIDES = [
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-10",
         "listed": "2026-12-03",
         "title": "Parent Moving to Assisted Living: What to Do With Their Belongings",
         "h1": "Moving a parent into assisted living: what to do with the furniture and belongings that will not fit, in Evanston",
@@ -14852,7 +14870,8 @@ GUIDES = [
                    "laptops and monitors, but says desktop computers are no longer "
                    "accepted there."),
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
-                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections"),
+                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
+                        "swalco_hcw", "swalco_accepted", "swalco_contact"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -14956,11 +14975,20 @@ GUIDES = [
                 "residents, includes the City of Chicago&rsquo;s at Goose Island, 1150 "
                 "North Branch (312-744-3060; Tuesdays 7 a.m. to noon, Thursdays 2 to "
                 "7 p.m., and the first Saturday of every month 8 a.m. to 3 p.m.), and "
-                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee "
-                "(847-336-9340), which keeps its own collection schedule. The "
-                "State&rsquo;s page asks you to contact the site to see what "
-                "materials it is accepting, so call before you go and ask whether it "
-                "takes residents of Evanston.</p>",
+                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee. The "
+                "State&rsquo;s page asks you to contact a site to see what materials "
+                "it is accepting, so call Goose Island before you go and ask whether "
+                "it takes residents of Evanston.</p>",
+                "<p>For the Gurnee site, go by the agency&rsquo;s own pages rather "
+                "than the State&rsquo;s list. Its contact page gives its phone number "
+                "as 847-377-4950 and says household chemical waste drop-off is by "
+                "appointment only. Its household chemical waste page says the program "
+                "&ldquo;provides Illinois residents with the opportunity to responsibly "
+                "manage these materials,&rdquo; that it is for residential waste only, "
+                "and that the year-round drop-off at the Gurnee facility offers "
+                "collections twice a month &ldquo;(except December)&rdquo;; book the "
+                "appointment through that page. Its list of accepted items includes "
+                "mercury thermometers and latex paint.</p>",
             ]),
             ("Giving furniture and household goods away: the federal tax rule", [
                 "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
