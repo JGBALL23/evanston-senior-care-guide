@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-10T09:51Z",
-  "last_run_utc": "2026-12-10T09:51Z",
+  "updated_utc": "2026-12-10T15:54Z",
+  "last_run_utc": "2026-12-10T15:54Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -605,7 +605,6 @@
     ]
   },
   "log": [
-    "2026-12-07T10:00Z supervising session: Mon daily check. Package #214 reviewed and merged 09:49Z (main fb3fd3b: scam-reporting guide, five family tour questions on the home page, falls, legal aid and memory care additions). Worker's source question on ACQ-438 answered yes (gate #219 merged 09:58Z, main f5ab9a3). Pool task ACQ-700 queued: the 215 organisations are all written to by Thursday. Send recipe now covers the no-link version D. Record: 43 partner emails sent, 1 listing form, 0 replies from a person, 0 tour requests. Today: about 60 emails in three rounds, up to 12 forms, question post in Wilmette.",
     "2026-12-07T13:30Z supervising session: post-publish pass. Live = main f5ab9a3 since 12:30Z (#214, #219). Search Console: the new scam guide was unknown to Google, indexing requested; re-crawl requested for nine changed pages (Medicare guide, Benefit Access, FIDE SNP, complaint, look-back, Supportive Living, Medicaid long-term care, home page, advance directive); sitemap resubmitted (84). Yesterday's requested pages are indexed. Week over week (28 Nov to 4 Dec against 21 to 27 Nov): 3 clicks and 1.26K impressions against 5 and 1.46K; without the Medicare guide impressions rose 31%. Note in ops/research/gsc-2026-12-07-week-compare.md; task ACQ-703. No listing form was due.",
     "2026-12-07T13:55Z supervising session: partner send, round 1. 17 sent 13:39-13:57Z from Gmail's own window, each guarded and found in Sent: 10 verify emails (is our line about you right?), Edgewater Village, Cornerstone Caregiving, RoundTable tip B, and 4 follow-ups in their threads (Morton Grove, Niles Township, Pestinger Law, Center for Disability & Elder Law). Held by the similarity guard: em-1207e, em-1207r and em-1210r06 (rewrite task ACQ-704). No bounce so far. Sent in all: 60.",
     "2026-12-07T14:01Z supervising session: the two follow-ups the worker rewrote at 13:43Z (ElderSmart, Residential Home Health) passed the guard and went out in their threads at 14:00 and 14:01Z. Round 1 total 19; sent in all 62. em-1210r06 still waits for a rewrite.",
@@ -644,11 +643,11 @@
     "2026-12-10T01:41Z supervising session, OWNER'S INSTRUCTION of 9 Dec (19:17 Chicago), RECOGNITION AND CREDIBILITY LINE: the citation on the State representative's office page was read first (01:21Z, his Chrome: the sentence 'Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource.' and its link are there; the site is the office's own). SITE: PR #252 merged 01:34Z as main 7a383d1d after all 17 suites passed: one quiet block at the end of the home page's About section with the approved sentence, one link to that page and the line 'This is a citation, not an endorsement or an affiliation; the guide is independent.'; no button, image or badge; 10 new conditional checks in test.js (removal passes without a test change). EMAILS: the approved line with its link now stands directly under the signature of 80 unsent first contacts (businesses that serve older adults, healthcare, community organisations, libraries, senior centers); 20 ready texts stay without it (12 to elected offices, 8 verification requests); never in replies, follow-ups, form messages, posts, or a text with a tour link; nothing sent is resent. TOOLS: disclosure_check.py checks the line (required, forbidden or optional per item) and similarity_guard.py takes it out before comparing, as the owner asked; nothing else about the guard changed; 57 checks pass. FOUND ON THE WAY: on 9 Dec the supervising session ran a private copy of the guard that had not been updated since 5 Dec; it held 14 texts that the current guard passes (the worker has since rewritten them; 49 of the day's 50 still went out). The send procedure now names the copy in this branch. Policy: disclosure-policy.md section 9 (where the line goes, where not, daily reading of the page, removal the day the citation goes, future listings only after they are public).",
     "2026-12-10T01:41Z supervising session, LIVE CHECK of PR #250 (byline and methodology page): LIVE since the 01:27Z publish (read 2026-12-10T01:31Z). All 86 changed pages fetched with the harness user agent return 200 and 86 of 86 equal the build on main ec06420a (the host's privacy-link form aside). On the live site the words 'AI tools' stand on /sourcing/ only, the old title 'sourced and checked' is on no page, and all 82 guides carry the new byline with the methodology link.",
     "2026-12-10T02:33Z supervising session, LIVE CHECK of PR #252 (home page recognition block): LIVE since the 02:27Z publish (read 2026-12-10T02:33Z). The home page and styles.css fetched with the harness user agent equal the build on main 7a383d1d (the host's privacy-link form aside), as do /sourcing/, /guides/, /assisted-living-evanston/ and one guide. The live home page carries the block once, at the end of About: the approved sentence, exactly one link to the office's page, and the line that a citation is not an endorsement or an affiliation; the office is named in that block and on no other page fetched.",
-    "2026-12-10T09:51Z supervising session, DAILY CHECK: package pull request 254 merged 09:48Z (main dcd6d84f; the merged tree f6dece23 equals the tested tree; all 17 suites pass, test.js 821 and check-guides.js 6,840 checks; the browser gate, run outside the suites, 371 of 371). It holds the new guide on renewing Illinois Medicaid for long-term care, the 2027 Supportive Living room and board amounts on the guide, its diagram and the home page, additions to six live guides (driving, wandering, Home Care Ombudsman, lonely parent, Supportive Living, power of attorney for property) and the fix that shows the tour questions after a jump. All 147 quotations in the nine changed guides were found by my own fetch of the cited pages (35 on Illinois law pages through ftp.ilga.gov); the facts outside quotation marks were checked the same way; the park district's paragraph says only what its own page says about its own service. Three check changes accepted and disclosed in the review comment (one own-service source, the footnote-exception list, the browser gate's budgets). The owner's blocks of 9 Dec (byline, methodology wording, their checks, the recognition block) are untouched; footers 74 general and 13 full. Live after the 12:27Z publish; the live check belongs to the 15:10Z day block. THE CITATION was read at 09:49Z in his Chrome: the sentence and its link are on the office's page. Worker: 24 sessions and 2.7 hours of work in the last 24 hours, most sessions idle starts; it rebuilt its branches on the new main, wrote 16 first contacts (104 ready, every one with the credibility field, all passing the disclosure check; the guard holds none) and answered both tasks of 10 Dec. New rule for it: the package cut runs the browser gate too. Mail: no new reply from a person since 22:35Z; one delay notice for a 7 Dec message (the recipient's server times out; Gmail retries until 18:48Z). Monitor: 9 Dec 2 genuine visitors, 0 tour requests, the marked test excluded. Counts: 170 partner emails sent, 8 contact forms and 1 listing, 19 replies from a person, 0 tour requests."
+    "2026-12-10T09:51Z supervising session, DAILY CHECK: package pull request 254 merged 09:48Z (main dcd6d84f; the merged tree f6dece23 equals the tested tree; all 17 suites pass, test.js 821 and check-guides.js 6,840 checks; the browser gate, run outside the suites, 371 of 371). It holds the new guide on renewing Illinois Medicaid for long-term care, the 2027 Supportive Living room and board amounts on the guide, its diagram and the home page, additions to six live guides (driving, wandering, Home Care Ombudsman, lonely parent, Supportive Living, power of attorney for property) and the fix that shows the tour questions after a jump. All 147 quotations in the nine changed guides were found by my own fetch of the cited pages (35 on Illinois law pages through ftp.ilga.gov); the facts outside quotation marks were checked the same way; the park district's paragraph says only what its own page says about its own service. Three check changes accepted and disclosed in the review comment (one own-service source, the footnote-exception list, the browser gate's budgets). The owner's blocks of 9 Dec (byline, methodology wording, their checks, the recognition block) are untouched; footers 74 general and 13 full. Live after the 12:27Z publish; the live check belongs to the 15:10Z day block. THE CITATION was read at 09:49Z in his Chrome: the sentence and its link are on the office's page. Worker: 24 sessions and 2.7 hours of work in the last 24 hours, most sessions idle starts; it rebuilt its branches on the new main, wrote 16 first contacts (104 ready, every one with the credibility field, all passing the disclosure check; the guard holds none) and answered both tasks of 10 Dec. New rule for it: the package cut runs the browser gate too. Mail: no new reply from a person since 22:35Z; one delay notice for a 7 Dec message (the recipient's server times out; Gmail retries until 18:48Z). Monitor: 9 Dec 2 genuine visitors, 0 tour requests, the marked test excluded. Counts: 170 partner emails sent, 8 contact forms and 1 listing, 19 replies from a person, 0 tour requests.",
+    "2026-12-10T15:54Z supervising session, DAY BLOCK: (1) package 254 checked live at 15:15Z: all 87 pages, app.js, styles.css, assessment.js and the sitemap equal the build on main dcd6d84f (the host's form of the privacy link aside); 13 full footers, 74 general; new guide on renewing Illinois Medicaid live. Search Console: indexing requested for the new guide (accepted), sitemap resubmitted (87). (2) Facebook: the Winnetka question post at +48 h has 0 reactions and 0 comments, like the Wilmette one; by the rule of 5 Dec the daily question posts stop, one lead scan a day stays. (3) The office's page was read at 15:16Z before the first send: the citation and its link are there. (4) Partner emails: 40 first contacts sent 15:28 to 15:44Z from Gmail's own window, each after the guard and a checksum of recipient, subject and body, 40 copies in Sent: 9 elected and village offices first and 7 verify emails (three to the State's domain), all 16 without the credibility line; then 24 of batch 3 in versions A, B, C and D, six each, with the line as a linked sentence under the signature (first sent copy read in full: one link, to the office's page). Before the round: 75 texts due, disclosure check 75 of 75 with the credibility field, similarity guard from a fresh checkout 0 held, every address read today on the organisation's own page (four in the owner's Chrome), mail records looked up for all 45 domains, no earlier email to any of them in Sent (five queries, each control returned), the quoted line of each of the seven verify emails on its live page; one verify text corrected to US spelling. STOPPED AT 40 by the stop rule after the second bounce (two home care and home health agencies whose published general address does not accept mail); ten texts wait for 11 Dec. Held: one village manager's office (only named staff mailboxes published), one State address not found on an own page today, one ward office over the three-a-day limit. (5) Replies within ten minutes: a county waste agency corrected a phone number and added that any Illinois resident may use its site (thanked in the thread; the guide is corrected within the week), the State's caregiver registry sent its public search page (thanked), a law office said no (closed for good). 2 automatic replies. (6) Contact forms: 0 submitted; the two usable ones demand a phone number at submit, one has no route, three go by email on 11 Dec. Counts: 210 partner emails sent in all, 22 replies from a person, 12 automatic replies, 4 bounces, 0 tour requests."
   ],
   "next_actions": [
-    "Tue 8 Dec 14:30Z: what is left of the verify emails (two a day to the State's domain), the registry emails r17 to r24, two ward offices, and whatever the worker has ready from verify batch 2 (ACQ-729). Wed 9 Dec: read replies and landings per version (ACQ-728) BEFORE batch 1; each batch 1 organisation gets one text, its alternate in the verify frame where the worker found a real service (ACQ-727). Every text passes ops/operator/disclosure_check.py first (owner's disclosure rule of 7 Dec).",
-    "Tue 8 Dec 15:21Z or later: question post E2c in the Winnetka group (1316163449754368), a third question (what do you wish someone had told you before the move); his three lists there first. Text in ops/operator/facebook-operator.md: it closes with the default line and #affiliated and does not name Westminster Place (the group's rule 6 asks for disclosure of a relationship with a referred business; read 8 Dec 01:46Z). Then the North Shore group from Thu 10 Dec 15:20Z.",
+    "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
     "Read test E2b (Wilmette, posted 7 Dec 15:02Z) at +10 h (8 Dec 01:30Z), +24 h and +48 h, and test E2 (Lake Forest) once more at +48 h (8 Dec 15:28Z); a new answer from a member gets one public reply; never a name written down",
     "Pending posts, leave them and never resubmit: Everything Evanston (13 Nov), Evanston/Skokie fb-evsk-1202 (2 Dec)",
     "Edgewater: participant review still pending; recheck weekly",
@@ -830,16 +829,16 @@
     "last_scan_utc": "2026-12-08T01:46Z"
   },
   "due": {
-    "post_next": "2026-12-10T15:20Z (fourth question, the North Shore group) ONLY if the Winnetka post has an answer from a member by its +48 h reading; the Wilmette post ended with nothing, so without one the daily question posts stop",
-    "fb_checks": "2026-12-10T15:22Z (the Winnetka post at +48 h; the Wilmette post is final: nothing)",
+    "post_next": "none: the daily question posts are stopped since 10 Dec 2026 (two tests in a row with nothing). A new post needs a new test with one thing changed and a reason to expect an answer; never the same form in another town group",
+    "fb_checks": "none running: the Winnetka post ended at +48 h with nothing (10 Dec 15:46Z); the Wilmette post ended with nothing on 9 Dec",
     "lead_scan": "2026-12-10T22:00Z (one scan a day, in the evening block)",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
     "rollup": "2026-11-19T01:00Z",
     "guides": "no drafts left worth publishing today (two deferred with reasons); next drafts run 18 Nov ~12:02Z",
-    "search_console": "2026-12-09T15:10Z (new pages only; the sitemap carries the changed ones)",
-    "outreach_next": "2026-12-08T14:30Z",
+    "search_console": "2026-12-10T15:20Z done: indexing requested for the new guide illinois-medicaid-redetermination-renewal (it was unknown to Google; request accepted); sitemap resubmitted (87 addresses; the report showed 86 discovered, read 8 Dec). Next: new pages only",
+    "outreach_next": "2026-12-11T15:10Z",
     "il_title_read": "2027-01-04 (test T1: Search Console read for the independent living guide; revert the title if the local query has not risen)",
     "citation_reading": "every day: in the daily check (09:40Z) and before the first send of a day that carries the credibility line; in his Chrome"
   },
@@ -914,7 +913,9 @@
         "browser gate budgets: home page 860 words, the way to the six questions 225"
       ],
       "quotations": "147 in the nine changed guides, all found by the supervising session's own fetch (35 of them on Illinois law pages through ftp.ilga.gov)",
-      "live_check_due": "2026-12-10T15:10Z"
+      "live_check_due": "2026-12-10T15:10Z",
+      "live_checked_utc": "2026-12-10T15:15Z",
+      "live": "published 12:30Z by the publish task (ops/live.json main dcd6d84f); at 15:15Z all 87 pages and app.js, styles.css, assessment.js and the sitemap fetched from the live site equal the build on main (the host's own form of the privacy link aside); 13 pages carry the full footer and 74 the general one; the wording about AI tools stands on the methodology page only; the office is named on the home page only"
     },
     "corrections_1208": {
       "pr": 240,
@@ -1102,7 +1103,7 @@
       "measure": "+10 h, +24 h and +48 h: comments by members, reactions, whether admins kept it",
       "decision": "answers in two of the three venues = keep one question post a day wherever a group is open; nothing here and nothing in Wilmette = the Lake Forest result was the venue, not the form",
       "confound": "the closing differs from E2 and E2b (those carried the earlier line with the employment sentence and #employed; this one carries the default line and #affiliated); weigh that when comparing",
-      "status": "posted 8 Dec 15:22Z, live at once (no admin review); at +10.2 h and +24.1 h: 0 reactions and 0 comments, still published. Last reading +48 h (10 Dec 15:22Z). If it still has nothing then: two tests in a row with nothing, so no North Shore post, the daily question posts stop, one scan a day stays, and the owner is told in one line.",
+      "status": "posted 8 Dec 15:22Z, live at once (no admin review); read at +10.2 h, +24.1 h, +30.9 h, +47.9 h and +48.4 h: 0 reactions and 0 comments each time, still published. FINAL: nothing. With the Wilmette post that is two tests in a row with nothing, so by the rule of 5 Dec the daily question posts in town groups stop (no North Shore post), one lead scan a day stays, and the hours go to search and partners. The Lake Forest result (3 likes, 3 answers) was the venue, not the form.",
       "closing_decided": "8 Dec 01:46Z, after reading the group's ten rules word for word: rule 6 asks that an employment or business relationship with a REFERRED business be disclosed, for example with the hashtags #affiliated, #employed or #sponsored. The post refers to no business but his own free checklist, so it says that he runs the guide and carries #affiliated; Westminster Place is not a referred business in it and is not named (owner's adjustment of 7 Dec 22:47Z).",
       "posted_utc": "2026-12-08T15:22Z",
       "tag": "fb-win-1208",
@@ -1132,6 +1133,20 @@
         {
           "utc": "2026-12-09T22:14Z",
           "at": "+30.9 h",
+          "reactions": 0,
+          "comments": 0,
+          "kept": true
+        },
+        {
+          "utc": "2026-12-10T15:17Z",
+          "at": "+47.9 h",
+          "reactions": 0,
+          "comments": 0,
+          "kept": true
+        },
+        {
+          "utc": "2026-12-10T15:46Z",
+          "at": "+48.4 h",
           "reactions": 0,
           "comments": 0,
           "kept": true
@@ -1182,10 +1197,10 @@
   ],
   "outreach": {
     "note": "counts only; per-action records in actions; correspondence stays in Gmail",
-    "sent_total": 170,
+    "sent_total": 210,
     "sent_by_session_operator": 5,
-    "replies": 19,
-    "auto_replies": 10,
+    "replies": 22,
+    "auto_replies": 12,
     "orgs_contacted_sha256": [
       "412e2fc2c04346ee",
       "a09687215d1ff39f",
@@ -1253,12 +1268,44 @@
       "4fd6a79626f619fd",
       "41f8369e2508ea49",
       "783ade1fd17541bd",
-      "50ee58f82ea1f0db"
+      "50ee58f82ea1f0db",
+      "d5c18d96446f8ed0",
+      "131183d3ef2f3649",
+      "43ec89748b47e4a0",
+      "5c614ad549b895ad",
+      "2c083b87c6f61d24",
+      "cfff900d06b378fd",
+      "c100bc66540cbc91",
+      "b9919527992f7afe",
+      "bf591ab215e22c81",
+      "f88686c079a193ba",
+      "7003acffcbbaba2c",
+      "6462721ab0a4a179",
+      "a09269c24a12c253",
+      "07c2331c79dcd4a9",
+      "56a8c3f30c655000",
+      "45e6f6d179f26b07",
+      "0da8c9890a048853",
+      "521c271d63524c7e",
+      "89aceaee03ed372f",
+      "4d8574f6cddd2507",
+      "bb4928dc866651e4",
+      "d12d217459d66859",
+      "1abac56b55b18fb7",
+      "5351a80736252aa6",
+      "a91609c013794349",
+      "d16be8fdf340ba5c",
+      "a071c48f0c99523f",
+      "db1737112e009ae5",
+      "6d5f903f09f4a6bb",
+      "f647fc519a262e2e",
+      "a0f8bb2f1b8aae1b",
+      "871cb09885f93fff"
     ],
-    "last_utc": "2026-12-09T15:51Z",
+    "last_utc": "2026-12-10T15:44Z",
     "tags": "emails sent by the session operator link the home page with ?ref=em-<org>-<MMDD>; the four sent 17:12Z link the bare home page",
     "rule": "before any outreach send, search Gmail sent for the domain; no repeat contact after a decline; follow up at most once, after 7+ days, only if useful",
-    "next": "Thu 10 Dec, 15:10Z day run: the day's elected-office emails first (section B of elected-offices-2026-12.md), the five verify emails em-1210w01 to w05, em-1209vap and two more to the State's domain (three a day), em-1209vah once its own page has been read that day, the texts the guard held on 9 Dec once the worker's rewrite passes (key rewrite-held-2026-12-09), then the first contacts dated 10 Dec, up to 50 in all. Before every round: a mail-record (MX) lookup of each address's domain.",
+    "next": "Fri 11 Dec, 15:10Z day run (citation page read first): em-1210e08 and em-1211e01 first (elected, no line), then the ten texts the stop rule held back on 10 Dec (em-1210s25 to s32, em-1210t, em-1210p), the first contacts dated 11 Dec, the three form messages converted to emails, the registry emails em-1210r17 to r24 and the rewritten batch 1 texts, up to 50 in all; stop for the day at the second bounce. Friday: reply rate per version to the owner.",
     "phone_only": [
       "village senior services (Glenview)",
       "village social worker (Lincolnwood)",
@@ -1298,6 +1345,13 @@
             "says": "Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource.",
             "links_to": "https://evanstonseniorcareguide.com/guides/",
             "present": true
+          },
+          {
+            "utc": "2026-12-10T15:16Z",
+            "how": "in the owner's Chrome, before the first send of the day",
+            "says": "Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource.",
+            "links_to": "https://evanstonseniorcareguide.com/guides/",
+            "present": true
           }
         ],
         "used_since": "2026-12-10: home page recognition block (PR 252) and the credibility line in eligible first-contact emails (disclosure-policy.md section 9)",
@@ -1305,20 +1359,22 @@
       }
     ],
     "replies_by_version": {
-      "verify-our-line": "9 of 28 (1 of the 28 bounced; 8 of the 28 went out on 9 Dec and 1 of those answered the same day)",
-      "verify frame for a new listing (is this sentence right, may we list you?)": "3 of 6 on the day of sending: 1 yes, 2 no (both services are for their own town's residents only)",
-      "own text offering a page or a printable (first contacts and follow-ups, every date)": "6 of 96 (elected officials' offices 5 of 16)",
-      "no-link D": "0 of 10",
-      "linked A": "0 of 9",
-      "linked B": "0 of 11",
-      "linked C": "0 of 10 (1 bounced)",
+      "verify-our-line": "11 of 35 (7 of the 35 went out on 10 Dec and 2 of those answered within ten minutes, one with a correction; 1 of the 35 bounced)",
+      "verify frame for a new listing (is this sentence right, may we list you?)": "3 of 6: 1 yes, 2 no (both services are for their own town's residents only)",
+      "own text offering a page or a printable (first contacts and follow-ups, every date)": "6 of 105 (elected officials' and village offices 5 of 25; 9 of the 25 went out on 10 Dec)",
+      "no-link D": "0 of 16 (6 sent 10 Dec with the credibility line)",
+      "linked A": "1 of 15, and that one is a no (6 sent 10 Dec with the credibility line: 1 no, 1 bounced)",
+      "linked B": "0 of 17 (6 sent 10 Dec with the credibility line, 1 of them bounced)",
+      "linked C": "0 of 16 (6 sent 10 Dec with the credibility line; 1 bounced on 9 Dec)",
       "listing application (2-1-1 referral directory)": "1 of 1: record built, reviewed and verified on 9 Dec; live once the directory's staff have looked at it",
-      "note": "counted 9 Dec 22:25Z from the actions. 19 replies from a person in all (8 on 9 Dec). Read again on Fri 11 Dec for the owner: reply rate per version and what changes next."
+      "credibility line": "from 10 Dec 2026 every first contact to a business, a healthcare or a community organisation carries the sentence under the signature, linked to the office's page (owner's instruction of 9 Dec); elected and village offices, verify emails and replies do not. First day: 24 sent with it (versions A, B, C, D, six each), 1 reply (a no), 2 bounces. Do not compare a version across 10 Dec without saying so.",
+      "note": "counted 10 Dec 15:55Z from the actions. 22 replies from a person in all (3 on 10 Dec, all within ten minutes of the email). Read again on Fri 11 Dec for the owner: reply rate per version and what changes next."
     },
-    "bounces": 2,
+    "bounces": 4,
     "closed_for_good": [
       "b185b9a6881353b0",
-      "f46ffa73a2afb8af"
+      "f46ffa73a2afb8af",
+      "f88686c079a193ba"
     ]
   },
   "operator": {
@@ -4365,6 +4421,575 @@
       "kind": "owner's instruction of 9 Dec (19:17 Chicago): home page, one quiet 'Community recognition' block at the end of About: the approved sentence, one link to the office's page that carries the citation, and the line that a citation is not an endorsement or an affiliation; 10 conditional checks in test.js so that it can be removed the day the citation is removed; citation read on the office's page at 01:21Z first",
       "by": "supervising session, by the merge rule (17 suites on the merged tree)",
       "live_checked_utc": "2026-12-10T02:33Z"
+    },
+    {
+      "id": "E-em-1209e03",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:28Z",
+      "tag": "em-1209e03",
+      "domain_sha256": "412e2fc2c04346ee",
+      "msg_sha256": "5d86ec6b3486681d",
+      "kind": "first contact, elected office (Evanston ward office: the who-to-call sheet for its newsletter or office hours), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210e05",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:29Z",
+      "tag": "em-1210e05",
+      "domain_sha256": "412e2fc2c04346ee",
+      "msg_sha256": "d517606bdb4e92e3",
+      "kind": "first contact, elected office (Evanston ward office: the who-to-call sheet for its newsletter or office hours), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210e06",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:29Z",
+      "tag": "em-1210e06",
+      "domain_sha256": "412e2fc2c04346ee",
+      "msg_sha256": "5f4b5e73b4bee203",
+      "kind": "first contact, elected office (Evanston ward office: the who-to-call sheet for its newsletter or office hours), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210g07",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:29Z",
+      "tag": "em-1210g07",
+      "domain_sha256": "d5c18d96446f8ed0",
+      "msg_sha256": "ac214e823ddc0603",
+      "kind": "first contact, elected office (State legislator's district office: the who-to-call sheet, the statewide lines), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210c13",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:29Z",
+      "tag": "em-1210c13",
+      "domain_sha256": "131183d3ef2f3649",
+      "msg_sha256": "93829c976f78c39f",
+      "kind": "first contact, elected office (County commissioner's office: the who-to-call sheet, the statewide lines), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210c14",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:30Z",
+      "tag": "em-1210c14",
+      "domain_sha256": "131183d3ef2f3649",
+      "msg_sha256": "0fb1e1c6f3e3c0ff",
+      "kind": "first contact, elected office (County commissioner's office: the who-to-call sheet, the statewide lines), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210c50",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:30Z",
+      "tag": "em-1210c50",
+      "domain_sha256": "43ec89748b47e4a0",
+      "msg_sha256": "2be09722b8d71d24",
+      "kind": "first contact, elected office (Chicago ward office: three statewide lines beside its own senior services), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210c61",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:31Z",
+      "tag": "em-1210c61",
+      "domain_sha256": "5c614ad549b895ad",
+      "msg_sha256": "37e4c763c0713bb3",
+      "kind": "first contact, village office (mayor's office or village board address: the statewide lines), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210c63",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:31Z",
+      "tag": "em-1210c63",
+      "domain_sha256": "2c083b87c6f61d24",
+      "msg_sha256": "6eae116053ff68e3",
+      "kind": "first contact, village office (mayor's office or village board address: the statewide lines), own text; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210w01",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:31Z",
+      "tag": "em-1210w01",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "e347a0df952f3d4c",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210w02",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:33Z",
+      "tag": "em-1210w02",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "9199d96ed3f9eb61",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210w03",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:33Z",
+      "tag": "em-1210w03",
+      "domain_sha256": "cfff900d06b378fd",
+      "msg_sha256": "4fde39d5e214fafd",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210w04",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:33Z",
+      "tag": "em-1210w04",
+      "domain_sha256": "c100bc66540cbc91",
+      "msg_sha256": "02419cd5b231b1fb",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210w05",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:33Z",
+      "tag": "em-1210w05",
+      "domain_sha256": "b9919527992f7afe",
+      "msg_sha256": "b2e896d4f60ecea5",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1209vah",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:34Z",
+      "tag": "em-1209vah",
+      "domain_sha256": "591bfe88c880df96",
+      "msg_sha256": "c872123ce3a54a0c",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1209vap",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:34Z",
+      "tag": "em-1209vap",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "d5209cca38183dbe",
+      "kind": "first contact, verify-our-line (is our line about you right?), version verify; without the credibility line; round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s01",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:34Z",
+      "tag": "em-1210s01",
+      "domain_sha256": "bf591ab215e22c81",
+      "msg_sha256": "9d65fe52cbf9a772",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s02",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:35Z",
+      "tag": "em-1210s02",
+      "domain_sha256": "f88686c079a193ba",
+      "msg_sha256": "63b1bf51f8676688",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s03",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:35Z",
+      "tag": "em-1210s03",
+      "domain_sha256": "7003acffcbbaba2c",
+      "msg_sha256": "c3c4eda87df30f75",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s04",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:36Z",
+      "tag": "em-1210s04",
+      "domain_sha256": "6462721ab0a4a179",
+      "msg_sha256": "5e384919aef5eb72",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s05",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:37Z",
+      "tag": "em-1210s05",
+      "domain_sha256": "a09269c24a12c253",
+      "msg_sha256": "c5e0323c50525b22",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s06",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:37Z",
+      "tag": "em-1210s06",
+      "domain_sha256": "07c2331c79dcd4a9",
+      "msg_sha256": "8bf3eb1f7f7f3309",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s07",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:37Z",
+      "tag": "em-1210s07",
+      "domain_sha256": "56a8c3f30c655000",
+      "msg_sha256": "257609af1795eb7b",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s08",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:38Z",
+      "tag": "em-1210s08",
+      "domain_sha256": "45e6f6d179f26b07",
+      "msg_sha256": "3fdf13e149016512",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s09",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:38Z",
+      "tag": "em-1210s09",
+      "domain_sha256": "0da8c9890a048853",
+      "msg_sha256": "59c0cb1d39e2f7ab",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s10",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1210s10",
+      "domain_sha256": "521c271d63524c7e",
+      "msg_sha256": "59eb8166c1a396e7",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s11",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1210s11",
+      "domain_sha256": "89aceaee03ed372f",
+      "msg_sha256": "108ca47ba07ad7fa",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s12",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1210s12",
+      "domain_sha256": "4d8574f6cddd2507",
+      "msg_sha256": "c5669d1ee607c72d",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s13",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1210s13",
+      "domain_sha256": "bb4928dc866651e4",
+      "msg_sha256": "a160dcbb0417f564",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s14",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:40Z",
+      "tag": "em-1210s14",
+      "domain_sha256": "d12d217459d66859",
+      "msg_sha256": "ec2f3022a36603ca",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s15",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:41Z",
+      "tag": "em-1210s15",
+      "domain_sha256": "1abac56b55b18fb7",
+      "msg_sha256": "b4a1d05c08f1564d",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s16",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:41Z",
+      "tag": "em-1210s16",
+      "domain_sha256": "5351a80736252aa6",
+      "msg_sha256": "20702740fa2a4497",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s17",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:42Z",
+      "tag": "em-1210s17",
+      "domain_sha256": "a91609c013794349",
+      "msg_sha256": "8e4ed0b759276e24",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s18",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:42Z",
+      "tag": "em-1210s18",
+      "domain_sha256": "d16be8fdf340ba5c",
+      "msg_sha256": "1adad5a67eb101d7",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s19",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:42Z",
+      "tag": "em-1210s19",
+      "domain_sha256": "a071c48f0c99523f",
+      "msg_sha256": "e4af3896bebc8ea3",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s20",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:43Z",
+      "tag": "em-1210s20",
+      "domain_sha256": "db1737112e009ae5",
+      "msg_sha256": "69e80b74f3cf7a5f",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s21",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:43Z",
+      "tag": "em-1210s21",
+      "domain_sha256": "6d5f903f09f4a6bb",
+      "msg_sha256": "9bbf59efc889c668",
+      "kind": "first contact, batch 3, version D (no page link; \"May I send you the link? A one-word yes is enough.\"); with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s22",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:43Z",
+      "tag": "em-1210s22",
+      "domain_sha256": "f647fc519a262e2e",
+      "msg_sha256": "8145d7e5167adaa9",
+      "kind": "first contact, batch 3, linked version A; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s23",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:44Z",
+      "tag": "em-1210s23",
+      "domain_sha256": "a0f8bb2f1b8aae1b",
+      "msg_sha256": "d0c5970333b27544",
+      "kind": "first contact, batch 3, linked version B; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1210s24",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-10T15:44Z",
+      "tag": "em-1210s24",
+      "domain_sha256": "871cb09885f93fff",
+      "msg_sha256": "12552ddd1fbc71c2",
+      "kind": "first contact, batch 3, linked version C; with the credibility line (the sentence under the signature, linked to the office's page); round of Thu 10 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "B-em-1210s07",
+      "type": "bounce",
+      "status": "completed",
+      "utc": "2026-12-10T15:38Z",
+      "tag": "em-1210s07",
+      "domain_sha256": "56a8c3f30c655000",
+      "kind": "not delivered: the agency's mail service rejected the general address its own page prints (recipient address rejected); route closed, not retried",
+      "by": "the recipient's mail system"
+    },
+    {
+      "id": "B-em-1210s22",
+      "type": "bounce",
+      "status": "completed",
+      "utc": "2026-12-10T15:44Z",
+      "tag": "em-1210s22",
+      "domain_sha256": "f647fc519a262e2e",
+      "kind": "not delivered: address not found; the address the agency's contact page prints is on a different domain from its site; route closed, not retried",
+      "by": "the sender's mail system"
+    },
+    {
+      "id": "A-em-1209vap-auto",
+      "type": "auto_reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:35Z",
+      "tag": "em-1209vap",
+      "domain_sha256": "6d7fc795fa393341",
+      "kind": "automatic reply from the registry's mailbox; not a reply from a person (one followed four minutes later)",
+      "by": "the organisation's mail system"
+    },
+    {
+      "id": "A-em-1210w04-auto",
+      "type": "auto_reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:36Z",
+      "tag": "em-1210w04",
+      "domain_sha256": "c100bc66540cbc91",
+      "kind": "automatic reply from the provider's general mailbox; not a reply from a person",
+      "by": "the organisation's mail system"
+    },
+    {
+      "id": "P-em-1209vap",
+      "type": "reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1209vap",
+      "domain_sha256": "6d7fc795fa393341",
+      "kind": "reply from the State registry's office (verify version), five minutes after the email: it was not sure what was being asked and gave the registry's public search page. The guide's sentence stands; the worker's task send-round-2026-12-10 adds the search page if the source rule allows",
+      "by": "the organisation"
+    },
+    {
+      "id": "P-em-1210s02",
+      "type": "reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:39Z",
+      "tag": "em-1210s02",
+      "domain_sha256": "f88686c079a193ba",
+      "kind": "reply from a person at the law office (batch 3, linked version A, with the credibility line), four minutes after the email: NO ('No thanks'). Not answered; the organisation is closed for good",
+      "by": "the organisation"
+    },
+    {
+      "id": "P-em-1210w03",
+      "type": "reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:43Z",
+      "tag": "em-1210w03",
+      "domain_sha256": "cfff900d06b378fd",
+      "kind": "reply from the agency's program manager (verify version), ten minutes after the email: A CORRECTION. The number the guide took from the State list is out of date; the agency's own number and its booking page are the route; the site takes household chemicals from any Illinois resident at no charge and now takes latex paint at collection events. The worker's task send-round-2026-12-10 corrects the guide within the week",
+      "by": "the organisation"
+    },
+    {
+      "id": "F-fm-1210-s01",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-10T15:47Z",
+      "tag": "fm-1210-s01",
+      "domain_sha256": "d73e293788478587",
+      "msg_sha256": "54427c2fa56c3ec6",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "with the name, the guide's address and the message filled in and the phone box left empty, the form printed 'The field is required.' under the phone box; a required phone number means the form is not used; nothing was submitted"
+    },
+    {
+      "id": "F-fm-1210-s06",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-10T15:48Z",
+      "tag": "fm-1210-s06",
+      "domain_sha256": "a26741c4aab807a2",
+      "msg_sha256": "6b90a4d198bbb011",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "one click on Submit with the phone and address boxes empty: the page answered 'Please Correct The Following: Please enter your phone number.' and sent nothing; a required phone number means the form is not used; not tried again"
+    },
+    {
+      "id": "F-fm-1210-s05",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-10T15:48Z",
+      "tag": "fm-1210-s05",
+      "domain_sha256": "94afda8c897805ef",
+      "kind": "first_contact",
+      "by": "supervising session",
+      "shown": "not opened: the worker's route check of 7 Dec found a bot check on both forms and no published address; no route, nothing submitted"
+    },
+    {
+      "id": "A-em-1210r1",
+      "type": "email_reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:50Z",
+      "tag": "em-1210r1",
+      "in_reply_to": "em-1210w03",
+      "domain_sha256": "cfff900d06b378fd",
+      "msg_sha256": "582cfaa931891b0a",
+      "kind": "thank-you in the thread to the person who answered: the page will give the agency's own number and its booking page and say that any Illinois resident can use the site at no charge; the page link; the correction goes in within the week; same-day changes offered; the default line; no credibility line (a reply)",
+      "by": "supervising session, Gmail's own window, reply in the thread, text checksum and recipient checked before sending"
+    },
+    {
+      "id": "A-em-1210r2",
+      "type": "email_reply",
+      "status": "completed",
+      "utc": "2026-12-10T15:50Z",
+      "tag": "em-1210r2",
+      "in_reply_to": "em-1209vap",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "435f70d97df87e6f",
+      "kind": "short thank-you in the thread to the registry's mailbox: the question is answered, the guide will point families to the public search page; the default line; no credibility line (a reply)",
+      "by": "supervising session, Gmail's own window, reply in the thread, text checksum and recipient checked before sending"
     }
   ],
   "measurement_notes": [
