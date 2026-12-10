@@ -627,46 +627,46 @@
    "effort": 3,
    "executor": "worker (lists and texts every day; nothing to send); the supervising session checks and sends up to 50 a weekday",
    "done_when": "For five weekdays in a row at least 40 new texts of kinds 1 to 3 are ready for the next send with the address care of point 4 recorded, or the close record shows how many organisations were read and why no more qualified; the list of organisations named in the guides exists as a file.",
-   "status": "ready",
-   "found_utc": "2026-12-10T17:02Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-10T17:02Z",
+   "not_before_utc": "2026-12-11T12:00Z",
+   "note": "Day 1 of 5 (10 Dec): 23 texts ready for 11 Dec in ops/proposals/widen-pool-2026-12-10.md (verify 1, offices and libraries 15, follow-ups 7); list of organisation numbers on live guides at ops/research/named-in-guides-2026-12-10.csv. 40 organisations read; below the 40-a-day aim because north and northwest Cook libraries, senior centers and offices near Evanston are already written (known orgs 703) and the 9 Dec verify sweep had closed nearly every named organisation; reasons per organisation in the proposals file's Result. Next day: Chicago north-side libraries and senior centers, then Lake County offices and libraries; follow-ups for the 7 Dec round fall due 11 Dec."
   },
   {
-   "id": "ACQ-823",
-   "task": "Accuracy audit of the live guide couple-different-care-needs-assisted-living-illinois (no live packet yet)",
+   "id": "ACQ-825",
+   "task": "Apply the recommended additions in ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md to the live guide (one commit on the rolling accuracy branch, then one reader check)",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:couple-different-care-needs-assisted-living-illinois",
+   "source": "followup",
+   "key": "additions:couple-different-care-needs-assisted-living-illinois:20261210",
    "priority": 2,
-   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
-   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
-   "impact": 3,
+   "evidence": "ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md, audit of 10 Dec 2026 (ACQ-823/824)",
+   "expected_tour_acquisition_value": "families at the move decision get the rule that applies to them (spouse, fees, care limits)",
+   "impact": 2,
    "confidence": 3,
    "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md with table, counts line and verdict",
-   "score": 4.5,
+   "done_when": "every recommended addition applied with its source sentence in one commit of the accuracy review pull request, checked by an independent reader",
    "status": "ready",
-   "found_utc": "2026-12-10T17:08Z"
+   "found_utc": "2026-12-10T17:14Z"
   },
   {
-   "id": "ACQ-824",
-   "task": "Accuracy audit of the live guide how-long-to-move-into-assisted-living-illinois (no live packet yet)",
+   "id": "ACQ-826",
+   "task": "Apply the recommended additions in ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md to the live guide (one commit on the rolling accuracy branch, then one reader check)",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:how-long-to-move-into-assisted-living-illinois",
+   "source": "followup",
+   "key": "additions:how-long-to-move-into-assisted-living-illinois:20261210",
    "priority": 2,
-   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
-   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
-   "impact": 3,
+   "evidence": "ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md, audit of 10 Dec 2026 (ACQ-823/824)",
+   "expected_tour_acquisition_value": "families at the move decision get the rule that applies to them (spouse, fees, care limits)",
+   "impact": 2,
    "confidence": 3,
    "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md with table, counts line and verdict",
-   "score": 4.5,
+   "done_when": "every recommended addition applied with its source sentence in one commit of the accuracy review pull request, checked by an independent reader",
    "status": "ready",
-   "found_utc": "2026-12-10T17:08Z"
+   "found_utc": "2026-12-10T17:14Z"
   }
  ],
  "completed": [
@@ -21958,6 +21958,59 @@
    "lesson": "A text-match guard in test.js reads 'location.href =' inside 'location.href ===': write the comparison the other way round.",
    "done_utc": "2026-12-10T17:03Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-823",
+   "task": "Accuracy audit of the live guide couple-different-care-needs-assisted-living-illinois (no live packet yet)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:couple-different-care-needs-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
+   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md with table, counts line and verdict",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-10T17:08Z",
+   "result": "Live packet written by an independent automated reader (main dcd6d84): 21 quotations all on the cited ilga.gov pages (checker could not read ftp.ilga.gov: missing Sectigo intermediate; reader read them), 37 claims scope-checked, 0 defects, 0 corrections. Verdict publish-ready (holds). 3 recommended additions (295.4010(d) plan review when needs change; 42 USC 1396r-5(h) community spouse not limited to home; 295.2030(b)(4) 30-day fee notice) queued as one Improve task.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md"
+   },
+   "lesson": "quotecheck cannot read ftp.ilga.gov here: the server omits the Sectigo OV R40 intermediate; a NOT FOUND on an ilga page is a reading failure until a reader fetches it.",
+   "done_utc": "2026-12-10T17:14Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-824",
+   "task": "Accuracy audit of the live guide how-long-to-move-into-assisted-living-illinois (no live packet yet)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:how-long-to-move-into-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "quotecheck over all live guides, 10 Dec 2026 on main dcd6d84: this guide has NOT FOUND quotations and no ops/reviews/live packet",
+   "expected_tour_acquisition_value": "a wrong rule or figure on a decision-stage page costs trust and the tour request that follows it",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md with table, counts line and verdict",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-10T17:08Z",
+   "result": "Live packet by an independent automated reader (main dcd6d84): 1 quotation found on 77 IAC 295.2030 (read by web fetch; ilga unreadable to the checker), 26 claims scope-checked, 0 defects, 0 corrections; verdict publish-ready (holds). 4 recommended additions (9/75(c)(9) catheter care with (h); 9/75(c)(2); 9/15 service-plan wording; HFS notice of 8 May 2026 on no private-pay period before Medicaid in SLP) queued as one Improve task.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-10T17:14Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -21968,7 +22021,7 @@
   "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
   "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
  },
- "last_verified_action": "ACQ-817 done 2026-12-10T17:03Z: Commit 154758b on claude/assessment-back-button (PR #256, same pull request): popstate never redraws the view on screen; #section entries are stamped with the …",
+ "last_verified_action": "ACQ-824 done 2026-12-10T17:14Z: Live packet by an independent automated reader (main dcd6d84): 1 quotation found on 77 IAC 295.2030 (read by web fetch; ilga unreadable to the checker), 26 cla…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22968,7 +23021,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T17:09Z",
+   "utc": "2026-12-10T17:14Z",
    "since_utc": "2026-12-10T16:42Z",
    "deliverables": [
     "pr:257",
@@ -22976,13 +23029,11 @@
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "pr:256"
+    "pr:256",
+    "audit:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
+    "audit:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
    ],
-   "productive_min": 10,
-   "current": {
-    "what": "ACQ-823",
-    "since_utc": "2026-12-10T17:08Z"
-   }
+   "productive_min": 16
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
@@ -27474,6 +27525,21 @@
    }
   ],
   "outcomes": [
+   {
+    "kind": "pool-day",
+    "task": "ACQ-822",
+    "date": "2026-12-10",
+    "organisations_read": 40,
+    "named_numbers_listed": 65,
+    "texts_written": {
+     "verify": 1,
+     "offices_libraries": 15,
+     "follow_ups": 7
+    },
+    "dropped_same_office": 4,
+    "replies": "pending (first send 11 Dec)",
+    "recorded_utc": "2026-12-10T17:35Z"
+   },
    {
     "to": "2026-12-10",
     "days": 7,
