@@ -22532,8 +22532,8 @@
     "lane": "search",
     "class": "IndexNow announcement after each automatic publish (Bing, Yandex and other IndexNow engines)",
     "status": "owner",
-    "note": "27 Nov (frontier F17, worker cse_014eaiSeGWreJzfEyfVMTtWN): data/indexnow-ledger.json on main: 33 URLs, all 'submitted', last entry 2026-11-18T00:28Z; since then tools/publish.py is no longer the publish step, and on main 3 live URLs were never announced and 21 have changed since their last submission. Key file f7fdf3f8...txt is live in _dist. Netlify (24 h only, 26-27 Nov): bingbot 2 requests, Googlebot 2; visitor referrers bing.com 1, google.com 1; the window since 1 Nov cannot be read (Netlify keeps 24 h). IndexNow is free (POST of changed URLs with the key already published). PROPOSED LETTERED DECISION for the next package cut (new, at most one a day): 'Let the publish-after-merge task announce the changed pages to IndexNow after each publish, the way tools/publish.py did until 18 Nov (free, no account; the key is already on the site). Yes = the supervising session adds that step to the publish task and records each submission in data/indexnow-ledger.json. 1 minute.' The worker never announces to a search engine; a yes is carried out by the supervising session (owner_decisions for 'supervisor'). | NEW EVIDENCE 3 Dec 2026 18:07Z (frontier F380, cse_014eaiSdVmJKE6g4NmuriKa6): DuckDuckGo's HTML results (Bing-backed) return 0 results for site:evanstonseniorcareguide.com and for site:...+medicare, and the brand name \"Evanston Senior Care Guide\" and the bare domain find only directories; for 'illinois benefit access program license plate discount' and 'illinois medicaid estate recovery' (our two best Google pages, positions 13.6 and 7.6) we are absent from DuckDuckGo's top 10. bing.com itself serves unrelated results to an automated client, so Bing was not read directly. Reading: the 33 URLs announced by 18 Nov have not made the site visible in the Bing family, so S10 (IndexNow after each publish) alone may not be enough; S8 (Bing Webmaster Tools: import the Google Search Console property, his sign-in) is the step that shows why. For the next package cut: one lettered decision covering both, saying 'tried: DuckDuckGo site: and brand queries, Bing (unreadable to automation); stopped by: a sign-in only you can give'.",
-    "checked_utc": "2026-12-03T18:07Z",
+    "note": "27 Nov (frontier F17, worker cse_014eaiSeGWreJzfEyfVMTtWN): data/indexnow-ledger.json on main: 33 URLs, all 'submitted', last entry 2026-11-18T00:28Z; since then tools/publish.py is no longer the publish step, and on main 3 live URLs were never announced and 21 have changed since their last submission. Key file f7fdf3f8...txt is live in _dist. Netlify (24 h only, 26-27 Nov): bingbot 2 requests, Googlebot 2; visitor referrers bing.com 1, google.com 1; the window since 1 Nov cannot be read (Netlify keeps 24 h). IndexNow is free (POST of changed URLs with the key already published). PROPOSED LETTERED DECISION for the next package cut (new, at most one a day): 'Let the publish-after-merge task announce the changed pages to IndexNow after each publish, the way tools/publish.py did until 18 Nov (free, no account; the key is already on the site). Yes = the supervising session adds that step to the publish task and records each submission in data/indexnow-ledger.json. 1 minute.' The worker never announces to a search engine; a yes is carried out by the supervising session (owner_decisions for 'supervisor'). | NEW EVIDENCE 3 Dec 2026 18:07Z (frontier F380, cse_014eaiSdVmJKE6g4NmuriKa6): DuckDuckGo's HTML results (Bing-backed) return 0 results for site:evanstonseniorcareguide.com and for site:...+medicare, and the brand name \"Evanston Senior Care Guide\" and the bare domain find only directories; for 'illinois benefit access program license plate discount' and 'illinois medicaid estate recovery' (our two best Google pages, positions 13.6 and 7.6) we are absent from DuckDuckGo's top 10. bing.com itself serves unrelated results to an automated client, so Bing was not read directly. Reading: the 33 URLs announced by 18 Nov have not made the site visible in the Bing family, so S10 (IndexNow after each publish) alone may not be enough; S8 (Bing Webmaster Tools: import the Google Search Console property, his sign-in) is the step that shows why. For the next package cut: one lettered decision covering both, saying 'tried: DuckDuckGo site: and brand queries, Bing (unreadable to automation); stopped by: a sign-in only you can give'. | 10 Dec 2026 (worker cse_014eaiSd7cJYrryEnfBb3PGK, project PJ13): bing.com shows no page of the site for site: and 'There are no results' for the quoted name. The 27 Nov decision was never shown. Under the owner's word of 28/30 Nov (free work: yes) this is the supervising session's step, not an owner question: prepared as ops/proposals/indexnow-2026-12-10.md and .json (87 sitemap URLs of main dcd6d84). PACKAGE CUT 11 DEC: one line for the supervising session to submit it; nothing for the owner.",
+    "checked_utc": "2026-12-10T17:42Z",
     "added_utc": "2026-11-27T20:14Z",
     "source": "frontier F17"
    },
@@ -23110,14 +23110,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd7cJYrryEnfBb3PGK",
-   "utc": "2026-12-10T17:40Z",
+   "utc": "2026-12-10T17:42Z",
    "since_utc": "2026-12-10T17:34Z",
-   "productive_min": 6,
+   "productive_min": 9,
    "deliverables": [
     "discovery:conversion no project",
     "discovery:competitors no project",
     "discovery:markets no project",
-    "discovery:experiments no project"
+    "discovery:experiments no project",
+    "project:PJ13 found (lens local-seo)",
+    "project:PJ13 execute"
    ]
   },
   "monitor": {
@@ -47571,6 +47573,32 @@
     "lens": "partners",
     "not_before_utc": "2026-12-18T15:00Z",
     "updated_utc": "2026-12-10T17:32Z"
+   },
+   {
+    "name": "Get the guide into Bing's index (and so DuckDuckGo, Yahoo and Copilot)",
+    "goal": "Families who search with Bing, DuckDuckGo, Yahoo or an answer engine that draws on Bing find the guide's pages at all; today they cannot.",
+    "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
+    "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
+    "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
+    "next_step": "The supervising session's IndexNow submission recorded (data/indexnow-ledger.json or ops/live.json); then read Bing site: at +7 days",
+    "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
+    "stage": "execute",
+    "priority": 2,
+    "id": "PJ13",
+    "status": "waiting",
+    "added_utc": "2026-12-10T17:42Z",
+    "added_by": "cse_014eaiSd7cJYrryEnfBb3PGK",
+    "log": [
+     {
+      "utc": "2026-12-10T17:42Z",
+      "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
+      "result": "Step 1, 10 Dec 2026: prepared the IndexNow submission for the supervising session: ops/proposals/indexnow-2026-12-10.md (evidence, the one curl command, how it will be read, stop rule) and ops/proposals/indexnow-2026-12-10.json (host, the live key and key location, the 87 URLs of main's sitemap at dcd6d84). Map item S10 note updated: the 11 Dec package carries one line for the supervising session, nothing for the owner. Handoff line written to ops/cloud.json log. Baseline read today: bing.com site: query shows no page of the site; the quoted name gives \"There are no results\". Nothing was announced by the worker.",
+      "stage": "execute"
+     }
+    ],
+    "lens": "local-seo",
+    "not_before_utc": null,
+    "updated_utc": "2026-12-10T17:42Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -47675,9 +47703,24 @@
      "project": null,
      "result": "Lens experiments (first run), 10 Dec 2026. Built ops/experiments.md, the register ops/GROWTH-LOOP.md asks for; no new experiment started, because nine are running (the lens starts one only when fewer than six run). Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ12 (metric, kill rule, last log entry); ops/state.json experiments E1, E2, E2b, E2c, T1 and outreach.replies_by_version (counted 10 Dec); planner.outcomes (7-day rows to 10 Dec: 12 qualified visitors, 0 inquiries, 3 tour-form views, 17 organisation replies, 0 live placements); merge times of PRs #96, #97, …",
      "marker": null
+    },
+    "local-seo": {
+     "last_utc": "2026-12-10T17:42Z",
+     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
+     "project": "PJ13",
+     "result": "Lens local-seo, 10 Dec 2026. Project found: get the guide into Bing's index. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md (the Bing and DuckDuckGo idea); ops/cloud.json scoreboard.outside_links (27 Nov: 0 placements) and search_console_queries/pages (Make read of 9 Dec); map items S8 and S10 with the F17 (27 Nov) and F380 (3 Dec) evidence; bing.com results for site:evanstonseniorcareguide.com (unrelated results only, no page of the site) and for \"Evanston Senior Care Guide\" (\"There are no results\"); DuckDuckGo (not reachable from here); main robots.txt (allows all, names the sitemap), …",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-10T17:42Z",
+     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
+     "lens": "local-seo",
+     "added": 1,
+     "project": "PJ13",
+     "result": "Lens local-seo, 10 Dec 2026. Project found: get the guide into Bing's index. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md (the Bing and DuckDuckGo idea); ops/cloud.json scoreboard.outside_links (27 Nov: 0 placements) and search_console_queries/pages (Make read of 9 Dec); map items S8 and S10 with the F17 (27 Nov) and F380 (3 Dec) evidence; bing.com results for site:evanstonseniorcareguide.com (unrelated results only, no page of the site) and for \"Evanston Senior Care Guide\" (\"There are no results\"); DuckDuckGo (not reachable from here); main robots.txt (allows all, names the sitemap), sitemap.xml (87 URLs), tools/publish.py and data/indexnow-ledger.json (IndexNow step, last used 18 Nov), the live key file (200). Candidates: (A) Bing presence: strongest evidence (zero pages in one of the two indexes US searchers use, which also feeds DuckDuckGo, Yahoo and Copilot), free, no account, first step prepared today; result readable within 14 days. Chosen. (B) a page-two Google query to push up: the Medicare page (PJ01), the Evanston memory-care section (PJ06) and the independent-living title (T1) are all inside their measurement windows; the next Make read is about 16 Dec. Wait, not a new project. (C) resource pages that could list the guide: the partner pool (ACQ-822, 30 to 40 organisations read a day) and PJ07, PJ08 and PJ12 already work this. Not new. Why the S10 decision is a project now: drafted on 27 Nov for a package, never shown or answered; under the owner's word of 28 and 30 Nov a free step is the supervising session's to carry out, so it goes in the next package as a line for the supervisor, not as a question to the owner."
+    },
     {
      "utc": "2026-12-10T17:40Z",
      "run": "cse_014eaiSd7cJYrryEnfBb3PGK",

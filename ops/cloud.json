@@ -307,7 +307,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-20T17:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; loop head 29ae465 unchanged; no reactivation trigger fired (E1 +48h due 17:44Z, next run); no new loop task",
   "2026-11-20T18:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; E1 17:24-17:44Z window 0 tagged landings (confirms tour engine verdict); reactivation trigger fired (P-1120-01 Winnetka post text ready) -> ACQ-008 pre-post tour-path landing check committed to automation/esc-tour-loop 38c28a3",
   "2026-11-20T21:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PRs #78-#81 unmerged; P-1120-01/P-1122-01 not yet live (only loop landing checks on their tags); loop head 01e619b, queue has no ready item; no reactivation trigger fired; no new loop task",
   "2026-11-20T22:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PRs #78-#81 unmerged; no tagged landings for P-1120-01/P-1122-01; loop head 01e619b, no ready item; no reactivation trigger fired; no new loop task",
@@ -366,7 +365,8 @@
   "2026-12-09T20:20Z worker: Search Console read of 2026-12-09T19:41Z (Make; 2026-11-09..2026-12-06) recorded: 3807 impressions, 13 clicks, avg position 32.6",
   "2026-12-10T01:01Z worker monitor: site 200 x4; 2 genuine visitors (Chicago iPhone direct; ls-1205a desktop, tour questions), 8 scanner beacons excluded; 0 tour requests; 0 new replies from a person, 2 automatic (FHA templated answer, delivery delay); merges: #250 merged (main ec06420), #251 clean, #237/#239/#241 dirty and already OUT as superseded; referral_emails_sent raised to the operator's 170",
   "2026-12-10T02:57Z worker inspect (I07): 0 tour requests in 24h; 15 inbox messages already recorded by hash, 1 unrelated vendor mailing; nothing new",
-  "2026-12-10T12:44Z worker monitor: site 200 x4; 1 genuine visitor (Chicago iPhone direct, 9 Dec 21:25 Chicago); 0 tour requests; 0 new org replies (all 33 inbox messages of 3 days already hashed); merges: package #254 and its #247/#248/#249/#251/#253/#255 merged, live from the 12:30Z publish (dcd6d84); #237/#239/#241 still open, dirty, OUT as superseded; Search Console read of 9 Dec already recorded"
+  "2026-12-10T12:44Z worker monitor: site 200 x4; 1 genuine visitor (Chicago iPhone direct, 9 Dec 21:25 Chicago); 0 tour requests; 0 new org replies (all 33 inbox messages of 3 days already hashed); merges: package #254 and its #247/#248/#249/#251/#253/#255 merged, live from the 12:30Z publish (dcd6d84); #237/#239/#241 still open, dirty, OUT as superseded; Search Console read of 9 Dec already recorded",
+  "2026-12-10T17:42Z worker: FOR THE SUPERVISING SESSION (PJ13): Bing shows no page of the site (site: query, 10 Dec). Prepared ops/proposals/indexnow-2026-12-10.md and .json on ops/operator-state: one free IndexNow POST of main's 87 sitemap URLs, key file already live. The worker does not announce; please submit and record it in data/indexnow-ledger.json."
  ],
  "facebook_interruptions_past": [
   {
