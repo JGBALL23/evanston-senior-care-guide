@@ -2745,6 +2745,72 @@ check("the two notification tails are mutually exclusive",
     /resultLevelId = "no_need";[\s\S]{0,400}?beacon\(FUNNEL\.result \+ "no_need\.txt"\)/.test(src));
 }
 
+/* ============================================================
+   COMMUNITY RECOGNITION (owner's instruction, 9 Dec 2026)
+   The home page may carry one quiet block that says a public office
+   has adapted and cited the guide's resources, with a link to the page
+   that shows it. The owner's safeguards, held here:
+   - it states the approved sentence and nothing more, and never
+     suggests that the office endorses, approves, sponsors or is
+     affiliated with the guide;
+   - it links straight to the page that carries the citation;
+   - it stays quiet: after everything a visitor came for, with no
+     button, image or badge;
+   - the office is named in that block and nowhere else on the site.
+   The citation is read again every day by whoever runs the daily
+   check; the day it is gone, the block is taken out. That removal must
+   not need a change to this file, so every check below is conditional
+   on the block being there, and with the block gone the office must be
+   named nowhere.
+   ============================================================ */
+{
+  const fsR = require("fs");
+  const pathR = require("path");
+  const homeR = fsR.readFileSync("index.html", "utf8");
+  const blocks = homeR.match(/<section class="recog"[\s\S]*?<\/section>/g) || [];
+  const walkR = (d) => fsR.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walkR(pathR.join(d, e.name))
+      : (/\.(html|js|css|txt|xml|ics)$/.test(e.name) ? [pathR.join(d, e.name)] : []));
+  const named = walkR("_dist").filter((f) => /olickal/i.test(fsR.readFileSync(f, "utf8")))
+    .map((f) => f.split(pathR.sep).join("/"));
+  if (blocks.length === 0) {
+    check("recognition: with the block removed, the office is named nowhere on the site",
+      named.length === 0 && !/olickal/i.test(homeR), named.join(" "));
+  } else {
+    const b = blocks[0];
+    const flatB = b.replace(/\s+/g, " ");
+    const textB = flatB.replace(/<[^>]+>/g, " ").replace(/&rsquo;/g, "’").replace(/&amp;/g, "&")
+      .replace(/\s+/g, " ").replace(/ \./g, ".").trim();
+    const at = (id) => homeR.indexOf('id="' + id + '"');
+    const NOT_ENDORSED = "This is a citation, not an endorsement or an affiliation; the guide is independent.";
+    check("recognition: one block", blocks.length === 1 && (homeR.match(/id="recognition"/g) || []).length === 1);
+    check("recognition: it closes the About section, after everything a visitor came for",
+      at("recognition") > at("about") && at("recognition") < at("sources") &&
+      ["assessment", "cost", "paying-nav", "levels", "tour"].every((id) => at(id) !== -1 && at(id) < at("recognition")));
+    check("recognition: the sentence is the approved one, word for word",
+      flatB.indexOf('<p class="recog__line">Our resources have been adapted and publicly cited by the Office of ' +
+        "Illinois State Representative Kevin Olickal.</p>") !== -1);
+    const links = b.match(/<a\b[^>]*>/g) || [];
+    check("recognition: one link, straight to the page that carries the citation, opened safely",
+      links.length === 1 &&
+      links[0] === '<a href="https://staterepkevinolickal.com/seniors-older-adults/" target="_blank" rel="noopener">',
+      links.join(" "));
+    check("recognition: says a citation is not an endorsement or an affiliation", textB.indexOf(NOT_ENDORSED) !== -1);
+    const rest = textB.replace(NOT_ENDORSED, "");
+    const hint = rest.match(/endors\w*|approv\w*|sponsor\w*|affiliat\w*|partner\w*|official\w*|recommend\w*|certif\w*|accredit\w*|award\w*|trusted by|backed by|supported by|in cooperation|on behalf/i);
+    check("recognition: no word that suggests endorsement, approval, sponsorship or affiliation",
+      !hint, hint ? hint[0] : "");
+    check("recognition: quiet by construction (no button, image, badge or script)",
+      !/class="[^"]*\bbtn\b|<img\b|<svg\b|<button\b|<script\b|badge/i.test(b));
+    check("recognition: its words stay few", textB.split(/\s+/).length <= 45, String(textB.split(/\s+/).length));
+    check("recognition: the office is named in that block and nowhere else on the site",
+      named.length === 1 && named[0] === "_dist/index.html" &&
+      (homeR.match(/olickal/gi) || []).length === (b.match(/olickal/gi) || []).length, named.join(" "));
+    check("recognition: the built home page carries the same block",
+      fsR.readFileSync(pathR.join("_dist", "index.html"), "utf8").indexOf(b) !== -1);
+  }
+}
+
 const total = checks.length;
 const passed = checks.filter(Boolean).length;
 console.log("\n" + passed + "/" + total + " passed");

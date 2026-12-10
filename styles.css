@@ -2611,6 +2611,15 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
 /* ---- about ---- */
 .about__lead { font-size: clamp(19px, 2vw, 21px); }
 
+/* COMMUNITY RECOGNITION (9 Dec 2026): one quiet block at the end of the
+   About section. A hairline, a small label, one sentence in the page's own
+   text colour and one fine-print line. No background, no badge, no button:
+   it must never compete with the assessment or a primary button. */
+.recog { margin: 38px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
+.recog__label { margin: 0 0 10px; }
+.band .recog__line { margin: 0; font-size: 18px; max-width: 62ch; }
+.band .recog__fine { margin: 10px 0 0; font-size: 16px; color: var(--ink-soft); max-width: 62ch; }
+
 /* ---- the result: the answer, then one next step ---- */
 .res__plain {
   font-size: clamp(20px, 2.4vw, 24px); line-height: 1.45; color: var(--ink);
