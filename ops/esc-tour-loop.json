@@ -22105,10 +22105,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T18:27Z",
+  "utc": "2026-12-10T20:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: checked growth loop; every project, experiment and lens waits on a dated event. stopped: no-worthwhile-work; resume: PJ step 20:35Z, monitor 00:44Z, package cut 11 Dec 05:00Z"
+  "picked": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
+  "why": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-829 done 2026-12-10T17:22Z: Reader agent re-read the corrected timeline sentence of c42fb69 against 9/75(c)(9), (h), (i): same scope; quotations on ilga pages read by web fetch. Correctio…",
  "last_stop": {
@@ -23109,14 +23109,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbBcM9yn96ApvQBwke",
-   "utc": "2026-12-10T20:42Z",
-   "since_utc": "2026-12-10T20:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbBcM9yn96ApvQBwke",
+    "start_utc": "2026-12-10T20:42Z",
+    "end_utc": "2026-12-10T20:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
+    "next": "no",
+    "wake_minutes": 212,
+    "next_due_utc": "2026-12-11T00:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.3,
+    "budget_used_hours_7d": 10.6,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ11 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Queue 0 ready. Monitor not due (last 12:44Z, next 00:44Z). Make GSC read 2026-12-09T19:41Z already in scoreboard (no commit). PJ11 (only due item): both form-B posts still status ready, no ship time; recorded, resume 11 Dec 15:00Z. Other projects all wait on dated events: PJ03/PJ09 11 Dec 15:00Z, PJ05/PJ08 12 Dec, PJ02/PJ07 14 Dec, PJ14 sends 14-16 Dec, PJ01/PJ06 ~16 Dec Make read, PJ12 18 Dec, PJ13 supervisor IndexNow, PJ04 Jan 2027, PJ10 next Netlify read. Experiments: no read date reached (X02 11 Dec; the 20:41Z agency reply was answered by the supervising session and counts in X02's read). Lenses: none due. Frontier not due (0 open). Fallback resting to 12 Dec 01:46Z. Planner and sweeps…",
+    "resume_when": "Monitor 2026-12-11T00:44Z; package cut 2026-12-11T05:00Z; planner/sweeps 05:07Z; X02 read 11 Dec; PJ03/PJ09/PJ11 11 Dec 15:00Z; or a tour request, reply or merge",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSarWeScPC21JT4R7UH",
     "start_utc": "2026-12-10T18:27Z",
@@ -27322,70 +27373,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScnrveu55obGiT1uaw",
-    "start_utc": "2026-12-07T15:57Z",
-    "end_utc": "2026-12-07T16:08Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #224 independent-living guide in the local search's wording plus ILHousingSearch line, reader-verified; stopped: no-worthwhile-work; resume: sweep angles from 17:44Z",
-    "done": 3,
-    "changed": 5,
-    "tasks": "ACQ-705 done, ACQ-517 done, ACQ-716 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T17:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 5,
-    "deliverables": [
-     "verification:ops/reviews/live/independent-living-evanston.md; PR #224 f754374",
-     "pr:#224",
-     "pr:#224"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-705 (worked, carried ACQ-517); monitor not due (last 13:58Z); GSC payload read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 17:55Z); sweep.due empty (competitor-gaps 17:44Z, freshness 17:45Z, asset-gaps/draft-review/publish-ready 17:56Z); backlog fallback resting until 2026-12-08T01:52Z after the 6 Dec exhausted conclusion; frontier not due (0 open); projects and project discovery not due; package cut done today, next window 2026-12-08T05:00Z; daily floor: local-search improvement done (#224), partner drafting not this worker's queue today",
-    "resume_when": "2026-12-07T17:44Z sweep angle competitor-gaps; planner cooldown ends 17:55Z",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T18:27Z",
+   "written_utc": "2026-12-10T20:42Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-10T20:35Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-11T00:44Z",
      "what": "monitor"
@@ -27405,6 +27398,10 @@
     {
      "utc": "2026-12-11T05:07Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-11T05:07Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -27451,7 +27448,7 @@
    "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
    "merged_utc": "2026-12-10T09:48Z"
   },
-  "next_discovery": "Project step 14:00Z, rechecks ACQ-515/ACQ-522 15:00Z, planner cooldown and sweeps asset-gaps/draft-review 17:17Z, package window 11 Dec 05:00Z. Package #254 merged and live; nothing waits on Joseph except decision A (phone number) and the Evanston Now essay.",
+  "next_discovery": "Next: monitor 11 Dec 00:44Z, package cut 05:00Z, planner and sweeps 05:07Z, X02 first read 11 Dec, PJ03/PJ09/PJ11 checks 11 Dec 15:00Z. Waits on the operator: form-B posts fb-edg-1205b and fb-lf-1207b (PJ11), fb-hp-1204/1211 (PJ09).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -47567,10 +47564,16 @@
       "run": "cse_014eaiSenuDNLEYpGioZdARu",
       "result": "9 Dec 2026 18:2xZ: growth.json shows fb-edg-1205b and fb-lf-1207b still status ready (not shipped); state.json has neither tag. Nothing to measure; the step waits on the operator posting them (FOR THE OPERATOR line).",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-10T20:42Z",
+      "run": "cse_014eaiSbBcM9yn96ApvQBwke",
+      "result": "10 Dec 2026 20:4xZ check: growth.json ready shows fb-edg-1205b (slot 5 Dec) and fb-lf-1207b (slot 7 Dec 15:20Z) both status ready with no shipped time; state.json (operator run 20:43Z) holds neither tag. Form B has 0 posts, form A comparison cannot start; nothing to measure and no third form-B text is prepared while two wait unposted (it would only lengthen the operator's queue). Waits on the operator posting them (FOR THE OPERATOR line).",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-10T20:35Z",
-    "updated_utc": "2026-12-09T18:21Z"
+    "not_before_utc": "2026-12-11T15:00Z",
+    "updated_utc": "2026-12-10T20:42Z"
    },
    {
     "name": "Ask, don't offer: partner emails as one question about one line of ours",
