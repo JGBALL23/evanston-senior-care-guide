@@ -58,3 +58,5 @@ Quotations checked: 1. Claims scope-checked: 26. Scope defects: 0. Corrections r
 Verdict: publish-ready
 
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+
+Corrections applied: claude/accuracy-20261210-2 6426f79, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (all four recommended additions; PR #258).

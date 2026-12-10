@@ -61,3 +61,5 @@ Quotations checked: 21. Claims scope-checked: 37. Scope defects: 0. Corrections 
 Verdict: publish-ready
 
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+
+Corrections applied: claude/accuracy-20261210-2 5776dbb, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (additions 1 and 3; addition 2 not applied: its only source, 42 U.S.C. 1396r-5, is on a host the citation gate does not allow; PR #258).
