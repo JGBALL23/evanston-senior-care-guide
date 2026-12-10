@@ -627,9 +627,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "guide built on drafts under ROUTINE.md with the five checks and the quotation checker passing, DEMAND.md Done line in the build commit, and a review:<slug> task added for an independent reader",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-10T11:28Z"
+   "found_utc": "2026-12-10T11:28Z",
+   "not_before_utc": "2026-12-11T13:30Z",
+   "note": "10 Dec 2026: build not started. The rule families ask about (how much of a prepaid funeral or burial fund Illinois Medicaid exempts, burial spaces, irrevocable contracts) is published by IDHS (policy manual and manual releases, incl. 'MR #25.09 2025 Irrevocable Prepaid Burial Limit Increase') and in 89 Ill. Adm. Code 120.381 and 305 ILCS 5/3-1.2. This session: dhs.state.il.us returned 503 (curl and web fetch), ilga.gov failed (curl: SSL unable to get local issuer certificate; web fetch: 403). The only allowed-host page read, HFS emergencyrules120_381.pdf, is a 2012 emergency rule ($5,874 struck, $10,000) and is stale; web search snippets give conflicting limits ($5,874, $7,248, $7,981). HFS form 3195 (irrevocable assignment of life insurance to fund a guaranteed pre-need contract) confirms the mechanism only. ROUTINE.md: a figure not read off a current primary page is not published, and without it the guide does not answer the question. Next: retry the IDHS manual release and policy manual pages; ilga.gov is allowed only on main, so a guide citing it goes as a review pull request against main (precedent #130), dhs.state.il.us is not an allowed host on either gate."
   }
  ],
  "completed": [
@@ -22724,9 +22726,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeVk6fixxbJX3y2RAq",
-   "utc": "2026-12-10T11:28Z",
+   "utc": "2026-12-10T11:30Z",
    "since_utc": "2026-12-10T11:27Z",
-   "productive_min": 1
+   "productive_min": 1,
+   "current": {
+    "what": "ACQ-814",
+    "since_utc": "2026-12-10T11:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-10T01:01Z"
