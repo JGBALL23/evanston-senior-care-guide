@@ -27403,13 +27403,17 @@
     "utc": "2026-11-27T18:55Z",
     "by": "supervisor",
     "rule": "MAKE (supervisor; 27 and 29 Nov 2026). Make's timer looks every 15 minutes; session starts are not scarce and there is no daily budget of Make operations: wherever the procedure speaks of about three starts a day or of a 3-hour timer, that no longer applies. NEXT and WAKE as the helper prints them are the rule: report them to the controller unchanged. After a stop for lack of work or for time, Make starts a session again at its next check, so a session may start while STATUS.work_now is false: then take the lock and do what NEVER IDLE says instead of ending with \"Nothing due\". Empty starts in a row make Make wait longer (30 minutes up to 8 hours). Claude's usage is the limit: the usage reserve ends work as before, finish what you start, prefer the reviewer agent inside the session. ROLE AND LIMITS, the gate, the readers, the daily package and QUIET are unchanged.",
-    "revised_utc": "2026-12-01T01:08Z"
+    "revised_utc": "2026-12-01T01:08Z",
+    "retired": true,
+    "retired_utc": "2026-12-10T17:40Z"
    },
    {
     "utc": "2026-12-05T21:29Z",
     "by": "supervisor",
     "rule": "RESULTS FIRST (owner, 5 Dec 2026): \"Prioritize measurable results over content volume, research, and working hours. Our main objective is to generate genuine tour requests without additional spending.\" Four kinds of work only: organic search, Facebook, referral partners, families directly. NO paid advertising work at all: \"Do not prepare, research, or build any paid advertising campaigns yet.\" Before a task, name the number it should move (search clicks, replies from a person, pages listing the guide, visits from a tagged link, tour requests) and its value today; afterwards record in planner.outcomes what moved and why (\"Collect enough data to understand what works, what doesn’t, and why\"). A new guide needs a query with impressions or a question a family or partner asked. PARTNERS: the daily floor (addendum 6); one follow-up after 4 business days. Frontier: frontier.next order.",
-    "revised_utc": "2026-12-06T01:21Z"
+    "revised_utc": "2026-12-06T01:21Z",
+    "retired": true,
+    "retired_utc": "2026-12-10T17:40Z"
    },
    {
     "utc": "2026-11-28T00:07Z",
@@ -27464,7 +27468,19 @@
    {
     "utc": "2026-12-10T09:51Z",
     "by": "supervisor",
-    "rule": "BROWSER GATE AT THE PACKAGE CUT (supervisor, 10 Dec 2026; ACQ-808, pull request 253). At every package cut run `node tools/simple_first_check.mjs` on the package branch, after the suites. It needs Chrome: exit 2 with SKIP means not run here, and the package body says so. A failure blocks the cut like a failing suite: fix it in a review pull request or leave the offending pull request out. Its budgets (home page 860 words, the way to the six questions 225) change only in a pull request that names the change under 'Tests changed'. The supervising session runs the gate again before merging. PUBLIC WORDING: in pull requests and review files write 'checked by an independent automated reader', not 'reader-verified': nothing in the repository may read as a person having verified a guide (owner, 9 Dec)."
+    "rule": "BROWSER GATE AT THE PACKAGE CUT (supervisor, 10 Dec 2026; ACQ-808, pull request 253). At every package cut run `node tools/simple_first_check.mjs` on the package branch, after the suites. It needs Chrome: exit 2 with SKIP means not run here, and the package body says so. A failure blocks the cut like a failing suite: fix it in a review pull request or leave the offending pull request out. Its budgets (home page 860 words, the way to the six questions 225) change only in a pull request that names the change under 'Tests changed'. The supervising session runs the gate again before merging. PUBLIC WORDING: in pull requests and review files write 'checked by an independent automated reader', not 'reader-verified': nothing in the repository may read as a person having verified a guide (owner, 9 Dec).",
+    "retired": true,
+    "retired_utc": "2026-12-10T17:40Z"
+   },
+   {
+    "utc": "2026-12-10T17:40Z",
+    "by": "supervisor",
+    "rule": "MAKE AND THE PACKAGE GATE (supervisor, 10 Dec 2026). Make looks every 15 minutes; starts are not scarce (the procedure's three starts a day and 3-hour timer no longer apply). Report NEXT and WAKE as the helper prints them. A session may start while STATUS.work_now is false: take the lock and do what the GROWTH LOOP rule says instead of ending with \"Nothing due\". Claude's usage is the limit: the usage reserve ends work as before; finish what you start. AT EVERY PACKAGE CUT run `node tools/simple_first_check.mjs` after the suites (exit 2 SKIP: not run here; say so in the package body); a failure blocks the cut; its budgets (home 860 words, path 225) change only in a pull request that names it under 'Tests changed'. PUBLIC WORDING: 'checked by an independent automated reader', never 'reader-verified': nothing may read as a person having verified a guide (owner, 9 Dec)."
+   },
+   {
+    "utc": "2026-12-10T17:40Z",
+    "by": "supervisor",
+    "rule": "GROWTH LOOP (owner, 5 and 10 Dec 2026; read ops/GROWTH-LOOP.md first). \"Prioritize measurable results over content volume, research, and working hours.\" \"Measure success by actual business outcomes.\" His eight fields are yours: new channels, partners, why visitors do not ask for a tour, what works for senior-care lead generators, experiments, local search and backlinks, underserved markets, lessons of past experiments. Each is a discovery lens. Queue empty: take the due lens; none due: read a running experiment or take a live project's next step. Every unit names the number it should move, its value today, a read date and a stop rule, and its first step ships or goes out in the same session; else it is filler. No paid advertising work. What needs the owner: one line, then go on. Partners: the floor rule; one follow-up after 4 business days. Record outcomes in planner.outcomes."
    }
   ]
  },
@@ -27962,7 +27978,7 @@
    "2026-12-05T19:00Z build +0: 5 Dec 2026: same evidence as this session's asset-gaps sweep (Make GSC read of 2 Dec mapped to main slugs: every query with 3+ impressions has a live page; DEM…",
    "2026-12-05T19:00Z technical +0: 5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citatio…"
   ],
-  "budget_hours_per_day": 18,
+  "budget_hours_per_day": 6.0,
   "budget_hours_per_week": 0,
   "angles": [
    {
@@ -47683,18 +47699,67 @@
    ],
    "lenses": [
     {
+     "id": "channels",
+     "cadence_hours": 72,
+     "name": "New ways to reach families",
+     "evidence": "ops/cloud.json scoreboard.daily and metrics (sources, ref tags, landing pages); ops/state.json (posts, experiments, outreach.replies_by_version, actions) and ops/growth.json; planner/projects and opportunity_map with their verdicts; and, read by you today, the places where families near Evanston and the North Shore ask or look when a parent needs care or an older adult weighs a move: results pages for five local questions, local news and community calendars, libraries, park districts, congregations, employers' work-life pages, clubs and associations of older adults, alumni and lifelong-learning groups, public forums.",
+     "question": "Which way of reaching these families has not been tried, or was tried in one form only, and has a first test that can go out this week without money, a new account, a phone call or the owner's appearance? Name whom it reaches and roughly how many, the first test, the number it should move and the day it is read. A channel closed after eight or more actions with no response stays closed unless its form changes. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "partners",
+     "cadence_hours": 48,
+     "name": "Referral and distribution partners",
+     "evidence": "ops/state.json outreach (replies_by_version, proofs, closed_for_good) and actions; ops/growth.json; the pool files under ops/proposals; and the public pages, read today, of organisations that meet families at a care decision or already point residents to help: resource pages of offices, libraries, hospitals, congregations and nonprofits in Cook and Lake counties, and professionals who advise families.",
+     "question": "Replies come from two kinds of email: a question about the recipient's own service or page, and a useful sheet for an office that points residents to help. Which class of partner, or which list of public resource pages, has not been asked in one of those two forms? Build the list (organisation, page, what it says, route, why this guide fits), write the first batch for the operator inside every email safeguard, and say how replies, pages that name the guide and tagged visits will be read. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "conversion",
+     "cadence_hours": 72,
+     "name": "Why visitors do not ask for a tour",
+     "evidence": "Every genuine visit since this lens last ran: landing page, source, ref tag, next pages and tour-path steps (ops/cloud.json scoreboard and metrics; the Netlify observability tool); the live pages a visitor passes, opened by you today on a phone-sized and a laptop-sized screen; Search Console queries by page.",
+     "question": "Follow the visitors one by one: where do they land, where do they leave, and how many could have toured at all (near Evanston, weighing a move to senior living)? Name the largest loss: the wrong visitors, no next step on the page they land on, a step that is hard on a phone, or an offer they do not see or do not want. Then act on it: a clear fault is fixed now as a review pull request; a choice between two versions becomes an experiment with its before-number; never the tour form's fields, consent sentence or privacy text. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "competitors",
+     "cadence_hours": 96,
+     "name": "What works for those who win these families",
+     "evidence": "Read by you today: the first results page for eight local searches (senior living, assisted living, memory care, independent living, nursing homes, home care, costs, how to choose; each with Evanston or a North Shore town) and the directories, placement services and local agencies that win them: what a family gets at the decision point, how the page is built, how the next step is asked for, who links to them.",
+     "question": "Which one practice of theirs has the best evidence and can be adopted inside this guide's rules (no ranking or recommending of communities, no prices of Westminster Place, no paid placement, no pressure, plain disclosure)? Build the first test of it. Write only about how they reach and convert families: nothing about fees, contracts or how any business earns money goes into this repository. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "experiments",
+     "cadence_hours": 24,
+     "name": "Experiments: read what is due, start the next",
+     "evidence": "ops/experiments.md (on the first run, build it from planner/projects, ops/state.json experiments and outreach.replies_by_version, and planner.outcomes), every experiment whose read date has come, and the numbers each one names.",
+     "question": "For each experiment that is due: what moved, by how much, and is that the change or chance? Record the result and the lesson, then keep it, change one thing or stop it. If fewer than six are running, start the strongest idea waiting in the file: one change, one number, a baseline, a read date within 14 days (28 for search), a rule for stopping. An experiment that cannot be read is not started. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "local-seo",
+     "cadence_hours": 48,
+     "name": "Local search and outside pages that link here",
+     "evidence": "The newest Search Console read (ops/cloud.json search_console_queries and search_console_pages); today's first results page for the local queries the guide wants; the site's titles, first screens, internal links and structured data on main; whether Bing and DuckDuckGo show the site; outreach.proofs (pages that name the guide); public pages in Cook and Lake counties that list outside resources for older adults and caregivers.",
+     "question": "Which local query within reach (position 8 to 40, or no page of ours yet) would bring families who could tour, and what is the one change or page that earns it? Which public resource pages could list this guide, and what is the honest reason each would (a corrected line, a sheet their residents can use, a page that fills a gap on theirs)? Every claim keeps its official source; a link is earned by usefulness, never bought or traded. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "markets",
+     "cadence_hours": 96,
+     "name": "Families and places not yet served",
+     "evidence": "ops/cloud.json (where visitors come from, which pages they read); Search Console queries that name towns; the live guides by audience and town; the replies that said a service is for another town's residents; public data read today on older adults in the towns around Evanston (Census QuickFacts; township, village and park district pages for older adults).",
+     "question": "Which group within reach of a tour does the guide not serve yet: a neighbouring town without its own who-to-call page, older adults weighing a move for themselves, children who live far from a parent in Evanston, a language community, veterans, people leaving a hospital? Choose the one with the best evidence of need and reach, build the smallest useful thing for it from official pages, and name who would pass it on and how its use will be counted. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "retrospective",
+     "cadence_hours": 96,
+     "name": "What the record teaches",
+     "evidence": "Everything tried since November with its result: ops/state.json (posts, experiments, actions, outreach.replies_by_version, proofs), ops/growth.json (shipped, answered, bounced, skipped), planner/projects logs and planner.outcomes, opportunity_map verdicts, ops/experiments.md.",
+     "question": "Group what was tried by channel and by form. Which forms earned replies, visits, links or tour-path steps, which earned nothing after a fair number, and what do the winners share that the losers lack? Turn the strongest pattern into a better version of one losing effort (not a new study) and start it. Where the record contradicts a standing rule or a template, say so in one line for the supervising session. Read ops/GROWTH-LOOP.md first."
+    },
+    {
      "id": "objectives",
      "cadence_hours": 168,
      "name": "Objectives of the quarter without a project",
      "evidence": "strategy (north_star, baseline, the current quarter's objectives and the programs) against planner/projects and the measured scoreboard in ops/cloud.json (daily rows, totals, search_console).",
      "question": "Which objective of the current quarter has no live project behind it and no measured movement? What is the strongest project that would move it within this quarter?"
-    },
-    {
-     "id": "intermediaries",
-     "cadence_hours": 168,
-     "name": "Who already meets these families",
-     "evidence": "opportunity_map (items with their verdicts, channel_yield), ops/growth.json (prepared, shipped, answered), ops/state.json (the operator's results, read only), the frontier answers on hospitals, professionals, employers and congregations, and the public pages of every institution you consider.",
-     "question": "Which class of intermediary that meets Evanston and North Shore families at the decision point shows evidence of reach and has a published route that has not been developed into a project? Has the event that reopens a watch verdict happened? A class with eight or more shipped actions and no response stays closed."
     },
     {
      "id": "search-demand",
@@ -47703,20 +47768,6 @@
      "name": "Search demand the site already touches",
      "evidence": "The newest Search Console read in ops/cloud.json (scoreboard.search_console_queries and search_console_pages; Make reads weekly) and, for the two or three clusters you consider, today's first results page, read by you.",
      "question": "Which cluster of queries or which page that no live project covers has real impressions and a reachable gain (a page ranking 8 to 40, or a page inside the top 10 without clicks)? A cluster that names Evanston or a North Shore town outweighs a national one of the same size."
-    },
-    {
-     "id": "local-intent",
-     "cadence_hours": 336,
-     "name": "What families near Evanston search and find",
-     "evidence": "For Evanston, Skokie, Wilmette, Winnetka, Glenview and Northbrook: today's first results page and its related questions for the decisions the guide covers (cost, how to choose, paying, Medicaid and supportive living, memory care, respite, moving a parent), read by you; the public pages of the city, township and county agencies those results send families to.",
-     "question": "Which local question has no independent, sourced answer in those results that this guide could give inside its rules (never ranking or recommending communities, no Westminster Place prices)? Which one would bring the most families who could actually tour?"
-    },
-    {
-     "id": "visitors",
-     "cadence_hours": 168,
-     "name": "Who actually came",
-     "evidence": "ops/cloud.json scoreboard.daily and metrics (sources, ref tags, landing pages, checklist opens, assessment starts, tour-form views) since this lens was last examined, and the Netlify observability tool for the last 24 hours.",
-     "question": "Which source or page already brings genuine local visitors and deserves a project that multiplies it? Which page receives visitors and offers them no next step toward the tour path? A conversion change waits until 30 genuine visitors have reached the step; measuring it does not."
     },
     {
      "id": "calendar",
@@ -47731,24 +47782,10 @@
      "name": "What is already built",
      "evidence": "The live guides and those waiting in the package (build-guides.py on main and on the package branch), the checklist PDF and the research reports on drafts (research/), each with its measured search and visitor numbers.",
      "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?"
-    },
-    {
-     "id": "benchmarks",
-     "cadence_hours": 672,
-     "name": "What works for those who win these searches and referrals",
-     "evidence": "Five sites that win the local searches or referrals this guide wants (national directories, local agencies, hospital and city resource pages), read by you today: what they offer a family at the decision point, how they are found and who links to them.",
-     "question": "What do they do that works and that this guide can do inside its rules and without paid placement? Name the one practice with the best evidence and the first test of it."
-    },
-    {
-     "id": "channels",
-     "cadence_hours": 168,
-     "name": "Ways of reaching families that the guide does not use yet",
-     "evidence": "ops/growth.json channels (the verdicts so far), the briefs in ops/research/ (newest first), opportunity_map, and the open web read by you today: what a platform itself publishes about its rules, reach and cost, and trade research with numbers on where families looking for senior care come from.",
-     "question": "Which way of reaching Evanston, North Shore and north-side Chicago families is not a Facebook group post, a referral email or a guide page, has published evidence of reach, costs nothing, and fits the rules (only the operator posts or sends; nothing in someone else's name; no spam)? Name the one with the best evidence, exactly what it needs from Joseph if anything, and the first test. A channel judged in the last 60 days stays closed unless its rules or the evidence changed. Write each verdict into ops/growth.json channels."
     }
    ]
   },
-  "learn_hours_per_day": 16
+  "learn_hours_per_day": 5.0
  },
  "owner_decisions": [
   {
@@ -47952,6 +47989,12 @@
    "by": "owner (in the supervising chat, Wed 9 Dec 2026 19:17 Chicago)",
    "decision": "Use the verified public citation to strengthen credibility. WEBSITE: a subtle, professional 'Community Recognition' section on the home page stating 'Our resources have been adapted and publicly cited by the Office of Illinois State Representative Kevin Olickal.', with a direct link to the source, not distracting from the assessment or the primary calls to action. EMAIL: the line 'Publicly cited by the Office of Illinois State Representative Kevin Olickal.', linked to the office's resource page, beneath the signature of relevant initial outreach emails (senior living facilities, potential business partnerships, healthcare organizations, relevant community organizations, resource distribution); not in routine thank-you replies, resource verification requests, family correspondence or unrelated communications; discretion with other elected officials, for political neutrality. Update unsent emails, templates and future instructions; resend nothing; adjust the similarity guard so that the standard line does not raise similarity scores. SAFEGUARDS: never imply government endorsement, approval, sponsorship or affiliation; keep all disclosures and opt-out language; verify that the attribution is live before implementation and periodically; remove or update the statement if the attribution is removed; add future verified recognition and listings only after confirming that they are publicly accessible.",
    "effect": "Citation read on the office's page first (10 Dec 01:21Z, present). PR #252 merged 01:34Z as main 7a383d1d: one quiet block at the end of the home page's About section (the sentence, one link, and 'This is a citation, not an endorsement or an affiliation; the guide is independent.'), 10 conditional checks. The line and its link now stand under the signature of 80 unsent first contacts; 20 ready texts stay without it (12 elected offices, 8 verification requests). disclosure_check.py checks the line, similarity_guard.py takes it out before comparing. Rules: ops/operator/disclosure-policy.md section 9 and the queue task with key credibility-line-2026-12-09. The supervising session reads the office's page every day and removes block and line the day the citation is gone."
+  },
+  {
+   "utc": "2026-12-10T17:09Z",
+   "by": "owner (in the supervising chat, Thu 10 Dec 2026 11:09 Chicago)",
+   "decision": "\"Don't bring back the filler. However, I disagree that there are only 2-3 hours of meaningful work available every day, especially when we still have zero genuine tour requests. I want you to proactively identify new opportunities instead of limiting yourself to the existing queue.\" The worker's responsibilities are expanded to: discovering new customer acquisition channels; researching potential referral and distribution partners; identifying why visitors aren't converting into tour requests; studying successful senior care lead generation businesses and adapting their strategies; running measurable growth experiments; improving local SEO and generating quality backlinks; identifying underserved markets and expansion opportunities; reviewing previous experiments and developing better approaches based on their results. \"The goal is to create a continuous cycle of research, execution, measurement, and improvement. Maintain all existing safety, accuracy, disclosure, and email reputation safeguards. I don't want 16 hours of filler. I want you to maximize productive work within the available subscription allowance. If the queue becomes empty, proactively identify meaningful opportunities and create new tasks. Measure success by actual business outcomes, not just completed tasks or hours worked.\"",
+   "effect": "ops/GROWTH-LOOP.md is the standing procedure (results that count, the cycle, the line between work and filler, experiments, what does not change). His eight fields are the discovery lenses channels, partners, conversion, competitors, experiments, local-seo, markets and retrospective (planner/project_discovery/lenses; cadences 24 to 96 hours; objectives, search-demand, calendar and assets stay), so an empty queue leads to a due lens and its first step in the same session. Rule GROWTH LOOP replaces RESULTS FIRST; MAKE and the browser gate are one rule, so that all eight active rules are shown. The forced study refill stays off. The worker's hours follow the allowance: set by the supervising session in the planner's budget fields. No limit on what may go out is changed."
   }
  ],
  "strategy": {
