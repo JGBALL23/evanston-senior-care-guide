@@ -629,6 +629,24 @@
    "done_when": "The Lake County agency's correction is in a review pull request with its own page cited; the registry's search page is added or the reason it cannot be is written down; the two bounced organisations are closed in the pool; em-1210c62 and em-1207vk each have an address an own page prints today or are closed; the three form messages that go by email are ready email items for 11 Dec; no new town-group post text is prepared.",
    "status": "ready",
    "found_utc": "2026-12-10T15:54Z"
+  },
+  {
+   "id": "ACQ-817",
+   "task": "PULL REQUEST 256 (THE PHONE'S BACK BUTTON IN THE ASSESSMENT) IS NOT MERGED: IT EMPTIES A HALF-FILLED TOUR FORM. The supervising session tested its build against main dcd6d84f on 10 Dec (Chrome, iPhone 13 profile; six questions answered, a first name typed into the tour form). On main, tapping 'Ask about a tour' in the result (#plan-visit) or jumping to #tour and then pressing Back leaves the typed text in the form. On the branch the new popstate handler draws the result again and the text is gone; Back from the result shows question 6 and Forward brings back an empty form. The tour form sits inside the result, so every redraw replaces it. The finding and the table are in the pull request's comment. Add a commit to the same branch: (1) popstate never draws a view that is already on screen (back from a #section entry to the entry of the step shown changes nothing); (2) text typed into the tour form survives Back and Forward: where the result must be replaced, keep the typed values in page memory only and put them back when the result is drawn again; nothing stored, nothing sent, no field, consent sentence or privacy wording changed, and the consent box is never ticked by the page; (3) after 'Start over', Back does not need up to seven presses during which nothing changes; (4) regression checks for the three cases in the browser gate or a test beside it. The form-view marks and the checks of 9 Dec stay as they are. Do not open a second pull request.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "pr256-back-wipes-tour-form-2026-12-10",
+   "priority": 1,
+   "evidence": "10 Dec 2026, supervising session: Playwright run on the branch's _dist (edb9b46a) and on main's _dist (dcd6d84f), three cases each; the 17 suites pass on the branch and do not cover this. Comment on pull request 256.",
+   "expected_tour_acquisition_value": "The tour form is the only step that produces a tour request. A visitor who has typed a name and an email and loses them to one press of Back is the visitor the whole site exists for; the Back fault this pull request fixes is real too, so the fix is worth finishing.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (one more commit on the same branch, with the tests); the supervising session tests the three cases again and merges by the merge rule",
+   "done_when": "On the branch's build the three cases keep the typed text (after Back in the first and third, after Back and Forward in the second), the consent box is unticked after any redraw, Back after 'Start over' leaves the page within two presses, the new checks run in the browser gate, and the 17 suites pass.",
+   "status": "ready",
+   "found_utc": "2026-12-10T15:59Z"
   }
  ],
  "completed": [
