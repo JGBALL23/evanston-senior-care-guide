@@ -69,3 +69,15 @@ Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
 
 Corrections applied: claude/partner-fixes-20261210 87ce5ca, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (C1: comma moved outside the quotation).
+
+## Reader check 2026-12-10
+
+Checked commit 87ce5ca (branch claude/partner-fixes-20261210), cloned into /tmp/reader-parent-belongings-moving-assisted-living-evanston. No file there was changed. On this page the commit changes one sentence: it moves the comma after "materials" outside the closing quotation mark. build-guides.py and the built page match. quotecheck.py: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms, 0 not found; 10 cited pages, 0 unreadable. I fetched swalco.org/165 myself today (HTTP 200) and it still reads as quoted. The commit adds and changes no link, so the earlier link check (every internal link resolves on origin/main) still holds. .ilga-bundle.pem is no longer at the repository root on this branch.
+
+- "Its household chemical waste page says the program "provides Illinois residents with the opportunity to responsibly manage these materials", that it is for residential waste only, and that the year-round drop-off at the Gurnee facility offers collections twice a month "(except December)"; book the appointment through that page." Source (swalco.org/165 > Household Chemical Waste (HCW)): "Our program provides Illinois residents with the opportunity to responsibly manage these materials. SWALCO's HCW Program is for residential waste only. ... The year-round program offers collections twice a month (except December)." The quoted characters now match the source exactly and the comma sits outside. Same scope (Illinois residents, residential waste, the year-round Gurnee drop-off).
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+Corrections verified: 2026-12-10, agent in cse_014eaiScvqeZQZAHyVC7tviE (commits 3a7e0c8 and 87ce5ca on claude/partner-fixes-20261210, PR #257).

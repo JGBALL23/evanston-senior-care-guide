@@ -41,3 +41,17 @@ Independent reader, branch claude/partner-fixes-20261210 at 3a7e0c8. quotecheck:
 Corrections verified
 
 Corrections applied: claude/partner-fixes-20261210 87ce5ca, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (the recommended addition: verify the number and print the screen for an employment check).
+
+## Reader check 2026-12-10
+
+Independent reader, branch claude/partner-fixes-20261210 at 87ce5ca. quotecheck: 16 quotations, 16 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. The commit changes one paragraph under "If you hire directly, the check is yours to make" by adding three sentences (the same text in build-guides.py and _dist); no link was added or changed. I read https://hcwrpub.dph.illinois.gov/search.aspx myself today.
+
+- "Once you select a worker, it says you may type in their Social Security number to confirm it is the correct one," / search.aspx (no heading; under "Worker Registry Home"): "However, once the individual is selected you may type in their social security number and verify that it is the correct number." Same scope (anyone using the public registry search); a paraphrase, no quotation marks, faithful.
+- "and that anyone checking a worker "for employment purposes" should print the screen showing the verified number and keep it in that worker's employment file." / same page: "If you are accessing this site to verify a health care worker for employment purposes, please print the screen with that individual's specific information, showing that the social security number has been verified. ... This screen print should be kept in the individual's employment file." Quotation exact; same scope (a person verifying a worker for employment purposes); the guide keeps that limit in the sentence.
+- "A family hiring a caregiver directly is checking for that purpose." / IDoA in-home care page, "Hiring Caregivers": "If you hire a caregiver directly, you should check the IDPH Healthcare Worker Registry to ensure the caregiver is eligible to work in-home care." Same scope (a family hiring directly, checking eligibility to work for it is an employment check); the sentence does not widen the source.
+- Links: the commit adds or changes no link; internal links (illinois-community-care-program, illinois-elder-abuse-reporting, illinois-home-care-ombudsman-program, levels-of-senior-care-explained, /guides/, /) are unchanged from the earlier check. The stray .ilga-bundle.pem noted at 3a7e0c8 is no longer on the branch (removed in 6001c92).
+
+Corrections verified
+
+Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
+Corrections verified: 2026-12-10, agent in cse_014eaiScvqeZQZAHyVC7tviE (commits 3a7e0c8 and 87ce5ca on claude/partner-fixes-20261210, PR #257).

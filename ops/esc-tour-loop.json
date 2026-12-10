@@ -629,42 +629,6 @@
    "done_when": "On the branch's build the three cases keep the typed text (after Back in the first and third, after Back and Forward in the second), the consent box is unticked after any redraw, Back after 'Start over' leaves the page within two presses, the new checks run in the browser gate, and the 17 suites pass.",
    "status": "ready",
    "found_utc": "2026-12-10T15:59Z"
-  },
-  {
-   "id": "ACQ-820",
-   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 87ce5ca on claude/partner-fixes-20261210)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:87ce5ca",
-   "priority": 1,
-   "evidence": "commit 87ce5ca on claude/partner-fixes-20261210 (reader checks ACQ-818/819)",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T16:55Z"
-  },
-  {
-   "id": "ACQ-821",
-   "task": "Verify the corrections to illinois-home-caregiver-background-check (commit 87ce5ca on claude/partner-fixes-20261210)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-home-caregiver-background-check:87ce5ca",
-   "priority": 1,
-   "evidence": "commit 87ce5ca on claude/partner-fixes-20261210 (reader checks ACQ-818/819)",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T16:55Z"
   }
  ],
  "completed": [
@@ -21880,6 +21844,56 @@
     "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
    },
    "done_utc": "2026-12-10T16:55Z"
+  },
+  {
+   "id": "ACQ-820",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 87ce5ca on claude/partner-fixes-20261210)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:87ce5ca",
+   "priority": 1,
+   "evidence": "commit 87ce5ca on claude/partner-fixes-20261210 (reader checks ACQ-818/819)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T16:55Z",
+   "result": "Reader agent re-read the corrected SWALCO quotation of 87ce5ca: now exact; scope same. Corrections verified; PR #257 belongings commits verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-10T16:56Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-821",
+   "task": "Verify the corrections to illinois-home-caregiver-background-check (commit 87ce5ca on claude/partner-fixes-20261210)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:87ce5ca",
+   "priority": 1,
+   "evidence": "commit 87ce5ca on claude/partner-fixes-20261210 (reader checks ACQ-818/819)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T16:55Z",
+   "result": "Reader agent re-read the three sentences 87ce5ca added (verify the SSN, print the screen for employment purposes, a family hiring directly checks for that purpose): all same scope, quote exact. Corrections verified; PR #257 caregiver commits verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
+   },
+   "done_utc": "2026-12-10T16:56Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -21890,7 +21904,7 @@
   "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
   "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
  },
- "last_verified_action": "ACQ-819 done 2026-12-10T16:55Z: Reader agent checked the changed paragraph of 3a7e0c8: Corrections verified (16/16 quotations; link target matches IDPH own link). Recommended addition (verify…",
+ "last_verified_action": "ACQ-821 done 2026-12-10T16:56Z: Reader agent re-read the three sentences 87ce5ca added (verify the SSN, print the screen for employment purposes, a family hiring directly checks for that purp…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22890,17 +22904,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T16:55Z",
+   "utc": "2026-12-10T16:56Z",
    "since_utc": "2026-12-10T16:42Z",
-   "current": {
-    "what": "ACQ-817",
-    "since_utc": "2026-12-10T16:51Z"
-   },
    "deliverables": [
     "pr:257",
     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md"
-   ]
+   ],
+   "productive_min": 1,
+   "current": {
+    "what": "ACQ-817",
+    "since_utc": "2026-12-10T16:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
