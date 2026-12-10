@@ -647,6 +647,51 @@
    "done_when": "Every open branch that will still be used is rebuilt on main ec06420a or later with every suite passing; the notes for T1 and F28a carry the 10 Dec change; the scan of unsent texts is recorded with its result.",
    "status": "ready",
    "found_utc": "2026-12-10T00:33Z"
+  },
+  {
+   "id": "ACQ-801",
+   "task": "Verify the sentences commit 27e1f44 on claude/replies-1209-partner-lines changed in illinois-supportive-living-program (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:27e1f44",
+   "priority": 1,
+   "evidence": "commit 27e1f44 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-10T00:35Z"
+  },
+  {
+   "id": "ACQ-802",
+   "task": "Verify the sentences commit 8103e9b on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-care-ombudsman-program:8103e9b",
+   "priority": 1,
+   "evidence": "commit 8103e9b on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-10T00:35Z"
+  },
+  {
+   "id": "ACQ-803",
+   "task": "Verify the sentences commit e0e502b on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-living-alone-lonely-illinois:e0e502b",
+   "priority": 1,
+   "evidence": "commit e0e502b on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-10T00:35Z"
   }
  ],
  "completed": [
@@ -22384,11 +22429,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
-   "utc": "2026-12-10T00:27Z",
+   "utc": "2026-12-10T00:35Z",
    "since_utc": "2026-12-10T00:27Z",
    "deliverables": [
     "site_change:PR #250, main ec06420a"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-803",
+    "since_utc": "2026-12-10T00:35Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-09T13:28Z"
