@@ -172,3 +172,15 @@ Corrections verified
 
 Reader: agent in cse_014eaiSenuDNLEYpGioZdARu
 Corrections verified: 9 Dec 2026, agent in cse_014eaiSenuDNLEYpGioZdARu (commits 4462f0a home page, 5abf163 guide; PR #247)
+
+## Reader check 2026-12-10
+
+Independent reader (did not write the text), commit 27e1f44 on claude/replies-1209-partner-lines, fresh clone at /tmp/reader-illinois-supportive-living-program; no repository file changed. quotecheck: 15 quotations, 15 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 11 cited pages, 0 unreadable; whole output read (the changed sentence holds no quotation). Fetched today: hfs.illinois.gov/medicalprograms/slf.html (200) and the resident fact sheet (200). Rebuilt with build-guides.py in a separate copy: output identical to the committed _dist page; check-guides.js 6403 passed, 0 failed. Links: one link added, Sources entry "Illinois HFS — Supportive Living Program" to https://hfs.illinois.gov/medicalprograms/slf.html, 200, title matches the page ("Illinois Supportive Living Program"); no internal link changed.
+
+- "HFS's Supportive Living Program page also gives the program's email address, HFS.SLF@illinois.gov." Source: HFS Supportive Living Program page (https://hfs.illinois.gov/medicalprograms/slf.html), program navigation item "Contact Us", a link to mailto:HFS.SLF@Illinois.gov; the resident fact sheet, heading "Additional Information" ("Contact the Department of Healthcare and Family Services, Bureau of Long-Term Care for more information. Phone: 217-782-0545 or 844-528-8444 (toll free) ... E-mail:"), links the same address, mailto:HFS.SLF@illinois.gov. Same scope (Illinois Supportive Living Program, any family or resident asking about the program; no payer, setting or year limit), and it fits the sentence's purpose of confirming the current site list. Address correct (email domains are not case-sensitive). Note, not a defect: on both HFS pages the address appears only as a link behind "Contact Us" / the department name, not as visible text, so "gives the program's email address" is accurate but a family looking at the page will not see the address written out.
+- Sources entry "Illinois HFS — Supportive Living Program" (new): page title "Illinois Supportive Living Program", 200. Same scope.
+
+Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, 2026-12-10
+Corrections verified
+Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD

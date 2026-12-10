@@ -1,0 +1,16 @@
+# parent-living-alone-lonely-illinois
+
+## Reader check 2026-12-10
+
+Commit e0e502b on claude/replies-1209-partner-lines. The changed text is one new paragraph under "Meals in company, and meals at home" and one new entry in Sources. It has no quotation marks. quotecheck.py: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 8 cited pages, 0 unreadable. Those 11 quotations are unchanged by this commit. node check-guides.js: 6403 passed, 0 failed. Source fetched myself today: https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/ (HTTP 200), plus https://wilmettepark.org/mallinckrodt-center/ for the address and hours.
+
+- "Near Evanston, the Wilmette Park District's Mallinckrodt Center has a membership for adults 50 and over ($51 for 2026) that includes free drop-in groups" | Source, under "Mallinckrodt Membership (for 50 & up)": "Special membership for age 50 & up! ... plus FREE drop-in members-only programs 2026 Membership Fee: $51 2025 Membership Fee: $50". | Same scope: age 50 and up, members only, the year 2026. The fee is correct today. Note 1: the center's landing page describes "Membership at Mallinckrodt ... to adults 21 & up". The guide follows the cited membership page, which says 50 & up. Note 2: the source shows one fee and does not split it by residency, so the sentence makes no residency claim it cannot support.
+- "humanities discussion and canasta on Wednesdays, and mah jongg on Fridays, each 10 a.m. to noon; the park district says the humanities group meets in person and virtually." | Source, under "FREE Drop-In Groups for Mallinckrodt Members": "Humanities Discussion Group – Wednesdays, 10 am-Noon (Meets in person and virtually) Canasta Games Group – Wednesdays, 10 am-Noon Mah Jongg Games Group – Fridays, 10 am-Noon". | Same scope. The days, times and in-person/virtual format match. The source limits the groups to members, and the guide's sentence keeps that.
+- "The center is at 1041A Ridge Road in Wilmette; call (847) 256-9623." | Source, contact panel: "LOCATION 1041A Ridge Rd Wilmette, IL 60091 MAIN OFFICE PHONE (847) 256-9623". | Same.
+- Sources entry "Wilmette Park District — Mallinckrodt Membership (for 50 & up)" -> https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/ | The page heading is "Mallinckrodt Membership (for 50 & up)". The link resolves (200). The commit changes no internal link. | Same.
+- Recommended addition (not a defect): today is 10 Dec 2026, and the page gives only the 2026 and 2025 fees. A parent joining now may pay a 2027 fee that is not yet published. Suggested wording: "($51 for 2026; ask the center for the 2027 fee)".
+- Unchanged sentence, affected by this commit (non-blocking, (c)): "Every figure on this page was read from the source listed above on 4 December 2026." The Wilmette figures were added after the park district replied on 9 Dec. The worker should bump this date to the day the Mallinckrodt page was read, or give that page its own read date. I confirmed today (10 Dec 2026) that the figures match.
+
+Corrections verified
+Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
+Corrections applied: claude/replies-1209-partner-lines 8e27380, 2026-12-10, cse_014eaiSebKSxU92fsHNTFeKD

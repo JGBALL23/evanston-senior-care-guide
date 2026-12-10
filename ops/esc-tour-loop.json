@@ -649,49 +649,34 @@
    "found_utc": "2026-12-10T00:33Z"
   },
   {
-   "id": "ACQ-801",
-   "task": "Verify the sentences commit 27e1f44 on claude/replies-1209-partner-lines changed in illinois-supportive-living-program (ACQ-799 partner-reply change)",
+   "id": "ACQ-804",
+   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-supportive-living-program:27e1f44",
+   "key": "verify-live:illinois-home-care-ombudsman-program:8e27380",
    "priority": 1,
-   "evidence": "commit 27e1f44 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
    "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-10T00:35Z"
+   "found_utc": "2026-12-10T00:39Z"
   },
   {
-   "id": "ACQ-802",
-   "task": "Verify the sentences commit 8103e9b on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
+   "id": "ACQ-805",
+   "task": "Verify the sentences commit 8e27380 on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-home-care-ombudsman-program:8103e9b",
+   "key": "verify-live:parent-living-alone-lonely-illinois:8e27380",
    "priority": 1,
-   "evidence": "commit 8103e9b on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "evidence": "commit 8e27380 on branch claude/replies-1209-partner-lines (ACQ-799)",
    "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-10T00:35Z"
-  },
-  {
-   "id": "ACQ-803",
-   "task": "Verify the sentences commit e0e502b on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-living-alone-lonely-illinois:e0e502b",
-   "priority": 1,
-   "evidence": "commit e0e502b on branch claude/replies-1209-partner-lines (ACQ-799)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-10T00:35Z"
+   "found_utc": "2026-12-10T00:39Z"
   }
  ],
  "completed": [
@@ -21419,6 +21404,70 @@
     "ref": "PR #250, main ec06420a"
    },
    "done_utc": "2026-12-10T00:33Z"
+  },
+  {
+   "id": "ACQ-801",
+   "task": "Verify the sentences commit 27e1f44 on claude/replies-1209-partner-lines changed in illinois-supportive-living-program (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:27e1f44",
+   "priority": 1,
+   "evidence": "commit 27e1f44 on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:35Z",
+   "result": "Reader agent (fresh context) checked commit 27e1f44: the one added sentence (program email HFS.SLF@illinois.gov) matches HFS slf.html Contact Us and the resident fact sheet; same scope; quotecheck 15/15 FOUND; source link 200. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-10T00:39Z"
+  },
+  {
+   "id": "ACQ-802",
+   "task": "Verify the sentences commit 8103e9b on claude/replies-1209-partner-lines changed in illinois-home-care-ombudsman-program (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-care-ombudsman-program:8103e9b",
+   "priority": 1,
+   "evidence": "commit 8103e9b on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:35Z",
+   "result": "Reader agent checked 8103e9b: both new paragraphs hold (fact sheet contacts and fax; Bill of Rights quotations exact, scope stated). Reopened only for the page review date (17 Nov) and a recommended addition (HelpLine hours, toll-free in Illinois). Both applied in 8e27380 (reviewed 2026-12-10 with listed 2026-11-17); its own verify task follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-care-ombudsman-program.md"
+   },
+   "done_utc": "2026-12-10T00:39Z"
+  },
+  {
+   "id": "ACQ-803",
+   "task": "Verify the sentences commit e0e502b on claude/replies-1209-partner-lines changed in parent-living-alone-lonely-illinois (ACQ-799 partner-reply change)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-living-alone-lonely-illinois:e0e502b",
+   "priority": 1,
+   "evidence": "commit e0e502b on branch claude/replies-1209-partner-lines (ACQ-799)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches the package; keeps partner trust",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-10T00:35Z",
+   "result": "Reader agent checked e0e502b: Mallinckrodt paragraph matches the park district page (50+, $51 for 2026, groups, days, hours, address, phone); quotecheck 11/11. Corrections verified. Recommended: 2027 fee note and review date; both applied in 8e27380; its own verify task follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-living-alone-lonely-illinois.md"
+   },
+   "done_utc": "2026-12-10T00:39Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -21429,7 +21478,7 @@
   "picked": "none",
   "why": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep"
  },
- "last_verified_action": "ACQ-493 done 2026-12-10T00:33Z: Done by the owner's instruction of 9 Dec 2026, not by the planned pull request: PR #250 (main ec06420a, merged 10 Dec 00:30Z by the supervising session) put 'L…",
+ "last_verified_action": "ACQ-803 done 2026-12-10T00:39Z: Reader agent checked e0e502b: Mallinckrodt paragraph matches the park district page (50+, $51 for 2026, groups, days, hours, address, phone); quotecheck 11/11.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22429,14 +22478,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebKSxU92fsHNTFeKD",
-   "utc": "2026-12-10T00:35Z",
+   "utc": "2026-12-10T00:39Z",
    "since_utc": "2026-12-10T00:27Z",
    "deliverables": [
-    "site_change:PR #250, main ec06420a"
+    "site_change:PR #250, main ec06420a",
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
+    "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md"
    ],
+   "productive_min": 4,
    "current": {
-    "what": "ACQ-803",
-    "since_utc": "2026-12-10T00:35Z"
+    "what": "ACQ-805",
+    "since_utc": "2026-12-10T00:39Z"
    }
   },
   "monitor": {
