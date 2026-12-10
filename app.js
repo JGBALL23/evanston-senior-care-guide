@@ -1254,6 +1254,7 @@ quizEl.addEventListener("click", (event) => {
     beacon("/t/audience-" + audience + ".txt");
     step = 0;
     renderQuestion();
+    pushAssessStep(0);
     return;
   }
   const opt = event.target.closest(".opt");
@@ -1261,8 +1262,13 @@ quizEl.addEventListener("click", (event) => {
     if (!startedBeaconSent) { beacon(FUNNEL.started + "?s=" + SOURCE); startedBeaconSent = true; }
     answers[QUESTIONS[step].id] = Number(opt.dataset.i);
     step += 1;
-    if (step >= QUESTIONS.length) renderResult();
-    else renderQuestion();
+    if (step >= QUESTIONS.length) { renderResult(); pushAssessStep("result"); }
+    else { renderQuestion(); pushAssessStep(step); }
+    return;
+  }
+  if (event.target.closest(".q__back") && onTopAssessEntry()) {
+    /* Same move as the phone's Back button, so the two never disagree. */
+    history.back();
     return;
   }
   if (event.target.closest(".q__back") && step === 0) {
@@ -1273,6 +1279,66 @@ quizEl.addEventListener("click", (event) => {
     step = Math.max(0, step - 1);
     renderQuestion();
   }
+});
+
+/* ---------- THE PHONE'S BACK BUTTON STAYS IN THE QUESTIONS ----------
+   Found 2026-12-03 on a phone: answering two questions and pressing the
+   browser's Back left the site and the answers were gone. Many people
+   press Back first (W3C, Making Content Usable for People with Cognitive
+   and Learning Disabilities, pattern "Let Users Go Back").
+
+   Each step of the assessment now adds one entry to this tab's history,
+   holding ONLY the step number: never an answer, never the audience,
+   never the care level. The answers stay where they always were, in this
+   page's memory, and are gone when the page is closed. The address does
+   not change (no hash), so nothing new is sent or counted. Back steps to
+   the previous question with the earlier answers kept; from question one
+   it returns to "Who are we thinking about?"; one more Back leaves the
+   page as before. */
+let assessPushed = false;
+let assessBaseHref = "";
+
+function pushAssessStep(at) {
+  if (!window.history || typeof history.pushState !== "function") return;
+  try {
+    if (!assessPushed) assessBaseHref = window.location.href;
+    history.pushState({ esgAssess: at }, "");
+    assessPushed = true;
+  } catch (err) { /* no history support: the in-page buttons still work */ }
+}
+
+function onTopAssessEntry() {
+  const st = window.history && history.state;
+  return assessPushed && !!st && st.esgAssess === step;
+}
+
+function answeredCount() {
+  let n = 0;
+  while (n < QUESTIONS.length && answers[QUESTIONS[n].id] !== undefined) n += 1;
+  return n;
+}
+
+window.addEventListener("popstate", (event) => {
+  if (!assessPushed) return;
+  const at = event.state && event.state.esgAssess;
+  if (at === undefined || at === null) {
+    /* An entry that is not ours (a #section link visited in between)
+       is left to the browser. */
+    if (window.location.href !== assessBaseHref) return;
+    /* Back past question one: the audience question, answers kept. */
+    step = 0;
+    renderAudience();
+    return;
+  }
+  if (!audience) { renderAudience(); return; }
+  const done = answeredCount();
+  if (at === "result") {
+    if (done >= QUESTIONS.length) { renderResult(); return; }
+    step = done;
+  } else {
+    step = Math.min(Number(at) || 0, done);
+  }
+  renderQuestion();
 });
 
 /* A guide sent them here. Either path is the EXISTING one; the only new
