@@ -9901,7 +9901,7 @@ GUIDES = [
                 "words, &ldquo;a court determination of your disability or a written "
                 "determination by your physician that you are incapacitated&rdquo;. "
                 "Paragraph 7 lets your parent set an end date or event instead of "
-                "letting the power run until death. Either way, the notice says: &ldquo;Unless you specifically limit the "
+                "letting the power run until death. If your parent fills in neither paragraph 6 nor paragraph 7, the notice says: &ldquo;Unless you specifically limit the "
                 "period of time that this Power of Attorney will be in effect, your "
                 "agent may exercise the powers given to him or her throughout your "
                 "lifetime, both before and after you become incapacitated.&rdquo;</p>",
@@ -9990,6 +9990,10 @@ GUIDES = [
                 "can be a guardian for a person who is eighteen years old or older is "
                 "to be appointed by the circuit court&rdquo;, and &ldquo;A guardian of the estate makes decisions about management of "
                 "the ward&rsquo;s property and finances.&rdquo; "
+                "Before going to court, the Commission says &ldquo;All possible alternatives should be "
+                "explored before instituting guardianship proceedings&rdquo;, and it names representative or "
+                "protective payees and bill-paying assistance programs among the ways that may avoid the need "
+                "for guardianship. "
                 '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">The '
                 "guide to guardianship in Illinois</a> explains when a court will "
                 "appoint one and why the Commission calls it a last resort.</p>",
