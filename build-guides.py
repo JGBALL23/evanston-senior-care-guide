@@ -440,6 +440,10 @@ SRC = {
                                 'https://hfs.illinois.gov/medicalproviders/notices/notice.prn170404a.html'),
     "idoa_hco": ('Illinois Department on Aging — The Home Care Ombudsman Program',
                 'https://ilaging.illinois.gov/programs/ltcombudsman/the-home-care-ombudsman-program.html'),
+    "idoa_hco_factsheet": ('Illinois Department on Aging — Illinois Home Care Ombudsman Program Fact Sheet (PDF)',
+                           'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/ltcombudsman/documents/homecareombudsman-programfactsheet.pdf'),
+    "idoa_home_care_bor": ('Illinois Department on Aging — Home Care Consumer Bill of Rights (PDF)',
+                           'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/newsandpublications/publications/documents/home-care-bill-of-rights-brochure.pdf'),
     "idph_adv_directives": ('Illinois Department of Public Health — Advance Directives',
                             'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html'),
     "ilaging_adv_directives": ('Illinois Department on Aging — Advance Directives',
@@ -4879,7 +4883,7 @@ GUIDES = [
                    "Senior HelpLine at <strong>1-800-252-8966 (711 TRS)</strong>, "
                    "press 4 for &ldquo;other services,&rdquo; and ask for a Home "
                    "Care Ombudsman."),
-        "sources": srcs("idoa_hco", "idoa_ombudsman"),
+        "sources": srcs("idoa_hco", "idoa_hco_factsheet", "idoa_home_care_bor", "idoa_ombudsman"),
         "body": [
             ("An ombudsman for people who never left home", [
                 "<p>Most families who search for an Illinois &ldquo;ombudsman&rdquo; "
@@ -4926,6 +4930,17 @@ GUIDES = [
                 "department's page also lists a direct email, "
                 "<strong>Aging.HCOProgram@illinois.gov</strong>, for the program "
                 "itself.</p>",
+                "<p>The program&rsquo;s fact sheet, printed in 2026, gives the same "
+                "HelpLine number and email address, says to ask for the Home Care "
+                "Ombudsman Program, and also lists a fax number, (217) 524-2048.</p>",
+                "<p>The department&rsquo;s Home Care Consumer Bill of Rights is "
+                "written for a senior or an adult with a disability who lives in their "
+                "own home and receives home care or is under a managed care plan. "
+                "Among the rights it lists are to &ldquo;Complain about the services "
+                "or treatment you receive&rdquo; and to be helped to explain a "
+                "complaint to someone of your choice; it says &ldquo;You must not be "
+                "harmed in any way for telling someone your concerns.&rdquo; Its "
+                "back page gives the same HelpLine number and email address.</p>",
             ]),
             ("What this program is not", [
                 "<p>Three limits are worth knowing before you call. It is built "
