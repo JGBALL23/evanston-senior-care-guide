@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-03 worker F392 (cse_014eaiSdDjtvnBfn6i5iwhT6) FOR THE OPERATOR: confirm in each group whether fb-rp-1130 (pending since 30 Nov), fb-evsk-1202 (no outcome; 0 genuine visitors in 36 h) and fb-nsh-1203 (pending) are visible, and record each outcome in state.json; see INSPECT.md row 'Post visibility'",
   "2026-12-03 worker F396: first sentences of fb-lf-1207b ('many families find useful' removed: no evidence) and fb-wil-1208 (opens with the reader's question, not search popularity) rewritten; re-read before posting",
   "2026-12-03 worker F409: em-1208c text now says the printable shows the date its numbers were last checked; re-read before sending",
   "2026-12-03 worker F410: em-1203l now offers one ready-to-paste line for the Evanston Latinos resource list instead of asking them to write an entry; re-read before sending",
@@ -1074,7 +1073,8 @@
   "2026-12-08 worker: reply_draft em-1209vac-r ready (IDPH hearing program reply; PR #237).",
   "2026-12-08 ACQ-780 worker: verify batch 3, 5 texts (em-1210w01-w05) for Thu 10 Dec, not 40: the named-organisation pool with a published general address is exhausted (ops/proposals/verify-batch3-2026-12.md, Why only five). Guard 5 ok; disclosure 5 pass.",
   "2026-12-09T22:13Z worker: em-1209w02 answered (declined, not listed); em-1207ve confirmed correct by city 311 (no change)",
-  "2026-12-10T12:46Z worker cse_014eaiScF3W83RGmMbQx77bB: brief for 10 Dec set; no new reply to help with, post texts already ready"
+  "2026-12-10T12:46Z worker cse_014eaiScF3W83RGmMbQx77bB: brief for 10 Dec set; no new reply to help with, post texts already ready",
+  "2026-12-10T17:20Z worker ACQ-816: 2 bounced routes closed (em-1210s07, em-1210s22); em-1210c62 closed (no role address or fit form); em-1207vk ready for 11 Dec via the Contact Us page's general address; fm-1210-s02/-s03/-s04 converted to email items for 11 Dec; 2 ready items marked address_domain_differs (em-1210s28, fm-1210-s04)."
  ],
  "ready": [
   {
@@ -3543,9 +3543,9 @@
    "send_first": true,
    "send_order": 11,
    "org": "Illinois Department of Public Health (Nursing Home Complaint Hotline)",
-   "status": "hold",
+   "status": "ready",
    "tag": "em-1207vk",
-   "not_before_utc": "2026-12-10T14:30Z",
+   "not_before_utc": "2026-12-11T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "6d7fc795fa393341",
    "page": "/guides/evanston-who-to-call/",
@@ -3554,7 +3554,7 @@
    "created_utc": "2026-12-06T01:50Z",
    "chars": 733,
    "supervisor_note": "10 Dec 2026: ON HOLD, not sent. Its address was not found on the department's pages read today (contact, complaints, nursing homes, home page); the proposal names no page. Worker task send-round-2026-12-10.",
-   "worker_note": "9 Dec 2026 (ACQ-788, cse_014eaiSenuDNLEYpGioZdARu): rewritten from the organisation's page read today; guard and disclosure check pass; not before 2026-12-10T14:30Z.",
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): ADDRESS FOUND ON OWN PAGES TODAY. (a) The department's complaints page (dph.illinois.gov/topics-services/health-care-regulation/complaints.html) prints one address, the Central Complaint Registry inbox, but only as the place to e-mail a filled Health Care Facilities Complaint Form: not used for a question. The same page confirms the number: 'Central Complaint Registry Hotline - 800-252-4343' and, for a long-term care complaint, the Bureau of Long-Term Care at 800-252-4343. (b) USE: the general Communications address printed on the department's Contact Us page (dph.illinois.gov/contact-us.html, read today); the sender reads it there at send time. The text is unchanged. Still counts toward the three-a-day limit on the State's domain.",
    "credibility": false,
    "credibility_rule": "resource verification request"
   },
@@ -5966,7 +5966,9 @@
    "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
    "shipped_utc": "2026-12-10T15:37Z",
    "shipped_by": "supervising session (Gmail's own window)",
-   "supervisor_note": "10 Dec 2026: BOUNCED (the agency's mail service rejected the general address its own page prints). Route closed; never retried."
+   "supervisor_note": "10 Dec 2026: BOUNCED (the agency's mail service rejected the general address its own page prints). Route closed; never retried.",
+   "route_closed": true,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): bounced; route closed in growth.json and in ops/research/pool-2026-12.csv (written_before). Never retried; no new text for this organisation."
   },
   {
    "type": "email_draft",
@@ -6297,7 +6299,10 @@
    "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
    "shipped_utc": "2026-12-10T15:43Z",
    "shipped_by": "supervising session (Gmail's own window)",
-   "supervisor_note": "10 Dec 2026: BOUNCED (address not found; the address on the contact page is on a different domain from the site). Route closed; never retried."
+   "supervisor_note": "10 Dec 2026: BOUNCED (address not found; the address on the contact page is on a different domain from the site). Route closed; never retried.",
+   "route_closed": true,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): bounced; route closed in growth.json and in ops/research/pool-2026-12.csv (written_before). Never retried; no new text for this organisation.",
+   "address_domain_differs": true
   },
   {
    "type": "email_draft",
@@ -6425,7 +6430,10 @@
    "chars": 770,
    "credibility": true,
    "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
-   "supervisor_note": "10 Dec 2026: not sent: the round stopped at 40 after the second bounce (stop rule). First on 11 Dec, unchanged."
+   "supervisor_note": "10 Dec 2026: not sent: the round stopped at 40 after the second bounce (stop rule). First on 11 Dec, unchanged.",
+   "address_domain_differs": true,
+   "send_last": true,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): the general address in ops/research/pool-2026-12.csv is on a different domain from the organisation's site: send it last in its round (rule from the em-1210s22 bounce)."
   },
   {
    "type": "email_draft",
@@ -6530,55 +6538,81 @@
    "skip_reason": "the form demands a phone number: with the phone box empty it prints 'The field is required.' (10 Dec, in the owner's Chrome); nothing submitted"
   },
   {
-   "type": "form_message",
+   "type": "email_draft",
    "for": "supervising session",
    "source": "ACQ-700",
    "class": "home nursing",
    "org": "PJS Care Services, LLC",
    "status": "ready",
-   "route": "form",
+   "route": "email",
    "form_url": "https://www.pjscareservices.com/contact-us",
    "tag": "fm-1210-s02",
    "page": "/guides/hospital-discharge-not-safe-to-go-home/",
-   "not_before_utc": "2026-12-10T14:00Z",
+   "not_before_utc": "2026-12-11T14:00Z",
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-07T10:31Z",
-   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec."
+   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec.",
+   "converted_from": "form_message",
+   "subject": "Free page on unsafe discharges",
+   "weekend_ok": false,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "chars": 738,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): converted to an email item for 11 Dec: subject from the route check of 7 Dec; credibility line added under the signature in the proposals file (disclosure_check: PASS with cred=True; attribution page read live today); similarity guard 0.72 over the 45 distinct sent texts it could read plus these three: none held. Text otherwise unchanged.",
+   "send_to_note": "the address its contact page prints (a named person's): read there at send time, never written here"
   },
   {
-   "type": "form_message",
+   "type": "email_draft",
    "for": "supervising session",
    "source": "ACQ-700",
    "class": "home nursing",
    "org": "The Northshore Nurse, LLC",
    "status": "ready",
-   "route": "form",
+   "route": "email",
    "form_url": "https://www.thenorthshorenurse.com/contact",
    "tag": "fm-1210-s03",
    "page": "/guides/home-care-or-assisted-living-illinois/",
-   "not_before_utc": "2026-12-10T14:00Z",
+   "not_before_utc": "2026-12-11T14:00Z",
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-07T10:31Z",
-   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec."
+   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec.",
+   "converted_from": "form_message",
+   "subject": "For families weighing care",
+   "weekend_ok": false,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "chars": 750,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): converted to an email item for 11 Dec: subject from the route check of 7 Dec; credibility line added under the signature in the proposals file (disclosure_check: PASS with cred=True; attribution page read live today); similarity guard 0.72 over the 45 distinct sent texts it could read plus these three: none held. Text otherwise unchanged.",
+   "send_to_note": "the address its contact page prints (a named person's): read there at send time, never written here"
   },
   {
-   "type": "form_message",
+   "type": "email_draft",
    "for": "supervising session",
    "source": "ACQ-700",
    "class": "hospice",
    "org": "V Care Hospice Services of Illinois, Inc.",
    "status": "ready",
-   "route": "form",
+   "route": "email",
    "form_url": "https://vcarehospice.com/contacts",
    "tag": "fm-1210-s04",
    "page": "/guides/medicare-hospice-benefit-explained/",
-   "not_before_utc": "2026-12-10T14:00Z",
+   "not_before_utc": "2026-12-11T14:00Z",
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-07T10:31Z",
-   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec."
+   "supervisor_note": "10 Dec 2026: route EMAIL (worker's route check of 7 Dec: the form carries a bot check or the page prints an address). Not sent on 10 Dec (round stopped at the second bounce). Waits for the worker's conversion to an email item with a subject and the credibility field (task send-round-2026-12-10); then first on 11 Dec.",
+   "converted_from": "form_message",
+   "subject": "Free hospice benefit page",
+   "weekend_ok": false,
+   "credibility": true,
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "chars": 737,
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): converted to an email item for 11 Dec: subject from the route check of 7 Dec; credibility line added under the signature in the proposals file (disclosure_check: PASS with cred=True; attribution page read live today); similarity guard 0.72 over the 45 distinct sent texts it could read plus these three: none held. Text otherwise unchanged. Its contact page (read today) prints admin@ on vcarehospice.net while the site is vcarehospice.com: different domain, so send it last; its WPForms contact form is the fallback.",
+   "send_to": "admin@vcarehospice.net",
+   "address_domain_differs": true,
+   "send_last": true
   },
   {
    "type": "form_message",
@@ -7996,7 +8030,7 @@
    "source": "ACQ-748",
    "class": "elected office",
    "org": "Village of Wilmette, Village Manager's Office",
-   "status": "hold",
+   "status": "closed",
    "tag": "em-1210c62",
    "route": "email",
    "subject": "State numbers beside the Senior Call-In Program",
@@ -8012,7 +8046,9 @@
    "chars": 864,
    "credibility": false,
    "credibility_rule": "elected official's office or a local government's general office (political neutrality)",
-   "supervisor_note": "10 Dec 2026: ON HOLD, not sent. The Village's directory prints only named staff mailboxes for the Manager's Office and the Senior Services page prints one staff member's; role or general addresses only. Worker task send-round-2026-12-10."
+   "supervisor_note": "10 Dec 2026: ON HOLD, not sent. The Village's directory prints only named staff mailboxes for the Manager's Office and the Senior Services page prints one staff member's; role or general addresses only. Worker task send-round-2026-12-10.",
+   "closed_utc": "2026-12-10T17:20Z",
+   "worker_note": "10 Dec 2026 (ESCG worker ACQ-816, cse_014eaiScvqeZQZAHyVC7tviE): CLOSED. The Village's staff directory (wilmette.gov/m/directory, read today) prints for the Village Manager's Office only its phone and named staff mailboxes; no role or general address. The only Village web form found is the 311 service request (il-wilmette.civicplus.com/635/Service-Request-or-Report-a-Problem, read today), meant for non-emergency service issues such as potholes and streetlights: not a route for this message. Role addresses exist for other departments only. Not retried."
   },
   {
    "type": "email_draft",

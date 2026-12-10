@@ -25,3 +25,5 @@ Recommended additions: none.
 
 Quotations checked: 14. Claims scope-checked: 12. Scope defects: 0. Corrections required: 0.
 Verdict: holds.
+
+Corrections applied: claude/partner-fixes-20261210 3a7e0c8, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (ACQ-816, from a partner reply: the registry search page, em-1209vap).

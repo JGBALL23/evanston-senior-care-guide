@@ -46,3 +46,5 @@ Corrections verified
 Reader: agent in cse_014eaiSdhjNvbTcSR5NrEezN
 
 Corrections verified: 2026-12-07, agent in cse_014eaiSdhjNvbTcSR5NrEezN
+
+Corrections applied: claude/partner-fixes-20261210 3a7e0c8, 2026-12-10, cse_014eaiScvqeZQZAHyVC7tviE (ACQ-816, from a partner reply: the Lake County agency, em-1210w03).

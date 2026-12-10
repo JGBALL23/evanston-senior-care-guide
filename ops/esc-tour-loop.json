@@ -613,24 +613,6 @@
    "note": "10 Dec 2026: build not started. The rule families ask about (how much of a prepaid funeral or burial fund Illinois Medicaid exempts, burial spaces, irrevocable contracts) is published by IDHS (policy manual and manual releases, incl. 'MR #25.09 2025 Irrevocable Prepaid Burial Limit Increase') and in 89 Ill. Adm. Code 120.381 and 305 ILCS 5/3-1.2. This session: dhs.state.il.us returned 503 (curl and web fetch), ilga.gov failed (curl: SSL unable to get local issuer certificate; web fetch: 403). The only allowed-host page read, HFS emergencyrules120_381.pdf, is a 2012 emergency rule ($5,874 struck, $10,000) and is stale; web search snippets give conflicting limits ($5,874, $7,248, $7,981). HFS form 3195 (irrevocable assignment of life insurance to fund a guaranteed pre-need contract) confirms the mechanism only. ROUTINE.md: a figure not read off a current primary page is not published, and without it the guide does not answer the question. Next: retry the IDHS manual release and policy manual pages; ilga.gov is allowed only on main, so a guide citing it goes as a review pull request against main (precedent #130), dhs.state.il.us is not an allowed host on either gate."
   },
   {
-   "id": "ACQ-816",
-   "task": "WHAT THE SEND ROUND OF THU 10 DEC 2026 LEFT FOR THE WORKER (40 partner emails sent, 3 replies from a person within minutes, 2 bounces, 0 contact forms). (1) CORRECTION FROM A PARTNER, PROMISED WITHIN THE WEEK: the Solid Waste Agency of Lake County answered the verify email em-1210w03. The number the guide parent-belongings-moving-assisted-living-evanston gives for its Gurnee household chemical site (847-336-9340, from the Illinois EPA's list) is out of date: the agency's number is 847-377-4950 (its own Contact Us page prints it), residents should book through its own household chemical waste page (https://www.swalco.org/165/Household-Chemical-Waste-HCW), the site takes household chemicals from ANY Illinois resident, free of charge, and it now takes latex paint at its collection events. Read the agency's own pages today, change the guide's sentence to what those pages say (the number and the booking page for certain; residents of any county, no charge and latex paint only as far as its own pages state them), cite the agency's page as an own-service source and say in the pull request which check entry that needs. One review pull request. (2) SMALL ADDITION: the State's Health Care Worker Registry answered em-1209vap with its public search page, https://hcwrpub.dph.illinois.gov/search.aspx . If the source rule allows that host, name the search page in illinois-home-caregiver-background-check where the guide says the check can be made through the department's website; if it does not, say so and change nothing. (3) TWO BOUNCES (em-1210s07, em-1210s22: the address each agency prints on its own page does not accept mail): both routes are closed and never retried; write no new text for those two organisations. For later batches mark every item whose address is on a different domain from the organisation's own site (as with em-1210s22) so that it is sent last or goes by form. (4) em-1210c62 (Village of Wilmette, Village Manager's Office) is on hold: the Village's directory prints only named staff mailboxes for that office, and the Senior Services page prints one staff member's; the rule allows role or general addresses only. Find a general address or a clean contact form (no bot check, no required phone) on the Village's own site, or close the item. (5) em-1207vk (State public health department, nursing home complaint hotline) is on hold: its address was not found on any of the department's pages read today; name the page that prints it, or replace it with an address that an own page prints today. (6) CONTACT FORMS fm-1210-s01 and fm-1210-s06 were skipped: both demand a phone number at submit although the field is not marked required in the page (the first shows 'The field is required.' on the phone box once the form is filled, the second answers 'Please enter your phone number.'). A form counts as usable only when its validation has been read (Contact Form 7: the class wpcf7-validates-as-required on the phone box; server-validated forms: treat an unmarked phone box as required unless the page says optional). fm-1210-s05 has no route (bot check on both forms, no address). fm-1210-s02, -s03 and -s04 go by email: convert them to email_draft items for 11 Dec with a subject, the credibility field and line by the rule of ops/operator/disclosure-policy.md section 9, and send_to only for the general address of -s04. (7) FACEBOOK: the Winnetka question post ended at +48 h with 0 reactions and 0 comments, as the Wilmette one did. By the rule written on 5 Dec (two tests in a row with nothing) the daily question posts in town groups are STOPPED: prepare no further post_text items for town groups and leave the 19 ready ones where they are; one lead scan a day stays with the supervising session; the hours go to search and partners. (8) NOT SENT ON 10 DEC AND FIRST ON 11 DEC: em-1210s25 to s32, em-1210t and em-1210p (the round stopped at 40 after the second bounce, by the stop rule), em-1210e08 (three a day to the City's domain), then the eight registry emails em-1210r17 to r24 and the 14 rewritten batch 1 texts. Change none of them.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "send-round-2026-12-10",
-   "priority": 1,
-   "evidence": "10 Dec 2026, supervising session: 40 emails sent 15:28 to 15:44Z from Gmail's own window; replies read in the guide's mailbox at 15:46Z and 15:52Z; two delivery failure notices (15:38Z: recipient address rejected by the agency's mail service; 15:44Z: address not found); both contact forms filled in the owner's Chrome and refused for a missing phone number, nothing submitted; the Winnetka post read at 15:46Z.",
-   "expected_tour_acquisition_value": "A partner who corrects a line and sees it fixed within days is the kind that links or hands out the guide; a mailbox that bounces twice a round is put at risk for every later email; forms that cannot be submitted and posts nobody answers cost hours that the email versions with replies (verify 11 of 35, elected and village offices 5 of 25) can use.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (one review pull request for points 1 and 2; queue changes for 3 to 6; nothing to send); the supervising session merges by the merge rule and sends",
-   "done_when": "The Lake County agency's correction is in a review pull request with its own page cited; the registry's search page is added or the reason it cannot be is written down; the two bounced organisations are closed in the pool; em-1210c62 and em-1207vk each have an address an own page prints today or are closed; the three form messages that go by email are ready email items for 11 Dec; no new town-group post text is prepared.",
-   "status": "ready",
-   "found_utc": "2026-12-10T15:54Z"
-  },
-  {
    "id": "ACQ-817",
    "task": "PULL REQUEST 256 (THE PHONE'S BACK BUTTON IN THE ASSESSMENT) IS NOT MERGED: IT EMPTIES A HALF-FILLED TOUR FORM. The supervising session tested its build against main dcd6d84f on 10 Dec (Chrome, iPhone 13 profile; six questions answered, a first name typed into the tour form). On main, tapping 'Ask about a tour' in the result (#plan-visit) or jumping to #tour and then pressing Back leaves the typed text in the form. On the branch the new popstate handler draws the result again and the text is gone; Back from the result shows question 6 and Forward brings back an empty form. The tour form sits inside the result, so every redraw replaces it. The finding and the table are in the pull request's comment. Add a commit to the same branch: (1) popstate never draws a view that is already on screen (back from a #section entry to the entry of the step shown changes nothing); (2) text typed into the tour form survives Back and Forward: where the result must be replaced, keep the typed values in page memory only and put them back when the result is drawn again; nothing stored, nothing sent, no field, consent sentence or privacy wording changed, and the consent box is never ticked by the page; (3) after 'Start over', Back does not need up to seven presses during which nothing changes; (4) regression checks for the three cases in the browser gate or a test beside it. The form-view marks and the checks of 9 Dec stay as they are. Do not open a second pull request.",
    "workstream": "conversion",
@@ -647,6 +629,42 @@
    "done_when": "On the branch's build the three cases keep the typed text (after Back in the first and third, after Back and Forward in the second), the consent box is unticked after any redraw, Back after 'Start over' leaves the page within two presses, the new checks run in the browser gate, and the 17 suites pass.",
    "status": "ready",
    "found_utc": "2026-12-10T15:59Z"
+  },
+  {
+   "id": "ACQ-818",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 3a7e0c8 on claude/partner-fixes-20261210)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:3a7e0c8",
+   "priority": 1,
+   "evidence": "commit 3a7e0c8 on claude/partner-fixes-20261210 (ACQ-816)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-10T16:51Z"
+  },
+  {
+   "id": "ACQ-819",
+   "task": "Verify the corrections to illinois-home-caregiver-background-check (commit 3a7e0c8 on claude/partner-fixes-20261210)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:3a7e0c8",
+   "priority": 1,
+   "evidence": "commit 3a7e0c8 on claude/partner-fixes-20261210 (ACQ-816)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-10T16:51Z"
   }
  ],
  "completed": [
@@ -21789,6 +21807,31 @@
    "checks": "test.js 821/821; check-guides.js 6840/0; test_paying_nav 382/382; direct_inquiry_consistency 29/29; all tools/test_*.mjs and *.py pass; simple_first_check 371/371; Playwright iPhone 13 Back/Forward walk, 0 page errors",
    "done_utc": "2026-12-10T14:36Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-816",
+   "task": "WHAT THE SEND ROUND OF THU 10 DEC 2026 LEFT FOR THE WORKER (40 partner emails sent, 3 replies from a person within minutes, 2 bounces, 0 contact forms). (1) CORRECTION FROM A PARTNER, PROMISED WITHIN THE WEEK: the Solid Waste Agency of Lake County answered the verify email em-1210w03. The number the guide parent-belongings-moving-assisted-living-evanston gives for its Gurnee household chemical site (847-336-9340, from the Illinois EPA's list) is out of date: the agency's number is 847-377-4950 (its own Contact Us page prints it), residents should book through its own household chemical waste page (https://www.swalco.org/165/Household-Chemical-Waste-HCW), the site takes household chemicals from ANY Illinois resident, free of charge, and it now takes latex paint at its collection events. Read the agency's own pages today, change the guide's sentence to what those pages say (the number and the booking page for certain; residents of any county, no charge and latex paint only as far as its own pages state them), cite the agency's page as an own-service source and say in the pull request which check entry that needs. One review pull request. (2) SMALL ADDITION: the State's Health Care Worker Registry answered em-1209vap with its public search page, https://hcwrpub.dph.illinois.gov/search.aspx . If the source rule allows that host, name the search page in illinois-home-caregiver-background-check where the guide says the check can be made through the department's website; if it does not, say so and change nothing. (3) TWO BOUNCES (em-1210s07, em-1210s22: the address each agency prints on its own page does not accept mail): both routes are closed and never retried; write no new text for those two organisations. For later batches mark every item whose address is on a different domain from the organisation's own site (as with em-1210s22) so that it is sent last or goes by form. (4) em-1210c62 (Village of Wilmette, Village Manager's Office) is on hold: the Village's directory prints only named staff mailboxes for that office, and the Senior Services page prints one staff member's; the rule allows role or general addresses only. Find a general address or a clean contact form (no bot check, no required phone) on the Village's own site, or close the item. (5) em-1207vk (State public health department, nursing home complaint hotline) is on hold: its address was not found on any of the department's pages read today; name the page that prints it, or replace it with an address that an own page prints today. (6) CONTACT FORMS fm-1210-s01 and fm-1210-s06 were skipped: both demand a phone number at submit although the field is not marked required in the page (the first shows 'The field is required.' on the phone box once the form is filled, the second answers 'Please enter your phone number.'). A form counts as usable only when its validation has been read (Contact Form 7: the class wpcf7-validates-as-required on the phone box; server-validated forms: treat an unmarked phone box as required unless the page says optional). fm-1210-s05 has no route (bot check on both forms, no address). fm-1210-s02, -s03 and -s04 go by email: convert them to email_draft items for 11 Dec with a subject, the credibility field and line by the rule of ops/operator/disclosure-policy.md section 9, and send_to only for the general address of -s04. (7) FACEBOOK: the Winnetka question post ended at +48 h with 0 reactions and 0 comments, as the Wilmette one did. By the rule written on 5 Dec (two tests in a row with nothing) the daily question posts in town groups are STOPPED: prepare no further post_text items for town groups and leave the 19 ready ones where they are; one lead scan a day stays with the supervising session; the hours go to search and partners. (8) NOT SENT ON 10 DEC AND FIRST ON 11 DEC: em-1210s25 to s32, em-1210t and em-1210p (the round stopped at 40 after the second bounce, by the stop rule), em-1210e08 (three a day to the City's domain), then the eight registry emails em-1210r17 to r24 and the 14 rewritten batch 1 texts. Change none of them.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "send-round-2026-12-10",
+   "priority": 1,
+   "evidence": "10 Dec 2026, supervising session: 40 emails sent 15:28 to 15:44Z from Gmail's own window; replies read in the guide's mailbox at 15:46Z and 15:52Z; two delivery failure notices (15:38Z: recipient address rejected by the agency's mail service; 15:44Z: address not found); both contact forms filled in the owner's Chrome and refused for a missing phone number, nothing submitted; the Winnetka post read at 15:46Z.",
+   "expected_tour_acquisition_value": "A partner who corrects a line and sees it fixed within days is the kind that links or hands out the guide; a mailbox that bounces twice a round is put at risk for every later email; forms that cannot be submitted and posts nobody answers cost hours that the email versions with replies (verify 11 of 35, elected and village offices 5 of 25) can use.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (one review pull request for points 1 and 2; queue changes for 3 to 6; nothing to send); the supervising session merges by the merge rule and sends",
+   "done_when": "The Lake County agency's correction is in a review pull request with its own page cited; the registry's search page is added or the reason it cannot be is written down; the two bounced organisations are closed in the pool; em-1210c62 and em-1207vk each have an address an own page prints today or are closed; the three form messages that go by email are ready email items for 11 Dec; no new town-group post text is prepared.",
+   "status": "done",
+   "found_utc": "2026-12-10T15:54Z",
+   "result": "(1)+(2) Review PR #257 (claude/partner-fixes-20261210, 3a7e0c8): belongings guide gives the Gurnee site's 847-377-4950, appointment-only drop-off, open to Illinois residents, no December drop-off and latex paint from SWALCO's own Contact, HCW and accepted-items pages read 10 Dec (free of charge is not on its pages, so left out); check entry OWN_SERVICE_SOURCES 'swalco.org/' named under Tests changed. Caregiver guide names hcwrpub.dph.illinois.gov/search.aspx (illinois.gov, primary host). All suites pass; quotes 11/11 and 16/16 FOUND. Reader checks ACQ-818/819 started. (3) em-1210s07/s22 route_closed in growth.json and pool CSV; em-1210s22 and the ready em-1210s28 and fm-1210-s04 marked address_domain_differs + send_last (rule in growth.limits). (4) em-1210c62 closed: directory shows only named mailboxes, the only form is 311. (5) em-1207vk ready 11 Dec via the Contact Us page's general address (complaints page's inbox is for complaint forms; hotline 800-252-4343 confirmed). (6) fm-1210-s02/-s03/-s04 now email items for 11 Dec with subjects and credibility line (disclosure_check PASS, guard: none held); send_to only -s04. (7) no post text prepared.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "257"
+   },
+   "lesson": "A partner's correction can carry claims its own pages do not print (here: free of charge); cite only what the pages say.",
+   "done_utc": "2026-12-10T16:51Z"
   }
  ],
  "blocked": [],
@@ -21799,7 +21842,7 @@
   "picked": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
   "why": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps"
  },
- "last_verified_action": "ACQ-522 done 2026-12-10T14:36Z: Review PR #256 (branch claude/assessment-back-button, edb9b46, app.js and _dist/app.js only): each assessment step pushes one history entry holding only the st…",
+ "last_verified_action": "ACQ-816 done 2026-12-10T16:51Z: (1)+(2) Review PR #257 (claude/partner-fixes-20261210, 3a7e0c8): belongings guide gives the Gurnee site's 847-377-4950, appointment-only drop-off, open to Illi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22799,8 +22842,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScvqeZQZAHyVC7tviE",
-   "utc": "2026-12-10T16:42Z",
-   "since_utc": "2026-12-10T16:42Z"
+   "utc": "2026-12-10T16:51Z",
+   "since_utc": "2026-12-10T16:42Z",
+   "current": {
+    "what": "ACQ-818",
+    "since_utc": "2026-12-10T16:51Z"
+   },
+   "deliverables": [
+    "pr:257"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-10T12:44Z"
@@ -27282,7 +27332,9 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
+    "open_prs": [
+     257
+    ],
     "owner_open": 9,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",
