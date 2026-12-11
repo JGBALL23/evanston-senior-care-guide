@@ -23840,7 +23840,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-   "utc": "2026-12-11T15:41Z",
+   "utc": "2026-12-11T15:43Z",
    "since_utc": "2026-12-11T15:27Z",
    "deliverables": [
     "pr:#267 (c2d46f4)",
@@ -23849,9 +23849,11 @@
     "project:PJ11 investigate",
     "project:PJ03 execute",
     "project:PJ09 build",
-    "discovery:seekers no project"
+    "discovery:seekers no project",
+    "project:PJ22 found (lens open-field)",
+    "project:PJ22 investigate"
    ],
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
@@ -48714,6 +48716,31 @@
     "lens": "open-field",
     "not_before_utc": "2026-12-28T16:00Z",
     "updated_utc": "2026-12-11T05:22Z"
+   },
+   {
+    "name": "The caregiver comes along: keeping a private aide after the move to assisted living",
+    "goal": "A sourced Illinois answer to 'can we keep Mom's caregiver when she moves to assisted living', which home-care agencies near Evanston have their own reason to hand to a family at the moment it starts looking at communities.",
+    "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
+    "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
+    "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
+    "next_step": "13 Dec 12:00Z: topic built on drafts by the routine (DEMAND Done line), else build it under Build.",
+    "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
+    "id": "PJ22",
+    "status": "waiting",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T15:43Z",
+    "added_by": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+    "log": [
+     {
+      "utc": "2026-12-11T15:43Z",
+      "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+      "result": "Step 1 done 11 Dec 2026: DEMAND.md topic on drafts (commit 6861489) with the evidence and the Illinois rules read today (77 Ill. Adm. Code 295.4010(a),(i); 295.2000(c)(4), ilga.gov). The 6 AM drafts routine owns it for 30 hours; after that the worker may build it (Build rule (1)).",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "open-field",
+    "not_before_utc": "2026-12-13T12:00Z",
+    "updated_utc": "2026-12-11T15:43Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48841,10 +48868,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-11T02:14Z",
-     "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-     "project": "PJ21",
-     "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver…",
+     "last_utc": "2026-12-11T15:43Z",
+     "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+     "project": "PJ22",
+     "result": "Lens open-field, 11 Dec 2026 (second run). A new strategy with its first test built. Transfer: the business that is in the house when the family starts to choose (the home-care agency) gets a page of its own interest to hand over. Read today: ops/GROWTH-LOOP.md idea bank; grep over ops/ and both build-guides.py files (no page on keeping a private caregiver after the move; DEMAND.md Open empty); results pages for 'can my mom keep her private caregiver after moving to assisted living' and for the Illinois code; 77 Ill. Adm. Code 295.2000, 295.4000, 295.4010 and 295.4020 on ilga.gov. Candidates:…",
      "marker": null
     },
     "assumptions": {
@@ -48856,6 +48883,14 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T15:43Z",
+     "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+     "lens": "open-field",
+     "added": 1,
+     "project": "PJ22",
+     "result": "Lens open-field, 11 Dec 2026 (second run). A new strategy with its first test built. Transfer: the business that is in the house when the family starts to choose (the home-care agency) gets a page of its own interest to hand over. Read today: ops/GROWTH-LOOP.md idea bank; grep over ops/ and both build-guides.py files (no page on keeping a private caregiver after the move; DEMAND.md Open empty); results pages for 'can my mom keep her private caregiver after moving to assisted living' and for the Illinois code; 77 Ill. Adm. Code 295.2000, 295.4000, 295.4010 and 295.4020 on ilga.gov. Candidates: (1) the caregiver-comes-along page: BUILT as its first test, a DEMAND.md topic on drafts 6861489 for the 6 AM routine, project recorded with next step 13 Dec. (2) An Evanston-area cost answer: no citable metro figure (see seekers); watch. (3) The AARP/Alzheimer's Association Community Resource Finder: account needed; drop. (4) A forum question page fetched with a browser user agent: the second fetch was refused by the permission check and is not used as evidence; the DEMAND line rests on the results page and the code only. (5) Caregiver support groups: dropped class, not reopened. Number it moves: genuine visitors who could tour from agency hand-offs, then assessment starts and tour-form views; today 0 tour requests."
+    },
     {
      "utc": "2026-12-11T15:41Z",
      "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
