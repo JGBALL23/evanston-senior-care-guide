@@ -651,6 +651,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T01:43Z",
    "note": "waits for its date; if #260 is closed unmerged, drop"
+  },
+  {
+   "id": "ACQ-839",
+   "task": "Review family-meeting-parent-care-siblings-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:family-meeting-parent-care-siblings-illinois",
+   "priority": 1,
+   "evidence": "build commit 08650be on drafts (open-field sprint, cse_014eaiSbKPAB9ZDnMvW2vF8r)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/family-meeting-parent-care-siblings-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-11T02:13Z"
   }
  ],
  "completed": [
@@ -23353,8 +23368,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-   "utc": "2026-12-11T02:05Z",
-   "since_utc": "2026-12-11T02:05Z"
+   "utc": "2026-12-11T02:14Z",
+   "since_utc": "2026-12-11T02:05Z",
+   "current": {
+    "what": "ACQ-839",
+    "since_utc": "2026-12-11T02:13Z"
+   },
+   "deliverables": [
+    "project:PJ21 found (lens open-field)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -48076,6 +48098,22 @@
     "lens": "seekers",
     "not_before_utc": "2026-12-16T20:00Z",
     "updated_utc": "2026-12-11T02:04Z"
+   },
+   {
+    "name": "The family meeting: brothers and sisters deciding together over the holidays",
+    "goal": "Be the page a grown child near or visiting Evanston finds when the family is together for the holidays and does not agree about a parent's care, and carry that family from the meeting to the next concrete step (the six questions, the papers, a visit), because a family that has agreed is the one that books a visit.",
+    "metric": "Genuine visitors to /guides/family-meeting-parent-care-siblings-illinois/ by source and tag (Netlify, daily), and the tour-path steps after it (assessment starts, tour-form views, tour requests); Search Console impressions and position for sibling and family-meeting queries (weekly Make read). Baseline 11 Dec 2026: page not live, 0 of everything; no query in the 9 Dec Search Console read names siblings or a family meeting.",
+    "why": "Lens open-field, 11 Dec 2026. Transfer from the way families decide anything costly together (the household meeting before a booked visit): the decision to tour is usually made by several adult children, not one, and the holidays are the one time they are in the same room (idea bank item 1 dates the moment; no file here before today named a family meeting: grep 'family meeting' over ops/ found 0). Evidence read 11 Dec 2026: search autocomplete ('when siblings disagree about parents care'; five suggestions for 'how to get siblings to help with aging parents', including 'how to talk to siblings about aging parents' and 'when a sibling doesn't help with aging parent'; 'family meeting elderly parents'); results page for 'siblings disagree about moving mom to assisted living family meeting' (operators' blogs, AARP, Family Caregiver Alliance, a national Q&A site, CareScout; no Illinois official-source page); Illinois Department on Aging Family Caregiver Support Program page (its answer for relatives who do not live in Illinois), Senior HelpLine page, Advance Directives page; Guardianship and Advocacy Commission FAQ (family and professionals 'should consult and agree'); CMS-10106 (03/2026); VA PGCSS page. Live guides checked: noticed-changes-in-parent-holiday-visit and illinois-family-caregiver-support-program say nothing on siblings, a meeting or who may sign.",
+    "plan": "1 BUILT 11 Dec: guide family-meeting-parent-care-siblings-illinois on drafts (commit 08650be; all five checks; 13 of 13 quotations found), reviewed by an independent reader in the same session. 2 Into the publish batch of the next package cut once publish-ready, so it is live before 20 Dec. 3 After it is live: one holiday link post (tag hol-fm-12xx) for 26 to 28 Dec in a group whose 7-day gap allows, written one by one and passed through ops/operator/disclosure_check.py, entered in NEXT.md; and IndexNow plus a Search Console request through the operator. 4 Read the tag at +48 h and the page's tour-path steps to 10 Jan 2027.",
+    "next_step": "Read the reader's packet (ACQ-839); if publish-ready, the page goes into the package cut of 11 Dec (05:00-10:30Z). After it is live: write the hol-fm post for 26-28 Dec into NEXT.md and list the page under OTHER for IndexNow and a Search Console request.",
+    "kill_when": "By 10 Jan 2027: the page live since before 24 Dec and its post shipped, and fewer than 3 genuine visitors from the Chicago area and no tour-path step from it: stop posting it and leave the page as a library guide.",
+    "id": "PJ21",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T02:14Z",
+    "added_by": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
+    "log": [],
+    "lens": "open-field"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48201,9 +48239,24 @@
      "project": "PJ20",
      "result": "Lens seekers, 11 Dec 2026 (replaces the failed PJ19). Read today: Search Console read of 9 Dec via Make (queries and pages); results pages for 'respite care Evanston IL short stay assisted living', long-distance caregiving near the North Shore, and 'my mom lives in Evanston' variants; the live respite guide; 210 ILCS 9/10 and 9/15 and 77 Ill. Adm. Code 295.4000 on ftp.ilga.gov; cloud.json scoreboard notes 22 Nov to 10 Dec. Candidates: (1) a short stay as the first visit, respite guide at position 13.8 with no short-stay section (idea bank 8): BUILT, review branch claude/respite-short-stay-202…",
      "marker": null
+    },
+    "open-field": {
+     "last_utc": "2026-12-11T02:14Z",
+     "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
+     "project": "PJ21",
+     "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T02:14Z",
+     "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
+     "lens": "open-field",
+     "added": 1,
+     "project": "PJ21",
+     "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver Support Program, Senior HelpLine, Advance Directives; GAC guardianship FAQ; CMS-10106 03/2026; VA PGCSS). Candidates: (1) the family meeting at the holidays: BUILT as guide family-meeting-parent-care-siblings-illinois on drafts 08650be, independent reader started in the session; project opened. (2) a events calendar of free caregiver and Medicare sessions near Evanston: not built, needs monthly upkeep and the library and senior-center listings were read before (event listings only). (3) tear-off flyers on community boards: dropped, needs someone in person (the owner's time). (4) 2-1-1 and findhelp listings: already done 5-6 Dec. (5) a Korean-language sheet: dropped again, no local organisation found before and no query. Number it should move: genuine visitors who could tour and tour-path steps from families deciding together; today 0 (page not live)."
+    },
     {
      "utc": "2026-12-11T01:58Z",
      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
