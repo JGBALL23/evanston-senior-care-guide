@@ -22622,10 +22622,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T06:24Z",
-  "event": "Make controller: completion of cse_014eaiSeFKB2ZzDaZJoKiSoA",
-  "picked": "ACQ-848 waiting_on_data",
-  "why": "Worked: planned distribution (+1: ACQ-848 after-holiday post texts for 27-29 Dec, waits for the 15-17 Dec post reads); stopped: no-worthwhile-work; resume: sweep demand-questions 11 Dec 11:28Z"
+  "utc": "2026-12-11T08:02Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-849 done",
+  "why": "Worked: idea-bank 9 sprint, care-home closing; rules verified, research report on drafts e68432f; page blocked because drafts gate lacks ilga.gov (supervisor). stopped: no-worthwhile-work; resume: planner cooldown ends 09:43Z"
  },
  "last_verified_action": "ACQ-849 done 2026-12-11T08:02Z: Verdict: page not buildable on drafts today; research report committed instead (drafts e68432f, research/care-home-closing-illinois.md). Rules read 11 Dec 2026…",
  "last_stop": {
@@ -23642,18 +23642,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSajKYNy78yZzUXbuUx",
-   "utc": "2026-12-11T08:02Z",
-   "since_utc": "2026-12-11T07:57Z",
-   "productive_min": 3,
-   "deliverables": [
-    "research_report:drafts e68432f research/care-home-closing-illinois.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSajKYNy78yZzUXbuUx",
+    "start_utc": "2026-12-11T07:57Z",
+    "end_utc": "2026-12-11T08:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idea-bank 9 sprint, care-home closing; rules verified, research report on drafts e68432f; page blocked because drafts gate lacks ilga.gov (supervisor). stopped: no-worthwhile-work; resume: planner cooldown ends 09:43Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-849 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T09:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 11.0,
+    "productive_min": 3,
+    "deliverables": [
+     "research_report:drafts e68432f research/care-home-closing-illinois.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "STATUS: no ready task, plan cooling to 09:43Z, no sweep angle due (demand-questions 11:28Z), project discovery next lens conversion 11:59Z, frontier not due (991 explored), fallback resting to 12 Dec 01:46Z, package cut done today, monitor next 12:29Z, GSC read of 9 Dec already recorded. Took idea bank 9 (home closing) as a Strategy Lab sprint under the 10 Dec addendum: checked for local closures (none in 2026 found), verified rules, queued and worked ACQ-849; idea bank 13 veterans skipped (ACQ explored 0 ACT earlier).",
+    "resume_when": "planner cooldown ends 2026-12-11T09:43Z; drafts check-guides.js allowing ilga.gov reopens the closing guide; a closure within ten miles announced",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScUWNPAJ8L9r1CpKVt",
     "start_utc": "2026-12-11T06:22Z",
@@ -27906,60 +27953,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc955K2XBrNKbFSowE",
-    "start_utc": "2026-12-07T21:57Z",
-    "end_utc": "2026-12-07T21:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 8.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (13:58Z); payload GSC read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 05:27Z); sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; project discovery not due; package cut today (next 8 Dec 05:00Z); INSPECT rota: same-day send inspection of the 21:03Z operator reply clean, I07 inbox and tour requests 0 new, other rows within interval; partner floor 154 ready (previous session)",
-    "resume_when": "channel-yield sweep 2026-12-07T23:57Z; backlog discovery 8 Dec 01:52Z; monitor 01:58Z; package cut 05:00Z; or a reply from a person",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T06:24Z",
+   "written_utc": "2026-12-11T08:02Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -28036,7 +28033,7 @@
     "merged_utc": "2026-12-10T09:48Z"
    }
   },
-  "next_discovery": "Next due: project step and the site-health sweep from 06:00Z, seasonal and page-ladder angles from 06:27Z; package #263 (batch #262 with the family-meeting guide, #256, #258, #259 with #257, #260, #261) waits for the supervising merge; PJ21 post hol-fm-1226 ready for 26 Dec once the page is live; PJ15 15 Dec; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
+  "next_discovery": "Next due: planner cooldown ends 09:43Z, sweep demand-questions 11:28Z, lens conversion 11:59Z, monitor 12:29Z. Package #263 waits for the supervising merge. The care-home-closing guide (research/care-home-closing-illinois.md on drafts) waits for drafts check-guides.js to allow ilga.gov, a supervisor change.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
