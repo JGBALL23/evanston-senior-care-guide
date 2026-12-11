@@ -22408,6 +22408,28 @@
    },
    "done_utc": "2026-12-11T02:21Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-842",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261211",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-11T05:12Z",
+   "result": "Cut 11 Dec: package PR #263 (claude/package-20261211, head 42b29c45) merges #262 (new publish batch: family-meeting-parent-care-siblings-illinois ported from drafts 816121e, va_pgcss SRC entry, two inbound related cards, title/description shortened to main's limits), #258 accuracy additions (fully verified), #256 assessment Back button, #259 with #257 partner corrections (verified), #260 seasonal home line (Look at these), #261 respite short-stay section (verified). All suites pass incl. simple_first_check 371/371; check-mobile-nav not run here. owner_review_needed line 1 rewritten; controller/package recorded.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#263"
+   },
+   "done_utc": "2026-12-11T05:21Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -22418,7 +22440,7 @@
   "picked": "discover:conversion recorded",
   "why": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-841 done 2026-12-11T02:21Z: Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19…",
+ "last_verified_action": "ACQ-842 done 2026-12-11T05:21Z: Cut 11 Dec: package PR #263 (claude/package-20261211, head 42b29c45) merges #262 (new publish batch: family-meeting-parent-care-siblings-illinois ported from d…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -22453,6 +22475,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 11 Dec (one merge, 5 minutes): merge #263. It publishes the new family-meeting guide (siblings deciding a parent's care over the holidays), adds a short-stay respite section, updates four live guides from partner replies and the accuracy audit, makes the phone's Back button step back one question in the assessment, and adds one seasonal home-page line (look at #260 first: 'Holiday visit raised questions? Start here.', 18 Dec to 20 Jan). After the merge the publish task puts it live on its own.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -23418,8 +23441,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTjX566QAmEt3hDxU",
-   "utc": "2026-12-11T05:12Z",
-   "since_utc": "2026-12-11T05:12Z"
+   "utc": "2026-12-11T05:21Z",
+   "since_utc": "2026-12-11T05:12Z",
+   "productive_min": 9,
+   "deliverables": [
+    "publish_pr:#263"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -27760,20 +27787,21 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 254,
-   "branch": "claude/package-20261210",
-   "head": "5a007eac",
-   "cut_utc": "2026-12-10T05:31Z",
+   "pr": 263,
+   "branch": "claude/package-20261211",
+   "head": "42b29c45",
+   "cut_utc": "2026-12-11T05:58Z",
    "contains": [
-    248,
-    249,
-    247,
-    251,
-    253,
-    255
+    262,
+    258,
+    256,
+    259,
+    257,
+    260,
+    261
    ],
-   "batch": null,
-   "accuracy": null,
+   "batch": 262,
+   "accuracy": 258,
    "out": [
     {
      "n": 237,
@@ -27799,11 +27827,9 @@
    "owner_actions": [],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "previous": {
-    "pr": 245,
-    "merged_utc": "2026-12-09T09:46Z"
-   },
-   "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
-   "merged_utc": "2026-12-10T09:48Z"
+    "pr": 254,
+    "merged_utc": "2026-12-10T09:48Z"
+   }
   },
   "next_discovery": "Next due: the daily package cut from 05:00 UTC (the family-meeting guide, reader-verified on drafts 816121e, qualifies for the publish batch alongside #256, #258-#261); lens assumptions for the next session (its data read here: 0 tour-path steps after a guide landing, noted in GROWTH-LOOP); PJ21 post for 26-28 Dec once the page is live; PJ15 15 Dec; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
   "addenda": [
@@ -27944,8 +27970,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     263
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-11T05:07Z",
     "last_planned_utc": "2026-12-10T17:07Z",
     "last_plan_result": "10 Dec 2026 (17:xx): drafts 64008d9 vs main dcd6d84 (package #254 merged): every slug on drafts is on main; DEMAND.md Open empty; no review packet waiting with publish-ready. Nothing to package.",
