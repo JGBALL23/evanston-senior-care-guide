@@ -2070,8 +2070,9 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
    narrow 881px to 1019px band that still is not enough, so the wordmark
    goes the way it already does under 480px: the logo and the brand link's
    aria-label stay, Start keeps its place, and nothing scrolls sideways.
-   Guide pages carry three items and are untouched by any of this except
-   the wordmark rule, which keeps the two layouts consistent. */
+   Since 11 Dec 2026 every page carries the same six items (the owner
+   asked for one navigation on every page), so these bands apply to the
+   guides, the library and the search landing page exactly as to home. */
 .nav__short { display: none; }
 @media (min-width: 881px) and (max-width: 1139px) {
   .nav__links { gap: 16px; }

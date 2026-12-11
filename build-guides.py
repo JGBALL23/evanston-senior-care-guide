@@ -17311,8 +17311,11 @@ HEAD = """<!DOCTYPE html>
       </span>
     </a>
     <div class="nav__links">
+      <a href="/#levels">Levels of living</a>
+      <a href="/#cost">Costs</a>
+      <a href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>
+      <a href="/#tour">Tour questions</a>
       <a href="/guides/">Care Guides</a>
-      <a href="/#paying-nav">Paying for care</a>
       <button class="nav__toggle" id="navToggle" type="button"
               aria-expanded="false" aria-controls="navMenu">
         <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
@@ -17324,8 +17327,11 @@ HEAD = """<!DOCTYPE html>
   <div class="nav__menu" id="navMenu" hidden>
     <div class="wrap">
       <a href="/">Home</a>
-      <a href="/guides/">Care Guides</a>
+      <a href="/#levels">Levels of living &amp; care</a>
+      <a href="/#cost">Costs</a>
       <a href="/#paying-nav">Paying for care</a>
+      <a href="/#tour">Tour questions</a>
+      <a href="/guides/">Care Guides</a>
       <a href="/#assessment">Start assessment</a>
     </div>
   </div>

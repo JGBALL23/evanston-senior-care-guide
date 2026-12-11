@@ -280,10 +280,10 @@ check("no-JS fallback names all five routes", () => {
   assert(m, "fallback paragraph missing");
   for (const w of ["Medicare","Medicaid","VA","long-term-care insurance","private payment"]) assert(m[1].includes(w), w);
 });
-check("the navigator is in the menu on the home page, after the guides and before the assessment", () => {
+check("the navigator is in the menu on the home page, in the bar's order (after Costs) and before the assessment", () => {
   const menu = html.slice(html.indexOf('id="navMenu"'), html.indexOf("</nav>"));
-  const i = menu.indexOf('href="/guides/">Care Guides'), j = menu.indexOf('href="/#paying-nav">Paying for care'), k = menu.indexOf('href="/#assessment">Start assessment');
-  assert(i > 0 && j > i && k > j, menu);
+  const c = menu.indexOf('href="/#cost">Costs'), j = menu.indexOf('href="/#paying-nav">Paying for care'), g = menu.indexOf('href="/guides/">Care Guides'), k = menu.indexOf('href="/#assessment">Start assessment');
+  assert(c > 0 && j > c && g > 0 && k > j && k > g, menu);
 });
 check("the navigator is in the visible desktop bar on the home page, before Start", () => {
   const bar = html.slice(html.indexOf('class="nav__links"'), html.indexOf('id="navMenu"'));
@@ -323,7 +323,7 @@ for (const d of fs.readdirSync(path.join(dist, "guides"), { withFileTypes: true 
   check("guide " + d + ": nav offers Paying for care, and the payment line appears only if it is a paying guide", () => {
     assert(page.includes('href="/#paying-nav">Paying for care</a>'));
     const bar = page.slice(page.indexOf('class="nav__links"'), page.indexOf('id="navMenu"'));
-    assert(bar.indexOf('href="/#paying-nav">Paying for care</a>') > 0 && bar.indexOf('href="/#paying-nav"') < bar.indexOf('class="nav__cta"'), "desktop bar");
+    assert(bar.indexOf('href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>') > 0 && bar.indexOf('href="/#paying-nav"') < bar.indexOf('class="nav__cta"'), "desktop bar");
     assert.equal((bar.match(/nav__cta"/g) || []).length, 1, "one call to action in the bar");
     assert.equal(page.includes('class="related__pay"'), payGuides.includes(d), d);
     assert.equal((page.match(/related__pay/g) || []).length <= 1, true);
@@ -331,6 +331,25 @@ for (const d of fs.readdirSync(path.join(dist, "guides"), { withFileTypes: true 
     assert.equal((page.match(/class="btn btn--primary"/g) || []).length, 1, "a guide keeps exactly one button");
   });
 }
+const NAV_BAR = ["/#levels", "/#cost", "/#paying-nav", "/#tour", "/guides/"];
+const NAV_MENU = ["/", "/#levels", "/#cost", "/#paying-nav", "/#tour", "/guides/", "/#assessment"];
+const navOf = (p) => {
+  const bar = p.slice(p.indexOf('class="nav__links"'), p.indexOf('id="navMenu"'));
+  const menu = p.slice(p.indexOf('id="navMenu"'), p.indexOf("</nav>"));
+  const hrefs = (s) => [...s.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
+  return { bar: hrefs(bar).filter((h) => !/assessment/.test(h)).map((h) => (h.startsWith("#") ? "/" + h : h)), cta: hrefs(bar).filter((h) => /assessment/.test(h)), menu: hrefs(menu) };
+};
+const allPages = [];
+(function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === "index.html") allPages.push(f); } })(dist);
+check("one navigation on every page (owner, 11 Dec 2026): the same five bar links, one Start, the same seven menu links, " + allPages.length + " pages", () => {
+  assert(allPages.length >= 80, String(allPages.length));
+  for (const f of allPages) {
+    const n = navOf(fs.readFileSync(f, "utf8"));
+    assert.deepEqual(n.bar, NAV_BAR, f + " bar " + n.bar.join(","));
+    assert.equal(n.cta.length, 1, f + " cta");
+    assert.deepEqual(n.menu, NAV_MENU, f + " menu " + n.menu.join(","));
+  }
+});
 check("script loads before app", () =>
   assert(html.indexOf('src="paying-nav.js"') < html.indexOf('src="app.js"')));
 check("results link reuses the care type", () =>
