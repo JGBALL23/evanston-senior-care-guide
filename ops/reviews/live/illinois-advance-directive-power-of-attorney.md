@@ -101,3 +101,13 @@ Independent reader, branch claude/poa-legal-aid-chicago-20261207 at b894183 (bui
 
 Corrections verified
 Reader: agent in cse_014eaiScytTJqHdjp1BBxvFg
+
+## Reader check 2026-12-11
+
+Independent reader, branch claude/ladder-advance-directive-forms at 3529638 (one sentence added to the Short answer; built page _dist/guides/illinois-advance-directive-power-of-attorney/index.html carries it as in build-guides.py; the branch differs from main only in these two files). quotecheck: 12 quotations, 7 FOUND, 0 NEAR MATCH, 5 NOT FOUND, 6 cited pages, 2 unreadable (both Legal Aid Chicago pages, HTTP 000 through the proxy). Read by hand today: Am I Eligible For Legal Aid? (curl, 200) and How We Help? (WebFetch); all 5 NOT FOUND quotations are on How We Help? word for word ("free civil legal representation to residents of Chicago and Suburban Cook County", "Healthcare Power of Attorney and Living Wills", "Power of attorney for financial/property", "Financial exploitation of older adults", "we do not accept requests for assistance by email"), so all 12 are FOUND; the short term "responsible party" is a Related guides title, not a quotation. These sentences are unchanged by the commit. IDPH Advance Directives fetched today (200). The commit adds one external link, the IDPH Advance Directives page (200), which main already cites on this page; it changes no internal link.
+
+- "The state's standard forms for all four Illinois advance directives, including the Power of Attorney for Health Care, can be downloaded from the Illinois Department of Public Health." Source (IDPH Advance Directives, Advance Directives): "Illinois law allows you to make four types of advance directives: a health care power of attorney; a living will; a mental health treatment preference declaration, and a Practitioner Orders For Life-Sustaining Treatment (POLST). The Department of Public Health is required by law (see Illinois Compiled Statutes - Advance Directive Information) to make available to you standard forms for each of these types of advance directives. The forms can be downloaded here."; (Forms): links to Declaration for Mental Health Treatment Form, Living Will Declaration Form, Practitioner Orders For Life-Sustaining Treatment (POLST) Form, Power of Attorney for Health Care (with Spanish and other-language versions). Same scope (Illinois, all four types, any reader; the link goes to the page whose Forms section holds all four; no cost, payer, setting or deadline claimed; the POLST still needs the attending practitioner's signature, which the guide states in its POLST list item).
+
+Corrections verified
+
+Reader: agent in cse_014eaiSeFKB2ZzDaZJoKiSoA

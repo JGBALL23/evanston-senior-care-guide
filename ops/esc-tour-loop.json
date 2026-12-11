@@ -651,44 +651,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T01:43Z",
    "note": "waits for its date; if #260 is closed unmerged, drop"
-  },
-  {
-   "id": "ACQ-844",
-   "task": "Page ladder (9 Dec read): illinois-advance-directive-power-of-attorney is on rung 2 (position 47.0, 149 impressions, 0 clicks). Its top queries ask for the form ('advance directive form illinois' 23 impressions at 49.3; 'illinois advance directive' 16 at 92.5; 'medical power of attorney illinois' 14 at 25.5), but the first screen (short answer) never says where the free state forms are; that is only further down. One change: add one sentence to the short answer saying the free Illinois statutory forms are on the Illinois Department of Public Health's advance directives page (link, already cited by the guide), in the words of those queries. No title or description change (title already names the forms). Small tested review PR from current main; independent reader checks the changed sentence.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "ladder:advance-directive-first-screen-forms",
-   "evidence": "Make Search Console read 9 Dec 2026 (period 9 Nov-6 Dec; ops/cloud.json scoreboard.search_console_pages and _queries); live page on main dcd6d84 read 11 Dec 2026: short answer about who decides, forms only in a later section; title last changed before 13 Nov; last change to the page 7 Dec (a legal-help section, not the first screen).",
-   "expected_tour_acquisition_value": "A family looking for the Illinois form finds it on the first screen; a better answer to the page's own top query should lift its position and clicks, and every click lands beside the six-question assessment.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the one sentence, build and all suites pass, quotation checker clean, independent reader verified; rung and change recorded in strategy/ladder/pages",
-   "priority": 2,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-11T06:01Z"
-  },
-  {
-   "id": "ACQ-845",
-   "task": "Page ladder (9 Dec read): illinois-elder-abuse-reporting is on rung 2 (position 33.1, 124 impressions, 0 clicks). Its queries use the words 'hotline' and 'report' ('elderly abuse hotline illinois' 4 at 38.8, 'nursing home abuse hotline illinois' 3 at 62.7, 'illinois aps online reporting' 3 at 31.7, 'elder abuse illinois' 3 at 41.0); the title says 'What to Do About Suspected Elder Abuse or Neglect at Home in Illinois' and has neither word. One change: title and meta description in those words (Illinois elder abuse hotline, how to report, the nursing-home exception), every fact already on the page and sourced (APS hotline 1-866-800-1409 24 hours; facility problems go to IDPH or the Ombudsman). Do NOT claim an online report form: the Department on Aging's reporting page and APS page read 11 Dec 2026 list none. Small tested review PR from current main; independent reader checks it.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "ladder:elder-abuse-title-hotline",
-   "evidence": "Make Search Console read 9 Dec 2026 (ops/cloud.json); live page on main dcd6d84 read 11 Dec 2026; title unchanged since publish 17 Nov (not in the 5 Dec title batch 366d682); ilaging.illinois.gov abuse-reporting and APS pages fetched 11 Dec 2026 (phone only, no online form).",
-   "expected_tour_acquisition_value": "A clearer result for the page's own queries lifts clicks; a family reporting a problem with a parent's care is often about to look for a new setting, and the page links to the assessment.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the title and description, build and all suites pass, independent reader verified; rung and change recorded in strategy/ladder/pages",
-   "priority": 2,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-11T06:01Z"
   }
  ],
  "completed": [
@@ -22494,6 +22456,105 @@
    },
    "done_utc": "2026-12-11T05:25Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-846",
+   "task": "Verify the change to illinois-advance-directive-power-of-attorney (commit 3529638 on claude/ladder-advance-directive-forms) by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:3529638",
+   "priority": 1,
+   "evidence": "commit 3529638 on claude/ladder-advance-directive-forms",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T06:15Z",
+   "result": "Independent reader agent checked commit 3529638 (PR #264): the one new short-answer sentence matches IDPH's Advance Directives page as read 11 Dec 2026 ('The forms can be downloaded here.', all four forms listed); same scope; link 200; quotations 12/12 found (reader read the two Legal Aid pages the checker could not). Corrections verified. Reader: agent in cse_014eaiSeFKB2ZzDaZJoKiSoA.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-11T06:20Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-847",
+   "task": "Verify the change to illinois-elder-abuse-reporting (commit f2a2551 on claude/ladder-elder-abuse-title) by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-elder-abuse-reporting:f2a2551",
+   "priority": 1,
+   "evidence": "commit f2a2551 on claude/ladder-elder-abuse-title",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T06:15Z",
+   "result": "Independent reader agent checked commit f2a2551 (PR #265): new title and description match the Department on Aging's APS pages as read 11 Dec 2026 (statewide 24-hour hotline 1-866-800-1409, adults living in the community); same scope; no links changed; quotations 21/21 found. Corrections verified. Reader: agent in cse_014eaiSeFKB2ZzDaZJoKiSoA.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-elder-abuse-reporting.md"
+   },
+   "done_utc": "2026-12-11T06:20Z"
+  },
+  {
+   "id": "ACQ-844",
+   "task": "Page ladder (9 Dec read): illinois-advance-directive-power-of-attorney is on rung 2 (position 47.0, 149 impressions, 0 clicks). Its top queries ask for the form ('advance directive form illinois' 23 impressions at 49.3; 'illinois advance directive' 16 at 92.5; 'medical power of attorney illinois' 14 at 25.5), but the first screen (short answer) never says where the free state forms are; that is only further down. One change: add one sentence to the short answer saying the free Illinois statutory forms are on the Illinois Department of Public Health's advance directives page (link, already cited by the guide), in the words of those queries. No title or description change (title already names the forms). Small tested review PR from current main; independent reader checks the changed sentence.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "ladder:advance-directive-first-screen-forms",
+   "evidence": "Make Search Console read 9 Dec 2026 (period 9 Nov-6 Dec; ops/cloud.json scoreboard.search_console_pages and _queries); live page on main dcd6d84 read 11 Dec 2026: short answer about who decides, forms only in a later section; title last changed before 13 Nov; last change to the page 7 Dec (a legal-help section, not the first screen).",
+   "expected_tour_acquisition_value": "A family looking for the Illinois form finds it on the first screen; a better answer to the page's own top query should lift its position and clicks, and every click lands beside the six-question assessment.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the one sentence, build and all suites pass, quotation checker clean, independent reader verified; rung and change recorded in strategy/ladder/pages",
+   "priority": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-11T06:01Z",
+   "result": "Review PR #264 against main (branch claude/ladder-advance-directive-forms, 3529638): the short answer of illinois-advance-directive-power-of-attorney now says the state's standard forms for all four advance directives can be downloaded from IDPH (linked). Evidence: 9 Dec Search Console read, page rung 2 at 47.0 with 149 impressions; top query 'advance directive form illinois'. All suites pass; reader verified (ACQ-846). In package #263 (second cut). Measure after two reads.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "264"
+   },
+   "done_utc": "2026-12-11T06:20Z"
+  },
+  {
+   "id": "ACQ-845",
+   "task": "Page ladder (9 Dec read): illinois-elder-abuse-reporting is on rung 2 (position 33.1, 124 impressions, 0 clicks). Its queries use the words 'hotline' and 'report' ('elderly abuse hotline illinois' 4 at 38.8, 'nursing home abuse hotline illinois' 3 at 62.7, 'illinois aps online reporting' 3 at 31.7, 'elder abuse illinois' 3 at 41.0); the title says 'What to Do About Suspected Elder Abuse or Neglect at Home in Illinois' and has neither word. One change: title and meta description in those words (Illinois elder abuse hotline, how to report, the nursing-home exception), every fact already on the page and sourced (APS hotline 1-866-800-1409 24 hours; facility problems go to IDPH or the Ombudsman). Do NOT claim an online report form: the Department on Aging's reporting page and APS page read 11 Dec 2026 list none. Small tested review PR from current main; independent reader checks it.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "ladder:elder-abuse-title-hotline",
+   "evidence": "Make Search Console read 9 Dec 2026 (ops/cloud.json); live page on main dcd6d84 read 11 Dec 2026; title unchanged since publish 17 Nov (not in the 5 Dec title batch 366d682); ilaging.illinois.gov abuse-reporting and APS pages fetched 11 Dec 2026 (phone only, no online form).",
+   "expected_tour_acquisition_value": "A clearer result for the page's own queries lifts clicks; a family reporting a problem with a parent's care is often about to look for a new setting, and the page links to the assessment.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the title and description, build and all suites pass, independent reader verified; rung and change recorded in strategy/ladder/pages",
+   "priority": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-11T06:01Z",
+   "result": "Review PR #265 against main (branch claude/ladder-elder-abuse-title, f2a2551): title 'Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home' and a 159-character description in the words its queries use; no online form claimed (none on the official pages read 11 Dec). Page rung 2 at 33.1 with 124 impressions. All suites pass; quotations 21/21; reader verified (ACQ-847). In package #263 (second cut). Measure after two reads.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "265"
+   },
+   "done_utc": "2026-12-11T06:20Z"
   }
  ],
  "blocked": [],
@@ -22504,7 +22565,7 @@
   "picked": "ACQ-842 done, ACQ-843 done",
   "why": "Worked: package 11 Dec #263 cut (new publish batch #262 + 5 PRs), PJ21 post prepared, holiday-guide audit holds; stopped: no-worthwhile-work; resume: 06:00Z project step and site-health sweep"
  },
- "last_verified_action": "ACQ-843 done 2026-12-11T05:25Z: Accuracy audit of the live holiday-visit guide (landing page of every hol- post 13-26 Dec) on main dcd6d84: quotecheck 17/17 FOUND, 9 cited pages all read toda…",
+ "last_verified_action": "ACQ-845 done 2026-12-11T06:20Z: Review PR #265 against main (branch claude/ladder-elder-abuse-title, f2a2551): title 'Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home' and…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23520,11 +23581,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
-   "utc": "2026-12-11T06:01Z",
+   "utc": "2026-12-11T06:20Z",
    "since_utc": "2026-12-11T05:42Z",
-   "productive_min": 8,
+   "productive_min": 14,
    "deliverables": [
-    "project:PJ10 investigate"
+    "project:PJ10 investigate",
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+    "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
+    "pr:264",
+    "pr:265"
    ]
   },
   "monitor": {
@@ -28089,9 +28154,11 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     261
+     261,
+     264,
+     265
     ],
-    "owner_open": 5,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-11T09:43Z",
     "last_planned_utc": "2026-12-09T09:43Z",
     "last_plan_result": "9 Dec 2026: crawl of the live sitemap (86 URLs: home, /guides/, /assisted-living-evanston/, privacy and 82 guides, matching main 9018392): every page 200, self canonical, one h1, title and description, none noindex; only /privacy.html lacks a description (known, no search demand). Search Console: n…"
@@ -49355,7 +49422,7 @@
      "impressions": 149,
      "read_utc": "2026-12-09T19:41Z",
      "last_change_utc": null,
-     "change": "pending: ladder 11 Dec, short answer names where the free state forms are (ladder:advance-directive-first-screen-forms)"
+     "change": "pending: PR #264 (11 Dec) short answer names where the state forms are; measure after two reads"
     },
     "illinois-benefit-access-program": {
      "rung": 5,
@@ -49387,7 +49454,7 @@
      "impressions": 124,
      "read_utc": "2026-12-09T19:41Z",
      "last_change_utc": null,
-     "change": "pending: ladder 11 Dec, title and description in 'hotline/report' words (ladder:elder-abuse-title-hotline)"
+     "change": "pending: PR #265 (11 Dec) title and description in 'hotline/report' words; measure after two reads"
     },
     "illinois-fide-snp-explained": {
      "rung": 3,

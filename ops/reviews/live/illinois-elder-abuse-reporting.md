@@ -73,3 +73,14 @@ Corrections verified
 
 Corrections verified: 2026-11-26 (95e9903), agent in cse_014eaiSdDK6VjczHrPrWrgM1
 Reader: agent in cse_014eaiSdDK6VjczHrPrWrgM1
+
+## Reader check 2026-12-11
+
+Independent reader, commit f2a2551 on claude/ladder-elder-abuse-title (clone /tmp/reader-illinois-elder-abuse-reporting). quotecheck: 21 quotations, 21 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable (quotations unchanged by this commit). The commit changes only the title (title tag, og:title, JSON-LD headline) and the description (meta, og, JSON-LD); build-guides.py and _dist agree; the h1 and body are unchanged; no link added or changed, and no other file on the branch still carries the old title. Re-read today myself: IDoA APS program page and Engage page (both 200).
+
+- Title: "Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home". Source: APS program page (top of page, above "Adult Protective Services"): "To report suspected abuse, neglect, exploitation of and self-neglect of an older person, call the statewide, 24-hour Adult Protective Services Hotline: 1-866-800-1409"; same page, "Adult Protective Services": APS "investigates reports of abuse, neglect, exploitation, and self-neglect of adults age 60 or older, and adults age 18-59 with disabilities living in the community." Same scope (Illinois; older adult; at home = "living in the community"; the facility exception stays in the body as before). "Elder Abuse Hotline" is a search phrase, not the line's official name; the description next to it gives the official name, so it does not mislead.
+- Description: "Report elder abuse or neglect at home in Illinois: the Adult Protective Services hotline, 1-866-800-1409, 24 hours a day. Who it covers, and what happens next." Source: APS program page, as above ("the statewide, 24-hour Adult Protective Services Hotline: 1-866-800-1409"); Engage, "Who are Adult Protective Service mandated reporters?" / "What if I am not sure if I should make a report?": "Call 1-866-800-1409. Lines are open 24 hours, seven days a week." Same scope; number and hours match the source today (the description names abuse and neglect only, a narrower but not a wrong subset of what APS takes; the body covers exploitation and self-neglect).
+
+Corrections verified
+
+Reader: agent in cse_014eaiSeFKB2ZzDaZJoKiSoA
