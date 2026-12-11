@@ -11,7 +11,7 @@ Why this order: link posts in town groups are the only thing that has brought ge
 | Day | Tag | Group | Why this post now |
 |---|---|---|---|
 | Fri 11 Dec | fb-nsh-1210 | Chicago North Shore What's Happening! | Holiday cost conversation, links the cost calculator. Its precondition holds: fb-nsh-1203 was approved 3 Dec 22:23Z. Last post there 3 Dec. |
-| Sat 12 Dec | warm-1201 | Joseph's own profile | The one profile post he said yes to on 30 Nov; its window closes 16 Dec 23:00Z. No group can take a post on Sat 12 (every eligible group is inside its 7-day gap). Skip if the operator's record shows that yes withdrawn. |
+| Sat 12 Dec | none | | No group is open. warm-1201 (the owner's own profile) is withdrawn by the supervising session, 11 Dec: the owner's brand instruction of 7 Dec came after his yes of 30 Nov, so a profile post waits for a new word from him. |
 | Sun 13 Dec, after 15:30Z | hol-lf-1213 (new) | What's Happening in Lake Forest illinois | Holiday visit: what to do when changes show up all at once (project PJ15). Text of fb-edg-1212 with the town changed; Edgewater cannot take it (participant review pending since 1 Dec). Gap from fb-lkf-1206 ends 13 Dec 15:28Z. |
 | Mon 14 Dec, after 15:05Z | fb-wil-1208 | What's Happening in Wilmette illinois | Medicare and assisted living: the largest demand the site sees in Search Console (read 9 Dec: "does medicare cover assisted living" 148 impressions, "medicare assisted living" 97, "how much does medicare pay for assisted living" 93; the guide stands at 34.9 with no click). Gap from fb-wil-1207 ends 14 Dec 15:02Z. |
 | Tue 15 Dec, after 15:25Z | fb-wnk-1213 | What's Happening in Winnetka illinois | VA caregiver programs: the second-largest page in Search Console (548 impressions, position 52). Gap from fb-win-1208 ends 15 Dec 15:22Z. |
@@ -64,7 +64,7 @@ Not in the list: em-1207vk (on hold: address not found on the organisation's pag
 
 - IndexNow: all 87 pages announced 11 Dec 00:49 UTC and accepted. After each publish, list the changed pages here.
 - Search Console: no new page since the last request.
-- Replies: the em-1210s17 and em-1210s24 reply texts are ready in growth.json (22:00 UTC block).
+- Replies: em-1210s24 and em-1210s17 were answered by the operator on 10 Dec (20:41 and 22:10 UTC, state actions A-em-1210r3 and A-em-1210r4); the two reply texts in growth.json are superseded. Nothing waits.
 
 ## 5. DECISIONS
 
