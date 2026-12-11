@@ -22820,10 +22820,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T15:43Z",
+  "utc": "2026-12-11T16:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-587 done, ACQ-495 done, ACQ-855 done (reader agent), ACQ-855 verify of #267",
-  "why": "Worked: VA guide additions PR #267 reader-verified; PJ11 form-B post set for 18 Dec; new project PJ22 with a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 17:22Z sweeps"
+  "picked": "none",
+  "why": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z"
  },
  "last_verified_action": "ACQ-855 done 2026-12-11T15:38Z: Independent reader (agent with a fresh context in this session) checked every sentence commit c2d46f4 changed on va-nursing-home-and-respite-care (PR #267): qu…",
  "last_stop": {
@@ -23839,14 +23839,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScjjQxcoY5Z4DVf6U1",
-   "utc": "2026-12-11T16:27Z",
-   "since_utc": "2026-12-11T16:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScjjQxcoY5Z4DVf6U1",
+    "start_utc": "2026-12-11T16:27Z",
+    "end_utc": "2026-12-11T16:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T17:22Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 11.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; payload GSC read 2026-12-09T19:41Z already recorded (no commit); monitor not due (12:03Z, next ~00:03Z); plan not due (cooldown to 17:24Z); sweeps none due (draft-review, publish-ready 17:22Z; asset-gaps 17:24Z; live-accuracy 17:25Z); projects none due; project discovery: no lens due (helper refuses non-due lenses; channels, partners, competitors, markets, local-seo, experiments due from 17:31Z); frontier not due; backlog fallback resting to 2026-12-12T01:46Z; package cut done today, next 2026-12-12T05:00Z; budget 4.4 of 6 h; INSPECT: Gmail tour-inquiry search 3d = 1 notification, hash matches excluded marked test, no alert",
+    "resume_when": "2026-12-11T17:22Z sweeps draft-review and publish-ready, then 17:31Z lenses; or a tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
     "start_utc": "2026-12-11T15:27Z",
@@ -28114,60 +28163,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSduq9bPTJvbv8SryDj",
-    "start_utc": "2026-12-08T00:27Z",
-    "end_utc": "2026-12-08T00:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected Gmail 13 min after the last session: 0 tour requests, no unrecorded replies (SWANCC, HelpLine, ward and state-rep replies of 7 Dec already handled); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 60,
-    "next_due_utc": "2026-12-08T01:52Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 8.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (13:58Z, next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut window opens 05:00Z; INSPECT I07: tour-inquiry search 3d = 0; inbox 1d: 7 non-system messages, all in threads already recorded by the operator or the previous session (4 replies from people incl. 4th Ward, 3 automatic replies), mercury correction PR #225 already built; daily floor per previous session (partner stock 156, local search 3/3, study F936)",
-    "resume_when": "backlog discovery 2026-12-08T01:52Z; monitor 01:58Z; package cut 05:00Z; or a tour request or new reply",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T15:43Z",
+   "written_utc": "2026-12-11T16:27Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -28245,7 +28244,7 @@
    },
    "merged_utc": "2026-12-11T09:57Z"
   },
-  "next_discovery": "Sweep angles draft-review, publish-ready, asset-gaps and live-accuracy come due 17:22-17:25Z; fb-nsh-1210 read at +24h after it ships (12 Dec 15:30Z); PJ22 build check 13 Dec 12:00Z. Nothing waits on Joseph; PR #267 is verified for the 12 Dec package.",
+  "next_discovery": "Next due: sweeps draft-review and publish-ready at 17:22Z, asset-gaps and live-accuracy 17:24-25Z, then Strategy Lab lenses channels, partners, local-seo, experiments, competitors, markets from 17:31Z (4.4 of 6 worker hours used). Nothing waits on Joseph beyond the daily package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
