@@ -23317,12 +23317,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:45Z",
+   "utc": "2026-12-11T01:49Z",
    "since_utc": "2026-12-11T01:26Z",
    "productive_min": 19,
    "deliverables": [
     "project:PJ15 build",
-    "project:PJ17 build"
+    "project:PJ17 build",
+    "project:PJ16 build"
    ]
   },
   "monitor": {
@@ -47836,14 +47837,23 @@
     "metric": "Notes printed or sent (counted from the issues and from replies); genuine visitors with nl- tags; assessment starts and tour-form views from them. Baseline 0 printed, 0 tagged visitors.",
     "why": "Supervising session, 11 Dec 2026. These letters go by post and email to the households the guide is for, and an editor's own choice to print a note carries more trust than anything we send ourselves. Own texts to elected and village offices were answered by 5 of 25 and one office put the guide's contacts on its own page. A paste-ready reader note has waited in ops/growth.json (nl-host) without a list of newsletters to offer it to. January issues close in mid-December: this is the week.",
     "plan": "1 LIST today, from each publisher's own pages: twenty-five newsletters with who edits them (role address or form), how often they appear and the next deadline; drop any organisation that is closed or already has its two emails. 2 WRITE for each a note of 50 to 70 words in its readers' terms (their town, their centre) and an email that asks one question: would this fit your next issue, shortened or changed as you like? Tags nl-<town>. Where the town has no who-to-call sheet yet, offer the holiday visit check or the tour checklist, and tell the markets lens which sheet to build next. 3 ORDER them in ops/operator/NEXT.md by deadline. 4 MEASURE: replies at 7 days, the issues on their publication dates, tagged visitors weekly to 28 Feb.",
-    "next_step": "Now: steps 1 and 2 for the ten with the nearest deadlines; the rest in the next sprint.",
+    "next_step": "Step 2 revised: for the 14 publishers already written to, read each thread's state (growth.json follow_up_to, Gmail in:sent and replies by domain); where the one follow-up is unused and no 'no' came, write it as a question offering a 60-word note (holiday visit in e-news now; rate letters or the who-to-call sheet for Mar-Apr), tags nl-<town>; re-read the four sites that refused today.",
     "kill_when": "Twenty-five asked and none printed by 31 Jan 2027.",
     "id": "PJ16",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-11T01:49Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Step 1, 11 Dec 2026: 25 newsletters read on their publishers' own pages (research agent in this session) and checked against our records; file ops/research/newsletters-north-shore-2026-12-11.md. Result: no page invites outside items or states a deadline; Maine Township, Niles and Highland Park January issues are already out; every publisher with a role address (14) has already had our email (state.json actions), so step 2's 25 new asks cannot be sent under one-email-per-organisation; 5 have no address, 4 sites refused the read (403/503). Assumption 'January issues close mid-December' is late for these. What changes: the newsletter ask goes as the one unused follow-up in each existing thread, as a question about a Mar-Apr note or e-news item, carrying the holiday-visit or rate-letter note; step 2 now needs the per-organisation follow-up state (growth.json follow_up_to, Gmail threads) before writing. No email written this step.",
+      "stage": "build"
+     }
+    ],
+    "not_before_utc": null,
+    "updated_utc": "2026-12-11T01:49Z"
    },
    {
     "name": "January rate letters: families already paying for assisted living who start to compare",
