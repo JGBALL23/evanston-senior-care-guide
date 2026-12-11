@@ -23297,8 +23297,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:26Z",
-   "since_utc": "2026-12-11T01:26Z"
+   "utc": "2026-12-11T01:29Z",
+   "since_utc": "2026-12-11T01:26Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -28355,10 +28356,15 @@
     "question": "What exactly should the operator ship in its next block, and in which order, so that tests of several strategies go out every day?",
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
-    "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\")."
+    "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
+    "last_checked_utc": "2026-12-11T01:29Z",
+    "next_check_utc": "2026-12-11T21:29Z",
+    "last_added": 0,
+    "last_result": "Rewrote ops/operator/NEXT.md for the 11 Dec block from growth.json, state.json (posts, posting_cap, venues) and landing pages fetched 11 Dec. Posts 11-17 Dec: NSH cost calculator, profile warm-1201, new fb-lf-1213 (holiday-visit text moved from Edgewater, whose review is pending), Wilmette Medicare…"
    }
   ],
   "sweep_log": [
+   "2026-12-11T01:29Z operator-next +0: Rewrote ops/operator/NEXT.md for the 11 Dec block from growth.json, state.json (posts, posting_cap, venues) and landing pages fetched 11 Dec. Posts 11-17 Dec: …",
    "2026-12-10T17:08Z live-accuracy +2: 10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page th…",
    "2026-12-10T17:07Z asset-gaps +0: 10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/…",
    "2026-12-10T17:07Z publish-ready +0: 10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
@@ -28417,8 +28423,7 @@
    "2026-12-05T18:58Z asset-gaps +0: 5 Dec 2026: Make GSC read of 2 Dec (period 2-29 Nov, payload of this start) mapped query by query to main@396d0e0 slugs: every query with 3+ impressions is ans…",
    "2026-12-05T18:57Z publish-ready +0: 5 Dec 2026: package #188 merged 09:47Z. Drafts head 1cccaae; its only page not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #…",
    "2026-12-05T18:57Z draft-review +0: 5 Dec 2026: drafts@1cccaae vs main@396d0e0 build-guides.py slugs: 1 draft not on main (home-modifications-stair-lift-ramp-illinois); its packet ops/reviews/hom…",
-   "2026-12-05T08:13Z demand-questions +0: 5 Dec 2026: answered within the demand plan pass of the same session (same evidence: Google suggestions read 5 Dec); its one survivor is ACQ-626.",
-   "2026-12-05T07:27Z draft-review +0: 5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent…"
+   "2026-12-05T08:13Z demand-questions +0: 5 Dec 2026: answered within the demand plan pass of the same session (same evidence: Google suggestions read 5 Dec); its one survivor is ACQ-626."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,

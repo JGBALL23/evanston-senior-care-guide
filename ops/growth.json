@@ -9627,6 +9627,26 @@
    "file": "ops/proposals/reply-homecare-yes-2026-12-11.md",
    "created_utc": "2026-12-11T00:5xZ",
    "note": "answer to a 10 Dec reply from a person (yes / asked who we are); send in the existing thread; prepared by the ESCG worker cse_014eaiSe4VJgkSdNbamtjWxD"
+  },
+  {
+   "type": "post_text",
+   "action_id": "fb-lf-1213",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1032686255213309 What's Happening in Lake Forest illinois (last post fb-lkf-1206 on 6 Dec 15:28Z; 7-day gap ends 13 Dec 15:28Z; network rules: licensed businesses, employment disclosed with #employed or #affiliated, ads 2-3 a week; read the rules again on the day)",
+   "not_before_utc": "2026-12-13T15:30Z",
+   "not_after_utc": "2027-01-03T23:00Z",
+   "tag": "fb-lf-1213",
+   "hook": "holiday visit: changes seen all at once (PJ15)",
+   "project": "PJ15",
+   "source": "fb-edg-1212 (claims checked 3 Dec 2026), first two words changed to the town; Edgewater cannot take it (participant review pending since 1 Dec). The landing page was fetched 11 Dec 2026 (HTTP 200; no tour-request link, so the general employment sentence without the tour clause).",
+   "checks": "disclosure_check.py --kind fb (11 Dec 2026) flags the employment sentence as general; it stays because this group's rule requires stating a business tie with #employed (disclosure-policy.md point 5; the checker cannot judge group rules, its own note). Same footer as fb-lf-1215 without the tour clause, since the landing page has no tour-request link. Operator: read the group's rule word for word on the day (OP3) and drop the employment sentence only if the rule no longer asks for the tie to be named.",
+   "lane": "distribution",
+   "created_utc": "2026-12-11T02:05Z",
+   "measure": "genuine visitors with ref fb-lf-1213 at +48 h and +7 days, and any of them reaching the six questions or the tour form (cloud.json metrics.per_tag); stop the holiday-visit hook if two link posts in a row bring 0 genuine visitors",
+   "note": "Written by sweep operator-next, cse_014eaiSeyTU4zAVeETYFWM1h. Replaces the stale Thanksgiving text fb-lf-1207b in this group.",
+   "text": "Lake Forest families who will see a parent over the December holidays: if you only visit a few times a year, changes can show up all at once. Medicare.gov lists what a provider looks for in a memory check: \"trouble remembering, learning new things, concentrating, managing finances, and making decisions about your everyday life.\" If you notice any of that, write down what you saw and when, then ask your parent's doctor for an appointment about it. Medicare Part B's yearly \"Wellness\" visit includes a cognitive assessment, but Medicare.gov also says: \"If you have specific concerns about your health, you should schedule a separate appointment to discuss those.\" A parent in a Medicare Advantage plan should check costs with the plan. For a parent living in Illinois, one call to the Illinois Department on Aging's Senior HelpLine, 1-800-252-8966 (Monday to Friday, 8:30 a.m. to 5 p.m.), reaches staff who can \"evaluate your needs and answer your questions\" and connect you with local care coordination services. I put these steps on one free page; it names no community and asks for nothing.\n\n#employed I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.\n\nhttps://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=fb-lf-1213",
+   "chars": 1494
   }
  ]
 }
