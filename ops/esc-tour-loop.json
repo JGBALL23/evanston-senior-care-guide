@@ -23913,14 +23913,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf38UeaiCNg2g8D8LB",
-   "utc": "2026-12-11T23:39Z",
+   "utc": "2026-12-11T23:46Z",
    "since_utc": "2026-12-11T23:27Z",
    "stock_ready_start": 65,
-   "stock_ready_last": 68,
-   "productive_min": 12,
+   "stock_ready_last": 72,
+   "productive_min": 14,
    "deliverables": [
     "stock:elder law and estate planning +3 (ready 68 of 150)",
-    "project:PJ18 measure"
+    "project:PJ18 measure",
+    "project:PJ24 found (lens calendar)",
+    "project:PJ24 investigate",
+    "stock:veterans organisation +4 (ready 72 of 150)"
    ]
   },
   "monitor": {
@@ -48876,6 +48879,31 @@
     ],
     "not_before_utc": "2026-12-12T16:00Z",
     "updated_utc": "2026-12-11T17:55Z"
+   },
+   {
+    "name": "Veterans and surviving spouses: the organisations that meet them near Evanston",
+    "goal": "Put the guide's VA pages in front of older veterans' families near Evanston through the veterans' organisations that already see them (Legion and VFW posts, veterans centres, the Veterans Assistance Commissions), starting with one question each about what those families ask.",
+    "metric": "Replies from a person per email; organisations that pass the guide on (a link, a line in a newsletter, a sheet at the desk); genuine visitors with em-1216v tags and their tour-path steps. Baseline 0.",
+    "why": "Make's Search Console read of 9 Dec 2026 (period 9 Nov to 6 Dec): /guides/va-caregiver-support-program/ 548 impressions, position 52, no click; VA queries are the second-largest group after Medicare and assisted living, but nationwide. GROWTH-LOOP idea bank 13 (11 Dec). Research agent of this session, 11 Dec 2026: 18 veterans' organisations of the North Shore read on their own sites, 6 with a role address, 4 fit; most posts publish free mail or no site. The question frame is answered about four in ten times (state.json replies_by_version, verify-our-line 15 of 35).",
+    "plan": "1 (11 Dec, done): four one-question emails for Wed 16 Dec. 2 Read replies at +7 days (23 Dec); build what an answer asks for (a one-page sheet for a post's desk on VA long-term care, from our VA guides). 3 If two or more answer: widen to the Cook County Veterans Assistance Commission's published route and the free-mail posts through the operator's contact forms. 4 Measure em-1216v tags at 28 days.",
+    "next_step": "Read replies to em-1216v01-v04 at +7 days (23 Dec); build what an answer asks for.",
+    "kill_when": "No reply from a person to the four by 30 Dec 2026, and no tagged visitor by 31 Jan 2027.",
+    "id": "PJ24",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T23:46Z",
+    "added_by": "cse_014eaiSf38UeaiCNg2g8D8LB",
+    "log": [
+     {
+      "utc": "2026-12-11T23:46Z",
+      "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+      "result": "Step 1, 11 Dec 2026: four one-question emails built and entered for Wed 16 Dec (em-1216v01-v04; ops/proposals/pj-veterans-questions-2026-12-11.md; growth.json; NEXT.md); disclosure_check and similarity_guard PASS; addresses re-read today, Gmail in:sent clear.",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "calendar",
+    "not_before_utc": "2026-12-23T15:00Z",
+    "updated_utc": "2026-12-11T23:46Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48919,10 +48947,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-11-28T18:13Z",
-     "run": "cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-     "project": null,
-     "result": "Read 28 Nov 2026 (18:10-18:40Z): strategy/calendar (10 moments) and the 75-day window to 11 Feb 2027; planner/projects PJ01-PJ07 and project_discovery recent (visitors, local-intent, search-demand); frontier F01, F02 answers; queue ACQ-043/076/201/213 (1 Dec VA and 1 Jan Medicare, SLP, Extra Help, HFS figures, all queued with dates), ACQ-212 (tax season, waiting on Joseph: irs.gov host), PJ04 (2027 retroactive Medicaid); medicare.gov how-medigap-works (Medigap & Medicare Advantage Plans, Important! box: trial right; 'may not be able to get ... any Medigap policy'); the plan-choice section on …",
+     "last_utc": "2026-12-11T23:46Z",
+     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+     "project": "PJ24",
+     "result": "Sprint on lens calendar, 11 Dec 2026: left the lens for idea bank 13 (veterans and surviving spouses), because the calendar lens's dated moments are all held by live projects (holiday visit PJ15, rate letters PJ17, Medicare PJ01, family meeting PJ21) and the VA pages are the second-largest search demand (Make read of 9 Dec) with no local route. Read today: 18 veterans' organisations of the North Shore on their own sites (research agent), the four used re-read with curl; Gmail in:sent clear. Candidates weighed: Legion and VFW posts (4 with role addresses, 2 fit), the Lake County Veterans Assis…",
      "marker": null
     },
     "assets": {
@@ -49018,6 +49046,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T23:46Z",
+     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+     "lens": "calendar",
+     "added": 1,
+     "project": "PJ24",
+     "built": [
+      "project:PJ24",
+      "packet:ops/proposals/pj-veterans-questions-2026-12-11.md"
+     ],
+     "beyond_cadence": true,
+     "result": "Sprint on lens calendar, 11 Dec 2026: left the lens for idea bank 13 (veterans and surviving spouses), because the calendar lens's dated moments are all held by live projects (holiday visit PJ15, rate letters PJ17, Medicare PJ01, family meeting PJ21) and the VA pages are the second-largest search demand (Make read of 9 Dec) with no local route. Read today: 18 veterans' organisations of the North Shore on their own sites (research agent), the four used re-read with curl; Gmail in:sent clear. Candidates weighed: Legion and VFW posts (4 with role addresses, 2 fit), the Lake County Veterans Assistance Commission (fits: survivor's benefits), Northbrook Veterans Center (fits), Honor Flight Chicago (reaches senior veterans but not a care decision: out), Illinois Joining Forces (statewide: out), the Cook County VAC (domain written to before through another county office: left for step 3). Built: em-1216v01-v04 in ops/proposals/pj-veterans-questions-2026-12-11.md, growth.json, NEXT.md Wed 16 Dec. Moves: genuine visitors who could tour (veterans' families near Evanston), read 23 Dec."
+    },
     {
      "utc": "2026-12-11T17:56Z",
      "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
@@ -49396,7 +49437,8 @@
    "rest_after_empty": 8,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0
+    "empty_streak": 0,
+    "last_utc": "2026-12-11T23:46Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z"
@@ -49419,6 +49461,14 @@
      "added": 3,
      "ready": 68,
      "note": "3 first contacts (PJ18 widened: one question each to an elder-law office, no link) for Tue 15 Dec; 21 offices read, only 5 publish a role address with MX, 2 left out for weak local fit; no page of ours linked"
+    },
+    {
+     "utc": "2026-12-11T23:46Z",
+     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+     "class": "veterans organisation",
+     "added": 4,
+     "ready": 72,
+     "note": "4 first contacts (PJ24: one question each to a veterans' organisation, no link) for Wed 16 Dec"
     }
    ]
   }
