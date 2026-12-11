@@ -23418,8 +23418,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSapv9DvM8GzKCYaWRa",
-   "utc": "2026-12-11T02:22Z",
-   "since_utc": "2026-12-11T02:22Z"
+   "utc": "2026-12-11T02:27Z",
+   "since_utc": "2026-12-11T02:22Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ13 measure",
+    "discovery:assumptions no project"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -47988,7 +47993,7 @@
     "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
     "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
     "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
-    "next_step": "Read on 18 Dec 2026 (+7 days): pages Bing shows for site:evanstonseniorcareguide.com and for the site's name; bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log. Then the same on 25 Dec. From now on list changed pages in ops/operator/NEXT.md after each publish: the operator announces them.",
+    "next_step": "Read on 18 Dec 2026 (+7 days): pages Bing shows for site:evanstonseniorcareguide.com and for the site's name; bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log; AND the answer panel of ops/research/assumption-families-start-on-google-2026-12-11.md (same five questions and the name, cited or not, which sources; baseline 0 of 5). Then the same on 25 Dec. After each publish list changed pages in ops/operator/NEXT.md.",
     "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
     "stage": "measure",
     "priority": 2,
@@ -48007,11 +48012,17 @@
       "utc": "2026-12-11T00:49Z",
       "run": "supervising-session",
       "result": "IndexNow submission done by the supervising session on 11 Dec 2026 at 00:49 UTC: the 87 URLs of ops/proposals/indexnow-2026-12-10.json (equal to the live sitemap, key file answering 200) posted to api.indexnow.org, answer 200. Recorded in ops/state.json actions (IX-1211)."
+     },
+     {
+      "utc": "2026-12-11T02:26Z",
+      "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
+      "result": "Step from the assumptions lens, 11 Dec 2026 (ops/research/assumption-families-start-on-google-2026-12-11.md). Read today: Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories about 66% of AI sources, operators' sites 13%; AI uses a site more when it ranks first for its own name); Search Influence survey of 23 Oct 2026 (43% start with search or AI; 65% click a cited source most of the time). Baseline panel asked today through an AI search tool: five local questions (assisted living cost Evanston; who to call for an aging parent in Evanston; respite care Evanston short stay; memory care options Evanston; Illinois assisted living rate increase notice) and the site's name: the guide cited in 0 of 5 and returned for 0 of 2 name searches; the removed EPL directory cited in 3 of 5, the City's Dementia Friendly Evanston page in 2 of 5, ilga.gov for the rate question. Artifact: the research file and the panel; the project's read now includes it.",
+      "stage": "measure"
      }
     ],
     "lens": "local-seo",
     "not_before_utc": "2026-12-18T01:00Z",
-    "updated_utc": "2026-12-10T17:42Z"
+    "updated_utc": "2026-12-11T02:26Z"
    },
    {
     "name": "From a kind reply to a listing: offices that keep a residents' resource page",
@@ -48363,9 +48374,24 @@
      "project": "PJ21",
      "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver…",
      "marker": null
+    },
+    "assumptions": {
+     "last_utc": "2026-12-11T02:27Z",
+     "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
+     "project": null,
+     "result": "Lens assumptions, 11 Dec 2026. Ended in an assumption decided with evidence: assumption 2 'Families start on Google' CHANGED. Read today: ops/GROWTH-LOOP.md; projects PJ01-PJ21; cloud.json scoreboard 22 Nov-10 Dec and outside_links; state.json outreach replies and proofs; growth.json replies; Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories ~66% of AI sources, operators' sites ~13%; 34% of assistant users contacted or toured a community it named); Search Influence survey of 23 Oct 2026 (43% start with search or AI). Panel of five local q…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T02:27Z",
+     "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "result": "Lens assumptions, 11 Dec 2026. Ended in an assumption decided with evidence: assumption 2 'Families start on Google' CHANGED. Read today: ops/GROWTH-LOOP.md; projects PJ01-PJ21; cloud.json scoreboard 22 Nov-10 Dec and outside_links; state.json outreach replies and proofs; growth.json replies; Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories ~66% of AI sources, operators' sites ~13%; 34% of assistant users contacted or toured a community it named); Search Influence survey of 23 Oct 2026 (43% start with search or AI). Panel of five local questions through an AI search tool: the guide cited 0 of 5, not returned for its own name; library and City resource pages and directories cited instead (the removed EPL directory in 3 of 5). Positive repliers' pages re-read: Olickal citation still live; 49th, 40th, 4th Ward pages no mention (1 placement in 6; assumption 7 already tested by PJ14 on 10 Dec, not repeated). Changes from 12 Dec: the answer panel joins PJ13's 18 and 25 Dec reads (project-step PJ13); listing lines on resource pages that answers already cite rank above click offers, with tagged links; the name search is checked with Bing indexing. Assumption 11 added to the list. No page edit follows (who-to-call already answers first). File: ops/research/assumption-families-start-on-google-2026-12-11.md. Numbers aimed at: genuine visitors who could tour, then tour-form views (today 0 requests, 3 views, 4 starts, ~58 visitors in 19 days)."
+    },
     {
      "utc": "2026-12-11T02:14Z",
      "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",

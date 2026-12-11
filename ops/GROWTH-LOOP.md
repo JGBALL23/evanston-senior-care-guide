@@ -129,7 +129,7 @@ Withdraw what is stale, or was written before a lesson that changes it, and say 
 The assumptions lens takes the one whose failure would change the most work, says what would show it false, looks, and decides. Add to the list.
 
 1. The person who decides is near Evanston. (A son or daughter in another state may decide, and our counts would call them not local.)
-2. Families start on Google. (For a new site, almost none arrive that way yet. Where do they start: a doctor, a friend, a hospital social worker, a village office, the community's own website?)
+2. Families start on Google. (For a new site, almost none arrive that way yet. Where do they start: a doctor, a friend, a hospital social worker, a village office, the community's own website?) CHANGED 11 Dec 2026 (ops/research/assumption-families-start-on-google-2026-12-11.md): they start on a search page whose top is an AI answer (Argentum, 3 Dec 2026: AI answers on 98.8% of 250 senior-living question searches; directories about 66% of AI sources, operators' own sites 13%). Five local questions asked today: the guide cited in 0 of 5; official and library resource pages and directories cited instead. Measure the answer, not only the rank (panel read with PJ13 on 18 and 25 Dec); a listing on a resource page that answers already cite is worth more than a click.
 3. A family asks an independent guide for a tour of one community. (What would make that ask natural: what do they get, whom are they asking, what happens next?)
 4. People this age ask online at all. (The three nearest communities print a telephone number beside their form; this site has none, and that is the owner's decision.)
 5. More guides bring more tours. (87 pages, no request. Which pages has a family at a decision ever needed?) Read 11 Dec 2026 (ops/cloud.json scoreboard notes 22 Nov to 10 Dec): every assessment start (4) and genuine tour-form view (3) came from a visitor who arrived direct on the home page, by a partner email tag or from an in-app link; none came from a search landing on a guide (about 6 such visitors, each left from the guide it landed on) or from the 30 link-post visitors. Too few to close the question; until a guide landing produces a tour-path step, judge a new guide by whether a family near here will be sent to it (a post, a partner, an office), not by search alone.
@@ -138,6 +138,7 @@ The assumptions lens takes the one whose failure would change the most work, say
 8. A post is judged by its reactions. (Shown false: judge by visitors and what they do.)
 9. Fifty emails a weekday is the limit that matters. (107 texts were ready on 10 December while 40 to 49 went out a day: which fifty matter?)
 10. Winter is a quiet time. (Holiday visits, January rate letters, falls on ice, discharge after a hospital stay.)
+11. A line on an office's resource page is worth that office's visitors. (Added 11 Dec 2026: answer engines quote such pages for local questions, even a library directory removed since 1 Dec; the line may be worth what the answers send as well. Test: the PJ13 panel names which resource pages answers cite.)
 
 ## Idea bank (supervising session, 11 December 2026)
 
