@@ -669,8 +669,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "three post texts in growth.json ready (tags hol-lf-1227, hol-wil-1228, hol-wnk-1229) each with checks naming the sources read that day and a passing disclosure_check, three rows in NEXT.md section 1, and a one-line note in PJ15 of which hook each slot tests and why",
    "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-11T06:23Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-11T06:23Z",
+   "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   }
  ],
  "completed": [
@@ -22580,10 +22581,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T06:21Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-844 done, ACQ-845 done, ACQ-846 done, ACQ-847 done",
-  "why": "Worked: page-ladder pass on the 9 Dec Search Console read built two review PRs (#264 advance directive forms, #265 elder abuse hotline title), both reader verified and added to package #263 by a second cut; site-health clean"
+  "utc": "2026-12-11T06:24Z",
+  "event": "Make controller: completion of cse_014eaiSeFKB2ZzDaZJoKiSoA",
+  "picked": "ACQ-848 waiting_on_data",
+  "why": "Worked: planned distribution (+1: ACQ-848 after-holiday post texts for 27-29 Dec, waits for the 15-17 Dec post reads); stopped: no-worthwhile-work; resume: sweep demand-questions 11 Dec 11:28Z"
  },
  "last_verified_action": "ACQ-845 done 2026-12-11T06:20Z: Review PR #265 against main (branch claude/ladder-elder-abuse-title, f2a2551): title 'Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home' and…",
  "last_stop": {
@@ -23600,18 +23601,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScUWNPAJ8L9r1CpKVt",
-   "utc": "2026-12-11T06:23Z",
-   "since_utc": "2026-12-11T06:22Z",
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-11T06:23Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScUWNPAJ8L9r1CpKVt",
+    "start_utc": "2026-12-11T06:22Z",
+    "end_utc": "2026-12-11T06:24Z",
+    "launch": "completion of cse_014eaiSeFKB2ZzDaZJoKiSoA",
+    "outcome": "Worked: planned distribution (+1: ACQ-848 after-holiday post texts for 27-29 Dec, waits for the 15-17 Dec post reads); stopped: no-worthwhile-work; resume: sweep demand-questions 11 Dec 11:28Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "ACQ-848 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 169,
+    "next_due_utc": "2026-12-11T09:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 11.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "distribution planned (+1 ACQ-848; Rogers Park 17 Dec slot dropped: 0 tagged visitors from fb-rp-1122 and fb-rp-1130; no open group 12, 17, 23-25 Dec); build, publish cooling until 17:24Z; demand until 11:30Z; search until 09:43Z; technical until 18:49Z; conversion until 12 Dec 06:43Z; partnerships until 14 Dec 05:47Z; no sweep angle due (next demand-questions 11:28Z); no project step due; project discovery: no lens due (conversion next 11:59Z, seekers 13:58Z); frontier not due (0 open); backlog fallback resting until 12 Dec 01:46Z; package cut done today; monitor not due (next 12:29Z). Numbers today (cloud.json 11 Dec 00:29Z): 0 tour requests; work aimed at genuine visitors who could tour v…",
+    "resume_when": "11 Dec 11:28Z sweep angle demand-questions, then 11:59Z project discovery lens conversion and 12:00Z ACQ-822; ACQ-848 from 17 Dec 16:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
     "start_utc": "2026-12-11T05:42Z",
@@ -27864,73 +27910,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
-    "start_utc": "2026-12-07T21:12Z",
-    "end_utc": "2026-12-07T21:49Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 54 public offices checked, 10 senior resource pages, 8 emails prepared; statewide who-to-call page built, reviewed and verified on drafts; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
-    "done": 9,
-    "changed": 12,
-    "tasks": "ACQ-733 done, ACQ-734 done, ACQ-735 done, ACQ-736 done, ACQ-737 done, ACQ-738 done (reopened), ACQ-739 done, ACQ-740 done (reopened), ACQ-741 done, ACQ-742 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 8.3,
-    "productive_min": 37,
-    "deliverables": [
-     "email_draft:ops/proposals/resource-page-offices-2026-12.md",
-     "guide:drafts ec4283d",
-     "map_item:R14",
-     "review_packet:ops/reviews/illinois-who-to-call.md",
-     "correction:drafts 6d68915",
-     "verification:ops/reviews/illinois-who-to-call.md",
-     "correction:drafts 2a91cf3",
-     "verification:ops/reviews/illinois-who-to-call.md",
-     "correction:drafts 3173bcd",
-     "verification:ops/reviews/illinois-who-to-call.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-733 worked. Build: statewide page ACQ-734 built, reader review, additions, two reopened scope fixes, verified. Scout SC6 run (R14 act). Planning: not due (cooldown to 05:27Z). Sweeps: none due (channel-yield 23:57Z, search-presence 05:00Z). Frontier: none due. Projects: none due. Backlog discovery: resting until 01:52Z. Package: cut today, next window 05:00Z. Partner floor: 154 first contacts ready (above 150). Monitor: not due until 01:58Z. GSC read 2026-12-02 already recorded.",
-    "resume_when": "2026-12-07T23:57Z sweep angle channel-yield; then backlog discovery 01:52Z and monitor 01:58Z",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T06:21Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-11T06:24Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-11T09:43Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-11T11:28Z",
      "what": "sweep angle demand-questions"
@@ -27950,10 +27939,6 @@
     {
      "utc": "2026-12-11T13:30Z",
      "what": "ACQ-814"
-    },
-    {
-     "utc": "2026-12-11T13:58Z",
-     "what": "project discovery: lens seekers"
     }
    ]
   },
@@ -28236,9 +28221,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-11T06:23Z",
-    "last_plan_result": "11 Dec 2026: read NEXT.md section 1, growth.json ready post_text (26 ready, 14 banked), state.json venues, cloud.json metrics.per_tag. Passed: ACQ-848, texts for the unplanned after-holiday slots 27-29 Dec (Lake Forest, Wilmette, Winnetka reopen then; nothing planned 26 Dec-2 Jan), held to 17 Dec f…"
+    "cooldown_until_utc": "2026-12-13T06:24Z",
+    "last_planned_utc": "2026-12-11T06:24Z",
+    "last_plan_result": "11 Dec 2026, same session: after ACQ-848 no further distribution candidate in the evidence read this session (every open group slot to 26 Dec and the January slots already hold a text; remaining days have no open group; Rogers Park measured 0 of 2)."
    },
    {
     "id": "partnerships",
@@ -28575,6 +28560,7 @@
    }
   ],
   "log": [
+   "2026-12-11T06:24Z distribution +0: 11 Dec 2026, same session: after ACQ-848 no further distribution candidate in the evidence read this session (every open group slot to 26 Dec and the January s…",
    "2026-12-11T06:23Z distribution +1: 11 Dec 2026: read NEXT.md section 1, growth.json ready post_text (26 ready, 14 banked), state.json venues, cloud.json metrics.per_tag. Passed: ACQ-848, texts f…",
    "2026-12-11T05:47Z partnerships +0: 11 Dec 2026: read opportunity_map referral items with status act (W1 warm outreach: owner's own hands; L1 posting cap: applied; D-weak-ties: CAI Illinois email…",
    "2026-12-11T05:24Z publish +0: 11 Dec 2026: the only qualifying drafts page was packaged this session (#262 in #263); nothing else on drafts outside main.",
@@ -28613,8 +28599,7 @@
    "2026-12-06T18:14Z publish +0: 6 Dec 2026 18:15Z: package #209 and batch #195 merged; no page on drafts that is not on main; no packet awaiting packaging. Open review PRs #210-#212 (clean) g…",
    "2026-12-06T18:14Z build +0: 6 Dec 2026 18:15Z: evidence = Make GSC read 2 Dec 20:11Z (period 2-29 Nov, repeated in this start's payload; no newer read) re-mapped query by query this sessi…",
    "2026-12-06T08:29Z demand +0: Demand plan pass 6 Dec 2026. Read: Google suggestions 6 Dec for reverse mortgage + assisted living (4 phrasings), Medicare observation status (3), hospice in a…",
-   "2026-12-06T06:44Z conversion +0: 6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment…",
-   "2026-12-06T06:44Z publish +0: 6 Dec 2026: both drafts-only pages in open batch #195 (no drafts change since port), batch inside package #199 (open, clean). Nothing to package until Joseph m…"
+   "2026-12-06T06:44Z conversion +0: 6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment…"
   ],
   "budget_hours_per_day": 6.0,
   "budget_hours_per_week": 0,
@@ -50060,5 +50045,5 @@
    ]
   }
  },
- "next_discovery": "Next due: sweep demand-questions 11:28Z, lens conversion 11:59Z, ACQ-822 12:00Z; PJ03/PJ11/PJ09 reads after 15:00Z. Package #263 (second cut 11 Dec, now with #264 and #265) waits for the supervising merge."
+ "next_discovery": "Next due: search lane plan 11 Dec 09:43Z, sweep demand-questions 11:28Z, project discovery lens conversion 11:59Z, ACQ-822 12:00Z, monitor 12:29Z. ACQ-848 (after-holiday post texts 27-29 Dec) waits for the 15-17 Dec post reads; nothing waits on Joseph from this session."
 }
