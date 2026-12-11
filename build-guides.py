@@ -10578,7 +10578,8 @@ GUIDES = [
         "bridge": ("A break for the caregiver can help for a while, but it does "
                    "not answer whether your parent now needs more care than one "
                    "family can give."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-11",
+        "listed": "2026-11-29",
         "title": "Respite Care in Evanston: Short Breaks for a Family Caregiver",
         "h1": "Respite care in Evanston: where a family caregiver can get a break",
         "desc": ("Respite for Evanston family caregivers: the state's local "
@@ -10601,7 +10602,8 @@ GUIDES = [
                    "also meet VA&rsquo;s community care eligibility)."),
         "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
-                        "idoa_helpline"),
+                        "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
+                        "iac_al_4000"),
         "body": [
             ("Start with the Caregiver Resource Center", [
                 "<p>The Illinois Family Caregiver Support Program is run by the "
@@ -10680,6 +10682,37 @@ GUIDES = [
                 "GUIDE dementia program</a> can include some respite for "
                 "eligible families.</p>"
             ]),
+            ("A short stay in an assisted living or memory care community", [
+                # 11 Dec 2026 (ESCG worker, cse_014eaiSeyTU4zAVeETYFWM1h): read that
+                # day on ftp.ilga.gov: 210 ILCS 9/10 (no "respite" in the
+                # definitions), 9/15 (assessment prior to admission, by a
+                # physician, PA or APRN), 77 Ill. Adm. Code 295.4000(a) and (f)
+                # (no more than 120 days prior; tuberculosis documentation; the
+                # resident or representative has it completed).
+                "<p>Some assisted living and memory care communities take a "
+                "resident for a short stay, often called a respite stay, while the "
+                "family caregiver travels or rests. Illinois&rsquo;s Assisted Living "
+                "and Shared Housing Act does not set up a separate kind of short "
+                "stay: this guide could not find the word respite in the "
+                "Act&rsquo;s definitions. What the Act does require applies before "
+                "admission to any establishment it covers: a comprehensive "
+                "assessment by a physician, a physician assistant or an advanced "
+                "practice registered nurse. The Illinois Department of Public "
+                "Health&rsquo;s rule adds that the assessment is done no more than "
+                "120 days before admission, that it documents the presence or "
+                "absence of tuberculosis infection, and that it is the "
+                "resident&rsquo;s or their representative&rsquo;s responsibility to "
+                "have it completed. If a stay has to fit around holiday travel, "
+                "book the doctor&rsquo;s visit early.</p>",
+                "<p>Before you book, ask each community whether it takes short "
+                "stays and for how long at least; the daily or weekly rate and "
+                "what it includes; which health forms and which assessment it "
+                "needs, and by when; who gives medications; and, if your parent "
+                "might stay on, how the stay and its price would change. A short "
+                "stay also shows you how a community runs from day to day; "
+                '<a href="/#tour">the twelve tour questions</a> apply to it as to '
+                "any visit.</p>"
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>Respite is for keeping care at home going. If it is becoming "
                 "hard to keep going at all, the free "
@@ -10690,8 +10723,9 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
                 "when an older parent needs help</a>.</p>",
                 "<p>Numbers and details are as printed on each program&rsquo;s "
-                "own page on 29 November 2026. This page does not rate or "
-                "recommend any provider.</p>"
+                "own page on 29 November 2026, and the short-stay section as the "
+                "Illinois law and rule read on 11 December 2026. This page does "
+                "not rate or recommend any provider.</p>"
             ]),
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
