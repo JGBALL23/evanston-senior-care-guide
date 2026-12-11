@@ -634,23 +634,19 @@
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   },
   {
-   "id": "ACQ-856",
-   "task": "Accuracy audit of the live guide assisted-living-money-runs-out-illinois under the review rules (scope rule included), against its sources as they read today",
+   "id": "ACQ-857",
+   "task": "Apply the audit's correction C1 and its four recommended additions to the live guide assisted-living-money-runs-out-illinois in one commit, as a review PR against main (rolling accuracy branch claude/accuracy-20261211), each change with its source sentence, LIBRARY DATE kept",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:assisted-living-money-runs-out-illinois",
-   "priority": 2,
-   "evidence": "live-accuracy sweep 2026-12-11: quotecheck --all on main (1248/1328 quotations FOUND; every NOT FOUND on ilga.gov or legalaidchicago.org pages unreadable here and on guides that already hold live packets); this guide has no packet in ops/reviews/live/, carries an appeal deadline and move-out rules, and is one of 9 pages with a Search Console click in Make's read of 2026-12-09 (9 impressions, 1 click, period 2026-11-09..2026-12-06)",
-   "expected_tour_acquisition_value": "families whose parent's money is running out in assisted living act on the deadline and rights this page states; a wrong rule costs trust at the decision stage",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
+   "source": "followup",
+   "key": "improve:assisted-living-money-runs-out-illinois-audit-1211",
+   "priority": 1,
+   "evidence": "ops/reviews/live/assisted-living-money-runs-out-illinois.md (audit ACQ-856, 11 Dec 2026)",
+   "expected_tour_acquisition_value": "a family whose parent's money is running out reads the right rule for its payer and knows whom to call about a move-out",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/assisted-living-money-runs-out-illinois.md with its counts line and 'Verdict: holds' or the corrections with their source sentences",
-   "score": 9.0,
+   "done_when": "one commit on claude/accuracy-20261211 with all suites passing and a review PR against main; verify task added",
    "status": "ready",
-   "found_utc": "2026-12-11T17:32Z"
+   "found_utc": "2026-12-11T17:36Z"
   }
  ],
  "completed": [
@@ -22834,6 +22830,34 @@
    },
    "done_utc": "2026-12-11T15:38Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-856",
+   "task": "Accuracy audit of the live guide assisted-living-money-runs-out-illinois under the review rules (scope rule included), against its sources as they read today",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:assisted-living-money-runs-out-illinois",
+   "priority": 2,
+   "evidence": "live-accuracy sweep 2026-12-11: quotecheck --all on main (1248/1328 quotations FOUND; every NOT FOUND on ilga.gov or legalaidchicago.org pages unreadable here and on guides that already hold live packets); this guide has no packet in ops/reviews/live/, carries an appeal deadline and move-out rules, and is one of 9 pages with a Search Console click in Make's read of 2026-12-09 (9 impressions, 1 click, period 2026-11-09..2026-12-06)",
+   "expected_tour_acquisition_value": "families whose parent's money is running out in assisted living act on the deadline and rights this page states; a wrong rule costs trust at the decision stage",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/assisted-living-money-runs-out-illinois.md with its counts line and 'Verdict: holds' or the corrections with their source sentences",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-11T17:32Z",
+   "result": "Independent reader (agent with a fresh context, this session) audited assisted-living-money-runs-out-illinois on main 6e57994: quotecheck 24/24 FOUND, all 10 cited pages read today, 40 claims scope-checked, every figure, phone number, the 30-day notice and 10-day appeal deadline hold; links 10/10 open. One scope defect: the Supportive Living 'excess resources' sentence applies only to a resident covered by Medicaid (HFS Resident Fact Sheet, 'Resident's Cost of Care Liability'). Four recommended additions (ombudsman for involuntary discharge; HFS 3191 for a spouse at home; transfer penalty also applies to Supportive Living; name the DHS 377 appeal and say HFS does not tie it to a move-out). Verdict: publish-ready after corrections. Corrections go to one review PR against main (ACQ-857).",
+   "verdicts": "corrections required: 1; recommended additions: 4",
+   "sources": "ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+   "lesson": "A sentence quoted word for word from a Medicaid fact sheet still needs the payer named in the guide's own sentence.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-11T17:36Z"
   }
  ],
  "blocked": [],
@@ -22844,7 +22868,7 @@
   "picked": "none",
   "why": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z"
  },
- "last_verified_action": "ACQ-855 done 2026-12-11T15:38Z: Independent reader (agent with a fresh context in this session) checked every sentence commit c2d46f4 changed on va-nursing-home-and-respite-care (PR #267): qu…",
+ "last_verified_action": "ACQ-856 done 2026-12-11T17:36Z: Independent reader (agent with a fresh context, this session) audited assisted-living-money-runs-out-illinois on main 6e57994: quotecheck 24/24 FOUND, all 10 c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23864,8 +23888,13 @@
    "productive_min": 10,
    "deliverables": [
     "discovery:channels no project",
-    "discovery:partners no project"
-   ]
+    "discovery:partners no project",
+    "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-857",
+    "since_utc": "2026-12-11T17:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"

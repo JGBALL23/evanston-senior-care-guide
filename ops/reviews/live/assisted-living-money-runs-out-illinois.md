@@ -86,3 +86,5 @@ Other observation (no correction): the page says "Last reviewed 2 December 2026"
 
 Quotations checked: 24. Claims scope-checked: 40. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections (one scope defect: the "excess resources" sentence must say it applies to a resident covered by Medicaid; every quotation is found word for word and every figure, phone number, date and link holds today)
+
+Reader: agent in cse_014eaiSbrPEABwb3UDqPWVbb
