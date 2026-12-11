@@ -651,21 +651,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T01:43Z",
    "note": "waits for its date; if #260 is closed unmerged, drop"
-  },
-  {
-   "id": "ACQ-841",
-   "task": "Verify the corrections to family-meeting-parent-care-siblings-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:family-meeting-parent-care-siblings-illinois:816121e",
-   "priority": 1,
-   "evidence": "correction commit 816121e on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-11T02:20Z"
   }
  ],
  "completed": [
@@ -22401,6 +22386,28 @@
    },
    "done_utc": "2026-12-11T02:20Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-841",
+   "task": "Verify the corrections to family-meeting-parent-care-siblings-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:family-meeting-parent-care-siblings-illinois:816121e",
+   "priority": 1,
+   "evidence": "correction commit 816121e on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T02:20Z",
+   "result": "Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19 quotations FOUND, 6 pages readable. Corrections verified. The page is publish-ready after verified corrections and qualifies for the publish batch at the next package cut (11 Dec 05:00-10:30Z).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-meeting-parent-care-siblings-illinois.md"
+   },
+   "done_utc": "2026-12-11T02:21Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -22411,7 +22418,7 @@
   "picked": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
   "why": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-840 done 2026-12-11T02:20Z: Reader check (agent in this session) of drafts 0211c76: 19 quotations FOUND; C1, C2, A1, A2, A4 hold; reopened one label (A3 'for money matters' narrowed a GAC…",
+ "last_verified_action": "ACQ-841 done 2026-12-11T02:21Z: Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23411,18 +23418,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-   "utc": "2026-12-11T02:20Z",
+   "utc": "2026-12-11T02:21Z",
    "since_utc": "2026-12-11T02:05Z",
    "deliverables": [
     "project:PJ21 found (lens open-field)",
     "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md"
+    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+    "project:PJ21 investigate"
    ],
-   "productive_min": 4,
-   "current": {
-    "what": "ACQ-841",
-    "since_utc": "2026-12-11T02:20Z"
-   }
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -27862,7 +27867,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 0,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-11T05:07Z",
     "last_planned_utc": "2026-12-10T17:07Z",
     "last_plan_result": "10 Dec 2026: the only new evidence since this lane's 05:17Z pass is the same Make Search Console read of 9 Dec (period 9 Nov-6 Dec), repeated in this session's launch; its queries were already compared with the 83 live guides at 05:17Z and by the search-demand lens at 20:15Z on 9 Dec (all clusters …",
@@ -48151,15 +48156,24 @@
     "metric": "Genuine visitors to /guides/family-meeting-parent-care-siblings-illinois/ by source and tag (Netlify, daily), and the tour-path steps after it (assessment starts, tour-form views, tour requests); Search Console impressions and position for sibling and family-meeting queries (weekly Make read). Baseline 11 Dec 2026: page not live, 0 of everything; no query in the 9 Dec Search Console read names siblings or a family meeting.",
     "why": "Lens open-field, 11 Dec 2026. Transfer from the way families decide anything costly together (the household meeting before a booked visit): the decision to tour is usually made by several adult children, not one, and the holidays are the one time they are in the same room (idea bank item 1 dates the moment; no file here before today named a family meeting: grep 'family meeting' over ops/ found 0). Evidence read 11 Dec 2026: search autocomplete ('when siblings disagree about parents care'; five suggestions for 'how to get siblings to help with aging parents', including 'how to talk to siblings about aging parents' and 'when a sibling doesn't help with aging parent'; 'family meeting elderly parents'); results page for 'siblings disagree about moving mom to assisted living family meeting' (operators' blogs, AARP, Family Caregiver Alliance, a national Q&A site, CareScout; no Illinois official-source page); Illinois Department on Aging Family Caregiver Support Program page (its answer for relatives who do not live in Illinois), Senior HelpLine page, Advance Directives page; Guardianship and Advocacy Commission FAQ (family and professionals 'should consult and agree'); CMS-10106 (03/2026); VA PGCSS page. Live guides checked: noticed-changes-in-parent-holiday-visit and illinois-family-caregiver-support-program say nothing on siblings, a meeting or who may sign.",
     "plan": "1 BUILT 11 Dec: guide family-meeting-parent-care-siblings-illinois on drafts (commit 08650be; all five checks; 13 of 13 quotations found), reviewed by an independent reader in the same session. 2 Into the publish batch of the next package cut once publish-ready, so it is live before 20 Dec. 3 After it is live: one holiday link post (tag hol-fm-12xx) for 26 to 28 Dec in a group whose 7-day gap allows, written one by one and passed through ops/operator/disclosure_check.py, entered in NEXT.md; and IndexNow plus a Search Console request through the operator. 4 Read the tag at +48 h and the page's tour-path steps to 10 Jan 2027.",
-    "next_step": "Read the reader's packet (ACQ-839); if publish-ready, the page goes into the package cut of 11 Dec (05:00-10:30Z). After it is live: write the hol-fm post for 26-28 Dec into NEXT.md and list the page under OTHER for IndexNow and a Search Console request.",
+    "next_step": "Package cut of 11 Dec (05:00-10:30Z) ports the page into the publish batch. Once live: write the hol-fm post for 26-28 Dec into ops/operator/NEXT.md (disclosure_check.py) and list the page under OTHER for IndexNow and a Search Console request; read the tag at +48 h.",
     "kill_when": "By 10 Jan 2027: the page live since before 24 Dec and its post shipped, and fewer than 3 genuine visitors from the Chicago area and no tour-path step from it: stop posting it and leave the page as a library guide.",
     "id": "PJ21",
-    "status": "active",
+    "status": "waiting",
     "stage": "investigate",
     "added_utc": "2026-12-11T02:14Z",
     "added_by": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-    "log": [],
-    "lens": "open-field"
+    "log": [
+     {
+      "utc": "2026-12-11T02:21Z",
+      "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
+      "result": "Step 1 done 11 Dec 2026: guide family-meeting-parent-care-siblings-illinois built on drafts (08650be), reviewed by an independent reader (publish-ready after corrections: 2 scope defects, 4 additions), corrected in 0211c76 and 816121e, every change verified by a second reader (Corrections verified). 19 of 19 quotations found; build, test.js 669/669, check-guides 4484/0, 220 citations resolve. Qualifies for the publish batch of the 11 Dec package cut.",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "open-field",
+    "not_before_utc": "2026-12-11T05:00Z",
+    "updated_utc": "2026-12-11T02:21Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",

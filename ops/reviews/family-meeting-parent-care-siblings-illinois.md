@@ -80,3 +80,14 @@ Quotations checked: 19. Claims scope-checked: 12. Scope defects: 1. Corrections 
 Reopened: "Among those alternatives, for money matters, the Commission lists" mislabels a GAC list that covers personal as well as financial help (homemaker and in-home support programs); replace "for money matters" with "for help with money and with daily life at home" or drop it.
 Reader: agent in cse_014eaiSbKPAB9ZDnMvW2vF8r
 Corrections applied: drafts 816121e, 2026-12-11, cse_014eaiSbKPAB9ZDnMvW2vF8r (the reopened A3 label: "for help with money and with daily life at home")
+
+## Reader check 11 December 2026 (commit 816121e)
+
+Checked commit 816121e (branch drafts) in a fresh clone at /tmp/reader-family-meeting-parent-care-siblings-illinois-v3; no repository file changed. The commit changes one sentence (the _dist page and build-guides.py carry the same words). quotecheck: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. No link changed.
+
+- "Among those alternatives, for help with money and with daily life at home, the Commission lists: 'The use of representative or protective payee ships, financial counseling and bill paying assistance programs, living trusts, homemaker and other in-home support programs, and other advocacy services may avoid the need for guardianship.'" / GAC FAQ, "7. Living wills, powers of attorney, surrogate decision makers, and other alternatives to guardianship" (checker heading "Court Procedures"): the same words, in a passage that opens "Guardianship can be the most restrictive alternative available to a person in need of personal or financial assistance." Same scope (Illinois; a person who needs personal or financial help). The new label covers both the money items (payee, financial counselling, bill paying, living trusts) and the daily-life items (homemaker and in-home support), and "other advocacy services" is inside the quotation. The quotation is exact.
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSbKPAB9ZDnMvW2vF8r
+Corrections verified: 2026-12-11, agent in cse_014eaiSbKPAB9ZDnMvW2vF8r (drafts 816121e)
