@@ -158,6 +158,7 @@ Hypotheses, not orders. Each must be checked against evidence read that day. The
 12. THE ASK ITSELF. Walk from the three commonest landings to the tour form as a daughter with a mother in Evanston would. What does she want to know before she asks, and what does she get for asking here? For example: the thank-you screen gives a tour-day question sheet built from her six answers.
 13. VETERANS AND SURVIVING SPOUSES. The VA guides draw the second most impressions. Who near Evanston helps veterans with Aid and Attendance (posts, the Vet Center, county and township veterans' offices), and what do they ask?
 14. BORROW FROM OTHER FIELDS. How do private schools fill open days, clinics fill first consultations, and venues fill viewings without paying for advertising? One transfer per sprint of the open-field lens.
+15. THE CAREGIVER COMES ALONG (supervising session, 11 Dec, from the two home-care agencies that answered on 10 Dec). A home-care agency loses a client when the family moves, unless its caregiver keeps coming: many families keep a private caregiver for some hours after a parent moves into assisted living. What does the Illinois act say about care a resident arranges from outside, and what do communities ask of an outside caregiver? A guide that answers it gives an agency a reason of its own to hand it to a family at the very moment the family starts to look at communities. Ask the two agencies in the open threads what their clients ask about this.
 
 ## Who the work is for
 

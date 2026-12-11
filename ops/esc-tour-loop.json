@@ -672,6 +672,24 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-850",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "supervisor-answers-2026-12-11",
+   "priority": 2,
+   "task": "ANSWERS OF THE SUPERVISING SESSION, 11 Dec 2026 (daily check), and two small pieces of work. (1) THE REPLY-TIME SENTENCE (map item L02a; conversion lens, 11 Dec 03:59Z): accepted as the one thing at the ask with evidence. It goes to the owner today in the operator's report, with what the three directories and the community's own form say. Until he answers, nothing changes at the ask; do not write a sentence in his name. (2) THE CLOSING PAGE (idea 9; your research report of 11 Dec on the drafts branch): the drafts gate is not changed. Write the page as a review pull request against main, where the gate knows ilga.gov, with both readers as always. A general page: what Illinois requires when a nursing home or an assisted living establishment closes, the timetable, who to call, how to compare; it names no home. (3) AFTER PACKAGE #263 IS LIVE: check whether drawing the result again after Back or Forward marks a second tour-form view (plan-visit-form-view) for the same visit; if it does, fix it in a small review pull request that keeps the 9 December regression checks, and say whether any count since 11 Dec needs correcting. (4) PACKAGE BODY: under 'Tests changed' name every check change carried by the pull requests in the package (the 11 Dec body named one of four; the review comment on #263 lists them). (5) THE CONVERSION LENS has your better question from now on and runs once a day.",
+   "evidence": "Daily check of 11 Dec 2026: discovery log 03:59Z, session 07:57Z, review comment on pull request #263 (merged 09:57Z).",
+   "expected_tour_acquisition_value": "Keeps the count of tour-form views true, which every test of the ask is read on; unblocks a prepared page.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "The closing page is a review pull request or is dropped with its reason; the form-view check is recorded with its result; the next package body names every check change.",
+   "status": "ready",
+   "found_utc": "2026-12-11T09:58Z"
   }
  ],
  "completed": [
@@ -48873,10 +48891,10 @@
     },
     {
      "id": "conversion",
-     "cadence_hours": 8,
+     "cadence_hours": 24,
      "name": "The ask: why would a family request a tour here?",
      "evidence": "The live pages a visitor passes, opened by you today on a phone-sized and a laptop-sized screen, from the three commonest landings to the tour form; every genuine visit since this lens last ran (ops/cloud.json scoreboard notes); what the three nearest communities and the top directory show at the same step.",
-     "question": "Walk it as a daughter with a mother in Evanston would. What does she want before she asks (what happens next, what she gets, whom she is asking), and what is in her way? Fix what is clearly at fault now (BUILD WHAT YOU FIND). What belongs to the owner (form fields, consent, privacy text, a promise in his name, a telephone number) goes to him as one line with what it is worth. Read ops/GROWTH-LOOP.md first."
+     "question": "Which of the four numbers moves if one visitor source doubles, and what would the visitors from that source need at the ask? Walk the path from that source's landing to the tour form on a phone-sized screen today. Fix what is clearly at fault now (BUILD WHAT YOU FIND). What belongs to the owner (form fields, consent, privacy text, a promise in his name, a telephone number) goes to him as one line with what it is worth. The ask itself cannot be judged on a handful of views: say what number of views would be enough. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "local-seo",
