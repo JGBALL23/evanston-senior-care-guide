@@ -63,6 +63,7 @@ Not in the list: em-1207vk (on hold: address not found on the organisation's pag
 
 ## 4. OTHER
 
+- DIRECTORY LISTINGS (PJ23, owner 11 Dec; prepared 11 Dec 18:10Z by the worker): (1) AgeOptions Public Resource Database, the Area Agency on Aging's helpline database for suburban Cook: ops/proposals/listing-ageoptions-resource-database.md, tag ls-1211a, about 8 minutes, score 21/25; (2) findhelp.org Suggest a Program: ops/proposals/listing-findhelp-suggest-program.md, tag ls-1211b, about 6 minutes, stop if it asks for an account. Both link the guide index (general page) with the default line alone. Map of all directories: ops/research/pj23-directory-map-2026-12-11.md.
 - IndexNow: all 87 pages announced 11 Dec 00:49 UTC and accepted. After each publish, list the changed pages here.
 - After package #263 is live: announce /guides/family-meeting-parent-care-siblings-illinois/ (new) and the changed pages /guides/evanston-respite-care/, /guides/illinois-pace-program/, /guides/parent-belongings-moving-assisted-living-evanston/, /guides/illinois-parent-refuses-to-move-guardianship/, /guides/illinois-home-caregiver-background-check/, /guides/how-long-to-move-into-assisted-living-illinois/, /guides/couple-different-care-needs-assisted-living-illinois/ to IndexNow; request Search Console indexing for the new family-meeting page first (PJ21, holiday timing).
 - Search Console: the family-meeting page once #263 is live (above).
