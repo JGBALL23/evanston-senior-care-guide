@@ -23482,13 +23482,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
-   "utc": "2026-12-11T05:47Z",
+   "utc": "2026-12-11T05:57Z",
    "since_utc": "2026-12-11T05:42Z",
-   "productive_min": 5,
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-12-11T05:46Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -28680,10 +28676,10 @@
     "evidence": "strategy/calendar/moments; the official page for each date as it reads today; Search Console queries from the same weeks; public questions from that season in earlier years (kind of venue and date only); the calendar scout's findings (SC4).",
     "output": "Per moment at most one task: a page built on drafts (lane build) or a sourced addition to a live page (review pull request), and one post text or handoff prepared for the operator under step 8's rules. Add newly found dated moments to strategy/calendar/moments with their source. A moment with a page and a post ready is a one-line result.",
     "why": "Demand follows the calendar, and work prepared ahead is reused every year.",
-    "next_check_utc": "2026-12-11T06:27Z",
-    "last_checked_utc": "2026-12-04T06:27Z",
+    "next_check_utc": "2026-12-18T05:57Z",
+    "last_checked_utc": "2026-12-11T05:57Z",
     "last_added": 0,
-    "last_result": "Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec (SHIP guide live, fb-nsh-1203 post out, inspected F665); Medicare Advantage Open Enrollment from 1 Jan (live guide section, post P-JAN-MAOEP…"
+    "last_result": "Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Advantage Open Enrollment from 1 Jan (live guide section, P-JAN post prepared); new-year figures (ACQ-043 done; ACQ-213 and ACQ-201 waiting on t…"
    },
    {
     "id": "operator-next",
@@ -28702,6 +28698,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…",
    "2026-12-11T05:46Z site-health +0: Checked 11 Dec 2026: live sitemap 87 URLs, all HTTP 200 with a phone agent; tour checklist PDF, January .ics, styles/app/assessment/nav/paying-nav JS and /?tou…",
    "2026-12-11T05:25Z live-accuracy +1: 11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotation…",
    "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…",
@@ -28760,8 +28757,7 @@
    "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…",
    "2026-12-06T18:13Z draft-review +0: 6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, m…",
    "2026-12-06T08:29Z demand-questions +0: 6 Dec 2026: answered inside the demand plan pass of this session (same evidence); 0 passed the gate. Tour-checklist candidate waits for a GSC query or a dated …",
-   "2026-12-06T06:44Z asset-gaps +0: 6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to …",
-   "2026-12-06T06:43Z publish-ready +0: 6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-2…"
+   "2026-12-06T06:44Z asset-gaps +0: 6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
