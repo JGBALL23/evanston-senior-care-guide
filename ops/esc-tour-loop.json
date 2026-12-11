@@ -672,24 +672,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-854",
-   "task": "After the merge of package #263: for each pull request it contained (262, 258, 256, 259, 257, 260, 261, 264, 265), check out its branch, merge origin/main and test with git diff origin/main --quiet whether anything is left; finished ones go to controller/package/superseded and leave the lanes' open_prs (clear batch and accuracy if they are finished); ones with later commits are checked and kept for the next package. Then check that the merge is live (a changed page against main's _dist, and ops/live.json).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:263",
-   "priority": 1,
-   "evidence": "PR #263 merged 2026-12-11 09:57Z (gh api); controller/package/contains [262, 258, 256, 259, 257, 260, 261, 264, 265]",
-   "expected_tour_acquisition_value": "keeps the lanes' open work true so the next package and planning see what really waits",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each contained PR classified finished (superseded) or holding later commits; lanes' open_prs and controller/package batch and accuracy updated; live state of the merge recorded",
-   "status": "ready",
-   "found_utc": "2026-12-11T12:03Z"
   }
  ],
  "completed": [
@@ -22759,6 +22741,31 @@
     "ref": "PR #266"
    },
    "done_utc": "2026-12-11T11:51Z"
+  },
+  {
+   "id": "ACQ-854",
+   "task": "After the merge of package #263: for each pull request it contained (262, 258, 256, 259, 257, 260, 261, 264, 265), check out its branch, merge origin/main and test with git diff origin/main --quiet whether anything is left; finished ones go to controller/package/superseded and leave the lanes' open_prs (clear batch and accuracy if they are finished); ones with later commits are checked and kept for the next package. Then check that the merge is live (a changed page against main's _dist, and ops/live.json).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:263",
+   "priority": 1,
+   "evidence": "PR #263 merged 2026-12-11 09:57Z (gh api); controller/package/contains [262, 258, 256, 259, 257, 260, 261, 264, 265]",
+   "expected_tour_acquisition_value": "keeps the lanes' open work true so the next package and planning see what really waits",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR classified finished (superseded) or holding later commits; lanes' open_prs and controller/package batch and accuracy updated; live state of the merge recorded",
+   "status": "done",
+   "found_utc": "2026-12-11T12:03Z",
+   "result": "Package #263 merged 2026-12-11 09:57Z. All nine contained pull requests (262 publish batch, 258 accuracy, 256, 259, 257, 260, 261, 264, 265) are closed as merged on GitHub and their heads are ancestors of origin/main: nothing left. Removed from the lanes' open_prs; controller/package batch and accuracy cleared; merged_utc recorded; package line removed from owner_review_needed. Live: ops/live.json still shows dcd6d84 (10 Dec); at 06:0x Chicago the publish task's window (from 06:27) has not opened, so not yet a 'not live' line.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #263"
+   },
+   "done_utc": "2026-12-11T12:04Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -22769,7 +22776,7 @@
   "picked": "none",
   "why": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z"
  },
- "last_verified_action": "ACQ-851 done 2026-12-11T11:51Z: Built the general guide parent-nursing-home-assisted-living-closing-illinois (names no home) as review PR #266 against main from claude/care-home-closing-guide…",
+ "last_verified_action": "ACQ-854 done 2026-12-11T12:04Z: Package #263 merged 2026-12-11 09:57Z. All nine contained pull requests (262 publish batch, 258 accuracy, 256, 259, 257, 260, 261, 264, 265) are closed as merg…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23784,19 +23791,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T12:03Z",
+   "utc": "2026-12-11T12:04Z",
    "since_utc": "2026-12-11T11:27Z",
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "verification:ACQ-850 form-view check on main 6e57994",
     "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:claude/care-home-closing-guide 16f04c9",
-    "guide:PR #266"
-   ],
-   "current": {
-    "what": "ACQ-822",
-    "since_utc": "2026-12-11T11:52Z"
-   }
+    "guide:PR #266",
+    "verification:PR #263"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
@@ -28146,8 +28150,8 @@
     264,
     265
    ],
-   "batch": 262,
-   "accuracy": 258,
+   "batch": null,
+   "accuracy": null,
    "out": [
     {
      "n": 237,
@@ -28352,11 +28356,7 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     261,
-     264,
-     265
-    ],
+    "open_prs": [],
     "owner_open": 7,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
@@ -28371,10 +28371,7 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     258,
-     259
-    ],
+    "open_prs": [],
     "owner_open": 5,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",
@@ -28389,10 +28386,7 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     256,
-     260
-    ],
+    "open_prs": [],
     "owner_open": 3,
     "cooldown_until_utc": "2026-12-12T06:43Z",
     "last_planned_utc": "2026-12-09T06:43Z",
