@@ -4,7 +4,7 @@ The register the growth loop asks for (ops/GROWTH-LOOP.md, "Experiments"). Start
 
 Rules (changed 11 Dec 2026, ops/GROWTH-LOOP.md "Many strategies at once"): no cap on running tests, only that each can be read on its own number or tag; one change each; a number, its baseline, a read date (within 14 days, 28 for search) and a stop rule; never started if it cannot be read. A fix of a clear fault is not an experiment: it ships. Each lens run reads the rows whose read date has come, writes the result and the lesson, and keeps, changes or stops the experiment.
 
-## Running (10)
+## Running (11)
 
 | ID | Change | Number | Baseline | Read on | Stop rule | Where recorded |
 |---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Rules (changed 11 Dec 2026, ops/GROWTH-LOOP.md "Many strategies at once"): no ca
 | X08 | Listing proposal to aging-in-place villages on Evanston's south border (em-1129a, sent 7 Dec) | Listing live, em-1129a visitors, reply | None | 14 Dec 2026; kill clock to 28 Dec | No reply, listing or tagged visitor 21 days after the send | PJ07 |
 | X09 | Who-to-call sheet offered to referrers (em-1209g*, em-1209n, em-1210p*, fz-4532*) | Replies, placements, genuine tagged sheet opens | Planner offers to move managers: 4 offers, 1 repeat opener, 0 replies | 12 Dec 2026 (+48-72 h of the 9-10 Dec sends) | By 31 Dec: 20 offers, no reply, placement or tagged visitor | PJ08 |
 | X10 | One follow-up to nine offices that keep a residents' resource page, asked as a question about the office's own page or service with one tagged link (em-1214q01 to em-1216q09, sends 14-16 Dec) | Replies from a person per follow-up; placements on the nine pages; em-121?q visits | Same nine threads: 3 replies of 9 first emails (all 'thanks'), 0 placements at the 10 Dec reading | 24 Dec 2026 | 0 replies and no placement: stop office follow-ups in this form; 2+ answers or 1 placement: own-page question as first contact for the remaining resource-page offices | PJ14 |
+| X11 | Free listings in reputable resource directories that helplines and case managers search (2-1-1 Metro Chicago live 11 Dec, ls-1205a; AgeOptions Public Resource Database ls-1211a and findhelp.org ls-1211b prepared 11 Dec for the supervising session) | Genuine visitors per ls- tag and by referring domain, and tour-path steps among them; untagged helpline referrals counted as "direct, possibly directory" | ls-1205a: 1 genuine visitor with 1 tour-questions view by the 12:03Z read of 11 Dec (cloud.json metrics.per_tag); ls-1211a/b: 0 | Weekly from 18 Dec; owner's rescore at 30 and 90 days live | Never on tracked visitors alone (owner, 11 Dec 17:45Z); a listing is dropped only if its record turns inaccurate and cannot be fixed, or upkeep outweighs its score | PJ23, ops/research/pj23-directory-map-2026-12-11.md |
 
 Not counted as running because they cannot be read yet: PJ09 (calculator as a post hook) and PJ11 (form B posts) wait for posts that have not shipped (fb-hp-1204, fb-edg-1205b, fb-lf-1207b ready, no shipped time). PJ02 (two press tips) and PJ04 (2027 retroactive Medicaid) are watched by their projects with their own clocks.
 
