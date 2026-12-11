@@ -14983,8 +14983,8 @@ GUIDES = [
                 "Health Division of Environmental Health at (217) 782-5830 "
                 "&ldquo;immediately for cleanup procedures&rdquo;, and not to use a "
                 "vacuum cleaner on the mercury. IDPH&rsquo;s Environmental Toxicology "
-                "Program lists the same number on its own page, with a TTY line, "
-                "800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the "
+                "Program lists the same number on its own page, with a TTY line for "
+                "hearing-impaired callers only, 800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the "
                 "program &ldquo;can perform mercury vapor monitoring for reported "
                 "spills.&rdquo; If you email, include a phone number in the "
                 "message.</p>",
