@@ -690,6 +690,24 @@
    "done_when": "review pull request against main with the page built, every suite passing, every quotation FOUND, and an independent reader's packet at ops/reviews/live/care-home-closing-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-11T11:28Z"
+  },
+  {
+   "id": "ACQ-852",
+   "task": "Review parent-nursing-home-assisted-living-closing-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-nursing-home-assisted-living-closing-illinois",
+   "priority": 1,
+   "evidence": "build commit 4d504be on claude/care-home-closing-guide (ACQ-851)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-11T11:41Z"
   }
  ],
  "completed": [
@@ -23699,12 +23717,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T11:28Z",
+   "utc": "2026-12-11T11:43Z",
    "since_utc": "2026-12-11T11:27Z",
    "productive_min": 1,
    "deliverables": [
     "verification:ACQ-850 form-view check on main 6e57994"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-852",
+    "since_utc": "2026-12-11T11:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
