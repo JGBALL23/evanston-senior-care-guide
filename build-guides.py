@@ -10688,22 +10688,31 @@ GUIDES = [
                 # definitions), 9/15 (assessment prior to admission, by a
                 # physician, PA or APRN), 77 Ill. Adm. Code 295.4000(a) and (f)
                 # (no more than 120 days prior; tuberculosis documentation; the
-                # resident or representative has it completed).
+                # resident or representative has it completed; at admission the
+                # assessment must reflect the current condition). Reader check
+                # (agent, same day): the Act's exclusions of nursing homes and
+                # supportive living facilities named (9/10 (2) and (12)).
                 "<p>Some assisted living and memory care communities take a "
                 "resident for a short stay, often called a respite stay, while the "
                 "family caregiver travels or rests. Illinois&rsquo;s Assisted Living "
                 "and Shared Housing Act does not set up a separate kind of short "
                 "stay: this guide could not find the word respite in the "
                 "Act&rsquo;s definitions. What the Act does require applies before "
-                "admission to any establishment it covers: a comprehensive "
-                "assessment by a physician, a physician assistant or an advanced "
-                "practice registered nurse. The Illinois Department of Public "
+                "admission to any assisted living establishment it covers: a "
+                "comprehensive assessment by a physician, a physician assistant or "
+                "an advanced practice registered nurse. The Act does not cover a "
+                "nursing home, including a memory care unit inside one, or a "
+                "supportive living facility; this section does not describe what "
+                "those require, so ask them directly. The Illinois Department of Public "
                 "Health&rsquo;s rule adds that the assessment is done no more than "
                 "120 days before admission, that it documents the presence or "
                 "absence of tuberculosis infection, and that it is the "
                 "resident&rsquo;s or their representative&rsquo;s responsibility to "
                 "have it completed. If a stay has to fit around holiday travel, "
-                "book the doctor&rsquo;s visit early.</p>",
+                "book the doctor&rsquo;s visit early, but not more than 120 days "
+                "ahead, and tell the community if your parent&rsquo;s health "
+                "changes before the stay, because the assessment has to reflect "
+                "their condition on the day they arrive.</p>",
                 "<p>Before you book, ask each community whether it takes short "
                 "stays and for how long at least; the daily or weekly rate and "
                 "what it includes; which health forms and which assessment it "
