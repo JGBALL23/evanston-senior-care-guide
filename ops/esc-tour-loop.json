@@ -22413,10 +22413,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T02:27Z",
-  "event": "Make controller: completion of cse_014eaiSbKPAB9ZDnMvW2vF8r",
-  "picked": "discover:assumptions recorded; PJ13 step",
-  "why": "Worked: assumptions lens: 'families start on Google' changed (AI answers cite directories and resource pages; guide cited 0 of 5); PJ13 read extended. stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "utc": "2026-12-11T03:59Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "discover:conversion recorded",
+  "why": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
  "last_verified_action": "ACQ-841 done 2026-12-11T02:21Z: Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19…",
  "last_stop": {
@@ -23417,18 +23417,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScq49BmBYCqkPvctgh",
-   "utc": "2026-12-11T03:59Z",
-   "since_utc": "2026-12-11T03:57Z",
-   "productive_min": 2,
-   "deliverables": [
-    "discovery:conversion no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScq49BmBYCqkPvctgh",
+    "start_utc": "2026-12-11T03:57Z",
+    "end_utc": "2026-12-11T03:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 0,
+    "changed": 1,
+    "tasks": "discover:conversion recorded",
+    "next": "no",
+    "wake_minutes": 61,
+    "next_due_utc": "2026-12-11T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 10.8,
+    "productive_min": 2,
+    "deliverables": [
+     "discovery:conversion no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "conversion lens (sprint done, L02a to package); monitor not due (last 00:29Z, GSC read of 9 Dec already recorded); no ready tasks, sweeps, project steps or frontier due; fallback resting until 2026-12-12T01:46Z; package cut window opens 05:00Z",
+    "resume_when": "2026-12-11T05:00Z daily package cut, then project steps and sweeps due from 05:07Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
     "start_utc": "2026-12-11T02:22Z",
@@ -27673,60 +27725,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdSY6BXfNGjchN9qbU",
-    "start_utc": "2026-12-07T18:27Z",
-    "end_utc": "2026-12-07T18:32Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: live-accuracy sweep +0, all 1,231 live quotations FOUND on main 3f9b145; stopped: no-worthwhile-work; resume: SC6 21:40Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 158,
-    "next_due_utc": "2026-12-07T21:40Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep live-accuracy +0 (80 live guides on main 3f9b145, 1,231 quotations FOUND once ilga.gov read with CURL_CA_BUNDLE incl. ops/certs Sectigo CA; the 29 guides without a live packet each have a pre-publication reader packet with counts line and verified corrections; further audits are maintenance under time_split); ready tasks: none; plan not due; other sweeps cooling (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open; projects 11 active, none due; project discovery not due; package cut done today, next 8 Dec 05:00Z; monitor not due (13:58Z; Make GSC read of 2 Dec already recorded); daily floor: partner pool over 150 ready, lo…",
-    "resume_when": "SC6 due 2026-12-07T21:40Z; channel-yield sweep 23:57Z; backlog discovery 8 Dec 01:52Z; 8 Dec package cut 05:00Z; or a reply to a verify email",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T02:27Z",
+   "written_utc": "2026-12-11T03:59Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -49529,5 +49531,5 @@
    ]
   }
  },
- "next_discovery": "Next: daily package cut 05:00Z (PJ21 page into the publish batch), sweep angles and planner from 05:07Z, project reads PJ10 06:00Z, PJ03/PJ11/PJ09 15:00Z. PJ13 read on 18 Dec now includes the answer-engine panel (baseline 0 of 5). Nothing waits on Joseph."
+ "next_discovery": "Next: the 11 Dec package cut from 05:00Z (include the new L02a reply-time decision from the map note), then project steps and sweep angles due from 05:07Z. Waiting on Joseph: decision A (phone number)."
 }
