@@ -23366,7 +23366,8 @@
     "project:PJ15 measure",
     "project:PJ20 found (lens seekers)",
     "verification:PR #261, 3e6bee3",
-    "project:PJ20 build"
+    "project:PJ20 build",
+    "project:PJ20 measure"
    ]
   },
   "monitor": {
@@ -47993,11 +47994,11 @@
     "metric": "Search impressions, clicks and position of /guides/evanston-respite-care/ for respite and short-stay queries (Search Console via Make, weekly); genuine visitors to the guide and tour-checklist opens or tour-form views after it. Baseline, Search Console read of 9 Dec 2026 (9 Nov to 6 Dec): the guide 6 impressions, 0 clicks, position 13.8; query 'respite care evanston' 3 impressions, position 13.0.",
     "why": "Lens seekers, 11 Dec 2026. Search Console (read 9 Dec via Make): 'respite care evanston' at position 13, the guide at 13.8, the best local position the site has after the rate-increase guide. The results page for 'respite care Evanston IL short stay assisted living' (searched 11 Dec 2026) is directories (SeniorHousingNet, Care.com, Caring.com, Seniorly) listing communities with 'respite care-short term stay', and the Evanston Public Library's directory; our guide covers state, hospice and VA respite but not a privately paid short stay in a community. Illinois law read 11 Dec on ftp.ilga.gov: no separate short-stay rule in 210 ILCS 9/10; an assessment before any admission (9/15), no more than 120 days before, with tuberculosis documentation (77 Ill. Adm. Code 295.4000). Holiday travel makes the need dated. Idea bank item 8 (ops/GROWTH-LOOP.md).",
     "plan": "1 BUILT 11 Dec: review PR adding the short-stay section to the respite guide (what Illinois requires before admission; what to ask before booking; the tour questions), checked by an independent reader. 2 Once merged: request indexing through the operator (Search Console) and IndexNow. 3 Who sends families needing a week of care: the Caregiver Resource Center for Evanston and Niles Townships, adult day programs, hospital discharge planners; one question each through the operator where a route is unused. 4 MEASURE the guide's queries weekly to 31 Jan 2027.",
-    "next_step": "Step 3 now: who sends families needing a week of care (the Caregiver Resource Center for Evanston and Niles Townships, adult day programs, discharge planners' public pages): read their pages, check which routes are unused, and write one question each for the operator; add the guide to NEXT.md OTHER for IndexNow once it is live; read its queries in each weekly Make Search Console row.",
+    "next_step": "Read /guides/evanston-respite-care/ and 'respite care evanston' in the next Make Search Console row (weekly) and after PR #261 is live; list the page for IndexNow in NEXT.md OTHER when it is live; if position does not improve by 31 Jan, apply the kill rule.",
     "kill_when": "By 31 Jan 2027 the guide has no click and no position better than 13 for respite or short-stay queries, and no tour-path step after a visit to it.",
     "id": "PJ20",
-    "status": "active",
-    "stage": "build",
+    "status": "waiting",
+    "stage": "measure",
     "added_utc": "2026-12-11T01:58Z",
     "added_by": "cse_014eaiSeyTU4zAVeETYFWM1h",
     "log": [
@@ -48006,11 +48007,17 @@
       "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
       "result": "Step 1, 11 Dec 2026: review PR #261 (branch claude/respite-short-stay-20261211, head 3e6bee3): the short-stay section of the live respite guide, sourced on 210 ILCS 9/10, 9/15 and 77 Ill. Adm. Code 295.4000 read today; three rounds of independent reader in this session ended 'Corrections verified' (packet ops/reviews/live/evanston-respite-care.md); every suite passes. Enters the next daily package.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-11T02:04Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Step 3, 11 Dec 2026: the referrers the City of Evanston's Dementia Friendly Evanston Resources page lists for adult day and caregiver respite (read today) are CJE Adult Day Services and North Shore Senior Center's House of Welcome. North Shore Senior Center (the Caregiver Resource Center for Evanston and Niles Townships) has had its first email (18 Nov) and its one follow-up (em-1207vb, 7 Dec): closed to more. CJE was judged DROP on 29 Nov (it is itself a senior living and services provider; no outside-links list) and no new evidence reopens it. So no unused route: nothing written. The strategy now rests on search: PR #261 in the next package, then IndexNow and a Search Console request through the operator, then the weekly read.",
+      "stage": "measure"
      }
     ],
     "lens": "seekers",
-    "not_before_utc": null,
-    "updated_utc": "2026-12-11T02:03Z"
+    "not_before_utc": "2026-12-16T20:00Z",
+    "updated_utc": "2026-12-11T02:04Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
