@@ -22413,10 +22413,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T02:22Z",
-  "event": "Make controller: completion of cse_014eaiSeyTU4zAVeETYFWM1h",
-  "picked": "ACQ-839 done, ACQ-840 done, ACQ-841 done",
-  "why": "Worked: open-field sprint built PJ21, a family-meeting guide for siblings deciding over the holidays, reader-verified on drafts 816121e; stopped: no-worthwhile-work; resume: assumptions lens next session, package cut 05:00Z"
+  "utc": "2026-12-11T02:27Z",
+  "event": "Make controller: completion of cse_014eaiSbKPAB9ZDnMvW2vF8r",
+  "picked": "discover:assumptions recorded; PJ13 step",
+  "why": "Worked: assumptions lens: 'families start on Google' changed (AI answers cite directories and resource pages; guide cited 0 of 5); PJ13 read extended. stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-841 done 2026-12-11T02:21Z: Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19…",
  "last_stop": {
@@ -23417,19 +23417,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSapv9DvM8GzKCYaWRa",
-   "utc": "2026-12-11T02:27Z",
-   "since_utc": "2026-12-11T02:22Z",
-   "productive_min": 1,
-   "deliverables": [
-    "project:PJ13 measure",
-    "discovery:assumptions no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
+    "start_utc": "2026-12-11T02:22Z",
+    "end_utc": "2026-12-11T02:27Z",
+    "launch": "completion of cse_014eaiSbKPAB9ZDnMvW2vF8r",
+    "outcome": "Worked: assumptions lens: 'families start on Google' changed (AI answers cite directories and resource pages; guide cited 0 of 5); PJ13 read extended. stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "discover:assumptions recorded; PJ13 step",
+    "next": "no",
+    "wake_minutes": 130,
+    "next_due_utc": "2026-12-11T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 11.5,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ13 measure",
+     "discovery:assumptions no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: none; plan: not due (cooldown to 05:07Z); sweep angles asset-gaps, draft-review, publish-ready: due 05:07Z; project steps: none due before 05:00Z (PJ21 package port, PJ10 06:00Z); project discovery: assumptions lens done, no other lens due; frontier: not due (0 open); fallback: resting until 2026-12-12T01:46Z; package cut: window opens 05:00Z; monitor: last 00:29Z, not due",
+    "resume_when": "2026-12-11T05:00Z daily package cut and project steps; 05:07Z sweep angles and planner",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
     "start_utc": "2026-12-11T02:05Z",
@@ -27666,72 +27718,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeArnAeCVEWeXJdTm8",
-    "start_utc": "2026-12-07T17:27Z",
-    "end_utc": "2026-12-07T18:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: palliative guide reviewed, corrected, verified, packaged (#227); house-sale CSRA fix verified and merged (#226); batch-1 verify alternates (7) and verify batch 2 (17 emails) prepared; stopped: no-worthwhile-work; resume: live-accuracy 18:47Z",
-    "done": 10,
-    "changed": 20,
-    "tasks": "ACQ-721 done, ACQ-722 done, ACQ-723 done, ACQ-724 done (reopened, fixed), ACQ-725 done, ACQ-726 done, ACQ-731 done (was ACQ-727, renumbered), ACQ-727 done (supervisor), ACQ-729 done (supervisor), ACQ-732 done, ACQ-730 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T18:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 8.1,
-    "productive_min": 35,
-    "deliverables": [
-     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
-     "pr:#226",
-     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-     "correction:drafts 783b83b",
-     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-     "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
-     "publish_pr:#227",
-     "email_draft:ops/proposals/pool-batch1-verify-frame-2026-12.md",
-     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md",
-     "verdict:illinois-fide-snp-explained"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build +0 and publish +0 (then publish-ready +1); sweeps draft-review +1, freshness +1, asset-gaps +0, competitor-gaps +0 (top pages changed 28 Nov-7 Dec, unmeasured); two supervisor tasks (ACQ-727 batch-1 alternates and US spelling, ACQ-729 verify batch 2) worked in full; monitor not due (01:58Z); package cut done today (next 8 Dec 05:00Z); fallback resting until 8 Dec 01:52Z; frontier 0 open; no project due; partner pool over 150 ready; no study block this session (LEARN.md caps blocks at two a day; none found dated today, not checked further)",
-    "resume_when": "sweep angle live-accuracy due 2026-12-07T18:47Z; or the 8 Dec package cut at 05:00Z; or a reply to a verify email",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T02:22Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-11T02:27Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-11T05:00Z",
@@ -49525,5 +49516,5 @@
    ]
   }
  },
- "next_discovery": "Next session: PJ14 office follow-ups em-1214q01 to em-1216q09 are ready for the supervising session (14-16 Dec), read 24 Dec (X10). ACQ-822 day 2 from 11 Dec 12:00Z. PR #256, #257, #258 and the PJ13 IndexNow line go into the package cut of 11 Dec 05:00Z; also for the supervising session: scoreboard placements_live reads 0 while outreach.proofs holds one live credit (em-1207q). Reads: X02 11 Dec, X09 12 Dec, PJ12 18 Dec. Nothing waits on Joseph."
+ "next_discovery": "Next: daily package cut 05:00Z (PJ21 page into the publish batch), sweep angles and planner from 05:07Z, project reads PJ10 06:00Z, PJ03/PJ11/PJ09 15:00Z. PJ13 read on 18 Dec now includes the answer-engine panel (baseline 0 of 5). Nothing waits on Joseph."
 }
