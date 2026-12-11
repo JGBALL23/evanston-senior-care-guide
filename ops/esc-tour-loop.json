@@ -23317,11 +23317,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:43Z",
+   "utc": "2026-12-11T01:45Z",
    "since_utc": "2026-12-11T01:26Z",
-   "productive_min": 16,
+   "productive_min": 19,
    "deliverables": [
-    "project:PJ15 build"
+    "project:PJ15 build",
+    "project:PJ17 build"
    ]
   },
   "monitor": {
@@ -47851,14 +47852,23 @@
     "metric": "Genuine visitors with a rate- ref tag and to /guides/illinois-assisted-living-rate-increase/; opens of the tour checklist and tour-form views that follow; tour requests. Baseline: the guide had 2 search impressions at position 2.5 and 1 click in the Search Console read of 9 Dec; 0 tagged visitors.",
     "why": "Supervising session, 11 Dec 2026. A family that already pays for assisted living has decided on this kind of care, lives within reach and can tour next week: no other group is as close to a tour, and nobody addresses them. Search Console read of 9 Dec (9 Nov to 6 Dec): the rate-increase guide stands at position 2.5, the involuntary move-out guide at 15.0, the complaint guide at 11.4, each with few impressions; the local pages stand at 51 to 74. Hypothesis to check first: yearly increases are announced around the turn of the year.",
     "plan": "1 EVIDENCE today: when communities announce yearly increases (public family threads of the last two winters, consumer and trade sources), what our guide already says about notice and what the Illinois act and rules say, whether families near here ask. 2 BUILD: on the rate-increase guide and the guides beside it (move-out, complaint, money runs out) one honest next step for a family that begins to compare: what to ask another community about its fee history and increases, the tour checklist, and the tour path with the disclosure such a page then needs. 3 HAND TO THE OPERATOR: one post per open group for the first half of January (a rate increase letter from a parent's assisted living: what the contract has to tell you), tag rate-; a reader note for newsletters. 4 MEASURE at +48 h per post and on 31 Jan.",
-    "next_step": "Now: step 1; if it holds, step 2 as a review pull request and the January post texts.",
+    "next_step": "Step 2 after 29 Dec (28 days after the last correction of the rate-increase guide): a review PR adding one 'If the increase makes you compare' section (the two questions, the tour checklist) with the disclosure such a page then needs; before that, a reader note on rate letters for the PJ16 newsletters' February issues; read rate-nsh-0105 at +48 h (7 Jan).",
     "kill_when": "The evidence does not show increases arriving around the new year; or by 31 Jan 2027 fewer than 15 tagged visitors and no checklist open from these pages.",
     "id": "PJ17",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-11T01:45Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Step 1 and part of step 3, 11 Dec 2026. Evidence read today: Senior Housing News, 9 Oct 2026 (\"Senior Living Operators Stress Caution, Realism for 2027 Rent Increases\"): operators plan in-place increases for \"next year\" of about 5% to 9% (Distinctive Living 8-9%, Aspenwood 7-9%, 12 Oaks 5% or 7.5%, LivingPath 6-8% \"the norm for rate growth in the new year\"); PR Newswire, 17 Jan 2023 (a placement firm's release, anecdotal): \"rent surged in January with residents across the country receiving notices of rate hikes\"; a search result describes a facility notice of 21 Oct that says it typically increases rates each year in January (snippet only, not opened). Illinois rule re-read on ftp.ilga.gov (77 Ill. Adm. Code 295.2030(b)(4)): at least 30 days written notice before any change in a fee or charge, except an increase for a resident whose service needs change as documented in the service plan. Our live guide already covers both cases (reviewed 1 Dec). Verdict on the hypothesis: holds as a planning assumption (yearly increases planned for the new year, notices in late autumn to January); local demand is unmeasured (2 impressions, position 2.5, 9 Dec read). Built: two January link posts in ops/growth.json and NEXT.md, rate-nsh-0105 (what a notice must respect) and rate-wil-0111 (two questions to compare like with like), quotation checked today. Step 2 not built: the guide was corrected on main in the last 28 days (9b57c3e), so a second change to it waits for its measure date under the one-change rule; the next step names what to build instead.",
+      "stage": "build"
+     }
+    ],
+    "not_before_utc": "2026-12-29T12:00Z",
+    "updated_utc": "2026-12-11T01:45Z"
    },
    {
     "name": "People whose own work moves when the family moves",
