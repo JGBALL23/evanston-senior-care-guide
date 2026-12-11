@@ -13527,12 +13527,16 @@ GUIDES = [
                 "rest of a resident&rsquo;s share is worked out, with HFS&rsquo;s "
                 "own example, is in "
                 '<a href="/guides/illinois-supportive-living-program/">the '
-                "Supportive Living Program, explained</a>. Gifts matter here too: "
+                "Supportive Living Program, explained</a>. Gifts matter here too for a "
+                "parent who applies for Medicaid: "
                 "HFS&rsquo;s brochure for couples (HFS 3191) says &ldquo;If you or "
                 "your spouse have transferred property for less than its value, you "
                 "may be subject to a penalty period for nursing care services, "
                 "supportive living facility services or for in-home care services "
-                "through DoA.&rdquo; The rules are in "
+                "through DoA.&rdquo; It says &ldquo;The penalty period is the length of "
+                "time the state will not pay for your long term care services in a "
+                "nursing home, SLF or home and community-based services.&rdquo; The "
+                "rules are in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
                 "Medicaid look-back period</a>. For more information, the "
                 "Department on Aging&rsquo;s booklet gives the HFS number as "
