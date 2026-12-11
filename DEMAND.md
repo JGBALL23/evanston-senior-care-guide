@@ -9,6 +9,7 @@ anyone's post, or anything personal. This repository is public.
 When a draft is written for a topic, move it to **Done** with the date.
 
 ## Open
+- My parent is moving into assisted living in Illinois; can we keep the private caregiver or home-care aide who helps now, and what can the community require of that caregiver? Evidence: search-presence finding, results page for the family's question shows national forum threads, a trade association's private-caregiver guidance and agency blogs but no Illinois answer, 2026-12-11; Illinois rules exist to answer it (77 Ill. Adm. Code 295.4010(i) and 295.2000(c)(4), read on ilga.gov 2026-12-11). Not covered by: illinois-home-caregiver-background-check. Added by the ESCG worker 2026-12-11.
 
 ## Done
 
