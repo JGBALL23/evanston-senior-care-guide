@@ -10691,7 +10691,8 @@ GUIDES = [
                 # resident or representative has it completed; at admission the
                 # assessment must reflect the current condition). Reader check
                 # (agent, same day): the Act's exclusions of nursing homes and
-                # supportive living facilities named (9/10 (2) and (12)).
+                # supportive living facilities named (9/10 (2) and (12)); second
+                # check: a converted distinct part of a nursing home is covered.
                 "<p>Some assisted living and memory care communities take a "
                 "resident for a short stay, often called a respite stay, while the "
                 "family caregiver travels or rests. Illinois&rsquo;s Assisted Living "
@@ -10701,9 +10702,13 @@ GUIDES = [
                 "admission to any assisted living establishment it covers: a "
                 "comprehensive assessment by a physician, a physician assistant or "
                 "an advanced practice registered nurse. The Act does not cover a "
-                "nursing home, including a memory care unit inside one, or a "
-                "supportive living facility; this section does not describe what "
-                "those require, so ask them directly. The Illinois Department of Public "
+                "nursing home, including a memory care unit that is part of the "
+                "nursing home&rsquo;s own license, or a supportive living "
+                "facility; a nursing home may convert part of its building to "
+                "assisted living, and that part is covered, so ask which license "
+                "the unit is under. This section does not describe what nursing "
+                "homes or supportive living facilities require, so ask them "
+                "directly. The Illinois Department of Public "
                 "Health&rsquo;s rule adds that the assessment is done no more than "
                 "120 days before admission, that it documents the presence or "
                 "absence of tuberculosis infection, and that it is the "
