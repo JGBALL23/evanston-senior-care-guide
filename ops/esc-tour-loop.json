@@ -653,19 +653,19 @@
    "note": "waits for its date; if #260 is closed unmerged, drop"
   },
   {
-   "id": "ACQ-840",
+   "id": "ACQ-841",
    "task": "Verify the corrections to family-meeting-parent-care-siblings-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:family-meeting-parent-care-siblings-illinois:0211c76",
+   "key": "verify:family-meeting-parent-care-siblings-illinois:816121e",
    "priority": 1,
-   "evidence": "correction commit 0211c76 on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+   "evidence": "correction commit 816121e on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-11T02:17Z"
+   "found_utc": "2026-12-11T02:20Z"
   }
  ],
  "completed": [
@@ -22379,6 +22379,28 @@
     "ref": "ops/reviews/family-meeting-parent-care-siblings-illinois.md"
    },
    "done_utc": "2026-12-11T02:17Z"
+  },
+  {
+   "id": "ACQ-840",
+   "task": "Verify the corrections to family-meeting-parent-care-siblings-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:family-meeting-parent-care-siblings-illinois:0211c76",
+   "priority": 1,
+   "evidence": "correction commit 0211c76 on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T02:17Z",
+   "result": "Reader check (agent in this session) of drafts 0211c76: 19 quotations FOUND; C1, C2, A1, A2, A4 hold; reopened one label (A3 'for money matters' narrowed a GAC list that also covers homemaker and in-home support). Fixed in drafts 816121e ('for help with money and with daily life at home'); all checks pass, quotecheck 19/19. One more verify queued for that sentence.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/family-meeting-parent-care-siblings-illinois.md"
+   },
+   "done_utc": "2026-12-11T02:20Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -22389,7 +22411,7 @@
   "picked": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
   "why": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-839 done 2026-12-11T02:17Z: Independent reader (agent in this session) reviewed family-meeting-parent-care-siblings-illinois at drafts 08650be: 13 quotations all FOUND, 25 claims scope-ch…",
+ "last_verified_action": "ACQ-840 done 2026-12-11T02:20Z: Reader check (agent in this session) of drafts 0211c76: 19 quotations FOUND; C1, C2, A1, A2, A4 hold; reopened one label (A3 'for money matters' narrowed a GAC…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23389,16 +23411,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-   "utc": "2026-12-11T02:17Z",
+   "utc": "2026-12-11T02:20Z",
    "since_utc": "2026-12-11T02:05Z",
-   "current": {
-    "what": "ACQ-840",
-    "since_utc": "2026-12-11T02:17Z"
-   },
    "deliverables": [
     "project:PJ21 found (lens open-field)",
-    "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md"
-   ]
+    "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md"
+   ],
+   "productive_min": 4,
+   "current": {
+    "what": "ACQ-841",
+    "since_utc": "2026-12-11T02:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
