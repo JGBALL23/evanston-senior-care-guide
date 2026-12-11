@@ -2,7 +2,7 @@
 
 Kept by the worker (sweep angle operator-next; format in ops/GROWTH-LOOP.md, "The operator"). The operator ships from the top and writes the shipped time into ops/growth.json and ops/state.json in the same block.
 
-Rewritten 11 December 2026, 02:10 UTC, by the worker (cse_014eaiSeyTU4zAVeETYFWM1h) from ops/growth.json, ops/state.json (posts, posting_cap, venues) and the live pages fetched today. Replaces the supervising session's first version of the same morning.
+Rewritten 11 December 2026, 01:30 UTC, by the worker (cse_014eaiSeyTU4zAVeETYFWM1h) from ops/growth.json, ops/state.json (posts, posting_cap, venues) and the live pages fetched today. Replaces the supervising session's first version of the same morning.
 
 Why this order: link posts in town groups are the only thing that has brought genuine visitors in number (about four a post; none from the question-post tests E2 to E2c), so the week is link posts with holiday and Medicare hooks, one per Chicago day, only in groups that publish without an admin queue. Emails: questions and verify emails first (about four in ten answer), offers last.
 
@@ -12,16 +12,21 @@ Why this order: link posts in town groups are the only thing that has brought ge
 |---|---|---|---|
 | Fri 11 Dec | fb-nsh-1210 | Chicago North Shore What's Happening! | Holiday cost conversation, links the cost calculator. Its precondition holds: fb-nsh-1203 was approved 3 Dec 22:23Z. Last post there 3 Dec. |
 | Sat 12 Dec | warm-1201 | Joseph's own profile | The one profile post he said yes to on 30 Nov; its window closes 16 Dec 23:00Z. No group can take a post on Sat 12 (every eligible group is inside its 7-day gap). Skip if the operator's record shows that yes withdrawn. |
-| Sun 13 Dec, after 15:30Z | fb-lf-1213 (new) | What's Happening in Lake Forest illinois | Holiday visit: what to do when changes show up all at once (project PJ15). Text of fb-edg-1212 with the town changed; Edgewater cannot take it (participant review pending since 1 Dec). Gap from fb-lkf-1206 ends 13 Dec 15:28Z. |
+| Sun 13 Dec, after 15:30Z | hol-lf-1213 (new) | What's Happening in Lake Forest illinois | Holiday visit: what to do when changes show up all at once (project PJ15). Text of fb-edg-1212 with the town changed; Edgewater cannot take it (participant review pending since 1 Dec). Gap from fb-lkf-1206 ends 13 Dec 15:28Z. |
 | Mon 14 Dec, after 15:05Z | fb-wil-1208 | What's Happening in Wilmette illinois | Medicare and assisted living: the largest demand the site sees in Search Console (read 9 Dec: "does medicare cover assisted living" 148 impressions, "medicare assisted living" 97, "how much does medicare pay for assisted living" 93; the guide stands at 34.9 with no click). Gap from fb-wil-1207 ends 14 Dec 15:02Z. |
 | Tue 15 Dec, after 15:25Z | fb-wnk-1213 | What's Happening in Winnetka illinois | VA caregiver programs: the second-largest page in Search Console (548 impressions, position 52). Gap from fb-win-1208 ends 15 Dec 15:22Z. |
 | Wed 16 Dec | fb-evsk-1209a | Evanston/Skokie (Chicago) neighbors | Only if fb-evsk-1202 is no longer pending (its precondition). If it is still pending: no post that day. |
-| Thu 17 Dec | none | | No group is open: North Shore reopens 18 Dec 15:08Z, Lake Forest 20 Dec. The holiday-visit posts for 18 to 23 Dec are PJ15's next step and will be added here. |
+| Thu 17 Dec | none | | No group is open: North Shore reopens 18 Dec, Lake Forest 20 Dec. |
+| Fri 18 Dec, after 15:10Z | hol-nsh-1218 (new) | Chicago North Shore What's Happening! | Before the visit: what to look for, links the holiday-visit page (PJ15). |
+| Sat 19 Dec | fb-evsk-1209a or none | Evanston/Skokie (Chicago) neighbors | Only if it did not go on 16 Dec and fb-evsk-1202 is no longer pending. |
+| Sun 20 Dec, after 15:30Z | fb-lf-1215 | What's Happening in Lake Forest illinois | The six questions; post the revised text in ops/proposals/F678-name-the-button.md as its note says (its not_after is 22 Dec 23:00Z). |
+| Mon 21 Dec, after 15:10Z | hol-wil-1221 (new) | What's Happening in Wilmette illinois | After the visit: the six questions (PJ15). |
+| Tue 22 Dec, after 15:25Z | hol-wnk-1222 (new) | What's Happening in Winnetka illinois | After the visit: three numbered steps, links the holiday-visit page (PJ15). Read against hol-wil-1221: same moment, different landing. |
 
-Then, for planning: Sun 20 Dec Lake Forest fb-lf-1215 (assessment; its not_after is 22 Dec 23:00Z; post the revised text in ops/proposals/F678-name-the-button.md as its note says); Mon 21 Dec Wilmette, Tue 22 Dec Winnetka: holiday-visit or January rate-letter texts from PJ15 and PJ17.
+Every hol- text was checked 11 Dec: quotations found word for word on Medicare.gov and the Illinois Department on Aging's HelpLine page; disclosure_check passes for the three new texts (hol-lf-1213 keeps the employment sentence the Lake Forest rule asks for). Seven posts in the seven days 16 to 22 Dec at most; the cap holds.
 
 WITHDRAWN from the plan (left in growth.json; reason):
-- fb-lf-1207b: its first sentence is about the Thanksgiving visit, stale by mid-December; fb-lf-1213 carries the same hook for the December holidays.
+- fb-lf-1207b: its first sentence is about the Thanksgiving visit, stale by mid-December; hol-lf-1213 carries the same hook for the December holidays.
 - fb-edg-1205b, fb-edg-1212: Edgewater's participant review has been pending since 1 Dec; a post there waits for review. Back in when the review clears.
 - fb-hp-1204, fb-hp-1211: the Highland Park page is not eligible (state.json venues). The Power of Attorney text of fb-hp-1211 can go to a Wilmette or Winnetka slot after 21 Dec with the town changed and the group's tag.
 - fb-rp-1214: the Rogers Park venue note says "next try no earlier than 14 Dec, template A only, or skip" after the 30 Nov Medicare post was removed, and fb-rp-1214 is a Power of Attorney post, not template A. Skip Rogers Park until a template A (tour checklist) text with sources is ready.
