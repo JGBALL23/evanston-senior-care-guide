@@ -22771,10 +22771,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T12:04Z",
+  "utc": "2026-12-11T13:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-850 done, ACQ-851 done, ACQ-852 done, ACQ-853 done, ACQ-822 day 2 -> waiting_on_data, ACQ-854 done",
-  "why": "Worked: closing-guide review PR #266 (two readers, corrections verified), form-view check holds, ACQ-822 day 2 (6 texts), monitor, package #263 sorted; stopped: no-worthwhile-work; resume: ACQ-814 13:30Z"
+  "picked": "ACQ-814 waiting_on_data",
+  "why": "Worked: ACQ-814 rechecked, sources still not on an allowed readable host, postponed to 12 Dec. stopped: no-worthwhile-work; resume: project discovery lens seekers 13:58Z"
  },
  "last_verified_action": "ACQ-854 done 2026-12-11T12:04Z: Package #263 merged 2026-12-11 09:57Z. All nine contained pull requests (262 publish batch, 258 accuracy, 256, 259, 257, 260, 261, 264, 265) are closed as merg…",
  "last_stop": {
@@ -23790,18 +23790,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScGvbxZL9YbX8sxFDs",
-   "utc": "2026-12-11T13:28Z",
-   "since_utc": "2026-12-11T13:27Z",
-   "current": {
-    "what": "ACQ-814",
-    "since_utc": "2026-12-11T13:28Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScGvbxZL9YbX8sxFDs",
+    "start_utc": "2026-12-11T13:27Z",
+    "end_utc": "2026-12-11T13:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-814 rechecked, sources still not on an allowed readable host, postponed to 12 Dec. stopped: no-worthwhile-work; resume: project discovery lens seekers 13:58Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "ACQ-814 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T13:58Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 11.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-814 recheck (dhs.state.il.us reachable but not an allowed host; ilga.gov 403/no connection; no illinois.gov figure found): postponed. Monitor not due (12:03Z). GSC read 2026-12-09T19:41Z already recorded. Package cut done today; next 12 Dec 05:00Z. No sweep angle, plan, frontier or project step due; backlog discovery resting until 12 Dec 01:46Z. Next project discovery lens due 13:58Z.",
+    "resume_when": "project discovery lens seekers due 2026-12-11T13:58Z; ACQ-587 and a project step 15:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeFZ4aNTh6reLvbVbP",
     "start_utc": "2026-12-11T11:27Z",
@@ -28053,66 +28098,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaT5k8ovfPSpigtBZ7",
-    "start_utc": "2026-12-07T23:12Z",
-    "end_utc": "2026-12-07T23:14Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded; monitor not due (13:58Z, next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (channel-yield 23:57Z, grace from 23:27Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut done today (next 05:00Z); INSPECT I07: 0 tour requests, one new reply from a person (4th Ward office) recorded by hash, org_replies total reconciled to 4, reply draft em-1208r in the thread (step 8a, not sent); #228 live check waits for the 23:27Z publish run",
-    "resume_when": "channel-yield sweep 2026-12-07T23:27Z (due 23:57Z); #228 live check after the 23:27Z publish run; backlog discovery 01:52Z; monitor 01:58Z; package cut 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T12:04Z",
+   "written_utc": "2026-12-11T13:28Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-11T13:30Z",
-     "what": "ACQ-814"
-    },
     {
      "utc": "2026-12-11T13:58Z",
      "what": "project discovery: lens seekers"
@@ -28132,6 +28123,10 @@
     {
      "utc": "2026-12-11T17:22Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-11T17:22Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
