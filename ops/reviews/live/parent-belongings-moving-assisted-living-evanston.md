@@ -81,3 +81,47 @@ Corrections verified
 
 Reader: agent in cse_014eaiScvqeZQZAHyVC7tviE
 Corrections verified: 2026-12-10, agent in cse_014eaiScvqeZQZAHyVC7tviE (commits 3a7e0c8 and 87ce5ca on claude/partner-fixes-20261210, PR #257).
+
+## Reader check 2026-12-11
+
+I checked commit 0bc410eb (branch claude/partner-replies-20261211), cloned into /tmp/reader-parent-belongings-moving-assisted-living-evanston, and changed no file there. On this page the commit adds three sentences to the mercury paragraph under "Medicines, sharps and electronics" and one source, the IDPH Environmental Toxicology Program page. build-guides.py and the built page match. quotecheck.py found 11 quotations: 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND. It also found 1 short term (0 not found) and read all 8 cited pages (0 unreadable). I fetched dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html myself today (HTTP 200) and re-read the Illinois EPA mercury page (HTTP 200). The new external link returns 200. Every internal link on the page resolves on origin/main, and the branch contains origin/main.
+
+- "IDPH's Environmental Toxicology Program lists the same number on its own page, with an email address, DPH.Tox@illinois.gov," Source: IDPH Toxicology page, contact block "Environmental Toxicology Program / 525 W. Jefferson St. / Springfield, IL 62761 / 217-782-5830 / TTY (hearing impaired use only) 800-547-0466 / DPH.Tox@illinois.gov". This matches the IEPA page's "(217) 782-5830" under "What To Do If You Have a Mercury Spill?". Same scope: the State program, Illinois households. Recommended addition (not a defect): give the TTY line from the same contact block, "TTY (hearing impaired use only) 800-547-0466", for a parent or family member with hearing loss.
+- "and says the program "can perform mercury vapor monitoring for reported spills."" Source: IDPH Toxicology page, under "Indoor Air Quality": "Most requests come from individuals concerned about their residence. ... The program can perform mercury vapor monitoring for reported spills." The quotation is FOUND character for character. Same scope: reported spills, residences included. "Can" is kept, so the guide does not promise monitoring.
+- "If you write instead of calling, put a phone number in the message so staff can call you back." No cited page says this. The IDPH page gives the mailbox but says nothing about writing, about leaving a phone number or about a return call. The IEPA page says only to contact IDPH "immediately for cleanup procedures". The advice comes from the program's private reply to em-1210w02 (state.json P-em-1210w02: "its email box is the fastest route for a spill"), which a reader cannot check. "So staff can call you back" states how IDPH works without a published source. Required correction (C1): keep only what stands as the guide's own advice and claims nothing about IDPH practice, for example "If you email, include a phone number in the message." The other option is to remove the sentence.
+- Sources fine print: "Every figure on this page was read from the source listed above on 7 December 2026." With this commit that is no longer true. The new number and email were read on 11 Dec 2026, as the new source entry itself says ("read 11 Dec 2026"). Required correction (C2): change the line to say that the IDPH Toxicology Program details were read on 11 December 2026. Another fix is to re-read every figure and move the line and the "Last reviewed" date to 11 December 2026.
+
+Notes for the packager, not about this page's text: (1) Commit 0bc410eb adds .ilga-bundle.pem (3032 lines) at the repository root again. It should come out of the review pull request, as on 10 Dec. (2) origin/main and this branch still have the State's SWALCO number 847-336-9340 and no 847-377-4950. The verified 10 Dec SWALCO corrections (3a7e0c8 and 87ce5ca, PR #257) are not on main yet, so whichever of these branches merges second must keep both changes to this page.
+
+Quotations checked: 1. Claims scope-checked: 4. Scope defects: 0. Corrections required: 2.
+Reopened: C1, the sentence "If you write instead of calling, put a phone number in the message so staff can call you back" says IDPH calls back, and no cited page supports that (it comes only from the program's private reply); reword it as the guide's own advice ("If you email, include a phone number in the message.") or remove it. C2, the fine print still says every figure was read on 7 December 2026, but the IDPH details were read on 11 December 2026.
+
+Reader: agent in cse_014eaiSe4VJgkSdNbamtjWxD
+
+Corrections applied: claude/partner-replies-20261211 06c6a301, 2026-12-11, cse_014eaiSe4VJgkSdNbamtjWxD (every finding of the reader check above, in one commit)
+
+## Reader check 2026-12-11
+
+I checked commit 06c6a301 (branch claude/partner-replies-20261211), cloned into /tmp/reader-parent-belongings-moving-assisted-living-evanston, and changed no file there. On this page the commit changes two sentences of the mercury paragraph under "Medicines, sharps and electronics" and the sources fine print. build-guides.py and the built page match. quotecheck.py found 11 quotations: 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND. It also found 1 short term (0 not found) and read all 8 cited pages (0 unreadable). I fetched the IDPH Toxicology page myself today (HTTP 200). The commit adds and changes no link. The toxicology link returns 200, and the branch contains origin/main. .ilga-bundle.pem is no longer at the repository root.
+
+- "IDPH's Environmental Toxicology Program lists the same number on its own page, with a TTY line, 800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the program "can perform mercury vapor monitoring for reported spills."" Source: the IDPH Toxicology page, "Contact Us" block: "Environmental Toxicology Program / 525 W. Jefferson St. / Springfield, IL 62761 / 217-782-5830 / TTY (hearing impaired use only) 800-547-0466 / DPH.Tox@illinois.gov". Under "Indoor Air Quality": "The program can perform mercury vapor monitoring for reported spills." The number, email and quotation match. SCOPE DEFECT: the source limits the TTY line to "hearing impaired use only", and the guide's sentence leaves that out. A family member could then take it for a second voice line. Correction required (C1): "...with a TTY line for hearing-impaired callers only, 800-547-0466, and an email address, DPH.Tox@illinois.gov, ..."
+- "If you email, include a phone number in the message." No source stands behind this sentence, and none is needed: it is now the guide's own advice and claims nothing about how IDPH works. It replaces the sentence I reopened on 11 Dec (C1). Same scope. Verified.
+- "Every figure on this page was read from the source listed above on 7 December 2026, except the IDPH Environmental Toxicology Program's TTY line and email address, read on 11 December 2026." Source: the IDPH Toxicology page, read today, 11 Dec 2026, and the source entry "read 11 Dec 2026". The 217-782-5830 number was already read on 7 Dec from the IEPA mercury page. The exception is accurate, and check-guides.js is re-pinned to allow it. Same scope. Verified (the earlier C2).
+
+Reader: agent in cse_014eaiSe4VJgkSdNbamtjWxD
+
+Quotations checked: 1. Claims scope-checked: 3. Scope defects: 1. Corrections required: 1.
+Reopened: C1, the TTY line 800-547-0466 is given without the source's limit "(hearing impaired use only)"; say so in the same sentence: "with a TTY line for hearing-impaired callers only, 800-547-0466,".
+
+Corrections applied: claude/partner-replies-20261211 19d16c75, 2026-12-11, cse_014eaiSe4VJgkSdNbamtjWxD (TTY scope, C1 of the second check)
+
+## Reader check 2026-12-11
+
+I checked commit 19d16c75 (branch claude/partner-replies-20261211, head df208149), cloned into /tmp/reader-parent-belongings-moving-assisted-living-evanston, and changed no file there. On this page the commit changes one sentence of the mercury paragraph under "Medicines, sharps and electronics". build-guides.py and the built page match. quotecheck.py: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms (0 not found); 11 cited pages, 0 unreadable. I fetched the IDPH Toxicology page myself today (HTTP 200). The commit adds and changes no link, and the branch contains origin/main.
+
+- "IDPH's Environmental Toxicology Program lists the same number on its own page, with a TTY line for hearing-impaired callers only, 800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the program "can perform mercury vapor monitoring for reported spills."" Source: IDPH Toxicology page, "Contact Us": "Environmental Toxicology Program / 525 W. Jefferson St. / Springfield, IL 62761 / 217-782-5830 / TTY (hearing impaired use only) 800-547-0466 / DPH.Tox@illinois.gov"; under "Indoor Air Quality": "The program can perform mercury vapor monitoring for reported spills." Same scope: the TTY line now carries the source's limit (hearing-impaired callers only) in the same sentence; number, email and quotation match.
+
+Reader: agent in cse_014eaiSe4VJgkSdNbamtjWxD
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified

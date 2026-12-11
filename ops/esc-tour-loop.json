@@ -651,49 +651,19 @@
    "found_utc": "2026-12-10T22:06Z"
   },
   {
-   "id": "ACQ-831",
-   "task": "Refresh PR #237: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "id": "ACQ-835",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 0bc410eb on claude/partner-replies-20261211)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "refresh-pr:237",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:0bc410eb",
    "priority": 1,
-   "evidence": "gh api pulls/237 mergeable_state dirty at 2026-12-11T00:3xZ",
-   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "evidence": "commit 0bc410eb (ACQ-830)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "PR #237 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-11T00:29Z"
-  },
-  {
-   "id": "ACQ-832",
-   "task": "Refresh PR #239: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:239",
-   "priority": 1,
-   "evidence": "gh api pulls/239 mergeable_state dirty at 2026-12-11T00:3xZ",
-   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #239 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
-   "status": "ready",
-   "found_utc": "2026-12-11T00:29Z"
-  },
-  {
-   "id": "ACQ-833",
-   "task": "Refresh PR #241: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:241",
-   "priority": 1,
-   "evidence": "gh api pulls/241 mergeable_state dirty at 2026-12-11T00:3xZ",
-   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "PR #241 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
-   "status": "ready",
-   "found_utc": "2026-12-11T00:29Z"
+   "found_utc": "2026-12-11T00:36Z"
   }
  ],
  "completed": [
@@ -22163,6 +22133,137 @@
    },
    "done_utc": "2026-12-10T17:22Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-831",
+   "task": "Refresh PR #237: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:237",
+   "priority": 1,
+   "evidence": "gh api pulls/237 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #237 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "done",
+   "found_utc": "2026-12-11T00:29Z",
+   "result": "PR #237 is superseded, not refreshable: merging origin/main into its branch conflicts in build-guides.py on the same sentences, because hearing guide: main already carries the IDPH Hearing Instrument Consumer Protection Program paragraph (licensing and complaint line, DPH.Visionandhearing address), applied by a later merged change. A source-file conflict that changes sentences is not the worker's to resolve (step 5d); nothing was pushed. #237 holds nothing main lacks in substance; it is named under OUT in the next package as superseded (can be closed), added to controller/package/superseded and removed from the technical lane's open_prs.",
+   "verdicts": [
+    "superseded"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #237"
+   },
+   "done_utc": "2026-12-11T00:38Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-832",
+   "task": "Refresh PR #239: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:239",
+   "priority": 1,
+   "evidence": "gh api pulls/239 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #239 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "done",
+   "found_utc": "2026-12-11T00:29Z",
+   "result": "PR #239 is superseded, not refreshable: merging origin/main into its branch conflicts in build-guides.py on the same sentences, because who-to-call guide: main already gives Progress CIL's main office number 708-209-1500 beside its FAQ, applied by a later merged change. A source-file conflict that changes sentences is not the worker's to resolve (step 5d); nothing was pushed. #239 holds nothing main lacks in substance; it is named under OUT in the next package as superseded (can be closed), added to controller/package/superseded and removed from the technical lane's open_prs.",
+   "verdicts": [
+    "superseded"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #239"
+   },
+   "done_utc": "2026-12-11T00:38Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-833",
+   "task": "Refresh PR #241: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:241",
+   "priority": 1,
+   "evidence": "gh api pulls/241 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #241 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "done",
+   "found_utc": "2026-12-11T00:29Z",
+   "result": "PR #241 is superseded, not refreshable: merging origin/main into its branch conflicts in build-guides.py on the same sentences, because dementia evaluation guide: main already gives the Mesulam Institute's current name beside the Department's listing, applied by a later merged change. A source-file conflict that changes sentences is not the worker's to resolve (step 5d); nothing was pushed. #241 holds nothing main lacks in substance; it is named under OUT in the next package as superseded (can be closed), added to controller/package/superseded and removed from the technical lane's open_prs.",
+   "verdicts": [
+    "superseded"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #241"
+   },
+   "done_utc": "2026-12-11T00:38Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-834",
+   "task": "Verify the corrections to illinois-pace-program (commit 0bc410eb on claude/partner-replies-20261211)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-pace-program:0bc410eb",
+   "priority": 1,
+   "evidence": "commit 0bc410eb (ACQ-830)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T00:36Z",
+   "result": "Two reader rounds by agents in this session. Round 1 (0bc410eb) reopened the Habitat Health paragraph: a California-only page used to answer an Illinois question; footnote date. Fixed together in 06c6a301 (Habitat Health's own page plus HFS's zip-code listings for Annie's Place and Stella PACE at Home, and whom to ask; figures_except). Round 2: 6/6 quotations found, every changed sentence same scope: Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.habitathealth.com/locations",
+    "https://hfs.illinois.gov/medicalproviders/pace/zipsearch.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-pace-program.md"
+   },
+   "done_utc": "2026-12-11T00:49Z"
+  },
+  {
+   "id": "ACQ-836",
+   "task": "Verify the corrections to illinois-parent-refuses-to-move-guardianship (commit 0bc410eb on claude/partner-replies-20261211)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:0bc410eb",
+   "priority": 1,
+   "evidence": "commit 0bc410eb (ACQ-830)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T00:36Z",
+   "result": "Two reader rounds by agents in this session. Round 1 (0bc410eb): the sentence held, but the footnote date was wrong; fixed in 06c6a301 (figures_except; office hours added from the same Clerk page). Round 2: 23/23 quotations found; contacts and hours match the Clerk's Probate Division page: Corrections verified. Recommended addition left open: the Cook County $25,000 split between the Office of State Guardian and the Public Guardian; an own-service source cannot carry that rule.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.cookcountyclerkofcourt.org/divisions/probate-division"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   },
+   "done_utc": "2026-12-11T00:49Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -22173,7 +22274,7 @@
   "picked": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
   "why": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-829 done 2026-12-10T17:22Z: Reader agent re-read the corrected timeline sentence of c42fb69 against 9/75(c)(9), (h), (i): same scope; quotations on ilga pages read by web fetch. Correctio…",
+ "last_verified_action": "ACQ-836 done 2026-12-11T00:49Z: Two reader rounds by agents in this session. Round 1 (0bc410eb): the sentence held, but the footnote date was wrong; fixed in 06c6a301 (figures_except; office …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23173,8 +23274,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4VJgkSdNbamtjWxD",
-   "utc": "2026-12-11T00:29Z",
-   "since_utc": "2026-12-11T00:26Z"
+   "utc": "2026-12-11T00:49Z",
+   "since_utc": "2026-12-11T00:26Z",
+   "productive_min": 0,
+   "deliverables": [
+    "verdict:PR #237",
+    "verdict:PR #239",
+    "verdict:PR #241",
+    "verification:ops/reviews/live/illinois-pace-program.md",
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -27501,7 +27610,11 @@
    ],
    "excluded": [],
    "superseded": [
-    90
+    90,
+    237,
+    239,
+    241,
+    257
    ],
    "owner_actions": [],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
@@ -27686,12 +27799,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     237,
-     239,
-     241,
-     258
+     258,
+     259
     ],
-    "owner_open": 7,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",
     "last_plan_result": "8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and direct_inquiry_consistency pass; live sitemap = main's 86 URLs, all 200; 114 internal links and assets on live pages all 200; robots.txt fi…"
@@ -27737,10 +27848,8 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     257
-    ],
-    "owner_open": 9,
+    "open_prs": [],
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-11T06:09Z",
     "last_planned_utc": "2026-12-08T06:09Z",
     "last_plan_result": "8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send cap (20-50 a weekday), so more drafts would only age; no other ACT item lacks a prepared contact. Nothing added."
