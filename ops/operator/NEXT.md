@@ -22,6 +22,7 @@ Why this order: link posts in town groups are the only thing that has brought ge
 | Sun 20 Dec, after 15:30Z | fb-lf-1215 | What's Happening in Lake Forest illinois | The six questions; post the revised text in ops/proposals/F678-name-the-button.md as its note says (its not_after is 22 Dec 23:00Z). |
 | Mon 21 Dec, after 15:10Z | hol-wil-1221 (new) | What's Happening in Wilmette illinois | After the visit: the six questions (PJ15). |
 | Tue 22 Dec, after 15:25Z | hol-wnk-1222 (new) | What's Happening in Winnetka illinois | After the visit: three numbered steps, links the holiday-visit page (PJ15). Read against hol-wil-1221: same moment, different landing. |
+| Sat 26 Dec, after 15:10Z | hol-fm-1226 (new) | Chicago North Shore What's Happening! | After the holidays, siblings who disagree about a parent's care: links the family-meeting guide (PJ21). Only if that page is live (package #263); otherwise skip. Gap from hol-nsh-1218 ends 25 Dec 15:10Z. |
 
 Every hol- text was checked 11 Dec: quotations found word for word on Medicare.gov and the Illinois Department on Aging's HelpLine page; disclosure_check passes for the three new texts (hol-lf-1213 keeps the employment sentence the Lake Forest rule asks for). Seven posts in the seven days 16 to 22 Dec at most; the cap holds.
 
@@ -63,7 +64,8 @@ Not in the list: em-1207vk (on hold: address not found on the organisation's pag
 ## 4. OTHER
 
 - IndexNow: all 87 pages announced 11 Dec 00:49 UTC and accepted. After each publish, list the changed pages here.
-- Search Console: no new page since the last request.
+- After package #263 is live: announce /guides/family-meeting-parent-care-siblings-illinois/ (new) and the changed pages /guides/evanston-respite-care/, /guides/illinois-pace-program/, /guides/parent-belongings-moving-assisted-living-evanston/, /guides/illinois-parent-refuses-to-move-guardianship/, /guides/illinois-home-caregiver-background-check/, /guides/how-long-to-move-into-assisted-living-illinois/, /guides/couple-different-care-needs-assisted-living-illinois/ to IndexNow; request Search Console indexing for the new family-meeting page first (PJ21, holiday timing).
+- Search Console: the family-meeting page once #263 is live (above).
 - Replies: em-1210s24 and em-1210s17 were answered by the operator on 10 Dec (20:41 and 22:10 UTC, state actions A-em-1210r3 and A-em-1210r4); the two reply texts in growth.json are superseded. Nothing waits.
 
 ## 5. DECISIONS
