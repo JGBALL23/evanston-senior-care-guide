@@ -59,7 +59,7 @@ PORT = 9333
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:8731"
 SHOTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shots")
 
-WIDTHS = [375, 390]
+WIDTHS = [375, 390, 768, 820]
 # Every guide is checked, not a sample of one. A routine that adds a guide
 # a day would otherwise never test the page it just wrote. The list comes
 # from build-guides.py so it grows on its own.
@@ -74,7 +74,7 @@ def _slugs():
 
 PAGES = ([("home", "/"), ("guides", "/guides/")]
          + [(s, "/guides/%s/" % s) for s in _slugs()])
-EXPECTED_LINKS = ["/", "/guides/", "/#assessment"]
+EXPECTED_LINKS = ["/", "/#levels", "/#cost", "/#paying-nav", "/#tour", "/guides/", "/#assessment"]
 
 passed = 0
 failed = 0
