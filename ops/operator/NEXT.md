@@ -2,31 +2,64 @@
 
 Kept by the worker (sweep angle operator-next; format in ops/GROWTH-LOOP.md, "The operator"). The operator ships from the top and writes the shipped time into ops/growth.json and ops/state.json in the same block.
 
-First version by the supervising session, 11 December 2026, from what was ready that evening. Everything below is provisional: rewrite it.
+Rewritten 11 December 2026, 02:10 UTC, by the worker (cse_014eaiSeyTU4zAVeETYFWM1h) from ops/growth.json, ops/state.json (posts, posting_cap, venues) and the live pages fetched today. Replaces the supervising session's first version of the same morning.
 
-## 1. POST
+Why this order: link posts in town groups are the only thing that has brought genuine visitors in number (about four a post; none from the question-post tests E2 to E2c), so the week is link posts with holiday and Medicare hooks, one per Chicago day, only in groups that publish without an admin queue. Emails: questions and verify emails first (about four in ten answer), offers last.
 
-- Fri 11 Dec: fb-nsh-1210 in the Chicago North Shore group (promotion allowed; last post there 3 Dec), unless a fact in it or the group's rules, read again today, say otherwise.
-- Sat 12 Dec to Thu 17 Dec: to be planned. By the operator's record the seven-day gap ends in Lake Forest on 13 Dec, in Wilmette on 14 Dec and in Winnetka on 15 Dec. Everything Evanston and Evanston/Skokie each still hold a post with their admins; Glenview declined a post, Rogers Park removed one, the Highland Park page is not eligible.
-- The posts ready since 4 to 9 Dec were never shipped (the operator ran question-post tests instead and then stopped; see ops/GROWTH-LOOP.md, "What has been learned"). Re-plan them from today: one a day where a group is open, the holiday and January hooks first; withdraw what is stale.
+## 1. POST (one a Chicago day, 9:00 to 19:00 Chicago, the group's rules read again on the day)
 
-## 2. EMAIL (Fri 11 Dec, up to 50)
+| Day | Tag | Group | Why this post now |
+|---|---|---|---|
+| Fri 11 Dec | fb-nsh-1210 | Chicago North Shore What's Happening! | Holiday cost conversation, links the cost calculator. Its precondition holds: fb-nsh-1203 was approved 3 Dec 22:23Z. Last post there 3 Dec. |
+| Sat 12 Dec | warm-1201 | Joseph's own profile | The one profile post he said yes to on 30 Nov; its window closes 16 Dec 23:00Z. No group can take a post on Sat 12 (every eligible group is inside its 7-day gap). Skip if the operator's record shows that yes withdrawn. |
+| Sun 13 Dec, after 15:30Z | fb-lf-1213 (new) | What's Happening in Lake Forest illinois | Holiday visit: what to do when changes show up all at once (project PJ15). Text of fb-edg-1212 with the town changed; Edgewater cannot take it (participant review pending since 1 Dec). Gap from fb-lkf-1206 ends 13 Dec 15:28Z. |
+| Mon 14 Dec, after 15:05Z | fb-wil-1208 | What's Happening in Wilmette illinois | Medicare and assisted living: the largest demand the site sees in Search Console (read 9 Dec: "does medicare cover assisted living" 148 impressions, "medicare assisted living" 97, "how much does medicare pay for assisted living" 93; the guide stands at 34.9 with no click). Gap from fb-wil-1207 ends 14 Dec 15:02Z. |
+| Tue 15 Dec, after 15:25Z | fb-wnk-1213 | What's Happening in Winnetka illinois | VA caregiver programs: the second-largest page in Search Console (548 impressions, position 52). Gap from fb-win-1208 ends 15 Dec 15:22Z. |
+| Wed 16 Dec | fb-evsk-1209a | Evanston/Skokie (Chicago) neighbors | Only if fb-evsk-1202 is no longer pending (its precondition). If it is still pending: no post that day. |
+| Thu 17 Dec | none | | No group is open: North Shore reopens 18 Dec 15:08Z, Lake Forest 20 Dec. The holiday-visit posts for 18 to 23 Dec are PJ15's next step and will be added here. |
 
-1. em-1211f01 to em-1211f07 (questions; project PJ12)
-2. the 23 texts of ACQ-822, day 1 (verify emails and questions to offices)
-3. em-1210e08, em-1211e01 (offices; no credibility line)
-4. first contacts of the projects opened on 11 Dec, if they are written and checked before 15:00 UTC
-5. em-1210s25 to em-1210s32, em-1210t, em-1210p (held over from 10 Dec)
-6. the rest by date
+Then, for planning: Sun 20 Dec Lake Forest fb-lf-1215 (assessment; its not_after is 22 Dec 23:00Z; post the revised text in ops/proposals/F678-name-the-button.md as its note says); Mon 21 Dec Wilmette, Tue 22 Dec Winnetka: holiday-visit or January rate-letter texts from PJ15 and PJ17.
+
+WITHDRAWN from the plan (left in growth.json; reason):
+- fb-lf-1207b: its first sentence is about the Thanksgiving visit, stale by mid-December; fb-lf-1213 carries the same hook for the December holidays.
+- fb-edg-1205b, fb-edg-1212: Edgewater's participant review has been pending since 1 Dec; a post there waits for review. Back in when the review clears.
+- fb-hp-1204, fb-hp-1211: the Highland Park page is not eligible (state.json venues). The Power of Attorney text of fb-hp-1211 can go to a Wilmette or Winnetka slot after 21 Dec with the town changed and the group's tag.
+- fb-rp-1214: the Rogers Park venue note says "next try no earlier than 14 Dec, template A only, or skip" after the 30 Nov Medicare post was removed, and fb-rp-1214 is a Power of Attorney post, not template A. Skip Rogers Park until a template A (tour checklist) text with sources is ready.
+- fb-evsk-wtc, fb-evsk-1216r: Evanston/Skokie has a post pending with its admins since 2 Dec; one post at a time there.
+- The unassigned fall text (tag fb-<group>-<MMDD>-fall) stays banked for a January slot, as written.
+
+## 2. EMAIL (Fri 11 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
+
+New strategies and questions first:
+1. em-1211v01 (verify our line; counts toward three a day to the State's domain)
+2. em-1211f01 to em-1211f07 (questions to organisations that answered; "ask, don't offer")
+3. em-1211G01, G02, G03, G04, G05, G06, G07, G09 (ward, village, city and township offices; ACQ-822)
+4. em-1211L01, L03, L07, L08, L09, L10 (libraries, city, township; ACQ-822)
+5. em-1211q01 to em-1211q12 (care ministries and community nonprofits: a who-to-call sheet first, then one question; ACQ-797)
+6. em-1211d, em-1211g (PJ08, in the rank order of ops/proposals/F694-80-20-send-order.md; check Gmail in:sent for each domain first, as their notes say)
+7. em-1210e08, em-1211e01 (elected offices, same domain: 2 of its 3 for the day)
+8. em-1210t, em-1210p (PJ08, held over from 10 Dec)
+
+Offers last:
+9. em-1211h01 to em-1211h05 (home health, CMS Care Compare pass)
+10. fm-1210-s02, fm-1210-s03, fm-1210-s04 (converted from forms to emails; s04's address domain differs from its site, as recorded)
+11. em-1210s25, em-1210s26
+
+Strategies represented: verify (1), questions to past repliers (2), public offices and libraries (3, 4), care ministries (5), newsletters (6), elected offices (7), agencies (9 to 11). No domain gets more than two in this list (checked by domain_sha256 on 11 Dec).
+
+Mon 14 Dec, first: em-1211L05 (its not_before is Sat 12 Dec), em-1214q01, q03, q05 (PJ14, experiment X10), em-1211K01 to K07, em-1211C01, C02, em-1214a, em-1214b; then em-1210s27 to s32, em-1210r17 to r24, the em-1208p rewrites, em-1214t01 to t04, by date.
+
+Not in the list: em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (the domain of its address has no mail server: drop it).
 
 ## 3. FORMS
 
-- fm-1210-s02, s03, s04 go as emails once converted.
+- none this block (fm-1210-s02 to s04 now go as emails, item 10 above).
 
 ## 4. OTHER
 
-- IndexNow: all 87 pages were announced on 11 Dec 00:49 UTC and accepted. After each publish, list the changed pages here.
-- Search Console: list new pages here.
+- IndexNow: all 87 pages announced 11 Dec 00:49 UTC and accepted. After each publish, list the changed pages here.
+- Search Console: no new page since the last request.
+- Replies: the em-1210s17 and em-1210s24 reply texts are ready in growth.json (22:00 UTC block).
 
 ## 5. DECISIONS
 
