@@ -1036,6 +1036,19 @@ SRC = {
                                     'https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php'),
     "iepa_hhw_mercury": ('Illinois EPA \u2014 Handling Options for Mercury-Containing Products in the Home, read 7 Dec 2026',
                          'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/mercury.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the program's own page, added after the
+    # program answered a verify email (em-1210w02) about a broken mercury thermometer.
+    "idph_toxicology": ('Illinois Department of Public Health \u2014 Environmental Toxicology Program, read 11 Dec 2026',
+                        'https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): an operator's own page for its own centers
+    # (OWN_SERVICE_SOURCES), added after it answered a verify email (em-1210w04).
+    "habitat_health_locations": ('Habitat Health \u2014 Find your nearest Habitat Health Center, read 11 Dec 2026',
+                                 'https://www.habitathealth.com/locations'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the Clerk's own page for how to reach its
+    # Probate Division (OWN_SERVICE_SOURCES), added after the division sent the
+    # physician's report form on request (em-1209val).
+    "cook_clerk_probate": ('Clerk of the Circuit Court of Cook County \u2014 Probate Division, read 11 Dec 2026',
+                           'https://www.cookcountyclerkofcourt.org/divisions/probate-division'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -5413,7 +5426,8 @@ GUIDES = [
                    "(60201, 60202, 60203, 60208) as of this review. The program is "
                    "still rolling out, so this guide shows where it operates today and "
                    "how to check again yourself."),
-        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace"),
+        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace",
+                        "habitat_health_locations"),
         "body": [
             ("What PACE actually is", [
                 "<p>Illinois HFS describes PACE as &ldquo;comprehensive health "
@@ -5467,6 +5481,14 @@ GUIDES = [
                 "&mdash; so a family calling any of these should ask directly whether it "
                 "is actually taking participants yet, rather than assume active service "
                 "from being named on the list.</p>",
+                "<p>For two of those names the operator&rsquo;s own site already "
+                "answers that question. Habitat Health&rsquo;s locations page lists "
+                "centers in California only and says: &ldquo;We currently serve older "
+                "adults in Sacramento, South Los Angeles, and the East Bay, with more "
+                "locations coming soon.&rdquo; It lists no Illinois center, so do not "
+                "count on Annie&rsquo;s Place (South Side Chicago) or Stella&rsquo;s "
+                "Place (East St. Louis) being open yet. The HFS list above is still the "
+                "state&rsquo;s list of designated organizations.</p>",
                 "<p>HFS's own zip-code search is how the state tells a family whether "
                 "PACE reaches them, and the tool itself warns up front that PACE "
                 "&ldquo;may not be available in your area.&rdquo; This guide checked it "
@@ -8021,7 +8043,8 @@ GUIDES = [
                    "decisions about residential placement, but the Commission "
                    "calls guardianship a last resort and says that where possible, "
                    "alternatives should be pursued first."),
-        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program"),
+        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
+                        "cook_clerk_probate"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -8127,7 +8150,11 @@ GUIDES = [
                 "<p>For Cook County, the Commission notes that the rules are in "
                 "Part 12 of the general rules of practice for the Circuit Court of "
                 "Cook County, and that the Probate Court Clerk can usually supply the "
-                "physician&rsquo;s report form. The Office of State Guardian&rsquo;s "
+                "physician&rsquo;s report form. To ask for it, the Clerk of the Circuit "
+                "Court&rsquo;s own Probate Division page lists Probate Division Services "
+                "at ProbateDivservices@cookcountycourt.com, the division&rsquo;s number, "
+                "312-603-6441, and its office in Room 1202 of the Richard J. Daley "
+                "Center, 50 West Washington St., Chicago. The Office of State Guardian&rsquo;s "
                 "toll-free intake number is <strong>1-866-274-8023</strong>.</p>",
             ]),
             ("Before you file", [
@@ -14852,7 +14879,8 @@ GUIDES = [
                    "laptops and monitors, but says desktop computers are no longer "
                    "accepted there."),
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
-                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections"),
+                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
+                        "idph_toxicology"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -14944,7 +14972,12 @@ GUIDES = [
                 "breaks, the page says to contact the Illinois Department of Public "
                 "Health Division of Environmental Health at (217) 782-5830 "
                 "&ldquo;immediately for cleanup procedures&rdquo;, and not to use a "
-                "vacuum cleaner on the mercury.</p>",
+                "vacuum cleaner on the mercury. IDPH&rsquo;s Environmental Toxicology "
+                "Program lists the same number on its own page, with an email address, "
+                "DPH.Tox@illinois.gov, and says the program &ldquo;can perform mercury "
+                "vapor monitoring for reported spills.&rdquo; If you write instead of "
+                "calling, put a phone number in the message so staff can call you "
+                "back.</p>",
                 "<p>&ldquo;Mercury&rdquo; is on the Illinois EPA&rsquo;s list of what "
                 "its one-day collections in spring and fall accept, and it says "
                 "household hazardous waste collections funded by Illinois EPA "

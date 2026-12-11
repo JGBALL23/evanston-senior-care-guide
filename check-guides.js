@@ -143,6 +143,18 @@ const OWN_SERVICE_SOURCES = {
   // change in its review pull request; drop this entry and the commit that
   // adds the paragraph to leave it out.
   "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
+  // Habitat Health: its own locations page, for where its own PACE centers
+  // operate, never anything else. Added 11 Dec 2026 by the ESCG worker
+  // (ACQ-830) after the operator answered a verify email (em-1210w04); named
+  // under 'Tests changed' in its review pull request; drop this entry and the
+  // paragraph that cites it to leave it out.
+  "illinois-pace-program": ["habitathealth.com/locations"],
+  // Clerk of the Circuit Court of Cook County: its own Probate Division page,
+  // for how to reach the division, never a rule or a statement of law. Added
+  // 11 Dec 2026 by the ESCG worker (ACQ-830) after the division sent the
+  // physician's report form on request (em-1209val); named under 'Tests
+  // changed'; drop this entry and the sentence that cites it to leave it out.
+  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
