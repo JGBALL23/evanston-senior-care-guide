@@ -22893,10 +22893,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T16:27Z",
+  "utc": "2026-12-11T17:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z"
+  "picked": "ACQ-856 done, ACQ-857 done, ACQ-858 done",
+  "why": "Worked: live audit corrected and verified in PR #268; PJ23 directory map with AgeOptions and findhelp listing packets; stopped: no-worthwhile-work; resume: planner cooldown 18:49Z, operator-next 21:29Z"
  },
  "last_verified_action": "ACQ-858 done 2026-12-11T17:54Z: Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191…",
  "last_stop": {
@@ -23912,25 +23912,89 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbrPEABwb3UDqPWVbb",
-   "utc": "2026-12-11T17:56Z",
-   "since_utc": "2026-12-11T17:27Z",
-   "productive_min": 32,
-   "deliverables": [
-    "discovery:channels no project",
-    "discovery:partners no project",
-    "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-    "correction:PR #268, commit 80b136a",
-    "verification:PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-    "project:PJ23 investigate",
-    "discovery:experiments no project",
-    "discovery:local-seo no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
+    "start_utc": "2026-12-11T17:27Z",
+    "end_utc": "2026-12-11T17:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: live audit corrected and verified in PR #268; PJ23 directory map with AgeOptions and findhelp listing packets; stopped: no-worthwhile-work; resume: planner cooldown 18:49Z, operator-next 21:29Z",
+    "done": 3,
+    "changed": 14,
+    "tasks": "ACQ-856 done, ACQ-857 done, ACQ-858 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T18:49Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 11.7,
+    "productive_min": 32,
+    "deliverables": [
+     "discovery:channels no project",
+     "discovery:partners no project",
+     "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+     "correction:PR #268, commit 80b136a",
+     "verification:PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+     "project:PJ23 investigate",
+     "discovery:experiments no project",
+     "discovery:local-seo no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweeps: live-accuracy +1 (quotecheck --all on main: 1248/1328 found, misses only on hosts unreadable here; audit ACQ-856 -> PR #268, verified in two reader rounds), draft-review +0 and publish-ready +0 (no drafts page outside main), asset-gaps +0 (9 Dec Search Console read fully covered; fresh search found no new need); plan build +0, publish +0; strategy lab: channels empty (better question proposed), partners decided (63 ready texts exceed the operator's 50 a weekday), experiments (X11 directory listings registered; no read date today; X09 reads 12 Dec), local-seo decided (every local page inside its window); project PJ23 step 1-2 done (waiting for the operator's 12 Dec block); demand, se…",
+    "resume_when": "planner cooldown ends 18:49Z; sweep operator-next 21:29Z; monitor 12 Dec 00:03Z; package cut 12 Dec 05:00Z (PRs #266, #267, #268)",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScjjQxcoY5Z4DVf6U1",
     "start_utc": "2026-12-11T16:27Z",
@@ -28198,85 +28262,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf1xGvX8K3TrNyGmD6",
-    "start_utc": "2026-12-08T00:57Z",
-    "end_utc": "2026-12-08T00:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected Gmail and confirmed #228-#230 live (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 31,
-    "next_due_utc": "2026-12-08T01:52Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut window opens 05:00Z; INSPECT I07: tour-inquiry search 3d = 0, inbox since 7 Dec all already recorded; #228-#230 confirmed live (live.json 23:30Z, live /guides/ footer)",
-    "resume_when": "backlog discovery 2026-12-08T01:52Z; monitor 01:58Z; package cut 05:00Z; or a tour request or new reply",
-    "sweep_due_left": [],
-    "sessions_24h": 39,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T16:27Z",
+   "written_utc": "2026-12-11T17:57Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-11T17:22Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-11T17:22Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-11T17:24Z",
+     "utc": "2026-12-11T18:49Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-11T17:24Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-11T21:29Z",
+     "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-11T17:25Z",
-     "what": "sweep angle live-accuracy"
+     "utc": "2026-12-12T00:03Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-11T17:31Z",
-     "what": "project discovery: lens channels"
+     "utc": "2026-12-12T00:44Z",
+     "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-12T01:46Z",
+     "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-12T02:27Z",
+     "what": "project discovery: lens assumptions"
     }
    ]
   },
@@ -28329,7 +28343,7 @@
    },
    "merged_utc": "2026-12-11T09:57Z"
   },
-  "next_discovery": "Next due: sweeps draft-review and publish-ready at 17:22Z, asset-gaps and live-accuracy 17:24-25Z, then Strategy Lab lenses channels, partners, local-seo, experiments, competitors, markets from 17:31Z (4.4 of 6 worker hours used). Nothing waits on Joseph beyond the daily package.",
+  "next_discovery": "Next: planner cooldown ends 18:49Z (build, publish), sweep operator-next 21:29Z, monitor 00:03Z, package cut 12 Dec 05:00Z with PRs #266, #267 and #268 (verified accuracy fix to the money-runs-out guide); PJ23 waits for the operator to submit the AgeOptions and findhelp listings (12 Dec block). Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
