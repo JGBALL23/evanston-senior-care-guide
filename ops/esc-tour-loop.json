@@ -672,6 +672,24 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-854",
+   "task": "After the merge of package #263: for each pull request it contained (262, 258, 256, 259, 257, 260, 261, 264, 265), check out its branch, merge origin/main and test with git diff origin/main --quiet whether anything is left; finished ones go to controller/package/superseded and leave the lanes' open_prs (clear batch and accuracy if they are finished); ones with later commits are checked and kept for the next package. Then check that the merge is live (a changed page against main's _dist, and ops/live.json).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:263",
+   "priority": 1,
+   "evidence": "PR #263 merged 2026-12-11 09:57Z (gh api); controller/package/contains [262, 258, 256, 259, 257, 260, 261, 264, 265]",
+   "expected_tour_acquisition_value": "keeps the lanes' open work true so the next package and planning see what really waits",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR classified finished (superseded) or holding later commits; lanes' open_prs and controller/package batch and accuracy updated; live state of the merge recorded",
+   "status": "ready",
+   "found_utc": "2026-12-11T12:03Z"
   }
  ],
  "completed": [
@@ -22786,7 +22804,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 11 Dec (one merge, 5 minutes): merge #263. It publishes the new family-meeting guide (siblings deciding a parent's care over the holidays), adds a short-stay respite section, updates four live guides from partner replies and the accuracy audit, sharpens two guides for the searches that already show them (advance directive forms; the elder abuse hotline), makes the phone's Back button step back one question in the assessment, and adds one seasonal home-page line (look at #260 first: 'Holiday visit raised questions? Start here.', 18 Dec to 20 Jan). After the merge the publish task puts it live on its own.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -23767,7 +23784,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T12:02Z",
+   "utc": "2026-12-11T12:03Z",
    "since_utc": "2026-12-11T11:27Z",
    "productive_min": 7,
    "deliverables": [
@@ -23782,7 +23799,7 @@
    }
   },
   "monitor": {
-   "last_utc": "2026-12-11T00:29Z"
+   "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
    {
@@ -28158,7 +28175,8 @@
    "previous": {
     "pr": 254,
     "merged_utc": "2026-12-10T09:48Z"
-   }
+   },
+   "merged_utc": "2026-12-11T09:57Z"
   },
   "next_discovery": "Next due: planner cooldown ends 09:43Z, sweep demand-questions 11:28Z, lens conversion 11:59Z, monitor 12:29Z. Package #263 waits for the supervising merge. The care-home-closing guide (research/care-home-closing-illinois.md on drafts) waits for drafts check-guides.js to allow ilga.gov, a supervisor change.",
   "addenda": [
@@ -28301,9 +28319,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     263
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-11T17:24Z",
     "last_planned_utc": "2026-12-11T05:24Z",
@@ -28425,7 +28441,7 @@
     "unreachable": 13,
     "already_known": 8,
     "replies": "pending (first send 12 Dec)",
-    "recorded_utc": "2026-12-11T12:20Z"
+    "recorded_utc": "2026-12-11T12:02Z"
    },
    {
     "kind": "pool-day",
