@@ -23913,13 +23913,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf38UeaiCNg2g8D8LB",
-   "utc": "2026-12-11T23:30Z",
+   "utc": "2026-12-11T23:39Z",
    "since_utc": "2026-12-11T23:27Z",
    "stock_ready_start": 65,
-   "current": {
-    "what": "stock:elder-law-estate-planning",
-    "since_utc": "2026-12-11T23:28Z"
-   }
+   "stock_ready_last": 68,
+   "productive_min": 12,
+   "deliverables": [
+    "stock:elder law and estate planning +3 (ready 68 of 150)",
+    "project:PJ18 measure"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -48714,7 +48716,7 @@
     "metric": "Replies from a person per first contact (baseline: offers about 1 in 70, questions about 4 in 10); businesses that pass the guide on (a link, a line in a client letter, a printed sheet: counted from their pages and replies); genuine visitors and tour-form views with these tags. Baseline 0.",
     "why": "Supervising session, 11 Dec 2026. Home-care agencies lose a client when the family moves; these businesses win one, so their interest runs with ours. Experiment X09: four offers of the planner to move managers, no reply (an offer, not a question). Map item D-estate-sales (4 Dec): one North Shore firm publishes that it wants partners among senior-living people. Experiment R1 (10 Dec): a question about the recipient's own work is answered far more often than an offer.",
     "plan": "1 LIST today from their own public pages: twenty such businesses that serve Evanston and the North Shore, each with a role address on its own domain (never a personal mailbox; never a second email to a domain already written to), and what each says about clients who move to senior living. 2 WRITE twelve to fifteen first contacts, one by one: two sentences only that business could receive, then one question it can answer in a line (for example: when a client is choosing between two communities, what do they ask you that you cannot answer?); no link in the first email (the first yes from a business came to the no-link version); the credibility line as policy section 9 says. 3 BUILD what the answers ask for (a page or a one-page sheet for their clients) and give it back in the reply. 4 MEASURE replies at 10 days, passing-on and tagged visits at 28.",
-    "next_step": "Read replies to em-1214m01-m04 at +10 days (24 Dec); build what an answer asks for (step 3). If none answers, the kill rule's count is 4 of 15: widen the class to estate-planning and elder-law offices' role addresses and to Caring Transitions franchises' published routes before more of the same.",
+    "next_step": "Read replies to em-1214m01-m04 and em-1215e01-e03 at +10 days (24-25 Dec); build what an answer asks for. If none of the 7 answers, read the kill rule on 7 and widen only with a class that publishes role addresses.",
     "kill_when": "Fifteen sent and no reply from a person within 10 days; or replies but nothing passed on and no tagged visitor by 31 Jan 2027.",
     "id": "PJ18",
     "status": "waiting",
@@ -48727,10 +48729,16 @@
       "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
       "result": "Steps 1 and 2, 11 Dec 2026. Step 1: 22 North Shore businesses read on their own sites today by a research agent (8 move managers, 6 estate-sale or clean-out firms, 5 estate agents, 2 daily money managers, 1 mover); the two used addresses re-read by the worker with curl. Only 7 publish a role address on their own domain, and 5 of them were already written to (offers, 4-7 Dec, no answer: experiment X09 and the registry batch); 15 publish only named or free-mail addresses or forms, out under the role-address rule. Finding: the reachable pool of this class near Evanston is small and mostly used; the plan's 'twenty with role addresses, 12-15 first contacts' does not exist here. Step 2: four texts, one question each about the recipient's own clients, no link: three as the one follow-up in existing threads (EZ Transitions, Dwelling Spaces + Places, Richard Fuhr DMM) and one first contact (Hollander, senior moving, with the credibility line, its page re-read live). File ops/proposals/pj18-ask-move-businesses-2026-12-11.md; growth.json em-1214m01-m04; disclosure_check and similarity_guard pass; ordered first for Mon 14 Dec in NEXT.md.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-11T23:39Z",
+      "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+      "result": "Step 2 widened, 11 Dec 2026 (stock batch): a research agent of this session read 21 North Shore elder-law and estate-planning offices and 2 Caring Transitions franchises on their own sites today; this session re-read the 3 used ones with curl. Only 5 publish a role address on their own domain with MX (most: a form, a named mailbox or free mail; both Caring Transitions domains: no address, no MX); 2 Loop firms naming no North Shore town left out. Written: em-1215e01-e03 (Robbins DiMonte, Park Ridge; Johann Chau, Glenview page; O'Flaherty, lists Evanston), one question each about their own clients, no link, credibility line; ops/proposals/pj18-elder-law-questions-2026-12-11.md; disclosure_check and similarity_guard PASS; NEXT.md Tue 15 Dec. PJ18 count now 7 of 15. Finding: the role-address pool for this class near Evanston is also small; the remaining 8 sends need a new class (bank trust departments' published routes, SRES agents' brokerage role addresses) or the kill rule is read on 7.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-24T15:00Z",
-    "updated_utc": "2026-12-11T01:53Z"
+    "not_before_utc": "2026-12-25T15:00Z",
+    "updated_utc": "2026-12-11T23:39Z"
    },
    {
     "name": "Sons and daughters in another state who arrange a parent's care here",
@@ -49402,7 +49410,17 @@
    "per_weekday": 50,
    "why": "Owner, 11 Dec 2026: \"Fix the underlying controller and discovery eligibility logic\"; \"maximum productive utilization, not artificial activity\". Audit of that day: 65 prepared emails for an operator who sends 50 each weekday, and a worker that found nothing due. Under target_ready prepared items, the next batch is eligible work (helper v4.9, stock_view).",
    "how": "OPERATOR STOCK (owner, 11 Dec 2026: \"maximum productive utilization, not artificial activity\"). The operator sends up to 50 prepared emails each weekday at 15:10 UTC and one post a day; nothing else reaches people, and on 11 Dec the stock covered one of the next five days. STATUS.stock shows ready against target. Work in batches of 10 to 15, one class per batch. (1) python3 ops/loopctl.py start stock:<class>. (2) Choose the class by what gets answers and reaches families (ops/state.json outreach.replies_by_version; ops/GROWTH-LOOP.md, What has been learned): FIRST a question about one line of ours that names the organisation (verify-our-line; write the line or the page first, as a review pull request, where it does not exist yet), and the questions of live projects that need enough sends to be read (four emails prove nothing: PJ12, PJ14, PJ16, PJ18, PJ23); THEN organisations with an audience of families (newsletters, resource pages, congregations, employers' benefits desks, parent, alumni and neighbourhood groups); offers to agencies last and never most of a day. (3) For each organisation: never written to before (ops/state.json outreach.orgs_contacted_sha256 and outreach.closed_for_good, and the items already in ops/growth.json: one organisation, one email), its own page read today, the address its own page prints (send_to for a role or general address, send_to_page for where it stands; a person's own mailbox is never written into the repository), a text no other organisation could receive, one page of ours that fits, the tag, the default line, the credibility line only where ops/operator/disclosure-policy.md section 9 allows it, the P.S. opt-out last. (4) Enter each in ops/growth.json ready exactly like the items already there (status ready, type email_draft, for operator, tag, org, class, subject, page, not_before_utc, domain_sha256, credibility and credibility_rule, file, note), the text in ops/proposals; run ops/operator/disclosure_check.py and ops/operator/similarity_guard.py over the batch together with the texts already ready for the same day, and rewrite what they hold back. (5) Bring ops/operator/NEXT.md section 2 up to date, validate, then python3 ops/loopctl.py stock-batch <class> --result \"<how many, for which send day, which page they point to>\" (it counts what ops/growth.json shows), commit, and count the batch in CHANGED. Then the next batch, another class. Never pad: an organisation that does not fit is left out. When no honest batch can be written now, rest the stock with its reason (python3 ops/loopctl.py set planner/stock/rest_until_utc '\"<UTC, at most 24 hours ahead>\"' and set planner/stock/rest_reason '\"<why>\"') and go on with the projects and the lab. Posts: keep seven days ready in NEXT.md section 1 the same way.",
-   "since_utc": "2026-12-11T23:06Z"
+   "since_utc": "2026-12-11T23:06Z",
+   "log": [
+    {
+     "utc": "2026-12-11T23:39Z",
+     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+     "class": "elder law and estate planning",
+     "added": 3,
+     "ready": 68,
+     "note": "3 first contacts (PJ18 widened: one question each to an elder-law office, no link) for Tue 15 Dec; 21 offices read, only 5 publish a role address with MX, 2 left out for weak local fit; no page of ours linked"
+    }
+   ]
   }
  },
  "owner_decisions": [
