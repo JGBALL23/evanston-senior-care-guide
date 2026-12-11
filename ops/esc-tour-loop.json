@@ -631,39 +631,6 @@
    "found_utc": "2026-12-10T17:02Z",
    "not_before_utc": "2026-12-11T12:00Z",
    "note": "Day 1 of 5 (10 Dec): 23 texts ready for 11 Dec in ops/proposals/widen-pool-2026-12-10.md (verify 1, offices and libraries 15, follow-ups 7); list of organisation numbers on live guides at ops/research/named-in-guides-2026-12-10.csv. 40 organisations read; below the 40-a-day aim because north and northwest Cook libraries, senior centers and offices near Evanston are already written (known orgs 703) and the 9 Dec verify sweep had closed nearly every named organisation; reasons per organisation in the proposals file's Result. Next day: Chicago north-side libraries and senior centers, then Lake County offices and libraries; follow-ups for the 7 Dec round fall due 11 Dec."
-  },
-  {
-   "id": "ACQ-830",
-   "workstream": "accuracy",
-   "lane": "accuracy",
-   "source": "supervisor",
-   "key": "four-replies-corrections-2026-12-10",
-   "priority": 1,
-   "task": "FOUR PAGES TO CORRECT FROM TODAY'S ANSWERS (the operator told each organisation the page would be updated; do it in one pull request today, each change sourced by the check rules). (1) /guides/illinois-pace-program/ (em-1210w04): the operator of the two Habitat Health centres the page names (Annie's Place, South Side Chicago; Stella's Place, East St. Louis) answered on 10 Dec that its Illinois PACE programs are pending regulatory approval and not yet open. Say so where the page names them, sourced to the organisation's own site if it says it (habitathealth.com lists only California centres today) or worded as what the organisation said on 10 Dec 2026 if the check rules allow an own-service statement; keep the HFS list as the state's list. (2) /guides/parent-belongings-moving-assisted-living-evanston/ (em-1210w02): the IDPH Toxicology Program confirmed the number and the advice are still right and said the fastest way to reach its staff about a household mercury spill is the program's email box, with a phone number for a return call in the message. The program's official page lists the mailbox (dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html shows 217-782-5830, TTY 800-547-0466 and DPH.Tox@illinois.gov). Add one sentence. (3) /guides/parent-hearing-loss-hearing-aids-illinois/ (em-1209vad): the Deaf and Hard of Hearing Commission answered that questions and complaints about hearing aid dispensers go to IDPH, which runs the Hearing Instrument Consumer Protection Program. Point families there for complaints and current rules, sourced to dph.illinois.gov/topics-services/prevention-wellness/vision-hearing/hearing-instrument-consumer-protection-program.html (the page gives DPH.Visionandhearing@illinois.gov; use a phone number only if an official page you read today prints it). (4) /guides/illinois-parent-refuses-to-move-guardianship/ (em-1209val): the Cook County Clerk's Probate Division Services sent the Report of Physician form on request. Add that families can ask the Clerk's Probate Division for the form, sourced to the Clerk's official site (cookcountyclerkofcourt.org) if a page there offers the form or the request route; if no official page says it, keep the current sentence and say so in the PR. No names of the people who answered anywhere. The usual suites, browser gate and the merge rule; the supervising session reviews and merges.",
-   "evidence": "10 Dec 2026 evening block: four replies from a person read in full in Gmail; thank-yous sent 22:10-22:20Z saying the pages will be updated.",
-   "expected_tour_acquisition_value": "Each fix keeps a promise made to an office that now knows the guide; accurate pages are what partners share.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (one PR); supervising session merges",
-   "done_when": "One PR with the four changes passes the suites and the browser gate and is merged; the live pages show them.",
-   "status": "ready",
-   "found_utc": "2026-12-10T22:06Z"
-  },
-  {
-   "id": "ACQ-835",
-   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 0bc410eb on claude/partner-replies-20261211)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:0bc410eb",
-   "priority": 1,
-   "evidence": "commit 0bc410eb (ACQ-830)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-11T00:36Z"
   }
  ],
  "completed": [
@@ -22264,6 +22231,62 @@
    },
    "done_utc": "2026-12-11T00:49Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-835",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (commit 0bc410eb on claude/partner-replies-20261211)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:0bc410eb",
+   "priority": 1,
+   "evidence": "commit 0bc410eb (ACQ-830)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T00:36Z",
+   "result": "Three reader rounds by agents in this session. Round 1 (0bc410eb) reopened the page: a call-back sentence came only from a private reply, and the footnote date was wrong. Both fixed in 06c6a301. Round 2 reopened the new TTY line, which was missing the source's limit 'hearing impaired use only'. Fixed in 19d16c75. Round 3: 12/12 quotations found, same scope: Corrections verified. The page also carries #257's SWALCO changes (merged into the branch by union, no sentence changed).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-11T00:49Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-830",
+   "workstream": "accuracy",
+   "lane": "accuracy",
+   "source": "supervisor",
+   "key": "four-replies-corrections-2026-12-10",
+   "priority": 1,
+   "task": "FOUR PAGES TO CORRECT FROM TODAY'S ANSWERS (the operator told each organisation the page would be updated; do it in one pull request today, each change sourced by the check rules). (1) /guides/illinois-pace-program/ (em-1210w04): the operator of the two Habitat Health centres the page names (Annie's Place, South Side Chicago; Stella's Place, East St. Louis) answered on 10 Dec that its Illinois PACE programs are pending regulatory approval and not yet open. Say so where the page names them, sourced to the organisation's own site if it says it (habitathealth.com lists only California centres today) or worded as what the organisation said on 10 Dec 2026 if the check rules allow an own-service statement; keep the HFS list as the state's list. (2) /guides/parent-belongings-moving-assisted-living-evanston/ (em-1210w02): the IDPH Toxicology Program confirmed the number and the advice are still right and said the fastest way to reach its staff about a household mercury spill is the program's email box, with a phone number for a return call in the message. The program's official page lists the mailbox (dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html shows 217-782-5830, TTY 800-547-0466 and DPH.Tox@illinois.gov). Add one sentence. (3) /guides/parent-hearing-loss-hearing-aids-illinois/ (em-1209vad): the Deaf and Hard of Hearing Commission answered that questions and complaints about hearing aid dispensers go to IDPH, which runs the Hearing Instrument Consumer Protection Program. Point families there for complaints and current rules, sourced to dph.illinois.gov/topics-services/prevention-wellness/vision-hearing/hearing-instrument-consumer-protection-program.html (the page gives DPH.Visionandhearing@illinois.gov; use a phone number only if an official page you read today prints it). (4) /guides/illinois-parent-refuses-to-move-guardianship/ (em-1209val): the Cook County Clerk's Probate Division Services sent the Report of Physician form on request. Add that families can ask the Clerk's Probate Division for the form, sourced to the Clerk's official site (cookcountyclerkofcourt.org) if a page there offers the form or the request route; if no official page says it, keep the current sentence and say so in the PR. No names of the people who answered anywhere. The usual suites, browser gate and the merge rule; the supervising session reviews and merges.",
+   "evidence": "10 Dec 2026 evening block: four replies from a person read in full in Gmail; thank-yous sent 22:10-22:20Z saying the pages will be updated.",
+   "expected_tour_acquisition_value": "Each fix keeps a promise made to an office that now knows the guide; accurate pages are what partners share.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (one PR); supervising session merges",
+   "done_when": "One PR with the four changes passes the suites and the browser gate and is merged; the live pages show them.",
+   "status": "done",
+   "found_utc": "2026-12-10T22:06Z",
+   "result": "One review PR, #259 (branch claude/partner-replies-20261211, head df208149), carries the four answers. (1) PACE: Habitat Health's own page lists only California centers, while HFS's zip-code search still lists Annie's Place and Stella PACE at Home; the page says ask Habitat Health whether they are enrolling. (2) Belongings: IDPH toxicology TTY line and email from the program's own page. (3) Hearing: already on main (the IDPH program paragraph); open #237 is superseded. (4) Guardianship: the Clerk's Probate Division email, phone, room and hours next to the Commission's line about the form. #257 was merged into the branch by union, so one merge carries both. Every changed sentence is verified by an independent automated reader. All suites pass. Not merged: the supervising session merges; done_when's 'merged and live' is pending on that.",
+   "verdicts": [
+    "pr-ready"
+   ],
+   "lesson": "An organization's private answer is not a source: cite its own page or the state's, and let the reader check scope (a California-only page cannot answer an Illinois question).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#259"
+   },
+   "done_utc": "2026-12-11T00:49Z"
   }
  ],
  "blocked": [],
@@ -22274,7 +22297,7 @@
   "picked": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
   "why": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-836 done 2026-12-11T00:49Z: Two reader rounds by agents in this session. Round 1 (0bc410eb): the sentence held, but the footnote date was wrong; fixed in 06c6a301 (figures_except; office …",
+ "last_verified_action": "ACQ-830 done 2026-12-11T00:49Z: One review PR, #259 (branch claude/partner-replies-20261211, head df208149), carries the four answers. (1) PACE: Habitat Health's own page lists only Californi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23276,13 +23299,15 @@
    "holder": "cse_014eaiSe4VJgkSdNbamtjWxD",
    "utc": "2026-12-11T00:49Z",
    "since_utc": "2026-12-11T00:26Z",
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
     "verdict:PR #237",
     "verdict:PR #239",
     "verdict:PR #241",
     "verification:ops/reviews/live/illinois-pace-program.md",
-    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+    "pr:#259"
    ]
   },
   "monitor": {
