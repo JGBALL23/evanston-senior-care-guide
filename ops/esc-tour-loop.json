@@ -632,24 +632,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-855",
-   "task": "Verify the sentences commit c2d46f4 on claude/va-decision-aid-leave-pass (PR #267) changed in va-nursing-home-and-respite-care (ACQ-587 and ACQ-495)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:va-nursing-home-and-respite-care:c2d46f4",
-   "priority": 1,
-   "evidence": "commit c2d46f4, PR #267",
-   "expected_tour_acquisition_value": "quality gate before the change enters the daily package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 1,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-11T15:37Z"
   }
  ],
  "completed": [
@@ -22805,6 +22787,34 @@
     "ref": "#267 (c2d46f4)"
    },
    "done_utc": "2026-12-11T15:37Z"
+  },
+  {
+   "id": "ACQ-855",
+   "task": "Verify the sentences commit c2d46f4 on claude/va-decision-aid-leave-pass (PR #267) changed in va-nursing-home-and-respite-care (ACQ-587 and ACQ-495)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:c2d46f4",
+   "priority": 1,
+   "evidence": "commit c2d46f4, PR #267",
+   "expected_tour_acquisition_value": "quality gate before the change enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 1,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-11T15:37Z",
+   "result": "Independent reader (agent with a fresh context in this session) checked every sentence commit c2d46f4 changed on va-nursing-home-and-respite-care (PR #267): quotecheck 49/49 FOUND, 10 cited pages read; Making Decisions page, Veteran Decision Aid PDF (Feb 2024) and IDVA FAQ Q12 fetched (200). Changed claims scope-checked 5, scope defects 0, corrections 0. 'Corrections verified' in ops/reviews/live/va-nursing-home-and-respite-care.md. PR #267 is ready for the next daily package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-nursing-home-and-respite-care.md"
+   },
+   "done_utc": "2026-12-11T15:38Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -22815,7 +22825,7 @@
   "picked": "ACQ-814 waiting_on_data",
   "why": "Worked: ACQ-814 rechecked, sources still not on an allowed readable host, postponed to 12 Dec. stopped: no-worthwhile-work; resume: project discovery lens seekers 13:58Z"
  },
- "last_verified_action": "ACQ-495 done 2026-12-11T15:37Z: Applied in the same commit as ACQ-587 (one commit per page and round): the State Veterans Homes paragraph now quotes IDVA FAQ Q12 'Skilled care residents may r…",
+ "last_verified_action": "ACQ-855 done 2026-12-11T15:38Z: Independent reader (agent with a fresh context in this session) checked every sentence commit c2d46f4 changed on va-nursing-home-and-respite-care (PR #267): qu…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23830,16 +23840,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-   "utc": "2026-12-11T15:37Z",
+   "utc": "2026-12-11T15:38Z",
    "since_utc": "2026-12-11T15:27Z",
-   "current": {
-    "what": "ACQ-855",
-    "since_utc": "2026-12-11T15:37Z"
-   },
    "deliverables": [
     "pr:#267 (c2d46f4)",
-    "pr:#267 (c2d46f4)"
-   ]
+    "pr:#267 (c2d46f4)",
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md"
+   ],
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
