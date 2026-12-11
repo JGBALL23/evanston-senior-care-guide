@@ -672,42 +672,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-851",
-   "task": "Build as a review pull request against main (not drafts: the supervising session kept the drafts gate, 11 Dec 2026): a general guide for a family whose parent's Illinois nursing home or assisted living is closing: notice periods by setting (60 days under 210 ILCS 45/3-423 for Nursing Home Care Act facilities; 90 days under 210 ILCS 9/100 and 9/95(13) for assisted living and shared housing; the 1 Jan 2027 ombudsman-notice amendment), the closure plan and no new admissions, the right to choose and visit the new place, the ombudsman and its number, what to do in the first week, links to the live inspection-records, resident-rights and involuntary-move-out guides. Names no home. Held to ROUTINE.md's evidence and quotation rules, main's checks, the quotation checker and an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "build-pr:care-home-closing-illinois",
-   "priority": 1,
-   "evidence": "ACQ-850 (supervisor answers of 11 Dec 2026, part 2); research report research/care-home-closing-illinois.md on drafts (11 Dec 2026, ACQ-849): Brookdale Lake View closure about 6 miles from Evanston (CBS News Chicago, 20 Aug 2025); no live guide covers a facility closing.",
-   "expected_tour_acquisition_value": "A family whose parent's home is closing must choose a new place within 60 to 90 days: the most active seekers there are. A live page lets the operator answer the next local closure the day it is announced; it moves tour-form views and tour requests.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review pull request against main with the page built, every suite passing, every quotation FOUND, and an independent reader's packet at ops/reviews/live/care-home-closing-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-11T11:28Z"
-  },
-  {
-   "id": "ACQ-852",
-   "task": "Review parent-nursing-home-assisted-living-closing-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-nursing-home-assisted-living-closing-illinois",
-   "priority": 1,
-   "evidence": "build commit 4d504be on claude/care-home-closing-guide (ACQ-851)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-11T11:41Z"
   }
  ],
  "completed": [
@@ -22691,6 +22655,92 @@
    },
    "done_utc": "2026-12-11T11:28Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-852",
+   "task": "Review parent-nursing-home-assisted-living-closing-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-nursing-home-assisted-living-closing-illinois",
+   "priority": 1,
+   "evidence": "build commit 4d504be on claude/care-home-closing-guide (ACQ-851)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-11T11:41Z",
+   "result": "Independent reader (agent with fresh context, this session) reviewed parent-nursing-home-assisted-living-closing-illinois at 4d504be on claude/care-home-closing-guide. Quotations checked 19 (all FOUND), claims scope-checked 41, scope defects 4 (D1 90-day AL rule without 'voluntarily' in answer and description; D2 AL compliance sentence applied to both settings and linked to the NH rights guide; D3 ombudsman 24h/48h counted from the program's notice, AL need not notify the ombudsman before 1 Jan 2027; D4 City referral offer is for nursing homes only), 4 recommended additions. Verdict: publish-ready after corrections. Corrections follow in ACQ-851 in one commit, then one verify task.",
+   "sources": [
+    "ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md"
+   },
+   "done_utc": "2026-12-11T11:45Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-853",
+   "task": "Verify the corrections to parent-nursing-home-assisted-living-closing-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-nursing-home-assisted-living-closing-illinois:16f04c9",
+   "priority": 1,
+   "evidence": "correction commit 16f04c9 on claude/care-home-closing-guide per ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T11:49Z",
+   "result": "Second independent reader (fresh agent, this session) checked every sentence changed by 16f04c9: D1-D4 and R1-R4 match their sources in wording and scope; quotecheck 22/22 found, 8/8 cited pages read; reader re-fetched 9/100, 3-423, the LTCOP page, the regional list and manual ch. 1200 (City of Evanston page relied on the checker's read). Packet line: Corrections verified.",
+   "sources": [
+    "ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "claude/care-home-closing-guide 16f04c9"
+   },
+   "done_utc": "2026-12-11T11:51Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-851",
+   "task": "Build as a review pull request against main (not drafts: the supervising session kept the drafts gate, 11 Dec 2026): a general guide for a family whose parent's Illinois nursing home or assisted living is closing: notice periods by setting (60 days under 210 ILCS 45/3-423 for Nursing Home Care Act facilities; 90 days under 210 ILCS 9/100 and 9/95(13) for assisted living and shared housing; the 1 Jan 2027 ombudsman-notice amendment), the closure plan and no new admissions, the right to choose and visit the new place, the ombudsman and its number, what to do in the first week, links to the live inspection-records, resident-rights and involuntary-move-out guides. Names no home. Held to ROUTINE.md's evidence and quotation rules, main's checks, the quotation checker and an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "build-pr:care-home-closing-illinois",
+   "priority": 1,
+   "evidence": "ACQ-850 (supervisor answers of 11 Dec 2026, part 2); research report research/care-home-closing-illinois.md on drafts (11 Dec 2026, ACQ-849): Brookdale Lake View closure about 6 miles from Evanston (CBS News Chicago, 20 Aug 2025); no live guide covers a facility closing.",
+   "expected_tour_acquisition_value": "A family whose parent's home is closing must choose a new place within 60 to 90 days: the most active seekers there are. A live page lets the operator answer the next local closure the day it is announced; it moves tour-form views and tour requests.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main with the page built, every suite passing, every quotation FOUND, and an independent reader's packet at ops/reviews/live/care-home-closing-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-11T11:28Z",
+   "result": "Built the general guide parent-nursing-home-assisted-living-closing-illinois (names no home) as review PR #266 against main from claude/care-home-closing-guide: 60-day nursing home notice (210 ILCS 45/3-423) and 90-day assisted living notice (9/100, 9/95(13)) for a closing the owner chooses; state-ordered closings; who is told (ombudsman added for AL from 1 Jan 2027, P.A. 104-0509); NH closure plan, admissions ban and relocation team (not in the AL law); ombudsman role (IDoA manual ch. 1200), Evanston hotline 847-448-8696, regional list, HelpLine; first-week checklist. Related from involuntary-move-out and inspection-records. Reader 1 (agent): 19 quotations, 41 claims, 4 scope defects, publish-ready after corrections; all applied with 4 additions in 16f04c9; reader 2 (agent): Corrections verified. Every suite passes; quotecheck 22/22. Enters the next daily package (12 Dec cut).",
+   "sources": [
+    "ilga.gov 210 ILCS 45/3-423 and 9/100, 9/95; ftp.ilga.gov P.A. 104-0509",
+    "ilaging.illinois.gov LTCOP page, regional list, manual ch. 1200 (07/2021)",
+    "cityofevanston.org Ombudsman Unit"
+   ],
+   "lesson": "ilga.gov needs the Sectigo intermediate in ops/certs: curl --cacert with /root/.ccr/ca-bundle.crt plus that pem, and SSL_CERT_FILE for quotecheck and check-citations.sh.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #266"
+   },
+   "done_utc": "2026-12-11T11:51Z"
   }
  ],
  "blocked": [],
@@ -22701,7 +22751,7 @@
   "picked": "none",
   "why": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z"
  },
- "last_verified_action": "ACQ-850 done 2026-12-11T11:28Z: (1) Reply-time sentence: noted; nothing changed at the ask, nothing written in the owner's name. (2) Closing page: queued as its own task ACQ-851 (key build-pr…",
+ "last_verified_action": "ACQ-851 done 2026-12-11T11:51Z: Built the general guide parent-nursing-home-assisted-living-closing-illinois (names no home) as review PR #266 against main from claude/care-home-closing-guide…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23717,16 +23767,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T11:43Z",
+   "utc": "2026-12-11T11:51Z",
    "since_utc": "2026-12-11T11:27Z",
-   "productive_min": 1,
+   "productive_min": 7,
    "deliverables": [
-    "verification:ACQ-850 form-view check on main 6e57994"
-   ],
-   "current": {
-    "what": "ACQ-852",
-    "since_utc": "2026-12-11T11:41Z"
-   }
+    "verification:ACQ-850 form-view check on main 6e57994",
+    "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
+    "verification:claude/care-home-closing-guide 16f04c9",
+    "guide:PR #266"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -28229,8 +28278,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     266
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-11T17:24Z",
     "last_planned_utc": "2026-12-11T05:24Z",
     "last_plan_result": "Same evidence as the asset-gaps sweep this session: no uncovered decision-stage need with qualifying evidence; one tiny APS online-reporting gap failed the gate (impact 1).",
