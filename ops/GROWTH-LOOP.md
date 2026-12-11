@@ -28,6 +28,12 @@ His eight fields that morning: new customer acquisition channels; referral and d
 
 "I want you to continuously find better ways to grow this business, even if those approaches are things neither of us has considered before."
 
+The owner, 11 December 2026, evening:
+
+"Our intended target was approximately 16 hours of meaningful autonomous work per day, not six hours. When I said I didn't want 16 hours of filler, I meant I wanted productive work, not a reduction in working hours."
+
+"Do not impose arbitrary cooldowns or internal usage restrictions that prevent meaningful work." "Fix the underlying controller and discovery eligibility logic, not just the written instructions." "I want maximum productive utilization, not artificial activity or unnecessary busywork."
+
 ## The goal and how it is counted
 
 Customers, in this order:
@@ -50,17 +56,32 @@ The eight lenses of the first version were all read within twenty minutes. Three
 - New tests waited until fewer than six were running. That cap is gone. The only limit is that each test can be read on its own number or tag.
 - The operator had not shipped posts that had been ready since 4 to 7 December, and three projects waited for them without the operator knowing. Now one file, ops/operator/NEXT.md, says what the operator ships next, and the operator ships from it every day (see The operator).
 
+## What went wrong on 11 December, and what changed
+
+The lab ran, and the worker still stopped. In the 24 hours to the evening of 11 December it held sessions for 3.9 hours and recorded 1.9 of them as productive: 17 starts, nine of them under three minutes, each closed with "no worthwhile work", while 22 strategies were live and the operator's stock of prepared emails covered one of the next five weekdays.
+
+What stopped the work, and what changed in the helper (v4.9) and the planner:
+
+- The day's limit was six hours, set by the supervising session on 10 December on a wrong reading of the owner's words about filler. It is sixteen again, and it was never what stopped the worker: the six hours were not reached.
+- Nothing was due. Each lens had a cadence of twelve hours or more, a session took one lens, and every strategy waited for a read date. Now the lab is always on: when no lens is due by cadence, the one examined longest ago is offered again, and one session takes sprint after sprint until its time is up.
+- A sprint could end in "an assumption decided" or "nothing built, on purpose" and still count. Now a sprint says what it built (a pull request, a packet for the operator, a task, a step on a live strategy, a new strategy with its first test), and one that built nothing is recorded as empty. Eight empty sprints in a row rest the lab for twelve hours: after that many, more would be the filler the owner ruled out.
+- Tests were four emails wide and then waited ten days. A test that small cannot be read. The operator can send 50 emails every weekday, and the stock that feeds it is now work in its own right (STATUS.stock): under 150 prepared items, the next batch is due.
+- After each stop the helper waited two hours or more, by a floor the supervising session set on 5 December. The floor is gone. A session that moved nothing is retried after 30 minutes, and longer only while sessions keep moving nothing.
+- The subscription's own limit is the only other stop. Make watches for it and writes to the owner at once (scenario ESCG Usage Limit Watch). Nothing is bought.
+
 ## The Strategy Lab
 
-Whenever no ready task, sweep angle or project step is due and the day's hours are not used up, a lens is due (STATUS.project_discovery), and the work is a sprint.
+Whenever no ready task, stock batch or project step is due and the day's hours are not used up, a lens is offered (STATUS.project_discovery), and the work is a sprint. One session takes sprint after sprint until its time is up.
 
-A sprint is 45 to 120 minutes on one strategy and ends in one of three things:
+A sprint is measured by what exists afterwards, not by its minutes. It ends in one of these, named when it is recorded (project-discover --built, or --from for a new strategy):
 
-- a new strategy with its first test built: a page or tool as a review pull request, or a packet the operator can ship in its next block without a question;
-- an existing strategy moved a real step: the next version built, the list extended with addresses and facts read that day, the result read and the decision taken;
-- an assumption decided with evidence, and what changes in the work because of it.
+- a new strategy with its first test built, large enough to be read on its number: a page or tool as a review pull request, or a packet the operator can ship in its next block without a question;
+- an existing strategy moved a real step: the next version built, the list extended with addresses and facts read that day, the result read and the decision carried out (step:PJnn, with the pull request, packet or task it made);
+- a queue task that passed the gate.
 
-A sprint that ends in none of the three is empty. Say so plainly; it is allowed. Two empty sprints in a row on one lens mean its question is worn out: propose a better one in the result.
+An assumption decided with evidence belongs in the result of the sprint that built on it. By itself it is an empty sprint. Say an empty sprint plainly; it is allowed, and it is counted: eight in a row rest the lab for twelve hours. Two in a row on one lens mean its question is worn out: propose a better one in the result.
+
+When a lens is offered before its cadence has passed (beyond_cadence), its evidence has not changed. Do not read it again: build from what the lab already knows, the next asset of a live strategy, a wider test, the fix a decision named, or the best unbuilt idea in the idea bank below.
 
 The lens says where to look, not what to find. You may leave it for a better idea and say so. Look outside this repository first: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you what not to repeat.
 
@@ -178,4 +199,10 @@ Families and older adults near Evanston and the North Shore who are weighing a m
 
 ## Hours
 
-The supervising session sets the worker's daily hours (the planner's budget fields) to what the subscription allowance carries beside the operator's own blocks. The whole of that room is open to the Strategy Lab. Monitoring, the package and ready tasks run regardless.
+The owner's target is about sixteen hours of real work in every twenty-four (planner/budget_hours_per_day 16 and learn_hours_per_day 16, so the whole day is open to the stock, the projects and the lab). There is no weekly cap and no wait between sessions: a session works up to its time (SESSION_MINUTES), closes, and Make starts the next at once while work is eligible.
+
+What ends the work: the sixteen hours; the subscription's own limit, which Make reports to the owner at once and which only he resets or extends (nothing is bought automatically); the lab's rest after eight empty sprints; a real fault.
+
+Long sessions matter. Every start reads the procedure from Airtable (free plan: 1,000 calls a month, two a start) and costs Make operations (10,000 a month). Sixteen hours come from six to ten long sessions, never from dozens of short ones.
+
+Monitoring, the package and ready tasks run regardless.

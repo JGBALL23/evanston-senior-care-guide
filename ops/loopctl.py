@@ -47,7 +47,12 @@ Write commands (edit the working copy only; committing and pushing is the caller
                [--verdict waiting|won|failed|parked]
                                     record one step of a project and its next step (start project:ID before
                                     the work, so that its minutes count as productive time)
-  project-discover LENS --result-file FILE [--from FILE]
+  stock-batch CLASS [--result TEXT]   (v4.9: after a batch for the operator is entered in ops/growth.json; it
+                                    counts what the file shows and adds the batch's minutes to the session)
+  project-discover LENS --result-file FILE [--from FILE] [--built pr:N,packet:PATH,task:ID,step:PJnn]
+                                    (v4.9: --built says what the sprint built; without it and without --from
+                                    the sprint is recorded as empty. With planner/project_discovery/always_on
+                                    one session takes sprint after sprint.)
                                     record the session's one project-discovery assignment (status shows it
                                     under project_discovery when no project step is due and no frontier
                                     question is open): with --from it starts the project found, without it
@@ -78,6 +83,8 @@ Write commands (edit the working copy only; committing and pushing is the caller
                                     Exit 6 likewise while status shows project_discovery.due (every project
                                     waits, no frontier question is open and this session has not done its
                                     discovery assignment).
+                                    Exit 6 likewise while status shows stock.due (v4.9: the operator's stock of
+                                    prepared items is under planner/stock/target_ready).
                                     A rest of backlog discovery follows only a conclusion that found nothing:
                                     a session whose explorations added tasks leaves it due (28 Nov 2026).
 
@@ -112,6 +119,31 @@ WAKE_MIN, WAKE_MAX, WAKE_DEFAULT, WAKE_RETRY = 30, 2880, 720, 120
 # API calls a month, about 32 sessions a day. Small items now ride along with the next session that has a
 # reason to start. Chained sessions (next "yes") are not touched: real work still continues at once.
 IDLE_WAKE_FLOOR = 120
+# SIXTEEN HOURS, v4.9 (owner, 11 Dec 2026, 16:36 Chicago: "Our intended target was approximately 16 hours of
+# meaningful autonomous work per day, not six hours." "Do not impose arbitrary cooldowns or internal usage
+# restrictions that prevent meaningful work." "Fix the underlying controller and discovery eligibility logic,
+# not just the written instructions." "I want maximum productive utilization, not artificial activity.").
+# THE AUDIT of that day: in the 24 hours before, the worker held sessions for 3.9 hours and recorded 1.9 of
+# them as productive; 17 starts, 9 under three minutes, every close "no-worthwhile-work", while 22 projects
+# were live and the operator's stock of prepared emails covered one day of five. The daily limit (6 hours,
+# set by the supervising session on 10 Dec) was never reached: nothing was DUE. Every lens had a cadence of
+# 12 hours or more, every project a read date, a session took one lens, and each stop was followed by a wait
+# of two hours or more (the floor above). So:
+#   - planner/idle_wake_floor_minutes and planner/retry_minutes replace the fixed waits (0 and 30);
+#   - OPERATOR STOCK (stock_view): too few prepared items for the operator's coming days is eligible work;
+#   - the lab is ALWAYS ON (planner/project_discovery/always_on): when no lens is due by cadence the one
+#     examined longest ago is offered, sprint after sprint in one session; a sprint says what it BUILT, and
+#     only a run of sprints that built nothing rests the lab;
+#   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
+#     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
+HELPER_VERSION = "4.9 (11 Dec 2026)"
+IDLE_FLOOR_DEFAULT, RETRY_DEFAULT, RETRY_MAX = 0, 30, 240
+STOCK_TYPES = ("email_draft", "form_message", "followup_draft", "email_followup", "newsletter_item")
+STOCK_TARGET_DEFAULT, STOCK_REST_MAX_H = 150, 24
+LAB_REST_AFTER, LAB_REST_HOURS = 8, 12
+SESSION_FLOOR_DEFAULT = 120      # minutes: a close for "time" before this is refused while work is eligible
+BUILT_KINDS = ("pr", "packet", "task", "step")
+PATHS = {}
 DUE_GRACE_MIN = 30
 FB_AVENUES = ("needs", "search", "channels", "quality", "frontier")
 FR_MIN_SESSION, FR_PER_DAY, FR_MAX_OPEN = 1, 4, 60
@@ -445,6 +477,64 @@ def frontier_view(d, now, run=None, room=True):
                      for q in open_q[:3]]}
 
 
+def stock_view(d, now, room=True):
+    """OPERATOR STOCK (v4.9). The operator, the supervising session, sends up to planner/stock/per_weekday
+    prepared emails each weekday and nothing else reaches people. While fewer than planner/stock/target_ready
+    items are ready in ops/growth.json, preparing the next batch is eligible work: it starts sessions and keeps
+    the chain going while the usage reserve has room. The worker may rest it with a reason when a batch cannot
+    be written honestly (planner/stock/rest_until_utc and rest_reason, at most STOCK_REST_MAX_H hours ahead):
+    the stock is never padded. An unreadable file is neither a reason to start nor to stop. Read only."""
+    pl = d.get("planner") or {}
+    sk = pl.get("stock") if isinstance(pl.get("stock"), dict) else {}
+    enabled = bool(sk.get("enabled")) and bool(pl.get("enabled", True))
+    target = sk.get("target_ready")
+    target = target if isinstance(target, int) and not isinstance(target, bool) and target > 0 else STOCK_TARGET_DEFAULT
+    ready, by_class, unreadable = None, {}, None
+    if enabled and PATHS.get("_stock") is not None:
+        ready, by_class, unreadable = PATHS["_stock"]      # read once per call of the helper
+    elif enabled:
+        try:
+            with open(PATHS.get("growth") or "ops/growth.json", encoding="utf-8") as fh:
+                rows = json.load(fh).get("ready") or []
+            items = [i for i in rows if isinstance(i, dict) and i.get("status") == "ready" and i.get("type") in STOCK_TYPES]
+            ready = len(items)
+            for i in items:
+                k = short(str(i.get("class") or i.get("type") or "other"), 40)
+                by_class[k] = by_class.get(k, 0) + 1
+        except Exception as e:
+            unreadable = short(str(e), 120)
+        PATHS["_stock"] = (ready, by_class, unreadable)
+    rest = parse_ts(sk.get("rest_until_utc"))
+    if rest is not None:
+        rest = min(rest, now + dt.timedelta(hours=STOCK_REST_MAX_H))
+    resting = rest is not None and rest > now
+    wanted = enabled and ready is not None and ready < target
+    due = wanted and bool(room) and not resting
+    return {"enabled": enabled, "due": due, "starts_sessions": due, "wanted": wanted and not resting,
+            "ready": ready, "target": target, "short_by": (target - ready) if wanted else 0,
+            "per_weekday": sk.get("per_weekday"),
+            "by_class": dict(sorted(by_class.items(), key=lambda kv: -kv[1])[:8]),
+            "resting_until": fmt(rest) if (wanted and resting) else None,
+            "rest_reason": short(sk.get("rest_reason") or "", 200) if (wanted and resting) else None,
+            "unreadable": unreadable,
+            "how": (sk.get("how") if (isinstance(sk.get("how"), str) and due) else None),
+            "_rest": rest if (wanted and resting) else None}
+
+
+def idle_run(c, skip_run=None):
+    """How many sessions in a row, newest first, ended without anything done, changed, delivered or timed as
+    productive. A session that finds eligible work and moves nothing is a failure, not a lack of work: its retry
+    waits longer each time (RETRY_DEFAULT, doubled, up to RETRY_MAX) so that a fault cannot spend starts."""
+    n = 0
+    for s_ in c.get("sessions") or []:
+        if not isinstance(s_, dict) or s_.get("run") == skip_run:
+            continue
+        if s_.get("done") or s_.get("changed") or s_.get("deliverables") or s_.get("productive_min"):
+            break
+        n += 1
+    return n
+
+
 PJ_STATUSES = ("active", "waiting", "won", "failed", "parked")
 
 
@@ -611,6 +701,27 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
         oldest = min(seen, key=lambda x: x[0])[1]
         due_l.append(oldest)
         later = [x for x in later if x[1] != oldest["id"]]
+    # ALWAYS ON (v4.9; owner, 11 Dec 2026). A cadence says how often a lens's evidence changes; it no longer
+    # closes the lab. When no lens is due by cadence, the one examined longest ago is offered again, and a
+    # sprint there has to BUILD (project-discover --built). Only LAB_REST_AFTER sprints in a row that built
+    # nothing rest the lab, until a lens comes due by cadence or the rest ends: after that many empty sprints
+    # further ones would be the filler the owner ruled out, and the hours go to the stock and the projects.
+    always_on = bool(pdc.get("always_on"))
+    lab = pdc.get("lab") if isinstance(pdc.get("lab"), dict) else {}
+    streak = lab.get("empty_streak")
+    streak = streak if isinstance(streak, int) and not isinstance(streak, bool) and streak >= 0 else 0
+    rest_after = pdc.get("rest_after_empty")
+    rest_after = rest_after if isinstance(rest_after, int) and not isinstance(rest_after, bool) and rest_after >= 1 else LAB_REST_AFTER
+    rest_until = parse_ts(lab.get("rest_until_utc"))
+    resting = bool(always_on and streak >= rest_after and rest_until is not None and rest_until > now)
+    beyond = False
+    if always_on and enabled and not due_l and seen and not resting:
+        oldest = min(seen, key=lambda x: x[0])[1]
+        due_l.append(oldest)
+        later = [x for x in later if x[1] != oldest["id"]]
+        beyond = True
+    if resting:
+        later.append((rest_until, "the lab's rest ends"))
     mine = [e for e in log if run and e.get("run") == run]
     wanted = enabled and bool(due_l)
     why_not = None
@@ -623,12 +734,22 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
             why_not = "the usage reserve is in its last quarter (kept for monitoring, the daily package and ready tasks)"
     starts = wanted and why_not is None
     first = due_l[0] if due_l else None
-    for_me = starts and not mine
     found_here = next((e.get("project") for e in mine if e.get("project")), None)
-    may_go_on = bool(starts and mine and not found_here)
+    if always_on:
+        # one session works sprint after sprint until its time is up: the hours come from long sessions, not
+        # from a start per lens (every start reads the procedure and costs Make and Airtable calls)
+        for_me = starts
+        may_go_on = bool(starts and mine)
+    else:
+        for_me = starts and not mine
+        may_go_on = bool(starts and mine and not found_here)
     show = for_me or may_go_on
     return {"enabled": enabled, "due": for_me, "starts_sessions": starts, "waiting_for": why_not,
             "this_session": len(mine), "found_here": found_here, "may_continue": may_go_on,
+            "always_on": always_on, "beyond_cadence": beyond,
+            "lab": {"empty_streak": streak, "rest_after_empty": rest_after,
+                    "resting_until": fmt(rest_until) if resting else None,
+                    "built_this_session": [b for e in mine for b in (e.get("built") or [])]},
             "lens": ({"id": first["id"], "name": first.get("name"), "evidence": first.get("evidence"),
                       "question": first.get("question")} if (show and first) else None),
             # planner/project_discovery/how, when it is a text, replaces the built-in instruction (11 Dec 2026):
@@ -648,6 +769,8 @@ def eligible_work(st):
         w.append("daily package cut")
     if st.get("ready"):
         w.append("ready tasks: " + ", ".join(str(t.get("id")) for t in st["ready"][:6]))
+    if (st.get("stock") or {}).get("starts_sessions"):
+        w.append("operator stock: %s ready of %s" % (st["stock"]["ready"], st["stock"]["target"]))
     if st.get("recheck_due"):
         w.append("rechecks: " + ", ".join(str(t.get("id")) for t in st["recheck_due"][:6]))
     if st.get("open_items"):
@@ -872,7 +995,11 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     pdv = project_discovery_view(d, now, run, room, bool(pjv["due"]), bool(frv["more"] and frv["room"]))
     for when_, lens_id in pdv.pop("_later"):
         future.append((when_, "project discovery: lens " + lens_id))
-    if not room and (fbv["wanted"] or frv["more"] or frv["enabled"] or pjv["due"] or pdv["lenses_due"]):
+    skv = stock_view(d, now, room)
+    if skv["_rest"] is not None:
+        future.append((skv["_rest"], "operator stock: its rest ends"))
+    skv.pop("_rest", None)
+    if not room and (fbv["wanted"] or frv["more"] or frv["enabled"] or pjv["due"] or pdv["lenses_due"] or skv["wanted"]):
         free = room_free_at(d, now, *(closing or ()))
         if free is not None and free > now:
             future.append((free, "usage reserve has room for discovery again"))
@@ -894,7 +1021,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     next_due = future[0][0] if future else None
     eligible = (pipeline + len(handoff) + (1 if plan["due"] else 0) + len(sweep["due"]) + (1 if fbv["due"] else 0)
                 + (1 if pkv["due"] else 0) + (1 if frv["starts_sessions"] else 0) + len(pjv["due"] if pjv["starts_sessions"] else [])
-                + (1 if pdv["starts_sessions"] else 0))
+                + (1 if pdv["starts_sessions"] else 0) + (1 if skv["starts_sessions"] else 0))
     # The wake time is the first moment at which a session would really find work. Since 27 Nov 2026 Make's
     # timer looks every 15 minutes (Core plan), so a wake set one grace before something that has no grace
     # (the package window) would start a session that finds nothing due. Candidates: every due time and
@@ -931,12 +1058,14 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         "sweep": sweep,
         "fallback": fbv,
         "projects": pjv,
+        "stock": skv,
         "project_discovery": pdv,
         "frontier": frv,
         "strategy": strategy_view(d, now),
         "package": pkv,
         "addenda": addenda_view(d, now),
         "budget": bud_now,
+        "helper": HELPER_VERSION,
         "eligible": eligible,
         "work_now": eligible > 0 or mon_due,
         "grace_minutes": int(g.total_seconds() // 60),
@@ -1140,6 +1269,8 @@ def main():
     p.add_argument("--verdict", default="")
     p.add_argument("--fallback-skipped", default="")
     p.add_argument("--package-skipped", default="")
+    p.add_argument("--built", default="")
+    p.add_argument("--growth")
     a = p.parse_args()
 
     if a.result_file:
@@ -1158,6 +1289,7 @@ def main():
         fail("bad --now")
     target = a.file or a.loop
     d = load(target)
+    PATHS["growth"] = a.growth or os.path.join(os.path.dirname(a.loop) or ".", "growth.json")
     try:
         with open(a.cloud, encoding="utf-8") as fh:
             rows_ = ((json.load(fh).get("scoreboard") or {}).get("search_console") or [])
@@ -1328,6 +1460,20 @@ def main():
                         if not isinstance(s_, dict) or (s_.get("last_utc") and parse_ts(s_["last_utc"]) is None):
                             problems.append("planner/project_discovery/state/%s is malformed" % k)
                             break
+        if pl is not None:
+            skk = pl.get("stock")
+            if skk is not None:
+                if not isinstance(skk, dict):
+                    problems.append("planner/stock is not an object")
+                elif skk.get("rest_until_utc") and parse_ts(skk["rest_until_utc"]) is None:
+                    problems.append("planner/stock/rest_until_utc is unreadable")
+            labk = (pl.get("project_discovery") or {}).get("lab") if isinstance(pl.get("project_discovery"), dict) else None
+            if labk is not None and (not isinstance(labk, dict) or (labk.get("rest_until_utc") and parse_ts(labk["rest_until_utc"]) is None)):
+                problems.append("planner/project_discovery/lab is malformed")
+            for k_ in ("budget_hours_per_day", "learn_hours_per_day"):
+                v_ = pl.get(k_)
+                if v_ is not None and not (isinstance(v_, (int, float)) and not isinstance(v_, bool) and 0 <= v_ <= 24):
+                    problems.append("planner/%s must be a number of hours between 0 and 24" % k_)
         for t in d.get("queue") or []:
             if t.get("not_run") is not None and not (isinstance(t["not_run"], list) and all(isinstance(x, str) for x in t["not_run"])):
                 problems.append("task %s: not_run must be a list of run ids" % t.get("id"))
@@ -1361,7 +1507,8 @@ def main():
             prev["utc"] = fmt(now)
             c["lock"] = prev
         else:
-            c["lock"] = {"holder": run, "utc": fmt(now), "since_utc": fmt(now)}
+            c["lock"] = {"holder": run, "utc": fmt(now), "since_utc": fmt(now),
+                         "stock_ready_start": stock_view(d, now)["ready"]}
         save(target, d)
         out({"locked": False, "holder": run, "took_over": took_over})
 
@@ -1580,6 +1727,43 @@ def main():
         pj.append(new)
         return new["id"]
 
+    if cmd == "stock-batch":
+        # OPERATOR STOCK (v4.9): one batch written, checked and entered in ops/growth.json. It records what the
+        # file shows, not what the session says: a batch that added nothing is not recorded.
+        pl = d.setdefault("planner", {})
+        c = controller(d)
+        run = c["lock"].get("holder")
+        if not run:
+            fail("no session holds the lock")
+        if not args:
+            fail("usage: stock-batch CLASS [--result TEXT] (after the batch's items are entered in ops/growth.json)")
+        skv = stock_view(d, now)
+        if skv["ready"] is None:
+            fail("the stock cannot be counted: planner/stock is off or ops/growth.json is unreadable (%s)" % skv.get("unreadable"))
+        lk = c["lock"]
+        before = lk.get("stock_ready_last") if isinstance(lk.get("stock_ready_last"), int) else lk.get("stock_ready_start")
+        grew = (skv["ready"] - before) if isinstance(before, int) else None
+        if grew is not None and grew <= 0:
+            out({"rejected": True, "reason": "ops/growth.json shows %d ready items and showed %d before this batch: nothing "
+                 "was added. Enter each item of the batch under ready (status ready, a type the operator sends, class, "
+                 "not_before_utc, the text file) and run this again. A batch that could not be written honestly is "
+                 "not recorded: rest the stock with its reason (planner/stock/rest_until_utc and rest_reason)."
+                 % (skv["ready"], before)}, 5)
+        lk["stock_ready_last"] = skv["ready"]
+        sk = pl.setdefault("stock", {})
+        slog = sk.setdefault("log", [])
+        slog.append({"utc": fmt(now), "run": run, "class": short(args[0], 60), "added": grew, "ready": skv["ready"],
+                     "note": short(a.result or "", 300)})
+        del slog[:-40]
+        cur_what = (lk.get("current") or {}).get("what") or ""
+        mins = end_current(c, cur_what if cur_what.startswith("stock:") else "stock:" + args[0], now,
+                           "stock:%s +%s (ready %d of %d)" % (short(args[0], 40), grew if grew is not None else "?",
+                                                               skv["ready"], skv["target"]))
+        save(target, d)
+        out({"ok": True, "class": args[0], "added": grew, "ready": skv["ready"], "target": skv["target"], "minutes": mins,
+             "now": ("next batch, another class: start stock:<class>" if skv["ready"] < skv["target"] else
+                     "the stock is at its target: go on with project steps and the lab")})
+
     if cmd == "project-discover":
         pl = d.setdefault("planner", {})
         c = controller(d)
@@ -1595,12 +1779,14 @@ def main():
             fail("unknown lens %s; the lenses are: %s" % (args[0], ", ".join(l["id"] for l in lenses)))
         room = discovery_room(budget_view(d, now))
         pdv = project_discovery_view(d, now, run, room)
-        if pdv.get("found_here"):
+        if pdv.get("found_here") and not pdv.get("always_on"):
             out({"rejected": True, "reason": "this session found project %s through discovery: develop it (start "
                  "project:%s, then project-step). A project found is worked, not followed by a search for the "
                  "next one; the next session takes the next lens at once." % (pdv["found_here"], pdv["found_here"]),
                  "lenses_due": pdv["lenses_due"]}, 5)
-        if lens["id"] not in pdv["lenses_due"]:
+        # ALWAYS ON (v4.9): the order of the lenses is advice, not a gate. A sprint that took an hour is recorded
+        # even when another lens came due by cadence meanwhile; what bounds the lab is what the sprints build.
+        if lens["id"] not in pdv["lenses_due"] and not pdv.get("always_on"):
             last = ((pdc.get("state") or {}).get(lens["id"]) or {}).get("last_utc")
             out({"rejected": True, "reason": "lens %s was examined at %s and its evidence has not had time to change "
                  "(cadence %s hours). Take a lens that is due." % (lens["id"], last, lens.get("cadence_hours") or PD_CADENCE_H),
@@ -1608,8 +1794,48 @@ def main():
         if len(a.result.strip()) < PD_RESULT_MIN:
             fail("--result needs the sources you read with their dates, the candidates you compared and why each was "
                  "chosen or rejected (at least %d characters): it is what the next discovery builds on" % PD_RESULT_MIN)
+        # WHAT THE SPRINT BUILT (v4.9). A sprint ends in something that exists: a review pull request (pr:N), a
+        # packet the operator can ship (packet:PATH of the file that holds it), a queue task that passed the gate
+        # (task:ID), a step recorded on a live project in this session (step:PJnn), or a new project (--from).
+        # What cannot be checked here (the pull request) is read by the supervising session at its daily check.
+        built = []
+        for raw in [x for x in re.split(r"[,\s]+", a.built.strip()) if x]:
+            kind, _, ref = raw.partition(":")
+            kind, ref = kind.strip().lower(), ref.strip()
+            if kind not in BUILT_KINDS or not ref:
+                fail("--built takes pr:N, packet:PATH, task:ID or step:PJnn, separated by commas (a new project is "
+                     "given with --from FILE); got %s. Nothing was recorded." % raw)
+            if kind == "pr" and not ref.isdigit():
+                fail("--built pr:N needs the number of the review pull request; got %s. Nothing was recorded." % raw)
+            if kind == "task" and ref not in all_ids(d):
+                fail("--built task:%s: no task with that id is in the queue or among the completed. Nothing was recorded." % ref)
+            if kind == "step":
+                pj_ = next((x for x in (pl.get("projects") or []) if str(x.get("id")).lower() == ref.lower()), None)
+                if pj_ is None or not any(isinstance(e, dict) and e.get("run") == run for e in (pj_.get("log") or [])):
+                    fail("--built step:%s: this session has recorded no project-step on that project. Record the step "
+                         "first (start project:%s, the work, project-step), then the sprint. Nothing was recorded." % (ref, ref))
+                ref = pj_["id"]
+            if kind == "packet" and not os.path.exists(ref):
+                fail("--built packet:%s: no such file in the working copy (give the path from the repository root, "
+                     "for example ops/proposals/<file>.md or ops/operator/NEXT.md). Nothing was recorded." % ref)
+            built.append("%s:%s" % (kind, ref))
         new_id = new_project(pl.setdefault("projects", []), load(a.src), run, lens["id"]) if a.src else None
+        if new_id:
+            built.insert(0, "project:" + new_id)
+        lab = pdc.setdefault("lab", {})
+        streak0 = pdv["lab"]["empty_streak"]
+        if built:
+            lab["empty_streak"] = 0
+            lab.pop("rest_until_utc", None)
+        else:
+            lab["empty_streak"] = streak0 + 1
+            if pdc.get("always_on") and lab["empty_streak"] >= pdv["lab"]["rest_after_empty"]:
+                hours_ = pdc.get("rest_hours")
+                hours_ = hours_ if isinstance(hours_, (int, float)) and not isinstance(hours_, bool) and hours_ > 0 else LAB_REST_HOURS
+                lab["rest_until_utc"] = fmt(now + dt.timedelta(hours=hours_))
+        lab["last_utc"] = fmt(now)
         entry = {"utc": fmt(now), "run": run, "lens": lens["id"], "added": 1 if new_id else 0, "project": new_id,
+                 "built": built, "beyond_cadence": bool(pdv.get("beyond_cadence")),
                  "result": short(a.result, PD_RESULT_KEEP)}
         pdc.setdefault("state", {})[lens["id"]] = {"last_utc": fmt(now), "run": run, "project": new_id,
                                                    "result": short(a.result, 600),
@@ -1618,12 +1844,29 @@ def main():
         log.insert(0, entry)
         del log[PD_LOG_KEEP:]
         pdc.pop("replace_failed", None)
-        deliverable = ("project:%s found (lens %s)" % (new_id, lens["id"])) if new_id else ("discovery:%s no project" % lens["id"])
+        deliverable = (("project:%s found (lens %s)" % (new_id, lens["id"])) if new_id else
+                       ("lab:%s built %s" % (lens["id"], ", ".join(built))) if built else None)
         mins = end_current(c, "discover:" + args[0], now, deliverable)
         if mins is None:
             mins = end_current(c, "discover:" + lens["id"], now)
         save(target, d)
-        left = project_discovery_view(d, now, run, room)["lenses_due"]
+        after = project_discovery_view(d, now, run, room)
+        left = after["lenses_due"]
+        if pdc.get("always_on"):
+            out({"ok": True, "lens": lens["id"], "project": new_id, "built": built, "minutes": mins,
+                 "empty_sprint": not built, "lab": after["lab"], "lenses_due_left": left,
+                 "now": ("develop %s in this session: start project:%s, do its first step, project-step %s --run %s "
+                         "--result-file FILE --new-evidence \"<next step>\"; then the next sprint"
+                         % (new_id, new_id, new_id, run)) if new_id else
+                        ("recorded%s. Next sprint in this same session: lens %s (start discover:%s). Close only when "
+                         "the session's time is up (--stop-reason time)."
+                         % ("" if built else " as an EMPTY sprint (%d in a row; after %d the lab rests)"
+                            % (after["lab"]["empty_streak"], after["lab"]["rest_after_empty"]), left[0], left[0])) if left else
+                        ("recorded%s. No lens is offered now%s: take what else is due (stock, project steps), "
+                         "then close." % ("" if built else " as an empty sprint",
+                                          (": the lab rests until %s after %d sprints in a row that built nothing"
+                                           % (after["lab"]["resting_until"], after["lab"]["empty_streak"]))
+                                          if after["lab"]["resting_until"] else ""))})
         out({"ok": True, "lens": lens["id"], "project": new_id, "minutes": mins, "lenses_due_left": left,
              "now": ("develop %s in this session: start project:%s, do its first step, project-step %s --run %s --result-file FILE "
                      "--new-evidence \"<next step>\"" % (new_id, new_id, new_id, run)) if new_id else
@@ -1824,6 +2067,37 @@ def main():
                  "reason": "growth projects have a due next step (%s): work it (THE PROJECTS rule in controller/addenda), record it with "
                            "project-step, then close; or close with --stop-reason time when out of time." % ", ".join(str(x["id"]) for x in st["projects"]["due"]),
                  "projects": st["projects"]}, 6)
+        # TIME (v4.9). A session that closes for time before its time is up causes another start, and every start
+        # reads the procedure from Airtable (free plan: 1,000 calls a month) and spends Make operations: sixteen
+        # hours come from long sessions. Other reasons (context-full, usage-limit, store-error, permission-refused)
+        # pass.
+        floor_t = pl.get("session_floor_minutes")
+        floor_t = floor_t if isinstance(floor_t, int) and not isinstance(floor_t, bool) and floor_t >= 0 else SESSION_FLOOR_DEFAULT
+        elapsed = int((now - start0).total_seconds() // 60) if start0 else None
+        if (a.stop_reason == "time" and elapsed is not None and elapsed < floor_t and st["eligible"] > 0
+                and not st["budget"]["over"] and not a.fallback_skipped.strip() and not pkg_skipped):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "TIME IS NOT UP: this session has run %d minutes and a session works until ELAPSED reaches "
+                           "SESSION_MINUTES minus 15. Work is eligible: %s. Go on with it (a stock batch or a sprint sized "
+                           "to the time left), then close. If something else stops you, name it: --stop-reason "
+                           "context-full (your working context is too large to go on well), usage-limit (put the words "
+                           "usage limit in OUTCOME), store-error or permission-refused."
+                           % (elapsed, "; ".join(eligible_work(st)[:4]) or "see status"),
+                 "elapsed_minutes": elapsed, "floor_minutes": floor_t}, 6)
+        if a.stop_reason in NO_WORK_REASONS and st["stock"]["due"] and not a.fallback_skipped.strip():
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "OPERATOR STOCK is short: %s prepared items are ready for the operator and the target is %s "
+                           "(planner/stock; the operator sends up to %s each weekday and nothing else reaches people). "
+                           "Before closing with %s, write the next batch as stock.how says and commit it. If no batch "
+                           "can be written honestly now (a class is used up, a source cannot be read), rest the stock "
+                           "with the reason: set planner/stock/rest_until_utc '\"<UTC, at most %d hours ahead>\"' and "
+                           "set planner/stock/rest_reason '\"<why>\"', then close. If the session is out of time, close "
+                           "with --stop-reason time; if your working context is too large, --stop-reason context-full; "
+                           "if a usage limit, a store error or a refused permission stops it, --stop-reason usage-limit, "
+                           "store-error or permission-refused (a usage limit: put the words usage limit in OUTCOME). "
+                           "Never pad the stock." % (st["stock"]["ready"], st["stock"]["target"],
+                                                    st["stock"].get("per_weekday") or 50, a.stop_reason, STOCK_REST_MAX_H),
+                 "stock": {k: st["stock"][k] for k in ("ready", "target", "short_by", "by_class", "how")}}, 6)
         # SIX OPEN (supervising session, 3 Dec 2026, on Joseph's standing yes of 2 Dec): sessions kept closing with
         # no-worthwhile-work and no open frontier question, so Make backed off for up to 4.4 hours while the usage
         # reserve had room (rolling 24 h 8.6 of 20 h on 3 Dec). ADD7 and LEARN.md ask for six open questions before
@@ -1873,6 +2147,20 @@ def main():
                            "room, --fallback-skipped does not pass this). Never stop without a close."
                            % (a.stop_reason, max(1, LEARN_MIN_OPEN), st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
+        if (a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and st["project_discovery"].get("always_on")
+                and not a.fallback_skipped.strip()):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "THE LAB IS OPEN: a lens is offered and the day's hours are not used up (%s of %s in 24 hours). "
+                           "A session works sprint after sprint until its time is up: do the sprint as "
+                           "project_discovery.how says and record it with project-discover (--built pr:N, packet:PATH, "
+                           "task:ID or step:PJnn; --from FILE for a new project; neither = an empty sprint, said plainly). "
+                           "Close with --stop-reason time when ELAPSED reaches SESSION_MINUTES minus 15, with "
+                           "--stop-reason context-full when your working context is too large to go on well, or with "
+                           "usage-limit, store-error or permission-refused when one of those stops you (a usage limit: "
+                           "put the words usage limit in OUTCOME). --fallback-skipped \"<the reason>\" passes this "
+                           "check when none of these fits." % (st["budget"].get("used_hours_24h"), st["budget"].get("limit_hours_per_day")),
+                 "lens": st["project_discovery"]["lens"], "how": st["project_discovery"]["how"],
+                 "lab": st["project_discovery"].get("lab")}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
                  "reason": "PROJECT DISCOVERY is due: every project waits, no frontier question is open and this "
@@ -1924,8 +2212,11 @@ def main():
             st = compute(d, now, a.monitor_hours, run, closing=closing)
         # an answered frontier question or another recorded exploration is progress too (a watch or a drop adds
         # no task and no change, and must not break the chain or cause a retry wait)
+        stock0 = c["lock"].get("stock_ready_start") if c["lock"].get("holder") == run else None
+        stock1 = st["stock"]["ready"]
+        stock_grew = isinstance(stock0, int) and isinstance(stock1, int) and stock1 > stock0
         progress = ((a.done + a.changed) > 0 or bool(mine) or st["projects"]["this_session"] > 0
-                    or st["project_discovery"]["this_session"] > 0)
+                    or st["project_discovery"]["this_session"] > 0 or stock_grew)
         next_work = eligible_work(st)
         start = (c["lock"].get("since_utc") or c["lock"].get("utc")) if c["lock"].get("holder") == run else None
         bud = budget_view(d, now, parse_ts(start) if start else None)
@@ -1998,7 +2289,11 @@ def main():
         elif ops_wait:
             wake = WAKE_RETRY
         elif st["eligible"] > 0:
-            wake = WAKE_RETRY
+            # work is eligible and this session moved nothing: a fault, not a lack of work. Retry soon, and
+            # longer after each further session that moves nothing (idle_run), so a fault cannot spend starts.
+            retry = pl.get("retry_minutes")
+            retry = retry if isinstance(retry, int) and not isinstance(retry, bool) and retry >= 15 else RETRY_DEFAULT
+            wake = min(RETRY_MAX, retry * (2 ** min(idle_run(c, run), 3)))
         else:
             wake = st["wake_minutes"]
         ops_why = None
@@ -2036,7 +2331,9 @@ def main():
             mon_last = parse_ts((c.get("monitor") or {}).get("last_utc"))
             if mon_last:
                 hard.append(wake_minutes(fmt(mon_last + dt.timedelta(hours=a.monitor_hours) - grace(d)), now))
-            wake = max(wake, min([IDLE_WAKE_FLOOR] + hard))
+            floor = pl.get("idle_wake_floor_minutes")
+            floor = floor if isinstance(floor, int) and not isinstance(floor, bool) and floor >= 0 else IDLE_FLOOR_DEFAULT
+            wake = max(wake, min([floor] + hard))
         c["sessions"].insert(0, {"run": run, "start_utc": start, "end_utc": fmt(now), "launch": a.launch,
                                  "outcome": a.outcome, "done": a.done, "changed": a.changed, "tasks": a.tasks,
                                  "next": nxt, "wake_minutes": wake, "next_due_utc": st["next_due_utc"],
@@ -2068,6 +2365,9 @@ def main():
                                                        "waiting_for": st["project_discovery"]["waiting_for"]}
                                  if st["project_discovery"]["enabled"] else None,
                                  "projects_stepped": st["projects"]["this_session"],
+                                 "stock": {"ready_start": stock0, "ready_end": stock1, "target": st["stock"]["target"],
+                                           "due_at_close": st["stock"]["due"]} if st["stock"]["enabled"] else None,
+                                 "lab": st["project_discovery"].get("lab"),
                                  "next_work": next_work,
                                  "discovery_room": bool(st["fallback"]["room"])})
         del c["sessions"][80:]
@@ -2080,6 +2380,7 @@ def main():
         out({"next": nxt, "wake_minutes": wake, "done": a.done, "eligible_left": st["eligible"],
              "next_work": next_work, "wake_utc": st.get("wake_utc"),
              "project_discovery": {k: st["project_discovery"][k] for k in ("lenses_due", "waiting_for", "this_session")},
+             "stock": {k: st["stock"][k] for k in ("ready", "target", "due", "resting_until")},
              "discovery_room": bool(st["fallback"]["room"]),
              "next_due_utc": st["next_due_utc"], "budget": bud, "sessions_24h": sessions_24h,
              "handoff_tasks_for_next_session": [t.get("id") for t in blocked_here],
