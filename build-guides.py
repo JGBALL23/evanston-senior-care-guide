@@ -5401,6 +5401,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-pace-program",
+        "figures_except": ("Habitat Health\u2019s locations, phone and email and the HFS zip-code "
+                           "listings for its two Illinois centers, read on 11 December 2026"),
         "bridge": ("PACE is worth understanding even where it does not yet reach, "
                "because the question it answers &mdash; can my parent get full "
                "medical and personal care without leaving home &mdash; is the "
@@ -5481,14 +5483,17 @@ GUIDES = [
                 "&mdash; so a family calling any of these should ask directly whether it "
                 "is actually taking participants yet, rather than assume active service "
                 "from being named on the list.</p>",
-                "<p>For two of those names the operator&rsquo;s own site already "
-                "answers that question. Habitat Health&rsquo;s locations page lists "
-                "centers in California only and says: &ldquo;We currently serve older "
-                "adults in Sacramento, South Los Angeles, and the East Bay, with more "
-                "locations coming soon.&rdquo; It lists no Illinois center, so do not "
-                "count on Annie&rsquo;s Place (South Side Chicago) or Stella&rsquo;s "
-                "Place (East St. Louis) being open yet. The HFS list above is still the "
-                "state&rsquo;s list of designated organizations.</p>",
+                "<p>Habitat Health, which runs two of those, lists only California "
+                "centers on its own locations page and says: &ldquo;We currently serve "
+                "older adults in Sacramento, South Los Angeles, and the East Bay, with "
+                "more locations coming soon.&rdquo; It lists no Illinois center, although "
+                "HFS&rsquo;s zip-code search still lists South Side Chicago zip codes "
+                "under Annie&rsquo;s Place and East St. Louis-area zip codes under Stella "
+                "PACE at Home, both with the contact info@habitathealth.com. So before "
+                "counting on either, ask Habitat Health (1-844-664-2248, or "
+                "info@habitathealth.com) whether that Illinois center is enrolling "
+                "participants now. The HFS list above is still the state&rsquo;s list "
+                "of designated organizations.</p>",
                 "<p>HFS's own zip-code search is how the state tells a family whether "
                 "PACE reaches them, and the tool itself warns up front that PACE "
                 "&ldquo;may not be available in your area.&rdquo; This guide checked it "
@@ -8023,6 +8028,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-parent-refuses-to-move-guardianship",
+        "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
+                           "hours, read on 11 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8154,7 +8161,8 @@ GUIDES = [
                 "Court&rsquo;s own Probate Division page lists Probate Division Services "
                 "at ProbateDivservices@cookcountycourt.com, the division&rsquo;s number, "
                 "312-603-6441, and its office in Room 1202 of the Richard J. Daley "
-                "Center, 50 West Washington St., Chicago. The Office of State Guardian&rsquo;s "
+                "Center, 50 West Washington St., Chicago, open Monday to Friday, 8:30 "
+                "a.m. to 4:30 p.m. The Office of State Guardian&rsquo;s "
                 "toll-free intake number is <strong>1-866-274-8023</strong>.</p>",
             ]),
             ("Before you file", [
@@ -14854,6 +14862,8 @@ GUIDES = [
     },
     {
         "slug": "parent-belongings-moving-assisted-living-evanston",
+        "figures_except": ("the IDPH Environmental Toxicology Program\u2019s TTY line and email "
+                           "address, read on 11 December 2026"),
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
@@ -14973,11 +14983,11 @@ GUIDES = [
                 "Health Division of Environmental Health at (217) 782-5830 "
                 "&ldquo;immediately for cleanup procedures&rdquo;, and not to use a "
                 "vacuum cleaner on the mercury. IDPH&rsquo;s Environmental Toxicology "
-                "Program lists the same number on its own page, with an email address, "
-                "DPH.Tox@illinois.gov, and says the program &ldquo;can perform mercury "
-                "vapor monitoring for reported spills.&rdquo; If you write instead of "
-                "calling, put a phone number in the message so staff can call you "
-                "back.</p>",
+                "Program lists the same number on its own page, with a TTY line, "
+                "800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the "
+                "program &ldquo;can perform mercury vapor monitoring for reported "
+                "spills.&rdquo; If you email, include a phone number in the "
+                "message.</p>",
                 "<p>&ldquo;Mercury&rdquo; is on the Illinois EPA&rsquo;s list of what "
                 "its one-day collections in spring and fall accept, and it says "
                 "household hazardous waste collections funded by Illinois EPA "
