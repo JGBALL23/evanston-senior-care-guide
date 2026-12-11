@@ -632,6 +632,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-856",
+   "task": "Accuracy audit of the live guide assisted-living-money-runs-out-illinois under the review rules (scope rule included), against its sources as they read today",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:assisted-living-money-runs-out-illinois",
+   "priority": 2,
+   "evidence": "live-accuracy sweep 2026-12-11: quotecheck --all on main (1248/1328 quotations FOUND; every NOT FOUND on ilga.gov or legalaidchicago.org pages unreadable here and on guides that already hold live packets); this guide has no packet in ops/reviews/live/, carries an appeal deadline and move-out rules, and is one of 9 pages with a Search Console click in Make's read of 2026-12-09 (9 impressions, 1 click, period 2026-11-09..2026-12-06)",
+   "expected_tour_acquisition_value": "families whose parent's money is running out in assisted living act on the deadline and rights this page states; a wrong rule costs trust at the decision stage",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/assisted-living-money-runs-out-illinois.md with its counts line and 'Verdict: holds' or the corrections with their source sentences",
+   "score": 9.0,
+   "status": "ready",
+   "found_utc": "2026-12-11T17:32Z"
   }
  ],
  "completed": [
@@ -23840,8 +23859,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbrPEABwb3UDqPWVbb",
-   "utc": "2026-12-11T17:27Z",
-   "since_utc": "2026-12-11T17:27Z"
+   "utc": "2026-12-11T17:32Z",
+   "since_utc": "2026-12-11T17:27Z",
+   "productive_min": 5,
+   "current": {
+    "what": "ACQ-856",
+    "since_utc": "2026-12-11T17:32Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
@@ -28919,9 +28943,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-11T05:25Z",
-    "next_check_utc": "2026-12-11T17:25Z",
-    "last_result": "11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotations FOUND, 15 claims scope-checked against sources read today, verdict holds. Noted for the next elder-abuse-reporting audit: IDoA's reporting…",
+    "last_checked_utc": "2026-12-11T17:32Z",
+    "next_check_utc": "2026-12-12T05:32Z",
+    "last_result": "11 Dec 2026: quotecheck --all on main 6e57994: 84 guides, 1248/1328 quotations FOUND, 80 NOT FOUND, all on ilga.gov or legalaidchicago.org pages unreadable here (7 guides, each already holding a live packet) plus one self-reference to the page's own heading (independent-living-evanston, not a defec…",
     "last_added": 1
    },
    {
@@ -29077,6 +29101,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-11T17:32Z live-accuracy +1: 11 Dec 2026: quotecheck --all on main 6e57994: 84 guides, 1248/1328 quotations FOUND, 80 NOT FOUND, all on ilga.gov or legalaidchicago.org pages unreadable her…",
    "2026-12-11T11:52Z demand-questions +0: Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Cons…",
    "2026-12-11T06:01Z page-ladder +2: Third ladder pass on Make's 9 Dec read (period 9 Nov-6 Dec, 70 pages). Rungs recorded in strategy/ladder/pages. Closest to the next rung by impressions x close…",
    "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…",
@@ -29135,8 +29160,7 @@
    "2026-12-07T05:56Z draft-review +0: 7 Dec 2026: drafts 1d2b4c9 holds no guide that is not on main, so no draft lacks a packet in ops/reviews/.",
    "2026-12-07T05:50Z search-console +0: Checked 7 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-06T18:14Z asset-gaps +0: 6 Dec 2026 18:15Z: same evidence as this session's build plan pass: GSC 2 Dec read (no newer) fully covered by live slugs; no new dated family or partner quest…",
-   "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…",
-   "2026-12-06T18:13Z draft-review +0: 6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, m…"
+   "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
