@@ -23767,7 +23767,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T11:51Z",
+   "utc": "2026-12-11T11:52Z",
    "since_utc": "2026-12-11T11:27Z",
    "productive_min": 7,
    "deliverables": [
@@ -23775,7 +23775,11 @@
     "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
     "verification:claude/care-home-closing-guide 16f04c9",
     "guide:PR #266"
-   ]
+   ],
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-11T11:51Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -28319,9 +28323,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-11T11:30Z",
-    "last_planned_utc": "2026-12-10T11:30Z",
-    "last_plan_result": "10 Dec 2026, second pass: 12 more Google-suggestion probes (nursing home discharge, transfer, visiting, private room, hospice and respite in Illinois; memory care rules; Aging Care Connections): 10 returned nothing, 'illinois memory care regulations' is covered by illinois-memory-care-assisted-livi…"
+    "cooldown_until_utc": "2026-12-12T11:52Z",
+    "last_planned_utc": "2026-12-11T11:52Z",
+    "last_plan_result": "Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinois (3 suggestions) = keyword variant of illinois-supportive-living-program ('What it is, and what it is not'); medicaid respite care illinois…"
    },
    {
     "id": "search",
@@ -28728,6 +28732,7 @@
    }
   ],
   "log": [
+   "2026-12-11T11:52Z demand +0: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinoi…",
    "2026-12-11T09:28Z search +0: 11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2…",
    "2026-12-11T06:24Z distribution +0: 11 Dec 2026, same session: after ACQ-848 no further distribution candidate in the evidence read this session (every open group slot to 26 Dec and the January s…",
    "2026-12-11T06:23Z distribution +1: 11 Dec 2026: read NEXT.md section 1, growth.json ready post_text (26 ready, 14 banked), state.json venues, cloud.json metrics.per_tag. Passed: ACQ-848, texts f…",
@@ -28766,8 +28771,7 @@
    "2026-12-07T05:55Z build +0: 7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAN…",
    "2026-12-07T05:55Z publish +0: 7 Dec 2026 06:0xZ: drafts (1d2b4c9) has no page that is not on main (79 slugs on main, 67 on drafts, none missing from main); DEMAND.md Open is empty; package …",
    "2026-12-06T18:14Z publish +0: 6 Dec 2026 18:15Z: package #209 and batch #195 merged; no page on drafts that is not on main; no packet awaiting packaging. Open review PRs #210-#212 (clean) g…",
-   "2026-12-06T18:14Z build +0: 6 Dec 2026 18:15Z: evidence = Make GSC read 2 Dec 20:11Z (period 2-29 Nov, repeated in this start's payload; no newer read) re-mapped query by query this sessi…",
-   "2026-12-06T08:29Z demand +0: Demand plan pass 6 Dec 2026. Read: Google suggestions 6 Dec for reverse mortgage + assisted living (4 phrasings), Medicare observation status (3), hospice in a…"
+   "2026-12-06T18:14Z build +0: 6 Dec 2026 18:15Z: evidence = Make GSC read 2 Dec 20:11Z (period 2-29 Nov, repeated in this start's payload; no newer read) re-mapped query by query this sessi…"
   ],
   "budget_hours_per_day": 6.0,
   "budget_hours_per_week": 0,
@@ -28842,9 +28846,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-10T11:28Z",
-    "next_check_utc": "2026-12-11T11:28Z",
-    "last_result": "10 Dec 2026: answered by this session's demand plan pass (same evidence: Google suggestions for 27 probes and the 9 Dec Search Console read); its one survivor ACQ-814 (Medicaid and prepaid funeral) is counted there.",
+    "last_checked_utc": "2026-12-11T11:52Z",
+    "next_check_utc": "2026-12-12T11:52Z",
+    "last_result": "Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinois (3 suggestions) = keyword variant of illinois-supportive-living-program …",
     "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
@@ -28985,6 +28989,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-11T11:52Z demand-questions +0: Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Cons…",
    "2026-12-11T06:01Z page-ladder +2: Third ladder pass on Make's 9 Dec read (period 9 Nov-6 Dec, 70 pages). Rungs recorded in strategy/ladder/pages. Closest to the next rung by impressions x close…",
    "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…",
    "2026-12-11T05:46Z site-health +0: Checked 11 Dec 2026: live sitemap 87 URLs, all HTTP 200 with a phone agent; tour checklist PDF, January .ics, styles/app/assessment/nav/paying-nav JS and /?tou…",
@@ -29043,8 +29048,7 @@
    "2026-12-07T05:50Z search-console +0: Checked 7 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-06T18:14Z asset-gaps +0: 6 Dec 2026 18:15Z: same evidence as this session's build plan pass: GSC 2 Dec read (no newer) fully covered by live slugs; no new dated family or partner quest…",
    "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…",
-   "2026-12-06T18:13Z draft-review +0: 6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, m…",
-   "2026-12-06T08:29Z demand-questions +0: 6 Dec 2026: answered inside the demand plan pass of this session (same evidence); 0 passed the gate. Tour-checklist candidate waits for a GSC query or a dated …"
+   "2026-12-06T18:13Z draft-review +0: 6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, m…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
