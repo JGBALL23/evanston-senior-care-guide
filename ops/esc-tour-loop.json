@@ -23317,15 +23317,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:53Z",
+   "utc": "2026-12-11T01:55Z",
    "since_utc": "2026-12-11T01:26Z",
-   "productive_min": 19,
+   "productive_min": 20,
    "deliverables": [
     "project:PJ15 build",
     "project:PJ17 build",
     "project:PJ16 build",
     "project:PJ16 measure",
-    "project:PJ18 measure"
+    "project:PJ18 measure",
+    "project:PJ19 investigate",
+    "project:PJ15 measure"
    ]
   },
   "monitor": {
@@ -47814,11 +47816,11 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "Step 3 rest: a reader note for the PJ16 newsletters and the one follow-up giving the holiday-visit page to organisations that answered (only where their follow-up is unused); hol- posts for 23 Dec to 4 Jan in NEXT.md; then read hol-lf-1213 at +48 h (15 Dec 15:30Z).",
+    "next_step": "Step 4: read hol-lf-1213 at +48 h (15 Dec 15:30Z) and each later hol- post at +48 h from cloud.json metrics.per_tag; if the first two link posts bring 0 genuine visitors, change the hook before 21 Dec; confirm PR #260 is in the 12 Dec package.",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
-    "status": "active",
-    "stage": "build",
+    "status": "waiting",
+    "stage": "measure",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
     "log": [
@@ -47827,10 +47829,16 @@
       "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
       "result": "Steps 1 to 3 (part), 11 Dec 2026. Evidence read today: the live guide /guides/noticed-changes-in-parent-holiday-visit/ (reviewed 27 Nov; fetched 11 Dec: it already is the holiday-visit page of step 2a, sourced, ending in the six questions), so no new page; medicare.gov/coverage/yearly-wellness-visits and ilaging.illinois.gov/resources/helpline-main.html (quotations re-found word for word); state.json posts and venues; Search Console read of 9 Dec (via Make). Built: (2b) review PR #260, one six-word seasonal line above the six questions ('Holiday visit raised questions? Start here.'), home 859/860 words, path 220/225, every suite passes; removal queued as ACQ-837 for 21 Jan. (3) four hol- link posts in ops/growth.json, scheduled in ops/operator/NEXT.md: hol-lf-1213 (13 Dec, Lake Forest), hol-nsh-1218 (before the visit), hol-wil-1221 (after: six questions), hol-wnk-1222 (after: three steps, holiday page). Not done yet: the reader note for the newsletters project (PJ16), the follow-up giving the page to organisations that answered, posts for 23 Dec to 4 Jan. Numbers it should move: hol- genuine visitors and assessment starts (baseline 26 Nov to 10 Dec: 38 visitors, 4 starts, 4 tour-form views, 0 requests); first read hol-lf-1213 at 15 Dec 15:30Z.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-11T01:55Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Step 3 continued, 11 Dec 2026: the reader note for newsletters is written into PJ16's three follow-ups (em-1214n01, em-1214n02, em-1216n03, notes tagged nl-glv, nl-nft, nl-skp, each pointing to the holiday-visit page); one more post, hol-nsh-1226 (26 Dec, see a community before the family flies home, the tour checklist; claims checked on the live home page today), in growth.json and NEXT.md. Posts now planned: hol-lf-1213, hol-nsh-1218, hol-wil-1221, hol-wnk-1222, hol-nsh-1226. Not done: the follow-up giving the page to organisations that answered (their one follow-up is mostly used or queued as PJ12/PJ14 questions; not written again).",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": null,
-    "updated_utc": "2026-12-11T01:43Z"
+    "not_before_utc": "2026-12-15T15:30Z",
+    "updated_utc": "2026-12-11T01:55Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -47920,14 +47928,23 @@
     "metric": "Genuine visitors from outside the Chicago area on Evanston and tour-path pages (a new count from the scoreboard notes); visitors and tour-form views on the new page and its tags. Baseline to be counted in step 1.",
     "why": "Supervising session, 11 Dec 2026. A grown child in another state cannot ask neighbours: such a family depends on what it can read from far away and tours when it visits, and the holiday weeks are when it visits. Our counts call a visitor local by where the device is, and our pages speak to someone who is here. This is an assumption to test, not a finding.",
     "plan": "1 EVIDENCE today: in ops/cloud.json scoreboard notes since 22 Nov, how many genuine visitors to Evanston or tour-path pages were outside the Chicago area; public threads of the last 24 months in which someone far away arranges care for a parent in Evanston, the North Shore or the north side (what they ask, in what order); the first results page for three such searches. 2 If it holds, BUILD the page and its one-page plan from official sources and our own who-to-call sheet. 3 WHO STILL REACHES THEM: alumni offices and associations of local high schools and the university, congregations with members who moved away: a list with role addresses and, for each, one question only it can answer. 4 MEASURE 28 days after the page is indexed and first passed on.",
-    "next_step": "Now: step 1, written up with counts; then decide between building and closing.",
+    "next_step": null,
     "kill_when": "Step 1 finds fewer than five public cases in 24 months and no such visitors in our own notes; or the page draws fewer than 10 genuine visitors in its first 28 days.",
     "id": "PJ19",
-    "status": "active",
+    "status": "failed",
     "stage": "investigate",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-11T01:54Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Step 1, 11 Dec 2026 (ops/research/far-away-families-2026-12-11.md). Our own notes (cloud.json scoreboard.daily, 22 Nov to 10 Dec): 58 genuine visitors; about 20 have a place recorded and all are in the Chicago area; every beacon from outside the area was datacenter, scanner or crawler traffic; visitors from another state: 0. Public cases: four web searches today (quoted family phrases with Evanston; Reddit r/evanston and r/AgingParents; long-distance caregiver with Evanston, Skokie, Wilmette, North Shore; out-of-state help finding assisted living in Evanston) found no thread by a family elsewhere arranging care here; results were directories, general long-distance forums (AgingCare, AARP Community) and local providers' blogs (Arbor Company Highland Park and Park Ridge, Visiting Angels Northbrook, Assisting Hands Arlington Heights). The kill rule written into the project holds: fewer than five public cases (0) and no such visitors (0). Closed as failed. Limit: two thirds of the monitor notes give no place. Reopens on a tour request, a reply or a monitor note showing a family deciding from another state, or hol- posts drawing visitors from outside Illinois; PJ15 already serves the visiting son or daughter while in town.",
+      "stage": "investigate"
+     }
+    ],
+    "not_before_utc": null,
+    "updated_utc": "2026-12-11T01:54Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48342,7 +48359,11 @@
      "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?"
     }
    ],
-   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" This assignment is there whenever no ready task, sweep angle or project step is due. The lens says where to look, not what to find; leave it for a better idea and say so. ONE SPRINT = one strategy moved a real step, 45 to 120 minutes of work, never a skim of the records. (1) python3 ops/loopctl.py start discover:<lens id>. Read ops/GROWTH-LOOP.md: the goal, what has been learned, the idea bank, the limits. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md. (5) Record it. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project or ended in a decision: project-step that project if there is one, then project-discover <lens id> --result-file RESULT.txt saying what moved. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next lens. An empty sprint is allowed and is said plainly; after two empty sprints on one lens, propose a better question for it in the result. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on)."
+   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" This assignment is there whenever no ready task, sweep angle or project step is due. The lens says where to look, not what to find; leave it for a better idea and say so. ONE SPRINT = one strategy moved a real step, 45 to 120 minutes of work, never a skim of the records. (1) python3 ops/loopctl.py start discover:<lens id>. Read ops/GROWTH-LOOP.md: the goal, what has been learned, the idea bank, the limits. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md. (5) Record it. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project or ended in a decision: project-step that project if there is one, then project-discover <lens id> --result-file RESULT.txt saying what moved. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next lens. An empty sprint is allowed and is said plainly; after two empty sprints on one lens, propose a better question for it in the result. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
+   "replace_failed": {
+    "utc": "2026-12-11T01:54Z",
+    "project": "PJ19"
+   }
   },
   "learn_hours_per_day": 6.0
  },
