@@ -16,8 +16,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-10T12:44Z",
-  "window_utc": "2026-12-10T01:01Z/2026-12-10T12:44Z",
+  "last_utc": "2026-12-11T00:29Z",
+  "window_utc": "2026-12-10T12:44Z/2026-12-11T00:29Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -198,7 +198,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "10 Dec 01:01Z-12:44Z: 1 genuine visitor by landed beacon: Chicago iPhone (Chrome) direct to the home page 03:25Z (9 Dec 21:25 Chicago), nothing further. 0 checklist-click, assessment, form-view, viewed-tour-questions or inquiry-submitted beacons. Other browser-labelled page fetches (home page, guides, a ?ref=g-cost fetch) fired no beacon and WordPress/probe paths returned 404: crawlers and scanners, not counted.",
+  "genuine_detail": "10 Dec 12:44Z-11 Dec 00:3xZ: 1 genuine visitor by beacon: Chicago Windows desktop on a corporate network, landed from Google search 22:07Z (16:07 Chicago), viewed costs 22:22Z, started and completed the paying-for-care navigator 22:22Z; no tour form view, no tour request. 13 other landed beacons excluded: datacenter or scanner addresses (France, Phoenix pair, Canada old-Chrome) during the 15:00-15:35Z email round and after, incl. one scanner fetch referred by ?tour=form. Tagged em-/fz- link fetches without beacons are mail-security scanners, not counted.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null. CHANGED 9 Dec 2026 (pull request 244, live from the 03:27Z publish): plan-visit-form-view is now requested only when the form's first field is on screen (or a field is used), no longer when a result renders; direct-inquiry-form-view follows the same rule and is a SUBSET of it (arrivals by a tour link). So tour_form_views = plan-visit-form-view ALONE from that publish on; never add direct-inquiry-form-view to it. Counts before the change are finished assessments plus direct arrivals, not forms seen, and are not comparable. westminster-card-view likewise means the card on screen. result-no_need.txt is now requested for the no-need result (it never was before). The owner's marked test of 9 Dec 02:04-02:06Z (tag test-do-not-count, one inquiry-submitted) is not a visitor and not a tour request.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors with the note 'from the request log (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome).",
   "pdf_tag_read": "5 Dec 2026 (worker): tagged PDF opens (?ref=em-... on /downloads/*.pdf) fire no beacon; read them with get-topk urls_with_query (page 2 holds the count-1 rows) and get-request-detail for the user agent. curl user agents are our own link checks."
@@ -210,8 +210,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-10T12:44Z",
-  "last_check_method": "curl (loop worker cse_014eaiScF3W83RGmMbQx77bB): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (application/pdf, 35526 bytes)"
+  "last_check_utc": "2026-12-11T00:29Z",
+  "last_check_method": "curl (loop worker cse_014eaiSe4VJgkSdNbamtjWxD): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 (application/pdf, 35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -307,6 +307,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-11T00:29Z worker monitor (cse_014eaiSe4VJgkSdNbamtjWxD): site OK; 1 genuine visitor (Google search, Chicago, paying navigator completed), 0 tour requests; 11 org replies newly recorded by hash (10 Dec batch, handled by the supervising session; 2 interested home-care agencies get reply texts); package #254 merged earlier; #237 #239 #241 conflict with main; GSC read 9 Dec already recorded",
   "2026-11-20T18:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; E1 17:24-17:44Z window 0 tagged landings (confirms tour engine verdict); reactivation trigger fired (P-1120-01 Winnetka post text ready) -> ACQ-008 pre-post tour-path landing check committed to automation/esc-tour-loop 38c28a3",
   "2026-11-20T21:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PRs #78-#81 unmerged; P-1120-01/P-1122-01 not yet live (only loop landing checks on their tags); loop head 01e619b, queue has no ready item; no reactivation trigger fired; no new loop task",
   "2026-11-20T22:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PRs #78-#81 unmerged; no tagged landings for P-1120-01/P-1122-01; loop head 01e619b, no ready item; no reactivation trigger fired; no new loop task",
@@ -365,8 +366,7 @@
   "2026-12-09T20:20Z worker: Search Console read of 2026-12-09T19:41Z (Make; 2026-11-09..2026-12-06) recorded: 3807 impressions, 13 clicks, avg position 32.6",
   "2026-12-10T01:01Z worker monitor: site 200 x4; 2 genuine visitors (Chicago iPhone direct; ls-1205a desktop, tour questions), 8 scanner beacons excluded; 0 tour requests; 0 new replies from a person, 2 automatic (FHA templated answer, delivery delay); merges: #250 merged (main ec06420), #251 clean, #237/#239/#241 dirty and already OUT as superseded; referral_emails_sent raised to the operator's 170",
   "2026-12-10T02:57Z worker inspect (I07): 0 tour requests in 24h; 15 inbox messages already recorded by hash, 1 unrelated vendor mailing; nothing new",
-  "2026-12-10T12:44Z worker monitor: site 200 x4; 1 genuine visitor (Chicago iPhone direct, 9 Dec 21:25 Chicago); 0 tour requests; 0 new org replies (all 33 inbox messages of 3 days already hashed); merges: package #254 and its #247/#248/#249/#251/#253/#255 merged, live from the 12:30Z publish (dcd6d84); #237/#239/#241 still open, dirty, OUT as superseded; Search Console read of 9 Dec already recorded",
-  "2026-12-10T17:42Z worker: FOR THE SUPERVISING SESSION (PJ13): Bing shows no page of the site (site: query, 10 Dec). Prepared ops/proposals/indexnow-2026-12-10.md and .json on ops/operator-state: one free IndexNow POST of main's 87 sitemap URLs, key file already live. The worker does not announce; please submit and record it in data/indexnow-ledger.json."
+  "2026-12-10T12:44Z worker monitor: site 200 x4; 1 genuine visitor (Chicago iPhone direct, 9 Dec 21:25 Chicago); 0 tour requests; 0 new org replies (all 33 inbox messages of 3 days already hashed); merges: package #254 and its #247/#248/#249/#251/#253/#255 merged, live from the 12:30Z publish (dcd6d84); #237/#239/#241 still open, dirty, OUT as superseded; Search Console read of 9 Dec already recorded"
  ],
  "facebook_interruptions_past": [
   {
@@ -393,6 +393,80 @@
  "outreach_watch": {
   "alerted": [],
   "replies_alerted": [
+   {
+    "sha256": "65a6eb36b41f884783c12167eea3e68b7486da4e2177a1a5e66abc934e72af7b",
+    "utc": "2026-12-09",
+    "class": "ward office",
+    "kind": "reply (body only a records disclaimer in preview)"
+   },
+   {
+    "sha256": "00461a2104e9b9b729de379441495339a7a9525c4ebcf0c757ce554aa832032b",
+    "utc": "2026-12-10",
+    "class": "home care / services",
+    "kind": "reply from a person (declined)"
+   },
+   {
+    "sha256": "e404e05647f084483def0f8cf23d8c80a2d8e85fb3b0440335cad5871e1b4908",
+    "utc": "2026-12-10",
+    "class": "home care",
+    "kind": "reply from a person (yes, interested; reply text prepared for the operator)",
+    "tag": "em-1210s17"
+   },
+   {
+    "sha256": "294616809e838c3bd67efe69c8f56567024c678facda6167b8ce05c311e15471",
+    "utc": "2026-12-10",
+    "class": "home care",
+    "kind": "reply from a person (asks to know more; reply text prepared for the operator)",
+    "tag": "em-1210s24"
+   },
+   {
+    "sha256": "00b7a10fdfe827cd89276819cdedd507d907e544b40506d74b91ef8a93e08fbb",
+    "utc": "2026-12-10",
+    "class": "211 / United Way database",
+    "kind": "reply from a person (listing application follow-up)",
+    "tag": "ls-1205a"
+   },
+   {
+    "sha256": "ba47ed56c5d0a36c19272a1357517109f6dde7ed5ef88fbe2036b61496ad2aca",
+    "utc": "2026-12-10",
+    "class": "state registry office",
+    "kind": "reply from a person (points to public registry search; in PR #257)"
+   },
+   {
+    "sha256": "0595c436b5c6500dd1bb301a20338bc601a966a3af08c61f3bde1f551ea0eefc",
+    "utc": "2026-12-10",
+    "class": "waste agency (Lake County)",
+    "kind": "reply from a person (number update; already in PR #257)",
+    "tag": "em-1210w03"
+   },
+   {
+    "sha256": "28ceda5383437ae59914730cf19011026a4fca5047a5cb12b1107c683f3b9d21",
+    "utc": "2026-12-10",
+    "class": "PACE operator",
+    "kind": "reply from a person (Illinois centres pending approval; ACQ-830)",
+    "tag": "em-1210w04"
+   },
+   {
+    "sha256": "9f007c38ad89e34740cbcdd6364e9d948161a72c3c85e88334c6d58933fa3f84",
+    "utc": "2026-12-10",
+    "class": "state toxicology program",
+    "kind": "reply from a person (number confirmed; mailbox advice; ACQ-830)",
+    "tag": "em-1210w02"
+   },
+   {
+    "sha256": "f0dc91738cfb0184991e6796740c096faab89667d6ad0e7d196c6e1c6f79f7b8",
+    "utc": "2026-12-10",
+    "class": "state commission (hearing)",
+    "kind": "reply from a person (points to IDPH program; correction queued ACQ-830)",
+    "tag": "em-1209vad"
+   },
+   {
+    "sha256": "d6fa44e726bf785811a04aee64f262899236d94cd68924ecb3681c5f0ee830cd",
+    "utc": "2026-12-10",
+    "class": "county clerk probate division",
+    "kind": "reply from a person (sent the requested form; correction queued ACQ-830)",
+    "tag": "em-1209val"
+   },
    {
     "sha256": "4790cdad5753b0e65538b0553765c248748d7b7a4d3c02f960b32fcc2732a38e",
     "utc": "2026-12-07T23:11Z",
@@ -518,7 +592,7 @@
   ],
   "last_utc": "2026-12-09T20:54Z",
   "note": "no org replies (in:sent evanstonseniorcareguide: 13 threads, each 1 message, no reply)",
-  "inbox_check_utc": "2026-12-10T01:01Z",
+  "inbox_check_utc": "2026-12-11T00:29Z",
   "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies. | 2026-12-03T16:56Z F350: 23 sent threads since 17 Nov read by recipient kind: 19 general or role addresses, 3 named-staff addresses (all sent 18-25 Nov from the second identity, already in the ACQ-379 corrected-first-email set, no bounce or auto-reply from them), 1 role address that forwards to a departed staff member (MOW NEI, re-route em-1207m prepared). 2 self-tests to the guide's own address.",
   "auto_replies": [
    {
@@ -916,23 +990,23 @@
    },
    {
     "date_chicago": "2026-12-10",
-    "genuine_visitors": 0,
+    "genuine_visitors": 1,
     "by_source": {
      "facebook": 0,
      "referral": 0,
-     "search": 0,
+     "search": 1,
      "other": 0
     },
     "checklist_opens": 0,
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-06:44 Chicago (worker 12:44Z): 0 genuine visitors (no visitor beacons); 0 tour requests (Gmail: only the excluded marked test of 9 Dec)"
+    "note": "00:00-06:44 Chicago (worker 12:44Z): 0 genuine visitors (no visitor beacons); 0 tour requests (Gmail: only the excluded marked test of 9 Dec) | 06:44-18:3x Chicago (worker 11 Dec 00:3xZ): 1 genuine visitor (Chicago desktop from Google search 16:07; viewed costs; paying navigator started and completed); 13 scanner beacons excluded; 0 checklist opens, 0 assessment starts, 0 tour form views, 0 tour requests (Gmail: only the excluded marked test)"
    }
   ],
   "totals": {
-   "referral_emails_sent": 170,
-   "org_replies": 17,
+   "referral_emails_sent": 210,
+   "org_replies": 29,
    "placements_live": 0,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
