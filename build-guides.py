@@ -5031,7 +5031,12 @@ GUIDES = [
                    "a court-appointed guardian through a spouse, adult children, "
                    "parents, siblings and grandchildren before it ever reaches a "
                    "close friend. A Power of Attorney for Health Care lets your "
-                   "parent name that person themselves, while they still can."),
+                   "parent name that person themselves, while they still can. "
+                   "The state&rsquo;s standard forms for all four Illinois "
+                   "advance directives, including the Power of Attorney for "
+                   "Health Care, can be downloaded from the "
+                   "<a href=\"https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html\">"
+                   "Illinois Department of Public Health</a>."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible"),
