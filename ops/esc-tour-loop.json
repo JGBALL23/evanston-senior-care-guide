@@ -27593,7 +27593,9 @@
     "utc": "2026-12-03T23:55Z",
     "by": "supervisor",
     "rule": "CUSTOMERS FIRST: THE DAILY FLOOR (owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\"; \"I did 200 outreaches a day\"). Close no-worthwhile-work only when today's floor is met, or name what blocks each part: (1) ready tasks. (2) PARTNERS: write up to 50 new first contacts a day until 150 are ready: a role-address email, or a form message where there is only a form (supervisor submits). Each needs two sentences only that organisation could receive (no mail-merge) and ends \"P.S. If you would rather I not write again, reply no.\" Decision-closest classes first; grow the pool from registries. VERIFY first. Sends: 20 a weekday rising to 50; cells of 10. (3) One local-search improvement. (4) One study block (LEARN.md) on the week's weakest number (now: replies from a person), ending in a shipped change. (5) INSPECT. Only the ACQ-444 list names communities. Gates stay.",
-    "revised_utc": "2026-12-06T01:28Z"
+    "revised_utc": "2026-12-06T01:28Z",
+    "retired": true,
+    "retired_utc": "2026-12-11T01:30Z"
    },
    {
     "utc": "2026-12-01T01:08Z",
@@ -27625,7 +27627,19 @@
    {
     "utc": "2026-12-10T17:40Z",
     "by": "supervisor",
-    "rule": "GROWTH LOOP (owner, 5 and 10 Dec 2026; read ops/GROWTH-LOOP.md first). \"Prioritize measurable results over content volume, research, and working hours.\" \"Measure success by actual business outcomes.\" His eight fields are yours: new channels, partners, why visitors do not ask for a tour, what works for senior-care lead generators, experiments, local search and backlinks, underserved markets, lessons of past experiments. Each is a discovery lens. Queue empty: take the due lens; none due: read a running experiment or take a live project's next step. Every unit names the number it should move, its value today, a read date and a stop rule, and its first step ships or goes out in the same session; else it is filler. No paid advertising work. What needs the owner: one line, then go on. Partners: the floor rule; one follow-up after 4 business days. Record outcomes in planner.outcomes."
+    "rule": "GROWTH LOOP (owner, 5 and 10 Dec 2026; read ops/GROWTH-LOOP.md first). \"Prioritize measurable results over content volume, research, and working hours.\" \"Measure success by actual business outcomes.\" His eight fields are yours: new channels, partners, why visitors do not ask for a tour, what works for senior-care lead generators, experiments, local search and backlinks, underserved markets, lessons of past experiments. Each is a discovery lens. Queue empty: take the due lens; none due: read a running experiment or take a live project's next step. Every unit names the number it should move, its value today, a read date and a stop rule, and its first step ships or goes out in the same session; else it is filler. No paid advertising work. What needs the owner: one line, then go on. Partners: the floor rule; one follow-up after 4 business days. Record outcomes in planner.outcomes.",
+    "retired": true,
+    "retired_utc": "2026-12-11T01:30Z"
+   },
+   {
+    "utc": "2026-12-11T01:30Z",
+    "by": "supervisor",
+    "rule": "CUSTOMERS FIRST: THE DAILY FLOOR (owner, 5 and 10 Dec 2026: \"the top priority is to get customers\"; \"An empty task queue should be an opportunity to discover new growth opportunities, not a reason to stop working\"). ORDER in a session: package; ready tasks; sweep angles due; project steps due; then STRATEGY LAB sprints (STATUS.project_discovery) until the session's time or the day's hours end. Never close no-worthwhile-work while a lens is due and hours remain: every project waiting is the moment to open the next strategy, not to stop. Keep ops/operator/NEXT.md fit to ship (angle operator-next): questions and verify emails before offers, tests of new strategies first; each email written for one recipient, ending \"P.S. If you would rather I not write again, reply no.\" One local-search improvement a day. INSPECT as before. Only the ACQ-444 list names communities. Gates stay."
+   },
+   {
+    "utc": "2026-12-11T01:30Z",
+    "by": "supervisor",
+    "rule": "OPEN FIELD (owner, 10 Dec 2026; read ops/GROWTH-LOOP.md). \"Our highest priority should be attracting local families actively looking for senior care and converting them into genuine tour requests.\" \"Don't limit yourself to existing tasks, outreach lists, website improvements, or strategies that have already worked.\" Research, brainstorm, invent, challenge any assumption; a supervisor rule in your way: write RULE CHALLENGE with evidence in owner_review_needed and go on. Many strategies run at once; a wait for results or for the operator is no reason to idle. Replies, impressions, pages and tasks are not customers: count tour requests, tour-form views, assessment starts, visitors who could tour. A sprint builds its first test the same session. Unchanged: every safeguard and approval; the operator alone sends; no paid advertising; nothing needing the owner's name, voice, accounts or time."
    }
   ]
  },
@@ -28330,6 +28344,17 @@
     "last_checked_utc": "2026-12-04T06:27Z",
     "last_added": 0,
     "last_result": "Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec (SHIP guide live, fb-nsh-1203 post out, inspected F665); Medicare Advantage Open Enrollment from 1 Jan (live guide section, post P-JAN-MAOEP…"
+   },
+   {
+    "id": "operator-next",
+    "lane": "distribution",
+    "priority": 1,
+    "recheck_hours": 20,
+    "enabled": true,
+    "question": "What exactly should the operator ship in its next block, and in which order, so that tests of several strategies go out every day?",
+    "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
+    "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
+    "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\")."
    }
   ],
   "sweep_log": [
@@ -47697,9 +47722,9 @@
     "metric": "Pages of the site Bing shows for site:evanstonseniorcareguide.com (baseline 0, 10 Dec 2026); bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log.",
     "why": "10 Dec 2026: bing.com shows no page of the site for site: and 'There are no results' for the quoted name; 3 Dec 2026 (F380): DuckDuckGo 0 results for site: and absent from its top 10 for the two queries where Google ranks the guide 7.6 and 13.6; 27 Nov 2026 (F17): last IndexNow submission 18 Nov (33 URLs), main now has 87 sitemap URLs; the IndexNow key file is live (200, 10 Dec). The decision drafted on S10 on 27 Nov was never put in front of anyone.",
     "plan": "1 (10 Dec, done): the exact IndexNow submission of main's 87 sitemap URLs prepared for the supervising session (ops/proposals/indexnow-2026-12-10.md and .json) and the line put in tomorrow's package. 2 The supervising session submits (free, no account) and, if the owner agrees, adds the same step to the publish-after-merge task. 3 Read at +7 and +14 days after an accepted submission: Bing site: count, bingbot and Bing/DDG referrers. 4 Still 0 at +14 days: one ONLY YOU line for the Bing Webmaster Tools sign-in, then stop.",
-    "next_step": "The supervising session's IndexNow submission recorded (data/indexnow-ledger.json or ops/live.json); then read Bing site: at +7 days",
+    "next_step": "Read on 18 Dec 2026 (+7 days): pages Bing shows for site:evanstonseniorcareguide.com and for the site's name; bingbot requests and bing.com or duckduckgo.com referrers in Netlify's 24-hour log. Then the same on 25 Dec. From now on list changed pages in ops/operator/NEXT.md after each publish: the operator announces them.",
     "kill_when": "14 days after an accepted IndexNow submission Bing still shows no page of the site: record it, one Webmaster Tools line for the owner, stop.",
-    "stage": "execute",
+    "stage": "measure",
     "priority": 2,
     "id": "PJ13",
     "status": "waiting",
@@ -47711,10 +47736,15 @@
       "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
       "result": "Step 1, 10 Dec 2026: prepared the IndexNow submission for the supervising session: ops/proposals/indexnow-2026-12-10.md (evidence, the one curl command, how it will be read, stop rule) and ops/proposals/indexnow-2026-12-10.json (host, the live key and key location, the 87 URLs of main's sitemap at dcd6d84). Map item S10 note updated: the 11 Dec package carries one line for the supervising session, nothing for the owner. Handoff line written to ops/cloud.json log. Baseline read today: bing.com site: query shows no page of the site; the quoted name gives \"There are no results\". Nothing was announced by the worker.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-11T00:49Z",
+      "run": "supervising-session",
+      "result": "IndexNow submission done by the supervising session on 11 Dec 2026 at 00:49 UTC: the 87 URLs of ops/proposals/indexnow-2026-12-10.json (equal to the live sitemap, key file answering 200) posted to api.indexnow.org, answer 200. Recorded in ops/state.json actions (IX-1211)."
      }
     ],
     "lens": "local-seo",
-    "not_before_utc": "2026-12-11T18:00Z",
+    "not_before_utc": "2026-12-18T01:00Z",
     "updated_utc": "2026-12-10T17:42Z"
    },
    {
@@ -47742,6 +47772,86 @@
     "lens": "retrospective",
     "not_before_utc": "2026-12-24T15:00Z",
     "updated_utc": "2026-12-10T17:49Z"
+   },
+   {
+    "name": "The holiday visit: families who see the change between 20 December and mid-January",
+    "priority": 1,
+    "goal": "Be in front of North Shore families in the three weeks when grown children are home, see how a parent is really doing and begin to look: bring them to the six questions and the tour path while they are still in town, and again in the first weeks of January.",
+    "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
+    "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
+    "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
+    "next_step": "Now: steps 1 and 2 as one review pull request, then the post texts for 18 to 23 Dec in ops/growth.json and ops/operator/NEXT.md.",
+    "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
+    "id": "PJ15",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:06Z",
+    "added_by": "supervising-session",
+    "log": []
+   },
+   {
+    "name": "Reader notes in newsletters that older North Shore households already receive",
+    "priority": 1,
+    "goal": "Get a short reader note about one free, useful thing (the who-to-call sheet for their town, the holiday visit check, the tour checklist) into the January and February issues of senior-centre, park-district, township, village, library and congregation newsletters in Evanston and the neighbouring towns.",
+    "metric": "Notes printed or sent (counted from the issues and from replies); genuine visitors with nl- tags; assessment starts and tour-form views from them. Baseline 0 printed, 0 tagged visitors.",
+    "why": "Supervising session, 11 Dec 2026. These letters go by post and email to the households the guide is for, and an editor's own choice to print a note carries more trust than anything we send ourselves. Own texts to elected and village offices were answered by 5 of 25 and one office put the guide's contacts on its own page. A paste-ready reader note has waited in ops/growth.json (nl-host) without a list of newsletters to offer it to. January issues close in mid-December: this is the week.",
+    "plan": "1 LIST today, from each publisher's own pages: twenty-five newsletters with who edits them (role address or form), how often they appear and the next deadline; drop any organisation that is closed or already has its two emails. 2 WRITE for each a note of 50 to 70 words in its readers' terms (their town, their centre) and an email that asks one question: would this fit your next issue, shortened or changed as you like? Tags nl-<town>. Where the town has no who-to-call sheet yet, offer the holiday visit check or the tour checklist, and tell the markets lens which sheet to build next. 3 ORDER them in ops/operator/NEXT.md by deadline. 4 MEASURE: replies at 7 days, the issues on their publication dates, tagged visitors weekly to 28 Feb.",
+    "next_step": "Now: steps 1 and 2 for the ten with the nearest deadlines; the rest in the next sprint.",
+    "kill_when": "Twenty-five asked and none printed by 31 Jan 2027.",
+    "id": "PJ16",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:06Z",
+    "added_by": "supervising-session",
+    "log": []
+   },
+   {
+    "name": "January rate letters: families already paying for assisted living who start to compare",
+    "priority": 1,
+    "goal": "Reach families near Evanston whose parent already lives in a community at the moment a yearly increase arrives, answer what the contract and Illinois law give them, and be where they start when they decide to look at another community.",
+    "metric": "Genuine visitors with a rate- ref tag and to /guides/illinois-assisted-living-rate-increase/; opens of the tour checklist and tour-form views that follow; tour requests. Baseline: the guide had 2 search impressions at position 2.5 and 1 click in the Search Console read of 9 Dec; 0 tagged visitors.",
+    "why": "Supervising session, 11 Dec 2026. A family that already pays for assisted living has decided on this kind of care, lives within reach and can tour next week: no other group is as close to a tour, and nobody addresses them. Search Console read of 9 Dec (9 Nov to 6 Dec): the rate-increase guide stands at position 2.5, the involuntary move-out guide at 15.0, the complaint guide at 11.4, each with few impressions; the local pages stand at 51 to 74. Hypothesis to check first: yearly increases are announced around the turn of the year.",
+    "plan": "1 EVIDENCE today: when communities announce yearly increases (public family threads of the last two winters, consumer and trade sources), what our guide already says about notice and what the Illinois act and rules say, whether families near here ask. 2 BUILD: on the rate-increase guide and the guides beside it (move-out, complaint, money runs out) one honest next step for a family that begins to compare: what to ask another community about its fee history and increases, the tour checklist, and the tour path with the disclosure such a page then needs. 3 HAND TO THE OPERATOR: one post per open group for the first half of January (a rate increase letter from a parent's assisted living: what the contract has to tell you), tag rate-; a reader note for newsletters. 4 MEASURE at +48 h per post and on 31 Jan.",
+    "next_step": "Now: step 1; if it holds, step 2 as a review pull request and the January post texts.",
+    "kill_when": "The evidence does not show increases arriving around the new year; or by 31 Jan 2027 fewer than 15 tagged visitors and no checklist open from these pages.",
+    "id": "PJ17",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:06Z",
+    "added_by": "supervising-session",
+    "log": []
+   },
+   {
+    "name": "People whose own work moves when the family moves",
+    "priority": 2,
+    "goal": "Become the neutral sheet that estate agents with the seniors designation, senior move managers, estate-sale and downsizing firms, daily money managers and bank trust officers near Evanston hand to a client who is choosing a community: each of them meets the family when the move is decided or close, and each gains when it happens.",
+    "metric": "Replies from a person per first contact (baseline: offers about 1 in 70, questions about 4 in 10); businesses that pass the guide on (a link, a line in a client letter, a printed sheet: counted from their pages and replies); genuine visitors and tour-form views with these tags. Baseline 0.",
+    "why": "Supervising session, 11 Dec 2026. Home-care agencies lose a client when the family moves; these businesses win one, so their interest runs with ours. Experiment X09: four offers of the planner to move managers, no reply (an offer, not a question). Map item D-estate-sales (4 Dec): one North Shore firm publishes that it wants partners among senior-living people. Experiment R1 (10 Dec): a question about the recipient's own work is answered far more often than an offer.",
+    "plan": "1 LIST today from their own public pages: twenty such businesses that serve Evanston and the North Shore, each with a role address on its own domain (never a personal mailbox; never a second email to a domain already written to), and what each says about clients who move to senior living. 2 WRITE twelve to fifteen first contacts, one by one: two sentences only that business could receive, then one question it can answer in a line (for example: when a client is choosing between two communities, what do they ask you that you cannot answer?); no link in the first email (the first yes from a business came to the no-link version); the credibility line as policy section 9 says. 3 BUILD what the answers ask for (a page or a one-page sheet for their clients) and give it back in the reply. 4 MEASURE replies at 10 days, passing-on and tagged visits at 28.",
+    "next_step": "Now: steps 1 and 2; the texts in ops/growth.json and their order in ops/operator/NEXT.md for the next weekday block.",
+    "kill_when": "Fifteen sent and no reply from a person within 10 days; or replies but nothing passed on and no tagged visitor by 31 Jan 2027.",
+    "id": "PJ18",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:06Z",
+    "added_by": "supervising-session",
+    "log": []
+   },
+   {
+    "name": "Sons and daughters in another state who arrange a parent's care here",
+    "priority": 2,
+    "goal": "Find out how many decisions for older adults near Evanston are made from elsewhere and, if it is many, be the page such a family finds and the plan it follows: what can be done by telephone and email, what needs a visit, whom to call here, how to see a community in one trip.",
+    "metric": "Genuine visitors from outside the Chicago area on Evanston and tour-path pages (a new count from the scoreboard notes); visitors and tour-form views on the new page and its tags. Baseline to be counted in step 1.",
+    "why": "Supervising session, 11 Dec 2026. A grown child in another state cannot ask neighbours: such a family depends on what it can read from far away and tours when it visits, and the holiday weeks are when it visits. Our counts call a visitor local by where the device is, and our pages speak to someone who is here. This is an assumption to test, not a finding.",
+    "plan": "1 EVIDENCE today: in ops/cloud.json scoreboard notes since 22 Nov, how many genuine visitors to Evanston or tour-path pages were outside the Chicago area; public threads of the last 24 months in which someone far away arranges care for a parent in Evanston, the North Shore or the north side (what they ask, in what order); the first results page for three such searches. 2 If it holds, BUILD the page and its one-page plan from official sources and our own who-to-call sheet. 3 WHO STILL REACHES THEM: alumni offices and associations of local high schools and the university, congregations with members who moved away: a list with role addresses and, for each, one question only it can answer. 4 MEASURE 28 days after the page is indexed and first passed on.",
+    "next_step": "Now: step 1, written up with counts; then decide between building and closing.",
+    "kill_when": "Step 1 finds fewer than five public cases in 24 months and no such visitors in our own notes; or the page draws fewer than 10 genuine visitors in its first 28 days.",
+    "id": "PJ19",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:06Z",
+    "added_by": "supervising-session",
+    "log": []
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48050,60 +48160,81 @@
    ],
    "lenses": [
     {
+     "id": "seekers",
+     "cadence_hours": 12,
+     "name": "Families who are choosing now: where are they this week?",
+     "evidence": "Read today, outside the repository: results pages for ten things such a family types (a care type or a decision with Evanston, a North Shore town, or words such as 'for my mother in Evanston'); local news and community calendars for this week and next; public threads where families near here ask; the season (holiday visits, January rate letters, falls on ice, discharge after a hospital stay). Inside: ops/cloud.json scoreboard notes of the last 14 days (who came, from where, what they did).",
+     "question": "Which families within reach are deciding this week or next, what set them off, and where could this guide be in front of them within seven days at no cost? Build the first move for the best answer. Count families who could tour, not readers. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "open-field",
+     "cadence_hours": 12,
+     "name": "An idea nobody has written down",
+     "evidence": "Anything you choose to read today. Starting points: how private schools, clinics, venues, movers, estate agents and other local businesses that live on booked visits win a first visit without paying for advertising; how a small independent guide in another field became the place people start; what an older adult or a grown child does in the week before first contacting a community.",
+     "question": "Bring one transfer or one new idea that is in no file of this repository, say why it could produce a tour request here, and build its smallest real test. Wild is welcome; untestable is not. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "assumptions",
+     "cadence_hours": 24,
+     "name": "One thing we believe, tested",
+     "evidence": "The list 'Assumptions to challenge' in ops/GROWTH-LOOP.md, the records that bear on the one you take, and sources opened today.",
+     "question": "Take the assumption whose failure would change the most work. State it, state what would show it false, look, and decide: keep, change or drop, and what changes in the work from tomorrow (a rule challenge, a project's plan, a lens question). Add any new assumption you notice to the list. Read ops/GROWTH-LOOP.md first."
+    },
+    {
      "id": "channels",
-     "cadence_hours": 72,
-     "name": "New ways to reach families",
-     "evidence": "ops/cloud.json scoreboard.daily and metrics (sources, ref tags, landing pages); ops/state.json (posts, experiments, outreach.replies_by_version, actions) and ops/growth.json; planner/projects and opportunity_map with their verdicts; and, read by you today, the places where families near Evanston and the North Shore ask or look when a parent needs care or an older adult weighs a move: results pages for five local questions, local news and community calendars, libraries, park districts, congregations, employers' work-life pages, clubs and associations of older adults, alumni and lifelong-learning groups, public forums.",
-     "question": "Which way of reaching these families has not been tried, or was tried in one form only, and has a first test that can go out this week without money, a new account, a phone call or the owner's appearance? Name whom it reaches and roughly how many, the first test, the number it should move and the day it is read. A channel closed after eight or more actions with no response stays closed unless its form changes. Read ops/GROWTH-LOOP.md first."
+     "cadence_hours": 24,
+     "name": "New ways to reach these families",
+     "evidence": "ops/cloud.json scoreboard.daily and metrics (sources, ref tags, landing pages); ops/state.json (posts, experiments, replies by version); planner/projects and opportunity_map with their verdicts; and, read by you today, the places where families near Evanston and the North Shore look or ask when a parent needs care or an older adult weighs a move.",
+     "question": "Which way of reaching families who are choosing now has not been tried, or was tried in one form only, and has a first test that can go out this week without money, a new account, a telephone call or the owner's appearance? A channel closed after eight or more actions with no response stays closed unless its form changes: say what changes. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "partners",
-     "cadence_hours": 48,
-     "name": "Referral and distribution partners",
-     "evidence": "ops/state.json outreach (replies_by_version, proofs, closed_for_good) and actions; ops/growth.json; the pool files under ops/proposals; and the public pages, read today, of organisations that meet families at a care decision or already point residents to help: resource pages of offices, libraries, hospitals, congregations and nonprofits in Cook and Lake counties, and professionals who advise families.",
-     "question": "Replies come from two kinds of email: a question about the recipient's own service or page, and a useful sheet for an office that points residents to help. Which class of partner, or which list of public resource pages, has not been asked in one of those two forms? Build the list (organisation, page, what it says, route, why this guide fits), write the first batch for the operator inside every email safeguard, and say how replies, pages that name the guide and tagged visits will be read. Read ops/GROWTH-LOOP.md first."
+     "cadence_hours": 24,
+     "name": "People and places a family already trusts at the decision",
+     "evidence": "ops/state.json outreach (replies by version, proofs, closed organisations) and actions; ops/growth.json; the pool files under ops/proposals; and the public pages, read today, of organisations and businesses that meet families at a care decision.",
+     "question": "Who meets these families at the decision and has a reason of their own to pass this guide on (their work moves when the family moves; their residents ask them; their page lacks what we have)? Ask, don't offer: one question only they can answer. And for every organisation that has answered: the one next step that puts the guide where its families will see it. Build the list and the first batch for the operator inside every email safeguard. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "conversion",
-     "cadence_hours": 72,
-     "name": "Why visitors do not ask for a tour",
-     "evidence": "Every genuine visit since this lens last ran: landing page, source, ref tag, next pages and tour-path steps (ops/cloud.json scoreboard and metrics; the Netlify observability tool); the live pages a visitor passes, opened by you today on a phone-sized and a laptop-sized screen; Search Console queries by page.",
-     "question": "Follow the visitors one by one: where do they land, where do they leave, and how many could have toured at all (near Evanston, weighing a move to senior living)? Name the largest loss: the wrong visitors, no next step on the page they land on, a step that is hard on a phone, or an offer they do not see or do not want. Then act on it: a clear fault is fixed now as a review pull request; a choice between two versions becomes an experiment with its before-number; never the tour form's fields, consent sentence or privacy text. Read ops/GROWTH-LOOP.md first."
+     "cadence_hours": 24,
+     "name": "The ask: why would a family request a tour here?",
+     "evidence": "The live pages a visitor passes, opened by you today on a phone-sized and a laptop-sized screen, from the three commonest landings to the tour form; every genuine visit since this lens last ran (ops/cloud.json scoreboard notes); what the three nearest communities and the top directory show at the same step.",
+     "question": "Walk it as a daughter with a mother in Evanston would. What does she want before she asks (what happens next, what she gets, whom she is asking), and what is in her way? Fix what is clearly at fault now (BUILD WHAT YOU FIND). What belongs to the owner (form fields, consent, privacy text, a promise in his name, a telephone number) goes to him as one line with what it is worth. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "local-seo",
+     "cadence_hours": 24,
+     "name": "Being found for local decisions",
+     "evidence": "Search Console queries and pages (ops/cloud.json, Make's weekly read); today's first results page for the local decision queries you consider, read by you; who links to the pages that rank there; Bing and DuckDuckGo for the same queries and for the site's name.",
+     "question": "Which local decision query (a care type or a decision with Evanston or a North Shore town) has a first page weak enough for this site to enter, and what would make our page the best answer there? Build or deepen that page, link it from the guides that carry impressions, list the outside pages whose link would count most and what to ask their keepers, and put changed pages in ops/operator/NEXT.md to be announced. Read ops/GROWTH-LOOP.md first."
+    },
+    {
+     "id": "markets",
+     "cadence_hours": 48,
+     "name": "Families nobody near here serves well",
+     "evidence": "ops/cloud.json (where visitors are, which guides they land on); ops/state.json replies; official lists and local pages read today for the neighbouring towns; public questions from families in particular situations (far away, a couple with different needs, a veteran, a parent already in a community, a short stay, another language).",
+     "question": "Which group of families within reach of Evanston has a need no local page or office answers, and what is the smallest thing we can put in their hands this week? Say how many they are, how they would find it and how its effect on the four numbers is read. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "competitors",
-     "cadence_hours": 96,
-     "name": "What works for those who win these families",
-     "evidence": "Read by you today: the first results page for eight local searches (senior living, assisted living, memory care, independent living, nursing homes, home care, costs, how to choose; each with Evanston or a North Shore town) and the directories, placement services and local agencies that win them: what a family gets at the decision point, how the page is built, how the next step is asked for, who links to them.",
-     "question": "Which one practice of theirs has the best evidence and can be adopted inside this guide's rules (no ranking or recommending of communities, no prices of Westminster Place, no paid placement, no pressure, plain disclosure)? Build the first test of it. Write only about how they reach and convert families: nothing about fees, contracts or how any business earns money goes into this repository. Read ops/GROWTH-LOOP.md first."
+     "cadence_hours": 48,
+     "name": "What wins tours for others",
+     "evidence": "Read today as a family would: how referral services, directories and the communities near Evanston reach families and bring them to a first visit (their pages, their path to a tour or a call, what ranks, what they hand out). Never how they earn.",
+     "question": "Which practice visibly brings them families at the point of choosing, does this guide lack it, and can it be done here inside the limits? Build the one with the strongest evidence in the guide's own honest form. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "experiments",
      "cadence_hours": 24,
-     "name": "Experiments: read what is due, start the next",
-     "evidence": "ops/experiments.md (on the first run, build it from planner/projects, ops/state.json experiments and outreach.replies_by_version, and planner.outcomes), every experiment whose read date has come, and the numbers each one names.",
-     "question": "For each experiment that is due: what moved, by how much, and is that the change or chance? Record the result and the lesson, then keep it, change one thing or stop it. If fewer than six are running, start the strongest idea waiting in the file: one change, one number, a baseline, a read date within 14 days (28 for search), a rule for stopping. An experiment that cannot be read is not started. Read ops/GROWTH-LOOP.md first."
-    },
-    {
-     "id": "local-seo",
-     "cadence_hours": 48,
-     "name": "Local search and outside pages that link here",
-     "evidence": "The newest Search Console read (ops/cloud.json search_console_queries and search_console_pages); today's first results page for the local queries the guide wants; the site's titles, first screens, internal links and structured data on main; whether Bing and DuckDuckGo show the site; outreach.proofs (pages that name the guide); public pages in Cook and Lake counties that list outside resources for older adults and caregivers.",
-     "question": "Which local query within reach (position 8 to 40, or no page of ours yet) would bring families who could tour, and what is the one change or page that earns it? Which public resource pages could list this guide, and what is the honest reason each would (a corrected line, a sheet their residents can use, a page that fills a gap on theirs)? Every claim keeps its official source; a link is earned by usefulness, never bought or traded. Read ops/GROWTH-LOOP.md first."
-    },
-    {
-     "id": "markets",
-     "cadence_hours": 96,
-     "name": "Families and places not yet served",
-     "evidence": "ops/cloud.json (where visitors come from, which pages they read); Search Console queries that name towns; the live guides by audience and town; the replies that said a service is for another town's residents; public data read today on older adults in the towns around Evanston (Census QuickFacts; township, village and park district pages for older adults).",
-     "question": "Which group within reach of a tour does the guide not serve yet: a neighbouring town without its own who-to-call page, older adults weighing a move for themselves, children who live far from a parent in Evanston, a language community, veterans, people leaving a hospital? Choose the one with the best evidence of need and reach, build the smallest useful thing for it from official pages, and name who would pass it on and how its use will be counted. Read ops/GROWTH-LOOP.md first."
+     "name": "Read, decide, next version",
+     "evidence": "ops/experiments.md and every project's metric; ops/cloud.json and ops/state.json for the numbers named there.",
+     "question": "For every test whose read date has come or whose numbers have moved: read it against its baseline, decide keep, change one thing or stop, write the lesson, and build the next version of whatever is winning so that it ships this week. There is no cap on running tests: start what the lessons point to. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "retrospective",
-     "cadence_hours": 96,
-     "name": "What the record teaches",
-     "evidence": "Everything tried since November with its result: ops/state.json (posts, experiments, actions, outreach.replies_by_version, proofs), ops/growth.json (shipped, answered, bounced, skipped), planner/projects logs and planner.outcomes, opportunity_map verdicts, ops/experiments.md.",
-     "question": "Group what was tried by channel and by form. Which forms earned replies, visits, links or tour-path steps, which earned nothing after a fair number, and what do the winners share that the losers lack? Turn the strongest pattern into a better version of one losing effort (not a new study) and start it. Where the record contradicts a standing rule or a template, say so in one line for the supervising session. Read ops/GROWTH-LOOP.md first."
+     "cadence_hours": 72,
+     "name": "What the whole record says",
+     "evidence": "ops/experiments.md, planner/projects with their logs, opportunity_map verdicts, ops/state.json replies by version and proofs, ops/cloud.json outcomes by week.",
+     "question": "What shape do the things that worked share, and the things that failed? Which strategy has earned more of the operator's slots and which should give them up? Rank the live projects by the tour requests to expect, park the weakest when more than twenty are live, and write what the next month should do differently. Read ops/GROWTH-LOOP.md first."
     },
     {
      "id": "objectives",
@@ -48134,9 +48265,10 @@
      "evidence": "The live guides and those waiting in the package (build-guides.py on main and on the package branch), the checklist PDF and the research reports on drafts (research/), each with its measured search and visitor numbers.",
      "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?"
     }
-   ]
+   ],
+   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" This assignment is there whenever no ready task, sweep angle or project step is due. The lens says where to look, not what to find; leave it for a better idea and say so. ONE SPRINT = one strategy moved a real step, 45 to 120 minutes of work, never a skim of the records. (1) python3 ops/loopctl.py start discover:<lens id>. Read ops/GROWTH-LOOP.md: the goal, what has been learned, the idea bank, the limits. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md. (5) Record it. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project or ended in a decision: project-step that project if there is one, then project-discover <lens id> --result-file RESULT.txt saying what moved. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next lens. An empty sprint is allowed and is said plainly; after two empty sprints on one lens, propose a better question for it in the result. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on)."
   },
-  "learn_hours_per_day": 5.0
+  "learn_hours_per_day": 6.0
  },
  "owner_decisions": [
   {
@@ -48352,6 +48484,12 @@
    "by": "owner (in the supervising chat, Thu 10 Dec 2026 14:31 Chicago)",
    "decision": "\"For [the home-care agency that replied on 10 Dec] and any future organizations interested in learning more about us, I'd prefer to keep communication through email for now.\" \"Please build genuine professional relationships, explain what Evanston Senior Care Guide does, understand their needs, and explore mutually beneficial opportunities.\" \"Keep the conversations natural, personalized, warm, and professional. Be transparent about our current stage of development, and don't overpromise anything.\" \"You have my permission to continue these email conversations independently, but don't commit me to phone calls, meetings, financial arrangements, or partnerships without my approval.\" \"If a particularly valuable business opportunity comes up, notify me and explain why it's worth pursuing.\"",
    "effect": "Organisations that reply wanting to know more get an ongoing email conversation from the supervising session (the one operator): what the guide does, its stage stated plainly, questions about their needs, nothing promised. No phone call, meeting, money or partnership is agreed without the owner. A valuable opportunity goes to the owner with why it is worth it. Rules in ops/operator/disclosure-policy.md section 10. The worker may draft answers into a proposal file on request; it never sends."
+  },
+  {
+   "utc": "2026-12-11T00:35Z",
+   "by": "owner (in the supervising chat, Thu 10 Dec 2026 18:35 Chicago)",
+   "decision": "\"I'm happy with our progress in building credibility and professional relationships, but I'm concerned that we still have zero genuine tour requests. Our highest priority should be attracting local families actively looking for senior care and converting them into genuine tour requests.\" \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies. Don't limit yourself to existing tasks, outreach lists, website improvements, or strategies that have already worked.\" \"Continuously develop, execute, measure, and improve multiple strategies in parallel. When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle. Learn from both successful and unsuccessful experiments and apply those lessons to future strategies.\" \"Continue building professional relationships and credibility, but don't confuse email responses, impressions, website pages, or completed tasks with actual customer acquisition.\" \"I want both high-quality strategic thinking and consistent execution. Make full use of our available working hours without sacrificing quality or creating unnecessary busywork. An empty task queue should be an opportunity to discover new growth opportunities, not a reason to stop working.\" \"Maintain all existing safeguards, approval requirements, and the no-paid-advertising rule.\" \"I want you to continuously find better ways to grow this business, even if those approaches are things neither of us has considered before.\"",
+   "effect": "ops/GROWTH-LOOP.md rewritten (11 Dec 2026): customers are counted as tour requests, tour-form views, assessment starts and visitors who could tour; replies, impressions, pages and tasks are means. The lenses become standing lines of strategy work (the Strategy Lab): one is always due, the one examined longest ago first, and a run is a sprint that builds a first test; the cap on running tests is gone. Rules OPEN FIELD and CUSTOMERS FIRST: THE DAILY FLOOR replace GROWTH LOOP and the old floor. The operator ships every day from ops/operator/NEXT.md (sweep angle operator-next) and posts on Facebook again. Five strategies opened as projects by the supervising session; nine more in the idea bank. The whole of the worker's daily hours is open to strategy work. No safeguard, approval requirement or limit on what may go out is changed."
   }
  ],
  "strategy": {

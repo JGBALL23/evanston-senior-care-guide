@@ -597,6 +597,15 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
         else:
             later.append((last + dt.timedelta(hours=cad), l["id"]))
             seen.append((last, l))
+    # LEAST RECENTLY EXAMINED FIRST (11 Dec 2026). The lenses are now standing lines of strategy work with short
+    # cadences (owner, 10 Dec 2026: "When one strategy is awaiting results, actively pursue other opportunities
+    # rather than remaining idle"), so several are due at once. In list order the first ones would be taken
+    # again and again and the last ones never: the one examined longest ago goes first, never-examined ones
+    # before all others in list order (the sort is stable).
+    def _last_run(l):
+        s_ = state.get(l["id"]) if isinstance(state.get(l["id"]), dict) else {}
+        return str(s_.get("last_utc") or "")
+    due_l.sort(key=_last_run)
     rf = pdc.get("replace_failed") if isinstance(pdc.get("replace_failed"), dict) else None
     if rf and not due_l and seen:
         oldest = min(seen, key=lambda x: x[0])[1]
@@ -622,7 +631,9 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
             "this_session": len(mine), "found_here": found_here, "may_continue": may_go_on,
             "lens": ({"id": first["id"], "name": first.get("name"), "evidence": first.get("evidence"),
                       "question": first.get("question")} if (show and first) else None),
-            "how": PD_HOW if show else None,
+            # planner/project_discovery/how, when it is a text, replaces the built-in instruction (11 Dec 2026):
+            # the supervising session changes how a sprint is worked without a new helper.
+            "how": ((pdc.get("how") if isinstance(pdc.get("how"), str) and pdc.get("how").strip() else PD_HOW) if show else None),
             "lenses_due": [l["id"] for l in due_l],
             "replaces_failed": (rf or {}).get("project") if rf else None,
             "recent": [{"utc": e.get("utc"), "lens": e.get("lens"), "project": e.get("project"),

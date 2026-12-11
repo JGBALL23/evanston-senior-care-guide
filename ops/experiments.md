@@ -2,7 +2,7 @@
 
 The register the growth loop asks for (ops/GROWTH-LOOP.md, "Experiments"). Started on 10 Dec 2026 by the first run of the experiments lens (ESCG worker, session cse_014eaiSd7cJYrryEnfBb3PGK), from planner/projects PJ01-PJ12, ops/state.json experiments and outreach.replies_by_version, and planner.outcomes, all read that day. Figures are copied from those records; nothing here is new measurement.
 
-Rules: at most twelve running; one change each; a number, its baseline, a read date (within 14 days, 28 for search) and a stop rule; never started if it cannot be read. A fix of a clear fault is not an experiment: it ships. Each lens run reads the rows whose read date has come, writes the result and the lesson, and keeps, changes or stops the experiment.
+Rules (changed 11 Dec 2026, ops/GROWTH-LOOP.md "Many strategies at once"): no cap on running tests, only that each can be read on its own number or tag; one change each; a number, its baseline, a read date (within 14 days, 28 for search) and a stop rule; never started if it cannot be read. A fix of a clear fault is not an experiment: it ships. Each lens run reads the rows whose read date has come, writes the result and the lesson, and keeps, changes or stops the experiment.
 
 ## Running (10)
 
@@ -33,7 +33,7 @@ Not counted as running because they cannot be read yet: PJ09 (calculator as a po
 
 ## Waiting ideas
 
-Start one only when fewer than six are running, and only if it can be read within 14 days (28 for search).
+Start one whenever it can be read on its own number or tag (the cap of six was removed on 11 Dec 2026). While a test waits for its read date, prepare its next version.
 
 - Question frame on first contacts, not only follow-ups: start after X01 is read on 18 Dec, if it holds.
 - Older adults weighing a move for themselves (lifelong-learning programs, emeriti and retiree groups near Evanston): no contact yet; pages that fit are independent-living-evanston, illinois-life-plan-contracts and the tour checklist (GROWTH-LOOP.md idea, 10 Dec). Belongs to the channels lens first.
