@@ -22560,10 +22560,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T05:25Z",
+  "utc": "2026-12-11T06:21Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-842 done, ACQ-843 done",
-  "why": "Worked: package 11 Dec #263 cut (new publish batch #262 + 5 PRs), PJ21 post prepared, holiday-guide audit holds; stopped: no-worthwhile-work; resume: 06:00Z project step and site-health sweep"
+  "picked": "ACQ-844 done, ACQ-845 done, ACQ-846 done, ACQ-847 done",
+  "why": "Worked: page-ladder pass on the 9 Dec Search Console read built two review PRs (#264 advance directive forms, #265 elder abuse hotline title), both reader verified and added to package #263 by a second cut; site-health clean"
  },
  "last_verified_action": "ACQ-845 done 2026-12-11T06:20Z: Review PR #265 against main (branch claude/ladder-elder-abuse-title, f2a2551): title 'Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home' and…",
  "last_stop": {
@@ -23580,22 +23580,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
-   "utc": "2026-12-11T06:21Z",
-   "since_utc": "2026-12-11T05:42Z",
-   "productive_min": 14,
-   "deliverables": [
-    "project:PJ10 investigate",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
-    "pr:264",
-    "pr:265"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
+    "start_utc": "2026-12-11T05:42Z",
+    "end_utc": "2026-12-11T06:21Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: page-ladder pass on the 9 Dec Search Console read built two review PRs (#264 advance directive forms, #265 elder abuse hotline title), both reader verified and added to package #263 by a second cut; site-health clean",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-844 done, ACQ-845 done, ACQ-846 done, ACQ-847 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-11T11:28Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 11.5,
+    "productive_min": 14,
+    "deliverables": [
+     "project:PJ10 investigate",
+     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+     "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
+     "pr:264",
+     "pr:265"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "site-health sweep: clean (87 URLs 200, all suites pass); partnerships plan: +0 (114 unsent ready emails, every ACT item has a handoff); seasonal sweep: +0 (every moment to 25 Jan has page and post or dated task); page-ladder sweep: +2 (ACQ-844, ACQ-845), medicare/FIDE/look-back/complaint titles changed 5 Dec so measured only; PJ10 step: 0 genuine reminder uses; package second cut done; fallback resting until 12 Dec 01:46Z; frontier none open; strategy lens not due until 11:59Z; other lanes cooling (build/publish to 17:24Z, demand 11:30Z, search 09:43Z, technical 18:49Z, conversion 12 Dec 06:43Z)",
+    "resume_when": "2026-12-11T11:28Z sweep demand-questions, then lens conversion 11:59Z",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "planning: distribution"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdTjX566QAmEt3hDxU",
     "start_utc": "2026-12-11T05:12Z",
@@ -27851,85 +27900,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdmpCQeeA9Hfzp3kTU",
-    "start_utc": "2026-12-07T20:12Z",
-    "end_utc": "2026-12-07T20:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T21:40Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 7.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan not due; sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; project discovery not due; package cut done today (next 8 Dec 05:00Z); INSPECT rota: same-day sent-email inspection of today's 59 sends done (clean; MOW NEI weaker, recorded); I07 replies and tour requests 0 new; I01 already done after 3f9b145; other rows within interval",
-    "resume_when": "SC6 recheck 2026-12-07T21:40Z; channel-yield sweep 23:57Z; backlog discovery 8 Dec 01:52Z; package cut 8 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T05:25Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-11T06:21Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-11T06:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-11T06:04Z",
-     "what": "sweep angle site-health"
-    },
-    {
-     "utc": "2026-12-11T06:09Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-11T06:27Z",
-     "what": "sweep angle seasonal"
-    },
-    {
-     "utc": "2026-12-11T06:31Z",
-     "what": "sweep angle page-ladder"
-    },
     {
      "utc": "2026-12-11T11:28Z",
      "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-11T11:59Z",
+     "what": "project discovery: lens conversion"
+    },
+    {
+     "utc": "2026-12-11T12:00Z",
+     "what": "ACQ-822"
+    },
+    {
+     "utc": "2026-12-11T12:29Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-11T13:30Z",
+     "what": "ACQ-814"
+    },
+    {
+     "utc": "2026-12-11T13:58Z",
+     "what": "project discovery: lens seekers"
     }
    ]
   },
@@ -50036,5 +50035,5 @@
    ]
   }
  },
- "next_discovery": "Next: the 11 Dec package cut from 05:00Z (include the new L02a reply-time decision from the map note), then project steps and sweep angles due from 05:07Z. Waiting on Joseph: decision A (phone number)."
+ "next_discovery": "Next due: sweep demand-questions 11:28Z, lens conversion 11:59Z, ACQ-822 12:00Z; PJ03/PJ11/PJ09 reads after 15:00Z. Package #263 (second cut 11 Dec, now with #264 and #265) waits for the supervising merge."
 }
