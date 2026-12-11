@@ -695,6 +695,8 @@ SRC = {
                                 'shoppers-guide-ltc-insur.pdf'),
     "ship_ltc": ('Illinois Department on Aging — SHIP, Long-Term Care Insurance',
                  'https://ilaging.illinois.gov/ship/long-term-care-insurance.html'),
+    "hfs_slp_resident_complaint": ('Illinois HFS — Supportive Living Program Resident Complaint Process Overview (PDF)',
+                                   'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalprograms/slf/SLFResidentComplaintProcessOverview.pdf'),
     "hfs_slp_complaint": ('Illinois HFS — Supportive Living Program (SLP) Complaint Process',
                           'https://hfs.illinois.gov/medicalprograms/slf/complaintprocess.html'),
     "hfs_slp": ('Illinois HFS — Supportive Living Program',
@@ -13434,7 +13436,8 @@ GUIDES = [
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-11",
+        "listed": "2026-12-02",
         "title": "When a Parent's Money Runs Out in Illinois Assisted Living",
         "h1": "What happens when your parent&rsquo;s money runs out in an Illinois assisted living?",
         "desc": ("Medicare does not pay for assisted living. What Illinois offers "
@@ -13459,7 +13462,8 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook"),
+                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
+                        "hfs_slp_resident_complaint"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -13515,13 +13519,22 @@ GUIDES = [
                 "residents will have a monthly room and board charge&rdquo; and that "
                 "&ldquo;Each Medicaid-eligible resident must have income equal to or "
                 "greater than the current SSI and must contribute all but $120 (PNA) "
-                "each month to the provider for lodging and meals.&rdquo; Savings count "
-                "too: &ldquo;Additionally, all excess resources will be counted "
-                "towards the cost of care.&rdquo; How the "
+                "each month to the provider for lodging and meals.&rdquo; For a resident "
+                "covered by Medicaid, HFS&rsquo;s fact sheet says savings count too "
+                "when it works out what the resident owes each month: "
+                "&ldquo;Additionally, all excess resources will be counted towards "
+                "the cost of care.&rdquo; How the "
                 "rest of a resident&rsquo;s share is worked out, with HFS&rsquo;s "
                 "own example, is in "
                 '<a href="/guides/illinois-supportive-living-program/">the '
-                "Supportive Living Program, explained</a>. For more information, the "
+                "Supportive Living Program, explained</a>. Gifts matter here too: "
+                "HFS&rsquo;s brochure for couples (HFS 3191) says &ldquo;If you or "
+                "your spouse have transferred property for less than its value, you "
+                "may be subject to a penalty period for nursing care services, "
+                "supportive living facility services or for in-home care services "
+                "through DoA.&rdquo; The rules are in "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
+                "Medicaid look-back period</a>. For more information, the "
                 "Department on Aging&rsquo;s booklet gives the HFS number as "
                 "<strong>1-800-226-0768</strong> (TTY 1-866-214-8325), and the fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
@@ -13541,6 +13554,13 @@ GUIDES = [
                 "transfers in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
                 "Medicaid look-back period</a>.</p>",
+                "<p>If your parent has a spouse still living at home, HFS&rsquo;s "
+                "brochure HFS 3191 explains what the spouse may keep. It says: "
+                "&ldquo;When you go into a nursing home, your spouse may keep your "
+                "home, your car and your household furnishings.&rdquo; Its dollar "
+                "amounts are given for 2015, and it says &ldquo;The amount may "
+                "increase each year.&rdquo; Ask HFS or the caseworker for this "
+                "year&rsquo;s figures rather than relying on the brochure&rsquo;s.</p>",
             ]),
             ("If the community asks your parent to leave", [
                 "<p>Ending a resident&rsquo;s stay in an Illinois assisted living or "
@@ -13556,7 +13576,12 @@ GUIDES = [
                 "DAYS after receiving the Involuntary Termination of Residency form "
                 "from the facility.&rdquo; For a resident who appeals, the form says: "
                 "&ldquo;The resident has the right to continue to reside in the "
-                "establishment until a decision is rendered.&rdquo;</p>",
+                "establishment until a decision is rendered.&rdquo; The Department on "
+                "Aging&rsquo;s Long-Term Care Ombudsman Program, which the form says "
+                "must receive the notice, lists &ldquo;Involuntary transfers or "
+                "discharges&rdquo; among the reasons to contact an ombudsman; reach "
+                "it through the <strong>Senior HelpLine at 1-800-252-8966</strong> "
+                "(711 TRS).</p>",
                 "<p>This IDPH process does not cover a certified Supportive Living "
                 "setting, which HFS says is exempt from the Assisted Living and Shared "
                 "Housing Act. The HFS pages read for this guide do not say what notice "
@@ -13564,7 +13589,14 @@ GUIDES = [
                 "HFS&rsquo;s Supportive Living complaint page says a complaint is about "
                 "any service matter &ldquo;other than a denied, reduced, or terminated "
                 "service (these actions should be reported as an appeal through our "
-                "existing appeal process).&rdquo; Its Supportive Living complaint "
+                "existing appeal process).&rdquo; HFS&rsquo;s Supportive Living "
+                "Resident Complaint Process Overview names that process: &ldquo;Refer "
+                "to DHS form 377 - Appeals and Fair Hearings For Those Receiving "
+                "Cash, SNAP, or Medical Assistance for additional information on "
+                "filing an appeal for denied or terminated Medicaid coverage.&rdquo; "
+                "HFS&rsquo;s pages do not say whether that appeal applies to a "
+                "move-out from a Supportive Living setting; ask HFS&rsquo;s Bureau of "
+                "Long-Term Care. Its Supportive Living complaint "
                 "hotline is <strong>1-844-528-8444</strong>.</p>",
                 "<p>The reasons a move-out is allowed, unpaid charges included, the "
                 "appeal and its deadline are set out in "
