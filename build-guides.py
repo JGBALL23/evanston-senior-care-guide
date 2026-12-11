@@ -6027,11 +6027,11 @@ GUIDES = [
                "deciding whether the living situation that let it happen can "
                "still be made safe."),
         "reviewed": "2026-11-17",
-        "title": "What to Do About Suspected Elder Abuse or Neglect at Home in Illinois",
+        "title": "Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home",
         "h1": "What to do about suspected elder abuse or neglect at home in Illinois",
-        "desc": ("Illinois Adult Protective Services takes reports of abuse, "
-                 "neglect, exploitation and self-neglect at home, 24 hours a day. "
-                 "Who it covers and what happens next."),
+        "desc": ("Report elder abuse or neglect at home in Illinois: the Adult "
+                 "Protective Services hotline, 1-866-800-1409, 24 hours a day. "
+                 "Who it covers, and what happens next."),
         "intent": "how-to / safety",
         "answer": ("Call the Illinois <strong>Adult Protective Services (APS) "
                    "hotline at 1-866-800-1409</strong>, 24 hours a day (711 for "
