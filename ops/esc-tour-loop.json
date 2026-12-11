@@ -22307,6 +22307,42 @@
     "ref": "#259"
    },
    "done_utc": "2026-12-11T00:49Z"
+  },
+  {
+   "id": "ACQ-838",
+   "task": "Verify the sentences that commit 99c7269 on branch claude/respite-short-stay-20261211 changed in the live guide evanston-respite-care (new short-stay section), by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:99c7269",
+   "priority": 1,
+   "evidence": "commit 99c7269 (11 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/evanston-respite-care.md",
+   "status": "done",
+   "found_utc": "2026-12-11T01:57Z",
+   "result": "Independent reader (agent in this session) checked commit 99c7269 (new short-stay section of the live respite guide): one scope defect (the Act's exclusions). Corrected in 6cad60a with the recommended addition; second reader reopened one sentence (a converted distinct part of a nursing home is covered, 210 ILCS 9/10 (2)); corrected in 3e6bee3; third reader: Corrections verified. Packet ops/reviews/live/evanston-respite-care.md. Review PR #261 opened against main with every suite passing.",
+   "verdicts": [
+    "99c7269: publish-ready after corrections",
+    "6cad60a: reopened",
+    "3e6bee3: corrections verified"
+   ],
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K15.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html"
+   ],
+   "lesson": "An exclusion list in a definitions section usually has a 'however' clause: read the whole item before writing who is outside the law.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #261, 3e6bee3"
+   },
+   "done_utc": "2026-12-11T02:03Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -22317,7 +22353,7 @@
   "picked": "ACQ-830 done, ACQ-831 done, ACQ-832 done, ACQ-833 done, ACQ-834 done, ACQ-835 done, ACQ-836 done",
   "why": "Worked: partner-reply corrections in PR #259 (includes #257), every sentence reader-checked; 3 stale PRs found superseded; 2 reply texts for the operator; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-830 done 2026-12-11T00:49Z: One review PR, #259 (branch claude/partner-replies-20261211, head df208149), carries the four answers. (1) PACE: Habitat Health's own page lists only Californi…",
+ "last_verified_action": "ACQ-838 done 2026-12-11T02:03Z: Independent reader (agent in this session) checked commit 99c7269 (new short-stay section of the live respite guide): one scope defect (the Act's exclusions). …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23317,9 +23353,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:55Z",
+   "utc": "2026-12-11T02:03Z",
    "since_utc": "2026-12-11T01:26Z",
-   "productive_min": 20,
+   "productive_min": 27,
    "deliverables": [
     "project:PJ15 build",
     "project:PJ17 build",
@@ -23327,8 +23363,14 @@
     "project:PJ16 measure",
     "project:PJ18 measure",
     "project:PJ19 investigate",
-    "project:PJ15 measure"
-   ]
+    "project:PJ15 measure",
+    "project:PJ20 found (lens seekers)",
+    "verification:PR #261, 3e6bee3"
+   ],
+   "current": {
+    "what": "project:PJ20",
+    "since_utc": "2026-12-11T02:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -27745,7 +27787,9 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
+    "open_prs": [
+     261
+    ],
     "owner_open": 5,
     "cooldown_until_utc": "2026-12-11T09:43Z",
     "last_planned_utc": "2026-12-09T09:43Z",
@@ -47945,6 +47989,22 @@
     ],
     "not_before_utc": null,
     "updated_utc": "2026-12-11T01:54Z"
+   },
+   {
+    "name": "A short stay as the first visit: families who need a week of care while the caregiver travels",
+    "goal": "Be the page an Evanston family finds when the caregiver needs a break or is travelling and a parent needs a short stay in a community, and give that family what it must arrange first (the assessment before admission) and what to ask before booking; a short stay is often the first time a family sees a community from inside.",
+    "metric": "Search impressions, clicks and position of /guides/evanston-respite-care/ for respite and short-stay queries (Search Console via Make, weekly); genuine visitors to the guide and tour-checklist opens or tour-form views after it. Baseline, Search Console read of 9 Dec 2026 (9 Nov to 6 Dec): the guide 6 impressions, 0 clicks, position 13.8; query 'respite care evanston' 3 impressions, position 13.0.",
+    "why": "Lens seekers, 11 Dec 2026. Search Console (read 9 Dec via Make): 'respite care evanston' at position 13, the guide at 13.8, the best local position the site has after the rate-increase guide. The results page for 'respite care Evanston IL short stay assisted living' (searched 11 Dec 2026) is directories (SeniorHousingNet, Care.com, Caring.com, Seniorly) listing communities with 'respite care-short term stay', and the Evanston Public Library's directory; our guide covers state, hospice and VA respite but not a privately paid short stay in a community. Illinois law read 11 Dec on ftp.ilga.gov: no separate short-stay rule in 210 ILCS 9/10; an assessment before any admission (9/15), no more than 120 days before, with tuberculosis documentation (77 Ill. Adm. Code 295.4000). Holiday travel makes the need dated. Idea bank item 8 (ops/GROWTH-LOOP.md).",
+    "plan": "1 BUILT 11 Dec: review PR adding the short-stay section to the respite guide (what Illinois requires before admission; what to ask before booking; the tour questions), checked by an independent reader. 2 Once merged: request indexing through the operator (Search Console) and IndexNow. 3 Who sends families needing a week of care: the Caregiver Resource Center for Evanston and Niles Townships, adult day programs, hospital discharge planners; one question each through the operator where a route is unused. 4 MEASURE the guide's queries weekly to 31 Jan 2027.",
+    "next_step": "Get the independent reader's check of commit 99c7269, open the review PR, then list the page for the operator's IndexNow and Search Console step after the merge.",
+    "kill_when": "By 31 Jan 2027 the guide has no click and no position better than 13 for respite or short-stay queries, and no tour-path step after a visit to it.",
+    "id": "PJ20",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-11T01:58Z",
+    "added_by": "cse_014eaiSeyTU4zAVeETYFWM1h",
+    "log": [],
+    "lens": "seekers"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -48063,9 +48123,24 @@
      "project": "PJ14",
      "result": "Lens retrospective, 10 Dec 2026. Project found (PJ14): from a kind reply to a listing, offices that keep a residents' resource page. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; ops/experiments.md (X01-X09, E1-E2c, R1); planner/projects PJ01-PJ13 with their last log entries; ops/state.json outreach.replies_by_version, proofs, closed_for_good; ops/growth.json ready items (404; 18 with a recorded reply, each read); ops/cloud.json scoreboard totals and outside_links (last read 27 Nov: 0); ops/proposals rep-olickal-senior-services.md, resource-page-offices-2026-12.md, elected-offices-2026…",
      "marker": null
+    },
+    "seekers": {
+     "last_utc": "2026-12-11T01:58Z",
+     "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+     "project": "PJ20",
+     "result": "Lens seekers, 11 Dec 2026 (replaces the failed PJ19). Read today: Search Console read of 9 Dec via Make (queries and pages); results pages for 'respite care Evanston IL short stay assisted living', long-distance caregiving near the North Shore, and 'my mom lives in Evanston' variants; the live respite guide; 210 ILCS 9/10 and 9/15 and 77 Ill. Adm. Code 295.4000 on ftp.ilga.gov; cloud.json scoreboard notes 22 Nov to 10 Dec. Candidates: (1) a short stay as the first visit, respite guide at position 13.8 with no short-stay section (idea bank 8): BUILT, review branch claude/respite-short-stay-202…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T01:58Z",
+     "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+     "lens": "seekers",
+     "added": 1,
+     "project": "PJ20",
+     "result": "Lens seekers, 11 Dec 2026 (replaces the failed PJ19). Read today: Search Console read of 9 Dec via Make (queries and pages); results pages for 'respite care Evanston IL short stay assisted living', long-distance caregiving near the North Shore, and 'my mom lives in Evanston' variants; the live respite guide; 210 ILCS 9/10 and 9/15 and 77 Ill. Adm. Code 295.4000 on ftp.ilga.gov; cloud.json scoreboard notes 22 Nov to 10 Dec. Candidates: (1) a short stay as the first visit, respite guide at position 13.8 with no short-stay section (idea bank 8): BUILT, review branch claude/respite-short-stay-20261211 commit 99c7269, reader check running; project PJ20. (2) Winter hospital discharge: the discharge and rehab guides stand at 23.7 and 36.1; posts already carry the observation-status hook; not built today. (3) NEW: 'assisted living cost evanston il' (14 impressions, position 74.2) and /assisted-living-evanston/ at 51 with no Evanston-level cost answer; needs a cost source on an allowed host; for the next local-search sprint. (4) NEW: 'does medicare pay for assisted living in illinois' (26 impressions, position 71.3) while the national Medicare guide stands at 34.9 with 1,479 impressions and 0 clicks: an Illinois answer in the first lines could take the Illinois query; one change per element, check its last change first. (5) Directories list communities' short stays; being listed needs accounts (owner's): dropped. Number moved by (1): visitors who could tour from respite searches, then tour-checklist opens; read weekly from the Make Search Console rows, stop rule in PJ20."
+    },
     {
      "utc": "2026-12-10T17:49Z",
      "run": "cse_014eaiSeWbBod1KCju8Fsy6R",
@@ -48359,11 +48434,7 @@
      "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?"
     }
    ],
-   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" This assignment is there whenever no ready task, sweep angle or project step is due. The lens says where to look, not what to find; leave it for a better idea and say so. ONE SPRINT = one strategy moved a real step, 45 to 120 minutes of work, never a skim of the records. (1) python3 ops/loopctl.py start discover:<lens id>. Read ops/GROWTH-LOOP.md: the goal, what has been learned, the idea bank, the limits. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md. (5) Record it. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project or ended in a decision: project-step that project if there is one, then project-discover <lens id> --result-file RESULT.txt saying what moved. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next lens. An empty sprint is allowed and is said plainly; after two empty sprints on one lens, propose a better question for it in the result. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
-   "replace_failed": {
-    "utc": "2026-12-11T01:54Z",
-    "project": "PJ19"
-   }
+   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" This assignment is there whenever no ready task, sweep angle or project step is due. The lens says where to look, not what to find; leave it for a better idea and say so. ONE SPRINT = one strategy moved a real step, 45 to 120 minutes of work, never a skim of the records. (1) python3 ops/loopctl.py start discover:<lens id>. Read ops/GROWTH-LOOP.md: the goal, what has been learned, the idea bank, the limits. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md. (5) Record it. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project or ended in a decision: project-step that project if there is one, then project-discover <lens id> --result-file RESULT.txt saying what moved. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next lens. An empty sprint is allowed and is said plainly; after two empty sprints on one lens, propose a better question for it in the result. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on)."
   },
   "learn_hours_per_day": 6.0
  },

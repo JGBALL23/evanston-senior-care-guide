@@ -1,0 +1,66 @@
+# evanston-respite-care (live guide): addition of 11 Dec 2026
+
+Addition: section "A short stay in an assisted living or memory care community", commit 99c7269 on branch claude/respite-short-stay-20261211 (from main dcd6d84), written by the ESCG worker in session cse_014eaiSeyTU4zAVeETYFWM1h (lens seekers: families who need a week of care while the caregiver travels over the holidays). Also changed: the reviewed date (2026-12-11, with listed 2026-11-29) and the last section's date sentence.
+
+Sources added: 210 ILCS 9/10, 9/15 (ftp.ilga.gov current text), 77 Ill. Adm. Code 295.4000. The quotation checker could not read the three ILGA pages from the worker's environment (HTTP 000); the worker read them with WebFetch on 11 Dec 2026.
+
+
+## Reader review 11 Dec 2026 (independent reader, branch claude/respite-short-stay-20261211 at 99c7269)
+
+Checker: `quotecheck.py --slug evanston-respite-care` reports 0 quotations, 11 cited pages, 3 unreadable (the three ILGA pages, HTTP 000: the ILGA server sends an incomplete certificate chain). I fetched all three myself with the Sectigo intermediate in /tmp/loop/ops/certs added to the CA bundle (HTTP 200, 11 Dec 2026), plus every section file of 210 ILCS 9 (58 files) from the ILGA directory listing to test the "respite" sentence.
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | The Act "does not set up a separate kind of short stay: this guide could not find the word respite in the Act's definitions" | Illinois, Assisted Living and Shared Housing Act | 210 ILCS 9/10 "Definitions": no "respite". Whole Act (58 section files): no "respite"; "temporary" appears only in 9/32 (floating license), 9/75 (skilled visits certified temporary), 9/80 (emergency placements) | same; holds as written today |
+| 2 | Before admission, "a comprehensive assessment by a physician, a physician assistant or an advanced practice registered nurse", applying "before admission to any establishment it covers" | Illinois; every establishment covered by the Act; the guide introduces it for "assisted living and memory care communities" | 210 ILCS 9/15 "Assessment and service plan requirements": "Prior to admission to any establishment covered by this Act, a comprehensive assessment ... shall be completed by a physician, a physician assistant, or an advanced practice registered nurse." 9/10 "establishment" excludes a long term care facility licensed under the Nursing Home Care Act, a free-standing hospice, a shared housing establishment and a supportive living facility (Public Aid Code 5-5.01a), among others | SCOPE DEFECT: the sentence is limited to establishments the Act covers, but the paragraph is addressed to any "memory care community" and does not say which places are outside the Act. A memory care unit in a licensed nursing home and a supportive living facility (the Medicaid-funded option) are not covered. Corrected sentence below (correction 1) |
+| 3 | No more than 120 days before admission | Illinois assisted living (IDPH rule) | 77 Ill. Adm. Code 295.4000 "Physician's Assessment" (a): "No more than 120 days prior to admission of a resident to any establishment" (Part 295, Assisted Living and Shared Housing Establishment Code) | same |
+| 4 | Assessment documents presence or absence of tuberculosis infection | same | 295.4000(a): "shall include documentation of the presence or the absence of tuberculosis infection in accordance with the Control of Tuberculosis Code" | same |
+| 5 | Resident's or representative's responsibility to have it completed | person: resident or representative | 295.4000(f): "It is the responsibility of the resident or his/her representative to have physician's assessments and reassessments completed." | same (the rule, amended 2004, still says "physician"; the Act as amended through P.A. 104-641, eff. 7-24-26, allows a PA or APRN; the guide gives the Act's wider list, which governs) |
+| 6 | "book the doctor's visit early" for holiday travel | family arranging a stay | 295.4000(a) 120-day window; (a) last sentence "At the time of admission, the physician's assessment must reflect the resident's current condition." | same; advice is right for the reader (early, within the 120 days). See recommended addition 1 |
+| 7 | Questions to ask before booking (minimum stay, rate, forms and assessment, medications, staying on) | family, any community | the guide's own advice; no source claim | same; no figure or rule asserted |
+| 8 | Link `/#tour`, "the twelve tour questions" | site link | main: index.html line 537 `<section ... id="tour">`, heading "Twelve questions to ask on a tour", `<ol class="asks">` holds 12 items | same |
+| 9 | Date sentence "the short-stay section as the Illinois law and rule read on 11 December 2026" | dates | pages read today, 11 Dec 2026, text as above | same |
+| 10 | Sources list adds ilcs_al_10_cur, ilcs_al_15_cur, iac_al_4000 | citations | the three ftp.ilga.gov pages, all 200 today | same |
+
+### Required corrections
+
+1. Scope of the Act (row 2). Replace "What the Act does require applies before admission to any establishment it covers: a comprehensive assessment by a physician, a physician assistant or an advanced practice registered nurse." with:
+   "What the Act does require applies before admission to any assisted living establishment it covers: a comprehensive assessment by a physician, a physician assistant or an advanced practice registered nurse. The Act does not cover a nursing home, including a memory care unit inside one, or a supportive living facility; this section does not describe what those require, so ask them directly."
+   Source: 210 ILCS 9/15: "Prior to admission to any establishment covered by this Act, a comprehensive assessment that includes an evaluation of the prospective resident's physical, cognitive, and psychosocial condition shall be completed by a physician, a physician assistant, or an advanced practice registered nurse." 210 ILCS 9/10, "Definitions": "'Assisted living establishment' or 'establishment' does not mean any of the following: ... (2) A long term care facility licensed under the Nursing Home Care Act ... (12) A supportive living facility as described in Section 5-5.01a of the Illinois Public Aid Code."
+
+### Recommended additions
+
+1. 77 Ill. Adm. Code 295.4000(a), scope: any admission to an Illinois assisted living establishment: "At the time of admission, the physician's assessment must reflect the resident's current condition." Suggested: after "book the doctor's visit early", add "but not more than 120 days ahead, and tell the community if your parent's health changes before the stay, because the assessment has to reflect their condition on the day they arrive."
+
+Quotations checked: 0. Claims scope-checked: 10. Scope defects: 1. Corrections required: 1.
+Verdict: publish-ready after corrections (one scope defect: the Act's pre-admission assessment is presented for "memory care communities" without saying that nursing-home memory care units and supportive living facilities are outside the Act)
+
+Reader: agent in cse_014eaiSeyTU4zAVeETYFWM1h
+
+Corrections applied: claude/respite-short-stay-20261211 6cad60a, 11 Dec 2026, cse_014eaiSeyTU4zAVeETYFWM1h (the required correction as written above, and the recommended addition).
+
+## Reader check 11 Dec 2026
+
+Independent reader, branch claude/respite-short-stay-20261211 at 6cad60a (build-guides.py and _dist/guides/evanston-respite-care/index.html carry the same text). Checker: 0 quotations, 11 cited pages, 3 unreadable (the three ILGA pages, HTTP 000); I fetched all three myself with the Sectigo intermediate in /tmp/loop/ops/certs (HTTP 200, 11 Dec 2026). The changed sentences contain no link.
+
+- "What the Act does require applies before admission to any assisted living establishment it covers: a comprehensive assessment by a physician, a physician assistant or an advanced practice registered nurse." Source: 210 ILCS 9/15, "Assessment and service plan requirements": "Prior to admission to any establishment covered by this Act, a comprehensive assessment that includes an evaluation of the prospective resident's physical, cognitive, and psychosocial condition shall be completed by a physician, a physician assistant, or an advanced practice registered nurse." Same scope (the Act also covers shared housing establishments; the guide narrows to assisted living, which is the setting it addresses, and says nothing false).
+- "The Act does not cover a nursing home, including a memory care unit inside one, or a supportive living facility; this section does not describe what those require, so ask them directly." Source: 210 ILCS 9/10, "Definitions": "'Assisted living establishment' or 'establishment' does not mean any of the following: ... (2) A long term care facility licensed under the Nursing Home Care Act, ... However, a facility licensed under any of those Acts may convert distinct parts of the facility to assisted living. ... (12) A supportive living facility as described in Section 5-5.01a of the Illinois Public Aid Code." Nursing home and supportive living: same scope. "including a memory care unit inside one": SCOPE DEFECT. The source excludes the facility licensed under the Nursing Home Care Act, and in the same item says a nursing home may convert distinct parts of the facility to assisted living; a memory care unit in a converted part is an assisted living establishment the Act covers. The guide says every memory care unit inside a nursing home is outside the Act. Corrected sentence: "The Act does not cover a nursing home, including a memory care unit that is part of the nursing home's own license, or a supportive living facility; a nursing home may convert part of its building to assisted living, and that part is covered, so ask which license the unit is under. This section does not describe what nursing homes or supportive living facilities require, so ask them directly."
+- "If a stay has to fit around holiday travel, book the doctor's visit early, but not more than 120 days ahead, and tell the community if your parent's health changes before the stay, because the assessment has to reflect their condition on the day they arrive." Source: 77 Ill. Adm. Code 295.4000, "Physician's Assessment" (a): "No more than 120 days prior to admission of a resident to any establishment, a comprehensive assessment ... shall be completed by a physician." and "At the time of admission, the physician's assessment must reflect the resident's current condition." Same scope (Illinois assisted living or shared housing establishment, the resident, any admission); figure 120 days holds today.
+
+Reopened: "including a memory care unit inside one" overstates 210 ILCS 9/10 (2), which excludes the nursing home's licensed facility but lets a nursing home convert distinct parts to assisted living, which the Act then covers; use the corrected sentence above.
+
+Reader: agent in cse_014eaiSeyTU4zAVeETYFWM1h
+
+Corrections applied: claude/respite-short-stay-20261211 3e6bee3, 11 Dec 2026, cse_014eaiSeyTU4zAVeETYFWM1h (the reader check's corrected sentence as written).
+
+## Reader check 11 Dec 2026
+
+Independent reader, branch claude/respite-short-stay-20261211 at 3e6bee3 (build-guides.py and _dist/guides/evanston-respite-care/index.html carry the same text). Checker: 0 quotations, 11 cited pages, 3 unreadable (the three ILGA pages, HTTP 000); I fetched all three myself with the Sectigo intermediate in /tmp/loop/ops/certs (HTTP 200, 11 Dec 2026). The changed sentences contain no quotation, figure or link.
+
+- "The Act does not cover a nursing home, including a memory care unit that is part of the nursing home's own license, or a supportive living facility; a nursing home may convert part of its building to assisted living, and that part is covered, so ask which license the unit is under." Source: 210 ILCS 9/10, "Definitions": "'Assisted living establishment' or 'establishment' does not mean any of the following: ... (2) A long term care facility licensed under the Nursing Home Care Act, ... However, a facility licensed under any of those Acts may convert distinct parts of the facility to assisted living. ... (12) A supportive living facility as described in Section 5-5.01a of the Illinois Public Aid Code." Same scope: the exclusion is now limited to units under the nursing home's own license, the converted-part exception is stated, and the instruction (ask which license the unit is under) is right for a family choosing a memory care unit in Illinois.
+- "This section does not describe what nursing homes or supportive living facilities require, so ask them directly." Source: 210 ILCS 9/15, "Assessment and service plan requirements": "Prior to admission to any establishment covered by this Act, a comprehensive assessment ... shall be completed by a physician, a physician assistant, or an advanced practice registered nurse." Same scope: the source sets the rule only for establishments the Act covers, and the guide says plainly that it does not describe the rule for the excluded settings.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSeyTU4zAVeETYFWM1h
+Corrections verified: 11 Dec 2026, agent in cse_014eaiSeyTU4zAVeETYFWM1h (every sentence of the section as of 3e6bee3: 99c7269 checked, two corrections, each checked)
