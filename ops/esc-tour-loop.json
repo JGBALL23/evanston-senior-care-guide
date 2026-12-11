@@ -22820,10 +22820,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T13:28Z",
+  "utc": "2026-12-11T15:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-814 waiting_on_data",
-  "why": "Worked: ACQ-814 rechecked, sources still not on an allowed readable host, postponed to 12 Dec. stopped: no-worthwhile-work; resume: project discovery lens seekers 13:58Z"
+  "picked": "ACQ-587 done, ACQ-495 done, ACQ-855 done (reader agent), ACQ-855 verify of #267",
+  "why": "Worked: VA guide additions PR #267 reader-verified; PJ11 form-B post set for 18 Dec; new project PJ22 with a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 17:22Z sweeps"
  },
  "last_verified_action": "ACQ-855 done 2026-12-11T15:38Z: Independent reader (agent with a fresh context in this session) checked every sentence commit c2d46f4 changed on va-nursing-home-and-respite-care (PR #267): qu…",
  "last_stop": {
@@ -23839,26 +23839,82 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-   "utc": "2026-12-11T15:43Z",
-   "since_utc": "2026-12-11T15:27Z",
-   "deliverables": [
-    "pr:#267 (c2d46f4)",
-    "pr:#267 (c2d46f4)",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "project:PJ11 investigate",
-    "project:PJ03 execute",
-    "project:PJ09 build",
-    "discovery:seekers no project",
-    "project:PJ22 found (lens open-field)",
-    "project:PJ22 investigate"
-   ],
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+    "start_utc": "2026-12-11T15:27Z",
+    "end_utc": "2026-12-11T15:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: VA guide additions PR #267 reader-verified; PJ11 form-B post set for 18 Dec; new project PJ22 with a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 17:22Z sweeps",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-587 done, ACQ-495 done, ACQ-855 done (reader agent), ACQ-855 verify of #267",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T17:22Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 11.5,
+    "productive_min": 4,
+    "deliverables": [
+     "pr:#267 (c2d46f4)",
+     "pr:#267 (c2d46f4)",
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "project:PJ11 investigate",
+     "project:PJ03 execute",
+     "project:PJ09 build",
+     "discovery:seekers no project",
+     "project:PJ22 found (lens open-field)",
+     "project:PJ22 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package: cut today, not due. Ready tasks: none; recheck ACQ-587 met (#177 merged 4 Dec) and worked with ACQ-495 as one commit, PR #267, reader verified. Projects due: PJ03 and PJ09 wait for fb-nsh-1210 to ship (not shipped by 15:4xZ; read 12 Dec 15:30Z); PJ11 had no form-B post scheduled, hol-nsh-1218b written. Lenses: seekers (2 dropped, 1 watch, no build), open-field (PJ22 found, first step done). Search Console read of 9 Dec already recorded. Sweeps: none due until 17:22Z (draft-review, publish-ready, asset-gaps, live-accuracy). Frontier not due; backlog discovery resting until 12 Dec 01:46Z. Monitor not due (last 12:03Z). A forum fetch was refused by the permission check and not retried.",
+    "resume_when": "2026-12-11T17:22Z sweep angles due; 12 Dec 15:30Z fb-nsh-1210 read; 13 Dec 12:00Z PJ22 build check",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": "PJ22"
+      },
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScGvbxZL9YbX8sxFDs",
     "start_utc": "2026-12-11T13:27Z",
@@ -28107,81 +28163,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeJjKADHfd5CnRM4ru",
-    "start_utc": "2026-12-07T23:57Z",
-    "end_utc": "2026-12-08T00:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: elected offices put first in the send order and 21 elected-office texts ready for 8-11 Dec; reply texts now repo files, never Gmail drafts; stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-748 done, ACQ-749 done",
-    "next": "no",
-    "wake_minutes": 75,
-    "next_due_utc": "2026-12-08T01:52Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 17,
-    "deliverables": [
-     "email_draft:ops/proposals/elected-offices-2026-12.md",
-     "data:ops/operator/send-pass.txt"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-748 and ACQ-749 done; sweep channel-yield +0 (Facebook slots already written and timed, elected-office channel served by ACQ-748); planning not due (cooldown until 05:27Z); backlog discovery resting until 01:52Z; frontier not due (0 open); projects none due; project discovery not due; package cut window opens 05:00Z; GSC read of 2 Dec already recorded; daily floor: partner stock 156 ready (>=150), local search 3 of 3 done 7 Dec, I07 inspect done 7 Dec; study block not checked this session",
-    "resume_when": "backlog discovery due 2026-12-08T01:52Z; monitor due 01:58Z; daily package cut 05:00Z; replies from the elected offices after the 8 Dec 14:30Z sends",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T13:28Z",
+   "written_utc": "2026-12-11T15:43Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-11T13:58Z",
-     "what": "project discovery: lens seekers"
-    },
-    {
-     "utc": "2026-12-11T14:14Z",
-     "what": "project discovery: lens open-field"
-    },
-    {
-     "utc": "2026-12-11T15:00Z",
-     "what": "ACQ-587"
-    },
-    {
-     "utc": "2026-12-11T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-11T17:22Z",
      "what": "sweep angle draft-review"
@@ -28189,6 +28176,22 @@
     {
      "utc": "2026-12-11T17:22Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-11T17:24Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-11T17:24Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-11T17:25Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-11T17:31Z",
+     "what": "project discovery: lens channels"
     }
    ]
   },
@@ -28241,7 +28244,7 @@
    },
    "merged_utc": "2026-12-11T09:57Z"
   },
-  "next_discovery": "Next due: ACQ-814 recheck 13:30Z, project discovery lens seekers 13:58Z and open-field 14:14Z, ACQ-587 15:00Z, draft-review sweep 17:22Z, ACQ-822 day 3 12 Dec 12:00Z, package cut 12 Dec 05:00Z (it takes PR #266, the closing guide, reader-verified). Package #263 merged 09:57Z; publish task window from 06:27 Chicago.",
+  "next_discovery": "Sweep angles draft-review, publish-ready, asset-gaps and live-accuracy come due 17:22-17:25Z; fb-nsh-1210 read at +24h after it ships (12 Dec 15:30Z); PJ22 build check 13 Dec 12:00Z. Nothing waits on Joseph; PR #267 is verified for the 12 Dec package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
