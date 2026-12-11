@@ -547,6 +547,8 @@ SRC = {
                             'https://www.va.gov/geriatrics/pages/Making_Decisions.asp'),
     "dph_hcwr": ('Illinois Department of Public Health — Health Care Worker Registry',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-worker-registry.html'),
+    "dph_hcwr_search": ('Illinois Department of Public Health — Health Care Worker Registry public search, read 10 Dec 2026',
+                        'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
@@ -1036,12 +1038,34 @@ SRC = {
                                     'https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php'),
     "iepa_hhw_mercury": ('Illinois EPA \u2014 Handling Options for Mercury-Containing Products in the Home, read 7 Dec 2026',
                          'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/mercury.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the program's own page, added after the
+    # program answered a verify email (em-1210w02) about a broken mercury thermometer.
+    "idph_toxicology": ('Illinois Department of Public Health \u2014 Environmental Toxicology Program, read 11 Dec 2026',
+                        'https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): an operator's own page for its own centers
+    # (OWN_SERVICE_SOURCES), added after it answered a verify email (em-1210w04).
+    "habitat_health_locations": ('Habitat Health \u2014 Find your nearest Habitat Health Center, read 11 Dec 2026',
+                                 'https://www.habitathealth.com/locations'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the Clerk's own page for how to reach its
+    # Probate Division (OWN_SERVICE_SOURCES), added after the division sent the
+    # physician's report form on request (em-1209val).
+    "cook_clerk_probate": ('Clerk of the Circuit Court of Cook County \u2014 Probate Division, read 11 Dec 2026',
+                           'https://www.cookcountyclerkofcourt.org/divisions/probate-division'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
                  'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste.html'),
     "iepa_hhw_collections": ('Illinois EPA \u2014 Household Hazardous Waste Collections (long-term collection locations), read 7 Dec 2026',
                              'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/collections.html'),
+    # The Solid Waste Agency of Lake County's own pages, for its own Gurnee
+    # household chemical waste service only (own-service source). Read 10 Dec
+    # 2026 after the agency wrote that the State's listed number was out of date.
+    "swalco_hcw": ('Solid Waste Agency of Lake County \u2014 Household Chemical Waste (HCW), read 10 Dec 2026',
+                   'https://www.swalco.org/165/Household-Chemical-Waste-HCW'),
+    "swalco_accepted": ('Solid Waste Agency of Lake County \u2014 HCW Accepted & Unacceptable Items, read 10 Dec 2026',
+                        'https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items'),
+    "swalco_contact": ('Solid Waste Agency of Lake County \u2014 Contact Us, read 10 Dec 2026',
+                       'https://www.swalco.org/152/Contact-Us'),
     "irs_p526": ('IRS \u2014 Publication 526 (2025), Charitable Contributions',
                  'https://www.irs.gov/publications/p526'),
     "idoa_icc": ('Illinois Department on Aging — Illinois Care Connections (ICC) Referrals',
@@ -5390,6 +5414,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-pace-program",
+        "figures_except": ("Habitat Health\u2019s locations, phone and email and the HFS zip-code "
+                           "listings for its two Illinois centers, read on 11 December 2026"),
         "bridge": ("PACE is worth understanding even where it does not yet reach, "
                "because the question it answers &mdash; can my parent get full "
                "medical and personal care without leaving home &mdash; is the "
@@ -5415,7 +5441,8 @@ GUIDES = [
                    "(60201, 60202, 60203, 60208) as of this review. The program is "
                    "still rolling out, so this guide shows where it operates today and "
                    "how to check again yourself."),
-        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace"),
+        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace",
+                        "habitat_health_locations"),
         "body": [
             ("What PACE actually is", [
                 "<p>Illinois HFS describes PACE as &ldquo;comprehensive health "
@@ -5469,6 +5496,17 @@ GUIDES = [
                 "&mdash; so a family calling any of these should ask directly whether it "
                 "is actually taking participants yet, rather than assume active service "
                 "from being named on the list.</p>",
+                "<p>Habitat Health, which runs two of those, lists only California "
+                "centers on its own locations page and says: &ldquo;We currently serve "
+                "older adults in Sacramento, South Los Angeles, and the East Bay, with "
+                "more locations coming soon.&rdquo; It lists no Illinois center, although "
+                "HFS&rsquo;s zip-code search still lists South Side Chicago zip codes "
+                "under Annie&rsquo;s Place and East St. Louis-area zip codes under Stella "
+                "PACE at Home, both with the contact info@habitathealth.com. So before "
+                "counting on either, ask Habitat Health (1-844-664-2248, or "
+                "info@habitathealth.com) whether that Illinois center is enrolling "
+                "participants now. The HFS list above is still the state&rsquo;s list "
+                "of designated organizations.</p>",
                 "<p>HFS's own zip-code search is how the state tells a family whether "
                 "PACE reaches them, and the tool itself warns up front that PACE "
                 "&ldquo;may not be available in your area.&rdquo; This guide checked it "
@@ -6754,7 +6792,8 @@ GUIDES = [
         "bridge": ("Checking that a worker is eligible for this work is a "
                    "different question from knowing whether paid help at home "
                    "is the right level of care for your parent at all."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-10",
+        "listed": "2026-11-17",
         "title": "Is It Safe to Hire a Caregiver Directly for Your Parent in Illinois?",
         "h1": "Is it safe to hire a caregiver directly for your parent in Illinois?",
         "desc": ("An Illinois home care agency runs the background check for "
@@ -6774,7 +6813,7 @@ GUIDES = [
                    "Worker Background Check Act and displays administrative "
                    "findings of abuse, neglect or misappropriation of "
                    "property."),
-        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_home_services",
+        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
                         "dph_home_services_faq", "idph_ccr"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
@@ -6843,7 +6882,19 @@ GUIDES = [
                 "same registry check.</p>",
                 "<p>IDPH says the check can be made by contacting the "
                 "department or through its website, where the link reads "
-                "&ldquo;Search the Health Care Worker Registry.&rdquo;</p>",
+                "&ldquo;Search the Health Care Worker Registry.&rdquo; That link "
+                "opens the registry&rsquo;s public search page, "
+                "<a href=\"https://hcwrpub.dph.illinois.gov/search.aspx\" "
+                "rel=\"noopener\" target=\"_blank\">hcwrpub.dph.illinois.gov</a>. "
+                "The search page says &ldquo;Last name is required&rdquo; and "
+                "tells you to type &ldquo;just the first few letters of the last "
+                "name and the first few letters of the first name&rdquo;. Once "
+                "you select a worker, it says you may type in their Social "
+                "Security number to confirm it is the correct one, and that "
+                "anyone checking a worker &ldquo;for employment purposes&rdquo; "
+                "should print the screen showing the verified number and keep it "
+                "in that worker&rsquo;s employment file. A family hiring a "
+                "caregiver directly is checking for that purpose.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>IDPH&rsquo;s registry page describes what the registry "
@@ -8003,6 +8054,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-parent-refuses-to-move-guardianship",
+        "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
+                           "hours, read on 11 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8023,7 +8076,8 @@ GUIDES = [
                    "decisions about residential placement, but the Commission "
                    "calls guardianship a last resort and says that where possible, "
                    "alternatives should be pursued first."),
-        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program"),
+        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
+                        "cook_clerk_probate"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -8129,7 +8183,12 @@ GUIDES = [
                 "<p>For Cook County, the Commission notes that the rules are in "
                 "Part 12 of the general rules of practice for the Circuit Court of "
                 "Cook County, and that the Probate Court Clerk can usually supply the "
-                "physician&rsquo;s report form. The Office of State Guardian&rsquo;s "
+                "physician&rsquo;s report form. To ask for it, the Clerk of the Circuit "
+                "Court&rsquo;s own Probate Division page lists Probate Division Services "
+                "at ProbateDivservices@cookcountycourt.com, the division&rsquo;s number, "
+                "312-603-6441, and its office in Room 1202 of the Richard J. Daley "
+                "Center, 50 West Washington St., Chicago, open Monday to Friday, 8:30 "
+                "a.m. to 4:30 p.m. The Office of State Guardian&rsquo;s "
                 "toll-free intake number is <strong>1-866-274-8023</strong>.</p>",
             ]),
             ("Before you file", [
@@ -14865,10 +14924,12 @@ GUIDES = [
     },
     {
         "slug": "parent-belongings-moving-assisted-living-evanston",
+        "figures_except": ("the IDPH Environmental Toxicology Program\u2019s TTY line and email "
+                           "address, read on 11 December 2026"),
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-10",
         "listed": "2026-12-03",
         "title": "Parent Moving to Assisted Living: What to Do With Their Belongings",
         "h1": "Moving a parent into assisted living: what to do with the furniture and belongings that will not fit, in Evanston",
@@ -14890,7 +14951,9 @@ GUIDES = [
                    "laptops and monitors, but says desktop computers are no longer "
                    "accepted there."),
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
-                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections"),
+                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
+                        "idph_toxicology",
+                        "swalco_hcw", "swalco_accepted", "swalco_contact"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -14982,7 +15045,12 @@ GUIDES = [
                 "breaks, the page says to contact the Illinois Department of Public "
                 "Health Division of Environmental Health at (217) 782-5830 "
                 "&ldquo;immediately for cleanup procedures&rdquo;, and not to use a "
-                "vacuum cleaner on the mercury.</p>",
+                "vacuum cleaner on the mercury. IDPH&rsquo;s Environmental Toxicology "
+                "Program lists the same number on its own page, with a TTY line for "
+                "hearing-impaired callers only, 800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the "
+                "program &ldquo;can perform mercury vapor monitoring for reported "
+                "spills.&rdquo; If you email, include a phone number in the "
+                "message.</p>",
                 "<p>&ldquo;Mercury&rdquo; is on the Illinois EPA&rsquo;s list of what "
                 "its one-day collections in spring and fall accept, and it says "
                 "household hazardous waste collections funded by Illinois EPA "
@@ -14994,11 +15062,20 @@ GUIDES = [
                 "residents, includes the City of Chicago&rsquo;s at Goose Island, 1150 "
                 "North Branch (312-744-3060; Tuesdays 7 a.m. to noon, Thursdays 2 to "
                 "7 p.m., and the first Saturday of every month 8 a.m. to 3 p.m.), and "
-                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee "
-                "(847-336-9340), which keeps its own collection schedule. The "
-                "State&rsquo;s page asks you to contact the site to see what "
-                "materials it is accepting, so call before you go and ask whether it "
-                "takes residents of Evanston.</p>",
+                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee. The "
+                "State&rsquo;s page asks you to contact a site to see what materials "
+                "it is accepting, so call Goose Island before you go and ask whether "
+                "it takes residents of Evanston.</p>",
+                "<p>For the Gurnee site, go by the agency&rsquo;s own pages rather "
+                "than the State&rsquo;s list. Its contact page gives its phone number "
+                "as 847-377-4950 and says household chemical waste drop-off is by "
+                "appointment only. Its household chemical waste page says the program "
+                "&ldquo;provides Illinois residents with the opportunity to responsibly "
+                "manage these materials&rdquo;, that it is for residential waste only, "
+                "and that the year-round drop-off at the Gurnee facility offers "
+                "collections twice a month &ldquo;(except December)&rdquo;; book the "
+                "appointment through that page. Its list of accepted items includes "
+                "mercury thermometers and latex paint.</p>",
             ]),
             ("Giving furniture and household goods away: the federal tax rule", [
                 "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
