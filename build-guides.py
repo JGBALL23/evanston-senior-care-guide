@@ -17277,14 +17277,15 @@ GUIDES = [
         "reviewed": "2026-12-11",
         "title": "Parent's Nursing Home or Assisted Living Is Closing in Illinois",
         "h1": "Your parent&rsquo;s nursing home or assisted living is closing: what Illinois requires and what to do first",
-        "desc": ("Illinois law sets 60 days&rsquo; notice for a nursing home "
-                 "closing and 90 days for assisted living. Who is told, what the "
-                 "home must do, and the ombudsman to call."),
+        "desc": ("When an Illinois nursing home or assisted living chooses to "
+                 "close, the law sets 60 or 90 days&rsquo; notice. Who is told, "
+                 "what the home must do, and whom to call."),
         "intent": "parent's nursing home or assisted living is closing in Illinois",
         "answer": ("Under Illinois law a licensed nursing home must give "
                    "<strong>60 days&rsquo;</strong> notice before it closes by its "
                    "own choice, and a licensed assisted living or shared housing "
-                   "establishment must give <strong>90 days&rsquo;</strong> notice. "
+                   "establishment must give <strong>90 days&rsquo;</strong> notice "
+                   "before it closes by its own choice. "
                    "The notice goes to the resident, the resident&rsquo;s "
                    "representative and, where practicable, a family member, and it "
                    "states the closing date and the reason. The home must offer to "
@@ -17318,6 +17319,9 @@ GUIDES = [
                 "give 90 days notice prior to voluntarily closing the "
                 "establishment or prior to closing any part of the establishment "
                 "if closing the part will require residency termination.&rdquo; "
+                "Section 100 does not say what notice applies when an assisted "
+                "living closes because the state acts on its license; if that is "
+                "your parent&rsquo;s case, ask the ombudsman at once. "
                 "The same Act lists it among the residents&rsquo; rights: "
                 "&ldquo;the right to a minimum of 90 days' notice of a planned "
                 "establishment closure&rdquo;. A closing is not the same as a "
@@ -17359,7 +17363,12 @@ GUIDES = [
                 "approved plan shall be included in the notice.&rdquo; It also "
                 "says: &ldquo;A facility closing in its entirety shall not admit "
                 "any new residents on or after the date written notice is "
-                "submitted to the Department under this Section.&rdquo;</p>",
+                "submitted to the Department under this Section.&rdquo; The same "
+                "section adds: &ldquo;The Department may place a relocation team in "
+                "the facility as provided under Section 3-419.&rdquo; These three "
+                "rules are in the nursing home law only: the assisted living "
+                "section, Section 100, has no requirement for a closure plan "
+                "approved by the state and no rule against new admissions.</p>",
                 "<p>Both laws require help with the move. The assisted living "
                 "section says: &ldquo;The establishment shall offer to assist the "
                 "resident in securing an alternative placement and shall advise "
@@ -17371,22 +17380,33 @@ GUIDES = [
                 "the Department shall be notified of the need for relocation "
                 "assistance.&rdquo;</p>",
                 "<p>Until the last day the home is still bound by the ordinary "
-                "rules. The assisted living section says: &ldquo;The establishment "
-                "shall comply with all applicable laws and rules until the date of "
-                "closing, including those related to residency termination.&rdquo; "
+                "rules. For a nursing home, Section 3-423 says: &ldquo;The facility "
+                "shall comply with all applicable laws and regulations until the "
+                "date of closing, including those related to transfer or discharge "
+                "of residents.&rdquo; For assisted living, Section 100 says: "
+                "&ldquo;The establishment shall comply with all applicable laws and "
+                "rules until the date of closing, including those related to "
+                "residency termination.&rdquo; "
                 "<a href=\"/guides/illinois-nursing-home-resident-rights/\">The "
                 "guide to Illinois nursing home residents&rsquo; rights</a> sets "
-                "out the rights that still apply.</p>",
+                "out the rights that still apply in a nursing home; for assisted "
+                "living, <a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "the guide to an assisted living asking a parent to move out</a> "
+                "covers the notice and appeal rules.</p>",
             ]),
             ("Call the ombudsman on the first day", [
                 "<p>The long-term care ombudsman is free and works for residents, "
                 "not for the home. The Illinois Department on Aging&rsquo;s manual "
-                "for ombudsmen says that after a closing notice the regional "
+                "for ombudsmen says that once the ombudsman program has notice of "
+                "a closing, the regional "
                 "ombudsman contacts the person in charge of the closure &ldquo;as "
                 "soon as possible but no later than 24 hours after notice is "
                 "received&rdquo;, and visits the home &ldquo;not more than 48 hours "
                 "after notification of closure&rdquo;, with an exception when the "
-                "notice comes on a Friday.</p>",
+                "notice comes on a Friday. A nursing home must send its notice to "
+                "the State Long Term Care Ombudsman; an assisted living does not "
+                "have to until 1 January 2027, so your call may be how the "
+                "ombudsman learns of the closing.</p>",
                 "<p>On that visit, the manual says, the ombudsman tries to see "
                 "every resident to discuss their rights during a closure, and it "
                 "gives as an example the &ldquo;right to choose a new facility and "
@@ -17399,11 +17419,16 @@ GUIDES = [
                 "<p>In Evanston, the City runs the long-term care ombudsman. Its "
                 "page says: &ldquo;For more information, please call the Ombudsman "
                 "Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.&rdquo; "
-                "If the home is outside Evanston, the City says to call the same "
-                "number and you will be referred to the ombudsman office for that "
-                "area. The Department on Aging also keeps a <a href=\"https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html\">"
-                "list of regional ombudsman offices</a>, and its Senior HelpLine "
-                "is <strong>1-800-252-8966</strong> (711 TRS).</p>",
+                "If your parent&rsquo;s nursing home is outside Evanston, the City "
+                "says to call the same number and you will be referred to the "
+                "ombudsman office for that area. For an assisted living outside "
+                "Evanston, use the Department on Aging&rsquo;s <a href=\"https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html\">"
+                "list of regional ombudsman offices</a> (updated 17 February 2025): "
+                "for suburban Cook County outside Evanston it names Legal Aid "
+                "Chicago, (888) 401-8200. The Department&rsquo;s Senior HelpLine "
+                "is <strong>1-800-252-8966</strong> (711 TRS), and its ombudsman "
+                "program page also says: &ldquo;Email us at "
+                "Aging.SLTCOProgram@illinois.gov&rdquo;.</p>",
             ]),
             ("What to do in the first week", [
                 "<ul>"
@@ -18955,8 +18980,8 @@ CARDS = {
     "parent-nursing-home-assisted-living-closing-illinois": (
         "Checking a community",
         "Your parent's nursing home or assisted living is closing",
-        "Illinois sets 60 days' notice for a nursing home and 90 for assisted "
-        "living: who is told, what the home must do, and whom to call."),
+        "When a home chooses to close, Illinois sets 60 days' notice for a "
+        "nursing home and 90 for assisted living: who is told and whom to call."),
 }
 
 
