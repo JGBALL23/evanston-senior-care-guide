@@ -12044,6 +12044,152 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "family-meeting-parent-care-siblings-illinois",
+        "bridge": ("A family meeting can settle who does what, but it cannot "
+                   "tell you what level of care your parent actually needs; that "
+                   "is worth knowing before everyone sits down."),
+        "reviewed": "2026-12-11",
+        "title": "Siblings Disagree About a Parent's Care: Holding a Family Meeting in Illinois",
+        "h1": "Brothers and sisters disagree about a parent&rsquo;s care: how to hold the family meeting in Illinois",
+        "desc": ("When the family is together for the holidays and not everyone "
+                 "agrees about a parent&rsquo;s care, a planned meeting helps. "
+                 "What to settle first, the Illinois papers that decide who can "
+                 "speak and sign, how a sibling in another state can help, and "
+                 "the free state lines to call."),
+        "intent": "siblings disagree about a parent's care / family meeting about an elderly parent",
+        "answer": ("Start with what your parent wants, then settle three things "
+                   "in writing: what help your parent needs now, who has the "
+                   "legal authority to speak and sign for them, and which of you "
+                   "does which task by which date. In Illinois each adult has the "
+                   "right to name an agent for health care and an agent for "
+                   "property, and 1-800-MEDICARE will not discuss your parent with "
+                   "you without your parent&rsquo;s written permission. The Illinois "
+                   "Department on Aging Senior HelpLine, <strong>1-800-252-8966</strong>, "
+                   "and the Caregiver Resource Center near your parent&rsquo;s home "
+                   "help families, including relatives who live in another state."),
+        "sources": srcs("gac_faq", "ilaging_adv_directives", "cms_10106",
+                        "idoa_caregiver", "idoa_helpline", "va_pgcss"),
+        "body": [
+            ("Start with what your parent wants", [
+                "<p>The decision is your parent&rsquo;s for as long as they can "
+                "make it. Illinois law, as the Illinois Department on Aging "
+                "summarises it, gives every adult the right to choose who "
+                "decides for them later: &ldquo;In Illinois, each individual has "
+                "the right to appoint an agent to make personal and health care "
+                "decisions for the individual.&rdquo; If your parent can take part, "
+                "invite them to the meeting, or ask them beforehand what they "
+                "want and say it first when the meeting begins.</p>",
+                "<p>The Illinois Guardianship and Advocacy Commission puts the "
+                "goal of a family meeting plainly, in its answer on the "
+                "alternatives to guardianship: &ldquo;Competent medical and legal "
+                "professionals, social workers, caretakers, family and friends "
+                "should consult and agree on a suitable course of action "
+                "whenever possible.&rdquo;</p>",
+            ]),
+            ("Bring what each of you has seen, not only impressions", [
+                "<p>Brothers and sisters may each have seen something different: "
+                "the one who lives nearby sees ordinary weeks, the one who flew "
+                "in sees a few days. Before the meeting, ask "
+                "each person to write down what they have seen themselves: "
+                "falls, missed medicines, unpaid bills, unopened mail, weight "
+                "lost, a change in driving. If you noticed changes during this "
+                "visit, <a href=\"/guides/noticed-changes-in-parent-holiday-visit/\">"
+                "what to do after you notice changes in a parent during a holiday "
+                "visit</a> lists the first steps, including the doctor&rsquo;s "
+                "visit to book.</p>",
+                "<p>Keep the meeting to a few questions you can actually settle: "
+                "what help your parent needs now, how it will be paid for, who "
+                "can sign, and who does what next. Leave older arguments for "
+                "another day.</p>",
+            ]),
+            ("Check the papers: who can speak and sign for your parent", [
+                "<p>It helps to know first who already has authority. In Illinois there are two separate powers of "
+                "attorney. The Department on Aging describes the second one in "
+                "the same words as the first: &ldquo;In Illinois, each individual "
+                "has the right to appoint an agent to make property and "
+                "financial decisions for the individual.&rdquo; Find out whether "
+                "your parent has signed either, who is named, and where the "
+                "originals are. See <a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
+                "the guide to Illinois advance directives and the power of "
+                "attorney for health care</a> and <a href=\"/guides/illinois-power-of-attorney-for-property/\">"
+                "the guide to the power of attorney for property</a>.</p>",
+                "<p>Medicare needs your parent&rsquo;s permission in writing. The "
+                "permission form CMS-10106 says: &ldquo;By law, you must give "
+                "1-800-MEDICARE permission in writing before 1-800-MEDICARE can "
+                "share any information with someone other than you.&rdquo; If "
+                "the sibling who will make the calls is not yet named, your "
+                "parent can sign that form while you are all together; "
+                "<a href=\"/guides/call-medicare-for-parent-authorization/\">how "
+                "to call Medicare for a parent</a> explains how it is "
+                "sent.</p>",
+            ]),
+            ("Share the work, including from another state", [
+                "<p>A sibling who lives far away can still take real tasks: the "
+                "calls, the paperwork, the bills, the research. The Illinois "
+                "Department on Aging answers that question directly. Asked "
+                "&ldquo;How can I get services for an older relative if I do not "
+                "live in Illinois?&rdquo;, it says: &ldquo;Contact a Caregiver "
+                "Resource Center located near your relative's home and inquire "
+                "about services. You may also contact the Illinois Department on "
+                "Aging Senior HelpLine or a national information and assistance "
+                "service.&rdquo;</p>",
+                "<p>The Senior HelpLine is <strong>1-800-252-8966</strong>, "
+                "&ldquo;Monday through Friday, from 8:30 a.m. to 5:00 p.m.&rdquo; "
+                "The Department says its staff can &ldquo;help you locate services "
+                "in your community, evaluate your needs and answer your "
+                "questions, connect you with local care coordination services, "
+                "and provide helpful information, assistance, and "
+                "literature.&rdquo;</p>",
+                "<p>If your parent is a veteran enrolled in VA health care, VA "
+                "has a support program for the people who help them. On its Program of "
+                "General Caregiver Support Services page VA notes: &ldquo;You "
+                "don&rsquo;t need to be a relative or live with the Veteran to be "
+                "considered a general caregiver.&rdquo; See <a href=\"/guides/va-caregiver-support-program/\">"
+                "the guide to VA caregiver support</a>.</p>",
+                "<p>Before everyone leaves, write the plan down in a few lines: "
+                "each task, the person who owns it and the date it is due, and "
+                "send it to everyone, including anyone who could not come.</p>",
+            ]),
+            ("If you still cannot agree", [
+                "<p>The person caring day to day can ask for help too. The "
+                "Department on Aging&rsquo;s Family Caregiver Support Program is "
+                "there, among other things, &ldquo;To lead family caregivers to "
+                "individual counseling, support groups or caregiver training&rdquo; "
+                "and &ldquo;To lead family caregivers to respite care to enable "
+                "them to be temporarily relieved from their caregiving "
+                "responsibilities&rdquo;. <a href=\"/guides/illinois-family-caregiver-support-program/\">"
+                "The guide to the Illinois Family Caregiver Support Program</a> "
+                "explains how to start.</p>",
+                "<p>Going to court is the last step, not the first. The "
+                "Guardianship and Advocacy Commission says: &ldquo;Guardianship "
+                "can be the most restrictive alternative available to a person "
+                "in need of personal or financial assistance.&rdquo; and "
+                "&ldquo;All possible alternatives should be explored before "
+                "instituting guardianship proceedings.&rdquo; If your parent is "
+                "not safe at home and refuses help, read <a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
+                "what Illinois families can do when a parent refuses to "
+                "move</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If the meeting turns to whether your parent should get more "
+                "help at home or move, <a href=\"/guides/home-care-or-assisted-living-illinois/\">"
+                "home care or assisted living in Illinois</a> compares the two, "
+                "and <a href=\"/guides/levels-of-senior-care-explained/\">the "
+                "levels of senior care explained</a> sets out what each kind of "
+                "care is. If you plan to visit communities while everyone is in "
+                "town, <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "the assisted living quote checklist</a> lists what to ask for in "
+                "writing.</p>",
+                "<p>If the question underneath the disagreement is what kind of "
+                "care your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results, and you can go through it "
+                "together.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -12772,6 +12918,11 @@ CARDS = {
         "The annual redetermination: the two forms HFS sends, what happens "
         "if one is missed, and how a family member can be set up to handle "
         "it."),
+    "family-meeting-parent-care-siblings-illinois": (
+        "Getting oriented",
+        "Brothers and sisters disagree about a parent's care",
+        "How to hold the family meeting: what to settle, the Illinois papers "
+        "that decide who can sign, and help for a sibling in another state."),
 }
 
 
