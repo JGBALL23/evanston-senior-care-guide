@@ -631,6 +631,26 @@
    "found_utc": "2026-12-10T17:02Z",
    "not_before_utc": "2026-12-11T12:00Z",
    "note": "Day 1 of 5 (10 Dec): 23 texts ready for 11 Dec in ops/proposals/widen-pool-2026-12-10.md (verify 1, offices and libraries 15, follow-ups 7); list of organisation numbers on live guides at ops/research/named-in-guides-2026-12-10.csv. 40 organisations read; below the 40-a-day aim because north and northwest Cook libraries, senior centers and offices near Evanston are already written (known orgs 703) and the 9 Dec verify sweep had closed nearly every named organisation; reasons per organisation in the proposals file's Result. Next day: Chicago north-side libraries and senior centers, then Lake County offices and libraries; follow-ups for the 7 Dec round fall due 11 Dec."
+  },
+  {
+   "id": "ACQ-837",
+   "task": "Remove the seasonal holiday line from the home page's six-questions card (PR #260, project PJ15) on 21 Jan 2027: a small review pull request from current main that deletes the line and its comment, with the word counts before and after",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "pj15:remove-holiday-line",
+   "priority": 2,
+   "evidence": "PR #260 (11 Dec 2026), whose body says the line runs 18 Dec to 20 Jan and is removed on 21 Jan",
+   "expected_tour_acquisition_value": "keeps the home page's first screen inside its word budget and free of a stale seasonal line after the holiday window",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review pull request against main removes the line (or #260 was never merged and the task is dropped)",
+   "not_before_utc": "2027-01-21T12:00Z",
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-11T01:43Z",
+   "note": "waits for its date; if #260 is closed unmerged, drop"
   }
  ],
  "completed": [
@@ -23297,13 +23317,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:42Z",
+   "utc": "2026-12-11T01:43Z",
    "since_utc": "2026-12-11T01:26Z",
-   "productive_min": 3,
-   "current": {
-    "what": "project:PJ15",
-    "since_utc": "2026-12-11T01:30Z"
-   }
+   "productive_min": 16,
+   "deliverables": [
+    "project:PJ15 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -27754,9 +27773,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     256
+     256,
+     260
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-12T06:43Z",
     "last_planned_utc": "2026-12-09T06:43Z",
     "last_plan_result": "9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one Evanston desktop completed the assessment and viewed the plan-visit form without submitting, one Skokie desktop went direct to the tour form…"
@@ -47790,14 +47810,23 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "Now: steps 1 and 2 as one review pull request, then the post texts for 18 to 23 Dec in ops/growth.json and ops/operator/NEXT.md.",
+    "next_step": "Step 3 rest: a reader note for the PJ16 newsletters and the one follow-up giving the holiday-visit page to organisations that answered (only where their follow-up is unused); hol- posts for 23 Dec to 4 Jan in NEXT.md; then read hol-lf-1213 at +48 h (15 Dec 15:30Z).",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-11T01:43Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Steps 1 to 3 (part), 11 Dec 2026. Evidence read today: the live guide /guides/noticed-changes-in-parent-holiday-visit/ (reviewed 27 Nov; fetched 11 Dec: it already is the holiday-visit page of step 2a, sourced, ending in the six questions), so no new page; medicare.gov/coverage/yearly-wellness-visits and ilaging.illinois.gov/resources/helpline-main.html (quotations re-found word for word); state.json posts and venues; Search Console read of 9 Dec (via Make). Built: (2b) review PR #260, one six-word seasonal line above the six questions ('Holiday visit raised questions? Start here.'), home 859/860 words, path 220/225, every suite passes; removal queued as ACQ-837 for 21 Jan. (3) four hol- link posts in ops/growth.json, scheduled in ops/operator/NEXT.md: hol-lf-1213 (13 Dec, Lake Forest), hol-nsh-1218 (before the visit), hol-wil-1221 (after: six questions), hol-wnk-1222 (after: three steps, holiday page). Not done yet: the reader note for the newsletters project (PJ16), the follow-up giving the page to organisations that answered, posts for 23 Dec to 4 Jan. Numbers it should move: hol- genuine visitors and assessment starts (baseline 26 Nov to 10 Dec: 38 visitors, 4 starts, 4 tour-form views, 0 requests); first read hol-lf-1213 at 15 Dec 15:30Z.",
+      "stage": "build"
+     }
+    ],
+    "not_before_utc": null,
+    "updated_utc": "2026-12-11T01:43Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
