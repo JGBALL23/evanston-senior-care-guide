@@ -634,19 +634,19 @@
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   },
   {
-   "id": "ACQ-857",
-   "task": "Apply the audit's correction C1 and its four recommended additions to the live guide assisted-living-money-runs-out-illinois in one commit, as a review PR against main (rolling accuracy branch claude/accuracy-20261211), each change with its source sentence, LIBRARY DATE kept",
+   "id": "ACQ-858",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 80b136a, PR #268) with an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "improve:assisted-living-money-runs-out-illinois-audit-1211",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:80b136a",
    "priority": 1,
-   "evidence": "ops/reviews/live/assisted-living-money-runs-out-illinois.md (audit ACQ-856, 11 Dec 2026)",
-   "expected_tour_acquisition_value": "a family whose parent's money is running out reads the right rule for its payer and knows whom to call about a move-out",
+   "evidence": "commit 80b136a on claude/accuracy-20261211",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on claude/accuracy-20261211 with all suites passing and a review PR against main; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-11T17:36Z"
+   "found_utc": "2026-12-11T17:47Z"
   }
  ],
  "completed": [
@@ -22858,6 +22858,29 @@
     "ref": "ops/reviews/live/assisted-living-money-runs-out-illinois.md"
    },
    "done_utc": "2026-12-11T17:36Z"
+  },
+  {
+   "id": "ACQ-857",
+   "task": "Apply the audit's correction C1 and its four recommended additions to the live guide assisted-living-money-runs-out-illinois in one commit, as a review PR against main (rolling accuracy branch claude/accuracy-20261211), each change with its source sentence, LIBRARY DATE kept",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:assisted-living-money-runs-out-illinois-audit-1211",
+   "priority": 1,
+   "evidence": "ops/reviews/live/assisted-living-money-runs-out-illinois.md (audit ACQ-856, 11 Dec 2026)",
+   "expected_tour_acquisition_value": "a family whose parent's money is running out reads the right rule for its payer and knows whom to call about a move-out",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/accuracy-20261211 with all suites passing and a review PR against main; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-11T17:36Z",
+   "result": "Applied C1 (Medicaid scope of the excess-resources sentence) and all four recommended additions (ombudsman for involuntary discharge; HFS 3191 transfer penalty covers Supportive Living; HFS 3191 for a spouse at home without its 2015 figures; DHS 377 appeal named, with HFS silent on move-outs) to the live guide in one commit 80b136a on claude/accuracy-20261211, review PR #268 against main. Sources read today: ilaging ombudsman page, HFS 3191 page, HFS SLP Resident Complaint Process Overview PDF. reviewed 2026-12-11, listed 2026-12-02. Every suite passes; quotecheck 29/29 found. Verify task ACQ-858 added.",
+   "sources": "ilaging.illinois.gov/programs/ltcombudsman.html; hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html; hfs.illinois.gov SLFResidentComplaintProcessOverview.pdf (read 11 Dec 2026)",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #268, commit 80b136a"
+   },
+   "done_utc": "2026-12-11T17:47Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -22868,7 +22891,7 @@
   "picked": "none",
   "why": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z"
  },
- "last_verified_action": "ACQ-856 done 2026-12-11T17:36Z: Independent reader (agent with a fresh context, this session) audited assisted-living-money-runs-out-illinois on main 6e57994: quotecheck 24/24 FOUND, all 10 c…",
+ "last_verified_action": "ACQ-857 done 2026-12-11T17:47Z: Applied C1 (Medicaid scope of the excess-resources sentence) and all four recommended additions (ombudsman for involuntary discharge; HFS 3191 transfer penalty…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23883,17 +23906,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbrPEABwb3UDqPWVbb",
-   "utc": "2026-12-11T17:36Z",
+   "utc": "2026-12-11T17:47Z",
    "since_utc": "2026-12-11T17:27Z",
-   "productive_min": 10,
+   "productive_min": 21,
    "deliverables": [
     "discovery:channels no project",
     "discovery:partners no project",
-    "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md"
+    "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
+    "correction:PR #268, commit 80b136a"
    ],
    "current": {
-    "what": "ACQ-857",
-    "since_utc": "2026-12-11T17:36Z"
+    "what": "ACQ-858",
+    "since_utc": "2026-12-11T17:47Z"
    }
   },
   "monitor": {
@@ -28489,7 +28513,9 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
+    "open_prs": [
+     268
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",

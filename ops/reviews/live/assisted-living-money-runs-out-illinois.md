@@ -88,3 +88,5 @@ Quotations checked: 24. Claims scope-checked: 40. Scope defects: 1. Corrections 
 Verdict: publish-ready after corrections (one scope defect: the "excess resources" sentence must say it applies to a resident covered by Medicaid; every quotation is found word for word and every figure, phone number, date and link holds today)
 
 Reader: agent in cse_014eaiSbrPEABwb3UDqPWVbb
+
+Corrections applied: claude/accuracy-20261211 80b136a (PR #268), 2026-12-11, cse_014eaiSbrPEABwb3UDqPWVbb (C1 and recommended additions 1-4, one commit)
