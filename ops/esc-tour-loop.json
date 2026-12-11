@@ -22771,10 +22771,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T09:28Z",
+  "utc": "2026-12-11T12:04Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z"
+  "picked": "ACQ-850 done, ACQ-851 done, ACQ-852 done, ACQ-853 done, ACQ-822 day 2 -> waiting_on_data, ACQ-854 done",
+  "why": "Worked: closing-guide review PR #266 (two readers, corrections verified), form-view check holds, ACQ-822 day 2 (6 texts), monitor, package #263 sorted; stopped: no-worthwhile-work; resume: ACQ-814 13:30Z"
  },
  "last_verified_action": "ACQ-854 done 2026-12-11T12:04Z: Package #263 merged 2026-12-11 09:57Z. All nine contained pull requests (262 publish batch, 258 accuracy, 256, 259, 257, 260, 261, 264, 265) are closed as merg…",
  "last_stop": {
@@ -23790,22 +23790,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T12:04Z",
-   "since_utc": "2026-12-11T11:27Z",
-   "productive_min": 8,
-   "deliverables": [
-    "verification:ACQ-850 form-view check on main 6e57994",
-    "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
-    "verification:claude/care-home-closing-guide 16f04c9",
-    "guide:PR #266",
-    "verification:PR #263"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeFZ4aNTh6reLvbVbP",
+    "start_utc": "2026-12-11T11:27Z",
+    "end_utc": "2026-12-11T12:04Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: closing-guide review PR #266 (two readers, corrections verified), form-view check holds, ACQ-822 day 2 (6 texts), monitor, package #263 sorted; stopped: no-worthwhile-work; resume: ACQ-814 13:30Z",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-850 done, ACQ-851 done, ACQ-852 done, ACQ-853 done, ACQ-822 day 2 -> waiting_on_data, ACQ-854 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T13:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 11.3,
+    "productive_min": 8,
+    "deliverables": [
+     "verification:ACQ-850 form-view check on main 6e57994",
+     "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
+     "verification:claude/care-home-closing-guide 16f04c9",
+     "guide:PR #266",
+     "verification:PR #263"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: all worked; demand lane planned +0 and demand-questions sweep +0 (Google autocomplete 18 stems, 9 Dec GSC read: candidates were variants of live guides); monitor done; package cut done today, next 12 Dec 05:00Z; fallback resting until 2026-12-12T01:46Z; frontier not due (0 open); project discovery lenses due from 13:58Z; build lane cooling until 17:24Z, search until 13 Dec 09:28Z, technical until 18:49Z",
+    "resume_when": "ACQ-814 recheck at 2026-12-11T13:30Z, project discovery lens seekers at 13:58Z, monitor at 2026-12-12T00:0xZ, or the publish task putting #263 live",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdmqC1LRgeCvJb8o6x",
     "start_utc": "2026-12-11T09:27Z",
@@ -28051,85 +28098,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbbcj25X3UA2SWVL3w",
-    "start_utc": "2026-12-07T22:42Z",
-    "end_utc": "2026-12-07T22:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected #228/#229 before going live (0 new outside links, consent text unchanged), 0 tour requests, no new replies; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (13:58Z, next 01:58Z); payload GSC read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 05:27Z); sweeps none due (channel-yield 23:57Z, search-presence 05:00Z); backlog fallback resting to 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut today (next 05:00Z); INSPECT: I01 after #228/#229 clean, I07 clean; partner floor 154 ready (previous session); previous session closed 22:33Z, nothing else changed",
-    "resume_when": "channel-yield sweep 2026-12-07T23:57Z; backlog discovery and monitor 01:52Z/01:58Z; package cut 05:00Z; or a reply from a person",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T09:28Z",
+   "written_utc": "2026-12-11T12:04Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-11T11:28Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-11T11:30Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-11T11:59Z",
-     "what": "project discovery: lens conversion"
-    },
-    {
-     "utc": "2026-12-11T12:00Z",
-     "what": "ACQ-822"
-    },
-    {
-     "utc": "2026-12-11T12:29Z",
-     "what": "monitor"
-    },
-    {
      "utc": "2026-12-11T13:30Z",
      "what": "ACQ-814"
+    },
+    {
+     "utc": "2026-12-11T13:58Z",
+     "what": "project discovery: lens seekers"
+    },
+    {
+     "utc": "2026-12-11T14:14Z",
+     "what": "project discovery: lens open-field"
+    },
+    {
+     "utc": "2026-12-11T15:00Z",
+     "what": "ACQ-587"
+    },
+    {
+     "utc": "2026-12-11T15:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-11T17:22Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -28182,7 +28179,7 @@
    },
    "merged_utc": "2026-12-11T09:57Z"
   },
-  "next_discovery": "Next due: planner cooldown ends 09:43Z, sweep demand-questions 11:28Z, lens conversion 11:59Z, monitor 12:29Z. Package #263 waits for the supervising merge. The care-home-closing guide (research/care-home-closing-illinois.md on drafts) waits for drafts check-guides.js to allow ilga.gov, a supervisor change.",
+  "next_discovery": "Next due: ACQ-814 recheck 13:30Z, project discovery lens seekers 13:58Z and open-field 14:14Z, ACQ-587 15:00Z, draft-review sweep 17:22Z, ACQ-822 day 3 12 Dec 12:00Z, package cut 12 Dec 05:00Z (it takes PR #266, the closing guide, reader-verified). Package #263 merged 09:57Z; publish task window from 06:27 Chicago.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -28324,7 +28321,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 1,
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-11T17:24Z",
     "last_planned_utc": "2026-12-11T05:24Z",
     "last_plan_result": "11 Dec 2026: the only qualifying drafts page was packaged this session (#262 in #263); nothing else on drafts outside main.",
@@ -28357,7 +28354,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [],
-    "owner_open": 7,
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
@@ -28372,7 +28369,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [],
-    "owner_open": 5,
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-11T18:49Z",
     "last_planned_utc": "2026-12-08T18:49Z",
     "last_plan_result": "8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and direct_inquiry_consistency pass; live sitemap = main's 86 URLs, all 200; 114 internal links and assets on live pages all 200; robots.txt fi…"
@@ -28387,7 +28384,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [],
-    "owner_open": 3,
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-12T06:43Z",
     "last_planned_utc": "2026-12-09T06:43Z",
     "last_plan_result": "9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one Evanston desktop completed the assessment and viewed the plan-visit form without submitting, one Skokie desktop went direct to the tour form…"
