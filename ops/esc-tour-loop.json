@@ -22893,10 +22893,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T18:18Z",
+  "utc": "2026-12-11T21:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: technical lane planned, main and live site clean (0 tasks); stopped: no-worthwhile-work; resume: 21:29Z operator-next sweep"
+  "picked": "angle:operator-next swept (+0, file rewritten)",
+  "why": "Worked: operator-next sweep rewrote ops/operator/NEXT.md for the Mon 14 Dec block (50 emails ordered, posts 12-26 Dec); stopped: no-worthwhile-work; resume: monitor 12 Dec 00:03Z"
  },
  "last_verified_action": "ACQ-858 done 2026-12-11T17:54Z: Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191…",
  "last_stop": {
@@ -23912,15 +23912,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeHCn1cMSs4airsTHz",
-   "utc": "2026-12-11T21:13Z",
-   "since_utc": "2026-12-11T21:12Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeHCn1cMSs4airsTHz",
+    "start_utc": "2026-12-11T21:12Z",
+    "end_utc": "2026-12-11T21:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: operator-next sweep rewrote ops/operator/NEXT.md for the Mon 14 Dec block (50 emails ordered, posts 12-26 Dec); stopped: no-worthwhile-work; resume: monitor 12 Dec 00:03Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "angle:operator-next swept (+0, file rewritten)",
+    "next": "no",
+    "wake_minutes": 140,
+    "next_due_utc": "2026-12-12T00:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.9,
+    "budget_used_hours_7d": 11.8,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep operator-next: done, NEXT.md rewritten. Ready tasks: none. Projects: 22 active, none due (PJ05/PJ10 12 Dec 06:00Z, PJ03/PJ08/PJ09/PJ23 12 Dec 15:00-16:00Z). Project discovery: no lens due (assumptions 12 Dec 02:27Z). Frontier: not due, 0 open. Backlog discovery: resting until 12 Dec 01:46Z. Plan: not due. Package: cut today, next window 12 Dec 05:00Z. Monitor: next 12 Dec 00:03Z. GSC read of 9 Dec 19:41Z in LAUNCH already recorded (skipped).",
+    "resume_when": "monitor due 12 Dec 00:03Z; sweep channel-yield 00:44Z; backlog discovery 01:46Z; lens assumptions 02:27Z",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeqn6YKa2xz8NtZpjA",
     "start_utc": "2026-12-11T18:12Z",
@@ -28198,66 +28246,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSas48mwS4yYvAwMqnf",
-    "start_utc": "2026-12-08T03:57Z",
-    "end_utc": "2026-12-08T03:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-12-08T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 8.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded (no commit); monitor not due (last 01:44Z); plan not due (cooldown to 05:27Z); sweeps none due (search-presence 05:00Z); backlog fallback resting to 12 Dec 01:46Z after 3 empty avenues at 01:46Z; frontier 0 open, not due; projects and project discovery not due; package window opens 05:00Z; INSPECT: tour-inquiry search 3d = 0",
-    "resume_when": "2026-12-08T05:00Z daily package cut and search-presence sweep; planner cooldown end 05:27Z; or a tour request, reply or merge",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T18:18Z",
+   "written_utc": "2026-12-11T21:13Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-11T21:29Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-12T00:03Z",
      "what": "monitor"
@@ -28277,6 +28271,10 @@
     {
      "utc": "2026-12-12T03:41Z",
      "what": "project discovery: lens seekers"
+    },
+    {
+     "utc": "2026-12-12T03:43Z",
+     "what": "project discovery: lens open-field"
     }
    ]
   },
@@ -50517,5 +50515,5 @@
    ]
   }
  },
- "next_discovery": "Next due: demand-questions sweep angle 11:28Z, project discovery lens conversion 11:59Z, ACQ-822 at 12:00Z, monitor 12:29Z. Waiting on Joseph: only the daily package of 11 Dec (search PRs #261, #264, #265 among its contents)."
+ "next_discovery": "Next: monitor 12 Dec 00:03Z, sweep channel-yield 00:44Z, backlog discovery 01:46Z, lens assumptions 02:27Z, package cut 12 Dec 05:00Z. Operator block: listings ls-1211a/b Sat 12 Dec, hol-lf-1213 Sun 13 Dec, 50 emails Mon 14 Dec per NEXT.md. Nothing waits on Joseph."
 }
