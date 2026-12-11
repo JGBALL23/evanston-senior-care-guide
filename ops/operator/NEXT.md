@@ -52,6 +52,8 @@ Strategies represented: questions to people whose work moves with the family (1)
 
 Tue 15 Dec, first: em-1215q02, q04, q06, q07, q08 (PJ14), em-1215a, em-1215b (PJ08), em-1215e01 to em-1215e03 (PJ18 widened: one question each to an elder-law office, no link; added 11 Dec 23:5xZ, ops/proposals/pj18-elder-law-questions-2026-12-11.md), then em-1214t04 and whatever ready item comes next by date. Wed 16 Dec: em-1216q09, em-1216n03, em-1216v01 to em-1216v04 (PJ24, veterans' organisations: one question each, no link; added 11 Dec, ops/proposals/pj-veterans-questions-2026-12-11.md), em-1215c.
 
+Thu 17 Dec, first: em-1217g01, em-1217g02 (caregiver groups, one question each; ops/proposals/caregiver-groups-questions-2026-12-11.md), then whatever ready item comes next by date.
+
 Not in the list: em-1211L05 (status hold; its domain received em-1211G07 on 11 Dec, so not before a week has passed and Gmail shows no answer from that domain); em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (left out on 11 Dec for an address domain without a mail server; its 9 Dec note says the address was moved to a domain with MX: check MX on the day and, if present, it may go on Tue 15 Dec).
 
 ## 3. FORMS
