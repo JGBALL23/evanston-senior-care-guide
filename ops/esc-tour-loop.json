@@ -23915,7 +23915,7 @@
    "holder": "cse_014eaiSbrPEABwb3UDqPWVbb",
    "utc": "2026-12-11T17:56Z",
    "since_utc": "2026-12-11T17:27Z",
-   "productive_min": 31,
+   "productive_min": 32,
    "deliverables": [
     "discovery:channels no project",
     "discovery:partners no project",
@@ -23923,7 +23923,8 @@
     "correction:PR #268, commit 80b136a",
     "verification:PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md",
     "project:PJ23 investigate",
-    "discovery:experiments no project"
+    "discovery:experiments no project",
+    "discovery:local-seo no project"
    ]
   },
   "monitor": {
@@ -48961,10 +48962,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-10T17:42Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "project": "PJ13",
-     "result": "Lens local-seo, 10 Dec 2026. Project found: get the guide into Bing's index. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md (the Bing and DuckDuckGo idea); ops/cloud.json scoreboard.outside_links (27 Nov: 0 placements) and search_console_queries/pages (Make read of 9 Dec); map items S8 and S10 with the F17 (27 Nov) and F380 (3 Dec) evidence; bing.com results for site:evanstonseniorcareguide.com (unrelated results only, no page of the site) and for \"Evanston Senior Care Guide\" (\"There are no results\"); DuckDuckGo (not reachable from here); main robots.txt (allows all, names the sitemap), …",
+     "last_utc": "2026-12-11T17:56Z",
+     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
+     "project": null,
+     "result": "Lens local-seo (second run), 11 Dec 2026. Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: Search Console clicks on local decision queries, then genuine search visitors who could tour. Read this session (11 Dec 2026): the Make Search Console read of 9 Dec (period 9 Nov-6 Dec; fire payload): one query names Evanston with a care type and a decision, \"assisted living cost evanston il\" (14 impressions, position 74.2), plus \"respite care evanston\" (3, 13.0); pages /assisted-living-evanston/ (10, 51.0), /guides/assisted-living-cost-illinois/ (3, 54.0), …",
      "marker": null
     },
     "retrospective": {
@@ -48997,6 +48998,14 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-11T17:56Z",
+     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "result": "Lens local-seo (second run), 11 Dec 2026. Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: Search Console clicks on local decision queries, then genuine search visitors who could tour. Read this session (11 Dec 2026): the Make Search Console read of 9 Dec (period 9 Nov-6 Dec; fire payload): one query names Evanston with a care type and a decision, \"assisted living cost evanston il\" (14 impressions, position 74.2), plus \"respite care evanston\" (3, 13.0); pages /assisted-living-evanston/ (10, 51.0), /guides/assisted-living-cost-illinois/ (3, 54.0), /guides/evanston-respite-care/ (6, 13.8). Today's results page for \"assisted living cost evanston il\": seniorliving.org (five pages of its own list), caring.com (three), seniorly.com, aplaceformom.com and a pages.dev copy site; every top result is a directory list with its own Evanston average (from $3,930 to $5,917 a month, none with a stated method). Our page main 6e57994: title \"Assisted Living Cost in Evanston, IL and Across Illinois\", sections on the Illinois median, the four costs after move-in and \"What this means in Evanston\". Decision: the one local cost query already has a page in its words (ACQ-706, PR #221, merged by 8 Dec), inside its 28-day window to about 5 Jan; respite is PJ20 (read 16 Dec), the Evanston memory-care section PJ06 (16 Dec), Bing PJ13 (18 Dec), the independent-living title X06 (4 Jan). A second change to any of these now would break the one-change rule and cannot be read. What would make our page the best answer is the thing the directories lack (a method and what the average leaves out), which the page already gives; the gap is rank, which this read cannot move. Proposal for the next run: start from the first Make read whose period ends after 13 Dec (about 16 Dec) and from the Bing read of 18 Dec, not from the same 9 Dec rows."
+    },
     {
      "utc": "2026-12-11T17:56Z",
      "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
