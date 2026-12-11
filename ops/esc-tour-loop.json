@@ -22348,10 +22348,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T00:50Z",
+  "utc": "2026-12-11T02:04Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-830 done, ACQ-831 done, ACQ-832 done, ACQ-833 done, ACQ-834 done, ACQ-835 done, ACQ-836 done",
-  "why": "Worked: partner-reply corrections in PR #259 (includes #257), every sentence reader-checked; 3 stale PRs found superseded; 2 reply texts for the operator; stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "picked": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
+  "why": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-838 done 2026-12-11T02:03Z: Independent reader (agent in this session) checked commit 99c7269 (new short-stay section of the live respite guide): one scope defect (the Act's exclusions). …",
  "last_stop": {
@@ -23352,28 +23352,85 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T02:03Z",
-   "since_utc": "2026-12-11T01:26Z",
-   "productive_min": 28,
-   "deliverables": [
-    "project:PJ15 build",
-    "project:PJ17 build",
-    "project:PJ16 build",
-    "project:PJ16 measure",
-    "project:PJ18 measure",
-    "project:PJ19 investigate",
-    "project:PJ15 measure",
-    "project:PJ20 found (lens seekers)",
-    "verification:PR #261, 3e6bee3",
-    "project:PJ20 build",
-    "project:PJ20 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+    "start_utc": "2026-12-11T01:26Z",
+    "end_utc": "2026-12-11T02:04Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 1,
+    "changed": 16,
+    "tasks": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-11T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 11.1,
+    "productive_min": 28,
+    "deliverables": [
+     "project:PJ15 build",
+     "project:PJ17 build",
+     "project:PJ16 build",
+     "project:PJ16 measure",
+     "project:PJ18 measure",
+     "project:PJ19 investigate",
+     "project:PJ15 measure",
+     "project:PJ20 found (lens seekers)",
+     "verification:PR #261, 3e6bee3",
+     "project:PJ20 build",
+     "project:PJ20 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep operator-next done (NEXT.md rewritten); projects PJ15 (PR #260, 5 hol- posts; waits 15 Dec read), PJ16 (25 newsletters read, all reachable editors already written; 3 follow-ups), PJ17 (evidence read, 2 January posts; step 2 after 5 Jan, one-change rule), PJ18 (22 businesses, 4 question emails), PJ19 (failed by its kill rule); lens seekers sprint built PJ20 (PR #261). Lenses open-field and assumptions: not this session (one project found per session). Frontier not due; backlog discovery resting until 12 Dec 01:46Z; planning and sweeps cooling until 05:07Z; monitor done 00:29Z.",
+    "resume_when": "the daily package cut window opens 2026-12-11T05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": "PJ20"
+      }
+     ],
+     "lenses_due_left": [
+      "open-field",
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 9,
+    "next_work": [
+     "project discovery: lens open-field, assumptions"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe4VJgkSdNbamtjWxD",
     "start_utc": "2026-12-11T00:26Z",
@@ -27537,8 +27594,8 @@
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T00:50Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-11T02:04Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-11T05:00Z",
@@ -27613,7 +27670,7 @@
    "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
    "merged_utc": "2026-12-10T09:48Z"
   },
-  "next_discovery": "Next: package cut 05:00Z (PR #259 with #257 inside; #237 #239 #241 superseded by main, can be closed), planner and sweeps 05:07Z, ACQ-822 pool day 2 at 12:00Z, PJ03/PJ09/PJ11 checks 15:00Z. Waits on the operator: 2 home-care reply texts (ops/proposals/reply-homecare-yes-2026-12-11.md) and the form-B posts.",
+  "next_discovery": "Next due: the daily package cut from 05:00 UTC (PRs #260 holiday line and #261 respite short stay are ready for it, with #256, #258, #259); lenses open-field and assumptions for the next sessions; PJ15 read 15 Dec 15:30Z; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
