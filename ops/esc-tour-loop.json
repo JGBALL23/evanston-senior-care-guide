@@ -22413,10 +22413,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T02:04Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
-  "why": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "utc": "2026-12-11T02:22Z",
+  "event": "Make controller: completion of cse_014eaiSeyTU4zAVeETYFWM1h",
+  "picked": "ACQ-839 done, ACQ-840 done, ACQ-841 done",
+  "why": "Worked: open-field sprint built PJ21, a family-meeting guide for siblings deciding over the holidays, reader-verified on drafts 816121e; stopped: no-worthwhile-work; resume: assumptions lens next session, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-841 done 2026-12-11T02:21Z: Reader check (agent in this session) of drafts 816121e: the one changed label now matches the GAC FAQ section 7 scope (personal or financial assistance); 19/19…",
  "last_stop": {
@@ -23417,22 +23417,78 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-   "utc": "2026-12-11T02:21Z",
-   "since_utc": "2026-12-11T02:05Z",
-   "deliverables": [
-    "project:PJ21 found (lens open-field)",
-    "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-    "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-    "project:PJ21 investigate"
-   ],
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
+    "start_utc": "2026-12-11T02:05Z",
+    "end_utc": "2026-12-11T02:22Z",
+    "launch": "completion of cse_014eaiSeyTU4zAVeETYFWM1h",
+    "outcome": "Worked: open-field sprint built PJ21, a family-meeting guide for siblings deciding over the holidays, reader-verified on drafts 816121e; stopped: no-worthwhile-work; resume: assumptions lens next session, package cut 05:00Z",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-839 done, ACQ-840 done, ACQ-841 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-11T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 11.4,
+    "productive_min": 7,
+    "deliverables": [
+     "project:PJ21 found (lens open-field)",
+     "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+     "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+     "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
+     "project:PJ21 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Strategy Lab open-field (due, never run): 5 candidates; family meeting built as PJ21 (guide family-meeting-parent-care-siblings-illinois, drafts 08650be, corrected 0211c76 and 816121e, three reader passes, Corrections verified); events calendar not built (upkeep, listings read before); tear-off flyers dropped (owner's time); 211/findhelp done 5-6 Dec; Korean-language sheet dropped (no organisation, no query). Lens assumptions: data read (assumption 5, scoreboard 22 Nov-10 Dec: 0 tour-path steps after a guide landing), note added to ops/GROWTH-LOOP.md, but project-discover refused it this session (PJ21 found here); next session takes it. No ready task, sweep, plan, frontier, fallback (restin…",
+    "resume_when": "next session: lens assumptions (helper-reserved); 11 Dec 05:00Z daily package cut, which should port the family-meeting guide into the publish batch",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": "PJ21"
+      }
+     ],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "project discovery: lens assumptions"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
     "start_utc": "2026-12-11T01:26Z",
@@ -27668,9 +27724,13 @@
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T02:04Z",
+   "written_utc": "2026-12-11T02:22Z",
    "eligible_now": 1,
    "next_due": [
+    {
+     "utc": "2026-12-11T05:00Z",
+     "what": "project step"
+    },
     {
      "utc": "2026-12-11T05:00Z",
      "what": "daily package cut"
@@ -27690,10 +27750,6 @@
     {
      "utc": "2026-12-11T05:07Z",
      "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-11T05:08Z",
-     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -27744,7 +27800,7 @@
    "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
    "merged_utc": "2026-12-10T09:48Z"
   },
-  "next_discovery": "Next due: the daily package cut from 05:00 UTC (PRs #260 holiday line and #261 respite short stay are ready for it, with #256, #258, #259); lenses open-field and assumptions for the next sessions; PJ15 read 15 Dec 15:30Z; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
+  "next_discovery": "Next due: the daily package cut from 05:00 UTC (the family-meeting guide, reader-verified on drafts 816121e, qualifies for the publish batch alongside #256, #258-#261); lens assumptions for the next session (its data read here: 0 tour-path steps after a guide landing, noted in GROWTH-LOOP); PJ21 post for 26-28 Dec once the page is live; PJ15 15 Dec; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
