@@ -632,21 +632,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-858",
-   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 80b136a, PR #268) with an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-money-runs-out-illinois:80b136a",
-   "priority": 1,
-   "evidence": "commit 80b136a on claude/accuracy-20261211",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-11T17:47Z"
   }
  ],
  "completed": [
@@ -22881,6 +22866,28 @@
    },
    "done_utc": "2026-12-11T17:47Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-858",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (commit 80b136a, PR #268) with an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:80b136a",
+   "priority": 1,
+   "evidence": "commit 80b136a on claude/accuracy-20261211",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-11T17:47Z",
+   "result": "Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191 transfer sentence (no Medicaid scope). Fixed in d8d65c4 (applies to a parent who applies for Medicaid; the penalty is a period the state will not pay, quoted). Reader 2 (fresh agent) checked d8d65c4: quotecheck 30/30, HFS 3191 read today, same scope. Corrections verified 2026-12-11. PR #268 ready for the 12 Dec package (head d8d65c4).",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-11T17:54Z"
   }
  ],
  "blocked": [],
@@ -22891,7 +22898,7 @@
   "picked": "none",
   "why": "Worked: inspected tour requests (0 new; the one notification in 3 days is the marked 9 Dec test); stopped: no-worthwhile-work; resume: sweeps 17:22Z, lenses channels/partners/local-seo 17:31Z"
  },
- "last_verified_action": "ACQ-857 done 2026-12-11T17:47Z: Applied C1 (Medicaid scope of the excess-resources sentence) and all four recommended additions (ombudsman for involuntary discharge; HFS 3191 transfer penalty…",
+ "last_verified_action": "ACQ-858 done 2026-12-11T17:54Z: Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23906,17 +23913,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbrPEABwb3UDqPWVbb",
-   "utc": "2026-12-11T17:47Z",
+   "utc": "2026-12-11T17:54Z",
    "since_utc": "2026-12-11T17:27Z",
    "productive_min": 21,
    "deliverables": [
     "discovery:channels no project",
     "discovery:partners no project",
     "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-    "correction:PR #268, commit 80b136a"
+    "correction:PR #268, commit 80b136a",
+    "verification:PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md"
    ],
    "current": {
-    "what": "ACQ-858",
+    "what": "project:PJ23",
     "since_utc": "2026-12-11T17:47Z"
    }
   },
