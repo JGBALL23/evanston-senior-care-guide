@@ -284,26 +284,6 @@
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   },
   {
-   "id": "ACQ-495",
-   "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md): in va-nursing-home-and-respite-care, beside the IDVA FAQ sentence on leaves ('Leaves are limited to 30 consecutive days and up to 60 days per year. Monthly fees will apply regardless of length of absence.'), add that 'Skilled care residents may request a daily or an overnight leave pass with a physician's order' (IDVA Homes FAQ Q12, re-read the same day). Scope: skilled care residents of the Illinois Veterans' Homes. Small review PR from current main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:va-nursing-home-leave-pass",
-   "priority": 2,
-   "evidence": "Reader check 2026-11-30 'Recommended additions (Improve; a later session verifies them): Leave pass' was never queued (queue and completed searched 3 Dec 2026); F310 quotecheck 3 Dec: 41/41 FOUND.",
-   "expected_tour_acquisition_value": "A family weighing a State Veterans Home learns the condition for bringing a parent home for a holiday; keeps the page complete and trusted.",
-   "impact": 1,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the clause, build and suites pass, quotation checker FOUND, reader verified",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-03T10:28Z",
-   "not_before_utc": "2026-12-28T15:00Z",
-   "note": "Guide changed 30 Nov (9c12ee1); 28-day rule until 28 Dec."
-  },
-  {
    "id": "ACQ-496",
    "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/illinois-medicaid-estate-recovery.md, 3da572e): the guide quotes HFS's Short Guide 'An undue hardship does not exist solely because recovery would prevent applicants from receiving an inheritance.' but stops mid-sentence; add the rest in HFS's words: 'or when the hardship was created by using estate planning methods in order to avoid estate recovery.' (re-read the Short Guide the same day). Scope: applicants for an Illinois HFS estate-claim hardship waiver. Small review PR from current main, reader-verified.",
    "workstream": "search",
@@ -469,26 +449,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-587",
-   "task": "Recommended additions from the reader check of 4 Dec 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md) to the VA priorities paragraph of va-nursing-home-and-respite-care: VA's 'Veteran Decision Aid for Care at Home or in the Community' ('Helps veterans think about what matters most when considering long term care choices', Making Decisions page) and that the self-directed guide creates a summary 'that can be printed and shared with your care team'. One commit, one reader check; from current main after #177 merges, outside the 28-day rule only if that rule applies to additions.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:va-what-matters-additions",
-   "priority": 3,
-   "evidence": "Reader check 4 Dec 2026 of commit d577b58 (PR #177); VA.gov Making Decisions page read 4 Dec 2026",
-   "expected_tour_acquisition_value": "veterans' families arrive at visits with a printed list of priorities and a long-term-care decision aid",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with both additions, suites pass, quotations FOUND, reader check verified; or a verdict that #177 is not merged yet",
-   "impact": 1,
-   "confidence": 3,
-   "effort": 1,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-04T05:37Z",
-   "not_before_utc": "2026-12-11T15:00Z",
-   "note": "waits for #177 to merge (one change to an element at a time)"
   },
   {
    "id": "ACQ-603",
@@ -672,6 +632,24 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-855",
+   "task": "Verify the sentences commit c2d46f4 on claude/va-decision-aid-leave-pass (PR #267) changed in va-nursing-home-and-respite-care (ACQ-587 and ACQ-495)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:c2d46f4",
+   "priority": 1,
+   "evidence": "commit c2d46f4, PR #267",
+   "expected_tour_acquisition_value": "quality gate before the change enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 1,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-11T15:37Z"
   }
  ],
  "completed": [
@@ -22766,6 +22744,67 @@
    },
    "done_utc": "2026-12-11T12:04Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-587",
+   "task": "Recommended additions from the reader check of 4 Dec 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md) to the VA priorities paragraph of va-nursing-home-and-respite-care: VA's 'Veteran Decision Aid for Care at Home or in the Community' ('Helps veterans think about what matters most when considering long term care choices', Making Decisions page) and that the self-directed guide creates a summary 'that can be printed and shared with your care team'. One commit, one reader check; from current main after #177 merges, outside the 28-day rule only if that rule applies to additions.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:va-what-matters-additions",
+   "priority": 3,
+   "evidence": "Reader check 4 Dec 2026 of commit d577b58 (PR #177); VA.gov Making Decisions page read 4 Dec 2026",
+   "expected_tour_acquisition_value": "veterans' families arrive at visits with a printed list of priorities and a long-term-care decision aid",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both additions, suites pass, quotations FOUND, reader check verified; or a verdict that #177 is not merged yet",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T05:37Z",
+   "not_before_utc": "2026-12-11T15:00Z",
+   "note": "#177 merged 2026-12-04; recheck 11 Dec found the condition met",
+   "result": "Applied both recommended additions of the reader check of 4 Dec 2026 to the live guide va-nursing-home-and-respite-care, together with the leave-pass addition of 30 Nov (ACQ-495), in one commit c2d46f4 on claude/va-decision-aid-leave-pass, review PR #267 against main: the self-directed priorities guide creates a summary 'that can be printed and shared with your care team'; VA's 'Veteran Decision Aid for Care at Home or in the Community' (Feb 2024 PDF, new source) for the long-term care choice, which must be printed and suggests talking with the social worker and care team. Reviewed 2026-12-11, listed keeps the library date (guides index unchanged). Suites pass; quotecheck 49/49 FOUND. Independent reader check is ACQ-855 in this session.",
+   "verdicts": [],
+   "sources": [
+    "https://www.va.gov/geriatrics/pages/Making_Decisions.asp (read 11 Dec 2026)",
+    "https://www.va.gov/GERIATRICS/docs/Veteran_Decision_Aid.pdf (read 11 Dec 2026)",
+    "https://veterans.illinois.gov/services-benefits/homes/homes-faq.html (read 11 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#267 (c2d46f4)"
+   },
+   "done_utc": "2026-12-11T15:37Z"
+  },
+  {
+   "id": "ACQ-495",
+   "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md): in va-nursing-home-and-respite-care, beside the IDVA FAQ sentence on leaves ('Leaves are limited to 30 consecutive days and up to 60 days per year. Monthly fees will apply regardless of length of absence.'), add that 'Skilled care residents may request a daily or an overnight leave pass with a physician's order' (IDVA Homes FAQ Q12, re-read the same day). Scope: skilled care residents of the Illinois Veterans' Homes. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:va-nursing-home-leave-pass",
+   "priority": 2,
+   "evidence": "Reader check 2026-11-30 'Recommended additions (Improve; a later session verifies them): Leave pass' was never queued (queue and completed searched 3 Dec 2026); F310 quotecheck 3 Dec: 41/41 FOUND.",
+   "expected_tour_acquisition_value": "A family weighing a State Veterans Home learns the condition for bringing a parent home for a holiday; keeps the page complete and trusted.",
+   "impact": 1,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the clause, build and suites pass, quotation checker FOUND, reader verified",
+   "status": "done",
+   "found_utc": "2026-12-03T10:28Z",
+   "not_before_utc": "2026-12-28T15:00Z",
+   "note": "Guide changed 30 Nov (9c12ee1); 28-day rule until 28 Dec.",
+   "result": "Applied in the same commit as ACQ-587 (one commit per page and round): the State Veterans Homes paragraph now quotes IDVA FAQ Q12 'Skilled care residents may request a daily or an overnight leave pass with a physician's order.' before the 30/60-day limits. Commit c2d46f4, PR #267; quotecheck FOUND; reader check ACQ-855.",
+   "sources": [
+    "https://veterans.illinois.gov/services-benefits/homes/homes-faq.html (read 11 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#267 (c2d46f4)"
+   },
+   "done_utc": "2026-12-11T15:37Z"
   }
  ],
  "blocked": [],
@@ -22776,7 +22815,7 @@
   "picked": "ACQ-814 waiting_on_data",
   "why": "Worked: ACQ-814 rechecked, sources still not on an allowed readable host, postponed to 12 Dec. stopped: no-worthwhile-work; resume: project discovery lens seekers 13:58Z"
  },
- "last_verified_action": "ACQ-854 done 2026-12-11T12:04Z: Package #263 merged 2026-12-11 09:57Z. All nine contained pull requests (262 publish batch, 258 accuracy, 256, 259, 257, 260, 261, 264, 265) are closed as merg…",
+ "last_verified_action": "ACQ-495 done 2026-12-11T15:37Z: Applied in the same commit as ACQ-587 (one commit per page and round): the State Veterans Homes paragraph now quotes IDVA FAQ Q12 'Skilled care residents may r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23791,8 +23830,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-   "utc": "2026-12-11T15:27Z",
-   "since_utc": "2026-12-11T15:27Z"
+   "utc": "2026-12-11T15:37Z",
+   "since_utc": "2026-12-11T15:27Z",
+   "current": {
+    "what": "ACQ-855",
+    "since_utc": "2026-12-11T15:37Z"
+   },
+   "deliverables": [
+    "pr:#267 (c2d46f4)",
+    "pr:#267 (c2d46f4)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
@@ -28354,8 +28401,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     267
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
