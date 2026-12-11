@@ -23840,14 +23840,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-   "utc": "2026-12-11T15:38Z",
+   "utc": "2026-12-11T15:39Z",
    "since_utc": "2026-12-11T15:27Z",
    "deliverables": [
     "pr:#267 (c2d46f4)",
     "pr:#267 (c2d46f4)",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md"
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+    "project:PJ11 investigate",
+    "project:PJ03 execute",
+    "project:PJ09 build"
    ],
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-11T12:03Z"
@@ -47843,7 +47846,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "On 11 Dec after 15:00Z: Netlify fb-nsh-1210 landings and facebook.com referrers at +24h if it shipped (growth.json shipped time or state.json action); member comments on the E2 question posts as counts only (supervising session's record); next text to prepare: Thu 17 Dec slot by 15 Dec 15:00Z.",
+    "next_step": "fb-nsh-1210 shipped time in growth.json or state.json; read Netlify ref fb-nsh-1210 landings and facebook.com referrers at +24h and +48h.",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -47915,10 +47918,16 @@
       "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
       "result": "Measure step, 10 Dec 2026 15:01Z. Facebook state (state.json actions, read this session): since 3 Dec the posts have been no-link question posts (fb-lkf-1206 on 6 Dec, fb-wil-1207 on 7 Dec, fb-win-1208 on 8 Dec, each test E2/E2b/E2c by the supervising session). No linked post has shipped since fb-nsh-1203. growth.json still shows fb-wil-1208 and fb-evsk-1209a as ready with no shipped time; fb-nsh-1210 is due today at 15:08Z. Netlify for the 24 hours to 15:01Z (top-40 referrers, urls_with_query pages 1-2, landed-beacon filter for the three E2 tags): no facebook.com referrer, no fb- tagged landing and no beacon for fb-lkf-1206, fb-wil-1207 or fb-win-1208 (expected, since the posts have no link). scoreboard.daily facebook visitors: 7 Dec 0, 8 Dec 1 (fb-wnk-1120), 9 Dec 0, 10 Dec to 06:44 Chicago 0. Artifact: this reading.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-11T15:39Z",
+      "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+      "result": "11 Dec 2026 15:5x: fb-nsh-1210 has not shipped yet (growth.json status ready, no state.json action; latest operator FB action F-1208-01 on 8 Dec); it is the first row of NEXT.md for today's 15:10Z block, so the +24h read moves to 12 Dec after 15:30Z. E2 question posts: no new comment counts recorded since R-1207-02. The Thu 17 Dec slot needs no text: NEXT.md (11 Dec) shows no group open that day. Artifact: hol-nsh-1218 turned into form B (hol-nsh-1218b) for PJ11, see there.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-11T15:00Z",
-    "updated_utc": "2026-12-10T15:01Z"
+    "not_before_utc": "2026-12-12T15:30Z",
+    "updated_utc": "2026-12-11T15:39Z"
    },
    {
     "id": "PJ04",
@@ -48246,7 +48255,7 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "fb-hp-1204 or fb-hp-1211 posted (growth.json shipped with a time), or 11 Dec 15:08Z for fb-nsh-1210; then measure each tag at +24h and +48h from its post time.",
+    "next_step": "fb-nsh-1210 shipped; measure its tag at +24h and +48h from the post time.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
     "status": "waiting",
@@ -48283,10 +48292,16 @@
       "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
       "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Nothing to measure: fb-hp-1204 (P-HP-1204, the calculator-hook post for the Highland Park group) is still status ready in ops/growth.json, never posted; the operator's last run is 7 Dec 14:01Z (ops/state.json) and it shipped emails today but no post. Netlify 24 hours to 14:57Z: /guides/senior-care-cost-calculator/ had 3 requests, none tagged; no ?ref=fb-hp-1204. Other Facebook tags still bring landings on the cost guide (fb-nsh-1203: 7 requests including fbclid, fb-evsk-1202: 1), so cost hooks do pull clicks in North Shore groups; the calculator itself has not yet been tested as a hook. Next: fb-nsh-1210 on 10-11 Dec or fb-hp-1204/1211 when posted; measure each at +24h and +48h from post time.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-11T15:39Z",
+      "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+      "result": "11 Dec 2026: fb-nsh-1210 (the calculator post) is still unshipped (growth.json ready, no state.json action) and is today's first NEXT.md post; fb-hp-1204 and fb-hp-1211 are withdrawn (Highland Park page not eligible), so fb-nsh-1210 is the only calculator post in the plan. Nothing to measure yet.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-07T15:00Z",
-    "not_before_utc": "2026-12-11T15:08Z",
+    "updated_utc": "2026-12-11T15:39Z",
+    "not_before_utc": "2026-12-12T15:30Z",
     "priority": 3
    },
    {
@@ -48357,7 +48372,7 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "fb-edg-1205b or fb-lf-1207b shipped with a time in growth.json or state.json",
+    "next_step": "hol-lf-1213 shipped (read at +48h, about 15 Dec 15:30Z), then hol-nsh-1218b shipped 18 Dec (read 20 Dec); a second form-B text for a later pair once the first pair is read.",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
     "status": "waiting",
@@ -48400,10 +48415,16 @@
       "run": "cse_014eaiSbBcM9yn96ApvQBwke",
       "result": "10 Dec 2026 20:4xZ check: growth.json ready shows fb-edg-1205b (slot 5 Dec) and fb-lf-1207b (slot 7 Dec 15:20Z) both status ready with no shipped time; state.json (operator run 20:43Z) holds neither tag. Form B has 0 posts, form A comparison cannot start; nothing to measure and no third form-B text is prepared while two wait unposted (it would only lengthen the operator's queue). Waits on the operator posting them (FOR THE OPERATOR line).",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-11T15:39Z",
+      "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
+      "result": "11 Dec 2026: the two form-B texts PJ11 waited on (fb-edg-1205b, fb-lf-1207b) were withdrawn from ops/operator/NEXT.md on 11 Dec (Edgewater review pending; Thanksgiving text stale), so no form-B post was scheduled and the test could never start. Artifact: hol-nsh-1218 rewritten as form B, tag hol-nsh-1218b (Fri 18 Dec, North Shore): the three steps and a question in the post, link only in the operator's first comment, form-A text kept as text_form_a; quotations re-checked today on medicare.gov yearly-wellness-visits and the IDoA HelpLine page; disclosure_check passes. It pairs with hol-lf-1213 (form A, Sun 13 Dec, same hook and landing). NEXT.md row updated.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-11T15:00Z",
-    "updated_utc": "2026-12-10T20:42Z"
+    "not_before_utc": "2026-12-15T15:30Z",
+    "updated_utc": "2026-12-11T15:39Z"
    },
    {
     "name": "Ask, don't offer: partner emails as one question about one line of ours",

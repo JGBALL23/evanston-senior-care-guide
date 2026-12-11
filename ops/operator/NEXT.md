@@ -17,12 +17,12 @@ Why this order: link posts in town groups are the only thing that has brought ge
 | Tue 15 Dec, after 15:25Z | fb-wnk-1213 | What's Happening in Winnetka illinois | VA caregiver programs: the second-largest page in Search Console (548 impressions, position 52). Gap from fb-win-1208 ends 15 Dec 15:22Z. |
 | Wed 16 Dec | fb-evsk-1209a | Evanston/Skokie (Chicago) neighbors | Only if fb-evsk-1202 is no longer pending (its precondition). If it is still pending: no post that day. |
 | Thu 17 Dec | none | | No group is open: North Shore reopens 18 Dec, Lake Forest 20 Dec. |
-| Fri 18 Dec, after 15:10Z | hol-nsh-1218 (new) | Chicago North Shore What's Happening! | Before the visit: what to look for, links the holiday-visit page (PJ15). |
+| Fri 18 Dec, after 15:10Z | hol-nsh-1218b (new, form B) | Chicago North Shore What's Happening! | Before the visit: what to look for (PJ15). Form B for PJ11: the three steps and one question in the post, the link only in your first comment (text and first_comment in growth.json; text_if_no_first_comment if a first comment is not possible). Pairs with hol-lf-1213 (form A, same hook and page). Changed 11 Dec 15:39Z by cse_014eaiSeq2iEEjAp7H6tdS5A: the two earlier form-B texts were withdrawn, so PJ11 had none scheduled. |
 | Sat 19 Dec | fb-evsk-1209a or none | Evanston/Skokie (Chicago) neighbors | Only if it did not go on 16 Dec and fb-evsk-1202 is no longer pending. |
 | Sun 20 Dec, after 15:30Z | fb-lf-1215 | What's Happening in Lake Forest illinois | The six questions; post the revised text in ops/proposals/F678-name-the-button.md as its note says (its not_after is 22 Dec 23:00Z). |
 | Mon 21 Dec, after 15:10Z | hol-wil-1221 (new) | What's Happening in Wilmette illinois | After the visit: the six questions (PJ15). |
 | Tue 22 Dec, after 15:25Z | hol-wnk-1222 (new) | What's Happening in Winnetka illinois | After the visit: three numbered steps, links the holiday-visit page (PJ15). Read against hol-wil-1221: same moment, different landing. |
-| Sat 26 Dec, after 15:10Z | hol-fm-1226 (new) | Chicago North Shore What's Happening! | After the holidays, siblings who disagree about a parent's care: links the family-meeting guide (PJ21). Only if that page is live (package #263); otherwise skip. Gap from hol-nsh-1218 ends 25 Dec 15:10Z. |
+| Sat 26 Dec, after 15:10Z | hol-fm-1226 (new) | Chicago North Shore What's Happening! | After the holidays, siblings who disagree about a parent's care: links the family-meeting guide (PJ21). Only if that page is live (package #263); otherwise skip. Gap from hol-nsh-1218b ends 25 Dec 15:10Z. |
 
 Every hol- text was checked 11 Dec: quotations found word for word on Medicare.gov and the Illinois Department on Aging's HelpLine page; disclosure_check passes for the three new texts (hol-lf-1213 keeps the employment sentence the Lake Forest rule asks for). Seven posts in the seven days 16 to 22 Dec at most; the cap holds.
 
