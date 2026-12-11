@@ -22461,10 +22461,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T03:59Z",
+  "utc": "2026-12-11T05:25Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "discover:conversion recorded",
-  "why": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut"
+  "picked": "ACQ-842 done, ACQ-843 done",
+  "why": "Worked: package 11 Dec #263 cut (new publish batch #262 + 5 PRs), PJ21 post prepared, holiday-guide audit holds; stopped: no-worthwhile-work; resume: 06:00Z project step and site-health sweep"
  },
  "last_verified_action": "ACQ-843 done 2026-12-11T05:25Z: Accuracy audit of the live holiday-visit guide (landing page of every hol- post 13-26 Dec) on main dcd6d84: quotecheck 17/17 FOUND, 9 cited pages all read toda…",
  "last_stop": {
@@ -23481,20 +23481,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdTjX566QAmEt3hDxU",
-   "utc": "2026-12-11T05:25Z",
-   "since_utc": "2026-12-11T05:12Z",
-   "productive_min": 14,
-   "deliverables": [
-    "publish_pr:#263",
-    "project:PJ21 investigate",
-    "audit:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdTjX566QAmEt3hDxU",
+    "start_utc": "2026-12-11T05:12Z",
+    "end_utc": "2026-12-11T05:25Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package 11 Dec #263 cut (new publish batch #262 + 5 PRs), PJ21 post prepared, holiday-guide audit holds; stopped: no-worthwhile-work; resume: 06:00Z project step and site-health sweep",
+    "done": 2,
+    "changed": 7,
+    "tasks": "ACQ-842 done, ACQ-843 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 10.9,
+    "productive_min": 14,
+    "deliverables": [
+     "publish_pr:#263",
+     "project:PJ21 investigate",
+     "audit:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package: cut (#263); ready tasks: none; sweeps publish-ready, draft-review, search-console, search-presence, asset-gaps +0, live-accuracy +1 (audit holds); plan build and publish +0; project PJ21 stepped (waiting to 28 Dec); fallback resting until 12 Dec 01:46Z; frontier and project discovery not due; site-health, seasonal and page-ladder angles due from 06:04Z",
+    "resume_when": "2026-12-11T06:00Z project step and site-health sweep; Joseph's merge of #263",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScq49BmBYCqkPvctgh",
     "start_utc": "2026-12-11T03:57Z",
@@ -27746,85 +27793,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf8WBAvYocTuKxnJPo",
-    "start_utc": "2026-12-07T19:12Z",
-    "end_utc": "2026-12-07T19:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: I01 link inspection after deploys 43bb9c5 and 3f9b145 clean (26/26), tour requests 0; stopped: no-worthwhile-work; resume: SC6 21:40Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T21:40Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan not due; sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects 11 active, none due; project discovery not due; package cut done today (next 8 Dec 05:00Z); INSPECT rota: I01 due after #224-#226 deploys, done clean; I07 tour requests 0; I05/I06 wait for a new Search Console read; tour path, printables, numbers, share cards within interval",
-    "resume_when": "SC6 due 2026-12-07T21:40Z; channel-yield sweep 23:57Z; backlog discovery 8 Dec 01:52Z; 8 Dec package cut 05:00Z; or a reply to a verify email",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T03:59Z",
+   "written_utc": "2026-12-11T05:25Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-11T05:00Z",
+     "utc": "2026-12-11T06:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-11T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-11T06:04Z",
+     "what": "sweep angle site-health"
     },
     {
-     "utc": "2026-12-11T05:07Z",
+     "utc": "2026-12-11T06:09Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-11T05:07Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-11T06:27Z",
+     "what": "sweep angle seasonal"
     },
     {
-     "utc": "2026-12-11T05:07Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-11T06:31Z",
+     "what": "sweep angle page-ladder"
     },
     {
-     "utc": "2026-12-11T05:07Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-11T11:28Z",
+     "what": "sweep angle demand-questions"
     }
    ]
   },
@@ -27874,7 +27871,7 @@
     "merged_utc": "2026-12-10T09:48Z"
    }
   },
-  "next_discovery": "Next due: the daily package cut from 05:00 UTC (the family-meeting guide, reader-verified on drafts 816121e, qualifies for the publish batch alongside #256, #258-#261); lens assumptions for the next session (its data read here: 0 tour-path steps after a guide landing, noted in GROWTH-LOOP); PJ21 post for 26-28 Dec once the page is live; PJ15 15 Dec; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
+  "next_discovery": "Next due: project step and the site-health sweep from 06:00Z, seasonal and page-ladder angles from 06:27Z; package #263 (batch #262 with the family-meeting guide, #256, #258, #259 with #257, #260, #261) waits for the supervising merge; PJ21 post hol-fm-1226 ready for 26 Dec once the page is live; PJ15 15 Dec; PJ16 21 Dec; PJ18 24 Dec; PJ17 5 Jan. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
