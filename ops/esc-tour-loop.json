@@ -22292,10 +22292,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-10T20:42Z",
+  "utc": "2026-12-11T00:50Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
-  "why": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z"
+  "picked": "ACQ-830 done, ACQ-831 done, ACQ-832 done, ACQ-833 done, ACQ-834 done, ACQ-835 done, ACQ-836 done",
+  "why": "Worked: partner-reply corrections in PR #259 (includes #257), every sentence reader-checked; 3 stale PRs found superseded; 2 reply texts for the operator; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-830 done 2026-12-11T00:49Z: One review PR, #259 (branch claude/partner-replies-20261211, head df208149), carries the four answers. (1) PACE: Habitat Health's own page lists only Californi…",
  "last_stop": {
@@ -23296,24 +23296,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe4VJgkSdNbamtjWxD",
-   "utc": "2026-12-11T00:49Z",
-   "since_utc": "2026-12-11T00:26Z",
-   "productive_min": 1,
-   "deliverables": [
-    "verdict:PR #237",
-    "verdict:PR #239",
-    "verdict:PR #241",
-    "verification:ops/reviews/live/illinois-pace-program.md",
-    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-    "pr:#259"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe4VJgkSdNbamtjWxD",
+    "start_utc": "2026-12-11T00:26Z",
+    "end_utc": "2026-12-11T00:49Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: partner-reply corrections in PR #259 (includes #257), every sentence reader-checked; 3 stale PRs found superseded; 2 reply texts for the operator; stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 7,
+    "changed": 9,
+    "tasks": "ACQ-830 done, ACQ-831 done, ACQ-832 done, ACQ-833 done, ACQ-834 done, ACQ-835 done, ACQ-836 done",
+    "next": "no",
+    "wake_minutes": 228,
+    "next_due_utc": "2026-12-11T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.4,
+    "budget_used_hours_7d": 10.8,
+    "productive_min": 1,
+    "deliverables": [
+     "verdict:PR #237",
+     "verdict:PR #239",
+     "verdict:PR #241",
+     "verification:ops/reviews/live/illinois-pace-program.md",
+     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+     "pr:#259"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done (1 genuine search visitor, 0 tour requests, 11 org replies recorded by hash; GSC read of 9 Dec already recorded); refresh of #237 #239 #241: superseded by main, not refreshable; planning not due (cooldown to 05:07Z); sweeps none due; backlog fallback resting until 2026-12-12T01:46Z; frontier not due (0 open); projects none due; project discovery not due; ACQ-822 pool day 2 waits until 2026-12-11T12:00Z; package cut window opens 05:00Z; step 8 done (2 reply texts)",
+    "resume_when": "2026-12-11T05:00Z daily package cut (PR #259 goes in), then 05:07Z sweeps and planning; ACQ-822 at 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbBcM9yn96ApvQBwke",
     "start_utc": "2026-12-10T20:42Z",
@@ -27416,171 +27463,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb9ijp3FrZpnSbiv2z",
-    "start_utc": "2026-12-07T16:57Z",
-    "end_utc": "2026-12-07T16:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T17:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 7.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan cooling to 17:55Z; sweeps competitor-gaps/freshness/asset-gaps/draft-review/publish-ready due 17:44-17:56Z; backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; package done today (next 8 Dec 05:00Z); INSPECT I01 after the 16:30Z deploy done (clean), I07 Gmail clean (two office replies and one auto-reply already recorded by the supervising session)",
-    "resume_when": "sweep angles competitor-gaps and freshness due 17:44Z, planner cooldown ends 17:55Z",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdhjNvbTcSR5NrEezN",
-    "start_utc": "2026-12-07T16:27Z",
-    "end_utc": "2026-12-07T16:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: same-day mercury correction PR #225 built and verified by two readers; stopped: no-worthwhile-work; resume: sweeps due 17:44Z",
-    "done": 4,
-    "changed": 6,
-    "tasks": "ACQ-717 done, ACQ-718 done (reopened), ACQ-719 done, ACQ-720 done (verified)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T17:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 7.4,
-    "productive_min": 18,
-    "deliverables": [
-     "correction:PR #225",
-     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-     "correction:26d790c",
-     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-717 supervisor correction done (PR #225); independent reader agents twice (reopened then verified); GSC read 2026-12-02T20:11Z already recorded; monitor not due (last 13:58Z); plan not due, cooldown to 17:55Z; sweep angles competitor-gaps, freshness, asset-gaps, draft-review, publish-ready due from 17:44Z; backlog discovery resting until 2026-12-08T01:52Z; frontier not due (0 open); no project steps or discovery lenses due; package cut done today, window closed so no recut",
-    "resume_when": "2026-12-07T17:44Z sweep angle competitor-gaps; or the merge of PR #225",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdLSDeSV6DVhMu6rQ3",
-    "start_utc": "2026-12-07T16:12Z",
-    "end_utc": "2026-12-07T16:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T17:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan cooling to 17:55Z; sweeps competitor-gaps/freshness/asset-gaps/draft-review/publish-ready due 17:44-17:56Z; backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects and project discovery not due; package 20261207 cut, next 8 Dec 05:00Z, no recut due; Gmail tour requests 3d: 0",
-    "resume_when": "2026-12-07T17:44Z sweeps; 17:55Z planner; 8 Dec 05:00Z package cut; a tour request, reply or merge",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-10T20:42Z",
+   "written_utc": "2026-12-11T00:50Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-11T00:44Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-11T05:00Z",
      "what": "daily package cut"
@@ -27600,6 +27488,10 @@
     {
      "utc": "2026-12-11T05:07Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-11T05:08Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -27650,7 +27542,7 @@
    "second_cut_note": "10 Dec second cut (cse_014eaiSf7QCW3uNHiw831Nks): #255 power of attorney for property scope fix, reader-verified; all suites pass.",
    "merged_utc": "2026-12-10T09:48Z"
   },
-  "next_discovery": "Next: monitor 11 Dec 00:44Z, package cut 05:00Z, planner and sweeps 05:07Z, X02 first read 11 Dec, PJ03/PJ09/PJ11 checks 11 Dec 15:00Z. Waits on the operator: form-B posts fb-edg-1205b and fb-lf-1207b (PJ11), fb-hp-1204/1211 (PJ09).",
+  "next_discovery": "Next: package cut 05:00Z (PR #259 with #257 inside; #237 #239 #241 superseded by main, can be closed), planner and sweeps 05:07Z, ACQ-822 pool day 2 at 12:00Z, PJ03/PJ09/PJ11 checks 15:00Z. Waits on the operator: 2 home-care reply texts (ops/proposals/reply-homecare-yes-2026-12-11.md) and the form-B posts.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
