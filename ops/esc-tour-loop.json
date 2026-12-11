@@ -23317,14 +23317,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyTU4zAVeETYFWM1h",
-   "utc": "2026-12-11T01:50Z",
+   "utc": "2026-12-11T01:53Z",
    "since_utc": "2026-12-11T01:26Z",
    "productive_min": 19,
    "deliverables": [
     "project:PJ15 build",
     "project:PJ17 build",
     "project:PJ16 build",
-    "project:PJ16 measure"
+    "project:PJ16 measure",
+    "project:PJ18 measure"
    ]
   },
   "monitor": {
@@ -47894,14 +47895,23 @@
     "metric": "Replies from a person per first contact (baseline: offers about 1 in 70, questions about 4 in 10); businesses that pass the guide on (a link, a line in a client letter, a printed sheet: counted from their pages and replies); genuine visitors and tour-form views with these tags. Baseline 0.",
     "why": "Supervising session, 11 Dec 2026. Home-care agencies lose a client when the family moves; these businesses win one, so their interest runs with ours. Experiment X09: four offers of the planner to move managers, no reply (an offer, not a question). Map item D-estate-sales (4 Dec): one North Shore firm publishes that it wants partners among senior-living people. Experiment R1 (10 Dec): a question about the recipient's own work is answered far more often than an offer.",
     "plan": "1 LIST today from their own public pages: twenty such businesses that serve Evanston and the North Shore, each with a role address on its own domain (never a personal mailbox; never a second email to a domain already written to), and what each says about clients who move to senior living. 2 WRITE twelve to fifteen first contacts, one by one: two sentences only that business could receive, then one question it can answer in a line (for example: when a client is choosing between two communities, what do they ask you that you cannot answer?); no link in the first email (the first yes from a business came to the no-link version); the credibility line as policy section 9 says. 3 BUILD what the answers ask for (a page or a one-page sheet for their clients) and give it back in the reply. 4 MEASURE replies at 10 days, passing-on and tagged visits at 28.",
-    "next_step": "Now: steps 1 and 2; the texts in ops/growth.json and their order in ops/operator/NEXT.md for the next weekday block.",
+    "next_step": "Read replies to em-1214m01-m04 at +10 days (24 Dec); build what an answer asks for (step 3). If none answers, the kill rule's count is 4 of 15: widen the class to estate-planning and elder-law offices' role addresses and to Caring Transitions franchises' published routes before more of the same.",
     "kill_when": "Fifteen sent and no reply from a person within 10 days; or replies but nothing passed on and no tagged visitor by 31 Jan 2027.",
     "id": "PJ18",
-    "status": "active",
-    "stage": "investigate",
+    "status": "waiting",
+    "stage": "measure",
     "added_utc": "2026-12-11T01:06Z",
     "added_by": "supervising-session",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-11T01:53Z",
+      "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
+      "result": "Steps 1 and 2, 11 Dec 2026. Step 1: 22 North Shore businesses read on their own sites today by a research agent (8 move managers, 6 estate-sale or clean-out firms, 5 estate agents, 2 daily money managers, 1 mover); the two used addresses re-read by the worker with curl. Only 7 publish a role address on their own domain, and 5 of them were already written to (offers, 4-7 Dec, no answer: experiment X09 and the registry batch); 15 publish only named or free-mail addresses or forms, out under the role-address rule. Finding: the reachable pool of this class near Evanston is small and mostly used; the plan's 'twenty with role addresses, 12-15 first contacts' does not exist here. Step 2: four texts, one question each about the recipient's own clients, no link: three as the one follow-up in existing threads (EZ Transitions, Dwelling Spaces + Places, Richard Fuhr DMM) and one first contact (Hollander, senior moving, with the credibility line, its page re-read live). File ops/proposals/pj18-ask-move-businesses-2026-12-11.md; growth.json em-1214m01-m04; disclosure_check and similarity_guard pass; ordered first for Mon 14 Dec in NEXT.md.",
+      "stage": "measure"
+     }
+    ],
+    "not_before_utc": "2026-12-24T15:00Z",
+    "updated_utc": "2026-12-11T01:53Z"
    },
    {
     "name": "Sons and daughters in another state who arrange a parent's care here",

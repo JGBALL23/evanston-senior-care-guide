@@ -52,7 +52,7 @@ Offers last:
 
 Strategies represented: verify (1), questions to past repliers (2), public offices and libraries (3, 4), care ministries (5), newsletters (6), elected offices (7), agencies (9 to 11). No domain gets more than two in this list (checked by domain_sha256 on 11 Dec).
 
-Mon 14 Dec, first: em-1214n01, em-1214n02 (PJ16 newsletter follow-ups, replies in their threads; em-1216n03 on Wed 16 Dec), em-1211L05 (its not_before is Sat 12 Dec), em-1214q01, q03, q05 (PJ14, experiment X10), em-1211K01 to K07, em-1211C01, C02, em-1214a, em-1214b; then em-1210s27 to s32, em-1210r17 to r24, the em-1208p rewrites, em-1214t01 to t04, by date.
+Mon 14 Dec, first: em-1214m01 to em-1214m04 (PJ18: one question each, no link; m01-m03 are replies in their threads), em-1214n01, em-1214n02 (PJ16 newsletter follow-ups, replies in their threads; em-1216n03 on Wed 16 Dec), em-1211L05 (its not_before is Sat 12 Dec), em-1214q01, q03, q05 (PJ14, experiment X10), em-1211K01 to K07, em-1211C01, C02, em-1214a, em-1214b; then em-1210s27 to s32, em-1210r17 to r24, the em-1208p rewrites, em-1214t01 to t04, by date.
 
 Not in the list: em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (the domain of its address has no mail server: drop it).
 
