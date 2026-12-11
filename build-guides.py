@@ -13512,7 +13512,8 @@ GUIDES = [
         "bridge": ("Knowing whether your parents can stay together is a different "
                    "question from knowing what level of care each of them needs "
                    "now."),
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-02",
         "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
         "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
         "desc": ("What Illinois law says about two residents sharing a unit, why each "
@@ -13587,7 +13588,12 @@ GUIDES = [
                 "significant change in the resident's physical, cognitive, or "
                 "functional condition&rdquo;. A significant change in one parent&rsquo;s "
                 "health means that parent&rsquo;s plan is reviewed, and revised if "
-                "necessary; the other parent&rsquo;s plan is not part of that review.</p>",
+                "necessary; the other parent&rsquo;s plan is not part of that review. "
+                "If the change means the other parent now needs help their spouse used "
+                "to give, the same rules say each plan is reviewed at least once a year "
+                "&ldquo;or more often as the resident's condition, preferences, or "
+                "service needs change&rdquo;, so ask the community to review that "
+                "parent&rsquo;s plan too.</p>",
             ]),
             ("How a second person is priced", [
                 "<p>No Illinois law or rule read for this guide sets what a second "
@@ -13604,6 +13610,13 @@ GUIDES = [
                 "provided in an establishment&rdquo;: in a licensed assisted living or "
                 "shared housing establishment, Illinois Medicaid will not pay either "
                 "parent&rsquo;s bill.</p>",
+                "<p>Section 295.2030 also makes each contract state &ldquo;The "
+                "establishment's responsibility to provide at least 30 days written "
+                "notice before the effective date of any change in a fee or "
+                "charge.&rdquo; The rule adds that this notice is not required for an "
+                "increase to a resident whose service needs change, as documented in "
+                "that resident&rsquo;s service plan. Each parent has their own "
+                "contract, so this applies to each parent&rsquo;s fees separately.</p>",
                 "<p>Ask each building, and ask for the answers in writing:</p>"
                 '<ul class="res__list">'
                 "<li>What is the base rate for each of them, and is there a separate "
@@ -13911,7 +13924,8 @@ GUIDES = [
         "bridge": ("Knowing the steps tells you how a move into assisted living is "
                    "scheduled. It does not tell you whether assisted living is the "
                    "level of care your parent needs now."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-03",
         "title": "How Long Does It Take to Move Into Assisted Living in Illinois?",
         "h1": "How long does it take to move a parent into assisted living in Illinois? The steps that set the pace",
         "desc": ("The steps Illinois requires before a move into assisted living: "
@@ -13930,7 +13944,7 @@ GUIDES = [
                    "and by whether the community can serve your parent&rsquo;s needs at "
                    "all."),
         "sources": srcs("ilcs_al_15_cur", "ilcs_al_75_cur", "iac_al_4000", "iac_295_4010",
-                        "iac_al_2030", "hfs_slf"),
+                        "iac_al_2030", "hfs_slf", "hfs_slp_admission_2026"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -13958,6 +13972,10 @@ GUIDES = [
                 "person who:</p>"
                 '<ul class="res__list">'
                 "<li>poses a serious threat to themselves or to others;</li>"
+                "<li>is not able to communicate their needs, unless a resident "
+                "representative who lives in the community and has a prior "
+                "relationship with them has been appointed to direct their "
+                "services;</li>"
                 "<li>needs total assistance with 2 or more activities of daily "
                 "living;</li>"
                 "<li>needs more than one paid caregiver at a time to help with an "
@@ -13970,10 +13988,15 @@ GUIDES = [
                 "sterile wound care or routine insulin injections, unless they give "
                 "these themselves or a licensed health care professional gives them; "
                 "for intravenous therapy or feedings, gastrostomy feedings and sterile "
-                "wound care, the Act says that professional may not be employed by the "
+                "wound care, and for the catheter care below, the Act says that professional may not be employed by the "
                 "community&rsquo;s owner or operator or a company related to them "
                 "(residents under a life care contract at a campus with both assisted "
                 "living and a skilled nursing facility are an exception);</li>"
+                "<li>needs insertion, sterile irrigation and replacement of a catheter "
+                "(routine maintenance of a urinary catheter is not included), unless "
+                "they do it themselves or it is given by a licensed health care "
+                "professional or by a nurse trained in catheter care or infection "
+                "control as the Act describes;</li>"
                 "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a row or more, "
                 "unless a physician certifies the treatment as temporary and for "
                 "rehabilitation.</li></ul>",
@@ -13989,8 +14012,10 @@ GUIDES = [
                 "<p>What this means for the timeline: tell each community you tour "
                 "about every treatment your parent needs, and ask whether it can "
                 "provide or secure each one, before you book the assessment. For "
-                "intravenous therapy or feedings, gastrostomy feedings or sterile wound "
-                "care that your parent does not give themselves, ask who outside the "
+                "intravenous therapy or feedings, gastrostomy feedings, sterile wound "
+                "care, or catheter insertion, sterile irrigation or replacement (not "
+                "routine maintenance of a urinary catheter) that your parent does not "
+                "do themselves, ask who outside the "
                 "community will give it, unless your parent is moving in under a life "
                 "care contract at a campus with both assisted living and a skilled "
                 "nursing facility.</p>"
@@ -14025,8 +14050,14 @@ GUIDES = [
             ("Step 3: the service plan", [
                 "<p>Based on the assessment and the community&rsquo;s own "
                 "evaluation, a written service plan is developed and agreed by the "
-                "community and your parent. IDPH&rsquo;s rule says it is developed "
-                "by:</p>"
+                "community and your parent. The Act&rsquo;s current text adds that "
+                "the plan is based on the assessment and on your parent&rsquo;s "
+                "&ldquo;interests and preferences, dislikes, and any known triggers "
+                "for behavior that endangers the resident or others,&rdquo; that it "
+                "is agreed with your parent&rsquo;s representative too, if there is "
+                "one, and that it is reviewed every year, or more often as your "
+                "parent&rsquo;s condition, preferences or service needs change. "
+                "IDPH&rsquo;s rule says it is developed by:</p>"
                 '<ul class="res__list">'
                 "<li>your parent, their representative or anyone your parent asks to "
                 "take part;</li>"
@@ -14102,7 +14133,12 @@ GUIDES = [
                 "Medicaid-eligible Supportive Living resident must have income equal to "
                 "or greater than "
                 "the current SSI and contributes all but $120 a month to the provider "
-                "for lodging and meals; "
+                "for lodging and meals. HFS told Supportive Living providers on 8 May "
+                "2026 that admission criteria requiring residents &ldquo;to pay "
+                "privately for a set period prior to applying for Medicaid&rdquo; are "
+                "not allowed, and that a resident who moved in as private pay and is "
+                "later found to have been Medicaid-eligible at admission must be "
+                "refunded what they paid above the share DHS set for them; "
                 '<a href="/guides/illinois-supportive-living-program/">the Supportive '
                 "Living guide</a> explains the rest.</li></ol>"
             ]),
