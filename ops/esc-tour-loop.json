@@ -22430,6 +22430,32 @@
    },
    "done_utc": "2026-12-11T05:21Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-843",
+   "task": "Accuracy audit of the live guide noticed-changes-in-parent-holiday-visit (landing page of the hol- posts from 13 Dec)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:noticed-changes-in-parent-holiday-visit",
+   "priority": 1,
+   "evidence": "angle live-accuracy 11 Dec 2026: no packet in ops/reviews/live/; six hol- posts in ops/operator/NEXT.md (13-26 Dec) link to it",
+   "expected_tour_acquisition_value": "the page every holiday post sends families to states only what its sources say, for the reader it addresses",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/noticed-changes-in-parent-holiday-visit.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-11T05:24Z",
+   "result": "Accuracy audit of the live holiday-visit guide (landing page of every hol- post 13-26 Dec) on main dcd6d84: quotecheck 17/17 FOUND, 9 cited pages all read today; 15 claims scope-checked (Medicare Part B costs with the Advantage limit stated, HelpLine referrals and hours, AAA and Chicago numbers, CCP eligibility incl. the $17,500 asset limit, paid family caregiver rule, APS scope): no scope defect, no correction. Verdict: holds. Packet ops/reviews/live/noticed-changes-in-parent-holiday-visit.md.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
+   },
+   "done_utc": "2026-12-11T05:25Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -22440,7 +22466,7 @@
   "picked": "discover:conversion recorded",
   "why": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-842 done 2026-12-11T05:21Z: Cut 11 Dec: package PR #263 (claude/package-20261211, head 42b29c45) merges #262 (new publish batch: family-meeting-parent-care-siblings-illinois ported from d…",
+ "last_verified_action": "ACQ-843 done 2026-12-11T05:25Z: Accuracy audit of the live holiday-visit guide (landing page of every hol- post 13-26 Dec) on main dcd6d84: quotecheck 17/17 FOUND, 9 cited pages all read toda…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23456,17 +23482,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTjX566QAmEt3hDxU",
-   "utc": "2026-12-11T05:24Z",
+   "utc": "2026-12-11T05:25Z",
    "since_utc": "2026-12-11T05:12Z",
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "publish_pr:#263",
-    "project:PJ21 investigate"
-   ],
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-11T05:24Z"
-   }
+    "project:PJ21 investigate",
+    "audit:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -28518,10 +28541,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-10T17:08Z",
-    "next_check_utc": "2026-12-11T05:08Z",
-    "last_result": "10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page this environment cannot read (ftp.ilga.gov certificate, legalaidchicago.org, ilsos.gov) or is a section-name false positive (independent-livin…",
-    "last_added": 2
+    "last_checked_utc": "2026-12-11T05:25Z",
+    "next_check_utc": "2026-12-11T17:25Z",
+    "last_result": "11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotations FOUND, 15 claims scope-checked against sources read today, verdict holds. Noted for the next elder-abuse-reporting audit: IDoA's reporting…",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -28676,6 +28699,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-11T05:25Z live-accuracy +1: 11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotation…",
    "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…",
    "2026-12-11T05:23Z search-presence +0: 11 Dec 2026, research web-search index (not Google): three searches matched to pages changed or added in package #263 and the VA stipend cluster from the 9 Dec…",
    "2026-12-11T05:22Z search-console +0: 11 Dec 2026: the newest read is still Make's of 9 Dec 19:41Z (period 9 Nov-6 Dec, repeated in this session's launch payload), already in cloud.json and used by…",
@@ -28734,8 +28758,7 @@
    "2026-12-06T08:29Z demand-questions +0: 6 Dec 2026: answered inside the demand plan pass of this session (same evidence); 0 passed the gate. Tour-checklist candidate waits for a GSC query or a dated …",
    "2026-12-06T06:44Z asset-gaps +0: 6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to …",
    "2026-12-06T06:43Z publish-ready +0: 6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-2…",
-   "2026-12-06T06:43Z draft-review +0: 6 Dec 2026: drafts@c9c03e4 vs main@396d0e0 build-guides.py slugs: 2 drafts-only pages (home-modifications-stair-lift-ramp-illinois, licensed-assisted-living-ev…",
-   "2026-12-06T06:00Z search-console +0: Checked 6 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), recorded in cloud.json; this session's LAUNCH carried the same rea…"
+   "2026-12-06T06:43Z draft-review +0: 6 Dec 2026: drafts@c9c03e4 vs main@396d0e0 build-guides.py slugs: 2 drafts-only pages (home-modifications-stair-lift-ramp-illinois, licensed-assisted-living-ev…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
