@@ -132,7 +132,7 @@ The assumptions lens takes the one whose failure would change the most work, say
 2. Families start on Google. (For a new site, almost none arrive that way yet. Where do they start: a doctor, a friend, a hospital social worker, a village office, the community's own website?)
 3. A family asks an independent guide for a tour of one community. (What would make that ask natural: what do they get, whom are they asking, what happens next?)
 4. People this age ask online at all. (The three nearest communities print a telephone number beside their form; this site has none, and that is the owner's decision.)
-5. More guides bring more tours. (87 pages, no request. Which pages has a family at a decision ever needed?)
+5. More guides bring more tours. (87 pages, no request. Which pages has a family at a decision ever needed?) Read 11 Dec 2026 (ops/cloud.json scoreboard notes 22 Nov to 10 Dec): every assessment start (4) and genuine tour-form view (3) came from a visitor who arrived direct on the home page, by a partner email tag or from an in-app link; none came from a search landing on a guide (about 6 such visitors, each left from the guide it landed on) or from the 30 link-post visitors. Too few to close the question; until a guide landing produces a tour-path step, judge a new guide by whether a family near here will be sent to it (a post, a partner, an office), not by search alone.
 6. The home page is the right first page for every source.
 7. Offices and agencies that answer us will pass the guide on without being given a reason and a thing to pass on.
 8. A post is judged by its reactions. (Shown false: judge by visitors and what they do.)

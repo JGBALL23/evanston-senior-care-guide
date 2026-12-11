@@ -653,19 +653,19 @@
    "note": "waits for its date; if #260 is closed unmerged, drop"
   },
   {
-   "id": "ACQ-839",
-   "task": "Review family-meeting-parent-care-siblings-illinois under the review rules",
+   "id": "ACQ-840",
+   "task": "Verify the corrections to family-meeting-parent-care-siblings-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:family-meeting-parent-care-siblings-illinois",
+   "key": "verify:family-meeting-parent-care-siblings-illinois:0211c76",
    "priority": 1,
-   "evidence": "build commit 08650be on drafts (open-field sprint, cse_014eaiSbKPAB9ZDnMvW2vF8r)",
+   "evidence": "correction commit 0211c76 on drafts per ops/reviews/family-meeting-parent-care-siblings-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/family-meeting-parent-care-siblings-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-11T02:13Z"
+   "found_utc": "2026-12-11T02:17Z"
   }
  ],
  "completed": [
@@ -22358,6 +22358,27 @@
    },
    "done_utc": "2026-12-11T02:03Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-839",
+   "task": "Review family-meeting-parent-care-siblings-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:family-meeting-parent-care-siblings-illinois",
+   "priority": 1,
+   "evidence": "build commit 08650be on drafts (open-field sprint, cse_014eaiSbKPAB9ZDnMvW2vF8r)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/family-meeting-parent-care-siblings-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-11T02:13Z",
+   "result": "Independent reader (agent in this session) reviewed family-meeting-parent-care-siblings-illinois at drafts 08650be: 13 quotations all FOUND, 25 claims scope-checked, 2 scope defects (C1: CMS-10106 covers 1-800-MEDICARE only, not plans; C2: VA PGCSS needs personal care services), 4 recommended additions. Verdict: publish-ready after corrections. All six changes applied in one commit, drafts 0211c76 (checks: build 75 URLs, test.js 669/669, check-guides 4484/0, citations 220 resolve, mobile-nav skipped; quotecheck 19/19 found). One verify task queued for the changed sentences.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/family-meeting-parent-care-siblings-illinois.md"
+   },
+   "done_utc": "2026-12-11T02:17Z"
   }
  ],
  "blocked": [],
@@ -22368,7 +22389,7 @@
   "picked": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
   "why": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-838 done 2026-12-11T02:03Z: Independent reader (agent in this session) checked commit 99c7269 (new short-stay section of the live respite guide): one scope defect (the Act's exclusions). …",
+ "last_verified_action": "ACQ-839 done 2026-12-11T02:17Z: Independent reader (agent in this session) reviewed family-meeting-parent-care-siblings-illinois at drafts 08650be: 13 quotations all FOUND, 25 claims scope-ch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23368,14 +23389,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-   "utc": "2026-12-11T02:14Z",
+   "utc": "2026-12-11T02:17Z",
    "since_utc": "2026-12-11T02:05Z",
    "current": {
-    "what": "ACQ-839",
-    "since_utc": "2026-12-11T02:13Z"
+    "what": "ACQ-840",
+    "since_utc": "2026-12-11T02:17Z"
    },
    "deliverables": [
-    "project:PJ21 found (lens open-field)"
+    "project:PJ21 found (lens open-field)",
+    "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md"
    ]
   },
   "monitor": {
