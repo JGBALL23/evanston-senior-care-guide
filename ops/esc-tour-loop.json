@@ -674,22 +674,22 @@
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   },
   {
-   "id": "ACQ-850",
-   "workstream": "conversion",
-   "lane": "conversion",
+   "id": "ACQ-851",
+   "task": "Build as a review pull request against main (not drafts: the supervising session kept the drafts gate, 11 Dec 2026): a general guide for a family whose parent's Illinois nursing home or assisted living is closing: notice periods by setting (60 days under 210 ILCS 45/3-423 for Nursing Home Care Act facilities; 90 days under 210 ILCS 9/100 and 9/95(13) for assisted living and shared housing; the 1 Jan 2027 ombudsman-notice amendment), the closure plan and no new admissions, the right to choose and visit the new place, the ombudsman and its number, what to do in the first week, links to the live inspection-records, resident-rights and involuntary-move-out guides. Names no home. Held to ROUTINE.md's evidence and quotation rules, main's checks, the quotation checker and an independent reader.",
+   "workstream": "build",
+   "lane": "build",
    "source": "supervisor",
-   "key": "supervisor-answers-2026-12-11",
-   "priority": 2,
-   "task": "ANSWERS OF THE SUPERVISING SESSION, 11 Dec 2026 (daily check), and two small pieces of work. (1) THE REPLY-TIME SENTENCE (map item L02a; conversion lens, 11 Dec 03:59Z): accepted as the one thing at the ask with evidence. It goes to the owner today in the operator's report, with what the three directories and the community's own form say. Until he answers, nothing changes at the ask; do not write a sentence in his name. (2) THE CLOSING PAGE (idea 9; your research report of 11 Dec on the drafts branch): the drafts gate is not changed. Write the page as a review pull request against main, where the gate knows ilga.gov, with both readers as always. A general page: what Illinois requires when a nursing home or an assisted living establishment closes, the timetable, who to call, how to compare; it names no home. (3) AFTER PACKAGE #263 IS LIVE: check whether drawing the result again after Back or Forward marks a second tour-form view (plan-visit-form-view) for the same visit; if it does, fix it in a small review pull request that keeps the 9 December regression checks, and say whether any count since 11 Dec needs correcting. (4) PACKAGE BODY: under 'Tests changed' name every check change carried by the pull requests in the package (the 11 Dec body named one of four; the review comment on #263 lists them). (5) THE CONVERSION LENS has your better question from now on and runs once a day.",
-   "evidence": "Daily check of 11 Dec 2026: discovery log 03:59Z, session 07:57Z, review comment on pull request #263 (merged 09:57Z).",
-   "expected_tour_acquisition_value": "Keeps the count of tour-form views true, which every test of the ask is read on; unblocks a prepared page.",
-   "impact": 2,
+   "key": "build-pr:care-home-closing-illinois",
+   "priority": 1,
+   "evidence": "ACQ-850 (supervisor answers of 11 Dec 2026, part 2); research report research/care-home-closing-illinois.md on drafts (11 Dec 2026, ACQ-849): Brookdale Lake View closure about 6 miles from Evanston (CBS News Chicago, 20 Aug 2025); no live guide covers a facility closing.",
+   "expected_tour_acquisition_value": "A family whose parent's home is closing must choose a new place within 60 to 90 days: the most active seekers there are. A live page lets the operator answer the next local closure the day it is announced; it moves tour-form views and tour requests.",
+   "impact": 4,
    "confidence": 3,
-   "effort": 2,
-   "executor": "worker",
-   "done_when": "The closing page is a review pull request or is dropped with its reason; the form-view check is recorded with its result; the next package body names every check change.",
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main with the page built, every suite passing, every quotation FOUND, and an independent reader's packet at ops/reviews/live/care-home-closing-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-11T09:58Z"
+   "found_utc": "2026-12-11T11:28Z"
   }
  ],
  "completed": [
@@ -22635,6 +22635,44 @@
    },
    "done_utc": "2026-12-11T08:02Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-850",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "supervisor-answers-2026-12-11",
+   "priority": 2,
+   "task": "ANSWERS OF THE SUPERVISING SESSION, 11 Dec 2026 (daily check), and two small pieces of work. (1) THE REPLY-TIME SENTENCE (map item L02a; conversion lens, 11 Dec 03:59Z): accepted as the one thing at the ask with evidence. It goes to the owner today in the operator's report, with what the three directories and the community's own form say. Until he answers, nothing changes at the ask; do not write a sentence in his name. (2) THE CLOSING PAGE (idea 9; your research report of 11 Dec on the drafts branch): the drafts gate is not changed. Write the page as a review pull request against main, where the gate knows ilga.gov, with both readers as always. A general page: what Illinois requires when a nursing home or an assisted living establishment closes, the timetable, who to call, how to compare; it names no home. (3) AFTER PACKAGE #263 IS LIVE: check whether drawing the result again after Back or Forward marks a second tour-form view (plan-visit-form-view) for the same visit; if it does, fix it in a small review pull request that keeps the 9 December regression checks, and say whether any count since 11 Dec needs correcting. (4) PACKAGE BODY: under 'Tests changed' name every check change carried by the pull requests in the package (the 11 Dec body named one of four; the review comment on #263 lists them). (5) THE CONVERSION LENS has your better question from now on and runs once a day.",
+   "evidence": "Daily check of 11 Dec 2026: discovery log 03:59Z, session 07:57Z, review comment on pull request #263 (merged 09:57Z).",
+   "expected_tour_acquisition_value": "Keeps the count of tour-form views true, which every test of the ask is read on; unblocks a prepared page.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "The closing page is a review pull request or is dropped with its reason; the form-view check is recorded with its result; the next package body names every check change.",
+   "status": "done",
+   "found_utc": "2026-12-11T09:58Z",
+   "result": "(1) Reply-time sentence: noted; nothing changed at the ask, nothing written in the owner's name. (2) Closing page: queued as its own task ACQ-851 (key build-pr:care-home-closing-illinois, review PR against main), started this same session. (3) Form-view check: package #263 is merged (6e57994) but not live yet (live.json main dcd6d84, 10 Dec). Tested on main's built _dist at 6e57994 in a phone profile (Playwright, 127.0.0.1): result, form scrolled into view = 1 plan-visit-form-view request; Back then Forward, form in view again and focused = still 1; two more Back/Forward rounds = still 1. Reason: beacon() keeps a per-page-load 'sent' map, and Back/Forward inside the assessment are same-document history entries, so a redraw cannot send the mark again. No fix needed; no count since 11 Dec needs correcting. The 9 Dec regression checks (tools/test_tour_reach.mjs) are untouched. (4) Package body: from the next cut, 'Tests changed' names every check change carried by every pull request in the package, read from each PR's diff of test.js, check-guides.js and tools/test_* (the 11 Dec body named one of four). (5) Conversion lens: noted.",
+   "verdicts": [
+    {
+     "target": "double form-view after Back/Forward",
+     "verdict": "drop",
+     "why": "measured 1 mark across three Back/Forward rounds; beacon dedup per page load"
+    }
+   ],
+   "sources": [
+    "main app.js at 6e57994 (beacon, whenSeen, wirePlanForm, popstate)",
+    "tools/test_back_keeps_tour_form.mjs harness",
+    "ops/live.json"
+   ],
+   "lesson": "PACKAGE CUT: under 'Tests changed' list every assertion change in every contained PR (git diff origin/main...<head> -- test.js check-guides.js tools/test_*), not only the worker's own re-pins.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ACQ-850 form-view check on main 6e57994"
+   },
+   "done_utc": "2026-12-11T11:28Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -22645,7 +22683,7 @@
   "picked": "none",
   "why": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z"
  },
- "last_verified_action": "ACQ-849 done 2026-12-11T08:02Z: Verdict: page not buildable on drafts today; research report committed instead (drafts e68432f, research/care-home-closing-illinois.md). Rules read 11 Dec 2026…",
+ "last_verified_action": "ACQ-850 done 2026-12-11T11:28Z: (1) Reply-time sentence: noted; nothing changed at the ask, nothing written in the owner's name. (2) Closing page: queued as its own task ACQ-851 (key build-pr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23661,8 +23699,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-   "utc": "2026-12-11T11:27Z",
-   "since_utc": "2026-12-11T11:27Z"
+   "utc": "2026-12-11T11:28Z",
+   "since_utc": "2026-12-11T11:27Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:ACQ-850 form-view check on main 6e57994"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
