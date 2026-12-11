@@ -23522,7 +23522,10 @@
    "holder": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
    "utc": "2026-12-11T06:01Z",
    "since_utc": "2026-12-11T05:42Z",
-   "productive_min": 7
+   "productive_min": 8,
+   "deliverables": [
+    "project:PJ10 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
@@ -48008,10 +48011,16 @@
       "run": "cse_014eaiScaTJn3ktFMBHes7GQ",
       "result": "10 Dec 2026, Netlify request logs 9 Dec 05:53Z to 10 Dec 05:43Z (site e25a95a5): /downloads/remind-me-january.ics requested twice, neither genuine: 9 Dec 11:36Z Chrome 149 on Windows from a UK address at the country-centroid location, and 10 Dec 02:12Z Chrome 135 on macOS from a Barueri (Sao Paulo) data-centre address; both with the home page as referrer and no surrounding visit, the same pattern as the earlier non-genuine requests. /?ref=cal-jan landings: 0 (URL filter, no rows). Genuine .ics requests 0 and cal-jan landings 0 for the fourth day running. No change made; the kill rule (after 11 Jan 2027 remove or redate the line; by 28 Feb 2027 fewer than 5 reminder uses kills it) stands. Artifact: this measurement in the project log.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-11T06:01Z",
+      "run": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
+      "result": "11 Dec 2026, Netlify request logs 10 Dec 05:43Z to 11 Dec 06:03Z (site e25a95a5): /downloads/remind-me-january.ics requested twice, neither genuine: 11 Dec 03:57Z KeenableBot/1.0 from a Council Bluffs cloud address (no referrer), and 05:46Z this session's own site-health check. /?ref=cal-jan and /t/landed.txt?s=cal-jan: 0 (URL filter, no rows). Genuine .ics requests 0 and cal-jan landings 0 for the fifth day running. No change made; the kill rule (after 11 Jan 2027 remove or redate the line; by 28 Feb 2027 fewer than 5 reminder uses kills it) stands. Artifact: this measurement in the project log.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-11T06:00Z",
-    "updated_utc": "2026-12-10T05:43Z"
+    "not_before_utc": "2026-12-12T06:00Z",
+    "updated_utc": "2026-12-11T06:01Z"
    },
    {
     "name": "Same groups, more reach: test how a post is built",
