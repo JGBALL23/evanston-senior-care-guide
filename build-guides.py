@@ -547,6 +547,8 @@ SRC = {
                             'https://www.va.gov/geriatrics/pages/Making_Decisions.asp'),
     "dph_hcwr": ('Illinois Department of Public Health — Health Care Worker Registry',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-worker-registry.html'),
+    "dph_hcwr_search": ('Illinois Department of Public Health — Health Care Worker Registry public search, read 10 Dec 2026',
+                        'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
@@ -1036,12 +1038,34 @@ SRC = {
                                     'https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php'),
     "iepa_hhw_mercury": ('Illinois EPA \u2014 Handling Options for Mercury-Containing Products in the Home, read 7 Dec 2026',
                          'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/mercury.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the program's own page, added after the
+    # program answered a verify email (em-1210w02) about a broken mercury thermometer.
+    "idph_toxicology": ('Illinois Department of Public Health \u2014 Environmental Toxicology Program, read 11 Dec 2026',
+                        'https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): an operator's own page for its own centers
+    # (OWN_SERVICE_SOURCES), added after it answered a verify email (em-1210w04).
+    "habitat_health_locations": ('Habitat Health \u2014 Find your nearest Habitat Health Center, read 11 Dec 2026',
+                                 'https://www.habitathealth.com/locations'),
+    # 11 Dec 2026 (ESCG worker ACQ-830): the Clerk's own page for how to reach its
+    # Probate Division (OWN_SERVICE_SOURCES), added after the division sent the
+    # physician's report form on request (em-1209val).
+    "cook_clerk_probate": ('Clerk of the Circuit Court of Cook County \u2014 Probate Division, read 11 Dec 2026',
+                           'https://www.cookcountyclerkofcourt.org/divisions/probate-division'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
                  'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste.html'),
     "iepa_hhw_collections": ('Illinois EPA \u2014 Household Hazardous Waste Collections (long-term collection locations), read 7 Dec 2026',
                              'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/collections.html'),
+    # The Solid Waste Agency of Lake County's own pages, for its own Gurnee
+    # household chemical waste service only (own-service source). Read 10 Dec
+    # 2026 after the agency wrote that the State's listed number was out of date.
+    "swalco_hcw": ('Solid Waste Agency of Lake County \u2014 Household Chemical Waste (HCW), read 10 Dec 2026',
+                   'https://www.swalco.org/165/Household-Chemical-Waste-HCW'),
+    "swalco_accepted": ('Solid Waste Agency of Lake County \u2014 HCW Accepted & Unacceptable Items, read 10 Dec 2026',
+                        'https://www.swalco.org/167/HCW-Accepted-Unacceptable-Items'),
+    "swalco_contact": ('Solid Waste Agency of Lake County \u2014 Contact Us, read 10 Dec 2026',
+                       'https://www.swalco.org/152/Contact-Us'),
     "irs_p526": ('IRS \u2014 Publication 526 (2025), Charitable Contributions',
                  'https://www.irs.gov/publications/p526'),
     "idoa_icc": ('Illinois Department on Aging — Illinois Care Connections (ICC) Referrals',
@@ -1158,6 +1182,8 @@ SRC = {
                                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn230821a.html'),
     "hfs_manage_case": ('Illinois HFS — Illinois Medicaid Customer Guide: Manage My Case',
                         'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
+    "va_pgcss": ('VA.gov — The Program of General Caregiver Support Services',
+                'https://www.va.gov/the-program-of-general-caregiver-support-services/'),
 }
 
 
@@ -5031,7 +5057,12 @@ GUIDES = [
                    "a court-appointed guardian through a spouse, adult children, "
                    "parents, siblings and grandchildren before it ever reaches a "
                    "close friend. A Power of Attorney for Health Care lets your "
-                   "parent name that person themselves, while they still can."),
+                   "parent name that person themselves, while they still can. "
+                   "The state&rsquo;s standard forms for all four Illinois "
+                   "advance directives, including the Power of Attorney for "
+                   "Health Care, can be downloaded from the "
+                   "<a href=\"https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html\">"
+                   "Illinois Department of Public Health</a>."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
                         "ilaging_legal_assistance", "idph_poa_form",
                         "lac_how_we_help", "lac_eligible"),
@@ -5388,6 +5419,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-pace-program",
+        "figures_except": ("Habitat Health\u2019s locations, phone and email and the HFS zip-code "
+                           "listings for its two Illinois centers, read on 11 December 2026"),
         "bridge": ("PACE is worth understanding even where it does not yet reach, "
                "because the question it answers &mdash; can my parent get full "
                "medical and personal care without leaving home &mdash; is the "
@@ -5413,7 +5446,8 @@ GUIDES = [
                    "(60201, 60202, 60203, 60208) as of this review. The program is "
                    "still rolling out, so this guide shows where it operates today and "
                    "how to check again yourself."),
-        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace"),
+        "sources": srcs("hfs_pace", "hfs_pace_zip", "hfs_pace_orgs", "mpace",
+                        "habitat_health_locations"),
         "body": [
             ("What PACE actually is", [
                 "<p>Illinois HFS describes PACE as &ldquo;comprehensive health "
@@ -5467,6 +5501,17 @@ GUIDES = [
                 "&mdash; so a family calling any of these should ask directly whether it "
                 "is actually taking participants yet, rather than assume active service "
                 "from being named on the list.</p>",
+                "<p>Habitat Health, which runs two of those, lists only California "
+                "centers on its own locations page and says: &ldquo;We currently serve "
+                "older adults in Sacramento, South Los Angeles, and the East Bay, with "
+                "more locations coming soon.&rdquo; It lists no Illinois center, although "
+                "HFS&rsquo;s zip-code search still lists South Side Chicago zip codes "
+                "under Annie&rsquo;s Place and East St. Louis-area zip codes under Stella "
+                "PACE at Home, both with the contact info@habitathealth.com. So before "
+                "counting on either, ask Habitat Health (1-844-664-2248, or "
+                "info@habitathealth.com) whether that Illinois center is enrolling "
+                "participants now. The HFS list above is still the state&rsquo;s list "
+                "of designated organizations.</p>",
                 "<p>HFS's own zip-code search is how the state tells a family whether "
                 "PACE reaches them, and the tool itself warns up front that PACE "
                 "&ldquo;may not be available in your area.&rdquo; This guide checked it "
@@ -5982,11 +6027,11 @@ GUIDES = [
                "deciding whether the living situation that let it happen can "
                "still be made safe."),
         "reviewed": "2026-11-17",
-        "title": "What to Do About Suspected Elder Abuse or Neglect at Home in Illinois",
+        "title": "Illinois Elder Abuse Hotline: How to Report Abuse or Neglect at Home",
         "h1": "What to do about suspected elder abuse or neglect at home in Illinois",
-        "desc": ("Illinois Adult Protective Services takes reports of abuse, "
-                 "neglect, exploitation and self-neglect at home, 24 hours a day. "
-                 "Who it covers and what happens next."),
+        "desc": ("Report elder abuse or neglect at home in Illinois: the Adult "
+                 "Protective Services hotline, 1-866-800-1409, 24 hours a day. "
+                 "Who it covers, and what happens next."),
         "intent": "how-to / safety",
         "answer": ("Call the Illinois <strong>Adult Protective Services (APS) "
                    "hotline at 1-866-800-1409</strong>, 24 hours a day (711 for "
@@ -6752,7 +6797,8 @@ GUIDES = [
         "bridge": ("Checking that a worker is eligible for this work is a "
                    "different question from knowing whether paid help at home "
                    "is the right level of care for your parent at all."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-10",
+        "listed": "2026-11-17",
         "title": "Is It Safe to Hire a Caregiver Directly for Your Parent in Illinois?",
         "h1": "Is it safe to hire a caregiver directly for your parent in Illinois?",
         "desc": ("An Illinois home care agency runs the background check for "
@@ -6772,7 +6818,7 @@ GUIDES = [
                    "Worker Background Check Act and displays administrative "
                    "findings of abuse, neglect or misappropriation of "
                    "property."),
-        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_home_services",
+        "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
                         "dph_home_services_faq", "idph_ccr"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
@@ -6841,7 +6887,19 @@ GUIDES = [
                 "same registry check.</p>",
                 "<p>IDPH says the check can be made by contacting the "
                 "department or through its website, where the link reads "
-                "&ldquo;Search the Health Care Worker Registry.&rdquo;</p>",
+                "&ldquo;Search the Health Care Worker Registry.&rdquo; That link "
+                "opens the registry&rsquo;s public search page, "
+                "<a href=\"https://hcwrpub.dph.illinois.gov/search.aspx\" "
+                "rel=\"noopener\" target=\"_blank\">hcwrpub.dph.illinois.gov</a>. "
+                "The search page says &ldquo;Last name is required&rdquo; and "
+                "tells you to type &ldquo;just the first few letters of the last "
+                "name and the first few letters of the first name&rdquo;. Once "
+                "you select a worker, it says you may type in their Social "
+                "Security number to confirm it is the correct one, and that "
+                "anyone checking a worker &ldquo;for employment purposes&rdquo; "
+                "should print the screen showing the verified number and keep it "
+                "in that worker&rsquo;s employment file. A family hiring a "
+                "caregiver directly is checking for that purpose.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>IDPH&rsquo;s registry page describes what the registry "
@@ -8001,6 +8059,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-parent-refuses-to-move-guardianship",
+        "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
+                           "hours, read on 11 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8021,7 +8081,8 @@ GUIDES = [
                    "decisions about residential placement, but the Commission "
                    "calls guardianship a last resort and says that where possible, "
                    "alternatives should be pursued first."),
-        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program"),
+        "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
+                        "cook_clerk_probate"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -8127,7 +8188,12 @@ GUIDES = [
                 "<p>For Cook County, the Commission notes that the rules are in "
                 "Part 12 of the general rules of practice for the Circuit Court of "
                 "Cook County, and that the Probate Court Clerk can usually supply the "
-                "physician&rsquo;s report form. The Office of State Guardian&rsquo;s "
+                "physician&rsquo;s report form. To ask for it, the Clerk of the Circuit "
+                "Court&rsquo;s own Probate Division page lists Probate Division Services "
+                "at ProbateDivservices@cookcountycourt.com, the division&rsquo;s number, "
+                "312-603-6441, and its office in Room 1202 of the Richard J. Daley "
+                "Center, 50 West Washington St., Chicago, open Monday to Friday, 8:30 "
+                "a.m. to 4:30 p.m. The Office of State Guardian&rsquo;s "
                 "toll-free intake number is <strong>1-866-274-8023</strong>.</p>",
             ]),
             ("Before you file", [
@@ -10578,7 +10644,8 @@ GUIDES = [
         "bridge": ("A break for the caregiver can help for a while, but it does "
                    "not answer whether your parent now needs more care than one "
                    "family can give."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-11",
+        "listed": "2026-11-29",
         "title": "Respite Care in Evanston: Short Breaks for a Family Caregiver",
         "h1": "Respite care in Evanston: where a family caregiver can get a break",
         "desc": ("Respite for Evanston family caregivers: the state's local "
@@ -10601,7 +10668,8 @@ GUIDES = [
                    "also meet VA&rsquo;s community care eligibility)."),
         "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
-                        "idoa_helpline"),
+                        "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
+                        "iac_al_4000"),
         "body": [
             ("Start with the Caregiver Resource Center", [
                 "<p>The Illinois Family Caregiver Support Program is run by the "
@@ -10680,6 +10748,51 @@ GUIDES = [
                 "GUIDE dementia program</a> can include some respite for "
                 "eligible families.</p>"
             ]),
+            ("A short stay in an assisted living or memory care community", [
+                # 11 Dec 2026 (ESCG worker, cse_014eaiSeyTU4zAVeETYFWM1h): read that
+                # day on ftp.ilga.gov: 210 ILCS 9/10 (no "respite" in the
+                # definitions), 9/15 (assessment prior to admission, by a
+                # physician, PA or APRN), 77 Ill. Adm. Code 295.4000(a) and (f)
+                # (no more than 120 days prior; tuberculosis documentation; the
+                # resident or representative has it completed; at admission the
+                # assessment must reflect the current condition). Reader check
+                # (agent, same day): the Act's exclusions of nursing homes and
+                # supportive living facilities named (9/10 (2) and (12)); second
+                # check: a converted distinct part of a nursing home is covered.
+                "<p>Some assisted living and memory care communities take a "
+                "resident for a short stay, often called a respite stay, while the "
+                "family caregiver travels or rests. Illinois&rsquo;s Assisted Living "
+                "and Shared Housing Act does not set up a separate kind of short "
+                "stay: this guide could not find the word respite in the "
+                "Act&rsquo;s definitions. What the Act does require applies before "
+                "admission to any assisted living establishment it covers: a "
+                "comprehensive assessment by a physician, a physician assistant or "
+                "an advanced practice registered nurse. The Act does not cover a "
+                "nursing home, including a memory care unit that is part of the "
+                "nursing home&rsquo;s own license, or a supportive living "
+                "facility; a nursing home may convert part of its building to "
+                "assisted living, and that part is covered, so ask which license "
+                "the unit is under. This section does not describe what nursing "
+                "homes or supportive living facilities require, so ask them "
+                "directly. The Illinois Department of Public "
+                "Health&rsquo;s rule adds that the assessment is done no more than "
+                "120 days before admission, that it documents the presence or "
+                "absence of tuberculosis infection, and that it is the "
+                "resident&rsquo;s or their representative&rsquo;s responsibility to "
+                "have it completed. If a stay has to fit around holiday travel, "
+                "book the doctor&rsquo;s visit early, but not more than 120 days "
+                "ahead, and tell the community if your parent&rsquo;s health "
+                "changes before the stay, because the assessment has to reflect "
+                "their condition on the day they arrive.</p>",
+                "<p>Before you book, ask each community whether it takes short "
+                "stays and for how long at least; the daily or weekly rate and "
+                "what it includes; which health forms and which assessment it "
+                "needs, and by when; who gives medications; and, if your parent "
+                "might stay on, how the stay and its price would change. A short "
+                "stay also shows you how a community runs from day to day; "
+                '<a href="/#tour">the twelve tour questions</a> apply to it as to '
+                "any visit.</p>"
+            ]),
             ("Where this fits with the rest of this site", [
                 "<p>Respite is for keeping care at home going. If it is becoming "
                 "hard to keep going at all, the free "
@@ -10690,8 +10803,9 @@ GUIDES = [
                 '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
                 "when an older parent needs help</a>.</p>",
                 "<p>Numbers and details are as printed on each program&rsquo;s "
-                "own page on 29 November 2026. This page does not rate or "
-                "recommend any provider.</p>"
+                "own page on 29 November 2026, and the short-stay section as the "
+                "Illinois law and rule read on 11 December 2026. This page does "
+                "not rate or recommend any provider.</p>"
             ]),
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
@@ -13510,7 +13624,8 @@ GUIDES = [
         "bridge": ("Knowing whether your parents can stay together is a different "
                    "question from knowing what level of care each of them needs "
                    "now."),
-        "reviewed": "2026-12-02",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-02",
         "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
         "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
         "desc": ("What Illinois law says about two residents sharing a unit, why each "
@@ -13585,7 +13700,12 @@ GUIDES = [
                 "significant change in the resident's physical, cognitive, or "
                 "functional condition&rdquo;. A significant change in one parent&rsquo;s "
                 "health means that parent&rsquo;s plan is reviewed, and revised if "
-                "necessary; the other parent&rsquo;s plan is not part of that review.</p>",
+                "necessary; the other parent&rsquo;s plan is not part of that review. "
+                "If the change means the other parent now needs help their spouse used "
+                "to give, the same rules say each plan is reviewed at least once a year "
+                "&ldquo;or more often as the resident's condition, preferences, or "
+                "service needs change&rdquo;, so ask the community to review that "
+                "parent&rsquo;s plan too.</p>",
             ]),
             ("How a second person is priced", [
                 "<p>No Illinois law or rule read for this guide sets what a second "
@@ -13602,6 +13722,13 @@ GUIDES = [
                 "provided in an establishment&rdquo;: in a licensed assisted living or "
                 "shared housing establishment, Illinois Medicaid will not pay either "
                 "parent&rsquo;s bill.</p>",
+                "<p>Section 295.2030 also makes each contract state &ldquo;The "
+                "establishment's responsibility to provide at least 30 days written "
+                "notice before the effective date of any change in a fee or "
+                "charge.&rdquo; The rule adds that this notice is not required for an "
+                "increase to a resident whose service needs change, as documented in "
+                "that resident&rsquo;s service plan. Each parent has their own "
+                "contract, so this applies to each parent&rsquo;s fees separately.</p>",
                 "<p>Ask each building, and ask for the answers in writing:</p>"
                 '<ul class="res__list">'
                 "<li>What is the base rate for each of them, and is there a separate "
@@ -13909,7 +14036,8 @@ GUIDES = [
         "bridge": ("Knowing the steps tells you how a move into assisted living is "
                    "scheduled. It does not tell you whether assisted living is the "
                    "level of care your parent needs now."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-10",
+        "listed": "2026-12-03",
         "title": "How Long Does It Take to Move Into Assisted Living in Illinois?",
         "h1": "How long does it take to move a parent into assisted living in Illinois? The steps that set the pace",
         "desc": ("The steps Illinois requires before a move into assisted living: "
@@ -13928,7 +14056,7 @@ GUIDES = [
                    "and by whether the community can serve your parent&rsquo;s needs at "
                    "all."),
         "sources": srcs("ilcs_al_15_cur", "ilcs_al_75_cur", "iac_al_4000", "iac_295_4010",
-                        "iac_al_2030", "hfs_slf"),
+                        "iac_al_2030", "hfs_slf", "hfs_slp_admission_2026"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -13956,6 +14084,10 @@ GUIDES = [
                 "person who:</p>"
                 '<ul class="res__list">'
                 "<li>poses a serious threat to themselves or to others;</li>"
+                "<li>is not able to communicate their needs, unless a resident "
+                "representative who lives in the community and has a prior "
+                "relationship with them has been appointed to direct their "
+                "services;</li>"
                 "<li>needs total assistance with 2 or more activities of daily "
                 "living;</li>"
                 "<li>needs more than one paid caregiver at a time to help with an "
@@ -13968,10 +14100,15 @@ GUIDES = [
                 "sterile wound care or routine insulin injections, unless they give "
                 "these themselves or a licensed health care professional gives them; "
                 "for intravenous therapy or feedings, gastrostomy feedings and sterile "
-                "wound care, the Act says that professional may not be employed by the "
+                "wound care, and for the catheter care below, the Act says that professional may not be employed by the "
                 "community&rsquo;s owner or operator or a company related to them "
                 "(residents under a life care contract at a campus with both assisted "
                 "living and a skilled nursing facility are an exception);</li>"
+                "<li>needs insertion, sterile irrigation and replacement of a catheter "
+                "(routine maintenance of a urinary catheter is not included), unless "
+                "they do it themselves or it is given by a licensed health care "
+                "professional or by a nurse trained in catheter care or infection "
+                "control as the Act describes;</li>"
                 "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a row or more, "
                 "unless a physician certifies the treatment as temporary and for "
                 "rehabilitation.</li></ul>",
@@ -13987,8 +14124,10 @@ GUIDES = [
                 "<p>What this means for the timeline: tell each community you tour "
                 "about every treatment your parent needs, and ask whether it can "
                 "provide or secure each one, before you book the assessment. For "
-                "intravenous therapy or feedings, gastrostomy feedings or sterile wound "
-                "care that your parent does not give themselves, ask who outside the "
+                "intravenous therapy or feedings, gastrostomy feedings, sterile wound "
+                "care, or catheter insertion, sterile irrigation or replacement (not "
+                "routine maintenance of a urinary catheter) that your parent does not "
+                "do themselves, ask who outside the "
                 "community will give it, unless your parent is moving in under a life "
                 "care contract at a campus with both assisted living and a skilled "
                 "nursing facility.</p>"
@@ -14023,8 +14162,14 @@ GUIDES = [
             ("Step 3: the service plan", [
                 "<p>Based on the assessment and the community&rsquo;s own "
                 "evaluation, a written service plan is developed and agreed by the "
-                "community and your parent. IDPH&rsquo;s rule says it is developed "
-                "by:</p>"
+                "community and your parent. The Act&rsquo;s current text adds that "
+                "the plan is based on the assessment and on your parent&rsquo;s "
+                "&ldquo;interests and preferences, dislikes, and any known triggers "
+                "for behavior that endangers the resident or others,&rdquo; that it "
+                "is agreed with your parent&rsquo;s representative too, if there is "
+                "one, and that it is reviewed every year, or more often as your "
+                "parent&rsquo;s condition, preferences or service needs change. "
+                "IDPH&rsquo;s rule says it is developed by:</p>"
                 '<ul class="res__list">'
                 "<li>your parent, their representative or anyone your parent asks to "
                 "take part;</li>"
@@ -14100,7 +14245,12 @@ GUIDES = [
                 "Medicaid-eligible Supportive Living resident must have income equal to "
                 "or greater than "
                 "the current SSI and contributes all but $120 a month to the provider "
-                "for lodging and meals; "
+                "for lodging and meals. HFS told Supportive Living providers on 8 May "
+                "2026 that admission criteria requiring residents &ldquo;to pay "
+                "privately for a set period prior to applying for Medicaid&rdquo; are "
+                "not allowed, and that a resident who moved in as private pay and is "
+                "later found to have been Medicaid-eligible at admission must be "
+                "refunded what they paid above the share DHS set for them; "
                 '<a href="/guides/illinois-supportive-living-program/">the Supportive '
                 "Living guide</a> explains the rest.</li></ol>"
             ]),
@@ -14827,10 +14977,12 @@ GUIDES = [
     },
     {
         "slug": "parent-belongings-moving-assisted-living-evanston",
+        "figures_except": ("the IDPH Environmental Toxicology Program\u2019s TTY line and email "
+                           "address, read on 11 December 2026"),
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-10",
         "listed": "2026-12-03",
         "title": "Parent Moving to Assisted Living: What to Do With Their Belongings",
         "h1": "Moving a parent into assisted living: what to do with the furniture and belongings that will not fit, in Evanston",
@@ -14852,7 +15004,9 @@ GUIDES = [
                    "laptops and monitors, but says desktop computers are no longer "
                    "accepted there."),
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
-                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections"),
+                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
+                        "idph_toxicology",
+                        "swalco_hcw", "swalco_accepted", "swalco_contact"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -14944,7 +15098,12 @@ GUIDES = [
                 "breaks, the page says to contact the Illinois Department of Public "
                 "Health Division of Environmental Health at (217) 782-5830 "
                 "&ldquo;immediately for cleanup procedures&rdquo;, and not to use a "
-                "vacuum cleaner on the mercury.</p>",
+                "vacuum cleaner on the mercury. IDPH&rsquo;s Environmental Toxicology "
+                "Program lists the same number on its own page, with a TTY line for "
+                "hearing-impaired callers only, 800-547-0466, and an email address, DPH.Tox@illinois.gov, and says the "
+                "program &ldquo;can perform mercury vapor monitoring for reported "
+                "spills.&rdquo; If you email, include a phone number in the "
+                "message.</p>",
                 "<p>&ldquo;Mercury&rdquo; is on the Illinois EPA&rsquo;s list of what "
                 "its one-day collections in spring and fall accept, and it says "
                 "household hazardous waste collections funded by Illinois EPA "
@@ -14956,11 +15115,20 @@ GUIDES = [
                 "residents, includes the City of Chicago&rsquo;s at Goose Island, 1150 "
                 "North Branch (312-744-3060; Tuesdays 7 a.m. to noon, Thursdays 2 to "
                 "7 p.m., and the first Saturday of every month 8 a.m. to 3 p.m.), and "
-                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee "
-                "(847-336-9340), which keeps its own collection schedule. The "
-                "State&rsquo;s page asks you to contact the site to see what "
-                "materials it is accepting, so call before you go and ask whether it "
-                "takes residents of Evanston.</p>",
+                "the Solid Waste Agency of Lake County&rsquo;s in Gurnee. The "
+                "State&rsquo;s page asks you to contact a site to see what materials "
+                "it is accepting, so call Goose Island before you go and ask whether "
+                "it takes residents of Evanston.</p>",
+                "<p>For the Gurnee site, go by the agency&rsquo;s own pages rather "
+                "than the State&rsquo;s list. Its contact page gives its phone number "
+                "as 847-377-4950 and says household chemical waste drop-off is by "
+                "appointment only. Its household chemical waste page says the program "
+                "&ldquo;provides Illinois residents with the opportunity to responsibly "
+                "manage these materials&rdquo;, that it is for residential waste only, "
+                "and that the year-round drop-off at the Gurnee facility offers "
+                "collections twice a month &ldquo;(except December)&rdquo;; book the "
+                "appointment through that page. Its list of accepted items includes "
+                "mercury thermometers and latex paint.</p>",
             ]),
             ("Giving furniture and household goods away: the federal tax rule", [
                 "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
@@ -16911,6 +17079,181 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "family-meeting-parent-care-siblings-illinois",
+        "bridge": ("A family meeting can settle who does what, but it cannot "
+                   "tell you what level of care your parent actually needs; that "
+                   "is worth knowing before everyone sits down."),
+        "reviewed": "2026-12-11",
+        "title": "Siblings Disagree About a Parent's Care: A Family Meeting in Illinois",
+        "h1": "Brothers and sisters disagree about a parent&rsquo;s care: how to hold the family meeting in Illinois",
+        "desc": ("Siblings disagree about a parent&rsquo;s care? What to settle "
+                 "first, the Illinois papers that decide who can speak and sign, "
+                 "and the free state lines to call."),
+        "intent": "siblings disagree about a parent's care / family meeting about an elderly parent",
+        "answer": ("Start with what your parent wants, then settle three things "
+                   "in writing: what help your parent needs now, who has the "
+                   "legal authority to speak and sign for them, and which of you "
+                   "does which task by which date. In Illinois each adult has the "
+                   "right to name an agent for health care and an agent for "
+                   "property, and 1-800-MEDICARE will not discuss your parent with "
+                   "you without your parent&rsquo;s written permission. The Illinois "
+                   "Department on Aging Senior HelpLine, <strong>1-800-252-8966</strong>, "
+                   "and the Caregiver Resource Center near your parent&rsquo;s home "
+                   "help families, including relatives who live in another state."),
+        "sources": srcs("gac_faq", "ilaging_adv_directives", "cms_10106",
+                        "idoa_caregiver", "idoa_helpline", "va_pgcss"),
+        "body": [
+            ("Start with what your parent wants", [
+                "<p>The decision is your parent&rsquo;s for as long as they can "
+                "make it. Illinois law, as the Illinois Department on Aging "
+                "summarizes it, gives every adult the right to choose who "
+                "decides for them later: &ldquo;In Illinois, each individual has "
+                "the right to appoint an agent to make personal and health care "
+                "decisions for the individual.&rdquo; If your parent can take part, "
+                "invite them to the meeting, or ask them beforehand what they "
+                "want and say it first when the meeting begins.</p>",
+                "<p>The Illinois Guardianship and Advocacy Commission puts the "
+                "goal of a family meeting plainly, in its answer on the "
+                "alternatives to guardianship: &ldquo;Competent medical and legal "
+                "professionals, social workers, caretakers, family and friends "
+                "should consult and agree on a suitable course of action "
+                "whenever possible.&rdquo;</p>",
+            ]),
+            ("Bring what each of you has seen, not only impressions", [
+                "<p>Brothers and sisters may each have seen something different: "
+                "the one who lives nearby sees ordinary weeks, the one who flew "
+                "in sees a few days. Before the meeting, ask "
+                "each person to write down what they have seen themselves: "
+                "falls, missed medicines, unpaid bills, unopened mail, weight "
+                "lost, a change in driving. If you noticed changes during this "
+                "visit, <a href=\"/guides/noticed-changes-in-parent-holiday-visit/\">"
+                "what to do after you notice changes in a parent during a holiday "
+                "visit</a> lists the first steps, including the doctor&rsquo;s "
+                "visit to book.</p>",
+                "<p>Keep the meeting to a few questions you can actually settle: "
+                "what help your parent needs now, how it will be paid for, who "
+                "can sign, and who does what next. Leave older arguments for "
+                "another day.</p>",
+            ]),
+            ("Check the papers: who can speak and sign for your parent", [
+                "<p>It helps to know first who already has authority. In Illinois there are two separate powers of "
+                "attorney. The Department on Aging describes the second one in "
+                "the same words as the first: &ldquo;In Illinois, each individual "
+                "has the right to appoint an agent to make property and "
+                "financial decisions for the individual.&rdquo; Find out whether "
+                "your parent has signed either, who is named, and where the "
+                "originals are. See <a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
+                "the guide to Illinois advance directives and the power of "
+                "attorney for health care</a> and <a href=\"/guides/illinois-power-of-attorney-for-property/\">"
+                "the guide to the power of attorney for property</a>.</p>",
+                "<p>1-800-MEDICARE needs your parent&rsquo;s permission in "
+                "writing. The permission form CMS-10106 says: &ldquo;By law, you "
+                "must give 1-800-MEDICARE permission in writing before "
+                "1-800-MEDICARE can share any information with someone other "
+                "than you.&rdquo; The form covers 1-800-MEDICARE only; it does not "
+                "say whether a Medicare Advantage or drug plan accepts it, so if "
+                "your parent is in one, call the number on the plan card and ask "
+                "what it needs. If the sibling who will make the calls is not yet "
+                "named, your parent can sign that form while you are all "
+                "together. If your parent can no longer sign and one of you holds "
+                "a power of attorney, the form has a box for that: &ldquo;Check "
+                "here if you&rsquo;re signing as a personal representative and "
+                "complete the fields below. Attach a copy of the paperwork that "
+                "shows you can act for the person (like a Power of "
+                "Attorney).&rdquo; "
+                "<a href=\"/guides/call-medicare-for-parent-authorization/\">how "
+                "to call Medicare for a parent</a> explains how it is "
+                "sent.</p>",
+            ]),
+            ("Share the work, including from another state", [
+                "<p>A sibling who lives far away can still take real tasks: the "
+                "calls, the paperwork, the bills, the research. The Illinois "
+                "Department on Aging answers that question directly. Asked "
+                "&ldquo;How can I get services for an older relative if I do not "
+                "live in Illinois?&rdquo;, it says: &ldquo;Contact a Caregiver "
+                "Resource Center located near your relative's home and inquire "
+                "about services. You may also contact the Illinois Department on "
+                "Aging Senior HelpLine or a national information and assistance "
+                "service.&rdquo;</p>",
+                "<p>The Senior HelpLine is <strong>1-800-252-8966</strong>, "
+                "&ldquo;Monday through Friday, from 8:30 a.m. to 5:00 p.m.&rdquo; "
+                "The Department says its staff can &ldquo;help you locate services "
+                "in your community, evaluate your needs and answer your "
+                "questions, connect you with local care coordination services, "
+                "and provide helpful information, assistance, and "
+                "literature.&rdquo;</p>",
+                "<p>If your parent is a veteran enrolled in VA health care, VA "
+                "has a support program for the people who give them personal "
+                "care: help with health and well-being, with everyday needs like "
+                "feeding, bathing and dressing, or with safety at home. A sibling "
+                "who only handles calls or paperwork may not qualify. On its "
+                "Program of General Caregiver Support Services page VA notes: "
+                "&ldquo;You don&rsquo;t need to be a relative or live with the "
+                "Veteran to be considered a general caregiver.&rdquo; If your "
+                "parent is not enrolled yet, VA says: &ldquo;The Veteran must apply "
+                "for VA healthcare benefits first.&rdquo; VA also says: &ldquo;The "
+                "Veteran must agree to receive care from you and have you listed "
+                "as their caregiver in their health care record.&rdquo; See <a href=\"/guides/va-caregiver-support-program/\">"
+                "the guide to VA caregiver support</a>.</p>",
+                "<p>Before everyone leaves, write the plan down in a few lines: "
+                "each task, the person who owns it and the date it is due, and "
+                "send it to everyone, including anyone who could not come.</p>",
+            ]),
+            ("If you still cannot agree", [
+                "<p>The person caring day to day can ask for help too. The "
+                "Department on Aging&rsquo;s Family Caregiver Support Program is "
+                "there, among other things, &ldquo;To lead family caregivers to "
+                "individual counseling, support groups or caregiver training&rdquo; "
+                "and &ldquo;To lead family caregivers to respite care to enable "
+                "them to be temporarily relieved from their caregiving "
+                "responsibilities&rdquo;. <a href=\"/guides/illinois-family-caregiver-support-program/\">"
+                "The guide to the Illinois Family Caregiver Support Program</a> "
+                "explains how to start.</p>",
+                "<p>Going to court is the last step, not the first. The "
+                "Guardianship and Advocacy Commission says: &ldquo;Guardianship "
+                "can be the most restrictive alternative available to a person "
+                "in need of personal or financial assistance.&rdquo; and "
+                "&ldquo;All possible alternatives should be explored before "
+                "instituting guardianship proceedings.&rdquo; Among those "
+                "alternatives, for help with money and with daily life at home, "
+                "the Commission lists: "
+                "&ldquo;The use of representative or protective payee ships, "
+                "financial counseling and bill paying assistance programs, living "
+                "trusts, homemaker and other in-home support programs, and other "
+                "advocacy services may avoid the need for guardianship.&rdquo; For "
+                "health care decisions, if your parent can no longer decide and "
+                "signed no power of attorney or living will, the Commission "
+                "describes the Illinois Health Care Surrogate Act: &ldquo;Under "
+                "this law, a parent, spouse, child, sibling, relative, or friend "
+                "of a person who lacks capacity to consent or refuse medical "
+                "decisions, can act as a substitute decision maker.&rdquo; It adds "
+                "that the process &ldquo;may be invoked where no guardian has been "
+                "appointed, and no power of attorney or living will has been "
+                "executed.&rdquo; If your parent is "
+                "not safe at home and refuses help, read <a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
+                "what Illinois families can do when a parent refuses to "
+                "move</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If the meeting turns to whether your parent should get more "
+                "help at home or move, <a href=\"/guides/home-care-or-assisted-living-illinois/\">"
+                "home care or assisted living in Illinois</a> compares the two, "
+                "and <a href=\"/guides/levels-of-senior-care-explained/\">the "
+                "levels of senior care explained</a> sets out what each kind of "
+                "care is. If you plan to visit communities while everyone is in "
+                "town, <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "the assisted living quote checklist</a> lists what to ask for in "
+                "writing.</p>",
+                "<p>If the question underneath the disagreement is what kind of "
+                "care your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results, and you can go through it "
+                "together.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -17424,7 +17767,7 @@ RELATED = {
     "illinois-parent-refuses-to-move-guardianship": [
         "illinois-parent-unsafe-driving-family-report",
         "noticed-changes-in-parent-holiday-visit",
-        "illinois-power-of-attorney-for-property"],
+        "family-meeting-parent-care-siblings-illinois"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
         "does-medicare-pay-for-senior-care",
         "medicare-home-health-care",
@@ -17555,7 +17898,7 @@ RELATED = {
     # guardianship guide, which keeps 2).
     "call-medicare-for-parent-authorization": [
         "illinois-advance-directive-power-of-attorney",
-        "illinois-power-of-attorney-for-property",
+        "family-meeting-parent-care-siblings-illinois",
         "illinois-senior-health-insurance-program"],
     # 2026-12-03 (ESCG worker ACQ-528): the dementia wandering guide. Named from
     # the memory care guide (replacing the dementia evaluation guide, which
@@ -17632,6 +17975,12 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-pending-nursing-home",
         "illinois-supportive-living-program"],
+    # Family meeting, ported 2026-12-11 (ESCG worker ACQ-842): named from the
+    # holiday-visit and parent-refuses-to-move guides.
+    "family-meeting-parent-care-siblings-illinois": [
+        "call-medicare-for-parent-authorization",
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -18406,6 +18755,11 @@ CARDS = {
         "The annual redetermination: the two forms HFS sends, what happens "
         "if one is missed, and how a family member can be set up to handle "
         "it."),
+    "family-meeting-parent-care-siblings-illinois": (
+        "Getting oriented",
+        "Brothers and sisters disagree about a parent's care",
+        "How to hold the family meeting: what to settle, the Illinois papers "
+        "that decide who can sign, and help for a sibling in another state."),
 }
 
 

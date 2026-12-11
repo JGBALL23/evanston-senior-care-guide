@@ -143,6 +143,26 @@ const OWN_SERVICE_SOURCES = {
   // change in its review pull request; drop this entry and the commit that
   // adds the paragraph to leave it out.
   "parent-living-alone-lonely-illinois": ["wilmettepark.org/mallinckrodt-center/"],
+  // Habitat Health: its own locations page, for where its own PACE centers
+  // operate, never anything else. Added 11 Dec 2026 by the ESCG worker
+  // (ACQ-830) after the operator answered a verify email (em-1210w04); named
+  // under 'Tests changed' in its review pull request; drop this entry and the
+  // paragraph that cites it to leave it out.
+  "illinois-pace-program": ["habitathealth.com/locations"],
+  // Clerk of the Circuit Court of Cook County: its own Probate Division page,
+  // for how to reach the division, never a rule or a statement of law. Added
+  // 11 Dec 2026 by the ESCG worker (ACQ-830) after the division sent the
+  // physician's report form on request (em-1209val); named under 'Tests
+  // changed'; drop this entry and the sentence that cites it to leave it out.
+  "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division"],
+  // Solid Waste Agency of Lake County: its own Gurnee household chemical
+  // waste service (how to reach it, how to book, whom and what it takes),
+  // never anything else. The agency wrote on 10 Dec 2026 (em-1210w03) that
+  // the number the State's list gives for its site is out of date. Proposed
+  // by the ESCG worker (ACQ-816) as a named check change in its review pull
+  // request; drop this entry and the commit that adds the paragraph to leave
+  // it out.
+  "parent-belongings-moving-assisted-living-evanston": ["swalco.org/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
@@ -490,8 +510,13 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    the Supportive Living guide now prints the 2027 room and board amounts from the
    HFS notice of 7 Dec 2026, read on 9 Dec 2026, not on its 18 Oct review date, so its
    footnote names that exception. Still exact: these three guides and no other. */
-check("only the IL guide, the cost guide and the SLP guide carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-supportive-living-program,independent-living-evanston");
+/* Re-pinned 2026-12-11 (ESCG worker ACQ-830; reader checks of 11 Dec 2026 in
+   ops/reviews/live/illinois-pace-program.md, parent-belongings-moving-assisted-living-evanston.md
+   and illinois-parent-refuses-to-move-guardianship.md): those three guides now print
+   contact details read on 11 Dec 2026, not on their review dates, so each footnote
+   names that exception. Still exact: these six guides and no other. */
+check("only the IL, cost, SLP, PACE, moving-belongings and guardianship guides carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,parent-belongings-moving-assisted-living-evanston");
 check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
   /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
 check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
