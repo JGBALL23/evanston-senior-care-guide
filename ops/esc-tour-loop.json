@@ -22622,10 +22622,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T08:02Z",
+  "utc": "2026-12-11T09:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-849 done",
-  "why": "Worked: idea-bank 9 sprint, care-home closing; rules verified, research report on drafts e68432f; page blocked because drafts gate lacks ilga.gov (supervisor). stopped: no-worthwhile-work; resume: planner cooldown ends 09:43Z"
+  "picked": "none",
+  "why": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z"
  },
  "last_verified_action": "ACQ-849 done 2026-12-11T08:02Z: Verdict: page not buildable on drafts today; research report committed instead (drafts e68432f, research/care-home-closing-illinois.md). Rules read 11 Dec 2026…",
  "last_stop": {
@@ -23642,18 +23642,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdmqC1LRgeCvJb8o6x",
-   "utc": "2026-12-11T09:28Z",
-   "since_utc": "2026-12-11T09:27Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-11T09:27Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T00:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdmqC1LRgeCvJb8o6x",
+    "start_utc": "2026-12-11T09:27Z",
+    "end_utc": "2026-12-11T09:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: search lane planned +0 (9 Dec Search Console evidence already used by pending PRs #261, #264, #265 and held tasks); stopped: no-worthwhile-work; resume: demand-questions angle 11:28Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-11T11:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 11.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "search: planned, +0 (all rung-2/3 pages pending or under the 28-day rule; FIDE SNP, MSP, VA home care, complaint guide failed the gate). Monitor: not due (last 00:29Z); 9 Dec Search Console read already recorded. build, publish: cooling until 17:24Z. demand: cooling until 11:30Z, and drafts writes are blocked 10:45-13:15Z. technical: cooling until 18:49Z. conversion: cooling until 12 Dec 06:43Z. distribution: cooling until 13 Dec. partnerships: cooling until 14 Dec. Fallback: resting until 12 Dec 01:46Z. Frontier: none open. Project discovery: next lens 11:59Z. Package: today's cut done.",
+    "resume_when": "11:28Z demand-questions sweep angle; 11:59Z project discovery lens conversion; 12:00Z ACQ-822",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSajKYNy78yZzUXbuUx",
     "start_utc": "2026-12-11T07:57Z",
@@ -27899,78 +27944,19 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbQbSd5WiF9yfb5rs2",
-    "start_utc": "2026-12-07T22:12Z",
-    "end_utc": "2026-12-07T22:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: owner's 7 Dec disclosure rule applied to 211 unsent texts and opened as site PR #228 (reader: publish-ready after corrections); checklist footer blocked by its own tests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-743 done, ACQ-744 done (PR #228), ACQ-745 done, ACQ-746 done, ACQ-747 blocked",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-07T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 8.5,
-    "productive_min": 13,
-    "deliverables": [
-     "email_draft:ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md",
-     "verification:ops/reviews/disclosure-brand-20261207.md",
-     "pr:228",
-     "email_draft:ops/proposals (20 files), ops/growth.json"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: all five worked. Sweep: none due (channel-yield due 23:57Z). Planning: not due (cooldown to 05:27Z). Backlog fallback: resting until 01:52Z after the 6 Dec exhausted conclusion. Frontier: list empty; one study block answered (F936, drop: batch already meets the measured rules). Projects and project discovery: none due. Daily floor: ready tasks done; partner pool 154 ready (>=150); local-search improvement done today (ACQ-705/706/707); study block F936 done but ends in nothing to apply (reason recorded); inspections done today by other sessions. Package: cut and merged today; next cut 05:00Z. Monitor: last 13:58Z, next due 01:58Z; the GSC read in the launch (2 Dec) is older than…",
-    "resume_when": "2026-12-07T23:57Z sweep angle channel-yield; then 01:52Z backlog discovery and monitor; 05:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f936"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T08:02Z",
+   "written_utc": "2026-12-11T09:28Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-11T09:43Z",
-     "what": "planner cooldown ends"
-    },
-    {
      "utc": "2026-12-11T11:28Z",
      "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-11T11:30Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-11T11:59Z",
@@ -50093,5 +50079,5 @@
    ]
   }
  },
- "next_discovery": "Next due: search lane plan 11 Dec 09:43Z, sweep demand-questions 11:28Z, lens conversion 11:59Z, ACQ-822 12:00Z, monitor 12:29Z; PJ03/PJ11 reads after 15:00Z. ACQ-848 (after-holiday post texts 27-29 Dec) waits for the 15-17 Dec post reads. Package #263 (second cut 11 Dec, with #264 and #265) waits for the supervising merge."
+ "next_discovery": "Next due: demand-questions sweep angle 11:28Z, project discovery lens conversion 11:59Z, ACQ-822 at 12:00Z, monitor 12:29Z. Waiting on Joseph: only the daily package of 11 Dec (search PRs #261, #264, #265 among its contents)."
 }
