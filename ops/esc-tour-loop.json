@@ -649,6 +649,51 @@
    "done_when": "One PR with the four changes passes the suites and the browser gate and is merged; the live pages show them.",
    "status": "ready",
    "found_utc": "2026-12-10T22:06Z"
+  },
+  {
+   "id": "ACQ-831",
+   "task": "Refresh PR #237: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:237",
+   "priority": 1,
+   "evidence": "gh api pulls/237 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #237 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "ready",
+   "found_utc": "2026-12-11T00:29Z"
+  },
+  {
+   "id": "ACQ-832",
+   "task": "Refresh PR #239: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:239",
+   "priority": 1,
+   "evidence": "gh api pulls/239 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #239 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "ready",
+   "found_utc": "2026-12-11T00:29Z"
+  },
+  {
+   "id": "ACQ-833",
+   "task": "Refresh PR #241: merge origin/main into its branch (conflict after package #254 merged); built-file conflicts resolved by rebuilding, then the checks, push without force",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:241",
+   "priority": 1,
+   "evidence": "gh api pulls/241 mergeable_state dirty at 2026-12-11T00:3xZ",
+   "expected_tour_acquisition_value": "keeps a ready correction mergeable for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "PR #241 mergeable (not dirty) with checks passing, or the source-file conflict named under OUT",
+   "status": "ready",
+   "found_utc": "2026-12-11T00:29Z"
   }
  ],
  "completed": [
