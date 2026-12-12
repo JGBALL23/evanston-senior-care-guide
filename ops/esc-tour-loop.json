@@ -632,6 +632,40 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-869",
+   "task": "Build a guide as a review pull request against main (cites ilga.gov): 'Does an Illinois assisted living have staff awake at night, and how many staff must it have?' From 77 Ill. Adm. Code 295.3000 (staff sufficient for 24-hour scheduled and unscheduled needs; a CPR-certified direct care staff person on duty at all times; (h) what personnel must cover, evacuation included; (i) the personnel schedule kept 12 months; (j) awake staff when residents cannot move to safety on their own; (k) shared housing on site; (l) assisted living: one staff member awake, on duty and on site 24 hours) and 295.4060 for Alzheimer's and dementia programs ((g) awake staff for evacuation; (h)(6) at least one awake and on duty; (h)(7) at least 1.4 hours of services per resident per day). Say only what the sources say (no ratio claim beyond them), questions for the tour about nights and weekends, links to the memory care and inspection-record guides. Names no community.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-staffing-night-illinois",
+   "evidence": "Search-presence finding 12 Dec 2026: results for 'does assisted living have staff at night Illinois how many staff per resident' and 'Illinois assisted living staff ratio requirements night awake staff' show statute and code copies (ilga.gov, law.cornell.edu, justia), a 2015 federal compendium and a 2019 trade-association summary, and no Illinois answer written for a family. Rules read on ftp.ilga.gov 12 Dec 2026: 295.3000(a),(b),(h),(i),(j),(k),(l) and 295.4060(g),(h)(6),(h)(7). main, drafts, DEMAND.md and open PR titles checked 12 Dec 2026: no guide cites 295.3000 or the awake-staff rule.",
+   "expected_tour_acquisition_value": "Night staffing is one of the questions families ask most at a tour decision; a page that states the Illinois minimum and turns it into tour questions brings families comparing communities near Evanston to a tour-ready page and gives them a reason to visit at different hours.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/assisted-living-staffing-guide with the guide built by build-guides.py, quotecheck all FOUND, every suite passing, an independent reader's packet at ops/reviews/assisted-living-staffing-night-illinois.md with counts and verdict, corrections and additions applied and verified",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T02:06Z"
+  },
+  {
+   "id": "ACQ-870",
+   "task": "Review assisted-living-staffing-night-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-staffing-night-illinois",
+   "priority": 1,
+   "evidence": "build commit c599fba on claude/assisted-living-staffing-guide (ACQ-869)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-staffing-night-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-12T02:16Z"
   }
  ],
  "completed": [
@@ -24151,16 +24185,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T02:05Z",
+   "utc": "2026-12-12T02:16Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
     "correction:9d40121",
     "verification:9d40121",
     "guide:PR #271"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-870",
+    "since_utc": "2026-12-12T02:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -28921,9 +28959,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      266,
-     271
+     271,
+     272
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-12T05:33Z",
     "last_planned_utc": "2026-12-11T17:33Z",
     "last_plan_result": "11 Dec 2026 17:5xZ: evidence as the asset-gaps sweep this session (Search Console read of 9 Dec, main and drafts slugs, DEMAND.md open topic owned by the 6 AM routine until 30 hours pass, fresh search): no uncovered decision-stage need with qualifying evidence.",
@@ -29706,6 +29745,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-12T02:06Z",
+     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+     "key": "search-assisted-living-staffing-at-night-illinois",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 12 Dec 2026: two results pages for Illinois assisted living night staffing and ratios (code copies, ASPE 2015 compendium, AHCA/NCAL 2019 summary; no family answer); ftp.ilga.gov 77 IAC 295.3000 and 295.4060 (awake, on duty, on site 24 hours; 1.4 hours per resident per day in dementia programs). main, drafts, DEMA…"
+    },
     {
      "utc": "2026-12-12T01:57Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
@@ -31332,17 +31381,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026 on joegirard.com: 'Anybody Can Do What I Have Done' (2019), 'Repeat Business and Referrals' (2022), 'Tell Customers You Appreciate Their Business' (2022); Guinness record page 404. Candidate (a thank-you and second touch after a first yes) is already prepared as ops/proposals/thank-you-first-referrer.m…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:53Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f803",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: probuscanada.ca (via probus.org) club pages; probusclubs.org and probususa.org did not answer; one web search for Probus clubs in Evanston, Wilmette, Glenview, Skokie, Northbrook found none (only Canada/UK/Australia/South Africa); epl.org clubs directory 404. Drop: no club in reach; the sponsoring Rot…",
      "verdict": "drop"
     }
    ],
