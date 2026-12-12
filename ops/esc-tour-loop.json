@@ -23393,10 +23393,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T03:31Z",
-  "event": "Make controller: completion of cse_014eaiSesrcy91EM5Q8NYM2q",
-  "picked": "ACQ-865 done (PR #271), ACQ-866 done, ACQ-867 done, ACQ-868 done, ACQ-869 done (PR #272), ACQ-870 done, ACQ-871 done, ACQ-872 done (reopened 2, fixed), ACQ-873 done, ACQ-874 done (PR #273), ACQ-875 done, ACQ-876 done, ACQ-877 done, ACQ-878 done",
-  "why": "Worked: 3 guides built as review PRs and verified by independent readers (#271 pets, #272 night staffing, #273 medication/insulin); 16 one-question emails for the operator in 7 classes; stopped: context-full; resume: next session at once (stock, lab, package 05:00Z)"
+  "utc": "2026-12-12T05:08Z",
+  "event": "Make controller: completion of cse_014eaiSbvYWXGN8SKn6mvDAU",
+  "picked": "ACQ-879 done",
+  "why": "Worked: daily package 12 Dec cut as PR #274 (7 verified PRs, all suites pass); 22 one-question emails for the operator in 7 classes; stopped: context-full; resume: at once (stock short, lab due)"
  },
  "last_verified_action": "ACQ-879 done 2026-12-12T05:02Z: Cut the 12 Dec package: PR #274 (claude/package-20261212, b65d4b2 from main f03f0c4) holds #268, #266, #267, #270, #271, #272, #273 at their reader-checked hea…",
  "last_stop": {
@@ -24413,27 +24413,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeXBu9WpN66aN5eowt",
-   "utc": "2026-12-12T05:08Z",
-   "since_utc": "2026-12-12T03:32Z",
-   "stock_ready_start": 113,
-   "stock_ready_last": 135,
-   "productive_min": 18,
-   "deliverables": [
-    "stock:library +6 (ready 119 of 150)",
-    "stock:park district +2 (ready 121 of 150)",
-    "stock:congregation +7 (ready 128 of 150)",
-    "stock:employer benefits desk +1 (ready 129 of 150)",
-    "stock:practice serving older adults +3 (ready 132 of 150)",
-    "stock:neighbourhood association +1 (ready 133 of 150)",
-    "publish_pr:PR #274",
-    "stock:financial and tax +2 (ready 135 of 250)"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeXBu9WpN66aN5eowt",
+    "start_utc": "2026-12-12T03:32Z",
+    "end_utc": "2026-12-12T05:08Z",
+    "launch": "completion of cse_014eaiSbvYWXGN8SKn6mvDAU",
+    "outcome": "Worked: daily package 12 Dec cut as PR #274 (7 verified PRs, all suites pass); 22 one-question emails for the operator in 7 classes; stopped: context-full; resume: at once (stock short, lab due)",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-879 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T06:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 8.1,
+    "budget_used_hours_7d": 16.5,
+    "productive_min": 18,
+    "deliverables": [
+     "stock:library +6 (ready 119 of 150)",
+     "stock:park district +2 (ready 121 of 150)",
+     "stock:congregation +7 (ready 128 of 150)",
+     "stock:employer benefits desk +1 (ready 129 of 150)",
+     "stock:practice serving older adults +3 (ready 132 of 150)",
+     "stock:neighbourhood association +1 (ready 133 of 150)",
+     "publish_pr:PR #274",
+     "stock:financial and tax +2 (ready 135 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Package: cut (ACQ-879, PR #274; three sources-list unions). Stock: library +6 (Wed 16), park district +2 (Wed 16), congregation +7 (Thu 17), employer benefits desk +1 and practices +3 (Fri 18), neighbourhood association +1 and financial and tax +2 (Tue 22). Nearly used up by email in these towns: neighbourhood associations, park districts (most sites refuse automated reads or are form-only). Not done: strategy lab lens experiments (due), planning build/publish and sweep angles (due), frontier (not due), monitor (not due until 11:30Z), projects (none due). Closed at 96 minutes because this session's working context had grown too large to go on well.",
+    "resume_when": "at once: stock short (fill 15 Dec first), lab lens experiments, planning and sweeps due",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "publish-ready",
+     "search-console"
+    ],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 113,
+     "ready_end": 135,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 135 (first day to fill: 2026-12-15)",
+     "project discovery: lens experiments",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, publish-ready, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
     "start_utc": "2026-12-12T01:42Z",
@@ -28970,85 +29042,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf5kyXaiWy29gCsfaD",
-    "start_utc": "2026-12-08T07:42Z",
-    "end_utc": "2026-12-08T07:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked all due work and Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T08:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Gmail Tour Inquiry 3d: 0; Search Console read 2 Dec 20:11Z in payload already recorded (no commit); plan not due (demand 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z",
-    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand plan 08:48Z; monitor 13:44Z; merge of package #231",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T03:31Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-12T05:08Z",
+   "eligible_now": 9,
    "next_due": [
     {
-     "utc": "2026-12-12T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-12T06:30Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-12T05:22Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-12-12T07:00Z",
+     "what": "ACQ-515"
     },
     {
-     "utc": "2026-12-12T05:32Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-12T11:30Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-12T05:32Z",
-     "what": "sweep angle live-accuracy"
+     "utc": "2026-12-12T11:52Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-12T05:32Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-12T12:00Z",
+     "what": "ACQ-822"
     },
     {
-     "utc": "2026-12-12T05:33Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-12T13:30Z",
+     "what": "ACQ-814"
     }
    ]
   },
@@ -51895,5 +51917,5 @@
    ]
   }
  },
- "next_discovery": "Next due: the daily package cut 05:00-10:30Z 12 Dec (PRs #271, #272, #273 are reader-verified and ready, each adds SRC/GUIDES/RELATED/CARDS entries at list ends: SOURCES-LIST UNION with #266 and each other); stock still about 37 short (classes tried 12 Dec with thin or no yield: congregations, neighbourhood associations, independent pharmacies, therapy practices, care advisors, adult day, libraries/park districts, synagogues (406), funeral homes); lab lenses due (experiments). Reads: PJ03/PJ09 after 15:00Z; Search Console about 16 Dec; Bing 18 Dec. Nothing waits on Joseph."
+ "next_discovery": "Package 12 Dec is PR #274 (cut 05:0xZ; holds #266-#268, #270-#273). Stock 135 against target 250: fill 15 Dec first; classes tried 12 Dec by this session: libraries, park districts, congregations, employer benefits desks, practices, neighbourhood associations, financial and tax (neighbourhood associations and park districts nearly exhausted by email). Lab lens experiments, planning (build, publish) and sweeps are due."
 }
