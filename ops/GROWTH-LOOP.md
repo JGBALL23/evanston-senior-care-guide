@@ -218,6 +218,8 @@ Families and older adults near Evanston and the North Shore who are weighing a m
 
 The owner's target is about sixteen hours of real work in every twenty-four (planner/budget_hours_per_day 16 and learn_hours_per_day 16, so the whole day is open to the stock, the projects and the lab). There is no weekly cap and no wait between sessions: a session works up to its time (SESSION_MINUTES), closes, and Make starts the next at once while work is eligible.
 
+The last minutes of the sixteen hours are not started: with fewer than 45 minutes left the day counts as used, and work resumes when 90 minutes have opened in the rolling 24 hours (on 12 December seven sessions of a few minutes each were started in the last half hour).
+
 What ends the work: the sixteen hours; the subscription's own limit, which Make reports to the owner at once and which only he resets or extends (nothing is bought automatically); the lab's rest after three hours of sprints that built nothing; a real fault.
 
 Long sessions are better than short ones: every start reads the whole procedure again and costs Make operations (10,000 a month). Airtable does not limit starts (0 of 1,000 public API calls counted on 12 December).

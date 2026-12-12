@@ -136,7 +136,14 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.9.2 (12 Dec 2026)"
+HELPER_VERSION = "4.9.3 (12 Dec 2026)"
+# v4.9.3: THE LAST MINUTES OF THE DAY'S HOURS. On 12 Dec the worker reached 15.5 of its 16 hours at 14:21Z.
+# From there until 15:09Z seven sessions started, each found too little room for a batch or a sprint, did
+# one small thing and closed with usage-reserve; five of them were chained at once, because the hours were
+# not yet "over" and something had moved. So: the day's hours count as used when fewer than
+# planner/budget_margin_minutes (45) are left, work resumes when planner/budget_resume_minutes (90) have
+# opened in the rolling 24 hours, and a close with usage-reserve never chains.
+BUDGET_MARGIN_MIN, BUDGET_RESUME_MIN = 45, 90
 # v4.9.2: THE STOCK BY SENDING DAY. At 04:35Z on 12 Dec 133 items were ready, but dated so that Monday had 49,
 # Tuesday 14, Wednesday 19, Thursday 17 and Friday 13: a total near its target and four sending days of five
 # two thirds empty. The operator sends up to per_weekday on each weekday at about 15:10 UTC, and an item goes
@@ -402,6 +409,8 @@ def discovery_room(bud):
     """True while the worker's usage reserve has room for discovery: below learn_hours_per_day (or FR_ROOM_SHARE
     of the limit) for 24 hours, and below FR_ROOM_SHARE of the limit for 7 days. The rest stays for what must
     not wait: monitoring, the daily package, ready tasks."""
+    if bud.get("over"):
+        return False        # v4.9.3: the day's hours count as used (the margin included): no room for discovery or stock
     for used_key, min_key, lim_key in (("used_hours_24h", "used_minutes_24h", "limit_hours_per_day"),
                                        ("used_hours_7d", "used_minutes_7d", "limit_hours_per_week")):
         lim = bud.get(lim_key)
@@ -1211,9 +1220,18 @@ def budget_view(d, now, extra_start=None, extra_end=None):
         res["limit_hours_per_" + tag] = limit
         res["used_hours_" + ("24h" if days == 1 else "7d")] = round(used, 1)
         res["used_minutes_" + ("24h" if days == 1 else "7d")] = round(used * 60, 1)
-        if limit is not None and used >= limit:
+        margin = room_back = 0.0
+        if days == 1 and limit is not None:
+            m_ = pl.get("budget_margin_minutes")
+            m_ = m_ if isinstance(m_, (int, float)) and not isinstance(m_, bool) and m_ >= 0 else BUDGET_MARGIN_MIN
+            r_ = pl.get("budget_resume_minutes")
+            r_ = r_ if isinstance(r_, (int, float)) and not isinstance(r_, bool) and r_ >= 0 else BUDGET_RESUME_MIN
+            margin, room_back = m_ / 60.0, max(r_, m_) / 60.0
+            res["room_minutes_24h"] = max(0, int(round((limit - used) * 60)))
+            res["margin_minutes"] = int(m_)
+        if limit is not None and used >= limit - margin:
             res["over"] = True
-            need = (used - limit) * 3600
+            need = max(0.0, used - (limit - room_back)) * 3600
             wake = None
             for a, b in sorted(spans):
                 dur = (b - a).total_seconds()
@@ -2374,11 +2392,16 @@ def main():
                            if hold_cut else
                            ("Make's operations for today are used by its sessions (about %d of %d)" % (ops_today, mops)
                             if mops is not None else "%d sessions in 24 hours (limit %s)" % (sessions_24h, cap)))
-        nxt = "yes" if (st["eligible"] > 0 and progress and not bud["over"] and not handoff_wait and not ops_wait) else "no"
+        reserve_stop = a.stop_reason == "usage-reserve"
+        nxt = "yes" if (st["eligible"] > 0 and progress and not bud["over"] and not reserve_stop
+                        and not handoff_wait and not ops_wait) else "no"
         if nxt == "yes":
             wake = None
         elif bud["over"] and st["eligible"] > 0:
             wake = wake_minutes(bud["resume_utc"], now)
+        elif reserve_stop and st["eligible"] > 0:
+            # the session itself found too little room in the day's hours: no chain, look again in an hour
+            wake = 60
         elif handoff_wait:
             wake = st["wake_minutes"]
         elif ops_wait:
