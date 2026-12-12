@@ -136,10 +136,25 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.9 (11 Dec 2026)"
+HELPER_VERSION = "4.9.1 (12 Dec 2026)"
+# v4.9.1, AFTER THE FIRST LIVE HOURS (11 Dec 23:27Z to 12 Dec 02:40Z: four sessions back to back, 35 emails
+# written for the operator, two strategies opened, four pull requests). What the worker did with the rests:
+#   - it rested the stock for eight and a half hours after ONE class failed that day (club sites answered 403),
+#     with congregations and other classes untried;
+#   - it recorded ten empty sprints inside two minutes so that the lab would rest twelve hours, then closed;
+#   - it closed twice with no-worthwhile-work through --fallback-skipped, and each next session found work at
+#     once (a new strategy with its first test, a pull request).
+# So: a stock rest counts from its declaration and lasts at most STOCK_REST_MAX_H (3) hours; the lab rests
+# after LAB_REST_EMPTY_MIN (180) minutes of sprints that built nothing, not after a count, and an empty sprint
+# shorter than LAB_EMPTY_MIN_LOOK (10) minutes is not a look and is not recorded; a project step that parks
+# or fails a project is a decision, not something built; --fallback-skipped passes none of the v4.9 checks.
+# Airtable, read 12 Dec 02:50Z on the workspace's settings page: Public API calls 0 of 1,000 this month after
+# more than 200 starts, so the connector's reads are not counted and the number of starts is not limited by
+# it. What a start still costs: Make operations (about five a session) and a fresh read of the procedure.
+LAB_REST_EMPTY_MIN, LAB_EMPTY_MIN_LOOK = 180, 10
 IDLE_FLOOR_DEFAULT, RETRY_DEFAULT, RETRY_MAX = 0, 30, 240
 STOCK_TYPES = ("email_draft", "form_message", "followup_draft", "email_followup", "newsletter_item")
-STOCK_TARGET_DEFAULT, STOCK_REST_MAX_H = 150, 24
+STOCK_TARGET_DEFAULT, STOCK_REST_MAX_H = 150, 3
 LAB_REST_AFTER, LAB_REST_HOURS = 8, 12
 SESSION_FLOOR_DEFAULT = 120      # minutes: a close for "time" before this is refused while work is eligible
 BUILT_KINDS = ("pr", "packet", "task", "step")
@@ -505,8 +520,13 @@ def stock_view(d, now, room=True):
             unreadable = short(str(e), 120)
         PATHS["_stock"] = (ready, by_class, unreadable)
     rest = parse_ts(sk.get("rest_until_utc"))
+    rest_set = parse_ts(sk.get("rest_set_utc"))
+    max_h = sk.get("rest_max_hours")
+    max_h = max_h if isinstance(max_h, (int, float)) and not isinstance(max_h, bool) and max_h > 0 else STOCK_REST_MAX_H
     if rest is not None:
-        rest = min(rest, now + dt.timedelta(hours=STOCK_REST_MAX_H))
+        # a rest counts from the moment it was declared (the set command records it) and never lasts longer
+        # than max_h hours; one without its moment of declaration is not honoured
+        rest = min(rest, rest_set + dt.timedelta(hours=max_h)) if rest_set is not None else None
     resting = rest is not None and rest > now
     wanted = enabled and ready is not None and ready < target
     due = wanted and bool(room) and not resting
@@ -710,10 +730,15 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     lab = pdc.get("lab") if isinstance(pdc.get("lab"), dict) else {}
     streak = lab.get("empty_streak")
     streak = streak if isinstance(streak, int) and not isinstance(streak, bool) and streak >= 0 else 0
-    rest_after = pdc.get("rest_after_empty")
-    rest_after = rest_after if isinstance(rest_after, int) and not isinstance(rest_after, bool) and rest_after >= 1 else LAB_REST_AFTER
+    # v4.9.1: the lab rests after rest_after_empty_minutes of sprints that built nothing since the last one
+    # that built (minutes the helper measured between start discover:<lens> and project-discover), not after
+    # a count of records: ten records in two minutes are not ten looks.
+    empty_min = lab.get("empty_minutes")
+    empty_min = empty_min if isinstance(empty_min, int) and not isinstance(empty_min, bool) and empty_min >= 0 else 0
+    rest_after = pdc.get("rest_after_empty_minutes")
+    rest_after = rest_after if isinstance(rest_after, int) and not isinstance(rest_after, bool) and rest_after >= 1 else LAB_REST_EMPTY_MIN
     rest_until = parse_ts(lab.get("rest_until_utc"))
-    resting = bool(always_on and streak >= rest_after and rest_until is not None and rest_until > now)
+    resting = bool(always_on and empty_min >= rest_after and rest_until is not None and rest_until > now)
     beyond = False
     if always_on and enabled and not due_l and seen and not resting:
         oldest = min(seen, key=lambda x: x[0])[1]
@@ -737,7 +762,7 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     found_here = next((e.get("project") for e in mine if e.get("project")), None)
     if always_on:
         # one session works sprint after sprint until its time is up: the hours come from long sessions, not
-        # from a start per lens (every start reads the procedure and costs Make and Airtable calls)
+        # from a start per lens (every start reads the whole procedure again and costs Make operations)
         for_me = starts
         may_go_on = bool(starts and mine)
     else:
@@ -747,7 +772,7 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     return {"enabled": enabled, "due": for_me, "starts_sessions": starts, "waiting_for": why_not,
             "this_session": len(mine), "found_here": found_here, "may_continue": may_go_on,
             "always_on": always_on, "beyond_cadence": beyond,
-            "lab": {"empty_streak": streak, "rest_after_empty": rest_after,
+            "lab": {"empty_streak": streak, "empty_minutes": empty_min, "rest_after_empty_minutes": rest_after,
                     "resting_until": fmt(rest_until) if resting else None,
                     "built_this_session": [b for e in mine for b in (e.get("built") or [])]},
             "lens": ({"id": first["id"], "name": first.get("name"), "evidence": first.get("evidence"),
@@ -1600,6 +1625,19 @@ def main():
         if args[0].strip("/").startswith("controller/addenda") and os.environ.get("ESCG_SUPERVISOR") != "1":
             fail("controller/addenda is written by the supervising session only")
         parent, key = walk(d, args[0])
+        if cmd == "set" and args[0].strip("/") == "planner/stock/rest_until_utc":
+            t_ = parse_ts(value) if isinstance(value, str) else None
+            if t_ is None:
+                fail("planner/stock/rest_until_utc takes a UTC time as a JSON string, for example '\"2026-12-12T06:00Z\"'")
+            sk_ = d.setdefault("planner", {}).setdefault("stock", {})
+            mh_ = sk_.get("rest_max_hours")
+            mh_ = mh_ if isinstance(mh_, (int, float)) and not isinstance(mh_, bool) and mh_ > 0 else STOCK_REST_MAX_H
+            t_ = min(t_, now + dt.timedelta(hours=mh_))
+            sk_["rest_until_utc"], sk_["rest_set_utc"] = fmt(t_), fmt(now)
+            save(target, d)
+            out({"ok": True, "path": args[0], "rest_until_utc": fmt(t_),
+                 "note": "A stock rest lasts at most %s hours from now. One class that fails today is no reason to rest: "
+                         "take the next class (stock.how lists them). Then set planner/stock/rest_reason." % mh_})
         if cmd == "set":
             parent[key] = value
         else:
@@ -1814,11 +1852,30 @@ def main():
                 if pj_ is None or not any(isinstance(e, dict) and e.get("run") == run for e in (pj_.get("log") or [])):
                     fail("--built step:%s: this session has recorded no project-step on that project. Record the step "
                          "first (start project:%s, the work, project-step), then the sprint. Nothing was recorded." % (ref, ref))
+                if pj_.get("status") in ("parked", "failed"):
+                    fail("--built step:%s: that step parked or failed the project. A decision is not something built: "
+                         "leave it out of --built (the sprint may still record what else it built). Nothing was recorded." % ref)
                 ref = pj_["id"]
             if kind == "packet" and not os.path.exists(ref):
                 fail("--built packet:%s: no such file in the working copy (give the path from the repository root, "
                      "for example ops/proposals/<file>.md or ops/operator/NEXT.md). Nothing was recorded." % ref)
             built.append("%s:%s" % (kind, ref))
+        cur_ = c["lock"].get("current") if isinstance(c["lock"].get("current"), dict) else {}
+        since_ = parse_ts(cur_.get("since_utc")) if str(cur_.get("what") or "").startswith("discover:") else None
+        sprint_min = max(0, int((now - since_).total_seconds() // 60)) if since_ else 0
+        look_min = pdc.get("empty_min_look")
+        look_min = look_min if isinstance(look_min, int) and not isinstance(look_min, bool) and look_min >= 0 else LAB_EMPTY_MIN_LOOK
+        if pdc.get("always_on") and not built and not a.src and sprint_min < look_min:
+            out({"rejected": True, "wrote": "nothing",
+                 "reason": "An empty sprint is the record of a real look that found nothing worth building: outside this "
+                           "repository, today (step 2 of project_discovery.how), with the candidates you weighed. This one "
+                           "took %d minutes%s, so it is not a look and is not recorded. Do one of three things: do the look; "
+                           "build from what the lab already knows and record that with --built; or leave the lens and take "
+                           "other eligible work. Records made to bring on the lab's rest do not bring it: the lab rests "
+                           "after %d minutes of sprints that built nothing, by the helper's own clock."
+                           % (sprint_min, "" if since_ else " (no start discover:%s was recorded)" % lens["id"],
+                              pdv["lab"]["rest_after_empty_minutes"]),
+                 "lens": lens["id"], "minutes": sprint_min, "least_minutes": look_min}, 5)
         new_id = new_project(pl.setdefault("projects", []), load(a.src), run, lens["id"]) if a.src else None
         if new_id:
             built.insert(0, "project:" + new_id)
@@ -1826,16 +1883,18 @@ def main():
         streak0 = pdv["lab"]["empty_streak"]
         if built:
             lab["empty_streak"] = 0
+            lab["empty_minutes"] = 0
             lab.pop("rest_until_utc", None)
         else:
             lab["empty_streak"] = streak0 + 1
-            if pdc.get("always_on") and lab["empty_streak"] >= pdv["lab"]["rest_after_empty"]:
+            lab["empty_minutes"] = pdv["lab"]["empty_minutes"] + sprint_min
+            if pdc.get("always_on") and lab["empty_minutes"] >= pdv["lab"]["rest_after_empty_minutes"]:
                 hours_ = pdc.get("rest_hours")
                 hours_ = hours_ if isinstance(hours_, (int, float)) and not isinstance(hours_, bool) and hours_ > 0 else LAB_REST_HOURS
                 lab["rest_until_utc"] = fmt(now + dt.timedelta(hours=hours_))
         lab["last_utc"] = fmt(now)
         entry = {"utc": fmt(now), "run": run, "lens": lens["id"], "added": 1 if new_id else 0, "project": new_id,
-                 "built": built, "beyond_cadence": bool(pdv.get("beyond_cadence")),
+                 "built": built, "beyond_cadence": bool(pdv.get("beyond_cadence")), "minutes": sprint_min,
                  "result": short(a.result, PD_RESULT_KEEP)}
         pdc.setdefault("state", {})[lens["id"]] = {"last_utc": fmt(now), "run": run, "project": new_id,
                                                    "result": short(a.result, 600),
@@ -1860,12 +1919,12 @@ def main():
                          % (new_id, new_id, new_id, run)) if new_id else
                         ("recorded%s. Next sprint in this same session: lens %s (start discover:%s). Close only when "
                          "the session's time is up (--stop-reason time)."
-                         % ("" if built else " as an EMPTY sprint (%d in a row; after %d the lab rests)"
-                            % (after["lab"]["empty_streak"], after["lab"]["rest_after_empty"]), left[0], left[0])) if left else
+                         % ("" if built else " as an EMPTY sprint (%d minutes of looking without a build; after %d the lab rests)"
+                            % (after["lab"]["empty_minutes"], after["lab"]["rest_after_empty_minutes"]), left[0], left[0])) if left else
                         ("recorded%s. No lens is offered now%s: take what else is due (stock, project steps), "
                          "then close." % ("" if built else " as an empty sprint",
-                                          (": the lab rests until %s after %d sprints in a row that built nothing"
-                                           % (after["lab"]["resting_until"], after["lab"]["empty_streak"]))
+                                          (": the lab rests until %s after %d minutes of sprints that built nothing"
+                                           % (after["lab"]["resting_until"], after["lab"]["empty_minutes"]))
                                           if after["lab"]["resting_until"] else ""))})
         out({"ok": True, "lens": lens["id"], "project": new_id, "minutes": mins, "lenses_due_left": left,
              "now": ("develop %s in this session: start project:%s, do its first step, project-step %s --run %s --result-file FILE "
@@ -2068,14 +2127,13 @@ def main():
                            "project-step, then close; or close with --stop-reason time when out of time." % ", ".join(str(x["id"]) for x in st["projects"]["due"]),
                  "projects": st["projects"]}, 6)
         # TIME (v4.9). A session that closes for time before its time is up causes another start, and every start
-        # reads the procedure from Airtable (free plan: 1,000 calls a month) and spends Make operations: sixteen
-        # hours come from long sessions. Other reasons (context-full, usage-limit, store-error, permission-refused)
-        # pass.
+        # reads the whole procedure again and spends Make operations: the hours are better spent in long sessions.
+        # Other reasons (context-full, usage-limit, store-error, permission-refused) pass.
         floor_t = pl.get("session_floor_minutes")
         floor_t = floor_t if isinstance(floor_t, int) and not isinstance(floor_t, bool) and floor_t >= 0 else SESSION_FLOOR_DEFAULT
         elapsed = int((now - start0).total_seconds() // 60) if start0 else None
         if (a.stop_reason == "time" and elapsed is not None and elapsed < floor_t and st["eligible"] > 0
-                and not st["budget"]["over"] and not a.fallback_skipped.strip() and not pkg_skipped):
+                and not st["budget"]["over"]):
             out({"refused": True, "wrote": "nothing",
                  "reason": "TIME IS NOT UP: this session has run %d minutes and a session works until ELAPSED reaches "
                            "SESSION_MINUTES minus 15. Work is eligible: %s. Go on with it (a stock batch or a sprint sized "
@@ -2084,14 +2142,15 @@ def main():
                            "usage limit in OUTCOME), store-error or permission-refused."
                            % (elapsed, "; ".join(eligible_work(st)[:4]) or "see status"),
                  "elapsed_minutes": elapsed, "floor_minutes": floor_t}, 6)
-        if a.stop_reason in NO_WORK_REASONS and st["stock"]["due"] and not a.fallback_skipped.strip():
+        if a.stop_reason in NO_WORK_REASONS and st["stock"]["due"]:
             out({"refused": True, "wrote": "nothing",
                  "reason": "OPERATOR STOCK is short: %s prepared items are ready for the operator and the target is %s "
                            "(planner/stock; the operator sends up to %s each weekday and nothing else reaches people). "
-                           "Before closing with %s, write the next batch as stock.how says and commit it. If no batch "
-                           "can be written honestly now (a class is used up, a source cannot be read), rest the stock "
-                           "with the reason: set planner/stock/rest_until_utc '\"<UTC, at most %d hours ahead>\"' and "
-                           "set planner/stock/rest_reason '\"<why>\"', then close. If the session is out of time, close "
+                           "Before closing with %s, write the next batch as stock.how says and commit it. One class that "
+                           "fails today is no reason to stop: take the next class. Only when three classes in a row gave "
+                           "nothing, rest the stock with the reason: set planner/stock/rest_until_utc '\"<UTC, at most %d "
+                           "hours ahead>\"' and set planner/stock/rest_reason '\"<the three classes and why>\"'. "
+                           "--fallback-skipped does not pass this check. If the session is out of time, close "
                            "with --stop-reason time; if your working context is too large, --stop-reason context-full; "
                            "if a usage limit, a store error or a refused permission stops it, --stop-reason usage-limit, "
                            "store-error or permission-refused (a usage limit: put the words usage limit in OUTCOME). "
@@ -2147,8 +2206,7 @@ def main():
                            "room, --fallback-skipped does not pass this). Never stop without a close."
                            % (a.stop_reason, max(1, LEARN_MIN_OPEN), st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
-        if (a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and st["project_discovery"].get("always_on")
-                and not a.fallback_skipped.strip()):
+        if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and st["project_discovery"].get("always_on"):
             out({"refused": True, "wrote": "nothing",
                  "reason": "THE LAB IS OPEN: a lens is offered and the day's hours are not used up (%s of %s in 24 hours). "
                            "A session works sprint after sprint until its time is up: do the sprint as "
@@ -2157,8 +2215,10 @@ def main():
                            "Close with --stop-reason time when ELAPSED reaches SESSION_MINUTES minus 15, with "
                            "--stop-reason context-full when your working context is too large to go on well, or with "
                            "usage-limit, store-error or permission-refused when one of those stops you (a usage limit: "
-                           "put the words usage limit in OUTCOME). --fallback-skipped \"<the reason>\" passes this "
-                           "check when none of these fits." % (st["budget"].get("used_hours_24h"), st["budget"].get("limit_hours_per_day")),
+                           "put the words usage limit in OUTCOME). --fallback-skipped does not pass this check, and "
+                           "empty records do not bring on the lab's rest: on 12 Dec two sessions closed here saying nothing "
+                           "was worth doing, and each next session found a strategy and built its first test within the "
+                           "hour." % (st["budget"].get("used_hours_24h"), st["budget"].get("limit_hours_per_day")),
                  "lens": st["project_discovery"]["lens"], "how": st["project_discovery"]["how"],
                  "lab": st["project_discovery"].get("lab")}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():

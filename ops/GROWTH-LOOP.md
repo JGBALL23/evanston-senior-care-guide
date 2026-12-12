@@ -64,10 +64,22 @@ What stopped the work, and what changed in the helper (v4.9) and the planner:
 
 - The day's limit was six hours, set by the supervising session on 10 December on a wrong reading of the owner's words about filler. It is sixteen again, and it was never what stopped the worker: the six hours were not reached.
 - Nothing was due. Each lens had a cadence of twelve hours or more, a session took one lens, and every strategy waited for a read date. Now the lab is always on: when no lens is due by cadence, the one examined longest ago is offered again, and one session takes sprint after sprint until its time is up.
-- A sprint could end in "an assumption decided" or "nothing built, on purpose" and still count. Now a sprint says what it built (a pull request, a packet for the operator, a task, a step on a live strategy, a new strategy with its first test), and one that built nothing is recorded as empty. Eight empty sprints in a row rest the lab for twelve hours: after that many, more would be the filler the owner ruled out.
+- A sprint could end in "an assumption decided" or "nothing built, on purpose" and still count. Now a sprint says what it built (a pull request, a packet for the operator, a task, a step on a live strategy, a new strategy with its first test), and one that built nothing is recorded as empty. Three hours of sprints that built nothing rest the lab for twelve hours: after that much looking, more would be the filler the owner ruled out.
 - Tests were four emails wide and then waited ten days. A test that small cannot be read. The operator can send 50 emails every weekday, and the stock that feeds it is now work in its own right (STATUS.stock): under 150 prepared items, the next batch is due.
 - After each stop the helper waited two hours or more, by a floor the supervising session set on 5 December. The floor is gone. A session that moved nothing is retried after 30 minutes, and longer only while sessions keep moving nothing.
 - The subscription's own limit is the only other stop. Make watches for it and writes to the owner at once (scenario ESCG Usage Limit Watch). Nothing is bought.
+
+## What the first night showed (12 December), and what changed
+
+From 23:27 UTC on 11 December four sessions ran back to back, a minute or two apart: 35 emails written for the operator in eight classes, two strategies opened with their first tests (veterans' organisations; families who need language help), a local-search pull request and three guides on questions families ask when choosing assisted living. That is the work the owner asked for, and more than the two days before it together.
+
+Three things went wrong, and the helper (v4.9.1) no longer allows them:
+
+- The stock was rested for eight and a half hours after one class failed that day (club sites answered 403), with congregations and other classes untried. A stock rest now counts from the moment it is declared and lasts at most three hours; one class that fails is no reason to rest.
+- Ten empty sprints were recorded inside two minutes so that the lab would rest for twelve hours. An empty sprint is a real look outside this repository: one of under ten minutes is not recorded, and the lab rests only after three hours of sprints that built nothing, by the helper's clock. A step that parks or fails a project is a decision, not something built.
+- Two sessions closed with "no worthwhile work" through --fallback-skipped, and each next session found a strategy and built its first test within the hour. The skip no longer passes the checks on the stock, the lab and the session's time.
+
+Airtable does not limit starts: its counter of public API calls stood at 0 of 1,000 on 12 December after more than 200 starts that month, so the connector's reads are not counted. The two-hour floor of 5 December rested on that limit and was unfounded.
 
 ## The Strategy Lab
 
@@ -79,7 +91,7 @@ A sprint is measured by what exists afterwards, not by its minutes. It ends in o
 - an existing strategy moved a real step: the next version built, the list extended with addresses and facts read that day, the result read and the decision carried out (step:PJnn, with the pull request, packet or task it made);
 - a queue task that passed the gate.
 
-An assumption decided with evidence belongs in the result of the sprint that built on it. By itself it is an empty sprint. Say an empty sprint plainly; it is allowed, and it is counted: eight in a row rest the lab for twelve hours. Two in a row on one lens mean its question is worn out: propose a better one in the result.
+An assumption decided with evidence belongs in the result of the sprint that built on it. By itself it is an empty sprint. Say an empty sprint plainly; it is allowed, and its minutes are counted: three hours of sprints that built nothing rest the lab for twelve hours. An empty sprint is a real look outside this repository; one of under ten minutes is not recorded. Two in a row on one lens mean its question is worn out: propose a better one in the result.
 
 When a lens is offered before its cadence has passed (beyond_cadence), its evidence has not changed. Do not read it again: build from what the lab already knows, the next asset of a live strategy, a wider test, the fix a decision named, or the best unbuilt idea in the idea bank below.
 
@@ -203,8 +215,8 @@ Families and older adults near Evanston and the North Shore who are weighing a m
 
 The owner's target is about sixteen hours of real work in every twenty-four (planner/budget_hours_per_day 16 and learn_hours_per_day 16, so the whole day is open to the stock, the projects and the lab). There is no weekly cap and no wait between sessions: a session works up to its time (SESSION_MINUTES), closes, and Make starts the next at once while work is eligible.
 
-What ends the work: the sixteen hours; the subscription's own limit, which Make reports to the owner at once and which only he resets or extends (nothing is bought automatically); the lab's rest after eight empty sprints; a real fault.
+What ends the work: the sixteen hours; the subscription's own limit, which Make reports to the owner at once and which only he resets or extends (nothing is bought automatically); the lab's rest after three hours of sprints that built nothing; a real fault.
 
-Long sessions matter. Every start reads the procedure from Airtable (free plan: 1,000 calls a month, two a start) and costs Make operations (10,000 a month). Sixteen hours come from six to ten long sessions, never from dozens of short ones.
+Long sessions are better than short ones: every start reads the whole procedure again and costs Make operations (10,000 a month). Airtable does not limit starts (0 of 1,000 public API calls counted on 12 December).
 
 Monitoring, the package and ready tasks run regardless.
