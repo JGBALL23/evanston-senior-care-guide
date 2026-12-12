@@ -6327,6 +6327,12 @@ GUIDES = [
                 "Illinois Medicaid pays for long-term care</a> or "
                 '<a href="/guides/illinois-community-care-program/">Can my '
                 "parent get paid help at home in Illinois?</a></p>",
+                "<p>If your parent lives in or near Evanston and would rather "
+                "get help in person, "
+                '<a href="/guides/evanston-who-to-call/">who to call in '
+                "Evanston</a> lists local offices, including one that offers "
+                "help working out and applying for benefits and Medicare "
+                "counseling through the Senior Health Insurance Program.</p>",
                 "<p>If the real question is whether your parent can still "
                 "get around safely enough for a free bus or train ride to "
                 'matter, the <a href="/">free six-question assessment</a> '
