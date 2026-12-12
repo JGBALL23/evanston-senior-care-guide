@@ -674,21 +674,6 @@
    "found_utc": "2026-12-12T09:57Z",
    "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
-  },
-  {
-   "id": "ACQ-897",
-   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts e59e56b)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-medicaid-prepaid-funeral:e59e56b",
-   "priority": 1,
-   "evidence": "correction commit e59e56b on drafts",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-12T13:26Z"
   }
  ],
  "completed": [
@@ -23822,6 +23807,28 @@
    },
    "done_utc": "2026-12-12T13:26Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-897",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts e59e56b)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-medicaid-prepaid-funeral:e59e56b",
+   "priority": 1,
+   "evidence": "correction commit e59e56b on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T13:26Z",
+   "result": "Reader (agent in cse_014eaiSeXXk19Rv446a3Bo4u) checked drafts e59e56b: 11/11 quotations FOUND, 4 pages readable; Short answer now keeps cash-funded (2012 cap) and life-insurance-funded (no limit placed) contracts apart and sends readers to the DHS FCRC caseworker for today's cap and conditions; same scope. Corrections verified. The page is ready for the next publish batch: packet has counts, verdict publish-ready after corrections, corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-12T13:28Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23832,7 +23839,7 @@
   "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
   "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-896 done 2026-12-12T13:26Z: Applied the reopened correction in one commit on drafts (e59e56b): the Short answer now separates the 2012 cash cap from the life-insurance route (no limit pla…",
+ "last_verified_action": "ACQ-897 done 2026-12-12T13:28Z: Reader (agent in cse_014eaiSeXXk19Rv446a3Bo4u) checked drafts e59e56b: 11/11 quotations FOUND, 4 pages readable; Short answer now keeps cash-funded (2012 cap) …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24847,7 +24854,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXXk19Rv446a3Bo4u",
-   "utc": "2026-12-12T13:26Z",
+   "utc": "2026-12-12T13:28Z",
    "since_utc": "2026-12-12T11:50Z",
    "stock_ready_start": 217,
    "deliverables": [
@@ -24856,13 +24863,10 @@
     "review_packet:ops/reviews/illinois-medicaid-prepaid-funeral.md",
     "correction:drafts ac6b36c",
     "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
-    "correction:drafts e59e56b"
+    "correction:drafts e59e56b",
+    "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md"
    ],
-   "productive_min": 13,
-   "current": {
-    "what": "ACQ-897",
-    "since_utc": "2026-12-12T13:26Z"
-   }
+   "productive_min": 15
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
