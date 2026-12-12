@@ -24658,9 +24658,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd8JiexN8yE9cNf2Mi",
-   "utc": "2026-12-12T09:16Z",
+   "utc": "2026-12-12T09:19Z",
    "since_utc": "2026-12-12T09:16Z",
-   "stock_ready_start": 192
+   "stock_ready_start": 192,
+   "deliverables": [
+    "project:PJ23 investigate",
+    "lab:competitors built step:PJ23"
+   ],
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -50073,7 +50078,7 @@
     "metric": "Score each directory before applying and again at 30 and 90 days live, on five things the owner named (11 Dec 2026): AUDIENCE (who searches it: families, helpline staff, hospital case managers and discharge planners, and how near Evanston and the North Shore), CREDIBILITY (who runs it; what a listing there says about us), MAINTENANCE (annual updates, verification, accounts, terms), LONG-TERM REFERRAL POTENTIAL (staff who refer from it by phone or print, data shared into other tools), and TRACKING LIMITS (a referral read aloud on a call or printed arrives untagged: count such visits as 'direct, possibly directory' and ask any family who writes how they found us). Evidence, never a sole verdict: genuine visitors with its ls- tag and visits referred by its domain, assessment starts, tour-form views and tour requests among them. Baseline: 2-1-1 Metro Chicago live 11 Dec 2026, tag ls-1205a.",
     "why": "11 Dec 2026, owner's instruction in the supervising chat (17:38Z): he verified the guide is publicly searchable on 2-1-1 Metro Chicago and asked to record it, monitor its traffic and conversions, and find how to repeat it with other reputable directories. The supervising session read the live record the same hour: 211metrochicago.org/search-for-resources/resource/98001918, website link tagged ref=ls-1205a, categories Websites, Medicare Information/Counseling and Long Term Care Insurance Information/Counseling. What worked there: a free application on the directory's own form, an honest description (written information only, independent, no fees or commissions, no phone), and a reviewer who checked it. Leads read 11 Dec: 211 Lake County (United Way of Lake County; covers Highland Park, Lake Forest, Deerfield) takes a Service Provider Application under an inclusion policy whose 2019 version requires a health or human service for Lake County residents provided for at least six months; findhelp.org lets anyone suggest a new program, while claiming a listing needs an account; the Alzheimer's Association and AARP Community Resource Finder compiles its listings from provider descriptions and public data through its data partner.",
     "plan": "1 MAP AND SCORE (first session): every reputable free directory that lists resources for older adults and caregivers in Evanston, Cook County and Lake County, read on its own pages (who runs it, who searches it, inclusion policy word for word, how a listing is added, whether an account, phone, fee, agreement or terms are required, whether the link can carry a tag), scored on the five criteria in the metric; work the highest first. Start with 211 Lake County, findhelp.org (and which local hospitals and clinics refer from it), the Community Resource Finder, AgeOptions and CJE lists, city, township and library resource lists, Illinois statewide lists. 2 PACKETS: for each directory that fits, an operator packet in ops/operator/NEXT.md (section OTHER): exact form or address, every field's answer (the guide's email only; no phone; the default disclosure line; written information only; never a ranking or recommendation of communities), tag ls-<MMDD><letter>, inclusion criterion quoted. The supervising session submits. 3 Anything needing an account, phone, fee, agreement or terms: one line in owner_review_needed with its score and what it requires; not built into a packet. A directory whose policy we do not meet yet gets the date we will and a packet dated then. 4 MEASURE weekly (per_tag, referring domains, 'how did you hear of us' in any family's message); rescore at 30 and 90 days; improve weak descriptions; record what made a listing bring families. This project runs alongside the other acquisition projects and never takes the day's floor from them.",
-    "next_step": "After the operator's block of 12 Dec: whether ls-1211a and ls-1211b were submitted (growth.json shipped); then finish the map: CJE SeniorLife lists and whether 2-1-1 Metro Chicago's record is shared into the statewide 211 Illinois directory; 2-1-1 Metro Chicago re-read 18 Dec.",
+    "next_step": "After the operator's block of 12 Dec: whether ls-1211a and ls-1211b were submitted (growth.json shipped); re-read the 2-1-1 Metro Chicago record 18 Dec; measure ls- tags weekly; statewide 211 dated 19 Oct 2027.",
     "kill_when": "Never on tracked visitors alone (owner, 11 Dec 2026 17:45Z: do not abandon directory expansion on 30 days of zero tracked visitors). A directory listing is kept while it is live, honest and cheap to maintain. The project changes course, not stops, when the scored map shows no remaining directory worth its upkeep; a single listing is dropped only if its record turns inaccurate and cannot be fixed, or its upkeep outweighs its score.",
     "id": "PJ23",
     "status": "waiting",
@@ -50086,10 +50091,16 @@
       "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
       "result": "Step 1 and 2, 11 Dec 2026: mapped and scored 7 directories on the owner's five criteria (ops/research/pj23-directory-map-2026-12-11.md), each read on its own pages today. Highest unlisted: the AgeOptions Public Resource Database (Area Agency on Aging for suburban Cook, Evanston included; its I&A helpline refers from it; public intake form, no account seen; policy admits free for-profit services) 21/25; findhelp.org Suggest a Program 15/25 with a stop rule for accounts. Both packets built for the supervising session (ops/proposals/listing-ageoptions-resource-database.md ls-1211a; ops/proposals/listing-findhelp-suggest-program.md ls-1211b), in NEXT.md OTHER and growth.json ready. 211 Lake County dated 19 Apr 2027 (6-month service rule; its provider pages 404 today). Community Resource Finder needs an account: one line for the owner at the next cut. Measures: per_tag ls-1211a/b, referring domains; values today 0.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-12T09:19Z",
+      "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
+      "result": "Step 1 finished, 12 Dec 2026: the directory map is complete (ops/research/pj23-directory-map-2026-12-11.md, rows 8-10). Read today: 211illinois.org provider-listing and list-with-211 pages and its Inclusion & Exclusion Guidelines (May 2024). The statewide directory (all Illinois 211s outside Cook, Lake County included) takes listings through resource-directory-update-form, but its minimum criteria require more than one year in business (the guide dates from 18 Oct 2026), a non-residential business location and state registration (owner facts). Verdict: dated after 18 Oct 2027 (tag ls-1019a); it supersedes row 4's Lake County date of 19 Apr 2027. CJE SeniorLife lists only its own programs (drop); the EPL community organizations directory answers 404 (drop). The statewide search blocks automated reading (403), so whether the 2-1-1 Metro Chicago record is shared statewide stays open, written for the supervising session as an optional one-minute look. Listable now are only the two packets already with the operator (ls-1211a AgeOptions, ls-1211b findhelp). Numbers it moves: genuine visitors with ls- tags and their tour-path steps; today 0 tagged visitors.",
+      "stage": "investigate"
      }
     ],
     "not_before_utc": "2026-12-12T16:00Z",
-    "updated_utc": "2026-12-11T17:55Z"
+    "updated_utc": "2026-12-12T09:19Z"
    },
    {
     "name": "Veterans and surviving spouses: the organisations that meet them near Evanston",
@@ -50237,10 +50248,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-12T01:39Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T09:19Z",
+     "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
      "project": null,
-     "result": "Lens competitors, 12 Dec 2026 (second offer today): empty sprint, nothing built. Run at 00:49Z today on the same evidence (results pages read 10 Dec, unchanged; a fresh look for families' public questions found only directories); nothing has changed in the hour since. The competitive gap this session did act on is a results page with no Illinois family answer for language help in senior care (PJ25, guide verified on drafts).",
+     "result": "Lens competitors, 12 Dec 2026, beyond cadence: built from what the lab knows. Took the question the 00:49Z sprint proposed for this lens (which resource directory that helplines and answer engines draw on takes a free listing we have not asked for) and finished PJ23's map with it, outside this repository today: 211illinois.org (provider listing, list-with-211, Inclusion & Exclusion Guidelines May 2024), search.211illinois.org (403 to automated clients via Connect211, whose AI search serves 211 data), epl.org's old community organizations directory (404), CJE SeniorLife's caregiver resources (…",
      "marker": null
     },
     "markets": {
@@ -50294,6 +50305,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T09:19Z",
+     "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ23"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens competitors, 12 Dec 2026, beyond cadence: built from what the lab knows. Took the question the 00:49Z sprint proposed for this lens (which resource directory that helplines and answer engines draw on takes a free listing we have not asked for) and finished PJ23's map with it, outside this repository today: 211illinois.org (provider listing, list-with-211, Inclusion & Exclusion Guidelines May 2024), search.211illinois.org (403 to automated clients via Connect211, whose AI search serves 211 data), epl.org's old community organizations directory (404), CJE SeniorLife's caregiver resources (own programs only). Candidates weighed: (1) 211 Illinois statewide listing: fails minimum criteria now (more than one year in business; non-residential business location and state registration are owner facts), dated 19 Oct 2027, replaces row 4's date; (2) CJE lists: no outside listings, drop; (3) EPL directory: gone, drop; (4) Endeavor Health Evanston Hospital's referral tool: no public directory found in one search, nothing to build; (5) the statewide search sharing the Metro Chicago record: unreadable by tool, left as an optional look for the supervising session. Built: step:PJ23 (map rows 8-10, map closed). Numbers: genuine visitors with ls- tags and their tour-path steps (0 today). No new packet: nothing listable beyond ls-1211a and ls-1211b, already with the operator. Better question for this lens next time: which practice that wins first visits for communities near Evanston (open houses, respite stays, lunch-and-tour) has an honest equivalent a guide can offer."
+    },
     {
      "utc": "2026-12-12T09:10Z",
      "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
@@ -50868,14 +50892,6 @@
      "added": 0,
      "project": null,
      "result": "Read 28 Nov 2026 (18:14-18:15Z): main _dist (33 guides, /guides/ index grouped into 8 topics with a 'Not sure which guide applies?' helper, Paying-for-care nav, the tour checklist PDF as the only printable); package #91 contents (13 new guides incl. #90 batch, waiting on Joseph's merge); drafts research/ (6 reports: facebook calendar, local-news stories, press plan, medicare SERP study, north-shore town pages, retroactive Medicaid: each already drives PJ01-PJ04 or ended watch); cloud.json Make Search Console read 25 Nov (24 pages, 40 queries); scoreboard 22-28 Nov (1 checklist open in 7 days); PR #92 body; frontier F08, F14, F19 answers (27 Nov). Candidates: (A) a one-page printable from an existing guide (Medicare /bin/bash answer or Illinois paying-for-care at a glance) for senior centers and villages to hand out: F14 found no dated demand for any printable beyond the checklist, the checklist itself had 1 open in 7 days, and the hand-out route (D8 libraries and senior centers) needs Joseph's time (map status owner); PJ07 already carries the guides to the Edgewater village by link: DROP, no new evidence since F14. (B) a decision bundle 'parent going from hospital to a nursing home in Illinois' (preadmission screening 42 impr pos 8.5, Medicare SNF, Medicaid LTC, look-back, resident rights): the /guides/ index already groups these under Paying with Medicaid and Checking a community; a hub page has no query of its own (only 'what is a uai screening', 6 impr) and would be a key…"
-    },
-    {
-     "utc": "2026-11-28T18:13Z",
-     "run": "cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "result": "Read 28 Nov 2026 (18:10-18:40Z): strategy/calendar (10 moments) and the 75-day window to 11 Feb 2027; planner/projects PJ01-PJ07 and project_discovery recent (visitors, local-intent, search-demand); frontier F01, F02 answers; queue ACQ-043/076/201/213 (1 Dec VA and 1 Jan Medicare, SLP, Extra Help, HFS figures, all queued with dates), ACQ-212 (tax season, waiting on Joseph: irs.gov host), PJ04 (2027 retroactive Medicaid); medicare.gov how-medigap-works (Medigap & Medicare Advantage Plans, Important! box: trial right; 'may not be able to get ... any Medigap policy'); the plan-choice section on package branch claude/package-20261125; ilaging.illinois.gov Medicare Choices Guide 2026 and the Illinois 45-day Medigap birthday rule (only for current Medigap holders); HFS Federal Resource Center (changes from 1 Oct 2026 and 1 Jan 2027; seniors outside work rules). Candidates: (A) Medicare Advantage Open Enrollment 1 Jan-31 Mar: the pending plan-choice section tells families a parent can drop MA and return to Original Medicare but not that Medigap may then be unavailable; real, official, timed, on the 781-impression page, but one addition, not a project, and the element is pending in package #91: queued as ACQ-221 (waits for the merge). (B) Tax season: three public family questions and IRS Pub 502 already recorded in ACQ-212; blocked only by the citation-host rule (irs.gov), which is Joseph's; timing noted on ACQ-212 (a yes by about 10 Jan keeps it before the season). (C) New-year fig…"
     }
    ],
    "lenses": [
@@ -50992,7 +51008,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T09:10Z",
+    "last_utc": "2026-12-12T09:19Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
