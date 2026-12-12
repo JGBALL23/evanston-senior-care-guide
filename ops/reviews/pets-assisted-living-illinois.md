@@ -53,3 +53,17 @@ Verdict: publish-ready
 Reader: agent in cse_014eaiSbvYWXGN8SKn6mvDAU
 
 Corrections applied: claude/pets-assisted-living-guide 9d40121, 2026-12-12, cse_014eaiSbvYWXGN8SKn6mvDAU
+
+## Reader check 2026-12-12
+
+Commit 9d40121 on claude/pets-assisted-living-guide, cloned to /tmp/reader-pets-assisted-living-illinois; no repository file changed. Checker: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 6 cited pages, 0 unreadable. I fetched IDHR guidebook sections 6, 7 and 9 live myself (all HTTP 200) and read the text around each new quotation.
+
+- "An assistance animal can still cost something." (lead-in) | backed by Section 6: Associated Costs, 6A: Reasonable Accommodation Costs, which goes on to name damage costs | same scope (assistance animals, the resident)
+- "The guidebook's section on costs says: "If an assistance animal causes damage to a unit or common areas beyond regular wear and tear, the housing provider may seek to recover costs associated with the damage from the resident in the same manner it would for damage caused by any other resident."" | Section 6, 6A: Reasonable Accommodation Costs, same words, after "Because assistance animals are not pets, a housing provider cannot assess pet fees, special security deposits, or related pet costs for assistance animals." | same scope (assistance animals in housing the guidebook covers, which Section 2 says includes assisted living; the resident pays as any resident would)
+- "It also says: "A housing provider must not require a person with a disability to obtain liability insurance as a condition for approval of an assistance animal."" | Section 6, 6A, same words. The next sentence covers only what the provider should do with its own insurer and creates no exception for the resident | same scope
+- "And on the shared rooms of a building it says: "A housing provider must allow an assistance animal to accompany the person with a disability to all areas of the building where the public or residents are allowed."" | Section 7, 7D: Assistance Animals (the "ADA vs. FHA" paragraph, which is about assistance animals under the Fair Housing Act), same words | same scope (assistance animals; "shared rooms" is a fair plain-words gloss of "all areas ... where the public or residents are allowed")
+- "For a court case it says: "A person wishing to file a discrimination complaint in federal or state court can do so within two years of the violation."" | Section 9: Legal Remedies, same words, right after the one-year HUD/IDHR sentence | same scope (court complaints, named in the same sentence; the agency deadline stays separately stated)
+- Sources: new entry "Section 6: Associated Costs" links to https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-6-associated-costs.html | HTTP 200, page heading "Section 6: Associated Costs" | same. Internal links on the page all exist on origin/main; nothing else changed in the page
+Corrections verified
+Reader: agent in cse_014eaiSbvYWXGN8SKn6mvDAU
+Corrections verified: 2026-12-12, agent in cse_014eaiSbvYWXGN8SKn6mvDAU
