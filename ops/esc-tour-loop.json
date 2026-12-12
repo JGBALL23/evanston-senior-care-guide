@@ -23030,10 +23030,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T00:50Z",
-  "event": "Make controller: completion of cse_014eaiSf38UeaiCNg2g8D8LB",
-  "picked": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
-  "why": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z"
+  "utc": "2026-12-12T01:41Z",
+  "event": "Make controller: completion of cse_014eaiSdcwQdfsZtSFAd26tQ",
+  "picked": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
+  "why": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z"
  },
  "last_verified_action": "ACQ-864 done 2026-12-12T01:37Z: Second reader (fresh-context agent) checked ab8debf: 14 quotations found, 4 cited pages read; the new paragraph matches the City of Evanston Senior Social Serv…",
  "last_stop": {
@@ -24049,32 +24049,206 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:41Z",
-   "since_utc": "2026-12-12T00:51Z",
-   "stock_ready_start": 94,
-   "productive_min": 31,
-   "deliverables": [
-    "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
-    "correction:drafts e2f99c0",
-    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
-    "project:PJ25 found (lens markets)",
-    "project:PJ25 investigate",
-    "project:PJ25 investigate",
-    "lab:conversion built step:PJ25, packet:ops/proposals/pj-language-questions-2026-12-12.md",
-    "project:PJ18 measure",
-    "lab:partners built step:PJ18, packet:ops/proposals/pj18-move-firms-2026-12-12.md",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "lab:local-seo built pr:270, task:ACQ-863, task:ACQ-864",
-    "project:PJ02 execute",
-    "lab:retrospective built step:PJ02"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+    "start_utc": "2026-12-12T00:51Z",
+    "end_utc": "2026-12-12T01:41Z",
+    "launch": "completion of cse_014eaiSdcwQdfsZtSFAd26tQ",
+    "outcome": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z",
+    "done": 5,
+    "changed": 14,
+    "tasks": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 13.1,
+    "productive_min": 31,
+    "deliverables": [
+     "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
+     "correction:drafts e2f99c0",
+     "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+     "project:PJ25 found (lens markets)",
+     "project:PJ25 investigate",
+     "project:PJ25 investigate",
+     "lab:conversion built step:PJ25, packet:ops/proposals/pj-language-questions-2026-12-12.md",
+     "project:PJ18 measure",
+     "lab:partners built step:PJ18, packet:ops/proposals/pj18-move-firms-2026-12-12.md",
+     "verification:ops/reviews/live/illinois-benefit-access-program.md",
+     "verification:ops/reviews/live/illinois-benefit-access-program.md",
+     "lab:local-seo built pr:270, task:ACQ-863, task:ACQ-864",
+     "project:PJ02 execute",
+     "lab:retrospective built step:PJ02"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Lab, 23 sprints: built markets (PJ25: guide parent-limited-english-interpreter-illinois on drafts e678657/e2f99c0, reviewed and verified; em-1215k01-k04), conversion (PJ25 widened: offers s29/s30/s32 replaced by questions), partners (PJ18 em-1218m08-m09, pool exhausted at 13), local-seo (PR #270, reopened by reader, corrected ab8debf, verified), retrospective (PJ02 parked, 20 live); empty with reasons: assumptions (Rogers Park checklist text not built: fb-rp-1122 0 visitors; assumptions 12-13 added), seekers, open-field, channels, experiments (X12, X13 registered; no read due before 15:00Z), calendar (all Jan moments owned), assets, objectives, search-demand (next Make read ~16 Dec), compet…",
+    "resume_when": "Daily package cut from 05:00Z 12 Dec; PJ05 after 06:30Z; PJ08 sheet read, PJ03/PJ09 post reads after 15:00Z; stock at 09:00Z; lab at 13:40Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "quality"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-12T01:41Z",
+      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      },
+      {
+       "lens": "seekers",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      },
+      {
+       "lens": "markets",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      },
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      },
+      {
+       "lens": "seekers",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      },
+      {
+       "lens": "markets",
+       "project": "PJ25"
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "stock": {
+     "ready_start": 94,
+     "ready_end": 97,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 8,
+     "rest_after_empty": 8,
+     "resting_until": "2026-12-12T13:40Z",
+     "built_this_session": [
+      "step:PJ02",
+      "pr:270",
+      "task:ACQ-863",
+      "task:ACQ-864",
+      "step:PJ18",
+      "packet:ops/proposals/pj18-move-firms-2026-12-12.md",
+      "step:PJ25",
+      "packet:ops/proposals/pj-language-questions-2026-12-12.md",
+      "project:PJ25",
+      "task:ACQ-860",
+      "task:ACQ-861",
+      "task:ACQ-862",
+      "packet:ops/proposals/pj-language-questions-2026-12-12.md"
+     ]
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
     "start_utc": "2026-12-12T00:12Z",
@@ -28424,85 +28598,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbBX9Aha6z51tn7oFG",
-    "start_utc": "2026-12-08T06:12Z",
-    "end_utc": "2026-12-08T06:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked all due work 2 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T08:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.2,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Search Console read 2 Dec 20:11Z in payload already recorded; plan not due (demand cooldown 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z; previous session cse_014eaiSeFd2pehBaaTAD6Rzw closed 06:09Z after the 8 Dec Chicago live-page slots (#232-#234) and partners at 156 ready emails (above 150 floor)",
-    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand lane cooldown ends 08:48Z; merge of package #231; monitor 13:44Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T00:50Z",
+   "written_utc": "2026-12-12T01:41Z",
    "eligible_now": 1,
    "next_due": [
     {
-     "utc": "2026-12-12T01:46Z",
-     "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-12-12T02:27Z",
-     "what": "project discovery: lens assumptions"
-    },
-    {
-     "utc": "2026-12-12T03:41Z",
-     "what": "project discovery: lens seekers"
-    },
-    {
-     "utc": "2026-12-12T03:43Z",
-     "what": "project discovery: lens open-field"
-    },
-    {
-     "utc": "2026-12-12T03:59Z",
-     "what": "project discovery: lens conversion"
-    },
-    {
      "utc": "2026-12-12T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-12T05:22Z",
+     "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-12T05:32Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-12T05:32Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-12T05:32Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-12T05:33Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
