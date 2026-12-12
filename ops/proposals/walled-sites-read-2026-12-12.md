@@ -1,6 +1,6 @@
 # Walled sites read in the owner's browser (12 Dec 2026)
 
-Written by the supervising session. Six of the sites in ops/operator/walled-sites.md were opened in the owner's browser on 12 Dec 2026, 16:00 to 16:20 UTC; the verdict on each is in that file. One qualified for an email. Domain clear of ops/state.json and ops/growth.json; MX present (DNS over HTTPS); disclosure_check (email) PASS. The similarity guard runs with the day's due texts, as for every send.
+Written by the supervising session. Five of the sites in ops/operator/walled-sites.md were opened in the owner's browser on 12 Dec 2026, 16:00 to 16:20 UTC; the verdict on each is in that file. One qualified for an email. Domain clear of ops/state.json and ops/growth.json; MX present (DNS over HTTPS); disclosure_check (email) PASS. The similarity guard runs with the day's due texts, as for every send.
 
 ## em-1217t01: New Trier Township (Winnetka; serves Wilmette, Kenilworth, Winnetka, Glencoe and parts of Glenview and Northfield)
 

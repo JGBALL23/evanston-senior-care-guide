@@ -24,7 +24,7 @@ Seen 12 Dec 2026 by cse_014eaiScHoSKKwGoJ3RSdEg4 (park districts' older-adult pr
 
 ## Read by the supervising session, 12 Dec 2026 (16:00 to 16:20 UTC, in the owner's browser)
 
-Six opened; one email written. The list is not a reserve: most of what could not be read by a worker has no route or no care ministry either. Before adding a site here, check that the domain belongs to the organisation named.
+Five opened; one email written. The list is not a reserve: most of what could not be read by a worker has no route or no care ministry either. Before adding a site here, check that the domain belongs to the organisation named.
 
 - New Trier Township: no senior desk of its own (it funds agencies; its resource page points to 2-1-1 and to its agency partner directory); no general address, only staff mailboxes and a contact form. One email written to the General Assistance office: em-1217t01 (ops/proposals/walled-sites-read-2026-12-12.md), from 17 Dec.
 - Park District of Highland Park: a general address, but no older-adult programme on its site (its own search for older adults finds nothing). Not written to.
