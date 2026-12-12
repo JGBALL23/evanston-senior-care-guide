@@ -651,6 +651,25 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-12T06:48Z"
+  },
+  {
+   "id": "ACQ-882",
+   "task": "Accuracy audit of the live guide life-insurance-pay-for-assisted-living-illinois under the review rules (scope rule included), in a clone of main; packet to ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections into the rolling accuracy review PR",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "quotecheck --all on main, 12 Dec 2026 (this session): 2 NOT FOUND in section 'What it can mean for Medicaid later' with 4 cited pages and 0 unreadable: 'will not affect whether you can get low- or no-cost health care' and 'Keep in mind that there are many special rules about life insurance with a cash value...', attributed to the state's ABE application; curl of abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html on 12 Dec returns a page with no 'life insurance' text. The guide has no packet in ops/reviews/live/.",
+   "expected_tour_acquisition_value": "families paying privately before Medicaid act on what the guide says a life insurance policy means for eligibility; a quotation the cited page no longer carries is a live accuracy defect",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet with counts line and verdict at ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections (if any) committed to the accuracy review PR and verified by an independent reader",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T06:53Z"
   }
  ],
  "completed": [
@@ -24465,14 +24484,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T06:49Z",
+   "utc": "2026-12-12T06:53Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "productive_min": 1,
-   "current": {
-    "what": "ACQ-881",
-    "since_utc": "2026-12-12T06:49Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29918,9 +29933,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-11T17:32Z",
-    "next_check_utc": "2026-12-12T05:32Z",
-    "last_result": "11 Dec 2026: quotecheck --all on main 6e57994: 84 guides, 1248/1328 quotations FOUND, 80 NOT FOUND, all on ilga.gov or legalaidchicago.org pages unreadable here (7 guides, each already holding a live packet) plus one self-reference to the page's own heading (independent-living-evanston, not a defec…",
+    "last_checked_utc": "2026-12-12T06:53Z",
+    "next_check_utc": "2026-12-12T18:53Z",
+    "last_result": "12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unreadable here (quote-checklist 12, couple 21, how-long 2, life-plan 4, medicaid-ltc 12, unsafe-driving 19, wandering 8), independent-living's …",
     "last_added": 1
    },
    {
@@ -29964,9 +29979,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-11T05:22Z",
-    "next_check_utc": "2026-12-12T05:22Z",
-    "last_result": "11 Dec 2026: the newest read is still Make's of 9 Dec 19:41Z (period 9 Nov-6 Dec, repeated in this session's launch payload), already in cloud.json and used by the 10 Dec sweep; no new read.",
+    "last_checked_utc": "2026-12-12T06:49Z",
+    "next_check_utc": "2026-12-13T06:49Z",
+    "last_result": "12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; no LAUNCH gsc payload this session (payload is a completion label). Nothing new to read; next read expected about 16 Dec.",
     "last_added": 0
    },
    {
@@ -30076,6 +30091,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
+   "2026-12-12T06:49Z search-console +0: 12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; …",
    "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…",
    "2026-12-12T06:11Z draft-review +0: 12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-lim…",
    "2026-12-12T06:11Z publish-ready +1: 12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after…",
@@ -30133,9 +30150,7 @@
    "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
    "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
    "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
-   "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
-   "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
-   "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…"
+   "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
