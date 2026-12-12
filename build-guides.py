@@ -12247,11 +12247,12 @@ GUIDES = [
         "intent": "elderly parent limited English interpreter nursing home assisted living Illinois",
         "answer": ("Illinois has a Language Assistance Services Act. The state&rsquo;s "
                    "Health Care Report Card says health facilities must adopt a "
-                   "policy for providing language help, with an interpreter where "
-                   "people who speak the same language make up at least five "
-                   "percent of the patients the facility serves each year, and "
-                   "must post notices about it. Medicare offers an interpreter "
-                   "through 1-800-MEDICARE at any hour, and a nursing home must "
+                   "policy for providing language help, with procedures for an "
+                   "interpreter where people with limited or no English make up "
+                   "at least five percent of the patients the facility serves "
+                   "each year, and must post notices about it. Medicare offers an "
+                   "interpreter through 1-800-MEDICARE 24 hours a day, 7 days a "
+                   "week, except some federal holidays, and a nursing home must "
                    "explain a resident&rsquo;s rights in writing in a language the "
                    "resident understands. The Report Card&rsquo;s summary does not "
                    "say whether an assisted living community counts as a health "
@@ -12274,9 +12275,20 @@ GUIDES = [
                 "policy shall include procedures for providing an interpreter "
                 "where limited-English-speaking or non-English-speaking "
                 "individuals constitute at least five percent of the patients "
-                "served annually by the health facility.&rdquo; So the duty to "
-                "plan for an interpreter depends on how many of a "
-                "facility&rsquo;s patients share your parent&rsquo;s language.</p>",
+                "served annually by the health facility.&rdquo; Every health facility "
+                "needs the policy; the summary ties the interpreter procedures "
+                "to the share of its patients who speak limited or no English, "
+                "counted together, not language by language.</p>",
+                "<p>The summary also says health facilities are required to "
+                "&ldquo;Use interpreters that are fluent in English and the "
+                "necessary language of the patient and can accurately speak, "
+                "read, and readily interpret the necessary second language.&rdquo; "
+                "You can ask for such an interpreter rather than relying on a "
+                "relative. Among the steps it lists as optional (a facility "
+                "&ldquo;may&rdquo; do them), one is to &ldquo;Record the "
+                "patient's primary language and dialect on the patient's medical "
+                "chart, hospital bracelet, bedside notice, or nursing card&rdquo;; "
+                "you can ask the facility to do it.</p>",
                 "<p>Facilities must also &ldquo;Post notices that advise patients "
                 "about the availability of interpreters, the languages offered, "
                 "the procedure for obtaining an interpreter, and a contact number "
@@ -12291,7 +12303,7 @@ GUIDES = [
                 "assisted living. Do not assume an assisted living community "
                 "is bound by it; ask, as set out below.</p>",
             ]),
-            ("Medicare: an interpreter on the phone, at any hour", [
+            ("Medicare: an interpreter on the phone", [
                 "<p>Medicare.gov says: &ldquo;Call 1-800-MEDICARE (1-800-633-4227) "
                 "and ask for an interpreter, 24 hours a day, 7 days a week "
                 "(except some federal holidays).&rdquo; It adds: &ldquo;TTY users "
@@ -12316,7 +12328,8 @@ GUIDES = [
                 "must tell you about these rights and explain them in writing in "
                 "a language you understand&rdquo;. It says this &ldquo;must be "
                 "done before or at the time you're admitted, as well as during "
-                "your stay.&rdquo; If your parent is handed admission papers in "
+                "your stay.&rdquo; Medicare.gov adds: &ldquo;You must acknowledge in "
+                "writing that you got this information.&rdquo; If your parent is handed admission papers in "
                 "English only, ask for the explanation in their language before "
                 "anything is signed. <a href=\"/guides/illinois-nursing-home-resident-rights/\">"
                 "Nursing home resident rights in Illinois</a> covers the other "
