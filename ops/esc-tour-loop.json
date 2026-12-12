@@ -653,19 +653,19 @@
    "found_utc": "2026-12-12T02:06Z"
   },
   {
-   "id": "ACQ-870",
-   "task": "Review assisted-living-staffing-night-illinois under the review rules",
+   "id": "ACQ-872",
+   "task": "Verify the corrections to assisted-living-staffing-night-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-staffing-night-illinois",
+   "key": "verify:assisted-living-staffing-night-illinois:450f698",
    "priority": 1,
-   "evidence": "build commit c599fba on claude/assisted-living-staffing-guide (ACQ-869)",
+   "evidence": "commit 450f698 on claude/assisted-living-staffing-guide (ACQ-871)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-staffing-night-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-12T02:16Z"
+   "found_utc": "2026-12-12T02:24Z"
   }
  ],
  "completed": [
@@ -23160,6 +23160,53 @@
    ],
    "lesson": "Check open PR branches, not only main and drafts, before building: the closure idea was already PR #266.",
    "done_utc": "2026-12-12T02:05Z"
+  },
+  {
+   "id": "ACQ-870",
+   "task": "Review assisted-living-staffing-night-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-staffing-night-illinois",
+   "priority": 1,
+   "evidence": "build commit c599fba on claude/assisted-living-staffing-guide (ACQ-869)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-staffing-night-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-12T02:16Z",
+   "result": "Independent reader agent reviewed assisted-living-staffing-night-illinois at c599fba (PR #272): quotecheck 11/11 FOUND; 25 claims scope-checked; 3 scope defects; 4 corrections required (short answer's flat yes reaches shared housing and supportive living excluded by 295.200; inspection-records pointer and card present nursing-home lookups as assisted living tools; description 'at least one'; memory care cross-reference overstated); 2 recommended additions (295.4060(h)(9) staffing patterns, 295.3000(i) personnel schedule). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-staffing-night-illinois.md"
+   },
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "done_utc": "2026-12-12T02:19Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-871",
+   "task": "Apply corrections 1-4 and both recommended additions of ops/reviews/assisted-living-staffing-night-illinois.md to the guide on claude/assisted-living-staffing-guide (PR #272) in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:assisted-living-staffing-night-illinois",
+   "priority": 1,
+   "evidence": "packet ops/reviews/assisted-living-staffing-night-illinois.md (reader agent, 12 Dec 2026)",
+   "expected_tour_acquisition_value": "a correct answer for each kind of setting before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit applying corrections 1-4 and additions, checks pass, packet line 'Corrections applied'",
+   "status": "done",
+   "found_utc": "2026-12-12T02:19Z",
+   "result": "Applied corrections 1-4 and both recommended additions to assisted-living-staffing-night-illinois in one commit 450f698 (PR #272): answer scoped to licensed assisted living with shared housing (on site, not said awake) and supportive living (excluded by 295.200, added to Sources) named; inspection pointer scoped to nursing-home lookups and that guide replaced in Related by the SLP guide; description 'at least one'; memory care link scoped; 295.4060(h)(9) staffing patterns tour question; 295.3000(i) schedule with what the rule does not say. quotecheck 18/18; all suites pass.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "450f698"
+   },
+   "done_utc": "2026-12-12T02:24Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -23170,7 +23217,7 @@
   "picked": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
   "why": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z"
  },
- "last_verified_action": "ACQ-865 done 2026-12-12T02:05Z: Built the general guide pets-assisted-living-illinois (names no community) as review PR #271 against main from claude/pets-assisted-living-guide (4c09874, corr…",
+ "last_verified_action": "ACQ-871 done 2026-12-12T02:24Z: Applied corrections 1-4 and both recommended additions to assisted-living-staffing-night-illinois in one commit 450f698 (PR #272): answer scoped to licensed as…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24185,19 +24232,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T02:16Z",
+   "utc": "2026-12-12T02:24Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 12,
+   "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
     "correction:9d40121",
     "verification:9d40121",
-    "guide:PR #271"
+    "guide:PR #271",
+    "review_packet:ops/reviews/assisted-living-staffing-night-illinois.md",
+    "correction:450f698"
    ],
    "current": {
-    "what": "ACQ-870",
-    "since_utc": "2026-12-12T02:16Z"
+    "what": "ACQ-872",
+    "since_utc": "2026-12-12T02:24Z"
    }
   },
   "monitor": {
