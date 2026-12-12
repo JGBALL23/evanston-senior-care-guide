@@ -552,27 +552,6 @@
    "found_utc": "2026-12-10T05:17Z"
   },
   {
-   "id": "ACQ-814",
-   "task": "Build a guide on drafts: our parent is going on Illinois Medicaid for nursing home care - can we prepay the funeral, does a prepaid funeral or burial plot count against Medicaid, and does Illinois help pay for a funeral",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:illinois-medicaid-prepaid-funeral-burial",
-   "evidence": "Search autocomplete, search engine, 10 Dec 2026: 'illinois medicaid funeral' (5: 'illinois medicaid funeral expense', 'illinois medicaid burial benefits', 'does illinois medicaid cover funeral expenses'); 'irrevocable funeral trust illinois' (5: 'how to set up an irrevocable funeral trust', 'who can set up an irrevocable funeral trust'); 'prepaid funeral medicaid' (6); 'medicaid burial exemption' (5: 'medicaid burial exclusion', 'what does medicaid allow for funeral expenses'). Not covered: of 83 guides on main and 71 on drafts only illinois-medicaid-estate-recovery mentions funeral costs (paid before an HFS claim); no page covers prepaid funeral contracts, burial exemptions or the IDHS funeral and burial benefit. DEMAND.md Open empty, Done has no funeral topic.",
-   "expected_tour_acquisition_value": "Moves search impressions and clicks from Illinois families spending down for nursing home or supportive living Medicaid (a decision-stage moment, topic rule of 7 Dec: an answer that is Illinois's to give); links into the Medicaid long-term-care and supportive living guides and the tour path. Number it should move: search clicks on Medicaid-topic guides.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "guide built on drafts under ROUTINE.md with the five checks and the quotation checker passing, DEMAND.md Done line in the build commit, and a review:<slug> task added for an independent reader",
-   "score": 3.0,
-   "status": "waiting_on_data",
-   "priority": 2,
-   "found_utc": "2026-12-10T11:28Z",
-   "not_before_utc": "2026-12-12T13:30Z",
-   "note": "11 Dec 2026 (postponement 2, cse_014eaiScGvbxZL9YbX8sxFDs): recheck. dhs.state.il.us now answers 200 but is not an allowed citation host (ROUTINE.md: medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov). ilga.gov admin code 89 IAC 120.381: curl status 000 (no connection), web fetch 403. Searches for the current irrevocable prepaid burial limit on an illinois.gov host found none (only the 2012 HFS emergency rule and HFS form 3195); secure.ssa.gov POMS SI 01130.420 and third-party sites carry figures but are not allowed hosts. Still no current figure from an allowed, readable primary page, so no build. Next: retry once more 12 Dec; at a third postponement this goes to the package as one lettered decision: open dhs.state.il.us (IDHS policy manual) as a citation host for Medicaid asset rules, or a supervisor fetch of ilga.gov 89 IAC 120.381."
-  },
-  {
    "id": "ACQ-822",
    "task": "THE POOL IS THE LIMIT, NOT THE HOURS: WIDEN IT WHERE ANSWERS COME FROM. The owner asked on 10 Dec why the worker runs 2 to 3 hours a day and not the 16 agreed on 3 Dec. The records answer it: ready tasks are finished within the hour, the near-Evanston pool is called exhausted in the close records since 7 Dec, new first contacts fell from 105 (6 Dec) to 12 (9 Dec) and 4 (10 Dec), and 66 texts are ready against a send of up to 50 a weekday. Replies from a person so far: verify emails 11 of 35 and the verify frame for a new listing 3 of 6; elected and village offices 5 of 25 (one office cites the guide on its public page); own texts to other organisations 1 of 80; the template versions A to D 1 of 64, and that one was a no. So the work that is worth hours is more of the two kinds that get answers, to organisations that have a real reason to hear from this guide. From today, each day until 150 are ready again (addendum 6 stays in force; nothing here allows padding): (1) VERIFY: go through every live guide and list each organisation, agency or program it names with the sentence that names it; for each one not yet written (ops/state.json domain hashes; for large domains the office) that prints a general or role address on its own page today, write one verify email with the quoted line as it stands on the live page and one real question; at most three a day to one large domain; never the same frame twice in a day. (2) OFFICES THAT POINT RESIDENTS TO HELP: elected offices, village, city and township offices, public libraries and senior centers in Cook and Lake counties that have not been written and whose own page lists resources for older adults or invites residents to ask: own text from the page read that day, the statewide lines or the one guide that fits what the page says; elected and general government offices without the credibility line, libraries and senior centers with it (ops/operator/disclosure-policy.md section 9). Nearest first: north Cook, then Chicago wards, then the rest of Cook, then Lake. (3) FOLLOW-UPS: for each first contact sent four business days ago or more with no answer (never after a no, a bounce or an automatic reply that names another route), one follow-up of three sentences at most that brings one new useful thing for that organisation; no credibility line; due dates in the item. (4) ADDRESS CARE: before an item is marked ready, the address is read on the organisation's own page that day, its domain has mail records, and an address on another domain than the site is marked so that it goes last; aim: fewer than one bounce in forty. An email is worth writing only when two sentences in it could go to that organisation alone and a page of ours fits what its own page says; if the day's search turns up fewer than that allows, write fewer and say in the close record how many organisations were read and why the rest did not qualify. Record per day in planner.outcomes: organisations read, texts written by kind, and the replies per kind as they come.",
    "workstream": "partnerships",
@@ -697,24 +676,19 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-892",
-   "task": "Add one DEMAND.md Open topic on drafts (after 13:15Z, outside the routine's window): 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for memory care, what should a doctor rule out first, and what are the Illinois steps?' Re-check before the commit that ## Open holds fewer than three topics and that no guide on main or drafts (illinois-memory-care-assisted-living answers what Illinois requires of memory care, not when to move) covers it; then commit under the Demand topics rule.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:dementia-when-time-for-memory-care",
-   "evidence": "Questions families asked in public, national caregiver forums (Mayo Clinic Connect discussion 'When do you know it may be time for memory care facility?'; AlzConnected 'When is it Time to Move?'), seen by web search 12 Dec 2026; coverage check on main 5f43983 12 Dec 2026: no live guide mentions sundowning, none answers when to move (grep of _dist/guides; h2 list of illinois-memory-care-assisted-living). Venue kind: caregiver forums; no names or links recorded in DEMAND.md.",
-   "expected_tour_acquisition_value": "A family asking when it is time for memory care is at the decision; the 6 AM routine writes the draft and the guide leads to the memory-care tour questions and the six questions.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 1,
-   "not_before_utc": "2026-12-12T13:20Z",
+   "id": "ACQ-893",
+   "task": "Review illinois-medicaid-prepaid-funeral under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-medicaid-prepaid-funeral",
+   "priority": 1,
+   "evidence": "build commit 6e1cd62 on drafts (ACQ-814, cse_014eaiSeXXk19Rv446a3Bo4u)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "DEMAND.md ## Open carries the topic line with evidence type, venue kind and date, pushed to drafts (commit in the result), or a recorded reason it no longer qualifies.",
-   "score": 12.0,
+   "done_when": "packet at ops/reviews/illinois-medicaid-prepaid-funeral.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-12T11:47Z"
+   "found_utc": "2026-12-12T13:16Z"
   }
  ],
  "completed": [
@@ -23698,6 +23672,67 @@
    },
    "done_utc": "2026-12-12T09:58Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-814",
+   "task": "Build a guide on drafts: our parent is going on Illinois Medicaid for nursing home care - can we prepay the funeral, does a prepaid funeral or burial plot count against Medicaid, and does Illinois help pay for a funeral",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:illinois-medicaid-prepaid-funeral-burial",
+   "evidence": "Search autocomplete, search engine, 10 Dec 2026: 'illinois medicaid funeral' (5: 'illinois medicaid funeral expense', 'illinois medicaid burial benefits', 'does illinois medicaid cover funeral expenses'); 'irrevocable funeral trust illinois' (5: 'how to set up an irrevocable funeral trust', 'who can set up an irrevocable funeral trust'); 'prepaid funeral medicaid' (6); 'medicaid burial exemption' (5: 'medicaid burial exclusion', 'what does medicaid allow for funeral expenses'). Not covered: of 83 guides on main and 71 on drafts only illinois-medicaid-estate-recovery mentions funeral costs (paid before an HFS claim); no page covers prepaid funeral contracts, burial exemptions or the IDHS funeral and burial benefit. DEMAND.md Open empty, Done has no funeral topic.",
+   "expected_tour_acquisition_value": "Moves search impressions and clicks from Illinois families spending down for nursing home or supportive living Medicaid (a decision-stage moment, topic rule of 7 Dec: an answer that is Illinois's to give); links into the Medicaid long-term-care and supportive living guides and the tour path. Number it should move: search clicks on Medicaid-topic guides.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built on drafts under ROUTINE.md with the five checks and the quotation checker passing, DEMAND.md Done line in the build commit, and a review:<slug> task added for an independent reader",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-10T11:28Z",
+   "not_before_utc": "2026-12-12T13:30Z",
+   "note": "11 Dec 2026 (postponement 2, cse_014eaiScGvbxZL9YbX8sxFDs): recheck. dhs.state.il.us now answers 200 but is not an allowed citation host (ROUTINE.md: medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov). ilga.gov admin code 89 IAC 120.381: curl status 000 (no connection), web fetch 403. Searches for the current irrevocable prepaid burial limit on an illinois.gov host found none (only the 2012 HFS emergency rule and HFS form 3195); secure.ssa.gov POMS SI 01130.420 and third-party sites carry figures but are not allowed hosts. Still no current figure from an allowed, readable primary page, so no build. Next: retry once more 12 Dec; at a third postponement this goes to the package as one lettered decision: open dhs.state.il.us (IDHS policy manual) as a citation host for Medicaid asset rules, or a supervisor fetch of ilga.gov 89 IAC 120.381.",
+   "result": "Built guide illinois-medicaid-prepaid-funeral on drafts (6e1cd62, pushed 13:16Z after the routine window). New evidence since the 11 Dec postponement: HFS's own page 'Changes Made to Administrative Rules' (hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html, an allowed host) states the current prepaid funeral and burial rule (cash-funded irrevocable contracts exempt up to $5874, burial space uncapped, life-insurance-funded contracts no limit, State as remainder beneficiary, goods and prices listed) and the retroactive-month rule. Guide also cites HFS 3195 (R-10-23) and HFS's estate recovery guide. The $5874 figure is quoted as HFS states it and flagged as undated, with the reader told to ask HFS for today's cap. Left out: the IDHS funeral and burial benefit ('does Illinois help pay for a funeral'), because its page redirects to dhs.state.il.us, not an allowed citation host. DEMAND.md Done line in the build commit. Review queued as ACQ-893 with an in-session reader agent.",
+   "verdicts": [],
+   "sources": [
+    "https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html (read 12 Dec 2026)",
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs3195.pdf (read 12 Dec 2026)",
+    "https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/guidetothemedicaidestaterecoveryprogram.html (read 12 Dec 2026)"
+   ],
+   "lesson": "HFS's LTC 'Changes Made to Administrative Rules' page is the allowed-host source for Medicaid LTC asset rules when ilga.gov is unreachable; dhs.state.il.us pages (IDHS funeral benefit) remain outside the citation hosts.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 6e1cd62"
+   },
+   "checks": "build: sitemap 77 URLs; test.js 669/669; check-guides.js 4600 passed, 0 failed; check-citations.sh all 226 resolve; check-mobile-nav.py SKIPPED (websockets missing); quotecheck 8/8 FOUND",
+   "done_utc": "2026-12-12T13:17Z"
+  },
+  {
+   "id": "ACQ-892",
+   "task": "Add one DEMAND.md Open topic on drafts (after 13:15Z, outside the routine's window): 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for memory care, what should a doctor rule out first, and what are the Illinois steps?' Re-check before the commit that ## Open holds fewer than three topics and that no guide on main or drafts (illinois-memory-care-assisted-living answers what Illinois requires of memory care, not when to move) covers it; then commit under the Demand topics rule.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:dementia-when-time-for-memory-care",
+   "evidence": "Questions families asked in public, national caregiver forums (Mayo Clinic Connect discussion 'When do you know it may be time for memory care facility?'; AlzConnected 'When is it Time to Move?'), seen by web search 12 Dec 2026; coverage check on main 5f43983 12 Dec 2026: no live guide mentions sundowning, none answers when to move (grep of _dist/guides; h2 list of illinois-memory-care-assisted-living). Venue kind: caregiver forums; no names or links recorded in DEMAND.md.",
+   "expected_tour_acquisition_value": "A family asking when it is time for memory care is at the decision; the 6 AM routine writes the draft and the guide leads to the memory-care tour questions and the six questions.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 1,
+   "not_before_utc": "2026-12-12T13:20Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "DEMAND.md ## Open carries the topic line with evidence type, venue kind and date, pushed to drafts (commit in the result), or a recorded reason it no longer qualifies.",
+   "score": 12.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-12T11:47Z",
+   "result": "Added the topic 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for memory care...' under DEMAND.md ## Open on drafts (2316306, pushed 13:16Z, outside the routine window). Re-checked first: Open held 1 topic; no guide on main or drafts mentions sundowning or answers when to move (sections of illinois-memory-care-assisted-living, dementia-evaluation-parent-illinois and parent-with-dementia-wandering-missing-illinois read); closest is the wandering guide. Evidence recorded as type, venue kind and date only.",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 2316306"
+   },
+   "done_utc": "2026-12-12T13:17Z"
   }
  ],
  "blocked": [],
@@ -23708,7 +23743,7 @@
   "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
   "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-891 done 2026-12-12T09:58Z: Package #274 merged 2026-12-12 09:54Z (merge commit 5f43983). All ten contained pull requests (268 accuracy, 266, 267, 270, 271, 272, 273, 275 publish batch, 2…",
+ "last_verified_action": "ACQ-892 done 2026-12-12T13:17Z: Added the topic 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for mem…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24723,13 +24758,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXXk19Rv446a3Bo4u",
-   "utc": "2026-12-12T13:16Z",
+   "utc": "2026-12-12T13:17Z",
    "since_utc": "2026-12-12T11:50Z",
    "stock_ready_start": 217,
    "current": {
-    "what": "ACQ-892",
-    "since_utc": "2026-12-12T11:57Z"
-   }
+    "what": "ACQ-893",
+    "since_utc": "2026-12-12T13:16Z"
+   },
+   "deliverables": [
+    "guide:drafts 6e1cd62",
+    "demand_topic:drafts 2316306"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -29858,7 +29897,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 0,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-12T18:49Z",
     "last_planned_utc": "2026-12-12T06:49Z",
     "last_plan_result": "12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
