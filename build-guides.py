@@ -1184,6 +1184,13 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
     "va_pgcss": ('VA.gov — The Program of General Caregiver Support Services',
                 'https://www.va.gov/the-program-of-general-caregiver-support-services/'),
+    # Staffing guide, 12 Dec 2026 (ESCG worker ACQ-869): the assisted living
+    # code's personnel section and its Alzheimer's and dementia programs
+    # section, read on ftp.ilga.gov.
+    "iac_295_3000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3000 \u2014 Personnel Requirements, Qualifications and Training (Assisted Living and Shared Housing Establishment Code)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30000R.html'),
+    "iac_295_4060": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4060 \u2014 Alzheimer\'s and Dementia Programs',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40600R.html'),
 }
 
 
@@ -17254,6 +17261,116 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "assisted-living-staffing-night-illinois",
+        "bridge": ("The night staffing you need to ask about depends on what your "
+                   "parent needs at night, which is worth settling before the "
+                   "tour."),
+        "reviewed": "2026-12-12",
+        "title": "Assisted Living Staffing in Illinois: Who Is Awake at Night?",
+        "h1": "Does an Illinois assisted living have staff awake at night, and how many staff must it have?",
+        "desc": ("Illinois requires one staff member awake, on duty and on site "
+                 "around the clock in assisted living. The rules on numbers, "
+                 "memory care and what to ask."),
+        "intent": "assisted living staff at night Illinois staffing ratio",
+        "answer": ("Yes. Illinois&rsquo;s assisted living code says an assisted "
+                   "living establishment must have <strong>at least one staff "
+                   "member awake, on duty and on site 24 hours a day</strong>, "
+                   "and at least one direct care staff person with current adult "
+                   "CPR certification on duty at all times. The personnel section "
+                   "sets no number of residents per staff member; it requires "
+                   "staff sufficient to meet residents&rsquo; needs around the "
+                   "clock. Programs for people with Alzheimer&rsquo;s disease and "
+                   "related disorders must also provide at least <strong>1.4 hours "
+                   "of services per resident per day</strong>. Ask each community "
+                   "how many staff work at night and at weekends."),
+        "sources": srcs("iac_295_3000", "iac_295_4060"),
+        "body": [
+            ("What Illinois requires around the clock", [
+                "<p>The rules for licensed assisted living and shared housing "
+                "establishments are in Part 295 of the Illinois Administrative "
+                "Code. Its personnel section says: &ldquo;Assisted living "
+                "establishments shall have at least one staff member awake, on "
+                "duty and on site 24 hours per day.&rdquo;</p>",
+                "<p>It also requires someone trained in CPR: &ldquo;The "
+                "establishment shall have on duty at all times at least one direct "
+                "care staff person who has obtained cardiopulmonary resuscitation "
+                "(CPR) training specific to adults&rdquo;, and that person must "
+                "have current CPR certification.</p>",
+                "<p>Shared housing establishments, a smaller licensed setting, "
+                "have a different rule in the same section: &ldquo;Shared housing "
+                "establishments shall have at least one staff member on site at "
+                "all times&rdquo;, with exceptions for short absences such as "
+                "taking a resident to the emergency room.</p>",
+            ]),
+            ("Is there a staff-to-resident ratio?", [
+                "<p>The personnel section does not set a number of residents per "
+                "staff member. It sets the standard in words: &ldquo;The "
+                "establishment shall have staff sufficient in number with "
+                "qualifications, adequate skills, education and experience to "
+                "meet the 24 hour scheduled and unscheduled needs of "
+                "residents&rdquo;. It lists what that staff must be able to "
+                "provide for the residents living there now, including the "
+                "services in each resident&rsquo;s service plan, &ldquo;general "
+                "supervision, and the ability to intervene in a crisis&rdquo;, and "
+                "&ldquo;Evacuation of residents during emergencies&rdquo;.</p>",
+                "<p>When residents cannot get out on their own, the rule asks for "
+                "more: &ldquo;If an establishment accepts individuals with "
+                "impairments that prevent them from independently moving to an "
+                "area of safety, sufficient staff must be present and awake to "
+                "enable these residents to move to a safe area 24 hours per "
+                "day.&rdquo; If your parent could not leave the building alone in "
+                "an emergency, ask how the community meets that rule at night.</p>",
+            ]),
+            ("Memory care: the extra rules", [
+                "<p>Part 295 has a separate section for Alzheimer&rsquo;s and "
+                "dementia programs. It says: &ldquo;If an establishment accepts any "
+                "individuals with cognitive impairments that prevent them from "
+                "safely evacuating the establishment independently, sufficient "
+                "staff members shall be present and awake 24 hours a day to assist "
+                "in evacuation.&rdquo;</p>",
+                "<p>An establishment that offers a special program for people with "
+                "Alzheimer&rsquo;s disease and related disorders must, among other "
+                "things, staff it so that &ldquo;At a minimum, at least one staff "
+                "member shall be awake and on duty at all times&rdquo;, and "
+                "&ldquo;At a minimum, provide 1.4 hours of services per resident "
+                "per day.&rdquo; The section defines those services as "
+                "&ldquo;assistance with activities of daily living, "
+                "activities-based programming, and services delivered to the "
+                "resident to meet the unique needs of residents with "
+                "dementia&rdquo;. <a href=\"/guides/illinois-memory-care-assisted-living/\">"
+                "The guide to what Illinois requires of memory care</a> covers the "
+                "rest of that section.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>How many staff are awake and on site overnight, and how many "
+                "residents live here now?</li>"
+                "<li>Is the night and weekend staffing different from weekdays?</li>"
+                "<li>Who is on duty at night with current CPR certification?</li>"
+                "<li>Is a nurse on site, and if not at night, whom do staff call?</li>"
+                "<li>If our parent could not leave the building alone in an "
+                "emergency, how would staff move them to safety at night?</li>"
+                "<li>For memory care: how do you meet the 1.4 hours of services "
+                "per resident per day?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every community you visit, and if "
+                "you can, visit once in the evening as well as in the day. "
+                "<a href=\"/guides/check-illinois-inspection-records/\">How to check "
+                "Illinois inspection records</a> explains where to look up what "
+                "the state found on its own visits.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you compare what each "
+                "community charges for the care it provides. If you are not yet "
+                "sure which level of care your parent needs, the <a href=\"/\">free "
+                "six-question assessment</a> on this site asks for no name, no "
+                "email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -17850,14 +17967,18 @@ RELATED = {
         "assisted-living-cost-illinois",
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
+    # 12 Dec 2026 (ESCG worker ACQ-869): the staffing guide replaces assisted-living-money-runs-out-illinois
+    # here (it keeps three other inbound links).
     "assisted-living-quote-checklist-illinois": [
-        "assisted-living-money-runs-out-illinois",
+        "assisted-living-staffing-night-illinois",
         "couple-different-care-needs-assisted-living-illinois",
         "illinois-assisted-living-rate-increase"],
+    # 12 Dec 2026 (ESCG worker ACQ-869): the staffing guide replaces illinois-medicaid-long-term-care
+    # here (it keeps seven other inbound links).
     "pay-for-memory-care-illinois": [
         "illinois-memory-care-assisted-living",
         "illinois-supportive-living-program",
-        "illinois-medicaid-long-term-care"],
+        "assisted-living-staffing-night-illinois"],
     "illinois-life-plan-contracts": [
         "independent-living-evanston",
         "levels-of-senior-care-explained",
@@ -17987,6 +18108,12 @@ RELATED = {
         "call-medicare-for-parent-authorization",
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship"],
+    # Staffing guide, 12 Dec 2026 (ESCG worker ACQ-869): named from the
+    # memory care payment guide and the quote checklist.
+    "assisted-living-staffing-night-illinois": [
+        "illinois-memory-care-assisted-living",
+        "check-illinois-inspection-records",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -18766,6 +18893,11 @@ CARDS = {
         "Brothers and sisters disagree about a parent's care",
         "How to hold the family meeting: what to settle, the Illinois papers "
         "that decide who can sign, and help for a sibling in another state."),
+    "assisted-living-staffing-night-illinois": (
+        "Checking a community",
+        "Who is awake at night in an Illinois assisted living?",
+        "One staff member awake and on site around the clock, no set ratio, "
+        "1.4 hours a day in memory care, and what to ask on the tour."),
 }
 
 
