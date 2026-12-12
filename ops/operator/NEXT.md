@@ -54,7 +54,7 @@ Tue 15 Dec, first: em-1215q02, q04, q06, q07, q08 (PJ14), em-1215a, em-1215b (PJ
 
 Thu 17 Dec, first: em-1217g01, em-1217g02 (caregiver groups, one question each; ops/proposals/caregiver-groups-questions-2026-12-11.md), em-1217m06, em-1217m07 (PJ18; named business mailboxes: read the address on the page named in the item), em-1217g03, then whatever ready item comes next by date.
 
-Fri 18 Dec, first: em-1218r01 to em-1218r06 (retiree associations and clubs of older adults: one question each, no link; added 12 Dec 00:45Z, ops/proposals/retiree-clubs-questions-2026-12-12.md; three go to gmail.com role mailboxes carrying the club's name, so at most three to that domain that day), then whatever ready item comes next by date.
+Fri 18 Dec, first: em-1218r01 to em-1218r06 (retiree associations and clubs of older adults: one question each, no link; added 12 Dec 00:29Z, ops/proposals/retiree-clubs-questions-2026-12-12.md; three go to gmail.com role mailboxes carrying the club's name, so at most three to that domain that day), then whatever ready item comes next by date.
 
 Not in the list: em-1211L05 (status hold; its domain received em-1211G07 on 11 Dec, so not before a week has passed and Gmail shows no answer from that domain); em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (left out on 11 Dec for an address domain without a mail server; its 9 Dec note says the address was moved to a domain with MX: check MX on the day and, if present, it may go on Tue 15 Dec).
 
