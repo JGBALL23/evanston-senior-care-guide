@@ -22,7 +22,7 @@ Seen 12 Dec 2026 by cse_014eaiScHoSKKwGoJ3RSdEg4 (park districts' older-adult pr
 | New Trier Township High School, Human Resources | Winnetka | employer benefits desk | https://www.newtrier.k12.il.us/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
 | Glenbrook High Schools District 225, Human Resources | Glenview | employer benefits desk | https://www.glenbrook225.org/departments/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
 
-## Read by the supervising session, 12 Dec 2026 (16:00 to 16:20 UTC, in the owner's browser)
+## Read by the supervising session, 12 Dec 2026 (15:50 to 15:57 UTC, in the owner's browser)
 
 Five opened; one email written. The list is not a reserve: most of what could not be read by a worker has no route or no care ministry either. Before adding a site here, check that the domain belongs to the organisation named.
 
