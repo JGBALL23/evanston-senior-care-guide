@@ -632,6 +632,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-864",
+   "task": "Verify the corrected sentence of commit ab8debf to illinois-benefit-access-program (branch claude/benefit-access-local-link)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:ab8debf",
+   "priority": 1,
+   "evidence": "review branch claude/benefit-access-local-link commit ab8debf (local-search improvement of 12 Dec)",
+   "expected_tour_acquisition_value": "quality gate before the link reaches the live guide with the most search clicks",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-12T01:36Z"
   }
  ],
  "completed": [
@@ -22981,6 +22996,28 @@
    },
    "done_utc": "2026-12-12T01:04Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-863",
+   "task": "Verify the sentence commit 0dada2f adds to illinois-benefit-access-program (branch claude/benefit-access-local-link)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:0dada2f",
+   "priority": 1,
+   "evidence": "review branch claude/benefit-access-local-link commit 0dada2f (local-search improvement of 12 Dec)",
+   "expected_tour_acquisition_value": "quality gate before the link reaches the live guide with the most search clicks",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T01:26Z",
+   "result": "Reader (fresh-context agent) checked 0dada2f: 14 quotations found; the new sentence had a scope defect (its office, Progress Center, serves people with a disability and has no office near Evanston). Reopened with C1: name the City of Evanston Senior Social Services Benefit Access help (847-866-2919, aging@cityofevanston.org). C1 applied in ab8debf (City page added to sources; Progress Center sentence removed); R1 (under-65 processing rule) not applied until confirmed on a Department on Aging page. PR #270 opened against main. A second reader check of ab8debf is queued as its own verify task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md"
+   },
+   "done_utc": "2026-12-12T01:36Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -22991,7 +23028,7 @@
   "picked": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
   "why": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-862 done 2026-12-12T01:04Z: A second independent reader (fresh-context agent, this session) re-read every sentence changed by drafts e2f99c0 against the Report Card summary and Medicare.g…",
+ "last_verified_action": "ACQ-863 done 2026-12-12T01:36Z: Reader (fresh-context agent) checked 0dada2f: 14 quotations found; the new sentence had a scope defect (its office, Progress Center, serves people with a disab…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24006,10 +24043,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:23Z",
+   "utc": "2026-12-12T01:36Z",
    "since_utc": "2026-12-12T00:51Z",
    "stock_ready_start": 94,
-   "productive_min": 14,
+   "productive_min": 25,
    "deliverables": [
     "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
     "correction:drafts e2f99c0",
@@ -24019,8 +24056,13 @@
     "project:PJ25 investigate",
     "lab:conversion built step:PJ25, packet:ops/proposals/pj-language-questions-2026-12-12.md",
     "project:PJ18 measure",
-    "lab:partners built step:PJ18, packet:ops/proposals/pj18-move-firms-2026-12-12.md"
-   ]
+    "lab:partners built step:PJ18, packet:ops/proposals/pj18-move-firms-2026-12-12.md",
+    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+   ],
+   "current": {
+    "what": "ACQ-864",
+    "since_utc": "2026-12-12T01:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -28689,9 +28731,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     267
+     267,
+     270
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
