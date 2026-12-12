@@ -695,6 +695,26 @@
    "found_utc": "2026-12-12T09:57Z",
    "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
+  },
+  {
+   "id": "ACQ-892",
+   "task": "Add one DEMAND.md Open topic on drafts (after 13:15Z, outside the routine's window): 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for memory care, what should a doctor rule out first, and what are the Illinois steps?' Re-check before the commit that ## Open holds fewer than three topics and that no guide on main or drafts (illinois-memory-care-assisted-living answers what Illinois requires of memory care, not when to move) covers it; then commit under the Demand topics rule.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:dementia-when-time-for-memory-care",
+   "evidence": "Questions families asked in public, national caregiver forums (Mayo Clinic Connect discussion 'When do you know it may be time for memory care facility?'; AlzConnected 'When is it Time to Move?'), seen by web search 12 Dec 2026; coverage check on main 5f43983 12 Dec 2026: no live guide mentions sundowning, none answers when to move (grep of _dist/guides; h2 list of illinois-memory-care-assisted-living). Venue kind: caregiver forums; no names or links recorded in DEMAND.md.",
+   "expected_tour_acquisition_value": "A family asking when it is time for memory care is at the decision; the 6 AM routine writes the draft and the guide leads to the memory-care tour questions and the six questions.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 1,
+   "not_before_utc": "2026-12-12T13:20Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "DEMAND.md ## Open carries the topic line with evidence type, venue kind and date, pushed to drafts (commit in the result), or a recorded reason it no longer qualifies.",
+   "score": 12.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-12T11:47Z"
   }
  ],
  "completed": [
@@ -24703,9 +24723,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeqsKJDKTcep7K5JdS",
-   "utc": "2026-12-12T11:02Z",
+   "utc": "2026-12-12T11:48Z",
    "since_utc": "2026-12-12T10:32Z",
-   "stock_ready_start": 217
+   "stock_ready_start": 217,
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -29851,9 +29872,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-12T11:52Z",
-    "last_planned_utc": "2026-12-11T11:52Z",
-    "last_plan_result": "Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinois (3 suggestions) = keyword variant of illinois-supportive-living-program ('What it is, and what it is not'); medicaid respite care illinois…"
+    "cooldown_until_utc": "2026-12-13T11:48Z",
+    "last_planned_utc": "2026-12-12T11:48Z",
+    "last_plan_result": "Planned on the same evidence as sweep demand-questions in this session (which added ACQ-892); no further candidate passed: trial stay = respite variant, other gaps without a public family question today."
    },
    {
     "id": "search",
@@ -30283,6 +30304,7 @@
    }
   ],
   "log": [
+   "2026-12-12T11:48Z demand +0: Planned on the same evidence as sweep demand-questions in this session (which added ACQ-892); no further candidate passed: trial stay = respite variant, other …",
    "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
    "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
    "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
@@ -30321,8 +30343,7 @@
    "2026-12-08T05:19Z publish +0: 8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
    "2026-12-08T05:19Z build +0: 8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No …",
    "2026-12-07T17:27Z publish +0: 7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for pa…",
-   "2026-12-07T17:27Z build +0: 7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z…",
-   "2026-12-07T08:48Z demand +0: 7 Dec 2026 second pass: Google suggestions read 7 Dec for when to move a parent to memory care (3), respite stay in assisted living (3), Parkinson's assisted l…"
+   "2026-12-07T17:27Z build +0: 7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -30397,10 +30418,10 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-11T11:52Z",
-    "next_check_utc": "2026-12-12T11:52Z",
-    "last_result": "Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Console read. Candidates: supportive living vs assisted living Illinois (3 suggestions) = keyword variant of illinois-supportive-living-program …",
-    "last_added": 0,
+    "last_checked_utc": "2026-12-12T11:48Z",
+    "next_check_utc": "2026-12-13T11:48Z",
+    "last_result": "12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web searches for public family questions. Passed: 'when is it time for memory care' with sundowning and caregiver exhaustion (caregiver forums …",
+    "last_added": 1,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
    {
@@ -30540,6 +30561,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
    "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
    "2026-12-12T06:49Z search-console +0: 12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; …",
    "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…",
@@ -30598,8 +30620,7 @@
    "2026-12-08T00:13Z channel-yield +0: Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec:…",
    "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
    "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
-   "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
-   "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…"
+   "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -51643,9 +51664,9 @@
     "2027-01-01"
    ],
    "target_was": "150 items in all until 2026-12-12T04:39Z; since then every one of the next five sending days is filled to 50 (helper v4.9.2)",
-   "rest_until_utc": "2026-12-12T11:44Z",
-   "rest_set_utc": "2026-12-12T08:44Z",
-   "rest_reason": "cse_014eaiSdJuhaVAdzihL3DQNr, 12 Dec 08:50Z: civic and service clubs (Kiwanis walled by bot check, Lions only a personal mailbox) and estate-sale and downsizing firms (contacted, placeholder or unreachable) gave nothing; congregations gave 1 of about 25 domains (most walled). Follows the previous session's empty home-modification, alumni, libraries, funeral-home, practices and elder-law batches: the pool near Evanston is largely used up (NEXT.md section 5)."
+   "rest_until_utc": "2026-12-12T14:47Z",
+   "rest_set_utc": "2026-12-12T11:47Z",
+   "rest_reason": "cse_014eaiSeqsKJDKTcep7K5JdS, 12 Dec 11:47Z: three classes gave nothing: (1) verify-our-line: every organisation linked from a live page on main 5f43983 was checked by domain hash and is already contacted or queued; (2) township, village, park district and library senior services near Evanston: all written to except New Trier Township, whose site walls automated reads (added to ops/operator/walled-sites.md); (3) adult day services: all 8 qualifying domains contacted or queued (ops/research/stock-pool-check-2026-12-12.md, read today). The pool near Evanston needs new organisations or new lines of ours before more stock."
   }
  },
  "owner_decisions": [
