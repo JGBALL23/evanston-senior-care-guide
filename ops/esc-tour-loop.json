@@ -24004,10 +24004,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T14:24Z",
-  "event": "Make controller: completion of cse_014eaiSasRTtmDkVqNjcSVTL",
-  "picked": "ACQ-900 ready (13 Dec item, left); PJ08 step recorded",
-  "why": "Worked: PJ08 measured (em-1209g03 a genuine kept open of the who-to-call sheet; next offers to the government-office class); 0 tour requests; stopped: usage-reserve (15.5 of 16 h used, too little left for a lab sprint); resume: reserve frees from 15:43Z"
+  "utc": "2026-12-12T14:25Z",
+  "event": "Make controller: completion of cse_014eaiScLAZmbbwos9BBWaBV",
+  "picked": "ACQ-900 ready (not_before 13 Dec 06:00Z)",
+  "why": "Worked: ACQ-900 left for 13 Dec (it is that day's one local-search improvement; 12 Dec's was #280). stopped: usage-reserve (15.5 of 16 h used in 24 h, too little for a lab sprint that builds); resume: reserve has room, or 13 Dec 05:00Z package cut"
  },
  "last_verified_action": "ACQ-904 done 2026-12-12T14:18Z: Second independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) checked every sentence changed by drafts d7da318 against the four sources read 12 Dec 2026: q…",
  "last_stop": {
@@ -25024,15 +25024,82 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeaLAjWYCS4ggS4eob",
-   "utc": "2026-12-12T14:24Z",
-   "since_utc": "2026-12-12T14:24Z",
-   "stock_ready_start": 217
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeaLAjWYCS4ggS4eob",
+    "start_utc": "2026-12-12T14:24Z",
+    "end_utc": "2026-12-12T14:25Z",
+    "launch": "completion of cse_014eaiScLAZmbbwos9BBWaBV",
+    "outcome": "Worked: ACQ-900 left for 13 Dec (it is that day's one local-search improvement; 12 Dec's was #280). stopped: usage-reserve (15.5 of 16 h used in 24 h, too little for a lab sprint that builds); resume: reserve has room, or 13 Dec 05:00Z package cut",
+    "done": 0,
+    "changed": 0,
+    "tasks": "ACQ-900 ready (not_before 13 Dec 06:00Z)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-12T14:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.6,
+    "budget_used_hours_7d": 23.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "usage-reserve",
+    "considered": "ACQ-900: held to its date by the one-local-search-improvement-a-day rule (#280 was today's). Monitor: not due (last 11:02Z). Package: cut done today, next 13 Dec 05:00Z. Stock: resting until 14:47Z. Projects: none due (PJ23 16:00Z, PJ28 13 Dec). Lab lens retrospective due but beyond_cadence; a sprint needs about an hour and only about 30 minutes of the 16-hour daily reserve remained. Frontier not due. Fallback skipped for the same budget reason.",
+    "resume_when": "usage reserve has room again (rolling 24 h), or 13 Dec 05:00Z package cut, ACQ-900 at 13 Dec 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 217,
+     "ready_end": 217,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-900",
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScLAZmbbwos9BBWaBV",
     "start_utc": "2026-12-12T14:21Z",
@@ -30018,60 +30085,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaeteubNJLaa6Xooqh",
-    "start_utc": "2026-12-08T22:27Z",
-    "end_utc": "2026-12-08T22:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inbox inspection I07 clean (0 tour requests, 0 new replies, no new send); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 151,
-    "next_due_utc": "2026-12-09T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no row added); plan and sweeps not due (search-console 9 Dec 05:22Z, planner/asset-gaps/draft-review 05:43Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z; NEVER IDLE inspect rota: I07 inbox, tour requests and sends clean; other rota rows inspected earlier today or due 10 Dec",
-    "resume_when": "monitor due 9 Dec 01:28Z; daily package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T14:24Z",
+   "written_utc": "2026-12-12T14:25Z",
    "eligible_now": 3,
    "next_due": [
     {
@@ -53330,5 +53347,5 @@
    ]
   }
  },
- "next_discovery": "PJ28 (deciding alone) guide verified on drafts and enters the publish batch at the 13 Dec 05:00Z cut; ACQ-900 (move-out guide, Evanston ombudsman) is 13 Dec local-search improvement; PJ08/PJ23 reads from 15:00Z today; operator stock rest ends 14:47Z. Retrospective lens still due (three projects parked as steps; lens record refused under 10 minutes)."
+ "next_discovery": "13 Dec 05:00Z package cut, then ACQ-900 (13 Dec local-search improvement) at 06:00Z; lab lens retrospective and operator stock (short by 55) wait for usage-reserve room. Nothing new waits on Joseph from this session."
 }
