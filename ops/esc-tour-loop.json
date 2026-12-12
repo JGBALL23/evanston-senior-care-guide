@@ -632,6 +632,40 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-874",
+   "task": "Build a guide as a review pull request against main (cites ilga.gov): 'Can an Illinois assisted living give my parent's medications, including insulin?' The three levels (medication reminders, supervision of self-administered medication, medication administration) as optional services (210 ILCS 9/70 as amended by P.A. 104-0589, eff. 24 July 2026, which added intramuscular injections; 77 Ill. Adm. Code 295.5000); who may give them (a licensed health care professional employed by the establishment; a certified medication aide under a registered nurse's supervision and delegation, except Schedule II controlled substances and any subcutaneous, intramuscular, intradermal or intravenous medication); the rule's own sentence on non-licensed staff with its '(Section 70 of the Act)' attribution, without claiming which text controls; the admission rule for routine insulin injections (9/75(c)(12)); storage, organizers and records (295.5000(e)-(j)); tour questions. Names no community.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-medication-help-illinois",
+   "evidence": "Search-presence finding 12 Dec 2026: the results page for 'can assisted living give my mother her medications insulin Illinois who can administer medication assisted living' shows code and statute copies (justia, ilga.gov, cornell), a 2015 federal compendium and bills, no Illinois answer written for a family. Read on ftp.ilga.gov 12 Dec 2026: 210 ILCS 9/70 (Source: P.A. 103-886, eff. 8-9-24; 104-589, eff. 7-24-26), P.A. 104-0589 (adds intramuscular injections), 77 IAC 295.5000, 210 ILCS 9/75(c)(12). main: medication levels appear only as one quoted line in how-long-to-move-into-assisted-living-illinois; ACQ-499 (queued) adds one line to the quote checklist only; no guide on who gives medications or insulin.",
+   "expected_tour_acquisition_value": "Whether a community can give a parent's medications or insulin decides whether assisted living is possible at all; a family that learns the Illinois levels and asks the right question books the tour instead of ruling assisted living out.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/assisted-living-medication-guide, quotecheck all FOUND, every suite passing, an independent reader's packet at ops/reviews/assisted-living-medication-help-illinois.md with counts and verdict, corrections applied and verified",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T02:33Z"
+  },
+  {
+   "id": "ACQ-875",
+   "task": "Review assisted-living-medication-help-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-medication-help-illinois",
+   "priority": 1,
+   "evidence": "build commit 8bcf5ea on claude/assisted-living-medication-guide (ACQ-874)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-medication-help-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-12T02:40Z"
   }
  ],
  "completed": [
@@ -24271,10 +24305,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T02:31Z",
+   "utc": "2026-12-12T02:40Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 29,
+   "productive_min": 30,
    "deliverables": [
     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
     "correction:9d40121",
@@ -24285,7 +24319,11 @@
     "verification:450f698",
     "verification:cfc9f9c",
     "guide:PR #272"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-875",
+    "since_utc": "2026-12-12T02:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29047,9 +29085,10 @@
     "open_prs": [
      266,
      271,
-     272
+     272,
+     273
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-12T05:33Z",
     "last_planned_utc": "2026-12-11T17:33Z",
     "last_plan_result": "11 Dec 2026 17:5xZ: evidence as the asset-gaps sweep this session (Search Console read of 9 Dec, main and drafts slugs, DEMAND.md open topic owned by the 6 AM routine until 30 hours pass, fresh search): no uncovered decision-stage need with qualifying evidence.",
@@ -29832,6 +29871,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-12T02:33Z",
+     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+     "key": "needs-assisted-living-medication-help-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 12 Dec 2026: results page for a family's question on assisted living giving medications and insulin in Illinois (code and statute copies, ASPE 2015, bills; no family answer); ftp.ilga.gov 210 ILCS 9/70 (amended by P.A. 104-589, eff. 24 Jul 2026), P.A. 104-0589, 77 IAC 295.5000, 210 ILCS 9/75. Not covered on main …"
+    },
     {
      "utc": "2026-12-12T02:06Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
@@ -31457,17 +31506,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Read 4 Dec 2026: acbl.org Club Corner and Find a Club (finder not readable); bridgewebs.com/chicagodbc home, calendar and March 2026 newsletter (member news only; Chicago venue; mentions Evanston Bridge Club Sunday games at 1870 Sheridan); two web searches: no own site or contact for the Evanston Bridge Club; older-ad…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:54Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f804",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 on joegirard.com: 'Anybody Can Do What I Have Done' (2019), 'Repeat Business and Referrals' (2022), 'Tell Customers You Appreciate Their Business' (2022); Guinness record page 404. Candidate (a thank-you and second touch after a first yes) is already prepared as ops/proposals/thank-you-first-referrer.m…",
      "verdict": "drop"
     }
    ],
