@@ -49121,11 +49121,13 @@
      "lens": "assets",
      "added": 0,
      "project": null,
-     "built": [
+     "built": [],
+     "beyond_cadence": true,
+     "result": "Sprint on lens assets, 12 Dec 2026. The lens was offered beyond its cadence and its evidence (the Make Search Console read of 9 Dec, the pages in cloud.json) has not changed: its pages inside the top 10 with no click (illinois-medicaid-pending-nursing-home 5.4, illinois-medicaid-long-term-care 8.0, medicare-fast-appeal 5.9) have 7 to 22 impressions, too few to say a title loses the click; the 28 Nov sprint on this lens already dropped printables and a hospital-to-nursing-home bundle for lack of demand. So the lens was left for idea bank 9 (when a home closes), unbuilt so far. Read today: two results pages (Illinois closures 2026; a family's question about a mother's nursing home closing): statute text on ilga.gov, a Public Act 104-0509 listing, news of an Arthur closure (90-day notice), Capitol News Illinois on Medicaid shortfalls closing nursing homes, CBS Chicago on a Chicago senior living closure; no Illinois answer for a family. The HFS provider notice prn150122a (read today) is from 2015, written for SMHRF licensing, and cites the superseded 42 CFR 483.75(r): not usable for the notice period. Main and drafts build-guides.py: closure appears only as one of four discharge reasons. Built: task ACQ-859 (build lane, key build:facility-closing-illinois), with the rule that only allowed-host sources (CMS SOM Appendix PP, Department on Aging, IDPH) may state the current notice period, or the build is dropped. Number it moves: tour-form views from families displaced by a closure (the highest-intent visitors); read 28 days after it is live. Better question for this lens: which live page could an intermediary already hand to a family at a decision (ombudsman, hospital social worker), and what would they need changed to do it?",
+     "built_as_recorded": [
       "task:ACQ-859"
      ],
-     "beyond_cadence": true,
-     "result": "Sprint on lens assets, 12 Dec 2026. The lens was offered beyond its cadence and its evidence (the Make Search Console read of 9 Dec, the pages in cloud.json) has not changed: its pages inside the top 10 with no click (illinois-medicaid-pending-nursing-home 5.4, illinois-medicaid-long-term-care 8.0, medicare-fast-appeal 5.9) have 7 to 22 impressions, too few to say a title loses the click; the 28 Nov sprint on this lens already dropped printables and a hospital-to-nursing-home bundle for lack of demand. So the lens was left for idea bank 9 (when a home closes), unbuilt so far. Read today: two results pages (Illinois closures 2026; a family's question about a mother's nursing home closing): statute text on ilga.gov, a Public Act 104-0509 listing, news of an Arthur closure (90-day notice), Capitol News Illinois on Medicaid shortfalls closing nursing homes, CBS Chicago on a Chicago senior living closure; no Illinois answer for a family. The HFS provider notice prn150122a (read today) is from 2015, written for SMHRF licensing, and cites the superseded 42 CFR 483.75(r): not usable for the notice period. Main and drafts build-guides.py: closure appears only as one of four discharge reasons. Built: task ACQ-859 (build lane, key build:facility-closing-illinois), with the rule that only allowed-host sources (CMS SOM Appendix PP, Department on Aging, IDPH) may state the current notice period, or the build is dropped. Number it moves: tour-form views from families displaced by a closure (the highest-intent visitors); read 28 days after it is live. Better question for this lens: which live page could an intermediary already hand to a family at a decision (ombudsman, hospital social worker), and what would they need changed to do it?"
+     "correction": "Corrected 12 Dec 2026 00:32Z by the same session: idea bank 9 was not unbuilt. ACQ-849 (11 Dec) wrote research/care-home-closing-illinois.md and the guide is open as PR #266; ACQ-859 was dropped as a duplicate. This sprint built nothing: an empty sprint."
     },
     {
      "utc": "2026-12-11T23:46Z",
@@ -49518,7 +49520,7 @@
    "rest_after_empty": 8,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
+    "empty_streak": 1,
     "last_utc": "2026-12-12T00:31Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
