@@ -632,6 +632,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-881",
+   "task": "Build a guide (review PR against main, because it cites the Illinois Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov): can a parent stay in an Illinois assisted living or memory care and receive hospice there, what the Illinois rules say about residents on hospice, what Medicare's hospice benefit pays and does not pay in assisted living (room and board), and what to ask a community before choosing it. Held to ROUTINE.md's standards; independent reader before packaging.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:hospice-in-assisted-living-illinois",
+   "evidence": "Search autocomplete, search engine, 12 Dec 2026: 'hospice in assisted living' gives 10 suggestions (incl. 'hospice in assisted living facilities', 'hospice while in assisted living', 'palliative care in assisted living', 'hospice vs assisted living', 'hospice respite care in assisted living'). Coverage check 12 Dec on main and drafts build-guides.py (84 and 73 slugs) and open PRs #266, #271-#273: only medicare-hospice-benefit-explained says, in one paragraph, that hospice can be given where the parent lives; no page answers the Illinois assisted living side (whether the establishment may keep a resident on hospice, what it must allow). DEMAND.md Open holds only the private-caregiver topic.",
+   "expected_tour_acquisition_value": "families choosing a community ask whether a parent can stay to the end without a second move; an Illinois answer with what to ask on a tour brings decision-stage readers to a page with the tour path and gives partners (hospice and care-management offices) a page to hand on",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide, build and every suite passing, quotation checker all FOUND, reader packet at ops/reviews/<slug>.md publish-ready (or corrections applied and verified)",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T06:48Z"
   }
  ],
  "completed": [
@@ -24446,13 +24465,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T06:47Z",
+   "utc": "2026-12-12T06:48Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-12T06:47Z"
-   }
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29853,10 +29869,10 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-11T17:33Z",
-    "next_check_utc": "2026-12-12T05:33Z",
-    "last_result": "11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ impressions has a page (Medicare and assisted living, VA caregiver, benefit access, FIDE-SNP, advance directive, elder abuse, respite, cost c…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-12T06:48Z",
+    "next_check_utc": "2026-12-12T18:48Z",
+    "last_result": "12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 suggestions with no Illinois answer on main/drafts/open PRs -> ACQ-881 (build, PR against main). Not added: 'adjusting to assisted living' / 'm…",
+    "last_added": 1
    },
    {
     "id": "publish-ready",
@@ -30056,6 +30072,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-12T06:48Z asset-gaps +1: 12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 sug…",
    "2026-12-12T06:11Z draft-review +0: 12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-lim…",
    "2026-12-12T06:11Z publish-ready +1: 12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after…",
    "2026-12-12T00:38Z channel-yield +0: Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 …",
@@ -30114,8 +30131,7 @@
    "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
    "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
    "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
-   "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…",
-   "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696)."
+   "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
