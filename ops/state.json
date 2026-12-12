@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-11T22:20Z",
-  "last_run_utc": "2026-12-11T22:20Z",
+  "updated_utc": "2026-12-12T10:00Z",
+  "last_run_utc": "2026-12-12T10:00Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -616,7 +616,6 @@
     ]
   },
   "log": [
-    "2026-12-07T22:57Z supervising session: the owner adjusted the disclosure rule at 22:47Z: general pages and general texts do not name Westminster Place at all; employment and non-endorsement are stated plainly wherever Westminster Place is named, recommended or a tour request is offered. Site: pull request 230 merged 22:53Z (main 8980e62, all 16 suites on the exact merge tree): 71 general pages carry the default line alone; the 13 pages that name Westminster Place keep the full footer with the opt-in line and state the employment where they name it; the form's consent sentence and the privacy notice are untouched. Texts: nothing to change; 160 of 160 unsent email and form messages pass the check and none names Westminster Place. The two counts reported earlier were reconciled by count: 211 = every unsent text of any kind rewritten in the first pass (166 email and form messages, 45 posts, newsletter items, templates and recipe texts); 160 = the email and form messages that can still go out (139 ready emails, 15 ready form messages, 6 held emails); the difference is the 45 other texts and 6 form messages that were skipped at the form pass. Worker rule, policy file, check and Facebook recipe updated. Nothing was sent or posted in this step.",
     "2026-12-07T23:43Z supervising session: (1) LIVE CHECK. The disclosure changes are live: main 8980e62 was published at 23:30Z (pull requests 228, 229 and 230). Ten live pages fetched and compared with main: the home page, the assisted-living page and three guides that name Westminster Place carry the full footer and state the employment where they name it; four general pages carry the default line alone, do not mention Westminster Place and link 'Who made this guide'; the privacy notice is unchanged; the three printables are byte-identical to main. The only difference from the built files is the host's own rewriting of the privacy link. (2) REPLY. A ward office answered the handout email at 23:11Z: a very helpful resource for its office hours. Answered in the thread at 23:41Z from Gmail's own window: thanks, the page behind the sheet, welcome to link it in the ward newsletter, same-day fixes offered; default disclosure line. The worker had left a connector draft in the thread whose link was rewritten to a google.com/url address; its text was replaced in the reply box, the box and the quoted part were checked for such links, and the sent copy read back clean. Replies from a person: 4 (verify 2 of 10; own text 2 of 72, both from elected officials' offices, 3 written). Two worker tasks: reply drafts as text in the repo, never a mailbox draft; the rest of the elected-offices class first in the send order.",
     "2026-12-08T01:46Z supervising session, Facebook evening pass: identity confirmed; 11 groups scanned (462 posts, 5 with a care word: 2 his own, 1 an ad, 0 requests for help); test E2b (Wilmette) at +10.7 h: 0 reactions and 0 comments, still published; test E2 (Lake Forest) at +34 h: 4 likes, 3 answers from members as before, nothing new to answer; the pending post in Everything Evanston and the participant review in Edgewater are unchanged, nothing declined. For tomorrow's Winnetka post the group's rules were read word for word: rule 6 asks that a relationship with a referred business be disclosed (hashtags #affiliated, #employed or #sponsored), so the post says he runs the guide, carries #affiliated and does not name Westminster Place. No reply posted, nothing posted.",
     "2026-12-08T12:31Z supervising session, DAILY CHECK: package pull request 231 merged 12:30Z (main e81f020; the merged tree equals the tested tree; all 16 suites pass; 42 quotations matched against my own fetch of the cited pages, three of them inside Medicare.gov's expandable panels, which the quotation checker now reads): two new guides (Medicare and palliative care; who to call in Illinois) and three live-page changes; live after the 13:27Z publish run. Both new guides and the discharge guide are general pages: default line alone in the footer, Westminster Place not named. The discharge guide now offers the tour checklist; the checklist itself carries the employment words beside its tour line. Worker: 33 sessions in the last 24 hours, queue empty at 12:23Z. Make: 3,074 of 10,000 operations since 27 Nov, three scenarios active, no errors. Usage meter: 25% of the week used after one day, so from today one Facebook lead scan a day and fewer, combined passes. Counts unchanged: 102 partner emails sent, 7 contact forms and 1 listing, 4 replies from a person, 0 tour requests.",
@@ -655,7 +654,8 @@
     "2026-12-11T23:56Z supervising session, on the owner's yes of 23:48Z: Gmail filter in the guide's mailbox for Make's ESCG alerts (never spam, important, Primary); a test alert through Make arrived under Primary and marked important; the 16-hour test against the real subscription limit runs, the owner decides at the limit, nothing is bought; recipient rule for the stock widened (named business contact read at send time, forms without telephone or CAPTCHA)",
     "2026-12-12T02:52Z supervising session, live check of the 16-hour day: four sessions back to back since 23:27Z (35 emails for the operator, PJ24 and PJ25 opened, PRs #270 to #273); helper v4.9.1: a stock rest lasts at most three hours from its declaration, the lab rests after 180 minutes of sprints that built nothing and instant empty records are refused, --fallback-skipped passes none of the new checks; the stock rest of 00:49Z and the lab rest of 01:40Z are lifted; Airtable counts none of the worker's reads (0 of 1,000)",
     "2026-12-12T04:39Z supervising session: the operator's stock is counted by sending day (helper v4.9.2): each of the next five weekdays is filled to 50 and new items are dated for the nearest day that is short; at 04:35Z 133 were ready but Tue-Fri held 14, 19, 17 and 13",
-    "2026-12-12T09:45Z supervising session, daily check: the worker's rule challenge of 00:50Z answered (no; helper v4.9.1 states why); stock-pool decision: area within about seven miles and the North Shore, twelve neighbourhood-association emails on hold, walled sites listed for the operator, the one follow-up with the holiday-visit printable as the class for 16 to 22 Dec (idea 16)"
+    "2026-12-12T09:45Z supervising session, daily check: the worker's rule challenge of 00:50Z answered (no; helper v4.9.1 states why); stock-pool decision: area within about seven miles and the North Shore, twelve neighbourhood-association emails on hold, walled sites listed for the operator, the one follow-up with the holiday-visit printable as the class for 16 to 22 Dec (idea 16)",
+    "2026-12-12T10:00Z supervising session DAILY CHECK: package #274 merged 09:54Z as 5f439832 after review (all suites, browser gate 371, 220 quotations found by own fetch, six new guides and the printable read); citation live (09:58Z); worker since 23:27Z: eleven sessions back to back, 9.8 h, stock 65 to 182 ready after twelve held, PJ24 to PJ26 opened"
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -864,7 +864,7 @@
     "outreach_next": "2026-12-14T15:10Z",
     "il_title_read": "2027-01-04 (test T1: Search Console read for the independent living guide; revert the title if the local query has not risen)",
     "citation_reading": "every day: in the daily check (09:40Z) and before the first send of a day that carries the credibility line; in his Chrome",
-    "announce": "2026-12-11T15:53Z done for package #263: IndexNow for the 13 changed URLs (200) and a Search Console request for the new family-meeting guide plus the sitemap. Next: after the next merge",
+    "announce": "after the 12:27Z publish of 5f439832: live check, then IndexNow for site.last_package.changed_urls (23 pages and the printable) and Search Console requests for the six new guides, in the 15:10Z block of 12 Dec",
     "directory_read": "2026-12-18T15:10Z and weekly: 2-1-1 Metro Chicago record 98001918 still live with ref=ls-1205a; ls-1205a genuine visitors, assessment starts, tour-form views, tour requests and visits referred by 211metrochicago.org. Rescore at 30 and 90 days on audience, credibility, upkeep, long-term referral potential and tracking limits (owner, 11 Dec 17:45Z): zero tracked visitors alone never ends a listing or the directory work, because phone and print referrals arrive untagged.",
     "live_check": "done 2026-12-11T19:05Z for f03f0c40 (the 19:45Z wake-up only confirms this line and ends)",
     "post_read": "fb-nsh-1210: read tagged visitors and tour-path steps at +48 h, about 13 Dec 22:15Z (evening block)"
@@ -923,41 +923,66 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
-      "pr": 263,
-      "merged_utc": "2026-12-11T09:57Z",
-      "main": "6e57994e",
-      "tree": "dc5905f0",
-      "suites": "18 of 18",
+      "pr": 274,
+      "merged_utc": "2026-12-12T09:54Z",
+      "main": "5f439832",
+      "tree": "291acde6",
+      "suites": "all pass (the new test_holiday_visit_pdf.py among them)",
       "browser_gate": "371 of 371 (run by the supervising session, outside the suites)",
-      "back_button": "the supervising session's test of 10 Dec passes on this build: the typed name stays in all three cases",
       "new_guides": [
-        "family-meeting-parent-care-siblings-illinois"
+        "parent-nursing-home-assisted-living-closing-illinois",
+        "pets-assisted-living-illinois",
+        "assisted-living-staffing-night-illinois",
+        "assisted-living-medication-help-illinois",
+        "parent-limited-english-interpreter-illinois",
+        "hospice-in-assisted-living-illinois"
       ],
-      "built_files_changed": 15,
       "changed_urls": [
-        "/",
         "/guides/",
-        "/guides/family-meeting-parent-care-siblings-illinois/",
-        "/guides/evanston-respite-care/",
-        "/guides/illinois-pace-program/",
-        "/guides/parent-belongings-moving-assisted-living-evanston/",
-        "/guides/illinois-parent-refuses-to-move-guardianship/",
-        "/guides/illinois-home-caregiver-background-check/",
+        "/guides/parent-nursing-home-assisted-living-closing-illinois/",
+        "/guides/pets-assisted-living-illinois/",
+        "/guides/assisted-living-staffing-night-illinois/",
+        "/guides/assisted-living-medication-help-illinois/",
+        "/guides/parent-limited-english-interpreter-illinois/",
+        "/guides/hospice-in-assisted-living-illinois/",
+        "/guides/assisted-living-money-runs-out-illinois/",
+        "/guides/va-nursing-home-and-respite-care/",
+        "/guides/illinois-benefit-access-program/",
+        "/guides/noticed-changes-in-parent-holiday-visit/",
+        "/guides/assisted-living-quote-checklist-illinois/",
+        "/guides/call-medicare-for-parent-authorization/",
+        "/guides/check-illinois-inspection-records/",
         "/guides/couple-different-care-needs-assisted-living-illinois/",
+        "/guides/does-medicare-pay-for-palliative-care/",
         "/guides/how-long-to-move-into-assisted-living-illinois/",
-        "/guides/illinois-advance-directive-power-of-attorney/",
-        "/guides/illinois-elder-abuse-reporting/",
-        "/guides/call-medicare-for-parent-authorization/"
+        "/guides/illinois-assisted-living-involuntary-move-out/",
+        "/guides/illinois-nursing-home-resident-rights/",
+        "/guides/licensed-assisted-living-evanston-idph-list/",
+        "/guides/medicare-hospice-benefit-explained/",
+        "/guides/parent-belongings-moving-assisted-living-evanston/",
+        "/guides/pay-for-memory-care-illinois/",
+        "/downloads/holiday-visit-first-steps.pdf"
       ],
-      "content": "new guide for brothers and sisters deciding a parent's care; a short-stay section in the Evanston respite guide; corrections from four organisations' answers (PACE operator, IDPH toxicology, Probate Division, Lake County agency) and the caregiver registry's search page; additions to the couple and how-long-to-move guides; the advance directive and elder abuse guides in the words their searches use; the phone's Back button steps back one question; one seasonal line on the home page",
+      "indexnow_first": [
+        "/guides/parent-nursing-home-assisted-living-closing-illinois/",
+        "/guides/pets-assisted-living-illinois/",
+        "/guides/assisted-living-staffing-night-illinois/",
+        "/guides/assisted-living-medication-help-illinois/",
+        "/guides/parent-limited-english-interpreter-illinois/",
+        "/guides/hospice-in-assisted-living-illinois/",
+        "/guides/assisted-living-money-runs-out-illinois/",
+        "/guides/va-nursing-home-and-respite-care/",
+        "/guides/illinois-benefit-access-program/",
+        "/guides/noticed-changes-in-parent-holiday-visit/",
+        "/guides/"
+      ],
+      "content": "six new guides on questions families ask when choosing assisted living in Illinois (a home that is closing, pets, staff awake at night, medication help and insulin, a parent who speaks little English, hospice in assisted living); additions to the money-runs-out and VA nursing home guides; the City of Evanston's own Benefit Access help on the Benefit Access guide; a one-page printable of the holiday-visit guide",
       "check_changes_accepted": [
-        "OWN_SERVICE_SOURCES: swalco.org/ (belongings guide)",
-        "OWN_SERVICE_SOURCES: habitathealth.com/locations (PACE guide) and the Clerk's Probate Division page (guardianship guide)",
-        "footnote-exception list re-pinned from three guides to six",
-        "new suite tools/test_back_keeps_tour_form.mjs"
+        "check-guides.js: the holiday-visit download block set aside on that one guide, with three checks of its own",
+        "new suite tools/test_holiday_visit_pdf.py"
       ],
-      "quotations": "140 in the eleven changed pages: 134 found by fetch (25 on statute and rule pages through ftp.ilga.gov), 1 read in a browser, 5 unchanged ones on a site not readable from here",
-      "live_checked_utc": "2026-12-11T15:27Z: 92 of 92 built files equal the live site (88 pages, app.js, assessment.js, styles.css, sitemap.xml); one footer on all 88 pages; the tools paragraph only on /sourcing/; the office named only on the home page; sitemap 88; the new guide answers 200"
+      "quotations": "220 on the ten changed guide pages, all found by the supervising session's own fetch (15 statute, rule and public-act pages through ftp.ilga.gov; five from 210 ILCS 45/3-423 by hand)",
+      "live_checked_utc": null
     },
     "corrections_1208": {
       "pr": 240,
@@ -1450,6 +1475,10 @@
           },
           {
             "utc": "2026-12-11T09:47Z",
+            "result": "sentence and link to /guides/ present (read in the owner's Chrome)"
+          },
+          {
+            "utc": "2026-12-12T09:58Z",
             "result": "sentence and link to /guides/ present (read in the owner's Chrome)"
           }
         ],
