@@ -54,7 +54,7 @@ Tue 15 Dec, first: em-1215q02, q04, q06, q07, q08 (PJ14), em-1215k01 to em-1215k
 
 Thu 17 Dec, first: em-1217g01, em-1217g02 (caregiver groups, one question each; ops/proposals/caregiver-groups-questions-2026-12-11.md), em-1217m06, em-1217m07 (PJ18; named business mailboxes: read the address on the page named in the item), em-1217g03, then whatever ready item comes next by date.
 
-Fri 18 Dec, first: em-1218r01 to em-1218r06 (retiree associations and clubs of older adults: one question each, no link; added 12 Dec 00:29Z, ops/proposals/retiree-clubs-questions-2026-12-12.md; three go to gmail.com role mailboxes carrying the club's name, so at most three to that domain that day), then whatever ready item comes next by date.
+Fri 18 Dec, first: em-1218m08, em-1218m09 (PJ18, a move manager and an organizer: one question each, no link; added 12 Dec, ops/proposals/pj18-move-firms-2026-12-12.md), em-1218r01 to em-1218r06 (retiree associations and clubs of older adults: one question each, no link; added 12 Dec 00:29Z, ops/proposals/retiree-clubs-questions-2026-12-12.md; three go to gmail.com role mailboxes carrying the club's name, so at most three to that domain that day), then whatever ready item comes next by date.
 
 Mon 21 Dec, first: em-1221s01 to em-1221s07 (North Shore Rotary clubs: one question each, no link; s01, s03 and s07 are gmail.com, the day's three for that domain; ops/proposals/service-clubs-questions-2026-12-12.md). Tue 22 Dec, first: em-1222s08, em-1222s09 (Glenview-Sunrise Rotary, Park Ridge Lions; gmail.com).
 
