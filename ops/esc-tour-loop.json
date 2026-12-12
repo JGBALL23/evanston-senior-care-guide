@@ -674,6 +674,26 @@
    "found_utc": "2026-12-12T09:57Z",
    "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
+  },
+  {
+   "id": "ACQ-900",
+   "task": "LOCAL SEARCH (13 Dec's one local-search improvement): add Evanston's own long-term care ombudsman (City of Evanston Ombudsman Unit: hotline 847-448-8696, ombudsman@cityofevanston.org, the page's own words, dated reading) to the live guide illinois-assisted-living-involuntary-move-out, in its section 'Your parent's broader rights as a resident', where the guide sends families to the Long-Term Care Ombudsman Program but names no Evanston office. Same wording and scope as PR #280 (verified 12 Dec); a small review PR against main from current main (after #280 if it is merged, else independent), with an independent reader. First check git log on main that the section was not changed in the last 28 days (the 1-2 Dec changes were the short answer and the emergency notice); if it was, drop with that reason.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:move-out-evanston-ombudsman",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "not_before_utc": "2026-12-13T06:00Z",
+   "evidence": "Make Search Console read 9 Dec 2026: /guides/illinois-assisted-living-involuntary-move-out/ 12 impressions, 0 clicks, position 15.0 (second-best ranked rights page); live page read 12 Dec 2026: 'ombudsman' 10 times, Evanston hotline 0; City of Evanston Ombudsman Unit page read 12 Dec 2026",
+   "expected_tour_acquisition_value": "a family in Evanston whose parent is told to move out finds the local office on a page that already ranks; local relevance for Evanston searches; such a family is about to choose a new community",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the checks and the quotation checker, verified by an independent reader, number in planner/lanes[id=search]/open_prs; or dropped with the 28-day reason",
+   "score": 12.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T14:03Z"
   }
  ],
  "completed": [
@@ -24904,10 +24924,11 @@
    "utc": "2026-12-12T14:03Z",
    "since_utc": "2026-12-12T13:38Z",
    "stock_ready_start": 217,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "verification:PR #280 at 904897a",
-    "lab:conversion built pr:280, task:ACQ-899"
+    "lab:conversion built pr:280, task:ACQ-899",
+    "lab:local-seo built task:ACQ-900"
    ]
   },
   "monitor": {
@@ -50779,10 +50800,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T14:03Z",
+     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
      "project": null,
-     "result": "Lens local-seo, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records.",
+     "result": "Lens local-seo, 12 Dec 2026, beyond cadence (two empty runs on it earlier today): built from what the lab already knows, not from a new reading of its evidence. The day's one local-search improvement was shipped by the conversion sprint just before (PR #280: Evanston's own ombudsman hotline on the complaint guide, verified), so this sprint prepares the next day's instead of a second one today. Read this session (12 Dec 2026): Make's Search Console page rows of 9 Dec for the rights and complaint pages; the live move-out guide (ombudsman named 10 times, no Evanston office; sections and its 1-2 …",
      "marker": null
     },
     "retrospective": {
@@ -50815,6 +50836,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T14:03Z",
+     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-900"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens local-seo, 12 Dec 2026, beyond cadence (two empty runs on it earlier today): built from what the lab already knows, not from a new reading of its evidence. The day's one local-search improvement was shipped by the conversion sprint just before (PR #280: Evanston's own ombudsman hotline on the complaint guide, verified), so this sprint prepares the next day's instead of a second one today. Read this session (12 Dec 2026): Make's Search Console page rows of 9 Dec for the rights and complaint pages; the live move-out guide (ombudsman named 10 times, no Evanston office; sections and its 1-2 Dec change history in the queue: short answer and emergency notice); the City of Evanston Ombudsman Unit page. Candidates: (1) the same verified local line on illinois-assisted-living-involuntary-move-out (position 15.0, 12 impressions): queued as ACQ-900 for 13 Dec after the 28-day check; (2) the nursing-home resident-rights guide (position 24.3, 7 impressions) already prints the Evanston number once: no gap; (3) the home-care ombudsman guide (position 29, 51 impressions) is a different ombudsman program (home care), so the City's LTC office does not apply: not a fit; (4) the elder-abuse guide: community APS, not the LTC ombudsman: not a fit. Number it moves: clicks from local rights searches, read with PR #280 on the first Make read 28 days after it is live."
+    },
     {
      "utc": "2026-12-12T14:03Z",
      "run": "cse_014eaiSb1SfVQXjavf2W16J2",
@@ -51438,14 +51472,6 @@
      "added": 0,
      "project": null,
      "result": "Lens channels, 10 Dec 2026. No new project today; its first step shipped anyway as texts. Read this session: ops/GROWTH-LOOP.md (ideas handed over 10 Dec); planner/projects PJ01-PJ11 (all waiting); ops/cloud.json scoreboard.daily (last 12 rows: 0 to 10 genuine visitors a day, 0 tour requests, tour-form views 3 on one day); ops/state.json outreach (170 referral emails sent, 17 org replies); ops/research/pool-2026-12.csv (alumni/retiree class: 7 rows, all written or closed); the own pages, read 10 Dec, of 14 older adults' groups near Evanston (lifelong learning, civic and women's clubs, a senior club, a foundation) and 26 Lake County libraries, senior centers and township/village offices. Candidates. (1) Older adults deciding for themselves through their own groups (handed-over idea): of 14 groups read, 2 have a role address on their own page and a program that fits (Levy Senior Center Foundation's Longevity Series; NCJW Chicago North Shore's dementia-friendly salon); OLLI at Northwestern fits but its domain is already written; Rotary, Lions and women's clubs near Evanston were unreadable here or had no older-adult content; no group prints its membership on its own pages, so reach cannot be estimated from evidence read today. Fails the reach test for a project; the 2 texts go out as ordinary partner texts (em-1211C01, C02; read with the partner replies). (2) Lake County libraries and townships as a new geography: 7 texts written (em-1211K01-K07), but this is the existing partner channel in a new place, not a new channel; counted under the partners floor. (3) Bing/DuckDuckGo presence (handed-over idea): belongs to local-seo; not tried here. Reopen when: a group near Evanston prints a membership or newsletter audience on its own page, or one of em-1211C01/C02 replies."
-    },
-    {
-     "utc": "2026-12-09T20:15Z",
-     "run": "cse_014eaiScYF6njhHa9SDP12JC",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "result": "Lens search-demand, 9 Dec 2026. No new project today. Read this session: Make's Search Console read of 9 Dec (period 9 Nov-6 Dec: 3807 impressions, 13 clicks, average position 32.6; 180 queries with 3+ impressions, 73 pages), compared with the 2 Dec read so that 30 Nov-6 Dec stands alone; planner/projects PJ01-PJ11 with their logs; project_discovery.recent (search-demand 2 Dec and 28 Nov); queue and completed search tasks (ACQ-235, ACQ-320, ACQ-492, ACQ-648, ACQ-651, ACQ-703 to ACQ-707); the live Medicare guide (HTTP 200, indexable, title and $0 description as built); today's first results pages for 'respite care evanston' and 'illinois fide snp' (web search, 9 Dec 2026). Candidates: (1) Medicare and assisted-living cluster (does-medicare-pay-for-senior-care 1479 impressions; 30 Nov-6 Dec about 240 at an estimated position 47.8, down from 32.4): owned by PJ01, measured today; the next read decides iteration 2. Not new. (2) VA caregiver cluster (va-caregiver-support-program 548, +258 that week, position about 53, 0 clicks; national queries such as 'va comprehensive assistance for family caregivers' 33 at 43.5): outside the 8-40 band, national, its title change (ACQ-235) is measured from 28 Dec by ACQ-492. Not a project today. (3) FIDE SNP cluster (illinois-fide-snp-explained 200, +132 that week, position about 18, 0 clicks): inside the band and growing, but its title and description changed in PR #198 (ACQ-651, verified) inside the last 28 days, so the rule is to measure that change first; statewide plan-choice readers, and the first results page is led by insurer plan pages (Humana Illinois D-SNP). Not a project now; recheck at the first read 28 days after #198. (4) 'respite care evanston' (3 impressions, position 13.0) with evanston-respite-care (6, 13.8): the only new Evanston query, too small; its first results page is care.com, seniorhousingnet and home-care agency pages; the page exists and is covered by PJ06's measurement. (5) illinois-advance-directive-power-of-attorney (149, about 47) and illinois-elder-abuse-reporting (124, about 33-37): statewide, not decision-stage for senior living, titles changed (ACQ-320) or explored 28 Nov. Why none: every cluster with real impressions is either owned by a live project, inside the 28-day measurement window of a change, national, or too small; the only Evanston demand is 3 impressions."
     }
    ],
    "lenses": [
