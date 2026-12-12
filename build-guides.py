@@ -17286,7 +17286,8 @@ GUIDES = [
                    "related disorders must also provide at least <strong>1.4 hours "
                    "of services per resident per day</strong>. A shared housing "
                    "establishment must have a staff member on site at all times, "
-                   "but that rule does not say awake, and a "
+                   "except brief absences such as taking a resident to the "
+                   "emergency room, but that rule does not say awake, and a "
                    "<a href=\"/guides/illinois-supportive-living-program/\">supportive "
                    "living facility</a>, the Medicaid-funded program, is not an "
                    "assisted living establishment under this code. Ask each "
@@ -17391,8 +17392,9 @@ GUIDES = [
                 "<a href=\"/guides/check-illinois-inspection-records/\">How to check "
                 "Illinois inspection records</a> explains how to confirm that an "
                 "assisted living community is licensed and to ask it for its most "
-                "recent state survey; the public lookups it describes are for "
-                "nursing homes.</p>",
+                "recent state survey; the public inspection records it describes, "
+                "Medicare Care Compare and the state&rsquo;s quarterly reports of "
+                "nursing home violators, cover nursing homes only.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
