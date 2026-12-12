@@ -22893,10 +22893,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-11T21:13Z",
+  "utc": "2026-12-12T00:10Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "angle:operator-next swept (+0, file rewritten)",
-  "why": "Worked: operator-next sweep rewrote ops/operator/NEXT.md for the Mon 14 Dec block (50 emails ordered, posts 12-26 Dec); stopped: no-worthwhile-work; resume: monitor 12 Dec 00:03Z"
+  "picked": "none ready; stock elder-law +3, veterans +4 (PJ24 opened), caregiver groups +2, PJ18 trust/SRES +1, reopened routes +4",
+  "why": "Worked: monitor (0 tour requests, 0 genuine tour-form views); stock +14 in 5 batches for 15-17 Dec (PJ18 to 11 of 15; new PJ24 veterans; caregiver groups); stopped: context full; resume: next session at once"
  },
  "last_verified_action": "ACQ-858 done 2026-12-11T17:54Z: Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191…",
  "last_stop": {
@@ -23912,28 +23912,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf38UeaiCNg2g8D8LB",
-   "utc": "2026-12-12T00:10Z",
-   "since_utc": "2026-12-11T23:27Z",
-   "stock_ready_start": 65,
-   "stock_ready_last": 79,
-   "productive_min": 38,
-   "deliverables": [
-    "stock:elder law and estate planning +3 (ready 68 of 150)",
-    "project:PJ18 measure",
-    "project:PJ24 found (lens calendar)",
-    "project:PJ24 investigate",
-    "stock:veterans organisation +4 (ready 72 of 150)",
-    "stock:caregiver group +2 (ready 74 of 150)",
-    "project:PJ18 measure",
-    "stock:senior move / estate agent +1 (ready 75 of 150)",
-    "stock:reopened routes (named business mailbox… +4 (ready 79 of 150)"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+    "start_utc": "2026-12-11T23:27Z",
+    "end_utc": "2026-12-12T00:10Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (0 tour requests, 0 genuine tour-form views); stock +14 in 5 batches for 15-17 Dec (PJ18 to 11 of 15; new PJ24 veterans; caregiver groups); stopped: context full; resume: next session at once",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none ready; stock elder-law +3, veterans +4 (PJ24 opened), caregiver groups +2, PJ18 trust/SRES +1, reopened routes +4",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T00:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.7,
+    "budget_used_hours_7d": 12.5,
+    "productive_min": 39,
+    "deliverables": [
+     "stock:elder law and estate planning +3 (ready 68 of 150)",
+     "project:PJ18 measure",
+     "project:PJ24 found (lens calendar)",
+     "project:PJ24 investigate",
+     "stock:veterans organisation +4 (ready 72 of 150)",
+     "stock:caregiver group +2 (ready 74 of 150)",
+     "project:PJ18 measure",
+     "stock:senior move / estate agent +1 (ready 75 of 150)",
+     "stock:reopened routes (named business mailbox… +4 (ready 79 of 150)",
+     "project:PJ18 measure"
+    ],
+    "stop_reason": "context-full",
+    "considered": "monitor done (site 200x4; Netlify 12:03Z-23:30Z: 1 probable genuine visitor, form-view beacons were Microsoft link scanners; Gmail: only the marked test); package not due (next window 05:00Z); no ready tasks or due project steps; stock: 5 classes read by research agents (elder law 21, veterans 18, caregiver groups 9, trust/SRES/fiduciary 14, reopened 9) -> 14 texts; lab: lens calendar left for idea 13 (PJ24); GSC read of 9 Dec already recorded; PRs #266-#268 open and clean",
+    "resume_when": "now: stock 79 of 150 and lens assets due; next: named-mailbox move managers and estate-sale firms of 11 Dec (route rule), congregation bulletins, the next sprint",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": "PJ24"
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "stock": {
+     "ready_start": 65,
+     "ready_end": 79,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "rest_after_empty": 8,
+     "resting_until": null,
+     "built_this_session": [
+      "project:PJ24",
+      "packet:ops/proposals/pj-veterans-questions-2026-12-11.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: 79 ready of 150",
+     "project discovery: lens assets"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeHCn1cMSs4airsTHz",
     "start_utc": "2026-12-11T21:12Z",
@@ -28207,70 +28278,12 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeV1grdaCxS7XYTG3q",
-    "start_utc": "2026-12-08T05:11Z",
-    "end_utc": "2026-12-08T05:22Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: cut the 8 Dec package #231 and re-cut it after porting the reader-verified Illinois who-to-call guide into batch #227 (2 guides); stopped: no-worthwhile-work; resume: 06:00Z rechecks and project step",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-750 done, ACQ-751 done, ACQ-752 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 3,
-    "deliverables": [
-     "publish_pr:#231",
-     "verification:ops/reviews/illinois-who-to-call.md",
-     "publish_pr:#227 / #231"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package: cut 05:14Z as #231 (#227), second cut after ACQ-751; plan build +0 and publish +0 (no new evidence since 7 Dec; same 2 Dec Search Console read); sweeps publish-ready +1, draft-review +0, asset-gaps +0, search-presence +0 (web index 8 Dec: guide appears for none of 3; fitting pages exist, hub description inside 28-day window), search-console +0 (no read newer than 2 Dec); fallback resting until 12 Dec 01:46Z; frontier not due (open 0); project discovery not due; projects: next step due 06:00Z; monitor not due (last 01:44Z); daily floor parts 2-5 (partner first contacts, local-search improvement, study block, inspect) not worked here: left to the 06:00Z project-step session",
-    "resume_when": "06:00Z: rechecks ACQ-478, ACQ-501, ACQ-609 and the next project step; 06:03Z site-health sweep; Joseph's merge of #231",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-11T21:13Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-12T00:10Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-12T00:03Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-12T00:44Z",
      "what": "sweep angle channel-yield"
@@ -28290,6 +28303,10 @@
     {
      "utc": "2026-12-12T03:43Z",
      "what": "project discovery: lens open-field"
+    },
+    {
+     "utc": "2026-12-12T03:59Z",
+     "what": "project discovery: lens conversion"
     }
    ]
   },
@@ -48723,7 +48740,7 @@
     "metric": "Replies from a person per first contact (baseline: offers about 1 in 70, questions about 4 in 10); businesses that pass the guide on (a link, a line in a client letter, a printed sheet: counted from their pages and replies); genuine visitors and tour-form views with these tags. Baseline 0.",
     "why": "Supervising session, 11 Dec 2026. Home-care agencies lose a client when the family moves; these businesses win one, so their interest runs with ours. Experiment X09: four offers of the planner to move managers, no reply (an offer, not a question). Map item D-estate-sales (4 Dec): one North Shore firm publishes that it wants partners among senior-living people. Experiment R1 (10 Dec): a question about the recipient's own work is answered far more often than an offer.",
     "plan": "1 LIST today from their own public pages: twenty such businesses that serve Evanston and the North Shore, each with a role address on its own domain (never a personal mailbox; never a second email to a domain already written to), and what each says about clients who move to senior living. 2 WRITE twelve to fifteen first contacts, one by one: two sentences only that business could receive, then one question it can answer in a line (for example: when a client is choosing between two communities, what do they ask you that you cannot answer?); no link in the first email (the first yes from a business came to the no-link version); the credibility line as policy section 9 says. 3 BUILD what the answers ask for (a page or a one-page sheet for their clients) and give it back in the reply. 4 MEASURE replies at 10 days, passing-on and tagged visits at 28.",
-    "next_step": "Read replies to em-1214m01-m04, em-1215e01-e03 and em-1216m05 at +10 days (24-26 Dec); build what an answer asks for; if none answers, read the kill rule on 8 (pool exhausted).",
+    "next_step": "Read replies to em-1214m01-m04, em-1215e01-e03, em-1216m05, em-1217m06-m07 and fm-1217s at +10 days (24-27 Dec); build what an answer asks for; four more sends complete the fifteen (the route rule of 11 Dec reopens named-mailbox move managers and estate-sale firms read on 11 Dec).",
     "kill_when": "Fifteen sent and no reply from a person within 10 days; or replies but nothing passed on and no tagged visitor by 31 Jan 2027.",
     "id": "PJ18",
     "status": "waiting",
@@ -48748,10 +48765,16 @@
       "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
       "result": "Step 2 widened again, 12 Dec 2026: bank trust desks, seniors-focused real-estate teams and local fiduciaries read by a research agent (14 businesses): one qualifies (a Highland Park team with a stated 65+ focus): em-1216m05, Wed 16 Dec, same file. Banks near Evanston route trust work through Wintrust with no role address; seniors real-estate specialists publish personal mailboxes. PJ18 count now 8 of 15. Finding: the role-address pool of people whose work moves with the family is close to exhausted near Evanston; the kill rule will likely be read on 8, not 15.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-12T00:10Z",
+      "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
+      "result": "12 Dec 2026, under the supervising session's route rule of 11 Dec (named business mailboxes and plain forms allowed): two more PJ18 questions built for Thu 17 Dec, em-1217m06 (an elder-law office in Northbrook) and em-1217m07 (a Glenview real-estate firm with a seniors downsizing service), plus fm-1217s (an elder-law office's plain form); ops/proposals/reopened-routes-2026-12-12.md. PJ18 count now 11 of 15.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-26T15:00Z",
-    "updated_utc": "2026-12-12T00:01Z"
+    "not_before_utc": "2026-12-27T15:00Z",
+    "updated_utc": "2026-12-12T00:10Z"
    },
    {
     "name": "Sons and daughters in another state who arrange a parent's care here",
@@ -50654,5 +50677,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 12 Dec 00:03Z, sweep channel-yield 00:44Z, backlog discovery 01:46Z, lens assumptions 02:27Z, package cut 12 Dec 05:00Z. Operator block: listings ls-1211a/b Sat 12 Dec, hol-lf-1213 Sun 13 Dec, 50 emails Mon 14 Dec per NEXT.md. Nothing waits on Joseph."
+ "next_discovery": "Stock 79 of 150: next batches from the named-mailbox move managers and estate-sale firms read 11 Dec (route rule of 11 Dec) and congregation bulletins; lens assets due. Waiting on replies: PJ18 (11 of 15 sends, read 24-27 Dec), PJ24 veterans (read 23 Dec). Nothing waits on Joseph."
 }
