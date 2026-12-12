@@ -674,6 +674,27 @@
    "found_utc": "2026-12-12T07:23Z",
    "not_before_utc": "2026-12-21T15:00Z",
    "note": "Waits for the IRS 2026-return editions of Publications 501 and 502 (not posted on 12 Dec 2026). Recheck weekly: curl irs.gov/publications/p502 for For use in preparing 2026 Returns."
+  },
+  {
+   "id": "ACQ-890",
+   "task": "Chicago-area assisted living median on the cost guide: get the yes for the www.carescout.com/cost-of-care host, then one review PR adding the CareScout 2025 Chicago-Naperville-Elgin figure ($7,350 a month, read 12 Dec 2026) to 'What the median actually measures' and correcting 'CareScout publishes no separate median ... it does not know'",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:chicago-metro-al-median",
+   "priority": 2,
+   "evidence": "Read 12 Dec 2026: CareScout Methodology PDF (assets.carescout.com/x/e3933bfcf1/131168.pdf: 434 regions based on 387 MSAs; Illinois region 'Chicago, Naperville, Elgin'); carescout.com/cost-of-care tool for Evanston, IL: Chicago Metropolitan Area 2025 assisted living $7,350/month, reproduced by POST /cost-of-care/api/cost-of-care {path:/state/IL/msas/}; IL figure $6,219 matches the guide. Live guide assisted-living-cost-illinois says CareScout publishes no regional figure covering Evanston. Query 'assisted living cost evanston il' 14 impressions, position 74.2 (Make read 9 Dec). Host gate: check-guides.js allows assets.carescout.com only. Packet ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
+   "expected_tour_acquisition_value": "Families near Evanston pricing assisted living get the local median (18% above the state's), so the cost guide can answer the one local cost query and their quotes look normal rather than high; moves genuine local visitors from search, then tour-path steps from the cost guide's tour checklist",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a yes or no recorded in owner_decisions; on yes, a review PR from current main with the gate change, the two sentences, a pinned test and an independent reader's check; on no, the map note closes it",
+   "score": 9.0,
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-12T09:57Z",
+   "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
+   "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   }
  ],
  "completed": [
@@ -24658,9 +24679,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb26MC6TSwLuWUkwZq",
-   "utc": "2026-12-12T09:52Z",
+   "utc": "2026-12-12T09:58Z",
    "since_utc": "2026-12-12T09:52Z",
-   "stock_ready_start": 201
+   "stock_ready_start": 201,
+   "current": {
+    "what": "ACQ-890",
+    "since_utc": "2026-12-12T09:57Z"
+   },
+   "deliverables": [
+    "lab:seekers built task:ACQ-890, packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -50384,10 +50412,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T09:57Z",
+     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
      "project": null,
-     "result": "Lens seekers, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records.",
+     "result": "Lens seekers, 12 Dec 2026, beyond cadence: built from a watch the lab already held (the Evanston-area cost answer, watch since 11 Dec: \"reopens when an allowed source gives a Chicago-area figure\"). Looked outside the repository today: results pages for caregiver events near Evanston in December, North Shore senior-centre January newsletters, Evanston care-home closings or sales in 2026, and a Chicago-metro cost figure; chicagofed.org Chicago Fed Insights \"elder care part 2\" (July 2026: national medians only); both CareScout 2025 PDFs on assets.carescout.com (state tables only; the Methodology…",
      "marker": null
     },
     "open-field": {
@@ -50406,6 +50434,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T09:57Z",
+     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-890",
+      "packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens seekers, 12 Dec 2026, beyond cadence: built from a watch the lab already held (the Evanston-area cost answer, watch since 11 Dec: \"reopens when an allowed source gives a Chicago-area figure\"). Looked outside the repository today: results pages for caregiver events near Evanston in December, North Shore senior-centre January newsletters, Evanston care-home closings or sales in 2026, and a Chicago-metro cost figure; chicagofed.org Chicago Fed Insights \"elder care part 2\" (July 2026: national medians only); both CareScout 2025 PDFs on assets.carescout.com (state tables only; the Methodology names 434 MSA-based regions, Illinois \"Chicago, Naperville, Elgin\"); carescout.com/cost-of-care in a browser for Evanston, IL and its API: Chicago Metropolitan Area 2025 assisted living $7,350 a month, about 18% above the $6,219 state median the live cost guide prints while saying CareScout has no regional figure covering Evanston. Candidates: (1) Chicago-area median on the cost guide: BUILT as task ACQ-890 (gate passed) with packet ops/proposals/chicago-metro-cost-figure-2026-12-12.md (decision text, reproduction call, draft sentences); waiting on one yes because www.carescout.com is a new citation host (ROUTINE.md allows assets.carescout.com only); one lettered decision in the 13 Dec cut. (2) Caregiver groups this month: dropped class, PJ26 covers. (3) Two Evanston communities sold in 2026: naming them is the owner's yes, no route to their families, PJ17 carries rate letters. (4) Newsletter notes: PJ16 has no route left. (5) Search titles: held by PJ01/PJ06 and the 28-day rule. Number it moves: genuine local visitors from the one local cost query, then tour-checklist and tour-form steps from the cost guide; today 0 tour requests."
+    },
     {
      "utc": "2026-12-12T09:47Z",
      "run": "cse_014eaiSaV1pTmuhgXENen5Kb",
@@ -50996,14 +51038,6 @@
      "added": 0,
      "project": null,
      "result": "Lens search-demand, 2 Dec 2026. No project today. Read this session: ops/cloud.json scoreboard.search_console_queries and search_console_pages (Make read of 2 Dec 2026, period 2-29 Nov: 2461 impressions, 8 clicks, average position 32.3); planner/projects PJ01-PJ11 with their logs; project_discovery.recent; the dupes list; today's first results page for \"assisted living cost evanston il\" and \"what is a uai screening\" (web search, 2 Dec 2026); main _dist titles and descriptions of the preadmission-screening, estate-recovery and benefit-access guides. Candidates: 1. Medicare and assisted living cluster (does-medicare-pay-for-senior-care: 1239 impressions, 0 clicks, position 32.4; dozens of national queries). Covered by PJ01 (waiting to measure #96, live 28 Nov); this read's page figures are aggregated over 2-29 Nov and cannot separate the one post-deploy day. Not a new project. 2. \"assisted living cost evanston il\" (14 impressions, position 74.2) and /assisted-living-evanston/ (10, position 51.0): the only Evanston-named demand in the read. First results page is all directories (seniorliving.org, caring.com, seniorly.com, A Place for Mom). Covered by PJ06 (Evanston local-intent pages) and map I06a; too small to rank against directories as a separate project. 3. \"what is a uai screening\" (17 impressions, position 10.3) reaching the Illinois preadmission-screening guide: the results page shows UAI is Virginia's Uniform Assessment Instrument (Virginia manuals and county forms). Answering it would serve Virginia readers, not Evanston families: DROP. 4. Illinois program pages already inside or near the top 10 with few clicks: illinois-medicaid-estate-recovery (86, position 7.6, 1 click), illinois-benefit-access-program (145, 13.6, 3 clicks), preadmission screening (113, 13.8, 1 click). Their titles and descriptions were rewritten in the last 28 days (ACQ-005, ACQ-102) and the rule is to measure the first change before planning a second; statewide, not local. 5. VA caregiver cluster (va-caregiver-support-program 290 impressions, position 51.0; national): title changed by ACQ-235; avenue search-va-guides-local-facility-hooks explored today with 0 added. Why none: every cluster with real impressions is national or statewide and already owned by a live project or a change awaiting measurement; the only local cluster is tiny and covered by PJ06. Reopen with the next weekly Make read (about 9 Dec), which will show the post-deploy days for PJ01, PJ04 and PJ06."
-    },
-    {
-     "utc": "2026-11-30T01:24Z",
-     "run": "cse_014eaiSfB6D77P4U5AcVa1tP",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "result": "No project from the channels lens today. Read on 30 Nov 2026: ops/research/strategy-brief-2026-11-30.md (the supervisor's verdicts and open candidates); ops/growth.json channels (Facebook caregiver groups DROP, national groups DROP, Reddit not reachable, Nextdoor DROP for personal accounts, library caregiver events WATCH); planner/projects PJ01-PJ11; frontier answers F09, F16, F18 and map task ACQ-020 and the D7/D10 newsletter and calendar verdicts in the loop file; City of Evanston newsletter sign-up page (cityofevanston.org how-to/email-and-text-updates, ward newsletters 1-9 listed); Levy e-News bulletins of 24 and 31 Aug 2026 (content.govdelivery.com ILEVANSTON 425b239 and 4267c03); FTC CAN-SPAM compliance guide. Candidates: (1) Ward and city newsletters (brief's candidate 1). The two Levy e-News issues read carry only the center's own programs, partner events (a vaccine clinic, a Levy Lecture with an outside speaker) and Dementia Friendly Evanston; no outside resource items. Ward newsletters were judged DROP on 22 Nov (meeting notices and city business; the 2nd Ward asks only for resident features). Inside the 60-day window with no change in rules or evidence: closed. The only route the issues show is a Levy Lecture, which is a talk in Joseph's voice (his answer of 29 Nov: no time yet). (2) AI assistants as a source (candidate 2). F18 (27 Nov, watch) found that no AI summary or assistant answer can be read from a worker session; the same holds today (no browser, no assistant account here). Nothing measurable to act on; it stays with F18's reopen condition (a session with a real browser). (3) Large local employers' caregiver pages (candidate 5). ACQ-020 (22 Nov): 5 employers, 0 ACT; staff pages link to national organisations and benefit vendors, not local guides. Closed inside 60 days. Also re-checked and still closed: the library's community organizations directory (404 on 22 Nov), community-submitted sections of local papers (D7/D10 lesson: every editorial route needs Joseph's byline), Patch and Nextdoor (an account or page in Joseph's name: his decision, already in the brief), short video and LinkedIn (his account), Reddit (not readable here). Why none qualifies: every remaining channel with published local reach needs either Joseph's account, voice or address, or a dated event; the ones a worker could execute were judged in the last 60 days with no new evidence. The strongest live levers stay inside existing projects: PJ11 (post form in the groups that do bring visitors), PJ10 (a way back for visitors not ready), PJ02 (press tips once the pages are live). The single owner decision that would open the most routes remains a public address and phone number (brief: four routes blocked by it)."
     }
    ],
    "lenses": [
@@ -51120,7 +51154,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T09:47Z",
+    "last_utc": "2026-12-12T09:57Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
