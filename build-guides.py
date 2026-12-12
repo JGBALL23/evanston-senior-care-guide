@@ -2948,11 +2948,17 @@ GUIDES = [
                 "Ombudsman and deputy staff, but a family with a new concern should start "
                 "with the HelpLine rather than guessing which named contact to use.</p>",
                 "<p>In Evanston, the City runs the long-term care ombudsman. Its "
-                "page says: &ldquo;For more information, please call the Ombudsman "
+                "page, read on 12 December 2026, says: &ldquo;For more information, "
+                "please call the Ombudsman "
                 "Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.&rdquo; "
                 "For a nursing home outside Evanston, the same page says that a "
                 "call to that number gets you &ldquo;referred to the Ombudsman "
-                "office in the correct jurisdiction.&rdquo; "
+                "office in the correct jurisdiction.&rdquo; The same page notes: "
+                "&ldquo;The Illinois Department on Aging defines a resident as a "
+                "person 60 or older who is either a current resident, a prospective "
+                "resident, or a former resident of a long-term care facility.&rdquo; "
+                "Friends, relatives and facility staff are among those it lists as "
+                "people who can contact the ombudsman. "
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists the City&rsquo;s other offices for older "
                 "adults.</p>",
