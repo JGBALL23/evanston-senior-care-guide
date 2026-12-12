@@ -351,3 +351,100 @@ Evanston Senior Care Guide
 P.S. If you would rather I not write again, reply no.
 ```
 
+
+# Second batch: elder-law offices (12 Dec 2026)
+
+Four elder-law and legal-aid offices near Evanston whose first email (3 or 9 Dec) has had no answer, decline or bounce (state.json actions; Gmail inbox of the last four days by domain hash). Left out: the variant-D no-link cells (em-1210r01, r02, r03, em-1210s01), so that experiment's reading stays clean; newsletters whose first email already offered the holiday-visit page (em-1208p33, p42). Checks: disclosure_check 4 PASS; similarity_guard with the first batch, 171 pairs, none held.
+
+## hol-fu-pestinger-ev: Pestinger Law, Evanston
+
+- Class: holiday follow-up (idea 16). Route: reply in the thread of em-1204a (sent 2026-12-03). Not before 2026-12-16T14:30Z. Credibility line: no. Send only once the printable is live.
+
+Subject: Re: Two plain-language Illinois Medicaid explainers for your clients' families
+
+```
+Hello Pestinger Law team,
+
+One follow-up to my note of 3 Dec, with something more timely. Many families first realise a parent needs planning during the Christmas visit, and the calls you get in January often start there. Our page for that visit gives the first steps before anyone calls a lawyer: write down what changed, book Medicare's yearly Wellness visit (it includes a cognitive assessment), and call the Illinois Senior HelpLine. It comes with a one-page printable.
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-pestinger-ev
+
+Would it be useful to hand to families who call you after the holidays?
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## hol-fu-eldersmart-glv: The Heartland Law Firm / ElderSmart, Glenview
+
+- Class: holiday follow-up (idea 16). Route: reply in the thread of em-1204b (sent 2026-12-03). Not before 2026-12-16T14:30Z. Credibility line: no. Send only once the printable is live.
+
+Subject: Re: A free explainer on Illinois Medicaid's January 2027 change for nursing home families
+
+```
+Hello ElderSmart team,
+
+A brief follow-up to my note of 3 Dec. Before the look-back ever comes up, a North Shore family usually has a moment over the holidays when a parent's decline becomes obvious. We wrote a page for that moment with a printable sheet: three first steps, namely a written note of what the family saw, Medicare's annual Wellness visit and its memory check, and one call to the state's Senior HelpLine.
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-eldersmart-glv
+
+Is it something you would pass to families who reach you in January?
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## hol-fu-cdel-cook: Center for Disability & Elder Law
+
+- Class: holiday follow-up (idea 16). Route: reply in the thread of em-1204c (sent 2026-12-03). Not before 2026-12-16T14:30Z. Credibility line: no. Send only once the printable is live.
+
+Subject: Re: Free plain-language guides on Illinois powers of attorney for families you serve
+
+```
+Hello Center for Disability & Elder Law team,
+
+Following up once on my note of 3 Dec. The weeks after Christmas are often when adult children first see that a parent may soon need someone to act for them. Our page for that visit is a short starting point, printable on one sheet: record what you noticed, ask the doctor for Medicare's yearly Wellness visit, which includes a cognitive assessment, and call the Illinois Senior HelpLine.
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-cdel-cook
+
+Would it be a fit for your intake or outreach materials?
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
+## hol-fu-fgcc-nfd: Franklin, Greenswag, Channon & Capilla, LLC, Northfield
+
+- Class: holiday follow-up (idea 16). Route: reply in the thread of em-1208p01 (sent 2026-12-09). Not before 2026-12-16T14:30Z. Credibility line: no. Send only once the printable is live.
+
+Subject: Re: A free page for the families you see
+
+```
+Hello,
+
+A single follow-up to my note of 9 Dec. Estate questions often begin at a holiday table, when grown children see that a parent is struggling. For that week our page sets out what to do before anything else, with a printable one-pager: note the changes, book Medicare's yearly Wellness visit and its memory check, and call Illinois's Senior HelpLine.
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-fgcc-nfd
+
+Would it help to have on hand for clients' families in January?
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
+
