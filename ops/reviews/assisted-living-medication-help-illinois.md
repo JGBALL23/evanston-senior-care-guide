@@ -75,3 +75,14 @@ Reader: agent in cse_014eaiSbvYWXGN8SKn6mvDAU
 Corrections verified: 2026-12-12, agent in cse_014eaiSbvYWXGN8SKn6mvDAU
 
 Corrections applied: claude/assisted-living-medication-guide f6f5ca6, 2026-12-12, cse_014eaiSbvYWXGN8SKn6mvDAU (the reader check's recommended addition: link to the move-out guide)
+
+## Reader check 2026-12-12 (f6f5ca6)
+
+Third independent reader. Branch claude/assisted-living-medication-guide at commit f6f5ca6, read in /tmp/reader3-assisted-living-medication-help-illinois. The commit changes one sentence, in build-guides.py and _dist (the two match). quotecheck.py: 14 quotations, 14 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. 210 ILCS 9/75 and 9/80 were fetched again today (200, ILGA chain completed with /tmp/loop/ops/certs). The link /guides/illinois-assisted-living-involuntary-move-out/ is on origin/main. That page covers the 30-day written notice, the 10-day hearing request, the stay while an appeal is pending, the emergency waiver and the duty to try to resolve the problem, for assisted living and shared housing establishments under the Act.
+
+- "If it says it can no longer meet them, the guide to an assisted living asking a parent to move out explains the notice the community must give and how a hearing request works." Source: 210 ILCS 9/75(e) (Sec. 75 Residency requirements): "The establishment shall notify the resident and the resident's representative, if any, when there is a significant change in the resident's condition that affects the establishment's ability to meet the resident's needs. The requirements of subsection (c) of Section 80 shall then apply." 9/80(b) (Sec. 80 Involuntary termination of residency): "A 30-day written notice of residency termination shall be provided to the resident, the resident's representative, or both, the Department, and the long term care ombudsman ..." 9/80(d): "A request for a hearing shall stay an involuntary termination of residency until a decision has been rendered by the Department". Same scope: current residents of an establishment under the Act, Illinois, any payer. The linked page has the same scope, and it states the emergency exception to the notice. The link resolves on main. The recommended addition is applied.
+
+Quotations checked: 14. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: agent in cse_014eaiSbvYWXGN8SKn6mvDAU
+Corrections verified
+Corrections verified: 2026-12-12, agent in cse_014eaiSbvYWXGN8SKn6mvDAU (f6f5ca6)
