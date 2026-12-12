@@ -22920,10 +22920,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T00:10Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none ready; stock elder-law +3, veterans +4 (PJ24 opened), caregiver groups +2, PJ18 trust/SRES +1, reopened routes +4",
-  "why": "Worked: monitor (0 tour requests, 0 genuine tour-form views); stock +14 in 5 batches for 15-17 Dec (PJ18 to 11 of 15; new PJ24 veterans; caregiver groups); stopped: context full; resume: next session at once"
+  "utc": "2026-12-12T00:50Z",
+  "event": "Make controller: completion of cse_014eaiSf38UeaiCNg2g8D8LB",
+  "picked": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
+  "why": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z"
  },
  "last_verified_action": "ACQ-859 dropped 2026-12-12T00:32Z: Dropped as a duplicate, found when the work started: research/care-home-closing-illinois.md on drafts (ACQ-849, 11 Dec 2026) already covers this, and the guide…",
  "last_stop": {
@@ -23939,31 +23939,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-   "utc": "2026-12-12T00:50Z",
-   "since_utc": "2026-12-12T00:12Z",
-   "stock_ready_start": 79,
-   "stock_ready_last": 94,
-   "productive_min": 27,
-   "deliverables": [
-    "stock:retiree and older adults' club +6 (ready 85 of 150)",
-    "lab:assets built task:ACQ-859",
-    "none:PR #266",
-    "stock:civic and service club +9 (ready 94 of 150)",
-    "project:PJ04 measure",
-    "project:PJ07 measure",
-    "project:PJ10 investigate",
-    "lab:retrospective built step:PJ04, step:PJ07, step:PJ10"
-   ],
-   "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-12T00:49Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
+    "start_utc": "2026-12-12T00:12Z",
+    "end_utc": "2026-12-12T00:50Z",
+    "launch": "completion of cse_014eaiSf38UeaiCNg2g8D8LB",
+    "outcome": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z",
+    "done": 0,
+    "changed": 8,
+    "tasks": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T01:46Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 13.0,
+    "productive_min": 27,
+    "deliverables": [
+     "stock:retiree and older adults' club +6 (ready 85 of 150)",
+     "lab:assets built task:ACQ-859",
+     "none:PR #266",
+     "stock:civic and service club +9 (ready 94 of 150)",
+     "project:PJ04 measure",
+     "project:PJ07 measure",
+     "project:PJ10 investigate",
+     "lab:retrospective built step:PJ04, step:PJ07, step:PJ10"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "stock: 2 batches (em-1218r01-r06, em-1221s01-em-1222s09); a third class (Kiwanis/Lions 403 today, woman's clubs exhausted, 5 passing orgs off-fit) left out and stock rested to 09:00Z; ready tasks: none; projects due: none; sweep channel-yield +0 (each producing channel already has its next step); lab: assets (left for idea 9: duplicate of ACQ-849/PR #266, empty), objectives (empty), search-demand (empty), retrospective (3 projects parked), competitors (public-question look, empty); markets offered next, evidence unchanged since its 10 Dec run, not repeated; frontier, fallback, plan, package, monitor not due; rule challenge written in NEXT.md section 5",
+    "resume_when": "backlog discovery 01:46Z or lens assumptions 02:27Z; stock rest ends 09:00Z; package window 05:00Z; Search Console read about 16 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 79,
+     "ready_end": 94,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "rest_after_empty": 8,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ04",
+      "step:PJ07",
+      "step:PJ10"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens markets"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
     "start_utc": "2026-12-11T23:27Z",
@@ -28263,76 +28345,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeFd2pehBaaTAD6Rzw",
-    "start_utc": "2026-12-08T05:27Z",
-    "end_utc": "2026-12-08T06:09Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 live-page review PRs (#232 discharge guide checklist and who-to-call link, #233 AL Evanston cost read date, #234 who-to-call home repair and language help), each reader-verified, recut into package #231; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
-    "done": 10,
-    "changed": 14,
-    "tasks": "ACQ-501 done, ACQ-609 done, ACQ-478 done, ACQ-753 done, ACQ-754 done, ACQ-755 done (reopened, corrected), ACQ-756 done, ACQ-757 done (watch)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T08:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.2,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 14,
-    "deliverables": [
-     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md",
-     "verification:ops/reviews/live/assisted-living-evanston.md",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "pr:232",
-     "pr:233",
-     "pr:234",
-     "project:PJ10 investigate",
-     "verdict:R14"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: ACQ-478/501/609 worked as the 8 Dec Chicago live-page slots (PRs after 06:00Z); package second cut done (#231 now #227+#232-#234, every suite passes); project PJ10 stepped (0 genuine .ics, 0 cal-jan); sweeps site-health (84 sitemap URLs 200, main suites pass) and live-accuracy (80 guides, every quotation found with the CA bundle) +0; plan partnerships +1 then +0 (R14 six sites refused: watch; 156 ready emails above the 150 floor); other lanes cooling (demand 08:48Z, build/publish 17:19Z, technical 19:00Z, search 9 Dec 08:36Z, conversion/distribution 9 Dec 06:4xZ); frontier 0 open; fallback resting until 12 Dec 01:46Z; project discovery not due; monitor not due (13:44Z); Make GS…",
-    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand lane cooldown ends 08:48Z; merge of package #231; monitor 13:44Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T00:10Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-12T00:50Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-12T00:44Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-12T01:46Z",
      "what": "backlog discovery"
@@ -28352,6 +28370,10 @@
     {
      "utc": "2026-12-12T03:59Z",
      "what": "project discovery: lens conversion"
+    },
+    {
+     "utc": "2026-12-12T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
