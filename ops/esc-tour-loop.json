@@ -24004,10 +24004,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T14:04Z",
-  "event": "Make controller: completion of cse_014eaiSeXXk19Rv446a3Bo4u",
-  "picked": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
-  "why": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)"
+  "utc": "2026-12-12T14:20Z",
+  "event": "Make controller: completion of cse_014eaiSb1SfVQXjavf2W16J2",
+  "picked": "ACQ-901 done, ACQ-902 done, ACQ-903 done, ACQ-904 done, ACQ-900 ready (13 Dec item, left)",
+  "why": "Worked: new strategy PJ28 (older adults deciding alone), guide built on drafts and verified by two independent readers; 3 projects parked (23 to 20 live); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-904 done 2026-12-12T14:18Z: Second independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) checked every sentence changed by drafts d7da318 against the four sources read 12 Dec 2026: q…",
  "last_stop": {
@@ -25024,32 +25024,101 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSasRTtmDkVqNjcSVTL",
-   "utc": "2026-12-12T14:19Z",
-   "since_utc": "2026-12-12T14:05Z",
-   "stock_ready_start": 217,
-   "productive_min": 15,
-   "deliverables": [
-    "project:PJ28 found (lens markets)",
-    "guide:drafts cd20872",
-    "project:PJ28 build",
-    "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
-    "correction:drafts d7da318",
-    "verification:ops/reviews/senior-living-no-family-nearby-illinois.md",
-    "project:PJ28 publish",
-    "project:PJ11 investigate",
-    "project:PJ09 build",
-    "project:PJ27 investigate"
-   ],
-   "current": {
-    "what": "discover:retrospective",
-    "since_utc": "2026-12-12T14:19Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+    "start_utc": "2026-12-12T14:05Z",
+    "end_utc": "2026-12-12T14:20Z",
+    "launch": "completion of cse_014eaiSb1SfVQXjavf2W16J2",
+    "outcome": "Worked: new strategy PJ28 (older adults deciding alone), guide built on drafts and verified by two independent readers; 3 projects parked (23 to 20 live); stopped: context-full; resume: next session at once",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-901 done, ACQ-902 done, ACQ-903 done, ACQ-904 done, ACQ-900 ready (13 Dec item, left)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T14:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.5,
+    "budget_used_hours_7d": 23.9,
+    "productive_min": 15,
+    "deliverables": [
+     "project:PJ28 found (lens markets)",
+     "guide:drafts cd20872",
+     "project:PJ28 build",
+     "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
+     "correction:drafts d7da318",
+     "verification:ops/reviews/senior-living-no-family-nearby-illinois.md",
+     "project:PJ28 publish",
+     "project:PJ11 investigate",
+     "project:PJ09 build",
+     "project:PJ27 investigate"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Package: cut done today, not due until 13 Dec 05:00Z. Ready: ACQ-900 left for 13 Dec (one local-search improvement a day; #280 was 12 Dec's). Projects: none due; PJ08/PJ03/PJ09/PJ23 reads are dated 15:00-16:00Z. Stock resting to 14:47Z. Lab markets: built PJ28 and its guide senior-living-no-family-nearby-illinois (drafts cd20872, corrections d7da318, review and verification by agents). Lab retrospective: PJ11, PJ09, PJ27 parked with read dates kept; lens record refused by the helper (under 10 minutes), so the lens stays due. Frontier not due; fallback replaced by the lab.",
+    "resume_when": "Now: next session continues the lab (retrospective lens) and the 14:47Z stock and 15:00Z project reads; 13 Dec 05:00Z package cut takes PJ28's page",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": "PJ28"
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 5,
+    "stock": {
+     "ready_start": 217,
+     "ready_end": 217,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "project:PJ28",
+      "task:ACQ-901"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-900",
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
     "start_utc": "2026-12-12T13:38Z",
@@ -29976,62 +30045,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSckpPrpHbS9GCz8vrv",
-    "start_utc": "2026-12-08T21:42Z",
-    "end_utc": "2026-12-08T21:49Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-780 verify batch 3, 5 texts for 10 Dec (not 40: pool of named organisations with a general address exhausted); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
-    "done": 1,
-    "changed": 1,
-    "tasks": "ACQ-780 done",
-    "next": "no",
-    "wake_minutes": 189,
-    "next_due_utc": "2026-12-09T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.4,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 1,
-    "deliverables": [
-     "email_draft:ops/proposals/verify-batch3-2026-12.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-780 worked (5 texts; SRC registry, 414 page names and the pages new since 7 Dec checked; Esperanza anti-bot form, Kinship and ilsos unreachable, Housing Rehab via 311 already written, IHDA/GAC/IDOI/NAIC no usable route). Monitor not due (last 13:28Z; GSC read of 2 Dec already recorded). Plan not due (cooldown ends 9 Dec 05:43Z); no sweep angle due (search-console 9 Dec 05:22Z, asset-gaps and draft-review 05:43Z); backlog discovery resting until 12 Dec 01:46Z after 3 empty avenues today; frontier list empty, refill at monthly review; no project step or discovery lens due; package cut done today, next 9 Dec 05:00Z. Daily floor: partners 142 email drafts ready (sending is the limit), local…",
-    "resume_when": "monitor due 9 Dec 01:28Z; daily package cut 9 Dec 05:00Z; replies to the verify emails; next Search Console read from Make",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T14:04Z",
+   "written_utc": "2026-12-12T14:20Z",
    "eligible_now": 3,
    "next_due": [
     {
@@ -53284,5 +53301,5 @@
    ]
   }
  },
- "next_discovery": "Next: markets lens in the lab, stock rest ends 14:47Z (16-18 Dec short), PJ08 read 15:00Z, PJ03/PJ09 reads 15:30Z, ACQ-900 (move-out guide Evanston ombudsman) from 13 Dec 06:00Z. PR #280 verified, for the 13 Dec package."
+ "next_discovery": "PJ28 (deciding alone) guide verified on drafts and enters the publish batch at the 13 Dec 05:00Z cut; ACQ-900 (move-out guide, Evanston ombudsman) is 13 Dec local-search improvement; PJ08/PJ23 reads from 15:00Z today; operator stock rest ends 14:47Z. Retrospective lens still due (three projects parked as steps; lens record refused under 10 minutes)."
 }
