@@ -10036,24 +10036,26 @@
    "for": "supervisor",
    "source": "PJ23",
    "org": "AgeOptions Public Resource Database (Area Agency on Aging, suburban Cook; Resource intake public web form)",
-   "status": "ready",
+   "status": "hold",
    "tag": "ls-1211a",
    "domain_sha256": "bcb6869fac9a1e67",
    "file": "ops/proposals/listing-ageoptions-resource-database.md",
    "note": "Score 21/25 (ops/research/pj23-directory-map-2026-12-11.md). AgeOptions had one verify email on 7 Dec (em-1207vd); this is a database form, not a second email. Phone and address fields as on 2-1-1 (web-only sentence); if a number or street address is required, stop: owner's fact. About 8 minutes.",
-   "created_utc": "2026-12-11T17:53Z"
+   "created_utc": "2026-12-11T17:53Z",
+   "supervisor_note": "2026-12-12T15:47Z: form read in the owner's browser, not submitted. It carries a CAPTCHA box (the supervising session never ticks one) and has the organisation confirm five statements, among them lawful operation, no complaints on record and a yearly update, which only the owner can give. The owner was told once on 12 Dec: do not repeat it in a package. Instead AgeOptions gets its one follow-up by email on 14 Dec (ls-fu-ageoptions)."
   },
   {
    "type": "form_listing",
    "for": "supervisor",
    "source": "PJ23",
    "org": "findhelp.org, Suggest a Program",
-   "status": "ready",
+   "status": "hold",
    "tag": "ls-1211b",
    "domain_sha256": "2328727f5f827b31",
    "file": "ops/proposals/listing-findhelp-suggest-program.md",
    "note": "Score 15/25. Stop if it needs a login, account, agreement or terms (owner's). No prior contact (hash absent from state.json and growth.json, 11 Dec). About 6 minutes.",
-   "created_utc": "2026-12-11T17:53Z"
+   "created_utc": "2026-12-11T17:53Z",
+   "supervisor_note": "2026-12-12T15:50Z: the Suggest a Program page was read in the owner's browser, not submitted: it carries a CAPTCHA box. The guide is not listed there (text search for its name in 60201). The owner was told once on 12 Dec: do not repeat it in a package."
   },
   {
    "type": "email_draft",
@@ -14190,6 +14192,35 @@
    "domain_sha256": "0809911a4a921e8e",
    "note": "Read on its own site 12 Dec 2026 (curl and web fetch); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS (with the 42 texts ready for 16 Dec). Named business mailbox: read the address on the page at send time.",
    "chars": 964
+  },
+  {
+   "type": "followup_draft",
+   "for": "supervising session",
+   "source": "PJ23 (ls-1211a), written by the supervising session",
+   "class": "follow-up",
+   "org": "AgeOptions (Area Agency on Aging, suburban Cook County)",
+   "status": "ready",
+   "tag": "ls-fu-ageoptions",
+   "route": "email",
+   "subject": "Re: Is our line about AgeOptions right?",
+   "not_before_utc": "2026-12-14T14:30Z",
+   "weekend_ok": false,
+   "domain_sha256": "bcb6869fac9a1e67",
+   "page": "/guides/",
+   "file": "ops/proposals/listing-ageoptions-followup-2026-12-12.md",
+   "send_to": "reply in the thread of em-1207vd",
+   "send_to_page": "the original thread (sent 2026-12-07)",
+   "note": "Supervising session, 12 Dec 2026: the one follow-up to AgeOptions (first email 7 Dec, no reply, decline or bounce on record). It replaces the database form, which carries a CAPTCHA box. disclosure_check PASS; the similarity guard runs with the day's texts.",
+   "created_utc": "2026-12-12T15:55Z",
+   "chars": 1096,
+   "credibility": false,
+   "credibility_rule": "follow-up (no credibility line)",
+   "follow_up": true,
+   "follow_up_to": "em-1207vd",
+   "in_thread": true,
+   "frame": "one follow-up: would the guide fit the resource database, and is the form the way in (one question)",
+   "project": "PJ23",
+   "measure": "a reply from a person; a record in the database; ls-fu-ageoptions tagged visitors"
   }
  ]
 }
