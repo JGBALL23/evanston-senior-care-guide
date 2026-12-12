@@ -77,3 +77,14 @@ Quotations checked: 4. Claims scope-checked: 4. Scope defects: 1. Corrections re
 Reopened: 75(h) quotation in "Questions to ask" is presented for every resident, but 210 ILCS 9/75(i) says subsection (h) does not apply to residents admitted under a life care contract to a life care facility that has both assisted living and a skilled nursing facility; add the subsection (i) sentence as above.
 Reader: agent in cse_014eaiSaoeFCJMdE2tuhrFBc
 Corrections applied: claude/hospice-assisted-living-guide 7fe146d, 2026-12-12, cse_014eaiSaoeFCJMdE2tuhrFBc (75(i) sentence after the 75(h) quotation, per the reader check)
+
+## Reader check 2026-12-12 (commit 7fe146d)
+
+Commit 7fe146d6, branch claude/hospice-assisted-living-guide, read in /tmp/reader-hospice-in-assisted-living-illinois-v2. quotecheck: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term found; 8 cited pages, 0 unreadable. I fetched 210 ILCS 9/75 myself (curl with the Sectigo intermediate, HTTP 200; Source: P.A. 103-444, eff. 1-1-24; 103-844, eff. 7-1-25; 104-191, eff. 1-1-26): (h) and (i) read as quoted. The commit changes only this sentence (build-guides.py and _dist identical); no links added or changed.
+
+- "Can we choose any licensed hospice, or do you work only with certain ones? Section 75(h) of the Act says: 'Nothing in this Section is meant to limit a resident's right to choose his or her health care provider.' Subsection (i) adds: 'Subsection (h) is not applicable to residents admitted to an assisted living establishment under a life care contract as defined in the Life Care Facilities Act if the life care facility has both an assisted living establishment and a skilled nursing facility.'" Source: 210 ILCS 9/75(h), second sentence, and 9/75(i), first sentence, both character for character. Same scope: the guide now states, in the same item, the life care contract exception that (i) puts on (h), so the 75(h) right is no longer shown as applying to every resident. The earlier reopening is closed.
+
+Quotations checked: 2. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSaoeFCJMdE2tuhrFBc
+Corrections verified: 2026-12-12, agent in cse_014eaiSaoeFCJMdE2tuhrFBc (b12ca81 three additions same scope; 7fe146d 75(i) scope)

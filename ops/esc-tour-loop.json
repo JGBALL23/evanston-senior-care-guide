@@ -653,24 +653,6 @@
    "found_utc": "2026-12-12T06:53Z",
    "not_before_utc": "2026-12-14T15:00Z",
    "note": "12 Dec 07:0xZ (cse_014eaiSaoeFCJMdE2tuhrFBc): the cited page abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html returns the state's 'ABE System Offline' downtime page (Saturday early morning), which the quotation checker read as a readable page; the two NOT FOUND are therefore unproven, not defects. Recheck on a weekday when ABE is up: curl the page, then audit as written. If the page still lacks the words, the audit runs in full."
-  },
-  {
-   "id": "ACQ-886",
-   "task": "Verify the correction to hospice-in-assisted-living-illinois (commit 7fe146d, PR #276): every sentence changed since the last verified text",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:hospice-in-assisted-living-illinois:7fe146d",
-   "priority": 1,
-   "evidence": "reader check of b12ca81 reopened one sentence; corrected in 7fe146d",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-12T07:17Z"
   }
  ],
  "completed": [
@@ -23559,6 +23541,31 @@
    },
    "done_utc": "2026-12-12T07:17Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-886",
+   "task": "Verify the correction to hospice-in-assisted-living-illinois (commit 7fe146d, PR #276): every sentence changed since the last verified text",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospice-in-assisted-living-illinois:7fe146d",
+   "priority": 1,
+   "evidence": "reader check of b12ca81 reopened one sentence; corrected in 7fe146d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-12T07:17Z",
+   "result": "Independent reader agent checked 7fe146d (75(i) sentence after the 75(h) quotation): quotecheck 19/19 found, 0 unreadable; (h) and (i) match 210 ILCS 9/75 character for character; scope same. Quotations checked 2, claims scope-checked 1, scope defects 0, corrections required 0. Corrections verified. PR #276 head 7fe146d is publish-ready with verified corrections.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/hospice-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-12T07:18Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23569,7 +23576,7 @@
   "picked": "ACQ-880 done",
   "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-885 done 2026-12-12T07:17Z: Independent reader agent checked the 4 sentences of b12ca81: 3 same scope; 1 SCOPE DEFECT (75(h) quoted for every resident, but 75(i) excludes residents admitt…",
+ "last_verified_action": "ACQ-886 done 2026-12-12T07:18Z: Independent reader agent checked 7fe146d (75(i) sentence after the 75(h) quotation): quotecheck 19/19 found, 0 unreadable; (h) and (i) match 210 ILCS 9/75 char…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24585,22 +24592,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T07:17Z",
+   "utc": "2026-12-12T07:18Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "productive_min": 18,
+   "productive_min": 20,
    "deliverables": [
     "guide:PR #276 (4da0e48)",
     "stock:retiree and older adults' club +2 (ready 162 of 250)",
     "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md",
     "correction:b12ca81 on claude/hospice-assisted-living-guide (PR #276)",
+    "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
     "verification:ops/reviews/hospice-in-assisted-living-illinois.md"
    ],
-   "stock_ready_last": 162,
-   "current": {
-    "what": "ACQ-886",
-    "since_utc": "2026-12-12T07:17Z"
-   }
+   "stock_ready_last": 162
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
