@@ -24658,9 +24658,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJLDMRBCxRUCGcsES",
-   "utc": "2026-12-12T09:23Z",
+   "utc": "2026-12-12T09:32Z",
    "since_utc": "2026-12-12T09:23Z",
-   "stock_ready_start": 192
+   "stock_ready_start": 192,
+   "productive_min": 9,
+   "deliverables": [
+    "project:PJ26 found (lens objectives)",
+    "project:PJ26 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -50183,6 +50188,31 @@
     "lens": "markets",
     "not_before_utc": "2026-12-22T15:00Z",
     "updated_utc": "2026-12-12T06:11Z"
+   },
+   {
+    "name": "People who run caregiver support groups: answer what their members ask",
+    "goal": "Reach family caregivers near Evanston and the North Shore who are months from a senior-living decision through the people who run their support groups (dementia, Parkinson's, stroke), by asking each host what members ask that no handout answers, and building that one-page answer; each tour-path step from them is a family that could tour.",
+    "metric": "Replies from a person to em-1216s01 and em-1216s02 (read 23 Dec); then genuine visitors and tour-path steps (assessment starts, tour-form views) on the tag of whatever page or sheet an answer asks for. Baseline 0.",
+    "why": "12 Dec 2026: idea bank 7 in ops/GROWTH-LOOP.md, unbuilt. Group pages read today on the hosts' own sites: North Shore Senior Center (five caregiver groups and a 14 Dec memory cafe), Family Service of Glencoe (dementia caregiver group, 14 Jan 2027), St. Philip Lutheran Glenview, Edgewater Village memory cafe (15 Jan 2027), Unitarian Church of Evanston (weekly Zoom), Northwestern Medicine Parkinson's care partner group, Endeavor Health stroke group, plus phone-only groups at Endeavor Glenbrook, Advocate Memory Center, Mesulam, Wilmette and Highland Park libraries. Question emails to an organisation about its own service are answered about four in ten (PJ12); offers 6 of 105. No growth.json item before today was framed around what group members ask.",
+    "plan": "1 (12 Dec, done): question emails to the two clean hosts with a role address (em-1216s01, em-1216s02, Wed 16 Dec block); five hosts already in contact are left to their one follow-up. 2 Read replies 23 Dec. 3 Build what an answer names: a one-page printable or a section, with official sources, through both readers, offered in the open thread. 4 If a question is answered, write the same group question as the one follow-up to the five hosts already in contact whose threads allow one. 5 Read the sheet's tag 28 days after it ships.",
+    "next_step": "Replies from a person to em-1216s01 and em-1216s02, read 23 Dec 2026",
+    "kill_when": "No reply from a person to either email by 6 Jan 2027 and no host's follow-up answered: record the class as tried and closed to more of the same.",
+    "not_before_utc": "2026-12-23T15:00Z",
+    "id": "PJ26",
+    "status": "waiting",
+    "stage": "investigate",
+    "added_utc": "2026-12-12T09:32Z",
+    "added_by": "cse_014eaiSdJLDMRBCxRUCGcsES",
+    "log": [
+     {
+      "utc": "2026-12-12T09:32Z",
+      "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
+      "result": "Step 1, 12 Dec 2026: two question emails to caregiver support-group hosts with a role address read today on their own pages (em-1216s01 Northwestern Medicine Parkinson's care partner group, em-1216s02 Endeavor Health virtual stroke group), ops/proposals/caregiver-group-questions-2026-12-12.md, growth.json ready, NEXT.md Wed 16 Dec block; disclosure_check and similarity_guard PASS; Gmail in:sent clean. Five other hosts (NSSC, Family Service of Glencoe, St. Philip Lutheran Glenview, Edgewater Village, Unitarian Church of Evanston) are already in contact and wait for the one follow-up.",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "objectives",
+    "updated_utc": "2026-12-12T09:32Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -50191,10 +50221,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-12T01:39Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "project": null,
-     "result": "Lens objectives, 12 Dec 2026 (second offer today): empty sprint, nothing built. Run at 00:38Z on the same evidence with every Q1 objective owned by a project or report; since then this session added owners rather than gaps: Q1-2 local intent gained PR #270 (Evanston help line and link on the best-clicked guide), Q1-4 reach beyond Facebook gained PJ25 (four language-community organisations, 15 Dec) and two PJ18 sends (18 Dec). No objective without work; nothing new to build from it now.",
+     "last_utc": "2026-12-12T09:32Z",
+     "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
+     "project": "PJ26",
+     "result": "Lens objectives, 12 Dec 2026, beyond cadence (two empty sprints on this lens today, so its question is worn out: left it for idea bank 7, which serves Q1-4 local reach beyond one channel). Proposed better question for the objectives lens: \"Which Q1 objective has had no measured movement in the last 14 days despite its projects, and what is the cheapest test that would move it?\" Outside this repository today: a research agent read the caregiver, dementia, Parkinson's and stroke group pages of about 30 organisations near Evanston on their own sites (nssc.org caregiver-support and memory-care pa…",
      "marker": null
     },
     "intermediaries": {
@@ -50325,6 +50355,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T09:32Z",
+     "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
+     "lens": "objectives",
+     "added": 1,
+     "project": "PJ26",
+     "built": [
+      "project:PJ26",
+      "packet:ops/proposals/caregiver-group-questions-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 9,
+     "result": "Lens objectives, 12 Dec 2026, beyond cadence (two empty sprints on this lens today, so its question is worn out: left it for idea bank 7, which serves Q1-4 local reach beyond one channel). Proposed better question for the objectives lens: \"Which Q1 objective has had no measured movement in the last 14 days despite its projects, and what is the cheapest test that would move it?\" Outside this repository today: a research agent read the caregiver, dementia, Parkinson's and stroke group pages of about 30 organisations near Evanston on their own sites (nssc.org caregiver-support and memory-care pages, familyserviceofglencoe.org events, stphilipglenview.org memory-loss, evchicago.org programs, ucevanston.org support-groups, parkinsons.northwestern.edu support groups, endeavorhealth.org neurosciences support groups, advocatehealth.com memory center groups, brain.northwestern.edu, wilmette.libnet.info and hplibrary.org events); I re-read the two clean pages with curl. Candidates weighed: (1) question emails to group hosts with a role address: 8 found, 5 already in contact (domain hash in growth.json/state.json), 2 clean and built; (2) one follow-up group question to the 5 in contact: waits for a reply that allows it (step 4); (3) phone-only groups (Endeavor Glenbrook Parkinson's and memory loss, Advocate Memory Center, Mesulam, library groups): no role address, left out; (4) a memory-cafe printable: memory cafes already in two live guides, not repeated; (5) a Parkinson's-to-assisted-living page: not built before a host says families ask it. Built: new project PJ26 and its first test, two question emails (em-1216s01 Northwestern Medicine Parkinson's care partner group; em-1216s02 Endeavor Health virtual stroke group) in ops/proposals/caregiver-group-questions-2026-12-12.md, growth.json ready, NEXT.md Wed 16 Dec; disclosure_check and similarity_guard PASS; Gmail in:sent clean. Moves: tour-form views and assessment starts via a sheet an answer asks for; read 23 Dec; today 0 tour requests."
+    },
     {
      "utc": "2026-12-12T09:19Z",
      "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
@@ -50904,14 +50948,6 @@
      "added": 0,
      "project": null,
      "result": "Read 28 Nov 2026 18:17-18:19Z: web results for 'assisted living Evanston IL' and 'memory care Evanston Illinois' (directories own both: seniorliving.org, Caring, A Place for Mom, Seniorly->CareScout, Care.com, Assisted Living Magazine, alzheimers.net; Arbor operator blogs for North Shore how-to) and for Evanston caregiver 'where to start' (BBB, AARP IL, City Dementia Friendly page, EPL directory, ilaging). Pages read: Assisted Living Magazine memory-care-in-evanston-il (comparison table from IDPH lookup + proprietary grade, ranking methodology, 'Reviewed by'/'Updated Oct 30 2026', lead form, referral-fee disclosure); carescout.com/assisted-living/illinois/evanston (Seniorly redirects there; 'Average ,930 from 24 price points' CareScout estimate, named local advisor, 'Reviewed by'/'Last updated Oct 31 2026', phone/forms); northbrook.il.us/440 Senior Housing Resources (4 listings: 2 communities, 1 village apartment, 1 grant; no guides, no page contact beyond village switchboard); Arbor Highland Park blog 26 Aug 2026 (2-3 week observation log, sibling task split, evaluation checklist; no sources). Caring.com 403, AARP IL 403, EPL directory still 404, U of I Extension eldercare PDF returns HTML. What works: (1) visible reviewer + updated lines: already acted on by F04 (byline map T1, sourcing page #94 in package #91), not new; (2) per-community IDPH inspection table: needs ranking/comparing communities incl. Westminster Place, forbidden, and F13 found no current IDPH file: DROP;…"
-    },
-    {
-     "utc": "2026-11-28T18:15Z",
-     "run": "cse_014eaiScQoNnzT7YjNGcmn7R",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "result": "Read 28 Nov 2026 (18:14-18:15Z): main _dist (33 guides, /guides/ index grouped into 8 topics with a 'Not sure which guide applies?' helper, Paying-for-care nav, the tour checklist PDF as the only printable); package #91 contents (13 new guides incl. #90 batch, waiting on Joseph's merge); drafts research/ (6 reports: facebook calendar, local-news stories, press plan, medicare SERP study, north-shore town pages, retroactive Medicaid: each already drives PJ01-PJ04 or ended watch); cloud.json Make Search Console read 25 Nov (24 pages, 40 queries); scoreboard 22-28 Nov (1 checklist open in 7 days); PR #92 body; frontier F08, F14, F19 answers (27 Nov). Candidates: (A) a one-page printable from an existing guide (Medicare /bin/bash answer or Illinois paying-for-care at a glance) for senior centers and villages to hand out: F14 found no dated demand for any printable beyond the checklist, the checklist itself had 1 open in 7 days, and the hand-out route (D8 libraries and senior centers) needs Joseph's time (map status owner); PJ07 already carries the guides to the Edgewater village by link: DROP, no new evidence since F14. (B) a decision bundle 'parent going from hospital to a nursing home in Illinois' (preadmission screening 42 impr pos 8.5, Medicare SNF, Medicaid LTC, look-back, resident rights): the /guides/ index already groups these under Paying with Medicaid and Checking a community; a hub page has no query of its own (only 'what is a uai screening', 6 impr) and would be a key…"
     }
    ],
    "lenses": [
@@ -51028,7 +51064,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T09:19Z",
+    "last_utc": "2026-12-12T09:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

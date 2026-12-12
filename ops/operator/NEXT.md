@@ -84,6 +84,8 @@ Not in the list: em-1211L05 (status hold; its domain received em-1211G07 on 11 D
 
 Wed 16 Dec, also: em-1216g07 (Muslim Community Center's Counseling Committee; campuses in Skokie and Morton Grove: one question, no link; ops/proposals/mosque-care-question-2026-12-12.md).
 
+Wed 16 Dec, also: em-1216s01, em-1216s02 (caregiver support groups: Northwestern Medicine's Parkinson's care partner group and Endeavor Health's virtual stroke support group: one question each about what members ask, no link; PJ26; ops/proposals/caregiver-group-questions-2026-12-12.md). Added 12 Dec 09:50Z; Wed 16 Dec then holds 34 ready emails.
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
