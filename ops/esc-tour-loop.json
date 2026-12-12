@@ -651,21 +651,6 @@
    "score": 4.0,
    "status": "ready",
    "found_utc": "2026-12-12T02:06Z"
-  },
-  {
-   "id": "ACQ-872",
-   "task": "Verify the corrections to assisted-living-staffing-night-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-staffing-night-illinois:450f698",
-   "priority": 1,
-   "evidence": "commit 450f698 on claude/assisted-living-staffing-guide (ACQ-871)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-12T02:24Z"
   }
  ],
  "completed": [
@@ -23207,6 +23192,28 @@
    },
    "done_utc": "2026-12-12T02:24Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-872",
+   "task": "Verify the corrections to assisted-living-staffing-night-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-staffing-night-illinois:450f698",
+   "priority": 1,
+   "evidence": "commit 450f698 on claude/assisted-living-staffing-guide (ACQ-871)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T02:24Z",
+   "result": "Second reader agent checked 450f698: 18/18 quotations FOUND; corrections 1, 3, 4 and both additions hold; reopened two sentences (shared housing exception missing from the short answer; inspection pointer said the lookups were nursing-home-only though the linked guide names IDPH's licensed-establishment list). Both fixed together in cfc9f9c; one more verify queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "450f698"
+   },
+   "done_utc": "2026-12-12T02:30Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -23217,7 +23224,7 @@
   "picked": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
   "why": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z"
  },
- "last_verified_action": "ACQ-871 done 2026-12-12T02:24Z: Applied corrections 1-4 and both recommended additions to assisted-living-staffing-night-illinois in one commit 450f698 (PR #272): answer scoped to licensed as…",
+ "last_verified_action": "ACQ-872 done 2026-12-12T02:30Z: Second reader agent checked 450f698: 18/18 quotations FOUND; corrections 1, 3, 4 and both additions hold; reopened two sentences (shared housing exception miss…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24232,21 +24239,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T02:24Z",
+   "utc": "2026-12-12T02:30Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 21,
+   "productive_min": 27,
    "deliverables": [
     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
     "correction:9d40121",
     "verification:9d40121",
     "guide:PR #271",
     "review_packet:ops/reviews/assisted-living-staffing-night-illinois.md",
-    "correction:450f698"
+    "correction:450f698",
+    "verification:450f698"
    ],
    "current": {
-    "what": "ACQ-872",
-    "since_utc": "2026-12-12T02:24Z"
+    "what": "ACQ-873",
+    "since_utc": "2026-12-12T02:30Z"
    }
   },
   "monitor": {
