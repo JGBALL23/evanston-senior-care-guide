@@ -632,25 +632,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-859",
-   "task": "Build a guide on drafts: 'My parent's nursing home or assisted living is closing in Illinois: what happens and what to do now' (notice period, the closure plan, who must be told, relocation help, the ombudsman, appeal and discharge rights during a closure, how to compare places quickly). Read the CURRENT rule first: 210 ILCS 45/3-423 as amended (Public Act 104-0509 appears in the ilga listing; HB5047 of 2026) and the Assisted Living and Shared Housing Act's closure section (210 ILCS 9), but cite only allowed hosts: the CMS State Operations Manual Appendix PP (facility closure, F845/F846) on cms.gov, the Department on Aging's residents' rights and ombudsman pages and IDPH pages on illinois.gov. The 2015 HFS provider notice prn150122a (written for SMHRF licensing, cites the old 42 CFR 483.75(r)) may not be used for the notice period. If no allowed-host page states the Illinois notice period as it stands today, the guide says the period is set by law and tells the family whom to ask, or the build is dropped.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:facility-closing-illinois",
-   "evidence": "Idea bank 9 (ops/GROWTH-LOOP.md: families of residents of a home that closes must find a place within weeks and are the most active seekers there are). Search-presence finding 12 Dec 2026: results for 'my mother's nursing home is closing Illinois what are residents' rights notice relocation' and for 2026 Illinois nursing home closures show statute text (ilga.gov 210 ILCS 45/3-423, 47/3-423), a Public Act 104-0509 listing and news (an Arthur nursing home closing with a 90-day notice; Capitol News Illinois on Medicaid shortfalls causing nursing homes to close; CBS Chicago on residents forced to move when a Chicago senior living community closed), and no Illinois answer written for a family. Live guides mention a closure only as one of four discharge reasons (illinois-medicaid-pending-nursing-home). No DEMAND line, draft or guide covers it (main and drafts build-guides.py read 12 Dec 2026).",
-   "expected_tour_acquisition_value": "Families displaced by a closure near Evanston must choose a new community within weeks: the highest-intent visitors there are, at the tour-request step by definition; the page is also what an ombudsman or hospital social worker can hand them.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 4,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page built on drafts under ROUTINE.md with the five checks passing and every quotation FOUND, plus review:<slug> by an independent reader; or a dropped verdict naming the source that could not be found on an allowed host",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-12T00:31Z"
   }
  ],
  "completed": [
@@ -22907,6 +22888,33 @@
     "ref": "PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md"
    },
    "done_utc": "2026-12-11T17:54Z"
+  },
+  {
+   "id": "ACQ-859",
+   "task": "Build a guide on drafts: 'My parent's nursing home or assisted living is closing in Illinois: what happens and what to do now' (notice period, the closure plan, who must be told, relocation help, the ombudsman, appeal and discharge rights during a closure, how to compare places quickly). Read the CURRENT rule first: 210 ILCS 45/3-423 as amended (Public Act 104-0509 appears in the ilga listing; HB5047 of 2026) and the Assisted Living and Shared Housing Act's closure section (210 ILCS 9), but cite only allowed hosts: the CMS State Operations Manual Appendix PP (facility closure, F845/F846) on cms.gov, the Department on Aging's residents' rights and ombudsman pages and IDPH pages on illinois.gov. The 2015 HFS provider notice prn150122a (written for SMHRF licensing, cites the old 42 CFR 483.75(r)) may not be used for the notice period. If no allowed-host page states the Illinois notice period as it stands today, the guide says the period is set by law and tells the family whom to ask, or the build is dropped.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:facility-closing-illinois",
+   "evidence": "Idea bank 9 (ops/GROWTH-LOOP.md: families of residents of a home that closes must find a place within weeks and are the most active seekers there are). Search-presence finding 12 Dec 2026: results for 'my mother's nursing home is closing Illinois what are residents' rights notice relocation' and for 2026 Illinois nursing home closures show statute text (ilga.gov 210 ILCS 45/3-423, 47/3-423), a Public Act 104-0509 listing and news (an Arthur nursing home closing with a 90-day notice; Capitol News Illinois on Medicaid shortfalls causing nursing homes to close; CBS Chicago on residents forced to move when a Chicago senior living community closed), and no Illinois answer written for a family. Live guides mention a closure only as one of four discharge reasons (illinois-medicaid-pending-nursing-home). No DEMAND line, draft or guide covers it (main and drafts build-guides.py read 12 Dec 2026).",
+   "expected_tour_acquisition_value": "Families displaced by a closure near Evanston must choose a new community within weeks: the highest-intent visitors there are, at the tour-request step by definition; the page is also what an ombudsman or hospital social worker can hand them.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 4,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on drafts under ROUTINE.md with the five checks passing and every quotation FOUND, plus review:<slug> by an independent reader; or a dropped verdict naming the source that could not be found on an allowed host",
+   "score": 3.0,
+   "status": "dropped",
+   "priority": 2,
+   "found_utc": "2026-12-12T00:31Z",
+   "result": "Dropped as a duplicate, found when the work started: research/care-home-closing-illinois.md on drafts (ACQ-849, 11 Dec 2026) already covers this, and the guide itself was built on 11 Dec as review pull request #266 against main (build lane open_prs; cloud.json log 11 Dec 12:03Z). The duplicate check missed it because the keys differ (build:care-home-closing-illinois vs build:facility-closing-illinois). Read today, for the record: Public Act 104-0509 (HB5047, ilga.gov PDF, fetched with the Sectigo intermediate in ops/certs): 210 ILCS 9/100, 90 days' notice of an assisted living closure, now also to the Office of the State Long Term Care Ombudsman, as the ACQ-849 report states. Nothing built; no change to #266.",
+   "deliverable": {
+    "type": "none",
+    "ref": "PR #266"
+   },
+   "lesson": "Before adding a task from an idea-bank item, grep the loop file and drafts research/ for the idea's subject words, not only dupes by key.",
+   "done_utc": "2026-12-12T00:32Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -22917,7 +22925,7 @@
   "picked": "none ready; stock elder-law +3, veterans +4 (PJ24 opened), caregiver groups +2, PJ18 trust/SRES +1, reopened routes +4",
   "why": "Worked: monitor (0 tour requests, 0 genuine tour-form views); stock +14 in 5 batches for 15-17 Dec (PJ18 to 11 of 15; new PJ24 veterans; caregiver groups); stopped: context full; resume: next session at once"
  },
- "last_verified_action": "ACQ-858 done 2026-12-11T17:54Z: Two rounds, one task (addendum 28 Nov): reader 1 (fresh agent) checked 80b136a: C1, ombudsman, spouse-at-home and DHS 377 sentences hold; reopened the HFS 3191…",
+ "last_verified_action": "ACQ-859 dropped 2026-12-12T00:32Z: Dropped as a duplicate, found when the work started: research/care-home-closing-illinois.md on drafts (ACQ-849, 11 Dec 2026) already covers this, and the guide…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23932,14 +23940,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-   "utc": "2026-12-12T00:31Z",
+   "utc": "2026-12-12T00:32Z",
    "since_utc": "2026-12-12T00:12Z",
    "stock_ready_start": 79,
    "stock_ready_last": 85,
-   "productive_min": 19,
+   "productive_min": 21,
    "deliverables": [
     "stock:retiree and older adults' club +6 (ready 85 of 150)",
-    "lab:assets built task:ACQ-859"
+    "lab:assets built task:ACQ-859",
+    "none:PR #266"
    ]
   },
   "monitor": {
