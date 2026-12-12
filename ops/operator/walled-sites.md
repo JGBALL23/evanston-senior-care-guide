@@ -17,3 +17,7 @@ Also seen 12 Dec, with a care ministry but no role address on the site (a teleph
 Seen 12 Dec 2026 by cse_014eaiScHoSKKwGoJ3RSdEg4 (park districts' older-adult programmes, never written to; 403 to curl):
 | Morton Grove Park District | Morton Grove | park district older-adult programme | https://mortongroveparks.com/ | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
 | Park District of Highland Park | Highland Park | park district older-adult programme | https://www.pdhp.org/ | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+| Evanston/Skokie School District 65, Human Resources | Evanston | employer benefits desk | https://www.district65.net/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+| Niles Township High School District 219, Human Resources | Skokie | employer benefits desk | https://www.niles219.org/departments/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+| New Trier Township High School, Human Resources | Winnetka | employer benefits desk | https://www.newtrier.k12.il.us/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+| Glenbrook High Schools District 225, Human Resources | Glenview | employer benefits desk | https://www.glenbrook225.org/departments/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
