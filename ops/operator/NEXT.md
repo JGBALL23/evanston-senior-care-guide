@@ -29,7 +29,7 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 - fb-lf-1207b: its first sentence is about the Thanksgiving visit, stale by mid-December; hol-lf-1213 carries the same hook for the December holidays.
 - fb-edg-1205b, fb-edg-1212: Edgewater's participant review has been pending since 1 Dec; a post there waits for review. Back in when the review clears.
 - fb-hp-1204, fb-hp-1211: the Highland Park page is not eligible (state.json venues). The Power of Attorney text of fb-hp-1211 can go to a Wilmette or Winnetka slot after 21 Dec with the town changed and the group's tag.
-- fb-rp-1214: the Rogers Park venue note says "next try no earlier than 14 Dec, template A only, or skip" after the 30 Nov Medicare post was removed, and fb-rp-1214 is a Power of Attorney post, not template A. Skip Rogers Park until a template A (tour checklist) text with sources is ready.
+- fb-rp-1214: the Rogers Park venue note says "next try no earlier than 14 Dec, template A only, or skip" after the 30 Nov Medicare post was removed, and fb-rp-1214 is a Power of Attorney post, not template A. Skip Rogers Park until a template A (tour checklist) text with sources is ready. (12 Dec, worker: not built. cloud.json metrics.per_tag reads 0 genuine visitors for fb-rp-1122, the approved template A post of 23 Nov, and 0 for fb-lkf-1129, the Lake Forest checklist post; with the Medicare post removed there, Rogers Park stays off the plan until a hook that has brought visitors elsewhere can be written to its sources rule.)
 - fb-evsk-wtc, fb-evsk-1216r: Evanston/Skokie has a post pending with its admins since 2 Dec; one post at a time there.
 - The unassigned fall text (tag fb-<group>-<MMDD>-fall) stays banked for a January slot, as written.
 
