@@ -12577,9 +12577,10 @@ GUIDES = [
                 "order of priority): guardian of the person, spouse, any adult "
                 "child(ren), either parent, any adult brother or sister, any adult "
                 "grandchild(ren), a close friend, or guardian of the estate.&rdquo; "
-                "If you have no spouse, children, brothers, sisters or "
-                "grandchildren, a close friend is on that list, but only after "
-                "every family member it names.</p>",
+                "If you have no guardian of the person, spouse, adult children, "
+                "living parent, brothers, sisters or adult grandchildren, a close "
+                "friend is on that list, but only after every person ahead of "
+                "them on it.</p>",
                 "<p>A surrogate&rsquo;s authority has limits. The same page says a "
                 "surrogate &ldquo;cannot tell your health care professional to "
                 "withdraw or withhold life-sustaining treatment unless you have a "
@@ -12608,6 +12609,10 @@ GUIDES = [
                 "<li>&ldquo;You may use a standard health care power of attorney "
                 "form or write your own.&rdquo;</li>"
                 "</ul>",
+                "<p>If the person you choose lives far away, the Department "
+                "notes: &ldquo;Illinois law also allows you or your agent to "
+                "present an electronic copy of an executed health care power of "
+                "attorney if the original document is not available.&rdquo;</p>",
                 "<p>The Department also suggests giving copies to your health care "
                 "professionals and to the people you have appointed. "
                 "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
@@ -12625,12 +12630,27 @@ GUIDES = [
                 "says &ldquo;Guardianship should be considered a last resort&rdquo; "
                 "and that &ldquo;By law, the Office of State Guardian serves as "
                 "guardian only when no other person is suitable and willing to "
-                "serve.&rdquo;</p>",
+                "serve.&rdquo; The same fact sheet says: &ldquo;In addition to "
+                "serving as guardian, the State Guardian offers guidance and advice "
+                "to persons requesting such assistance.&rdquo; It gives its intake "
+                "line as &ldquo;1-866-274-8023 (If outside the State of Illinois "
+                "please dial 1-708-338-7500)&rdquo;.</p>",
+                "<p>If a court ever has to appoint a guardian, a relative is not "
+                "the only possibility. The fact sheet says &ldquo;Public and "
+                "private not-for profit agencies also are eligible and encouraged "
+                "to participate in the guardianship role&rdquo;, though &ldquo;Only "
+                "agencies providing residential services to disabled persons "
+                "residing in their facilities cannot serve as guardians.&rdquo; It "
+                "adds that &ldquo;the disabled person may express a preference as "
+                "to his guardian&rdquo; and that the judge &ldquo;will give "
+                "consideration to the disabled person&rdquo;, but also that "
+                "&ldquo;the Judge appoints whomever will make the best guardian "
+                "and act in the best interest of the disabled person&rdquo;.</p>",
                 "<p>The Commission lists ways that &ldquo;may avoid the need for "
                 "guardianship&rdquo;, among them &ldquo;representative or "
                 "protective payee ships, financial counseling and bill paying "
                 "assistance programs, living trusts, homemaker and other in-home "
-                "support programs, and other advocacy services.&rdquo; It also "
+                "support programs, and other advocacy services&rdquo;. It also "
                 "says a power of attorney&rsquo;s &ldquo;execution of the form "
                 "requires no court involvement, and forms are readily "
                 "available.&rdquo; "
@@ -12650,6 +12670,12 @@ GUIDES = [
                 "effort to assist, empower, represent and intervene on behalf of "
                 "the resident&rdquo; and that &ldquo;Ombudsman work is directed by "
                 "the resident.&rdquo;</p>",
+                "<p>You do not have to wait until you move in. Under the heading "
+                "&ldquo;The Services Provided are Free of Charge&rdquo;, the "
+                "Department lists, among others, a &ldquo;prospective "
+                "resident&rdquo; of a long-term care facility and "
+                "&ldquo;Individuals and families who are considering long-term "
+                "care facility placement as a long-term care option&rdquo;.</p>",
             ]),
             ("Before you tour on your own", [
                 "<ul>"
