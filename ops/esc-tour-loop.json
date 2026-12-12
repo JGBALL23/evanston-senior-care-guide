@@ -696,23 +696,19 @@
    "found_utc": "2026-12-12T14:03Z"
   },
   {
-   "id": "ACQ-901",
-   "task": "BUILD (lane build): one guide on drafts for an older adult near Evanston deciding about senior living with no spouse or children nearby ('solo ager'): who can be their health-care and property agent in Illinois when there is no family (the statutory forms; the agent need not live in Illinois), what an assisted living or nursing home asks of a resident with no family (emergency contact, the person who signs; link the live responsible-party guide), who else can help (a professional care manager, the Area Agency on Aging's services, the Office of State Guardian/Cook County Public Guardian only as the court's last resort), and how to compare and tour communities on your own (link the quote checklist and the Evanston who-to-call sheet). Under ROUTINE.md exactly: official sources only on allowed hosts, every source fetched and read, quotation checker, five checks, DEMAND.md Done line, independent reader (review:<slug>). Check first that no guide on main or drafts covers it (closest: parent-living-alone-lonely-illinois, illinois-advance-directive-power-of-attorney, illinois-nursing-home-responsible-party).",
+   "id": "ACQ-902",
+   "task": "Review senior-living-no-family-nearby-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:solo-ager-senior-living-no-family-illinois",
-   "priority": 2,
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Census ACS 2020-2024 5-year table B09020 for Evanston city, read 12 Dec 2026 via Census Reporter: 14,153 residents 65+, of whom 5,042 live alone (1,506 men, 3,536 women; 36%). Web results 12 Dec 2026 for solo agers with no family (who signs, power of attorney, emergency contact, Illinois): national magazines, Illinois Legal Aid Online POA pages, a 2025 Society of Actuaries solo-agers survey (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for a person without family. Coverage: main and drafts build-guides.py and DEMAND.md searched 12 Dec 2026: no such guide (parent-living-alone-lonely-illinois addresses a parent's loneliness, written for the adult child).",
-   "expected_tour_acquisition_value": "the reader is the decision-maker and lives here: an older adult near Evanston without family nearby who tours for themselves; a page that answers 'who signs for me' removes the step that stops them before a tour",
+   "source": "followup",
+   "key": "review:senior-living-no-family-nearby-illinois",
+   "priority": 1,
+   "evidence": "build commit cd20872 on drafts (ACQ-901)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide committed on drafts with the five check lines and a DEMAND.md Done line, quotation checker all FOUND, review:<slug> task added and its independent reader's packet written; or a recorded failure of a check the content cannot honestly pass",
-   "score": 4.0,
+   "done_when": "packet at ops/reviews/senior-living-no-family-nearby-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-12T14:07Z"
+   "found_utc": "2026-12-12T14:12Z"
   }
  ],
  "completed": [
@@ -23914,6 +23910,38 @@
    },
    "done_utc": "2026-12-12T14:03Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-901",
+   "task": "BUILD (lane build): one guide on drafts for an older adult near Evanston deciding about senior living with no spouse or children nearby ('solo ager'): who can be their health-care and property agent in Illinois when there is no family (the statutory forms; the agent need not live in Illinois), what an assisted living or nursing home asks of a resident with no family (emergency contact, the person who signs; link the live responsible-party guide), who else can help (a professional care manager, the Area Agency on Aging's services, the Office of State Guardian/Cook County Public Guardian only as the court's last resort), and how to compare and tour communities on your own (link the quote checklist and the Evanston who-to-call sheet). Under ROUTINE.md exactly: official sources only on allowed hosts, every source fetched and read, quotation checker, five checks, DEMAND.md Done line, independent reader (review:<slug>). Check first that no guide on main or drafts covers it (closest: parent-living-alone-lonely-illinois, illinois-advance-directive-power-of-attorney, illinois-nursing-home-responsible-party).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:solo-ager-senior-living-no-family-illinois",
+   "priority": 2,
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Census ACS 2020-2024 5-year table B09020 for Evanston city, read 12 Dec 2026 via Census Reporter: 14,153 residents 65+, of whom 5,042 live alone (1,506 men, 3,536 women; 36%). Web results 12 Dec 2026 for solo agers with no family (who signs, power of attorney, emergency contact, Illinois): national magazines, Illinois Legal Aid Online POA pages, a 2025 Society of Actuaries solo-agers survey (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for a person without family. Coverage: main and drafts build-guides.py and DEMAND.md searched 12 Dec 2026: no such guide (parent-living-alone-lonely-illinois addresses a parent's loneliness, written for the adult child).",
+   "expected_tour_acquisition_value": "the reader is the decision-maker and lives here: an older adult near Evanston without family nearby who tours for themselves; a page that answers 'who signs for me' removes the step that stops them before a tour",
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with the five check lines and a DEMAND.md Done line, quotation checker all FOUND, review:<slug> task added and its independent reader's packet written; or a recorded failure of a check the content cannot honestly pass",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-12T14:07Z",
+   "result": "Built the guide senior-living-no-family-nearby-illinois on drafts (cd20872) for an older adult near Evanston deciding about senior living with no spouse or children nearby: the Illinois health care surrogate order (a close friend comes after every family member listed), the health care power of attorney (agent cannot be your provider, witness who is not the agent, backup agent), guardianship as the court's last resort and the Office of State Guardian only when no one else is suitable and willing, the ombudsman, and what to ask a community before signing. Sources: IDPH advance directives, GAC guardianship FAQ and OSG fact sheet, IDoA ombudsman page, all read 12 Dec 2026. Quotation checker 19/19 FOUND; five checks pass (browser suite skipped: websockets missing). Refused: a sentence that facilities ask for a second signer (no source) became a question to ask; a link to evanston-who-to-call (not on drafts) replaced by illinois-who-to-call. DEMAND.md Done line added. Review task review:senior-living-no-family-nearby-illinois added.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts cd20872"
+   },
+   "sources": [
+    "https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html",
+    "https://gac.illinois.gov/aboutus/guard-faq.html",
+    "https://gac.illinois.gov/osg/guardianship-fact-sheet.html",
+    "https://ilaging.illinois.gov/programs/ltcombudsman.html"
+   ],
+   "done_utc": "2026-12-12T14:12Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -23924,7 +23952,7 @@
   "picked": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
   "why": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)"
  },
- "last_verified_action": "ACQ-899 done 2026-12-12T14:03Z: PR #280 (claude/complaint-evanston-ombudsman): c05bf16 checked by an independent automated reader: sentences held (wording FOUND, scope same, link live) but re…",
+ "last_verified_action": "ACQ-901 done 2026-12-12T14:12Z: Built the guide senior-living-no-family-nearby-illinois on drafts (cd20872) for an older adult near Evanston deciding about senior living with no spouse or chi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24940,12 +24968,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasRTtmDkVqNjcSVTL",
-   "utc": "2026-12-12T14:08Z",
+   "utc": "2026-12-12T14:12Z",
    "since_utc": "2026-12-12T14:05Z",
    "stock_ready_start": 217,
-   "productive_min": 2,
+   "productive_min": 7,
    "deliverables": [
-    "project:PJ28 found (lens markets)"
+    "project:PJ28 found (lens markets)",
+    "guide:drafts cd20872"
    ]
   },
   "monitor": {
