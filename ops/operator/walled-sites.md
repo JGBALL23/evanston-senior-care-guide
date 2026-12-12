@@ -1,0 +1,14 @@
+# Walled sites: organisations whose own pages refuse automated reading
+
+For the supervising session (decision of 12 Dec 2026 09:55Z, ops/operator/NEXT.md section 5, (b)): read these in the owner's browser and write the email yourself when a sending day is not covered. Each was found by a worker session, could not be read (the site blocked automated fetches or did not resolve for an automated client), and its domain was clear of ops/state.json and ops/growth.json on the date shown. What to look for on each: a care ministry, pastoral care, visiting, Stephen Ministry, parish nurse or older adults' page, and a role address the congregation prints. Frame: one question about what members' families ask, no link (as ops/proposals/congregation-care-questions-2026-12-12e.md).
+
+| Name | Town | Class | Page | Found |
+|---|---|---|---|---|
+| Congregation Solel | Highland Park | congregation | https://solel.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| North Shore Congregation Israel | Glencoe | congregation | https://nsci.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| Mary, Seat of Wisdom Parish | Park Ridge | congregation | https://mswparish.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| Sukkat Shalom | Wilmette | congregation | https://sukkatshalom.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| St. Athanasius Parish | Evanston | congregation | https://stathanasius.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| Glenview Community Church | Glenview | congregation | https://gccucc.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+
+Also seen 12 Dec, with a care ministry but no role address on the site (a telephone or a staff member's own mailbox only), so not for email: Our Lady of Perpetual Help (Glenview), Saints Joseph & Francis Xavier (Wilmette), St. Patrick (Lake Forest).
