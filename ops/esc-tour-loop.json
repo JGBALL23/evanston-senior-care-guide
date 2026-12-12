@@ -24703,9 +24703,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaZf8M9FAmrqXJcuTD",
-   "utc": "2026-12-12T10:19Z",
+   "utc": "2026-12-12T10:24Z",
    "since_utc": "2026-12-12T10:19Z",
-   "stock_ready_start": 216
+   "stock_ready_start": 216,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:assumptions built pr:278"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29842,8 +29846,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     278
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
@@ -50494,14 +50500,27 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T10:24Z",
+     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
      "project": null,
-     "result": "Lens assumptions, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records.",
+     "result": "Lens assumptions, 12 Dec 2026, beyond cadence: built from what the lab knows. Assumption taken: 5 and a new one under it, \"our per-tag counts see every tour-path step a tagged visitor takes\" (failure would change every project read by tag: PJ03, PJ05, PJ09, PJ11, PJ15). What would show it false: a path from a tagged landing to a tour-path step on which the tag is lost. Looked today in main (5f43983, after package #274): nav.js carries the arrival tag onto same-site links of guides but leaves an already-tagged link alone; build-guides.py ANSWER_NEXT gives nine guides (Medicare, holiday visit, …",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T10:24Z",
+     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:278"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens assumptions, 12 Dec 2026, beyond cadence: built from what the lab knows. Assumption taken: 5 and a new one under it, \"our per-tag counts see every tour-path step a tagged visitor takes\" (failure would change every project read by tag: PJ03, PJ05, PJ09, PJ11, PJ15). What would show it false: a path from a tagged landing to a tour-path step on which the tag is lost. Looked today in main (5f43983, after package #274): nav.js carries the arrival tag onto same-site links of guides but leaves an already-tagged link alone; build-guides.py ANSWER_NEXT gives nine guides (Medicare, holiday visit, cost, VA caregiver, BAP, pre-admission screening, estate recovery, home health, advance directives) a \"6 questions\" line under the short answer with /?ref=g-<guide>#assessment. So a visitor from a tagged post who taps that line, the most visible step, is counted as g-<guide>. The posts of 13, 14 and 15 Dec (hol-lf-1213, fb-wil-1208, fb-wnk-1213) land on three of these guides and PJ05 reads them by tag. Decision: CHANGED (partly false). Built: review PR #278 (nav.js: a tagged arrival's tag replaces a g- page tag; search and direct arrivals keep g-; test_guide_ref_carry case 6b; all suites pass; tracking fix, flagged for the package). From tomorrow: readers of PJ05/PJ15 also read g-* beacons until #278 is live; assumption 14 added to ops/GROWTH-LOOP.md. Four numbers: 0 tour requests; this moves the measurement of tour-form views and assessment starts per post, not their count."
+    },
     {
      "utc": "2026-12-12T10:01Z",
      "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
@@ -51104,14 +51123,6 @@
      "added": 0,
      "project": null,
      "result": "Lens intermediaries, 5 Dec 2026. No new project today. Read this session: planner/projects PJ01-PJ11 (PJ07 aging-in-place villages, PJ08 referrer handouts with its 100-referrer goal under the CLIENT ACQUISITION FIRST addendum); the 28 Nov intermediaries result (PJ07); opportunity_map items with status watch, waiting or owner (D2, D6, D7, D8, D11, D14, D15, R1, R8, R12, D-estate-sales, D-medicare-home-health, D-griefshare-hosts, D-stephen-ministry, F171a, F191a, F284a, F300a, L22a, F138a); ops/growth.json ready list (103 items: 30 email_draft ready, 24 shipped, 4 hold; newest Kenilworth Union Church care ministry, not before 16 Dec); ops/cloud.json totals (11 referral emails counted, 0 org replies, 0 placements). Candidates: (1) Congregational care ministries and Stephen Ministry congregations: already PJ08's pool (care-ministry drafts ready to 16 Dec); D-stephen-ministry reopens on 11 Dec or when ready drafts fall below 15 (30 ready now): not reopened. (2) Move managers and estate-sale firms: the class is at its 3-proposal limit (em-1204d, em-1210j, em-1210i) until a reply; no reply recorded: stays closed. (3) Senior resource fairs and library/senior-center programs (D11, D8): D11 reopens 15 Feb 2027 or when a free table is published (none found in the records); D8 talks need Joseph's time and wait on the ONLY YOU line. (4) Home health agencies (D-medicare-home-health): new-class 3-proposal rule, no response yet. No watch verdict's reopening event has happened, and every class with a published route is already inside PJ07 or PJ08, whose measurement step (after 7 Dec 15:00Z: Netlify ?ref=em- requests and Gmail replies) is what decides the next offers. Why none: a new project would repeat PJ08's classes before its first measurement; the ready-email stock is at the addendum's 30."
-    },
-    {
-     "utc": "2026-12-05T19:01Z",
-     "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "result": "Lens objectives, 5 Dec 2026. No new project today. Read this session: strategy quarters Q1 objectives Q1-1 to Q1-7 with their 1 Dec statuses; planner/projects PJ01-PJ11 with next steps; project_discovery.recent (search-demand 2 Dec, channels 30 Nov, benchmarks 28 Nov) and the 28 Nov objectives result (which created PJ06); ops/cloud.json scoreboard daily rows 26 Nov-5 Dec (genuine visitors 8,1,1,5,0,10,0,1,0,0; tour requests 0) and totals (11 referral emails, 0 org replies, 0 placements); Make Search Console read of 2 Dec (period 2-29 Nov: 2461 impressions, 8 clicks; only local query with 3+ impressions 'assisted living cost evanston il' 14 at 74.2); ops/research/local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md; main@396d0e0 guide pages (author line 'Written by Joseph Gonzales...', 'reviewed 5 December 2026', link to /sourcing/ on every guide; PR #94 merged 28 Nov). Objective to project map: Q1-1 PJ05; Q1-2 PJ06 (+P2); Q1-3 PJ01 + page-ladder angle; Q1-4 PJ02, PJ03, PJ11, PJ09; Q1-5 PJ07, PJ08, ACQ-622 listings; Q1-6 #94 live (sourcing page, author and reviewed lines); Q1-7 all. Every objective has a live project or live elements. Candidates: (1) Q1-6 trust: its 1 Dec status 'no trust elements recorded as live' is stale: the sourcing page, author line and reviewed date are live on every guide; what remains is a status update for the monthly review, not a project. (2) Q1-2 towns: the town research report is still unwritten, but the 2 Dec read shows no Skokie, Wilmette or North Shore query with 3+ impressions and the 3 Dec page-one research found only directories; a town page project now would rest on no measured demand; PJ06's measurement read (period ending on or after 13 Dec) is the evidence that decides the next local page. (3) Q1-4 reach: visitors fell to 0-1 a day since 2 Dec, but every channel with evidence is already a project (PJ03/PJ11 Facebook, PJ02 press, PJ08 referrers) and the channels lens of 30 Nov found no further one; a new project would repeat them. Why none: no objective lacks a project; the weak results are measurement waits (Make read ~9 Dec, PJ08 after 7 Dec, PJ05 12 Dec), not missing projects."
     }
    ],
    "lenses": [
@@ -51228,7 +51239,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T10:01Z",
+    "last_utc": "2026-12-12T10:24Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

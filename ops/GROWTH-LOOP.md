@@ -174,6 +174,7 @@ The assumptions lens takes the one whose failure would change the most work, say
 11. A line on an office's resource page is worth that office's visitors. (Added 11 Dec 2026: answer engines quote such pages for local questions, even a library directory removed since 1 Dec; the line may be worth what the answers send as well. Test: the PJ13 panel names which resource pages answers cite.)
 12. The tour checklist is the hook that brings families. (Added 12 Dec 2026: cloud.json metrics.per_tag reads 0 genuine visitors for the checklist posts fb-rp-1122 (Rogers Park, 23 Nov) and fb-lkf-1129 (Lake Forest, 29 Nov). A post's hook should be one that has brought visitors before, read by tag.)
 13. Families who need language help reach us through English-language channels. (Added 12 Dec 2026 with PJ25: about half of Skokie residents speak another language at home; the test is whether an organisation that interprets for them passes the page on.)
+14. Our per-tag counts see every tour-path step a tagged visitor takes. (Added 12 Dec 2026, shown partly false the same day: on nine guides the "6 questions" line under the short answer carries /?ref=g-<guide>, and nav.js left it alone, so a tagged visitor's assessment start was counted as g-<guide>. Fix in review PR #278. Until it is live, a per-tag read of a post that lands on one of those guides also reads the g-* beacons.)
 
 ## Idea bank (supervising session, 11 December 2026)
 
