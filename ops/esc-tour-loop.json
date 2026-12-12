@@ -24449,7 +24449,7 @@
    "utc": "2026-12-12T06:11Z",
    "since_utc": "2026-12-12T05:46Z",
    "stock_ready_start": 145,
-   "productive_min": 24,
+   "productive_min": 26,
    "deliverables": [
     "publish_pr:PR #275; package #274 head 93c262fc",
     "stock:congregation +3 (ready 148 of 250)",
@@ -29335,9 +29335,9 @@
      274
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-12T05:33Z",
-    "last_planned_utc": "2026-12-11T17:33Z",
-    "last_plan_result": "11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch.",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-12T06:11Z",
+    "last_plan_result": "12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -29770,6 +29770,7 @@
    }
   ],
   "log": [
+   "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
    "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…",
    "2026-12-11T17:33Z publish +0: 11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch.",
    "2026-12-11T17:33Z build +0: 11 Dec 2026 17:5xZ: evidence as the asset-gaps sweep this session (Search Console read of 9 Dec, main and drafts slugs, DEMAND.md open topic owned by the 6 AM …",
@@ -29808,8 +29809,7 @@
    "2026-12-07T08:48Z demand +0: 7 Dec 2026 second pass: Google suggestions read 7 Dec for when to move a parent to memory care (3), respite stay in assisted living (3), Parkinson's assisted l…",
    "2026-12-07T08:36Z search +0: 7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main gui…",
    "2026-12-07T08:28Z demand +2: Demand plan pass 7 Dec 2026. Read Google suggestions 7 Dec for elderly parent scammed (9), Illinois Medicaid asset limit (10), palliative care Medicare (10), p…",
-   "2026-12-07T06:43Z distribution +0: 7 Dec 2026: read growth.json ready (19 post_text ready with slots 2-16 Dec, 4 of them past their slot and unposted: P-EV-WTC, P-HP-1204, P-EDG-1205-B, P-WNK-12…",
-   "2026-12-07T05:55Z build +0: 7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAN…"
+   "2026-12-07T06:43Z distribution +0: 7 Dec 2026: read growth.json ready (19 post_text ready with slots 2-16 Dec, 4 of them past their slot and unposted: P-EV-WTC, P-HP-1204, P-EDG-1205-B, P-WNK-12…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -29839,10 +29839,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-11T17:32Z",
-    "next_check_utc": "2026-12-12T05:32Z",
-    "last_result": "11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (closing-home guide, reviewed and verified) and #267 (VA nursing home additions, verified) wait for the 12 Dec cut.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-12T06:11Z",
+    "next_check_utc": "2026-12-12T18:11Z",
+    "last_result": "12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after corrections, Corrections verified 12 Dec; no open publish batch. Added and worked ACQ-880: batch #275, package #274 re-cut.",
+    "last_added": 1
    },
    {
     "id": "draft-review",
@@ -29854,9 +29854,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-11T17:32Z",
-    "next_check_utc": "2026-12-12T05:32Z",
-    "last_result": "11 Dec 2026: drafts 6861489 vs main 6e57994: every guide slug on drafts is on main (72 on drafts, 84 on main); the last drafts page (family-meeting-parent-care-siblings-illinois) went live in package #263. Nothing to review.",
+    "last_checked_utc": "2026-12-12T06:11Z",
+    "next_check_utc": "2026-12-12T18:11Z",
+    "last_result": "12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-limited-english-interpreter-illinois.md) with reader check; nothing to review.",
     "last_added": 0
    },
    {
@@ -30027,6 +30027,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-12T06:11Z draft-review +0: 12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-lim…",
+   "2026-12-12T06:11Z publish-ready +1: 12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after…",
    "2026-12-12T00:38Z channel-yield +0: Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 …",
    "2026-12-11T21:13Z operator-next +0: Rewrote ops/operator/NEXT.md for the next block from state.json (11 Dec block: 50 emails shipped 15:26-15:49Z, 1 bounce, fb-nsh-1210 pending admins), growth.js…",
    "2026-12-11T17:33Z asset-gaps +0: 11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ i…",
@@ -30084,9 +30086,7 @@
    "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
    "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
    "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…",
-   "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
-   "2026-12-07T06:47Z live-accuracy +0: 7 Dec 2026: quotecheck --all on main 593fb3c: 79 live guides, 1,183 quotations. First pass 1,114 FOUND; every miss sat on ilga.gov pages, unreadable here (TLS:…",
-   "2026-12-07T05:56Z asset-gaps +0: 7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local quer…"
+   "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696)."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
