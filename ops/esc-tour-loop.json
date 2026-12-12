@@ -23653,6 +23653,31 @@
    },
    "done_utc": "2026-12-12T09:10Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-891",
+   "task": "After the merge of package #274: for each pull request it contained (268, 266, 267, 270, 271, 272, 273, 275, 276, 277), classify finished (superseded) or holding later commits; update lanes' open_prs and controller/package batch and accuracy; check that the merge is live (a changed page against main's _dist, and ops/live.json).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:274",
+   "priority": 1,
+   "evidence": "PR #274 merged 2026-12-12 09:54Z (controller/package/merged_utc, gh api); controller/package/contains [268, 266, 267, 270, 271, 272, 273, 275, 276, 277]",
+   "expected_tour_acquisition_value": "keeps the lanes' open work true so the next package and planning see what really waits",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR classified finished (superseded) or holding later commits; lanes' open_prs and controller/package batch and accuracy updated; live state of the merge recorded",
+   "status": "done",
+   "found_utc": "2026-12-12T09:58Z",
+   "result": "Package #274 merged 2026-12-12 09:54Z (merge commit 5f43983). All ten contained pull requests (268 accuracy, 266, 267, 270, 271, 272, 273, 275 publish batch, 276, 277) are closed as merged on GitHub and their heads are ancestors of origin/main: nothing left. Removed from the lanes' open_prs (build, search, technical, publish); controller/package batch and accuracy cleared; package line removed from owner_review_needed. Live: ops/live.json still shows f03f0c4 (11 Dec 18:59Z) and /guides/hospice-in-assisted-living-illinois/ answers 404 at 10:0xZ; the publish task's window opens 06:27 Chicago (12:27Z), so not yet a 'not live' line; the next monitor re-checks.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #274"
+   },
+   "done_utc": "2026-12-12T09:58Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -23663,7 +23688,7 @@
   "picked": "none (no ready tasks); lab sprint search-demand built step:PJ15; stock batches holiday-follow-up (+15) and holiday-follow-up-elder-law (+4)",
   "why": "Worked: 3 post texts for 27-29 Dec and 19 holiday follow-ups (idea 16) for 16/18 Dec, PJ15; stopped: context-full; resume: next session at once (lens seekers, rest of idea 16)"
  },
- "last_verified_action": "ACQ-889 done 2026-12-12T09:10Z: Second independent reader agent checked commit b059d2a (PR #277): the corrected Wellness-visit sentence now carries Medicare.gov's eligibility condition and fi…",
+ "last_verified_action": "ACQ-891 done 2026-12-12T09:58Z: Package #274 merged 2026-12-12 09:54Z (merge commit 5f43983). All ten contained pull requests (268 accuracy, 266, 267, 270, 271, 272, 273, 275 publish batch, 2…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23698,7 +23723,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 12 Dec (one merge, 3 minutes): merge #274. It holds six new guides (a parent's home is closing; pets; staff awake at night; medication help and insulin; language help for a parent who speaks little English, added in a second cut at 06:08 UTC through publish batch #275; and, added in a third cut at 07:24 UTC through #276, whether a parent on hospice can stay in an Illinois assisted living) and, added in a fourth cut at 09:1x UTC through #277, a one-page holiday-visit printable on the holiday-visit guide (two reader checks; one test set-aside under Tests changed) and three live-guide updates (money runs out, accuracy audit; VA decision aid and leave pass; Evanston's own Benefit Access help); no tour-form, consent, privacy, tracking or Westminster Place change; every suite passed after the third cut. After the merge nothing else: the publish task puts it live and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -24679,16 +24703,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb26MC6TSwLuWUkwZq",
-   "utc": "2026-12-12T09:58Z",
+   "utc": "2026-12-12T09:59Z",
    "since_utc": "2026-12-12T09:52Z",
    "stock_ready_start": 201,
-   "current": {
-    "what": "ACQ-890",
-    "since_utc": "2026-12-12T09:57Z"
-   },
    "deliverables": [
-    "lab:seekers built task:ACQ-890, packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md"
-   ]
+    "lab:seekers built task:ACQ-890, packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md",
+    "verification:PR #274"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29572,8 +29594,8 @@
     276,
     277
    ],
-   "batch": 275,
-   "accuracy": 268,
+   "batch": null,
+   "accuracy": null,
    "out": [],
    "excluded": [],
    "superseded": [
@@ -29721,13 +29743,7 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     266,
-     271,
-     272,
-     273,
-     276
-    ],
+    "open_prs": [],
     "owner_open": 6,
     "cooldown_until_utc": "2026-12-12T18:49Z",
     "last_planned_utc": "2026-12-12T06:49Z",
@@ -29744,10 +29760,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     274
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-12T18:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275 inside package #274 cut 06:08Z; nothing else to batch.",
@@ -29779,11 +29793,8 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     267,
-     270
-    ],
-    "owner_open": 2,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
@@ -29797,9 +29808,7 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     268
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
