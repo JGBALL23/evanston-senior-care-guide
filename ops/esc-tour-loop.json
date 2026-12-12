@@ -23683,10 +23683,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T10:18Z",
-  "event": "Make controller: completion of cse_014eaiSaV1pTmuhgXENen5Kb",
-  "picked": "ACQ-890 waiting_on_owner, ACQ-891 done",
-  "why": "Worked: Chicago-area cost figure found (ACQ-890, needs a host yes), PJ27 hospice follow-ups (5), package #274 after-merge check, stock +10 (2 congregation questions, 8 holiday follow-ups); stopped: context-full; resume: next session at once (lab, monitor 11:30Z, stock 11:44Z)"
+  "utc": "2026-12-12T10:31Z",
+  "event": "Make controller: completion of cse_014eaiSb26MC6TSwLuWUkwZq",
+  "picked": "no ready tasks; lab: assumptions pr:278, channels step:PJ03, partners packet senior-housing-question",
+  "why": "Worked: PR #278 (post visitors keep their tag on 9 guides' 6-questions link), PJ03 group re-scan handoff, HODC question email for 16 Dec; stopped: context-full; resume: next session now (monitor 11:00Z)"
  },
  "last_verified_action": "ACQ-891 done 2026-12-12T09:58Z: Package #274 merged 2026-12-12 09:54Z (merge commit 5f43983). All ten contained pull requests (268 accuracy, 266, 267, 270, 271, 272, 273, 275 publish batch, 2…",
  "last_stop": {
@@ -24702,22 +24702,103 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaZf8M9FAmrqXJcuTD",
-   "utc": "2026-12-12T10:31Z",
-   "since_utc": "2026-12-12T10:19Z",
-   "stock_ready_start": 216,
-   "productive_min": 5,
-   "deliverables": [
-    "lab:assumptions built pr:278",
-    "project:PJ03 execute",
-    "lab:channels built step:PJ03",
-    "lab:partners built packet:ops/proposals/senior-housing-question-2026-12-12.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
+    "start_utc": "2026-12-12T10:19Z",
+    "end_utc": "2026-12-12T10:31Z",
+    "launch": "completion of cse_014eaiSb26MC6TSwLuWUkwZq",
+    "outcome": "Worked: PR #278 (post visitors keep their tag on 9 guides' 6-questions link), PJ03 group re-scan handoff, HODC question email for 16 Dec; stopped: context-full; resume: next session now (monitor 11:00Z)",
+    "done": 0,
+    "changed": 4,
+    "tasks": "no ready tasks; lab: assumptions pr:278, channels step:PJ03, partners packet senior-housing-question",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T11:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.4,
+    "budget_used_hours_7d": 20.9,
+    "productive_min": 5,
+    "deliverables": [
+     "lab:assumptions built pr:278",
+     "project:PJ03 execute",
+     "lab:channels built step:PJ03",
+     "lab:partners built packet:ops/proposals/senior-housing-question-2026-12-12.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "package: #274 merged 09:54Z, #278 for the 13 Dec cut; ready tasks none; stock resting to 11:44Z, pool near Evanston used up (stock-pool-check-2026-12-12), verify-our-line pool empty (checked every outside link on local pages); projects none due; lab: assumptions (built PR #278), channels (built PJ03 step; groups need the operator's browser), partners (built em-1216H01; affordable senior housing class has one organisation near Evanston); frontier none open; monitor due 11:00Z",
+    "resume_when": "now: a fresh session for the 11:00Z monitor, the 11:44Z stock check and the next lens",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 216,
+     "ready_end": 217,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/senior-housing-question-2026-12-12.md",
+      "step:PJ03",
+      "pr:278"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
     "start_utc": "2026-12-12T09:52Z",
@@ -29532,63 +29613,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdnPvduuzuHBGacZwP",
-    "start_utc": "2026-12-08T19:57Z",
-    "end_utc": "2026-12-08T20:11Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Progress CIL reply turned into PR #239 (phone on who-to-call guide and sheet), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z",
-    "done": 2,
-    "changed": 3,
-    "tasks": "ACQ-772 done, ACQ-773 done",
-    "next": "no",
-    "wake_minutes": 287,
-    "next_due_utc": "2026-12-09T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.4,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 3,
-    "deliverables": [
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "pr:#239"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "NEVER IDLE inspect rota: I07 replies/tour requests (1 new reply acted on, 1 delay notice recorded), sends (no new since 14:46Z), other rota rows within interval (Google prints/not-shown weekly from 10 Dec); GSC read 2 Dec already recorded; plan not due (cooldown to 9 Dec 05:43Z); sweep none due; fallback resting until 12 Dec 01:46Z; frontier not due; projects none due; package cut done today, window closed (PR #239 goes into 9 Dec cut)",
-    "resume_when": "monitor 9 Dec 01:28Z; package cut 9 Dec 05:00Z; a new reply or tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T10:18Z",
+   "written_utc": "2026-12-12T10:31Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -52753,5 +52781,5 @@
    ]
   }
  },
- "next_discovery": "Next: the monitor at 11:30Z (check that package #274 is live after the publish window opens at 12:27Z), the stock when its rest ends at 11:44Z (16-18 Dec short; congregations near Evanston close to used up, walled sites listed for the operator), the assumptions lens. Waiting on Joseph (via the next cut): ACQ-890, whether the cost guide may cite www.carescout.com/cost-of-care for the Chicago-area median ($7,350 vs $6,219)."
+ "next_discovery": "Next due: monitor 11:00Z (grace), operator stock rest ends 11:44Z (pool near Evanston documented as used up), PJ03/PJ08/PJ09/PJ23 reads from 15:00Z, PJ22 build check 13 Dec 12:00Z, package cut 13 Dec 05:00Z with PR #278 (tracking fix: flag under Look at these). Waiting on the operator: GROUP RE-SCAN in NEXT.md section 4 (owner browser)."
 }
