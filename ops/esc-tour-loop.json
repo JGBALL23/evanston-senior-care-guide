@@ -674,21 +674,6 @@
    "found_utc": "2026-12-12T07:23Z",
    "not_before_utc": "2026-12-21T15:00Z",
    "note": "Waits for the IRS 2026-return editions of Publications 501 and 502 (not posted on 12 Dec 2026). Recheck weekly: curl irs.gov/publications/p502 for For use in preparing 2026 Returns."
-  },
-  {
-   "id": "ACQ-889",
-   "task": "Verify the sentences commit b059d2a (PR #277, branch claude/holiday-visit-sheet-1212) changed for the page noticed-changes-in-parent-holiday-visit: its download block and the one-page printable built by tools/holiday_visit_sheet.mjs, by an independent reader",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "followup",
-   "key": "verify-live:noticed-changes-in-parent-holiday-visit:b059d2a",
-   "priority": 1,
-   "evidence": "PR #277 (commit b059d2a, corrections per the reader check of c59951d)",
-   "expected_tour_acquisition_value": "quality gate before the holiday-visit printable reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-12T09:09Z"
   }
  ],
  "completed": [
@@ -23625,6 +23610,28 @@
    "lesson": "A printable that condenses a guide must carry each condition the guide attaches to a rule (eligibility, first-visit timing), not only the quotation.",
    "done_utc": "2026-12-12T09:09Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-889",
+   "task": "Verify the sentences commit b059d2a (PR #277, branch claude/holiday-visit-sheet-1212) changed for the page noticed-changes-in-parent-holiday-visit: its download block and the one-page printable built by tools/holiday_visit_sheet.mjs, by an independent reader",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "followup",
+   "key": "verify-live:noticed-changes-in-parent-holiday-visit:b059d2a",
+   "priority": 1,
+   "evidence": "PR #277 (commit b059d2a, corrections per the reader check of c59951d)",
+   "expected_tour_acquisition_value": "quality gate before the holiday-visit printable reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T09:09Z",
+   "result": "Second independent reader agent checked commit b059d2a (PR #277): the corrected Wellness-visit sentence now carries Medicare.gov's eligibility condition and first-visit 12-month rule, and the Eldercare Locator quotation matches the HelpLine page word for word with its scope (a parent in another state). quotecheck 17/17 FOUND, 9/9 pages readable. Corrections verified; PR #277 is ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
+   },
+   "done_utc": "2026-12-12T09:10Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -23635,7 +23642,7 @@
   "picked": "ACQ-881 done, ACQ-883 done, ACQ-884 done, ACQ-885 done (reopened), ACQ-886 done, ACQ-515 waiting_on_data, ACQ-882 waiting_on_data, ACQ-887 waiting_on_data",
   "why": "Worked: hospice guide built, reviewed, corrected, verified (PR #276) and added to package #274; 33 question emails for 15-23 Dec; X09 read; ACQ-887; stopped: context-full; resume: next session at once (stock short 81)"
  },
- "last_verified_action": "ACQ-888 done 2026-12-12T09:09Z: Independent reader agent checked commit c59951d (PR #277: the download block and every sentence of the new holiday-visit printable). quotecheck: 17 quotations …",
+ "last_verified_action": "ACQ-889 done 2026-12-12T09:10Z: Second independent reader agent checked commit b059d2a (PR #277): the corrected Wellness-visit sentence now carries Medicare.gov's eligibility condition and fi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24651,19 +24658,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJuhaVAdzihL3DQNr",
-   "utc": "2026-12-12T09:09Z",
+   "utc": "2026-12-12T09:10Z",
    "since_utc": "2026-12-12T08:39Z",
    "stock_ready_start": 191,
    "stock_ready_last": 192,
-   "productive_min": 8,
+   "productive_min": 9,
    "deliverables": [
     "stock:congregation +1 (ready 192 of 250)",
-    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
-   ],
-   "current": {
-    "what": "ACQ-889",
-    "since_utc": "2026-12-12T09:09Z"
-   }
+    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+    "project:PJ15 measure",
+    "lab:assets built pr:277, step:PJ15"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29704,8 +29710,10 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     277
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T06:24Z",
     "last_planned_utc": "2026-12-11T06:24Z",
     "last_plan_result": "11 Dec 2026, same session: after ACQ-848 no further distribution candidate in the evidence read this session (every open group slot to 26 Dec and the January slots already hold a text; remaining days have no open group; Rogers Park measured 0 of 2)."
@@ -49791,7 +49799,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "Step 4: read hol-lf-1213 at +48 h (15 Dec 15:30Z) and each later hol- post at +48 h from cloud.json metrics.per_tag; if the first two link posts bring 0 genuine visitors, change the hook before 21 Dec; confirm PR #260 is in the 12 Dec package.",
+    "next_step": "After the merge: PDF fetches and sheet-hol visits from 20 Dec, with assessment starts and tour-form views among them; the operator can offer the sheet in a follow-up to organisations that answered (PJ15 step 3).",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -49810,10 +49818,16 @@
       "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
       "result": "Step 3 continued, 11 Dec 2026: the reader note for newsletters is written into PJ16's three follow-ups (em-1214n01, em-1214n02, em-1216n03, notes tagged nl-glv, nl-nft, nl-skp, each pointing to the holiday-visit page); one more post, hol-nsh-1226 (26 Dec, see a community before the family flies home, the tour checklist; claims checked on the live home page today), in growth.json and NEXT.md. Posts now planned: hol-lf-1213, hol-nsh-1218, hol-wil-1221, hol-wnk-1222, hol-nsh-1226. Not done: the follow-up giving the page to organisations that answered (their one follow-up is mostly used or queued as PJ12/PJ14 questions; not written again).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-12T09:10Z",
+      "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
+      "result": "Step 3 (printable) built: review PR #277, branch claude/holiday-visit-sheet-1212 (c59951d, corrected b059d2a): a one-page US Letter PDF of the holiday-visit guide's first steps (space to note what was seen; Wellness visit with its eligibility rule and a separate appointment; Senior HelpLine with what to have ready; Eldercare Locator for a parent in another state; APS hotline), every quotation re-read 12 Dec, guide link tagged ?ref=sheet-hol, offered on the guide with the who-to-call dl-link markup. One check-guides.js set-aside (Tests changed) and tools/test_holiday_visit_pdf.py. Two independent reader agents: the first reopened one scope defect (Wellness eligibility), fixed in b059d2a; the second verified it. All suites pass.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-15T15:30Z",
-    "updated_utc": "2026-12-11T01:55Z"
+    "updated_utc": "2026-12-12T09:10Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -50168,10 +50182,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-12T01:38Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T09:10Z",
+     "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
      "project": null,
-     "result": "Lens assets, 12 Dec 2026 (second offer today): empty sprint, nothing built. This lens was run at 00:31Z today on the same evidence (top-10 pages with too few impressions to judge a title; printables and bundles dropped 28 Nov for lack of demand) and nothing has changed since. The one asset decision of this session that fits the lens is already made inside PJ25: a printable of the language-help guide is built only when one of the four organisations asked on 15 Dec says it would hand one out (read 22 Dec). Proposed better question: which asset has an intermediary already asked for, in a reply o…",
+     "result": "Lens assets, beyond cadence: built from what the lab knows. Weighed today: (1) title fixes for top-10 pages with no clicks (held by the 28-day rule after PR #198 and the early-December ladder changes); (2) idea 9, a closing home (already built: PR #266); (3) a printable for PJ15, the holiday visit, named in its own step 3 and unbuilt, time-critical before 20 Dec; (4) a hospital-discharge bundle for social workers (no social-work address near Evanston, per the stock pool note); (5) more who-to-call town sheets (idea 6; PJ14 replies pending). Built (3): review PR #277, the one-page holiday-visi…",
      "marker": null
     },
     "benchmarks": {
@@ -50260,6 +50274,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T09:10Z",
+     "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:277",
+      "step:PJ15"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens assets, beyond cadence: built from what the lab knows. Weighed today: (1) title fixes for top-10 pages with no clicks (held by the 28-day rule after PR #198 and the early-December ladder changes); (2) idea 9, a closing home (already built: PR #266); (3) a printable for PJ15, the holiday visit, named in its own step 3 and unbuilt, time-critical before 20 Dec; (4) a hospital-discharge bundle for social workers (no social-work address near Evanston, per the stock pool note); (5) more who-to-call town sheets (idea 6; PJ14 replies pending). Built (3): review PR #277, the one-page holiday-visit printable, checked by two independent reader agents (one scope defect found and fixed, then verified)."
+    },
     {
      "utc": "2026-12-12T07:23Z",
      "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
@@ -50828,14 +50856,6 @@
      "added": 0,
      "project": null,
      "result": "Read 28 Nov 2026 (18:10-18:40Z): strategy/calendar (10 moments) and the 75-day window to 11 Feb 2027; planner/projects PJ01-PJ07 and project_discovery recent (visitors, local-intent, search-demand); frontier F01, F02 answers; queue ACQ-043/076/201/213 (1 Dec VA and 1 Jan Medicare, SLP, Extra Help, HFS figures, all queued with dates), ACQ-212 (tax season, waiting on Joseph: irs.gov host), PJ04 (2027 retroactive Medicaid); medicare.gov how-medigap-works (Medigap & Medicare Advantage Plans, Important! box: trial right; 'may not be able to get ... any Medigap policy'); the plan-choice section on package branch claude/package-20261125; ilaging.illinois.gov Medicare Choices Guide 2026 and the Illinois 45-day Medigap birthday rule (only for current Medigap holders); HFS Federal Resource Center (changes from 1 Oct 2026 and 1 Jan 2027; seniors outside work rules). Candidates: (A) Medicare Advantage Open Enrollment 1 Jan-31 Mar: the pending plan-choice section tells families a parent can drop MA and return to Original Medicare but not that Medigap may then be unavailable; real, official, timed, on the 781-impression page, but one addition, not a project, and the element is pending in package #91: queued as ACQ-221 (waits for the merge). (B) Tax season: three public family questions and IRS Pub 502 already recorded in ACQ-212; blocked only by the citation-host rule (irs.gov), which is Joseph's; timing noted on ACQ-212 (a yes by about 10 Jan keeps it before the season). (C) New-year fig…"
-    },
-    {
-     "utc": "2026-11-28T18:09Z",
-     "run": "cse_014eaiScuivKeRhjfyzjYVBX",
-     "lens": "visitors",
-     "added": 0,
-     "project": null,
-     "result": "Read 28 Nov 2026 (18:10-18:25Z): cloud.json scoreboard.daily 22-28 Nov (28 genuine visitors in 7 days: 17 Facebook from fb-rp-1122/fb-nsh-1126/fb-evsk-1125/fb-glv-1124, about 4 Google, about 8 direct; 1 checklist open, 0 assessment starts, 0 tour-form views, 0 tour requests) and metrics through 17:42Z; Netlify observability 27 Nov 18:10Z-28 Nov 18:10Z, browser HTML by URL (home 40, /sourcing/ 14 = 404 bursts at worker check times, not visitors; single hits on 10 guides) and the /sourcing/ request log; planner/projects PJ03 and PJ05 and their next steps; live HTML of the three guides Google visitors landed on (benefit-access, preadmission-screening, care-facility-complaint). Candidates: (A) multiply the Facebook posts, the only source with volume (3-7 visitors a post): already PJ03, waiting on the operator's next post slot; nothing new to add. (B) a landing page with no next step toward the tour path: DROP, every landing guide read today carries the assessment link twice plus related guides, and the complaint guide also the checklist and tour link. (C) the returning Google/direct visitors: 1-2 people, no pattern to build on. No landing step is near 30 genuine visitors, so conversion work waits for PJ05's 5 Dec measurement. None qualifies today; reopen when a source or landing page passes 30 genuine visitors or PJ05 measures."
     }
    ],
    "lenses": [
@@ -50952,7 +50972,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T07:23Z",
+    "last_utc": "2026-12-12T09:10Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
