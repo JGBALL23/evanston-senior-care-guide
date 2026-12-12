@@ -17946,11 +17946,8 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "illinois-senior-health-insurance-program",
         "incontinence-supplies-medicare-medicaid-illinois"],
-    # 12 Dec 2026 (ESCG worker ACQ-881): the hospice in assisted living guide
-    # replaces assisted-living-quote-checklist-illinois here (it keeps four
-    # other inbound links).
     "illinois-assisted-living-involuntary-move-out": [
-        "hospice-in-assisted-living-illinois",
+        "assisted-living-quote-checklist-illinois",
         "illinois-care-facility-complaint",
         "illinois-assisted-living-rate-increase"],
     "illinois-nursing-home-responsible-party": [
@@ -18164,10 +18161,14 @@ RELATED = {
         "assisted-living-money-runs-out-illinois",
         "selling-parents-house-illinois-medicaid",
         "life-insurance-pay-for-assisted-living-illinois"],
+    # 12 Dec 2026 (ESCG worker ACQ-881): the hospice in assisted living guide
+    # replaces does-medicare-pay-for-senior-care here (moved from the
+    # involuntary move-out guide, whose card the closing guide #266 also
+    # replaces; the senior-care guide keeps its other inbound links).
     "does-medicare-pay-for-palliative-care": [
         "medicare-hospice-benefit-explained",
         "medicare-home-health-care",
-        "does-medicare-pay-for-senior-care"],
+        "hospice-in-assisted-living-illinois"],
     # Who to call in Illinois, ported 2026-12-08 (ESCG worker ACQ-751): named
     # from the Evanston who-to-call page and the care facility complaint guide.
     "illinois-who-to-call": [
