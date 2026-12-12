@@ -24057,10 +24057,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T15:09Z",
-  "event": "Make controller: completion of cse_014eaiSeUmYb16H42GwAEAAm",
-  "picked": "ACQ-900 ready (not_before 2026-12-13T06:00Z, today's local-search improvement was #280); ACQ-890 waiting_on_owner",
-  "why": "Worked: no task due; stopped: usage-reserve (15.7 of 16 worker hours in 24h, too little left for a sprint that builds); resume: when the reserve has room"
+  "utc": "2026-12-12T23:59Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-213 ready (recheck)",
+  "why": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window"
  },
  "last_verified_action": "ACQ-904 done 2026-12-12T14:18Z: Second independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) checked every sentence changed by drafts d7da318 against the four sources read 12 Dec 2026: q…",
  "last_stop": {
@@ -25077,20 +25077,102 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbktb1EBv6uJdVg1FT",
-   "utc": "2026-12-12T23:59Z",
-   "since_utc": "2026-12-12T23:57Z",
-   "stock_ready_start": 220,
-   "time_s": {
-    "monitor": 90,
-    "tasks": 36
-   },
-   "mark_utc": "2026-12-12T23:59:06Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbktb1EBv6uJdVg1FT",
+    "start_utc": "2026-12-12T23:57Z",
+    "end_utc": "2026-12-12T23:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "tasks": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 15,
+     "chars": 49814,
+     "status_calls": 2,
+     "status_chars": 38389,
+     "refused": 0
+    },
+    "outcome": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-213 ready (recheck)",
+    "next": "no",
+    "wake_minutes": 60,
+    "next_due_utc": "2026-12-13T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.3,
+    "budget_used_hours_7d": 23.9,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "usage-reserve",
+    "considered": "monitor: done; ACQ-905: multi-hour build, not started with about 55 minutes of the 16-hour daily room left (14.3 h used); ACQ-900: not before 06:00Z; ACQ-213: data arrived, set ready, PR left for a session with room for its reader; ACQ-890: waits on the 13 Dec package decision; stock, PJ23, sweeps and lenses: left for the window opening 12:00Z; package: next cut 12:00Z; GSC read of 9 Dec already recorded",
+    "resume_when": "13 Dec 12:00Z when the work window opens and the 24-hour usage room resets",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "operator-next",
+     "publish-ready"
+    ],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "seekers",
+      "open-field"
+     ],
+     "waiting_for": "a project step is due: develop what exists before looking for more"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 220,
+     "ready_end": 220,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-905, ACQ-213, ACQ-900",
+     "operator stock: short by 52 (first day to fill: 2026-12-16)",
+     "project steps: PJ23",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe8k35KdVJK4Eky9cE",
     "start_utc": "2026-12-12T15:09Z",
@@ -30186,87 +30268,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeaCUhmPS4bnd3meJL",
-    "start_utc": "2026-12-09T04:57Z",
-    "end_utc": "2026-12-09T05:01Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: cut package #245 (5 PRs, 3 out as superseded); stopped: no-worthwhile-work; resume: sweeps and planner at 05:43Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-783 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T05:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 8.5,
-    "productive_min": 1,
-    "deliverables": [
-     "publish_pr:PR #245"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep search-console: no Search Console read newer than Make 2 Dec 20:11Z, +0; package cut done (#245); planner and angles asset-gaps, draft-review, live-accuracy, publish-ready cooling until 05:43Z; ACQ-615 due 06:00Z; backlog discovery resting until 12 Dec 01:46Z; frontier list empty (none open); no project step or project discovery due; monitor not due (last 01:14Z)",
-    "resume_when": "2026-12-09T05:43Z planner cooldown and four sweep angles end; ACQ-615 at 06:00Z; Joseph's merge of #245",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T15:09Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-12T23:59Z",
+   "eligible_now": 10,
    "next_due": [
     {
-     "utc": "2026-12-12T16:00Z",
+     "utc": "2026-12-13T05:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-12T17:00Z",
-     "what": "ACQ-213"
+     "utc": "2026-12-13T06:49Z",
+     "what": "sweep angle search-console"
     },
     {
-     "utc": "2026-12-12T17:13Z",
-     "what": "sweep angle operator-next"
+     "utc": "2026-12-13T07:22Z",
+     "what": "project discovery: lens experiments"
     },
     {
-     "utc": "2026-12-12T18:03Z",
-     "what": "operator stock: its rest ends"
+     "utc": "2026-12-13T10:24Z",
+     "what": "project discovery: lens assumptions"
     },
     {
-     "utc": "2026-12-12T18:11Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-13T10:28Z",
+     "what": "project discovery: lens channels"
     },
     {
-     "utc": "2026-12-12T18:11Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-13T10:31Z",
+     "what": "project discovery: lens partners"
     }
    ]
   },
@@ -53718,5 +53748,5 @@
    ]
   }
  },
- "next_discovery": "Next: project step 16:00Z, operator stock rest ends 18:03Z, ACQ-900 (move-out guide Evanston ombudsman) from 13 Dec 06:00Z, package cut 13 Dec 05:00Z. Waiting on Joseph: ACQ-890 CareScout host decision in the 13 Dec package."
+ "next_discovery": "Next: the work window opens 13 Dec 12:00Z (6 AM Chicago); ACQ-905 (payment tool stage 1, multi-hour build), ACQ-213 (2027 Extra Help figures now posted on Medicare.gov), ACQ-900 (from 06:00Z), the operator stock (short by 52 for 16-18 Dec) and PJ23. Waiting on Joseph: decision A (fallback phone number) and ACQ-890 in the 13 Dec package."
 }
