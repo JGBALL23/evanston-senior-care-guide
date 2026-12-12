@@ -23393,10 +23393,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T05:08Z",
-  "event": "Make controller: completion of cse_014eaiSbvYWXGN8SKn6mvDAU",
-  "picked": "ACQ-879 done",
-  "why": "Worked: daily package 12 Dec cut as PR #274 (7 verified PRs, all suites pass); 22 one-question emails for the operator in 7 classes; stopped: context-full; resume: at once (stock short, lab due)"
+  "utc": "2026-12-12T05:45Z",
+  "event": "Make controller: completion of cse_014eaiSeXBu9WpN66aN5eowt",
+  "picked": "-",
+  "why": "Worked: 3 operator-stock batches, 10 one-question emails for Tue 15 Dec (condo managers 6, retiree groups 2, care management 2); stopped: context-full; resume: next session continues stock (short 125) and lab"
  },
  "last_verified_action": "ACQ-879 done 2026-12-12T05:02Z: Cut the 12 Dec package: PR #274 (claude/package-20261212, b65d4b2 from main f03f0c4) holds #268, #266, #267, #270, #271, #272, #273 at their reader-checked hea…",
  "last_stop": {
@@ -24413,22 +24413,94 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSapSsJchSUzUZYAgV3",
-   "utc": "2026-12-12T05:45Z",
-   "since_utc": "2026-12-12T05:09Z",
-   "stock_ready_start": 135,
-   "stock_ready_last": 145,
-   "productive_min": 20,
-   "deliverables": [
-    "stock:condo / co-op management +6 (ready 141 of 250)",
-    "stock:alumni/retiree +2 (ready 143 of 250)",
-    "stock:care manager +2 (ready 145 of 250)"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSapSsJchSUzUZYAgV3",
+    "start_utc": "2026-12-12T05:09Z",
+    "end_utc": "2026-12-12T05:45Z",
+    "launch": "completion of cse_014eaiSeXBu9WpN66aN5eowt",
+    "outcome": "Worked: 3 operator-stock batches, 10 one-question emails for Tue 15 Dec (condo managers 6, retiree groups 2, care management 2); stopped: context-full; resume: next session continues stock (short 125) and lab",
+    "done": 0,
+    "changed": 3,
+    "tasks": "-",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T06:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 8.4,
+    "budget_used_hours_7d": 17.1,
+    "productive_min": 20,
+    "deliverables": [
+     "stock:condo / co-op management +6 (ready 141 of 250)",
+     "stock:alumni/retiree +2 (ready 143 of 250)",
+     "stock:care manager +2 (ready 145 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "stock: condo / co-op management +6 (about 30 orgs read), alumni/retiree +2 (9 of 11 already written to), care manager +2 (7 of 11 already written to; hospitals print phones only); employer desks skipped (worked earlier today by cse_014eaiSeXBu9WpN66aN5eowt); package done today; no ready tasks; monitor not due until 11:30Z; plan due for build/publish and lab lens experiments left for the next session",
+    "resume_when": "now: stock still short by 125 for 15 Dec; project step due 06:30Z; plan build/publish due; lab lens experiments due",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "publish-ready",
+     "search-console"
+    ],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 135,
+     "ready_end": 145,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 125 (first day to fill: 2026-12-15)",
+     "project discovery: lens experiments",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, publish-ready, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeXBu9WpN66aN5eowt",
     "start_utc": "2026-12-12T03:32Z",
@@ -28999,62 +29071,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdsBQLxvSJmDRa8o2a",
-    "start_utc": "2026-12-08T09:42Z",
-    "end_utc": "2026-12-08T09:44Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Illinois Medicaid renewal topic added to DEMAND.md Open before today's drafts routine; stopped: no-worthwhile-work; resume: monitor 13:44Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-758 done",
-    "next": "no",
-    "wake_minutes": 210,
-    "next_due_utc": "2026-12-08T13:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 8.7,
-    "productive_min": 1,
-    "deliverables": [
-     "demand_topic:drafts e921e63"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Plan demand pass 1: +1 (ACQ-758, Illinois Medicaid renewal, autocomplete 8 Dec); pass 2: 0 (spend down and respite covered, medical alert no suggestions, Evanston transport generic; Illinois Veterans Homes is a section of va-nursing-home-and-respite-care; Cook County senior exemption no care-move evidence). Sweep demand-questions answered inside the pass. Other lanes cooling (build/publish 17:19Z, technical 19:00Z, search 9 Dec 08:36Z, conversion/distribution 9 Dec 06:4xZ, partnerships 11 Dec). Fallback resting to 12 Dec 01:46Z; frontier not due (0 open); projects and project discovery not due; package cut done today. GSC read 2 Dec 20:11Z in the launch already recorded. Gmail Tour Inquiry …",
-    "resume_when": "monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build/publish lanes 17:19Z; package cut 9 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 34,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T05:08Z",
+   "written_utc": "2026-12-12T05:45Z",
    "eligible_now": 9,
    "next_due": [
     {
@@ -51950,5 +51970,5 @@
    ]
   }
  },
- "next_discovery": "Package 12 Dec is PR #274 (cut 05:0xZ; holds #266-#268, #270-#273). Stock 135 against target 250: fill 15 Dec first; classes tried 12 Dec by this session: libraries, park districts, congregations, employer benefits desks, practices, neighbourhood associations, financial and tax (neighbourhood associations and park districts nearly exhausted by email). Lab lens experiments, planning (build, publish) and sweeps are due."
+ "next_discovery": "Operator stock short by 125 (15 Dec has 26 of 50); project step due 06:30Z; planning for build and publish and lab lens experiments due. Nothing waits on Joseph from this session."
 }
