@@ -80,3 +80,32 @@ https://staterepkevinolickal.com/seniors-older-adults/
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## Added 12 Dec 2026: a fourth class searched (bank trust desks, seniors-focused real-estate teams, local fiduciaries)
+
+A research agent of this session read 14 more businesses on their own sites on 11-12 Dec 2026. Banks: six are headquartered in the target towns, and most are Wintrust subsidiaries whose trust desks print no role address; the one with a role address (a private banking group) says nothing about older clients and is left out. Real-estate seniors specialists: almost all publish only a named agent's mailbox. Local fiduciaries: none with a role address that we have not already written to. One team qualifies; this session re-read its address on the team's own contact page and searched Gmail in:sent for the domain: none. disclosure_check PASS; similarity_guard PASS against this session's thirteen texts.
+
+## em-1216m05: JP Partners (real-estate team, @properties Christie's, Highland Park; downsizing service with a stated 65+ focus)
+
+- Send to: jppartners@atproperties.com (printed on https://jppartners2.com/contact/ (the team's own site; the address is the team's mailbox on its brokerage's domain), read 12 Dec 2026; MX present; large domain: counts toward three a day to atproperties.com)
+- Fact read 12 Dec 2026: https://jppartners2.com/downsizing/
+- Tag: em-1216m05; not before 2026-12-16T14:30Z; credibility line: yes (a business serving older adults, first contact)
+
+Subject: When the next home is a community, not a house
+
+```
+Hello,
+
+Your downsizing page says the team has a specialized focus on the 65+ community. Some of those sellers in Highland Park and Deerfield are moving to assisted living or memory care rather than to a smaller house. When that is the plan, what do they or their children ask you that sits outside a real-estate answer?
+
+I write a free, independent guide for families sorting out senior care on the North Shore, and I would rather write the page your sellers need than guess at it. A line back is plenty.
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+Publicly cited by the Office of Illinois State Representative Kevin Olickal.
+https://staterepkevinolickal.com/seniors-older-adults/
+
+P.S. If you would rather I not write again, reply no.
+```
