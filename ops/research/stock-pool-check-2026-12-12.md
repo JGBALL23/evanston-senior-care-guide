@@ -1,0 +1,12 @@
+# Operator stock: two classes checked against what is already contacted (12 Dec 2026)
+
+ESCG worker, session cse_014eaiSaoeFCJMdE2tuhrFBc. Two research agents read the organisations' own pages on 12 Dec 2026; every candidate's address domain was then screened against ops/state.json (orgs_contacted_sha256, closed_for_good, actions) and ops/growth.json ready items. Nothing was written to anyone.
+
+## Park district and municipal senior programmes (Evanston, North Shore, Far North Side)
+10 qualified on their own pages (address printed, MX present). 9 of the 10 domains were already contacted or already queued: skokieparks.org, cityofevanston.org (Levy Center), vniles.com, cityhpil.com, cityofchicago.org (DFSS), wilpark.org, deerfieldparks.org, mortongroveil.org, mountprospect.org. Only chicagoparkdistrict.com was clear, a citywide general inbox with a generic senior fact: left out as too weak. Not readable on 12 Dec: Northbrook Park District (503); bot-check walls at Wheeling, Buffalo Grove, Vernon Hills, Highland Park, Des Plaines, Mount Prospect and Lake Bluff park districts. No address printed: Park Ridge S.T.A.R. (form), Village of Skokie senior services (phone), Lincolnwood 55+, Vernon Hills Senior Center. No older-adult programme page: Glencoe, Winnetka, Libertyville, Kenilworth, Highwood, Golf, Northfield.
+
+## Hospital social work, dementia programmes, adult day
+No hospital near Evanston prints a social-work, case-management, geriatric or memory-care address on its own pages (Endeavor Health sites, Advocate Lutheran General, Weiss, Ascension Saint Francis, Northwestern: phone, form or patient-feedback mailboxes only). 8 dementia programmes and adult day services qualified; all 8 domains were already contacted or queued (jasc-chicago.org, nssc.org, cityofevanston.org, cityhpil.com, cmsschicago.org, familyserviceofglencoe.org, ageoptions.org, cityofchicago.org). Joywell Center (Niles): its printed address's domain does not exist. Center of Concern (Des Plaines): site down all day.
+
+## Lesson
+For these two classes the pool of organisations near Evanston that print a usable address is used up at the organisation level (one organisation, one email). New stock has to come from classes not yet written to, or from verify-our-line emails where a line of ours names the organisation; repeating these two classes will find nothing until new organisations or new programme addresses appear.
