@@ -25025,7 +25025,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasRTtmDkVqNjcSVTL",
-   "utc": "2026-12-12T14:18Z",
+   "utc": "2026-12-12T14:19Z",
    "since_utc": "2026-12-12T14:05Z",
    "stock_ready_start": 217,
    "productive_min": 15,
@@ -25035,8 +25035,16 @@
     "project:PJ28 build",
     "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
     "correction:drafts d7da318",
-    "verification:ops/reviews/senior-living-no-family-nearby-illinois.md"
-   ]
+    "verification:ops/reviews/senior-living-no-family-nearby-illinois.md",
+    "project:PJ28 publish",
+    "project:PJ11 investigate",
+    "project:PJ09 build",
+    "project:PJ27 investigate"
+   ],
+   "current": {
+    "what": "discover:retrospective",
+    "since_utc": "2026-12-12T14:19Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -50158,10 +50166,10 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "fb-nsh-1210 shipped; measure its tag at +24h and +48h from the post time.",
+    "next_step": "Reopen if fb-nsh-1210 brings a tour-path step, or a Search Console query names a care-cost calculator for Illinois or Evanston",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
-    "status": "waiting",
+    "status": "parked",
     "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
@@ -50201,10 +50209,16 @@
       "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
       "result": "11 Dec 2026: fb-nsh-1210 (the calculator post) is still unshipped (growth.json ready, no state.json action) and is today's first NEXT.md post; fb-hp-1204 and fb-hp-1211 are withdrawn (Highland Park page not eligible), so fb-nsh-1210 is the only calculator post in the plan. Nothing to measure yet.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-12T14:19Z",
+      "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+      "result": "Parked by the retrospective of 12 Dec 2026 (23 live strategies, limit 20). Its only post, fb-nsh-1210, has been unshipped since 10 Dec and is the same channel as PJ03, whose link posts have brought no tour-path step; the calculator itself is live and linked. Read date kept: fb-nsh-1210 tag at +24/+48 h once shipped, recorded by PJ03.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-11T15:39Z",
-    "not_before_utc": "2026-12-12T15:30Z",
+    "updated_utc": "2026-12-12T14:19Z",
+    "not_before_utc": "2026-12-15T15:30Z",
     "priority": 3
    },
    {
@@ -50281,10 +50295,10 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "hol-lf-1213 shipped (read at +48h, about 15 Dec 15:30Z), then hol-nsh-1218b shipped 18 Dec (read 20 Dec); a second form-B text for a later pair once the first pair is read.",
+    "next_step": "Reopen if hol-lf-1213 or another post brings a tour-path step from its tagged visitors",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
-    "status": "waiting",
+    "status": "parked",
     "stage": "investigate",
     "added_utc": "2026-11-30T00:43Z",
     "added_by": "supervisor",
@@ -50330,10 +50344,16 @@
       "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
       "result": "11 Dec 2026: the two form-B texts PJ11 waited on (fb-edg-1205b, fb-lf-1207b) were withdrawn from ops/operator/NEXT.md on 11 Dec (Edgewater review pending; Thanksgiving text stale), so no form-B post was scheduled and the test could never start. Artifact: hol-nsh-1218 rewritten as form B, tag hol-nsh-1218b (Fri 18 Dec, North Shore): the three steps and a question in the post, link only in the operator's first comment, form-A text kept as text_form_a; quotations re-checked today on medicare.gov yearly-wellness-visits and the IDoA HelpLine page; disclosure_check passes. It pairs with hol-lf-1213 (form A, Sun 13 Dec, same hook and landing). NEXT.md row updated.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-12T14:19Z",
+      "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+      "result": "Parked by the retrospective of 12 Dec 2026 (23 live strategies, limit 20). The form-B test never started (both texts withdrawn 11 Dec); its only scheduled post, hol-lf-1213, ships anyway under PJ15/PJ03 and is read there. Link posts brought 30 of 57 genuine visitors to 10 Dec but none reached the tour path (PJ05 funnel 26 Nov-11 Dec), so a test of how a post is built moves visitors, not tour requests. Read date kept: hol-lf-1213 at +48 h (15 Dec), recorded by PJ03.",
+      "stage": "investigate"
      }
     ],
     "not_before_utc": "2026-12-15T15:30Z",
-    "updated_utc": "2026-12-11T15:39Z"
+    "updated_utc": "2026-12-12T14:19Z"
    },
    {
     "name": "Ask, don't offer: partner emails as one question about one line of ours",
@@ -50814,11 +50834,11 @@
     "metric": "Replies from a person; genuine visitors with hsp-fu- tags and visitors to /guides/hospice-in-assisted-living-illinois/; assessment starts and tour-form views among them; tour requests. Baseline 12 Dec 2026: page not yet live, 0 tagged visitors, 0 replies from the five hospices.",
     "why": "12 Dec 2026: package #274 (merged 09:54Z) adds the guide hospice-in-assisted-living-illinois (Section 75 of the Assisted Living and Shared Housing Act: a terminally ill resident on hospice may stay when a licensed hospice coordinates the care and all parties agree; Section 150 silent on hospice; Medicare hospice does not pay room and board; built page on main read 12 Dec). Five hospices near Evanston had one first email 7-11 Dec about the Medicare hospice page and have not answered, declined or bounced (state.json by domain hash; Gmail read 12 Dec). The question families bring hospice teams about an assisted living parent is a tour-stage question none of those first emails could answer. Same shape as the three things that worked (GROWTH-LOOP.md): about their work, something useful first, one small question.",
     "plan": "1 BUILT 12 Dec: five in-thread follow-ups (ops/proposals/hospice-followups-2026-12-12.md; growth.json hsp-fu-*; NEXT.md 15, 17, 18 Dec), send once the guide is live. 2 READ 28 Dec: replies and hsp-fu- tags; build what an answer asks for (a printable for a hospice intake desk if one asks). 3 If two or more reply from a person, widen to the hospices near Evanston not yet written to (first emails in the question frame, after the pool is checked).",
-    "next_step": "Replies and hsp-fu- tags on 28 Dec 2026",
+    "next_step": "28 Dec 2026: a reply from a person or an hsp-fu- tagged visitor with a tour-path step",
     "kill_when": "By 28 Dec 2026: no reply from a person and no tagged visitor from the five: stop hospice follow-ups of this kind and record the lesson in ops/experiments.md.",
     "not_before_utc": "2026-12-28T15:00Z",
     "id": "PJ27",
-    "status": "waiting",
+    "status": "parked",
     "stage": "investigate",
     "added_utc": "2026-12-12T10:01Z",
     "added_by": "cse_014eaiSb26MC6TSwLuWUkwZq",
@@ -50828,10 +50848,16 @@
       "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
       "result": "Step 1 built 12 Dec 2026: five in-thread follow-ups to hospices whose first email (7-11 Dec) had no answer, decline or bounce, each offering the new hospice-in-assisted-living-illinois guide with one question (ops/proposals/hospice-followups-2026-12-12.md; growth.json hsp-fu-suncrest, -united, -crystal, -moments, -vcare; NEXT.md 15, 17, 18 Dec); disclosure_check 5 PASS, similarity_guard none held; send condition: the guide answers 200 live.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-12T14:19Z",
+      "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+      "result": "Parked by the retrospective of 12 Dec 2026 (23 live strategies, limit 20). Its families already live in assisted living and have chosen hospice there, so the chance of a tour request is the lowest of the live strategies; the five follow-ups are already in growth.json for the operator and need no further step from the lab. Read date kept: replies and hsp-fu- tags on 28 Dec, its kill rule unchanged.",
+      "stage": "investigate"
      }
     ],
     "lens": "open-field",
-    "updated_utc": "2026-12-12T10:01Z"
+    "updated_utc": "2026-12-12T14:19Z"
    },
    {
     "name": "Deciding alone: older adults near Evanston with no family nearby (solo agers)",
@@ -50839,11 +50865,11 @@
     "metric": "Genuine visitors to the new guide after it is live, by source; its tour-path steps (assessment starts, tour-form views, tour requests); Search Console impressions for its queries in Make's weekly read. Baseline 0 (page not built).",
     "why": "12 Dec 2026: Census ACS 2020-2024 table B09020 for Evanston city (Census Reporter): 5,042 of 14,153 residents 65+ live alone (36%). Web results 12 Dec 2026 for a solo ager's question (who signs, power of attorney, emergency contact, Illinois): national magazines and Illinois Legal Aid Online's power-of-attorney pages; a 2025 Society of Actuaries survey of solo agers (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for someone without family. No guide on main or drafts and no record in this repository covers the segment (parent-living-alone-lonely-illinois is written for the adult child about loneliness). Unlike every other segment here the reader is the person who tours.",
     "plan": "1 Build the guide on drafts under ROUTINE.md (ACQ-901), independent reader, corrections verified. 2 It enters the next publish batch once its packet is verified. 3 When live: IndexNow and a Search Console request via NEXT.md OTHER; a one-question email (ask, don't offer) to the offices that meet older adults living alone (senior centre, township and Area Agency on Aging lines already in the record are checked by domain hash first) only after the page is live. 4 Read visitors and tags 28 days after it is live.",
-    "next_step": "ACQ-902 review packet; then corrections and verification; publish batch at the 13 Dec cut",
+    "next_step": "13 Dec package cut ports the page into the publish batch; when live, IndexNow and a Search Console request via NEXT.md OTHER, then the one-question emails",
     "kill_when": "Eight weeks after the page is live with fewer than 5 genuine visitors and no Search Console query naming the situation: record why and stop.",
     "id": "PJ28",
-    "status": "active",
-    "stage": "build",
+    "status": "waiting",
+    "stage": "publish",
     "added_utc": "2026-12-12T14:08Z",
     "added_by": "cse_014eaiSasRTtmDkVqNjcSVTL",
     "log": [
@@ -50852,11 +50878,17 @@
       "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
       "result": "Step 1 done 12 Dec 2026: guide senior-living-no-family-nearby-illinois built on drafts (cd20872) from four official pages read that day (IDPH advance directives, GAC guardianship FAQ, OSG fact sheet, IDoA ombudsman); quotation checker 19/19 found; five checks pass (browser suite skipped). Independent reader started in the same session (ACQ-902). Next: corrections if the packet asks for them, verified by a second reader; then the publish batch.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-12T14:18Z",
+      "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+      "result": "12 Dec 2026: review (ACQ-902, publish-ready after corrections), corrections and all four additions in one commit (d7da318, ACQ-903), verified by a second independent reader (ACQ-904, Corrections verified). The page qualifies for the publish batch at the 13 Dec package cut.",
+      "stage": "publish"
      }
     ],
     "lens": "markets",
-    "not_before_utc": null,
-    "updated_utc": "2026-12-12T14:15Z"
+    "not_before_utc": "2026-12-13T05:00Z",
+    "updated_utc": "2026-12-12T14:18Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
