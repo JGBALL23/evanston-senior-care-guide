@@ -694,21 +694,6 @@
    "score": 12.0,
    "status": "ready",
    "found_utc": "2026-12-12T14:03Z"
-  },
-  {
-   "id": "ACQ-904",
-   "task": "Verify the corrections to senior-living-no-family-nearby-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:senior-living-no-family-nearby-illinois:d7da318",
-   "priority": 1,
-   "evidence": "correction commit d7da318 on drafts (ACQ-903)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-12T14:17Z"
   }
  ],
  "completed": [
@@ -23989,6 +23974,31 @@
    },
    "done_utc": "2026-12-12T14:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-904",
+   "task": "Verify the corrections to senior-living-no-family-nearby-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:senior-living-no-family-nearby-illinois:d7da318",
+   "priority": 1,
+   "evidence": "correction commit d7da318 on drafts (ACQ-903)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T14:17Z",
+   "result": "Second independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) checked every sentence changed by drafts d7da318 against the four sources read 12 Dec 2026: quotation checker 29/29 found, each changed sentence same scope as its source; 'Corrections verified'. The page now qualifies for the next publish batch (13 Dec package cut). Further improvement noted by the reader for a later pass: the ombudsman page gives the Senior Helpline number as the way to reach an ombudsman.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-living-no-family-nearby-illinois.md"
+   },
+   "done_utc": "2026-12-12T14:18Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23999,7 +24009,7 @@
   "picked": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
   "why": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)"
  },
- "last_verified_action": "ACQ-903 done 2026-12-12T14:17Z: Applied both required corrections (surrogate list now names every person ahead of a close friend; period moved outside the quotation) and all four recommended …",
+ "last_verified_action": "ACQ-904 done 2026-12-12T14:18Z: Second independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) checked every sentence changed by drafts d7da318 against the four sources read 12 Dec 2026: q…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25015,16 +25025,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasRTtmDkVqNjcSVTL",
-   "utc": "2026-12-12T14:17Z",
+   "utc": "2026-12-12T14:18Z",
    "since_utc": "2026-12-12T14:05Z",
    "stock_ready_start": 217,
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "project:PJ28 found (lens markets)",
     "guide:drafts cd20872",
     "project:PJ28 build",
     "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
-    "correction:drafts d7da318"
+    "correction:drafts d7da318",
+    "verification:ops/reviews/senior-living-no-family-nearby-illinois.md"
    ]
   },
   "monitor": {
@@ -30209,7 +30220,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-12T18:49Z",
     "last_planned_utc": "2026-12-12T06:49Z",
     "last_plan_result": "12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
