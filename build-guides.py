@@ -1321,6 +1321,23 @@ WHO_TO_CALL_SHEET = (
     '<span class="dl-cta__note">A one-page PDF of the offices and numbers '
     'above, with their sources. No email or sign-up.</span></p>')
 
+# The one-page printable of the holiday-visit guide (project PJ15, step 3,
+# 12 Dec 2026): the same quiet download link as the who-to-call sheet, for a
+# family that wants to note what it saw and take it to the doctor, or an
+# office that hands it out in January. Built by tools/holiday_visit_sheet.mjs;
+# tools/test_holiday_visit_pdf.py checks that every quotation and number on
+# it is one this guide prints. No email, no sign-up.
+HOLIDAY_SHEET = (
+    '<p class="dl-cta"><a class="dl-link" '
+    'href="/downloads/holiday-visit-first-steps.pdf" '
+    'download="Holiday-Visit-First-Steps.pdf">'
+    '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" '
+    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+    'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
+    '<path d="M5 20h14"/></svg>Print these first steps on one page</a>'
+    '<span class="dl-cta__note">A one-page PDF with space for your notes, the '
+    'HelpLine number and the sources. No email or sign-up.</span></p>')
+
 # For a reader already planning visits, one quiet sentence under the
 # checklist on the cost, inspection-record, complaint, Medicare and estate-recovery guides: the homepage's own
 # "Ask about a tour" shortcut, with the affiliation stated in the sentence.
@@ -9272,6 +9289,7 @@ GUIDES = [
     },
     {
         "slug": "noticed-changes-in-parent-holiday-visit",
+        "after_section": {"Book the doctor: the yearly Wellness visit and its memory check": HOLIDAY_SHEET},
         "bridge": ("Seeing that something has changed is a different question from "
                    "knowing what kind of help your parent now needs."),
         "reviewed": "2026-11-27",
