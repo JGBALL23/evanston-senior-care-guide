@@ -24391,7 +24391,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T03:18Z",
+   "utc": "2026-12-12T03:23Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
    "productive_min": 71,
@@ -24413,9 +24413,14 @@
     "stock:congregation +4 (ready 101 of 150)",
     "stock:neighbourhood association +3 (ready 104 of 150)",
     "stock:independent pharmacy +1 (ready 105 of 150)",
-    "stock:therapy practice +2 (ready 107 of 150)"
+    "stock:therapy practice +2 (ready 107 of 150)",
+    "stock:care manager +4 (ready 111 of 150)"
    ],
-   "stock_ready_last": 107
+   "stock_ready_last": 111,
+   "current": {
+    "what": "stock:adult day",
+    "since_utc": "2026-12-12T03:23Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -50612,6 +50617,14 @@
      "added": 2,
      "ready": 107,
      "note": "2 one-question emails to outpatient therapy practices treating older adults (Skillz PT Evanston, Center for Physical Therapy Glenview) for Wed 16 Dec, no link; chains, hospital systems, a form demanding a phone number and a page without email left out"
+    },
+    {
+     "utc": "2026-12-12T03:23Z",
+     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+     "class": "care manager",
+     "added": 4,
+     "ready": 111,
+     "note": "2 one-question emails to care advisors (Avoa Health Kenilworth, Elderwerks Palatine) for Tue 22 Dec, no link; most North Shore care managers were written to before or have no own site"
     }
    ],
    "rest_max_hours": 3,
