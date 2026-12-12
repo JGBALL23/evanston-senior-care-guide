@@ -25025,9 +25025,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScLAZmbbwos9BBWaBV",
-   "utc": "2026-12-12T14:21Z",
+   "utc": "2026-12-12T14:23Z",
    "since_utc": "2026-12-12T14:21Z",
-   "stock_ready_start": 217
+   "stock_ready_start": 217,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ08 measure"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -50071,7 +50075,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "On 12 Dec after 15:00Z (+48-72h of the 9-10 Dec sends): classify the who-to-call PDF fetches tagged em-1209g*, em-1209n, em-1210p* and fz-4532* with get-request-detail (datacenter scanner within minutes of the send vs residential or mobile later); tally replies, genuine tagged opens and placements per referrer class; count offers toward the 20-offer kill mark; choose the next offers' class from the class with a genuine open (move managers stay at four).",
+    "next_step": "Next: choose the next sheet offers from the government/elected-office class (one reply em-1209g01, one genuine kept open em-1209g03 on 11 Dec); read their tags at +48h with request detail inside Netlify's 24-hour window; count offers toward the 20-offer kill mark by 31 Dec.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -50173,10 +50177,16 @@
       "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
       "result": "Step at 10 Dec 15:01Z, +6 days after the 4-5 Dec planner offers. Netlify request logs for the 24 hours to 15:01Z (read this session; filter: senior-living-planner.pdf with ?ref=em-1210i, em-1207g, em-1207h, em-1207i or no query): one untagged planner open (9 Dec 15:12Z) and no tagged open. Gmail in:inbox newer_than:1d and 3d (metadata only): no move-manager reply. So no second move manager has replied or opened the offer. The rule applies: the move-manager class stays at four offers (em-1207g/h/i, em-1210i: one repeat-open recipient, 0 replies) and the next offers go to the next referrer class. The same Netlify read (urls_with_query pages 1-2) shows tagged fetches of the who-to-call sheet PDF from the 9-10 Dec pool sends (em-1209g01-g06, em-1209n, em-1210p02/p04/p08, fz-4532a/b). These are still unclassified: fetches within minutes of a send are usually mail-link scanners. Artifact: this reading.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-12T14:23Z",
+      "run": "cse_014eaiScLAZmbbwos9BBWaBV",
+      "result": "Measure step 12 Dec 2026 (cse_014eaiScLAZmbbwos9BBWaBV), +48-72h of the 9-10 Dec sheet offers. Netlify request logs for the 24 hours Netlify keeps (11 Dec about 14:20Z to 12 Dec 14:22Z; PDF content type, urls_with_query, request detail read this session). Of the PJ08 tags only two appear in the window: em-1209g03 (government/elected-office class, the class of em-1209g01 whose office replied on 9 Dec): one 200 and one 304 reopen on 11 Dec 17:51Z, desktop Chrome on Windows, residential Chicago-area network, no referrer, about two days after the send: a GENUINE open by a recipient, kept and reopened, not a mail scanner. em-1210p: one fetch 11 Dec 15:13Z by the ESCG harness user agent: our own check, excluded. em-1209g01/g02/g04-g06, em-1209n, em-1210p02/p04/p08 and fz-4532a/b: no request in this window (their earlier fetches on 9-10 Dec fell outside the 24 hours Netlify keeps and cannot be classified now). Gmail in:inbox newer_than:1d (metadata only): no new reply from a sheet-offer recipient; tour-request notifications in 1 day: 0. Reading for the next-step rule: the government/elected-office class now has one reply (g01) and one genuine kept open (g03); no other class in this offer round shows a genuine open in the readable window. Next offers of the sheet go to that class first. Also seen in the same read, not PJ08's to classify: who-to-call fetches tagged em-1211L10 (11), em-1210t (5) and several em-1211L/q/G and fz-4544 tags, for the projects that own those sends. Artifact: this classified reading.",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-10T15:01Z",
-    "not_before_utc": "2026-12-12T15:00Z",
+    "updated_utc": "2026-12-12T14:23Z",
+    "not_before_utc": "2026-12-14T15:00Z",
     "priority": 1
    },
    {
