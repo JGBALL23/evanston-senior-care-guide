@@ -1941,7 +1941,15 @@ check("tour checklist: the homepage link, and only it, fires the click beacon",
    anywhere still fails it, and the block itself is checked below. */
 const WTC_OPEN = '<a class="dl-link" href="/downloads/evanston-who-to-call.pdf" download="Evanston-Who-to-Call.pdf">';
 const wtcBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" href="\/downloads\/evanston-who-to-call\.pdf"[\s\S]*?<\/p>/) || [""])[0];
-const clOther = (s) => (s === "evanston-who-to-call" ? page[s].split(wtcBlock(page[s])).join("") : page[s]);
+/* 12 Dec 2026 (ESCG worker, project PJ15): the holiday-visit guide offers
+   its own one-page printable with the same markup. Its one block, on that
+   one page, is set aside here as the who-to-call block is; any other dl-link
+   anywhere still fails, and the block itself is checked below. */
+const HOL_SLUG = "noticed-changes-in-parent-holiday-visit";
+const HOL_OPEN = '<a class="dl-link" href="/downloads/holiday-visit-first-steps.pdf" download="Holiday-Visit-First-Steps.pdf">';
+const holBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" href="\/downloads\/holiday-visit-first-steps\.pdf"[\s\S]*?<\/p>/) || [""])[0];
+const clOther = (s) => (s === "evanston-who-to-call" ? page[s].split(wtcBlock(page[s])).join("")
+  : s === HOL_SLUG ? page[s].split(holBlock(page[s])).join("") : page[s]);
 check("tour checklist: no other guide, nor the guides index, carries it",
   SLUGS.filter((s) => CL_SLUGS.indexOf(s) === -1 && clOther(s).indexOf("dl-link") !== -1).length === 0 &&
   indexPage.indexOf("dl-link") === -1);
@@ -1958,6 +1966,20 @@ if (page["evanston-who-to-call"]) {
   check("who-to-call sheet: a real one-page US Letter PDF under 200 KB",
     wRaw.slice(0, 5) === "%PDF-" && (wRaw.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length === 1 &&
     /\/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]/.test(wRaw) && wBuf.length < 200 * 1024, wBuf.length + " bytes");
+}
+if (page[HOL_SLUG]) {
+  const hb = holBlock(page[HOL_SLUG]);
+  check("holiday-visit sheet: one link, on the holiday-visit guide only",
+    page[HOL_SLUG].split(HOL_OPEN).length - 1 === 1 &&
+    SLUGS.filter((s) => s !== HOL_SLUG && page[s].indexOf("holiday-visit-first-steps.pdf") !== -1).length === 0);
+  check("holiday-visit sheet: says what it is, asks for nothing, no beacon, never a button",
+    />Print these first steps on one page<\/a>/.test(hb) && hb.indexOf("No email or sign-up.") !== -1 &&
+    !/<form|<input|mailto:|onclick|data-beacon|class="btn/i.test(hb));
+  const hBuf = fs.readFileSync(path.join(DIST, "downloads", "holiday-visit-first-steps.pdf"));
+  const hRaw = hBuf.toString("latin1");
+  check("holiday-visit sheet: a real one-page US Letter PDF under 200 KB",
+    hRaw.slice(0, 5) === "%PDF-" && (hRaw.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length === 1 &&
+    /\/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]/.test(hRaw) && hBuf.length < 200 * 1024, hBuf.length + " bytes");
 }
 check("tour checklist: the link says what it is and asks for nothing",
   />Download Free Tour Checklist<\/a>/.test(clBlock(home)) &&
