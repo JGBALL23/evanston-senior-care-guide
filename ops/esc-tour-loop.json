@@ -23592,10 +23592,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T06:45Z",
-  "event": "Make controller: completion of cse_014eaiSapSsJchSUzUZYAgV3",
-  "picked": "ACQ-880 done",
-  "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
+  "utc": "2026-12-12T08:38Z",
+  "event": "Make controller: completion of cse_014eaiSbWnWQZhrRpt1HMeYS",
+  "picked": "ACQ-881 done, ACQ-883 done, ACQ-884 done, ACQ-885 done (reopened), ACQ-886 done, ACQ-515 waiting_on_data, ACQ-882 waiting_on_data, ACQ-887 waiting_on_data",
+  "why": "Worked: hospice guide built, reviewed, corrected, verified (PR #276) and added to package #274; 33 question emails for 15-23 Dec; X09 read; ACQ-887; stopped: context-full; resume: next session at once (stock short 81)"
  },
  "last_verified_action": "ACQ-886 done 2026-12-12T07:18Z: Independent reader agent checked 7fe146d (75(i) sentence after the 75(h) quotation): quotecheck 19/19 found, 0 unreadable; (h) and (i) match 210 ILCS 9/75 char…",
  "last_stop": {
@@ -24612,37 +24612,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T08:38Z",
-   "since_utc": "2026-12-12T06:46Z",
-   "stock_ready_start": 160,
-   "productive_min": 24,
-   "deliverables": [
-    "guide:PR #276 (4da0e48)",
-    "stock:retiree and older adults' club +2 (ready 162 of 250)",
-    "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md",
-    "correction:b12ca81 on claude/hospice-assisted-living-guide (PR #276)",
-    "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
-    "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
-    "lab:experiments built packet:ops/proposals/older-adults-groups-questions-2026-12-12.md",
-    "lab:calendar built task:ACQ-887",
-    "stock:congregation +3 (ready 165 of 250)",
-    "stock:neighbourhood association +8 (ready 173 of 250)",
-    "stock:neighbourhood association +8 (ready 181 of 250)",
-    "stock:neighbourhood association +5 (ready 186 of 250)",
-    "stock:condo / co-op management +1 (ready 187 of 250)",
-    "stock:employer benefits desk +4 (ready 191 of 250)"
-   ],
-   "stock_ready_last": 191,
-   "current": {
-    "what": "stock:alumni/retiree",
-    "since_utc": "2026-12-12T08:38Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+    "start_utc": "2026-12-12T06:46Z",
+    "end_utc": "2026-12-12T08:38Z",
+    "launch": "completion of cse_014eaiSbWnWQZhrRpt1HMeYS",
+    "outcome": "Worked: hospice guide built, reviewed, corrected, verified (PR #276) and added to package #274; 33 question emails for 15-23 Dec; X09 read; ACQ-887; stopped: context-full; resume: next session at once (stock short 81)",
+    "done": 5,
+    "changed": 30,
+    "tasks": "ACQ-881 done, ACQ-883 done, ACQ-884 done, ACQ-885 done (reopened), ACQ-886 done, ACQ-515 waiting_on_data, ACQ-882 waiting_on_data, ACQ-887 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T11:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 10.6,
+    "budget_used_hours_7d": 19.9,
+    "productive_min": 24,
+    "deliverables": [
+     "guide:PR #276 (4da0e48)",
+     "stock:retiree and older adults' club +2 (ready 162 of 250)",
+     "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md",
+     "correction:b12ca81 on claude/hospice-assisted-living-guide (PR #276)",
+     "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
+     "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
+     "lab:experiments built packet:ops/proposals/older-adults-groups-questions-2026-12-12.md",
+     "lab:calendar built task:ACQ-887",
+     "stock:congregation +3 (ready 165 of 250)",
+     "stock:neighbourhood association +8 (ready 173 of 250)",
+     "stock:neighbourhood association +8 (ready 181 of 250)",
+     "stock:neighbourhood association +5 (ready 186 of 250)",
+     "stock:condo / co-op management +1 (ready 187 of 250)",
+     "stock:employer benefits desk +4 (ready 191 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "plan: publish +0, conversion +0, build +0 (sweep added ACQ-881); sweeps: asset-gaps +1, search-console +0, live-accuracy +1 (ACQ-882 deferred: ABE offline); package third cut adds #276; lab: experiments (X09; older adults' groups packet), calendar (ACQ-887); assets: no evidence-backed build; stock: 17 class or area checks, about 300 organisations screened, 33 kept, the last six gave 0, 0, 4, 0, 0, 0 (pool note ops/research/stock-pool-check-2026-12-12.md; NEXT.md section 5 note for the supervising session); close with no-worthwhile-work refused twice by the stock check (no three empty classes in a row); projects: none due before 15:00Z",
+    "resume_when": "now: a fresh session for the stock and the lab; 12 Dec 15:00Z PJ08; 13 Dec 05:00Z package cut; 14 Dec rechecks; about 16 Dec Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 16,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 160,
+     "ready_end": 191,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-887",
+      "packet:ops/proposals/older-adults-groups-questions-2026-12-12.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 81 (first day to fill: 2026-12-16)",
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
     "start_utc": "2026-12-12T05:46Z",
@@ -29277,65 +29349,19 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdRAEwoP2yZqbZrBDH",
-    "start_utc": "2026-12-08T11:27Z",
-    "end_utc": "2026-12-08T11:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked due work and the inbox (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: monitor 13:44Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 107,
-    "next_due_utc": "2026-12-08T13:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no commit); plan and sweeps not due; fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due (next 15:00Z); package 8 Dec cut done (#231), next 9 Dec 05:00Z; NEVER IDLE inspect rota: I07 inbox clean, the other rows inspected by the 10:27Z session or due 10 Dec",
-    "resume_when": "monitor 2026-12-08T13:44Z; ACQ-043/213/603/730 and a project step 15:00Z; package cut 9 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T06:45Z",
-   "eligible_now": 8,
+   "written_utc": "2026-12-12T08:38Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-12T11:30Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-12T11:52Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-12T11:52Z",
@@ -29352,10 +29378,6 @@
     {
      "utc": "2026-12-12T13:40Z",
      "what": "project discovery: lens seekers"
-    },
-    {
-     "utc": "2026-12-12T13:40Z",
-     "what": "project discovery: lens open-field"
     }
    ]
   },
@@ -52332,5 +52354,5 @@
    ]
   }
  },
- "next_discovery": "Next: operator stock is still short (160 of 250; fill 15-18 Dec), lens experiments, ACQ-515 recheck, build and conversion planning, sweeps asset-gaps, live-accuracy and search-console. At 15:00Z the X09/PJ08 read is due, and the package cut is at 13 Dec 05:00Z. Package #274 (now 8 PRs incl. publish batch #275) waits for the supervising session merge."
+ "next_discovery": "Next: 12 Dec 15:00Z PJ08 tag read and the operator block (first sends of this session's questions go 15-16 Dec); 13 Dec 05:00Z package cut (merge of #274 by the supervising session first); 14 Dec rechecks ACQ-515 (assessment starts) and ACQ-882 (ABE page back up); about 16 Dec Make Search Console read (PJ01, PJ06, X04, X05). Stock: short by 81; the near-Evanston pool is used up at one email per organisation (ops/research/stock-pool-check-2026-12-12.md); walled sites and form-only firms listed there need a browser read; the supervising session has the choice in NEXT.md section 5. Nothing waits on Joseph."
 }
