@@ -62,6 +62,8 @@ Wed 16 Dec, after the other questions: em-1216n05 to em-1216n09 (RANCH Triangle,
 
 Wed 16 Dec, last: em-1216d07 (Hollywood Towers Condominium Association, Edgewater: one question, no link; the office address the building prints is on its managing agent's domain; ops/proposals/condo-question-2026-12-12b.md).
 
+Wed 16 Dec, also: em-1216w01 to em-1216w04 (HR and benefits offices of Loyola University Chicago, North Park University, DePaul University and Skokie School District 68: one question each about employees with an aging parent, no link, no credibility line; ops/proposals/employer-hr-questions-2026-12-12b.md).
+
 Tue 15 Dec, also: em-1215g04, em-1215g05 (care ministries of Lincoln Square Presbyterian and Saints Faith, Hope & Charity, Winnetka: one question each, no link; ops/proposals/congregation-care-questions-2026-12-12d.md). Wed 16 Dec, also: em-1216g06 (United Church of Rogers Park's Community Care Team: one question, no link; gmail.com mailbox carrying its name, the day's third and last gmail.com send; same file).
 
 Tue 15 Dec, last of the questions: em-1215v01 (The Village Chicago, an aging-in-place members' network: one question about what members want to know when they first weigh a move, no link; ops/proposals/older-adults-groups-questions-2026-12-12.md).
