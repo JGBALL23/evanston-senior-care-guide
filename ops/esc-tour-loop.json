@@ -23703,10 +23703,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T10:31Z",
-  "event": "Make controller: completion of cse_014eaiSb26MC6TSwLuWUkwZq",
-  "picked": "no ready tasks; lab: assumptions pr:278, channels step:PJ03, partners packet senior-housing-question",
-  "why": "Worked: PR #278 (post visitors keep their tag on 9 guides' 6-questions link), PJ03 group re-scan handoff, HODC question email for 16 Dec; stopped: context-full; resume: next session now (monitor 11:00Z)"
+  "utc": "2026-12-12T11:49Z",
+  "event": "Make controller: completion of cse_014eaiSaZf8M9FAmrqXJcuTD",
+  "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
+  "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
  "last_verified_action": "ACQ-891 done 2026-12-12T09:58Z: Package #274 merged 2026-12-12 09:54Z (merge commit 5f43983). All ten contained pull requests (268 accuracy, 266, 267, 270, 271, 272, 273, 275 publish batch, 2…",
  "last_stop": {
@@ -24722,20 +24722,82 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeqsKJDKTcep7K5JdS",
-   "utc": "2026-12-12T11:49Z",
-   "since_utc": "2026-12-12T10:32Z",
-   "stock_ready_start": 217,
-   "productive_min": 1,
-   "current": {
-    "what": "ACQ-822",
-    "since_utc": "2026-12-12T11:49Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeqsKJDKTcep7K5JdS",
+    "start_utc": "2026-12-12T10:32Z",
+    "end_utc": "2026-12-12T11:49Z",
+    "launch": "completion of cse_014eaiSaZf8M9FAmrqXJcuTD",
+    "outcome": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now",
+    "done": 0,
+    "changed": 5,
+    "tasks": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T13:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.3,
+    "budget_used_hours_7d": 21.9,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "Monitor done 11:02Z (site 4/4, Netlify 23:30Z-11:02Z: 1 unclassified direct beacon, 0 funnel beacons; Gmail 0 tour requests, 0 new org replies; PRs #266-#277 merged in #274, #278 open clean; outcomes recorded). Stock due: three classes empty (verify-our-line by domain hash of every live-page link; township/village/park/library senior services; adult day per today's pool check), rested to 14:47Z. Sweep demand-questions +1 (ACQ-892); plan demand +0. Lab lens conversion: beyond cadence, looked at referral source and the who-to-call PDF path, no clear fault; not recorded (helper: 0 minutes). Outbound-link check of live pages: 352 reachable links all 200. Drafts closed 10:45-13:15Z (routine). Pr…",
+    "resume_when": "Now: next session takes the lab (conversion or next lens), ACQ-892 after 13:20Z (DEMAND commit on drafts), ACQ-814 13:30Z, PJ08/PJ09/PJ03 reads from 15:00Z, stock after 14:47Z",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 217,
+     "ready_end": 217,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-892",
+     "project discovery: lens conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
     "start_utc": "2026-12-12T10:19Z",
@@ -29590,85 +29652,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc59C79pmYoKWRvsfz",
-    "start_utc": "2026-12-08T20:27Z",
-    "end_utc": "2026-12-08T20:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: I07 inspection (0 tour requests, 0 new replies, no new sends); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 271,
-    "next_due_utc": "2026-12-09T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.4,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no commit); plan and sweeps not due (cooldown to 9 Dec 05:43Z, search-console 05:22Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z (PR #239 goes in); NEVER IDLE inspect rota: I07 inbox, tour requests and sent folder clean, other rows inspected earlier today or due 10 Dec",
-    "resume_when": "monitor 9 Dec 01:28Z; package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T10:31Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-12T11:49Z",
+   "eligible_now": 3,
    "next_due": [
-    {
-     "utc": "2026-12-12T11:30Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-12T11:44Z",
-     "what": "operator stock: its rest ends"
-    },
-    {
-     "utc": "2026-12-12T11:52Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-12T11:52Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-12T12:00Z",
-     "what": "ACQ-822"
-    },
     {
      "utc": "2026-12-12T13:30Z",
      "what": "ACQ-814"
+    },
+    {
+     "utc": "2026-12-12T14:47Z",
+     "what": "operator stock: its rest ends"
+    },
+    {
+     "utc": "2026-12-12T15:00Z",
+     "what": "ACQ-012"
+    },
+    {
+     "utc": "2026-12-12T15:00Z",
+     "what": "ACQ-076"
+    },
+    {
+     "utc": "2026-12-12T15:00Z",
+     "what": "ACQ-262"
+    },
+    {
+     "utc": "2026-12-12T15:00Z",
+     "what": "ACQ-263"
     }
    ]
   },
@@ -29709,7 +29721,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: monitor 11:30Z, stock rest ends 11:44Z, planner and sweep demand-questions 11:52Z, ACQ-822 12:00Z; project reads PJ08/PJ23 15:00-16:00Z and PJ03/PJ09 15:30Z after the operator block. Nothing waits on Joseph from this session.",
+  "next_discovery": "Next: the lab (lens conversion or the next), ACQ-892 after 13:20Z (DEMAND topic on drafts), ACQ-814 at 13:30Z, PJ03/PJ08/PJ09 tag reads from 15:00Z, stock after 14:47Z; package cut 13 Dec 05:00Z. Nothing waits on Joseph beyond the open package lines.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
