@@ -23371,10 +23371,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T01:41Z",
-  "event": "Make controller: completion of cse_014eaiSdcwQdfsZtSFAd26tQ",
-  "picked": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
-  "why": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z"
+  "utc": "2026-12-12T03:31Z",
+  "event": "Make controller: completion of cse_014eaiSesrcy91EM5Q8NYM2q",
+  "picked": "ACQ-865 done (PR #271), ACQ-866 done, ACQ-867 done, ACQ-868 done, ACQ-869 done (PR #272), ACQ-870 done, ACQ-871 done, ACQ-872 done (reopened 2, fixed), ACQ-873 done, ACQ-874 done (PR #273), ACQ-875 done, ACQ-876 done, ACQ-877 done, ACQ-878 done",
+  "why": "Worked: 3 guides built as review PRs and verified by independent readers (#271 pets, #272 night staffing, #273 medication/insulin); 16 one-question emails for the operator in 7 classes; stopped: context-full; resume: next session at once (stock, lab, package 05:00Z)"
  },
  "last_verified_action": "ACQ-874 done 2026-12-12T02:52Z: Built the general guide assisted-living-medication-help-illinois (names no community) as review PR #273 from claude/assisted-living-medication-guide (8bcf5ea; …",
  "last_stop": {
@@ -24390,39 +24390,107 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T03:31Z",
-   "since_utc": "2026-12-12T01:42Z",
-   "stock_ready_start": 97,
-   "productive_min": 71,
-   "deliverables": [
-    "review_packet:ops/reviews/pets-assisted-living-illinois.md",
-    "correction:9d40121",
-    "verification:9d40121",
-    "guide:PR #271",
-    "review_packet:ops/reviews/assisted-living-staffing-night-illinois.md",
-    "correction:450f698",
-    "verification:450f698",
-    "verification:cfc9f9c",
-    "guide:PR #272",
-    "review_packet:ops/reviews/assisted-living-medication-help-illinois.md",
-    "correction:68e1e06",
-    "verification:68e1e06",
-    "verification:f6f5ca6",
-    "guide:PR #273",
-    "stock:congregation +4 (ready 101 of 150)",
-    "stock:neighbourhood association +3 (ready 104 of 150)",
-    "stock:independent pharmacy +1 (ready 105 of 150)",
-    "stock:therapy practice +2 (ready 107 of 150)",
-    "stock:care manager +4 (ready 111 of 150)",
-    "stock:funeral home +2 (ready 113 of 150)"
-   ],
-   "stock_ready_last": 113
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+    "start_utc": "2026-12-12T01:42Z",
+    "end_utc": "2026-12-12T03:31Z",
+    "launch": "completion of cse_014eaiSesrcy91EM5Q8NYM2q",
+    "outcome": "Worked: 3 guides built as review PRs and verified by independent readers (#271 pets, #272 night staffing, #273 medication/insulin); 16 one-question emails for the operator in 7 classes; stopped: context-full; resume: next session at once (stock, lab, package 05:00Z)",
+    "done": 14,
+    "changed": 20,
+    "tasks": "ACQ-865 done (PR #271), ACQ-866 done, ACQ-867 done, ACQ-868 done, ACQ-869 done (PR #272), ACQ-870 done, ACQ-871 done, ACQ-872 done (reopened 2, fixed), ACQ-873 done, ACQ-874 done (PR #273), ACQ-875 done, ACQ-876 done, ACQ-877 done, ACQ-878 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 14.9,
+    "productive_min": 71,
+    "deliverables": [
+     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
+     "correction:9d40121",
+     "verification:9d40121",
+     "guide:PR #271",
+     "review_packet:ops/reviews/assisted-living-staffing-night-illinois.md",
+     "correction:450f698",
+     "verification:450f698",
+     "verification:cfc9f9c",
+     "guide:PR #272",
+     "review_packet:ops/reviews/assisted-living-medication-help-illinois.md",
+     "correction:68e1e06",
+     "verification:68e1e06",
+     "verification:f6f5ca6",
+     "guide:PR #273",
+     "stock:congregation +4 (ready 101 of 150)",
+     "stock:neighbourhood association +3 (ready 104 of 150)",
+     "stock:independent pharmacy +1 (ready 105 of 150)",
+     "stock:therapy practice +2 (ready 107 of 150)",
+     "stock:care manager +4 (ready 111 of 150)",
+     "stock:funeral home +2 (ready 113 of 150)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Backlog discovery: needs (care-home closure: already PR #266, +0; medication/insulin +1), search (pets +1; night staffing +1), channels (animal-welfare groups: drop). Built and verified PRs #271-#273. Stock: congregations +4, neighbourhood associations +3, independent pharmacy +1, therapy practices +2, care advisors +2, adult day +2, funeral homes +2; libraries/park districts (all nearby written to or form-only) and synagogues (sites return 406) gave nothing. Lab (experiments, beyond cadence) not started: session context full. Package window opens 05:00Z (not due). Frontier 0 open.",
+    "resume_when": "At once: stock still about 37 short and the lab is due; daily package cut from 05:00Z 12 Dec (include #271-#273)",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 5,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 3,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 97,
+     "ready_end": 113,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: 113 ready of 150",
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
     "start_utc": "2026-12-12T00:51Z",
@@ -28915,61 +28983,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSayaZ1kU4fz68BTBVP",
-    "start_utc": "2026-12-08T06:42Z",
-    "end_utc": "2026-12-08T06:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked all due work 30 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T08:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.2,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Gmail Tour Inquiry 3d: 0; Search Console read 2 Dec 20:11Z in payload already recorded; plan not due (demand 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z; partners 156 ready emails (above 150 floor)",
-    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand plan 08:48Z; monitor 13:44Z; package cut 9 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T01:41Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-12T03:31Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-12T05:00Z",
@@ -51793,5 +51811,5 @@
    ]
   }
  },
- "next_discovery": "Next due: backlog discovery 01:46Z, lab lenses assumptions 02:27Z, seekers 03:41Z, open-field 03:43Z, conversion 03:59Z; stock rests to 09:00Z; the daily package cut 05:00-10:30Z; monitor about 11:30Z. Reads: PJ03/PJ09 fb-nsh-1210 when shipped; PJ02, PJ07-style reads 14 Dec; Search Console about 16 Dec (PJ01, PJ06, PJ20); Bing 18 Dec (PJ13). Nothing waits on Joseph."
+ "next_discovery": "Next due: the daily package cut 05:00-10:30Z 12 Dec (PRs #271, #272, #273 are reader-verified and ready, each adds SRC/GUIDES/RELATED/CARDS entries at list ends: SOURCES-LIST UNION with #266 and each other); stock still about 37 short (classes tried 12 Dec with thin or no yield: congregations, neighbourhood associations, independent pharmacies, therapy practices, care advisors, adult day, libraries/park districts, synagogues (406), funeral homes); lab lenses due (experiments). Reads: PJ03/PJ09 after 15:00Z; Search Console about 16 Dec; Bing 18 Dec. Nothing waits on Joseph."
 }
