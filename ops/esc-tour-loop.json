@@ -24006,14 +24006,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:04Z",
+   "utc": "2026-12-12T01:09Z",
    "since_utc": "2026-12-12T00:51Z",
    "stock_ready_start": 94,
-   "productive_min": 8,
+   "productive_min": 9,
    "deliverables": [
     "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
     "correction:drafts e2f99c0",
-    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md"
+    "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
+    "project:PJ25 found (lens markets)",
+    "project:PJ25 investigate"
    ]
   },
   "monitor": {
@@ -49096,6 +49098,31 @@
     "lens": "calendar",
     "not_before_utc": "2026-12-23T15:00Z",
     "updated_utc": "2026-12-11T23:46Z"
+   },
+   {
+    "name": "Families whose parent speaks little English: language help in senior care",
+    "goal": "Reach families near Evanston whose parent is more at home in another language (Skokie: about half of residents speak another language at home) with the one page that says what language help they can ask for in Illinois hospitals, nursing homes and assisted living, through the organisations that already interpret for them; each tour-path step from them is a family that can tour.",
+    "metric": "Genuine visitors to /guides/parent-limited-english-interpreter-illinois/ after it is live, by source; em-1215k* tags and their tour-path steps (assessment starts, tour-form views); replies from a person to em-1215k01. Baseline 0 (page not live).",
+    "why": "12 Dec 2026: Census QuickFacts figure for Skokie (49.8% of residents 5+ speak a language other than English at home, 2019-2023, seen in a web result; 65+ are 17.4% of Skokie per a Patch profile in the same results). Results page for the family's question (interpreter, parent with little English, Illinois) showed statute text, a national magazine and other states' pages, no Illinois family answer. Illinois Health Care Report Card summary of the Language Assistance Services Act and Medicare.gov's interpreter line read 12 Dec. No guide page covered it (main and drafts build-guides.py searched). Research agent, 12 Dec: 27 language-community organisations read; 3 already in the operator's stock (em-1210s29, s30, s32), one new clean target (HANA Center, which itself provides translation and interpretation for older immigrants).",
+    "plan": "1 (12 Dec, done): guide built on drafts (e678657), reviewed by an independent reader, corrections applied (e2f99c0) and verified by a second reader; one question email to HANA Center prepared for Tue 15 Dec (em-1215k01). 2 The page enters the next publish batch (package cut 12 Dec 05:00-10:30 UTC). 3 When live: IndexNow and Search Console request via NEXT.md OTHER; the one follow-up to the three language organisations already emailed from stock (JASC, CMAA, Indo-American Center), only where they answered, offers the page. 4 Read em-1215k01 replies 22 Dec; build what an answer asks for (a printable in the organisation's own words, or a missing section). 5 Read page visitors and tags 28 days after it is live.",
+    "next_step": "After the 12 Dec package cut: confirm the page is in the publish batch; read replies to em-1215k01 on 22 Dec",
+    "kill_when": "No reply from a person to em-1215k01 by 5 Jan 2027 and fewer than 5 genuine visitors to the page in its first 28 days live.",
+    "id": "PJ25",
+    "status": "waiting",
+    "stage": "investigate",
+    "added_utc": "2026-12-12T01:09Z",
+    "added_by": "cse_014eaiSesrcy91EM5Q8NYM2q",
+    "log": [
+     {
+      "utc": "2026-12-12T01:09Z",
+      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+      "result": "Step 1, 12 Dec 2026: guide parent-limited-english-interpreter-illinois built on drafts (e678657), independent review (ACQ-860), corrections in one commit (ACQ-861, e2f99c0), second reader verified them (ACQ-862); one question email to HANA Center ready for Tue 15 Dec (em-1215k01; growth.json, NEXT.md); disclosure_check and similarity_guard PASS. The page now qualifies for the next publish batch.",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "markets",
+    "not_before_utc": "2026-12-22T15:00Z",
+    "updated_utc": "2026-12-12T01:09Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -49188,10 +49215,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-10T17:39Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "project": null,
-     "result": "Lens markets, 10 Dec 2026. No project today. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md ideas for markets; ops/growth.json and ops/cloud.json reply records (a village library, a village homebound-delivery service and a township van declined a listing because they serve only their own residents; a township supervisor declined; a State representative's office page lists contacts \"adapted from the Evanston Senior Care Guide\"); Search Console queries of the 9 Dec Make read (no query names Skokie, Wilmette, Glenview, Northbrook or Winnetka; one names Evanston); drafts research/north-shore…",
+     "last_utc": "2026-12-12T01:09Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "project": "PJ25",
+     "result": "Lens markets, 12 Dec 2026 (beyond cadence: the lens's own evidence was not re-read; built from the segment the 10 Dec markets sprint named but left without evidence: language communities). Built: a new guide on drafts, parent-limited-english-interpreter-illinois (e678657), reviewed by an independent reader (ACQ-860: 15 quotations found, 2 scope defects, 1 overstatement), corrected in one commit (ACQ-861, e2f99c0) and verified by a second reader (ACQ-862, Corrections verified); and one question email for the operator (em-1215k01, HANA Center, Tue 15 Dec; ops/proposals/pj-language-questions-202…",
      "marker": null
     },
     "experiments": {
@@ -49238,6 +49265,22 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T01:09Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "lens": "markets",
+     "added": 1,
+     "project": "PJ25",
+     "built": [
+      "project:PJ25",
+      "task:ACQ-860",
+      "task:ACQ-861",
+      "task:ACQ-862",
+      "packet:ops/proposals/pj-language-questions-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "result": "Lens markets, 12 Dec 2026 (beyond cadence: the lens's own evidence was not re-read; built from the segment the 10 Dec markets sprint named but left without evidence: language communities). Built: a new guide on drafts, parent-limited-english-interpreter-illinois (e678657), reviewed by an independent reader (ACQ-860: 15 quotations found, 2 scope defects, 1 overstatement), corrected in one commit (ACQ-861, e2f99c0) and verified by a second reader (ACQ-862, Corrections verified); and one question email for the operator (em-1215k01, HANA Center, Tue 15 Dec; ops/proposals/pj-language-questions-2026-12-12.md). Sources read 12 Dec: healthcarereportcard.illinois.gov/legislation, medicare.gov other-languages and your-rights, ilaging.illinois.gov language-accessibility, dph.illinois.gov complaints; ftp.ilga.gov 210 ILCS 87/10 and /15 (not citable on drafts). Candidates considered: (1) a help page for when a care home closes: dropped, drafts already holds a research report on it (e68432f, 11 Dec) and no closure near Evanston in 2026 results; (2) language-community families: built; (3) a Skokie who-to-call sheet: closed on 10 Dec, no new evidence; (4) the Assyrian Cultural Foundation and Hanul as partners: left out (own home-care arms); (5) the three language organisations already in stock: not duplicated, follow-up planned once the page is live. Four numbers today: 0 tour requests; this work aims at visitors who could tour and their tour-path steps, read 28 days after the page is live."
+    },
     {
      "utc": "2026-12-12T00:49Z",
      "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
@@ -49687,8 +49730,8 @@
    "rest_after_empty": 8,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "last_utc": "2026-12-12T00:49Z"
+    "empty_streak": 0,
+    "last_utc": "2026-12-12T01:09Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z"
