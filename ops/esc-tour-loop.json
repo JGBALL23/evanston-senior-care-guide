@@ -23900,10 +23900,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T13:38Z",
-  "event": "Make controller: completion of cse_014eaiSeqsKJDKTcep7K5JdS",
-  "picked": "ACQ-814 done, ACQ-892 done, ACQ-893 done, ACQ-894 done, ACQ-895 done (reopened), ACQ-896 done, ACQ-897 done, ACQ-898 done (PR #279); ACQ-076 postponed to 13 Dec 15:00Z",
-  "why": "Worked: prepaid funeral guide built, reviewed, corrected twice, verified and ported to publish batch PR #279; dementia topic queued for drafts routine; RULE CHALLENGE on dhs.state.il.us host. stopped: context-full; resume: lab sprint at once"
+  "utc": "2026-12-12T14:04Z",
+  "event": "Make controller: completion of cse_014eaiSeXXk19Rv446a3Bo4u",
+  "picked": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
+  "why": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)"
  },
  "last_verified_action": "ACQ-899 done 2026-12-12T14:03Z: PR #280 (claude/complaint-evanston-ombudsman): c05bf16 checked by an independent automated reader: sentences held (wording FOUND, scope same, link live) but re…",
  "last_stop": {
@@ -24920,21 +24920,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb1SfVQXjavf2W16J2",
-   "utc": "2026-12-12T14:03Z",
-   "since_utc": "2026-12-12T13:38Z",
-   "stock_ready_start": 217,
-   "productive_min": 12,
-   "deliverables": [
-    "verification:PR #280 at 904897a",
-    "lab:conversion built pr:280, task:ACQ-899",
-    "lab:local-seo built task:ACQ-900"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb1SfVQXjavf2W16J2",
+    "start_utc": "2026-12-12T13:38Z",
+    "end_utc": "2026-12-12T14:04Z",
+    "launch": "completion of cse_014eaiSeXXk19Rv446a3Bo4u",
+    "outcome": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T14:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.2,
+    "budget_used_hours_7d": 24.0,
+    "productive_min": 12,
+    "deliverables": [
+     "verification:PR #280 at 904897a",
+     "lab:conversion built pr:280, task:ACQ-899",
+     "lab:local-seo built task:ACQ-900"
+    ],
+    "stop_reason": "context-full",
+    "considered": "conversion lens: phone walk of three post landings and home, internal-link crawl (0 broken), built PR #280 and verify ACQ-899 (reopened once for a dated reading, fixed, verified); local-seo lens: built ACQ-900 (same line on the move-out guide for 13 Dec); markets lens: LGBTQ older adults (F267 watch since 3 Dec): Illinois HB4359/SB2805 bill of rights still pending (last action 27 Mar 2026), IDoA Commission on LGBTQ Aging report 2026 found, but no query or family question yet, so no guide under DEMAND rules; still watch, not recorded (under ten minutes). Stock resting until 14:47Z; projects: no step due before 15:00Z (PJ08) and 15:30Z (PJ03, PJ09); package done today, no recut (window closed…",
+    "resume_when": "now: the lab (markets lens next), stock rest ends 14:47Z, PJ08 read 15:00Z, PJ03/PJ09 reads 15:30Z, ACQ-900 at 13 Dec 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 217,
+     "ready_end": 217,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-900",
+      "pr:280",
+      "task:ACQ-899"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-900",
+     "project discovery: lens markets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeXXk19Rv446a3Bo4u",
     "start_utc": "2026-12-12T11:50Z",
@@ -29827,66 +29905,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSezp5Z5paq5QsJBRPq",
-    "start_utc": "2026-12-08T21:12Z",
-    "end_utc": "2026-12-08T21:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Progress Center number on who-to-call page and sheet (PR 242) and US spelling on every live page with a guard check (PR 243), both reader-verified; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
-    "done": 4,
-    "changed": 7,
-    "tasks": "ACQ-776 done, ACQ-778 done, ACQ-777 done, ACQ-779 done",
-    "next": "no",
-    "wake_minutes": 207,
-    "next_due_utc": "2026-12-09T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 8,
-    "deliverables": [
-     "verification:PR 242 dbc8cfe",
-     "pr:PR 242",
-     "pr:PR 243",
-     "verification:PR 243 18f3ef0"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-776, ACQ-777 worked; readers ACQ-778, ACQ-779 done in-session. Monitor not due (next 01:28Z); Search Console read of 2 Dec already recorded. Plan cooling until 9 Dec 05:43Z; sweep none due (search-console 05:22Z, asset-gaps and draft-review 05:43Z). Backlog fallback resting until 12 Dec 01:46Z after the 8 Dec empty conclusion. Frontier not due (0 open). Projects none due; project discovery not due. Package cut done for 8 Dec; next window 9 Dec 05:00Z. Daily floor: partner texts ready 169 (>=150); local improvement PR 242; study block not run by this session (none due in status).",
-    "resume_when": "monitor due 2026-12-09T01:28Z; daily package cut 2026-12-09T05:00Z (PRs 242 and 243 go in; built-file conflict between them resolves by rebuild)",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T13:38Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-12T14:04Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-12T14:47Z",
@@ -53083,5 +53106,5 @@
    ]
   }
  },
- "next_discovery": "Next: a conversion-lens (or other) lab sprint at once; stock rest ends 14:47Z; 15:00Z reads (PJ08, ACQ-012/262/263); 13 Dec 05:00Z package cut takes publish batch PR #279 (prepaid funeral guide). Waiting on Joseph: decision A (Westminster number) and the RULE CHALLENGE on the dhs.state.il.us citation host."
+ "next_discovery": "Next: markets lens in the lab, stock rest ends 14:47Z (16-18 Dec short), PJ08 read 15:00Z, PJ03/PJ09 reads 15:30Z, ACQ-900 (move-out guide Evanston ombudsman) from 13 Dec 06:00Z. PR #280 verified, for the 13 Dec package."
 }
