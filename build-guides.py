@@ -1225,6 +1225,16 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30000R.html'),
     "iac_295_4060": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4060 \u2014 Alzheimer\'s and Dementia Programs',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40600R.html'),
+    # Medication guide, 12 Dec 2026 (ESCG worker ACQ-874): Section 70 of the
+    # Assisted Living and Shared Housing Act as amended by P.A. 104-589
+    # (eff. 7-24-26), that Public Act, and the Department's rule 295.5000,
+    # read on ftp.ilga.gov.
+    "ilcs_al_70_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/70 \u2014 service requirements (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K70.html'),
+    "pa_104_0589_med": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/70 (adds intramuscular injections to medication administration)',
+                        'https://ftp.ilga.gov/Public%20Acts/104/104-0589.htm'),
+    "iac_295_5000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.5000 \u2014 Medication Reminders, Supervision of Self-Medication, Medication Administration and Storage',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950E50000R.html'),
 }
 
 
@@ -17836,6 +17846,160 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "assisted-living-medication-help-illinois",
+        "bridge": ("Which level of medication help your parent needs is part of a "
+                   "larger question: which level of care fits now."),
+        "reviewed": "2026-12-12",
+        "title": "Can an Illinois Assisted Living Give Your Parent's Medications?",
+        "h1": "Can an Illinois assisted living give my parent&rsquo;s medications, including insulin?",
+        "desc": ("Illinois law sets three levels of medication help in assisted "
+                 "living, says who may give medications, and has a rule for "
+                 "insulin injections. What to ask."),
+        "intent": "can assisted living give medications insulin Illinois",
+        "answer": ("It depends on what the community offers. Under the Illinois "
+                   "Assisted Living and Shared Housing Act, medication reminders, "
+                   "supervision of self-administered medication and medication "
+                   "administration are <strong>optional services</strong>, so ask "
+                   "each community which it provides. Medication administration "
+                   "is done by a <strong>licensed health care professional</strong> "
+                   "employed by the establishment; a certified medication aide may "
+                   "give some medications under a registered nurse&rsquo;s "
+                   "supervision and delegation, but not Schedule II controlled "
+                   "substances or any subcutaneous, intramuscular, intradermal or "
+                   "intravenous medication. A person who needs routine insulin injections is "
+                   "not accepted unless the injections are self-administered or "
+                   "given by a licensed health care professional."),
+        "sources": srcs("ilcs_al_70_cur", "pa_104_0589_med", "iac_295_5000",
+                        "ilcs_al_75_cur", "ilcs_al_10_repo"),
+        "body": [
+            ("Three levels of help, and all are optional", [
+                "<p>These rules apply to assisted living establishments licensed "
+                "under the Assisted Living and Shared Housing Act. The Act&rsquo;s "
+                "definitions say an establishment does not mean &ldquo;A "
+                "supportive living facility as described in Section 5-5.01a of the "
+                "Illinois Public Aid Code&rdquo;, so if your parent lives in a "
+                "supportive living facility, this guide does not cover what "
+                "applies there; ask the facility which rules it follows.</p>",
+                "<p>Section 70 of the Assisted Living and Shared Housing Act says: "
+                "&ldquo;An establishment must provide all mandatory services and "
+                "may provide optional services, including medication reminders, "
+                "supervision of self-administered medication and medication "
+                "administration&rdquo;. So a community may offer none, some or all "
+                "of the three. The Act defines them:</p>",
+                "<ul>"
+                "<li><strong>Medication reminders</strong>: &ldquo;reminding "
+                "residents to take pre-dispensed, self-administered medication, "
+                "observing the resident, and documenting whether or not the "
+                "resident took the medication.&rdquo;</li>"
+                "<li><strong>Supervision of self-administered medication</strong>: "
+                "helping a resident who takes their own medication, for example by "
+                "reading the label to them, checking the dose against the label and "
+                "writing down whether they took it. The Act also says: &ldquo;If "
+                "residents are physically unable to open the container, the "
+                "container may be opened for them.&rdquo;</li>"
+                "<li><strong>Medication administration</strong>: the Act says it "
+                "&ldquo;refers to a licensed health care professional employed by an "
+                "establishment engaging in administering insulin and vitamin B12 "
+                "injections, oral medications, topical treatments, eye and ear "
+                "drops, nitroglycerin patches, or intramuscular injections.&rdquo;</li>"
+                "</ul>",
+                "<p>Intramuscular injections were added to that list by Public Act "
+                "104-0589, which says: &ldquo;This Act takes effect upon becoming "
+                "law.&rdquo; The Act&rsquo;s current text lists it as effective on "
+                "24 July 2026.</p>",
+            ]),
+            ("Who may give the medications", [
+                "<p>Section 70 also says: &ldquo;A certified medication aide may "
+                "administer medications under the supervision and delegation of a "
+                "registered nurse as authorized by Section 50-75 of the Nurse "
+                "Practice Act, except (i) Schedule II controlled substances as set "
+                "forth in the Illinois Controlled Substances Act and (ii) any "
+                "subcutaneous, intramuscular, intradermal, or intravenous "
+                "medication.&rdquo;</p>",
+                "<p>The Department of Public Health&rsquo;s assisted living rule, "
+                "77 Ill. Adm. Code 295.5000, gives the definition of medication "
+                "administration and then says: &ldquo;Non-licensed staff may not "
+                "administer any medication.&rdquo; It attributes that passage to "
+                "Section 70 of the Act, whose current text includes the certified "
+                "medication aide sentence above. Ask each community who would give "
+                "your parent&rsquo;s medications, and what license or "
+                "certification that person holds.</p>",
+            ]),
+            ("Insulin", [
+                "<p>Section 75 of the Act lists people who may not be accepted as "
+                "residents. One is a person who is &ldquo;a diabetic requiring "
+                "routine insulin injections unless the injections are "
+                "self-administered or administered by a licensed health care "
+                "professional&rdquo;. Section 75 does not say who must employ that "
+                "professional. Medication administration by a licensed health care "
+                "professional employed by the community is one of the optional "
+                "services under Section 70, and Section 70 also allows services "
+                "to be provided &ldquo;by another entity arranged for by the "
+                "establishment with the consent of the resident or the "
+                "resident's representative&rdquo;. So if your parent needs routine "
+                "insulin injections and cannot give them, ask before the tour who "
+                "would give them, whether that person is employed by the community "
+                "or arranged through another provider, and at what times of "
+                "day.</p>",
+                "<p>The same list matters for a parent who already lives there. "
+                "Section 75 says: &ldquo;A resident with a condition listed in "
+                "items (1) through (15) of subsection (c) shall have his or her "
+                "residency terminated.&rdquo; It also says that rule &ldquo;shall "
+                "not apply to terminally ill residents who receive or would qualify "
+                "for hospice care&rdquo; when that care is coordinated as the Act "
+                "describes and the establishment and all parties agree to the "
+                "continued residency. If your parent&rsquo;s needs change, ask the "
+                "community early what it can provide. If it says it can no longer "
+                "meet them, <a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "the guide to an assisted living asking a parent to move out</a> "
+                "explains the notice the community must give and how a hearing "
+                "request works.</p>",
+            ]),
+            ("Storage, pill organizers and records", [
+                "<p>The rule says: &ldquo;Medication stored by a resident in the "
+                "resident's unit shall be stored and controlled as stated in the "
+                "resident's service plan and shall be inaccessible to other "
+                "residents.&rdquo; Medication the community stores must be kept "
+                "locked and in its original labelled container, except for "
+                "medication organizers.</p>",
+                "<p>On organizers the rule says: &ldquo;Medication organizers may be "
+                "prepared up to one month in advance by the following "
+                "individuals&rdquo;, and its list includes the resident or the "
+                "representative, the resident&rsquo;s relatives and a nurse. For a "
+                "resident who receives medication administration, the rule requires "
+                "a separate medication record that shows, among other things, the "
+                "date and time each dose is scheduled and actually given.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>Which of the three levels do you offer: reminders, supervision "
+                "of self-administered medication, administration?</li>"
+                "<li>Who gives medications here: a nurse, a certified medication "
+                "aide, someone else? Is that person here at night and at "
+                "weekends?</li>"
+                "<li>If our parent needs insulin injections, who would give them, "
+                "and when?</li>"
+                "<li>What does each level cost, and is it in the written quote?</li>"
+                "<li>Who orders refills, and from which pharmacy?</li>"
+                "<li>May we see how a dose is recorded?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every community you visit, so the "
+                "answers can be compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/home-care-or-assisted-living-illinois/\">Home "
+                "care or assisted living</a> compares what each costs and what pays "
+                "for it, and <a href=\"/guides/levels-of-senior-care-explained/\">the "
+                "levels of senior care explained</a> sets out where nursing care "
+                "begins. If you are not yet sure which level of care your parent "
+                "needs, the <a href=\"/\">free six-question assessment</a> on this "
+                "site asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -18464,8 +18628,10 @@ RELATED = {
         "reverse-mortgage-parent-assisted-living-nursing-home",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-medicaid-look-back-period"],
+    # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces illinois-memory-care-assisted-living
+    # here (it keeps five other inbound links).
     "couple-different-care-needs-assisted-living-illinois": [
-        "illinois-memory-care-assisted-living",
+        "assisted-living-medication-help-illinois",
         "illinois-assisted-living-involuntary-move-out",
         "assisted-living-quote-checklist-illinois"],
     # 2026-12-03 (ESCG worker, ACQ-469): parent's driving guide; named from
@@ -18548,10 +18714,12 @@ RELATED = {
         "medicare-durable-medical-equipment-coverage",
         "parent-keeps-falling-at-home-illinois",
         "illinois-community-care-program"],
+    # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces assisted-living-cost-illinois
+    # here (it keeps six other inbound links).
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
         "illinois-memory-care-assisted-living",
-        "assisted-living-cost-illinois"],
+        "assisted-living-medication-help-illinois"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
     # life insurance guide (replacing Medicaid long-term care, which keeps 7).
@@ -18599,6 +18767,12 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "illinois-supportive-living-program",
         "assisted-living-quote-checklist-illinois"],
+    # Medication guide, 12 Dec 2026 (ESCG worker ACQ-874): named from the
+    # Evanston licensed list and the couples guide.
+    "assisted-living-medication-help-illinois": [
+        "home-care-or-assisted-living-illinois",
+        "levels-of-senior-care-explained",
+        "licensed-assisted-living-evanston-idph-list"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19393,6 +19567,11 @@ CARDS = {
         "Who is awake at night in an Illinois assisted living?",
         "One staff member awake and on site around the clock, no set ratio, "
         "1.4 hours a day in memory care, and what to ask on the tour."),
+    "assisted-living-medication-help-illinois": (
+        "Checking a community",
+        "Can an assisted living give your parent's medications?",
+        "The three levels of medication help Illinois allows, who may give "
+        "medications, the insulin rule, and what to ask on the tour."),
 }
 
 
