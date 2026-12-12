@@ -17369,7 +17369,11 @@ GUIDES = [
                 "for hospice care&rdquo; when that care is coordinated as the Act "
                 "describes and the establishment and all parties agree to the "
                 "continued residency. If your parent&rsquo;s needs change, ask the "
-                "community early what it can provide.</p>",
+                "community early what it can provide. If it says it can no longer "
+                "meet them, <a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "the guide to an assisted living asking a parent to move out</a> "
+                "explains the notice the community must give and how a hearing "
+                "request works.</p>",
             ]),
             ("Storage, pill organizers and records", [
                 "<p>The rule says: &ldquo;Medication stored by a resident in the "
