@@ -24446,9 +24446,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T06:46Z",
+   "utc": "2026-12-12T06:47Z",
    "since_utc": "2026-12-12T06:46Z",
-   "stock_ready_start": 160
+   "stock_ready_start": 160,
+   "current": {
+    "what": "plan:conversion",
+    "since_utc": "2026-12-12T06:47Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29360,9 +29364,9 @@
      274
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-12T06:11Z",
-    "last_plan_result": "12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
+    "cooldown_until_utc": "2026-12-12T18:47Z",
+    "last_planned_utc": "2026-12-12T06:47Z",
+    "last_plan_result": "12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275 inside package #274 cut 06:08Z; nothing else to batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -29428,9 +29432,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-12T06:43Z",
-    "last_planned_utc": "2026-12-09T06:43Z",
-    "last_plan_result": "9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one Evanston desktop completed the assessment and viewed the plan-visit form without submitting, one Skokie desktop went direct to the tour form…"
+    "cooldown_until_utc": "2026-12-15T06:47Z",
+    "last_planned_utc": "2026-12-12T06:47Z",
+    "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
    },
    {
     "id": "distribution",
@@ -29795,6 +29799,8 @@
    }
   ],
   "log": [
+   "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
+   "2026-12-12T06:47Z publish +0: 12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275…",
    "2026-12-12T06:11Z publish +1: 12 Dec: publish lane: one qualifying drafts page, batch #275 opened and the package re-cut (ACQ-880).",
    "2026-12-11T18:18Z technical +0: 11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 691…",
    "2026-12-11T17:33Z publish +0: 11 Dec 2026: no drafts page outside main; PRs #266 and #267 are review PRs already queued for the 12 Dec package cut; nothing to batch.",
@@ -29832,9 +29838,7 @@
    "2026-12-07T17:27Z publish +0: 7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for pa…",
    "2026-12-07T17:27Z build +0: 7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z…",
    "2026-12-07T08:48Z demand +0: 7 Dec 2026 second pass: Google suggestions read 7 Dec for when to move a parent to memory care (3), respite stay in assisted living (3), Parkinson's assisted l…",
-   "2026-12-07T08:36Z search +0: 7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main gui…",
-   "2026-12-07T08:28Z demand +2: Demand plan pass 7 Dec 2026. Read Google suggestions 7 Dec for elderly parent scammed (9), Illinois Medicaid asset limit (10), palliative care Medicare (10), p…",
-   "2026-12-07T06:43Z distribution +0: 7 Dec 2026: read growth.json ready (19 post_text ready with slots 2-16 Dec, 4 of them past their slot and unposted: P-EV-WTC, P-HP-1204, P-EDG-1205-B, P-WNK-12…"
+   "2026-12-07T08:36Z search +0: 7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main gui…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
