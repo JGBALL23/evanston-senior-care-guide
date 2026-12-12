@@ -23425,10 +23425,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T05:45Z",
-  "event": "Make controller: completion of cse_014eaiSeXBu9WpN66aN5eowt",
-  "picked": "-",
-  "why": "Worked: 3 operator-stock batches, 10 one-question emails for Tue 15 Dec (condo managers 6, retiree groups 2, care management 2); stopped: context-full; resume: next session continues stock (short 125) and lab"
+  "utc": "2026-12-12T06:45Z",
+  "event": "Make controller: completion of cse_014eaiSapSsJchSUzUZYAgV3",
+  "picked": "ACQ-880 done",
+  "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
  },
  "last_verified_action": "ACQ-880 done 2026-12-12T06:08Z: Ported the language-help guide (parent-limited-english-interpreter-illinois; reviewed, corrections applied on drafts e2f99c0 and verified by an independent aut…",
  "last_stop": {
@@ -24445,25 +24445,96 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbWnWQZhrRpt1HMeYS",
-   "utc": "2026-12-12T06:44Z",
-   "since_utc": "2026-12-12T05:46Z",
-   "stock_ready_start": 145,
-   "productive_min": 27,
-   "deliverables": [
-    "publish_pr:PR #275; package #274 head 93c262fc",
-    "stock:congregation +3 (ready 148 of 250)",
-    "project:PJ25 investigate",
-    "project:PJ05 measure",
-    "stock:independent pharmacy +8 (ready 156 of 250)",
-    "stock:neighbourhood association +4 (ready 160 of 250)"
-   ],
-   "stock_ready_last": 160
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
+    "start_utc": "2026-12-12T05:46Z",
+    "end_utc": "2026-12-12T06:45Z",
+    "launch": "completion of cse_014eaiSapSsJchSUzUZYAgV3",
+    "outcome": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-880 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T11:30Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 8.8,
+    "budget_used_hours_7d": 18.1,
+    "productive_min": 27,
+    "deliverables": [
+     "publish_pr:PR #275; package #274 head 93c262fc",
+     "stock:congregation +3 (ready 148 of 250)",
+     "project:PJ25 investigate",
+     "project:PJ05 measure",
+     "stock:independent pharmacy +8 (ready 156 of 250)",
+     "stock:neighbourhood association +4 (ready 160 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "package: re-cut once (#275 added; every suite passed). Ready tasks: none besides ACQ-880. Stock: four batches (congregation 3, independent pharmacy 3, home modification 5, neighbourhood association 4); 160 ready, still short. Projects: PJ25 step (pr:275); PJ05 funnel 26 Nov-11 Dec measured (40 genuine visitors, 4 assessment starts, 4 tour-form views, 0 tour requests). Sweeps: publish-ready +1, draft-review +0; plan publish +1. Left for the next session: more stock (15-18 Dec), lab lens experiments, ACQ-515 recheck, planning build and conversion, sweeps asset-gaps, live-accuracy, search-console.",
+    "resume_when": "now: stock short by about 90, lens experiments due, ACQ-515 recheck; 12 Dec 15:00Z X09/PJ08 read; 13 Dec 05:00Z package cut",
+    "sweep_due_left": [
+     "asset-gaps",
+     "live-accuracy",
+     "search-console"
+    ],
+    "sessions_24h": 16,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "stock": {
+     "ready_start": 145,
+     "ready_end": 160,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 110 (first day to fill: 2026-12-15)",
+     "rechecks: ACQ-515",
+     "project discovery: lens experiments",
+     "planning: build, publish, conversion",
+     "sweep angles: asset-gaps, live-accuracy, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSapSsJchSUzUZYAgV3",
     "start_utc": "2026-12-12T05:09Z",
@@ -29065,70 +29136,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeY2GNG1dxvTP2JFbE",
-    "start_utc": "2026-12-08T10:27Z",
-    "end_utc": "2026-12-08T10:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected the em-1208r reply and the inbox, all clean (0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:44Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 166,
-    "next_due_utc": "2026-12-08T13:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 8.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded; plan and sweeps not due (build/publish 17:19Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due (next 15:00Z); package 8 Dec cut done, #231 open and clean; NEVER IDLE inspect rota: em-1208r sent copy inspected (clean), I07 inbox and tour requests clean, weekly rows I05/I06/tour path next due 10 Dec, monthly rows not due; partners pool above the 150 floor",
-    "resume_when": "monitor 13:44Z; ACQ-043/213/603/730 and a project step 15:00Z; build/publish lanes 17:19Z; merge of package #231; package cut 9 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T05:45Z",
-   "eligible_now": 9,
+   "written_utc": "2026-12-12T06:45Z",
+   "eligible_now": 8,
    "next_due": [
-    {
-     "utc": "2026-12-12T06:30Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-12T07:00Z",
-     "what": "ACQ-515"
-    },
     {
      "utc": "2026-12-12T11:30Z",
      "what": "monitor"
@@ -29144,6 +29157,14 @@
     {
      "utc": "2026-12-12T13:30Z",
      "what": "ACQ-814"
+    },
+    {
+     "utc": "2026-12-12T13:40Z",
+     "what": "project discovery: lens seekers"
+    },
+    {
+     "utc": "2026-12-12T13:40Z",
+     "what": "project discovery: lens open-field"
     }
    ]
   },
@@ -52051,5 +52072,5 @@
    ]
   }
  },
- "next_discovery": "Operator stock short by 125 (15 Dec has 26 of 50); project step due 06:30Z; planning for build and publish and lab lens experiments due. Nothing waits on Joseph from this session."
+ "next_discovery": "Next: operator stock is still short (160 of 250; fill 15-18 Dec), lens experiments, ACQ-515 recheck, build and conversion planning, sweeps asset-gaps, live-accuracy and search-console. At 15:00Z the X09/PJ08 read is due, and the package cut is at 13 Dec 05:00Z. Package #274 (now 8 PRs incl. publish batch #275) waits for the supervising session merge."
 }
