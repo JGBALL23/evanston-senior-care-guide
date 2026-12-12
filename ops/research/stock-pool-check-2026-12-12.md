@@ -10,3 +10,10 @@ No hospital near Evanston prints a social-work, case-management, geriatric or me
 
 ## Lesson
 For these two classes the pool of organisations near Evanston that print a usable address is used up at the organisation level (one organisation, one email). New stock has to come from classes not yet written to, or from verify-our-line emails where a line of ours names the organisation; repeating these two classes will find nothing until new organisations or new programme addresses appear.
+
+## Later batches the same session
+- Older adults' own groups (lifelong learning, emeriti and retiree associations, aging-in-place networks): 5 clear, 2 kept (The Village Chicago, Chicago PrimeTimers); one already queued under another domain, one far from Evanston, one open to all ages.
+- Congregations, North Side and North Shore (about 35 read): 3 kept; 6 already contacted or queued; 9 sites wall automated reading (406 or bot checks).
+- Verify-our-line: every organisation named on a live page is already contacted or prints no address (the Housing Authority of Cook County prints none).
+- Neighbourhood associations, farther North Side and Highland Park (three batches, about 75 read): 21 kept; none qualified in twelve suburbs (Skokie, Lincolnwood, Wilmette, Winnetka, Glenview, Northbrook, Northfield, Park Ridge, Niles, Morton Grove, Des Plaines, Deerfield).
+- Independent practices serving older patients and independent pharmacies near Evanston (about 25 read): 0 kept; the five strongest already contacted or queued, five form or phone only, three walled, the two left a weak fit.
