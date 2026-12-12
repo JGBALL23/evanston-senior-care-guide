@@ -626,6 +626,16 @@ SRC = {
                                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn230821a.html'),
     "hfs_manage_case": ('Illinois HFS — Illinois Medicaid Customer Guide: Manage My Case',
                         'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
+    # Language help for a parent who speaks little English, read 2026-12-12
+    # (ESCG worker, strategy lab, lens markets).
+    "report_card_laws": ('Illinois Health Care Report Card — Health care legislation (Language Assistance Services Act summary)',
+                         'https://healthcarereportcard.illinois.gov/legislation'),
+    "medicare_other_languages": ('Medicare.gov — Get Medicare information in other languages',
+                                 'https://www.medicare.gov/about-us/other-languages'),
+    "medicare_your_rights": ('Medicare.gov — Your Medicare rights',
+                             'https://www.medicare.gov/basics/your-medicare-rights/your-rights'),
+    "idoa_language_access": ('Illinois Department on Aging — Language Accessibility',
+                             'https://ilaging.illinois.gov/language-accessibility.html'),
 }
 
 
@@ -12221,6 +12231,145 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-limited-english-interpreter-illinois",
+        "bridge": ("Knowing how to get an interpreter does not tell you what "
+                   "kind of care your parent needs, and that question is worth "
+                   "settling before you compare places."),
+        "reviewed": "2026-12-12",
+        "title": "When a Parent Speaks Little English: Interpreters and Language Help in Illinois Senior Care",
+        "h1": "When a parent speaks little English: interpreters and language help in Illinois senior care",
+        "desc": ("What Illinois asks of hospitals and other health facilities "
+                 "for patients with limited English, the free Medicare "
+                 "interpreter line, what a nursing home must explain in your "
+                 "parent&rsquo;s language, and what to ask an assisted living "
+                 "community on a tour."),
+        "intent": "elderly parent limited English interpreter nursing home assisted living Illinois",
+        "answer": ("Illinois has a Language Assistance Services Act. The state&rsquo;s "
+                   "Health Care Report Card says health facilities must adopt a "
+                   "policy for providing language help, with an interpreter where "
+                   "people who speak the same language make up at least five "
+                   "percent of the patients the facility serves each year, and "
+                   "must post notices about it. Medicare offers an interpreter "
+                   "through 1-800-MEDICARE at any hour, and a nursing home must "
+                   "explain a resident&rsquo;s rights in writing in a language the "
+                   "resident understands. The Report Card&rsquo;s summary does not "
+                   "say whether an assisted living community counts as a health "
+                   "facility, so on a tour ask the community directly how it "
+                   "will speak with your parent every day."),
+        "sources": srcs("report_card_laws", "medicare_other_languages",
+                        "medicare_your_rights", "idoa_language_access", "idph_ccr"),
+        "body": [
+            ("What Illinois asks of health facilities", [
+                "<p>The Illinois Health Care Report Card, run by the state, "
+                "summarises the Language Assistance Services Act. It says the "
+                "law &ldquo;was passed to ensure access to health care "
+                "information and services for limited-English-speaking, "
+                "non-English-speaking and deaf patients whose primary language "
+                "is sign language.&rdquo;</p>",
+                "<p>Among the things it says health facilities are required to "
+                "do: &ldquo;Adopt and review annually a policy for providing "
+                "language assistance services to patients with language or "
+                "communication barriers.&rdquo; The summary adds that &ldquo;The "
+                "policy shall include procedures for providing an interpreter "
+                "where limited-English-speaking or non-English-speaking "
+                "individuals constitute at least five percent of the patients "
+                "served annually by the health facility.&rdquo; So the duty to "
+                "plan for an interpreter depends on how many of a "
+                "facility&rsquo;s patients share your parent&rsquo;s language.</p>",
+                "<p>Facilities must also &ldquo;Post notices that advise patients "
+                "about the availability of interpreters, the languages offered, "
+                "the procedure for obtaining an interpreter, and a contact number "
+                "to submit any complaints concerning interpreter services.&rdquo; "
+                "The Report Card says those notices go &ldquo;in the emergency "
+                "room, the admitting area, the facility entrance, and the "
+                "outpatient area.&rdquo; Look for them on the way in, and ask at "
+                "the desk for an interpreter before a conversation about "
+                "treatment or discharge starts.</p>",
+                "<p>The Report Card&rsquo;s summary does not list which kinds of "
+                "facility count as health facilities and does not mention "
+                "assisted living. Do not assume an assisted living community "
+                "is bound by it; ask, as set out below.</p>",
+            ]),
+            ("Medicare: an interpreter on the phone, at any hour", [
+                "<p>Medicare.gov says: &ldquo;Call 1-800-MEDICARE (1-800-633-4227) "
+                "and ask for an interpreter, 24 hours a day, 7 days a week "
+                "(except some federal holidays).&rdquo; It adds: &ldquo;TTY users "
+                "can call 1-877-486-2048.&rdquo; and &ldquo;You have the right to "
+                "get materials from Medicare in languages other than "
+                "English.&rdquo;</p>",
+                "<p>Medicare&rsquo;s list of the rights of people with Medicare "
+                "includes &ldquo;Medicare information and health care services in "
+                "a language you understand.&rdquo; If your parent is in a Medicare "
+                "Advantage or drug plan, Medicare.gov says: &ldquo;If you need "
+                "plan information in a language other than English, or in an "
+                "accessible format, contact your plan.&rdquo; Use the number on "
+                "the plan card.</p>",
+                "<p>Before 1-800-MEDICARE will discuss your parent&rsquo;s "
+                "account with you, it needs your parent&rsquo;s permission; "
+                "<a href=\"/guides/call-medicare-for-parent-authorization/\">how to "
+                "call Medicare for a parent</a> explains the form.</p>",
+            ]),
+            ("In a nursing home", [
+                "<p>For a parent in a nursing home, Medicare.gov describes the "
+                "federal rights of residents and says: &ldquo;The nursing home "
+                "must tell you about these rights and explain them in writing in "
+                "a language you understand&rdquo;. It says this &ldquo;must be "
+                "done before or at the time you're admitted, as well as during "
+                "your stay.&rdquo; If your parent is handed admission papers in "
+                "English only, ask for the explanation in their language before "
+                "anything is signed. <a href=\"/guides/illinois-nursing-home-resident-rights/\">"
+                "Nursing home resident rights in Illinois</a> covers the other "
+                "rights.</p>",
+            ]),
+            ("State help in your parent&rsquo;s language", [
+                "<p>The Illinois Department on Aging says it &ldquo;provides "
+                "language assistance services to older adults and their "
+                "families&rdquo; and that &ldquo;Language assistance services may "
+                "be accessed through the Senior HelpLine at 1-800-252-8966, "
+                "Monday through Friday from 8:30 to 5:00 pm.&rdquo;</p>",
+                "<p>If you believe a hospital or other health facility has not "
+                "followed the language law, the Report Card says a complaint "
+                "may be made to the Illinois Department of Public Health "
+                "&ldquo;by calling the hotline at 800-252-4343 during regular "
+                "business hours&rdquo;, or by email to dph.ccr@illinois.gov. "
+                "IDPH&rsquo;s complaints page lists the same hotline, Monday to "
+                "Friday, 8:30 a.m. to 4:30 p.m. <a href=\"/guides/illinois-care-facility-complaint/\">"
+                "How to make a complaint about a care facility in Illinois</a> "
+                "explains the rest of the process.</p>",
+            ]),
+            ("On an assisted living tour: what to ask", [
+                "<p>Because the summary above does not say that assisted living "
+                "is covered, the community&rsquo;s own answers matter most. Ask "
+                "them on the tour and ask for the answers in writing:</p>"
+                "<ul>"
+                "<li>Which staff speak your parent&rsquo;s language, in which "
+                "roles, and on which shifts, including nights and weekends?</li>"
+                "<li>How will staff explain medicines, care changes and "
+                "emergencies to your parent when no one who speaks the language "
+                "is on duty?</li>"
+                "<li>Are the contract, the service plan and the house rules "
+                "available in your parent&rsquo;s language, and if not, who "
+                "will go through them with your parent?</li>"
+                "<li>How does the community arrange an interpreter for "
+                "doctors&rsquo; visits and care-plan meetings, and who pays?</li>"
+                "<li>Are there other residents, activities, meals or religious "
+                "services in your parent&rsquo;s language?</li>"
+                "</ul>",
+                "<p><a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "The assisted living quote checklist</a> lists the costs to ask "
+                "for in writing at the same visit.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you are still deciding what kind of place your parent "
+                "needs, <a href=\"/guides/levels-of-senior-care-explained/\">the "
+                "levels of senior care explained</a> sets out what each kind of "
+                "care is. The <a href=\"/\">free six-question assessment</a> on "
+                "this site asks for no name, no email and no phone number to "
+                "see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -12954,6 +13103,12 @@ CARDS = {
         "Brothers and sisters disagree about a parent's care",
         "How to hold the family meeting: what to settle, the Illinois papers "
         "that decide who can sign, and help for a sibling in another state."),
+    "parent-limited-english-interpreter-illinois": (
+        "Checking a community",
+        "When a parent speaks little English",
+        "What Illinois asks of health facilities, Medicare's free interpreter "
+        "line, nursing home rights in your parent's language, and what to ask "
+        "an assisted living community."),
 }
 
 
