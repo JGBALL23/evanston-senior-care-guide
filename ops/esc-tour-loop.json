@@ -632,6 +632,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-859",
+   "task": "Build a guide on drafts: 'My parent's nursing home or assisted living is closing in Illinois: what happens and what to do now' (notice period, the closure plan, who must be told, relocation help, the ombudsman, appeal and discharge rights during a closure, how to compare places quickly). Read the CURRENT rule first: 210 ILCS 45/3-423 as amended (Public Act 104-0509 appears in the ilga listing; HB5047 of 2026) and the Assisted Living and Shared Housing Act's closure section (210 ILCS 9), but cite only allowed hosts: the CMS State Operations Manual Appendix PP (facility closure, F845/F846) on cms.gov, the Department on Aging's residents' rights and ombudsman pages and IDPH pages on illinois.gov. The 2015 HFS provider notice prn150122a (written for SMHRF licensing, cites the old 42 CFR 483.75(r)) may not be used for the notice period. If no allowed-host page states the Illinois notice period as it stands today, the guide says the period is set by law and tells the family whom to ask, or the build is dropped.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:facility-closing-illinois",
+   "evidence": "Idea bank 9 (ops/GROWTH-LOOP.md: families of residents of a home that closes must find a place within weeks and are the most active seekers there are). Search-presence finding 12 Dec 2026: results for 'my mother's nursing home is closing Illinois what are residents' rights notice relocation' and for 2026 Illinois nursing home closures show statute text (ilga.gov 210 ILCS 45/3-423, 47/3-423), a Public Act 104-0509 listing and news (an Arthur nursing home closing with a 90-day notice; Capitol News Illinois on Medicaid shortfalls causing nursing homes to close; CBS Chicago on residents forced to move when a Chicago senior living community closed), and no Illinois answer written for a family. Live guides mention a closure only as one of four discharge reasons (illinois-medicaid-pending-nursing-home). No DEMAND line, draft or guide covers it (main and drafts build-guides.py read 12 Dec 2026).",
+   "expected_tour_acquisition_value": "Families displaced by a closure near Evanston must choose a new community within weeks: the highest-intent visitors there are, at the tour-request step by definition; the page is also what an ombudsman or hospital social worker can hand them.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 4,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on drafts under ROUTINE.md with the five checks passing and every quotation FOUND, plus review:<slug> by an independent reader; or a dropped verdict naming the source that could not be found on an allowed host",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-12T00:31Z"
   }
  ],
  "completed": [
@@ -23913,13 +23932,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-   "utc": "2026-12-12T00:29Z",
+   "utc": "2026-12-12T00:31Z",
    "since_utc": "2026-12-12T00:12Z",
    "stock_ready_start": 79,
    "stock_ready_last": 85,
-   "productive_min": 17,
+   "productive_min": 19,
    "deliverables": [
-    "stock:retiree and older adults' club +6 (ready 85 of 150)"
+    "stock:retiree and older adults' club +6 (ready 85 of 150)",
+    "lab:assets built task:ACQ-859"
    ]
   },
   "monitor": {
@@ -48994,10 +49014,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-11-28T18:15Z",
-     "run": "cse_014eaiScQoNnzT7YjNGcmn7R",
+     "last_utc": "2026-12-12T00:31Z",
+     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
      "project": null,
-     "result": "Read 28 Nov 2026 (18:14-18:15Z): main _dist (33 guides, /guides/ index grouped into 8 topics with a 'Not sure which guide applies?' helper, Paying-for-care nav, the tour checklist PDF as the only printable); package #91 contents (13 new guides incl. #90 batch, waiting on Joseph's merge); drafts research/ (6 reports: facebook calendar, local-news stories, press plan, medicare SERP study, north-shore town pages, retroactive Medicaid: each already drives PJ01-PJ04 or ended watch); cloud.json Make Search Console read 25 Nov (24 pages, 40 queries); scoreboard 22-28 Nov (1 checklist open in 7 days)…",
+     "result": "Sprint on lens assets, 12 Dec 2026. The lens was offered beyond its cadence and its evidence (the Make Search Console read of 9 Dec, the pages in cloud.json) has not changed: its pages inside the top 10 with no click (illinois-medicaid-pending-nursing-home 5.4, illinois-medicaid-long-term-care 8.0, medicare-fast-appeal 5.9) have 7 to 22 impressions, too few to say a title loses the click; the 28 Nov sprint on this lens already dropped printables and a hospital-to-nursing-home bundle for lack of demand. So the lens was left for idea bank 9 (when a home closes), unbuilt so far. Read today: two …",
      "marker": null
     },
     "benchmarks": {
@@ -49086,6 +49106,18 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T00:31Z",
+     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-859"
+     ],
+     "beyond_cadence": true,
+     "result": "Sprint on lens assets, 12 Dec 2026. The lens was offered beyond its cadence and its evidence (the Make Search Console read of 9 Dec, the pages in cloud.json) has not changed: its pages inside the top 10 with no click (illinois-medicaid-pending-nursing-home 5.4, illinois-medicaid-long-term-care 8.0, medicare-fast-appeal 5.9) have 7 to 22 impressions, too few to say a title loses the click; the 28 Nov sprint on this lens already dropped printables and a hospital-to-nursing-home bundle for lack of demand. So the lens was left for idea bank 9 (when a home closes), unbuilt so far. Read today: two results pages (Illinois closures 2026; a family's question about a mother's nursing home closing): statute text on ilga.gov, a Public Act 104-0509 listing, news of an Arthur closure (90-day notice), Capitol News Illinois on Medicaid shortfalls closing nursing homes, CBS Chicago on a Chicago senior living closure; no Illinois answer for a family. The HFS provider notice prn150122a (read today) is from 2015, written for SMHRF licensing, and cites the superseded 42 CFR 483.75(r): not usable for the notice period. Main and drafts build-guides.py: closure appears only as one of four discharge reasons. Built: task ACQ-859 (build lane, key build:facility-closing-illinois), with the rule that only allowed-host sources (CMS SOM Appendix PP, Department on Aging, IDPH) may state the current notice period, or the build is dropped. Number it moves: tour-form views from families displaced by a closure (the highest-intent visitors); read 28 days after it is live. Better question for this lens: which live page could an intermediary already hand to a family at a decision (ombudsman, hospital social worker), and what would they need changed to do it?"
+    },
     {
      "utc": "2026-12-11T23:46Z",
      "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
@@ -49478,7 +49510,7 @@
    "rest_hours": 12,
    "lab": {
     "empty_streak": 0,
-    "last_utc": "2026-12-11T23:46Z"
+    "last_utc": "2026-12-12T00:31Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z"
