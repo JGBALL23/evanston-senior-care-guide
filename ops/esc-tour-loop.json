@@ -24006,16 +24006,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:11Z",
+   "utc": "2026-12-12T01:12Z",
    "since_utc": "2026-12-12T00:51Z",
    "stock_ready_start": 94,
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
     "correction:drafts e2f99c0",
     "verification:ops/reviews/parent-limited-english-interpreter-illinois.md",
     "project:PJ25 found (lens markets)",
-    "project:PJ25 investigate"
+    "project:PJ25 investigate",
+    "project:PJ25 investigate",
+    "lab:conversion built step:PJ25, packet:ops/proposals/pj-language-questions-2026-12-12.md"
    ]
   },
   "monitor": {
@@ -49105,7 +49107,7 @@
     "metric": "Genuine visitors to /guides/parent-limited-english-interpreter-illinois/ after it is live, by source; em-1215k* tags and their tour-path steps (assessment starts, tour-form views); replies from a person to em-1215k01. Baseline 0 (page not live).",
     "why": "12 Dec 2026: Census QuickFacts figure for Skokie (49.8% of residents 5+ speak a language other than English at home, 2019-2023, seen in a web result; 65+ are 17.4% of Skokie per a Patch profile in the same results). Results page for the family's question (interpreter, parent with little English, Illinois) showed statute text, a national magazine and other states' pages, no Illinois family answer. Illinois Health Care Report Card summary of the Language Assistance Services Act and Medicare.gov's interpreter line read 12 Dec. No guide page covered it (main and drafts build-guides.py searched). Research agent, 12 Dec: 27 language-community organisations read; 3 already in the operator's stock (em-1210s29, s30, s32), one new clean target (HANA Center, which itself provides translation and interpretation for older immigrants).",
     "plan": "1 (12 Dec, done): guide built on drafts (e678657), reviewed by an independent reader, corrections applied (e2f99c0) and verified by a second reader; one question email to HANA Center prepared for Tue 15 Dec (em-1215k01). 2 The page enters the next publish batch (package cut 12 Dec 05:00-10:30 UTC). 3 When live: IndexNow and Search Console request via NEXT.md OTHER; the one follow-up to the three language organisations already emailed from stock (JASC, CMAA, Indo-American Center), only where they answered, offers the page. 4 Read em-1215k01 replies 22 Dec; build what an answer asks for (a printable in the organisation's own words, or a missing section). 5 Read page visitors and tags 28 days after it is live.",
-    "next_step": "After the 12 Dec package cut: confirm the page is in the publish batch; read replies to em-1215k01 on 22 Dec",
+    "next_step": "Confirm the page is in the 12 Dec publish batch; read replies to em-1215k01-k04 on 22 Dec and build what an answer asks for",
     "kill_when": "No reply from a person to em-1215k01 by 5 Jan 2027 and fewer than 5 genuine visitors to the page in its first 28 days live.",
     "id": "PJ25",
     "status": "waiting",
@@ -49118,11 +49120,17 @@
       "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
       "result": "Step 1, 12 Dec 2026: guide parent-limited-english-interpreter-illinois built on drafts (e678657), independent review (ACQ-860), corrections in one commit (ACQ-861, e2f99c0), second reader verified them (ACQ-862); one question email to HANA Center ready for Tue 15 Dec (em-1215k01; growth.json, NEXT.md); disclosure_check and similarity_guard PASS. The page now qualifies for the next publish batch.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-12T01:12Z",
+      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+      "result": "Step 1b, 12 Dec 2026: the test widened from one organisation to four. The three language-community organisations already in the operator's stock (JASC adult day, Chinese Mutual Aid Association's Golden Age Club, Indo-American Center seniors) held offer emails written 7 Dec (em-1210s29, s30, s32), before the ask-don't-offer lesson; withdrawn and replaced by one question each on language help in senior care (em-1215k02-k04, Tue 15 Dec, no link). Each organisation's page and address re-read today (curl or WebFetch), Gmail in:sent clear for all three domains, disclosure_check and similarity_guard PASS. Read: replies from a person to em-1215k01-k04 on 22 Dec (four in ten would be 1-2 answers).",
+      "stage": "investigate"
      }
     ],
     "lens": "markets",
     "not_before_utc": "2026-12-22T15:00Z",
-    "updated_utc": "2026-12-12T01:09Z"
+    "updated_utc": "2026-12-12T01:12Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -49201,10 +49209,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-11T03:59Z",
-     "run": "cse_014eaiScq49BmBYCqkPvctgh",
+     "last_utc": "2026-12-12T01:12Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
      "project": null,
-     "result": "Lens conversion (second run), 11 Dec 2026. Outcome: an existing strategy moved a step, not a new project. Sources opened this session (11 Dec 2026): ops/GROWTH-LOOP.md; main app.js tour form, lead and thank-you text (plan-visit section); main index.html tour section; the community's own contact page (presbyterianliving.org Westminster Place contact, linked from our Evanston page) and three directory pages for assisted living in Evanston (aplaceformom.com, caring.com, seniorliving.org), fetched as a phone; the 9 Dec Make Search Console read (fire payload); map item L02a and its notes; owner_re…",
+     "result": "Lens conversion, 12 Dec 2026, beyond cadence: left the lens for a better step on a live strategy (said so). Conversion candidates checked first: the tour path was walked on 3 Dec (nothing broken) and its changes wait for PJ05's 30-visitor rule; the nursing-home rights guide already states the right to information in a language the resident understands, so no live-page fix there. Built instead: PJ25 widened from 1 to 4 organisations (step:PJ25): three offer emails written 7 Dec to the same language-community organisations (em-1210s29, s30, s32) withdrawn and replaced by one question each (em-1…",
      "marker": null
     },
     "competitors": {
@@ -49265,6 +49273,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T01:12Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ25",
+      "packet:ops/proposals/pj-language-questions-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "result": "Lens conversion, 12 Dec 2026, beyond cadence: left the lens for a better step on a live strategy (said so). Conversion candidates checked first: the tour path was walked on 3 Dec (nothing broken) and its changes wait for PJ05's 30-visitor rule; the nursing-home rights guide already states the right to information in a language the resident understands, so no live-page fix there. Built instead: PJ25 widened from 1 to 4 organisations (step:PJ25): three offer emails written 7 Dec to the same language-community organisations (em-1210s29, s30, s32) withdrawn and replaced by one question each (em-1215k02-k04, Tue 15 Dec), pages and addresses re-read today, Gmail clear, disclosure and similarity checks PASS (ops/proposals/pj-language-questions-2026-12-12.md, growth.json, NEXT.md). The number it moves: replies from people who interpret for families near Evanston, then visitors to the language page once live; read 22 Dec."
+    },
     {
      "utc": "2026-12-12T01:11Z",
      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
@@ -49740,8 +49761,8 @@
    "rest_after_empty": 8,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "last_utc": "2026-12-12T01:11Z"
+    "empty_streak": 0,
+    "last_utc": "2026-12-12T01:12Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z"

@@ -43,14 +43,14 @@ Questions and tests of new strategies first:
 5. em-1214a, em-1214b (PJ08: something referrers can hand out)
 
 Offers last:
-6. em-1210s27 to em-1210s32 (fourth pass)
+6. em-1210s27, em-1210s28, em-1210s31 (fourth pass; s29, s30 and s32 withdrawn 12 Dec, replaced by em-1215k02-k04)
 7. em-1210r17 to em-1210r24 (registry pass)
 8. em-1208p04, p05, p08, p09, p14, p15, p19, p24, p25, p28, p34, p37, p41 (the em-1208p rewrites; 13)
 9. em-1214t01, em-1214t02, em-1214t03 (sixth pass; 48th to 50th). em-1214t04 goes first among the offers on Tue 15 Dec.
 
 Strategies represented: questions to people whose work moves with the family (1), newsletters (2, 5), offices that answered (3), public offices (4), agencies (6 to 9). Checked 11 Dec 21:20Z: every item is status ready with not_before on or before 14 Dec 14:30Z, and no domain_sha256 appears twice in the list; none is the domain that bounced on 11 Dec.
 
-Tue 15 Dec, first: em-1215q02, q04, q06, q07, q08 (PJ14), em-1215k01 (PJ25, HANA Center: one question about Korean-speaking families and interpreters, no link; added 12 Dec, ops/proposals/pj-language-questions-2026-12-12.md), em-1215a, em-1215b (PJ08), em-1215e01 to em-1215e03 (PJ18 widened: one question each to an elder-law office, no link; added 11 Dec 23:5xZ, ops/proposals/pj18-elder-law-questions-2026-12-11.md), then em-1214t04 and whatever ready item comes next by date. Wed 16 Dec: em-1216q09, em-1216n03, em-1216m05 (PJ18: one question to a seniors-focused real-estate team, no link), em-1216v01 to em-1216v04 (PJ24, veterans' organisations: one question each, no link; added 11 Dec, ops/proposals/pj-veterans-questions-2026-12-11.md), em-1215c.
+Tue 15 Dec, first: em-1215q02, q04, q06, q07, q08 (PJ14), em-1215k01 to em-1215k04 (PJ25, four language-community organisations: one question each about language help in senior care, no link; added 12 Dec, ops/proposals/pj-language-questions-2026-12-12.md; k02-k04 replace the offers em-1210s29, s30, s32), em-1215a, em-1215b (PJ08), em-1215e01 to em-1215e03 (PJ18 widened: one question each to an elder-law office, no link; added 11 Dec 23:5xZ, ops/proposals/pj18-elder-law-questions-2026-12-11.md), then em-1214t04 and whatever ready item comes next by date. Wed 16 Dec: em-1216q09, em-1216n03, em-1216m05 (PJ18: one question to a seniors-focused real-estate team, no link), em-1216v01 to em-1216v04 (PJ24, veterans' organisations: one question each, no link; added 11 Dec, ops/proposals/pj-veterans-questions-2026-12-11.md), em-1215c.
 
 Thu 17 Dec, first: em-1217g01, em-1217g02 (caregiver groups, one question each; ops/proposals/caregiver-groups-questions-2026-12-11.md), em-1217m06, em-1217m07 (PJ18; named business mailboxes: read the address on the page named in the item), em-1217g03, then whatever ready item comes next by date.
 
