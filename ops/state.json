@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-12T19:42Z",
-  "last_run_utc": "2026-12-12T19:42Z",
+  "updated_utc": "2026-12-12T21:14Z",
+  "last_run_utc": "2026-12-12T21:14Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -687,7 +687,6 @@
     ]
   },
   "log": [
-    "2026-12-08T15:34Z supervising session, contact forms (done inside the day run, ahead of the 16:15Z reminder): 1 submitted (a home health agency's general contact form: 'Thank you!'; his name, the guide's address, a subject and the prepared message; no phone; the hidden trap field left empty; no bot check before or after filling). 2 not submitted because of a bot check (a funeral home's form shows a reCAPTCHA once its fields are filled; a library's contact form carries one): both closed, no email route. 4 older form items closed as no route (bot check and no published address, per the route check of 7 Dec). 2 go by email with the next round instead (a library that publishes an 'email us' address on its About page; a home health agency whose contact page publishes an address). Counts: 8 contact forms submitted in all, plus 1 listing.",
     "2026-12-08T21:40Z supervising session, reply check: SEVEN replies from a person since the last check (11 in all). Four are answers to verify-our-line emails (a State hearing program, a City senior services division, a center for independent living, a university institute), each confirming the line and three asking for a change; two are Chicago ward offices (one will keep the sheet on hand, one says it updated resources on its website: nothing of ours is visible on its seniors page yet, no proof recorded); one is a home care agency that will share the guide with families. The changes asked for went live the same day (pull request 240, merged 21:10Z, live 21:30Z, 16 suites pass); one more waits for the printable sheet (worker task). Four replies sent in the threads 21:33 to 21:39Z, after the live check. One thread is left to the owner: his own unsent draft is in it. Also: 1 delivery-delay notice for an email of 7 Dec (not a bounce). Counts: 121 partner emails, 11 replies from a person, 6 automatic replies, 1 bounce, 1 proof, 0 tour requests.",
     "2026-12-08T22:47Z supervising session: the fifth answer of the day went out at 22:47Z, the owner's own reply to the State hearing program, sent on his word in chat after the page change was live. All seven replies of 8 Dec are now answered or need no answer.",
     "2026-12-08T22:54Z supervising session: one more answer at 22:54Z, a short thank-you to the ward office that says it updated its resources, asked for by the owner in chat. Six answers sent on 8 Dec; the seventh reply (a ward office that will keep the sheet on hand) needs none.",
@@ -726,7 +725,8 @@
     "2026-12-12T15:55Z supervising session DAY BLOCK (Saturday): live check of 5f439832 passed (98 of 98 files equal the build, 94 pages); IndexNow 24 addresses (HTTP 200); Search Console: indexing requested for the six new guides, sitemap submitted again; group re-scan for PJ03: no new group to post in (one join, Northbrook, closed by participant questions: his call); both directory forms carry a CAPTCHA box: on hold, and AgeOptions gets its one follow-up by email on 14 Dec (ls-fu-ageoptions)",
     "2026-12-12T15:58Z supervising session: five walled sites read in the owner's browser; one email written (New Trier Township, em-1217t01, from 17 Dec); the others have no route or no care ministry (ops/operator/walled-sites.md)",
     "2026-12-12T18:52Z supervising session: helper v4.10, the operating window (owner, 12 Dec 12:44 Chicago): 6 AM to 10 PM Chicago from 6 AM 13 Dec, night watch every 5 h outside it, package window 12:00-15:00 UTC; tonight runs on the rolling 24 hours as before",
-    "2026-12-12T19:42Z supervising session: helper v4.11, measure and spare (owner, 12 Dec 13:22 Chicago, continuous improvement): complete time accounting, status texts once per session, remembered empty searches (stock-batch --empty, pool-check, pool-add), efficiency view, lens operations, ops/improve/LOG.md with the baseline of the first 16-hour day"
+    "2026-12-12T19:42Z supervising session: helper v4.11, measure and spare (owner, 12 Dec 13:22 Chicago, continuous improvement): complete time accounting, status texts once per session, remembered empty searches (stock-batch --empty, pool-check, pool-add), efficiency view, lens operations, ops/improve/LOG.md with the baseline of the first 16-hour day",
+    "2026-12-12T21:14Z supervising session: the payment tool is to be rebuilt around affording care (owner, 12 Dec 15:02 Chicago): brief ops/proposals/pay-plan-brief-2026-12-12.md, tasks ACQ-905 (ready, first), ACQ-906 and ACQ-907 (each set ready by the one before); review and family tests by the supervising session before it is proposed to the owner"
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
