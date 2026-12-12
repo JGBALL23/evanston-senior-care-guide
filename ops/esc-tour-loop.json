@@ -24703,14 +24703,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb26MC6TSwLuWUkwZq",
-   "utc": "2026-12-12T09:59Z",
+   "utc": "2026-12-12T10:01Z",
    "since_utc": "2026-12-12T09:52Z",
    "stock_ready_start": 201,
    "deliverables": [
     "lab:seekers built task:ACQ-890, packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md",
-    "verification:PR #274"
+    "verification:PR #274",
+    "project:PJ27 found (lens open-field)",
+    "project:PJ27 investigate"
    ],
-   "productive_min": 1
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -50301,6 +50303,31 @@
     ],
     "lens": "objectives",
     "updated_utc": "2026-12-12T09:41Z"
+   },
+   {
+    "name": "Hospice teams: the family whose parent already lives in assisted living",
+    "goal": "Put the Illinois answer to 'can a parent on hospice stay in assisted living' in the hands of hospice social workers and intake lines near Evanston, who meet families at the moment they decide where a declining parent will live (stay, move to assisted living or memory care with hospice, or a nursing home).",
+    "metric": "Replies from a person; genuine visitors with hsp-fu- tags and visitors to /guides/hospice-in-assisted-living-illinois/; assessment starts and tour-form views among them; tour requests. Baseline 12 Dec 2026: page not yet live, 0 tagged visitors, 0 replies from the five hospices.",
+    "why": "12 Dec 2026: package #274 (merged 09:54Z) adds the guide hospice-in-assisted-living-illinois (Section 75 of the Assisted Living and Shared Housing Act: a terminally ill resident on hospice may stay when a licensed hospice coordinates the care and all parties agree; Section 150 silent on hospice; Medicare hospice does not pay room and board; built page on main read 12 Dec). Five hospices near Evanston had one first email 7-11 Dec about the Medicare hospice page and have not answered, declined or bounced (state.json by domain hash; Gmail read 12 Dec). The question families bring hospice teams about an assisted living parent is a tour-stage question none of those first emails could answer. Same shape as the three things that worked (GROWTH-LOOP.md): about their work, something useful first, one small question.",
+    "plan": "1 BUILT 12 Dec: five in-thread follow-ups (ops/proposals/hospice-followups-2026-12-12.md; growth.json hsp-fu-*; NEXT.md 15, 17, 18 Dec), send once the guide is live. 2 READ 28 Dec: replies and hsp-fu- tags; build what an answer asks for (a printable for a hospice intake desk if one asks). 3 If two or more reply from a person, widen to the hospices near Evanston not yet written to (first emails in the question frame, after the pool is checked).",
+    "next_step": "Replies and hsp-fu- tags on 28 Dec 2026",
+    "kill_when": "By 28 Dec 2026: no reply from a person and no tagged visitor from the five: stop hospice follow-ups of this kind and record the lesson in ops/experiments.md.",
+    "not_before_utc": "2026-12-28T15:00Z",
+    "id": "PJ27",
+    "status": "waiting",
+    "stage": "investigate",
+    "added_utc": "2026-12-12T10:01Z",
+    "added_by": "cse_014eaiSb26MC6TSwLuWUkwZq",
+    "log": [
+     {
+      "utc": "2026-12-12T10:01Z",
+      "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
+      "result": "Step 1 built 12 Dec 2026: five in-thread follow-ups to hospices whose first email (7-11 Dec) had no answer, decline or bounce, each offering the new hospice-in-assisted-living-illinois guide with one question (ops/proposals/hospice-followups-2026-12-12.md; growth.json hsp-fu-suncrest, -united, -crystal, -moments, -vcare; NEXT.md 15, 17, 18 Dec); disclosure_check 5 PASS, similarity_guard none held; send condition: the guide answers 200 live.",
+      "stage": "investigate"
+     }
+    ],
+    "lens": "open-field",
+    "updated_utc": "2026-12-12T10:01Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
@@ -50428,10 +50455,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "project": null,
-     "result": "Lens open-field, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records.",
+     "last_utc": "2026-12-12T10:01Z",
+     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
+     "project": "PJ27",
+     "result": "Lens open-field, 12 Dec 2026, beyond cadence: built from what the lab knows (a page that went into main this morning and five unanswered first contacts), not from a new reading of the lens's evidence. Transfer: the business that is in the house when the family decides (as PJ22 did for home-care agencies), here the hospice team. Read this session (12 Dec 2026): package #274 merged 09:54Z; the built page hospice-in-assisted-living-illinois on main (short answer, Section 75, Section 150, Medicare sections); growth.json and the proposals files for the five hospice first emails (em-1210r04, em-121…",
      "marker": null
     },
     "assumptions": {
@@ -50443,6 +50470,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T10:01Z",
+     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
+     "lens": "open-field",
+     "added": 1,
+     "project": "PJ27",
+     "built": [
+      "project:PJ27",
+      "packet:ops/proposals/hospice-followups-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens open-field, 12 Dec 2026, beyond cadence: built from what the lab knows (a page that went into main this morning and five unanswered first contacts), not from a new reading of the lens's evidence. Transfer: the business that is in the house when the family decides (as PJ22 did for home-care agencies), here the hospice team. Read this session (12 Dec 2026): package #274 merged 09:54Z; the built page hospice-in-assisted-living-illinois on main (short answer, Section 75, Section 150, Medicare sections); growth.json and the proposals files for the five hospice first emails (em-1210r04, em-1210s03-s05, fm-1210-s04; offers or ask-for-link, 7-11 Dec); state.json actions and outreach by domain hash; Gmail search for replies or bounces from the five domains (none). Candidates: (1) hospice follow-ups with the new guide: BUILT, new strategy with its first test, five in-thread follow-ups, disclosure_check 5 PASS, similarity_guard none held, growth.json hsp-fu-*, NEXT.md 15, 17, 18 Dec, send once the guide is live; (2) a wider hospice pool: waits for this read (stop rule); (3) the Chicago-area cost figure: built earlier this session as ACQ-890; (4) a who-to-call sheet for another town: no new evidence, PJ14 pending; (5) home-health agencies with the hospice page: they do not meet the stay-or-move decision; not built. Number it moves: genuine visitors who could tour from hospice hand-offs, then assessment starts and tour-form views; today 0 tour requests."
+    },
     {
      "utc": "2026-12-12T09:57Z",
      "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
@@ -51039,14 +51080,6 @@
      "added": 0,
      "project": null,
      "result": "Lens objectives, 5 Dec 2026. No new project today. Read this session: strategy quarters Q1 objectives Q1-1 to Q1-7 with their 1 Dec statuses; planner/projects PJ01-PJ11 with next steps; project_discovery.recent (search-demand 2 Dec, channels 30 Nov, benchmarks 28 Nov) and the 28 Nov objectives result (which created PJ06); ops/cloud.json scoreboard daily rows 26 Nov-5 Dec (genuine visitors 8,1,1,5,0,10,0,1,0,0; tour requests 0) and totals (11 referral emails, 0 org replies, 0 placements); Make Search Console read of 2 Dec (period 2-29 Nov: 2461 impressions, 8 clicks; only local query with 3+ impressions 'assisted living cost evanston il' 14 at 74.2); ops/research/local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md; main@396d0e0 guide pages (author line 'Written by Joseph Gonzales...', 'reviewed 5 December 2026', link to /sourcing/ on every guide; PR #94 merged 28 Nov). Objective to project map: Q1-1 PJ05; Q1-2 PJ06 (+P2); Q1-3 PJ01 + page-ladder angle; Q1-4 PJ02, PJ03, PJ11, PJ09; Q1-5 PJ07, PJ08, ACQ-622 listings; Q1-6 #94 live (sourcing page, author and reviewed lines); Q1-7 all. Every objective has a live project or live elements. Candidates: (1) Q1-6 trust: its 1 Dec status 'no trust elements recorded as live' is stale: the sourcing page, author line and reviewed date are live on every guide; what remains is a status update for the monthly review, not a project. (2) Q1-2 towns: the town research report is still unwritten, but the 2 Dec read shows no Skokie, Wilmette or North Shore query with 3+ impressions and the 3 Dec page-one research found only directories; a town page project now would rest on no measured demand; PJ06's measurement read (period ending on or after 13 Dec) is the evidence that decides the next local page. (3) Q1-4 reach: visitors fell to 0-1 a day since 2 Dec, but every channel with evidence is already a project (PJ03/PJ11 Facebook, PJ02 press, PJ08 referrers) and the channels lens of 30 Nov found no further one; a new project would repeat them. Why none: no objective lacks a project; the weak results are measurement waits (Make read ~9 Dec, PJ08 after 7 Dec, PJ05 12 Dec), not missing projects."
-    },
-    {
-     "utc": "2026-12-02T23:59Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "result": "Lens search-demand, 2 Dec 2026. No project today. Read this session: ops/cloud.json scoreboard.search_console_queries and search_console_pages (Make read of 2 Dec 2026, period 2-29 Nov: 2461 impressions, 8 clicks, average position 32.3); planner/projects PJ01-PJ11 with their logs; project_discovery.recent; the dupes list; today's first results page for \"assisted living cost evanston il\" and \"what is a uai screening\" (web search, 2 Dec 2026); main _dist titles and descriptions of the preadmission-screening, estate-recovery and benefit-access guides. Candidates: 1. Medicare and assisted living cluster (does-medicare-pay-for-senior-care: 1239 impressions, 0 clicks, position 32.4; dozens of national queries). Covered by PJ01 (waiting to measure #96, live 28 Nov); this read's page figures are aggregated over 2-29 Nov and cannot separate the one post-deploy day. Not a new project. 2. \"assisted living cost evanston il\" (14 impressions, position 74.2) and /assisted-living-evanston/ (10, position 51.0): the only Evanston-named demand in the read. First results page is all directories (seniorliving.org, caring.com, seniorly.com, A Place for Mom). Covered by PJ06 (Evanston local-intent pages) and map I06a; too small to rank against directories as a separate project. 3. \"what is a uai screening\" (17 impressions, position 10.3) reaching the Illinois preadmission-screening guide: the results page shows UAI is Virginia's Uniform Assessment Instrument (Virginia manuals and county forms). Answering it would serve Virginia readers, not Evanston families: DROP. 4. Illinois program pages already inside or near the top 10 with few clicks: illinois-medicaid-estate-recovery (86, position 7.6, 1 click), illinois-benefit-access-program (145, 13.6, 3 clicks), preadmission screening (113, 13.8, 1 click). Their titles and descriptions were rewritten in the last 28 days (ACQ-005, ACQ-102) and the rule is to measure the first change before planning a second; statewide, not local. 5. VA caregiver cluster (va-caregiver-support-program 290 impressions, position 51.0; national): title changed by ACQ-235; avenue search-va-guides-local-facility-hooks explored today with 0 added. Why none: every cluster with real impressions is national or statewide and already owned by a live project or a change awaiting measurement; the only local cluster is tiny and covered by PJ06. Reopen with the next weekly Make read (about 9 Dec), which will show the post-deploy days for PJ01, PJ04 and PJ06."
     }
    ],
    "lenses": [
@@ -51163,7 +51196,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T09:57Z",
+    "last_utc": "2026-12-12T10:01Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
