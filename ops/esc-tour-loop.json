@@ -653,6 +653,27 @@
    "found_utc": "2026-12-12T06:53Z",
    "not_before_utc": "2026-12-14T15:00Z",
    "note": "12 Dec 07:0xZ (cse_014eaiSaoeFCJMdE2tuhrFBc): the cited page abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html returns the state's 'ABE System Offline' downtime page (Saturday early morning), which the quotation checker read as a readable page; the two NOT FOUND are therefore unproven, not defects. Recheck on a weekday when ABE is up: curl the page, then audit as written. If the page still lacks the words, the audit runs in full."
+  },
+  {
+   "id": "ACQ-887",
+   "task": "Tax season 2027: when the IRS posts Publications 502 and 501 'For use in preparing 2026 Returns', update the live guide assisted-living-tax-deduction-parent from 2025 to 2026 returns (every year word, the dependency gross-income figure and any other dated figure, read on the new editions) as a small review PR against main from claude/<name>, re-pinning in the same commit any check-guides.js/test.js assertion that pins the 2025 text (dated comment, listed under 'Tests changed'); keep the library date ('listed'); independent reader verifies before the package; then one post text for the operator for late January pointing families to the updated page.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "calendar:tax-season-2027-returns-update",
+   "priority": 2,
+   "evidence": "calendar lens 12 Dec 2026: strategy/calendar 'tax-season' (late January to mid April). Live guide on main (read 12 Dec) states its rules 'for 2025 returns (the returns filed in 2026)' and quotes 'gross income of $5,200 or more in 2025'. irs.gov read 12 Dec 2026: publications/p502 and p501 both still say 'For use in preparing 2025 Returns' (pages last updated 30 Apr 2026); about-publication-502 updated 9 Dec 2026. From January families file 2026 returns, so the page would be a year out of date in tax season.",
+   "expected_tour_acquisition_value": "the guide's only tax page stays right for the returns families file in 2027; families who pay for a parent's assisted living search this in tax season and land on a page that leads to the assessment",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the 2026-return figures read on the new IRS editions, all suites passing and an independent reader's 'Corrections verified'; or, if the IRS has not posted them by 31 Jan 2027, one lettered line in the package saying the page carries 2025 figures",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-12T07:23Z",
+   "not_before_utc": "2026-12-21T15:00Z",
+   "note": "Waits for the IRS 2026-return editions of Publications 501 and 502 (not posted on 12 Dec 2026). Recheck weekly: curl irs.gov/publications/p502 for For use in preparing 2026 Returns."
   }
  ],
  "completed": [
@@ -24592,17 +24613,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T07:22Z",
+   "utc": "2026-12-12T07:23Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "productive_min": 20,
+   "productive_min": 21,
    "deliverables": [
     "guide:PR #276 (4da0e48)",
     "stock:retiree and older adults' club +2 (ready 162 of 250)",
     "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md",
     "correction:b12ca81 on claude/hospice-assisted-living-guide (PR #276)",
     "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
-    "verification:ops/reviews/hospice-in-assisted-living-illinois.md"
+    "verification:ops/reviews/hospice-in-assisted-living-illinois.md",
+    "lab:experiments built packet:ops/proposals/older-adults-groups-questions-2026-12-12.md",
+    "lab:calendar built task:ACQ-887"
    ],
    "stock_ready_last": 162
   },
@@ -50056,10 +50079,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-12T01:38Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T07:23Z",
+     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
      "project": null,
-     "result": "Lens calendar, 12 Dec 2026: empty sprint, nothing built. Beyond cadence. The dated moments of the next four weeks are already carried: 1 Jan 2027 Medicare figures (PR #236, verified, ACQ-043/762), Supportive Living and Medicare Savings figures (ACQ-789 done, ACQ-213 waiting for HFS), HFS 2027 spousal standards (ACQ-201 waiting), OPM 2027 locality tables (ACQ-810), the holiday visit (PJ15, posts to 26 Dec), the family meeting (PJ21), January rate letters (PJ17, step 2 after 5 Jan), the 2027 assisted-living closing-notice change (PR #266) and the retroactive-Medicaid change (PJ04 parked to 13 J…",
+     "result": "Lens calendar, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read strategy/calendar against the next 75 days and opened today: irs.gov publications/p502 and p501 (both 'For use in preparing 2025 Returns', last updated 30 Apr 2026; about-publication-502 updated 9 Dec 2026) and the live guide assisted-living-tax-deduction-parent on main (all rules stated 'for 2025 returns (the returns filed in 2026)', dependency figure 'gross income of $5,200 or more in 2025'). From late January families file 2026 returns; the page would be a year out of date in tax season and nothing in the queue updated it. Bui…",
      "marker": null
     },
     "assets": {
@@ -50112,10 +50135,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-12T01:38Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T07:22Z",
+     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
      "project": null,
-     "result": "Lens experiments, 12 Dec 2026: empty sprint, nothing built. No row's read date has come at 01:40Z: X09 (who-to-call sheet, PJ08) is read after 15:00Z today, X01 on 18 Dec, X10 on 24 Dec, X11 weekly from 18 Dec. Registered today's two new tests so they are read on their own numbers: X12 (PJ25: one question about language help to four language-community organisations, read 22 Dec) and X13 (PR #270: the Benefit Access guide's Evanston help line and link, read 28 days after live). Proposed better question for this lens when nothing is due: which running test can be widened this week so that its r…",
+     "result": "Lens experiments, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read: X09 (who-to-call sheet offered to referrers) was due today: 15 sent 8-11 Dec, 2 replies from a person (polite thanks; one office said it updated resources but its page showed none of the lines), 0 placements, 0 tagged visitors (cloud.json metrics.per_tag). Decision written in ops/experiments.md: change one thing, offers to referrers become one question about what families ask at their own desk (R1: questions answered about 1 in 3, offers about 1 in 70); stop rule unchanged. Built on the winning frame: two question emails to o…",
      "marker": null
     },
     "local-seo": {
@@ -50155,6 +50178,32 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T07:23Z",
+     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-887"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens calendar, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read strategy/calendar against the next 75 days and opened today: irs.gov publications/p502 and p501 (both 'For use in preparing 2025 Returns', last updated 30 Apr 2026; about-publication-502 updated 9 Dec 2026) and the live guide assisted-living-tax-deduction-parent on main (all rules stated 'for 2025 returns (the returns filed in 2026)', dependency figure 'gross income of $5,200 or more in 2025'). From late January families file 2026 returns; the page would be a year out of date in tax season and nothing in the queue updated it. Built: task ACQ-887 (gate passed, waiting for the IRS 2026-return editions, weekly recheck from 21 Dec; ends in a review PR with re-pinned tests or one package line by 31 Jan). Other moments: advance-directive registry 1 Jan 2027 already queued (ACQ-456); Medicare Advantage open enrollment explored 8 Dec (needs-medicare-advantage-open-enrollment-jan-mar, added 0); 2027 Medicare figures held in ops/reviews/live/medicare-2027-figures.md; holiday visits covered by PJ15 posts through 26 Dec."
+    },
+    {
+     "utc": "2026-12-12T07:22Z",
+     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/older-adults-groups-questions-2026-12-12.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens experiments, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read: X09 (who-to-call sheet offered to referrers) was due today: 15 sent 8-11 Dec, 2 replies from a person (polite thanks; one office said it updated resources but its page showed none of the lines), 0 placements, 0 tagged visitors (cloud.json metrics.per_tag). Decision written in ops/experiments.md: change one thing, offers to referrers become one question about what families ask at their own desk (R1: questions answered about 1 in 3, offers about 1 in 70); stop rule unchanged. Built on the winning frame: two question emails to older adults' own groups (The Village Chicago 15 Dec, Chicago PrimeTimers 16 Dec), the first test of the experiments.md waiting idea \"older adults weighing a move for themselves\", packet ops/proposals/older-adults-groups-questions-2026-12-12.md. Screened two more classes for the stock (17 of 18 qualifying organisations already contacted or queued: ops/research/stock-pool-check-2026-12-12.md). Numbers today: 0 tour requests; 4 assessment starts and 4 tour-form views in the last 20 scoreboard days."
+    },
     {
      "utc": "2026-12-12T01:40Z",
      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
@@ -50705,22 +50754,6 @@
      "added": 0,
      "project": null,
      "result": "Read 28 Nov 2026 (18:10-18:25Z): cloud.json scoreboard.daily 22-28 Nov (28 genuine visitors in 7 days: 17 Facebook from fb-rp-1122/fb-nsh-1126/fb-evsk-1125/fb-glv-1124, about 4 Google, about 8 direct; 1 checklist open, 0 assessment starts, 0 tour-form views, 0 tour requests) and metrics through 17:42Z; Netlify observability 27 Nov 18:10Z-28 Nov 18:10Z, browser HTML by URL (home 40, /sourcing/ 14 = 404 bursts at worker check times, not visitors; single hits on 10 guides) and the /sourcing/ request log; planner/projects PJ03 and PJ05 and their next steps; live HTML of the three guides Google visitors landed on (benefit-access, preadmission-screening, care-facility-complaint). Candidates: (A) multiply the Facebook posts, the only source with volume (3-7 visitors a post): already PJ03, waiting on the operator's next post slot; nothing new to add. (B) a landing page with no next step toward the tour path: DROP, every landing guide read today carries the assessment link twice plus related guides, and the complaint guide also the checklist and tour link. (C) the returning Google/direct visitors: 1-2 people, no pattern to build on. No landing step is near 30 genuine visitors, so conversion work waits for PJ05's 5 Dec measurement. None qualifies today; reopen when a source or landing page passes 30 genuine visitors or PJ05 measures."
-    },
-    {
-     "utc": "2026-11-28T18:07Z",
-     "run": "cse_014eaiSeHRfvS7seeirHN4eT",
-     "lens": "local-intent",
-     "added": 0,
-     "project": null,
-     "result": "Read 28 Nov 2026 (18:05-18:20Z): planner/projects PJ01-PJ07, project_discovery state (objectives, intermediaries, search-demand), frontier F06/F08/F13/F15; today's web results for nursing-home Medicaid Skokie/Evanston, respite Wilmette/Glenview/Northbrook, supportive living Evanston/Skokie, Evanston senior housing how to choose, CareScout Chicago metro cost; hfs.illinois.gov/medicalprograms/slf/cook.html; assets.carescout.com 131168/282102/298701 (dated 03/2026). Candidates: (A) North Shore respite: results are all home-care agency pages and care.com; the official route (Family Caregiver Support Program) is live on illinois-family-caregiver-support-program; respite explored 26 Nov (0); a town page would be a keyword variant: DROP. (B) Supportive Living near Evanston/Skokie: a dated 2023 HFS list in results names Skokie sites, but cook.html read today shows none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge (nearest: two in 60640, Asbury Court Des Plaines), so the live guide's sentence holds and the need is covered: DROP. (C) Local cost for the one Evanston SC query (assisted living cost evanston il): directories disagree (about 2,300 to 5,900 a month, caring.com substitutes Chicago/Rockford data); CareScout's Chicago-Naperville-Elgin figures exist only in the carescout.com calculator, the assets.carescout.com PDFs carry state level only, and carescout.com is not an allowed citation host; 5 impressions do not justify an owner decision…"
-    },
-    {
-     "utc": "2026-11-28T18:04Z",
-     "run": "cse_014eaiSbLGzqqhWfy7gHtQH7",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "result": "Read 28 Nov 2026: cloud.json Make Search Console read 25 Nov 20:35Z (only read; rows for 16-22 Nov only; 40 queries, 24 pages), planner/projects PJ01-PJ07, fallback log (search-va-caregiver 26 Nov, search-console-uncovered 26 Nov, search-advance-directive 27 Nov, search-rung2-elder-abuse-msp 28 Nov) and completed ACQ-084 (#92 page-one titles). Medicare cluster (781 impr) is PJ01; Evanston queries are PJ06; page-one zero-click pages (estate recovery 7.2, preadmission 8.5) already in #92 and queue serp-title task. Candidates in the 8-40 band no project covers, live titles and today's first results page read: (A) illinois-supportive-living-program, 12 impr pos 8.0; SERP 28 Nov led by hfs.illinois.gov SLP pages and medicaidplanningassistance; title/description already answer-first; gain = clicks on ~12 impr/week; Jan 2027 figure refresh already queued: DROP (too small, covered). (B) illinois-care-facility-complaint, 17 impr pos 16.3; SERP 28 Nov led by IDPH complaint forms, ilaging ombudsman, Illinois Legal Aid; SLP complaint line already added 25 Nov; readers are past the move-in decision: DROP (reach not decision-stage). (C) illinois-benefit-access-program, 31 impr pos 13.8: transit and license-plate discount, not a senior-living decision: DROP. VA caregiver (84 impr, pos 51) is outside the band and was explored 26 Nov with no new evidence. None qualifies today; the lens reopens with the next weekly Make read (expected about 2 Dec), which will carry the first post-#92/#96 data."
     }
    ],
    "lenses": [
@@ -50837,7 +50870,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T01:40Z",
+    "last_utc": "2026-12-12T07:23Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -52178,7 +52211,8 @@
     {
      "id": "tax-season",
      "when": "late January to mid April",
-     "what": "questions about deducting care costs and claiming a parent"
+     "what": "questions about deducting care costs and claiming a parent",
+     "note": "12 Dec 2026 (calendar lens): irs.gov Publications 501 and 502 still 'For use in preparing 2025 Returns'; the live tax guide states 2025 returns; ACQ-887 updates it when the 2026-return editions appear."
     },
     {
      "id": "county-senior-exemptions",
