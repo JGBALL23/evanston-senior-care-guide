@@ -23829,6 +23829,28 @@
    },
    "done_utc": "2026-12-12T13:28Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-898",
+   "task": "Publish batch: port illinois-medicaid-prepaid-funeral (review packet publish-ready after corrections, corrections verified) into a new publish batch PR against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:illinois-medicaid-prepaid-funeral",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-medicaid-prepaid-funeral.md: counts line, verdict publish-ready after corrections, Corrections verified 2026-12-12",
+   "expected_tour_acquisition_value": "puts a verified decision-stage Medicaid page in front of families at the next package merge",
+   "executor": "worker (research and preparation only)",
+   "done_when": "publish batch PR open against main with the build, suites and quotation checker passing; controller/package/batch set",
+   "status": "done",
+   "found_utc": "2026-12-12T13:28Z",
+   "result": "Opened publish batch PR #279 (claude/publish-batch-20261212-1 from main, f3469f9): ports illinois-medicaid-prepaid-funeral (packet counts present, publish-ready after corrections, Corrections verified 2026-12-12). Title and description shortened to main's limits; RELATED entry added and the guide named from the estate recovery and look-back guides. All suites pass; check-citations shows 3 pre-existing dead citations on other pages (environment refusals), none on this page; mobile-nav skipped; quotecheck 11/11. Not merged; enters the 13 Dec package cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #279"
+   },
+   "done_utc": "2026-12-12T13:37Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -23839,7 +23861,7 @@
   "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
   "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-897 done 2026-12-12T13:28Z: Reader (agent in cse_014eaiSeXXk19Rv446a3Bo4u) checked drafts e59e56b: 11/11 quotations FOUND, 4 pages readable; Short answer now keeps cash-funded (2012 cap) …",
+ "last_verified_action": "ACQ-898 done 2026-12-12T13:37Z: Opened publish batch PR #279 (claude/publish-batch-20261212-1 from main, f3469f9): ports illinois-medicaid-prepaid-funeral (packet counts present, publish-read…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24854,7 +24876,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXXk19Rv446a3Bo4u",
-   "utc": "2026-12-12T13:28Z",
+   "utc": "2026-12-12T13:37Z",
    "since_utc": "2026-12-12T11:50Z",
    "stock_ready_start": 217,
    "deliverables": [
@@ -24864,9 +24886,10 @@
     "correction:drafts ac6b36c",
     "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
     "correction:drafts e59e56b",
-    "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md"
+    "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
+    "publish_pr:PR #279"
    ],
-   "productive_min": 15
+   "productive_min": 25
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -29845,7 +29868,7 @@
     276,
     277
    ],
-   "batch": null,
+   "batch": 279,
    "accuracy": null,
    "out": [],
    "excluded": [],
@@ -30011,8 +30034,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     279
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-12T18:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275 inside package #274 cut 06:08Z; nothing else to batch.",
