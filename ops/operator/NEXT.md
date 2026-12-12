@@ -56,6 +56,8 @@ Thu 17 Dec, first: em-1217g01, em-1217g02 (caregiver groups, one question each; 
 
 Fri 18 Dec, first: em-1218r01 to em-1218r06 (retiree associations and clubs of older adults: one question each, no link; added 12 Dec 00:29Z, ops/proposals/retiree-clubs-questions-2026-12-12.md; three go to gmail.com role mailboxes carrying the club's name, so at most three to that domain that day), then whatever ready item comes next by date.
 
+Mon 21 Dec, first: em-1221s01 to em-1221s07 (North Shore Rotary clubs: one question each, no link; s01, s03 and s07 are gmail.com, the day's three for that domain; ops/proposals/service-clubs-questions-2026-12-12.md). Tue 22 Dec, first: em-1222s08, em-1222s09 (Glenview-Sunrise Rotary, Park Ridge Lions; gmail.com).
+
 Not in the list: em-1211L05 (status hold; its domain received em-1211G07 on 11 Dec, so not before a week has passed and Gmail shows no answer from that domain); em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (left out on 11 Dec for an address domain without a mail server; its 9 Dec note says the address was moved to a domain with MX: check MX on the day and, if present, it may go on Tue 15 Dec).
 
 ## 3. FORMS
