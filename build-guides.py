@@ -1194,6 +1194,8 @@ SRC = {
                    'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-2--housing-professionals-responsible-for-following-fair-.html'),
     "idhr_ra_s5": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 5: Reasonable Accommodations and Modifications',
                    'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-5-reasonable-accommodations-and-modifications-.html'),
+    "idhr_ra_s6": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 6: Associated Costs',
+                   'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-6-associated-costs.html'),
     "idhr_ra_s7": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 7: Complex Issues (7D: Assistance Animals)',
                    'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-7-complex-issues.html'),
     "idhr_ra_s9": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 9: Legal Remedies',
@@ -17291,8 +17293,8 @@ GUIDES = [
                    "are not pets, and it lists assisted living facilities among "
                    "the housing providers that must follow fair housing laws. "
                    "Ask each community for its written pet policy on the tour."),
-        "sources": srcs("iac_295_9040", "idhr_ra_s2", "idhr_ra_s5", "idhr_ra_s7",
-                        "idhr_ra_s9"),
+        "sources": srcs("iac_295_9040", "idhr_ra_s2", "idhr_ra_s5", "idhr_ra_s6",
+                        "idhr_ra_s7", "idhr_ra_s9"),
         "body": [
             ("What Illinois requires when an assisted living allows pets", [
                 "<p>The rules for licensed assisted living and shared housing "
@@ -17332,6 +17334,19 @@ GUIDES = [
                 "limitations to assistance animals.&rdquo; and &ldquo;Assistance "
                 "animals do not need any special certification or "
                 "training.&rdquo;</p>",
+                "<p>An assistance animal can still cost something. The "
+                "guidebook&rsquo;s section on costs says: &ldquo;If an assistance "
+                "animal causes damage to a unit or common areas beyond regular "
+                "wear and tear, the housing provider may seek to recover costs "
+                "associated with the damage from the resident in the same manner "
+                "it would for damage caused by any other resident.&rdquo; It also "
+                "says: &ldquo;A housing provider must not require a person with a "
+                "disability to obtain liability insurance as a condition for "
+                "approval of an assistance animal.&rdquo; And on the shared rooms "
+                "of a building it says: &ldquo;A housing provider must allow an "
+                "assistance animal to accompany the person with a disability to "
+                "all areas of the building where the public or residents are "
+                "allowed.&rdquo;</p>",
                 "<p>The community can still ask some things. The guidebook says: "
                 "&ldquo;A housing provider can ask for proof that the assistance "
                 "animal was vaccinated and require that it be housebroken.&rdquo; "
@@ -17364,7 +17379,10 @@ GUIDES = [
                 "&ldquo;A person wishing to file a discrimination complaint with "
                 "the U.S Department of Housing and Urban Development (HUD) or with "
                 "the Illinois Department of Human Rights (IDHR) can do so within "
-                "one year of the violation.&rdquo;</p>",
+                "one year of the violation.&rdquo; For a court case it says: "
+                "&ldquo;A person wishing to file a discrimination complaint in "
+                "federal or state court can do so within two years of the "
+                "violation.&rdquo;</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
