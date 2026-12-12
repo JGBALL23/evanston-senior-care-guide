@@ -676,19 +676,19 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-895",
-   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts ac6b36c)",
+   "id": "ACQ-897",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts e59e56b)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:illinois-medicaid-prepaid-funeral:ac6b36c",
+   "key": "verify:illinois-medicaid-prepaid-funeral:e59e56b",
    "priority": 1,
-   "evidence": "correction commit ac6b36c on drafts",
+   "evidence": "correction commit e59e56b on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-12T13:23Z"
+   "found_utc": "2026-12-12T13:26Z"
   }
  ],
  "completed": [
@@ -23778,6 +23778,50 @@
    },
    "done_utc": "2026-12-12T13:23Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-895",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts ac6b36c)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-medicaid-prepaid-funeral:ac6b36c",
+   "priority": 1,
+   "evidence": "correction commit ac6b36c on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T13:23Z",
+   "result": "Reader (agent in cse_014eaiSeXXk19Rv446a3Bo4u) checked drafts ac6b36c: 11/11 quotations FOUND, links resolve; 2012 framing, DHS FCRC, spouse exception and sources hold. Reopened: the Short answer says under the 2012 rule every irrevocable contract is capped, but the source caps only cash-funded contracts and places no limit on those funded by assigning life insurance.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-12T13:25Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-896",
+   "task": "Apply the reopened Short-answer correction of the reader check (ops/reviews/illinois-medicaid-prepaid-funeral.md) in one commit on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-medicaid-prepaid-funeral:2",
+   "priority": 1,
+   "evidence": "packet ops/reviews/illinois-medicaid-prepaid-funeral.md (verdict publish-ready after corrections)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the checks passing, 'Corrections applied' line in the packet, and a verify task for an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-12T13:25Z",
+   "result": "Applied the reopened correction in one commit on drafts (e59e56b): the Short answer now separates the 2012 cash cap from the life-insurance route (no limit placed) and asks for the cap and the life-insurance conditions in use now. Checks: build ok, test.js 669/669, check-guides.js 4600/0, citations 227 resolve, quotecheck 11/11 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts e59e56b"
+   },
+   "done_utc": "2026-12-12T13:26Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23788,7 +23832,7 @@
   "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
   "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-894 done 2026-12-12T13:23Z: Applied the packet's corrections in one commit on drafts (ac6b36c): 2012 framing for the HFS cash cap and life-insurance sentence, with the page saying it does…",
+ "last_verified_action": "ACQ-896 done 2026-12-12T13:26Z: Applied the reopened correction in one commit on drafts (e59e56b): the Short answer now separates the 2012 cash cap from the life-insurance route (no limit pla…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24803,19 +24847,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXXk19Rv446a3Bo4u",
-   "utc": "2026-12-12T13:23Z",
+   "utc": "2026-12-12T13:26Z",
    "since_utc": "2026-12-12T11:50Z",
    "stock_ready_start": 217,
    "deliverables": [
     "guide:drafts 6e1cd62",
     "demand_topic:drafts 2316306",
     "review_packet:ops/reviews/illinois-medicaid-prepaid-funeral.md",
-    "correction:drafts ac6b36c"
+    "correction:drafts ac6b36c",
+    "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
+    "correction:drafts e59e56b"
    ],
-   "productive_min": 9,
+   "productive_min": 13,
    "current": {
-    "what": "ACQ-895",
-    "since_utc": "2026-12-12T13:23Z"
+    "what": "ACQ-897",
+    "since_utc": "2026-12-12T13:26Z"
    }
   },
   "monitor": {
