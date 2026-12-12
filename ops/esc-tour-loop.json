@@ -676,19 +676,19 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-893",
-   "task": "Review illinois-medicaid-prepaid-funeral under the review rules",
+   "id": "ACQ-895",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (drafts ac6b36c)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-medicaid-prepaid-funeral",
+   "key": "verify:illinois-medicaid-prepaid-funeral:ac6b36c",
    "priority": 1,
-   "evidence": "build commit 6e1cd62 on drafts (ACQ-814, cse_014eaiSeXXk19Rv446a3Bo4u)",
+   "evidence": "correction commit ac6b36c on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-medicaid-prepaid-funeral.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-12T13:16Z"
+   "found_utc": "2026-12-12T13:23Z"
   }
  ],
  "completed": [
@@ -23733,6 +23733,51 @@
     "ref": "drafts 2316306"
    },
    "done_utc": "2026-12-12T13:17Z"
+  },
+  {
+   "id": "ACQ-893",
+   "task": "Review illinois-medicaid-prepaid-funeral under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-medicaid-prepaid-funeral",
+   "priority": 1,
+   "evidence": "build commit 6e1cd62 on drafts (ACQ-814, cse_014eaiSeXXk19Rv446a3Bo4u)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-medicaid-prepaid-funeral.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-12T13:16Z",
+   "result": "Independent reader (agent in cse_014eaiSeXXk19Rv446a3Bo4u) reviewed illinois-medicaid-prepaid-funeral at drafts 6e1cd62: 8 quotations FOUND, 24 claims scope-checked, 2 scope defects (the HFS 'Current Rule' cash cap $5874 and the 'no limits' life-insurance rule are the 2012 SMART Act rules, presented as today's), 4 corrections required (also: applications go through the local DHS Family Community Resource Center, not HFS; sources list), 3 recommended additions. Verdict: publish-ready after corrections. The reader's corrected figures ($8,434 for 2026) are on dhs.state.il.us, which is not an allowed citation host on drafts or main.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-12T13:20Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-894",
+   "task": "Apply every correction and recommended addition of ops/reviews/illinois-medicaid-prepaid-funeral.md that an allowed citation host supports, in one commit on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-medicaid-prepaid-funeral:1",
+   "priority": 1,
+   "evidence": "packet ops/reviews/illinois-medicaid-prepaid-funeral.md (verdict publish-ready after corrections)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the checks passing, 'Corrections applied' line in the packet, and a verify task for an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-12T13:20Z",
+   "result": "Applied the packet's corrections in one commit on drafts (ac6b36c): 2012 framing for the HFS cash cap and life-insurance sentence, with the page saying it does not state today's figures; whom to ask changed to the local DHS Family Community Resource Center (HFS ltc.html quotation); HFS ltc.html added to sources; spouse exception added from the HFS estate recovery guide. Not applied: the 2026 figure $8,434, the IDHS life-insurance conditions and additions A1/A2, whose only source is dhs.state.il.us, not an allowed citation host. Checks: build ok, test.js 669/669, check-guides.js 4600/0, citations 227 resolve, mobile-nav skipped, quotecheck 11/11 FOUND.",
+   "lesson": "IDHS's Policy Manual (dhs.state.il.us) carries the current Medicaid LTC asset figures (prepaid burial cap $8,434 from 1 Jan 2026); HFS pages carry the 2012 rule text. Opening that host would let guides state current figures: a candidate lettered decision for the next package.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts ac6b36c"
+   },
+   "done_utc": "2026-12-12T13:23Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -23743,7 +23788,7 @@
   "picked": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
   "why": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-892 done 2026-12-12T13:17Z: Added the topic 'Mom or Dad has dementia and evenings are getting harder (sundowning, wandering, no sleep for the caregiver): how do we know it is time for mem…",
+ "last_verified_action": "ACQ-894 done 2026-12-12T13:23Z: Applied the packet's corrections in one commit on drafts (ac6b36c): 2012 framing for the HFS cash cap and life-insurance sentence, with the page saying it does…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24758,17 +24803,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeXXk19Rv446a3Bo4u",
-   "utc": "2026-12-12T13:17Z",
+   "utc": "2026-12-12T13:23Z",
    "since_utc": "2026-12-12T11:50Z",
    "stock_ready_start": 217,
-   "current": {
-    "what": "ACQ-893",
-    "since_utc": "2026-12-12T13:16Z"
-   },
    "deliverables": [
     "guide:drafts 6e1cd62",
-    "demand_topic:drafts 2316306"
-   ]
+    "demand_topic:drafts 2316306",
+    "review_packet:ops/reviews/illinois-medicaid-prepaid-funeral.md",
+    "correction:drafts ac6b36c"
+   ],
+   "productive_min": 9,
+   "current": {
+    "what": "ACQ-895",
+    "since_utc": "2026-12-12T13:23Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
