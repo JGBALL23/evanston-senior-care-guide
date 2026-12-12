@@ -1184,6 +1184,13 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
     "va_pgcss": ('VA.gov — The Program of General Caregiver Support Services',
                 'https://www.va.gov/the-program-of-general-caregiver-support-services/'),
+    # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881): the
+    # IDPH residency rule, read on ftp.ilga.gov, and Medicare's hospice booklet
+    # (CMS Product No. 02154, March 2026), read on medicare.gov.
+    "iac_295_2000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2000 \u2014 Residency Requirements (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
+    "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
+                         'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
 }
 
 
@@ -17254,6 +17261,181 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "hospice-in-assisted-living-illinois",
+        "bridge": ("Whether a community can keep your parent on hospice is a separate "
+                   "question from what level of care your parent needs today."),
+        "reviewed": "2026-12-12",
+        "title": "Hospice in Illinois Assisted Living: Can Your Parent Stay?",
+        "h1": "Can my parent get hospice in an Illinois assisted living, and stay there?",
+        "desc": ("What Illinois law says about a resident on hospice in assisted "
+                 "living or memory care, what Medicare hospice pays for there, and "
+                 "what to ask."),
+        "intent": "hospice in assisted living Illinois can parent stay",
+        "answer": ("Medicare says hospice can usually be given where your parent "
+                   "lives, including an assisted living facility. Whether your parent "
+                   "can <strong>stay</strong> is a separate question. Under the Illinois "
+                   "Assisted Living and Shared Housing Act, a resident with certain "
+                   "conditions must have their residency terminated, but that rule does "
+                   "not apply to a terminally ill resident who receives or would qualify "
+                   "for hospice care, when the care is coordinated by a licensed hospice "
+                   "program (or a licensed health care professional employed by a "
+                   "licensed home health agency) and <strong>the establishment and all "
+                   "parties agree</strong> to the continued residency. Medicare&rsquo;s "
+                   "hospice benefit does not cover room and board."),
+        "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "ilcs_al_150",
+                        "ilcs_al_10_repo", "mhospice", "mhospice_booklet",
+                        "idoa_inhome", "hfs_slf"),
+        "body": [
+            ("Can hospice come to an assisted living?", [
+                "<p>Medicare&rsquo;s hospice page says: &ldquo;You can usually get "
+                "Medicare-approved hospice care in your home or other facility where "
+                "you live, like an assisted living facility or a nursing home.&rdquo; "
+                "The Illinois Department on Aging says: &ldquo;The Illinois Department "
+                "of Public Health (IDPH) licenses Hospice Agencies to deliver care in a "
+                "variety of settings including the home, hospital, nursing home, "
+                "assisted living or hospice residence when an individual has a life "
+                "expectancy of six months or less.&rdquo;</p>",
+                "<p>The state rules below apply to assisted living and shared housing "
+                "establishments licensed under the Assisted Living and Shared Housing "
+                "Act, including their Alzheimer and dementia programs. The Act&rsquo;s "
+                "definitions say an establishment does not mean a long term care "
+                "facility licensed under the Nursing Home Care Act, and does not mean "
+                "&ldquo;A supportive living facility as described in Section 5-5.01a of "
+                "the Illinois Public Aid Code&rdquo;. So this guide does not cover "
+                "nursing homes or supportive living facilities.</p>",
+            ]),
+            ("Can your parent stay? What Section 75 says", [
+                "<p>Section 75 of the Act sets residency requirements. It begins: "
+                "&ldquo;No individual shall be accepted for residency or remain in "
+                "residence if the establishment cannot provide or secure appropriate "
+                "services&rdquo;, and it goes on to cover services the establishment "
+                "is not licensed for or does not provide, and staff it does not have. "
+                "Subsection (c) then lists people who may not be accepted, for example "
+                "a person who &ldquo;requires total assistance with 2 or more "
+                "activities of daily living&rdquo;, and subsection (d) says: &ldquo;A "
+                "resident with a condition listed in items (1) through (15) of "
+                "subsection (c) shall have his or her residency terminated.&rdquo;</p>",
+                "<p>The hospice wording is subsection (f): &ldquo;Subsection (d) of "
+                "this Section shall not apply to terminally ill residents who receive "
+                "or would qualify for hospice care and such care is coordinated by a "
+                "hospice program licensed under the Hospice Program Licensing Act or "
+                "other licensed health care professional employed by a licensed home "
+                "health agency and the establishment and all parties agree to the "
+                "continued residency.&rdquo; The Department of Public Health&rsquo;s "
+                "rule for assisted living and shared housing, 77 Ill. Adm. Code "
+                "295.2000, repeats the same sentence and attributes it to Section "
+                "75(f) of the Act.</p>",
+                "<p>Read closely, the exception has three parts: your parent is "
+                "terminally ill and receives or would qualify for hospice care; that "
+                "care is coordinated by a licensed hospice program, or by a licensed "
+                "health care professional employed by a licensed home health agency; "
+                "and the establishment and all parties agree to your parent staying. "
+                "The exception depends on that agreement; the text of subsection (f) "
+                "does not oblige a community to give it.</p>",
+                "<p>Two more points from the text. First, subsection (f) names only "
+                "subsection (d). It does not mention subsection (e), which says: "
+                "&ldquo;Residency shall be terminated when services available to the "
+                "resident in the establishment are no longer adequate to meet the "
+                "needs of the resident.&rdquo; Second, subsection (f) is written about "
+                "residents and &ldquo;continued residency&rdquo;; it does not mention "
+                "admission. If your parent is already on hospice and has not yet moved "
+                "in, ask the community, before you sign, how it applies Section 75 to "
+                "a new resident on hospice.</p>",
+                "<p>If a community decides your parent cannot stay, <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">the "
+                "guide to an assisted living asking a parent to move out</a> explains "
+                "the notice the community must give and how a hearing request "
+                "works.</p>",
+            ]),
+            ("Memory care: the dementia program rules", [
+                "<p>Section 150 of the Act covers Alzheimer and dementia programs. It "
+                "says: &ldquo;In addition to this Section, Alzheimer and dementia "
+                "programs shall comply with all of the other provisions of this "
+                "Act.&rdquo; It also has its own residency rule: &ldquo;No person "
+                "shall be accepted for residency or remain in residence if the "
+                "person's mental or physical condition has so deteriorated to render "
+                "residency in such a program to be detrimental to the health, welfare "
+                "or safety of the person or of other residents of the "
+                "establishment.&rdquo;</p>",
+                "<p>Section 150 does not mention hospice. If your parent is in a "
+                "memory care program, ask the community how it reads Section 75(f) and "
+                "Section 150 together for a resident on hospice. <a "
+                "href=\"/guides/illinois-memory-care-assisted-living/\">What Illinois "
+                "requires of memory care in an assisted living community</a> covers "
+                "the rest of the dementia program rules.</p>",
+            ]),
+            ("What Medicare hospice pays for, and what it does not", [
+                "<p>Medicare&rsquo;s hospice page says: &ldquo;Once you choose "
+                "hospice care, your hospice benefit should cover everything you "
+                "need.&rdquo; Depending on the illness, the plan of care it describes "
+                "can include aide and homemaker services, nursing and medical "
+                "services, drugs for pain and symptom management, medical supplies, "
+                "social services, and spiritual and grief counseling for the "
+                "family.</p>",
+                "<p>Room and board is the exception. Medicare&rsquo;s hospice booklet "
+                "says: &ldquo;Your hospice benefit doesn&rsquo;t cover room and "
+                "board.&rdquo; The hospice page says: &ldquo;You may have to pay for "
+                "room and board if you live in a facility (like a nursing home) and "
+                "choose to get hospice care.&rdquo; The booklet adds that if the "
+                "hospice team decides your parent needs short-term inpatient or "
+                "respite care that the team arranges, Medicare covers that stay. "
+                "Neither page sets out what an assisted living community charges while "
+                "hospice visits, so ask the community in writing.</p>",
+                "<p>For a parent in a Medicare Advantage Plan, Medicare.gov says "
+                "Original Medicare covers everything related to the terminal illness "
+                "once the hospice benefit starts, even if your parent stays in the "
+                "plan, and the plan can still cover services that are not part of the "
+                "terminal illness. Who is eligible, what the benefit costs and how "
+                "long it lasts are in <a "
+                "href=\"/guides/medicare-hospice-benefit-explained/\">Does Medicare "
+                "pay for hospice care at home?</a>, and comfort care without hospice is "
+                "covered in <a href=\"/guides/does-medicare-pay-for-palliative-care/\">"
+                "the palliative care guide</a>.</p>",
+            ]),
+            ("Medicaid and Supportive Living", [
+                "<p>The Illinois Department on Aging says: &ldquo;Hospice is covered "
+                "by Medicare, Medicaid and most private insurance plans.&rdquo; The "
+                "Supportive Living Program is described by the Department of Healthcare "
+                "and Family Services as an affordable assisted living model that it "
+                "administers, and, as above, a "
+                "supportive living facility is not an establishment under the Assisted "
+                "Living and Shared Housing Act. The HFS Supportive Living Program "
+                "resident fact sheet does not mention hospice. If your parent lives in "
+                "a supportive living facility, ask the facility and HFS what applies "
+                "there.</p>",
+            ]),
+            ("Questions to ask a community before you choose it", [
+                "<ul>"
+                "<li>Have you kept residents on hospice before, and do you agree to "
+                "continued residency under Section 75(f) case by case or as a "
+                "policy?</li>"
+                "<li>Who has to agree, and is that agreement put in writing?</li>"
+                "<li>Can we choose any licensed hospice, or do you work only with "
+                "certain ones?</li>"
+                "<li>Would you admit someone who is already on hospice?</li>"
+                "<li>In memory care, how do you apply Section 150 to a resident on "
+                "hospice?</li>"
+                "<li>Do your monthly rent and service charges change while hospice "
+                "visits, and is that in the contract?</li>"
+                "<li>Which care does your staff give, and which does the hospice give, "
+                "at night and at weekends?</li>"
+                "<li>If you decide our parent cannot stay, how much notice do you "
+                "give?</li>"
+                "</ul>",
+                "<p>Ask every community the same questions, so the answers can be "
+                "compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels of "
+                "senior care explained</a> sets out where assisted living ends and "
+                "nursing care begins. If you are not yet sure which level of care your "
+                "parent needs, the <a href=\"/\">free six-question assessment</a> on "
+                "this site asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -17653,8 +17835,11 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-look-back-period",
         "selling-parents-house-illinois-medicaid"],
+    # 12 Dec 2026 (ESCG worker ACQ-881): the hospice in assisted living guide
+    # replaces illinois-advance-directive-power-of-attorney here (it keeps
+    # four other inbound links).
     "medicare-hospice-benefit-explained": [
-        "illinois-advance-directive-power-of-attorney",
+        "hospice-in-assisted-living-illinois",
         "illinois-family-caregiver-support-program",
         "does-medicare-pay-for-palliative-care"],
     "independent-living-evanston": [
@@ -17750,8 +17935,11 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "illinois-senior-health-insurance-program",
         "incontinence-supplies-medicare-medicaid-illinois"],
+    # 12 Dec 2026 (ESCG worker ACQ-881): the hospice in assisted living guide
+    # replaces assisted-living-quote-checklist-illinois here (it keeps four
+    # other inbound links).
     "illinois-assisted-living-involuntary-move-out": [
-        "assisted-living-quote-checklist-illinois",
+        "hospice-in-assisted-living-illinois",
         "illinois-care-facility-complaint",
         "illinois-assisted-living-rate-increase"],
     "illinois-nursing-home-responsible-party": [
@@ -17987,6 +18175,12 @@ RELATED = {
         "call-medicare-for-parent-authorization",
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship"],
+    # Hospice in assisted living guide, 12 Dec 2026 (ESCG worker ACQ-881):
+    # named from the Medicare hospice guide and the move-out guide.
+    "hospice-in-assisted-living-illinois": [
+        "medicare-hospice-benefit-explained",
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-memory-care-assisted-living"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -18766,6 +18960,11 @@ CARDS = {
         "Brothers and sisters disagree about a parent's care",
         "How to hold the family meeting: what to settle, the Illinois papers "
         "that decide who can sign, and help for a sibling in another state."),
+    "hospice-in-assisted-living-illinois": (
+        "Checking a community",
+        "Can a parent on hospice stay in assisted living?",
+        "What Illinois law says about hospice in assisted living and memory "
+        "care, what Medicare hospice does not pay for, and what to ask."),
 }
 
 
