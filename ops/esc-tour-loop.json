@@ -25029,9 +25029,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeUmYb16H42GwAEAAm",
-   "utc": "2026-12-12T15:06Z",
+   "utc": "2026-12-12T15:07Z",
    "since_utc": "2026-12-12T15:06Z",
-   "stock_ready_start": 218
+   "stock_ready_start": 218,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ03 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -49853,7 +49857,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "fb-nsh-1210 tag read at +24h/+48h (from 12 Dec 15:30Z); venues the operator records from the GROUP RE-SCAN; then one post text per new eligible group",
+    "next_step": "fb-nsh-1210 +48h read about 13 Dec 22:15Z (tagged visitors, onward steps); venues from the operator's GROUP RE-SCAN; then one post text per new eligible group",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -49937,10 +49941,16 @@
       "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
       "result": "12 Dec 2026: prepared handoff for the operator (ops/operator/NEXT.md section 4, GROUP RE-SCAN): a re-scan of public town groups near Evanston in the owner's browser, the first since 18 Nov (state.json venue_discovery), with the towns to search, what to record in state.json venues and the join rule of facebook-operator.md (public, no membership questions, he qualifies). Why: link posts are the only channel measured to bring visitors in number (about four a post) and the post plan has empty days (12, 17, 23-25 Dec) because only five groups are eligible. A web search from this session found no group pages (a logged-in browser is needed). Measures: eligible groups (5 today), post slots a week, then genuine visitors by fb- tag. The worker writes a post text per eligible group once the operator records it.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-12T15:07Z",
+      "run": "cse_014eaiSeUmYb16H42GwAEAAm",
+      "result": "+24h read of fb-nsh-1210 (North Shore group, submitted 11 Dec, visible by the operator's evening block), 12 Dec 2026, Netlify observability for the 24 hours to 15:07Z (site e25a95a5; urls_with_query filtered on the tag, and top-30 referrers). Landing page /guides/senior-care-cost-calculator/?ref=fb-nsh-1210: 4 distinct Facebook clicks (4 distinct fbclid values, 1-2 requests each), plus 1 fbclid landing on the calculator without the tag (a re-share or copied link), and 16 plain tagged requests (link previews and crawlers among them, not counted as visitors). Referrer m.facebook.com: 8 requests. Onward steps: no URL carrying the tag other than the calculator (nav.js adds ref to links to / and landing pages, so a tagged home, six-questions or tour-form visit would show): 0 assessment starts, 0 tour-form views, 0 tour requests from this post so far. Reading: about 4-5 visitors from one post, in line with the earlier link-post average of about four a post; the cost-calculator hook brings clicks but no tour-path step yet. Next: +48h read about 13 Dec 22:15Z with the operator's evening block, then the GROUP RE-SCAN venues.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-12T15:30Z",
-    "updated_utc": "2026-12-12T10:28Z"
+    "not_before_utc": "2026-12-13T22:15Z",
+    "updated_utc": "2026-12-12T15:07Z"
    },
    {
     "id": "PJ04",
