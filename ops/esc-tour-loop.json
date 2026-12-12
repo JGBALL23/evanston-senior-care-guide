@@ -24446,13 +24446,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbWnWQZhrRpt1HMeYS",
-   "utc": "2026-12-12T06:10Z",
+   "utc": "2026-12-12T06:11Z",
    "since_utc": "2026-12-12T05:46Z",
    "stock_ready_start": 145,
    "productive_min": 24,
    "deliverables": [
     "publish_pr:PR #275; package #274 head 93c262fc",
-    "stock:congregation +3 (ready 148 of 250)"
+    "stock:congregation +3 (ready 148 of 250)",
+    "project:PJ25 investigate",
+    "project:PJ05 measure"
    ],
    "stock_ready_last": 148
   },
@@ -48959,7 +48961,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "Next measure on or after 12 Dec: the same sums from 26 Nov; act only when a step has 30 genuine visitors.",
+    "next_step": "Per-tag tour-path steps for hol-lf-1213, fb-wil-1208, fb-wnk-1213 and the 18-22 Dec posts (cloud.json metrics.per_tag)",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -48977,10 +48979,16 @@
       "run": "cse_014eaiSanxa89bTCZgzyYeRG",
       "result": "Funnel 26 Nov-4 Dec 2026 (cloud.json scoreboard.daily, Chicago dates; 5 Dec not yet recorded): 26 genuine visitors (facebook 18, search 2, other 6; 26 Nov 8, 1 Dec 10, five days with 0-1); checklist opens 2; assessment starts 1; tour-form views 1 (28 Nov); tour requests 0. No step, arrival included, has reached 30 genuine visitors in the beacon era, so no hypothesis or change under the 30-visitor rule. Note for the measurement: 0 genuine visitors on 2 and 4 Dec although Search Console shows clicks on most days of late Nov; whether search arrivals are being under-counted is for the next monitor to check against Netlify, not a funnel finding.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-12T06:11Z",
+      "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
+      "result": "Funnel 26 Nov-11 Dec 2026 (cloud.json scoreboard.daily, Chicago dates, 16 days): 40 genuine visitors (facebook 19, other 12, referral 5, search 4); checklist opens 2; assessment starts 4; tour-form views 4; tour requests 0. Arrival is the only step past 30. Per assumption 5's reading (11 Dec), all 4 assessment starts and the genuine tour-form views came from direct home-page, partner-tag or in-app arrivals, none from a guide landing or a link-post visitor. Hypothesis for the first step with 30: a visitor who lands on a guide from a town-group link post leaves from that guide; the guide's next step (bridge line to the six questions) is not what a link-post reader wants on arrival. Not yet acted: guide landings from link posts number about 30 only across many different guides, so no single page has 30; the next read adds the hol- and fb- posts of 13-22 Dec (PJ15, PJ11), each read by tag.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-12T06:30Z",
-    "updated_utc": "2026-12-05T06:04Z"
+    "not_before_utc": "2026-12-23T15:00Z",
+    "updated_utc": "2026-12-12T06:11Z"
    },
    {
     "priority": 2,
@@ -49792,7 +49800,7 @@
     "metric": "Genuine visitors to /guides/parent-limited-english-interpreter-illinois/ after it is live, by source; em-1215k* tags and their tour-path steps (assessment starts, tour-form views); replies from a person to em-1215k01. Baseline 0 (page not live).",
     "why": "12 Dec 2026: Census QuickFacts figure for Skokie (49.8% of residents 5+ speak a language other than English at home, 2019-2023, seen in a web result; 65+ are 17.4% of Skokie per a Patch profile in the same results). Results page for the family's question (interpreter, parent with little English, Illinois) showed statute text, a national magazine and other states' pages, no Illinois family answer. Illinois Health Care Report Card summary of the Language Assistance Services Act and Medicare.gov's interpreter line read 12 Dec. No guide page covered it (main and drafts build-guides.py searched). Research agent, 12 Dec: 27 language-community organisations read; 3 already in the operator's stock (em-1210s29, s30, s32), one new clean target (HANA Center, which itself provides translation and interpretation for older immigrants).",
     "plan": "1 (12 Dec, done): guide built on drafts (e678657), reviewed by an independent reader, corrections applied (e2f99c0) and verified by a second reader; one question email to HANA Center prepared for Tue 15 Dec (em-1215k01). 2 The page enters the next publish batch (package cut 12 Dec 05:00-10:30 UTC). 3 When live: IndexNow and Search Console request via NEXT.md OTHER; the one follow-up to the three language organisations already emailed from stock (JASC, CMAA, Indo-American Center), only where they answered, offers the page. 4 Read em-1215k01 replies 22 Dec; build what an answer asks for (a printable in the organisation's own words, or a missing section). 5 Read page visitors and tags 28 days after it is live.",
-    "next_step": "Confirm the page is in the 12 Dec publish batch; read replies to em-1215k01-k04 on 22 Dec and build what an answer asks for",
+    "next_step": "Replies to em-1215k01-k04 read on 22 Dec; build what an answer asks for",
     "kill_when": "No reply from a person to em-1215k01 by 5 Jan 2027 and fewer than 5 genuine visitors to the page in its first 28 days live.",
     "id": "PJ25",
     "status": "waiting",
@@ -49811,11 +49819,17 @@
       "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
       "result": "Step 1b, 12 Dec 2026: the test widened from one organisation to four. The three language-community organisations already in the operator's stock (JASC adult day, Chinese Mutual Aid Association's Golden Age Club, Indo-American Center seniors) held offer emails written 7 Dec (em-1210s29, s30, s32), before the ask-don't-offer lesson; withdrawn and replaced by one question each on language help in senior care (em-1215k02-k04, Tue 15 Dec, no link). Each organisation's page and address re-read today (curl or WebFetch), Gmail in:sent clear for all three domains, disclosure_check and similarity_guard PASS. Read: replies from a person to em-1215k01-k04 on 22 Dec (four in ten would be 1-2 answers).",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-12T06:11Z",
+      "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
+      "result": "12 Dec: the language-help guide was ported into publish batch #275 (from main; every suite passed; quotecheck 18/18) and package #274 was re-cut to contain it (second cut, head 93c262fc). Built: pr:275.",
+      "stage": "investigate"
      }
     ],
     "lens": "markets",
     "not_before_utc": "2026-12-22T15:00Z",
-    "updated_utc": "2026-12-12T01:12Z"
+    "updated_utc": "2026-12-12T06:11Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
