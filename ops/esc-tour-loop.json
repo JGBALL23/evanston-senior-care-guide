@@ -23388,6 +23388,38 @@
    },
    "done_utc": "2026-12-12T05:02Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-880",
+   "task": "Publish batch: port parent-limited-english-interpreter-illinois (reviewed, corrections verified) into one review pull request against main, then the second cut of today's package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261212-1",
+   "priority": 1,
+   "evidence": "drafts e2f99c0 holds the only guide not on main (parent-limited-english-interpreter-illinois); ops/reviews/parent-limited-english-interpreter-illinois.md: counts line, Verdict publish-ready after corrections, Corrections verified 2026-12-12 (agent reader); no open publish batch (controller/package/batch null; #90 superseded). Read 12 Dec 2026.",
+   "expected_tour_acquisition_value": "puts the language-help guide (PJ25) live so the four language-community organisations written to for 15 Dec can be pointed to a live page; families who need language help reach a tour-path page",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "publish batch pull request open against main with the guide ported, build clean, every suite and the quotation checker run; package re-cut to contain it, or its absence explained",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-12T05:48Z",
+   "result": "Ported the language-help guide (parent-limited-english-interpreter-illinois; reviewed, corrections applied on drafts e2f99c0 and verified by an independent automated reader) into publish batch #275 from main: GUIDES dict, CARDS and SRC entries, RELATED entry, and related cards from the Medicare authorization and nursing home resident rights guides; title (66 chars) and description shortened to main's limits, one US spelling. Every suite passed; quotecheck 18/18 found; the guide's 5 sources all 200. Second cut of today's package: merged #275 into claude/package-20261212 (sources-list union in build-guides.py, built files rebuilt), every suite re-run and passed, #274 title and body rewritten (now 8 PRs), controller/package and owner_review_needed line 1 updated.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #275; package #274 head 93c262fc"
+   },
+   "sources": [
+    "ops/reviews/parent-limited-english-interpreter-illinois.md",
+    "drafts e2f99c0",
+    "https://healthcarereportcard.illinois.gov/legislation (200, 12 Dec)"
+   ],
+   "lesson": "A union merge must be resolved by re-inserting the batch's blocks into the package file, not by concatenating git's conflict hunks: git aligns shared trailing lines, so hunk concatenation broke a dict.",
+   "done_utc": "2026-12-12T06:08Z",
+   "minutes": 21
   }
  ],
  "blocked": [],
@@ -23398,7 +23430,7 @@
   "picked": "-",
   "why": "Worked: 3 operator-stock batches, 10 one-question emails for Tue 15 Dec (condo managers 6, retiree groups 2, care management 2); stopped: context-full; resume: next session continues stock (short 125) and lab"
  },
- "last_verified_action": "ACQ-879 done 2026-12-12T05:02Z: Cut the 12 Dec package: PR #274 (claude/package-20261212, b65d4b2 from main f03f0c4) holds #268, #266, #267, #270, #271, #272, #273 at their reader-checked hea…",
+ "last_verified_action": "ACQ-880 done 2026-12-12T06:08Z: Ported the language-help guide (parent-limited-english-interpreter-illinois; reviewed, corrections applied on drafts e2f99c0 and verified by an independent aut…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23433,7 +23465,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 12 Dec (one merge, 3 minutes): merge #274. It holds four new guides (a parent's home is closing; pets; staff awake at night; medication help and insulin) and three live-guide updates (money runs out, accuracy audit; VA decision aid and leave pass; Evanston's own Benefit Access help); no tour-form, consent, privacy, tracking or Westminster Place change; every suite passed. After the merge nothing else: the publish task puts it live and notifies you.",
+  "PACKAGE 12 Dec (one merge, 3 minutes): merge #274. It holds five new guides (a parent's home is closing; pets; staff awake at night; medication help and insulin; and, added in a second cut at 06:08 UTC through publish batch #275, language help for a parent who speaks little English) and three live-guide updates (money runs out, accuracy audit; VA decision aid and leave pass; Evanston's own Benefit Access help); no tour-form, consent, privacy, tracking or Westminster Place change; every suite passed after the second cut. After the merge nothing else: the publish task puts it live and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
@@ -24414,9 +24446,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbWnWQZhrRpt1HMeYS",
-   "utc": "2026-12-12T05:46Z",
+   "utc": "2026-12-12T06:08Z",
    "since_utc": "2026-12-12T05:46Z",
-   "stock_ready_start": 145
+   "stock_ready_start": 145,
+   "productive_min": 21,
+   "deliverables": [
+    "publish_pr:PR #275; package #274 head 93c262fc"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29109,8 +29145,8 @@
   "package": {
    "pr": 274,
    "branch": "claude/package-20261212",
-   "head": "b65d4b23",
-   "cut_utc": "2026-12-12T05:02Z",
+   "head": "93c262fc",
+   "cut_utc": "2026-12-12T06:08Z",
    "contains": [
     268,
     266,
@@ -29118,9 +29154,10 @@
     270,
     271,
     272,
-    273
+    273,
+    275
    ],
-   "batch": null,
+   "batch": 275,
    "accuracy": 268,
    "out": [],
    "excluded": [],
