@@ -214,6 +214,14 @@ Families and older adults near Evanston and the North Shore who are weighing a m
 - No names of private people and no personal mailboxes in this repository.
 - Nothing in this repository about how any business earns money, about fees paid between businesses, contracts or business plans. A study of other businesses covers how they reach and convert families, and nothing else.
 
+## Continuous improvement (from 12 December)
+
+The owner, 12 December: quantity, speed and quality together, a little better every day, shown in numbers, with business results as the measure and no added busywork.
+
+What the first 16-hour day showed (11 to 12 December, 14.8 hours of sessions): 84% of the time ended in something built (stock 37%, guides and their reviews 33%, lab 8%, planning 6%, package 4%, monitoring 4%, project steps 2%), 10% in searches that found nothing, 6% in starting and closing sessions. The old figure of 5.9 productive hours counted timed tasks only. What it also showed: eighteen working sessions with a median of 38 minutes, sixteen of them closed for a full context; a status of 26,000 characters at every call; the same used-up classes of organisations screened again every three hours.
+
+How it works now. The helper measures by itself (python3 ops/loopctl.py efficiency): where session time went, what came out, how sessions ran, what the helper cost in context, rework, results. One change at a time goes into planner/improve/log with the number it should move and the day it is read; it stays only if the numbers show the gain without a loss of quality. The worker's lens operations (once a day, 45 minutes at most) improves its own ways of working and files proposals under ops/improve/proposals/ for anything in the helper, the procedure or a gate; the supervising session tests those in a sandbox before they go live and keeps ops/improve/LOG.md. No change loosens a check, a reader, a disclosure, an approval or a spending rule, and none shortens the working day.
+
 ## Hours
 
 ### The operating window (from 13 December)

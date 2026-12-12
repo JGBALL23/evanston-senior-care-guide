@@ -96,11 +96,13 @@ Common options: --loop PATH (default ops/esc-tour-loop.json), --now ISO (tests o
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import math
 import os
 import re
 import sys
+import tempfile
 
 LOCK_STALE_MIN = 90
 PLAN_LOW_WATER, PLAN_MIN_SCORE, PLAN_COOLDOWN_H = 3, 2.0, 24
@@ -136,7 +138,16 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.10 (12 Dec 2026)"
+HELPER_VERSION = "4.11 (12 Dec 2026)"
+# v4.11: MEASURE AND SPARE (owner, 12 Dec 2026: "High quantity", "High speed", "High quality"; "Do not assume all
+# unrecorded time is wasted. Establish an accurate baseline first."). The cycle of 11-12 Dec showed 14.8 hours of
+# sessions and 5.9 "productive": productive_min counted only work between start and its end, so the stock (37% of
+# the time), the lab, monitoring and the package were invisible. Now (a) every record a session makes takes the
+# minutes since its previous record, by kind of work, and says whether it found anything (time_by_kind); (b) the
+# helper meters what it prints and prints a long text once per session (status --full prints all); (c) a class of
+# organisations that gave nothing is remembered (stock-batch CLASS --empty), and so is every organisation screened
+# (pool-check, pool-add), so no session reads them again; (d) efficiency shows a day against the baseline; (e)
+# method lines (method-add) carry what a session learned to the next; (f) a lens may be cadence_only.
 # v4.10: THE OPERATING WINDOW (owner, 12 Dec 2026: "a fixed daily operating window of 6 AM to 10 PM Chicago time,
 # seven days a week", "approximately 16 hours of meaningful autonomous work daily", "Allow essential email
 # monitoring and urgent alerts outside that window"). planner/operating_window replaces the rolling 24 hours from
@@ -218,7 +229,132 @@ def load(path):
         return json.load(f)
 
 
+# ---- v4.11: the session's own meter ---------------------------------------------------------------------------
+CTX = {"cmd": None, "now": None, "kind": None, "sid": "", "side": None, "loop": None, "full": False}
+NOTHING = ": nothing found"
+KIND_OF = {"monitor-done": "monitor", "stock-batch": "stock", "project-discover": "lab", "project-step": "projects",
+           "project-add": "projects", "update": "tasks", "finish": "tasks", "explore": "discovery",
+           "plan-done": "planning", "sweep-done": "planning"}       # add and frontier-add queue work: the next record takes the time
+STOCK_CLASS_RECHECK_D = 14
+CONTEXT_EARLY_MIN = 45
+METHODS_MAX, METHOD_CHARS = 12, 260
+SCREENED_MAX = 4000
+
+
+def side_path():
+    base = os.environ.get("ESCG_SIDE_DIR") or tempfile.gettempdir()
+    key = hashlib.sha1(os.path.abspath(CTX.get("loop") or "loop").encode("utf-8")).hexdigest()[:10]
+    return os.path.join(base, "loopctl-session-%s.json" % key)
+
+
+def side_get():
+    """The session's meter, kept outside the repository (one small file in the temp folder): how often the helper
+    was called, how many characters it printed, which long texts this session has been shown. Best effort: a
+    missing or unreadable file only means the texts are printed in full."""
+    if CTX.get("side") is not None:
+        return CTX["side"]
+    data = {}
+    try:
+        with open(side_path(), encoding="utf-8") as fh:
+            data = json.load(fh)
+    except Exception:
+        data = {}
+    if not isinstance(data, dict) or (CTX.get("sid") and data.get("sid") != CTX["sid"]):
+        data = {"sid": CTX.get("sid") or ""}
+    CTX["side"] = data
+    return data
+
+
+def side_put():
+    try:
+        with open(side_path(), "w", encoding="utf-8") as fh:
+            json.dump(CTX.get("side") or {}, fh)
+    except Exception:
+        pass
+
+
+def side_count(text, obj=None):
+    try:
+        s = side_get()
+        if not CTX.get("sid") and s.get("sid"):
+            return                          # a call that names no session does not count on another session's meter
+        s["calls"] = int(s.get("calls") or 0) + 1
+        s["chars"] = int(s.get("chars") or 0) + len(text)
+        if CTX.get("cmd") == "status":
+            s["status_calls"] = int(s.get("status_calls") or 0) + 1
+            s["status_chars"] = int(s.get("status_chars") or 0) + len(text)
+        if isinstance(obj, dict) and (obj.get("refused") or obj.get("rejected") or obj.get("error")):
+            s["refused"] = int(s.get("refused") or 0) + 1
+        side_put()
+    except Exception:
+        pass
+
+
+def digest(v):
+    return hashlib.sha1(json.dumps(v, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:12]
+
+
+def account(data, kind=None):
+    """The seconds since the session's last record go to the kind of work this command records (lock/time_s);
+    close turns them into the session's time_by_kind. A kind ending in ': nothing found' is a search that
+    came back empty. One attribution per command."""
+    kind = kind or CTX.get("kind")
+    now = CTX.get("now")
+    if not kind or now is None or not isinstance(data, dict):
+        return
+    lk = (data.get("controller") or {}).get("lock") if isinstance(data.get("controller"), dict) else None
+    if not isinstance(lk, dict) or not lk.get("holder"):
+        return
+    t0 = parse_ts(lk.get("mark_utc") or lk.get("since_utc") or lk.get("utc"))
+    if t0 is None:
+        return
+    tb = lk.setdefault("time_s", {})
+    tb[kind] = int(tb.get(kind) or 0) + max(0, int((now - t0).total_seconds()))
+    lk["mark_utc"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    CTX["kind"] = None
+
+
+def economy(st):
+    """A long text is printed in full once per session; later status calls carry a pointer (status --full
+    prints everything again). On 12 Dec a status was 26,000 characters, 17,000 of them the same standing
+    texts at every call."""
+    if CTX.get("full") or not CTX.get("sid"):
+        return
+    s = side_get()
+    shown = s.setdefault("shown", {})
+
+    def once(key, value):
+        dg = digest(value)
+        if shown.get(key) == dg:
+            return True
+        shown[key] = dg
+        return False
+
+    hint = "shown in full at an earlier status of this session; `status --full` prints it again"
+    ad = st.get("addenda")
+    if isinstance(ad, list) and ad and once("addenda", ad):
+        st["addenda"] = [{"utc": r.get("utc"), "rule": short(r.get("rule") or "", 64)} for r in ad]
+        st["addenda_note"] = "%d standing rules, %s" % (len(ad), hint)
+    for sect in ("stock", "project_discovery"):
+        v = st.get(sect)
+        if isinstance(v, dict) and isinstance(v.get("how"), str) and v["how"] and once(sect + ".how", v["how"]):
+            v["how"] = "(%s)" % hint
+    fb = st.get("fallback")
+    if (isinstance(fb, dict) and isinstance(fb.get("recent"), list) and len(fb["recent"]) > 6
+            and once("fallback.recent", [r.get("key") for r in fb["recent"][6:] if isinstance(r, dict)])):
+        fb["recent_older"] = len(fb["recent"]) - 6
+        fb["recent"] = fb["recent"][:6]
+    me = st.get("methods")
+    if isinstance(me, list) and me and once("methods", me):
+        st["methods"] = "(%d method lines, %s)" % (len(me), hint)
+    side_put()
+
+
 def save(path, data):
+    try:
+        account(data)
+    except Exception:
+        pass
     text = json.dumps(data, indent=1, ensure_ascii=False) + "\n"
     json.loads(text)
     with open(path, "w", encoding="utf-8") as f:
@@ -226,12 +362,16 @@ def save(path, data):
 
 
 def out(obj, code=0):
-    print(json.dumps(obj, indent=1, ensure_ascii=False))
+    text = json.dumps(obj, indent=1, ensure_ascii=False)
+    side_count(text, obj)
+    print(text)
     sys.exit(code)
 
 
 def fail(message, code=2):
-    print(json.dumps({"error": message}, ensure_ascii=False))
+    text = json.dumps({"error": message}, ensure_ascii=False)
+    side_count(text, {"error": True})
+    print(text)
     sys.exit(code)
 
 
@@ -576,6 +716,14 @@ def stock_view(d, now, room=True):
         rest = min(rest, rest_set + dt.timedelta(hours=max_h)) if rest_set is not None else None
     resting = rest is not None and rest > now
     wanted = enabled and ready is not None and shortfall > 0
+    # v4.11: a class recorded as giving nothing (stock-batch CLASS --empty) is not screened again before its date
+    rd = sk.get("class_recheck_days")
+    rd = rd if isinstance(rd, (int, float)) and not isinstance(rd, bool) and rd > 0 else STOCK_CLASS_RECHECK_D
+    used_up = []
+    for k_, v_ in sorted((sk.get("classes") or {}).items() if isinstance(sk.get("classes"), dict) else []):
+        t_ = parse_ts(v_.get("used_up_utc")) if isinstance(v_, dict) else None
+        if t_ is not None and t_ + dt.timedelta(days=rd) > now:
+            used_up.append("%s (again from %s)" % (v_.get("class") or k_, fmt(t_ + dt.timedelta(days=rd))[:10]))
     due = wanted and bool(room) and not resting
     return {"enabled": enabled, "due": due, "starts_sessions": due, "wanted": wanted and not resting,
             "ready": ready, "target": target, "short_by": shortfall if wanted else 0,
@@ -583,6 +731,7 @@ def stock_view(d, now, room=True):
             "fill_first": fill_first if (ready is not None and wanted) else None,
             "later_than_these_days": (len(ordered) - idx) if ready is not None else None,
             "by_class": dict(sorted(by_class.items(), key=lambda kv: -kv[1])[:8]),
+            "used_up": used_up if wanted else [],
             "resting_until": fmt(rest) if (wanted and resting) else None,
             "rest_reason": short(sk.get("rest_reason") or "", 200) if (wanted and resting) else None,
             "unreadable": unreadable,
@@ -766,8 +915,9 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
         return str(s_.get("last_utc") or "")
     due_l.sort(key=_last_run)
     rf = pdc.get("replace_failed") if isinstance(pdc.get("replace_failed"), dict) else None
-    if rf and not due_l and seen:
-        oldest = min(seen, key=lambda x: x[0])[1]
+    seen_b = [x for x in seen if not x[1].get("cadence_only")]
+    if rf and not due_l and seen_b:
+        oldest = min(seen_b, key=lambda x: x[0])[1]
         due_l.append(oldest)
         later = [x for x in later if x[1] != oldest["id"]]
     # ALWAYS ON (v4.9; owner, 11 Dec 2026). A cadence says how often a lens's evidence changes; it no longer
@@ -789,8 +939,8 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     rest_until = parse_ts(lab.get("rest_until_utc"))
     resting = bool(always_on and empty_min >= rest_after and rest_until is not None and rest_until > now)
     beyond = False
-    if always_on and enabled and not due_l and seen and not resting:
-        oldest = min(seen, key=lambda x: x[0])[1]
+    if always_on and enabled and not due_l and seen_b and not resting:
+        oldest = min(seen_b, key=lambda x: x[0])[1]
         due_l.append(oldest)
         later = [x for x in later if x[1] != oldest["id"]]
         beyond = True
@@ -958,7 +1108,7 @@ def package_view(d, now):
             "stale_tasks": stale, "next_due_utc": fmt(nxt) if nxt else None, "_next": nxt}
 
 
-ADDENDA_MAX, ADDENDA_CHARS = 8, 900
+ADDENDA_MAX, ADDENDA_CHARS = 10, 900
 
 
 def addenda_view(d, now):
@@ -1403,6 +1553,97 @@ def norm_key(s):
     return re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-")
 
 
+def efficiency_view(d, now, days, a, target):
+    """One working day (the last DAYS x 24 hours) in numbers: where the session time went (built, nothing found,
+    closing), what came out, how the sessions ran, what the helper cost in context, rework, results, and the
+    baseline and the changes to compare with. --record keeps the row under planner/improve/days."""
+    from collections import Counter
+    pl = d.get("planner") or {}
+    im = pl.get("improve") if isinstance(pl.get("improve"), dict) else {}
+    since = now - dt.timedelta(days=days)
+    ss = []
+    for s_ in (d.get("controller") or {}).get("sessions") or []:
+        a0, b0 = parse_ts(s_.get("start_utc")), parse_ts(s_.get("end_utc"))
+        if a0 and b0 and b0 > since:
+            ss.append((a0, b0, s_))
+    mins = [max(0.0, (b0 - max(a0, since)).total_seconds() / 60) for a0, b0, _ in ss]
+    kinds, measured, deliv, stops = Counter(), 0, Counter(), Counter()
+    hp = Counter()
+    for _, _, s_ in ss:
+        stops[s_.get("stop_reason") or "not recorded"] += 1
+        for x in s_.get("deliverables") or []:
+            deliv[str(x).split(":")[0]] += 1
+        if isinstance(s_.get("time_by_kind"), dict):
+            measured += 1
+            for k_, v_ in s_["time_by_kind"].items():
+                kinds[k_] += int(v_ or 0)
+        for k_, v_ in (s_.get("helper") or {}).items() if isinstance(s_.get("helper"), dict) else []:
+            hp[k_] += int(v_ or 0)
+    real = sorted(m for m, (_, _, s_) in zip(mins, ss) if s_.get("stop_reason") not in ("usage-reserve",) and m >= 1)
+    built = sum(v for k, v in kinds.items() if k != "close" and not k.endswith(NOTHING))
+    empty = sum(v for k, v in kinds.items() if k.endswith(NOTHING))
+    slog = [e for e in ((pl.get("stock") or {}).get("log") or []) if isinstance(e, dict) and (parse_ts(e.get("utc")) or since) > since]
+    pdl = [e for e in ((pl.get("project_discovery") or {}).get("log") or []) if isinstance(e, dict) and (parse_ts(e.get("utc")) or since) > since]
+    done = [t_ for t_ in d.get("completed") or [] if (parse_ts(t_.get("done_utc")) or since) > since]
+    holds = 0
+    try:
+        with open(PATHS.get("growth") or "ops/growth.json", encoding="utf-8") as fh:
+            for i_ in (json.load(fh).get("ready") or []):
+                if isinstance(i_, dict) and i_.get("status") == "hold" and (parse_ts(str(i_.get("supervisor_note") or "")[:17]) or since) > since:
+                    holds += 1
+    except Exception:
+        holds = None
+    runtime = sum(mins)
+    stock_added = sum(int(e.get("added") or 0) for e in slog)
+    view = {
+        "period": {"from_utc": fmt(since), "to_utc": fmt(now)},
+        "sessions": {"count": len(ss), "runtime_hours": round(runtime / 60, 2),
+                     "median_minutes": int(real[len(real) // 2]) if real else None,
+                     "under_30_minutes": sum(1 for m in real if m < 30), "stop_reasons": dict(stops)},
+        "time_hours": {"built": round(built / 60.0, 2), "nothing_found": round(empty / 60.0, 2),
+                       "closing": round(kinds.get("close", 0) / 60.0, 2),
+                       "by_kind": {k: round(v / 60.0, 2) for k, v in kinds.most_common()},
+                       "sessions_measured": "%d of %d" % (measured, len(ss))},
+        "output": {"stock_items_added": stock_added, "stock_batches": sum(1 for e in slog if not e.get("empty")),
+                   "stock_classes_found_empty": sum(1 for e in slog if e.get("empty")),
+                   "tasks_completed": len(done), "deliverables": dict(deliv),
+                   "sprints_that_built": sum(1 for e in pdl if e.get("built") or e.get("project")),
+                   "sprints_empty": sum(1 for e in pdl if not (e.get("built") or e.get("project"))),
+                   "strategies_opened": sum(1 for e in pdl if e.get("project"))},
+        "per_hour": {"deliverables_per_session_hour": round(sum(deliv.values()) / (runtime / 60.0), 2) if runtime else None,
+                     "stock_items_per_stock_hour": (round(stock_added / (kinds.get("stock", 0) / 60.0), 1)
+                                                    if kinds.get("stock") else None)},
+        "context": {"helper_calls": hp.get("calls"), "helper_chars": hp.get("chars"), "status_calls": hp.get("status_calls"),
+                    "status_chars": hp.get("status_chars"),
+                    "status_chars_per_call": int(hp["status_chars"] / hp["status_calls"]) if hp.get("status_calls") else None},
+        "rework": {"helper_refusals_and_errors": hp.get("refused"), "items_put_on_hold_by_the_supervisor": holds},
+    }
+    try:
+        ov = outcomes_view(load(a.cloud), now, 7)
+        view["results"] = {"last_7_days": ov.get("window"), "the_7_days_before": ov.get("previous")}
+    except Exception:
+        view["results"] = "ops/cloud.json not readable"
+    view["baseline"] = im.get("baseline")
+    view["changes"] = [e for e in (im.get("log") or []) if isinstance(e, dict)][-5:]
+    view["read_it"] = ("built against nothing_found and closing is the share of session time that ended in work; "
+                       "output per hour and the results decide whether a change stays. Activity is not the measure: "
+                       "tour requests, tour-form views, assessment starts and visitors are.")
+    if a.record:
+        row = {"day_to_utc": fmt(now), "sessions": len(ss), "runtime_hours": view["sessions"]["runtime_hours"],
+               "median_minutes": view["sessions"]["median_minutes"], "under_30": view["sessions"]["under_30_minutes"],
+               "built_hours": view["time_hours"]["built"], "nothing_found_hours": view["time_hours"]["nothing_found"],
+               "closing_hours": view["time_hours"]["closing"], "stock_added": stock_added, "tasks_completed": len(done),
+               "deliverables": sum(deliv.values()), "status_chars": hp.get("status_chars"), "status_calls": hp.get("status_calls"),
+               "refusals": hp.get("refused"), "holds": holds}
+        imw = d.setdefault("planner", {}).setdefault("improve", {})
+        rows_ = [r_ for r_ in (imw.get("days") or []) if isinstance(r_, dict) and str(r_.get("day_to_utc"))[:10] != fmt(now)[:10]]
+        rows_.append(row)
+        imw["days"] = rows_[-90:]
+        save(target, d)
+        view["recorded"] = True
+    return view
+
+
 def wake_minutes(next_due_utc, now):
     t = parse_ts(next_due_utc)
     if t is None:
@@ -1497,6 +1738,10 @@ def main():
     p.add_argument("--package-skipped", default="")
     p.add_argument("--built", default="")
     p.add_argument("--growth")
+    p.add_argument("--full", action="store_true")
+    p.add_argument("--empty", action="store_true")
+    p.add_argument("--class", dest="klass", default="")
+    p.add_argument("--state")
     a = p.parse_args()
 
     if a.result_file:
@@ -1524,13 +1769,101 @@ def main():
     except Exception:
         pass
     cmd, args = a.cmd, a.args
+    # v4.11: who is calling (the run named, else the lock's holder) and what kind of work this command records
+    holder_ = (((d.get("controller") or {}).get("lock") or {}).get("holder") or "") if isinstance(d, dict) else ""
+    kind_ = KIND_OF.get(cmd)
+    if cmd == "stock-batch" and a.empty:
+        kind_ = "stock" + NOTHING
+    elif cmd == "explore" and not a.added:
+        kind_ = "discovery" + NOTHING
+    elif cmd == "project-discover" and not a.built.strip() and not a.src:
+        kind_ = "lab" + NOTHING
+    CTX.update({"cmd": cmd, "now": now, "kind": kind_, "loop": target, "full": bool(a.full),
+                "sid": (args[0] if (cmd in ("lock", "close") and args) else (a.run or holder_)) or ""})
 
     if cmd == "status":
         st = compute(d, now, a.monitor_hours, a.run or None)
         if a.run:
             st["ready_next_session"] = [r for r in st["ready"] if a.run in (r.get("not_run") or [])]
             st["ready"] = [r for r in st["ready"] if a.run not in (r.get("not_run") or [])]
+        im_ = (d.get("planner") or {}).get("improve") if isinstance((d.get("planner") or {}).get("improve"), dict) else {}
+        me_ = [str(m_.get("text")) for m_ in (im_.get("methods") or []) if isinstance(m_, dict) and m_.get("text")]
+        if me_:
+            st["methods"] = me_[-METHODS_MAX:]
+        economy(st)
         out(st)
+
+    if cmd == "method-add":
+        # a way of working that saved time or context without weakening a check, for the sessions after this one
+        text_ = " ".join(args).strip() or (a.result or "").strip()
+        c = controller(d)
+        if not c["lock"].get("holder"):
+            fail("no session holds the lock")
+        if not text_ or len(text_) > METHOD_CHARS:
+            fail("usage: method-add TEXT (one or two sentences, at most %d characters: what to do, and the number it "
+                 "saved or should save). A method never loosens a check, a reader, a disclosure or a gate." % METHOD_CHARS)
+        im = d.setdefault("planner", {}).setdefault("improve", {})
+        ms = im.setdefault("methods", [])
+        ms.append({"utc": fmt(now), "run": c["lock"].get("holder"), "text": text_})
+        del ms[:-METHODS_MAX]
+        save(target, d)
+        out({"ok": True, "methods": len(ms), "note": "shown to every session at its first status; the supervising "
+             "session reads them daily and removes one that costs more than it saves"})
+
+    if cmd in ("pool-check", "pool-add"):
+        # ONE screen for organisations: contacted, in the stock, on hold, screened before, or new
+        def dom_(s):
+            s = re.sub(r"^[a-z]+://", "", str(s).strip().lower()).split("/")[0].split("@")[-1].split(":")[0]
+            return s[4:] if s.startswith("www.") else s
+        doms = [x for x in (dom_(v) for v in args) if x and "." in x]
+        if not doms:
+            fail("usage: pool-check DOMAIN [DOMAIN ...]   |   pool-add --class CLASS --verdict VERDICT DOMAIN [DOMAIN ...] "
+                 "(verdict in a few words: no route, no fit, out of area, walled, wrong domain, phone or form only)")
+        hh = lambda s: hashlib.sha256(s.encode("utf-8")).hexdigest()[:16]
+        sk = d.setdefault("planner", {}).setdefault("stock", {})
+        reg = sk.get("screened") if isinstance(sk.get("screened"), dict) else {}
+        if cmd == "pool-add":
+            if not (a.verdict or "").strip():
+                fail("--verdict is required (a few words: no route, no fit, out of area, walled, wrong domain)")
+            for s_ in doms:
+                reg[hh(s_)] = {"v": short(a.verdict, 50), "c": short(a.klass or "", 40), "utc": fmt(now)[:10]}
+            if len(reg) > SCREENED_MAX:
+                for k_ in sorted(reg, key=lambda k: str(reg[k].get("utc")))[: len(reg) - SCREENED_MAX]:
+                    reg.pop(k_, None)
+            sk["screened"] = reg
+            save(target, d)
+            out({"ok": True, "recorded": len(doms), "register": len(reg)})
+        known = {}
+        try:
+            with open(PATHS.get("growth") or "ops/growth.json", encoding="utf-8") as fh:
+                for i_ in (json.load(fh).get("ready") or []):
+                    if isinstance(i_, dict) and i_.get("domain_sha256"):
+                        known.setdefault(str(i_["domain_sha256"]), "in the stock file: %s (%s)" % (i_.get("status"), i_.get("tag")))
+        except Exception:
+            pass
+        state_text = ""
+        try:
+            with open(a.state or os.path.join(os.path.dirname(a.loop) or ".", "state.json"), encoding="utf-8") as fh:
+                state_text = fh.read()
+        except Exception:
+            pass
+        res, new = [], []
+        for s_ in doms:
+            h_ = hh(s_)
+            if h_ in known:
+                res.append({"domain": s_, "state": known[h_]})
+            elif h_ in state_text:
+                res.append({"domain": s_, "state": "on record in ops/state.json (written to, answered, declined or bounced): not again"})
+            elif h_ in reg:
+                r_ = reg[h_]
+                res.append({"domain": s_, "state": "screened %s: %s%s" % (r_.get("utc"), r_.get("v"), (" (" + r_["c"] + ")") if r_.get("c") else "")})
+            else:
+                res.append({"domain": s_, "state": "new", "domain_sha256": h_})
+                new.append(s_)
+        out({"results": res, "new": new, "note": "read only the new ones; record every one you reject with pool-add"})
+
+    if cmd == "efficiency":
+        out(efficiency_view(d, now, max(1, a.days) if "--days" in sys.argv else 1, a, target))
 
     if cmd == "plan":
         st = compute(d, now, a.monitor_hours)
@@ -1980,6 +2313,29 @@ def main():
         if skv["ready"] is None:
             fail("the stock cannot be counted: planner/stock is off or ops/growth.json is unreadable (%s)" % skv.get("unreadable"))
         lk = c["lock"]
+        ckey_ = norm_key(args[0])
+        sk0_ = pl.setdefault("stock", {})
+        cls_ = sk0_.get("classes") if isinstance(sk0_.get("classes"), dict) else {}
+        if a.empty:
+            # v4.11: a class that gave nothing is remembered, so that no session screens it again before its date
+            if not (a.result or "").strip():
+                fail("stock-batch CLASS --empty needs --result TEXT (or --result-file): what was read today and why nothing "
+                     "could be written (pool contacted, no address the rules allow, out of area, walled).")
+            prev_ = cls_.get(ckey_) if isinstance(cls_.get(ckey_), dict) else {}
+            cls_[ckey_] = {"class": short(args[0], 60), "used_up_utc": fmt(now), "tries": int(prev_.get("tries") or 0) + 1,
+                           "note": short(a.result, 240)}
+            sk0_["classes"] = cls_
+            slog_ = sk0_.setdefault("log", [])
+            slog_.append({"utc": fmt(now), "run": run, "class": short(args[0], 60), "added": 0, "empty": True,
+                          "ready": skv["ready"], "note": short(a.result, 300)})
+            del slog_[:-80]
+            if str((lk.get("current") or {}).get("what") or "").startswith("stock:"):
+                lk.pop("current", None)
+            save(target, d)
+            out({"ok": True, "class": args[0], "added": 0, "recorded": "nothing found",
+                 "used_up": stock_view(d, now).get("used_up"),
+                 "now": "take a class that is not under used_up; when three in a row give nothing, rest the stock "
+                        "(planner/stock/rest_until_utc and rest_reason) and go on with project steps and the lab"})
         before = lk.get("stock_ready_last") if isinstance(lk.get("stock_ready_last"), int) else lk.get("stock_ready_start")
         grew = (skv["ready"] - before) if isinstance(before, int) else None
         if grew is not None and grew <= 0:
@@ -1993,7 +2349,10 @@ def main():
         slog = sk.setdefault("log", [])
         slog.append({"utc": fmt(now), "run": run, "class": short(args[0], 60), "added": grew, "ready": skv["ready"],
                      "note": short(a.result or "", 300)})
-        del slog[:-40]
+        del slog[:-80]
+        if isinstance(grew, int) and grew >= 3 and ckey_ in cls_:
+            cls_.pop(ckey_, None)           # the class gives again
+            sk["classes"] = cls_
         cur_what = (lk.get("current") or {}).get("what") or ""
         mins = end_current(c, cur_what if cur_what.startswith("stock:") else "stock:" + args[0], now,
                            "stock:%s +%s (ready %d of %d)" % (short(args[0], 40), grew if grew is not None else "?",
@@ -2265,13 +2624,21 @@ def main():
         rows, active, productive = [], 0.0, 0
         from collections import Counter
         launches, stops, deliverables = Counter(), Counter(), Counter()
+        kinds_, measured_ = Counter(), 0
         for s_ in (d.get("controller") or {}).get("sessions") or []:
             b = parse_ts(s_.get("end_utc"))
             if b is None or b < since:
                 continue
             a0 = parse_ts(s_.get("start_utc")) or b
             active += max(0.0, (b - max(a0, since)).total_seconds() / 60)
-            productive += int(s_.get("productive_min") or 0)
+            tbk_ = s_.get("time_by_kind") if isinstance(s_.get("time_by_kind"), dict) else None
+            if tbk_ is not None:
+                for k_, v_ in tbk_.items():
+                    kinds_[k_] += int(v_ or 0)
+                productive += sum(int(v_ or 0) for k_, v_ in tbk_.items() if k_ != "close" and not k_.endswith(NOTHING))
+                measured_ += 1
+            else:
+                productive += int(s_.get("productive_min") or 0)
             la = (s_.get("launch") or "").lower()
             launches["timer" if la.startswith("timer") else "controller chain" if la.startswith("completion") else "manual or other"] += 1
             stops[s_.get("stop_reason") or "not recorded"] += 1
@@ -2282,6 +2649,14 @@ def main():
         view = {"days": days, "sessions": len(rows), "launches": dict(launches), "active_hours": round(active / 60, 2),
                 "productive_hours": round(productive / 60, 2), "tasks_completed": len(done),
                 "deliverables": dict(deliverables), "stop_reasons": dict(stops)}
+        if measured_:
+            view["time_by_kind_hours"] = {k_: round(v_ / 60.0, 2) for k_, v_ in kinds_.most_common()}
+            view["nothing_found_hours"] = round(sum(v_ for k_, v_ in kinds_.items() if k_.endswith(NOTHING)) / 60.0, 2)
+            view["productive_hours_note"] = ("%d of %d sessions carry the complete accounting (helper v4.11, from 12 Dec 2026): "
+                                             "productive time is every minute that ended in a record of work (stock, lab, "
+                                             "tasks, monitoring), without searches that found nothing and without closing. "
+                                             "Before, only work timed between start and its end was counted, so the stock "
+                                             "and the lab were missing." % (measured_, len(rows)))
         fbl = [e for e in (((d.get("planner") or {}).get("fallback") or {}).get("log") or [])
                if isinstance(e, dict) and (parse_ts(e.get("utc")) or since) > since]
         view["backlog_discovery"] = {"explorations": len(fbl), "tasks_added": sum(int(e.get("added") or 0) for e in fbl),
@@ -2345,6 +2720,15 @@ def main():
                            "usage limit in OUTCOME), store-error or permission-refused."
                            % (elapsed, "; ".join(eligible_work(st)[:4]) or "see status"),
                  "elapsed_minutes": elapsed, "floor_minutes": floor_t}, 6)
+        if (a.stop_reason == "context-full" and elapsed is not None and elapsed < CONTEXT_EARLY_MIN
+                and st["eligible"] > 0 and "filled by" not in (a.considered or "").lower()):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "CONTEXT-FULL AFTER %d MINUTES. Say in --considered what filled the working context, beginning "
+                           "with the words 'filled by:' (for example: filled by: four web pages read raw, a sub-agent's "
+                           "report of 20,000 characters, the whole of NEXT.md), and repeat the close as it is. Seven of "
+                           "eighteen sessions on 12 Dec closed this way inside half an hour, and what cannot be named "
+                           "cannot be fixed. Nothing else changes." % elapsed,
+                 "elapsed_minutes": elapsed}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["stock"]["due"]:
             out({"refused": True, "wrote": "nothing",
                  "reason": "OPERATOR STOCK is short by %s: the operator sends up to %s each weekday and nothing else "
@@ -2610,7 +2994,17 @@ def main():
             floor = pl.get("idle_wake_floor_minutes")
             floor = floor if isinstance(floor, int) and not isinstance(floor, bool) and floor >= 0 else IDLE_FLOOR_DEFAULT
             wake = max(wake, min([floor] + hard))
+        tb_ = dict(c["lock"].get("time_s") or {}) if c["lock"].get("holder") == run else {}
+        m0_ = parse_ts(c["lock"].get("mark_utc") or c["lock"].get("since_utc") or start) if c["lock"].get("holder") == run else None
+        if m0_ is not None:
+            tb_["close"] = int(tb_.get("close") or 0) + max(0, int((now - m0_).total_seconds()))
+        sd_ = side_get() if CTX.get("sid") == run else {}
         c["sessions"].insert(0, {"run": run, "start_utc": start, "end_utc": fmt(now), "launch": a.launch,
+                                 "time_by_kind": {k_: int(round(v_ / 60.0)) for k_, v_ in tb_.items()},
+                                 "helper": {"calls": int(sd_.get("calls") or 0), "chars": int(sd_.get("chars") or 0),
+                                            "status_calls": int(sd_.get("status_calls") or 0),
+                                            "status_chars": int(sd_.get("status_chars") or 0),
+                                            "refused": int(sd_.get("refused") or 0)},
                                  "outcome": a.outcome, "done": a.done, "changed": a.changed, "tasks": a.tasks,
                                  "next": nxt, "wake_minutes": wake, "next_due_utc": st["next_due_utc"],
                                  "plan_due": st["plan"]["due"], "saturated": st["plan"]["saturated"],
