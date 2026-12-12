@@ -10,5 +10,6 @@ For the supervising session (decision of 12 Dec 2026 09:55Z, ops/operator/NEXT.m
 | Sukkat Shalom | Wilmette | congregation | https://sukkatshalom.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
 | St. Athanasius Parish | Evanston | congregation | https://stathanasius.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
 | Glenview Community Church | Glenview | congregation | https://gccucc.org/ | 12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq |
+| New Trier Township | Winnetka (serves Wilmette to Glencoe) | township senior services (never written to) | https://www.newtriertownship.com/ | 12 Dec 2026, cse_014eaiSeqsKJDKTcep7K5JdS (Cloudflare 403 to curl and to a web fetch) |
 
 Also seen 12 Dec, with a care ministry but no role address on the site (a telephone or a staff member's own mailbox only), so not for email: Our Lady of Perpetual Help (Glenview), Saints Joseph & Francis Xavier (Wilmette), St. Patrick (Lake Forest).
