@@ -653,19 +653,19 @@
    "found_utc": "2026-12-12T01:45Z"
   },
   {
-   "id": "ACQ-866",
-   "task": "Review pets-assisted-living-illinois under the review rules",
+   "id": "ACQ-868",
+   "task": "Verify the corrections to pets-assisted-living-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:pets-assisted-living-illinois",
+   "key": "verify:pets-assisted-living-illinois:9d40121",
    "priority": 1,
-   "evidence": "build commit 4c09874 on claude/pets-assisted-living-guide (ACQ-865)",
+   "evidence": "commit 9d40121 on claude/pets-assisted-living-guide (ACQ-867)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/pets-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-12T01:56Z"
+   "found_utc": "2026-12-12T02:04Z"
   }
  ],
  "completed": [
@@ -23059,6 +23059,55 @@
    },
    "done_utc": "2026-12-12T01:37Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-866",
+   "task": "Review pets-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:pets-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 4c09874 on claude/pets-assisted-living-guide (ACQ-865)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/pets-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-12T01:56Z",
+   "result": "Independent reader agent reviewed pets-assisted-living-illinois at 4c09874 (claude/pets-assisted-living-guide, PR #271): quotecheck 15/15 FOUND; 25 claims scope-checked; 0 scope defects; 0 corrections required; 3 recommended additions (court deadline of two years, assistance-animal damage costs and no liability insurance requirement from IDHR section 6, access to all areas from 7D). Verdict: publish-ready. Packet ops/reviews/pets-assisted-living-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/pets-assisted-living-illinois.md"
+   },
+   "verdicts": [
+    "publish-ready"
+   ],
+   "sources": [
+    "ops/reviews/pets-assisted-living-illinois.md"
+   ],
+   "done_utc": "2026-12-12T01:59Z"
+  },
+  {
+   "id": "ACQ-867",
+   "task": "Apply the three recommended additions of ops/reviews/pets-assisted-living-illinois.md to the guide on claude/pets-assisted-living-guide (PR #271) in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:pets-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "packet ops/reviews/pets-assisted-living-illinois.md (reader agent, 12 Dec 2026): Recommended additions 1-3",
+   "expected_tour_acquisition_value": "complete, correct answer for a family at a move decision before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/pets-assisted-living-guide applying additions 1-3 with their source sentences, checks pass, packet line 'Corrections applied'",
+   "status": "done",
+   "found_utc": "2026-12-12T01:59Z",
+   "result": "Applied the packet's recommended additions 1-3 to pets-assisted-living-illinois in one commit 9d40121 on claude/pets-assisted-living-guide (PR #271): two-year court deadline (IDHR s.9), damage recovery and no liability-insurance requirement for an assistance animal (IDHR s.6, added to Sources), access to all areas residents may use (s.7D). quotecheck 19/19 FOUND; build and every suite pass. Verify task added for an independent reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "9d40121"
+   },
+   "done_utc": "2026-12-12T02:04Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -23069,7 +23118,7 @@
   "picked": "ACQ-860 done, ACQ-861 done, ACQ-862 done, ACQ-863 done, ACQ-864 done",
   "why": "Worked: new strategy PJ25 (language-help guide on drafts, two readers verified; 4 question emails 15 Dec), PR #270 verified, 2 PJ18 questions, PJ02 parked; stopped: no-worthwhile-work; resume: package cut 05:00Z, reads after 15:00Z"
  },
- "last_verified_action": "ACQ-864 done 2026-12-12T01:37Z: Second reader (fresh-context agent) checked ab8debf: 14 quotations found, 4 cited pages read; the new paragraph matches the City of Evanston Senior Social Serv…",
+ "last_verified_action": "ACQ-867 done 2026-12-12T02:04Z: Applied the packet's recommended additions 1-3 to pets-assisted-living-illinois in one commit 9d40121 on claude/pets-assisted-living-guide (PR #271): two-year …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24084,10 +24133,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T01:57Z",
+   "utc": "2026-12-12T02:04Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 5
+   "productive_min": 10,
+   "deliverables": [
+    "review_packet:ops/reviews/pets-assisted-living-illinois.md",
+    "correction:9d40121"
+   ],
+   "current": {
+    "what": "ACQ-868",
+    "since_utc": "2026-12-12T02:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
