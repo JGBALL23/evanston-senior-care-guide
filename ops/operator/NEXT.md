@@ -22,6 +22,9 @@ Why this order: link posts in town groups are the only thing that has brought ge
 | Mon 21 Dec, after 15:10Z | hol-wil-1221 | What's Happening in Wilmette illinois | After the visit: the six questions (PJ15). |
 | Tue 22 Dec, after 15:25Z | hol-wnk-1222 | What's Happening in Winnetka illinois | After the visit: three numbered steps, links the holiday-visit page (PJ15). |
 | Sat 26 Dec, after 15:10Z | hol-fm-1226 | Chicago North Shore What's Happening! | After the holidays, siblings who disagree about a parent's care: links the family-meeting guide (PJ21). That page is live since package #263 (announced through IndexNow 11 Dec 15:50Z), so the earlier condition is met; the only condition left is nothing pending in that group. |
+| Sun 27 Dec, after 15:30Z | fb-lf-1227 | What's Happening in Lake Forest illinois | After the holidays, a tour-stage question: can the dog or cat come too (pets guide from package #274; PJ15). Only once that guide is live and 7 days have passed since the group's last shipped post. |
+| Mon 28 Dec, after 15:10Z | fb-wil-1228 | What's Happening in Wilmette illinois | After the holidays: who is awake at night in assisted living (night-staff guide from package #274; PJ15). Same two conditions. |
+| Tue 29 Dec, after 15:25Z | fb-wnk-1229 | What's Happening in Winnetka illinois | After the holidays: what help with medications a community gives (medication guide from package #274; PJ15). Same two conditions. |
 
 At most seven posts in any seven days; the cap holds.
 

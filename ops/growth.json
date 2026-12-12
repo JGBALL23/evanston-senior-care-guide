@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-11 worker cse_014eaiSe4VJgkSdNbamtjWxD: 2 reply texts ready for the operator (em-1210s17 yes; em-1210s24 asked who we are), ops/proposals/reply-homecare-yes-2026-12-11.md",
   "2026-12-03 worker F412: P-PROFILE-WARM now teaches one checked Medicare fact (no long-term care; short-term skilled nursing after a hospital stay) instead of only listing the guide's features; re-read before posting",
   "2026-12-03T19:10Z worker F416: em-1204e (Church of God senior ministry, unsent) now frames the sheet as what the ministry can hand a family that asks; re-read before sending",
   "2026-12-03T19:15Z worker F423: P-HP-1211 (unposted) gains one clause, the guide's own checked-against-official-pages fact, as the one thing a reader can repeat; re-read before posting",
@@ -1074,7 +1073,8 @@
   "2026-12-10T12:46Z worker cse_014eaiScF3W83RGmMbQx77bB: brief for 10 Dec set; no new reply to help with, post texts already ready",
   "2026-12-10T17:20Z worker ACQ-816: 2 bounced routes closed (em-1210s07, em-1210s22); em-1210c62 closed (no role address or fit form); em-1207vk ready for 11 Dec via the Contact Us page's general address; fm-1210-s02/-s03/-s04 converted to email items for 11 Dec; 2 ready items marked address_domain_differs (em-1210s28, fm-1210-s04).",
   "2026-12-10T17:30Z worker ACQ-822: 23 texts ready for 11 Dec (1 verify, 15 offices/libraries, 7 follow-ups) in ops/proposals/widen-pool-2026-12-10.md.",
-  "2026-12-10T18:00Z worker ACQ-822: 9 more texts (Lake County 7, older adults' groups 2), not before 14 Dec."
+  "2026-12-10T18:00Z worker ACQ-822: 9 more texts (Lake County 7, older adults' groups 2), not before 14 Dec.",
+  "2026-12-12T09:46Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 3 post texts ready for the 27-29 Dec slots (fb-lf-1227 pets, fb-wil-1228 night staff, fb-wnk-1229 medication help), PJ15; each waits for its guide to be live."
  ],
  "ready": [
   {
@@ -13046,6 +13046,72 @@
    "domain_sha256": "3b25c66276309ee9",
    "note": "Address re-read on the organisation's own page 12 Dec 2026 (curl); domain hash and Gmail in:sent clear; disclosure_check and similarity_guard PASS.",
    "chars": 903
+  },
+  {
+   "type": "post_text",
+   "action_id": "fb-lf-1227",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1032686255213309 What's Happening in Lake Forest illinois (fb-lf-1215 planned 20 Dec after 15:30Z, so open from 27 Dec at the same hour if it shipped then; otherwise 7 days after the group's last shipped post; network rules: licensed businesses, employment disclosed with #employed or #affiliated; read the rules again on the day)",
+   "not_before_utc": "2026-12-27T15:30Z",
+   "not_after_utc": "2027-01-08T23:00Z",
+   "tag": "fb-lf-1227",
+   "hook": "after the holidays: can the dog or cat come too",
+   "project": "PJ15",
+   "source": "The guide pets-assisted-living-illinois (package #274 via #271; text on branch claude/package-20261212, read 12 Dec 2026); 77 Ill. Adm. Code 295.4000(m) read 12 Dec 2026 on ftp.ilga.gov/JCAR/AdminCode/077/077002950I90400R.html ('If the establishment allows pets or animals, they shall be' controlled ... licensed and vaccinated consistent with local ordinances); IDHR reasonable-accommodations guide section 6 read 12 Dec 2026 ('Because assistance animals are not pets, a housing provider cannot assess pet fees, special security deposits, or related pet costs for assistance animals').",
+   "claims_checked": "12 Dec 2026 (cse_014eaiSaV1pTmuhgXENen5Kb): every claim against the guide text in package #274 and the official page named in source, read today.",
+   "checks": "disclosure_check.py --kind fb, 12 Dec 2026: flags the employment sentence as general (the link is a general guide); kept because this group network's rule asks members to state the tie (policy section 2 point 5), as for rate-wil-0111; the operator reads the rule on the day and drops the employment sentence only if the rule no longer asks.",
+   "condition": "Post only once https://evanstonseniorcareguide.com/guides/pets-assisted-living-illinois/ answers 200 on the live site (package #274 merged and published). If it is not live by not_after_utc, withdraw the item.",
+   "lane": "distribution",
+   "created_utc": "2026-12-12T09:46Z",
+   "measure": "genuine visitors with this ref at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); read with PJ15's other hol- and late-December posts on 5 Jan 2027",
+   "note": "Written for PJ15 step 3 (posts between 18 Dec and 4 Jan, one per open group, different first lines) by cse_014eaiSaV1pTmuhgXENen5Kb: the three What's Happening groups reopen 27-29 Dec and had no text; each hook is a tour-stage question answered by a new guide in package #274, not the holiday-visit page those groups get on 13, 21 and 22 Dec.",
+   "text": "Lake Forest families: if the holidays started the talk about a parent moving to assisted living, the dog or the cat is often one of the first questions. In Illinois the answer is set by each community. The state's assisted living rules say how pets must be kept where a place allows them (controlled to protect residents and keep the place clean, licensed and vaccinated under local ordinances), but they do not make a place accept them. An assistance animal that a parent needs because of a disability is different: the Illinois Department of Human Rights says assistance animals are not pets, so pet fees and pet deposits do not apply to them. Ask each community for its written pet policy when you visit. My free guide sets out the rules with their sources. General information, not legal advice.\n\n#employed I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.\n\nhttps://evanstonseniorcareguide.com/guides/pets-assisted-living-illinois/?ref=fb-lf-1227",
+   "chars": 1188
+  },
+  {
+   "type": "post_text",
+   "action_id": "fb-wil-1228",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1086282042874547 What's Happening in Wilmette illinois (hol-wil-1221 planned 21 Dec after 15:10Z, so open from 28 Dec at the same hour if it shipped then; otherwise 7 days after the group's last shipped post; network rules: licensed businesses, employment disclosed with #employed; read the rules again on the day)",
+   "not_before_utc": "2026-12-28T15:10Z",
+   "not_after_utc": "2027-01-08T23:00Z",
+   "tag": "fb-wil-1228",
+   "hook": "after the holidays: who is awake at night",
+   "project": "PJ15",
+   "source": "The guide assisted-living-staffing-night-illinois (package #274 via #272; read 12 Dec 2026 on branch claude/package-20261212); the quotation is 77 Ill. Adm. Code 295.3000(l), read word for word 12 Dec 2026 on ftp.ilga.gov/JCAR/AdminCode/077/077002950C30000R.html; 'no fixed number of residents per staff member' and the shared housing and supportive living scope come from the guide's sections on the same Part (295.3000(a), 295.200 definitions).",
+   "claims_checked": "12 Dec 2026 (cse_014eaiSaV1pTmuhgXENen5Kb): every claim against the guide text in package #274 and the official page named in source, read today.",
+   "checks": "disclosure_check.py --kind fb, 12 Dec 2026: flags the employment sentence as general (the link is a general guide); kept because this group network's rule asks members to state the tie (policy section 2 point 5), as for rate-wil-0111; the operator reads the rule on the day and drops the employment sentence only if the rule no longer asks.",
+   "condition": "Post only once https://evanstonseniorcareguide.com/guides/assisted-living-staffing-night-illinois/ answers 200 on the live site (package #274 merged and published). If it is not live by not_after_utc, withdraw the item.",
+   "lane": "distribution",
+   "created_utc": "2026-12-12T09:46Z",
+   "measure": "genuine visitors with this ref at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); read with PJ15's other hol- and late-December posts on 5 Jan 2027",
+   "note": "Written for PJ15 step 3 (posts between 18 Dec and 4 Jan, one per open group, different first lines) by cse_014eaiSaV1pTmuhgXENen5Kb: the three What's Happening groups reopen 27-29 Dec and had no text; each hook is a tour-stage question answered by a new guide in package #274, not the holiday-visit page those groups get on 13, 21 and 22 Dec.",
+   "text": "Wilmette families: if what worried you over the holidays was how a parent manages at night, one question to settle when you look at assisted living is who is awake at 3 a.m. Illinois rules say a licensed assisted living establishment \"shall have at least one staff member awake, on duty and on site 24 hours per day.\" They set no fixed number of residents per staff member, and a smaller shared housing establishment or a Medicaid-funded supportive living facility follows different rules. So ask each community how many staff work overnight and at weekends. My free guide sets out the rules, the extra ones for memory care, and what to ask. General information, not legal advice.\n\n#employed I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.\n\nhttps://evanstonseniorcareguide.com/guides/assisted-living-staffing-night-illinois/?ref=fb-wil-1228",
+   "chars": 1080
+  },
+  {
+   "type": "post_text",
+   "action_id": "fb-wnk-1229",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1316163449754368 What's Happening in Winnetka illinois (hol-wnk-1222 planned 22 Dec after 15:25Z, so open from 29 Dec at the same hour if it shipped then; otherwise 7 days after the group's last shipped post; rule read 8 Dec: a member who refers a business he has a tie to discloses it, e.g. #affiliated or #employed; read it again on the day)",
+   "not_before_utc": "2026-12-29T15:25Z",
+   "not_after_utc": "2027-01-08T23:00Z",
+   "tag": "fb-wnk-1229",
+   "hook": "after the holidays: what medication help a community gives",
+   "project": "PJ15",
+   "source": "The guide assisted-living-medication-help-illinois (package #274 via #273; read 12 Dec 2026 on branch claude/package-20261212); 210 ILCS 9/70 read 12 Dec 2026 on ftp.ilga.gov ('An establishment must provide all mandatory services and may provide optional services,' including medication reminders, supervision of self-administered medication and medication administration); the definition of medication administration (insulin injections, eye and ear drops, by a licensed health care professional employed by the establishment) as quoted in the guide from 210 ILCS 9/10. No quotation marks used in the post.",
+   "claims_checked": "12 Dec 2026 (cse_014eaiSaV1pTmuhgXENen5Kb): every claim against the guide text in package #274 and the official page named in source, read today.",
+   "checks": "disclosure_check.py --kind fb, 12 Dec 2026: flags the employment sentence as general (the link is a general guide); kept because this group network's rule asks members to state the tie (policy section 2 point 5), as for rate-wil-0111; the operator reads the rule on the day and drops the employment sentence only if the rule no longer asks.",
+   "condition": "Post only once https://evanstonseniorcareguide.com/guides/assisted-living-medication-help-illinois/ answers 200 on the live site (package #274 merged and published). If it is not live by not_after_utc, withdraw the item.",
+   "lane": "distribution",
+   "created_utc": "2026-12-12T09:46Z",
+   "measure": "genuine visitors with this ref at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); read with PJ15's other hol- and late-December posts on 5 Jan 2027",
+   "note": "Written for PJ15 step 3 (posts between 18 Dec and 4 Jan, one per open group, different first lines) by cse_014eaiSaV1pTmuhgXENen5Kb: the three What's Happening groups reopen 27-29 Dec and had no text; each hook is a tour-stage question answered by a new guide in package #274, not the holiday-visit page those groups get on 13, 21 and 22 Dec.",
+   "text": "Winnetka families: if a parent's pill organizer was part of what you noticed over the holidays, ask every assisted living you look at exactly what help it gives with medications. In Illinois that help is optional: under the Assisted Living and Shared Housing Act each establishment chooses whether it offers medication reminders, supervision of medication a resident takes on their own, or medication administration by a licensed health care professional. Giving insulin injections or eye drops counts as medication administration, which not every community offers. My free guide explains the three levels, who may give which medication, and what to ask on a tour. General information, not legal advice.\n\n#employed I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.\n\nhttps://evanstonseniorcareguide.com/guides/assisted-living-medication-help-illinois/?ref=fb-wnk-1229",
+   "chars": 1104
   }
  ]
 }
