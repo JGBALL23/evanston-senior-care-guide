@@ -653,24 +653,6 @@
    "found_utc": "2026-12-12T06:53Z",
    "not_before_utc": "2026-12-14T15:00Z",
    "note": "12 Dec 07:0xZ (cse_014eaiSaoeFCJMdE2tuhrFBc): the cited page abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html returns the state's 'ABE System Offline' downtime page (Saturday early morning), which the quotation checker read as a readable page; the two NOT FOUND are therefore unproven, not defects. Recheck on a weekday when ABE is up: curl the page, then audit as written. If the page still lacks the words, the audit runs in full."
-  },
-  {
-   "id": "ACQ-883",
-   "task": "Review hospice-in-assisted-living-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:hospice-in-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "build commit 4da0e48 on branch claude/hospice-assisted-living-guide (ACQ-881, cse_014eaiSaoeFCJMdE2tuhrFBc)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/hospice-in-assisted-living-illinois.md with its counts and verdict",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-12T07:03Z"
   }
  ],
  "completed": [
@@ -23485,6 +23467,30 @@
    },
    "lesson": "ftp.ilga.gov omits an intermediate certificate; the bundle in ops/certs fixes curl verification without disabling it.",
    "done_utc": "2026-12-12T07:03Z"
+  },
+  {
+   "id": "ACQ-883",
+   "task": "Review hospice-in-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:hospice-in-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 4da0e48 on branch claude/hospice-assisted-living-guide (ACQ-881, cse_014eaiSaoeFCJMdE2tuhrFBc)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/hospice-in-assisted-living-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-12T07:03Z",
+   "result": "Independent reader agent (fresh context) reviewed hospice-in-assisted-living-illinois at 4da0e48: Quotations checked 15, claims scope-checked 27, scope defects 0, corrections required 0. Verdict: publish-ready. Four recommended additions (75(h) choice of provider; booklet respite copayment; 75(e) notice of significant change; MA plan must help locate a hospice). The reader's quotecheck could not read ftp.ilga.gov (no CA intermediate in its environment) and checked those 8 quotations by WebFetch; the builder's quotecheck read them raw: 14/14 FOUND.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/hospice-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-12T07:06Z"
   }
  ],
  "blocked": [],
@@ -23495,7 +23501,7 @@
   "picked": "ACQ-880 done",
   "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-881 done 2026-12-12T07:03Z: Built guide hospice-in-assisted-living-illinois ('Can my parent get hospice in an Illinois assisted living, and stay there?') as review PR #276 against main fr…",
+ "last_verified_action": "ACQ-883 done 2026-12-12T07:06Z: Independent reader agent (fresh context) reviewed hospice-in-assisted-living-illinois at 4da0e48: Quotations checked 15, claims scope-checked 27, scope defects…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24511,17 +24517,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T07:03Z",
+   "utc": "2026-12-12T07:06Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "productive_min": 6,
-   "current": {
-    "what": "ACQ-883",
-    "since_utc": "2026-12-12T07:03Z"
-   },
+   "productive_min": 7,
    "deliverables": [
-    "guide:PR #276 (4da0e48)"
-   ]
+    "guide:PR #276 (4da0e48)",
+    "stock:retiree and older adults' club +2 (ready 162 of 250)",
+    "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md"
+   ],
+   "stock_ready_last": 162
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29414,7 +29419,7 @@
      273,
      276
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-12T18:49Z",
     "last_planned_utc": "2026-12-12T06:49Z",
     "last_plan_result": "12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
@@ -50979,6 +50984,14 @@
      "added": 4,
      "ready": 160,
      "note": "4 questions to neighbourhood associations (Uptown, North Park, West Edgewater, Wilmette) for Tue 15 Dec, no link"
+    },
+    {
+     "utc": "2026-12-12T07:06Z",
+     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+     "class": "retiree and older adults' club",
+     "added": 2,
+     "ready": 162,
+     "note": "2 question emails (no link): The Village Chicago for 15 Dec, Chicago PrimeTimers for 16 Dec; 3 of the batch left out. Two other classes screened this session (park district and municipal senior programmes; hospital social work, dementia programmes and adult day) gave nothing new: 17 of 18 qualifyin…"
     }
    ],
    "rest_max_hours": 3,
