@@ -143,6 +143,29 @@ const TOUR = 'a[href^="/?tour=form"]';
   await v.ctx.close();
 }
 
+/* 6b. 12 Dec 2026: a guide's own page tag (g-<guide>, the "6 questions"
+       line under the short answer) yields to a TAGGED arrival, so the
+       assessment-start beacon names the post or email that brought the
+       visitor; a search-referrer arrival and a direct visit keep g-. */
+{
+  const ANS = 'a[href^="/?ref=g-medicare"]';
+  let v = await open(MEDICARE + "?ref=hol-lf-1213");
+  let u = await follow(v, ANS);
+  check("tagged arrival replaces the guide's g- tag", u.searchParams.get("ref") === "hol-lf-1213" && u.hash === "#assessment", u.search + u.hash);
+  check("homepage landing counted as hol-lf-1213", v.landed[0] === "hol-lf-1213", JSON.stringify(v.landed));
+  await v.ctx.close();
+
+  v = await open(MEDICARE, { referer: "https://www.google.com/search?q=private" });
+  u = await follow(v, ANS);
+  check("search arrival keeps the guide's g- tag", u.searchParams.get("ref") === "g-medicare", u.search);
+  await v.ctx.close();
+
+  v = await open(MEDICARE);
+  u = await follow(v, ANS);
+  check("direct arrival keeps the guide's g- tag", u.searchParams.get("ref") === "g-medicare", u.search);
+  await v.ctx.close();
+}
+
 /* 7. On the homepage nav.js must NOT turn same-page anchors into reloads. */
 {
   const v = await open("/?ref=fb-wnk-1120");
