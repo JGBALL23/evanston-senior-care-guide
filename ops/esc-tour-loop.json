@@ -653,6 +653,24 @@
    "found_utc": "2026-12-12T06:53Z",
    "not_before_utc": "2026-12-14T15:00Z",
    "note": "12 Dec 07:0xZ (cse_014eaiSaoeFCJMdE2tuhrFBc): the cited page abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html returns the state's 'ABE System Offline' downtime page (Saturday early morning), which the quotation checker read as a readable page; the two NOT FOUND are therefore unproven, not defects. Recheck on a weekday when ABE is up: curl the page, then audit as written. If the page still lacks the words, the audit runs in full."
+  },
+  {
+   "id": "ACQ-885",
+   "task": "Verify the corrections to hospice-in-assisted-living-illinois (commit b12ca81, PR #276)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:hospice-in-assisted-living-illinois:b12ca81",
+   "priority": 1,
+   "evidence": "ACQ-884 commit b12ca81",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-12T07:13Z"
   }
  ],
  "completed": [
@@ -23491,6 +23509,31 @@
     "ref": "ops/reviews/hospice-in-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-12T07:06Z"
+  },
+  {
+   "id": "ACQ-884",
+   "task": "Apply the four recommended additions of ops/reviews/hospice-in-assisted-living-illinois.md to PR #276 (one commit), then one independent verify",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:hospice-in-assisted-living-illinois:additions-1",
+   "priority": 1,
+   "evidence": "reader packet of 12 Dec 2026 (ACQ-883): Recommended additions 1-4",
+   "expected_tour_acquisition_value": "the advice a family acts on is complete before the page goes into the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/hospice-assisted-living-guide with the four additions, every suite and quotecheck passing; 'Corrections applied' line in the packet",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-12T07:07Z",
+   "result": "Applied the four recommended additions of the reader packet to PR #276 in one commit b12ca81 (75(h), respite copayment, 75(e) notice, MA plan locate hospice). Build 89 URLs; test.js 821/821; check-guides 6995/0; paying_nav 385/385; all tools suites pass; direct_inquiry 29/29; simple_first 371/371; quotecheck 18/18 FOUND, 0 unreadable (ILGA intermediate from ops/certs added to the CA bundle, verification on). Verify task added for an independent reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "b12ca81 on claude/hospice-assisted-living-guide (PR #276)"
+   },
+   "done_utc": "2026-12-12T07:13Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -23501,7 +23544,7 @@
   "picked": "ACQ-880 done",
   "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-883 done 2026-12-12T07:06Z: Independent reader agent (fresh context) reviewed hospice-in-assisted-living-illinois at 4da0e48: Quotations checked 15, claims scope-checked 27, scope defects…",
+ "last_verified_action": "ACQ-884 done 2026-12-12T07:13Z: Applied the four recommended additions of the reader packet to PR #276 in one commit b12ca81 (75(h), respite copayment, 75(e) notice, MA plan locate hospice). …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24517,16 +24560,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T07:06Z",
+   "utc": "2026-12-12T07:13Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
-   "productive_min": 7,
+   "productive_min": 13,
    "deliverables": [
     "guide:PR #276 (4da0e48)",
     "stock:retiree and older adults' club +2 (ready 162 of 250)",
-    "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md"
+    "review_packet:ops/reviews/hospice-in-assisted-living-illinois.md",
+    "correction:b12ca81 on claude/hospice-assisted-living-guide (PR #276)"
    ],
-   "stock_ready_last": 162
+   "stock_ready_last": 162,
+   "current": {
+    "what": "ACQ-885",
+    "since_utc": "2026-12-12T07:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"

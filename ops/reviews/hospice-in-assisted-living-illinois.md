@@ -62,3 +62,4 @@ Note (not a correction): the commit message's quotecheck line says 0 unreadable 
 Quotations checked: 15. Claims scope-checked: 27. Scope defects: 0. Corrections required: 0.
 Verdict: publish-ready
 Reader: agent in cse_014eaiSaoeFCJMdE2tuhrFBc
+Corrections applied: claude/hospice-assisted-living-guide b12ca81, 2026-12-12, cse_014eaiSaoeFCJMdE2tuhrFBc (four recommended additions; PR #276)
