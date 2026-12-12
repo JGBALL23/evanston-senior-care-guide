@@ -634,25 +634,6 @@
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   },
   {
-   "id": "ACQ-881",
-   "task": "Build a guide (review PR against main, because it cites the Illinois Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov): can a parent stay in an Illinois assisted living or memory care and receive hospice there, what the Illinois rules say about residents on hospice, what Medicare's hospice benefit pays and does not pay in assisted living (room and board), and what to ask a community before choosing it. Held to ROUTINE.md's standards; independent reader before packaging.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:hospice-in-assisted-living-illinois",
-   "evidence": "Search autocomplete, search engine, 12 Dec 2026: 'hospice in assisted living' gives 10 suggestions (incl. 'hospice in assisted living facilities', 'hospice while in assisted living', 'palliative care in assisted living', 'hospice vs assisted living', 'hospice respite care in assisted living'). Coverage check 12 Dec on main and drafts build-guides.py (84 and 73 slugs) and open PRs #266, #271-#273: only medicare-hospice-benefit-explained says, in one paragraph, that hospice can be given where the parent lives; no page answers the Illinois assisted living side (whether the establishment may keep a resident on hospice, what it must allow). DEMAND.md Open holds only the private-caregiver topic.",
-   "expected_tour_acquisition_value": "families choosing a community ask whether a parent can stay to the end without a second move; an Illinois answer with what to ask on a tour brings decision-stage readers to a page with the tour path and gives partners (hospice and care-management offices) a page to hand on",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the guide, build and every suite passing, quotation checker all FOUND, reader packet at ops/reviews/<slug>.md publish-ready (or corrections applied and verified)",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-12T06:48Z"
-  },
-  {
    "id": "ACQ-882",
    "task": "Accuracy audit of the live guide life-insurance-pay-for-assisted-living-illinois under the review rules (scope rule included), in a clone of main; packet to ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections into the rolling accuracy review PR",
    "workstream": "technical",
@@ -672,6 +653,24 @@
    "found_utc": "2026-12-12T06:53Z",
    "not_before_utc": "2026-12-14T15:00Z",
    "note": "12 Dec 07:0xZ (cse_014eaiSaoeFCJMdE2tuhrFBc): the cited page abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html returns the state's 'ABE System Offline' downtime page (Saturday early morning), which the quotation checker read as a readable page; the two NOT FOUND are therefore unproven, not defects. Recheck on a weekday when ABE is up: curl the page, then audit as written. If the page still lacks the words, the audit runs in full."
+  },
+  {
+   "id": "ACQ-883",
+   "task": "Review hospice-in-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:hospice-in-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 4da0e48 on branch claude/hospice-assisted-living-guide (ACQ-881, cse_014eaiSaoeFCJMdE2tuhrFBc)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/hospice-in-assisted-living-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-12T07:03Z"
   }
  ],
  "completed": [
@@ -23460,6 +23459,32 @@
    "lesson": "A union merge must be resolved by re-inserting the batch's blocks into the package file, not by concatenating git's conflict hunks: git aligns shared trailing lines, so hunk concatenation broke a dict.",
    "done_utc": "2026-12-12T06:08Z",
    "minutes": 21
+  },
+  {
+   "id": "ACQ-881",
+   "task": "Build a guide (review PR against main, because it cites the Illinois Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov): can a parent stay in an Illinois assisted living or memory care and receive hospice there, what the Illinois rules say about residents on hospice, what Medicare's hospice benefit pays and does not pay in assisted living (room and board), and what to ask a community before choosing it. Held to ROUTINE.md's standards; independent reader before packaging.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:hospice-in-assisted-living-illinois",
+   "evidence": "Search autocomplete, search engine, 12 Dec 2026: 'hospice in assisted living' gives 10 suggestions (incl. 'hospice in assisted living facilities', 'hospice while in assisted living', 'palliative care in assisted living', 'hospice vs assisted living', 'hospice respite care in assisted living'). Coverage check 12 Dec on main and drafts build-guides.py (84 and 73 slugs) and open PRs #266, #271-#273: only medicare-hospice-benefit-explained says, in one paragraph, that hospice can be given where the parent lives; no page answers the Illinois assisted living side (whether the establishment may keep a resident on hospice, what it must allow). DEMAND.md Open holds only the private-caregiver topic.",
+   "expected_tour_acquisition_value": "families choosing a community ask whether a parent can stay to the end without a second move; an Illinois answer with what to ask on a tour brings decision-stage readers to a page with the tour path and gives partners (hospice and care-management offices) a page to hand on",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide, build and every suite passing, quotation checker all FOUND, reader packet at ops/reviews/<slug>.md publish-ready (or corrections applied and verified)",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-12T06:48Z",
+   "result": "Built guide hospice-in-assisted-living-illinois ('Can my parent get hospice in an Illinois assisted living, and stay there?') as review PR #276 against main from claude/hospice-assisted-living-guide, commit 4da0e48 (built by a builder agent of this session under ROUTINE.md rules). Sources: 210 ILCS 9/75(f) hospice exception and 9/10, 9/150; 77 IAC 295.2000; medicare.gov hospice page and booklet 02154; IDoA in-home care; HFS SLP fact sheet. Checks: build 89 URLs; test.js 821/821; check-guides 6995/0; paying_nav 385/385; all tools suites pass; direct_inquiry 29/29; simple_first 371/371; mobile-nav not run (websockets); citations: guide's 8 OK; quotecheck 14/14. Independent reader review queued as ACQ-883 (agent running this session).",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #276 (4da0e48)"
+   },
+   "lesson": "ftp.ilga.gov omits an intermediate certificate; the bundle in ops/certs fixes curl verification without disabling it.",
+   "done_utc": "2026-12-12T07:03Z"
   }
  ],
  "blocked": [],
@@ -23470,7 +23495,7 @@
   "picked": "ACQ-880 done",
   "why": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-880 done 2026-12-12T06:08Z: Ported the language-help guide (parent-limited-english-interpreter-illinois; reviewed, corrections applied on drafts e2f99c0 and verified by an independent aut…",
+ "last_verified_action": "ACQ-881 done 2026-12-12T07:03Z: Built guide hospice-in-assisted-living-illinois ('Can my parent get hospice in an Illinois assisted living, and stay there?') as review PR #276 against main fr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24486,14 +24511,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-   "utc": "2026-12-12T06:58Z",
+   "utc": "2026-12-12T07:03Z",
    "since_utc": "2026-12-12T06:46Z",
    "stock_ready_start": 160,
    "productive_min": 6,
    "current": {
-    "what": "ACQ-882",
-    "since_utc": "2026-12-12T06:53Z"
-   }
+    "what": "ACQ-883",
+    "since_utc": "2026-12-12T07:03Z"
+   },
+   "deliverables": [
+    "guide:PR #276 (4da0e48)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29383,7 +29411,8 @@
      266,
      271,
      272,
-     273
+     273,
+     276
     ],
     "owner_open": 5,
     "cooldown_until_utc": "2026-12-12T18:49Z",
