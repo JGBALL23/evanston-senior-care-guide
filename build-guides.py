@@ -6207,7 +6207,7 @@ GUIDES = [
                    "Department&rsquo;s Benefit Access page</a>, and "
                    "eligibility can take up to eight weeks to determine."),
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
-                        "idoa_benefit_access_ridefree"),
+                        "idoa_benefit_access_ridefree", "evanston_senior_social_services"),
         "body": [
             ("What the program actually gives you", [
                 "<p>The Illinois Department on Aging describes Benefit "
@@ -6327,12 +6327,13 @@ GUIDES = [
                 "Illinois Medicaid pays for long-term care</a> or "
                 '<a href="/guides/illinois-community-care-program/">Can my '
                 "parent get paid help at home in Illinois?</a></p>",
-                "<p>If your parent lives in or near Evanston and would rather "
-                "get help in person, "
-                '<a href="/guides/evanston-who-to-call/">who to call in '
-                "Evanston</a> lists local offices, including one that offers "
-                "help working out and applying for benefits and Medicare "
-                "counseling through the Senior Health Insurance Program.</p>",
+                "<p>If your parent lives in Evanston, the City of Evanston&rsquo;s "
+                "Senior Social Services page offers help with applying for or "
+                "renewing Benefit Access by appointment: call "
+                '<a href="tel:+18478662919">847-866-2919</a> or email '
+                "aging@cityofevanston.org. "
+                '<a href="/guides/evanston-who-to-call/">Who to call in '
+                "Evanston</a> lists other local offices for older adults.</p>",
                 "<p>If the real question is whether your parent can still "
                 "get around safely enough for a free bus or train ride to "
                 'matter, the <a href="/">free six-question assessment</a> '
