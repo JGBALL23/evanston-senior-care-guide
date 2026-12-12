@@ -89,6 +89,8 @@ Wed 16 Dec, also: em-1216g07 (Muslim Community Center's Counseling Committee; ca
 
 Wed 16 Dec, also: em-1216s01, em-1216s02 (caregiver support groups: Northwestern Medicine's Parkinson's care partner group and Endeavor Health's virtual stroke support group: one question each about what members ask, no link; PJ26; ops/proposals/caregiver-group-questions-2026-12-12.md). Added 12 Dec 09:50Z; Wed 16 Dec then holds 34 ready emails.
 
+HOLIDAY FOLLOW-UPS (idea 16; added 12 Dec by cse_014eaiSaV1pTmuhgXENen5Kb; ops/proposals/holiday-followups-2026-12-12.md; each a reply in the thread of the first email, and only once /downloads/holiday-visit-first-steps.pdf is live): Wed 16 Dec, after the questions: hol-fu-stmarks-ev, hol-fu-firstcong-ev, hol-fu-jrc-ev, hol-fu-stelisabeths-glc, hol-fu-stlukes-ev, hol-fu-bhbe-wil, hol-fu-atonement-edg. Fri 18 Dec, after the questions: hol-fu-amyisrael-nfd, hol-fu-templejeremiah-nfd, hol-fu-stdavids-glv, hol-fu-ebenezer-chi, hol-fu-immanuel-glv, hol-fu-fumc-ev, hol-fu-holycomforter-ken, hol-fu-stphilip-glv.
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
