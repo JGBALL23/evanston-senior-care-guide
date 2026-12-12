@@ -23940,11 +23940,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-   "utc": "2026-12-12T00:37Z",
+   "utc": "2026-12-12T00:38Z",
    "since_utc": "2026-12-12T00:12Z",
    "stock_ready_start": 79,
    "stock_ready_last": 94,
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "stock:retiree and older adults' club +6 (ready 85 of 150)",
     "lab:assets built task:ACQ-859",
@@ -29111,9 +29111,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-10T00:44Z",
-    "next_check_utc": "2026-12-12T00:44Z",
-    "last_result": "Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready posts. 7-day genuine visitors 10: 3 Dec search 1; 7 Dec 3 (em-1207vb partner email, Google, direct); 8 Dec 6 (em-1207vn and em-1207q partner …",
+    "last_checked_utc": "2026-12-12T00:38Z",
+    "next_check_utc": "2026-12-14T00:38Z",
+    "last_result": "Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 Dec 3, 8 Dec 6, 9 Dec 3, 10 Dec 1, 11 Dec 1; 5-6 Dec 0). By channel: partner emails 3 (em-1207vb, em-1207vn, em-1207q; the em-1207q visitor …",
     "last_added": 0
    },
    {
@@ -29238,6 +29238,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-12T00:38Z channel-yield +0: Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 …",
    "2026-12-11T21:13Z operator-next +0: Rewrote ops/operator/NEXT.md for the next block from state.json (11 Dec block: 50 emails shipped 15:26-15:49Z, 1 bounce, fb-nsh-1210 pending admins), growth.js…",
    "2026-12-11T17:33Z asset-gaps +0: 11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ i…",
    "2026-12-11T17:32Z publish-ready +0: 11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (cl…",
@@ -29296,8 +29297,7 @@
    "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…",
    "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
    "2026-12-07T06:47Z live-accuracy +0: 7 Dec 2026: quotecheck --all on main 593fb3c: 79 live guides, 1,183 quotations. First pass 1,114 FOUND; every miss sat on ilga.gov pages, unreadable here (TLS:…",
-   "2026-12-07T05:56Z asset-gaps +0: 7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local quer…",
-   "2026-12-07T05:56Z publish-ready +0: 7 Dec 2026: no page on drafts that is not on main; nothing qualifies for packaging. Package #214 (second cut 05:55Z) already carries every verified review PR."
+   "2026-12-07T05:56Z asset-gaps +0: 7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local quer…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
