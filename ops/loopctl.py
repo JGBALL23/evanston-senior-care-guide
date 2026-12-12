@@ -136,7 +136,15 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.9.1 (12 Dec 2026)"
+HELPER_VERSION = "4.9.2 (12 Dec 2026)"
+# v4.9.2: THE STOCK BY SENDING DAY. At 04:35Z on 12 Dec 133 items were ready, but dated so that Monday had 49,
+# Tuesday 14, Wednesday 19, Thursday 17 and Friday 13: a total near its target and four sending days of five
+# two thirds empty. The operator sends up to per_weekday on each weekday at about 15:10 UTC, and an item goes
+# out on or after its not_before day. So the stock is counted the way it will be sent: each of the next
+# planner/stock/days_ahead sending days takes up to per_weekday of the items dated on or before it, what is
+# left over rolls to the next day, and the stock is short while any of those days is not full. status shows
+# by_day and fill_first, the nearest day that is short: new items are dated for it.
+STOCK_DAYS_AHEAD, STOCK_PER_DAY, STOCK_SEND_MIN = 3, 50, 15 * 60 + 10
 # v4.9.1, AFTER THE FIRST LIVE HOURS (11 Dec 23:27Z to 12 Dec 02:40Z: four sessions back to back, 35 emails
 # written for the operator, two strategies opened, four pull requests). What the worker did with the rests:
 #   - it rested the stock for eight and a half hours after ONE class failed that day (club sites answered 403),
@@ -502,11 +510,14 @@ def stock_view(d, now, room=True):
     pl = d.get("planner") or {}
     sk = pl.get("stock") if isinstance(pl.get("stock"), dict) else {}
     enabled = bool(sk.get("enabled")) and bool(pl.get("enabled", True))
-    target = sk.get("target_ready")
-    target = target if isinstance(target, int) and not isinstance(target, bool) and target > 0 else STOCK_TARGET_DEFAULT
-    ready, by_class, unreadable = None, {}, None
+    per_day = sk.get("per_weekday")
+    per_day = per_day if isinstance(per_day, int) and not isinstance(per_day, bool) and per_day > 0 else STOCK_PER_DAY
+    ahead = sk.get("days_ahead")
+    ahead = ahead if isinstance(ahead, int) and not isinstance(ahead, bool) and 1 <= ahead <= 10 else STOCK_DAYS_AHEAD
+    target = per_day * ahead
+    ready, by_class, unreadable, dates = None, {}, None, []
     if enabled and PATHS.get("_stock") is not None:
-        ready, by_class, unreadable = PATHS["_stock"]      # read once per call of the helper
+        ready, by_class, unreadable, dates = PATHS["_stock"]      # read once per call of the helper
     elif enabled:
         try:
             with open(PATHS.get("growth") or "ops/growth.json", encoding="utf-8") as fh:
@@ -516,9 +527,28 @@ def stock_view(d, now, room=True):
             for i in items:
                 k = short(str(i.get("class") or i.get("type") or "other"), 40)
                 by_class[k] = by_class.get(k, 0) + 1
+                dates.append(str(i.get("not_before_utc") or "")[:10])
         except Exception as e:
             unreadable = short(str(e), 120)
-        PATHS["_stock"] = (ready, by_class, unreadable)
+        PATHS["_stock"] = (ready, by_class, unreadable, dates)
+    # the sending days ahead: weekdays, today included until the operator's block (about 15:10 UTC), without the
+    # days in planner/stock/no_send_days
+    skip = sk.get("no_send_days") if isinstance(sk.get("no_send_days"), list) else []
+    day, days = now.date(), []
+    if now.hour * 60 + now.minute >= STOCK_SEND_MIN:
+        day += dt.timedelta(days=1)
+    while len(days) < ahead:
+        if day.weekday() < 5 and day.isoformat() not in skip:
+            days.append(day.isoformat())
+        day += dt.timedelta(days=1)
+    by_day, carried, idx, ordered = {}, 0, 0, sorted(dates)      # an undated item counts for the first day
+    for dd in days:
+        while idx < len(ordered) and ordered[idx] <= dd:
+            idx, carried = idx + 1, carried + 1
+        by_day[dd] = min(carried, per_day)
+        carried -= by_day[dd]
+    shortfall = sum(per_day - v for v in by_day.values())
+    fill_first = next((dd for dd in days if by_day[dd] < per_day), None)
     rest = parse_ts(sk.get("rest_until_utc"))
     rest_set = parse_ts(sk.get("rest_set_utc"))
     max_h = sk.get("rest_max_hours")
@@ -528,11 +558,13 @@ def stock_view(d, now, room=True):
         # than max_h hours; one without its moment of declaration is not honoured
         rest = min(rest, rest_set + dt.timedelta(hours=max_h)) if rest_set is not None else None
     resting = rest is not None and rest > now
-    wanted = enabled and ready is not None and ready < target
+    wanted = enabled and ready is not None and shortfall > 0
     due = wanted and bool(room) and not resting
     return {"enabled": enabled, "due": due, "starts_sessions": due, "wanted": wanted and not resting,
-            "ready": ready, "target": target, "short_by": (target - ready) if wanted else 0,
-            "per_weekday": sk.get("per_weekday"),
+            "ready": ready, "target": target, "short_by": shortfall if wanted else 0,
+            "per_weekday": per_day, "by_day": by_day if ready is not None else None,
+            "fill_first": fill_first if (ready is not None and wanted) else None,
+            "later_than_these_days": (len(ordered) - idx) if ready is not None else None,
             "by_class": dict(sorted(by_class.items(), key=lambda kv: -kv[1])[:8]),
             "resting_until": fmt(rest) if (wanted and resting) else None,
             "rest_reason": short(sk.get("rest_reason") or "", 200) if (wanted and resting) else None,
@@ -795,7 +827,7 @@ def eligible_work(st):
     if st.get("ready"):
         w.append("ready tasks: " + ", ".join(str(t.get("id")) for t in st["ready"][:6]))
     if (st.get("stock") or {}).get("starts_sessions"):
-        w.append("operator stock: %s ready of %s" % (st["stock"]["ready"], st["stock"]["target"]))
+        w.append("operator stock: short by %s (first day to fill: %s)" % (st["stock"]["short_by"], st["stock"].get("fill_first")))
     if st.get("recheck_due"):
         w.append("rechecks: " + ", ".join(str(t.get("id")) for t in st["recheck_due"][:6]))
     if st.get("open_items"):
@@ -1799,8 +1831,10 @@ def main():
                                                                skv["ready"], skv["target"]))
         save(target, d)
         out({"ok": True, "class": args[0], "added": grew, "ready": skv["ready"], "target": skv["target"], "minutes": mins,
-             "now": ("next batch, another class: start stock:<class>" if skv["ready"] < skv["target"] else
-                     "the stock is at its target: go on with project steps and the lab")})
+             "by_day": skv.get("by_day"), "short_by": skv.get("short_by"), "fill_first": skv.get("fill_first"),
+             "now": (("next batch, another class (start stock:<class>), dated for %s: that sending day is the nearest one "
+                      "still short" % skv.get("fill_first")) if skv.get("wanted") else
+                     "every sending day ahead is full: go on with project steps and the lab")})
 
     if cmd == "project-discover":
         pl = d.setdefault("planner", {})
@@ -2144,8 +2178,8 @@ def main():
                  "elapsed_minutes": elapsed, "floor_minutes": floor_t}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["stock"]["due"]:
             out({"refused": True, "wrote": "nothing",
-                 "reason": "OPERATOR STOCK is short: %s prepared items are ready for the operator and the target is %s "
-                           "(planner/stock; the operator sends up to %s each weekday and nothing else reaches people). "
+                 "reason": "OPERATOR STOCK is short by %s: the operator sends up to %s each weekday and nothing else "
+                           "reaches people. Ready by sending day: %s; date new items for %s first (planner/stock). "
                            "Before closing with %s, write the next batch as stock.how says and commit it. One class that "
                            "fails today is no reason to stop: take the next class. Only when three classes in a row gave "
                            "nothing, rest the stock with the reason: set planner/stock/rest_until_utc '\"<UTC, at most %d "
@@ -2154,9 +2188,10 @@ def main():
                            "with --stop-reason time; if your working context is too large, --stop-reason context-full; "
                            "if a usage limit, a store error or a refused permission stops it, --stop-reason usage-limit, "
                            "store-error or permission-refused (a usage limit: put the words usage limit in OUTCOME). "
-                           "Never pad the stock." % (st["stock"]["ready"], st["stock"]["target"],
-                                                    st["stock"].get("per_weekday") or 50, a.stop_reason, STOCK_REST_MAX_H),
-                 "stock": {k: st["stock"][k] for k in ("ready", "target", "short_by", "by_class", "how")}}, 6)
+                           "Never pad the stock." % (st["stock"]["short_by"], st["stock"].get("per_weekday") or 50,
+                                                    json.dumps(st["stock"].get("by_day")), st["stock"].get("fill_first"),
+                                                    a.stop_reason, STOCK_REST_MAX_H),
+                 "stock": {k: st["stock"][k] for k in ("ready", "target", "short_by", "by_day", "fill_first", "by_class", "how")}}, 6)
         # SIX OPEN (supervising session, 3 Dec 2026, on Joseph's standing yes of 2 Dec): sessions kept closing with
         # no-worthwhile-work and no open frontier question, so Make backed off for up to 4.4 hours while the usage
         # reserve had room (rolling 24 h 8.6 of 20 h on 3 Dec). ADD7 and LEARN.md ask for six open questions before
@@ -2440,7 +2475,7 @@ def main():
         out({"next": nxt, "wake_minutes": wake, "done": a.done, "eligible_left": st["eligible"],
              "next_work": next_work, "wake_utc": st.get("wake_utc"),
              "project_discovery": {k: st["project_discovery"][k] for k in ("lenses_due", "waiting_for", "this_session")},
-             "stock": {k: st["stock"][k] for k in ("ready", "target", "due", "resting_until")},
+             "stock": {k: st["stock"][k] for k in ("ready", "target", "due", "short_by", "by_day", "fill_first", "resting_until")},
              "discovery_room": bool(st["fallback"]["room"]),
              "next_due_utc": st["next_due_utc"], "budget": bud, "sessions_24h": sessions_24h,
              "handoff_tasks_for_next_session": [t.get("id") for t in blocked_here],
