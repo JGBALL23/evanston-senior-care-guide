@@ -13,3 +13,7 @@ For the supervising session (decision of 12 Dec 2026 09:55Z, ops/operator/NEXT.m
 | New Trier Township | Winnetka (serves Wilmette to Glencoe) | township senior services (never written to) | https://www.newtriertownship.com/ | 12 Dec 2026, cse_014eaiSeqsKJDKTcep7K5JdS (Cloudflare 403 to curl and to a web fetch) |
 
 Also seen 12 Dec, with a care ministry but no role address on the site (a telephone or a staff member's own mailbox only), so not for email: Our Lady of Perpetual Help (Glenview), Saints Joseph & Francis Xavier (Wilmette), St. Patrick (Lake Forest).
+
+Seen 12 Dec 2026 by cse_014eaiScHoSKKwGoJ3RSdEg4 (park districts' older-adult programmes, never written to; 403 to curl):
+| Morton Grove Park District | Morton Grove | park district older-adult programme | https://mortongroveparks.com/ | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+| Park District of Highland Park | Highland Park | park district older-adult programme | https://www.pdhp.org/ | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
