@@ -49,6 +49,7 @@ export const QUOTES = [
   "If you have specific concerns about your health, you should schedule a separate appointment to discuss those",
   "When you have an assessment, you can bring someone with you (like a spouse, friend, or caregiver) to help listen to information and answer questions.",
   "evaluate your needs and answer your questions",
+  "To get information about services in another state, please visit the Eldercare Locator for helpful resources and contacts.",
 ];
 // The numbers on the sheet; the test checks each one is on the guide page.
 export const NUMBERS = ["1-800-252-8966", "1-866-800-1409", "711"];
@@ -94,7 +95,7 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 <p>Keep it factual and short. It gives the doctor something concrete to work from, and lets brothers and sisters who were not there see the same picture.</p>
 
 <h2>2. BOOK THE DOCTOR</h2>
-<p><span class="tick"></span>Medicare Part B covers a yearly &ldquo;Wellness&rdquo; visit once every 12 months, in which the provider will ${q(QUOTES[0])}<sup>1</sup></p>
+<p><span class="tick"></span>Medicare Part B covers a yearly &ldquo;Wellness&rdquo; visit once every 12 months if your parent is eligible (a first Wellness visit can&rsquo;t take place within 12 months of Part B enrollment or the &ldquo;Welcome to Medicare&rdquo; preventive visit); in it the provider will ${q(QUOTES[0])}<sup>1</sup></p>
 <p><span class="tick"></span>What you noticed is a specific concern. Medicare.gov: ${q(QUOTES[1])}.<sup>1</sup> Ask for a separate appointment to discuss it.</p>
 <p><span class="tick"></span>Go with your parent and bring these notes: ${q(QUOTES[2])}<sup>2</sup></p>
 <p>Costs are on the Medicare.gov pages; a parent in a Medicare Advantage plan should ask the plan.</p>
@@ -102,6 +103,7 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 <h2>3. MAKE ONE CALL: ILLINOIS SENIOR HELPLINE</h2>
 <p><span class="num">1-800-252-8966</span> &nbsp;Monday to Friday, 8:30 a.m. to 5:00 p.m.; 711 for Illinois Relay. Staff can ${q(QUOTES[3])} and connect you with local care coordination services.<sup>3</sup></p>
 <p>Have ready: your parent&rsquo;s name, age and address; the services they already receive; daytime telephone numbers.<sup>3</sup></p>
+<p>The HelpLine and these programs are for people who live in Illinois. For a parent in another state, the HelpLine page says: ${q(QUOTES[4])}<sup>3</sup></p>
 
 <h2>4. IF YOU ARE WORRIED ABOUT SAFETY</h2>
 <p><span class="num">1-866-800-1409</span> &nbsp;Adult Protective Services Hotline, statewide, 24 hours: abuse, neglect, exploitation or self-neglect of an adult 60 or older living in the community in Illinois; 711 for Illinois Relay.<sup>4</sup> For a parent in a nursing home, the guide to reporting elder abuse on this site covers the other hotline.</p>
