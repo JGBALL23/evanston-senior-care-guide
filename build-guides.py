@@ -1184,6 +1184,20 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
     "va_pgcss": ('VA.gov — The Program of General Caregiver Support Services',
                 'https://www.va.gov/the-program-of-general-caregiver-support-services/'),
+    # Pets guide, 12 Dec 2026 (ESCG worker ACQ-865): the assisted living
+    # code's rule for establishments that allow animals, read on ilga.gov, and
+    # the Illinois Department of Human Rights guidebook on reasonable
+    # accommodations (sections 2, 5, 7 and 9), read on dhr.illinois.gov.
+    "iac_295_9040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.9040 \u2014 Environmental Requirements (Assisted Living and Shared Housing Establishment Code)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950I90400R.html'),
+    "idhr_ra_s2": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 2: Housing Professionals Responsible for Following Fair Housing Laws',
+                   'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-2--housing-professionals-responsible-for-following-fair-.html'),
+    "idhr_ra_s5": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 5: Reasonable Accommodations and Modifications',
+                   'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-5-reasonable-accommodations-and-modifications-.html'),
+    "idhr_ra_s7": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 7: Complex Issues (7D: Assistance Animals)',
+                   'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-7-complex-issues.html'),
+    "idhr_ra_s9": ('Illinois Department of Human Rights \u2014 Guidebook on Reasonable Accommodations and Modifications, Section 9: Legal Remedies',
+                   'https://dhr.illinois.gov/compliance/real-estate-and-housing/real-estate/reasonable-accommodations-and-modifications-guide/section-9-legal-remedies.html'),
 }
 
 
@@ -17254,6 +17268,135 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "pets-assisted-living-illinois",
+        "bridge": ("Whether the pet can come is one question on the tour; whether "
+                   "assisted living is the right level of care is the one to "
+                   "settle first."),
+        "reviewed": "2026-12-12",
+        "title": "Can Your Parent Bring a Pet to Assisted Living in Illinois?",
+        "h1": "Can my parent bring a dog or cat into an Illinois assisted living?",
+        "desc": ("What Illinois requires of an assisted living that allows pets, "
+                 "why an assistance animal is not a pet under fair housing law, "
+                 "and what to ask on the tour."),
+        "intent": "can my parent bring a pet to assisted living in Illinois",
+        "answer": ("Illinois&rsquo;s assisted living code does not make an "
+                   "establishment accept pets; it sets the conditions when one "
+                   "does: the animals must be controlled to protect residents and "
+                   "keep the place clean, and licensed and vaccinated under local "
+                   "ordinances. An <strong>assistance animal</strong> that a "
+                   "parent needs because of a disability is different: the "
+                   "Illinois Department of Human Rights says assistance animals "
+                   "are not pets, and it lists assisted living facilities among "
+                   "the housing providers that must follow fair housing laws. "
+                   "Ask each community for its written pet policy on the tour."),
+        "sources": srcs("iac_295_9040", "idhr_ra_s2", "idhr_ra_s5", "idhr_ra_s7",
+                        "idhr_ra_s9"),
+        "body": [
+            ("What Illinois requires when an assisted living allows pets", [
+                "<p>The rules for licensed assisted living and shared housing "
+                "establishments in Illinois are in Part 295 of the Illinois "
+                "Administrative Code. Its section on environmental requirements "
+                "has one paragraph on animals: &ldquo;If the establishment allows "
+                "pets or animals, they shall be&rdquo; &ldquo;Controlled to "
+                "prevent endangering the residents and to maintain "
+                "sanitation&rdquo; and &ldquo;Licensed and vaccinated consistent "
+                "with local ordinances&rdquo;.</p>",
+                "<p>The rule starts with &ldquo;If&rdquo;. It sets conditions for "
+                "an establishment that allows animals; it does not say that an "
+                "establishment must allow them. So whether your parent&rsquo;s "
+                "dog or cat can move in, how many animals and of what size, and "
+                "who looks after them are set by each community&rsquo;s own "
+                "policy. Ask for that policy in writing before you decide.</p>",
+            ]),
+            ("An assistance animal is not a pet", [
+                "<p>Different rules apply when your parent needs the animal "
+                "because of a disability. The Illinois Department of Human "
+                "Rights publishes a guidebook for housing providers on reasonable "
+                "accommodations. It says: &ldquo;Individuals, corporations, "
+                "associations, and other entities involved in housing and "
+                "residential lending are responsible for knowing and following "
+                "fair housing laws and other laws that pertain to equal access to "
+                "housing.&rdquo; Its list of examples includes assisted living "
+                "facilities and nursing homes.</p>",
+                "<p>The guidebook uses the term assistance animal for any animal "
+                "that performs tasks or provides emotional support to lessen the "
+                "effect of a disability, and it gives as an example of a "
+                "reasonable accommodation allowing a resident with a disability "
+                "to keep an assistance animal in a building that does not allow "
+                "pets. It says assistance animals are not subject to a housing "
+                "provider&rsquo;s pet rules, &ldquo;including pet fees, special "
+                "security deposits, or related pet costs.&rdquo; It also says: "
+                "&ldquo;A housing provider may not apply size and weight "
+                "limitations to assistance animals.&rdquo; and &ldquo;Assistance "
+                "animals do not need any special certification or "
+                "training.&rdquo;</p>",
+                "<p>The community can still ask some things. The guidebook says: "
+                "&ldquo;A housing provider can ask for proof that the assistance "
+                "animal was vaccinated and require that it be housebroken.&rdquo; "
+                "and &ldquo;The resident is responsible for supervising the "
+                "assistance animal and must always maintain full control of the "
+                "assistance animal by use of a leash, a carrier, or voice.&rdquo; "
+                "It also says a housing provider may refuse a particular animal "
+                "that poses a direct threat, judged on objective evidence about "
+                "that animal&rsquo;s actual conduct.</p>",
+            ]),
+            ("How to ask, and what the community may ask for", [
+                "<p>A family member can make the request. The guidebook says: "
+                "&ldquo;Moreover, the request can be made by a family member or "
+                "person acting on behalf of the person with a disability.&rdquo; "
+                "and &ldquo;There is no particular form a resident must use to "
+                "request an accommodation or modification.&rdquo; Making the "
+                "request in writing gives you a record of the date.</p>",
+                "<p>When the need for the animal is not obvious, the community "
+                "may ask for information. The guidebook says: &ldquo;If the "
+                "disability is not apparent or known, the housing provider may "
+                "request information to verify the disability, such as a letter "
+                "from a medical professional, social service provider, the Social "
+                "Security Administration, or other reliable third-party.&rdquo; "
+                "It adds: &ldquo;The housing provider may not ask a resident to "
+                "disclose a specific diagnosis or provide his or her entire "
+                "medical history.&rdquo;</p>",
+                "<p>If a request is refused, the guidebook says: &ldquo;Sheer "
+                "reluctance to allow an exception to the rules is not a valid "
+                "reason to deny an accommodation.&rdquo; On deadlines it says: "
+                "&ldquo;A person wishing to file a discrimination complaint with "
+                "the U.S Department of Housing and Urban Development (HUD) or with "
+                "the Illinois Department of Human Rights (IDHR) can do so within "
+                "one year of the violation.&rdquo;</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>Do residents keep pets here, and is the pet policy written "
+                "into the residency contract? May we have a copy?</li>"
+                "<li>Which animals, how many and what size are allowed, and are "
+                "there fees or a deposit for a pet?</li>"
+                "<li>Who walks, feeds and cleans up after the animal if our parent "
+                "cannot, and is that a service you offer or one we arrange?</li>"
+                "<li>What proof of licensing and vaccination do you need?</li>"
+                "<li>What happens to the pet if our parent moves to a different "
+                "part of the community, such as memory care, or spends some time "
+                "in hospital?</li>"
+                "<li>If our parent needs an assistance animal, how do we ask, and "
+                "how long does your answer usually take?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every community you visit, so the "
+                "answers can be compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you compare what each "
+                "community charges, pet fees included, and <a href=\"/guides/"
+                "how-long-to-move-into-assisted-living-illinois/\">how long a "
+                "move into assisted living takes</a> sets out the steps. If you "
+                "are not yet sure which level of care your parent needs, the "
+                "<a href=\"/\">free six-question assessment</a> on this site asks "
+                "for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -17886,8 +18029,10 @@ RELATED = {
         "illinois-parent-refuses-to-move-guardianship",
         "dementia-evaluation-parent-illinois",
         "home-care-or-assisted-living-illinois"],
+    # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
+    # checklist here (the checklist keeps three other inbound links).
     "how-long-to-move-into-assisted-living-illinois": [
-        "assisted-living-quote-checklist-illinois",
+        "pets-assisted-living-illinois",
         "illinois-supportive-living-program",
         "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
@@ -17918,9 +18063,11 @@ RELATED = {
     # move-timing guide (replacing the inspection records guide, which keeps 3
     # inbound) and the who-to-call guide (replacing the elder abuse guide, which
     # keeps 4).
+    # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
+    # checklist here (the checklist keeps four other inbound links).
     "parent-belongings-moving-assisted-living-evanston": [
         "how-long-to-move-into-assisted-living-illinois",
-        "assisted-living-quote-checklist-illinois",
+        "pets-assisted-living-illinois",
         "evanston-who-to-call"],
     # 4 Dec 2026 (ESCG worker ACQ-601): the lonely-parent guide, named from
     # the home-delivered meals guide (replacing the caregiver support
@@ -17987,6 +18134,12 @@ RELATED = {
         "call-medicare-for-parent-authorization",
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship"],
+    # Pets guide, 12 Dec 2026 (ESCG worker ACQ-865): named from the move-in
+    # timeline and belongings guides.
+    "pets-assisted-living-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "how-long-to-move-into-assisted-living-illinois",
+        "parent-belongings-moving-assisted-living-evanston"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -18766,6 +18919,11 @@ CARDS = {
         "Brothers and sisters disagree about a parent's care",
         "How to hold the family meeting: what to settle, the Illinois papers "
         "that decide who can sign, and help for a sibling in another state."),
+    "pets-assisted-living-illinois": (
+        "Checking a community",
+        "Can your parent bring a pet to assisted living?",
+        "What Illinois requires when an assisted living allows pets, why an "
+        "assistance animal is not a pet, and what to ask on the tour."),
 }
 
 
