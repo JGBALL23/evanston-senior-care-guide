@@ -21,3 +21,14 @@ Seen 12 Dec 2026 by cse_014eaiScHoSKKwGoJ3RSdEg4 (park districts' older-adult pr
 | Niles Township High School District 219, Human Resources | Skokie | employer benefits desk | https://www.niles219.org/departments/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
 | New Trier Township High School, Human Resources | Winnetka | employer benefits desk | https://www.newtrier.k12.il.us/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
 | Glenbrook High Schools District 225, Human Resources | Glenview | employer benefits desk | https://www.glenbrook225.org/departments/human-resources | 12 Dec 2026, cse_014eaiScHoSKKwGoJ3RSdEg4 (403 to curl) |
+
+## Read by the supervising session, 12 Dec 2026 (16:00 to 16:20 UTC, in the owner's browser)
+
+Six opened; one email written. The list is not a reserve: most of what could not be read by a worker has no route or no care ministry either. Before adding a site here, check that the domain belongs to the organisation named.
+
+- New Trier Township: no senior desk of its own (it funds agencies; its resource page points to 2-1-1 and to its agency partner directory); no general address, only staff mailboxes and a contact form. One email written to the General Assistance office: em-1217t01 (ops/proposals/walled-sites-read-2026-12-12.md), from 17 Dec.
+- Park District of Highland Park: a general address, but no older-adult programme on its site (its own search for older adults finds nothing). Not written to.
+- St. Athanasius: the domain listed belongs to an Orthodox church of that name elsewhere, not to the Evanston parish. Find the parish's own site before it comes back to this list.
+- North Shore Congregation Israel: its support page sends members to the clergy through a confidential form and to staff of a family service agency; the congregation prints no general address. Not for email.
+- Glenview Community Church: a general office address, but the site shows no care ministry (senior luncheons are the only mention of older members). An event is not a fact to write from: not written to.
+- Not opened: Congregation Solel, Mary Seat of Wisdom, Sukkat Shalom, Morton Grove Park District and the four school-district human resources pages. They wait for a day whose sends are not covered.
