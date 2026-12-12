@@ -632,6 +632,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-865",
+   "task": "Build a guide as a review pull request against main (it cites ilga.gov, which the drafts gate lacks): 'Can my parent bring a dog or cat into assisted living in Illinois?' What Illinois requires of an assisted living or shared housing establishment that allows animals (77 Ill. Adm. Code 295.9040(m), read on ilga.gov), that the rule does not require an establishment to allow pets (say only what the source says), assistance animals as a disability accommodation and what may and may not be charged or required (Illinois Department of Human Rights reasonable accommodations guide, dhr.illinois.gov, and the Assistance Animal Integrity Act on ilga.gov), and the questions to ask on a tour (whether pets live there, species/size/number limits, who walks and feeds the animal if the parent cannot, what happens if the parent moves to memory care or a nursing home, the cost) as questions, never as claims about any community. Names no community, ranks nothing, standard tour shortcut and disclosure for a tour link. If no allowed-host page supports a claim, leave it out.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:pets-assisted-living-illinois",
+   "evidence": "Search-presence finding 12 Dec 2026: the results page for 'pet friendly assisted living Evanston IL' shows only directories (caring.com Evanston pets-allowed listings, after55.com Evanston pet-friendly filter, seniorliving.org, seniorly.com) and no Illinois rule or family-facing answer; Illinois has a written rule (77 Ill. Adm. Code 295.9040(m), 'If the establishment allows pets or animals, they shall be: 1) Controlled to prevent endangering the residents and to maintain sanitation; and 2) Licensed and vaccinated consistent with local ordinances.', read on ilga.gov 12 Dec 2026) and IDHR publishes assistance-animal housing guidance (dhr.illinois.gov reasonable accommodations guide, sections 7 and 8, found 12 Dec 2026). main and drafts build-guides.py, DEMAND.md and open PRs read 12 Dec 2026: no guide or topic on pets or assistance animals (the only mentions are a holiday-visit line and a shopping line).",
+   "expected_tour_acquisition_value": "A pet is a common reason an older adult refuses or delays a move; a family who learns what Illinois allows and what to ask can put the pet question on the tour instead of ruling communities out unseen. Moves tour-form views from families at a decision; page ladder: decision-stage question with Evanston-specific directory demand.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/pets-assisted-living-guide with the guide built by build-guides.py, every quotation FOUND by quotecheck, the five checks and all suites passing, an independent reader's packet at ops/reviews/pets-assisted-living-illinois.md with counts and verdict, and any corrections applied and verified",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-12T01:45Z"
   }
  ],
  "completed": [
@@ -24050,9 +24069,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T01:42Z",
+   "utc": "2026-12-12T01:45Z",
    "since_utc": "2026-12-12T01:42Z",
-   "stock_ready_start": 97
+   "stock_ready_start": 97,
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -29594,9 +29614,29 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-12T01:46Z",
-   "empty_streak": 4,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-12T01:45Z",
+     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+     "key": "search-pet-friendly-assisted-living-evanston",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 12 Dec 2026: results page for 'pet friendly assisted living Evanston IL' (directories only: caring.com, after55.com, seniorliving.org, seniorly.com; no Illinois rule answer); ilga.gov 77 Ill. Adm. Code 295.9040(m) (AL pets rule); results for Part 300 pets (no nursing home pet section found); dhr.illinois.gov assi…"
+    },
+    {
+     "utc": "2026-12-12T01:45Z",
+     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
+     "key": "needs-care-home-closure-near-evanston",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 12 Dec 2026: web results for 2026 care-home closures near Evanston/North Shore (none found; closures in other states and central Illinois; Brookdale Lake View Chicago closure dated 20 Aug 2025 on cbsnews.com) and ilga.gov P.A. 104-0509 (eff. 1 Jan 2027: Ombudsman added to closure notice for AL, MC/DD, ID/DD). Can…"
+    },
     {
      "utc": "2026-12-12T01:41Z",
      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
@@ -31216,28 +31256,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: IHHC finder (not found; FCA listing only), IDPH home health directory page (data.illinois.gov links 404), CMS Care Compare home health dataset 6jpm-sxkc via the data.cms.gov API (531 IL agencies; 69 in Evanston and adjacent towns; class shipped 1, no reply). Held by growth.json ready_stock_hold (32 re…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:47Z",
-     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-     "key": "frontier-f801",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Scanlan, 'The nut graf tells the reader what the writer is up to', Poynter 2003 (WebFetch). Read the openings of 4 live guides on main 209f38e (VA caregiver, FIDE SNP, Medicare Savings, elder abuse): each leads with the answer; the FIDE SNP guide already gives the why-now (7 Dec). The nut graf fits sc…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:47Z",
-     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-     "key": "frontier-f800",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Duplicate found on starting, 4 Dec 2026: funeral homes' pre-planning paths were already walked in F29 (1 Dec, watch) and F67 (2 Dec, drop: printable prep, resources first, named person, no-pressure line, the first two already on our path), and aftercare in F300 and F531. No new source read; the opener's duplicate chec…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
