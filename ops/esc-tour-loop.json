@@ -23637,10 +23637,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T08:38Z",
-  "event": "Make controller: completion of cse_014eaiSbWnWQZhrRpt1HMeYS",
-  "picked": "ACQ-881 done, ACQ-883 done, ACQ-884 done, ACQ-885 done (reopened), ACQ-886 done, ACQ-515 waiting_on_data, ACQ-882 waiting_on_data, ACQ-887 waiting_on_data",
-  "why": "Worked: hospice guide built, reviewed, corrected, verified (PR #276) and added to package #274; 33 question emails for 15-23 Dec; X09 read; ACQ-887; stopped: context-full; resume: next session at once (stock short 81)"
+  "utc": "2026-12-12T09:15Z",
+  "event": "Make controller: completion of cse_014eaiSaoeFCJMdE2tuhrFBc",
+  "picked": "ACQ-888 done, ACQ-889 done",
+  "why": "Worked: holiday-visit printable PR #277 built, reader-checked (1 scope fix, verified) and added to package #274 (fourth cut); 1 stock email (16 Dec). stopped: context-full; resume: next session takes lab lens competitors"
  },
  "last_verified_action": "ACQ-889 done 2026-12-12T09:10Z: Second independent reader agent checked commit b059d2a (PR #277): the corrected Wellness-visit sentence now carries Medicare.gov's eligibility condition and fi…",
  "last_stop": {
@@ -24657,24 +24657,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdJuhaVAdzihL3DQNr",
-   "utc": "2026-12-12T09:15Z",
-   "since_utc": "2026-12-12T08:39Z",
-   "stock_ready_start": 191,
-   "stock_ready_last": 192,
-   "productive_min": 9,
-   "deliverables": [
-    "stock:congregation +1 (ready 192 of 250)",
-    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
-    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
-    "project:PJ15 measure",
-    "lab:assets built pr:277, step:PJ15"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
+    "start_utc": "2026-12-12T08:39Z",
+    "end_utc": "2026-12-12T09:15Z",
+    "launch": "completion of cse_014eaiSaoeFCJMdE2tuhrFBc",
+    "outcome": "Worked: holiday-visit printable PR #277 built, reader-checked (1 scope fix, verified) and added to package #274 (fourth cut); 1 stock email (16 Dec). stopped: context-full; resume: next session takes lab lens competitors",
+    "done": 2,
+    "changed": 6,
+    "tasks": "ACQ-888 done, ACQ-889 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-12T11:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.2,
+    "budget_used_hours_7d": 20.5,
+    "productive_min": 9,
+    "deliverables": [
+     "stock:congregation +1 (ready 192 of 250)",
+     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+     "project:PJ15 measure",
+     "lab:assets built pr:277, step:PJ15"
+    ],
+    "stop_reason": "context-full",
+    "considered": "stock: congregations +1 (MCC; about 25 mosque and synagogue domains, most walled), civic and service clubs 0 (Kiwanis bot wall; Lions personal mailbox), estate-sale and downsizing 0; stock rested to 11:44Z. Lab lens assets: top-10 no-click pages held by the 28-day rule (PR #198 and ladder changes); idea 9 already built (PR #266); built PJ15 printable PR #277. Package: fourth cut added #277 to #274. Not done: lens competitors (next), fallback avenues (lab replaces them this session), monitor (due 11:30Z).",
+    "resume_when": "now: lab lens competitors is due; stock rest ends 11:44Z; monitor 11:30Z; PJ15 read 15 Dec 15:30Z",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 191,
+     "ready_end": 192,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:277",
+      "step:PJ15"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens competitors",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
     "start_utc": "2026-12-12T06:46Z",
@@ -29353,67 +29424,19 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbdgzRirKRWkVzgBfA",
-    "start_utc": "2026-12-08T13:27Z",
-    "end_utc": "2026-12-08T13:29Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (site ok, 0 genuine visitors, 0 tour requests, no new replies) and after-merge check of package #231 (merged 12:30Z, not live yet at 13:29Z); stopped: no-worthwhile-work; resume: 15:00Z due tasks",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-759 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-08T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 0,
-    "deliverables": [
-     "verification:231"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done; ready queue empty after ACQ-759; plan not due, sweep.due empty, frontier not due (1 answered in 24h), fallback resting until 2026-12-12T01:46Z after the 01:46Z session found avenues exhausted; projects and project discovery not due; package cut done today (next 2026-12-09T05:00Z); ACQ-730 waits until #227 is live; ACQ-043, ACQ-213, ACQ-603, ACQ-730 and a project step fall due 15:00Z; daily floor parts 2-5 (partner first contacts, local-search improvement, study block, inspect) not assessed this short session beyond the empty helper queues",
-    "resume_when": "2026-12-08T15:00Z due tasks and project step, or the publish task putting #231 live (unblocks ACQ-730)",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T08:38Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-12T09:15Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-12T11:30Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-12T11:44Z",
+     "what": "operator stock: its rest ends"
     },
     {
      "utc": "2026-12-12T11:52Z",
@@ -29430,10 +29453,6 @@
     {
      "utc": "2026-12-12T13:30Z",
      "what": "ACQ-814"
-    },
-    {
-     "utc": "2026-12-12T13:40Z",
-     "what": "project discovery: lens seekers"
     }
    ]
   },
@@ -52434,5 +52453,5 @@
    ]
   }
  },
- "next_discovery": "Next: 12 Dec 15:00Z PJ08 tag read and the operator block (first sends of this session's questions go 15-16 Dec); 13 Dec 05:00Z package cut (merge of #274 by the supervising session first); 14 Dec rechecks ACQ-515 (assessment starts) and ACQ-882 (ABE page back up); about 16 Dec Make Search Console read (PJ01, PJ06, X04, X05). Stock: short by 81; the near-Evanston pool is used up at one email per organisation (ops/research/stock-pool-check-2026-12-12.md); walled sites and form-only firms listed there need a browser read; the supervising session has the choice in NEXT.md section 5. Nothing waits on Joseph."
+ "next_discovery": "Next: lab lens competitors is due now; monitor 11:30Z; stock rest ends 11:44Z (nearby pool thin, NEXT.md section 5); PJ15 holiday-visit printable #277 is in package #274 (fourth cut 09:15Z), measure sheet-hol from 20 Dec. Waiting on Joseph: the merge of #274 and decision A."
 }
