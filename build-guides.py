@@ -17290,9 +17290,16 @@ GUIDES = [
                    "not accepted unless the injections are self-administered or "
                    "given by a licensed health care professional."),
         "sources": srcs("ilcs_al_70_cur", "pa_104_0589_med", "iac_295_5000",
-                        "ilcs_al_75_cur"),
+                        "ilcs_al_75_cur", "ilcs_al_10_repo"),
         "body": [
             ("Three levels of help, and all are optional", [
+                "<p>These rules apply to assisted living establishments licensed "
+                "under the Assisted Living and Shared Housing Act. The Act&rsquo;s "
+                "definitions say an establishment does not mean &ldquo;A "
+                "supportive living facility as described in Section 5-5.01a of the "
+                "Illinois Public Aid Code&rdquo;, so if your parent lives in a "
+                "supportive living facility, this guide does not cover what "
+                "applies there; ask the facility which rules it follows.</p>",
                 "<p>Section 70 of the Assisted Living and Shared Housing Act says: "
                 "&ldquo;An establishment must provide all mandatory services and "
                 "may provide optional services, including medication reminders, "
@@ -17307,9 +17314,9 @@ GUIDES = [
                 "<li><strong>Supervision of self-administered medication</strong>: "
                 "helping a resident who takes their own medication, for example by "
                 "reading the label to them, checking the dose against the label and "
-                "writing down whether they took it. The Department of Public "
-                "Health&rsquo;s rule adds &ldquo;Opening the medication container "
-                "for a resident who is physically unable to do so&rdquo;.</li>"
+                "writing down whether they took it. The Act also says: &ldquo;If "
+                "residents are physically unable to open the container, the "
+                "container may be opened for them.&rdquo;</li>"
                 "<li><strong>Medication administration</strong>: the Act says it "
                 "&ldquo;refers to a licensed health care professional employed by an "
                 "establishment engaging in administering insulin and vitamin B12 "
@@ -17343,10 +17350,26 @@ GUIDES = [
                 "residents. One is a person who is &ldquo;a diabetic requiring "
                 "routine insulin injections unless the injections are "
                 "self-administered or administered by a licensed health care "
-                "professional&rdquo;. So if your parent needs routine insulin "
-                "injections and cannot give them, ask before the tour whether a "
-                "licensed health care professional employed by the community gives "
-                "insulin, and at what times of day.</p>",
+                "professional&rdquo;. Section 75 does not say who must employ that "
+                "professional. Medication administration by a licensed health care "
+                "professional employed by the community is one of the optional "
+                "services under Section 70, and Section 70 also allows services "
+                "to be provided &ldquo;by another entity arranged for by the "
+                "establishment with the consent of the resident or the "
+                "resident's representative&rdquo;. So if your parent needs routine "
+                "insulin injections and cannot give them, ask before the tour who "
+                "would give them, whether that person is employed by the community "
+                "or arranged through another provider, and at what times of "
+                "day.</p>",
+                "<p>The same list matters for a parent who already lives there. "
+                "Section 75 says: &ldquo;A resident with a condition listed in "
+                "items (1) through (15) of subsection (c) shall have his or her "
+                "residency terminated.&rdquo; It also says that rule &ldquo;shall "
+                "not apply to terminally ill residents who receive or would qualify "
+                "for hospice care&rdquo; when that care is coordinated as the Act "
+                "describes and the establishment and all parties agree to the "
+                "continued residency. If your parent&rsquo;s needs change, ask the "
+                "community early what it can provide.</p>",
             ]),
             ("Storage, pill organizers and records", [
                 "<p>The rule says: &ldquo;Medication stored by a resident in the "
