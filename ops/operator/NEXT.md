@@ -82,6 +82,8 @@ Mon 21 Dec, first: em-1221s01 to em-1221s07 (North Shore Rotary clubs: one quest
 
 Not in the list: em-1211L05 (status hold; its domain received em-1211G07 on 11 Dec, so not before a week has passed and Gmail shows no answer from that domain); em-1207vk (on hold: address not found on the organisation's page); em-1208p21 (left out on 11 Dec for an address domain without a mail server; its 9 Dec note says the address was moved to a domain with MX: check MX on the day and, if present, it may go on Tue 15 Dec).
 
+Wed 16 Dec, also: em-1216g07 (Muslim Community Center's Counseling Committee; campuses in Skokie and Morton Grove: one question, no link; ops/proposals/mosque-care-question-2026-12-12.md).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
