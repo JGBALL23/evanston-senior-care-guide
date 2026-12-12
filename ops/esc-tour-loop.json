@@ -632,21 +632,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
-  },
-  {
-   "id": "ACQ-864",
-   "task": "Verify the corrected sentence of commit ab8debf to illinois-benefit-access-program (branch claude/benefit-access-local-link)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-benefit-access-program:ab8debf",
-   "priority": 1,
-   "evidence": "review branch claude/benefit-access-local-link commit ab8debf (local-search improvement of 12 Dec)",
-   "expected_tour_acquisition_value": "quality gate before the link reaches the live guide with the most search clicks",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-12T01:36Z"
   }
  ],
  "completed": [
@@ -23018,6 +23003,28 @@
    },
    "done_utc": "2026-12-12T01:36Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-864",
+   "task": "Verify the corrected sentence of commit ab8debf to illinois-benefit-access-program (branch claude/benefit-access-local-link)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:ab8debf",
+   "priority": 1,
+   "evidence": "review branch claude/benefit-access-local-link commit ab8debf (local-search improvement of 12 Dec)",
+   "expected_tour_acquisition_value": "quality gate before the link reaches the live guide with the most search clicks",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T01:36Z",
+   "result": "Second reader (fresh-context agent) checked ab8debf: 14 quotations found, 4 cited pages read; the new paragraph matches the City of Evanston Senior Social Services page ('Make an appointment by calling (847) 866-2919 or emailing aging@cityofevanston.org') in scope; the who-to-call link holds on main. Corrections verified. PR #270 is ready for the next package. Notes left open: the guide's 'figures read on 25 Nov' line predates the new number (a reviewed-date change would move the library date, so not done here); R1 (under-65 processing) waits for a Department on Aging source.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md"
+   },
+   "done_utc": "2026-12-12T01:37Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23028,7 +23035,7 @@
   "picked": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
   "why": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-863 done 2026-12-12T01:36Z: Reader (fresh-context agent) checked 0dada2f: 14 quotations found; the new sentence had a scope defect (its office, Progress Center, serves people with a disab…",
+ "last_verified_action": "ACQ-864 done 2026-12-12T01:37Z: Second reader (fresh-context agent) checked ab8debf: 14 quotations found, 4 cited pages read; the new paragraph matches the City of Evanston Senior Social Serv…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24043,10 +24050,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:36Z",
+   "utc": "2026-12-12T01:37Z",
    "since_utc": "2026-12-12T00:51Z",
    "stock_ready_start": 94,
-   "productive_min": 25,
+   "productive_min": 27,
    "deliverables": [
     "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
     "correction:drafts e2f99c0",
@@ -24057,12 +24064,10 @@
     "lab:conversion built step:PJ25, packet:ops/proposals/pj-language-questions-2026-12-12.md",
     "project:PJ18 measure",
     "lab:partners built step:PJ18, packet:ops/proposals/pj18-move-firms-2026-12-12.md",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md"
-   ],
-   "current": {
-    "what": "ACQ-864",
-    "since_utc": "2026-12-12T01:36Z"
-   }
+    "verification:ops/reviews/live/illinois-benefit-access-program.md",
+    "verification:ops/reviews/live/illinois-benefit-access-program.md",
+    "lab:local-seo built pr:270, task:ACQ-863, task:ACQ-864"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -49288,10 +49293,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-11T17:56Z",
-     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
+     "last_utc": "2026-12-12T01:37Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
      "project": null,
-     "result": "Lens local-seo (second run), 11 Dec 2026. Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: Search Console clicks on local decision queries, then genuine search visitors who could tour. Read this session (11 Dec 2026): the Make Search Console read of 9 Dec (period 9 Nov-6 Dec; fire payload): one query names Evanston with a care type and a decision, \"assisted living cost evanston il\" (14 impressions, position 74.2), plus \"respite care evanston\" (3, 13.0); pages /assisted-living-evanston/ (10, 51.0), /guides/assisted-living-cost-illinois/ (3, 54.0), …",
+     "result": "Lens local-seo, 12 Dec 2026, beyond cadence; the day's one local-search improvement. The local pages' own elements are inside their measurement windows (assisted-living cost PR #221 to about 5 Jan; respite PJ20; memory care PJ06; independent-living title X06; Bing PJ13), so the change went where the impressions are: of the guides with the most Search Console impressions (Make read of 9 Dec), only the Medicare and pre-admission screening guides linked a local Evanston page. Built: review PR #270 against main: the Illinois Benefit Access Program guide (290 impressions, 4 clicks, the best-clicke…",
      "marker": null
     },
     "retrospective": {
@@ -49324,6 +49329,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T01:37Z",
+     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:270",
+      "task:ACQ-863",
+      "task:ACQ-864"
+     ],
+     "beyond_cadence": true,
+     "result": "Lens local-seo, 12 Dec 2026, beyond cadence; the day's one local-search improvement. The local pages' own elements are inside their measurement windows (assisted-living cost PR #221 to about 5 Jan; respite PJ20; memory care PJ06; independent-living title X06; Bing PJ13), so the change went where the impressions are: of the guides with the most Search Console impressions (Make read of 9 Dec), only the Medicare and pre-admission screening guides linked a local Evanston page. Built: review PR #270 against main: the Illinois Benefit Access Program guide (290 impressions, 4 clicks, the best-clicked guide) now tells an Evanston family where to get in-person help applying or renewing (City of Evanston Senior Social Services, 847-866-2919, read 12 Dec) and links the live who-to-call guide. The first reader reopened the first version (it pointed to a disability-only office outside Evanston); corrected in ab8debf, second reader verified. All suites pass; quotecheck 14/14; 3 pre-existing dead citations on other pages. Number: clicks from the Benefit Access page to Evanston pages, then visitors who could tour; read after the next package is live."
+    },
     {
      "utc": "2026-12-12T01:23Z",
      "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
@@ -49856,7 +49875,7 @@
    "rest_hours": 12,
    "lab": {
     "empty_streak": 0,
-    "last_utc": "2026-12-12T01:23Z"
+    "last_utc": "2026-12-12T01:37Z"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from); eight in a row that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z"
