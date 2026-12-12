@@ -56,3 +56,4 @@ The quotation checker found 15 of 15 quotations (FOUND), with no NEAR MATCH or N
 Quotations checked: 15. Claims scope-checked: 26. Scope defects: 2. Corrections required: 3.
 Verdict: publish-ready after corrections. The quotations, figures and links are all correct. The two scope defects (the five-percent threshold restated as "the same language" or "share your parent's language") and the "at any hour" overstatement must be corrected as above.
 Reader: agent in cse_014eaiSesrcy91EM5Q8NYM2q
+Corrections applied: drafts e2f99c0, 2026-12-12, cse_014eaiSesrcy91EM5Q8NYM2q

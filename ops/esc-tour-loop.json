@@ -632,6 +632,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-11T06:23Z",
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
+  },
+  {
+   "id": "ACQ-862",
+   "task": "Verify the corrections to parent-limited-english-interpreter-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-limited-english-interpreter-illinois:e2f99c0",
+   "priority": 1,
+   "evidence": "drafts commit e2f99c0 (corrections per review packet)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-12T01:03Z"
   }
  ],
  "completed": [
@@ -22937,6 +22952,28 @@
    },
    "done_utc": "2026-12-12T01:00Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-861",
+   "task": "Apply every correction and recommended addition of ops/reviews/parent-limited-english-interpreter-illinois.md to the drafts page",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-limited-english-interpreter-illinois:1",
+   "priority": 1,
+   "evidence": "review packet of ACQ-860 (drafts e678657)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying the 3 corrections and 3 additions, checks passing, packet line 'Corrections applied' added",
+   "status": "done",
+   "found_utc": "2026-12-12T01:00Z",
+   "result": "Applied the packet's 3 required corrections (five-percent interpreter rule restated in the source's scope in the answer and in 'What Illinois asks of health facilities'; Medicare interpreter hours as '24 hours a day, 7 days a week, except some federal holidays', heading no longer says 'at any hour') and its 3 recommended additions (interpreter fluency requirement; optional recording of primary language, marked optional; 'You must acknowledge in writing that you got this information.') in one drafts commit e2f99c0. Build, test.js 669/669, check-guides 4542/0, citations 224 resolve, mobile-nav skipped (no websockets), quotecheck 18/18 found.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts e2f99c0"
+   },
+   "done_utc": "2026-12-12T01:03Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -22947,7 +22984,7 @@
   "picked": "ACQ-859 dropped (duplicate of ACQ-849 / PR #266)",
   "why": "Worked: 2 operator stock batches (15 one-question emails: retiree clubs, Rotary/Lions), retrospective parked PJ04/PJ07/PJ10 (23 to 20 live), channel-yield sweep; stopped: no-worthwhile-work; resume: backlog discovery 01:46Z, stock 09:00Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-860 done 2026-12-12T01:00Z: Independent reader (agent with a fresh context, this session) reviewed parent-limited-english-interpreter-illinois at drafts e678657: 15 quotations all FOUND, …",
+ "last_verified_action": "ACQ-861 done 2026-12-12T01:03Z: Applied the packet's 3 required corrections (five-percent interpreter rule restated in the source's scope in the answer and in 'What Illinois asks of health fa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -23962,13 +23999,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSesrcy91EM5Q8NYM2q",
-   "utc": "2026-12-12T01:00Z",
+   "utc": "2026-12-12T01:03Z",
    "since_utc": "2026-12-12T00:51Z",
    "stock_ready_start": 94,
-   "productive_min": 3,
+   "productive_min": 6,
    "deliverables": [
-    "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md"
-   ]
+    "review_packet:ops/reviews/parent-limited-english-interpreter-illinois.md",
+    "correction:drafts e2f99c0"
+   ],
+   "current": {
+    "what": "ACQ-862",
+    "since_utc": "2026-12-12T01:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
