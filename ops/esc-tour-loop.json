@@ -696,19 +696,19 @@
    "found_utc": "2026-12-12T14:03Z"
   },
   {
-   "id": "ACQ-902",
-   "task": "Review senior-living-no-family-nearby-illinois under the review rules",
+   "id": "ACQ-904",
+   "task": "Verify the corrections to senior-living-no-family-nearby-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:senior-living-no-family-nearby-illinois",
+   "key": "verify:senior-living-no-family-nearby-illinois:d7da318",
    "priority": 1,
-   "evidence": "build commit cd20872 on drafts (ACQ-901)",
+   "evidence": "correction commit d7da318 on drafts (ACQ-903)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/senior-living-no-family-nearby-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-12T14:12Z"
+   "found_utc": "2026-12-12T14:17Z"
   }
  ],
  "completed": [
@@ -23942,6 +23942,53 @@
    ],
    "done_utc": "2026-12-12T14:12Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-902",
+   "task": "Review senior-living-no-family-nearby-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-living-no-family-nearby-illinois",
+   "priority": 1,
+   "evidence": "build commit cd20872 on drafts (ACQ-901)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-living-no-family-nearby-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-12T14:12Z",
+   "result": "Independent reader (agent in cse_014eaiSasRTtmDkVqNjcSVTL) reviewed senior-living-no-family-nearby-illinois at drafts cd20872: 19 quotations checked, 30 claims scope-checked, 1 scope defect (surrogate list restated without guardian of the person and parents), 2 corrections required (that one, and a period inside a quotation), 4 recommended additions. Verdict: publish-ready after corrections. Packet at ops/reviews/senior-living-no-family-nearby-illinois.md.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-living-no-family-nearby-illinois.md"
+   },
+   "done_utc": "2026-12-12T14:15Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-903",
+   "task": "Apply every correction and recommended addition in ops/reviews/senior-living-no-family-nearby-illinois.md to the drafts page, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:senior-living-no-family-nearby-illinois:1",
+   "priority": 1,
+   "evidence": "review packet ACQ-902, verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the checks; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-12T14:15Z",
+   "result": "Applied both required corrections (surrogate list now names every person ahead of a close friend; period moved outside the quotation) and all four recommended additions (ombudsman for prospective residents, OSG guidance and intake line, guardianship preference and agencies with the residential-provider exception and the best-interest rule, electronic copy of the health care POA) in one commit, drafts d7da318. Quotation checker 29/29 found; five checks pass (browser suite skipped). Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts d7da318"
+   },
+   "done_utc": "2026-12-12T14:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -23952,7 +23999,7 @@
   "picked": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
   "why": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)"
  },
- "last_verified_action": "ACQ-901 done 2026-12-12T14:12Z: Built the guide senior-living-no-family-nearby-illinois on drafts (cd20872) for an older adult near Evanston deciding about senior living with no spouse or chi…",
+ "last_verified_action": "ACQ-903 done 2026-12-12T14:17Z: Applied both required corrections (surrogate list now names every person ahead of a close friend; period moved outside the quotation) and all four recommended …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24968,13 +25015,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasRTtmDkVqNjcSVTL",
-   "utc": "2026-12-12T14:12Z",
+   "utc": "2026-12-12T14:17Z",
    "since_utc": "2026-12-12T14:05Z",
    "stock_ready_start": 217,
-   "productive_min": 7,
+   "productive_min": 13,
    "deliverables": [
     "project:PJ28 found (lens markets)",
-    "guide:drafts cd20872"
+    "guide:drafts cd20872",
+    "project:PJ28 build",
+    "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
+    "correction:drafts d7da318"
    ]
   },
   "monitor": {
@@ -50778,15 +50828,24 @@
     "metric": "Genuine visitors to the new guide after it is live, by source; its tour-path steps (assessment starts, tour-form views, tour requests); Search Console impressions for its queries in Make's weekly read. Baseline 0 (page not built).",
     "why": "12 Dec 2026: Census ACS 2020-2024 table B09020 for Evanston city (Census Reporter): 5,042 of 14,153 residents 65+ live alone (36%). Web results 12 Dec 2026 for a solo ager's question (who signs, power of attorney, emergency contact, Illinois): national magazines and Illinois Legal Aid Online's power-of-attorney pages; a 2025 Society of Actuaries survey of solo agers (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for someone without family. No guide on main or drafts and no record in this repository covers the segment (parent-living-alone-lonely-illinois is written for the adult child about loneliness). Unlike every other segment here the reader is the person who tours.",
     "plan": "1 Build the guide on drafts under ROUTINE.md (ACQ-901), independent reader, corrections verified. 2 It enters the next publish batch once its packet is verified. 3 When live: IndexNow and a Search Console request via NEXT.md OTHER; a one-question email (ask, don't offer) to the offices that meet older adults living alone (senior centre, township and Area Agency on Aging lines already in the record are checked by domain hash first) only after the page is live. 4 Read visitors and tags 28 days after it is live.",
-    "next_step": "ACQ-901: build the guide on drafts and have it reviewed by an independent reader",
+    "next_step": "ACQ-902 review packet; then corrections and verification; publish batch at the 13 Dec cut",
     "kill_when": "Eight weeks after the page is live with fewer than 5 genuine visitors and no Search Console query naming the situation: record why and stop.",
     "id": "PJ28",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-12-12T14:08Z",
     "added_by": "cse_014eaiSasRTtmDkVqNjcSVTL",
-    "log": [],
-    "lens": "markets"
+    "log": [
+     {
+      "utc": "2026-12-12T14:15Z",
+      "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
+      "result": "Step 1 done 12 Dec 2026: guide senior-living-no-family-nearby-illinois built on drafts (cd20872) from four official pages read that day (IDPH advance directives, GAC guardianship FAQ, OSG fact sheet, IDoA ombudsman); quotation checker 19/19 found; five checks pass (browser suite skipped). Independent reader started in the same session (ACQ-902). Next: corrections if the packet asks for them, verified by a second reader; then the publish batch.",
+      "stage": "build"
+     }
+    ],
+    "lens": "markets",
+    "not_before_utc": null,
+    "updated_utc": "2026-12-12T14:15Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
