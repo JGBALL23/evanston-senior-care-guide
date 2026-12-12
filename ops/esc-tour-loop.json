@@ -651,6 +651,21 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-12T01:45Z"
+  },
+  {
+   "id": "ACQ-866",
+   "task": "Review pets-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:pets-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 4c09874 on claude/pets-assisted-living-guide (ACQ-865)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/pets-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-12T01:56Z"
   }
  ],
  "completed": [
@@ -24069,10 +24084,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-   "utc": "2026-12-12T01:45Z",
+   "utc": "2026-12-12T01:56Z",
    "since_utc": "2026-12-12T01:42Z",
    "stock_ready_start": 97,
-   "productive_min": 3
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-866",
+    "since_utc": "2026-12-12T01:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-11T23:30Z"
@@ -28832,9 +28851,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     266
+     266,
+     271
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-12T05:33Z",
     "last_planned_utc": "2026-12-11T17:33Z",
     "last_plan_result": "11 Dec 2026 17:5xZ: evidence as the asset-gaps sweep this session (Search Console read of 9 Dec, main and drafts slugs, DEMAND.md open topic owned by the 6 AM routine until 30 hours pass, fresh search): no uncovered decision-stage need with qualifying evidence.",
