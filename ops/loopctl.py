@@ -136,7 +136,15 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.9.3 (12 Dec 2026)"
+HELPER_VERSION = "4.10 (12 Dec 2026)"
+# v4.10: THE OPERATING WINDOW (owner, 12 Dec 2026: "a fixed daily operating window of 6 AM to 10 PM Chicago time,
+# seven days a week", "approximately 16 hours of meaningful autonomous work daily", "Allow essential email
+# monitoring and urgent alerts outside that window"). planner/operating_window replaces the rolling 24 hours from
+# its effective_from_utc on. Inside the window everything works as before and the day's hours count from the
+# window's opening. Outside it nothing is eligible but the monitoring pass, due every night_monitor_hours (a night
+# watch: step 5 MONITOR, whose tour-request alerts are unchanged), and every wake time aims at the next night
+# watch or the next opening. A close fewer than chain_stop_minutes before the window closes does not chain.
+# Make's own watches (usage limit, operator stall) are outside the helper and run around the clock.
 # v4.9.3: THE LAST MINUTES OF THE DAY'S HOURS. On 12 Dec the worker reached 15.5 of its 16 hours at 14:21Z.
 # From there until 15:09Z seven sessions started, each found too little room for a batch or a sprint, did
 # one small thing and closed with usage-reserve; five of them were chained at once, because the hours were
@@ -1038,6 +1046,16 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     mon_due = mon_t is None or (soon - mon_t) >= dt.timedelta(hours=monitor_hours)
     if mon_t is not None and not mon_due:
         future.append((mon_t + dt.timedelta(hours=monitor_hours), "monitor"))
+    # v4.10 OPERATING WINDOW: outside it only the night watch (the monitoring pass) is due.
+    wst = window_state(d, now)
+    # A fresh start (no live lock) in the window's last chain_stop_minutes is treated as outside it: a session that
+    # would get a few minutes of work only reads the procedure again. A running session keeps the window to its end.
+    w_closed = bool(wst.get("active")) and (not wst.get("open") or (
+        not lock_live and wst.get("minutes_left", 0) < window_cfg(d)["chain_stop_minutes"]))
+    if w_closed:
+        nh = window_cfg(d)["night_monitor_hours"]
+        mon_due = bool(nh) and (mon_t is None or (soon - mon_t) >= dt.timedelta(hours=nh))
+    future.extend(window_future(d, now, mon_t))
 
     # Tasks that the asking session may not work (not_run names it: the review of a page it built, the check
     # of a correction it applied) are work for the NEXT session. They keep the chain going (eligible) but do
@@ -1054,7 +1072,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     # closing = (start, end) of the session that is closing now: its time counts against the reserve at once,
     # so that a chain is not continued into a reserve that this very session has used up.
     bud_now = budget_view(d, now, *(closing or ()))
-    room = discovery_room(bud_now)
+    room = discovery_room(bud_now) and not w_closed
     fbv = fallback_view(d, now, soon, pipeline, plan, room)
     frv = frontier_view(d, now, run, room)
     pjv = projects_view(d, now, run, room)
@@ -1065,7 +1083,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     if skv["_rest"] is not None:
         future.append((skv["_rest"], "operator stock: its rest ends"))
     skv.pop("_rest", None)
-    if not room and (fbv["wanted"] or frv["more"] or frv["enabled"] or pjv["due"] or pdv["lenses_due"] or skv["wanted"]):
+    if not room and not wst.get("active") and (fbv["wanted"] or frv["more"] or frv["enabled"] or pjv["due"] or pdv["lenses_due"] or skv["wanted"]):
         free = room_free_at(d, now, *(closing or ()))
         if free is not None and free > now:
             future.append((free, "usage reserve has room for discovery again"))
@@ -1083,6 +1101,19 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         future.append((pkv["_next"], "daily package cut"))
     pkv.pop("_next", None)
 
+    if w_closed:
+        def _off(v):
+            return [] if isinstance(v, list) else (False if isinstance(v, bool) or v is None else v)
+        ready, recheck, open_items, scouts_due, handoff, pipeline = [], [], [], [], [], 0
+        plan["due"] = False
+        sweep["due"] = []
+        fbv["due"] = False
+        pkv["due"], pkv["recut_due"] = False, False
+        for v_, keys_ in ((frv, ("due", "starts_sessions", "refill")), (pjv, ("due", "starts_sessions")),
+                          (pdv, ("due", "starts_sessions", "lenses_due")), (skv, ("due", "starts_sessions"))):
+            for k_ in keys_:
+                if k_ in v_:
+                    v_[k_] = _off(v_[k_])
     future.sort(key=lambda x: x[0])
     next_due = future[0][0] if future else None
     eligible = (pipeline + len(handoff) + (1 if plan["due"] else 0) + len(sweep["due"]) + (1 if fbv["due"] else 0)
@@ -1131,6 +1162,7 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
         "package": pkv,
         "addenda": addenda_view(d, now),
         "budget": bud_now,
+        "window": wst,
         "helper": HELPER_VERSION,
         "eligible": eligible,
         "work_now": eligible > 0 or mon_due,
@@ -1202,12 +1234,131 @@ def outcomes_view(cloud, now, days):
             "note": "Counts come only from the monitor's scoreboard rows; a date without a row is unmeasured, not zero."}
 
 
+def chicago_offset(t):
+    """UTC offset of America/Chicago at the UTC instant t (US rule since 2007: daylight time from the second
+    Sunday of March, 08:00 UTC, to the first Sunday of November, 07:00 UTC)."""
+    y = t.year
+    a = dt.datetime(y, 3, 8, 8, 0, tzinfo=dt.timezone.utc)
+    a += dt.timedelta(days=(6 - a.weekday()) % 7)
+    b = dt.datetime(y, 11, 1, 7, 0, tzinfo=dt.timezone.utc)
+    b += dt.timedelta(days=(6 - b.weekday()) % 7)
+    return dt.timedelta(hours=-5) if a <= t < b else dt.timedelta(hours=-6)
+
+
+def window_cfg(d):
+    """planner/operating_window when enabled, with defaults; None otherwise."""
+    w = (d.get("planner") or {}).get("operating_window")
+    if not isinstance(w, dict) or not w.get("enabled"):
+        return None
+
+    def hm(v, default):
+        try:
+            h, m = (int(x) for x in str(v).split(":"))
+            if 0 <= h < 24 and 0 <= m < 60:
+                return h, m
+        except (ValueError, AttributeError):
+            pass
+        return default
+
+    def pos(v, default):
+        return v if isinstance(v, (int, float)) and not isinstance(v, bool) and v >= 0 else default
+
+    s, e = hm(w.get("start"), (6, 0)), hm(w.get("end"), (22, 0))
+    if e <= s:
+        s, e = (6, 0), (22, 0)
+    return {"start": s, "end": e, "from": parse_ts(w.get("effective_from_utc")),
+            "night_monitor_hours": pos(w.get("night_monitor_hours"), 4),
+            "chain_stop_minutes": pos(w.get("chain_stop_minutes"), 20)}
+
+
+def window_times(cfg, now):
+    """(open_now, last_open, close_of_that_window, next_open) as UTC datetimes, for the window in Chicago time."""
+    def to_utc(local):
+        u = local + dt.timedelta(hours=6)
+        u = local - chicago_offset(u)
+        return local - chicago_offset(u)
+    loc = now + chicago_offset(now)
+    day = loc.replace(hour=0, minute=0, second=0, microsecond=0)
+    def at(dd, hm_):
+        return to_utc(dd + dt.timedelta(hours=hm_[0], minutes=hm_[1]))
+    o, c = at(day, cfg["start"]), at(day, cfg["end"])
+    if now < o:
+        prev = day - dt.timedelta(days=1)
+        return False, at(prev, cfg["start"]), at(prev, cfg["end"]), o
+    nxt = at(day + dt.timedelta(days=1), cfg["start"])
+    return (now < c), o, c, nxt
+
+
+def window_state(d, now):
+    """STATUS.window: {active: false} before effective_from_utc or when planner/operating_window is off."""
+    cfg = window_cfg(d)
+    if cfg is None or (cfg["from"] is not None and now < cfg["from"]):
+        res = {"active": False}
+        if cfg is not None:
+            res["starts_utc"] = fmt(cfg["from"])
+        return res
+    is_open, o, c, nxt = window_times(cfg, now)
+    return {"active": True, "open": is_open,
+            "hours_chicago": "%02d:%02d-%02d:%02d" % (cfg["start"] + cfg["end"]),
+            "opened_utc": fmt(o), "closes_utc": fmt(c), "next_opens_utc": fmt(nxt),
+            "minutes_left": int((c - now).total_seconds() // 60) if is_open else 0,
+            "night_monitor_hours": cfg["night_monitor_hours"],
+            "outside": ("only the monitoring pass (night watch) runs; nothing else is eligible until %s" % fmt(nxt))}
+
+
+def window_future(d, now, mon_t):
+    """Due times the window adds: its next opening, and the next night watch before that opening."""
+    cfg = window_cfg(d)
+    if cfg is None or (cfg["from"] is not None and now < cfg["from"]):
+        if cfg is not None and cfg["from"] is not None and cfg["from"] > now:
+            return [(cfg["from"], "operating window starts")]
+        return []
+    is_open, o, c, nxt = window_times(cfg, now)
+    out_ = [(nxt, "operating window opens")]
+    nh = cfg["night_monitor_hours"]
+    if nh:
+        nw = (mon_t + dt.timedelta(hours=nh)) if mon_t else now
+        if is_open:
+            nw = max(nw, c)
+        if now < nw < nxt:
+            out_.append((nw, "night watch: monitoring pass"))
+    return out_
+
+
+def window_next_work(d, now, mon_t):
+    """After the window closes: the next night watch, else the next opening."""
+    cands = [w for w, _ in window_future(d, now, mon_t)]
+    return min(cands) if cands else None
+
+
 def budget_view(d, now, extra_start=None, extra_end=None):
     """Worker session time against the usage reserve in planner: budget_hours_per_day (rolling 24 hours)
     and budget_hours_per_week (rolling 7 days); a missing or zero value means no limit for that window.
     extra_start: start time of the session that is closing now, counted up to extra_end (default: now)."""
     pl = d.get("planner") or {}
     spans_all = session_spans(d, now, extra_start, extra_end)
+    wst = window_state(d, now)
+    if wst.get("active"):
+        # v4.10: the day's hours count from the opening of the current (or last) window; outside the window
+        # nothing is "over": the window itself keeps work out (compute) and lets the night watch in.
+        cfg = window_cfg(d)
+        is_open, o, c, nxt = window_times(cfg, now)
+        limit = pl.get("budget_hours_per_day")
+        limit = limit if isinstance(limit, (int, float)) and not isinstance(limit, bool) and limit > 0 else None
+        used = sum((min(b, c) - max(a, o)).total_seconds() for a, b in spans_all if b > o and a < c) / 3600
+        since7 = now - dt.timedelta(days=7)
+        used7 = sum((b - max(a, since7)).total_seconds() for a, b in spans_all if b > since7) / 3600
+        m_ = pl.get("budget_margin_minutes")
+        m_ = m_ if isinstance(m_, (int, float)) and not isinstance(m_, bool) and m_ >= 0 else BUDGET_MARGIN_MIN
+        res = {"over": False, "resume_utc": None, "wake_minutes": None, "mode": "operating window",
+               "counted_from_utc": fmt(o), "limit_hours_per_day": limit, "used_hours_24h": round(used, 1),
+               "used_minutes_24h": round(used * 60, 1), "limit_hours_per_week": None,
+               "used_hours_7d": round(used7, 1), "used_minutes_7d": round(used7 * 60, 1),
+               "margin_minutes": int(m_), "learn_hours_per_day": learn_hours(pl), "window": wst}
+        if limit is not None:
+            res["room_minutes_24h"] = max(0, int(round((limit - used) * 60)))
+        # The window is the day's limit (16 hours of window for 16 hours of work): no margin, no "over" inside it.
+        return res
     res = {"over": False, "resume_utc": None, "wake_minutes": None}
     resume = None
     for key, days in (("budget_hours_per_day", 1), ("budget_hours_per_week", 7)):
@@ -2393,10 +2544,17 @@ def main():
                            ("Make's operations for today are used by its sessions (about %d of %d)" % (ops_today, mops)
                             if mops is not None else "%d sessions in 24 hours (limit %s)" % (sessions_24h, cap)))
         reserve_stop = a.stop_reason == "usage-reserve"
+        wcl = window_state(d, now)
+        win_end = bool(wcl.get("active") and wcl.get("open")
+                       and wcl.get("minutes_left", 0) < window_cfg(d)["chain_stop_minutes"])
         nxt = "yes" if (st["eligible"] > 0 and progress and not bud["over"] and not reserve_stop
-                        and not handoff_wait and not ops_wait) else "no"
+                        and not handoff_wait and not ops_wait and not win_end) else "no"
         if nxt == "yes":
             wake = None
+        elif win_end:
+            # v4.10: the window closes within chain_stop_minutes: the next start is the night watch or the opening
+            nw_ = window_next_work(d, now, parse_ts((c.get("monitor") or {}).get("last_utc")))
+            wake = wake_minutes(fmt(nw_), now) if nw_ else st["wake_minutes"]
         elif bud["over"] and st["eligible"] > 0:
             wake = wake_minutes(bud["resume_utc"], now)
         elif reserve_stop and st["eligible"] > 0:

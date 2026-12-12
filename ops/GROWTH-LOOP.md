@@ -216,6 +216,10 @@ Families and older adults near Evanston and the North Shore who are weighing a m
 
 ## Hours
 
+### The operating window (from 13 December)
+
+From 6 AM Chicago on Sunday 13 December the worker's day is a fixed window, 6 AM to 10 PM Chicago, seven days a week (the owner, 12 December). Its sixteen hours are the day's work: sessions run back to back inside it and the hours count from 6 AM. Outside it only the monitoring pass runs, about every five hours, so that a tour request or a reply at night is seen and alerted; nothing else starts. The daily package is cut between 6 and 9 AM Chicago (12:00-15:00 UTC). No session is chained into the window's last twenty minutes. Make's own watches (usage limit, operator stall) run around the clock, and nothing is bought. The paragraphs below describe the rolling 24 hours that applied until then.
+
 The owner's target is about sixteen hours of real work in every twenty-four (planner/budget_hours_per_day 16 and learn_hours_per_day 16, so the whole day is open to the stock, the projects and the lab). There is no weekly cap and no wait between sessions: a session works up to its time (SESSION_MINUTES), closes, and Make starts the next at once while work is eligible.
 
 The last minutes of the sixteen hours are not started: with fewer than 45 minutes left the day counts as used, and work resumes when 90 minutes have opened in the rolling 24 hours (on 12 December seven sessions of a few minutes each were started in the last half hour).

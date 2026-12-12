@@ -30357,6 +30357,11 @@
     "utc": "2026-12-11T23:06Z",
     "by": "supervisor",
     "rule": "SIXTEEN HOURS OF REAL WORK (owner, 11 Dec 2026: \"approximately 16 hours of meaningful autonomous work per day\"). A session works until ELAPSED reaches SESSION_MINUTES minus 15, closes with stop-reason time; NEXT yes starts the next at once, up to 16 hours in 24. ORDER: package; ready tasks; STATUS.stock.due (operator's stock short: a batch as stock.how says); project steps due; then STRATEGY LAB sprints (STATUS.project_discovery), one after another in one session. Every sprint BUILDS: project-discover --built pr:N, packet:PATH, task:ID or step:PJnn, or --from for a new project; one that built nothing is recorded empty, never dressed up. Never close no-worthwhile-work while stock or a lens is due. A usage limit: stop-reason usage-limit, the words usage limit in OUTCOME. One local-search improvement a day. INSPECT as before. Only the ACQ-444 list names communities. Gates stay."
+   },
+   {
+    "utc": "2026-12-12T18:52Z",
+    "by": "supervisor",
+    "rule": "OPERATING WINDOW (owner, 12 Dec 2026: \"a fixed daily operating window of 6 AM to 10 PM Chicago time, seven days a week\"; from 06:00 Chicago on 13 Dec). STATUS.window shows it. Inside the window all works as before (SIXTEEN HOURS: long sessions, NEXT yes chains the next). Outside it STATUS lists no work but the monitoring pass (night watch, about every 5 hours): if STATUS.monitor.due, lock, do step 5 MONITOR (its tour-request ALERT unchanged), then close with --stop-reason no-worthwhile-work and OUTCOME \"Night watch: monitoring only\". No tasks, stock, sprints or guides outside the window. A session running when the window closes finishes the item in hand, records it and closes with --stop-reason time. A real usage limit: stop-reason usage-limit as before."
    }
   ]
  },
@@ -30367,7 +30372,7 @@
   "enabled": true,
   "low_water": 3,
   "min_score": 2.0,
-  "budget_note": "SIXTEEN HOURS since 11 Dec 2026 (owner, 16:36 Chicago: \"Our intended target was approximately 16 hours of meaningful autonomous work per day, not six hours.\" \"Do not impose arbitrary cooldowns or internal usage restrictions that prevent meaningful work.\" \"If we encounter an actual subscription limit, notify me immediately so I can decide whether to reset or extend the usage. I am willing to test the system's actual capacity.\" \"Do not purchase additional usage automatically.\"). budget_hours_per_day 16 and learn_hours_per_day 16 (rolling 24 hours), no weekly cap, no wait between sessions (idle_wake_floor_minutes 0, retry_minutes 30). The six hours of 10 Dec were the supervising session's wrong reading of his words on filler. The subscription's own limit is watched by Make (scenario ESCG Usage Limit Watch: an email to the owner at once; nothing is bought). Last measured rate (4 Dec, Ultra plan): about 1.1% of the weekly allowance per worker hour. | EARLIER: Usage reserve, not a task cap: the worker, Joseph's own chats, the drafts routine, the Daily Report and the outreach operator all share one Claude Max allowance (a 5-hour window and a weekly limit that resets Monday 4:00 am Chicago). The worker stops starting sessions once its sessions add up to budget_hours_per_day in the last 24 hours (and budget_hours_per_week in 7 days, when set), then resumes on its own. Starting value 6 hours per 24 hours, to be calibrated against the usage readings. Joseph changes it with one word. CALIBRATED 27 Nov 2026, when the Free-plan limit on session starts was removed and this reserve became the only brake on the worker's share of the allowance: the usage page of 26 Nov (64% of the week used, 16% of that by Claude Code) and about 7.5 session hours of worker and routines since Monday give roughly 1.4% of the weekly limit per worker hour. 6 hours a day stays for bursts; budget_hours_per_week 28 (about 40% of the weekly limit) is new, so that a week of full days cannot use up the allowance Joseph's own chats and the operator share. To be re-measured on Mondays.",
+  "budget_note": "OPERATING WINDOW from 13 Dec 2026 06:00 Chicago (owner, 12 Dec 12:44 Chicago): 6 AM to 10 PM Chicago, seven days a week, about 16 hours of work counted from 6 AM; outside it the night watch only (planner/operating_window). | SIXTEEN HOURS since 11 Dec 2026 (owner, 16:36 Chicago: \"Our intended target was approximately 16 hours of meaningful autonomous work per day, not six hours.\" \"Do not impose arbitrary cooldowns or internal usage restrictions that prevent meaningful work.\" \"If we encounter an actual subscription limit, notify me immediately so I can decide whether to reset or extend the usage. I am willing to test the system's actual capacity.\" \"Do not purchase additional usage automatically.\"). budget_hours_per_day 16 and learn_hours_per_day 16 (rolling 24 hours), no weekly cap, no wait between sessions (idle_wake_floor_minutes 0, retry_minutes 30). The six hours of 10 Dec were the supervising session's wrong reading of his words on filler. The subscription's own limit is watched by Make (scenario ESCG Usage Limit Watch: an email to the owner at once; nothing is bought). Last measured rate (4 Dec, Ultra plan): about 1.1% of the weekly allowance per worker hour. | EARLIER: Usage reserve, not a task cap: the worker, Joseph's own chats, the drafts routine, the Daily Report and the outreach operator all share one Claude Max allowance (a 5-hour window and a weekly limit that resets Monday 4:00 am Chicago). The worker stops starting sessions once its sessions add up to budget_hours_per_day in the last 24 hours (and budget_hours_per_week in 7 days, when set), then resumes on its own. Starting value 6 hours per 24 hours, to be calibrated against the usage readings. Joseph changes it with one word. CALIBRATED 27 Nov 2026, when the Free-plan limit on session starts was removed and this reserve became the only brake on the worker's share of the allowance: the usage page of 26 Nov (64% of the week used, 16% of that by Claude Code) and about 7.5 session hours of worker and routines since Monday give roughly 1.4% of the weekly limit per worker hour. 6 hours a day stays for bursts; budget_hours_per_week 28 (about 40% of the weekly limit) is new, so that a week of full days cannot use up the allowance Joseph's own chats and the operator share. To be re-measured on Mondays.",
   "how_to_use": "When status shows plan.due (fewer than low_water items in the pipeline and at least one lane neither waiting on Joseph nor cooling down), plan for at most two plannable lanes, best measured outcome first (python3 ops/loopctl.py outcomes --days 28: lane_visitors, plus 10 per inquiry and 5 per organization reply attributed to the lane), then by order. Gather the lane's evidence, put every candidate through the gate, add the survivors with source plan, then record the pass with plan-done. Finding nothing is a complete result and puts the lane on cooldown. A lane whose owner_wip reaches its limit takes no new tasks until Joseph or the operator clears items. Since 24 Nov 2026 (v4.3.2): when the pipeline is under low_water and no planning pass or sweep is left, status shows fallback.due and the session runs the independent backlog fallback, recording each avenue with explore (see planner/fallback/how). Since 27 Nov 2026 (v4.4): everything inside the open daily package counts as one item against a lane's limit (planner/package/counts_as_one); strategy holds the 12-month plan that ranks candidates; planner/frontier holds genuinely new opportunity questions, answered one per session before a session may stop for lack of work.",
   "gate": "A candidate becomes a task only if all hold: (1) concrete evidence with its source and date, never a guess; (2) a stated, plausible effect on qualified visitors, inquiries, referrals or tours; (3) not already queued, done, dropped or waiting (dupes and key); (4) its output is a change, a business asset (guide, FAQ, checklist, comparison or research resource that families or Joseph will use), a prepared handoff or a verdict someone can act on, never only an internal note, a rewording or a cosmetic change; (5) the worker can finish it within ROLE AND LIMITS; (6) impact x confidence / effort (each 1-5) of at least min_score.",
   "lanes": [
@@ -32841,12 +32846,17 @@
   "package": {
    "enabled": true,
    "window_utc": [
-    "05:00",
-    "10:30"
+    "12:00",
+    "15:00"
    ],
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). status shows package.due inside this UTC window while no task keyed package:YYYYMMDD is finished for the date; close refuses (exit 6) until the cut is done or --package-skipped gives the reason. Outside the window nothing is cut, so the package Joseph's 11:44 UTC report shows is the one he merges.",
    "counts_as_one": true,
-   "counts_as_one_why": "Since 27 Nov 2026: pull requests that reach Joseph inside the open daily package are one decision (one merge), so the helper counts them once against a lane's owner limit. His words: \"a pending approval blocks only the affected action, not independent business work\" (24 Nov) and a pending approval \"should not prevent you from exploring genuinely new opportunities\" (26 Nov). The affected action stays blocked: never a second change to an element that is pending in the package."
+   "counts_as_one_why": "Since 27 Nov 2026: pull requests that reach Joseph inside the open daily package are one decision (one merge), so the helper counts them once against a lane's owner limit. His words: \"a pending approval blocks only the affected action, not independent business work\" (24 Nov) and a pending approval \"should not prevent you from exploring genuinely new opportunities\" (26 Nov). The affected action stays blocked: never a second change to an element that is pending in the package.",
+   "window_utc_before": [
+    "05:00",
+    "10:30"
+   ],
+   "window_note": "12 Dec 2026: moved from 05:00-10:30 UTC (11 PM to 4:30 AM Chicago, outside the operating window) to 12:00-15:00 UTC (6 to 9 AM Chicago; 7 to 10 AM in daylight time), so the first sessions of the window cut it; the supervising session merges it at its 15:10 UTC block."
   },
   "make_ops_per_day": null,
   "make_ops_about": "REMOVED 2026-11-27T18:55Z. Joseph upgraded Make to its Core plan (10,000 credits a month) on 27 Nov 2026 and ordered: \"Configure checks every 15 minutes, 24/7. Remove the artificial Free plan session-start restrictions.\" Make's timer now looks every 15 minutes, and neither a daily budget of Make operations (it was 13 a day from 26 Nov) nor a cap on sessions in 24 hours (it was 4) is set. NEXT is yes whenever eligible work remains, the session made progress and the usage reserve allows it; the wake time is the first moment work is really due. What still limits sessions: the usage reserve (budget_hours_per_day), Make's hourly limit (8 starts) and its monthly ceiling (record V3: ops_base 0 + ops_per_day 120 x day of its period, which only a runaway could reach), the lock, and work actually being due. The helper keeps the budget code: it applies again only if make_ops_per_day or handoff_sessions_24h is set.",
@@ -52305,7 +52315,17 @@
    "rest_reason": "three classes in a row gave nothing on 12 Dec (cse_014eaiScHoSKKwGoJ3RSdEg4): funeral home (pool contacted or out of area), library and park district (no address, unreachable or 403), employer benefits desk (school districts 403; listed in walled-sites.md)"
   },
   "budget_margin_minutes": 45,
-  "budget_resume_minutes": 90
+  "budget_resume_minutes": 90,
+  "operating_window": {
+   "enabled": true,
+   "timezone": "America/Chicago",
+   "start": "06:00",
+   "end": "22:00",
+   "effective_from_utc": "2026-12-13T12:00Z",
+   "night_monitor_hours": 5,
+   "chain_stop_minutes": 20,
+   "about": "Owner, 12 Dec 2026 12:44 Chicago: a fixed daily operating window of 6 AM to 10 PM Chicago time, seven days a week, from 6 AM on Sun 13 Dec (until then the rolling 24 hours). Inside the window the worker works as before: sessions chained, the stock, the projects and the lab, and the day's hours count from 6 AM (the 16-hour window is the day's limit; no margin inside it). Outside it nothing is eligible but the monitoring pass, every night_monitor_hours (night watch: tour requests and replies, with its alerts), and every wake time aims at the next night watch or the next opening. No chain and no fresh start in the last chain_stop_minutes; a running session finishes the item in hand. Daylight time is followed (Chicago clock). Make's watches (usage limit, operator stall) run around the clock. Nothing is bought."
+  }
  },
  "owner_decisions": [
   {
@@ -52547,6 +52567,12 @@
    "utc": "2026-12-11T23:48Z",
    "source": "supervising chat",
    "words": "Yes, add the Gmail filter so usage-limit and worker-stoppage alerts appear in Primary and are marked important.\n\nLet's test the full 16-hour configuration against our actual subscription capacity. Notify me when we encounter a real usage limit, and do not purchase additional usage without my approval.\n\nContinue operating independently. I want to see actual productive utilization and business results."
+  },
+  {
+   "utc": "2026-12-12T18:44Z",
+   "source": "supervising chat",
+   "words": "I'd like to change the worker's operating schedule from a rolling 24-hour allowance to a fixed daily operating window of 6 AM to 10 PM Chicago time, seven days a week.\nI still want approximately 16 hours of meaningful autonomous work daily, subject to actual subscription availability.\nAllow essential email monitoring and urgent alerts outside that window. Preserve automatic session handoffs, independent strategy discovery and all existing safeguards.\nPlease implement and test the scheduling logic without disrupting today's remaining work. Transition to the new schedule tomorrow morning.\nDo not introduce unnecessary restrictions or purchase additional usage automatically.",
+   "applied": "helper v4.10 and planner/operating_window (supervising session, 2026-12-12T18:52Z); effective 2026-12-13T12:00Z"
   }
  ],
  "strategy": {
