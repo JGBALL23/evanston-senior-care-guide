@@ -89,6 +89,8 @@ Wed 16 Dec, also: em-1216g07 (Muslim Community Center's Counseling Committee; ca
 
 Wed 16 Dec, also: em-1216s01, em-1216s02 (caregiver support groups: Northwestern Medicine's Parkinson's care partner group and Endeavor Health's virtual stroke support group: one question each about what members ask, no link; PJ26; ops/proposals/caregiver-group-questions-2026-12-12.md). Added 12 Dec 09:50Z; Wed 16 Dec then holds 34 ready emails.
 
+Wed 16 Dec, also: em-1216H01 (HODC, Skokie, a nonprofit that runs senior housing for people 62 and older in Morton Grove, Deerfield and Highland Park: one question about what residents' families ask when more help is needed, no link; added 12 Dec by cse_014eaiSaZf8M9FAmrqXJcuTD, ops/proposals/senior-housing-question-2026-12-12.md).
+
 HOLIDAY FOLLOW-UPS (idea 16; added 12 Dec by cse_014eaiSaV1pTmuhgXENen5Kb; ops/proposals/holiday-followups-2026-12-12.md; each a reply in the thread of the first email, and only once /downloads/holiday-visit-first-steps.pdf is live): Wed 16 Dec, after the questions: hol-fu-stmarks-ev, hol-fu-firstcong-ev, hol-fu-jrc-ev, hol-fu-stelisabeths-glc, hol-fu-stlukes-ev, hol-fu-bhbe-wil, hol-fu-atonement-edg, then hol-fu-pestinger-ev, hol-fu-eldersmart-glv, hol-fu-cdel-cook, hol-fu-fgcc-nfd. Fri 18 Dec, after the questions: hol-fu-amyisrael-nfd, hol-fu-templejeremiah-nfd, hol-fu-stdavids-glv, hol-fu-ebenezer-chi, hol-fu-immanuel-glv, hol-fu-fumc-ev, hol-fu-holycomforter-ken, hol-fu-stphilip-glv.
 
 Wed 16 Dec, also: em-1216g09, em-1216g10 (care ministries of Church of the Holy Spirit, Lake Forest, and The New Reform Congregation Kadima, Deerfield: one question each, no link; added 12 Dec by cse_014eaiSb26MC6TSwLuWUkwZq, ops/proposals/congregation-care-questions-2026-12-12e.md).
