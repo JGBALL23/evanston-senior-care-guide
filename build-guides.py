@@ -114,6 +114,10 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "hfs_ltc_rule_changes": ('Illinois HFS \u2014 Long Term Care: Changes Made to Administrative Rules',
+                             'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
+    "hfs_3195_form": ('Illinois HFS \u2014 HFS 3195, Irrevocable Assignment of Benefits of Life Insurance Policy (form, R-10-23, PDF)',
+                      'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs3195.pdf'),
     "carescout": ('CareScout 2025 Cost of Care Survey, published 2026',
                   'https://assets.carescout.com/x/5c90319b6a/298701.pdf'),
     "mcosts": ('Medicare.gov — Medicare costs',
@@ -12383,6 +12387,136 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-medicaid-prepaid-funeral",
+        "bridge": ("Settling the funeral money is one part of a Medicaid "
+                   "application; the larger question is what kind of care your "
+                   "parent needs now and where it is best given."),
+        "reviewed": "2026-12-12",
+        "title": "Can We Prepay a Parent's Funeral Before Illinois Medicaid? Prepaid Funeral and Burial Contracts",
+        "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
+        "desc": ("How Illinois Medicaid treats a prepaid funeral or burial "
+                 "contract when it decides whether a parent qualifies for "
+                 "long-term care: the cap on cash-funded contracts, burial "
+                 "space, contracts funded by life insurance, what the contract "
+                 "must say, and why the month you buy it matters."),
+        "intent": "illinois medicaid prepaid funeral burial contract exempt irrevocable nursing home",
+        "answer": ("Yes, within limits. The Illinois Department of Healthcare and "
+                   "Family Services (HFS) says irrevocable prepaid funeral and "
+                   "burial contracts funded with cash are exempt up to a set "
+                   "amount, with no cap on items related to the burial space, and "
+                   "that no limit applies when the contract is funded by the "
+                   "irrevocable assignment of a life insurance policy. Either kind "
+                   "must name the State as the remainder beneficiary, up to the "
+                   "amount of medical assistance paid, and list the goods and "
+                   "services and their price. If the contract is bought during the "
+                   "three months before the application, HFS counts it as exempt "
+                   "only from the month it was bought."),
+        "sources": srcs("hfs_ltc_rule_changes", "hfs_3195_form", "hfs_estate_guide"),
+        "body": [
+            ("What HFS says about prepaid funeral and burial contracts", [
+                "<p>HFS keeps a page listing the changes it made to its rules "
+                "on who qualifies for long-term care paid by Illinois Medicaid. "
+                "Under the heading &ldquo;Funeral and Burial&rdquo;, it gives the "
+                "current rule:</p>",
+                "<ul>"
+                "<li>&ldquo;Irrevocable prepaid funeral burial contracts funded "
+                "with cash are exempt up to $5874, except there is no cap on the "
+                "purchase of items related to the burial space.&rdquo;</li>"
+                "<li>&ldquo;No limits are placed on prepaid funeral burial "
+                "contracts funded by the irrevocable assignment of life "
+                "insurance.&rdquo;</li>"
+                "<li>&ldquo;To be exempt, either type of contract must name the "
+                "State as the remainder beneficiary (up to the amount of medical "
+                "assistance paid) and specify the goods and services to be "
+                "provided and their price.&rdquo;</li>"
+                "</ul>",
+                "<p>&ldquo;Exempt&rdquo; here means the money in the contract is "
+                "not counted as an asset your parent could use to pay for their "
+                "own care. The same page says the previous rule had a cap of "
+                "$10,000 that covered contracts funded with cash or with life "
+                "insurance alike.</p>",
+                "<p>The page does not say when the $5874 figure was set, and it "
+                "describes irrevocable contracts only: it says nothing about a "
+                "contract that can still be cancelled. Before your parent signs, "
+                "ask the HFS caseworker handling the application, or the "
+                "Department&rsquo;s long-term care staff, what cap applies today "
+                "and how a contract that can be cancelled would be counted.</p>",
+            ]),
+            ("Why the month you buy it matters", [
+                "<p>HFS also decides eligibility for the three months before the "
+                "month of application. Its page explains that it used "
+                "to ignore money spent on legal fees or prepaid funeral and "
+                "burial contracts in all three of those months, whenever in that "
+                "period it was spent. Under the current rule: &ldquo;Exemptions "
+                "for allowable expenditures will be recognized only for the month "
+                "in which they are made.&rdquo;</p>",
+                "<p>HFS gives an example: if the earlier months are January to "
+                "March and $5,000 is spent in March on a funeral and burial "
+                "contract, that money still counted as available to pay for "
+                "care in January, and the person would not qualify for "
+                "HFS-paid long-term care for January. If you are hoping Medicaid "
+                "will cover those earlier months, buying the contract late does "
+                "not reach back to them.</p>",
+            ]),
+            ("Paying with a life insurance policy", [
+                "<p>The way to fund a contract with life insurance is to sign "
+                "the policy&rsquo;s benefits over to a funeral home for good. "
+                "HFS publishes a form for this, HFS 3195, &ldquo;Irrevocable "
+                "Assignment of Benefits of Life Insurance Policy&rdquo;. On it "
+                "the owner assigns the policy&rsquo;s benefits to a funeral home "
+                "to fund a pre-need burial contract, and gives up, "
+                "among other rights, &ldquo;The right to surrender the policy and "
+                "receive the cash surrender value of the policy.&rdquo; and "
+                "&ldquo;The right to obtain a policy loan.&rdquo;</p>",
+                "<p>The form also says that if the insured person received "
+                "medical assistance from HFS, any policy money left after the "
+                "funeral home is paid for the funeral goods and services goes "
+                "to HFS, up to what was spent on that person&rsquo;s medical "
+                "services. The form lets the owner change which licensed funeral "
+                "home is named, and says the assignment cannot be cancelled, "
+                "though the owner keeps the right to cancel the policy itself "
+                "within the examination period the policy provides. "
+                "<a href=\"/guides/life-insurance-pay-for-assisted-living-illinois/\">"
+                "Using life insurance to pay for assisted living</a> covers the "
+                "other things a family can do with a policy.</p>",
+            ]),
+            ("After your parent dies: the funeral is paid before the state", [
+                "<p>Illinois can claim money back from the estate of a person "
+                "Medicaid paid for. HFS&rsquo;s guide to estate recovery says: "
+                "&ldquo;If the estate has debts, such as funeral costs, legal "
+                "costs, or a home mortgage, those costs are paid before an estate "
+                "recovery claim is paid.&rdquo; "
+                "<a href=\"/guides/illinois-medicaid-estate-recovery/\">Will "
+                "Illinois take my parent&rsquo;s house after Medicaid pays for "
+                "care?</a> explains what the state can and cannot reach.</p>",
+            ]),
+            ("Before you sign: questions to settle", [
+                "<ul>"
+                "<li>Is the contract irrevocable, and does it name the State as "
+                "the remainder beneficiary, as HFS requires?</li>"
+                "<li>Does it list each funeral good and service and its price?</li>"
+                "<li>Which part of the price is for the burial space, which HFS "
+                "does not cap, and which part is for the funeral itself?</li>"
+                "<li>In which month will the money be paid, and does the "
+                "Medicaid application ask for coverage of months before that?</li>"
+                "<li>What cap does HFS apply today to a contract funded with "
+                "cash?</li>"
+                "</ul>",
+                "<p>Money given away rather than spent on something the rules "
+                "exempt is treated differently; <a href=\"/guides/illinois-medicaid-look-back-period/\">"
+                "the Illinois Medicaid look-back period</a> explains how.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/illinois-medicaid-long-term-care/\">How "
+                "Illinois Medicaid pays for long-term care</a> sets out the "
+                "application itself. If you are still weighing what kind of care "
+                "your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13122,6 +13256,12 @@ CARDS = {
         "What Illinois asks of health facilities, Medicare's free interpreter "
         "line, nursing home rights in your parent's language, and what to ask "
         "an assisted living community."),
+    "illinois-medicaid-prepaid-funeral": (
+        "Paying with Medicaid",
+        "Prepaying a parent's funeral before Illinois Medicaid",
+        "How HFS counts a prepaid funeral or burial contract, the burial "
+        "space, life insurance assigned to a funeral home, and why the month "
+        "you buy it matters."),
 }
 
 
