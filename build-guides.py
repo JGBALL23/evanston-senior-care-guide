@@ -545,6 +545,8 @@ SRC = {
                   'https://www.va.gov/geriatrics/pages/Respite_Care.asp'),
     "va_making_decisions": ('VA.gov — Making Decisions: Current Care Planning',
                             'https://www.va.gov/geriatrics/pages/Making_Decisions.asp'),
+    "va_decision_aid": ('VA — Veteran Decision Aid for Care at Home or in the Community (PDF, February 2024)',
+                        'https://www.va.gov/GERIATRICS/docs/Veteran_Decision_Aid.pdf'),
     "dph_hcwr": ('Illinois Department of Public Health — Health Care Worker Registry',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-worker-registry.html'),
     "dph_hcwr_search": ('Illinois Department of Public Health — Health Care Worker Registry public search, read 10 Dec 2026',
@@ -6500,7 +6502,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-04",
+        "reviewed": "2026-12-11",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -6525,7 +6527,7 @@ GUIDES = [
                    "families miss: VA says it does not pay room and board in "
                    "assisted living or adult family homes."),
         "sources": srcs("va_ltc_new", "va_clc", "va_respite", "va_ltc_overview",
-                        "va_making_decisions", "idva_homes", "idva_homes_faq", "idva_chicago_home",
+                        "va_making_decisions", "va_decision_aid", "idva_homes", "idva_homes_faq", "idva_chicago_home",
                         "idph_vet_homes"),
         "body": [
             ("Three nursing home settings VA describes", [
@@ -6679,9 +6681,24 @@ GUIDES = [
                 "for Veterans and caregivers to identify their health "
                 "priorities&rdquo;: an online process that covers &ldquo;What "
                 "Matters, health outcome goals and care preferences.&rdquo; "
+                # ESCG worker ACQ-587, 11 Dec 2026: recommended additions of the
+                # reader check of 4 Dec 2026 (Making Decisions page and the
+                # Veteran Decision Aid PDF, both read 11 Dec 2026).
+                "The page says completing that guide creates a summary "
+                "&ldquo;that can be printed and shared with your care "
+                "team.&rdquo; "
                 "Going through it together first gives you something concrete "
                 "to bring to the social worker, and to any home or community "
                 "you visit.</p>",
+                "<p>For the long-term care choice itself, the same page lists "
+                "a &ldquo;Veteran Decision Aid for Care at Home or in the "
+                "Community&rdquo; that &ldquo;Helps veterans think about what "
+                "matters most when considering long term care choices.&rdquo; "
+                "The decision aid, dated February 2024, says &ldquo;This form "
+                "must be printed to complete it&rdquo; and suggests that the "
+                "veteran &ldquo;Talk with your social worker and care team "
+                "about the home and community services that are best for "
+                "you.&rdquo;</p>",
             ]),
             ("Illinois runs five State Veterans Homes", [
                 "<p>The Illinois Department of Veterans&rsquo; Affairs lists "
@@ -6782,7 +6799,9 @@ GUIDES = [
                 "and walkers, prostheses and braces, phone service or dental "
                 "care. &ldquo;Residents are required to carry Medicare "
                 "Insurance if they are eligible.&rdquo; On time away, the "
-                "FAQs say &ldquo;Leaves are limited to 30 consecutive days and "
+                "FAQs say &ldquo;Skilled care residents may request a daily "
+                "or an overnight leave pass with a physician&rsquo;s order. "
+                "Leaves are limited to 30 consecutive days and "
                 "up to 60 days per year. Monthly fees will apply regardless of "
                 "length of absence.&rdquo; To apply, IDVA "
                 "publishes an admission application on its Veterans&rsquo; "
