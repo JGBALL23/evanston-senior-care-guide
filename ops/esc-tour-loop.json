@@ -23851,6 +23851,30 @@
    },
    "done_utc": "2026-12-12T13:37Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-899",
+   "task": "Verify the sentences commit c05bf16 adds to illinois-care-facility-complaint (branch claude/complaint-evanston-ombudsman, PR #280)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:c05bf16",
+   "priority": 1,
+   "evidence": "commit c05bf16 on claude/complaint-evanston-ombudsman (PR #280), 12 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the local-search change enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-12T13:52Z",
+   "result": "PR #280 (claude/complaint-evanston-ombudsman): c05bf16 checked by an independent automated reader: sentences held (wording FOUND, scope same, link live) but reopened because the page's 25 Nov reading date did not cover the City page; 904897a dated the City reading (12 Dec 2026) and added the recommended resident definition; a second independent reader checked 904897a: Corrections verified. Quotecheck 8 of 8 FOUND; all suites pass. Packet: ops/reviews/live/illinois-care-facility-complaint.md.",
+   "verdicts": "Corrections verified (904897a)",
+   "sources": "City of Evanston Ombudsman Unit page, read 12 Dec 2026",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #280 at 904897a"
+   },
+   "done_utc": "2026-12-12T14:03Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -23861,7 +23885,7 @@
   "picked": "ACQ-814 done, ACQ-892 done, ACQ-893 done, ACQ-894 done, ACQ-895 done (reopened), ACQ-896 done, ACQ-897 done, ACQ-898 done (PR #279); ACQ-076 postponed to 13 Dec 15:00Z",
   "why": "Worked: prepaid funeral guide built, reviewed, corrected twice, verified and ported to publish batch PR #279; dementia topic queued for drafts routine; RULE CHALLENGE on dhs.state.il.us host. stopped: context-full; resume: lab sprint at once"
  },
- "last_verified_action": "ACQ-898 done 2026-12-12T13:37Z: Opened publish batch PR #279 (claude/publish-batch-20261212-1 from main, f3469f9): ports illinois-medicaid-prepaid-funeral (packet counts present, publish-read…",
+ "last_verified_action": "ACQ-899 done 2026-12-12T14:03Z: PR #280 (claude/complaint-evanston-ombudsman): c05bf16 checked by an independent automated reader: sentences held (wording FOUND, scope same, link live) but re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -24877,9 +24901,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb1SfVQXjavf2W16J2",
-   "utc": "2026-12-12T13:38Z",
+   "utc": "2026-12-12T14:03Z",
    "since_utc": "2026-12-12T13:38Z",
-   "stock_ready_start": 217
+   "stock_ready_start": 217,
+   "productive_min": 11,
+   "deliverables": [
+    "verification:PR #280 at 904897a",
+    "lab:conversion built pr:280, task:ACQ-899"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T11:02Z"
@@ -30083,8 +30112,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     280
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
@@ -50720,10 +50751,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-12T14:03Z",
+     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
      "project": null,
-     "result": "Lens conversion, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records.",
+     "result": "Lens conversion, 12 Dec 2026, beyond cadence (third run today; the earlier two were empty or left the lens). BUILT: PR #280, the day's local-search improvement (none yet for Chicago date 12 Dec; #270 was 11 Dec evening). Looked outside this repository today (12 Dec 2026): the live site on an iPhone 13 profile (own beacons blocked, no ref tags) at the landings of the next three link posts (holiday-visit guide for hol-lf-1213/hol-nsh-1218b/hol-wnk-1222, Medicare guide for fb-wil-1208, VA caregiver guide for fb-wnk-1213) and the home page: 6-questions line at 1.5-2.5 screens, home first screen c…",
      "marker": null
     },
     "competitors": {
@@ -50784,6 +50815,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-12T14:03Z",
+     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:280",
+      "task:ACQ-899"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens conversion, 12 Dec 2026, beyond cadence (third run today; the earlier two were empty or left the lens). BUILT: PR #280, the day's local-search improvement (none yet for Chicago date 12 Dec; #270 was 11 Dec evening). Looked outside this repository today (12 Dec 2026): the live site on an iPhone 13 profile (own beacons blocked, no ref tags) at the landings of the next three link posts (holiday-visit guide for hol-lf-1213/hol-nsh-1218b/hol-wnk-1222, Medicare guide for fb-wil-1208, VA caregiver guide for fb-wnk-1213) and the home page: 6-questions line at 1.5-2.5 screens, home first screen carries Start the 6 questions and Ask about a tour, Medicare guide links SLP, Medicaid and cost; 0 internal links without a target in main's build; the City of Evanston Ombudsman Unit page. Candidates: (1) in-body six-question links on ~80 guides point to / not /#assessment: one tap, weak, not built; (2) no TOUR_ASK on the holiday-visit guide where four posts land: where Westminster Place appears is outside the worker's limits, for the supervising session; (3) closure help page (idea bank 9): already live with P.A. 104-0509; (4) the complaint guide, best-ranked decision page (49 impressions, position 11.4, 0 clicks, Make read 9 Dec), names the ombudsman 17 times but never Evanston's own hotline: BUILT as PR #280 (City quote, nursing-home referral scope kept, resident definition, dated reading), two independent automated readers, all suites pass. Number it moves: clicks and visits from local complaint/ombudsman searches, then tour-path steps from them; before 49/0/11.4; read on the first Make read 28 days after it is live; stop rule: no change in clicks by then, no further local edits on this page. Views needed to judge the ask itself: about 30 genuine tour-form views (PJ05). Better question proposed for this lens: \"Which tagged source produced a tour-path step in the last 14 days, and what does its landing lack that the source's next send could supply?\""
+    },
     {
      "utc": "2026-12-12T10:31Z",
      "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
@@ -51401,14 +51446,6 @@
      "added": 0,
      "project": null,
      "result": "Lens search-demand, 9 Dec 2026. No new project today. Read this session: Make's Search Console read of 9 Dec (period 9 Nov-6 Dec: 3807 impressions, 13 clicks, average position 32.6; 180 queries with 3+ impressions, 73 pages), compared with the 2 Dec read so that 30 Nov-6 Dec stands alone; planner/projects PJ01-PJ11 with their logs; project_discovery.recent (search-demand 2 Dec and 28 Nov); queue and completed search tasks (ACQ-235, ACQ-320, ACQ-492, ACQ-648, ACQ-651, ACQ-703 to ACQ-707); the live Medicare guide (HTTP 200, indexable, title and $0 description as built); today's first results pages for 'respite care evanston' and 'illinois fide snp' (web search, 9 Dec 2026). Candidates: (1) Medicare and assisted-living cluster (does-medicare-pay-for-senior-care 1479 impressions; 30 Nov-6 Dec about 240 at an estimated position 47.8, down from 32.4): owned by PJ01, measured today; the next read decides iteration 2. Not new. (2) VA caregiver cluster (va-caregiver-support-program 548, +258 that week, position about 53, 0 clicks; national queries such as 'va comprehensive assistance for family caregivers' 33 at 43.5): outside the 8-40 band, national, its title change (ACQ-235) is measured from 28 Dec by ACQ-492. Not a project today. (3) FIDE SNP cluster (illinois-fide-snp-explained 200, +132 that week, position about 18, 0 clicks): inside the band and growing, but its title and description changed in PR #198 (ACQ-651, verified) inside the last 28 days, so the rule is to measure that change first; statewide plan-choice readers, and the first results page is led by insurer plan pages (Humana Illinois D-SNP). Not a project now; recheck at the first read 28 days after #198. (4) 'respite care evanston' (3 impressions, position 13.0) with evanston-respite-care (6, 13.8): the only new Evanston query, too small; its first results page is care.com, seniorhousingnet and home-care agency pages; the page exists and is covered by PJ06's measurement. (5) illinois-advance-directive-power-of-attorney (149, about 47) and illinois-elder-abuse-reporting (124, about 33-37): statewide, not decision-stage for senior living, titles changed (ACQ-320) or explored 28 Nov. Why none: every cluster with real impressions is either owned by a live project, inside the 28-day measurement window of a change, national, or too small; the only Evanston demand is 3 impressions."
-    },
-    {
-     "utc": "2026-12-07T02:16Z",
-     "run": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "result": "Lens channels, 7 Dec 2026. No new project today. Built on the 30 Nov channels result. These stay closed inside 60 days with no changed rules or evidence: ward and city newsletters, AI assistants (F18), employer caregiver pages (ACQ-020), Patch and Nextdoor (an account in Joseph's name), short video and LinkedIn, Reddit. Also read planner/projects PJ01-PJ11, which already carry the live levers: PJ03/PJ11 Facebook groups, PJ02 press, PJ08 referrer handouts, PJ10 return visits. ops/growth.json channels has 5 verdicts. Sources opened this session: Google Business Profile help, \"Business eligibility and ownership guidelines\" and \"Overview of Google Business Profile policies\" (support.google.com/business answers 13763036 and 13762416), via search results 7 Dec 2026; Evanston Public Library Facilities Policy (epl.org/facilities-policy, \"Amended March 18, 2026\"), read 7 Dec 2026; an Evanston RoundTable event page carrying \"Please use this link to submit an event\" and Patch Evanston's calendar rules (\"Commercial events will not be published\"), search results 7 Dec 2026. Candidates: (1) Google Business Profile or Maps listing. It reaches local searchers, is free, and the operator could set it up. Failed: Google's policy lists online-only businesses and organizations as ineligible (\"if your online-only business doesn't have a physical location that your customers can visit nor do you visit customers in-person, your business isn't eligible\"). The guide has no premises and no in-person service, and listing Joseph's workplace would misrepresent it. Verdict DROP (rules). (2) Evanston Public Library community bulletin boards. They reach library visitors, and the library already hosts caregiver groups (local_library_caregiver_events WATCH). Failed: the policy gives board space only to \"nonprofit organizations ... engaged in educational, cultural, intellectual, or charitable activities in Evanston\" and refuses \"Advertisements of products or services offered by commercial organizations or individuals\". The guide is an individual's project with a disclosed tour route to Joseph's employer, it is not a nonprofit, and posting needs someone in person. Verdict DROP (rules); it reopens only if the guide becomes a registered nonprofit. (3) Community event calendars (Evanston RoundTable submit-an-event, Patch Evanston calendar). They are free and read locally, but they list events only, and Patch refuses commercial ones. The guide has no event, and Joseph does not appear in person (his rule), so there is nothing to list. Verdict WATCH: it reopens only with a dated public event that the guide co-hosts without Joseph presenting. Why none qualifies: every free, rule-compliant channel with published local reach needs premises, nonprofit status, an event, or an account or voice in Joseph's name. The routes a worker can execute stay inside PJ03, PJ11, PJ02, PJ08 and ACQ-622 (listings, waiting on a public contact address)."
     }
    ],
    "lenses": [
@@ -51525,7 +51562,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-12T10:31Z",
+    "last_utc": "2026-12-12T14:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
