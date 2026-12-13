@@ -25356,10 +25356,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T07:50Z",
-  "event": "Make controller: completion of cse_014eaiSccnTBPhp2rJvpAnBp",
-  "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
-  "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
+  "utc": "2026-12-13T08:55Z",
+  "event": "Make controller: completion of cse_014eaiSemYrHN3kS5S742pYR",
+  "picked": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
+  "why": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-956 done 2026-12-13T08:55Z: Review PR #292 (claude/guide-parent-move-in-or-assisted-living, head 900fad4) adds parent-move-in-with-you-or-assisted-living-illinois: what decides it, Origin…",
  "last_stop": {
@@ -26376,46 +26376,137 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:55Z",
-   "since_utc": "2026-12-13T07:51Z",
-   "stock_ready_start": 252,
-   "productive_min": 49,
-   "deliverables": [
-    "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
-    "correction:d7ed1f5",
-    "verification:d7ed1f5",
-    "verification:d23bd5a",
-    "guide:PR #290",
-    "project:PJ15 measure",
-    "lab:retrospective built step:PJ15, pr:290, task:ACQ-948",
-    "stock:holiday follow-up +10 (ready 262 of 250)",
-    "stock:congregation +3 (ready 265 of 250)",
-    "project:PJ15 measure",
-    "lab:experiments built step:PJ15, packet:ops/operator/NEXT.md",
-    "verification:fa94d60",
-    "verification:fab3f68",
-    "verification:b790297",
-    "pr:PR #291",
-    "review_packet:ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md",
-    "correction:900fad4",
-    "verification:900fad4",
-    "guide:PR #292",
-    "lab:calendar built pr:292, task:ACQ-956"
-   ],
-   "time_s": {
-    "tasks": 2803,
-    "projects": 142,
-    "lab": 15,
-    "stock": 892
-   },
-   "mark_utc": "2026-12-13T08:55:12Z",
-   "stock_ready_last": 265
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
+    "start_utc": "2026-12-13T07:51Z",
+    "end_utc": "2026-12-13T08:55Z",
+    "launch": "completion of cse_014eaiSemYrHN3kS5S742pYR",
+    "time_by_kind": {
+     "tasks": 47,
+     "projects": 2,
+     "lab": 0,
+     "stock": 15,
+     "close": 0
+    },
+    "helper": {
+     "calls": 102,
+     "chars": 128553,
+     "status_calls": 8,
+     "status_chars": 107246,
+     "refused": 2
+    },
+    "outcome": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once",
+    "done": 9,
+    "changed": 9,
+    "tasks": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T09:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.0,
+    "budget_used_hours_7d": 29.7,
+    "productive_min": 49,
+    "deliverables": [
+     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
+     "correction:d7ed1f5",
+     "verification:d7ed1f5",
+     "verification:d23bd5a",
+     "guide:PR #290",
+     "project:PJ15 measure",
+     "lab:retrospective built step:PJ15, pr:290, task:ACQ-948",
+     "stock:holiday follow-up +10 (ready 262 of 250)",
+     "stock:congregation +3 (ready 265 of 250)",
+     "project:PJ15 measure",
+     "lab:experiments built step:PJ15, packet:ops/operator/NEXT.md",
+     "verification:fa94d60",
+     "verification:fab3f68",
+     "verification:b790297",
+     "pr:PR #291",
+     "review_packet:ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md",
+     "correction:900fad4",
+     "verification:900fad4",
+     "guide:PR #292",
+     "lab:calendar built pr:292, task:ACQ-956"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure, GROWTH-LOOP.md sections, full status with addenda, three guide builds with five independent reader rounds (ilga statutes via the cert route, Medicare.gov, IDoA pages), two congregation research tables, the stock pool and NEXT.md. Order kept: package not due (12:00Z); no ready task at start; lab retrospective (built PR #290, step PJ15), stock due (holiday follow-up +10, congregation +3 from about 35 screened, 8 re-dated under the 12 Dec decision; next five days at 50), lab experiments (post hol-rp-1223), calendar look (1 Jan 2027 Illinois laws all covered: PA 104-0589 on site, 104-0509 ACQ-927, cameras PJ29) then seeker build PR #292; ACQ-943 made r…",
+    "resume_when": "at once: next session takes lab lens assets; package cut from 12:00Z; monitor 11:58Z",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:292",
+      "task:ACQ-956",
+      "step:PJ15",
+      "packet:ops/operator/NEXT.md",
+      "step:PJ15",
+      "pr:290",
+      "task:ACQ-948"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemYrHN3kS5S742pYR",
     "start_utc": "2026-12-13T07:33Z",
@@ -32200,73 +32291,15 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdHjkfsxHCuFdW1G84",
-    "start_utc": "2026-12-09T18:27Z",
-    "end_utc": "2026-12-09T18:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected 49 sends of 9 Dec (clean) and found 5 unrecorded replies from a person (park district yes to listing, 2 state confirmations, rep office thanks, 211 record built); ACQ-798 prepared, waits on one gate line; stopped: no-worthwhile-work; resume: 20:35Z project step",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-798 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 125,
-    "next_due_utc": "2026-12-09T20:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.9,
-    "budget_used_hours_7d": 9.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0, recheck 0, event waits 0 at start. Monitor not due (13:28Z). Make Search Console read of 2 Dec already recorded, skipped. Package 9 Dec cut done, next 10 Dec 05:00Z. Plan, sweeps, frontier (0 open), projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z. NEVER IDLE inspect: same-day sends rota (49 sends, clean) and I07 inbox: 5 new replies from a person, 4 automatic, 1 bounce, all hashed; ACQ-798 added for the park district's yes, built as far as the gate allows; HCO program email offered is already on its guide; SLP numbers confirmed, no change; 211 sign-off is a web form for the supervising session.",
-    "resume_when": "2026-12-09T20:35Z project step; 23:59Z project discovery; 10 Dec 05:00Z package cut; or the gate line for ACQ-798, a tour request, a reply or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T07:50Z",
+   "written_utc": "2026-12-13T08:55Z",
    "eligible_now": 2,
    "next_due": [
     {
-     "utc": "2026-12-13T07:59Z",
-     "what": "operator stock: its rest ends"
-    },
-    {
      "utc": "2026-12-13T09:28Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-13T09:30Z",
-     "what": "ACQ-943"
     },
     {
      "utc": "2026-12-13T11:48Z",
@@ -32279,6 +32312,14 @@
     {
      "utc": "2026-12-13T12:00Z",
      "what": "ACQ-822"
+    },
+    {
+     "utc": "2026-12-13T12:00Z",
+     "what": "operating window starts"
+    },
+    {
+     "utc": "2026-12-13T12:00Z",
+     "what": "daily package cut"
     }
    ]
   },
@@ -32319,7 +32360,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: a fresh session takes lens open-field; ACQ-943 (Cook County senior exemption and freeze after a move to licensed care) from 09:30Z if ilga.gov can be read; stock rest ends 07:59Z; package cut 12:00Z with PR #284-#288 ready; ACQ-076/262/263 rechecks 15:00Z; PJ03 per-tag read 22:15Z.",
+  "next_discovery": "Next: the package cut (12:00-15:00 UTC) should take PRs #290, #291 and #292 (all reader-verified today) with #286-#289; monitor due 11:58Z; sweep demand-questions 11:48Z; lab lens assets next. Nothing waits on Joseph for this work.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
