@@ -733,6 +733,25 @@
    "done_when": "packet at ops/reviews/assisted-living-come-and-go-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-13T06:28Z"
+  },
+  {
+   "id": "ACQ-931",
+   "task": "Build one guide for the question a family asks while comparing assisted living quotes: 'What must every Illinois assisted living provide (meals, housekeeping, laundry, security, a call system, help with daily activities), and what can cost extra?' Answer from the Act's definition of mandatory services (210 ILCS 9/10) and IDPH's rules 295.4020 (mandatory services), 295.8000 (food service: menus 48 hours ahead, snacks, therapeutic diets as an additional fee), 295.9005 (unit: lockable door, call system) and 295.2030 (contract: base rate, additional services and fee schedules), with scope (licensed assisted living and shared housing; supportive living excluded). As a review PR against main (ilga.gov sources). Quotecheck, the five checks, then the review:<slug> reader task.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:what-illinois-assisted-living-must-provide",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'assisted living service plan' -> 'what services are included in assisted living', 'what type of services does assisted living provide'; 'assisted living meals' -> 'senior living meals included', 'assisted living meal plans', 'assisted living meal times'. Coverage read 13 Dec on main and drafts build-guides.py: no page cites 295.4020 or 295.8000 or lists the mandatory services; the quote checklist covers what the contract must state, the medication guide quotes only Section 70's first sentence. Sources read 13 Dec 2026 on ftp.ilga.gov: 210 ILCS 9/10, 77 IAC 295.4020, 295.8000, 295.9005, 295.2030.",
+   "expected_tour_acquisition_value": "A family comparing quotes near Evanston learns what every licensed community must include and what is extra, so it can compare like with like and turn the extras into tour questions; a decision-stage search entry that leads to the quote checklist and the six questions.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every rule from an allowed host and its scope stated, quotecheck FOUND, the five checks pass, review:<slug> task added; or a verdict that the sources do not carry it",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T06:30Z"
   }
  ],
  "completed": [
@@ -25676,17 +25695,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:28Z",
+   "utc": "2026-12-13T06:30Z",
    "since_utc": "2026-12-13T06:14Z",
    "stock_ready_start": 252,
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
     "guide:PR #286 (63cce82)"
    ],
    "time_s": {
-    "tasks": 857
+    "tasks": 857,
+    "discovery": 156
    },
-   "mark_utc": "2026-12-13T06:28:17Z"
+   "mark_utc": "2026-12-13T06:30:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32349,6 +32369,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-13T06:30Z",
+     "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
+     "key": "needs-assisted-living-what-is-included",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "Read 13 Dec 2026: search autocomplete (assisted living assessment / admission requirements / meals / service plan); main and drafts build-guides.py coverage; ftp.ilga.gov 210 ILCS 9/10 and 77 IAC 295.4020, 295.8000, 295.9005. Passed: what every licensed assisted living must provide and what costs extra (no page lists …"
+    },
+    {
      "utc": "2026-12-12T02:33Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
      "key": "needs-assisted-living-medication-help-illinois",
@@ -33972,17 +34002,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 4 Dec 2026: ilmason.org locator (script, unreadable); Bisnow Chicago 16 Mar 2022 (Evanston Masonic temple 1453 Maple sold for apartments; Wilmette temple 1010 Central converted); Patch Wilmette 2011 lodge centennial; one web search for Elks/K of C councils in Evanston, Wilmette, Skokie (only historic items). No c…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:55Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f805",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: acbl.org Club Corner and Find a Club (finder not readable); bridgewebs.com/chicagodbc home, calendar and March 2026 newsletter (member news only; Chicago venue; mentions Evanston Bridge Club Sunday games at 1870 Sheridan); two web searches: no own site or contact for the Evanston Bridge Club; older-ad…",
      "verdict": "drop"
     }
    ],
