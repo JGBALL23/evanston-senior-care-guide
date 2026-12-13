@@ -25876,18 +25876,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmW345GSNVZd5MMty",
-   "utc": "2026-12-13T07:07Z",
+   "utc": "2026-12-13T07:08Z",
    "since_utc": "2026-12-13T07:03Z",
    "stock_ready_start": 252,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
-    "audit:ops/reviews/live/nursing-homes-evanston.md"
+    "audit:ops/reviews/live/nursing-homes-evanston.md",
+    "lab:local-seo built task:ACQ-938"
    ],
    "time_s": {
     "tasks": 256,
-    "discovery": 1
+    "discovery": 1,
+    "discovery: nothing found": 28,
+    "lab": 57
    },
-   "mark_utc": "2026-12-13T07:07:17Z"
+   "mark_utc": "2026-12-13T07:08:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32634,6 +32637,16 @@
     {
      "utc": "2026-12-13T07:07Z",
      "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "key": "needs-evanston-local-autocomplete-1213",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Search autocomplete (en-US) read 13 Dec 2026 for eight local seeds (evanston senior / assisted / memory care / nursing home, senior living evanston, evanston elderly, skokie assisted living, wilmette senior). Local decision completions: assisted living, memory care, nursing homes and rehab, independent living, senior …"
+    },
+    {
+     "utc": "2026-12-13T07:07Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
      "key": "quality-audit-nursing-homes-evanston",
      "avenue": "quality",
      "lane": null,
@@ -34254,17 +34267,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: two web searches; listings for Avidor Evanston (55+ market rate) and Ann Rainey Apartments (62+, 60% AMI, Evergreen/CJE, HACC page). No resident calendar or newsletter is published; both are reached only through their operators. Avidor covered by F773, HACC buildings by F772, CJE by F122; asking a sen…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:56Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f807",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: aleydasolis.com home and local SEO page answered 403 (curl and web fetch); learningseo.io Specialize > Local SEO read: her own item is a video (Crawling Mondays), the written guides are others' (Moz, Ahrefs, BrightLocal, Backlinko), already covered by F731, F593, F763; one web search found no written check…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -52678,10 +52680,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-12T14:03Z",
-     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
+     "last_utc": "2026-12-13T07:08Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
      "project": null,
-     "result": "Lens local-seo, 12 Dec 2026, beyond cadence (two empty runs on it earlier today): built from what the lab already knows, not from a new reading of its evidence. The day's one local-search improvement was shipped by the conversion sprint just before (PR #280: Evanston's own ombudsman hotline on the complaint guide, verified), so this sprint prepares the next day's instead of a second one today. Read this session (12 Dec 2026): Make's Search Console page rows of 9 Dec for the rights and complaint pages; the live move-out guide (ombudsman named 10 times, no Evanston office; sections and its 1-2 …",
+     "result": "Lens local-seo, 13 Dec 2026, beyond cadence: LEFT THE LENS for other eligible work and said so; what this sprint built is task ACQ-938 (accuracy audit of the never-audited local decision page nursing-homes-evanston, packet ops/reviews/live/nursing-homes-evanston.md, verdict holds, 0 corrections), not a local-search change. Today's local-search improvement already exists (PR #285, 13 Dec: the Evanston assisted living page linked from four choosing-stage guides; #282 the day before). Looked outside this repository today (13 Dec 2026): first results pages for 'adult day care Evanston IL', 'memor…",
      "marker": null
     },
     "retrospective": {
@@ -52720,6 +52722,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T07:08Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-938"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens local-seo, 13 Dec 2026, beyond cadence: LEFT THE LENS for other eligible work and said so; what this sprint built is task ACQ-938 (accuracy audit of the never-audited local decision page nursing-homes-evanston, packet ops/reviews/live/nursing-homes-evanston.md, verdict holds, 0 corrections), not a local-search change. Today's local-search improvement already exists (PR #285, 13 Dec: the Evanston assisted living page linked from four choosing-stage guides; #282 the day before). Looked outside this repository today (13 Dec 2026): first results pages for 'adult day care Evanston IL', 'memory care Evanston IL how to choose', 'short term rehab nursing home Evanston after hospital', 'respite care Evanston IL' and 'independent living Evanston IL options seniors'; respite and independent living pages are directories and home-care agencies; one directory marks an Evanston residence closed, and no page on main names it (checked). All three are directories and aggregators, plus CJE's own pages and the City's Dementia Friendly Evanston page. Checked each against main: adult day in Evanston is answered on adult-day-care-medicare-illinois-va (CJE SeniorLife, 1015 West Howard Street, from the Department on Aging meal-program list; it matches the provider's own listing today); short-term rehab is answered on nursing-homes-evanston; memory care in Evanston is PJ06, which waits for the Make read of about 16 Dec under its own rule, so I did not build it early. The Evanston Public Library community-organizations directory that answer engines still cite returns 404 today (as on 1 Dec, D10 DROP). The City's dementia resources page refuses curl (403). Candidates: (1) Evanston adult-day page: duplicate of a live section, dropped; (2) memory care in Evanston: PJ06 owns it, waits for 16 Dec; (3) rehab in Evanston: live; (4) library directory listing: dead route; (5) North Shore town care-type pages: they would name communities beyond the Evanston list, which only the owner can allow. Numbers: none moved; the four counts as last read (0 tour requests). Better question for this lens (second proposal): 'For each live local page, which outside page that answer engines cite for its query could list it, and is that page's keeper reachable without the owner?' Also checked after the audit: search autocomplete for eight local seeds (senior apartments/housing covered by independent-living-evanston; driving covered by illinois-parent-unsafe-driving-family-report); the 1 Jan Medicare figure change is already prepared (ACQ-043, PR #236)."
+    },
     {
      "utc": "2026-12-13T06:55Z",
      "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
@@ -53424,14 +53439,6 @@
      "added": 0,
      "project": null,
      "result": "Lens partners, 11 Dec 2026 (second run). Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: genuine visitors who could tour via partner tags, then tour-form views. Read this session (11 Dec 2026): ops/GROWTH-LOOP.md (assumption 9, idea bank 3, 6, 7, 10, 13, 15); ops/operator/NEXT.md (rewritten 11 Dec 01:30Z); ops/growth.json ready (counted today: 63 email texts status ready, 24 of them not before 14 Dec, 7 on 15 Dec, 3 on 16 Dec; 25 post texts ready; 2 newsletter items ready); ops/state.json outreach (260 sent, 29 replies from a person, reply notes of 7 and 9 Dec); planner/projects PJ12 (questions to repliers, read 18 Dec), PJ14 (reply to listing, read 24 Dec), PJ16, PJ18 (move-related trades, read 24 Dec), PJ22 (caregiver comes along); ops/strategy/F254-veterans-posts.md and the veterans rows of ops/research/pool-2026-12.csv. Assumption 9 (\"fifty emails a weekday is the limit that matters\") decided for this week: the binding limit is the operator's 50 a weekday, not text supply. 63 texts are ready, more than the next weekday (Mon 14 Dec) can carry; every replier already has its one next step queued (PJ12 follow-ups em-1211f01-f07, PJ14 listing asks em-1214q01-q09, PJ16 and PJ18 in-thread questions). A new batch written today would wait behind them and go stale (NEXT.md already withdrew stale texts on 11 Dec). So no new batch. Candidates looked at: (1) veterans' posts and the Vet Center (idea 13): already F254 (act, 3 Dec) with VFW 7186 and Legion Post 42 texts and pool rows for Lake Forest, Northbrook, Morton Grove; Cook County VAC watch stands. (2) the two home-care agencies for the caregiver-comes-along page: PJ22 holds it until the page exists (13 Dec). (3) a new partner geography: folded into PJ12 on 10 Dec. (4) caregiver group facilitators (idea 7): memory-cafe class in the pool; no new route found. (5) ranking the 63 ready texts by tour requests to expect: F694-80-20-send-order.md already orders them. What changes: partner work this week is reading (18 and 24 Dec) and building what an answer asks for, not writing; the next partners sprint should open only when ready email texts fall below one weekday (50) or an answer asks for something."
-    },
-    {
-     "utc": "2026-12-11T17:35Z",
-     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "result": "Lens channels, 11 Dec 2026 (third run since 7 Dec). EMPTY SPRINT, said plainly: no new channel passed, nothing built. Numbers this was meant to move: genuine visitors who could tour and tour-form views (today per GROWTH-LOOP: 0 tour requests; link posts are the only source that has brought visitors in number). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md whole; planner/projects PJ01-PJ22; the channels lens log of 30 Nov, 7 Dec and 10 Dec; grep of ops/ for 40 channel classes; results pages for \"Evanston seniors December 2026 senior services\" (City Senior Services, Levy Center pages, the seniors-only Secretary of State facility at the Levy Center) and for driver rehabilitation programs near Evanston (Northwestern Medicine, Ascension Alexian Brothers, Rush, the Shirley Ryan AbilityLab LIFE Center list); northshore.org's driving program URL (now a 301 to a general Endeavor Health physiatry page); the live guide illinois-parent-unsafe-driving-family-report on main 6e57994. Candidates. (1) NEW: the day a parent stops driving (driver-rehabilitation evaluation programs, the seniors-only DMV at the Levy Center). DROP for now: hospital programs publish no outside-resource list and no non-form route; the nearest north-shore program page is gone (301); no Search Console query on driving evaluation; the driving guide is inside its 28-day window to 31 Dec (ACQ-527 already waits on it). Reopen if a driving-evaluation query appears in a Make read. (2) NEW: high-rise condominium buildings on Sheridan Road with many older owners (building newsletters, lobby boards). Same class as the condo and co-op associations row of the December pool; lobby boards need a person on site. Closed. (3) Sandwich-generation parents through District 65 and 202 PTA or family pages: DROP stands (D9, 22 Nov and the frontier answer since; staff elder care goes through a vendor EAP). (4) Evanston Public Library community organizations directory, seen in today's search: removed (404 recorded 4 Dec); nothing to join. (5) Disease-specific family groups (Parkinson's, stroke): DROP 4 Dec stands; no non-form route. Decision: nothing in this lens beats the live strategies; time goes to the next lens. BETTER QUESTION for this lens (three runs without a new channel; about 25 channel classes closed in the record): instead of \"which way has not been tried\", ask \"Of the town Facebook groups within ten miles whose rules allow link posts and that no post has reached yet, which has the most members and which holiday-visit or decision-stage hook fits it; build the next three post packets for ops/operator/NEXT.md and give each its own tag\", because link posts are the only channel with measured visitors (30 of 57 genuine visitors, 22 Nov to 10 Dec)."
     }
    ],
    "lenses": [
@@ -53556,7 +53563,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T06:55Z",
+    "last_utc": "2026-12-13T07:08Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
