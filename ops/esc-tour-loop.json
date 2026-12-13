@@ -26244,6 +26244,30 @@
     "ref": "PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
    },
    "done_utc": "2026-12-13T16:26Z"
+  },
+  {
+   "id": "ACQ-997",
+   "task": "Scout SC5 Recheck: test the reopen condition written in each watch, waiting, owner or drop map item's note",
+   "workstream": "technical",
+   "lane": "technical",
+   "scout": "SC5",
+   "source": "followup",
+   "key": "scout:SC5:20261213",
+   "priority": 2,
+   "evidence": "opportunity_map scouts SC5 next_due_utc 2026-12-13T16:28Z (interval 7 days, last run 6 Dec)",
+   "expected_tour_acquisition_value": "reopens map items whose event has arrived so work that can reach families is not left parked",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every watch/waiting/owner/drop item's reopen condition tested; reopened items set open with reason; scout last_run_utc, next_due_utc, last_result updated; one discovery log line",
+   "status": "done",
+   "found_utc": "2026-12-13T16:32Z",
+   "result": "SC5 recheck 13 Dec: tested the written reopen condition of every watch, waiting, owner and drop map item (58). None reopened to open. D-stephen-ministry and D-medicare-home-health: their 11 Dec dates arrived and both classes were already worked through the operator (Stephen Ministry 3 shipped + 3 ready; home-health agencies 20+ shipped), so status act (read replies). S2: the 9 Dec Search Console read exists (3,807 impressions, 13 clicks); next about 16 Dec. S3: still no memory-care query naming Evanston or a North Shore town. D-griefshare-hosts: griefshare.org still 403. R1: no reply to em-1128c. Date-bound items unchanged (C1/C2 10 Jan, D11 15 Feb, F191a 1 Jun 2027); owner-word items untouched.",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "opportunity_map SC5 13 Dec"
+   },
+   "lesson": "Waiting items whose reopen date is a stock-hold date are usually already worked by the stock batches; check growth.json by class before reopening.",
+   "done_utc": "2026-12-13T16:33Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -26254,7 +26278,7 @@
   "picked": "ACQ-995 done, ACQ-996 done",
   "why": "Worked: bed-hold guide corrections C1-C8+A1-A3 on accuracy PR #299, reader-verified; local-seo sprint built PR #300. stopped: context-full; resume: next session takes lens markets"
  },
- "last_verified_action": "ACQ-996 done 2026-12-13T16:26Z: An independent reader agent (fresh context) checked every sentence that commit f5fe221 changed. quotecheck: 47/47 found, 6 cited pages readable; the 3 ilga.gov…",
+ "last_verified_action": "ACQ-997 done 2026-12-13T16:33Z: SC5 recheck 13 Dec: tested the written reopen condition of every watch, waiting, owner and drop map item (58). None reopened to open. D-stephen-ministry and D-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27271,9 +27295,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfAUzJgkbqvyoj3KTu",
-   "utc": "2026-12-13T16:31Z",
+   "utc": "2026-12-13T16:33Z",
    "since_utc": "2026-12-13T16:31Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 0,
+   "deliverables": [
+    "map_item:opportunity_map SC5 13 Dec"
+   ],
+   "time_s": {
+    "tasks": 148
+   },
+   "mark_utc": "2026-12-13T16:33:28Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
