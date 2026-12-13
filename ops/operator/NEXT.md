@@ -141,6 +141,8 @@ Thu 17 Dec, among the questions: em-1217hm1 (ADA Home Pros, aging-in-place remod
 
 Thu 17 Dec, after em-1217r01: em-1217r02 (OLLI at Northwestern, 1,100 members averaging their 70s: one question, no link; second to northwestern.edu that day; ops/proposals/olli-question-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma).
 
+Thu 17 Dec, among the questions: em-1217m11, em-1217m12 (PJ18: two Seniors Real Estate Specialists, North Side/Evanston and Evanston/Skokie: one question each, no link; both route (b): read the agent's address on the page named in the item at send time; ops/proposals/sres-agents-questions-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
