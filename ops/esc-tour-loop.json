@@ -747,6 +747,21 @@
    "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
    "done_when": "every suite and the gate are green on the final tree; the screenshots are on the state branch; the reader's walk is recorded for every family and its findings fixed; one review pull request against main is open; NEXT.md section 5 says so.",
    "found_utc": "2026-12-12T21:14Z"
+  },
+  {
+   "id": "ACQ-908",
+   "task": "Review the pay-plan content model (pay-plan-data.js and research/pay-plan-evidence.md on claude/pay-plan at 3054602) under the review rules, then read it as a family that believes it cannot afford care",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "review:pay-plan",
+   "priority": 1,
+   "evidence": "claude/pay-plan commit 3054602 (ACQ-905)",
+   "expected_tour_acquisition_value": "quality gate before the payment tool is built on this content",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/pay-plan.md with its counts and verdict, and a family reading",
+   "status": "ready",
+   "found_utc": "2026-12-13T01:18Z"
   }
  ],
  "completed": [
@@ -25078,9 +25093,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbLZMYG1dJtje7PdiL",
-   "utc": "2026-12-13T01:12Z",
+   "utc": "2026-12-13T01:18Z",
    "since_utc": "2026-12-13T01:12Z",
-   "stock_ready_start": 220
+   "stock_ready_start": 220,
+   "current": {
+    "what": "ACQ-908",
+    "since_utc": "2026-12-13T01:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
