@@ -676,6 +676,21 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
+  },
+  {
+   "id": "ACQ-917",
+   "task": "Review talk-to-parent-about-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:talk-to-parent-about-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts c381a25 (ACQ-916)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/talk-to-parent-about-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T04:12Z"
   }
  ],
  "completed": [
@@ -24297,6 +24312,40 @@
    "lesson": "Drafts lacks main's title/description length and RELATED inbound checks: every port must shorten and add two inbound related links.",
    "done_utc": "2026-12-13T03:56Z",
    "minutes": 14
+  },
+  {
+   "id": "ACQ-916",
+   "task": "Build guide: how to raise assisted living with a parent in Illinois, using what the state already offers as low-pressure first steps (a free needs assessment, the Senior HelpLine, a short respite or adult day trial, checking a community's licence together), ending in a visit framed as lunch, not a decision",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:talk-to-parent-about-assisted-living",
+   "evidence": "Google search suggestions read 13 Dec 2026: 'how to talk to parent about assisted living' -> mom, parents about senior living, elderly parent, moving to, going into, 'talk parents into assisted living'; 'how to convince parent to move to assisted living' -> five variants; 'parent refuses to tour assisted living' -> 'when a parent refuses to move to assisted living', 'how to convince a parent to go to assisted living'. Care.com 2026 Talk Report (read via search 13 Dec): 97% call the talk important, 40% have had it. Not covered: illinois-parent-refuses-to-move-guardianship is law and guardianship; family-meeting-parent-care-siblings-illinois is siblings; noticed-changes-in-parent-holiday-visit is first steps after noticing changes.",
+   "expected_tour_acquisition_value": "Moves tour-form views and assessment starts: the reader is a grown child about to propose a first visit; the guide's last step is a visit together, which is the tour request. Read by g-talk visitors and tour-path steps 30 days after publish.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts built by build-guides.py with the five checks passing and every quotation FOUND; DEMAND.md Done line; review task added for an independent reader",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-13T04:09Z",
+   "result": "Built talk-to-parent-about-assisted-living-illinois on drafts (c381a25): start with what the parent wants; the Senior HelpLine and Community Care Program's care coordination as a neutral look at needs; the Medicare yearly Wellness visit as an opening; adult day and respite before a move; a licensed-community visit framed as a meal with nothing decided. Evidence: Google search suggestions read 13 Dec 2026 (eight variants of 'how to talk to parent about assisted living', five of 'how to convince parent to move'). Five sources already in SRC, all on allowed hosts; 17 quotations FOUND by the checker; five checks pass (mobile nav SKIPPED: websockets missing). DEMAND.md Done line in the same commit. Review by an independent reader queued as review:talk-to-parent-about-assisted-living-illinois.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts c381a25"
+   },
+   "sources": [
+    "https://ilaging.illinois.gov/resources/helpline-main.html",
+    "https://ilaging.illinois.gov/programs/ccp.html",
+    "https://www.medicare.gov/coverage/yearly-wellness-visits",
+    "https://ilaging.illinois.gov/programs/caregiver/program.html",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html"
+   ],
+   "lesson": "Official hosts hold enough for a conversation guide when it is built on the steps the state offers (HelpLine, assessment, Wellness visit, adult day) rather than on advice.",
+   "done_utc": "2026-12-13T04:12Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -24307,7 +24356,7 @@
   "picked": "ACQ-915 done",
   "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-915 done 2026-12-13T03:56Z: Ported senior-living-no-family-nearby-illinois (drafts d7da318; packet publish-ready after corrections, Corrections verified 12 Dec) into the open publish batc…",
+ "last_verified_action": "ACQ-916 done 2026-12-13T04:12Z: Built talk-to-parent-about-assisted-living-illinois on drafts (c381a25): start with what the parent wants; the Senior HelpLine and Community Care Program's car…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25323,19 +25372,28 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:08Z",
+   "utc": "2026-12-13T04:13Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
    "stock_ready_last": 241,
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
-    "stock:holiday follow-up +7 (ready 241 of 250)"
+    "stock:holiday follow-up +7 (ready 241 of 250)",
+    "guide:drafts c381a25",
+    "lab:open-field built task:ACQ-916"
    ],
    "time_s": {
     "stock": 210,
-    "planning": 85
+    "planning": 85,
+    "stock: nothing found": 95,
+    "tasks": 193,
+    "lab": 37
    },
-   "mark_utc": "2026-12-13T04:07:55Z"
+   "mark_utc": "2026-12-13T04:13:20Z",
+   "current": {
+    "what": "ACQ-917",
+    "since_utc": "2026-12-13T04:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -30891,7 +30949,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
@@ -51706,10 +51764,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-12T10:01Z",
-     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
-     "project": "PJ27",
-     "result": "Lens open-field, 12 Dec 2026, beyond cadence: built from what the lab knows (a page that went into main this morning and five unanswered first contacts), not from a new reading of the lens's evidence. Transfer: the business that is in the house when the family decides (as PJ22 did for home-care agencies), here the hospice team. Read this session (12 Dec 2026): package #274 merged 09:54Z; the built page hospice-in-assisted-living-illinois on main (short answer, Section 75, Section 150, Medicare sections); growth.json and the proposals files for the five hospice first emails (em-1210r04, em-121…",
+     "last_utc": "2026-12-13T04:13Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "project": null,
+     "result": "Lens open-field, 13 Dec 2026. Looked outside today: web results for Evanston senior and holiday events this December (City bulletins of 3 and 4 Dec: general holiday events, nothing for families choosing care); results for what grown children do before contacting assisted living (Care.com 2026 Talk Report via search: 97% call the talk about future care important, 40% of those with aging loved ones have had it; a health scare or fall and memory changes are the main triggers); Google search suggestions for the conversation itself (eight variants of 'how to talk to parent about assisted living', …",
      "marker": null
     },
     "assumptions": {
@@ -51727,6 +51785,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T04:13Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-916"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "result": "Lens open-field, 13 Dec 2026. Looked outside today: web results for Evanston senior and holiday events this December (City bulletins of 3 and 4 Dec: general holiday events, nothing for families choosing care); results for what grown children do before contacting assisted living (Care.com 2026 Talk Report via search: 97% call the talk about future care important, 40% of those with aging loved ones have had it; a health scare or fall and memory changes are the main triggers); Google search suggestions for the conversation itself (eight variants of 'how to talk to parent about assisted living', five of 'how to convince parent to move', and 'when a parent refuses to move'). Candidates: (1) NEW: the conversation as the step before every tour: a guide that turns the state's own free steps (Senior HelpLine, Community Care Program care coordination, the Medicare Wellness visit, adult day, respite) into the openers, ending in a first visit framed as a meal; reaches grown children at the moment before a first visit; number: tour-form views and assessment starts from g-talk landings; read 30 days after publish; stop if no landing in 60 days. BUILT: ACQ-916, drafts c381a25, review ACQ-917 by an independent reader. (2) NEW: the transfer from private schools' 'shadow day': a community visit as a meal rather than a tour, carried inside (1) rather than as a separate page (no evidence of separate demand). (3) Holiday-week touring for families who fly home: rejected (near-duplicate, decided 12 Dec). (4) A December events listing of senior-living open houses: rejected (would name and rank communities). (5) Posts with the conversation hook in town groups once the guide is live: left for the operator-next angle after publish."
+    },
     {
      "utc": "2026-12-13T03:03Z",
      "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
@@ -52366,14 +52437,6 @@
      "added": 0,
      "project": null,
      "result": "Lens competitors, 10 Dec 2026. No project from this lens today; its one adoptable practice is handed to the markets lens, taken next in this session. Read this session (10 Dec 2026): eight results pages from the session's web search tool: \"independent living Evanston IL\", \"nursing homes Skokie IL\", \"home care Wilmette IL seniors\", \"how to choose assisted living North Shore Illinois\", \"senior living Glenview IL\", \"memory care Wilmette Winnetka IL\", \"assisted living cost Evanston IL 2026\", \"assisted living Northbrook IL\"; the 28 Nov benchmarks result; ops/research/serp-top10-2026-12-01 and -02; drafts research/north-shore-town-pages.md (27 Nov, verdict watch); main build-guides.py slugs (84 guides) and check-guides.js PRIMARY_HOSTS and OWN_SERVICE_SOURCES. Who wins: on seven of eight pages, national directories and placement services (A Place for Mom, Caring.com, Seniorly, seniorliving.org, Care.com, seniorhousingnet, Assisted Living Magazine, seniors.fyi), each with a page per town and care type, an advertised-price average, a list of communities and a \"talk to a local advisor\" step. Home care: agencies' own town pages. \"How to choose ... North Shore\": one operator's blog (four North Shore posts: touring checklist, step-by-step evaluation, memory care) plus the Department on Aging's \"Choosing a Long-Term Care Facility\" page and Checkbook. Nursing homes Skokie: directories plus ProPublica inspection pages. Practices and verdicts: (1) a page per town: the only practice with clear evidence (it holds every local results page); a copy of /assisted-living-evanston/ per town is a keyword variant, and community lists or price averages are forbidden here. Its rule-abiding form, an official who-to-call page for a neighbouring town, needs township and village hosts that are not citation hosts on drafts: handed to the markets lens. (2) advisor or matching step: placement, forbidden. (3) North Shore decision how-tos (touring, evaluating, memory care): already in the library (tour checklist, quote checklist, how long to move, memory care, inspection records). (4) inspection records: already a guide (check-illinois-inspection-records). (5) reviewed-by and updated lines: done on 1 Dec (byline). Nothing else passes."
-    },
-    {
-     "utc": "2026-12-10T17:36Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "result": "Lens conversion (first run), 10 Dec 2026. No project today: the largest loss is upstream (who arrives), which live acquisition projects already work on, and nothing in the visitor path that is mine to change gives a readable result. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; ops/cloud.json scoreboard.daily 25 Nov-10 Dec (notes read one by one) and search_console_pages/queries (Make read of 9 Dec); planner/projects PJ01-PJ12 with PJ05's log; ops/research/path-to-tour-2026-12-03.md (ACQ-445, PR #155); main build-guides.py ANSWER_NEXT and bridge_block, app.js and nav.js beacons; the live site on an iPhone 13 profile and at 1366x800 (home first screen and section positions; the six questions walked to a result and to the plan-visit form; five top-impression guides with every assessment and tour link and its screen position), own beacons blocked. Visitors one by one, 26 Nov-10 Dec: 38 genuine (Facebook 19, direct or untagged 11, partner-email links 5, search 3). Facebook arrivals (town groups) landed on the home page, costs or tour questions; one opened the checklist; none started the assessment or saw the form. Partner-email arrivals were desktops at organisations (costs, tour questions). Reached the tour form: 4 views, of which 1 was an automated check and 1 (28 Nov iPhone) possibly the owner; the genuine ones were an Evanston desktop on 8 Dec (assessment completed, form viewed, no request) and a Skokie desktop on 8 Dec (straight to the form). So about 2 to 4 of the 38 were plausibly local and near a decision. The largest loss is the wrong visitors: too few local families at the point of choosing. That is the work of PJ03, PJ06, PJ08 and PJ12, not a new conversion project. Candidates and why each failed: (A) the named next step under the short answer on the supportive-living guide, the one decision-stage guide without it (first assessment link at screen 5.0, no ref tag): 35 impressions and 1 click in 28 days, so no effect could be read within 28 days; the same line on seven guides (PR #155) is inside its own 28-day read. (B) a tour link in guides that have none (preadmission screening, benefit access): changes how Westminster Place appears on benefits guides; the owner's call, not proposed (same finding as ACQ-445). (C) the step from a completed result to a request: 2 genuine form views cannot judge it, and the form, its consent sentence and the text above it are the owner's. (D) guide landings fire no beacon: already known and by design (privacy notice; counted from Netlify's request log, cloud.json guide_landing_read). Path checked and working today: home first screen has the six questions and \"Ask about a tour\" (package #254); result shows \"See what it costs\" and \"Ask about a tour\"; form prefilled from the result. Reopen when: PJ05's step reaches 30 genuine visitors, or the g-* tags of PR #155 have 28 days of data."
     }
    ],
    "lenses": [
@@ -52498,7 +52561,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T03:03Z",
+    "last_utc": "2026-12-13T04:13Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -52904,6 +52967,15 @@
      "added": 7,
      "ready": 241,
      "note": "7 in-thread holiday follow-ups (idea 16, PJ15): 6 for Thu 17 Dec, 1 for Tue 22 Dec (gmail.com cap); two congregations, a caregiver group, a community resource list, three school parent newsletters; page noticed-changes-in-parent-holiday-visit with its printable (200 on 13 Dec); no replies on record…"
+    },
+    {
+     "utc": "2026-12-13T04:09Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "class": "independent pharmacy",
+     "added": 0,
+     "empty": true,
+     "ready": 241,
+     "note": "13 Dec: a research agent screened about 20 independent and long-term-care pharmacies in Evanston, the North Shore and the North Side; only two show a tie to older adults on their own site and both are already in the stock (em-1215x01, em-1215x03); eight have no site of their own (phone only); one C…"
     }
    ],
    "rest_max_hours": 3,
@@ -53293,6 +53365,11 @@
      "v": "no route",
      "c": "funeral home",
      "utc": "2026-12-13"
+    },
+    "7bc228c20562b74d": {
+     "v": "no fit",
+     "c": "independent pharmacy",
+     "utc": "2026-12-13"
     }
    },
    "classes": {
@@ -53319,6 +53396,12 @@
      "used_up_utc": "2026-12-13T03:57Z",
      "tries": 1,
      "note": "13 Dec: a research agent read adult day programmes in Evanston, the North Shore and the North Side; every one with an own site and printed address is already written to (CJE, NSSC, JASC, CMSS/Hartwell Place) or reachable only by phone (Adv…"
+    },
+    "independent-pharmacy": {
+     "class": "independent pharmacy",
+     "used_up_utc": "2026-12-13T04:09Z",
+     "tries": 1,
+     "note": "13 Dec: a research agent screened about 20 independent and long-term-care pharmacies in Evanston, the North Shore and the North Side; only two show a tie to older adults on their own site and both are already in the stock (em-1215x01, em-1…"
     }
    }
   },
