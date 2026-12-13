@@ -156,8 +156,9 @@
     const calls = [];
     shown.forEach((r, i) => {
       /* What the person already has is started with its own insurer, plan
-         or care team (M3(d)), not through these calls. */
-      if (r.own_first || callRules.not_a_call.includes(r.door)) return;
+         or care team (M3(d)), not through these calls; nor is what no call
+         can check (round 2, R2: the questions to ask before signing). */
+      if (r.own_first || r.no_call || callRules.not_a_call.includes(r.door)) return;
       const d = data.doors.find((x) => x.id === r.door);
       if (!d) return;
       const phone = fill(d.phone, F);
@@ -236,7 +237,8 @@
         .filter((g) => g.resources.length),
       also,
       together: data.pairs.filter((p) => ids.has(p.a) && ids.has(p.b)).map((p) => ({ kind: p.kind, text: fill(p.text, F) })),
-      cautions: data.cautions.map((c) => ({ id: c.id, text: fill(c.text, F), guide: c.guide })),
+      /* Round 2, R1: a caution with `show` reaches only those answers. */
+      cautions: data.cautions.filter((c) => matches(c.show, answers)).map((c) => ({ id: c.id, text: fill(c.text, F), guide: c.guide })),
       will_not_pay: data.will_not_pay.filter((w) => matches(w.show, answers) && (!w.only_with || also.some((a) => a.id === w.only_with) || ids.has(w.only_with)))
         .map((w) => ({ id: w.id, text: fill(w.text, F), guide: w.guide })),
       dispute,

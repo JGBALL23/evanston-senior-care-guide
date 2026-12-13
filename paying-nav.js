@@ -114,7 +114,10 @@
       '<summary><span class="paynav__res-title">' + esc(r.name) + '</span>' +
       '<span class="paynav__gist">' + esc(r.gist) + '</span>' + tag + '</summary>' +
       '<div class="more-body">' + local + parts +
-      (links ? '<p class="paynav__links">' + links + '</p>' : '') + '</div></details>';
+      (links ? '<p class="paynav__links">' + links + '</p>' : '') + '</div></details>' +
+      /* Round 2, R3(a): on paper nobody can tap. A closed option prints its
+         "How to start" under its name and gist (print only). */
+      '<p class="paynav__print-start" data-print-start="' + esc(r.id) + '"><strong>How to start:</strong> ' + esc(r.parts.start) + '</p>';
   }
 
   /* M3: a call says what it can check and, when several doors share the
@@ -240,21 +243,32 @@
     render(true);
     return true;
   }
-  function printPlan() {
-    /* A closed <details> prints closed. The printout opens the calls and
-       the first option only (M2: four pages at most); every other option
-       prints as its row (name, gist, tag), and the guides hold the rest.
-       What the visitor had open is put back afterwards. */
-    const all = Array.from(widget.querySelectorAll("details"));
+  /* Round 2, R3: the printed plan stands on its own. The calls, the first
+     option and the short lists ("Also worth asking about", "What can be used
+     together", "What will not pay", the dispute row) print open; every other
+     option prints its row with its "How to start"; what the visitor had
+     opened prints in full; "Set aside for now" is left off (styles.css).
+     preparePrint returns a function that puts back what the visitor had
+     open; tools/test_pay_plan_layout.mjs prints through it. */
+  const PRINT_OPEN = ["also", "together", "will-not-pay", "dispute"];
+  function preparePrint(w) {
+    const all = Array.from(w.querySelectorAll("details"));
     const was = all.map((x) => x.open);
-    const body = root.document.body;
-    all.forEach((x) => { if (x.classList.contains("paynav__call-row")) x.open = true; });
-    const firstRes = widget.querySelector("details.paynav__res");
+    all.forEach((x) => {
+      if (x.classList.contains("paynav__call-row") || PRINT_OPEN.includes(x.getAttribute("data-block"))) x.open = true;
+    });
+    const firstRes = w.querySelector("details.paynav__res");
     if (firstRes) firstRes.open = true;
-    body.classList.add("paynav-printing");
+    root.document.body.classList.add("paynav-printing");
+    return function restore() {
+      root.document.body.classList.remove("paynav-printing");
+      all.forEach((x, i) => { x.open = was[i]; });
+    };
+  }
+  function printPlan() {
+    const restore = preparePrint(widget);
     try { root.print(); } catch (e) { /* printing is best-effort */ }
-    body.classList.remove("paynav-printing");
-    all.forEach((x, i) => { x.open = was[i]; });
+    restore();
   }
   function onClick(event) {
     const d = deps();
@@ -324,7 +338,7 @@
     return true;
   }
 
-  const api = { renderQuestion, renderPlan, renderResource, normalizeCare, start, init,
+  const api = { renderQuestion, renderPlan, renderResource, normalizeCare, start, init, preparePrint,
     BEACONS, FROM_ASSESSMENT, PART_LABELS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   if (root && root.document) { root.PaymentNavigator = api; init(); }

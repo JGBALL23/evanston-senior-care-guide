@@ -3,8 +3,10 @@
    For families A, E and I it opens the plan in a real browser at 390 px and
    holds (a) the opened plan at 6,000 CSS pixels at most (it was about
    12,500 for family A before the review) and (b) the printed plan at four
-   US letter pages at most, printed the way the tool's own Print button
-   prints it. Needs Playwright's Chromium; without it, exit 2 (SKIP). */
+   US letter pages at most, printed through the tool's own preparePrint.
+   Round 2 (13 Dec 2026, R3): (c) every printed option row carries its
+   "How to start", (d) the short lists print open and (e) "Set aside for
+   now" is left off. SHOTS_DIR=<dir> also saves each printed plan as a PDF. Needs Playwright's Chromium; without it, exit 2 (SKIP). */
 import { createServer } from "node:http";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { join, extname, resolve, dirname } from "node:path";
@@ -34,6 +36,9 @@ const base = "http://127.0.0.1:" + server.address().port + "/";
 
 const FAMILIES = {
   A: { care: "assisted", married: "single", service: "no", has: ["medicare"] },
+  /* C is printed (round 2 asks for its printed plan); its opened height is
+     not held by this gate. */
+  C: { care: "nursing", married: "spouse_home", service: "no", has: ["medicare", "medicaid"], printOnly: true },
   E: { care: "home", married: "single", service: "self", has: ["va_health", "medicare"] },
   I: { care: "unsure", married: "rather_not", service: "unsure", has: ["unsure"] }
 };
@@ -58,25 +63,47 @@ for (const [name, ans] of Object.entries(FAMILIES)) {
   await page.click(W + " [data-pay-next]");
   await page.waitForSelector(W + ' [data-block="calls"]');
   const h = await page.$eval(W, (el) => el.getBoundingClientRect().height);
-  line(h <= MAX_HEIGHT, "family " + name + ": opened plan at 390 px is " + Math.round(h) + " CSS px (at most " + MAX_HEIGHT + ")");
-  /* Print as the Print button does: the calls and the first option open. */
+  if (!ans.printOnly) line(h <= MAX_HEIGHT, "family " + name + ": opened plan at 390 px is " + Math.round(h) + " CSS px (at most " + MAX_HEIGHT + ")");
+  /* Print as the Print button does, through the tool's own preparePrint
+     (round 2, R3): calls, first option and short lists open, set-aside off. */
   await page.evaluate(() => {
-    const w = document.getElementById("paying-nav-widget");
-    w.querySelectorAll("details.paynav__call-row").forEach((d) => { d.open = true; });
-    const f = w.querySelector("details.paynav__res"); if (f) f.open = true;
-    document.body.classList.add("paynav-printing");
+    window.__payRestore = window.PaymentNavigator.preparePrint(document.getElementById("paying-nav-widget"));
   });
   await page.emulateMedia({ media: "print" });
+  const pr = await page.evaluate(() => {
+    const w = document.getElementById("paying-nav-widget");
+    const shown = (el) => !!el && getComputedStyle(el).display !== "none";
+    const rows = Array.from(w.querySelectorAll("details.paynav__res"));
+    const closedOk = rows.filter((d) => !d.open).every((d) => {
+      const n = d.nextElementSibling;
+      return n && n.classList.contains("paynav__print-start") && shown(n) && /^How to start: \S/.test(n.textContent);
+    });
+    const openOk = rows.filter((d) => d.open).every((d) => {
+      const n = d.nextElementSibling; const p = d.querySelector('[data-part="start"]');
+      return (!n || !shown(n)) && shown(p);
+    });
+    const lists = ["also", "together", "will-not-pay", "dispute"].map((b) => w.querySelector('[data-block="' + b + '"]')).filter(Boolean);
+    const aside = w.querySelector('[data-block="set-aside"]');
+    return { rows: rows.length, closedOk, openOk, listsOpen: lists.every((d) => d.open && shown(d)), lists: lists.length,
+      asideOff: !aside || !shown(aside) };
+  });
+  line(pr.rows > 0 && pr.closedOk && pr.openOk, "family " + name + ": every printed option row carries its How to start (" + pr.rows + " options)");
+  line(pr.listsOpen, "family " + name + ": the " + pr.lists + " short lists print open");
+  line(pr.asideOff, "family " + name + ": Set aside for now is left off the printout");
   const pdf = await page.pdf({ format: "Letter", printBackground: false });
   const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;
-  line(pages >= 1 && pages <= MAX_PAGES, "family " + name + ": the printed plan is " + pages + " letter pages (at most " + MAX_PAGES + ")");
+  if (ans.printOnly) console.log("info family " + name + ": the printed plan is " + pages + " letter pages; opened plan " + Math.round(h) + " CSS px (not held)");
+  else line(pages >= 1 && pages <= MAX_PAGES, "family " + name + ": the printed plan is " + pages + " letter pages (at most " + MAX_PAGES + ")");
+  await page.evaluate(() => { window.__payRestore(); });
+  await page.emulateMedia({ media: "screen" });
   if (process.env.SHOTS_DIR) {
-    await page.emulateMedia({ media: "screen" });
-    await page.evaluate(() => document.body.classList.remove("paynav-printing"));
+    const { writeFileSync, mkdirSync } = await import("node:fs");
+    mkdirSync(process.env.SHOTS_DIR, { recursive: true });
+    writeFileSync(join(process.env.SHOTS_DIR, "family-" + name + "-printed.pdf"), pdf);
   }
   await ctx.close();
 }
 await browser.close();
 server.close();
-console.log(fail ? fail + " failed (pay plan layout)" : "all passed (pay plan layout: families A, E and I)");
+console.log(fail ? fail + " failed (pay plan layout)" : "all passed (pay plan layout: families A, E and I; C printed)");
 process.exit(fail ? 1 : 0);

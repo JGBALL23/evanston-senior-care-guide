@@ -45,7 +45,7 @@ an F key from `build-guides.py`.
 | hospice | F hospice_zero, hospice_rx_copay, hospice_respite_coins; medicare.gov/coverage/hospice-care: "You can usually get Medicare-approved hospice care in your home or other facility where you live"; "Medicare doesn't cover room and board if you get hospice care in your home or if you live in a nursing home". |
 | adult_day | F adult_day_daily (CareScout 2025); ilaging CCP page (Adult Day Service); live guide adult-day-care-medicare-illinois-va. |
 | hire_family | Live guide illinois-hire-family-member-caregiver. |
-| caregiver_support | Live guides illinois-family-caregiver-support-program and evanston-respite-care (North Shore Senior Center, 847-864-3721). |
+| caregiver_support | Live guides illinois-family-caregiver-support-program and evanston-respite-care (North Shore Senior Center, 847-864-3721); the number confirmed on 13 Dec 2026 on ilaging.illinois.gov/programs/caregiver/crc2.html (round 2, R7). |
 | meals | Live guide illinois-home-delivered-meals. |
 | home_or_al | F al_median, inhome_hourly, adult_day_daily; live guide home-care-or-assisted-living-illinois. |
 | senior_housing | Live guide independent-living-evanston ("the resident pays 30% of their income toward rent"); thehacc.org. |
@@ -234,4 +234,18 @@ quoted sentences re-read by the worker on the page itself.
 | 217-782-0545, 844-528-8444 | Supportive Living questions | HFS resident fact sheet (above) |
 | 1-855-260-3274 | VA Caregiver Support Line | va.gov/family-and-caregiver-benefits: "Caregiver support line: 855-260-3274" |
 | (773) 794-3763 | Illinois Veterans' Home at Chicago | Chicago Veterans' Home page (above) |
-| 847-864-3721 | North Shore Senior Center's Caregiver Resource Center | Live guide evanston-respite-care: "The Illinois Department on Aging lists North Shore Senior Center in Niles, 847-864-3721, as the resource center for Evanston and Niles Townships". Not confirmed on an official page on 13 Dec: nssc.org refused the request (403) and the Department's crc page did not print it; a Glenview Senior Services flyer seen only as a search summary lists it for the Niles office, 7900A Milwaukee Ave. The tool keeps the guide's wording ("in Niles"); re-check on nssc.org. |
+| 847-864-3721 | North Shore Senior Center's Caregiver Resource Center | Department on Aging, Caregiver Resource Centers, Regions 7-13 (ilaging.illinois.gov/programs/caregiver/crc2.html), read 13 Dec 2026 (round 2, R7): "Evanston & Niles Townships North Shore Senior Center - Niles 7900 N. Milwaukee Avenue, Suite 2-20B Niles, Illinois 60714 847-864-3721". Also the live guide evanston-respite-care. The row's official link is now that page. |
+
+## Round 2 (supervising review of 13 Dec 2026, ops/reviews/pay-plan-supervisor-2.md)
+
+Read on 13 Dec 2026 by the worker (session cse_014eaiSb52UMJaQZ9XzVPA78).
+
+- R6, the dependent-care also row: IRS, Free tax return preparation for qualifying taxpayers
+  (irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers): "Many sites offer free tax help to people who
+  need assistance in preparing their own tax returns, including: People who generally make about $70,244 or less". The row
+  carries the figure with this page and these words in its `figures` list, and tools/test_pay_plan.js now requires every
+  dollar figure in an also row to be an F value, a figure of the resource the row stands for, or listed this way.
+- R7, 847-864-3721: see the telephone table above (Department on Aging, Regions 7-13).
+- R4, Supportive Living (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html, as quoted under M5 above): "Additionally,
+  all excess resources will be counted towards the cost of care." The row now quotes these words and says before them, in
+  plain words, that savings above the amount Medicaid leaves uncounted go toward paying for the care.

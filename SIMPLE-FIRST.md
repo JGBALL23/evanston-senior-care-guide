@@ -117,20 +117,7 @@ can send an inquiry without knowing who gets it.
 
 ### 7. Payment navigator
 
-Question 1 gains one plain line under each choice:
-
-> **Independent Living** — an apartment with meals and chores handled, no personal care
-> **Assisted Living** — an apartment with help for daily things
-> **Memory Care** — a secure home with staff trained for dementia
-> **Skilled Nursing** — a nursing home, with nurses day and night
-> **Short-Term Rehab** — a few weeks of therapy after a hospital stay
-> **Not sure yet** — that is a fine answer
-
-Each result card shows one line, with today's full text behind "More":
-
-> **Option 1 · Worth checking first**
-> **Illinois Medicaid** — the state program that can pay for a nursing home if income and savings are low.
-> ▸ More, and where to read the rules
+The payment tool asks four questions, none about money: the kind of help, marriage, military service, and what the person already has (every answer a button; 'Not sure' and 'Rather not say' are complete answers). The plan opens short: the free call first, with what that call can check and whom to ask for; then the options as rows with a short name and one line, the first one open with its six parts (what it is, why it may fit you, how it helps pay, what it could be worth, who qualifies and the limits, how to start); then up to six more things to ask about, cautions, and rows that open. Nothing is decided and no financial details are asked for.
 
 ### 8. What the words mean (today's "Five kinds of senior living", moved below the fold)
 
@@ -202,12 +189,11 @@ the fold fails the build rather than quietly undoing this.
   disclosures, consent sentence, field order, privacy link and all three
   render paths are asserted exactly as before. The no-care-need result
   puts the payment entry ahead of the form too.
-- The payment navigator shows three full cards, then "Two more ways
-  people pay" as two compact rows: same list, same order, same plain
-  sentence (a limitation such as "Medicare does not pay for assisted
-  living itself" stays in view), same "More, and where to read the
-  rules" row and links. Nothing is dropped, hidden or re-ranked; the
-  unit tests pin all five for all 54 answer combinations.
+- The payment tool shows its plan short: one option open, the others one
+  tap away as named rows, later calls as rows with their numbers, and at
+  most six 'also' rows. On a phone the plan is at most 6,000 CSS pixels
+  for families A, E and I and prints on four letter pages at most
+  (tools/test_pay_plan_layout.mjs).
 - Sticky header: after a tap low on a phone screen, the next question,
   the result, and the navigator's "Question 2 of 3" / "Your payment
   starting points" line now render with their top edge below the bar

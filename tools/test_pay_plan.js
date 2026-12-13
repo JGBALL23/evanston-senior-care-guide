@@ -105,6 +105,28 @@ for (const care of choice("care")) for (const married of choice("married")) for 
   const ticked = has.filter((h) => h !== "unsure");
   ok(all.filter((r) => r.group === "already").every((r) => !(DATA.resources.find((x) => x.id === r.id).show || {}).has || DATA.resources.find((x) => x.id === r.id).show.has.some((h) => ticked.includes(h))), "'already' lists only what was ticked " + tag);
   ok(/^\d+ options? to check\. \d calls?\.$/.test(plan.headline), "headline shape " + tag);
+  /* Supervising review, round 2 (13 Dec 2026). R1: the VA fee caution only
+     where service was not answered "No". */
+  ok(plan.cautions.some((c) => c.id === "va_fee") === (service !== "no"), "R1 VA caution only when service is not 'No' " + tag);
+  /* R2: the questions to ask before signing are not something a call checks. */
+  ok(!plan.calls.some((c) => (c.checks || []).includes("Questions to ask before signing") || (c.ask_for || []).some((x) => x.about.includes("Questions to ask before signing"))), "R2 'Questions to ask before signing' is in no call " + tag);
+  /* R6: a dollar figure in an also row is an F value, a figure of the
+     resource the row stands for, or listed for that row with its official
+     page and the words that print it. */
+  for (const a of plan.also) {
+    const src = DATA.also.find((x) => x.id === a.id);
+    const listed = new Set(((src && src.figures) || []).map((x) => x.figure));
+    const resFigs = guideFigs.get(a.id) || new Set();
+    for (const f of (a.text.match(/\$[0-9]{1,3}(,[0-9]{3})*(\.[0-9]+)?/g) || []))
+      ok(FVALS.has(f) || listed.has(f) || resFigs.has(f) || f === "$0", "R6 figure " + f + " in also row " + a.id + " is F, its resource's or listed with its page");
+  }
+}
+/* R6: every listed also-row figure names an approved official page and the
+   words that print it. */
+for (const a of DATA.also) for (const x of a.figures || []) {
+  ok(a.text.includes(x.figure), "R6 listed figure " + x.figure + " appears in also row " + a.id);
+  ok(!!x.page && hostOk(x.page), "R6 figure " + x.figure + " of " + a.id + " names an approved official page");
+  ok(typeof x.words === "string" && x.words.includes(x.figure), "R6 figure " + x.figure + " of " + a.id + " carries the page's words");
 }
 ok(combos === 7 * 4 * 4 * 128, "every combination built (" + combos + ")");
 

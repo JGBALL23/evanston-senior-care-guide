@@ -366,7 +366,7 @@
         what: "An Illinois program of apartments with assisted-living-style help, where Medicaid can pay for the care and the resident pays a room and board charge set by the State.",
         helps: "Medicaid can pay for the care. HFS says all countable income, minus medical expenses, health insurance premiums, the personal needs allowance and room and board, goes toward the cost of care. A resident whose income equals the SSI amount pays room and board and nothing toward the care.",
         worth: "Room and board in 2026: {F:hfs_room_board} a month single, {F:hfs_double} double; from 1 January 2027, {F:hfs_room_board_2027} and {F:hfs_double_2027}. The resident keeps {F:pna} a month.",
-        qualifies: "For people 65 or older, or 22 or older with a physical disability, who qualify for Medicaid and need the help. For savings, Medicaid's rule for people who are aged, blind or disabled leaves $17,500 uncounted for one person; HFS counts all excess resources toward the cost of care and says income should be at least the SSI amount. What to know: the State's Cook County list, read on 17 November 2026, showed no site in Evanston or in seven nearby towns, from Skokie to Park Ridge. Some sites are certified for dementia. Ask about a waiting list. On 8 May 2026 HFS told providers that requiring a set period of private pay before applying for Medicaid is not allowed.",
+        qualifies: "For people 65 or older, or 22 or older with a physical disability, who qualify for Medicaid and need the help. For savings, Medicaid's rule for people who are aged, blind or disabled leaves $17,500 uncounted for one person. Savings above the amount Medicaid leaves uncounted go toward paying for the care: in HFS's words, \"all excess resources will be counted towards the cost of care.\" HFS also says income should be at least the SSI amount. What to know: the State's Cook County list, read on 17 November 2026, showed no site in Evanston or in seven nearby towns, from Skokie to Park Ridge. Some sites are certified for dementia. Ask about a waiting list. On 8 May 2026 HFS told providers that requiring a set period of private pay before applying for Medicaid is not allowed.",
         start: "Look at the State's Supportive Living list for Cook County and call the sites that fit. Ask: are you taking Medicaid residents now, is there a waiting list, and is this a dementia care setting? HFS's Bureau of Long-Term Care answers questions on 217-782-0545, or 844-528-8444 toll free."
       },
       guide_figures: [],
@@ -582,7 +582,10 @@
       },
       guide_figures: [],
       guide: "/guides/illinois-family-caregiver-support-program/",
-      official: null
+      /* Round 2, R7: 847-864-3721 read on 13 Dec 2026 on the Department on
+         Aging's Caregiver Resource Centers page (Regions 7-13): "Evanston &
+         Niles Townships North Shore Senior Center - Niles". */
+      official: "https://ilaging.illinois.gov/programs/caregiver/crc2.html"
     },
     {
       id: "meals",
@@ -702,7 +705,9 @@
       id: "quote_questions",
       name: "Questions to ask before signing",
       gist: "What to ask a community, so that every charge is in writing before you sign.",
-      group: "quote", rank: 1, tag: "open", door: "helpline",
+      /* Round 2, R2: not something a call can check (like what the person
+         already has): never listed under a call's "Ask for". */
+      group: "quote", rank: 1, tag: "open", door: "helpline", no_call: true,
       show: { care: ["assisted", "memory", "unsure"] },
       fit: ["care"],
       parts: {
@@ -724,7 +729,9 @@
     { id: "incontinence", text: "Incontinence supplies: what Medicare does not pay and what Illinois Medicaid may.", guide: "/guides/incontinence-supplies-medicare-medicaid-illinois/", show: { has: ["medicaid", "medicare", "unsure"] } },
     { id: "home_mods", text: "Help with a ramp, grab bars or a stair lift.", guide: "/guides/home-modifications-stair-lift-ramp-illinois/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "respite_evanston", text: "Respite in Evanston: a short stay or a day program so the family caregiver can rest.", guide: "/guides/evanston-respite-care/", show: { care: ["home", "memory", "adult_day", "unsure"] } },
-    { id: "dependent_care_credit", text: "The federal credit for child and dependent care expenses: a son or daughter who pays for care so that they can work or look for work, for a parent who is not able to care for themselves and lived with them for more than half the year, may be able to claim it (IRS Publication 503 for 2025 returns sets the dependent and earned income tests). Care outside the home, such as adult day, counts only if the parent regularly spends at least 8 hours each day in the home, and an adult day center that cares for more than six people counts only if it complies with the state and local rules for such centers. Ask a tax preparer; the IRS's free VITA sites generally serve people who make about $70,244 or less (to find one, use the VITA Locator Tool or call 800-906-9887).", guide: null, official: "https://www.irs.gov/publications/p503", show: { care: ["home", "adult_day"] } },
+    { id: "dependent_care_credit", text: "The federal credit for child and dependent care expenses: a son or daughter who pays for care so that they can work or look for work, for a parent who is not able to care for themselves and lived with them for more than half the year, may be able to claim it (IRS Publication 503 for 2025 returns sets the dependent and earned income tests). Care outside the home, such as adult day, counts only if the parent regularly spends at least 8 hours each day in the home, and an adult day center that cares for more than six people counts only if it complies with the state and local rules for such centers. Ask a tax preparer; the IRS's free VITA sites generally serve people who make about $70,244 or less (to find one, use the VITA Locator Tool or call 800-906-9887).", guide: null, official: "https://www.irs.gov/publications/p503", show: { care: ["home", "adult_day"] },
+      /* Round 2, R6: every dollar figure in an also row names its page and words. */
+      figures: [{ figure: "$70,244", page: "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers", words: "People who generally make about $70,244 or less" }] },
     { id: "money_management", text: "The Volunteer Money Management Program: volunteer help with a budget and bills for low-income older adults already in the Community Care Program or with a substantiated Adult Protective Services case, where a local site covers the area. The State's list did not show one reaching Evanston Township, so ask the Senior HelpLine.", guide: "/guides/illinois-money-management-program/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "pace", text: "PACE (one program for all medical and personal care): Illinois runs it in five regions, and the guide found none of Evanston's zip codes on the State's list; worth re-checking.", guide: "/guides/illinois-pace-program/", show: { care: ["home", "adult_day", "nursing", "unsure"] } },
     { id: "ess", text: "Emergency Senior Services: short-term State funds for an older adult in an urgent money crisis that threatens their staying at home; call the Senior HelpLine and ask the Care Coordination Unit about it (a family already in the Community Care Program can ask its care coordinator).", guide: null, official: "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=2556", show: { care: ["home", "adult_day", "unsure"] } },
@@ -749,7 +756,8 @@
 
   /* BEFORE YOU SIGN OR PAY ANYONE: cautions, not advice. */
   const CAUTIONS = [
-    { id: "va_fee", text: "Accredited Veterans Service Organization representatives and Illinois service officers file VA claims free; ask before paying anyone.", guide: "/guides/va-aid-and-attendance-benefit/" },
+    /* Round 2, R1: only where service was not answered "No". */
+    { id: "va_fee", text: "Accredited Veterans Service Organization representatives and Illinois service officers file VA claims free; ask before paying anyone.", guide: "/guides/va-aid-and-attendance-benefit/", show: { service: ["self", "spouse", "unsure"] } },
     { id: "responsible_party", text: "Read what a \"responsible party\" signature means before signing a nursing home or community contract for someone else.", guide: "/guides/illinois-nursing-home-responsible-party/" },
     { id: "moving_money", text: "Before moving money or property, speak to the free help first: some moves can cost eligibility, and this tool does not advise on them.", guide: "/guides/illinois-medicaid-look-back-period/" }
   ];
