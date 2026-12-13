@@ -657,36 +657,22 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-905",
-   "task": "PAYMENT TOOL REBUILD, STAGE 1 OF 3: THE CONTENT MODEL (owner, 12 Dec 2026, clarified 15:32 Chicago: someone who arrives thinking \"I can't afford senior care\" must leave knowing options they had not heard of and what to do first). Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. In a new branch off main, claude/pay-plan: the data module (the four questions; every resource with its SIX parts, the answers that put it on a list or set it aside, as data, its tag, its figures by F key, its guide and its official page; the doors, that is the free people to call; the pairs that can be used together; the cautions; what will not pay) and research/pay-plan-evidence.md (for every factual sentence, figure, phone number and pair: the page read that day and the words it rests on; and the resources found but not built, each with its reason). Start from the live guides and the F block, research the brief's candidates, then look further yourself, at federal, State and local level, for help a family rarely hears of: that is the heart of the request. Read every official page again today. An independent reader checks the module against the sources as for a guide, then reads it once more as a family that believes it cannot afford care; fix, then one verify pass. Push the branch; no pull request yet. Then set stage 2 ready: python3 ops/loopctl.py update <its id> --from FILE with {\"status\": \"ready\", \"not_before_utc\": \"<now>\"}.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "conversion:pay-plan-rebuild-stage-1",
-   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
-   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
-   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
-   "done_when": "claude/pay-plan holds the data module and research/pay-plan-evidence.md, with no financial question and six parts for every resource; the independent reader's findings are fixed and re-checked; stage 2 is set to ready.",
-   "status": "ready",
-   "found_utc": "2026-12-12T21:14Z"
-  },
-  {
    "id": "ACQ-906",
    "task": "PAYMENT TOOL REBUILD, STAGE 2 OF 3: THE TOOL. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. On claude/pay-plan, from stage 1's data module: the questions; the plan (the headline with the typical price from F; the free call first; the options grouped under the call that opens them, six parts each; what can be used together; before you sign or pay anyone; what will not pay; set aside for now); the printed plan, page one the action plan with its blank paper worksheet; the four places that describe the old tool rewritten to be true of the new one (index.html's band sentence and no-JavaScript line, the paragraph above the entry button in app.js, pay_nav_line in build-guides.py) while \"Nothing is decided and no financial details are asked for.\" stays word for word; the privacy page untouched; the entry button, the address and the two beacons unchanged. Rewrite tools/test_paying_nav.js for the new tool: the plan for every family in the brief; no financial question and no text or number input; no financial planning; no promise; the six parts present for every resource; the figures test against F and _dist; the caps; the privacy test (no request but the two beacons, no storage, nothing in the address); no tour link; links exist, hosts allowed. Every other unit suite still passes. Then set stage 3 ready the same way.",
    "workstream": "conversion",
    "lane": "conversion",
    "source": "supervisor",
    "priority": 1,
-   "status": "waiting_on_data",
+   "status": "ready",
    "waiting_for": "stage 1 (ACQ-905) done; that task sets this one ready, do not wait for the date",
-   "not_before_utc": "2026-12-20T00:00Z",
+   "not_before_utc": "2026-12-13T01:47Z",
    "key": "conversion:pay-plan-rebuild-stage-2",
    "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
    "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
    "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
    "done_when": "the tool works on the branch for every family in the brief and asks nothing about money; tools/test_paying_nav.js is rewritten and passes with every other unit suite; stage 3 is set to ready.",
-   "found_utc": "2026-12-12T21:14Z"
+   "found_utc": "2026-12-12T21:14Z",
+   "note": "Stage 1 done 13 Dec 2026 (ACQ-905, claude/pay-plan 2514b50, packet ops/reviews/pay-plan.md). Carry into stage 2: (1) TAGS.lines now reads 'Has income or savings limits' (C20): show each programme's own line where F or a live guide carries it (CCP ccp_assets; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 disregard on illinois-medicaid-long-term-care; HACC's figure if a live guide carries it), else say the agency gives the current line. (2) The packet's recommended additions R1-R16 and family findings not yet applied: a first number for Supportive Living (the State's Cook County list), a direct legal-aid number for suburban Cook if an official page prints one, a wife as the paid home care aide under CCP, Emergency Senior Services first step for families not yet in CCP, $90 VA rate for survivors, the worksheet marked optional, Tax-Aide limits, missed noon-appeal step. Each needs its source sentence and goes through one reader round. (3) The fit rules for adult day and help at home were removed as unsourced; add them only with levels-of-senior-care-explained's own sentences."
   },
   {
    "id": "ACQ-907",
@@ -706,36 +692,6 @@
    "found_utc": "2026-12-12T21:14Z"
   },
   {
-   "id": "ACQ-909",
-   "task": "Verify the corrections to pay-plan (claude/pay-plan 24731d8) against ops/reviews/pay-plan.md",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "verify:pay-plan:24731d8",
-   "priority": 1,
-   "evidence": "claude/pay-plan 24731d8, packet ops/reviews/pay-plan.md",
-   "expected_tour_acquisition_value": "quality gate before the payment tool is built on this content",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T01:29Z"
-  },
-  {
-   "id": "ACQ-910",
-   "task": "Verify the 2027 Extra Help sentence added to illinois-medicare-savings-program in PR #281 (claude/jan-2027-extra-help 04dddb1)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicare-savings-program:04dddb1",
-   "priority": 1,
-   "evidence": "PR #281, commit 04dddb1",
-   "expected_tour_acquisition_value": "a live figure is right on 1 January for families comparing costs",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-medicare-savings-program.md",
-   "status": "ready",
-   "found_utc": "2026-12-13T01:29Z"
-  },
-  {
    "id": "ACQ-911",
    "task": "Verify the Evanston ombudsman paragraph added to illinois-assisted-living-involuntary-move-out in PR #282 (claude/move-out-evanston-ombudsman 7481cb1)",
    "workstream": "search",
@@ -749,21 +705,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
    "status": "ready",
    "found_utc": "2026-12-13T01:39Z"
-  },
-  {
-   "id": "ACQ-912",
-   "task": "PR #280 (claude/complaint-evanston-ombudsman) quotes the City of Evanston ombudsman page: 'For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.' On 13 Dec 2026 that sentence is not on the page (raw HTML: the number appears only as the link tel:18474488696). Re-read the page; if the words are still absent, correct #280's paragraph the way #282 words it (hotline as the page links it, no quotation of the missing sentence), run the checks and the quotation checker, and have the change verified by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "fix-quote:280-evanston-ombudsman",
-   "priority": 1,
-   "evidence": "City of Evanston long_term_care_ombudsman.php read 13 Dec 2026 by curl: no 'For more information' sentence; tel:18474488696 only",
-   "expected_tour_acquisition_value": "a quotation that is no longer on its source must not reach a live page; keeps #280 mergeable in the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#280 corrected and verified, or the sentence found on the page again and recorded",
-   "status": "ready",
-   "found_utc": "2026-12-13T01:40Z"
   }
  ],
  "completed": [
@@ -24149,6 +24090,93 @@
    },
    "done_utc": "2026-12-13T01:40Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-909",
+   "task": "Verify the corrections to pay-plan (claude/pay-plan 24731d8) against ops/reviews/pay-plan.md",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:pay-plan:24731d8",
+   "priority": 1,
+   "evidence": "claude/pay-plan 24731d8, packet ops/reviews/pay-plan.md",
+   "expected_tour_acquisition_value": "quality gate before the payment tool is built on this content",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T01:29Z",
+   "result": "Round 1 check of 24731d8 reopened six points (Veterans' Home FAQ wording and widowers, spouse on the tax row, 'free' and 'substantiated' on money management, Benefit Access disability rule); all fixed together in 2514b50; round 2 reader: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/pay-plan.md"
+   },
+   "done_utc": "2026-12-13T01:46Z"
+  },
+  {
+   "id": "ACQ-910",
+   "task": "Verify the 2027 Extra Help sentence added to illinois-medicare-savings-program in PR #281 (claude/jan-2027-extra-help 04dddb1)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:04dddb1",
+   "priority": 1,
+   "evidence": "PR #281, commit 04dddb1",
+   "expected_tour_acquisition_value": "a live figure is right on 1 January for families comparing costs",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-medicare-savings-program.md",
+   "status": "done",
+   "found_utc": "2026-12-13T01:29Z",
+   "result": "Round 1 check of PR #281 (04dddb1) reopened a scope defect (QMB with full Medicaid pays $4.90; no 2027 SLMB/QI amounts) and the review date; fixed in 93dfee2 (reviewed 13 Dec, listed 17 Nov kept); round 2 reader: Corrections verified. PR #281 is ready for the package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicare-savings-program.md"
+   },
+   "done_utc": "2026-12-13T01:46Z"
+  },
+  {
+   "id": "ACQ-912",
+   "task": "PR #280 (claude/complaint-evanston-ombudsman) quotes the City of Evanston ombudsman page: 'For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.' On 13 Dec 2026 that sentence is not on the page (raw HTML: the number appears only as the link tel:18474488696). Re-read the page; if the words are still absent, correct #280's paragraph the way #282 words it (hotline as the page links it, no quotation of the missing sentence), run the checks and the quotation checker, and have the change verified by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "fix-quote:280-evanston-ombudsman",
+   "priority": 1,
+   "evidence": "City of Evanston long_term_care_ombudsman.php read 13 Dec 2026 by curl: no 'For more information' sentence; tel:18474488696 only",
+   "expected_tour_acquisition_value": "a quotation that is no longer on its source must not reach a live page; keeps #280 mergeable in the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#280 corrected and verified, or the sentence found on the page again and recorded",
+   "status": "dropped",
+   "found_utc": "2026-12-13T01:40Z",
+   "result": "Dropped: no defect. PR #280 cites the City page .../health_human_services/ombudsman_unit/index.php, which on 13 Dec 2026 does contain 'For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.' The sentence was missing only from a second City page (.../levy_senior_center/.../long_term_care_ombudsman.php) that #282's first version used; #282 now cites the same page main already lists.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "280"
+   },
+   "lesson": "The City of Evanston has two ombudsman pages with different text; main's evanston_ombudsman key is the ombudsman_unit one.",
+   "done_utc": "2026-12-13T01:46Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-905",
+   "task": "PAYMENT TOOL REBUILD, STAGE 1 OF 3: THE CONTENT MODEL (owner, 12 Dec 2026, clarified 15:32 Chicago: someone who arrives thinking \"I can't afford senior care\" must leave knowing options they had not heard of and what to do first). Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. In a new branch off main, claude/pay-plan: the data module (the four questions; every resource with its SIX parts, the answers that put it on a list or set it aside, as data, its tag, its figures by F key, its guide and its official page; the doors, that is the free people to call; the pairs that can be used together; the cautions; what will not pay) and research/pay-plan-evidence.md (for every factual sentence, figure, phone number and pair: the page read that day and the words it rests on; and the resources found but not built, each with its reason). Start from the live guides and the F block, research the brief's candidates, then look further yourself, at federal, State and local level, for help a family rarely hears of: that is the heart of the request. Read every official page again today. An independent reader checks the module against the sources as for a guide, then reads it once more as a family that believes it cannot afford care; fix, then one verify pass. Push the branch; no pull request yet. Then set stage 2 ready: python3 ops/loopctl.py update <its id> --from FILE with {\"status\": \"ready\", \"not_before_utc\": \"<now>\"}.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "conversion:pay-plan-rebuild-stage-1",
+   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
+   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
+   "done_when": "claude/pay-plan holds the data module and research/pay-plan-evidence.md, with no financial question and six parts for every resource; the independent reader's findings are fixed and re-checked; stage 2 is set to ready.",
+   "status": "done",
+   "found_utc": "2026-12-12T21:14Z",
+   "result": "claude/pay-plan (3054602, 24731d8, 2514b50; pushed, no PR) holds pay-plan-data.js: 4 questions with no money question and nothing typed; 26 resources in 5 groups, each with the six parts, tag, show/set-aside rules as data, F keys and guide figures; 8 free doors with phones as printed; 10 'also worth asking' rows (incl. Emergency Senior Services, VA Medical Foster Homes, DIC with A&A); 8 pairs; 3 cautions; 3 'will not pay'; print worksheet. research/pay-plan-evidence.md gives the page and words for each, plus not-built items (IDOI door, dependent-care credit, Home Services Program host, HUD 202, Community Residential Care). Reader round 1: 72 quotations found, 10 scope defects, 22 corrections, all applied; round 2: 6 points, fixed; final check: Corrections verified. Stage 2 set ready.",
+   "deliverable": {
+    "type": "data",
+    "ref": "claude/pay-plan 2514b50"
+   },
+   "lesson": "A sonnet first-read returns extracted quotes, not page text: the opus reader found 10 scope defects the build missed, mostly payer scope (Original Medicare vs plan, VSO vs attorney). Brief the build with the scope rule up front.",
+   "done_utc": "2026-12-13T01:47Z"
   }
  ],
  "blocked": [],
@@ -24159,7 +24187,7 @@
   "picked": "ACQ-213 ready (recheck)",
   "why": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window"
  },
- "last_verified_action": "ACQ-900 done 2026-12-13T01:40Z: Review PR #282 (claude/move-out-evanston-ombudsman, 7481cb1) adds Evanston's own long-term care ombudsman to illinois-assisted-living-involuntary-move-out, sec…",
+ "last_verified_action": "ACQ-905 done 2026-12-13T01:47Z: claude/pay-plan (3054602, 24731d8, 2514b50; pushed, no PR) holds pay-plan-data.js: 4 questions with no money question and nothing typed; 26 resources in 5 grou…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25175,19 +25203,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbLZMYG1dJtje7PdiL",
-   "utc": "2026-12-13T01:40Z",
+   "utc": "2026-12-13T01:47Z",
    "since_utc": "2026-12-13T01:12Z",
    "stock_ready_start": 220,
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "review_packet:ops/reviews/pay-plan.md",
     "pr:281",
-    "pr:282"
+    "pr:282",
+    "verification:ops/reviews/pay-plan.md",
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
+    "verdict:280",
+    "data:claude/pay-plan 2514b50"
    ],
    "time_s": {
-    "tasks": 1681
+    "tasks": 2113
    },
-   "mark_utc": "2026-12-13T01:40:01Z"
+   "mark_utc": "2026-12-13T01:47:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"

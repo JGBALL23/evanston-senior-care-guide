@@ -108,3 +108,15 @@ Commit e28342d (claude/move-out-deadline-first-screen), independent reader, clon
 Corrections verified
 
 Reader: agent in cse_014eaiSf7sUzjxM5qn5CNqCg
+
+## Reader check 2026-12-13
+
+- "In Evanston, the City runs a long-term care ombudsman office. Its page, read on 13 December 2026, lists an Ombudsman Hotline (its link dials 847-448-8696) and ombudsman@cityofevanston.org" | City of Evanston Ombudsman page (ombudsman_unit/index.php), hotline linked as tel:8474488696, email ombudsman@cityofevanston.org (fetched 13 Dec 2026) | same scope; figures match.
+- "says the program is available to "Residents* of any long-term care facility" and to "Friends and relatives of persons who live in long-term care facilities"" | same page, heading "About", "Who can contact the Ombudsman?" | same scope, both quotations FOUND word for word (checker 11/11 found).
+- "its note adds that the Illinois Department on Aging "defines a resident as a person 60 or older who is either a current resident, a prospective resident, or a former resident of a long-term care facility."" | same page, asterisk note | quotation exact and attributed to the City page's note. Note only: the State ombudsman page says "18 or older" for the same list; harmless for a parent of 60+, no correction required.
+- "The page does not say whether it treats an assisted living establishment as a long-term care facility, so ask when you call; the Senior HelpLine above reaches the State's program either way." | same page: no mention of assisted living (confirmed on fetch) | same scope, "could not find" sentence holds today; advice is right for a family in Evanston.
+- "Who to call in Evanston" link (/guides/evanston-who-to-call/) | exists on main | holds.
+- Sources list entry "City of Evanston, Long-Term Care Ombudsman" (ombudsman_unit/index.php) | page as rendered | holds. PROBLEM in build-guides.py: the commit adds a second "evanston_ombudsman" key at line 376 with URL .../prcs/facilities/levy_senior_center/senior_services/long_term_care_ombudsman.php, a different page (about 311 / 847-448-4311, not the quoted words). The existing key at line 780 silently overrides it, so the built page is right today, but the added key is dead, points to an unread page, and will mislead the next editor or merge. Remove the added entry (lines 373-377).
+- Footer "Every figure on this page was read from the source listed above on 1 December 2026" now sits under a paragraph read on 13 December 2026; make it say both dates or the later date.
+
+Reopened: remove the duplicate evanston_ombudsman key at build-guides.py line 376 (wrong URL, overridden by line 780), and correct the "read on 1 December 2026" footer to cover the 13 December reading. Quotations and scope are otherwise verified.

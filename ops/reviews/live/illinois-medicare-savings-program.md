@@ -149,3 +149,23 @@ Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FO
 Quotations checked: 12 (re-run FOUND). Scope defects: 1 (QMB $4.90 omitted, SLMB/QI 2027 amount not stated). Corrections required: 2 (scope; footer date).
 
 Reopened: the 2027 sentence gives $5.80/$14.40 as what a parent in QMB, SLMB or QI pays, but Medicare.gov's same section gives $4.90 for QMB with full Medicaid and does not state SLMB or QI amounts; the guide must say so. Also update the "read on 17 November 2026" footer date.
+
+## Reader check 2026-12-13 (round 2)
+
+Commits 04dddb1 and 93dfee2 on claude/jan-2027-extra-help. Quotation checker: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 7 cited pages, 0 unreadable. The changed sentences add no quotation. This reader fetched https://www.medicare.gov/basics/costs/help/drug-costs and https://www.medicare.gov/medicare-savings-programs on 2026-12-13.
+
+- "For 2027, Medicare.gov's Extra Help page lists, for prescriptions filled at one of a Medicare drug plan's participating pharmacies, up to $5.80 for each generic drug and up to $14.40 for each brand-name drug, with a $0 plan premium and deductible;" Source, Medicare.gov drug-costs page, "What you'll pay under Extra Help in 2027": "Plan premium: $0"; "Plan deductible: $0"; "Prescriptions you fill at one of your plan's participating pharmacies: Up to $5.80 for each generic drug / Up to $14.40 for each brand-name drug". Same scope: year 2027, Part D plan pharmacies, federal; the sentence attributes the amounts to the page's list and does not claim they are the exact amount for each of QMB, SLMB and QI.
+- "the same section says someone who also has full Medicaid coverage and is in QMB pays no more than $4.90 for each covered drug." Source, same heading: "If you also get full Medicaid coverage and are in the Qualified Medicare Beneficiary (QMB) program ... you'll pay no more than $4.90 for each covered drug." Same scope (2027; full Medicaid plus QMB). The earlier scope defect is fixed.
+- "That 2027 section gives no separate amounts for SLMB or QI." Source: the 2027 section and the page name only QMB with full Medicaid; SLMB and QI do not appear on the drug-costs page, and the Medicare Savings Programs page lists no 2027 amount (only $12.65 for 2026). True as stated, and it says plainly what the source does not cover.
+- "For 2026, Medicare.gov gives that cap as no more than $12.65 for each covered drug." (unchanged) Source, medicare.gov/medicare-savings-programs, under QMB, SLMB and QI: "You'll pay no more than $12.65 in 2026 for each drug ..." Same scope, still current.
+- "So a parent approved for one of the three also gets help with prescription drug costs." (unchanged) Source, drug-costs page, "Who gets Extra Help automatically?": help from your state paying Part B premiums through a Medicare Savings Program. Same scope.
+- Footer "Every figure on this page was read from the source listed above on 13 December 2026" and "Last reviewed 13 December 2026": the 2027 figures were read on 13 December 2026; the "listed" field keeps 17 November 2026 and is not shown as a review date. Correct.
+- Advice: no call, deadline or cost instruction changed; the guide does not tell a QMB parent without full Medicaid which 2027 tier applies, and the source does not either; it states the $5.80/$14.40 figures as the page's listing, which a family can confirm with SHIP or Medicare.gov. No error for the reader addressed.
+- Links: the new link https://www.medicare.gov/basics/costs/help/drug-costs loads (fetched today) and is already the "extra_help" source on main (build-guides.py line 494); all other links in the changed HTML (hfs2378m.pdf, hfs3352, hfs3757, medicalforms, ilaging chart, /sourcing/, /guides/) are unchanged from main.
+
+Quotations checked: 12 (re-run FOUND). Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSbLZMYG1dJtje7PdiL
+Corrections verified: 2026-12-13, agent in cse_014eaiSbLZMYG1dJtje7PdiL (round 2, claude/jan-2027-extra-help 93dfee2)
