@@ -12871,7 +12871,7 @@ GUIDES = [
         "h1": "Our parent with dementia is harder to manage every evening. Is it time for memory care in Illinois?",
         "desc": ("No state or federal page gives a bright-line test for 'it's "
                  "time.' What a doctor should rule out first, the wandering and "
-                 "behaviour risks Illinois's own data describes, when it becomes "
+                 "behaviour risks Illinois's state plan describes, when it becomes "
                  "a safety emergency, and the Illinois steps toward memory care."),
         "intent": "dementia sundowning evenings worse time for memory care illinois",
         "answer": ("<strong>No Illinois or federal page we could find sets out a "
@@ -12879,21 +12879,25 @@ GUIDES = [
                    "care &mdash; that judgement is clinical, made with your "
                    "parent&rsquo;s doctor, not a published checklist.</strong> "
                    "What the state does publish is a first step and a set of "
-                   "risks. The Illinois Department on Aging says &ldquo;Always "
+                   "risks. For a parent not yet diagnosed, the Illinois "
+                   "Department on Aging says &ldquo;Always "
                    "seek the counsel of a healthcare provider, since some "
-                   "conditions presenting as dementia are reversible&rdquo;. The "
+                   "conditions presenting as dementia are reversible&rdquo;; "
+                   "for a parent already diagnosed, the state pages do not "
+                   "address a new worsening, so take that change to your "
+                   "parent&rsquo;s doctor. The "
                    "state&rsquo;s 2026&ndash;2029 Alzheimer&rsquo;s Disease Plan "
-                   "puts a number on a risk that comes with dementia itself, not "
+                   "cites national estimates for a risk that comes with dementia itself, not "
                    "specifically with evenings: &ldquo;it is "
                    "estimated that 60% of people living with Alzheimer&rsquo;s or "
                    "dementia will wander at some point during the "
-                   "diagnosis&rdquo;, and that if someone is not found within 24 "
+                   "diagnosis&rdquo;, and that if an elderly person is not found within 24 "
                    "hours, &ldquo;there is a 50% chance he/she will suffer "
                    "serious injury or die.&rdquo;"),
         "sources": srcs("idoa_alz_dementia", "idph_alz_plan", "idoa_caregiver"),
         "body": [
             ("There is no official test for &ldquo;it&rsquo;s time&rdquo;", [
-                "<p>We looked for an Illinois or federal page that defines "
+                "<p>We looked for an Illinois or Medicare.gov page that defines "
                 "&ldquo;sundowning&rdquo; or gives a checklist for when evening "
                 "symptoms mean a parent needs memory care, and did not find one "
                 "on the Illinois Department on Aging, Illinois Department of "
@@ -12901,19 +12905,22 @@ GUIDES = [
                 "is not this guide dodging the question &mdash; a bright-line "
                 "test does not appear to be published by these agencies. What "
                 "they do publish is what to rule out first, and what the "
-                "state&rsquo;s own data says about the risks that harder "
+                "state&rsquo;s plan says about the risks that harder "
                 "evenings carry. Those are below.</p>",
             ]),
             ("Rule out a reversible cause before anything else", [
-                "<p>Before any decision about a move, the Illinois Department on "
+                "<p>Before any decision about a move, for a parent not yet "
+                "diagnosed, the Illinois Department on "
                 "Aging&rsquo;s page on Alzheimer&rsquo;s and dementia says: "
                 "&ldquo;Always seek the counsel of a healthcare provider, since "
                 "some conditions presenting as dementia are reversible, such as: "
                 "infections and immune disorders, diet, chemical imbalances, "
                 "mismanagement of medicines and/or drug interactions, alcohol "
                 "abuse, depression, toxins, carbon monoxide, isolation/sensory "
-                "deprivation.&rdquo; A sudden worsening in the evening can look "
-                "exactly like a dementia symptom and still be one of these.</p>",
+                "deprivation.&rdquo; That list is about conditions mistaken for "
+                "dementia before a diagnosis; the state page does not address a "
+                "new worsening in a parent who is already diagnosed. Take that "
+                "change, and when it started, to your parent&rsquo;s doctor.</p>",
                 "<p>The same page says what a dementia diagnosis itself rests on: "
                 "&ldquo;A diagnosis of dementia requires impairment in two (2) or "
                 "more core mental functions: memory, language skills, visual "
@@ -12924,9 +12931,9 @@ GUIDES = [
                 "<a href=\"/guides/dementia-evaluation-parent-illinois/\">getting "
                 "a parent evaluated for dementia near Evanston</a>.</p>",
             ]),
-            ("What Illinois&rsquo;s own data says about the risk", [
+            ("What Illinois&rsquo;s state plan says about the risk", [
                 "<p>The state&rsquo;s 2026&ndash;2029 Alzheimer&rsquo;s Disease "
-                "Plan is blunt about wandering: &ldquo;About 3 million Americans "
+                "Plan cites national figures on wandering, not Illinois counts: &ldquo;About 3 million Americans "
                 "with ADRD go missing each year. If an elderly person is not "
                 "found within 24 hours, there is a 50% chance he/she will suffer "
                 "serious injury or die. Additionally, it is estimated that 60% of "
@@ -12945,19 +12952,33 @@ GUIDES = [
                 "agitation or aggression, depression, anxiety, sexual "
                 "inappropriateness, and self-harming behaviors.&rdquo; It does "
                 "not single out the evening as a trigger for these, and this "
-                "guide could not verify from an Illinois or federal page that "
+                "guide could not verify from the Illinois and Medicare.gov pages it can cite that "
                 "evenings specifically worsen them &mdash; only that the "
                 "behaviours themselves are documented as common in dementia.</p>",
             ]),
             ("When it becomes a safety emergency", [
-                "<p>The state plan sets out, in its own words, when a behaviour "
-                "crosses into a psychiatric emergency: &ldquo;For psychiatric "
+                "<p>The state plan sets out the Illinois mental health code "
+                "criteria an individual must meet before psychiatric "
+                "hospitalization can occur: &ldquo;For psychiatric "
                 "hospitalization to occur, an individual must meet the basic "
                 "mental health code criteria of being deemed harmful to "
                 "themselves or others, being unable to provide for their basic "
                 "needs or guard themselves from harm, or, due to their lack of "
                 "understanding of their illness and its treatment, requiring "
                 "treatment on an inpatient basis.&rdquo;</p>",
+                "<p>The plan also says how that admission happens in Illinois "
+                "today: &ldquo;The current system for admission to behavioral "
+                "care relies on the hospital emergency department as the access "
+                "point for evaluation and admission to the psychiatric unit for "
+                "behavioral treatment.&rdquo; It adds that &ldquo;the "
+                "availability of hospital geriatric-psychiatric beds is low, "
+                "particularly outside Cook County, resulting in many individuals "
+                "spending 2-3 days receiving inadequate or even "
+                "counterproductive care in the emergency department, waiting for "
+                "beds to become available&rdquo;, and that &ldquo;after "
+                "receiving psychiatric treatment and stabilization, facilities "
+                "are often reluctant to accept or re-admit individuals with a "
+                "behavioral history due to their dementia.&rdquo;</p>",
                 "<p>Short of that, the plan says hospitalisation is not usually "
                 "the right first move: &ldquo;Admission to inpatient psychiatric "
                 "units should be limited to extreme cases and implemented only "
@@ -12993,6 +13014,27 @@ GUIDES = [
                 "Caregiver Resource Center&rdquo;, and its advice on a specific "
                 "illness is to &ldquo;Inquire at your local Caregiver Resource "
                 "Center on dealing with specific illnesses.&rdquo;</p>",
+                "<p>For evenings in particular, the same page asks &ldquo;Where "
+                "can I find a place which takes care of seniors during evenings "
+                "or weekends?&rdquo; and answers &ldquo;Inquire at your local "
+                "Caregiver Resource Center about respite care.&rdquo; If you do "
+                "not live in Illinois, it says: &ldquo;Contact a Caregiver "
+                "Resource Center located near your relative's home and inquire "
+                "about services. You may also contact the Illinois Department on "
+                "Aging Senior HelpLine or a national information and assistance "
+                "service.&rdquo; The Department lists its Senior HelpLine as "
+                "1-800-252-8966 (711 TRS).</p>",
+                "<p>The Department&rsquo;s dementia page adds that &ldquo;AAAs "
+                "can refer caregivers to other programs after assessing the "
+                "caregiver&rsquo;s needs using a tool called TCARE&rdquo;, and "
+                "for a break from caregiving: &ldquo;If you are interested in "
+                "learning more about respite services in your area, contact your "
+                "local AAA using the map tool, or the Illinois Respite Coalition "
+                "using the search tool.&rdquo; For a specialist evaluation, the "
+                "same page says &ldquo;There are three Regional Alzheimer&rsquo;s "
+                "Disease Assistance Centers in the State&rdquo; and names the "
+                "Northwestern Mesulam Center for Cognitive Neurology and "
+                "Alzheimer&rsquo;s Disease first.</p>",
             ]),
             ("If memory care looks like the next step", [
                 "<p>Memory care in an Illinois assisted living community is "
@@ -13002,10 +13044,15 @@ GUIDES = [
                 "<a href=\"/guides/illinois-memory-care-assisted-living/\">what "
                 "Illinois requires of memory care in an assisted living "
                 "community</a> for what to check and what to ask on a tour. If "
-                "private pay is not possible, "
+                "private pay is not possible, the Medicaid-waiver alternative "
+                "for dementia care is one of the Supportive Living "
+                "Program&rsquo;s certified dementia care settings, for a "
+                "low-income parent who qualifies for Medicaid. The state plan "
+                "says &ldquo;There are currently 20 SLP dementia care settings "
+                "with approximately 520 apartments.&rdquo; "
                 "<a href=\"/guides/illinois-supportive-living-program/\">Illinois "
-                "Supportive Living Program, explained</a> covers the "
-                "Medicaid-waiver alternative.</p>",
+                "Supportive Living Program, explained</a> lists the Cook "
+                "County ones.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If what prompted this is something you noticed on a recent "
