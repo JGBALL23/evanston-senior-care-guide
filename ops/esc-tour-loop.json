@@ -25066,10 +25066,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T07:32Z",
-  "event": "Make controller: completion of cse_014eaiSbmW345GSNVZd5MMty",
-  "picked": "ACQ-943 waiting_on_data (added)",
-  "why": "Worked: seekers sprint queued ACQ-943 (Cook County tax exemptions after a move to care); ilga.gov unreadable here; stopped: context-full; resume: next session, lens open-field"
+  "utc": "2026-12-13T07:50Z",
+  "event": "Make controller: completion of cse_014eaiSccnTBPhp2rJvpAnBp",
+  "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
+  "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-944 done 2026-12-13T07:49Z: Review PR #289 (claude/guide-parkinsons-assisted-living, head 6e463a7) adds the guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)…",
  "last_stop": {
@@ -26086,28 +26086,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSemYrHN3kS5S742pYR",
-   "utc": "2026-12-13T07:49Z",
-   "since_utc": "2026-12-13T07:33Z",
-   "stock_ready_start": 252,
-   "productive_min": 8,
-   "deliverables": [
-    "review_packet:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
-    "correction:6e463a7",
-    "verification:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
-    "guide:PR #289",
-    "lab:open-field built pr:289, task:ACQ-944"
-   ],
-   "time_s": {
-    "tasks": 975,
-    "lab": 7
-   },
-   "mark_utc": "2026-12-13T07:49:22Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSemYrHN3kS5S742pYR",
+    "start_utc": "2026-12-13T07:33Z",
+    "end_utc": "2026-12-13T07:50Z",
+    "launch": "completion of cse_014eaiSccnTBPhp2rJvpAnBp",
+    "time_by_kind": {
+     "tasks": 16,
+     "lab": 0,
+     "projects": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 29,
+     "chars": 43418,
+     "status_calls": 2,
+     "status_chars": 37930,
+     "refused": 1
+    },
+    "outcome": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T07:59Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.0,
+    "budget_used_hours_7d": 29.8,
+    "productive_min": 8,
+    "deliverables": [
+     "review_packet:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
+     "correction:6e463a7",
+     "verification:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
+     "guide:PR #289",
+     "lab:open-field built pr:289, task:ACQ-944",
+     "project:PJ01 measure"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure and the 35,000-character GROWTH-LOOP.md read at start, two status outputs, source pages (ILGA 9/75, 77 IAC 295 sections, Medicare.gov, VA.gov) and two reader reports. Checked: package not due (window 12:00Z); no ready task; stock not due until 07:59Z; no project step due; lab open-field built PR #289; retrospective lens parked PJ01 (decision, nothing built; lens left for the next session's fresh context); frontier not due; fallback due but the lab sprint replaces it this session",
+    "resume_when": "now: the next session takes the retrospective or next lens, ACQ-943 at 09:30Z, the package cut from 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:289",
+      "task:ACQ-944"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
     "start_utc": "2026-12-13T07:27Z",
@@ -31846,72 +31927,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSenuDNLEYpGioZdARu",
-    "start_utc": "2026-12-09T17:11Z",
-    "end_utc": "2026-12-09T18:21Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 14 held partner texts rewritten + 12 new; 2027 SLP figures PR #247; Medicaid renewal guide reviewed, corrected, verified, publish batch #248; 2 live audits hold, additions PR #249. stopped: no-worthwhile-work; resume: 10 Dec 05:00Z package cut",
-    "done": 10,
-    "changed": 22,
-    "tasks": "ACQ-788 done, ACQ-213 waiting_on_data, ACQ-789 done, ACQ-790 done, ACQ-793 done, ACQ-794 done, ACQ-791 done, ACQ-792 done, ACQ-795 done, ACQ-796 done, ACQ-797 done",
-    "next": "no",
-    "wake_minutes": 134,
-    "next_due_utc": "2026-12-09T20:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 9.6,
-    "productive_min": 56,
-    "deliverables": [
-     "email_draft:ops/proposals/pool-batch1-2026-12.md, elected-offices-2026-12.md, verify-named-orgs-2026-12.md, verify-batc…",
-     "verification:PR #247 (4462f0a, 5abf163, cca3f95)",
-     "review_packet:ops/reviews/illinois-medicaid-redetermination-renewal.md",
-     "correction:drafts 4dc70fa",
-     "audit:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
-     "audit:ops/reviews/live/parent-with-dementia-wandering-missing-illinois.md",
-     "verification:drafts 64008d9",
-     "publish_pr:#248",
-     "pr:#249",
-     "email_draft:ops/proposals/pool-batch5-2026-12.md",
-     "project:PJ11 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-788 done; ACQ-213 recheck: HFS 2027 SLP notice found, PR #247; Extra Help and home equity not posted. Plan: build +0, publish +0 (no new evidence; GSC still 2 Dec read). Sweeps: asset-gaps +0, draft-review +1, live-accuracy +2, publish-ready +0. Package: cut done today, window closed (next 10 Dec 05:00Z). Floor: (1) ready tasks done; (2) 12 new first contacts written, pool of role-email routes exhausted (243 rows form/phone only; ~60 candidates rejected); (3) local-search: search lane cooling to 11 Dec, crawl 9 Dec clean, no new GSC read; (4) study block and (5) INSPECT not run: no new reply data since the 15:30Z sends. Frontier not due (0 open). Fallback resting until 12 Dec 01:…",
-    "resume_when": "10 Dec 05:00Z package cut (PRs #247, #248, #249), or a new Search Console read, a reply, or the 23:59Z project discovery",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T07:32Z",
+   "written_utc": "2026-12-13T07:50Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -51495,10 +51514,10 @@
     "metric": "Search Console: position and clicks of that page and of its 20 biggest queries (weekly Make read); genuine search visitors to it; checklist opens from it.",
     "why": "Search Console read of 25 Nov 2026 (28 days): this page had 781 of the site's 1,242 impressions at position 32.5 and 0 clicks; 'does medicare cover assisted living' alone 87 impressions. It is the site's largest search asset by far.",
     "plan": "1 Investigate: read the top 5 results for the 10 biggest queries; what they answer that this page does not, how they are structured, their titles and opening lines. 2 Strategy: one written plan (title, description, the first 100 words answering the question directly, sections that match the searches, internal links from the 32 live guides, a related cluster page only if a query group has no answer). 3 Build: one review pull request with the restructured page, sourced to the review rules, independent reader. 4 After his merge: watch position weekly; second iteration from what moved.",
-    "next_step": "Make's next weekly Search Console read (about 16 Dec, period to about 13 Dec): if the page's 30 Nov-onward position stays near 48 and impressions near 34 a day for a second week, plan iteration 2 (title and first lines matched to 'does medicare cover assisted living' and the cost-worded queries; Rec 4 internal links from live guides held back so far)",
+    "next_step": "Make's Search Console read of about 16 Dec: if the page moved toward the top 10 or brought a click from a family near Evanston, unpark; otherwise the kill rule stands at its 6-week date",
     "kill_when": "Two iterations live for 6 weeks each with no position gain on the main queries: write down why and move effort elsewhere.",
     "stage": "measure",
-    "status": "waiting",
+    "status": "parked",
     "added_utc": "2026-11-28T00:07Z",
     "added_by": "supervisor",
     "log": [
@@ -51543,10 +51562,16 @@
       "run": "cse_014eaiScYF6njhHa9SDP12JC",
       "result": "Measured 9 Dec 2026 from Make's Search Console read of 9 Dec (period 9 Nov-6 Dec) against the read of 2 Dec (period 2-29 Nov); both start at 16 Nov, so the difference is 30 Nov-6 Dec, the first full week after #96 went live (28 Nov). does-medicare-pay-for-senior-care: 30 Nov-6 Dec about 240 impressions (about 34 a day, against about 88 a day over 16-29 Nov) at an estimated average position of 47.8 (32.4 before), 0 clicks. Main queries in that week: 'does medicare cover assisted living' 8 impressions (about 39), 'medicare assisted living' 19 (about 38), 'how much does medicare pay for assisted living' 19 (about 78), 'does medicare pay for assisted living in illinois' 14 (about 84). The site as a whole held (1,346 impressions that week against 1,219 over 23-29 Nov), and other pages grew (va-caregiver-support-program +258, illinois-benefit-access-program +145 with 1 click, illinois-fide-snp-explained +132). Live page checked 9 Dec: HTTP 200, indexable (robots max-image-preview:large, canonical to itself, robots.txt allows), title and $0 description as built. One week after a restructure is too early to judge (kill rule: two iterations of 6 weeks each); the direction is down, so the next read decides whether to plan iteration 2. Estimates are differences of cumulative period figures, not daily page data.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T07:50Z",
+      "run": "cse_014eaiSemYrHN3kS5S742pYR",
+      "result": "Retrospective, 13 Dec 2026: 21 projects live after PJ29 opened (rule: park the weakest above twenty). Ranked by tour requests to expect in the next 30 days (as the 04:39Z retrospective today): the search-and-Bing tier (PJ01, PJ06, PJ13, PJ20) is lowest; of those, PJ01 aims at nationwide Medicare queries (about six in ten impressions with no click, few from families who could tour), while PJ06 and PJ20 are Evanston pages and PJ13 opens every engine. PJ01 parked: no work is due on it before Make's weekly read, which the monitor records anyway. Nothing built by this step.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-16T20:35Z",
-    "updated_utc": "2026-12-09T20:13Z"
+    "updated_utc": "2026-12-13T07:50Z"
    },
    {
     "id": "PJ02",
@@ -56328,5 +56353,5 @@
    ]
   }
  },
- "next_discovery": "Next: lens seekers (due now), operator stock rest ends 07:59Z, planner 09:28Z, sweep demand-questions 11:48Z, package window 12:00Z with PR #288 (LGBTQ parent guide, verified) ready to enter it. Nothing waits on Joseph from this session."
+ "next_discovery": "Next: ACQ-943 (Cook County exemption PR) from 09:30Z; the window opens 12:00Z with the package cut 12:00-15:00Z (PR #289 Parkinson guide is verified and ready for it); stock rest ended 07:59Z. Waiting on Joseph: decision A (phone number) and the source-host decisions of ACQ-890 and ACQ-914."
 }
