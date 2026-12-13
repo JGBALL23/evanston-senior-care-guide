@@ -370,11 +370,6 @@ SRC = {
                         'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260122a.html'),
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 — Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
-    # The City of Evanston's own ombudsman page, read 13 Dec 2026 (ESCG worker
-    # ACQ-900). Same key and URL as review PR #280, so the two merge as a
-    # sources-list union.
-    "evanston_ombudsman": ('City of Evanston \u2014 Long-Term Care Ombudsman',
-                           'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/long_term_care_ombudsman.php'),
     "idoa_ombudsman": ('Illinois Department on Aging — Long-Term Care Ombudsman Program',
                        'https://ilaging.illinois.gov/programs/ltcombudsman.html'),
     "idoa_ombudsman_contact": ('Illinois Department on Aging — Office of the State Long-Term Care Ombudsman, contact information',
@@ -7469,7 +7464,7 @@ GUIDES = [
         "bridge": ("Knowing the notice and appeal process is a different question "
                "from knowing whether your parent actually needs a higher level of "
                "care than this community can give."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-13",
         "listed": "2026-11-23",
         "title": "Can an Illinois Assisted Living Make Your Parent Move Out?",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
@@ -7632,18 +7627,17 @@ GUIDES = [
                 "and the Department lists involuntary transfers or discharges "
                 "among the reasons to contact an ombudsman.</p>",
                 "<p>In Evanston, the City runs a long-term care ombudsman office. "
-                "Its page, read on 13 December 2026, lists an Ombudsman Hotline "
-                "(its link dials 847-448-8696) and ombudsman@cityofevanston.org, "
-                "and says the program is available to &ldquo;Residents* of any "
-                "long-term care facility&rdquo; and to &ldquo;Friends and relatives "
-                "of persons who live in long-term care facilities&rdquo;; its note "
-                "adds that the Illinois Department on Aging &ldquo;defines a "
-                "resident as a person 60 or older who is either a current "
-                "resident, a prospective resident, or a former resident of a "
-                "long-term care facility.&rdquo; The page does not say whether it "
-                "treats an assisted living establishment as a long-term care "
-                "facility, so ask when you call; the Senior HelpLine above "
-                "reaches the State&rsquo;s program either way. "
+                "Its page, read on 13 December 2026, says: &ldquo;For more "
+                "information, please call the Ombudsman Hotline at 847-448-8696 or "
+                "email ombudsman@cityofevanston.org.&rdquo; The same page notes: "
+                "&ldquo;The Illinois Department on Aging defines a resident as a "
+                "person 60 or older who is either a current resident, a prospective "
+                "resident, or a former resident of a long-term care facility.&rdquo; "
+                "Its referral to other offices is written for a nursing home outside "
+                "Evanston, and the page does not say whether it treats an assisted "
+                "living establishment as a long-term care facility, so ask when you "
+                "call; the Senior HelpLine above reaches the State&rsquo;s program "
+                "either way. "
                 '<a href="/guides/evanston-who-to-call/">Who to call in '
                 "Evanston</a> lists the City&rsquo;s other offices for older "
                 "adults.</p>",
