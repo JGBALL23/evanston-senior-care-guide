@@ -712,21 +712,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T17:52Z",
    "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved."
-  },
-  {
-   "id": "ACQ-1004",
-   "task": "Verify the sentences of the about-my-parent sheet (PR #304, commit 68b74bc) against the guide's sources",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:68b74bc",
-   "priority": 1,
-   "evidence": "PR #304, branch claude/move-in-profile-sheet, commit 68b74bc",
-   "expected_tour_acquisition_value": "quality gate before a printable that families take to tours goes into a package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each sentence of the sheet re-read against its source; 'Reader check' lines and verdict added to ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-   "status": "ready",
-   "found_utc": "2026-12-13T19:26Z"
   }
  ],
  "completed": [
@@ -26427,6 +26412,28 @@
    },
    "done_utc": "2026-12-13T18:56Z",
    "minutes": 12
+  },
+  {
+   "id": "ACQ-1004",
+   "task": "Verify the sentences of the about-my-parent sheet (PR #304, commit 68b74bc) against the guide's sources",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:68b74bc",
+   "priority": 1,
+   "evidence": "PR #304, branch claude/move-in-profile-sheet, commit 68b74bc",
+   "expected_tour_acquisition_value": "quality gate before a printable that families take to tours goes into a package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each sentence of the sheet re-read against its source; 'Reader check' lines and verdict added to ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-13T19:26Z",
+   "result": "Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the rules were not limited to establishments licensed under the Act, and the 2004 physician-only rule's 120 days and TB documentation were attached to PA and APRN assessments. It also recommended adding the outside-provider advice. All three were applied in 7a2a7f5. Round 2 reopened the new advice, which had dropped the routine urinary catheter exclusion (210 ILCS 9/75(c)(9)); 9971f67 restores it and pins the phrase in the test, and 66a534f puts the sheet back on one page. Round 3: Corrections verified. All suites pass on 66a534f; check-mobile-nav.py was not run here (websockets missing).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #304 @66a534f; ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "lesson": "A printable that compresses a guide's rules drops their scope limits (licensed establishments only, physician-only rule, catheter exclusion): copy the guide's sentences word for word and pin them as phrases in the test.",
+   "done_utc": "2026-12-13T19:39Z"
   }
  ],
  "blocked": [],
@@ -26437,7 +26444,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: lab sprints built em-1218v03 (IDoA verify email, PJ12) and PR #303 (named next step on four holiday-post landings); stopped: context-full; resume: next lens open-field in a fresh session"
  },
- "last_verified_action": "ACQ-1003 done 2026-12-13T18:56Z: Reader checks of the where-to-apply addition to nursing-homes-evanston: reopened twice (Medicaid scope, ZIP 60203, read date; then the locator's Cook-only ZIP …",
+ "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27455,20 +27462,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdmCzRyJhqVpxEDrVf",
-   "utc": "2026-12-13T19:26Z",
+   "utc": "2026-12-13T19:39Z",
    "since_utc": "2026-12-13T19:16Z",
    "stock_ready_start": 270,
    "current": {
-    "what": "ACQ-1004",
-    "since_utc": "2026-12-13T19:26Z"
+    "what": "discover:retrospective",
+    "since_utc": "2026-12-13T19:27Z"
    },
    "deliverables": [
-    "lab:open-field built pr:304, task:ACQ-1004"
+    "lab:open-field built pr:304, task:ACQ-1004",
+    "verification:PR #304 @66a534f; ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
    ],
    "time_s": {
-    "lab": 655
+    "lab": 655,
+    "tasks": 746
    },
-   "mark_utc": "2026-12-13T19:26:55Z"
+   "mark_utc": "2026-12-13T19:39:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
