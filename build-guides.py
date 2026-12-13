@@ -18412,7 +18412,8 @@ GUIDES = [
                    "service plan. So ask for the special in the contract, and "
                    "ask what the monthly bill will be once it ends."),
         "sources": srcs("ilcs_al_90_cur", "ilcs_al_85_cur", "iac_295_2030",
-                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman"),
+                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman",
+                        "hfs_slp"),
         "body": [
             ("What Illinois law says about move-in specials", [
                 "<p>Nothing in the Illinois rules read for this guide mentions "
@@ -18496,7 +18497,10 @@ GUIDES = [
                 "residing in licensed establishments participating in the "
                 "Department on Aging&rsquo;s Comprehensive Care in Residential "
                 "Settings Demonstration Project&rdquo;. Outside that project, "
-                "Medicaid will not take over the bill when the special ends. "
+                "Medicaid will not take over the bill at a licensed assisted living "
+                "or shared housing establishment when the special ends; "
+                "Illinois&rsquo;s Medicaid option is a supportive living facility, "
+                "which works under other rules. "
                 '<a href="/guides/assisted-living-cost-illinois/">How much does '
                 "assisted living cost in Illinois?</a> has a section on what to "
                 "look at if paying privately is not realistic.</p>",
