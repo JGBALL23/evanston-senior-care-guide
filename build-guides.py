@@ -5299,7 +5299,10 @@ GUIDES = [
                 "also says it does not require a health care professional or "
                 "provider, paramedics included, to ask whether a patient has a "
                 "POLST form on the registry or to search it, so a registered "
-                "copy is no promise that anyone will look for it. We could not "
+                "copy is no promise that anyone will look for it. Filing it "
+                "does not stop your parent from changing or revoking the POLST "
+                "later: the section says nothing in it limits the right to "
+                "amend or revoke a POLST form already filed. We could not "
                 "find a notice from the Secretary of State that the registry "
                 "has opened (checked 13 December 2026); look on the Secretary "
                 "of State&rsquo;s website before you count on it.</p>",
