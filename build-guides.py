@@ -18440,6 +18440,10 @@ GUIDES = [
                 "your parent chooses is your parent&rsquo;s responsibility, and "
                 "the contract may say that the community is not liable for the "
                 "services that caregiver gives.</p>",
+                "<p>The free-choice right goes on: &ldquo;However, an "
+                "establishment may specify how medications are packaged by a "
+                "pharmacy if the resident receives administration of "
+                "medication&rdquo;.</p>",
             ]),
             ("What the rules do not settle", [
                 "<p>None of the Part 295 sections cited on this page says whether "
@@ -18465,17 +18469,51 @@ GUIDES = [
                 "not be accepted for residency if:&rdquo; and lists conditions. "
                 "One is: &ldquo;The person requires the assistance of more than "
                 "one paid caregiver at any given time with an activity of daily "
-                "living&rdquo;. The same section says: &ldquo;A resident with a "
+                "living&rdquo;. The same section says this bar &ldquo;shall not "
+                "apply to individuals who are quadriplegic or paraplegic, or "
+                "individuals with neuro-muscular diseases, such as muscular "
+                "dystrophy and multiple sclerosis, or other chronic diseases and "
+                "conditions if the individual is able to communicate their needs "
+                "and does not require assistance with complex medical problems, "
+                "and the establishment is able to accommodate the "
+                "individual&rsquo;s needs.&rdquo;</p>",
+                "<p>The same section says: &ldquo;A resident with a "
                 "condition listed in subsection (c) shall have their residency "
-                "terminated in accordance with Section 295.2010.&rdquo;</p>",
+                "terminated in accordance with Section 295.2010.&rdquo; It adds "
+                "that this does not apply to a terminally ill resident who "
+                "receives or would qualify for hospice care coordinated by a "
+                "licensed hospice program or a licensed home health agency, when "
+                "the establishment and all parties agree to the continued "
+                "residency, and that the paid-caregiver bar does not apply to the "
+                "residents listed above. "
+                "<a href=\"/guides/hospice-in-assisted-living-illinois/\">The guide "
+                "to hospice in Illinois assisted living</a> covers the hospice "
+                "exception.</p>",
                 "<p>The section does not define &ldquo;paid caregiver&rdquo;, and "
                 "it does not say whether a private aide your family pays is "
                 "counted. If your parent needs two people at once for any activity "
-                "of daily living, ask the community how it "
-                "reads this rule for your parent, before you sign. "
+                "of daily living, and does not fall under that exception, ask the "
+                "community how it reads this rule for your parent before you sign. "
+                "If your parent may fall under the exception, ask the community "
+                "whether it can accommodate your parent&rsquo;s needs. "
                 "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
                 "The guide to when an Illinois assisted living can ask a resident "
                 "to leave</a> covers the notice rules.</p>",
+                "<p>The same list bars admission of a person who needs "
+                "intravenous therapy or feedings, gastrostomy feedings, certain "
+                "catheter care or sterile wound care, unless the care is "
+                "&ldquo;self-administered or administered by a licensed health "
+                "care professional&rdquo; (for intravenous therapy, &ldquo;a "
+                "qualified, licensed health care professional&rdquo;). For those "
+                "four, the section says &ldquo;a licensed health care professional "
+                "may not be employed by the owner or operator of the "
+                "establishment, its parent entity, or any other entity with "
+                "ownership common to either the owner or operator of the "
+                "establishment or parent entity&rdquo;. Routine insulin "
+                "injections have the same rule, without that limit on the "
+                "employer. If the caregiver who helps your parent now is a "
+                "licensed nurse, ask the community how these rules apply to the "
+                "care that nurse gives.</p>",
             ]),
             ("Put it in the contract and the service plan", [
                 "<p>Look for the outside-provider statement in the contract itself "
@@ -18483,6 +18521,15 @@ GUIDES = [
                 "community&rsquo;s liability. If the community has its own policy "
                 "for private caregivers, ask for it as a written attachment to the "
                 "contract rather than a verbal answer on the tour.</p>",
+                "<p>Every contract must also include &ldquo;A description of the "
+                "establishment&rsquo;s complaint resolution process available to "
+                "residents and notice of the availability of the Department on "
+                "Aging&rsquo;s Senior Helpline and the Long-Term Care Ombudsman "
+                "Program for assistance with complaint resolution&rdquo;. If the "
+                "community refuses the aide after the move, that is where to "
+                "start. The resident rights include &ldquo;The right to "
+                "uncensored access to the State Ombudsman or his or her "
+                "designee&rdquo;.</p>",
                 "<p>The service plan is the second place. Part 295 says a written "
                 "service plan is developed and agreed between the establishment "
                 "and the resident, and that &ldquo;The establishment shall respect "
@@ -18501,7 +18548,10 @@ GUIDES = [
                 "<p>Under the resident rights section, your parent assumes "
                 "responsibility for any additional costs that come from choosing "
                 "an outside provider, so the aide&rsquo;s pay is on top of the "
-                "community&rsquo;s charges.</p>",
+                "community&rsquo;s charges. Every contract must also include "
+                "&ldquo;A statement that medical assistance under Article V or "
+                "Article VI of the Illinois Public Aid Code is not available for "
+                "payment for services provided in an establishment&rdquo;.</p>",
                 "<p>The Illinois Department on Aging&rsquo;s Community Care Program "
                 "page says the program helps older adults who might otherwise need "
                 "nursing home care &ldquo;to remain in their homes by providing "
@@ -18514,7 +18564,11 @@ GUIDES = [
                 "whether the program can serve someone living in another assisted "
                 "living, or pay for an aide your family has hired. Ask the "
                 "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966 (711 "
-                "TRS), before you count on it. "
+                "TRS), before you count on it. The page says &ldquo;Community Care "
+                "Program services are coordinated on a community level by local "
+                "organizations called Care Coordination Units (CCUs) that are part "
+                "of our Aging Network&rdquo;, so your local Care Coordination Unit "
+                "can also be asked. "
                 "<a href=\"/guides/illinois-community-care-program/\">The guide to "
                 "the Community Care Program</a> sets out who qualifies.</p>",
             ]),
