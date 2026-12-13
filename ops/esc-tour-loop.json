@@ -27462,18 +27462,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
-   "utc": "2026-12-13T19:55Z",
+   "utc": "2026-12-13T19:59Z",
    "since_utc": "2026-12-13T19:49Z",
    "stock_ready_start": 239,
-   "stock_ready_last": 243,
+   "stock_ready_last": 244,
    "productive_min": 3,
    "deliverables": [
-    "stock:elected office +4 (ready 243 of 250)"
+    "stock:elected office +4 (ready 243 of 250)",
+    "stock:veterans organisation +1 (ready 244 of 250)"
    ],
    "time_s": {
-    "stock": 363
+    "stock": 479,
+    "stock: nothing found": 141
    },
-   "mark_utc": "2026-12-13T19:55:03Z"
+   "mark_utc": "2026-12-13T19:59:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -56952,6 +56954,23 @@
      "added": 4,
      "ready": 243,
      "note": "4 elected-office emails (Chicago 39th Ward, Cook County 10th and 9th District offices for Mon 14 Dec; Park Ridge police social worker for Tue 15 Dec), all to the who-to-call sheet; 11 other offices screened out (already written via a department, wrong address, CAPTCHA, bot wall, outside area)"
+    },
+    {
+     "utc": "2026-12-13T19:57Z",
+     "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
+     "class": "caregiver group",
+     "added": 0,
+     "empty": true,
+     "ready": 243,
+     "note": "13 Dec: sub-agent searched caregiver/dementia/Parkinson's groups in Evanston, North Shore and North Side towns; 4 found on own sites (CJE care partners group, CJE Care Collective, Advocate Lutheran General dementia care partner group, City of Evanston memory cafes): every domain already in the stoc…"
+    },
+    {
+     "utc": "2026-12-13T19:59Z",
+     "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
+     "class": "veterans organisation",
+     "added": 1,
+     "ready": 244,
+     "note": "1 email for Tue 15 Dec (Veterans Assistance Commission of Cook County, to /guides/va-aid-and-attendance-benefit/); screened VVA 311, JWV Post 29 and directory-only posts: out of area or no own-site route"
     }
    ],
    "rest_max_hours": 3,
@@ -57660,6 +57679,12 @@
      "used_up_utc": "2026-12-13T04:59Z",
      "tries": 1,
      "note": "13 Dec screen of independent senior apartment buildings near Evanston: Heiwa Terrace's domain has no MX; four Evergreen-managed buildings print only leasing mailboxes with no service text (no fit); CJE, Senior Lifestyle and CCRCs out; the …"
+    },
+    "caregiver-group": {
+     "class": "caregiver group",
+     "used_up_utc": "2026-12-13T19:57Z",
+     "tries": 1,
+     "note": "13 Dec: sub-agent searched caregiver/dementia/Parkinson's groups in Evanston, North Shore and North Side towns; 4 found on own sites (CJE care partners group, CJE Care Collective, Advocate Lutheran General dementia care partner group, City…"
     }
    }
   },

@@ -102,3 +102,29 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+## em-1215x05: Veterans Assistance Commission of Cook County (added to this file the same session; class veterans organisation)
+
+- Page read 13 Dec 2026: https://www.cookcountyil.gov/agency/veterans-assistance-commission-cook-county ("Email vaccc@cookcountyil.gov"; "providing direct financial benefits, support, advocacy and additional services to Cook County resident Veterans and their immediate family members")
+- Our page: /guides/va-aid-and-attendance-benefit/, whose "How to apply" section lists, from VA.gov, "Get help from an accredited attorney, claims agent, or Veterans Service Organization representative." without naming a free Cook County office (read live 13 Dec 2026).
+- Tag: em-1215x05; not before 2026-12-15T14:30Z; large domain cookcountyil.gov (only item for that domain on 15 Dec). No credibility line (local unit of government).
+- Screened the same session for this class and left out: VVA Chapter 311 (Des Plaines; outside the area and its page shows no work with older adults specifically), JWV North Shore Post 29 (newest own page 2022; only a personal free-mail address), and posts found only in directories.
+
+Subject: Aid and Attendance help for Cook County families
+
+```
+Hello,
+
+My free guide for families near Evanston has a page on the VA pension with Aid and Attendance, which adult children usually find when a parent who served is about to move into assisted living. Its "How to apply" section repeats VA.gov's advice to get help from an accredited representative, but it does not yet tell a Cook County family that your Commission helps resident veterans and their immediate family members.
+
+Would it be right to add a line pointing Cook County families to you for help with that claim? And is there anything they should bring to the first appointment?
+
+https://evanstonseniorcareguide.com/guides/va-aid-and-attendance-benefit/?ref=em-1215x05
+
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+```
