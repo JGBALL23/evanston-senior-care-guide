@@ -307,32 +307,41 @@ async function main() {
       await sleep(300);
       check("a jump to #tour opens the twelve questions", await ev(`document.querySelector('#tour details').open === true`));
       check("the opened questions are in view", await settles(`(function(){ var r=document.querySelector('#tour .asks li').getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight; }())`));
-      /* the payment navigator's first question explains each choice */
-      check("navigator question 1 explains every choice in plain words", (await ev(`document.querySelectorAll('#paying-nav-widget .paynav__choice-sub').length`)) === 6);
-      check("navigator choices are at least 56px tall", (await ev(HEIGHTS("#paying-nav-widget .paynav__choice"))).every((h) => h >= 56));
+      /* the payment tool (rebuilt 13 Dec 2026, brief version 2): four
+         questions, none about money, one per screen; then the plan. These
+         checks replace the old five-card navigator's (listed in the PR). */
+      const W = "#paying-nav-widget";
+      check("payment tool question 1 offers seven kinds of help, Not sure included", (await ev(`document.querySelectorAll('${W} .paynav__choice').length`)) === 7 && !!(await ev(`!!document.querySelector('${W} [data-pay-value="unsure"]')`)));
+      check("payment tool says why each question is asked", (await ev(`document.querySelector('${W} .paynav__hint').textContent`)).startsWith("Why we ask"));
+      check("payment tool choices are at least 56px tall", (await ev(HEIGHTS(`${W} .paynav__choice`))).every((h) => h >= 56));
+      check("payment tool choice text is 19px or larger", (await ev(FONTS(`${W} .paynav__choice-label`))).every((f) => f >= 19));
+      check("payment tool has no input element at all", (await ev(`document.querySelectorAll('${W} input, ${W} textarea, ${W} select').length`)) === 0);
       /* tap the last choice with it sitting low on the screen, the way a
          thumb does, so the next question would render under the bar if
          nothing kept it visible */
-      await ev(`(function(){ var b=document.querySelector('#paying-nav-widget [data-pay-value="rehab"]'); b.scrollIntoView({block:'end'}); }())`); await sleep(200);
-      await ev(`document.querySelector('#paying-nav-widget [data-pay-value="rehab"]').click()`); await sleep(400);
-      check("navigator question 2 renders with its top line below the sticky bar", await ev(`document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top >= document.getElementById('nav').getBoundingClientRect().bottom - 1`), String(await ev(`Math.round(document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top - document.getElementById('nav').getBoundingClientRect().bottom)`)));
-      await ev(`document.querySelector('#paying-nav-widget [data-pay-change]').click()`); await sleep(200);
-      await ev(`document.querySelector('#paying-nav-widget [data-pay-value="assisted"]').click()`); await sleep(150);
-      await ev(`document.querySelector('#paying-nav-widget [data-pay-value="no"]').click()`); await sleep(150);
-      await ev(`(function(){ var b=document.querySelector('#paying-nav-widget [data-pay-value="no"]'); b.scrollIntoView({block:'end'}); }())`); await sleep(200);
-      await ev(`document.querySelector('#paying-nav-widget [data-pay-value="no"]').click()`); await sleep(400);
-      check("each result card leads with one plain line", (await ev(`document.querySelectorAll('#paying-nav-widget .paynav__plain').length`)) === 5);
-      check("three full cards, then two compact rows under one quiet line", (await ev(`document.querySelectorAll('#paying-nav-widget .paynav__route--rest').length`)) === 2 && (await ev(`document.querySelectorAll('#paying-nav-widget .paynav__rest-h').length`)) === 1 && (await ev(`Array.from(document.querySelectorAll('#paying-nav-widget .paynav__route')).map(function(li,i){ return li.classList.contains('paynav__route--rest') === (i >= 3); }).every(Boolean)`)));
-      check("the compact rows keep their plain line, their More row and their links", await ev(`Array.from(document.querySelectorAll('#paying-nav-widget .paynav__route--rest')).every(function(li){ return li.querySelector('.paynav__plain') && li.querySelector('details.more') && li.querySelectorAll('.paynav__links a').length >= 1; })`));
-      check("the compact rows' plain lines stay readable (17px+)", (await ev(FONTS("#paying-nav-widget .paynav__route--rest .paynav__plain"))).every((f) => f >= 17));
-      check("the compact rows' More rows are at least 44px tall", (await ev(HEIGHTS("#paying-nav-widget .paynav__route--rest details.more > summary"))).every((h) => h >= 44));
-      check("a compact row still states a limitation plainly (Medicare on assisted living)", /does not pay for assisted living/.test(await ev(`(Array.from(document.querySelectorAll('#paying-nav-widget .paynav__route--rest')).find(function(li){ return /Medicare/.test(li.querySelector('h4').textContent); }) || {}).textContent || ''`)));
+      await ev(`(function(){ var b=document.querySelector('${W} [data-pay-value="unsure"]'); b.scrollIntoView({block:'end'}); }())`); await sleep(200);
+      await ev(`document.querySelector('${W} [data-pay-value="rehab"]').click()`); await sleep(400);
+      check("payment tool question 2 renders with its top line below the sticky bar", await ev(`document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top >= document.getElementById('nav').getBoundingClientRect().bottom - 1`), String(await ev(`Math.round(document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top)`)));
+      check("focus moves to the new question's heading", await ev(`document.activeElement && document.activeElement.classList.contains('paynav__question')`));
+      await ev(`document.querySelector('${W} [data-pay-change]').click()`); await sleep(200);
+      await ev(`document.querySelector('${W} [data-pay-value="assisted"]').click()`); await sleep(150);
+      await ev(`document.querySelector('${W} [data-pay-value="single"]').click()`); await sleep(150);
+      await ev(`document.querySelector('${W} [data-pay-value="no"]').click()`); await sleep(150);
+      await ev(`document.querySelector('${W} [data-pay-value="medicare"]').click()`); await sleep(150);
+      check("a ticked box shows as pressed", (await ev(`document.querySelector('${W} [data-pay-value="medicare"]').getAttribute('aria-pressed')`)) === "true");
+      await ev(`(function(){ var b=document.querySelector('${W} [data-pay-next]'); b.scrollIntoView({block:'end'}); b.click(); }())`); await sleep(400);
       const NAV_BOTTOM = `document.getElementById('nav').getBoundingClientRect().bottom`;
-      check("the navigator's top line sits below the sticky bar after the last answer", await ev(`document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top >= ${NAV_BOTTOM} - 1`), String(await ev(`Math.round(document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top - (${NAV_BOTTOM}))`)));
-      check("each result card keeps its full text and links one tap away", (await ev(`document.querySelectorAll('#paying-nav-widget .paynav__route details.more .paynav__links a').length`)) >= 5);
-      check("the reason for the order is one tap away", (await ev(`document.querySelector('#paying-nav-widget').textContent`)).includes("Assisted living in Illinois is usually private-pay"));
-      check("navigator More rows are at least 48px tall", (await ev(HEIGHTS("#paying-nav-widget details.more > summary"))).every((h) => h >= 48));
-      check("navigator card plain lines are 18px or larger", (await ev(FONTS("#paying-nav-widget .paynav__plain"))).every((f) => f >= 18));
+      check("the plan's top line sits below the sticky bar", await ev(`document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top >= ${NAV_BOTTOM} - 1`), String(await ev(`Math.round(document.getElementById('paying-nav-widget').firstElementChild.getBoundingClientRect().top)`)));
+      check("the plan's headline counts options and calls", /^\d+ options? to check\. \d calls?\.$/.test(await ev(`document.querySelector('${W} .paynav__question').textContent`)));
+      check("the plan starts with a free call, with its number", (await ev(`document.querySelector('${W} [data-block="calls"] .paynav__tel') ? document.querySelector('${W} [data-block="calls"] .paynav__tel').textContent : ''`)).length >= 10);
+      check("the plan lists Supportive Living for this family (family A)", !!(await ev(`!!document.querySelector('${W} [data-res="supportive_living"]')`)));
+      check("every listed option carries the six parts", await ev(`Array.from(document.querySelectorAll('${W} .paynav__res')).every(function(d){ return d.querySelectorAll('.paynav__part').length === 6; })`));
+      check("at most four options open, the rest one tap away", (await ev(`document.querySelectorAll('${W} .paynav__res[open]').length`)) <= 4);
+      check("payment tool More rows are at least 56px tall", (await ev(HEIGHTS(`${W} details.more > summary`))).every((h) => h >= 56));
+      check("payment tool text on the plan is 19px or larger", (await ev(FONTS(`${W} .paynav__part p`))).every((f) => f >= 19));
+      check("no link to the tour form anywhere in the plan", (await ev(`document.querySelectorAll('${W} a[href*="tour"]').length`)) === 0);
+      check("the plan does not widen the page at this width", (await ev(`document.documentElement.scrollWidth <= innerWidth`)));
+      check("nothing stored and nothing in the address", (await ev(`localStorage.length + sessionStorage.length + document.cookie.length + location.search.length`)) === 0);
       await shot("02-navigator-result");
 
       /* ---------- 2. a result for every level ---------- */

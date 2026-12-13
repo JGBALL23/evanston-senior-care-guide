@@ -718,8 +718,8 @@ function paymentEntry(careLevel) {
   const care = careLevel === "no_need" ? "unsure" : careLevel;
   return '<div class="paynav__entry">' +
     '<p><strong>How could you pay for it?</strong></p>' +
-    '<p>Three short questions put Medicare, Illinois Medicaid, VA benefits, long-term-care insurance and private payment in the order worth checking first. Nothing about eligibility is assumed' +
-    (care === "unsure" ? '.' : ', and your result above is carried over so you are not asked again.') + '</p>' +
+    '<p>Four short questions, none about money, list programs and benefits that may help pay for care, each with the free call that can check it. Nothing about eligibility is assumed' +
+    (care === "unsure" ? '.' : ', and your result above is carried over where it fits, so you are not asked again.') + '</p>' +
     '<p><a class="paynav__entry-btn" href="#paying-nav" data-pay-nav-care="' + esc(care) +
     '">See how people pay for it</a></p></div>';
 }

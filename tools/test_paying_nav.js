@@ -1,396 +1,180 @@
-/* Workflow #5: deterministic, no-browser regression checks.
-   Run: node tools/test_paying_nav.js
+/* The payment tool (rebuilt 13 Dec 2026, brief version 2): deterministic,
+   no-browser checks of what the visitor SEES. Run: node tools/test_paying_nav.js
 
-   What this guards: the five funding routes are always all present, a
-   "yes" only reorders them, "Not sure" is neutral, every link and beacon
-   the navigator can request exists in the publish directory, and the
-   navigator collects nothing. The browser walk lives in
-   tools/wf5_browser_walk.mjs; this file is what runs anywhere.
-*/
+   tools/test_pay_plan.js holds the rules on the plan object (pay-plan.js
+   over pay-plan-data.js). This file holds them on the rendered screens and
+   plan (paying-nav.js), on the figures file the build writes, on the four
+   places that describe the tool, and on privacy in the source:
+   - every question screen: no money word, no text or number input, "Not
+     sure" or "Rather not say" offered, why it is asked;
+   - every plan, for all 14,336 answer combinations: the six parts present
+     for every listed resource, at most eight resources and three calls,
+     no promise, no financial planning outside the one caution, no tour
+     link, no Westminster Place, every figure an F value or on the linked
+     guide, every site link to a page that exists in _dist, every outside
+     link https on an allowed host, the disclosure and "nothing decides"
+     lines, the worksheet marked optional;
+   - the families of the brief, rendered;
+   - privacy: no storage, no cookie, nothing written to the address, and the
+     only requests are the two unchanged beacons, with no parameters;
+   - the descriptions of the tool in index.html, app.js and build-guides.py
+     describe the new tool, and "Nothing is decided and no financial details
+     are asked for." stands word for word.
+   Replaces the old five-card navigator's checks; the PR lists each one. */
 "use strict";
-const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
-const p = require("../paying-nav.js");
-let count = 0;
-function check(desc, cb) { try {cb();count++;} catch(e) { console.error("FAIL: " + desc); throw e;} }
-const careTypes = Object.keys(p.CARE);
-const yn = ["yes","no","unsure"];
-for (const care of careTypes) {
-  for (const veteran of yn) {
-    for (const policy of yn) {
-      const rs = p.getRoutes(care, veteran, policy);
-      check(care + " " + veteran + " " + policy + ": five unique options", () => {
-        assert.equal(rs.length,5);
-        assert.equal(new Set(rs.map(x=>x.id)).size,5);
-        assert(rs.some(x => x.id === "medicaid"));
-      });
-      check(care + " " + veteran + " " + policy + ": yes changes order only", () => {
-        const baseline = p.getRoutes(care,"no","no");
-        const expected = new Map(baseline.map(x=>[x.id,{title:x.title,summary:x.summary,link:x.link,guide:x.guide,more:x.more}]));
-        for(const item of rs) assert.deepEqual(
-          {title:item.title,summary:item.summary,link:item.link,guide:item.guide,more:item.more},expected.get(item.id));
-      });
-      check(care + " " + veteran + " " + policy + ": source links", () => {
-        for(const item of rs) assert(item.link.startsWith("/") || item.link.startsWith("https://"));
-      });
-    }
-  }
-}
-check("not sure is neutral, never assisted by default", () => {
-  assert.equal(p.normalizeCare("unsure"),"unsure");
-  assert.equal(p.normalizeCare("no_need"),"unsure");
-  assert.equal(p.normalizeCare("direct"),"unsure");
-  assert.equal(p.normalizeCare("unexpected"),"unsure");
-  assert.equal(p.normalizeCare(null),"unsure");
-  assert(p.getRoutes("unsure","no","no").every(x=>!x.summary.includes("traditional assisted-living bill")));
-});
-check("veteran yes promotes VA", () =>
-  assert.equal(p.getRoutes("skilled","yes","no")[0].id,"va"));
-check("policy yes promotes long-term-care insurance", () =>
-  assert.equal(p.getRoutes("rehab","no","yes")[0].id,"ltci"));
-check("both yes: policy first, VA second, nothing dropped", () => {
-  const ids = p.getRoutes("assisted","yes","yes").map(x=>x.id);
-  assert.deepEqual(ids.slice(0,2), ["ltci","va"]);
-  assert.equal(ids.length, 5);
-});
-check("no and not sure are indistinguishable in the order", () => {
-  for (const care of careTypes) {
-    assert.deepEqual(p.getRoutes(care,"no","no").map(x=>x.id), p.getRoutes(care,"unsure","unsure").map(x=>x.id));
-    assert.deepEqual(p.getRoutes(care,"no","unsure").map(x=>x.id), p.getRoutes(care,"unsure","no").map(x=>x.id));
-  }
-});
-check("no policy leaves the policy wording unchanged", () =>
-  assert.equal(
-    p.getRoutes("memory","yes","yes").find(x=>x.id==="ltci").summary,
-    p.getRoutes("memory","no","no").find(x=>x.id==="ltci").summary));
+const ROOT = path.join(__dirname, "..");
+const DATA = require(path.join(ROOT, "pay-plan-data.js"));
+const { buildPlan } = require(path.join(ROOT, "pay-plan.js"));
+const NAV = require(path.join(ROOT, "paying-nav.js"));
+const FIGS = require(path.join(ROOT, "pay-plan-figures.js"));
 
-/* ---- no promises: wording stays hedged for every care type ---- */
-/* A sentence that denies coverage ("does not guarantee", "is not covered")
-   is the opposite of a promise, so each pattern counts only in a sentence
-   with no negation. Figures and percentages count regardless. */
-const PROMISES = [/will cover/i, /will pay/i, /guarantee[ds]?\b/i, /you qualify/i, /you are eligible/i,
-  /\b(is|are) covered\b/i, /\bfree of charge\b/i];
-const FIGURES = [/\$\s?\d/, /\d+\s?%/];
-function promises(text) {
-  const sentences = text.split(/[.;]/);
-  return sentences.some((s) => !/\b(not|never|no)\b/i.test(s) && PROMISES.some((re) => re.test(s)))
-    || FIGURES.some((re) => re.test(text));
+let pass = 0, fail = 0;
+const fails = [];
+function ok(cond, msg) { if (cond) pass++; else { fail++; const k = msg.replace(/ \{.*/, ""); if (!fails.includes(k) && fails.length < 40) fails.push(k); } }
+const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
+
+/* F from build-guides.py, and the figures file the build writes from it. */
+const py = read("build-guides.py");
+const fBlock = py.slice(py.indexOf("\nF = {"), py.indexOf("\n}", py.indexOf("\nF = {")));
+const F = {};
+for (const m of fBlock.matchAll(/^\s+"([A-Za-z0-9_]+)":\s*"([^"]+)"/gm)) F[m[1]] = m[2];
+for (const k of Object.keys(FIGS)) ok(FIGS[k] === F[k], "pay-plan-figures.js " + k + " equals F");
+const used = new Set([...read("pay-plan-data.js").matchAll(/\{F:([A-Za-z0-9_]+)\}/g)].map((m) => m[1]).filter((k) => k in F));
+for (const k of used) ok(k in FIGS, "figures file carries " + k);
+for (const f of ["pay-plan-data.js", "pay-plan.js", "pay-plan-figures.js", "paying-nav.js"])
+  ok(fs.existsSync(path.join(ROOT, "_dist", f)) && read(f) === read(path.join("_dist", f)), "_dist/" + f + " is the same as the root copy");
+
+const HOSTS = (() => {
+  const src = read("check-guides.js");
+  const block = src.slice(src.indexOf("const PRIMARY_HOSTS = ["), src.indexOf("];", src.indexOf("const PRIMARY_HOSTS = [")));
+  return [...block.matchAll(/^\s*"([a-z0-9.-]+)",/gm)].map((m) => m[1]);
+})();
+function hostOk(u) {
+  try { const h = new URL(u).hostname; return u.startsWith("https://") && HOSTS.some((d) => h === d || h.endsWith("." + d)); }
+  catch (e) { return false; }
 }
-for (const care of careTypes) {
-  for (const r of p.getRoutes(care,"no","no")) {
-    check(care + "/" + r.id + ": no promise of coverage, eligibility or an amount", () =>
-      assert(!promises(r.summary), r.summary));
+function siteOk(href) {
+  const p = href.split("#")[0].split("?")[0];
+  if (p === "/" || p === "") return true;
+  return fs.existsSync(path.join(ROOT, "_dist", p, "index.html")) || fs.existsSync(path.join(ROOT, "_dist", p));
+}
+const strip = (html) => html.replace(/<[^>]+>/g, " ").replace(/&ldquo;|&rdquo;/g, '"').replace(/&amp;/g, "&").replace(/&[a-z#0-9]+;/g, " ").replace(/\s+/g, " ");
+
+const MONEY = /income|saving|asset|debt|afford|own (a|the) (home|house|car)|owns? a car|\$|dollar|amount|how much|pension|money/i;
+const PROMISE = /you qualify|you are eligible|you('| wi)ll (save|get|receive)|is covered|will pay\b|guarantee|available to you|you will be accepted/i;
+const PLANNING = /\b(sell|selling|borrow|cash in|cash out|surrender|spend(ing)? down|give away|cut back|reverse mortgage|annuit)/i;
+const TOUR = /tour|#tour|\?tour=|westminster|data-tour/i;
+const FIG = /\$[0-9]{1,3}(,[0-9]{3})*(\.[0-9]+)?|[0-9]+(\.[0-9]+)?%/g;
+const FVALS = new Set(Object.values(F));
+const guideFigs = new Map(DATA.resources.map((r) => [r.id, new Set(r.guide_figures || [])]));
+
+/* 1. The question screens. */
+for (let s = 0; s < DATA.questions.length; s++) {
+  for (const care of [null, "assisted"]) {
+    const html = NAV.renderQuestion(DATA, s, { care, married: null, service: null, has: [] });
+    const q = DATA.questions[s];
+    ok(!/<input|<textarea|<select|contenteditable/i.test(html), "question " + q.id + ": nothing typed, no input element");
+    ok(!MONEY.test(strip(html).replace(/Nothing here asks about money\./, "")), "question " + q.id + ": no money word on the screen");
+    ok(html.includes("Question " + (s + 1) + " of 4"), "question " + q.id + ": says which of four");
+    ok(html.includes("Why we ask: "), "question " + q.id + ": says why it is asked");
+    ok(/data-pay-value="(unsure|rather_not)"/.test(html), "question " + q.id + ": a neutral answer is offered");
+    ok((html.match(/class="paynav__choice[ "]/g) || []).length === q.choices.length, "question " + q.id + ": every choice is a button");
+    ok(!TOUR.test(html), "question " + q.id + ": no tour link");
+    ok(s === 0 || (care ? html.includes("data-pay-change") : !html.includes("data-pay-change")), "question " + q.id + ": the carried care type can be changed");
   }
 }
+ok(DATA.questions.length === 4, "four questions");
 
-/* ---- every page the navigator links to exists in the publish directory ---- */
-const root = path.join(__dirname,"..");
-const dist = path.join(root,"_dist");
+/* 2. Every combination of answers, rendered. */
+const choice = (id) => DATA.questions.find((q) => q.id === id).choices.map((c) => c.id);
+const hasIds = choice("has");
+const subsets = [];
+for (let mask = 0; mask < (1 << hasIds.length); mask++) subsets.push(hasIds.filter((_, i) => mask & (1 << i)));
+let combos = 0;
 const hrefs = new Set();
-const externals = new Set();
-for (const care of careTypes) {
-  for (const r of p.getRoutes(care, "no", "no")) {
-    for (const h of [r.link, r.guide, r.more]) {
-      if (!h) continue;
-      if (h.startsWith("/")) hrefs.add(h); else externals.add(h);
-    }
-    check(care + "/" + r.id + ": every link has text, and no text without a link", () => {
-      assert(r.link && r.linkText);
-      assert(!!r.guide === !!r.guideText);
-      assert(!!r.more === !!r.moreText);
-    });
+for (const care of choice("care")) for (const married of choice("married")) for (const service of choice("service")) for (const has of subsets) {
+  const ans = { care, married, service, has };
+  const tag = JSON.stringify(ans);
+  const plan = buildPlan(DATA, F, ans);
+  const html = NAV.renderPlan(DATA, plan);
+  combos++;
+  const text = strip(html);
+  const res = html.split('<details class="more paynav__res"').slice(1);
+  ok(res.length <= DATA.caps.main_list, "at most eight resources on the main list " + tag);
+  ok(res.length === plan.groups.flatMap((g) => g.resources).length, "every listed resource is drawn " + tag);
+  for (const r of res) for (const [k] of NAV.PART_LABELS) ok(new RegExp('data-part="' + k + '"><h5>[^<]+</h5><p>[^<]{10,}').test(r), "six parts: " + k + " " + tag);
+  ok((html.match(/class="paynav__call[ "]/g) || []).length === plan.calls.length && plan.calls.length <= DATA.caps.calls && plan.calls.length >= 1, "one to three calls " + tag);
+  ok((html.match(/<details class="more paynav__res" open/g) || []).length <= DATA.caps.open_first, "at most four open " + tag);
+  ok(!/<input|<textarea|<select/i.test(html), "no input on the plan " + tag);
+  ok(!PROMISE.test(text), "no promise " + tag + " " + (text.match(PROMISE) || [""])[0]);
+  ok(!TOUR.test(html), "no tour link and no Westminster Place " + tag);
+  const cautionsAt = html.indexOf('data-block="cautions"');
+  const noCaution = strip(html.slice(0, cautionsAt) + html.slice(html.indexOf("</section>", cautionsAt)));
+  ok(!PLANNING.test(noCaution), "no financial planning outside the caution " + tag + " " + (noCaution.match(PLANNING) || [""])[0]);
+  for (const r of plan.groups.flatMap((g) => g.resources)) {
+    const figs = JSON.stringify(r.parts).match(FIG) || [];
+    for (const f of figs) ok(FVALS.has(f) || guideFigs.get(r.id).has(f) || f === "$0", "figure " + f + " in " + r.id);
   }
+  ok(!/\{F:/.test(html), "every figure filled " + tag);
+  ok(text.includes("independent educational resource") && text.includes("Nothing here decides eligibility"), "disclosure and 'nothing decides' lines " + tag);
+  ok(/Your own numbers, on paper \(optional\)/.test(text), "worksheet marked optional " + tag);
+  ok(text.includes("Start with a free call"), "the free call comes first " + tag);
+  ok(html.indexOf('data-block="calls"') < html.indexOf('data-block="options"'), "calls before options " + tag);
+  for (const m of html.matchAll(/href="([^"]+)"/g)) hrefs.add(m[1]);
 }
-check("navigator links at least six site pages", () => assert(hrefs.size >= 6, [...hrefs].join(", ")));
-const indexHtml = fs.readFileSync(path.join(dist, "index.html"), "utf8");
+ok(combos === 7 * 4 * 4 * 128, "every combination rendered (" + combos + ")");
 for (const h of hrefs) {
-  check("site link exists in _dist: " + h, () => {
-    if (h.startsWith("/#")) assert(indexHtml.includes('id="' + h.slice(2) + '"'), "no section " + h);
-    else assert(fs.existsSync(path.join(dist, h.replace(/^\//,""), "index.html")), h);
-  });
+  if (h.startsWith("tel:")) ok(/^tel:[0-9]{10,11}$/.test(h), "phone link " + h);
+  else if (h.startsWith("/")) ok(siteOk(h), "site link exists in _dist: " + h);
+  else ok(hostOk(h), "outside link https on an allowed host: " + h);
 }
-check("external links are https and agency domains only", () => {
-  for (const l of externals)
-    assert(/^https:\/\/(www\.medicare\.gov|hfs\.illinois\.gov|www\.va\.gov|idoi\.illinois\.gov)\//.test(l), l);
-});
 
-/* ---- relevance: each care type is sent to information about that care type ---- */
-const route = (care, id) => p.getRoutes(care, "no", "no").find((x) => x.id === id);
-const AL_COST = "/guides/assisted-living-cost-illinois/";
-for (const care of ["skilled", "rehab", "memory", "independent", "unsure"]) {
-  check(care + ": private pay never points at assisted-living costs", () => {
-    const r = route(care, "private");
-    for (const h of [r.link, r.guide, r.more]) assert(h !== AL_COST, care + " -> " + h);
-  });
-}
-check("assisted: private pay points at the assisted-living cost guide and the cost figures", () => {
-  const r = route("assisted", "private");
-  assert.equal(r.link, AL_COST); assert.equal(r.guide, "/#cost");
-});
-check("independent: private pay points at the independent-living guide", () =>
-  assert.equal(route("independent", "private").link, "/guides/independent-living-evanston/"));
-for (const care of ["skilled", "rehab", "memory", "unsure"]) {
-  check(care + ": private pay points at the per-level cost figures", () =>
-    assert.equal(route(care, "private").link, "/#cost"));
-}
-check("the private-pay link text names the level it is about", () => {
-  assert(/nursing home/i.test(route("skilled", "private").linkText));
-  assert(/rehabilitation/i.test(route("rehab", "private").linkText));
-  assert(/memory/i.test(route("memory", "private").linkText));
-  assert(/independent living/i.test(route("independent", "private").linkText));
-  assert(/each level/i.test(route("unsure", "private").linkText));
-});
-for (const care of ["skilled", "rehab"]) {
-  check(care + ": Medicare points at the skilled-nursing-facility page", () =>
-    assert(/skilled-nursing-facility/.test(route(care, "medicare").link)));
-}
-for (const care of ["assisted", "memory"]) {
-  check(care + ": Medicaid points at the Supportive Living Program page and guide", () => {
-    assert(/slf\.html$/.test(route(care, "medicaid").link));
-    assert.equal(route(care, "medicaid").guide, "/guides/illinois-supportive-living-program/");
-  });
-}
-check("independent: Medicaid points at paid help at home, not nursing-home Medicaid", () =>
-  assert.equal(route("independent", "medicaid").guide, "/guides/illinois-community-care-program/"));
-check("skilled: Medicaid also offers the estate-recovery guide", () =>
-  assert.equal(route("skilled", "medicaid").more, "/guides/illinois-medicaid-estate-recovery/"));
-check("Veteran-Directed Care (care at home) is offered only where the person may be at home", () => {
-  for (const care of careTypes) {
-    const vdc = route(care, "va").more === "/guides/va-veteran-directed-care-program/";
-    assert.equal(vdc, care === "unsure" || care === "independent", care);
-  }
-});
-check("SHIP counselling is offered on every Medicare card", () => {
-  for (const care of careTypes) assert.equal(route(care, "medicare").more, "/guides/illinois-senior-health-insurance-program/");
-});
+/* 3. The families, rendered (brief, "The families"). */
+const famHtml = (ans) => NAV.renderPlan(DATA, buildPlan(DATA, F, ans));
+const fam = (ans) => strip(famHtml(ans));
+const A = fam({ care: "assisted", married: "single", service: "no", has: ["medicare"] });
+ok(/Supportive Living/.test(A) && /Medicare Savings Program/.test(A) && /Extra Help/.test(A), "family A sees Supportive Living, the Medicare Savings Program and Extra Help");
+ok(/Illinois Senior HelpLine/.test(A.slice(A.indexOf("Start with a free call"), A.indexOf("Start with a free call") + 200)), "family A: the Senior HelpLine is the first call");
+ok(!/private pay(ment)? (first|is the)/i.test(A), "family A: private payment is never recommended");
+const C = fam({ care: "nursing", married: "spouse_home", service: "no", has: ["medicare", "medicaid"] });
+ok(C.includes(F.csra_2026) && C.includes(F.csmna_2026), "family C sees the protections for the wife at home with their figures");
+const D = fam({ care: "assisted", married: "single", service: "spouse", has: ["medicare"] });
+ok(/Aid and Attendance/.test(D) && D.includes(F.va_networth_limit), "family D sees the survivor's pension and VA's net worth line");
+const E = fam({ care: "home", married: "single", service: "self", has: ["va_health", "medicare"] });
+ok(/Community Care Program/.test(E) && /Veteran/.test(E), "family E sees VA help at home and the Community Care Program");
+const G = famHtml({ care: "assisted", married: "both_need", service: "no", has: ["medicare", "ltci"] });
+ok((G.match(/data-res="([a-z_]+)"/) || [])[1] === "ltc_policy", "family G leads with the policy");
+const I = fam({ care: "unsure", married: "rather_not", service: "unsure", has: ["unsure"] });
+ok(!/You chose|You ticked|You said/.test(I), "family I: nothing marked as fitting");
+const J = fam({ care: "rehab", married: "single", service: "no", has: ["medicare"] });
+ok(J.includes(F.snf_coins), "family J sees what Medicare pays for rehabilitation, with its figure");
 
-/* ---- ordering is explained, never asserted ---- */
-check("every care type has a hedged reason for its order", () => {
-  for (const care of careTypes) {
-    const why = p.ORDER_WHY[care];
-    assert(why && why.length > 60, care);
-    assert(!promises(why), why);
-    assert(!/\b(recommend|should|must|best option|guaranteed)\b/i.test(why), why);
-  }
-});
-check("assisted living and memory care put the private quote first, Medicare last", () => {
-  for (const care of ["assisted", "memory"]) {
-    const ids = p.getRoutes(care, "no", "no").map((x) => x.id);
-    assert.equal(ids[0], "private"); assert.equal(ids[4], "medicare");
-  }
-});
-check("a moved route carries the visitor's own answer as the reason; nothing else does", () => {
-  for (const care of careTypes) {
-    for (const r of p.getRoutes(care, "no", "no")) assert.equal(r.reason, null);
-    for (const r of p.getRoutes(care, "unsure", "unsure")) assert.equal(r.reason, null);
-    const v = p.getRoutes(care, "yes", "no");
-    assert.equal(v[0].id, "va"); assert.equal(v[0].reason, "veteran");
-    assert(v.slice(1).every((r) => r.reason === null));
-    const b = p.getRoutes(care, "yes", "yes");
-    assert.equal(b[0].reason, "policy"); assert.equal(b[1].reason, "veteran");
-  }
-  for (const k of ["veteran", "policy"]) assert(/Moved up because you answered Yes/.test(p.REASON_TEXT[k]));
-});
-check("'Not sure' results mark nothing as the place to start", () => {
-  const html = p.renderCards("unsure", "no", "no");
-  assert(!html.includes("Worth checking first"));
-  assert(!html.includes("Start here"));
-  assert(!html.includes("paynav__route--lead"));
-  assert(!html.includes("paynav__why"));
-});
-check("a chosen care type marks only the first card, and says it is worth checking, not a verdict", () => {
-  const html = p.renderCards("assisted", "no", "no");
-  assert.equal((html.match(/paynav__route--lead/g) || []).length, 1);
-  assert(html.startsWith('<li class="paynav__route paynav__route--lead">'));
-  assert.equal((html.match(/Worth checking first/g) || []).length, 1);
-  assert(!html.includes("Start here"));
-});
-check("a 'yes' marks the moved card with the visitor's answer, even for 'Not sure'", () => {
-  const html = p.renderCards("unsure", "yes", "no");
-  assert(html.startsWith('<li class="paynav__route paynav__route--lead">'));
-  assert(html.includes("Moved up by your answer"));
-  assert(html.includes("Veteran or surviving spouse"));
-  assert(!html.includes("Worth checking first"));
-});
+/* 4. Privacy and independence, in the source of the tool. */
+const src = ["paying-nav.js", "pay-plan.js", "pay-plan-data.js", "pay-plan-figures.js"].map(read).join("\n");
+ok(!/localStorage|sessionStorage|indexedDB|document\.cookie|caches\./.test(src), "no storage of any kind, no cookie");
+ok(!/history\.(push|replace)State|location\.search\s*=|location\.href\s*=|location\.assign|location\.replace/.test(src), "nothing written to the address (only the #paying-nav hash, as before)");
+ok(!/XMLHttpRequest|sendBeacon|new Image|WebSocket|EventSource/.test(src), "no other way to send anything");
+const fetches = [...read("paying-nav.js").matchAll(/fetch\(([^,)]+)/g)].map((m) => m[1].trim());
+ok(fetches.length === 1 && fetches[0] === "path", "one fetch, for the beacons only");
+ok(JSON.stringify(NAV.BEACONS) === JSON.stringify({ "pay-nav-started": "/t/pay-nav-started.txt", "pay-nav-completed": "/t/pay-nav-completed.txt" }), "the two beacons are unchanged, with no parameters");
+for (const b of Object.values(NAV.BEACONS)) ok(fs.existsSync(path.join(ROOT, "_dist", b)), "beacon file exists: " + b);
+ok(!/tour|westminster/i.test(read("paying-nav.js").replace(/\/\*[\s\S]*?\*\//g, "")), "no tour link or Westminster Place in the tool's code");
 
-/* ---- five options, three full cards and two compact rows (2026-10-30) ----
-   The compact rows are the same list items in the same order: same plain
-   sentence, same "More" row, same links. Overload goes down; nothing is
-   dropped, hidden or re-ranked. */
-check("every result keeps five cards: three full, the last two compact, in order", () => {
-  for (const care of careTypes) for (const v of yn) for (const pol of yn) {
-    const html = p.renderCards(care, v, pol);
-    const items = html.split("<li ").slice(1);
-    assert.equal(items.length, 5);
-    items.forEach((li, i) => {
-      assert.equal(li.includes("paynav__route--rest"), i >= 3, care + " card " + (i + 1));
-      assert(li.includes('class="paynav__plain"'), "plain line on card " + (i + 1));
-      assert(li.includes('<details class="more paynav__more">'), "More row on card " + (i + 1));
-      assert(li.includes('class="paynav__links"'), "links on card " + (i + 1));
-    });
-    assert.equal((html.match(/paynav__rest-h/g) || []).length, 1, "one quiet label");
-    assert(items[3].includes("Two more ways people pay") && !items[4].includes("paynav__rest-h"));
-    assert.deepEqual(items.map((li) => li.match(/<h4>([^<]+)<\/h4>/)[1]), p.getRoutes(care, v, pol).map((r) => r.title));
-  }
-});
-check("a compact row never loses a limitation: Medicare on assisted living still says it does not pay", () => {
-  const html = p.renderCards("assisted", "no", "no");
-  const medicare = html.split("<li ").slice(1).find((li) => li.includes("<h4>Medicare</h4>"));
-  assert(medicare.includes("paynav__route--rest") && /does not pay for assisted living/.test(medicare));
-});
-check("the plain lines promise nothing", () => {
-  for (const care of careTypes) {
-    const html = p.renderCards(care, "no", "no");
-    for (const m of html.matchAll(/<p class="paynav__plain">([^<]*)<\/p>/g)) assert(!promises(m[1]), m[1]);
-  }
-});
+/* 5. The assessment's entry button still carries its care type. */
+ok(NAV.normalizeCare("assisted") === "assisted" && NAV.normalizeCare("memory") === "memory" && NAV.normalizeCare("skilled") === "nursing" && NAV.normalizeCare("rehab") === "rehab", "the assessment's care types map onto question one");
+ok(NAV.normalizeCare("independent") === null && NAV.normalizeCare("no_need") === null && NAV.normalizeCare("unsure") === null && NAV.normalizeCare("bogus") === null, "anything else starts at question one with nothing assumed");
+ok(/data-pay-nav-care="/.test(read("app.js")) && /href="#paying-nav"/.test(read("app.js")), "the entry button and its address are unchanged");
 
-/* ---- beacons: literal paths, and a file behind every one of them ---- */
-const html = fs.readFileSync(path.join(root,"index.html"),"utf8");
-const app = fs.readFileSync(path.join(root,"app.js"),"utf8");
-const nav = fs.readFileSync(path.join(root,"paying-nav.js"),"utf8");
-const literals = [...nav.matchAll(/"\/t\/([a-z0-9-]+)\.txt"/g)].map(m=>m[1]);
-check("beacon paths are string literals the build can read", () => {
-  assert.deepEqual(literals.sort(), ["pay-nav-completed","pay-nav-started"]);
-  assert(!nav.includes('"/t/" +'), "beacon path built at runtime");
-});
-check("every beacon literal maps to a BEACONS entry", () =>
-  assert.deepEqual(Object.values(p.BEACONS).sort(), literals.map(n=>"/t/"+n+".txt").sort()));
-for (const n of literals) {
-  for (const dir of ["t", path.join("_dist","t")]) {
-    check("beacon file exists: " + path.join(dir, n + ".txt"), () =>
-      assert.equal(fs.readFileSync(path.join(root, dir, n + ".txt"),"utf8").trim(), n));
-  }
-}
-check("beacon fetches are cache-busted and never block", () =>
-  assert(nav.includes('cache:"no-store"') && nav.includes("keepalive:true") && nav.includes(".catch(() => {})")));
+/* 6. The four places that describe the tool. */
+const index = read("index.html");
+ok(/Nothing is decided and\s+no financial details are asked for\./.test(index), "the home page keeps 'Nothing is decided and no financial details are asked for.'");
+ok(!/five main ways|three short questions|three-question/i.test(index + read("app.js") + py.slice(py.indexOf("def pay_nav_line"), py.indexOf("def pay_nav_line") + 900)), "no description of the old tool is left");
+ok(/Four short questions, none about money/.test(index) && /Four short questions, none about money/.test(read("app.js")) && /four short questions, none/.test(py), "the three descriptions describe the new tool");
+ok(/<script src="pay-plan-figures\.js"><\/script>\s*<script src="pay-plan-data\.js"><\/script>\s*<script src="pay-plan\.js"><\/script>\s*<script src="paying-nav\.js"><\/script>/.test(index), "the home page loads the figures, the data and the builder before the tool");
+ok(/href="\/\?pay=guide#paying-nav"/.test(read("_dist/guides/illinois-supportive-living-program/index.html")), "the guides' link address is unchanged");
 
-/* ---- page wiring ---- */
-check("dedicated navigator section id", () =>
-  assert.equal((html.match(/id="paying-nav"/g)||[]).length,1));
-check("widget container exists once, with no live region (focus is managed instead)", () => {
-  assert.equal((html.match(/id="paying-nav-widget"/g)||[]).length,1);
-  assert(!/id="paying-nav-widget"[^>]*aria-live/.test(html));
-});
-check("section is labelled by its heading", () =>
-  assert(/<section[^>]*id="paying-nav"[^>]*aria-labelledby="paying-nav-title"/.test(html) && html.includes('id="paying-nav-title"')));
-check("no-JS fallback names all five routes", () => {
-  const m = html.match(/id="paying-nav-widget"[^>]*>\s*<p>([\s\S]*?)<\/p>/);
-  assert(m, "fallback paragraph missing");
-  for (const w of ["Medicare","Medicaid","VA","long-term-care insurance","private payment"]) assert(m[1].includes(w), w);
-});
-check("the navigator is in the menu on the home page, in the bar's order (after Costs) and before the assessment", () => {
-  const menu = html.slice(html.indexOf('id="navMenu"'), html.indexOf("</nav>"));
-  const c = menu.indexOf('href="/#cost">Costs'), j = menu.indexOf('href="/#paying-nav">Paying for care'), g = menu.indexOf('href="/guides/">Care Guides'), k = menu.indexOf('href="/#assessment">Start assessment');
-  assert(c > 0 && j > c && g > 0 && k > j && k > g, menu);
-});
-check("the navigator is in the visible desktop bar on the home page, before Start", () => {
-  const bar = html.slice(html.indexOf('class="nav__links"'), html.indexOf('id="navMenu"'));
-  const i = bar.indexOf('href="#paying-nav"'), j = bar.indexOf('class="nav__cta"');
-  assert(i > 0 && j > i, bar);
-  assert(bar.includes('<span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span>'));
-  assert.equal((bar.match(/nav__cta"/g) || []).length, 1, "one call to action in the bar");
-});
-const css = fs.readFileSync(path.join(root, "styles.css"), "utf8");
-check("the bar has a compact band so six items never wrap or overflow above 880px", () => {
-  assert(css.includes(".nav__short { display: none; }"));
-  const band = css.slice(css.indexOf("@media (min-width: 881px) and (max-width: 1139px) {"));
-  assert(band.includes(".nav__links { gap: 16px; }") && band.includes("white-space: nowrap") && band.includes(".nav__short { display: inline; }"), "compact band");
-  assert(/@media \(min-width: 881px\) and \(max-width: 1019px\) \{\s*\.brand__name, \.brand__sub \{ display: none; \}/.test(css), "wordmark band");
-});
-check("the assessment keeps the only call-to-action button in the nav", () => {
-  const navBar = html.slice(html.indexOf("<nav"), html.indexOf("</nav>"));
-  assert.equal((navBar.match(/nav__cta/g) || []).length >= 1, true);
-  assert(!/nav__cta[^>]*paying-nav/.test(navBar));
-});
-check("arriving from a guide is counted apart from the other two pathways", () => {
-  assert(app.includes('guidePay:        "/t/guide-choice-pay.txt"'));
-  assert(app.includes('const PAY_PARAM = param("pay");'));
-  assert(app.includes('if (PAY_PARAM === "guide") beacon(FUNNEL.guidePay);'));
-  for (const dir of ["t", path.join("_dist", "t")])
-    assert.equal(fs.readFileSync(path.join(root, dir, "guide-choice-pay.txt"), "utf8").trim(), "guide-choice-pay");
-});
-const buildSrc = fs.readFileSync(path.join(root, "build-guides.py"), "utf8");
-const payGuides = [...buildSrc.slice(buildSrc.indexOf("PAY_NAV_GUIDES = ["), buildSrc.indexOf("]", buildSrc.indexOf("PAY_NAV_GUIDES = ["))).matchAll(/"([a-z0-9-]+)"/g)].map((m) => m[1]);
-check("the guide line is restricted to guides about paying", () => {
-  assert(payGuides.length >= 6 && payGuides.length <= 10, payGuides.join(","));
-  for (const s of ["independent-living-evanston", "check-illinois-inspection-records", "illinois-care-facility-complaint", "levels-of-senior-care-explained", "illinois-family-caregiver-support-program"])
-    assert(!payGuides.includes(s), s + " should not carry the payment line");
-});
-for (const d of fs.readdirSync(path.join(dist, "guides"), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)) {
-  const page = fs.readFileSync(path.join(dist, "guides", d, "index.html"), "utf8");
-  check("guide " + d + ": nav offers Paying for care, and the payment line appears only if it is a paying guide", () => {
-    assert(page.includes('href="/#paying-nav">Paying for care</a>'));
-    const bar = page.slice(page.indexOf('class="nav__links"'), page.indexOf('id="navMenu"'));
-    assert(bar.indexOf('href="/#paying-nav"><span class="nav__long">Paying for care</span><span class="nav__short">How to pay</span></a>') > 0 && bar.indexOf('href="/#paying-nav"') < bar.indexOf('class="nav__cta"'), "desktop bar");
-    assert.equal((bar.match(/nav__cta"/g) || []).length, 1, "one call to action in the bar");
-    assert.equal(page.includes('class="related__pay"'), payGuides.includes(d), d);
-    assert.equal((page.match(/related__pay/g) || []).length <= 1, true);
-    if (payGuides.includes(d)) assert(page.includes('href="/?pay=guide#paying-nav"'));
-    assert.equal((page.match(/class="btn btn--primary"/g) || []).length, 1, "a guide keeps exactly one button");
-  });
-}
-const NAV_BAR = ["/#levels", "/#cost", "/#paying-nav", "/#tour", "/guides/"];
-const NAV_MENU = ["/", "/#levels", "/#cost", "/#paying-nav", "/#tour", "/guides/", "/#assessment"];
-const navOf = (p) => {
-  const bar = p.slice(p.indexOf('class="nav__links"'), p.indexOf('id="navMenu"'));
-  const menu = p.slice(p.indexOf('id="navMenu"'), p.indexOf("</nav>"));
-  const hrefs = (s) => [...s.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
-  return { bar: hrefs(bar).filter((h) => !/assessment/.test(h)).map((h) => (h.startsWith("#") ? "/" + h : h)), cta: hrefs(bar).filter((h) => /assessment/.test(h)), menu: hrefs(menu) };
-};
-const allPages = [];
-(function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const f = path.join(d, e.name); if (e.isDirectory()) walk(f); else if (e.name === "index.html") allPages.push(f); } })(dist);
-check("one navigation on every page (owner, 11 Dec 2026): the same five bar links, one Start, the same seven menu links, " + allPages.length + " pages", () => {
-  assert(allPages.length >= 80, String(allPages.length));
-  for (const f of allPages) {
-    const n = navOf(fs.readFileSync(f, "utf8"));
-    assert.deepEqual(n.bar, NAV_BAR, f + " bar " + n.bar.join(","));
-    assert.equal(n.cta.length, 1, f + " cta");
-    assert.deepEqual(n.menu, NAV_MENU, f + " menu " + n.menu.join(","));
-  }
-});
-check("script loads before app", () =>
-  assert(html.indexOf('src="paying-nav.js"') < html.indexOf('src="app.js"')));
-check("results link reuses the care type", () =>
-  assert(app.includes('paymentEntry(level.id)') && app.includes('paymentEntry("unsure")')));
-check("entry link is a styled button carrying only the care id", () => {
-  assert(app.includes('class="paynav__entry-btn"'));
-  assert(app.includes('data-pay-nav-care="\' + esc(care)'));
-  assert(!/data-pay-nav-care[^>]*answers/.test(app));
-});
-check("page load renders without moving focus; interaction renders with focus", () => {
-  const initBody = nav.slice(nav.indexOf("function init("));
-  const firstRender = initBody.match(/render\((true|false)\)/);
-  assert(firstRender && firstRender[1] === "false", "the page-load render in init must be render(false)");
-  assert((nav.match(/render\(true\)/g)||[]).length >= 4, "every interaction path renders with focus");
-});
-check("back keeps earlier answers so they stay highlighted", () => {
-  assert(nav.includes("stage = Math.max(0, stage - 1)"));
-  assert(!nav.includes("state.care = null; // back"));
-});
-check("the carried-over care type is shown with a Change control", () => {
-  assert(nav.includes("data-pay-change"));
-  assert(nav.includes("Care type: <strong>' + CARE[state.care]"));
-});
-check("the current answer is marked for assistive tech and sight", () =>
-  assert(nav.includes('aria-pressed') && nav.includes("is-selected")));
-check("entry click scrolls even when the hash is unchanged", () =>
-  assert(nav.includes('root.location.hash = "paying-nav"') && nav.includes('section.scrollIntoView({block:"start"})')));
-check("start beacon fires from prefilling too", () =>
-  assert(nav.includes('beacon("pay-nav-started"); // also for assessment-prefilled starts')));
-check("the navigator never touches the assessment", () => {
-  const code = nav.replace(/\/\*[\s\S]*?\*\//g, "");
-  for (const ident of ["assess(", "answers[", "answers.", "resultLevelId", "QUESTIONS[step].id", "plan-form", "getElementById(\"quiz\")"]) assert(!code.includes(ident), ident);
-});
-check("no contact or private answer collection in navigator", () => {
-  assert(!nav.includes('localStorage'));
-  assert(!nav.includes('sessionStorage'));
-  assert(!nav.includes('XMLHttpRequest'));
-  assert(!nav.includes('fetch("/api/'));
-  assert(!nav.includes('document.cookie'));
-  assert(!/<input|<form|<textarea/.test(nav));
-});
-check("external links open in a new tab with noopener; site links do not", () =>
-  assert(nav.includes("target=\"_blank\" rel=\"noopener\"") && nav.includes('href.charAt(0) !== "/"')));
-console.log(count + "/" + count + " Workflow #5 checks passed");
+console.log(fail ? fails.join("\n") : "");
+console.log(`${pass} passed, ${fail} failed   (payment tool screens, ${combos} answer combinations)`);
+process.exit(fail ? 1 : 0);

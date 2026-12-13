@@ -2761,3 +2761,53 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
    scrolled sideways. Found 11 Dec 2026 by check-mobile-nav.py. Long words
    in the reading column now wrap only when they would otherwise overflow. */
 main { overflow-wrap: break-word; }
+
+/* ---------- PAY PLAN (the rebuilt payment tool, 13 Dec 2026) ----------
+   19px text, 56px buttons, readable at 320px, a print style that prints
+   the plan alone with every resource open. */
+.paynav__widget { font-size: 19px; }
+.paynav__next, .paynav__print { font: inherit; font-size: 19px; min-height: 56px; padding: 10px 24px; border-radius: 999px; cursor: pointer; background: var(--sage-deep); color: #fff; border: 1.5px solid var(--sage-deep); font-weight: 600; }
+.paynav__next:hover, .paynav__print:hover { filter: brightness(1.08); }
+.paynav__back, .paynav__restart, .paynav__change { min-height: 56px; }
+.paynav__context { font-size: 19px; line-height: 1.55; color: var(--ink-soft); max-width: 62ch; margin: 0 0 8px; }
+.paynav__block, .paynav__group, .paynav__worksheet { margin-top: 26px; }
+.paynav__block h4, .paynav__worksheet h4 { font-size: 22px; margin: 0 0 10px; color: var(--ink); }
+.paynav__group h4 { font-size: 19px; margin: 18px 0 6px; color: var(--sage-deep); }
+.paynav__calls { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.paynav__call, .paynav__res, .paynav__block { min-width: 0; overflow-wrap: anywhere; }
+.paynav__call { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fff; }
+.paynav__call--first { border-color: var(--sage-deep); box-shadow: inset 5px 0 0 var(--sage-deep); }
+.paynav__call h5, .paynav__part h5 { font-size: 19px; margin: 0 0 6px; color: var(--ink); }
+.paynav__call p, .paynav__part p, .paynav__list li, .paynav__have li { font-size: 19px; line-height: 1.55; }
+.paynav__phone { font-size: 21px; font-weight: 600; }
+.paynav__tel { color: var(--sage-deep); display: inline-block; min-height: 44px; padding: 6px 0; }
+.paynav__phone-note { display: block; font-size: 17px; font-weight: 400; color: var(--ink-soft); }
+.paynav__say-h { font-weight: 700; margin: 10px 0 2px; }
+.paynav__say { font-style: italic; }
+.paynav__res > summary { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-height: 56px; font-size: 19px; }
+.paynav__res-title { font-weight: 600; line-height: 1.4; }
+.paynav__tag { font-size: 16px; padding: 2px 10px; border-radius: 999px; background: var(--sage-tint); color: var(--ink); }
+.paynav__tag--lines { background: #fff4e0; }
+.paynav__local { font-weight: 600; color: var(--sage-deep); }
+.paynav__part { margin: 10px 0; }
+.paynav__list { padding-left: 22px; }
+.paynav__aside > summary { min-height: 56px; font-size: 19px; }
+.paynav__outside { font-size: 18px; color: var(--ink-soft); margin-top: 22px; }
+.paynav__worksheet { display: none; }
+.paynav__worksheet table { width: 100%; border-collapse: collapse; }
+.paynav__worksheet th { text-align: left; font-weight: 400; padding: 10px 8px 10px 0; width: 60%; }
+.paynav__worksheet td { border-bottom: 1.5px solid #000; }
+@media (max-width: 420px) {
+  .paynav__next, .paynav__print { width: 100%; }
+  .paynav__call { padding: 14px 12px; }
+}
+@media print {
+  body.paynav-printing * { visibility: hidden; }
+  body.paynav-printing #paying-nav-widget, body.paynav-printing #paying-nav-widget * { visibility: visible; }
+  body.paynav-printing #paying-nav-widget { position: absolute; left: 0; top: 0; width: 100%; border: none; box-shadow: none; padding: 0; margin: 0; font-size: 12pt; }
+  body.paynav-printing .paynav__actions, body.paynav-printing .paynav__progress { display: none !important; }
+  body.paynav-printing .paynav__worksheet { display: block; break-after: page; page-break-after: always; }
+  body.paynav-printing .paynav__call, body.paynav-printing .paynav__res { break-inside: avoid; }
+  body.paynav-printing #paying-nav-widget a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; }
+}
+.paynav__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -18643,11 +18643,14 @@ PAY_NAV_HREF = "/?pay=guide#paying-nav"
 def pay_nav_line(g):
     if g["slug"] not in PAY_NAV_GUIDES:
         return ""
-    return ('<p class="related__pay">Comparing ways to pay? '
-            '<a href="%s">The payment navigator</a> puts Medicare, Illinois '
-            'Medicaid, VA benefits, long-term-care insurance and private payment '
-            'in order for a given type of care &mdash; three questions, nothing '
-            'decided, nothing collected.</p>\n' % PAY_NAV_HREF)
+    # Rewritten 13 Dec 2026 for the rebuilt payment tool (brief version 2):
+    # it now lists the programmes and free calls that may fit, and asks
+    # nothing about money.
+    return ('<p class="related__pay">Worried about the cost? '
+            '<a href="%s">The payment tool</a> asks four short questions, none '
+            'about money, and lists programs and benefits that may help pay '
+            'for care, each with the free call that can check it &mdash; '
+            'nothing decided, nothing collected.</p>\n' % PAY_NAV_HREF)
 
 
 # --------------------------------------------------------------------------
@@ -20308,7 +20311,30 @@ def write_indexnow_key():
 # and check-guides fails the build if the two ever disagree.
 SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
                  "guides.js", "index.html", "paying-nav.js", "calc.js",
+                 "pay-plan-data.js", "pay-plan.js", "pay-plan-figures.js",
                  "assisted-living-evanston/index.html"]
+
+
+def write_pay_plan_figures():
+    """pay-plan-figures.js: the F values the payment tool (pay-plan-data.js
+    through pay-plan.js) fills into its "{F:key}" slots, written from the F
+    block on every build so the tool and the guides can never disagree.
+    Only the keys the data module names, and only string values. Added 13
+    Dec 2026 with the rebuilt payment tool (brief version 2)."""
+    import json
+    keys = sorted(set(re.findall(r"\{F:([A-Za-z0-9_]+)\}",
+                                 io.open("pay-plan-data.js", encoding="utf-8").read())))
+    figs = dict((k, F[k]) for k in keys if isinstance(F.get(k), str))
+    text = ("/* Written by build-guides.py from its F block. Do not edit. */\n"
+            "(function (root) {\n  \"use strict\";\n  const F = Object.freeze(" +
+            json.dumps(figs, indent=2, sort_keys=True, ensure_ascii=False).replace("\n", "\n  ") +
+            ");\n  if (typeof module === \"object\" && module.exports) module.exports = F;\n"
+            "  else root.PAY_PLAN_F = F;\n})(typeof self !== \"undefined\" ? self : this);\n")
+    old = io.open("pay-plan-figures.js", encoding="utf-8").read() if os.path.isfile("pay-plan-figures.js") else None
+    if old != text:
+        io.open("pay-plan-figures.js", "w", encoding="utf-8", newline="").write(text)
+        return True
+    return False
 
 
 BEACON_LEVELS = ["independent", "assisted", "memory", "skilled", "rehab",
@@ -20402,6 +20428,8 @@ def main():
     check_categories()
     check_related()
     os.makedirs(OUT, exist_ok=True)
+    if os.path.isfile("pay-plan-data.js") and write_pay_plan_figures():
+        print("  wrote pay-plan-figures.js")
     for name in sync_assets():
         print("  synced to _dist: %s" % name)
     for name in sync_share_cards():
