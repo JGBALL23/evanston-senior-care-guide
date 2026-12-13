@@ -25583,19 +25583,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf8eMr19XW9fB52qaK",
-   "utc": "2026-12-13T05:49Z",
+   "utc": "2026-12-13T05:53Z",
    "since_utc": "2026-12-13T05:47Z",
    "stock_ready_start": 249,
    "deliverables": [
     "project:PJ22 distribution",
-    "lab:competitors built step:PJ22, packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md"
+    "lab:competitors built step:PJ22, packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+    "project:PJ28 distribution",
+    "lab:objectives built step:PJ28, packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
    ],
    "time_s": {
-    "projects": 162,
-    "lab": 6
+    "projects": 381,
+    "lab": 7
    },
-   "mark_utc": "2026-12-13T05:49:48Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-13T05:53:28Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52000,11 +52002,11 @@
     "metric": "Genuine visitors to the new guide after it is live, by source; its tour-path steps (assessment starts, tour-form views, tour requests); Search Console impressions for its queries in Make's weekly read. Baseline 0 (page not built).",
     "why": "12 Dec 2026: Census ACS 2020-2024 table B09020 for Evanston city (Census Reporter): 5,042 of 14,153 residents 65+ live alone (36%). Web results 12 Dec 2026 for a solo ager's question (who signs, power of attorney, emergency contact, Illinois): national magazines and Illinois Legal Aid Online's power-of-attorney pages; a 2025 Society of Actuaries survey of solo agers (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for someone without family. No guide on main or drafts and no record in this repository covers the segment (parent-living-alone-lonely-illinois is written for the adult child about loneliness). Unlike every other segment here the reader is the person who tours.",
     "plan": "1 Build the guide on drafts under ROUTINE.md (ACQ-901), independent reader, corrections verified. 2 It enters the next publish batch once its packet is verified. 3 When live: IndexNow and a Search Console request via NEXT.md OTHER; a one-question email (ask, don't offer) to the offices that meet older adults living alone (senior centre, township and Area Agency on Aging lines already in the record are checked by domain hash first) only after the page is live. 4 Read visitors and tags 28 days after it is live.",
-    "next_step": "Next: the day the page answers 200 live, prepare the one-question emails to offices that meet older adults living alone (domain-hash check first; most senior centre, township and AAA lines are already in the record, so the new targets are organisations not yet written to)",
+    "next_step": "Next: the operator ships em-1218L01 from 18 Dec once the page answers 200; read replies and em-1218L01 and page visitors at +7 days (25 Dec).",
     "kill_when": "Eight weeks after the page is live with fewer than 5 genuine visitors and no Search Console query naming the situation: record why and stop.",
     "id": "PJ28",
     "status": "waiting",
-    "stage": "publish",
+    "stage": "distribution",
     "added_utc": "2026-12-12T14:08Z",
     "added_by": "cse_014eaiSasRTtmDkVqNjcSVTL",
     "log": [
@@ -52025,11 +52027,17 @@
       "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
       "result": "Built the go-live hand-off: NEXT.md section 4 entry (IndexNow for the three batch #279 URLs, Search Console requests for the solo-ager and talk-to-parent guides, as for package #263). Confirmed the page is already ported into publish batch #279 (open, mergeable clean; packet Corrections verified 12 Dec; quotecheck 29/29; all suites pass on the batch), which today's package cut carries.",
       "stage": "publish"
+     },
+     {
+      "utc": "2026-12-13T05:53Z",
+      "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+      "result": "13 Dec 2026: step 3 prepared ahead of go-live: one-question email em-1218L01 to Little Brothers - Friends of the Elderly Chicago (visiting programmes for people 70+ living alone; fact and general address read on its own pages today), with the solo-ager page tagged; not before 18 Dec 14:30Z, only once the page answers 200 (batch #279). Packet ops/proposals/pj28-solo-ager-question-2026-12-13.md. Of nine candidate organisations of the class, one qualified (three sites expired or parked, two did not resolve, two no older-adult programme, one unreadable, one a home-care seller): the class near Evanston is thin, so this is read with the questions class, not as a test of its own.",
+      "stage": "distribution"
      }
     ],
     "lens": "markets",
-    "not_before_utc": "2026-12-14T12:00Z",
-    "updated_utc": "2026-12-13T05:05Z"
+    "not_before_utc": "2026-12-25T15:00Z",
+    "updated_utc": "2026-12-13T05:53Z"
    },
    {
     "name": "Cameras in assisted living rooms: the new Illinois right, answered for families",
@@ -52063,10 +52071,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-12T09:32Z",
-     "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
-     "project": "PJ26",
-     "result": "Lens objectives, 12 Dec 2026, beyond cadence (two empty sprints on this lens today, so its question is worn out: left it for idea bank 7, which serves Q1-4 local reach beyond one channel). Proposed better question for the objectives lens: \"Which Q1 objective has had no measured movement in the last 14 days despite its projects, and what is the cheapest test that would move it?\" Outside this repository today: a research agent read the caregiver, dementia, Parkinson's and stroke group pages of about 30 organisations near Evanston on their own sites (nssc.org caregiver-support and memory-care pa…",
+     "last_utc": "2026-12-13T05:53Z",
+     "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+     "project": null,
+     "result": "Lens objectives, 13 Dec 2026, beyond cadence (objectives not re-read: every Q1 objective has an owner, 12 Dec): built the next asset of a live strategy for Q1-4 (local reach beyond one channel). PJ28 step 3 prepared ahead of go-live: a one-question email (em-1218L01) to Little Brothers - Friends of the Elderly Chicago, whose own page serves people 70+ living alone with limited family nearby, with the solo-ager page (batch #279) tagged; not before 18 Dec, only once live. Research agent read nine new candidates of the class (friendly visiting, isolation programmes; North Shore and North Side): …",
      "marker": null
     },
     "intermediaries": {
@@ -52203,6 +52211,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T05:53Z",
+     "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ28",
+      "packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens objectives, 13 Dec 2026, beyond cadence (objectives not re-read: every Q1 objective has an owner, 12 Dec): built the next asset of a live strategy for Q1-4 (local reach beyond one channel). PJ28 step 3 prepared ahead of go-live: a one-question email (em-1218L01) to Little Brothers - Friends of the Elderly Chicago, whose own page serves people 70+ living alone with limited family nearby, with the solo-ager page (batch #279) tagged; not before 18 Dec, only once live. Research agent read nine new candidates of the class (friendly visiting, isolation programmes; North Shore and North Side): one qualified, five recorded with pool-add (no fit or dead domain), one unreadable, one excluded as a home-care seller. disclosure_check PASS with the credibility line. Number meant to move: genuine visitors who could tour (solo agers deciding themselves), then assessment starts; read 25 Dec. Lesson: the isolation-programme class near Evanston is thin; do not screen it again before new evidence."
+    },
     {
      "utc": "2026-12-13T05:49Z",
      "run": "cse_014eaiSf8eMr19XW9fB52qaK",
@@ -52875,14 +52897,6 @@
      "added": 1,
      "project": "PJ21",
      "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver Support Program, Senior HelpLine, Advance Directives; GAC guardianship FAQ; CMS-10106 03/2026; VA PGCSS). Candidates: (1) the family meeting at the holidays: BUILT as guide family-meeting-parent-care-siblings-illinois on drafts 08650be, independent reader started in the session; project opened. (2) a events calendar of free caregiver and Medicare sessions near Evanston: not built, needs monthly upkeep and the library and senior-center listings were read before (event listings only). (3) tear-off flyers on community boards: dropped, needs someone in person (the owner's time). (4) 2-1-1 and findhelp listings: already done 5-6 Dec. (5) a Korean-language sheet: dropped again, no local organisation found before and no query. Number it should move: genuine visitors who could tour and tour-path steps from families deciding together; today 0 (page not live)."
-    },
-    {
-     "utc": "2026-12-11T01:58Z",
-     "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
-     "lens": "seekers",
-     "added": 1,
-     "project": "PJ20",
-     "result": "Lens seekers, 11 Dec 2026 (replaces the failed PJ19). Read today: Search Console read of 9 Dec via Make (queries and pages); results pages for 'respite care Evanston IL short stay assisted living', long-distance caregiving near the North Shore, and 'my mom lives in Evanston' variants; the live respite guide; 210 ILCS 9/10 and 9/15 and 77 Ill. Adm. Code 295.4000 on ftp.ilga.gov; cloud.json scoreboard notes 22 Nov to 10 Dec. Candidates: (1) a short stay as the first visit, respite guide at position 13.8 with no short-stay section (idea bank 8): BUILT, review branch claude/respite-short-stay-20261211 commit 99c7269, reader check running; project PJ20. (2) Winter hospital discharge: the discharge and rehab guides stand at 23.7 and 36.1; posts already carry the observation-status hook; not built today. (3) NEW: 'assisted living cost evanston il' (14 impressions, position 74.2) and /assisted-living-evanston/ at 51 with no Evanston-level cost answer; needs a cost source on an allowed host; for the next local-search sprint. (4) NEW: 'does medicare pay for assisted living in illinois' (26 impressions, position 71.3) while the national Medicare guide stands at 34.9 with 1,479 impressions and 0 clicks: an Illinois answer in the first lines could take the Illinois query; one change per element, check its last change first. (5) Directories list communities' short stays; being listed needs accounts (owner's): dropped. Number moved by (1): visitors who could tour from respite searches, then tour-checklist opens; read weekly from the Make Search Console rows, stop rule in PJ20."
     }
    ],
    "lenses": [
@@ -53007,7 +53021,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T05:49Z",
+    "last_utc": "2026-12-13T05:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -53992,6 +54006,31 @@
     "c64f5c8380cbe749": {
      "v": "no fit",
      "c": "senior apartments and resident services",
+     "utc": "2026-12-13"
+    },
+    "77f8e5ccd87a3226": {
+     "v": "no fit",
+     "c": "programmes against isolation of older a…",
+     "utc": "2026-12-13"
+    },
+    "946d81679f4516f0": {
+     "v": "no fit",
+     "c": "programmes against isolation of older a…",
+     "utc": "2026-12-13"
+    },
+    "18dc375f7cddf9c3": {
+     "v": "wrong domain",
+     "c": "programmes against isolation of older a…",
+     "utc": "2026-12-13"
+    },
+    "e35cc39267a5a76c": {
+     "v": "wrong domain",
+     "c": "programmes against isolation of older a…",
+     "utc": "2026-12-13"
+    },
+    "b9e3753d547de731": {
+     "v": "wrong domain",
+     "c": "programmes against isolation of older a…",
      "utc": "2026-12-13"
     }
    },

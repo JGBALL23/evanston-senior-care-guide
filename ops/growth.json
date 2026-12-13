@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-03T19:20Z worker F425: em-1203v and em-1203g (veterans posts, unsent) now carry a note to send them in the same week (complex contagion: two similar sources close together); texts unchanged",
   "2026-12-03T19:25Z worker F426: P-EV-WTC (unposted) now says the who-to-call page is one link or printout to send the rest of the family; re-read before posting",
   "2026-12-03T20:00Z worker F474: P-NSH-1210 (unposted) shows the assisted living median also as about $204 a day (same CareScout figure / 365); re-read before posting",
   "2026-12-04 worker cse_014eaiScTZ5XXpMqkfkYmgyp: F568 (after-action review) added a visibility precondition to P-NSH-1210, P-RP-1214 and P-EVSK-1216-AS.",
@@ -1074,7 +1073,8 @@
   "2026-12-12T09:46Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 3 post texts ready for the 27-29 Dec slots (fb-lf-1227 pets, fb-wil-1228 night staff, fb-wnk-1229 medication help), PJ15; each waits for its guide to be live.",
   "2026-12-12T09:50Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 15 holiday follow-ups (idea 16) ready for 16 and 18 Dec, congregations and care ministries; ops/proposals/holiday-followups-2026-12-12.md. Note for the 22:00 block: one sender domain in the inbox (hash 591bfe88c880df96, em-1204e's organisation) has a message not yet recorded under actions.",
   "2026-12-12T09:51Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 4 more holiday follow-ups (idea 16), elder-law offices, for 16 Dec.",
-  "2026-12-13T05:52Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ22 packet (2 follow-ups gated on the page going live and the supervisor's 11 Dec thread note; 1 banked post) in ops/proposals/pj22-caregiver-followups-2026-12-13.md"
+  "2026-12-13T05:52Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ22 packet (2 follow-ups gated on the page going live and the supervisor's 11 Dec thread note; 1 banked post) in ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+  "2026-12-13T06:00Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ28 one-question email em-1218L01 (18 Dec, after the solo-ager page is live); class of visiting programmes near Evanston found thin (1 of 9 qualified)"
  ],
  "ready": [
   {
@@ -15049,6 +15049,28 @@
    "condition": "Only after the page answers 200 live (PR #284 merged and published).",
    "file": "ops/proposals/pj22-caregiver-followups-2026-12-13.md",
    "claims_checked": "77 Ill. Adm. Code 295.2030(a)(15) and 295.6000 as quoted on the page at PR #284 head (reader: corrections verified 13 Dec); disclosure_check fb PASS"
+  },
+  {
+   "type": "email_draft",
+   "for": "operator",
+   "status": "ready",
+   "file": "ops/proposals/pj28-solo-ager-question-2026-12-13.md",
+   "tag": "em-1218L01",
+   "created_utc": "2026-12-13T06:00Z",
+   "source": "Strategy lab, lens objectives (PJ28 step 3), cse_014eaiSf8eMr19XW9fB52qaK",
+   "org": "Little Brothers - Friends of the Elderly, Chicago (nonprofit; visiting programmes for older adults living alone)",
+   "class": "programmes against isolation of older adults",
+   "frame": "one question about what members ask, with the solo-ager page",
+   "send_to_page": "https://lbfechicago.org/contact/",
+   "subject": "A question about members who live alone",
+   "page": "/guides/senior-living-no-family-nearby-illinois/",
+   "not_before_utc": "2026-12-18T14:30Z",
+   "weekend_ok": false,
+   "condition": "only after /guides/senior-living-no-family-nearby-illinois/ answers 200 (publish batch #279)",
+   "credibility": true,
+   "credibility_rule": "yes: relevant community organisation outreach (policy section 9)",
+   "domain_sha256": "cd1dc15ca340b134",
+   "note": "Read on the organisation's own site 13 Dec 2026 (curl); Gmail in:sent clear; pool-check new; disclosure_check PASS; run similarity_guard with the 18 Dec batch."
   }
  ]
 }
