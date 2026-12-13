@@ -676,25 +676,6 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
-  },
-  {
-   "id": "ACQ-915",
-   "task": "Port senior-living-no-family-nearby-illinois into the open publish batch #279 (Publish package, step 7)",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261213-1",
-   "evidence": "drafts d7da318 vs main 5f43983: senior-living-no-family-nearby-illinois is on drafts and not on main; ops/reviews/senior-living-no-family-nearby-illinois.md has the counts line, 'Verdict: publish-ready after corrections' and 'Corrections verified: 2026-12-12'; PR #279 (claude/publish-batch-20261212-1) holds only illinois-medicaid-prepaid-funeral.",
-   "expected_tour_acquisition_value": "a reviewed guide for families planning a parent's move with no relative nearby reaches search and the site after one merge; moves search clicks and guide visitors who could tour",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page ported as 'Publish guide: <title>' on claude/publish-batch-20261212-1, build clean, suites and quotation checker pass, PR #279 title and body rewritten; pushed without force",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-13T03:42Z"
   }
  ],
  "completed": [
@@ -24289,6 +24270,33 @@
     "ref": "#283"
    },
    "done_utc": "2026-12-13T03:00Z"
+  },
+  {
+   "id": "ACQ-915",
+   "task": "Port senior-living-no-family-nearby-illinois into the open publish batch #279 (Publish package, step 7)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261213-1",
+   "evidence": "drafts d7da318 vs main 5f43983: senior-living-no-family-nearby-illinois is on drafts and not on main; ops/reviews/senior-living-no-family-nearby-illinois.md has the counts line, 'Verdict: publish-ready after corrections' and 'Corrections verified: 2026-12-12'; PR #279 (claude/publish-batch-20261212-1) holds only illinois-medicaid-prepaid-funeral.",
+   "expected_tour_acquisition_value": "a reviewed guide for families planning a parent's move with no relative nearby reaches search and the site after one merge; moves search clicks and guide visitors who could tour",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported as 'Publish guide: <title>' on claude/publish-batch-20261212-1, build clean, suites and quotation checker pass, PR #279 title and body rewritten; pushed without force",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-13T03:42Z",
+   "result": "Ported senior-living-no-family-nearby-illinois (drafts d7da318; packet publish-ready after corrections, Corrections verified 12 Dec) into the open publish batch #279 as df29fc00 'Publish guide: ...'. Main's limits required a 70-char title and 155-char description (h1 and body as reviewed) and two inbound related links: it replaces advance-directive in the property-POA guide's list and money-management in the advance-directive guide's list (both keep >=2 inbound). Build clean (96 URLs); test.js 821/821, check-guides 7530/0, paying_nav 392/392, 8 mjs + 6 py suites pass, direct_inquiry 29/29, simple_first 371/371, quotecheck 29/29 found, its 4 sources 200. PR #279 retitled 'Publish batch: 2 guides', body rewritten. Enters today's package cut (12:00-15:00 UTC).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #279 df29fc00"
+   },
+   "lesson": "Drafts lacks main's title/description length and RELATED inbound checks: every port must shorten and add two inbound related links.",
+   "done_utc": "2026-12-13T03:56Z",
+   "minutes": 14
   }
  ],
  "blocked": [],
@@ -24299,7 +24307,7 @@
   "picked": "ACQ-906 done, ACQ-913 done, ACQ-907 done (PR #283), ACQ-914 waiting_on_owner (source hosts), PJ23 step (waiting to 18 Dec), stock: practices +5, financial and tax +5, employer benefits desk / library / care manager empty",
   "why": "Worked: pay plan stages 2 and 3 done, review PR #283 for the supervising session; 10 stock emails; Skokie sheet researched, waits on a source-host decision; stopped: context-full; resume: next session, open-field lens and stock for 17 Dec"
  },
- "last_verified_action": "ACQ-907 done 2026-12-13T03:00Z: Stage 3 done; review PR #283 (claude/pay-plan 0eb952c) open against main, not merged. Twelve families walked in a real browser at 390 and 1280 px (ops/proposal…",
+ "last_verified_action": "ACQ-915 done 2026-12-13T03:56Z: Ported senior-living-no-family-nearby-illinois (drafts d7da318; packet publish-ready after corrections, Corrections verified 12 Dec) into the open publish batc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25315,14 +25323,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScieAmBKzULZvaANP1",
-   "utc": "2026-12-13T03:42Z",
+   "utc": "2026-12-13T03:56Z",
    "since_utc": "2026-12-13T03:40Z",
    "stock_ready_start": 230,
-   "productive_min": 0,
+   "productive_min": 14,
    "time_s": {
-    "planning": 143
+    "planning": 143,
+    "tasks": 819
    },
-   "mark_utc": "2026-12-13T03:42:23Z"
+   "mark_utc": "2026-12-13T03:56:02Z",
+   "deliverables": [
+    "publish_pr:PR #279 df29fc00"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
