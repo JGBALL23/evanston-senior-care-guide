@@ -18400,7 +18400,7 @@ GUIDES = [
                    "pay the monthly charge. The Illinois Senior HelpLine answers on "
                    "weekdays only, so call it before the holiday."),
         "sources": srcs("ilcs_al_15_cur", "iac_al_4000", "ilcs_al_90_cur",
-                        "mltc", "idoa_helpline_hours"),
+                        "iac_al_2030", "mltc", "idoa_helpline_hours"),
         "body": [
             ("Who this page is for", [
                 "<p>This page is for a son or daughter who lives away and is home "
@@ -18424,9 +18424,8 @@ GUIDES = [
                 "<p>Decide which kind of care you are looking at. <a "
                 "href=\"/guides/levels-of-senior-care-explained/\">The levels of "
                 "senior care explained</a> sets out where assisted living ends and "
-                "memory care and nursing care begin. Communities are often busy "
-                "in the last two weeks of December, so call ahead for a tour time "
-                "rather than arriving unannounced.</p>",
+                "memory care and nursing care begin. "
+                "Call ahead for a tour time rather than arriving unannounced.</p>",
             ]),
             ("Early in the week: see them yourself, then bring your parent", [
                 "<p>A plan that fits a short visit is to see two or three "
@@ -18449,10 +18448,18 @@ GUIDES = [
                 "<p>IDPH&rsquo;s rule, 77 Ill. Adm. Code 295.4000, says this "
                 "assessment may be done no more than 120 days before admission and "
                 "must reflect the resident&rsquo;s condition at the time of "
-                "admission. So a doctor&rsquo;s visit booked during your week can "
-                "still count if the move happens within about four months, and "
-                "it is one step you can start while you are here. Ask each "
-                "community which form its assessment uses. <a "
+                "admission. So an assessment done during your week can still "
+                "count if the move happens within 120 days of it (not four "
+                "calendar months, which can run a day or two longer), and it is "
+                "one step you can start while you are here. The same rule says "
+                "the assessment must record whether your parent has a "
+                "tuberculosis infection, so ask the doctor to include that, as a "
+                "test result can take days, and it makes getting the assessment "
+                "done the job of the resident or the resident&rsquo;s "
+                "representative. Section 15 says the resident and the "
+                "representative can ask for a copy of the most recent assessment "
+                "and of the service plan. Ask each community which form its "
+                "assessment uses. <a "
                 "href=\"/guides/how-long-to-move-into-assisted-living-illinois/\">"
                 "How long it takes to move a parent into assisted living</a> "
                 "lists the other steps that set the pace.</p>",
@@ -18461,12 +18468,18 @@ GUIDES = [
                 "<p>Section 90 of the Act lists what an Illinois assisted living "
                 "contract must contain. It includes the base rate and the services "
                 "it covers, the extra services available and their fees, how the "
-                "contract can be changed or ended, the complaint process with the "
-                "Senior HelpLine, the admission and move-out criteria, and whether "
+                "contract can be changed or ended, the community&rsquo;s own "
+                "complaint process and notice that the Senior HelpLine takes "
+                "complaints, the admission and move-out criteria, and whether "
                 "there is a community fee, how much it is and whether it can be "
                 "refunded. The section does not say when you must be given the "
                 "contract, so ask each community you are considering for a copy "
-                "of its contract and fee schedule to read after you leave. <a "
+                "of its contract and fee schedule to read after you leave. "
+                "IDPH&rsquo;s contract rule, 77 Ill. Adm. Code 295.2030, adds that "
+                "the contract must state the community&rsquo;s duty to give at "
+                "least 30 days&rsquo; written notice before a fee or charge "
+                "changes, except for a resident whose service needs change as "
+                "documented in the service plan. <a "
                 "href=\"/guides/assisted-living-quote-checklist-illinois/\">The "
                 "quote checklist</a> helps you compare them line by line.</p>",
             ]),
@@ -18477,10 +18490,15 @@ GUIDES = [
                 "adds: &ldquo;Although you&rsquo;re not eligible for long-term care "
                 "under Medicare, you may be eligible for it through Medicaid (if "
                 "you meet eligibility requirements in your state), or you can "
-                "choose to buy private long-term care insurance.&rdquo; <a "
+                "choose to buy private long-term care insurance.&rdquo; In "
+                "Illinois that Medicaid route does not reach the assisted living "
+                "establishments this page is about: Section 90 of the Act requires "
+                "each contract to state that medical assistance under the Illinois "
+                "Public Aid Code &ldquo;is not available for payment for services "
+                "provided in an establishment&rdquo;. <a "
                 "href=\"/guides/illinois-supportive-living-program/\">The "
-                "Supportive Living guide</a> explains the Illinois program that "
-                "Medicaid can pay for, and <a "
+                "Supportive Living guide</a> explains the separate Illinois "
+                "program that Medicaid can pay for, and <a "
                 "href=\"/guides/assisted-living-cost-illinois/\">the cost "
                 "guide</a> what families pay.</p>",
             ]),
@@ -18496,8 +18514,12 @@ GUIDES = [
                 "connects families with local care coordination services. Its "
                 "page says: &ldquo;If you need assistance, call our Senior "
                 "HelpLine at 1-800-252-8966, Monday through Friday, from 8:30 a.m. "
-                "to 5:00 p.m.&rdquo; It does not answer on weekends, so call it "
-                "on a weekday while you are still in town.</p>",
+                "to 5:00 p.m.&rdquo; It does not answer on weekends, and the page "
+                "does not say whether it answers on state holidays (25 December "
+                "2026 and 1 January 2027 are Fridays), so call it on another "
+                "weekday while you are still in town. Once you are home, the same "
+                "page also lists an email address, aging.ilsenior@illinois.gov, "
+                "and a Springfield number, 217-524-6911.</p>",
                 "<p>If you want your parent to try a community before deciding, "
                 "or need cover while you are away, <a "
                 "href=\"/guides/evanston-respite-care/\">respite care in "
