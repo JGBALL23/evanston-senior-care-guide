@@ -127,6 +127,8 @@ Mon 14 Dec, after the public offices of item 4: em-1214x01 to em-1214x03 (Chicag
 
 Tue 15 Dec, after em-1215v01: em-1215r06, em-1215r07 (SAM Group IL, retired men over 55 around Evanston; Grandparents for Social Action, Deerfield: one question each, no link; r07 is route (b): read the address printed beside the Executive Director on the contact page at send time; ops/proposals/older-adult-clubs-questions-2026-12-13.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU).
 
+Tue 15 Dec, after em-1215r07: em-1215p01 (Advanced Physical Therapy & Health Services, Park Ridge, Parkinson's boxing: one question, no link). FORMS, Tue 15 Dec: fm-1215p02 (Michigan Avenue Neuropsychologists, North Shore office in Skokie: contact form, no telephone field and no CAPTCHA on 13 Dec; re-read it on the day). Both in ops/proposals/practices-older-patients-questions-2026-12-13b.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU.
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
