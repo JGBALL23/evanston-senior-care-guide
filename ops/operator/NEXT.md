@@ -63,6 +63,8 @@ Tue 15 Dec, after em-1215n09: em-1215n10 to em-1215n14 (Ravinia Neighbors, Highl
 
 Wed 16 Dec, after the other questions: em-1216n05 to em-1216n09 (RANCH Triangle, Sheffield Neighborhood Association, Old Town Triangle, South Lakeview Neighbors, North River Commission: one question each, no link; ops/proposals/neighbourhood-questions-2026-12-12e.md).
 
+Wed 16 Dec, after em-1216t03: em-1216k01 to em-1216k04 (Hearing Wellness Centers, Highland Park; Thomson Memory & Attention, Evanston; Nexus Health house calls, West Ridge; Illinois Mobile Foot Care, Edgewater: one question each about older patients' families, no link; k04 is a gmail.com mailbox carrying its name, the day's second gmail.com send after em-1216x01; ops/proposals/practices-older-patients-questions-2026-12-13.md). Thu 17 Dec: em-1217k01 (At HomeHealth, West Ridge; same file).
+
 Wed 16 Dec, last: em-1216d07 (Hollywood Towers Condominium Association, Edgewater: one question, no link; the office address the building prints is on its managing agent's domain; ops/proposals/condo-question-2026-12-12b.md).
 
 Wed 16 Dec, also: em-1216w01 to em-1216w04 (HR and benefits offices of Loyola University Chicago, North Park University, DePaul University and Skokie School District 68: one question each about employees with an aging parent, no link, no credibility line; ops/proposals/employer-hr-questions-2026-12-12b.md).
