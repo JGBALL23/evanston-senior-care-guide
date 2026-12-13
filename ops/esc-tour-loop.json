@@ -26395,10 +26395,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T17:47Z",
-  "event": "Make controller: completion of cse_014eaiSdKqWEmT4je1tow92e",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-13T18:02Z",
+  "event": "Make controller: completion of cse_014eaiSdDcwfZmqHrMmuNiBN",
+  "picked": "ACQ-1000 waiting_on_data (PR 14 Dec), ACQ-1001 done, ACQ-1002 done",
+  "why": "Worked: PA 104-0666 (1 Jan 2027 home-care referral rule) added to the live private-caregiver guide on a verified branch, PR opens 14 Dec; stopped: context-full"
  },
  "last_verified_action": "ACQ-1002 done 2026-12-13T18:02Z: Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666…",
  "last_stop": {
@@ -27417,29 +27417,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfFwf5yMMzYTouRv5p",
-   "utc": "2026-12-13T18:02Z",
-   "since_utc": "2026-12-13T17:47Z",
-   "stock_ready_start": 265,
-   "productive_min": 14,
-   "deliverables": [
-    "lab:objectives built task:ACQ-1000",
-    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
-    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
-    "project:PJ22 distribution",
-    "lab:search-demand built step:PJ22, task:ACQ-1000"
-   ],
-   "time_s": {
-    "lab": 344,
-    "tasks": 594,
-    "projects": 0
-   },
-   "mark_utc": "2026-12-13T18:02:38Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
+    "start_utc": "2026-12-13T17:47Z",
+    "end_utc": "2026-12-13T18:02Z",
+    "launch": "completion of cse_014eaiSdDcwfZmqHrMmuNiBN",
+    "time_by_kind": {
+     "lab": 6,
+     "tasks": 10,
+     "projects": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 27,
+     "chars": 51779,
+     "status_calls": 2,
+     "status_chars": 39612,
+     "refused": 2
+    },
+    "outcome": "Worked: PA 104-0666 (1 Jan 2027 home-care referral rule) added to the live private-caregiver guide on a verified branch, PR opens 14 Dec; stopped: context-full",
+    "done": 2,
+    "changed": 6,
+    "tasks": "ACQ-1000 waiting_on_data (PR 14 Dec), ACQ-1001 done, ACQ-1002 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 34.7,
+    "productive_min": 14,
+    "deliverables": [
+     "lab:objectives built task:ACQ-1000",
+     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+     "project:PJ22 distribution",
+     "lab:search-demand built step:PJ22, task:ACQ-1000"
+    ],
+    "stop_reason": "context-full",
+    "considered": "lab objectives: outside look (local senior-living news 1 Nov-13 Dec; P.A. 104-0666 read at ftp.ilga.gov) built ACQ-1000 + research note; lab search-demand: 9 Dec read held by PJ06/PJ01/PJ30, built the PJ22 asset instead (branch 804deee, two readers); live-page PRs and new guides past today's caps (8 live-page PRs on 13 Dec); stock 265 ready; frontier not due; package done. filled by: the 85k-character procedure, a 28k status, the idea bank and project list, three sub-agent reports and the suite runs",
+    "resume_when": "next lens assumptions now; 2026-12-14T12:00Z ACQ-1000 PR window; 22:15Z PJ03 read",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": "a project step is due: develop what exists before looking for more"
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ22",
+      "task:ACQ-1000",
+      "task:ACQ-1000"
+     ]
+    },
+    "next_work": [
+     "project steps: PJ22",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
     "start_utc": "2026-12-13T17:04Z",
@@ -33861,66 +33945,10 @@
      "project discovery: lens conversion, competitors, experiments, local-seo, markets, retrospective"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdv7GtkDy2WvZVcBnF",
-    "start_utc": "2026-12-10T14:12Z",
-    "end_utc": "2026-12-10T15:02Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #256 fixes the assessment's phone Back button (ACQ-522); PJ02/PJ07/PJ03/PJ08 measured, nothing moved; stopped: no-worthwhile-work; resume: 17:17Z planner and sweeps",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-522 done (PR #256); ACQ-515 waiting_on_data to 12 Dec 07:00Z; projects PJ02, PJ07, PJ03, PJ08 stepped",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T17:17Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 9.9,
-    "productive_min": 9,
-    "deliverables": [
-     "project:PJ07 measure",
-     "project:PJ02 execute",
-     "pr:#256",
-     "project:PJ08 measure",
-     "project:PJ03 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package: cut today, no recut due. Projects PJ02 and PJ07 at +72h: nothing moved; PJ03 and PJ08 at 15:00Z: nothing moved, move-manager class held at four offers. ACQ-515 recheck: 4 assessment starts since 26 Nov (needs 30), postponed. ACQ-522 released under the 1 Dec 'a fix is not a test' addendum and done. Frontier not due (2 answered in 24h). Backlog fallback resting until 12 Dec 01:46Z. Planner cooling until 17:17Z; sweep angles asset-gaps, draft-review 17:18Z, live-accuracy 17:26Z. Monitor done 12:44Z (next due by 00:44Z). Search Console read of 9 Dec already recorded. Daily floor: partner first contacts come from the pool passes (ACQ-807; 4 written today, 104 email drafts ready); no poo…",
-    "resume_when": "2026-12-10T17:17Z planner cooldown ends and sweep angles asset-gaps/draft-review/live-accuracy fall due",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 4,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T17:47Z",
+   "written_utc": "2026-12-13T18:02Z",
    "eligible_now": 2,
    "next_due": [
     {
