@@ -739,40 +739,6 @@
    "found_utc": "2026-12-13T07:32Z",
    "not_before_utc": "2026-12-13T09:30Z",
    "note": "13 Dec 2026 07:3xZ (cse_014eaiSccnTBPhp2rJvpAnBp): not built here. The current text of 35 ILCS 200/15-170 and 15-172 could not be read in this session: ilga.gov and ftp.ilga.gov failed (curl TLS error; WebFetch HTTP 403), and a further connection probe was refused by this environment's permission check (not retried). cookcountyassessoril.gov is not an allowed citation host in check-guides.js. A later session that can read ilga.gov (earlier sessions today could) builds it from current main."
-  },
-  {
-   "id": "ACQ-944",
-   "task": "Build the guide: my parent has Parkinson's, can an Illinois assisted living take them or is it a nursing home (210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g); 77 Ill. Adm. Code 295.2000 and 295.4030 written agreement; Medicare long-term care and Part B physical therapy to maintain function; VA Agent Orange presumptive Parkinson's disease and Parkinsonism). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:parkinsons-assisted-living-or-nursing-home-illinois",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'parkinson's assisted living or nursing home', 'parkinson's assisted living near me', 'parkinson's assisted living facilities near me', 'can someone with parkinson's live alone', 'should someone with parkinson's live alone', 'does medicare cover parkinson's disease', 'does medicare cover hospice for parkinson's', 'agent orange parkinson's payments'. Frontier F255 (3 Dec, watch) named the reopen condition: a public family question naming Parkinson's. Sources read 13 Dec 2026: 210 ILCS 9/75, 77 IAC 295.2000 and 295.4030 (ftp.ilga.gov), medicare.gov long-term-care and physical-therapy-services, va.gov Agent Orange page. No guide on main or drafts names Parkinson's.",
-   "expected_tour_acquisition_value": "a son or daughter near Evanston whose parent with Parkinson's can no longer live alone is at the decision between assisted living and a nursing home; the page gives the Illinois rule, the written agreement and the tour questions, then the six questions",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T07:41Z"
-  },
-  {
-   "id": "ACQ-945",
-   "task": "Review parkinsons-assisted-living-or-nursing-home-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parkinsons-assisted-living-or-nursing-home-illinois",
-   "priority": 1,
-   "evidence": "build commit 4905fce on claude/guide-parkinsons-assisted-living (ACQ-944)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-13T07:41Z"
   }
  ],
  "completed": [
@@ -25003,6 +24969,98 @@
     "ref": "288"
    },
    "done_utc": "2026-12-13T07:25Z"
+  },
+  {
+   "id": "ACQ-945",
+   "task": "Review parkinsons-assisted-living-or-nursing-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parkinsons-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 4905fce on claude/guide-parkinsons-assisted-living (ACQ-944)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T07:41Z",
+   "result": "Independent reader (agent with a fresh context) reviewed parkinsons-assisted-living-or-nursing-home-illinois at 4905fce: quotecheck 17/17 FOUND, all six cited pages re-fetched, 11 internal links exist on main. Two scope defects (rule 295.4030 covers only quadriplegic, paraplegic and neuro-muscular diseases, not the Act's 'other chronic diseases and conditions'; 75(e) notice to the representative 'if any') giving 3 required corrections, and 4 recommended additions (Medicaid or LTC insurance sentence; skilled nursing is different; VA presumptive places and dates; how to file and VA health care). Quotations checked: 17. Claims scope-checked: 32. Scope defects: 2. Corrections required: 3. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-13T07:44Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-946",
+   "task": "Apply every correction and recommended addition of ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md to the guide on PR branch claude/guide-parkinsons-assisted-living, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parkinsons-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "review packet ACQ-945, verdict publish-ready after corrections (2 scope defects, 3 corrections, 4 additions)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit with every correction and addition, suites pass, quotecheck all FOUND, 'Corrections applied' line in the packet",
+   "status": "done",
+   "found_utc": "2026-12-13T07:45Z",
+   "result": "Commit 6e463a7 on claude/guide-parkinsons-assisted-living applies all 3 required corrections (295.4030 limited to quadriplegic, paraplegic and neuro-muscular diseases and says it does not mention the Act's other chronic conditions; the advice and tour question now ask the community to put in writing how it will meet the parent's needs; 75(e) notice to the representative if the resident has one) and all 4 recommended additions (Medicare.gov Medicaid or LTC insurance sentence with links to the Illinois Medicaid and Supportive Living guides; 'Long-term care is different from skilled nursing facility care' with the rehab guide link; VA presumptive places and dates with the Vietnam quotation; VA filing routes and health care sentence). Suites pass; quotecheck 24/24 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "6e463a7"
+   },
+   "done_utc": "2026-12-13T07:47Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-947",
+   "task": "Verify the corrections to parkinsons-assisted-living-or-nursing-home-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parkinsons-assisted-living-or-nursing-home-illinois:6e463a7",
+   "priority": 1,
+   "evidence": "corrections commit 6e463a7 (ACQ-946) per the ACQ-945 packet",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T07:47Z",
+   "result": "Second independent reader (agent with a fresh context) checked every sentence commit 6e463a7 changed: quotecheck 24/24 FOUND, all 6 cited pages readable, the 3 corrections and 4 additions in scope (75(e) 'if any'; 295.4030 limited to its groups; Medicaid sentence keeps its state condition; VA places given as examples with the list referenced; filing and health-care quotations from their own VA sections), new links exist on main. Packet line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-13T07:49Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-944",
+   "task": "Build the guide: my parent has Parkinson's, can an Illinois assisted living take them or is it a nursing home (210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g); 77 Ill. Adm. Code 295.2000 and 295.4030 written agreement; Medicare long-term care and Part B physical therapy to maintain function; VA Agent Orange presumptive Parkinson's disease and Parkinsonism). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parkinsons-assisted-living-or-nursing-home-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'parkinson's assisted living or nursing home', 'parkinson's assisted living near me', 'parkinson's assisted living facilities near me', 'can someone with parkinson's live alone', 'should someone with parkinson's live alone', 'does medicare cover parkinson's disease', 'does medicare cover hospice for parkinson's', 'agent orange parkinson's payments'. Frontier F255 (3 Dec, watch) named the reopen condition: a public family question naming Parkinson's. Sources read 13 Dec 2026: 210 ILCS 9/75, 77 IAC 295.2000 and 295.4030 (ftp.ilga.gov), medicare.gov long-term-care and physical-therapy-services, va.gov Agent Orange page. No guide on main or drafts names Parkinson's.",
+   "expected_tour_acquisition_value": "a son or daughter near Evanston whose parent with Parkinson's can no longer live alone is at the decision between assisted living and a nursing home; the page gives the Illinois rule, the written agreement and the tour questions, then the six questions",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T07:41Z",
+   "result": "Review PR #289 (claude/guide-parkinsons-assisted-living, head 6e463a7) adds the guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g); IDPH rules 295.2000 and 295.4030 with their scope stated (Parkinson's named by neither); Medicare long-term care not covered, Medicaid or LTC insurance, skilled nursing different, Part B therapy to maintain function; VA Agent Orange presumptive Parkinson's disease and Parkinsonism with places, dates and filing; seven tour questions; linked from the move-in steps and VA Aid and Attendance guides. All suites pass, quotecheck 24/24 FOUND, reviewed (ACQ-945, publish-ready after corrections), corrected (ACQ-946) and verified (ACQ-947) by independent automated readers.",
+   "verdicts": "build done",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #289"
+   },
+   "done_utc": "2026-12-13T07:49Z"
   }
  ],
  "blocked": [],
@@ -25013,7 +25071,7 @@
   "picked": "ACQ-943 waiting_on_data (added)",
   "why": "Worked: seekers sprint queued ACQ-943 (Cook County tax exemptions after a move to care); ilga.gov unreadable here; stopped: context-full; resume: next session, lens open-field"
  },
- "last_verified_action": "ACQ-939 done 2026-12-13T07:25Z: Review PR #288 (claude/guide-lgbtq-parent-assisted-living, head 280c8cf) adds the guide lgbtq-parent-assisted-living-illinois: 210 ILCS 9/97 with the Human Rig…",
+ "last_verified_action": "ACQ-944 done 2026-12-13T07:49Z: Review PR #289 (claude/guide-parkinsons-assisted-living, head 6e463a7) adds the guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26029,13 +26087,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemYrHN3kS5S742pYR",
-   "utc": "2026-12-13T07:43Z",
+   "utc": "2026-12-13T07:49Z",
    "since_utc": "2026-12-13T07:33Z",
    "stock_ready_start": 252,
-   "current": {
-    "what": "ACQ-945",
-    "since_utc": "2026-12-13T07:41Z"
-   }
+   "productive_min": 8,
+   "deliverables": [
+    "review_packet:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
+    "correction:6e463a7",
+    "verification:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
+    "guide:PR #289",
+    "lab:open-field built pr:289, task:ACQ-944"
+   ],
+   "time_s": {
+    "tasks": 975,
+    "lab": 7
+   },
+   "mark_utc": "2026-12-13T07:49:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32066,9 +32133,10 @@
      284,
      286,
      287,
-     288
+     288,
+     289
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
@@ -52942,10 +53010,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-13T04:13Z",
-     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "last_utc": "2026-12-13T07:49Z",
+     "run": "cse_014eaiSemYrHN3kS5S742pYR",
      "project": null,
-     "result": "Lens open-field, 13 Dec 2026. Looked outside today: web results for Evanston senior and holiday events this December (City bulletins of 3 and 4 Dec: general holiday events, nothing for families choosing care); results for what grown children do before contacting assisted living (Care.com 2026 Talk Report via search: 97% call the talk about future care important, 40% of those with aging loved ones have had it; a health scare or fall and memory changes are the main triggers); Google search suggestions for the conversation itself (eight variants of 'how to talk to parent about assisted living', …",
+     "result": "Lens open-field, 13 Dec 2026, beyond cadence: did not re-read the lens's evidence; built the reopen of a watched frontier question whose condition was met today. Looked outside this repository today (13 Dec 2026): search autocomplete (en-US) for 24 decision-stage seeds on conditions and care needs (waiting lists, trial stay, Hoyer lift, two-person assist, oxygen, insulin, stroke, Parkinson's, Evanston senior living). Candidates: (1) Hoyer lift / two-person assist in assisted living: answered by the move-in steps guide's Section 75 list (how-long-to-move-into-assisted-living-illinois) and the …",
      "marker": null
     },
     "assumptions": {
@@ -52963,6 +53031,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T07:49Z",
+     "run": "cse_014eaiSemYrHN3kS5S742pYR",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:289",
+      "task:ACQ-944"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens open-field, 13 Dec 2026, beyond cadence: did not re-read the lens's evidence; built the reopen of a watched frontier question whose condition was met today. Looked outside this repository today (13 Dec 2026): search autocomplete (en-US) for 24 decision-stage seeds on conditions and care needs (waiting lists, trial stay, Hoyer lift, two-person assist, oxygen, insulin, stroke, Parkinson's, Evanston senior living). Candidates: (1) Hoyer lift / two-person assist in assisted living: answered by the move-in steps guide's Section 75 list (how-long-to-move-into-assisted-living-illinois) and the medication guide (insulin): near-duplicate, dropped; (2) after a stroke / diabetic / oxygen: same Section 75 list, dropped; (3) waiting lists and waiver waiting lists: results are other states and the Supportive Living guide covers Illinois, dropped; (4) senior living Evanston variants: covered by independent-living-evanston and the Evanston pages, dropped; (5) NEW for the site: Parkinson's ('parkinson's assisted living or nursing home', 'parkinson's assisted living near me', 'can/should someone with parkinson's live alone', 'does medicare cover parkinson's disease', 'agent orange parkinson's payments'). Frontier F255 (3 Dec) was watch until a public family question named Parkinson's: met. BUILT: review PR #289 against main (head 6e463a7; reviewed ACQ-945, corrected ACQ-946, verified ACQ-947 by independent automated readers), guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g) and IDPH rules 295.2000 and 295.4030 (the written agreement; more than one person allowed for safety), Medicare long-term care not covered and Part B therapy to maintain function, VA Agent Orange presumptive Parkinson's disease and Parkinsonism; tour questions; no community named. Number it moves: genuine visitors who could tour (families near Evanston at the assisted-living-or-nursing-home decision), then assessment starts and tour-form views from g- landings on the page. Read date: first Make Search Console read covering 28 days after it is live. Stop rule: no impressions for its queries 28 days after it is live means no further Parkinson's work; the next step if it draws impressions is a verify-our-line question to a North Shore Parkinson's group with a published general address (F255 found none on 3-4 Dec). Today's four numbers: 0 tour requests to date."
+    },
     {
      "utc": "2026-12-13T07:32Z",
      "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
@@ -53683,14 +53765,6 @@
      ],
      "beyond_cadence": true,
      "result": "Sprint on lens calendar, 11 Dec 2026: left the lens for idea bank 13 (veterans and surviving spouses), because the calendar lens's dated moments are all held by live projects (holiday visit PJ15, rate letters PJ17, Medicare PJ01, family meeting PJ21) and the VA pages are the second-largest search demand (Make read of 9 Dec) with no local route. Read today: 18 veterans' organisations of the North Shore on their own sites (research agent), the four used re-read with curl; Gmail in:sent clear. Candidates weighed: Legion and VFW posts (4 with role addresses, 2 fit), the Lake County Veterans Assistance Commission (fits: survivor's benefits), Northbrook Veterans Center (fits), Honor Flight Chicago (reaches senior veterans but not a care decision: out), Illinois Joining Forces (statewide: out), the Cook County VAC (domain written to before through another county office: left for step 3). Built: em-1216v01-v04 in ops/proposals/pj-veterans-questions-2026-12-11.md, growth.json, NEXT.md Wed 16 Dec. Moves: genuine visitors who could tour (veterans' families near Evanston), read 23 Dec."
-    },
-    {
-     "utc": "2026-12-11T17:56Z",
-     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "result": "Lens local-seo (second run), 11 Dec 2026. Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: Search Console clicks on local decision queries, then genuine search visitors who could tour. Read this session (11 Dec 2026): the Make Search Console read of 9 Dec (period 9 Nov-6 Dec; fire payload): one query names Evanston with a care type and a decision, \"assisted living cost evanston il\" (14 impressions, position 74.2), plus \"respite care evanston\" (3, 13.0); pages /assisted-living-evanston/ (10, 51.0), /guides/assisted-living-cost-illinois/ (3, 54.0), /guides/evanston-respite-care/ (6, 13.8). Today's results page for \"assisted living cost evanston il\": seniorliving.org (five pages of its own list), caring.com (three), seniorly.com, aplaceformom.com and a pages.dev copy site; every top result is a directory list with its own Evanston average (from $3,930 to $5,917 a month, none with a stated method). Our page main 6e57994: title \"Assisted Living Cost in Evanston, IL and Across Illinois\", sections on the Illinois median, the four costs after move-in and \"What this means in Evanston\". Decision: the one local cost query already has a page in its words (ACQ-706, PR #221, merged by 8 Dec), inside its 28-day window to about 5 Jan; respite is PJ20 (read 16 Dec), the Evanston memory-care section PJ06 (16 Dec), Bing PJ13 (18 Dec), the independent-living title X06 (4 Jan). A second change to any of these now would break the one-change rule and cannot be read. What would make our page the best answer is the thing the directories lack (a method and what the average leaves out), which the page already gives; the gap is rank, which this read cannot move. Proposal for the next run: start from the first Make read whose period ends after 13 Dec (about 16 Dec) and from the Bing read of 18 Dec, not from the same 9 Dec rows."
     }
    ],
    "lenses": [
@@ -53815,7 +53889,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T07:32Z",
+    "last_utc": "2026-12-13T07:49Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
