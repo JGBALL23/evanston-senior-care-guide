@@ -32,3 +32,19 @@ Five opened; one email written. The list is not a reserve: most of what could no
 - North Shore Congregation Israel: its support page sends members to the clergy through a confidential form and to staff of a family service agency; the congregation prints no general address. Not for email.
 - Glenview Community Church: a general office address, but the site shows no care ministry (senior luncheons are the only mention of older members). An event is not a fact to write from: not written to.
 - Not opened: Congregation Solel, Mary Seat of Wisdom, Sukkat Shalom, Morton Grove Park District and the four school-district human resources pages. They wait for a day whose sends are not covered.
+| Evanston Township High School 202, Human Resources | Evanston | employer benefits desk | https://www.eths202.org/about/employment | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Northbrook/Glenview School District 30, Human Resources | Northbrook | employer benefits desk | https://www.district30.org/departments/human-resources | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Glenview School District 34, Human Resources | Glenview | employer benefits desk | https://www.glenview34.org/departments/human-resources | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Northbrook School District 28, employment | Northbrook | employer benefits desk | https://www.northbrook28.net/about-us/employment | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Maine Township High School District 207 | Park Ridge | employer benefits desk | https://maine207.org/ | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Township High School District 113 | Highland Park | employer benefits desk | https://www.dist113.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| North Shore School District 112 | Highland Park | employer benefits desk | https://www.nssd112.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Lincolnwood School District 74 | Lincolnwood | employer benefits desk | https://www.sd74.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Winnetka Public Schools District 36 | Winnetka | employer benefits desk | https://www.winnetka36.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Kenilworth School District 38 | Kenilworth | employer benefits desk | https://www.kenilworth38.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Presbyterian Homes | Evanston | employer benefits desk | https://www.presbyterianhomes.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Northbrook Park District (older adults) | Northbrook | library | https://www.nbparks.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Des Plaines Park District (older adults) | Des Plaines | library | https://www.dpparks.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| City of Des Plaines (senior services) | Des Plaines | library | https://www.desplaines.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Village of Glencoe (senior services) | Glencoe | library | https://www.villageofglencoe.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+| Park Ridge Public Library | Park Ridge | library | https://www.parkridgelibrary.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |

@@ -655,24 +655,6 @@
    "found_utc": "2026-12-12T09:57Z",
    "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
-  },
-  {
-   "id": "ACQ-907",
-   "task": "PAYMENT TOOL REBUILD, STAGE 3 OF 3: THE PROOF. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. On claude/pay-plan: rewrite the navigator's checks in tools/simple_first_check.mjs for the new tool (the owner's regression checks stay); every suite and the gate green on the final tree; walk every family in the brief in a real browser at phone and desktop width and save a screenshot of each plan and of one printed page under ops/proposals/pay-plan-shots/ on this branch; an independent reader walks each one AS THAT FAMILY and records what they learned that they did not know, what they would do first, what was unclear, wrong, missing or frightening, and anything that felt like being asked about money; fix; one verify pass. Then ONE review pull request against main with: the scenario table, every changed or removed check, the rewritten descriptions of the tool, the statement (with the diff to show it) that no privacy text and no counted step changed, the resources found but not built including any that need a new source host, and anything else that needs the owner. Say in ops/operator/NEXT.md section 5 that it is ready for the supervising session.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 1,
-   "status": "ready",
-   "waiting_for": "stage 2 (ACQ-906) done; that task sets this one ready, do not wait for the date",
-   "not_before_utc": "2026-12-13T02:45Z",
-   "key": "conversion:pay-plan-rebuild-stage-3",
-   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
-   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
-   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
-   "done_when": "every suite and the gate are green on the final tree; the screenshots are on the state branch; the reader's walk is recorded for every family and its findings fixed; one review pull request against main is open; NEXT.md section 5 says so.",
-   "found_utc": "2026-12-12T21:14Z",
-   "note": "13 Dec 2026 (cse_014eaiSf7ZNZU6f38xHVDBQr): set ready by ACQ-906. Already done in stage 2: simple_first_check.mjs navigator block rewritten (20 checks, 381/381 passing). Left for stage 3: tools/wf5_browser_walk.mjs still requires the old API (getRoutes); the families walked in a browser with screenshots; reader walks as each family; the PR. Not built: R3, R11, R12, R15, R16 (need an F key or guide)."
   }
  ],
  "completed": [
@@ -24234,6 +24216,39 @@
    "checks": "test.js 821/821; check-guides 7378/0; test_pay_plan 482908/0; test_paying_nav 1085567/0; simple_first_check 381/381; all tools/test_* pass; check-mobile-nav not run here (websockets missing); wf5_browser_walk.mjs still old API (stage 3)",
    "done_utc": "2026-12-13T02:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-907",
+   "task": "PAYMENT TOOL REBUILD, STAGE 3 OF 3: THE PROOF. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. On claude/pay-plan: rewrite the navigator's checks in tools/simple_first_check.mjs for the new tool (the owner's regression checks stay); every suite and the gate green on the final tree; walk every family in the brief in a real browser at phone and desktop width and save a screenshot of each plan and of one printed page under ops/proposals/pay-plan-shots/ on this branch; an independent reader walks each one AS THAT FAMILY and records what they learned that they did not know, what they would do first, what was unclear, wrong, missing or frightening, and anything that felt like being asked about money; fix; one verify pass. Then ONE review pull request against main with: the scenario table, every changed or removed check, the rewritten descriptions of the tool, the statement (with the diff to show it) that no privacy text and no counted step changed, the resources found but not built including any that need a new source host, and anything else that needs the owner. Say in ops/operator/NEXT.md section 5 that it is ready for the supervising session.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "status": "done",
+   "waiting_for": "stage 2 (ACQ-906) done; that task sets this one ready, do not wait for the date",
+   "not_before_utc": "2026-12-13T02:45Z",
+   "key": "conversion:pay-plan-rebuild-stage-3",
+   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
+   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
+   "done_when": "every suite and the gate are green on the final tree; the screenshots are on the state branch; the reader's walk is recorded for every family and its findings fixed; one review pull request against main is open; NEXT.md section 5 says so.",
+   "found_utc": "2026-12-12T21:14Z",
+   "note": "13 Dec 2026 (cse_014eaiSf7ZNZU6f38xHVDBQr): set ready by ACQ-906. Already done in stage 2: simple_first_check.mjs navigator block rewritten (20 checks, 381/381 passing). Left for stage 3: tools/wf5_browser_walk.mjs still requires the old API (getRoutes); the families walked in a browser with screenshots; reader walks as each family; the PR. Not built: R3, R11, R12, R15, R16 (need an F key or guide).",
+   "result": "Stage 3 done; review PR #283 (claude/pay-plan 0eb952c) open against main, not merged. Twelve families walked in a real browser at 390 and 1280 px (ops/proposals/pay-plan-shots/: 24 screenshots, plan texts, printed plan for A, 9 pages with the calls and worksheet first). An independent reader walked each family (ops/reviews/pay-plan-families.md): hospice and GUIDE crowded the main list, wrong calls (tax help, discharge planner without a hospital stay, ombudsman for non-residents), a false set-aside reason, 'pays' read as promises, print order. All fixed in 62a7b01; reader rounds 6-8 reopened three wording points, fixed, last 'Corrections verified'. wf5_browser_walk.mjs rewritten (262/262); its mobile heading check exposed a smooth-scroll lag, fixed in the tool (instant nudge). NEXT.md section 5 tells the supervising session it is ready.",
+   "verdicts": [
+    "done_when met: suites and gate green on final tree; screenshots on state branch; reader walk recorded and fixed; PR #283 open; NEXT.md section 5 updated"
+   ],
+   "sources": [
+    "ops/proposals/pay-plan-brief-2026-12-12.md",
+    "ops/reviews/pay-plan.md",
+    "ops/reviews/pay-plan-families.md"
+   ],
+   "lesson": "Walking the plan as each family found ranking and call-choice faults that every unit test passed; a family walk belongs before any tool reaches the owner.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#283"
+   },
+   "done_utc": "2026-12-13T03:00Z"
   }
  ],
  "blocked": [],
@@ -24244,7 +24259,7 @@
   "picked": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
   "why": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23"
  },
- "last_verified_action": "ACQ-906 done 2026-12-13T02:16Z: Stage 2 done on claude/pay-plan (f627da2, 44d4cea, db53ad5, b9a055b). paying-nav.js rewritten as the new tool in #paying-nav-widget: four question screens (but…",
+ "last_verified_action": "ACQ-907 done 2026-12-13T03:00Z: Stage 3 done; review PR #283 (claude/pay-plan 0eb952c) open against main, not merged. Twelve families walked in a real browser at 390 and 1280 px (ops/proposal…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25260,21 +25275,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-   "utc": "2026-12-13T02:37Z",
+   "utc": "2026-12-13T03:00Z",
    "since_utc": "2026-12-13T01:51Z",
    "stock_ready_start": 220,
    "productive_min": 1,
    "deliverables": [
     "project:PJ23 investigate",
     "verification:ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b",
-    "pr:claude/pay-plan b9a055b"
+    "pr:claude/pay-plan b9a055b",
+    "pr:#283"
    ],
    "time_s": {
     "projects": 1101,
-    "tasks": 445,
+    "tasks": 1836,
     "stock: nothing found": 1245
    },
-   "mark_utc": "2026-12-13T02:37:31Z"
+   "mark_utc": "2026-12-13T03:00:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -30822,8 +30838,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     283
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
