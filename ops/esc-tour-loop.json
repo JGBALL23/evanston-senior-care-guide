@@ -26547,10 +26547,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T22:14Z",
-  "event": "Make controller: completion of cse_014eaiSd7DUfVWqa9F4xZqGw",
-  "picked": "ACQ-1006 done, ACQ-1005 waiting_on_data, ACQ-1007 added (ready from 14 Dec 12:00Z)",
-  "why": "Worked: payment tool to families (PJ32: posts 10 and 12 Jan, stock sentence, beacon-tag fix ACQ-1007 queued); closure watch SC7; stopped: context-full; resume: next session now"
+  "utc": "2026-12-13T22:54Z",
+  "event": "Make controller: completion of cse_014eaiSdBsnP9nh62VzUhFqH",
+  "picked": "ACQ-1007 done (PR #307); ACQ-1008 waiting_on_data until 2026-12-14T12:00Z (branch claude/answer-next-most-sent-landings e890d7a); ACQ-1009 waiting_on_owner (decision for 14 Dec package)",
+  "why": "Worked: PR #307 tags pay-nav beacons; next-step fix for 8 most-emailed guides on branch (ACQ-1008, PR 14 Dec); lending-closet question em-1221l01; tour-form-view tag decision ACQ-1009; stopped: context-full; resume: next lens local-seo now"
  },
  "last_verified_action": "ACQ-1007 done 2026-12-13T22:22Z: Review PR #307 against main (branch claude/pay-nav-beacon-tag from d6aa5a0): paying-nav.js now appends ?s=<arrival channel> to both pay-nav beacons, read exact…",
  "last_stop": {
@@ -27580,30 +27580,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb5BeVghLH13uHsdVh",
-   "utc": "2026-12-13T22:53Z",
-   "since_utc": "2026-12-13T22:15Z",
-   "stock_ready_start": 265,
-   "productive_min": 30,
-   "deliverables": [
-    "pr:PR #307",
-    "project:PJ32 investigate",
-    "lab:assumptions built task:ACQ-1008",
-    "lab:channels built task:ACQ-1008",
-    "lab:partners built packet:ops/proposals/loan-closet-question-2026-12-13.md",
-    "lab:conversion built task:ACQ-1009"
-   ],
-   "time_s": {
-    "tasks": 1208,
-    "projects": 9,
-    "lab": 1120
-   },
-   "mark_utc": "2026-12-13T22:53:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+    "start_utc": "2026-12-13T22:15Z",
+    "end_utc": "2026-12-13T22:54Z",
+    "launch": "completion of cse_014eaiSdBsnP9nh62VzUhFqH",
+    "time_by_kind": {
+     "tasks": 20,
+     "projects": 0,
+     "lab": 19,
+     "close": 0
+    },
+    "helper": {
+     "calls": 55,
+     "chars": 114873,
+     "status_calls": 7,
+     "status_chars": 95281,
+     "refused": 6
+    },
+    "outcome": "Worked: PR #307 tags pay-nav beacons; next-step fix for 8 most-emailed guides on branch (ACQ-1008, PR 14 Dec); lending-closet question em-1221l01; tour-form-view tag decision ACQ-1009; stopped: context-full; resume: next lens local-seo now",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-1007 done (PR #307); ACQ-1008 waiting_on_data until 2026-12-14T12:00Z (branch claude/answer-next-most-sent-landings e890d7a); ACQ-1009 waiting_on_owner (decision for 14 Dec package)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T00:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.1,
+    "budget_used_hours_7d": 34.3,
+    "productive_min": 30,
+    "deliverables": [
+     "pr:PR #307",
+     "project:PJ32 investigate",
+     "lab:assumptions built task:ACQ-1008",
+     "lab:channels built task:ACQ-1008",
+     "lab:partners built packet:ops/proposals/loan-closet-question-2026-12-13.md",
+     "lab:conversion built task:ACQ-1009"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure read whole, two full status outputs (~26K), five full suite runs, two research-agent reports, live-page scans. Done: ACQ-1007 -> PR #307. Lab assumptions (assumption 6 changed; branch built), channels (map saturated, fix widened to 8 guides), partners (lending closet question built; legal aid, social-service agencies, DME suppliers, EPL directory checked, no route), conversion (phone walk; tour-form views untagged; test.js pins tracking -> decision ACQ-1009). Not done: lens local-seo and later lenses; PJ30 page 2 set aside (22 impressions, 16 Dec read reorders). Fix-PR cap of 6 for 13 Dec reached (#300 #301 #303 #305 #306 #307).",
+    "resume_when": "now: next session takes lens local-seo; monitor 2026-12-14T00:02Z; 14 Dec 12:00Z window: ACQ-1008 PR, package with #307 and decision ACQ-1009",
+    "sweep_due_left": [],
+    "sessions_24h": 51,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1009",
+      "packet:ops/proposals/loan-closet-question-2026-12-13.md",
+      "task:ACQ-1008",
+      "task:ACQ-1008"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens local-seo",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
     "start_utc": "2026-12-13T21:57Z",
@@ -34568,80 +34661,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-    "start_utc": "2026-12-11T15:27Z",
-    "end_utc": "2026-12-11T15:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: VA guide additions PR #267 reader-verified; PJ11 form-B post set for 18 Dec; new project PJ22 with a DEMAND topic on drafts; stopped: no-worthwhile-work; resume: 17:22Z sweeps",
-    "done": 4,
-    "changed": 6,
-    "tasks": "ACQ-587 done, ACQ-495 done, ACQ-855 done (reader agent), ACQ-855 verify of #267",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-11T17:22Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 11.5,
-    "productive_min": 4,
-    "deliverables": [
-     "pr:#267 (c2d46f4)",
-     "pr:#267 (c2d46f4)",
-     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-     "project:PJ11 investigate",
-     "project:PJ03 execute",
-     "project:PJ09 build",
-     "discovery:seekers no project",
-     "project:PJ22 found (lens open-field)",
-     "project:PJ22 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package: cut today, not due. Ready tasks: none; recheck ACQ-587 met (#177 merged 4 Dec) and worked with ACQ-495 as one commit, PR #267, reader verified. Projects due: PJ03 and PJ09 wait for fb-nsh-1210 to ship (not shipped by 15:4xZ; read 12 Dec 15:30Z); PJ11 had no form-B post scheduled, hol-nsh-1218b written. Lenses: seekers (2 dropped, 1 watch, no build), open-field (PJ22 found, first step done). Search Console read of 9 Dec already recorded. Sweeps: none due until 17:22Z (draft-review, publish-ready, asset-gaps, live-accuracy). Frontier not due; backlog discovery resting until 12 Dec 01:46Z. Monitor not due (last 12:03Z). A forum fetch was refused by the permission check and not retried.",
-    "resume_when": "2026-12-11T17:22Z sweep angles due; 12 Dec 15:30Z fb-nsh-1210 read; 13 Dec 12:00Z PJ22 build check",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": "PJ22"
-      },
-      {
-       "lens": "seekers",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 4,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T22:14Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-13T22:54Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-14T00:02Z",
@@ -59755,5 +59779,5 @@
    ]
   }
  },
- "next_discovery": "Calendar lens looked twice on 13 Dec with nothing buildable; the next session should take another lens. Monitor 00:02Z, sweeps from 00:07Z; ACQ-890 and ACQ-914 wait on decisions."
+ "next_discovery": "Next: lab lens local-seo (this session closed context-full after assumptions, channels, partners and conversion sprints). 14 Dec 12:00Z: ACQ-1008 opens the PR for branch claude/answer-next-most-sent-landings (8 guides, first-screen next step); the package cut carries PR #307 (tracking fix) and decision ACQ-1009 (tag tour-form views; test.js tracking assertions). em-1221l01 (lending closet question) ships 21 Dec."
 }
