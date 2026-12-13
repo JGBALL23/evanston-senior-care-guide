@@ -718,42 +718,6 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
-  },
-  {
-   "id": "ACQ-943",
-   "task": "Live-page addition: what happens to a parent's Senior Citizens Homestead Exemption and Senior Freeze in Cook County after the move to a licensed assisted living or nursing home (the home empty, or a spouse still in it). One sourced paragraph where the site already explains these exemptions (independent-living-evanston, 'Check the tax line' paragraph) and, if it fits, one line in selling-parents-house-illinois-medicaid; small review PR against main from claude/<name>, reader-checked.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "lab-seekers-tax-exemption-after-move",
-   "priority": 2,
-   "evidence": "Search-presence finding 13 Dec 2026 (sub-agent searches, read 13 Dec): 'Cook County senior freeze exemption ... mom moved to assisted living house vacant property taxes' shows government pages and old county forms, none written for a family with a vacated home. Web results 13 Dec 2026: 35 ILCS 200/15-170 subsection on a holder residing in a facility licensed under the Assisted Living and Shared Housing Act or the Nursing Home Care Act (continues while the home is unoccupied and still owned, or occupied by a spouse, per older versions; current text NOT read: ilga.gov refused this environment's fetch and curl, 13 Dec); Cook County Assessor Senior Freeze form 2020 (prodassets.cookcountyassessor.com) states the facility rule for the freeze (unoccupied or occupied by the spouse). tax.illinois.gov/localgovernments/property/taxrelief.html, cited on independent-living-evanston, read 13 Dec: no sentence on facility residents. Site grep 13 Dec (main and drafts): 'homestead' only in independent-living-evanston (exemptions while at home) and Medicaid home-equity lines; no page answers the after-move question. Builder: read the CURRENT 15-170 and 15-172 text and check cookcountyassessoril.gov against check-guides.js allowed hosts; cite only allowed hosts, else ilga.gov via a review PR against main (methods note, ACQ-525).",
-   "expected_tour_acquisition_value": "Removes a money fear at the moving decision (\"we'd lose Mom's tax break if the house sits empty\") for Cook County families with a parent who owns a home, the families who can tour; gives the decision-stage local guide an answer directories do not give.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main adding the sourced paragraph (current statute or Assessor text, scope stated: Cook County, licensed facility, home unoccupied or spouse in it, owner still holds title), every suite passing, independent reader check of the changed sentences; or a verdict that no allowed source states the rule today",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-13T07:32Z",
-   "not_before_utc": null,
-   "note": "13 Dec 2026 (cse_014eaiSdTyu3xF9ryGeZtyN2): the data it waited for is there: 35 ILCS 200/15-170 and 15-172 read today on ftp.ilga.gov with the route of ops/research/ilga-reading-route-2026-12-01.md (HTTP 200)."
-  },
-  {
-   "id": "ACQ-955",
-   "task": "Verify the corrections to independent-living-evanston (commit b790297 on claude/tax-exemption-after-move)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:independent-living-evanston:b790297",
-   "priority": 1,
-   "evidence": "commit b790297",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T08:42Z"
   }
  ],
  "completed": [
@@ -25240,6 +25204,58 @@
    },
    "done_utc": "2026-12-13T08:42Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-955",
+   "task": "Verify the corrections to independent-living-evanston (commit b790297 on claude/tax-exemption-after-move)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:b790297",
+   "priority": 1,
+   "evidence": "commit b790297",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T08:42Z",
+   "result": "Reader check of b790297 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): notice duty matches 15-170(i), the two conditions match 15-170(c), life care sentence gone, footnote names both 13 Dec reads. Corrections verified.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "b790297"
+   },
+   "done_utc": "2026-12-13T08:44Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-943",
+   "task": "Live-page addition: what happens to a parent's Senior Citizens Homestead Exemption and Senior Freeze in Cook County after the move to a licensed assisted living or nursing home (the home empty, or a spouse still in it). One sourced paragraph where the site already explains these exemptions (independent-living-evanston, 'Check the tax line' paragraph) and, if it fits, one line in selling-parents-house-illinois-medicaid; small review PR against main from claude/<name>, reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "lab-seekers-tax-exemption-after-move",
+   "priority": 2,
+   "evidence": "Search-presence finding 13 Dec 2026 (sub-agent searches, read 13 Dec): 'Cook County senior freeze exemption ... mom moved to assisted living house vacant property taxes' shows government pages and old county forms, none written for a family with a vacated home. Web results 13 Dec 2026: 35 ILCS 200/15-170 subsection on a holder residing in a facility licensed under the Assisted Living and Shared Housing Act or the Nursing Home Care Act (continues while the home is unoccupied and still owned, or occupied by a spouse, per older versions; current text NOT read: ilga.gov refused this environment's fetch and curl, 13 Dec); Cook County Assessor Senior Freeze form 2020 (prodassets.cookcountyassessor.com) states the facility rule for the freeze (unoccupied or occupied by the spouse). tax.illinois.gov/localgovernments/property/taxrelief.html, cited on independent-living-evanston, read 13 Dec: no sentence on facility residents. Site grep 13 Dec (main and drafts): 'homestead' only in independent-living-evanston (exemptions while at home) and Medicaid home-equity lines; no page answers the after-move question. Builder: read the CURRENT 15-170 and 15-172 text and check cookcountyassessoril.gov against check-guides.js allowed hosts; cite only allowed hosts, else ilga.gov via a review PR against main (methods note, ACQ-525).",
+   "expected_tour_acquisition_value": "Removes a money fear at the moving decision (\"we'd lose Mom's tax break if the house sits empty\") for Cook County families with a parent who owns a home, the families who can tour; gives the decision-stage local guide an answer directories do not give.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the sourced paragraph (current statute or Assessor text, scope stated: Cook County, licensed facility, home unoccupied or spouse in it, owner still holds title), every suite passing, independent reader check of the changed sentences; or a verdict that no allowed source states the rule today",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-13T07:32Z",
+   "not_before_utc": null,
+   "note": "13 Dec 2026 (cse_014eaiSdTyu3xF9ryGeZtyN2): the data it waited for is there: 35 ILCS 200/15-170 and 15-172 read today on ftp.ilga.gov with the route of ops/research/ilga-reading-route-2026-12-01.md (HTTP 200).",
+   "result": "Review PR #291 (claude/tax-exemption-after-move, head b790297): independent-living-evanston now says what happens to the Senior Citizens Homestead Exemption and the assessment freeze when a parent moves to a licensed assisted living or nursing home and keeps the house (35 ILCS 200/15-170(c), (i) and 15-172, current text read on ftp.ilga.gov 13 Dec 2026): continues while a spouse (65+ under 15-170) lives there or the house stays empty and still owned; independent living not named; Cook County freeze filed yearly; owner must notify the Assessor when it stops qualifying. Reviewed date unchanged; one check-guides.js footnote assertion re-pinned (Tests changed). Checked by independent automated readers three times (reopened twice, fixed, verified). The selling-parents-house line was not added (kept the PR small).",
+   "verdicts": "done",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #291"
+   },
+   "lesson": "Additions offered as 'recommended' need the same scope care as the main text: the life care sentence went beyond 15-170(b) and was removed.",
+   "done_utc": "2026-12-13T08:44Z"
   }
  ],
  "blocked": [],
@@ -25250,7 +25266,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-954 done 2026-12-13T08:42Z: Reader check of fab3f68 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2) reopened 3: 'rented or sold' examples not in 15-170; life care sentence a scope defect (only Li…",
+ "last_verified_action": "ACQ-943 done 2026-12-13T08:44Z: Review PR #291 (claude/tax-exemption-after-move, head b790297): independent-living-evanston now says what happens to the Senior Citizens Homestead Exemption an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26266,10 +26282,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:42Z",
+   "utc": "2026-12-13T08:44Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
-   "productive_min": 39,
+   "productive_min": 41,
    "deliverables": [
     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
     "correction:d7ed1f5",
@@ -26283,20 +26299,18 @@
     "project:PJ15 measure",
     "lab:experiments built step:PJ15, packet:ops/operator/NEXT.md",
     "verification:fa94d60",
-    "verification:fab3f68"
+    "verification:fab3f68",
+    "verification:b790297",
+    "pr:PR #291"
    ],
    "time_s": {
-    "tasks": 2050,
+    "tasks": 2153,
     "projects": 142,
     "lab": 14,
     "stock": 892
    },
-   "mark_utc": "2026-12-13T08:42:38Z",
-   "stock_ready_last": 265,
-   "current": {
-    "what": "ACQ-955",
-    "since_utc": "2026-12-13T08:42Z"
-   }
+   "mark_utc": "2026-12-13T08:44:21Z",
+   "stock_ready_last": 265
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32419,9 +32433,10 @@
     "open_prs": [
      280,
      282,
-     285
+     285,
+     291
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
