@@ -718,40 +718,6 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
-  },
-  {
-   "id": "ACQ-939",
-   "task": "Build the guide: is an LGBTQ parent protected from discrimination in an Illinois assisted living, and what to ask on a tour (210 ILCS 9/97, in force since P.A. 101-325 of 9 Aug 2019, read with the Illinois Human Rights Act's definition of unlawful discrimination, which includes sexual orientation, defined to include gender-related identity; resident rights 9/95; the pending HB4359 named as not law). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:lgbtq-parent-assisted-living-illinois",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago', 'lgbt assisted living facilities'. Statute read 13 Dec 2026: 210 ILCS 9/97 (ilga.gov), 775 ILCS 5/1-103 (Q) and (O-1), all three versions; HB4359 bill status (last action 17 Apr 2026, re-referred to Rules). No guide on main or drafts mentions sexual orientation or LGBTQ residents; frontier F267 (3 Dec, watch) read Center on Halsted's older-adult pages but no law.",
-   "expected_tour_acquisition_value": "an adult child near Evanston whose parent fears not being safe or welcome in care is at the decision stage; the page gives the law and the tour questions to ask, then the tour path",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T07:11Z"
-  },
-  {
-   "id": "ACQ-940",
-   "task": "Review lgbtq-parent-assisted-living-illinois under the review rules (review PR branch claude/guide-lgbtq-parent-assisted-living, commit 03b1189)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:lgbtq-parent-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "build commit 03b1189 on claude/guide-lgbtq-parent-assisted-living (ACQ-939)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/lgbtq-parent-assisted-living-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-13T07:17Z"
   }
  ],
  "completed": [
@@ -24884,6 +24850,104 @@
    },
    "done_utc": "2026-12-13T07:07Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-940",
+   "task": "Review lgbtq-parent-assisted-living-illinois under the review rules (review PR branch claude/guide-lgbtq-parent-assisted-living, commit 03b1189)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:lgbtq-parent-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 03b1189 on claude/guide-lgbtq-parent-assisted-living (ACQ-939)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/lgbtq-parent-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T07:17Z",
+   "result": "Independent reader (agent in cse_014eaiSbmW345GSNVZd5MMty) reviewed lgbtq-parent-assisted-living-illinois at 03b1189: quotecheck 12/12 FOUND, 0 unreadable; 12 claims scope-checked; 2 scope defects (short answer and description claimed protection beyond licensed assisted living establishments: 9/10 excludes shared housing and supportive living facilities; the 1 Jan 2027 sentence omitted the 1 Jun 2027 version, P.A. 104-744, whose definition adds 'whether by purpose or effect'); 2 recommended additions (SLP complaint line; ombudsman's 60-or-older resident definition). Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/lgbtq-parent-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T07:23Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-941",
+   "task": "Apply every correction and recommended addition of ops/reviews/lgbtq-parent-assisted-living-illinois.md to the review PR branch claude/guide-lgbtq-parent-assisted-living in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:lgbtq-parent-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "review packet ops/reviews/lgbtq-parent-assisted-living-illinois.md (ACQ-940)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit with every correction and addition, all suites and the quotation checker passing; 'Corrections applied' line in the packet",
+   "status": "done",
+   "found_utc": "2026-12-13T07:23Z",
+   "result": "Commit 280c8cf on claude/guide-lgbtq-parent-assisted-living applies both scope defects and both additions in one commit: short answer and description limited to licensed assisted living establishments; 9/10 exclusions quoted (shared housing, supportive living facility) with a plain sentence that the page's sources do not say what applies there; both later versions of 1-103 named (1 Jan 2027 and 1 Jun 2027, with the 'whether by purpose or effect' wording); ombudsman's 60-or-older resident definition; SLP complaint line 1-844-528-8444 from HFS's overview (PDF read 13 Dec 2026). All suites pass, quotecheck 15/15 FOUND. Each new fact re-read by me against 9/10, 1-103 and the HFS PDF before writing.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "280c8cf"
+   },
+   "done_utc": "2026-12-13T07:23Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-942",
+   "task": "Verify the corrections to lgbtq-parent-assisted-living-illinois (commit 280c8cf on claude/guide-lgbtq-parent-assisted-living) by an independent reader",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:lgbtq-parent-assisted-living-illinois:280c8cf",
+   "priority": 1,
+   "evidence": "commit 280c8cf (ACQ-941)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T07:23Z",
+   "result": "Second independent reader (agent in cse_014eaiSbmW345GSNVZd5MMty) checked every sentence 280c8cf changed: quotecheck 15/15 FOUND, 0 unreadable; licensed assisted living scope matches 9/97 and 9/10 (11),(12); the three versions of 1-103 described correctly; ombudsman resident definition and SLP line match their sources; links exist on main. Corrections verified. Two wording notes, not defects, left in the packet.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/lgbtq-parent-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T07:25Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-939",
+   "task": "Build the guide: is an LGBTQ parent protected from discrimination in an Illinois assisted living, and what to ask on a tour (210 ILCS 9/97, in force since P.A. 101-325 of 9 Aug 2019, read with the Illinois Human Rights Act's definition of unlawful discrimination, which includes sexual orientation, defined to include gender-related identity; resident rights 9/95; the pending HB4359 named as not law). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:lgbtq-parent-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago', 'lgbt assisted living facilities'. Statute read 13 Dec 2026: 210 ILCS 9/97 (ilga.gov), 775 ILCS 5/1-103 (Q) and (O-1), all three versions; HB4359 bill status (last action 17 Apr 2026, re-referred to Rules). No guide on main or drafts mentions sexual orientation or LGBTQ residents; frontier F267 (3 Dec, watch) read Center on Halsted's older-adult pages but no law.",
+   "expected_tour_acquisition_value": "an adult child near Evanston whose parent fears not being safe or welcome in care is at the decision stage; the page gives the law and the tour questions to ask, then the tour path",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T07:11Z",
+   "result": "Review PR #288 (claude/guide-lgbtq-parent-assisted-living, head 280c8cf) adds the guide lgbtq-parent-assisted-living-illinois: 210 ILCS 9/97 with the Human Rights Act's definitions (sexual orientation includes gender-related identity, all three versions), licensed assisted living scope per 9/10, four 9/95 rights, HB4359 named as not law, Evanston ombudsman, Senior HelpLine, SLP complaint line, six tour questions; linked from the complaint guide and the Evanston licensed list. All suites pass, quotecheck 15/15 FOUND, reviewed (ACQ-940) and corrections verified (ACQ-942) by two independent automated readers. A temporary .ilga-bundle.pem from check-citations.sh was committed in 03b1189 and removed in the next commit (net diff clean).",
+   "lesson": "Run check-citations.sh before git add -A, never alongside it: it writes .ilga-bundle.pem in the repository root while it runs.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "288"
+   },
+   "done_utc": "2026-12-13T07:25Z"
   }
  ],
  "blocked": [],
@@ -24894,7 +24958,7 @@
   "picked": "none",
   "why": "Worked: search-console sweep (+0); local-seo lab look found nothing unowned to build; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-938 done 2026-12-13T07:07Z: Audit of live guide nursing-homes-evanston at main 73bdb95 against its 8 cited pages as read 13 Dec 2026 (Medicare.gov SNF care, Skilled Nursing Facilities, Lo…",
+ "last_verified_action": "ACQ-939 done 2026-12-13T07:25Z: Review PR #288 (claude/guide-lgbtq-parent-assisted-living, head 280c8cf) adds the guide lgbtq-parent-assisted-living-illinois: 210 ILCS 9/97 with the Human Rig…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25910,25 +25974,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmW345GSNVZd5MMty",
-   "utc": "2026-12-13T07:20Z",
+   "utc": "2026-12-13T07:25Z",
    "since_utc": "2026-12-13T07:03Z",
    "stock_ready_start": 252,
-   "productive_min": 1,
+   "productive_min": 11,
    "deliverables": [
     "audit:ops/reviews/live/nursing-homes-evanston.md",
-    "lab:local-seo built task:ACQ-938"
+    "lab:local-seo built task:ACQ-938",
+    "review_packet:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
+    "correction:280c8cf",
+    "verification:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
+    "guide:288",
+    "lab:markets built pr:288, task:ACQ-939"
    ],
    "time_s": {
-    "tasks": 256,
+    "tasks": 1283,
     "discovery": 1,
     "discovery: nothing found": 28,
-    "lab": 57
+    "lab": 67
    },
-   "mark_utc": "2026-12-13T07:08:42Z",
-   "current": {
-    "what": "ACQ-940",
-    "since_utc": "2026-12-13T07:17Z"
-   }
+   "mark_utc": "2026-12-13T07:25:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31863,9 +31928,10 @@
     "open_prs": [
      284,
      286,
-     287
+     287,
+     288
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
@@ -52704,10 +52770,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-12T14:08Z",
-     "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
-     "project": "PJ28",
-     "result": "Lens markets, 12 Dec 2026, beyond cadence; sprint in a session that opened with 0.8 of the day's 16 hours left. Looked outside today (12 Dec 2026): results for 'assisted living cost evanston il', the site's only Evanston query (directories disagree, 3,930 to 5,917 a month, nothing beyond ACQ-890 and PJ06); results for a solo ager's question (who signs, power of attorney, emergency contact, Illinois); Census ACS 2020-2024 B09020 for Evanston via Census Reporter (5,042 of 14,153 residents 65+ live alone). Candidates: (1) NEW, in no file: older adults deciding without family nearby (solo agers),…",
+     "last_utc": "2026-12-13T07:25Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "project": null,
+     "result": "Lens markets, 13 Dec 2026. Group: families whose parent is LGBTQ and who fear the parent will not be safe or welcome in care (frontier F267, watch since 3 Dec, waited for the 2026 bill of rights, which has not passed). New evidence read today: search autocomplete ('lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago'), and the law the records had missed: 210 ILCS 9/97 (P.A. 101-325, in force since 9 Aug 2019) bars unlawful discrimination as the Human Rights Act defines it, which covers sexual o…",
      "marker": null
     },
     "experiments": {
@@ -52760,6 +52826,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T07:25Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:288",
+      "task:ACQ-939"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens markets, 13 Dec 2026. Group: families whose parent is LGBTQ and who fear the parent will not be safe or welcome in care (frontier F267, watch since 3 Dec, waited for the 2026 bill of rights, which has not passed). New evidence read today: search autocomplete ('lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago'), and the law the records had missed: 210 ILCS 9/97 (P.A. 101-325, in force since 9 Aug 2019) bars unlawful discrimination as the Human Rights Act defines it, which covers sexual orientation including gender-related identity (775 ILCS 5/1-103, all three versions read). HB4359 bill status: re-referred to Rules on 17 Apr 2026. No page on main or drafts said any of this. Other candidates weighed: senior apartments and housing (covered by independent-living-evanston), driving (covered), Evanston adult day (covered), memory care in Evanston (PJ06, waits for the 16 Dec read). BUILT: review PR #288, the guide lgbtq-parent-assisted-living-illinois, reviewed by an independent automated reader (two scope defects, two additions), corrected in one commit (280c8cf), and verified by a second reader. Path to a tour: a son or daughter near Evanston searching whether a parent will be safe goes from the law to the tour questions, and then to the six questions and the tour link. Number it moves: genuine visitors landing on the guide and the tour-path steps they take. Read 28 days after it is live (Make's Search Console rows for the page, and Netlify for g-lgbtq landings). Stop rule: no impressions for it by the second read after it goes live means no further work on this page; the next step for the group (a listing on an LGBTQ older-adult resource page, operator) is taken only if the page draws impressions."
+    },
     {
      "utc": "2026-12-13T07:08Z",
      "run": "cse_014eaiSbmW345GSNVZd5MMty",
@@ -53469,14 +53549,6 @@
      "added": 0,
      "project": null,
      "result": "Lens experiments (second run), 11 Dec 2026. Outcome: an existing strategy moved a step (a test registered and baselined), nothing new built; no read date has come today. Read this session (11 Dec 2026): ops/experiments.md (X01-X10, finished E1-E2c, R1); ops/cloud.json metrics (window to 11 Dec 12:03Z, per_tag) and scoreboard.daily 8-11 Dec; planner/projects PJ08, PJ10, PJ23; ops/growth.json ready. Reads due: none today. X09 reads 12 Dec (+48-72 h of the 9-10 Dec sends), X08 14 Dec, X01 18 Dec, X03 31 Dec, X06 4 Jan; X07 is a daily read with its decision by 28 Feb (0 genuine .ics or cal-jan so far). Numbers today: genuine visitors 6, 3, 1 on 8-10 Dec; tour-form views 3 (8 Dec), 0 since; tour requests 0. What moved: the 2-1-1 Metro Chicago listing, live 11 Dec, already shows 1 genuine visitor with its tag ls-1205a and 1 tour-questions view (metrics.per_tag at 12:03Z), the first tour-path step from a directory. Registered as X11 (directory listings; number, baseline, weekly read from 18 Dec, owner's stop rule) and its next version prepared this session under PJ23: AgeOptions' helpline database (ls-1211a) and findhelp.org (ls-1211b) packets for the supervising session, so the follow-up ships in the week the first result is read. Next: X09 at 12 Dec 15:00Z; X11 weekly from 18 Dec."
-    },
-    {
-     "utc": "2026-12-11T17:36Z",
-     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "result": "Lens partners, 11 Dec 2026 (second run). Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: genuine visitors who could tour via partner tags, then tour-form views. Read this session (11 Dec 2026): ops/GROWTH-LOOP.md (assumption 9, idea bank 3, 6, 7, 10, 13, 15); ops/operator/NEXT.md (rewritten 11 Dec 01:30Z); ops/growth.json ready (counted today: 63 email texts status ready, 24 of them not before 14 Dec, 7 on 15 Dec, 3 on 16 Dec; 25 post texts ready; 2 newsletter items ready); ops/state.json outreach (260 sent, 29 replies from a person, reply notes of 7 and 9 Dec); planner/projects PJ12 (questions to repliers, read 18 Dec), PJ14 (reply to listing, read 24 Dec), PJ16, PJ18 (move-related trades, read 24 Dec), PJ22 (caregiver comes along); ops/strategy/F254-veterans-posts.md and the veterans rows of ops/research/pool-2026-12.csv. Assumption 9 (\"fifty emails a weekday is the limit that matters\") decided for this week: the binding limit is the operator's 50 a weekday, not text supply. 63 texts are ready, more than the next weekday (Mon 14 Dec) can carry; every replier already has its one next step queued (PJ12 follow-ups em-1211f01-f07, PJ14 listing asks em-1214q01-q09, PJ16 and PJ18 in-thread questions). A new batch written today would wait behind them and go stale (NEXT.md already withdrew stale texts on 11 Dec). So no new batch. Candidates looked at: (1) veterans' posts and the Vet Center (idea 13): already F254 (act, 3 Dec) with VFW 7186 and Legion Post 42 texts and pool rows for Lake Forest, Northbrook, Morton Grove; Cook County VAC watch stands. (2) the two home-care agencies for the caregiver-comes-along page: PJ22 holds it until the page exists (13 Dec). (3) a new partner geography: folded into PJ12 on 10 Dec. (4) caregiver group facilitators (idea 7): memory-cafe class in the pool; no new route found. (5) ranking the 63 ready texts by tour requests to expect: F694-80-20-send-order.md already orders them. What changes: partner work this week is reading (18 and 24 Dec) and building what an answer asks for, not writing; the next partners sprint should open only when ready email texts fall below one weekday (50) or an answer asks for something."
     }
    ],
    "lenses": [
@@ -53601,7 +53673,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T07:08Z",
+    "last_utc": "2026-12-13T07:25Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
