@@ -127,7 +127,7 @@
        ask for, about which options); otherwise one "can check" line. */
     const n = (c.checks || []).length;
     const checks = (c.ask_for || []).length
-      ? '<p class="paynav__checks"><strong>This call can check ' + n + (n === 1 ? ' option' : ' options') + ' on this plan. Ask for:</strong></p><ul class="paynav__ask-for">' + c.ask_for.map((a) =>
+      ? '<p class="paynav__checks"><strong>This call can check ' + n + (n === 1 ? ' option' : ' options') + ' here. Ask for:</strong></p><ul class="paynav__ask-for">' + c.ask_for.map((a) =>
         '<li><strong>' + esc(a.who) + '</strong>' + (a.about.length ? ', about ' + a.about.map(esc).join("; ") : '') + '</li>').join("") + '</ul>'
       : (n ? '<p class="paynav__checks"><strong>This call can check:</strong> ' + c.checks.map(esc).join("; ") + '.</p>' : "");
     const askFor = "";
