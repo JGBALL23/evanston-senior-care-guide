@@ -714,21 +714,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
-  },
-  {
-   "id": "ACQ-980",
-   "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 2 (pull request 283, claude/pay-plan at 3aef8d1). Round 1 is accepted. Read ops/reviews/pay-plan-supervisor-2.md on this branch, all of it, and fix R1 to R7 on claude/pay-plan: the VA caution only where service was not answered 'No'; 'Questions to ask before signing' out of the calls; a printed plan that stands on its own (every option prints its how to start, the short lists print open, set-aside left off, four pages at most); plain words for 'excess resources'; SIMPLE-FIRST.md section 7 and line 205 changed in this pull request as you drafted them; the IRS sentence in the evidence file and the figures test reading the also rows; 847-864-3721 confirmed on the Department on Aging's own page or removed. Nothing else changes: the four questions, the six parts, the content rules, the two beacons, the privacy page, the kept sentence. An independent reader checks each changed sentence and reads the PRINTED plan for families A and C as a family holding only the paper; fix; one verify pass. Every suite, the gate, the browser walk and the layout check on the final tree.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "conversion:pay-plan-review-round-2",
-   "evidence": "The supervising session's second review of 13 Dec 2026 (ops/reviews/pay-plan-supervisor-2.md): all suites, the gate and a thirteen-family walk pass at 3aef8d1; the plan opens at under half its former length; seven small findings remain, the printed plan first.",
-   "expected_tour_acquisition_value": "The owner asked for a printable action plan a family can take to a counsellor or a family meeting. Read by: navigator completions and clicks from the plan.",
-   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session checks it once more and then proposes it to the owner, who merges or declines.",
-   "done_when": "R1 to R7 fixed and reader-checked; every suite, the gate, the walk and the layout check pass on the final tree; printed plans for A, C and E under ops/proposals/pay-plan-shots/round-3/; the pull request's body updated; NEXT.md section 5 says: pay plan: round 2 fixed, ready for the supervising session.",
-   "status": "ready",
-   "found_utc": "2026-12-13T12:54Z"
   }
  ],
  "completed": [
@@ -25835,6 +25820,56 @@
     "ref": "PR #295"
    },
    "done_utc": "2026-12-13T12:15Z"
+  },
+  {
+   "id": "ACQ-981",
+   "task": "Verify the round-2 changes to the payment tool (claude/pay-plan e71b74f): every changed sentence against its source, and the printed plans of families A and C read as a family holding only the paper",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:pay-plan:e71b74f",
+   "priority": 1,
+   "evidence": "commit e71b74f on claude/pay-plan (ACQ-980, round 2 of ops/reviews/pay-plan-supervisor-2.md)",
+   "expected_tour_acquisition_value": "quality gate before the supervising session proposes the tool to the owner",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; printed plans A and C read; packet line added to ops/reviews/pay-plan.md",
+   "status": "done",
+   "found_utc": "2026-12-13T14:54Z",
+   "result": "Two independent reader agents in this session. On e71b74f (R1 to R7): R1, R2, R4 (HFS words FOUND), R5, R6 ($70,244 FOUND on the IRS page), R7 (847-864-3721 on ilaging crc2.html) verified; reopened P1: on paper guide links and two How-to-start lines carried no address. P1 fixed in 3277e49; verify pass on 3277e49: Corrections verified, verdict publish-ready. Printed plans A and C read as a family holding only the paper.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/pay-plan.md"
+   },
+   "sources": [
+    "ilaging.illinois.gov/programs/caregiver/crc2.html",
+    "hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html",
+    "irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+    "irs.gov/publications/p503"
+   ],
+   "done_utc": "2026-12-13T15:07Z",
+   "minutes": 14
+  },
+  {
+   "id": "ACQ-980",
+   "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 2 (pull request 283, claude/pay-plan at 3aef8d1). Round 1 is accepted. Read ops/reviews/pay-plan-supervisor-2.md on this branch, all of it, and fix R1 to R7 on claude/pay-plan: the VA caution only where service was not answered 'No'; 'Questions to ask before signing' out of the calls; a printed plan that stands on its own (every option prints its how to start, the short lists print open, set-aside left off, four pages at most); plain words for 'excess resources'; SIMPLE-FIRST.md section 7 and line 205 changed in this pull request as you drafted them; the IRS sentence in the evidence file and the figures test reading the also rows; 847-864-3721 confirmed on the Department on Aging's own page or removed. Nothing else changes: the four questions, the six parts, the content rules, the two beacons, the privacy page, the kept sentence. An independent reader checks each changed sentence and reads the PRINTED plan for families A and C as a family holding only the paper; fix; one verify pass. Every suite, the gate, the browser walk and the layout check on the final tree.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "conversion:pay-plan-review-round-2",
+   "evidence": "The supervising session's second review of 13 Dec 2026 (ops/reviews/pay-plan-supervisor-2.md): all suites, the gate and a thirteen-family walk pass at 3aef8d1; the plan opens at under half its former length; seven small findings remain, the printed plan first.",
+   "expected_tour_acquisition_value": "The owner asked for a printable action plan a family can take to a counsellor or a family meeting. Read by: navigator completions and clicks from the plan.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session checks it once more and then proposes it to the owner, who merges or declines.",
+   "done_when": "R1 to R7 fixed and reader-checked; every suite, the gate, the walk and the layout check pass on the final tree; printed plans for A, C and E under ops/proposals/pay-plan-shots/round-3/; the pull request's body updated; NEXT.md section 5 says: pay plan: round 2 fixed, ready for the supervising session.",
+   "status": "done",
+   "found_utc": "2026-12-13T12:54Z",
+   "result": "Round 2 fixed on claude/pay-plan (PR #283): e71b74f R1 VA caution only when service is not No; R2 quote questions in no call; R3 printout stands on its own (How to start on every closed option, short lists open, set-aside off, A/C/E/I 4 pages, printing through preparePrint which the layout check uses); R4 plain words before HFS's quoted sentence; R5 SIMPLE-FIRST.md section 7 and the line-205 bullet as drafted; R6 IRS $70,244 sentence in the evidence file and on the row, figures test reads also rows; R7 847-864-3721 confirmed on ilaging crc2.html. 3277e49 reader finding P1: guide addresses print on paper. All 22 suites, gate 381/381, wf5 262/262, layout gate pass on 3277e49. Reader: Corrections verified, publish-ready. PR body updated; printed plans in ops/proposals/pay-plan-shots/round-3/; NEXT.md section 5 updated.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#283 at 3277e49"
+   },
+   "lesson": "A print layout check should print through the tool's own print function, not a copy of it; and on paper a relative link needs its address.",
+   "done_utc": "2026-12-13T15:07Z"
   }
  ],
  "blocked": [],
@@ -25845,7 +25880,7 @@
   "picked": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
   "why": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners"
  },
- "last_verified_action": "ACQ-977 dropped 2026-12-13T12:15Z: Not needed: the related-guides collision of #289 was removed on its own branch today (commit 14ed58f, reader-verified under ACQ-979) and #289 entered package #…",
+ "last_verified_action": "ACQ-980 done 2026-12-13T15:07Z: Round 2 fixed on claude/pay-plan (PR #283): e71b74f R1 VA caution only when service is not No; R2 quote questions in no call; R3 printout stands on its own (Ho…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26863,9 +26898,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb52UMJaQZ9XzVPA78",
-   "utc": "2026-12-13T14:42Z",
+   "utc": "2026-12-13T15:07Z",
    "since_utc": "2026-12-13T14:42Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 14,
+   "deliverables": [
+    "verification:ops/reviews/pay-plan.md",
+    "pr:#283 at 3277e49"
+   ],
+   "time_s": {
+    "tasks": 1559
+   },
+   "mark_utc": "2026-12-13T15:07:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
