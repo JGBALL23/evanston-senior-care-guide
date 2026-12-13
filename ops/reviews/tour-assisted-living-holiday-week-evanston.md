@@ -73,3 +73,13 @@ Commit d7ed1f5 on claude/guide-tour-in-a-holiday-week, read in /tmp/reader-tour-
 Reopened: the Medicaid sentence (210 ILCS 9/90(16)) says "each contract" and leaves out the source's exclusion for establishments in the Department on Aging's Comprehensive Care in Residential Settings Demonstration Project; add that exception clause as given above.
 Reader: agent in cse_014eaiSdTyu3xF9ryGeZtyN2
 Corrections applied: claude/guide-tour-in-a-holiday-week d23bd5a, 2026-12-13, cse_014eaiSdTyu3xF9ryGeZtyN2 (demonstration-project exception)
+
+## Reader check 2026-12-13 (d23bd5a)
+
+Commit d23bd5a on claude/guide-tour-in-a-holiday-week, read in /tmp/reader-tour-assisted-living-holiday-week-evanston; no repository file changed. Checker: 4 quotations, 3 FOUND, 1 NOT FOUND ("is not available for payment for services provided in an establishment"), 4 cited ftp.ilga.gov pages unreadable (HTTP 000, TLS chain). I fetched 210 ILCS 9/90 myself (proxy CA bundle plus the repo's Sectigo intermediate, HTTP 200) and found the words exactly in item (16), so all 4 quotations are FOUND. The commit changes one sentence, identically in build-guides.py and _dist/guides/tour-assisted-living-holiday-week-evanston/index.html; its two internal links (/guides/illinois-supportive-living-program/, /guides/assisted-living-cost-illinois/) exist on origin/main.
+
+- "In Illinois that Medicaid route does not reach the assisted living establishments this page is about: Section 90 of the Act requires each contract to state that medical assistance under the Illinois Public Aid Code "is not available for payment for services provided in an establishment", except in establishments taking part in the Department on Aging's Comprehensive Care in Residential Settings Demonstration Project." — 210 ILCS 9/90(16), "Sec. 90. Contents of service delivery contract": "a statement that medical assistance under Article V or Article VI of the Illinois Public Aid Code is not available for payment for services provided in an establishment, excluding contracts executed with residents residing in licensed establishments participating in the Department on Aging's Comprehensive Care in Residential Settings Demonstration Project". Quotation exact; the exclusion is now stated and not widened (Illinois, IDPH-licensed AL and shared housing, Medicaid medical assistance, contracts in establishments outside the demonstration project). Same scope.
+
+Corrections verified
+Reader: agent in cse_014eaiSdTyu3xF9ryGeZtyN2
+Corrections verified: 2026-12-13, independent automated reader (agent in cse_014eaiSdTyu3xF9ryGeZtyN2)

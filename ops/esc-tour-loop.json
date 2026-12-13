@@ -739,40 +739,6 @@
    "found_utc": "2026-12-13T07:32Z",
    "not_before_utc": "2026-12-13T09:30Z",
    "note": "13 Dec 2026 07:3xZ (cse_014eaiSccnTBPhp2rJvpAnBp): not built here. The current text of 35 ILCS 200/15-170 and 15-172 could not be read in this session: ilga.gov and ftp.ilga.gov failed (curl TLS error; WebFetch HTTP 403), and a further connection probe was refused by this environment's permission check (not retried). cookcountyassessoril.gov is not an allowed citation host in check-guides.js. A later session that can read ilga.gov (earlier sessions today could) builds it from current main."
-  },
-  {
-   "id": "ACQ-948",
-   "task": "Build the guide: home for the holidays for a week, how to look at assisted living near Evanston before you fly back (210 ILCS 9/15 assessment before admission, 77 IAC 295.4000 120-day window, 9/90 contract contents, Medicare long-term care, Senior HelpLine weekday hours). Review PR against main (ilga.gov sources), with an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:tour-assisted-living-holiday-week-evanston",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "13 Dec 2026: public family question on a caregiving Q&A site (taking parents along to see assisted living); results page for touring assisted living during a short holiday visit shows operators' and a directory's pages only, none Illinois-specific. Idea bank 1 (holiday visit) names 'how to see a community before you fly home'; the live holiday-visit guide has no touring section (headings read 13 Dec). Sources read 13 Dec 2026: medicare.gov long-term-care, ilaging.illinois.gov Senior HelpLine, 210 ILCS 9/15 and 9/90 and 77 IAC 295.4000 (ftp.ilga.gov via web fetch).",
-   "expected_tour_acquisition_value": "a grown child home near Evanston 20 Dec to early Jan who can tour only that week gets a plan that ends in tours and the assessment; moves tour-form views and assessment starts among hol- tagged visitors (PJ15)",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T07:59Z"
-  },
-  {
-   "id": "ACQ-952",
-   "task": "Verify the corrections to tour-assisted-living-holiday-week-evanston (commit d23bd5a on claude/guide-tour-in-a-holiday-week)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:tour-assisted-living-holiday-week-evanston:d23bd5a",
-   "priority": 1,
-   "evidence": "commit d23bd5a",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T08:08Z"
   }
  ],
  "completed": [
@@ -25163,6 +25129,56 @@
    },
    "done_utc": "2026-12-13T08:08Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-952",
+   "task": "Verify the corrections to tour-assisted-living-holiday-week-evanston (commit d23bd5a on claude/guide-tour-in-a-holiday-week)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:tour-assisted-living-holiday-week-evanston:d23bd5a",
+   "priority": 1,
+   "evidence": "commit d23bd5a",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T08:08Z",
+   "result": "Reader check of d23bd5a (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): the demonstration-project exception now matches 210 ILCS 9/90(16) exactly, quotation word for word, links on main. Corrections verified.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "d23bd5a"
+   },
+   "done_utc": "2026-12-13T08:10Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-948",
+   "task": "Build the guide: home for the holidays for a week, how to look at assisted living near Evanston before you fly back (210 ILCS 9/15 assessment before admission, 77 IAC 295.4000 120-day window, 9/90 contract contents, Medicare long-term care, Senior HelpLine weekday hours). Review PR against main (ilga.gov sources), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:tour-assisted-living-holiday-week-evanston",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "13 Dec 2026: public family question on a caregiving Q&A site (taking parents along to see assisted living); results page for touring assisted living during a short holiday visit shows operators' and a directory's pages only, none Illinois-specific. Idea bank 1 (holiday visit) names 'how to see a community before you fly home'; the live holiday-visit guide has no touring section (headings read 13 Dec). Sources read 13 Dec 2026: medicare.gov long-term-care, ilaging.illinois.gov Senior HelpLine, 210 ILCS 9/15 and 9/90 and 77 IAC 295.4000 (ftp.ilga.gov via web fetch).",
+   "expected_tour_acquisition_value": "a grown child home near Evanston 20 Dec to early Jan who can tour only that week gets a plan that ends in tours and the assessment; moves tour-form views and assessment starts among hol- tagged visitors (PJ15)",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T07:59Z",
+   "result": "Review PR #290 (claude/guide-tour-in-a-holiday-week, head d23bd5a) adds tour-assisted-living-holiday-week-evanston: for a grown child home near Evanston for a holiday week: check IDPH license and inspection record first, tour alone then with the parent, the assessment before admission (210 ILCS 9/15; 77 IAC 295.4000 120 days, TB record), papers to take home (9/90 contract contents, 295.2030 30-day fee notice), Medicare does not pay and Illinois Medicaid does not pay in licensed AL (9/90(16) with its exception; Supportive Living named), Senior HelpLine weekday hours plus email and Springfield number, POAs, respite, six tour questions. Linked from the holiday-visit and licensed-list guides. All suites pass; quotations 4/4 found (one on ftp.ilga.gov read by the reader). Reviewed (ACQ-949, publish-ready after corrections), corrected (ACQ-950), reopened once and fixed (ACQ-951), verified (ACQ-952) by independent automated readers.",
+   "verdicts": "build done",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #290"
+   },
+   "lesson": "ftp.ilga.gov fails TLS here for curl and the quotation checker (missing intermediate); readers fetched it with the repo's certs/sectigo-public-server-authentication-ca-ov-r40.pem added to the CA bundle. The checker leaves .ilga-bundle.pem in the site clone: remove it before git add.",
+   "done_utc": "2026-12-13T08:10Z"
   }
  ],
  "blocked": [],
@@ -25173,7 +25189,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-951 done 2026-12-13T08:08Z: Reader check of d7ed1f5 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): every changed sentence holds (120 days, TB record, responsibility, copies, complaint wording, …",
+ "last_verified_action": "ACQ-948 done 2026-12-13T08:10Z: Review PR #290 (claude/guide-tour-in-a-holiday-week, head d23bd5a) adds tour-assisted-living-holiday-week-evanston: for a grown child home near Evanston for a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26189,23 +26205,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:08Z",
+   "utc": "2026-12-13T08:10Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
-   "productive_min": 12,
+   "productive_min": 14,
    "deliverables": [
     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
     "correction:d7ed1f5",
-    "verification:d7ed1f5"
+    "verification:d7ed1f5",
+    "verification:d23bd5a",
+    "guide:PR #290",
+    "project:PJ15 measure",
+    "lab:retrospective built step:PJ15, pr:290, task:ACQ-948"
    ],
    "time_s": {
-    "tasks": 1072
+    "tasks": 1141,
+    "projects": 16,
+    "lab": 0
    },
-   "mark_utc": "2026-12-13T08:08:52Z",
-   "current": {
-    "what": "ACQ-952",
-    "since_utc": "2026-12-13T08:08Z"
-   }
+   "mark_utc": "2026-12-13T08:10:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52528,7 +52546,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "the package merge that publishes #279; then hol- and -talk tagged visitors and tour-path steps at +48h of each send",
+    "next_step": "PR #290 enters the next package (cut 13 Dec 12:00-15:00 UTC); once live, hol- posts and follow-ups can point to it; read with the other hol- tags at +48h",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -52565,10 +52583,16 @@
       "run": "cse_014eaiSezGLa5UyZXFocJKSa",
       "result": "13 Dec 2026: the conversation step after the holiday visit. Built and verified the guide talk-to-parent-about-assisted-living-illinois (drafts c381a25, corrections 2bba37c and 745d733, both checked by independent readers) and ported it into publish batch #279 (bf9861d), linked from the holiday-visit guide's related list; banked a January post fb-<group>-<MMDD>-talk landing on it (growth.json, NEXT.md); 7 holiday follow-ups for 17 and 22 Dec and a January item for Haven PTA E-News (em-1217a05)",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T08:10Z",
+      "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
+      "result": "13 Dec 2026: built the second holiday-visit asset, review PR #290 'Home for a week: touring assisted living near Evanston' (idea bank 1's 'how to see a community before you fly home'), linked from the holiday-visit guide; reviewed, corrected and verified by independent automated readers. It gives hol- tagged visitors who are ready to look a next step that ends in tours and the six questions.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-17T16:00Z",
-    "updated_utc": "2026-12-13T04:39Z"
+    "updated_utc": "2026-12-13T08:10Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -53140,10 +53164,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-13T04:39Z",
-     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "last_utc": "2026-12-13T08:10Z",
+     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
      "project": null,
-     "result": "# Retrospective lens, 13 Dec 2026 (worker cse_014eaiSezGLa5UyZXFocJKSa) Read this session: ops/cloud.json scoreboard.daily (last 14 Chicago dates), ops/state.json outreach.replies_by_version (counted 10 Dec 22:25Z), planner/projects (20 live: 2 active, 18 waiting), ops/GROWTH-LOOP.md \"What has been learned\". ## What the record says - Tour requests: 0 to date. Tour-form views 3 and assessment starts 3 in the last 14 dates, all on one day (6 genuine visitors: referral 3, other 2, facebook 1). Earlier reads agree: every tour-path step so far came from a direct, referral or in-app arrival, none f…",
+     "result": "Lens retrospective, 13 Dec 2026, beyond cadence: the lens's evidence was not re-read (live strategies stand at 20, not over the limit; nothing to park). Left the lens for idea bank 1's unbuilt piece, which is time-critical (grown children home 20 Dec to early Jan): how to see a community before you fly home. Looked outside today: a results page for touring assisted living during a short holiday visit shows only operators' blogs and a directory's tips, none Illinois-specific or independent; a family's public question on a caregiving Q&A site asks whether to take the parents along. The live hol…",
      "marker": null
     },
     "seekers": {
@@ -53175,6 +53199,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T08:10Z",
+     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ15",
+      "pr:290",
+      "task:ACQ-948"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens retrospective, 13 Dec 2026, beyond cadence: the lens's evidence was not re-read (live strategies stand at 20, not over the limit; nothing to park). Left the lens for idea bank 1's unbuilt piece, which is time-critical (grown children home 20 Dec to early Jan): how to see a community before you fly home. Looked outside today: a results page for touring assisted living during a short holiday visit shows only operators' blogs and a directory's tips, none Illinois-specific or independent; a family's public question on a caregiving Q&A site asks whether to take the parents along. The live holiday-visit guide has no touring section (headings read today). Built: review PR #290 (new guide tour-assisted-living-holiday-week-evanston, step on PJ15), with tasks ACQ-948 to ACQ-952: reviewed (publish-ready after corrections: one scope defect, Medicare.gov's Medicaid sentence used for Illinois assisted living where 210 ILCS 9/90(16) says Medicaid does not pay), corrected, reopened once for the demonstration-project exception, fixed and verified. Moves: tour-form views and assessment starts among hol- tagged visitors (today 0 tour requests). Read with PJ15 at +48h of the hol- sends; stop rule: no tour-path step from a visitor who reaches the page by 10 Jan 2027."
+    },
     {
      "utc": "2026-12-13T07:49Z",
      "run": "cse_014eaiSemYrHN3kS5S742pYR",
@@ -53896,19 +53935,6 @@
       "task:ACQ-859"
      ],
      "correction": "Corrected 12 Dec 2026 00:32Z by the same session: idea bank 9 was not unbuilt. ACQ-849 (11 Dec) wrote research/care-home-closing-illinois.md and the guide is open as PR #266; ACQ-859 was dropped as a duplicate. This sprint built nothing: an empty sprint."
-    },
-    {
-     "utc": "2026-12-11T23:46Z",
-     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
-     "lens": "calendar",
-     "added": 1,
-     "project": "PJ24",
-     "built": [
-      "project:PJ24",
-      "packet:ops/proposals/pj-veterans-questions-2026-12-11.md"
-     ],
-     "beyond_cadence": true,
-     "result": "Sprint on lens calendar, 11 Dec 2026: left the lens for idea bank 13 (veterans and surviving spouses), because the calendar lens's dated moments are all held by live projects (holiday visit PJ15, rate letters PJ17, Medicare PJ01, family meeting PJ21) and the VA pages are the second-largest search demand (Make read of 9 Dec) with no local route. Read today: 18 veterans' organisations of the North Shore on their own sites (research agent), the four used re-read with curl; Gmail in:sent clear. Candidates weighed: Legion and VFW posts (4 with role addresses, 2 fit), the Lake County Veterans Assistance Commission (fits: survivor's benefits), Northbrook Veterans Center (fits), Honor Flight Chicago (reaches senior veterans but not a care decision: out), Illinois Joining Forces (statewide: out), the Cook County VAC (domain written to before through another county office: left for step 3). Built: em-1216v01-v04 in ops/proposals/pj-veterans-questions-2026-12-11.md, growth.json, NEXT.md Wed 16 Dec. Moves: genuine visitors who could tour (veterans' families near Evanston), read 23 Dec."
     }
    ],
    "lenses": [
@@ -54033,7 +54059,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T07:49Z",
+    "last_utc": "2026-12-13T08:10Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
