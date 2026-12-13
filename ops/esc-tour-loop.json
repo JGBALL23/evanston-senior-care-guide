@@ -26670,14 +26670,16 @@
    "time_s": {
     "planning": 59,
     "discovery: nothing found": 177,
-    "tasks": 2076
+    "tasks": 2076,
+    "lab": 12
    },
-   "mark_utc": "2026-12-13T10:03:32Z",
+   "mark_utc": "2026-12-13T10:03:44Z",
    "productive_min": 23,
    "deliverables": [
     "guide:claude/guide-move-in-specials d170674",
     "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md",
-    "correction:claude/guide-move-in-specials a39cee5"
+    "correction:claude/guide-move-in-specials a39cee5",
+    "lab:competitors built task:ACQ-968, task:ACQ-970"
    ]
   },
   "monitor": {
@@ -53722,10 +53724,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-13T05:49Z",
-     "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+     "last_utc": "2026-12-13T10:03Z",
+     "run": "cse_014eaiSarXdSyiqArPLpNddC",
      "project": null,
-     "result": "Lens competitors, 13 Dec 2026, beyond cadence: left the lens for the next asset of a live strategy (said so); its evidence (results pages read 10 Dec) was not re-read, and its last two sprints (12 Dec) were empty. Built: PJ22 steps 3-4 ahead of go-live (step:PJ22): two one-question follow-ups to the two home-care agencies that answered on 10 Dec, asking whether their clients' families ask about keeping the caregiver after a move, with the new page (PR #284, reader-verified 13 Dec, in today's package) tagged pc-fu-1210s17/s24, not before 17 Dec and gated on the supervising session's 11 Dec thr…",
+     "result": "Lens competitors, 13 Dec 2026: left the directories (already read) for the communities near Evanston as a family would see them today (threecrownspark.org and truleeevanston.com home pages, read 13 Dec): their calls to action are a tour, a personalized video tour, a brochure, a budget tool and 'exclusive promotions' / move-in specials answered only by phone. Search autocomplete the same day: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. No page on main covered move-in offers. Candidates weighed: (1) a family'…",
      "marker": null
     },
     "markets": {
@@ -53785,6 +53787,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T10:03Z",
+     "run": "cse_014eaiSarXdSyiqArPLpNddC",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-968",
+      "task:ACQ-970"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens competitors, 13 Dec 2026: left the directories (already read) for the communities near Evanston as a family would see them today (threecrownspark.org and truleeevanston.com home pages, read 13 Dec): their calls to action are a tour, a personalized video tour, a brochure, a budget tool and 'exclusive promotions' / move-in specials answered only by phone. Search autocomplete the same day: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. No page on main covered move-in offers. Candidates weighed: (1) a family's guide to checking a move-in special (built); (2) a video-tour page for distant families (F260 watch, no allowed host); (3) a budget tool (the cost calculator exists); (4) a brochure equivalent (planner and checklist PDFs exist); (5) an advisor callback (needs the owner's phone and time). BUILT: guide 'Assisted Living Move-In Specials in Illinois: What to Check' on claude/guide-move-in-specials (ACQ-968, d170674), independent review (ACQ-969, publish-ready after corrections), one correction round plus three additions and a reopened sentence fixed (ACQ-970, a39cee5, Corrections verified). Number it moves: tour-form views and assessment starts from families comparing year-end offers; read 28 days after it is live (search landings and per-tag visitors from any post that uses it). Stop rule: under 10 impressions in 28 days live and no tagged visitor. The PR waits for 14 Dec (three-a-day rule, ACQ-972)."
+    },
     {
      "utc": "2026-12-13T09:23Z",
      "run": "cse_014eaiSe5W5MQM4TtwnqbtVo",
@@ -54515,20 +54531,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens competitors, 12 Dec 2026: empty sprint, nothing built. The lens's evidence was read on 10 Dec (eight results pages; directories with a page per town and an advertised average, operators' blogs) and has not changed, so it was left for a look at where families near Evanston ask in public today: two web searches (Evanston assisted living advice on Reddit; North Shore memory care advice for a parent) returned only directories (Caring.com, A Place for Mom, seniorliving.org, Care.com), an operator's North Shore blog series, Checkbook and a pages.dev copy site; no family's question in a public place. That matches ops/GROWTH-LOOP.md (town groups: about 5,000 posts scanned, no request). No DEMAND topic, page or task can rest on it. Better question for this lens: which directory or resource page that answer engines cite for Evanston questions (PJ13 panel, 18 Dec) accepts a free listing we have not asked for?"
-    },
-    {
-     "utc": "2026-12-12T00:49Z",
-     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ04",
-      "step:PJ07",
-      "step:PJ10"
-     ],
-     "beyond_cadence": true,
-     "result": "Lens retrospective, 12 Dec 2026. Built: three projects parked with their read dates kept (step:PJ04, step:PJ07, step:PJ10), bringing live strategies from 23 to 20 as the lens requires. Read this session: planner/projects PJ01-PJ24 (last log entries and kill rules), cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag, NEXT.md, growth.json ready. What worked in the last 7 days (14 genuine visitors): partner emails brought 3 visitors and the only tour-path steps (3 tour-form views, 3 assessment starts, all 8 Dec); the 2-1-1 listing 2 visitors (one to tour questions); Facebook 1 (a November post); search 2. Ranking by tour requests to expect: highest are the question-frame emails to people at the family's side (PJ12, PJ14, PJ18, PJ24 and today's retiree and service-club batches), listings that answers cite (PJ23, PJ13), the holiday visit (PJ15) and the tour path itself (PJ05); weakest were PJ04 (no searches for the 2027 rule), PJ07 (one village, nothing at +72 h) and PJ10 (reminder, 0 genuine use in five days), none of which reaches a family choosing now. Next month differently: give the operator's slots first to questions and listings, the two shapes with a measured tour-path step; judge each post by tagged visitors who reach tour questions, not by visitors; and stop opening strategies that wait on a single organisation."
     }
    ],
    "lenses": [
@@ -54653,7 +54655,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T09:23Z",
+    "last_utc": "2026-12-13T10:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
