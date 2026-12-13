@@ -24440,6 +24440,28 @@
    },
    "done_utc": "2026-12-13T04:21Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-922",
+   "task": "Port talk-to-parent-about-assisted-living-illinois (corrections verified 13 Dec) into the open publish batch #279",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "port:talk-to-parent-about-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "packet ops/reviews/talk-to-parent-about-assisted-living-illinois.md: counts line, publish-ready after corrections, Corrections verified 2026-12-13",
+   "expected_tour_acquisition_value": "one merge puts the conversation guide in front of families before the holiday visits",
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit 'Publish guide: ...' on claude/publish-batch-20261212-1 with build, suites and quotecheck passing; #279 title and body updated",
+   "status": "done",
+   "found_utc": "2026-12-13T04:26Z",
+   "result": "Ported talk-to-parent-about-assisted-living-illinois into open publish batch #279 (claude/publish-batch-20261212-1, bf9861d, from drafts 745d733): GUIDES dict, CARDS entry, RELATED entry, and inbound links from the holiday-visit and parent-refuses-to-move guides (build check: every guide keeps 2+ inbound); description shortened to 160 characters and US spelling outside quotations (main's gates). Every suite passes (test.js 821/821, check-guides 7606/0, paying nav 393/393, 8 mjs and 6 py suites, direct inquiry 29/29, simple_first_check 371/371); quotecheck 27/27. #279 retitled 'Publish batch: 3 guides' with the page's line in the body. It reaches Joseph in today's package cut (window from 12:00Z).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#279 bf9861d"
+   },
+   "done_utc": "2026-12-13T04:38Z",
+   "minutes": 12
   }
  ],
  "blocked": [],
@@ -24450,7 +24472,7 @@
   "picked": "ACQ-915 done",
   "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-921 done 2026-12-13T04:21Z: Independent reader (agent in this session) checked drafts 745d733: 27 of 27 quotations FOUND; the three changed sentences on the Wellness visit's cost have the…",
+ "last_verified_action": "ACQ-922 done 2026-12-13T04:38Z: Ported talk-to-parent-about-assisted-living-illinois into open publish batch #279 (claude/publish-batch-20261212-1, bf9861d, from drafts 745d733): GUIDES dict,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25466,11 +25488,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:26Z",
+   "utc": "2026-12-13T04:38Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
    "stock_ready_last": 246,
-   "productive_min": 10,
+   "productive_min": 22,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)",
     "guide:drafts c381a25",
@@ -25481,16 +25503,17 @@
     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
     "correction:drafts 745d733",
     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "stock:senior apartments and resident services +4 (ready 246 of 250)"
+    "stock:senior apartments and resident services +4 (ready 246 of 250)",
+    "publish_pr:#279 bf9861d"
    ],
    "time_s": {
     "stock": 596,
     "planning": 107,
     "stock: nothing found": 95,
-    "tasks": 550,
+    "tasks": 1285,
     "lab": 37
    },
-   "mark_utc": "2026-12-13T04:26:05Z"
+   "mark_utc": "2026-12-13T04:38:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
