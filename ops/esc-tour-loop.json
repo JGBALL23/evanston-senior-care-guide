@@ -718,6 +718,25 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
+  },
+  {
+   "id": "ACQ-968",
+   "task": "Build a guide: 'Assisted living move-in specials in Illinois: what to check before you sign' (a discount, a waived or reduced community fee, a first-month offer at year end), answering from the Illinois Assisted Living and Shared Housing Act contract rules and IDPH's rule what the written contract must state (fees, community fee and refund, rate changes and notice), with what to ask on a tour and how to compare two offers. Statute sources (ilga.gov) are not allowed on drafts, so it goes as a review pull request against main from claude/guide-move-in-specials, as PR #284 did, and is read by an independent reader before it enters a package.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-move-in-specials-illinois",
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. Community websites near Evanston read 13 Dec 2026 (threecrownspark.org, truleeevanston.com home pages): calls to action include move-in 'exclusive promotions' answered only by phone, a personalized quote and a budget tool; none says what to check in an offer. Coverage on main 13 Dec 2026: no page mentions move-in specials; assisted-living-quote-checklist-illinois and assisted-living-cost-illinois mention the community fee only as a contract line.",
+   "expected_tour_acquisition_value": "A family comparing year-end offers is at the point of touring and signing; a page that answers that query is a decision-stage landing with the tour path beside it (assessment and tour form), and a hook for the operator's posts and partner emails in late December and January.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main open with the page built by build-guides.py, every suite and the quotation checker passing, and a review task for the independent reader queued or done",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-13T09:31Z"
   }
  ],
  "completed": [
@@ -26562,17 +26581,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarXdSyiqArPLpNddC",
-   "utc": "2026-12-13T09:26Z",
+   "utc": "2026-12-13T09:33Z",
    "since_utc": "2026-12-13T09:25Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-13T09:25Z"
-   },
    "time_s": {
-    "planning": 59
+    "planning": 59,
+    "discovery: nothing found": 177
    },
-   "mark_utc": "2026-12-13T09:25:59Z"
+   "mark_utc": "2026-12-13T09:28:56Z",
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-968",
+    "since_utc": "2026-12-13T09:31Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -33575,6 +33596,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-13T09:28Z",
+     "run": "cse_014eaiSarXdSyiqArPLpNddC",
+     "key": "channels-aging-in-place-villages-north-shore",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Web search for Evanston aging-in-place villages and volunteer networks (13 Dec 2026): North Shore Village Network (members in Evanston, Wilmette, Skokie, Glenview, Rogers Park, Northbrook), Senior Connections, Age-Friendly Evanston and the Commission on Aging. All are already in the record: NSV Network emailed 18 Nov …"
+    },
+    {
+     "utc": "2026-12-13T09:28Z",
+     "run": "cse_014eaiSarXdSyiqArPLpNddC",
+     "key": "needs-illinois-laws-effective-2027-01-01",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Web search for Illinois laws effective 1 Jan 2027 for seniors and assisted living (13 Dec 2026; news roundups, senators' releases, ILGA P.A. 104-0509, AFS law note on HB 4517). All three that matter to families are already covered: HB 3392 = P.A. 104-0589, already cited on the site; P.A. 104-0509 closure notice = ACQ-…"
+    },
+    {
+     "utc": "2026-12-13T09:28Z",
+     "run": "cse_014eaiSarXdSyiqArPLpNddC",
+     "key": "search-memory-care-evanston-directory-results",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Web search 'memory care Evanston IL tour' (13 Dec 2026): only directories (Seniorly, A Place for Mom, Caring.com, SeniorHousingNet, seniors.fyi); their path to a tour is an advisor callback, a virtual tour and a town average; they disagree on counts (47 vs 86) and costs, list a closed community and a pending licence. …"
+    },
+    {
      "utc": "2026-12-13T07:07Z",
      "run": "cse_014eaiSbmW345GSNVZd5MMty",
      "key": "needs-evanston-local-autocomplete-1213",
@@ -35174,39 +35225,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Web search (4 Dec 2026): only third-party summaries and AI digests (skool.com, 11x.ai, recapio, beehiiv); a transcript page of The Game episode 735 exists on podscripts.co but was not read. By README rule 1 a summary is a pointer, not a source. Verdict: Reopens when Hormozi's own transcript or lesson …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f810",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: juf.org/events-calendar/category/seniors/list/ (WebFetch, 4 Dec 2026): 12 senior events 14 Dec 2026 to 12 Jul 2027, a public 'Submit it here' form at juf.org/events/add-an-event/; one Evanston listing (a social hour for family caregivers of people with dementia at Evanston Public Library main branch, …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f809",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Web search (4 Dec 2026) and the Endeavor Health spiritual care page (endeavorhealth.org/patients-visitors/patient-services/spiritual-care, fetched with curl; body text did not render beyond the menu). Search results quote the Evanston Hospital chaplain line as a 24-hour patient service; Endeavor's sys…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:57Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f808",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: two web searches; listings for Avidor Evanston (55+ market rate) and Ann Rainey Apartments (62+, 60% AMI, Evergreen/CJE, HACC page). No resident calendar or newsletter is published; both are reached only through their operators. Avidor covered by F773, HACC buildings by F772, CJE by F122; asking a sen…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
