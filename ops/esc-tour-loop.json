@@ -25488,7 +25488,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-   "utc": "2026-12-13T05:02Z",
+   "utc": "2026-12-13T05:04Z",
    "since_utc": "2026-12-13T04:42Z",
    "stock_ready_start": 246,
    "time_s": {
@@ -25504,7 +25504,11 @@
     "project:PJ12 investigate",
     "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md"
    ],
-   "productive_min": 3
+   "productive_min": 3,
+   "current": {
+    "what": "discover:calendar",
+    "since_utc": "2026-12-13T05:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -55076,7 +55080,8 @@
     {
      "id": "medicare-advantage-open-enrollment",
      "when": "1 January to 31 March, every year",
-     "what": "people in a Medicare Advantage plan may switch or return to Original Medicare once"
+     "what": "people in a Medicare Advantage plan may switch or return to Original Medicare once",
+     "note": "13 Dec 2026: banked post P-JAN-MAOEP (from 2 January; landing does-medicare-pay-for-senior-care, which already covers the window); Medicare.gov wording re-read 13 Dec."
     },
     {
      "id": "new-year-figures",
@@ -55123,7 +55128,8 @@
      "id": "il-advance-directive-registry-2027",
      "when": "1 January 2027 (verify on the Secretary of State site before use)",
      "what": "Illinois advance directives registry hosted by the Secretary of State, including POLST forms, to be operational by 1 January 2027 (P.A. 103-0908), so paramedics and clinicians can see a directive in an emergency; a timely update for illinois-advance-directive-power-of-attorney and a January post",
-     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)"
+     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)",
+     "note": "13 Dec 2026 (calendar lens, cse_014eaiSe4HeQhPKxt2TJ4Ry9): the live advance-directive guide does not mention the registry. Not built: ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from the worker's environment (curl and web fetch, 13 Dec), and a search summary suggests the deadline was moved once already (to 1 January 2027) with no launch notice found. Needs a reader who can open 15 ILCS 305/34 and the Secretary of State's page (supervising session or the operator's browser) before any line is written."
     },
     {
      "id": "il-alzheimers-treatment-coverage-2027",
