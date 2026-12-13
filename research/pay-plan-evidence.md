@@ -164,8 +164,8 @@ to (read in this branch's _dist on 13 Dec 2026, built from main's text) or on th
   noon deadline): "If you miss the deadline for requesting a fast appeal from the BFCC-QIO, you can request a fast
   reconsideration from your plan, but services will only be covered if there's a decision issued in your favor." The
   late BFCC-QIO review sentence stands under "In a hospital:" only, so it is not used for a skilled nursing facility;
-  for Original Medicare after a missed SNF deadline the page says nothing, and the row sends the family to the discharge
-  planner or SHIP. Medicare.gov SNF: "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay."
+  for Original Medicare after a missed SNF deadline the page says nothing, and the row follows the guide
+  medicare-fast-appeal-hospital-rehab-discharge: "ask the BFCC-QIO named on the notice, or 1-800-MEDICARE, straight away" (reader round 4). Medicare.gov SNF: "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay."
 - also.ess (family finding 6): the first step for a family not yet in the Community Care Program is the Senior HelpLine
   and its Care Coordination Unit (the door already sourced for the CCP assessment); the CSFA page names the Care
   Coordination Units as the route.
