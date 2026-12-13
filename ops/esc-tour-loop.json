@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T21:41Z",
-  "event": "Make controller: completion of cse_014eaiSbMMVHHtUYAuCRXNw9",
-  "picked": "none",
-  "why": "Worked: lab calendar built banked post P-JAN-AETNA (Endeavor Health out of Aetna Medicare Advantage networks 1 Jan 2027); assets sprint empty; stopped: context-full; resume: next session takes lens competitors"
+  "utc": "2026-12-13T21:57Z",
+  "event": "Make controller: completion of cse_014eaiSdjY2oCKZoq4zsW31U",
+  "picked": "none (lab sprints: competitors pr:305, objectives pr:306)",
+  "why": "Worked: 2 lab sprints built review PRs #305 (six guides link the side-by-side tour checklist) and #306 (library names the who-to-call page); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,24 +27461,107 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd7DUfVWqa9F4xZqGw",
-   "utc": "2026-12-13T21:56Z",
-   "since_utc": "2026-12-13T21:42Z",
-   "stock_ready_start": 265,
-   "productive_min": 16,
-   "deliverables": [
-    "lab:competitors built pr:305",
-    "lab:objectives built pr:306"
-   ],
-   "time_s": {
-    "lab": 880
-   },
-   "mark_utc": "2026-12-13T21:56:40Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
+    "start_utc": "2026-12-13T21:42Z",
+    "end_utc": "2026-12-13T21:57Z",
+    "launch": "completion of cse_014eaiSdjY2oCKZoq4zsW31U",
+    "time_by_kind": {
+     "lab": 15,
+     "close": 0
+    },
+    "helper": {
+     "calls": 20,
+     "chars": 55074,
+     "status_calls": 2,
+     "status_chars": 39616,
+     "refused": 1
+    },
+    "outcome": "Worked: 2 lab sprints built review PRs #305 (six guides link the side-by-side tour checklist) and #306 (library names the who-to-call page); stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none (lab sprints: competitors pr:305, objectives pr:306)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T00:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.1,
+    "budget_used_hours_7d": 34.0,
+    "productive_min": 16,
+    "deliverables": [
+     "lab:competitors built pr:305",
+     "lab:objectives built pr:306"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure, two status reads (28,694 and the second), the lab how-text printed twice (once in a refused close), addenda and lens records. Lab competitors: built pr:305. Lab objectives: built pr:306. Lab search-demand: started, not recorded (under ten minutes); its evidence is the 9 Dec Make read, already used by three sprints today, next read about 16 Dec. Fix PRs today 6 of 6; new guides 8 today, over the three-a-day cap; stock 265 of 250; package cut done 13 Dec, recut not due; ACQ-890 and ACQ-914 wait on citation-host decisions in the supervising session; monitor next 00:02Z",
+    "resume_when": "now: the next session takes lens search-demand or the next lens; monitor 2026-12-14T00:02Z; the 14 Dec package takes #305 and #306",
+    "sweep_due_left": [],
+    "sessions_24h": 49,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:306",
+      "pr:305"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens search-demand",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
     "start_utc": "2026-12-13T21:26Z",
@@ -34378,66 +34461,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeFZ4aNTh6reLvbVbP",
-    "start_utc": "2026-12-11T11:27Z",
-    "end_utc": "2026-12-11T12:04Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: closing-guide review PR #266 (two readers, corrections verified), form-view check holds, ACQ-822 day 2 (6 texts), monitor, package #263 sorted; stopped: no-worthwhile-work; resume: ACQ-814 13:30Z",
-    "done": 6,
-    "changed": 9,
-    "tasks": "ACQ-850 done, ACQ-851 done, ACQ-852 done, ACQ-853 done, ACQ-822 day 2 -> waiting_on_data, ACQ-854 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-11T13:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 11.3,
-    "productive_min": 8,
-    "deliverables": [
-     "verification:ACQ-850 form-view check on main 6e57994",
-     "review_packet:ops/reviews/parent-nursing-home-assisted-living-closing-illinois.md",
-     "verification:claude/care-home-closing-guide 16f04c9",
-     "guide:PR #266",
-     "verification:PR #263"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: all worked; demand lane planned +0 and demand-questions sweep +0 (Google autocomplete 18 stems, 9 Dec GSC read: candidates were variants of live guides); monitor done; package cut done today, next 12 Dec 05:00Z; fallback resting until 2026-12-12T01:46Z; frontier not due (0 open); project discovery lenses due from 13:58Z; build lane cooling until 17:24Z, search until 13 Dec 09:28Z, technical until 18:49Z",
-    "resume_when": "ACQ-814 recheck at 2026-12-11T13:30Z, project discovery lens seekers at 13:58Z, monitor at 2026-12-12T00:0xZ, or the publish task putting #263 live",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T21:41Z",
+   "written_utc": "2026-12-13T21:57Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -34511,7 +34538,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Lens competitors is open for the next session; monitor 14 Dec 00:02Z; sweeps operator-next 00:07Z, channel-yield 00:38Z. P-JAN-AETNA banked for 4 Jan. Waiting on the supervising session: ACQ-890 (CareScout source) and ACQ-914 (Skokie sheet source hosts).",
+  "next_discovery": "Monitor 00:02Z, sweeps operator-next 00:07Z and channel-yield 00:38Z; lab lens search-demand next. Review PRs #305 and #306 (conversion lane) go into the 14 Dec package. ACQ-890 and ACQ-914 wait on citation-host decisions (supervising session).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
