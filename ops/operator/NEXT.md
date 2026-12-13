@@ -150,6 +150,8 @@ Thu 17 Dec, among the questions: em-1217p11 (Movement Revolution, Rock Steady Bo
 
 Fri 18 Dec, after the items listed for that day: em-1218hc1 (North Shore Compassionate Care, Highland Park, an independent home-care agency: one question about keeping a caregiver after a move to assisted living, no link; open https://northshorecaring.com/location/highland-park/ in the browser and use the general address in its footer; ops/proposals/home-care-question-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma).
 
+Mon 21 Dec: em-1221l01 (Senior Resource Foundation, Evanston, a medical-equipment lending closet: one question about what families ask when they borrow a walker after a fall or a hospital stay, no link; the address is the mailbox behind the "Email Us!" button on its lending-closet page (Cloudflare-protected: open it in the browser), NOT the .org address on its contact page, which has no MX; added 13 Dec by cse_014eaiSb5BeVghLH13uHsdVh, ops/proposals/loan-closet-question-2026-12-13.md).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
