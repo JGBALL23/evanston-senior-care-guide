@@ -720,23 +720,19 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-929",
-   "task": "Build one guide for the question an older adult and family ask before choosing assisted living: 'Can Mom still come and go, drive and keep her car, have visitors and overnight guests in an Illinois assisted living?' Answer from the residents' rights and rules Illinois publishes (IDPH and Illinois Department on Aging pages on *.illinois.gov; the Assisted Living and Shared Housing Act resident rights, 210 ILCS 9/95, if the page goes as a review PR against main, because ilga.gov is not an allowed host on drafts), with the scope rule: what the law guarantees to every resident, what each community sets in its own contract and house rules (and so must be asked on the tour), and what changes in a memory care unit. End with the tour questions to ask (sign-out, keys, car and parking, guests and overnight stays, alcohol), linking the tour questions and the quote checklist. Duplicates checked 13 Dec: no h1 or text on main or drafts answers 'come and go', 'curfew', 'sign out' or 'overnight guests'. Under Build (drafts) or as a review PR against main as the sources require; quotecheck, the five checks, then the review:<slug> reader task.",
+   "id": "ACQ-930",
+   "task": "Review assisted-living-come-and-go-illinois under the review rules (PR #286, commit 63cce82)",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:come-and-go-assisted-living-illinois",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'can you come and go in assisted living' -> 'can you come and go as you please in assisted living', 'can a person leave assisted living'; 'can residents leave assisted living' -> 'can assisted living residents leave on their own'; 'can you drive in assisted living' -> 'can you drive if you live in assisted living', 'can you have a car in assisted living', 'can you drink alcohol in assisted living'; 'can you have visitors in assisted living' -> 'can you have overnight guests in assisted living facilities'; 'assisted living rules for residents' -> 'assisted living rules and regulations'. Coverage read 13 Dec in main and drafts build-guides.py: 0 matches for 'come and go', 'sign out', 'curfew'; 'visitors' only in the closure guide. DEMAND.md Open is full (3), so the worker builds it (procedure step 7, Demand topics).",
-   "expected_tour_acquisition_value": "Fear of losing freedom is a reason a parent refuses to look; a page that shows what stays theirs, and turns the rest into tour questions, moves a family near Evanston from 'she won't consider it' to a visit. It also gives the tour questions section a new entry point from search.",
+   "source": "followup",
+   "key": "review:assisted-living-come-and-go-illinois",
+   "priority": 1,
+   "evidence": "build commit 63cce82 on claude/come-and-go-assisted-living-guide (PR #286)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide on drafts (or review PR against main) with every rule from an allowed host and its scope stated, quotecheck FOUND, the five checks pass, DEMAND Done line, review:<slug> task added; or a verdict that the official sources do not carry it",
+   "done_when": "packet at ops/reviews/assisted-living-come-and-go-illinois.md with its counts and verdict",
    "status": "ready",
-   "score": 3.0,
-   "found_utc": "2026-12-13T06:12Z"
+   "found_utc": "2026-12-13T06:28Z"
   }
  ],
  "completed": [
@@ -24618,6 +24614,42 @@
    },
    "done_utc": "2026-12-13T05:45Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-929",
+   "task": "Build one guide for the question an older adult and family ask before choosing assisted living: 'Can Mom still come and go, drive and keep her car, have visitors and overnight guests in an Illinois assisted living?' Answer from the residents' rights and rules Illinois publishes (IDPH and Illinois Department on Aging pages on *.illinois.gov; the Assisted Living and Shared Housing Act resident rights, 210 ILCS 9/95, if the page goes as a review PR against main, because ilga.gov is not an allowed host on drafts), with the scope rule: what the law guarantees to every resident, what each community sets in its own contract and house rules (and so must be asked on the tour), and what changes in a memory care unit. End with the tour questions to ask (sign-out, keys, car and parking, guests and overnight stays, alcohol), linking the tour questions and the quote checklist. Duplicates checked 13 Dec: no h1 or text on main or drafts answers 'come and go', 'curfew', 'sign out' or 'overnight guests'. Under Build (drafts) or as a review PR against main as the sources require; quotecheck, the five checks, then the review:<slug> reader task.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:come-and-go-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'can you come and go in assisted living' -> 'can you come and go as you please in assisted living', 'can a person leave assisted living'; 'can residents leave assisted living' -> 'can assisted living residents leave on their own'; 'can you drive in assisted living' -> 'can you drive if you live in assisted living', 'can you have a car in assisted living', 'can you drink alcohol in assisted living'; 'can you have visitors in assisted living' -> 'can you have overnight guests in assisted living facilities'; 'assisted living rules for residents' -> 'assisted living rules and regulations'. Coverage read 13 Dec in main and drafts build-guides.py: 0 matches for 'come and go', 'sign out', 'curfew'; 'visitors' only in the closure guide. DEMAND.md Open is full (3), so the worker builds it (procedure step 7, Demand topics).",
+   "expected_tour_acquisition_value": "Fear of losing freedom is a reason a parent refuses to look; a page that shows what stays theirs, and turns the rest into tour questions, moves a family near Evanston from 'she won't consider it' to a visit. It also gives the tour questions section a new entry point from search.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts (or review PR against main) with every rule from an allowed host and its scope stated, quotecheck FOUND, the five checks pass, DEMAND Done line, review:<slug> task added; or a verdict that the official sources do not carry it",
+   "status": "done",
+   "score": 3.0,
+   "found_utc": "2026-12-13T06:12Z",
+   "result": "Built the general guide assisted-living-come-and-go-illinois (names no community) as review PR #286 against main from claude/come-and-go-assisted-living-guide (63cce82): it cites ilga.gov (210 ILCS 9/95; 77 Ill. Adm. Code 295.6000, 295.2030, 295.4060, 295.200), outside drafts' citation gate. Covers what the Act and the IDPH rule protect (24-hour access, privacy with visitors, property, refusing services, restraints, free choice of schedule), where the rule is narrower than the Act, what neither text mentions (cars, signing out, curfew, overnight guests, alcohol: house rules), the contract terms 295.2030 requires (terms of occupancy, fee for days absent, Section 95 rights), memory care (295.4060 wander policy, representative, disclosure), supportive living outside the Act, the ombudsman numbers from the IDoA brochure, seven tour questions. Did not link /#tour (tour link would need the employment disclosure on a general page). Checks: test.js 821/821; check-guides 7454/0; paying_nav 391/391; all tools suites pass; direct_inquiry 29/29; simple_first 371/371; citations 4 dead all pre-existing, guide's 7 resolve; mobile-nav not run (websockets); quotecheck 24/24 FOUND.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40600R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A02000R.html",
+    "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/newsandpublications/publications/documents/ltc-resrights.pdf",
+    "https://ilaging.illinois.gov/programs/ltcombudsman/residents-rights-in-long-term-care-facilities1.html"
+   ],
+   "lesson": "ilga.gov www pages refuse automated clients (Access Denied page); ftp.ilga.gov with ops/certs intermediate appended to the CA bundle reads fine with curl.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #286 (63cce82)"
+   },
+   "done_utc": "2026-12-13T06:28Z",
+   "minutes": 14
   }
  ],
  "blocked": [],
@@ -24628,7 +24660,7 @@
   "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
   "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
  },
- "last_verified_action": "ACQ-926 done 2026-12-13T05:45Z: A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov p…",
+ "last_verified_action": "ACQ-929 done 2026-12-13T06:28Z: Built the general guide assisted-living-come-and-go-illinois (names no community) as review PR #286 against main from claude/come-and-go-assisted-living-guide …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25644,9 +25676,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:14Z",
+   "utc": "2026-12-13T06:28Z",
    "since_utc": "2026-12-13T06:14Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "productive_min": 14,
+   "deliverables": [
+    "guide:PR #286 (63cce82)"
+   ],
+   "time_s": {
+    "tasks": 857
+   },
+   "mark_utc": "2026-12-13T06:28:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31498,9 +31538,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     284
+     284,
+     286
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
