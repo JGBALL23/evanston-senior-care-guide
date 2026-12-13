@@ -27271,22 +27271,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCfhphfWA3pzJfmqU",
-   "utc": "2026-12-13T16:26Z",
+   "utc": "2026-12-13T16:30Z",
    "since_utc": "2026-12-13T16:14Z",
    "stock_ready_start": 265,
-   "productive_min": 10,
+   "productive_min": 15,
    "deliverables": [
     "correction:PR #299 commit f5fe221",
-    "verification:PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+    "verification:PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+    "lab:local-seo built pr:300"
    ],
    "time_s": {
-    "tasks": 735
+    "tasks": 735,
+    "lab": 264
    },
-   "mark_utc": "2026-12-13T16:26:15Z",
-   "current": {
-    "what": "discover:local-seo",
-    "since_utc": "2026-12-13T16:24Z"
-   }
+   "mark_utc": "2026-12-13T16:30:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33823,7 +33821,8 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      296,
-     297
+     297,
+     300
     ],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-15T09:25Z",
@@ -54684,10 +54683,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-13T07:08Z",
-     "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "last_utc": "2026-12-13T16:30Z",
+     "run": "cse_014eaiSfCfhphfWA3pzJfmqU",
      "project": null,
-     "result": "Lens local-seo, 13 Dec 2026, beyond cadence: LEFT THE LENS for other eligible work and said so; what this sprint built is task ACQ-938 (accuracy audit of the never-audited local decision page nursing-homes-evanston, packet ops/reviews/live/nursing-homes-evanston.md, verdict holds, 0 corrections), not a local-search change. Today's local-search improvement already exists (PR #285, 13 Dec: the Evanston assisted living page linked from four choosing-stage guides; #282 the day before). Looked outside this repository today (13 Dec 2026): first results pages for 'adult day care Evanston IL', 'memor…",
+     "result": "Lens local-seo, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I looked at today's first results pages outside the repository, through a sub-agent web search (unranked lists) of eight local decision queries: adult day care Evanston IL; respite care Evanston; memory care Skokie IL; assisted living Wilmette; senior home care Evanston cost; nursing home Medicaid Evanston; senior living Glenview IL; and the site's own name. Findings: none of the eight has an independent sourced explainer, and the site appears for none of them, including its own name in that tool. The weakest pag…",
      "marker": null
     },
     "retrospective": {
@@ -54726,6 +54725,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T16:30Z",
+     "run": "cse_014eaiSfCfhphfWA3pzJfmqU",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:300"
+     ],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "result": "Lens local-seo, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I looked at today's first results pages outside the repository, through a sub-agent web search (unranked lists) of eight local decision queries: adult day care Evanston IL; respite care Evanston; memory care Skokie IL; assisted living Wilmette; senior home care Evanston cost; nursing home Medicaid Evanston; senior living Glenview IL; and the site's own name. Findings: none of the eight has an independent sourced explainer, and the site appears for none of them, including its own name in that tool. The weakest pages for a family are: (1) senior home care Evanston cost. Caring.com says \"Care cost data for Evanston was not available, so data for the closest city, Chicago, was used\"; the rest are a thin pages.dev range and care.com hourly rates. The only sourced regional figure is blocked by the open CareScout-host decision (ACQ-890). (2) nursing home Medicaid Evanston. Directories contradict each other on income limits, and no HFS or IDoA page appears. Our nursing-homes-evanston page already covers Medicaid (12 mentions, a link to illinois-medicaid-long-term-care), but its title targets Medicare. (3) respite and adult day care Evanston. These are agency marketing pages and marketplaces. Our respite page (position 13.8) was changed 11 Dec and waits on PJ20's 16 Dec read; the adult-day guide's Evanston section dates from 30 Nov. Built: PR #300, a link from nursing-homes-evanston (the local page for the long-stay decision) to the bed-hold guide corrected today in PR #299; the build changes one page, and every suite passes. The page-level changes were held back because: - Seven \"New guide\" PRs were created today, so the three-a-day cap is used. - The nursing-homes-evanston title and the adult-day Evanston section are inside the 28-day window for changed elements. - The city's dementia-friendly resource URL from the search was a 404 when fetched, and the Evanston Public Library community-organizations directory that search engines still list for adult day, respite and senior queries is still a 404 (dropped 11 Dec in pj23-directory-map; no new evidence), so there is no listing-ask target. Next: on or after 27 Dec, when the window ends, a title and description for nursing-homes-evanston that name Medicaid for \"nursing home Medicaid Evanston\". When ACQ-890 is answered, an Evanston home-care cost line. Second candidate tried in this sprint: add \"where to apply\" to nursing-homes-evanston's long-stay Medicaid section, for \"nursing home Medicaid Evanston\". HFS's LTC provider page (hfs.illinois.gov/medicalproviders/ltss/ltc.html, opened 13 Dec) says: \"Applicants apply through the local DHS Family Community Resource Center (FCRC).\" But no official page that was opened names the FCRC serving Evanston. The IDHS office locator is a form: its office pages returned 503 to a sub-agent and only the search form here, and officeid 2562 is a YWCA partner-abuse entry. A search snippet names a Northern FCRC in Skokie, but it is unverified. Nothing built: no sentence ships without an official source. Reopen when the IDHS locator answers a Cook/60201 search (step for a later local-seo sprint)."
+    },
     {
      "utc": "2026-12-13T16:01Z",
      "run": "cse_014eaiSawBS65DqZZsAqBxon",
@@ -55477,16 +55489,6 @@
      ],
      "beyond_cadence": true,
      "result": "Lens partners, 12 Dec 2026, beyond cadence: built the next asset of a live strategy. PJ18 (people whose own work moves when the family moves) stood at 11 of 15 sends with \"four more complete the fifteen\". A research agent read 15 North Shore move managers, organizers and estate-sale firms on their own sites today; 7 of the 9 reachable ones were already written to (domain hashes), one does not mention seniors, five are free-mail or forms needing a telephone number or CAPTCHA. Built: two one-question emails, no link, for Fri 18 Dec (em-1218m08 Paxem, em-1218m09 Altogether Organized; ops/proposals/pj18-move-firms-2026-12-12.md, growth.json, NEXT.md), pages and addresses re-read with curl, Gmail clear, disclosure and similarity checks PASS. PJ18 now 13 of 15 and the class's pool near Evanston is exhausted, so its kill rule will be read on 13. Number: replies from a person (about four in ten for the question frame), then passing-on and tagged visitors who could tour; read 24-28 Dec. 0 tour requests today."
-    },
-    {
-     "utc": "2026-12-12T01:14Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens channels, 12 Dec 2026: empty sprint, nothing built. Beyond cadence. Checked what the records already hold: town-group link posts are the only channel measured to bring visitors (about four a post), and NEXT.md already fills every open group slot to 26 Dec within the one-post-a-day and seven-in-seven caps; Rogers Park stays off (its checklist post fb-rp-1122 read 0 genuine visitors, its Medicare post was removed); new groups need joins on the owner's account. Press (PJ02) has its kill check on 14 Dec; directories (PJ23) wait for the operator's 12 Dec block; newsletters (PJ16) wait for replies 21-23 Dec. A language-press tip for PJ25 (Chicago's Korean-language papers) was considered and not built: PJ02's tip route is unread until 14 Dec, and the language page is not live yet. Proposed better question for this lens: which channel already sends a visitor who reaches a tour-path step (per cloud.json per_tag), and how do we get three more of that exact kind this week."
     }
    ],
    "lenses": [
@@ -55611,7 +55613,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T16:01Z",
+    "last_utc": "2026-12-13T16:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
