@@ -718,21 +718,6 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
-  },
-  {
-   "id": "ACQ-936",
-   "task": "Verify the corrections to assisted-living-come-and-go-illinois (commit 3be84f2 on PR #286)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-come-and-go-illinois:3be84f2",
-   "priority": 1,
-   "evidence": "correction commit",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T06:53Z"
   }
  ],
  "completed": [
@@ -24804,6 +24789,28 @@
     "ref": "ops/reviews/what-illinois-assisted-living-must-provide.md"
    },
    "done_utc": "2026-12-13T06:55Z"
+  },
+  {
+   "id": "ACQ-936",
+   "task": "Verify the corrections to assisted-living-come-and-go-illinois (commit 3be84f2 on PR #286)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-come-and-go-illinois:3be84f2",
+   "priority": 1,
+   "evidence": "correction commit",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T06:53Z",
+   "result": "A third independent reader (fresh agent in this session) checked commit 3be84f2 on PR #286: the only change, the pa_104_0191 source label, matches the Public Act (Section 5: Sections 10, 15, 75, 80, 90 and 95; Section 10: Nursing Home Care Act; effective 1 Jan 2026); quotecheck 32/32 FOUND. Corrections verified. The page qualifies for the next package (publish-ready after corrections, corrections verified). The same label is also shown on the live move-out guide, which the package will update.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-come-and-go-illinois.md"
+   },
+   "done_utc": "2026-12-13T06:55Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -24814,7 +24821,7 @@
   "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
   "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
  },
- "last_verified_action": "ACQ-937 done 2026-12-13T06:55Z: A second independent reader (fresh agent in this session) checked every sentence changed by 4cb17de on PR #287: the in-room meals correction and all five addit…",
+ "last_verified_action": "ACQ-936 done 2026-12-13T06:55Z: A third independent reader (fresh agent in this session) checked commit 3be84f2 on PR #286: the only change, the pa_104_0191 source label, matches the Public A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25830,10 +25837,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:55Z",
+   "utc": "2026-12-13T06:56Z",
    "since_utc": "2026-12-13T06:14Z",
    "stock_ready_start": 252,
-   "productive_min": 39,
+   "productive_min": 42,
    "deliverables": [
     "guide:PR #286 (63cce82)",
     "review_packet:ops/reviews/assisted-living-come-and-go-illinois.md",
@@ -25842,17 +25849,16 @@
     "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md",
     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
     "correction:PR #287 4cb17de",
-    "verification:ops/reviews/what-illinois-assisted-living-must-provide.md"
+    "verification:ops/reviews/what-illinois-assisted-living-must-provide.md",
+    "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
+    "lab:conversion built pr:287, pr:286"
    ],
    "time_s": {
-    "tasks": 2344,
-    "discovery": 156
+    "tasks": 2361,
+    "discovery": 156,
+    "lab": 0
    },
-   "mark_utc": "2026-12-13T06:55:40Z",
-   "current": {
-    "what": "ACQ-936",
-    "since_utc": "2026-12-13T06:53Z"
-   }
+   "mark_utc": "2026-12-13T06:55:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52535,10 +52541,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-12T14:03Z",
-     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
+     "last_utc": "2026-12-13T06:55Z",
+     "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
      "project": null,
-     "result": "Lens conversion, 12 Dec 2026, beyond cadence (third run today; the earlier two were empty or left the lens). BUILT: PR #280, the day's local-search improvement (none yet for Chicago date 12 Dec; #270 was 11 Dec evening). Looked outside this repository today (12 Dec 2026): the live site on an iPhone 13 profile (own beacons blocked, no ref tags) at the landings of the next three link posts (holiday-visit guide for hol-lf-1213/hol-nsh-1218b/hol-wnk-1222, Medicare guide for fb-wil-1208, VA caregiver guide for fb-wnk-1213) and the home page: 6-questions line at 1.5-2.5 screens, home first screen c…",
+     "result": "Lens conversion, 13 Dec 2026, beyond cadence. The lens's evidence has not changed since its three runs on 12 Dec (no Search Console read before about 16 Dec; no per-tag read due before this afternoon), so this sprint did not re-read it. I left the lens for a better step and built from evidence read outside this repository today. BUILT: PR #287, the guide what-illinois-assisted-living-must-provide (review PR against main; reader 1 publish-ready after corrections; one correction and five additions applied in 4cb17de; second reader: Corrections verified (ACQ-937)). Evidence: search autocomplete …",
      "marker": null
     },
     "competitors": {
@@ -52605,6 +52611,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T06:55Z",
+     "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:287",
+      "pr:286"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens conversion, 13 Dec 2026, beyond cadence. The lens's evidence has not changed since its three runs on 12 Dec (no Search Console read before about 16 Dec; no per-tag read due before this afternoon), so this sprint did not re-read it. I left the lens for a better step and built from evidence read outside this repository today. BUILT: PR #287, the guide what-illinois-assisted-living-must-provide (review PR against main; reader 1 publish-ready after corrections; one correction and five additions applied in 4cb17de; second reader: Corrections verified (ACQ-937)). Evidence: search autocomplete read 13 Dec 2026 ('what services are included in assisted living', 'what type of services does assisted living provide', 'senior living meals included', 'assisted living meal plans'); main and drafts had no page listing the six mandatory services. Candidates weighed: (1) mandatory services and extras: built; (2) move-in assessment and 'do I qualify': near-duplicate of the move-in timeline guide, dropped; (3) meal times alone: folded into (1); (4) a tour-question link to /#tour from the new come-and-go guide (PR #286): not built, because a tour link on a general page needs the employment disclosure (DISCLOSURE AND BRAND), which belongs to the supervising session; (5) the 295.4020 locked-entrances rule as a tour question: built into PR #286 by its reader's addition. Number it moves: decision-stage visitors from search who compare quotes, then the quote checklist and the six questions (assessment starts); read when Make's Search Console rows first show the page after publication; stop if it has no impressions 28 days after going live."
+    },
     {
      "utc": "2026-12-13T06:13Z",
      "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
@@ -53303,14 +53323,6 @@
      "added": 0,
      "project": null,
      "result": "Lens channels, 11 Dec 2026 (third run since 7 Dec). EMPTY SPRINT, said plainly: no new channel passed, nothing built. Numbers this was meant to move: genuine visitors who could tour and tour-form views (today per GROWTH-LOOP: 0 tour requests; link posts are the only source that has brought visitors in number). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md whole; planner/projects PJ01-PJ22; the channels lens log of 30 Nov, 7 Dec and 10 Dec; grep of ops/ for 40 channel classes; results pages for \"Evanston seniors December 2026 senior services\" (City Senior Services, Levy Center pages, the seniors-only Secretary of State facility at the Levy Center) and for driver rehabilitation programs near Evanston (Northwestern Medicine, Ascension Alexian Brothers, Rush, the Shirley Ryan AbilityLab LIFE Center list); northshore.org's driving program URL (now a 301 to a general Endeavor Health physiatry page); the live guide illinois-parent-unsafe-driving-family-report on main 6e57994. Candidates. (1) NEW: the day a parent stops driving (driver-rehabilitation evaluation programs, the seniors-only DMV at the Levy Center). DROP for now: hospital programs publish no outside-resource list and no non-form route; the nearest north-shore program page is gone (301); no Search Console query on driving evaluation; the driving guide is inside its 28-day window to 31 Dec (ACQ-527 already waits on it). Reopen if a driving-evaluation query appears in a Make read. (2) NEW: high-rise condominium buildings on Sheridan Road with many older owners (building newsletters, lobby boards). Same class as the condo and co-op associations row of the December pool; lobby boards need a person on site. Closed. (3) Sandwich-generation parents through District 65 and 202 PTA or family pages: DROP stands (D9, 22 Nov and the frontier answer since; staff elder care goes through a vendor EAP). (4) Evanston Public Library community organizations directory, seen in today's search: removed (404 recorded 4 Dec); nothing to join. (5) Disease-specific family groups (Parkinson's, stroke): DROP 4 Dec stands; no non-form route. Decision: nothing in this lens beats the live strategies; time goes to the next lens. BETTER QUESTION for this lens (three runs without a new channel; about 25 channel classes closed in the record): instead of \"which way has not been tried\", ask \"Of the town Facebook groups within ten miles whose rules allow link posts and that no post has reached yet, which has the most members and which holiday-visit or decision-stage hook fits it; build the next three post packets for ops/operator/NEXT.md and give each its own tag\", because link posts are the only channel with measured visitors (30 of 57 genuine visitors, 22 Nov to 10 Dec)."
-    },
-    {
-     "utc": "2026-12-11T15:43Z",
-     "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
-     "lens": "open-field",
-     "added": 1,
-     "project": "PJ22",
-     "result": "Lens open-field, 11 Dec 2026 (second run). A new strategy with its first test built. Transfer: the business that is in the house when the family starts to choose (the home-care agency) gets a page of its own interest to hand over. Read today: ops/GROWTH-LOOP.md idea bank; grep over ops/ and both build-guides.py files (no page on keeping a private caregiver after the move; DEMAND.md Open empty); results pages for 'can my mom keep her private caregiver after moving to assisted living' and for the Illinois code; 77 Ill. Adm. Code 295.2000, 295.4000, 295.4010 and 295.4020 on ilga.gov. Candidates: (1) the caregiver-comes-along page: BUILT as its first test, a DEMAND.md topic on drafts 6861489 for the 6 AM routine, project recorded with next step 13 Dec. (2) An Evanston-area cost answer: no citable metro figure (see seekers); watch. (3) The AARP/Alzheimer's Association Community Resource Finder: account needed; drop. (4) A forum question page fetched with a browser user agent: the second fetch was refused by the permission check and is not used as evidence; the DEMAND line rests on the results page and the code only. (5) Caregiver support groups: dropped class, not reopened. Number it moves: genuine visitors who could tour from agency hand-offs, then assessment starts and tour-form views; today 0 tour requests."
     }
    ],
    "lenses": [
@@ -53435,7 +53447,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T06:13Z",
+    "last_utc": "2026-12-13T06:55Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
