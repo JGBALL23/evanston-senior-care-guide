@@ -18450,14 +18450,16 @@ GUIDES = [
                 "there is a significant change in the resident&rsquo;s condition that "
                 "affects the establishment&rsquo;s ability to meet the resident&rsquo;s "
                 "needs. The requirements of subsection (c) of Section 80 shall then "
-                "apply.&rdquo; Those are the steps described below.</p>",
-                "<p>If your parent is terminally ill, Section 75(f) says subsection "
-                "(d) &ldquo;shall not apply to terminally ill residents who receive or "
+                "apply.&rdquo; That is the duty to try to resolve the problem, "
+                "described below.</p>",
+                "<p>If your parent is terminally ill, Section 75(f) says that Section "
+                "75(d), the move-out rule above, &ldquo;shall not apply to terminally ill residents who receive or "
                 "would qualify for hospice care&rdquo; when that care is coordinated "
                 "by a licensed hospice program or other licensed health care "
                 "professional employed by a licensed home health agency &ldquo;and the "
                 "establishment and all parties agree to the continued "
-                "residency.&rdquo; It applies only with that agreement. <a "
+                "residency.&rdquo; It applies only with that agreement, and it does not "
+                "mention the dementia-program tests in Section 150(c) and (d). <a "
                 "href=\"/guides/hospice-in-assisted-living-illinois/\">The hospice in "
                 "assisted living guide</a> explains it.</p>",
             ]),
@@ -18543,10 +18545,13 @@ GUIDES = [
                 "psychiatric hospital, and: &ldquo;If you&rsquo;re in a psychiatric "
                 "hospital (instead of a general hospital), Part A only pays for up "
                 "to 190 days of inpatient psychiatric hospital services during your "
-                "lifetime.&rdquo; For each benefit period, the page says: &ldquo;Days "
-                "1&ndash;60 : After you pay the $1,736 deductible ($1,776 in 2027), "
-                "you pay $0 each day.&rdquo; Those are Medicare&rsquo;s 2026 and 2027 "
-                "figures. If your parent is in a Medicare Advantage plan, "
+                "lifetime.&rdquo; If your parent has Original Medicare, the page says "
+                "that for each benefit period in 2026: &ldquo;Days 1&ndash;60: After "
+                "you pay the $1,736 deductible ($1,776 in 2027), you pay $0 each "
+                "day.&rdquo; Those are Original Medicare&rsquo;s 2026 and 2027 figures. "
+                "It adds: &ldquo;You also pay 20% of the Medicare-approved amount for "
+                "mental health services you get from providers while you&rsquo;re a "
+                "hospital inpatient.&rdquo; If your parent is in a Medicare Advantage plan, "
                 "ask the plan what it pays and which hospitals it uses.</p>",
             ]),
             ("Who can help, free", [
