@@ -22416,6 +22416,16 @@ def build_index():
               'parent needs more help \u2014 and every figure in them is read from a '
               'government or survey source and dated, so you can see how current it '
               'is.</p>\n'
+            # 13 Dec 2026 (ESCG worker): a State representative's seniors page
+            # credits "additional contacts adapted from the Evanston Senior
+            # Care Guide" and links this index, where the who-to-call page
+            # those contacts came from was the 49th card. Name it on the first
+            # screen, with its printable sheet.
+            + '<p class="topics__lead">Looking for local phone numbers? '
+              '<a href="/guides/evanston-who-to-call/">Who to call in Evanston '
+              'when a parent needs help</a> lists them, with a '
+              '<a href="/downloads/evanston-who-to-call.pdf">one-page printable '
+              'sheet</a>.</p>\n'
             + library_toolbar()
             + cards
             + '<p class="lib__more-wrap"><button type="button" '
