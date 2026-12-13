@@ -24562,10 +24562,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T05:06Z",
-  "event": "Make controller: completion of cse_014eaiSezGLa5UyZXFocJKSa",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off"
+  "utc": "2026-12-13T05:46Z",
+  "event": "Make controller: completion of cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+  "picked": "ACQ-923 done, ACQ-924 done, ACQ-925 done, ACQ-926 done",
+  "why": "Worked: new guide (keeping a private caregiver in assisted living) built, reviewed, corrected and verified as PR #284; new project PJ29 (camera law HB 4517) with DEMAND topic; efficiency proposal; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-926 done 2026-12-13T05:45Z: A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov p…",
  "last_stop": {
@@ -25582,31 +25582,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-   "utc": "2026-12-13T05:45Z",
-   "since_utc": "2026-12-13T05:07Z",
-   "stock_ready_start": 249,
-   "productive_min": 30,
-   "deliverables": [
-    "project:PJ29 found (lens assets)",
-    "project:PJ29 build",
-    "guide:pr:284 (275fdca)",
-    "project:PJ22 review",
-    "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md",
-    "correction:ba7ffa1 (PR #284)",
-    "verification:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
-   ],
-   "time_s": {
-    "lab": 250,
-    "projects": 45,
-    "tasks": 2039
-   },
-   "mark_utc": "2026-12-13T05:45:54Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
+    "start_utc": "2026-12-13T05:07Z",
+    "end_utc": "2026-12-13T05:46Z",
+    "launch": "completion of cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+    "time_by_kind": {
+     "lab": 4,
+     "projects": 1,
+     "tasks": 34,
+     "close": 0
+    },
+    "helper": {
+     "calls": 44,
+     "chars": 61102,
+     "status_calls": 3,
+     "status_chars": 49234,
+     "refused": 0
+    },
+    "outcome": "Worked: new guide (keeping a private caregiver in assisted living) built, reviewed, corrected and verified as PR #284; new project PJ29 (camera law HB 4517) with DEMAND topic; efficiency proposal; stopped: context-full; resume: next session at once",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-923 done, ACQ-924 done, ACQ-925 done, ACQ-926 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T06:24Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 28.0,
+    "productive_min": 30,
+    "deliverables": [
+     "project:PJ29 found (lens assets)",
+     "project:PJ29 build",
+     "guide:pr:284 (275fdca)",
+     "project:PJ22 review",
+     "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md",
+     "correction:ba7ffa1 (PR #284)",
+     "verification:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85k-character procedure read, a 26k first status, and five sub-agent reports (builder x3, reader x2). Lens operations: efficiency read, proposal ops/improve/proposals/2026-12-13-status-first-call.md. Lab: assets lens (beyond cadence) left for a better idea found outside: HB 4517 camera right -> PJ29 + DEMAND topic drafts b8e5e03; dropped PA 104-0778 (facility duty), watched the ALSHA standards update (no allowed-host source), title question not repeated (tests running), discharge printable dropped (no route, class used up). Build: PJ22 caregiver topic open >30h; drafts gate lacks ilga.gov, so built as review PR #284 against main per ACQ-525; reviewed, 2 scope defects + 5 addi…",
+    "resume_when": "now: lens competitors due; 12:00Z package cut (include PR #284); 14 Dec 12:00Z PJ29 check",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": "PJ29"
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "stock": {
+     "ready_start": 249,
+     "ready_end": 249,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "project:PJ29"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens competitors",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
     "start_utc": "2026-12-13T04:42Z",
@@ -30998,60 +31076,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScE7CPJLMmCYZ4WpV8",
-    "start_utc": "2026-12-09T09:42Z",
-    "end_utc": "2026-12-09T09:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: planned demand and search (+0 each) and swept demand-questions (+0); stopped: no-worthwhile-work; resume: ACQ-728 at 11:00Z or monitor 13:14Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T11:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand plan: 8 suggestion probes, all covered (+0, cooling to 10 Dec 09:43Z); search plan: sitemap crawl 86 URLs clean, no new Search Console read beyond 2 Dec (+0, cooling to 11 Dec 09:43Z); sweep demand-questions +0; other lanes cooling (build/publish 17:50Z, technical 11 Dec, conversion 12 Dec, distribution 11 Dec, partnerships 11 Dec); fallback resting to 12 Dec 01:46Z; frontier not due; no project step due; package cut done today; monitor not due until 13:14Z; Make GSC read 2 Dec already recorded",
-    "resume_when": "ACQ-728 due 11:00Z; monitor 13:14Z; build/publish sweeps 17:50Z; a new Search Console read from Make",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T05:06Z",
+   "written_utc": "2026-12-13T05:46Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -31117,7 +31145,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: stock for 17 Dec (short by 38; adult day used up 13 Dec, along with employer benefits desk, library and care manager), the open-field lens, sweeps asset-gaps, live-accuracy, operator-next, planning for build and publish. Publish batch #279 now holds 2 guides for the 12:00Z package cut. Waiting on the supervising session: PR #283 and the Skokie sheet source-host decision (ACQ-914).",
+  "next_discovery": "Next: lens competitors (due), stock after 07:59Z, sweep search-console 06:49Z, the 12:00Z package cut (PR #284 is ready: caregiver guide reviewed and corrections verified), PJ29 check 14 Dec 12:00Z (camera topic on DEMAND Open for the routine).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
