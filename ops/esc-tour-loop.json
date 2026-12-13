@@ -26330,10 +26330,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T16:57Z",
-  "event": "Make controller: completion of cse_014eaiSc4dgHgdNiV2avmWj9",
-  "picked": "none (no ready task; lab sprint seekers recorded empty)",
-  "why": "Worked: seekers lab sprint (live landing walk, IDHS office lookup, news and threads, hol-lf-1213 first loads) found nothing to build; stopped: context-full; resume: next session takes lens open-field"
+  "utc": "2026-12-13T17:03Z",
+  "event": "Make controller: completion of cse_014eaiSarzAFrscWo9RCjS3S",
+  "picked": "ACQ-999 done",
+  "why": "Worked: open-field sprint dropped llms.txt on evidence and audited the page AI agents read most (holds); retrospective parked PJ16 (21 live); stopped: context-full; resume: next lens experiments"
  },
  "last_verified_action": "ACQ-999 done 2026-12-13T17:02Z: Live accuracy audit of medicare-guide-model-dementia-care, the page AI agents fetched most in the 24 h to 13 Dec 17:00Z (19 of 234 ai-agent requests). Quotatio…",
  "last_stop": {
@@ -27352,28 +27352,111 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdKqWEmT4je1tow92e",
-   "utc": "2026-12-13T17:03Z",
-   "since_utc": "2026-12-13T16:58Z",
-   "stock_ready_start": 265,
-   "productive_min": 4,
-   "deliverables": [
-    "audit:ops/reviews/live/medicare-guide-model-dementia-care.md",
-    "lab:open-field built task:ACQ-999",
-    "project:PJ16 measure",
-    "lab:retrospective built packet:ops/research/retrospective-2026-12-13-evening.md"
-   ],
-   "time_s": {
-    "tasks": 275,
-    "lab": 20,
-    "projects": 47
-   },
-   "mark_utc": "2026-12-13T17:03:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdKqWEmT4je1tow92e",
+    "start_utc": "2026-12-13T16:58Z",
+    "end_utc": "2026-12-13T17:03Z",
+    "launch": "completion of cse_014eaiSarzAFrscWo9RCjS3S",
+    "time_by_kind": {
+     "tasks": 5,
+     "lab": 0,
+     "projects": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 71819,
+     "status_calls": 3,
+     "status_chars": 67878,
+     "refused": 2
+    },
+    "outcome": "Worked: open-field sprint dropped llms.txt on evidence and audited the page AI agents read most (holds); retrospective parked PJ16 (21 live); stopped: context-full; resume: next lens experiments",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-999 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.5,
+    "budget_used_hours_7d": 33.8,
+    "productive_min": 4,
+    "deliverables": [
+     "audit:ops/reviews/live/medicare-guide-model-dementia-care.md",
+     "lab:open-field built task:ACQ-999",
+     "project:PJ16 measure",
+     "lab:retrospective built packet:ops/research/retrospective-2026-12-13-evening.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Lab open-field: llms.txt transfer researched (llmstxt.org, Google 2 Jun 2026, Ahrefs 15 Jun 2026, curl of 9 sites, Netlify 24 h logs) and dropped; built ACQ-999 live audit of medicare-guide-model-dementia-care (27/27 quotes, 0 scope defects, holds). Lab retrospective: 21 live, PJ16 parked, file ops/research/retrospective-2026-12-13-evening.md. Not taken: lens experiments (next). Package done today; no ready task; monitor not due (next 00:02Z); frontier not due. filled by: the 85,000-character procedure, the full status with addenda and methods, project and lab logs, the 41,000-character quotation-check output and Netlify request logs.",
+    "resume_when": "now: the next session takes lens experiments; reads due 13 Dec 22:15Z (fb-nsh-1210), 14 Dec 12:00Z (PJ29, PJ30)",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/retrospective-2026-12-13-evening.md",
+      "task:ACQ-999"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSarzAFrscWo9RCjS3S",
     "start_utc": "2026-12-13T16:47Z",
@@ -33709,60 +33792,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeVk6fixxbJX3y2RAq",
-    "start_utc": "2026-12-10T11:27Z",
-    "end_utc": "2026-12-10T11:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: demand plan +1 (ACQ-814 Medicaid and prepaid funeral), build held for unreadable sources; stopped: no-worthwhile-work; resume: monitor 13:01Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-814 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 61,
-    "next_due_utc": "2026-12-10T13:01Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.3,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand lane planned twice (39 probes; +1, then +0, cooling to 11 Dec 11:30Z); sweep demand-questions +0 (same evidence); monitor not due (last 01:01Z, next 13:01Z); 9 Dec Search Console read already recorded; package cut done today; frontier not due (none open); backlog discovery resting until 12 Dec 01:46Z; no project step or discovery lens due; other lanes not plannable (cooling); ACQ-814 build blocked: dhs.state.il.us 503, ilga.gov TLS/403, only a stale 2012 HFS rule readable",
-    "resume_when": "monitor due 2026-12-10T13:01Z; project step 14:00Z; ACQ-515/ACQ-522 15:00Z; ACQ-814 retry after 2026-12-11T13:30Z",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T16:57Z",
+   "written_utc": "2026-12-13T17:03Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -58440,5 +58473,5 @@
    ]
   }
  },
- "next_discovery": "Next: lens seekers with a fresh context, then lenses operations and open-field from 19:42Z; PJ03 read about 22:15Z; ACQ-998 (younger-onset dementia guide) builds from 15 Dec 00:00Z unless the 6 AM routine writes it on 14 Dec. Waiting on Joseph: ACQ-890 (CareScout host) and ACQ-914 (Skokie sheet hosts) in the package."
+ "next_discovery": "Next: lab lens experiments and backlog discovery (a session can start now); reads due 13 Dec 22:15Z (fb-nsh-1210) and 14 Dec 12:00Z (PJ29, PJ30); package cut 14 Dec 12:00Z. Waiting on Joseph: decisions A (phone number) and B (CareScout host)."
 }
