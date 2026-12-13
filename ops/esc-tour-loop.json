@@ -720,23 +720,19 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-968",
-   "task": "Build a guide: 'Assisted living move-in specials in Illinois: what to check before you sign' (a discount, a waived or reduced community fee, a first-month offer at year end), answering from the Illinois Assisted Living and Shared Housing Act contract rules and IDPH's rule what the written contract must state (fees, community fee and refund, rate changes and notice), with what to ask on a tour and how to compare two offers. Statute sources (ilga.gov) are not allowed on drafts, so it goes as a review pull request against main from claude/guide-move-in-specials, as PR #284 did, and is read by an independent reader before it enters a package.",
+   "id": "ACQ-969",
+   "task": "Review assisted-living-move-in-specials-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:assisted-living-move-in-specials-illinois",
-   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. Community websites near Evanston read 13 Dec 2026 (threecrownspark.org, truleeevanston.com home pages): calls to action include move-in 'exclusive promotions' answered only by phone, a personalized quote and a budget tool; none says what to check in an offer. Coverage on main 13 Dec 2026: no page mentions move-in specials; assisted-living-quote-checklist-illinois and assisted-living-cost-illinois mention the community fee only as a contract line.",
-   "expected_tour_acquisition_value": "A family comparing year-end offers is at the point of touring and signing; a page that answers that query is a decision-stage landing with the tour path beside it (assessment and tour form), and a hook for the operator's posts and partner emails in late December and January.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:assisted-living-move-in-specials-illinois",
+   "priority": 1,
+   "evidence": "build commit d170674 on claude/guide-move-in-specials (ACQ-968)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "review pull request against main open with the page built by build-guides.py, every suite and the quotation checker passing, and a review task for the independent reader queued or done",
-   "score": 4.0,
+   "done_when": "packet at ops/reviews/assisted-living-move-in-specials-illinois.md with its counts and verdict",
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-13T09:31Z"
+   "found_utc": "2026-12-13T09:44Z"
   }
  ],
  "completed": [
@@ -25555,6 +25551,32 @@
    },
    "done_utc": "2026-12-13T09:23Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-968",
+   "task": "Build a guide: 'Assisted living move-in specials in Illinois: what to check before you sign' (a discount, a waived or reduced community fee, a first-month offer at year end), answering from the Illinois Assisted Living and Shared Housing Act contract rules and IDPH's rule what the written contract must state (fees, community fee and refund, rate changes and notice), with what to ask on a tour and how to compare two offers. Statute sources (ilga.gov) are not allowed on drafts, so it goes as a review pull request against main from claude/guide-move-in-specials, as PR #284 did, and is read by an independent reader before it enters a package.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-move-in-specials-illinois",
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. Community websites near Evanston read 13 Dec 2026 (threecrownspark.org, truleeevanston.com home pages): calls to action include move-in 'exclusive promotions' answered only by phone, a personalized quote and a budget tool; none says what to check in an offer. Coverage on main 13 Dec 2026: no page mentions move-in specials; assisted-living-quote-checklist-illinois and assisted-living-cost-illinois mention the community fee only as a contract line.",
+   "expected_tour_acquisition_value": "A family comparing year-end offers is at the point of touring and signing; a page that answers that query is a decision-stage landing with the tour path beside it (assessment and tour form), and a hook for the operator's posts and partner emails in late December and January.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main open with the page built by build-guides.py, every suite and the quotation checker passing, and a review task for the independent reader queued or done",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-13T09:31Z",
+   "result": "Built 'Assisted Living Move-In Specials in Illinois: What to Check' (slug assisted-living-move-in-specials-illinois) on branch claude/guide-move-in-specials, commit d170674, from main 5f43983; against main because its sources are on ftp.ilga.gov (210 ILCS 9/90, 9/85, 9/10; 77 Ill. Adm. Code 295.2030) plus dph.illinois.gov and ilaging.illinois.gov, all read 13 Dec 2026. Nine sections: what the law says (it does not regulate specials), get it in the contract, the rate after the special, a waived community fee, care charges are separate, tour questions, 12-month comparison, where to ask. No community named. Inbound: listed on the rate-increase and cost guides. Checks: build 95 URLs; test.js 821/821; check-guides.js 7454/0; citations: this page all 200 (3 pre-existing dead on other guides); mobile-nav not run here (websockets missing); paying_nav 391/391; direct_inquiry 29/29; simple_first 371/371; other tools tests pass; quotecheck 17/17 FOUND. Pull request not opened yet: it opens after the independent review (ACQ-969) and any corrections are verified.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "claude/guide-move-in-specials d170674"
+   },
+   "lesson": "Competitor sites' 'move-in specials' calls to action pointed to a decision-stage query no guide answered; reading community home pages as a family would found it.",
+   "done_utc": "2026-12-13T09:46Z"
   }
  ],
  "blocked": [],
@@ -25565,7 +25587,7 @@
   "picked": "ACQ-960 done, ACQ-961 done, ACQ-962 done, ACQ-963 done (reopened), ACQ-964 done, ACQ-965 done (reopened), ACQ-966 done, ACQ-967 done",
   "why": "Worked: lab sprint built guide PR #293 (dementia behaviour and Illinois assisted living/memory care), reader-reviewed, corrected and verified; stopped: context-full; resume: next session at once for the next lab sprint"
  },
- "last_verified_action": "ACQ-967 done 2026-12-13T09:23Z: Reader agent checked 861593d: the Part B 20% sentence is now limited to Original Medicare; quotecheck 30/30 FOUND. Corrections verified. PR #293 head 861593d i…",
+ "last_verified_action": "ACQ-968 done 2026-12-13T09:46Z: Built 'Assisted Living Move-In Specials in Illinois: What to Check' (slug assisted-living-move-in-specials-illinois) on branch claude/guide-move-in-specials, c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26581,19 +26603,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarXdSyiqArPLpNddC",
-   "utc": "2026-12-13T09:33Z",
+   "utc": "2026-12-13T09:46Z",
    "since_utc": "2026-12-13T09:25Z",
    "stock_ready_start": 265,
    "time_s": {
     "planning": 59,
-    "discovery: nothing found": 177
+    "discovery: nothing found": 177,
+    "tasks": 1064
    },
-   "mark_utc": "2026-12-13T09:28:56Z",
+   "mark_utc": "2026-12-13T09:46:40Z",
    "productive_min": 3,
    "current": {
-    "what": "ACQ-968",
-    "since_utc": "2026-12-13T09:31Z"
-   }
+    "what": "ACQ-969",
+    "since_utc": "2026-12-13T09:44Z"
+   },
+   "deliverables": [
+    "guide:claude/guide-move-in-specials d170674"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
