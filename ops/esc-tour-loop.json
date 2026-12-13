@@ -26395,10 +26395,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T18:09Z",
-  "event": "Make controller: completion of cse_014eaiSfFwf5yMMzYTouRv5p",
-  "picked": "project:PJ22 step waiting (resume 17 Dec 15:10Z)",
-  "why": "Worked: PJ22 next step (verified 1 Jan 2027 paragraph for agency follow-ups, gated on live page); assumptions 9 and 16 read; stopped: context-full; resume: next session takes lens assumptions"
+  "utc": "2026-12-13T18:15Z",
+  "event": "Make controller: completion of cse_014eaiSeWhdrGLWC6dWaeVrR",
+  "picked": "lab:assumptions built packet",
+  "why": "Worked: lab assumption 10 tested (winter is the inquiry surge, not quiet; 24 Dec-8 Jan treated as peak); stopped: context-full; resume: next session takes lens channels or operations"
  },
  "last_verified_action": "ACQ-1002 done 2026-12-13T18:02Z: Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666…",
  "last_stop": {
@@ -27417,23 +27417,101 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc2m58R243E49cB73K",
-   "utc": "2026-12-13T18:14Z",
-   "since_utc": "2026-12-13T18:10Z",
-   "stock_ready_start": 265,
-   "productive_min": 1,
-   "deliverables": [
-    "lab:assumptions built packet:ops/research/assumption-winter-quiet-2026-12-13.md"
-   ],
-   "time_s": {
-    "lab": 251
-   },
-   "mark_utc": "2026-12-13T18:14:11Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc2m58R243E49cB73K",
+    "start_utc": "2026-12-13T18:10Z",
+    "end_utc": "2026-12-13T18:15Z",
+    "launch": "completion of cse_014eaiSeWhdrGLWC6dWaeVrR",
+    "time_by_kind": {
+     "lab": 4,
+     "close": 2
+    },
+    "helper": {
+     "calls": 11,
+     "chars": 41260,
+     "status_calls": 2,
+     "status_chars": 39317,
+     "refused": 1
+    },
+    "outcome": "Worked: lab assumption 10 tested (winter is the inquiry surge, not quiet; 24 Dec-8 Jan treated as peak); stopped: context-full; resume: next session takes lens channels or operations",
+    "done": 1,
+    "changed": 2,
+    "tasks": "lab:assumptions built packet",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 33.2,
+    "productive_min": 1,
+    "deliverables": [
+     "lab:assumptions built packet:ops/research/assumption-winter-quiet-2026-12-13.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure, two status reads, addenda and lab rules, two research sub-agent reports. Done: lens assumptions (assumption 10, Further 8 Dec 2025 data re-read; research note and GROWTH-LOOP rewrite). Lens channels: outside look found only RoundTable/Evanston Now news pitches, already pitched 28 Nov (PJ02, read 14 Dec); not recorded (under 10 minutes by helper clock). Projects: all 20 live wait on dated reads (earliest PJ03 22:15Z). Package cut done today; no ready task; stock at 265.",
+    "resume_when": "now: next session takes lens channels (suggested question: one answering organisation's own family channel for January) or operations at 19:42Z",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/assumption-winter-quiet-2026-12-13.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens channels",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeWhdrGLWC6dWaeVrR",
     "start_utc": "2026-12-13T18:03Z",
@@ -33869,92 +33947,10 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-    "start_utc": "2026-12-10T17:34Z",
-    "end_utc": "2026-12-10T17:43Z",
-    "launch": "completion of cse_014eaiScvqeZQZAHyVC7tviE",
-    "outcome": "Worked: 5 discovery lenses (conversion, competitors, markets, experiments, local-seo); ops/experiments.md started; PJ13 found: Bing has no page of the site, IndexNow submission prepared for the supervisor; stopped: project found, rest left to next session; resume: retrospective lens",
-    "done": 0,
-    "changed": 6,
-    "tasks": "discover:conversion none; discover:competitors none; discover:markets none; discover:experiments register; discover:local-seo PJ13; PJ13 step 1 done (waiting on supervisor)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-10T20:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.0,
-    "budget_used_hours_7d": 10.7,
-    "productive_min": 9,
-    "deliverables": [
-     "discovery:conversion no project",
-     "discovery:competitors no project",
-     "discovery:markets no project",
-     "discovery:experiments no project",
-     "project:PJ13 found (lens local-seo)",
-     "project:PJ13 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "conversion: 38 genuine visitors 26 Nov-10 Dec followed, 2-4 plausibly local and near a decision, largest loss is who arrives (PJ03/06/08/12), path faults already fixed (#155, #254), form is the owner's; competitors: directories hold every local page, town pages blocked by citation hosts and no demand; markets: Skokie runs its own senior referral office, other groups have guides; experiments: 9 running, none due before 11 Dec, register built; local-seo: PJ13 (Bing). Not taken: retrospective lens (procedure: after a project is found the remaining lenses go to the next session); ready queue empty; planning and sweeps cooling to 11 Dec 05:07Z; frontier and backlog fallback resting to 12 Dec 01:…",
-    "resume_when": "retrospective lens in the next session; PJ13 after the supervisor's IndexNow submission (not before 11 Dec 18:00Z); X02 read 11 Dec, X09 read 12 Dec; package cut 11 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": "PJ13"
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      },
-      {
-       "lens": "markets",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "project discovery: lens retrospective"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T18:09Z",
+   "written_utc": "2026-12-13T18:15Z",
    "eligible_now": 2,
    "next_due": [
     {
