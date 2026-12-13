@@ -25494,22 +25494,19 @@
    "time_s": {
     "stock: nothing found": 649,
     "stock": 373,
-    "projects": 189,
+    "projects": 285,
     "lab": 125
    },
-   "mark_utc": "2026-12-13T05:04:16Z",
+   "mark_utc": "2026-12-13T05:05:52Z",
    "stock_ready_last": 247,
    "deliverables": [
     "stock:financial and tax +1 (ready 247 of 250)",
     "project:PJ12 investigate",
     "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md",
-    "lab:calendar built packet:ops/operator/NEXT.md"
+    "lab:calendar built packet:ops/operator/NEXT.md",
+    "project:PJ28 publish"
    ],
-   "productive_min": 5,
-   "current": {
-    "what": "project:PJ28",
-    "since_utc": "2026-12-13T05:05Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -51803,7 +51800,7 @@
     "metric": "Genuine visitors to the new guide after it is live, by source; its tour-path steps (assessment starts, tour-form views, tour requests); Search Console impressions for its queries in Make's weekly read. Baseline 0 (page not built).",
     "why": "12 Dec 2026: Census ACS 2020-2024 table B09020 for Evanston city (Census Reporter): 5,042 of 14,153 residents 65+ live alone (36%). Web results 12 Dec 2026 for a solo ager's question (who signs, power of attorney, emergency contact, Illinois): national magazines and Illinois Legal Aid Online's power-of-attorney pages; a 2025 Society of Actuaries survey of solo agers (37% have a medical power of attorney, 31% a financial one); no Illinois or Evanston page answers the senior-living decision for someone without family. No guide on main or drafts and no record in this repository covers the segment (parent-living-alone-lonely-illinois is written for the adult child about loneliness). Unlike every other segment here the reader is the person who tours.",
     "plan": "1 Build the guide on drafts under ROUTINE.md (ACQ-901), independent reader, corrections verified. 2 It enters the next publish batch once its packet is verified. 3 When live: IndexNow and a Search Console request via NEXT.md OTHER; a one-question email (ask, don't offer) to the offices that meet older adults living alone (senior centre, township and Area Agency on Aging lines already in the record are checked by domain hash first) only after the page is live. 4 Read visitors and tags 28 days after it is live.",
-    "next_step": "13 Dec package cut ports the page into the publish batch; when live, IndexNow and a Search Console request via NEXT.md OTHER, then the one-question emails",
+    "next_step": "Next: the day the page answers 200 live, prepare the one-question emails to offices that meet older adults living alone (domain-hash check first; most senior centre, township and AAA lines are already in the record, so the new targets are organisations not yet written to)",
     "kill_when": "Eight weeks after the page is live with fewer than 5 genuine visitors and no Search Console query naming the situation: record why and stop.",
     "id": "PJ28",
     "status": "waiting",
@@ -51822,11 +51819,17 @@
       "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
       "result": "12 Dec 2026: review (ACQ-902, publish-ready after corrections), corrections and all four additions in one commit (d7da318, ACQ-903), verified by a second independent reader (ACQ-904, Corrections verified). The page qualifies for the publish batch at the 13 Dec package cut.",
       "stage": "publish"
+     },
+     {
+      "utc": "2026-12-13T05:05Z",
+      "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+      "result": "Built the go-live hand-off: NEXT.md section 4 entry (IndexNow for the three batch #279 URLs, Search Console requests for the solo-ager and talk-to-parent guides, as for package #263). Confirmed the page is already ported into publish batch #279 (open, mergeable clean; packet Corrections verified 12 Dec; quotecheck 29/29; all suites pass on the batch), which today's package cut carries.",
+      "stage": "publish"
      }
     ],
     "lens": "markets",
-    "not_before_utc": "2026-12-13T05:00Z",
-    "updated_utc": "2026-12-12T14:18Z"
+    "not_before_utc": "2026-12-14T12:00Z",
+    "updated_utc": "2026-12-13T05:05Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
