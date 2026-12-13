@@ -18519,7 +18519,7 @@ GUIDES = [
                 "give?</li>"
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
-                "compared side by side.</p>",
+                "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels of "
@@ -19205,7 +19205,7 @@ GUIDES = [
                 "caregiver at a time, and does our aide count?</li>"
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
-                "compared side by side.</p>",
+                "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
@@ -19766,7 +19766,7 @@ GUIDES = [
                 "where our parent would feel welcome?</li>"
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
-                "compared side by side. A community&rsquo;s answers are its own; "
+                "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column. A community&rsquo;s answers are its own; "
                 "this guide does not name, rate or recommend any community.</p>",
             ]),
             ("Where this fits with the rest of this site", [
@@ -20132,7 +20132,7 @@ GUIDES = [
                 "Disclosure Act?</li>"
                 "</ul>",
                 "<p>Ask every program the same questions, so the answers can be "
-                "compared side by side. <a "
+                "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column. <a "
                 "href=\"/guides/illinois-memory-care-assisted-living/\">The memory "
                 "care guide</a> explains the training and disclosure Illinois "
                 "requires.</p>",
@@ -20202,7 +20202,7 @@ GUIDES = [
                 "to the one or two you liked best, ideally at a meal. That spares "
                 "your parent a string of tours, and your parent&rsquo;s own view of "
                 "the place counts most. Ask every community the same questions, "
-                "so you can compare the answers at home.</p>",
+                "so you can compare the answers at home. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column.</p>",
             ]),
             ("Book the doctor&rsquo;s assessment before you leave", [
                 "<p>Illinois law requires a comprehensive assessment before a "
@@ -20512,7 +20512,7 @@ GUIDES = [
                 "would you give?</li>"
                 "</ul>",
                 "<p>Ask every community the same questions, so the answers can be "
-                "compared side by side. <a "
+                "compared side by side. <a href=\"/downloads/senior-living-tour-checklist.pdf\">The printable tour checklist</a> gives each of up to three communities its own column. <a "
                 "href=\"/guides/assisted-living-medication-help-illinois/\">The "
                 "medication guide</a> explains what Illinois allows assisted living "
                 "staff to do with medications.</p>",
