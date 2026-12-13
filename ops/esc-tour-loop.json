@@ -25678,10 +25678,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T10:52Z",
-  "event": "Make controller: completion of cse_014eaiSarXdSyiqArPLpNddC",
-  "picked": "ACQ-971 done, ACQ-973 done",
-  "why": "Worked: pay plan round 1 fixed and verified on PR #283 (3aef8d1), all suites green; stopped: context-full; resume: next session takes the strategy lab (lens objectives)"
+  "utc": "2026-12-13T10:58Z",
+  "event": "Make controller: completion of cse_014eaiSd9vT54Rsbjvu1yjzW",
+  "picked": "none",
+  "why": "Worked: lab objectives sprint built the Q1-2 town coverage decision (Skokie first via ACQ-914); stopped: context-full; resume: 12:00Z package cut"
  },
  "last_verified_action": "ACQ-971 done 2026-12-13T10:51Z: Round 1 of the supervising review fixed on PR #283 (claude/pay-plan b5e9e21, ac0eaa1, 3aef8d1): M1 names and gists; M2 one option open, later calls as rows, si…",
  "last_stop": {
@@ -26698,23 +26698,101 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeyXw1psfaWiXYjuAx",
-   "utc": "2026-12-13T10:56Z",
-   "since_utc": "2026-12-13T10:53Z",
-   "stock_ready_start": 265,
-   "productive_min": 2,
-   "deliverables": [
-    "lab:objectives built packet:ops/research/town-coverage-2026-12-13.md"
-   ],
-   "time_s": {
-    "lab": 209
-   },
-   "mark_utc": "2026-12-13T10:56:29Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeyXw1psfaWiXYjuAx",
+    "start_utc": "2026-12-13T10:53Z",
+    "end_utc": "2026-12-13T10:58Z",
+    "launch": "completion of cse_014eaiSd9vT54Rsbjvu1yjzW",
+    "time_by_kind": {
+     "lab": 3,
+     "close": 2
+    },
+    "helper": {
+     "calls": 12,
+     "chars": 56063,
+     "status_calls": 2,
+     "status_chars": 37377,
+     "refused": 1
+    },
+    "outcome": "Worked: lab objectives sprint built the Q1-2 town coverage decision (Skokie first via ACQ-914); stopped: context-full; resume: 12:00Z package cut",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T11:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 31.5,
+    "productive_min": 2,
+    "deliverables": [
+     "lab:objectives built packet:ops/research/town-coverage-2026-12-13.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: procedure (85,000 chars), first status (27,000), town research agent report, GROWTH-LOOP sections, PJ/strategy/scoreboard reads. Checked: ready none; package not due until 12:00Z; stock not due (265 ready); no project step due. Lab objectives: built ops/research/town-coverage-2026-12-13.md. Lab search-demand (beyond cadence): near-top-10 pages (care-facility-complaint, supportive living, look-back, elder abuse, Medicaid LTC, FIDE SNP) all retitled within 28 days (package #274), next Make read about 16 Dec: no step. Calculator next step already named (6 questions); a change there is a conversion test (30-visitor rule). PJ17 January posts already banked (rate-nsh-0105, rate-wil-011…",
+    "resume_when": "12:00Z daily package cut and operating window; Make Search Console read about 16 Dec; ACQ-914 citation-host decision",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/town-coverage-2026-12-13.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens search-demand",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd9vT54Rsbjvu1yjzW",
     "start_utc": "2026-12-13T10:05Z",
@@ -32683,71 +32761,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSebKSxU92fsHNTFeKD",
-    "start_utc": "2026-12-10T00:27Z",
-    "end_utc": "2026-12-10T00:46Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: partner-promised page changes in PR #251 (reader-verified), #247/#248/#249 rebuilt on the new main, 5 unsent texts reworded; stopped: no-worthwhile-work; resume: monitor 01:28Z, package cut 05:00Z",
-    "done": 10,
-    "changed": 14,
-    "tasks": "ACQ-799 done, ACQ-798 done, ACQ-800 done, ACQ-801..806 done (reader checks)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-10T01:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 9.7,
-    "productive_min": 5,
-    "deliverables": [
-     "site_change:PR #250, main ec06420a",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
-     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
-     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md",
-     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
-     "verification:ops/reviews/live/parent-living-alone-lonely-illinois.md",
-     "pr:PR #251",
-     "pr:PR #251",
-     "data:branches 247/248/249 rebuilt; ops/proposals/elected-offices-2026-12.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-799, ACQ-798, ACQ-800 all done. Readers: 6 verify tasks by agents in this session, two reopenings fixed and verified. Sweep channel-yield: +0, the next steps are already ready texts. Plan: not due (cooldown until 05:32Z). Fallback: resting until 12 Dec 01:46Z. Frontier: none open. Projects: none due. Project discovery: not due. Monitor: due 01:28Z, not yet. Package cut: window opens 05:00Z. Search Console read of 9 Dec already recorded. Daily floor, partners: 106 ready against 150. The 9 Dec Chicago pool pass (ACQ-797) named the blocker: candidates with only forms or staff addresses, or out of area. The residency lesson of 9 Dec narrows the pool further.",
-    "resume_when": "monitor due 2026-12-10T01:28Z; then the daily package cut at 05:00Z (PR #251 and the rebuilt #247/#248/#249 go in)",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T10:52Z",
+   "written_utc": "2026-12-13T10:58Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -57340,5 +57357,5 @@
    ]
   }
  },
- "next_discovery": "Strategy lab (lens objectives, beyond cadence) is due now; the daily package cut opens at 12:00Z. Pay plan PR #283 round 1 is fixed and verified, waiting for the supervising session; ACQ-890 and ACQ-914 wait on it too."
+ "next_discovery": "12:00Z: daily package cut, operating window and monitor; ACQ-822 ready then. Town coverage decided (ops/research/town-coverage-2026-12-13.md): Skokie sheet ACQ-914 waits on the supervisor citation-host decision; ACQ-890 waits for its lettered decision; search pages wait for the Make read about 16 Dec."
 }
