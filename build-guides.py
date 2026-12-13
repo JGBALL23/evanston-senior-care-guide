@@ -1252,6 +1252,14 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
     "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
+    # Mandatory services guide, 13 Dec 2026 (ESCG worker ACQ-931): IDPH's
+    # rules on mandatory services, food service and units, read on ftp.ilga.gov.
+    "iac_295_4020_mand": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4020 \u2014 Mandatory Services (Assisted Living and Shared Housing Establishment Code)',
+                          'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40200R.html'),
+    "iac_295_8000_food": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.8000 \u2014 Food Service (Assisted Living and Shared Housing Establishment Code)',
+                          'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950H80000R.html'),
+    "iac_295_9005_units": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.9005 \u2014 Units (Assisted Living and Shared Housing Establishment Code)',
+                           'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950I90050R.html'),
 }
 
 
@@ -18375,6 +18383,163 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "what-illinois-assisted-living-must-provide",
+        "bridge": ("What a community must include is one question; whether your "
+                   "parent needs assisted living, or more or less care than "
+                   "that, comes first."),
+        "reviewed": "2026-12-13",
+        "title": "What Must Every Illinois Assisted Living Provide?",
+        "h1": "What must every Illinois assisted living provide, and what can cost extra?",
+        "desc": ("The six services Illinois requires of every licensed assisted "
+                 "living, what the rules say about meals and the apartment, and "
+                 "how to spot the extras on a quote."),
+        "intent": "what services are included in assisted living",
+        "answer": ("Illinois law lists six &ldquo;mandatory services&rdquo; that "
+                   "every licensed assisted living and shared housing "
+                   "establishment must provide or arrange: &ldquo;3 meals per day "
+                   "available to the residents&rdquo;, housekeeping, personal "
+                   "laundry and linen, &ldquo;security provided 24 hours each "
+                   "day&rdquo;, an emergency call system available 24 hours a day, "
+                   "and &ldquo;assistance with activities of daily living as "
+                   "required by each resident&rdquo;. Anything else, such as "
+                   "medication help or a special diet, is optional, and the "
+                   "contract must list each extra service and its fee "
+                   "schedule. So compare quotes by asking which of these the base "
+                   "rate covers and what each extra costs."),
+        "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
+                        "iac_295_9005_units", "iac_295_2030", "ilcs_al_70_cur",
+                        "iac_295_200"),
+        "body": [
+            ("The six services every licensed assisted living must provide", [
+                "<p>Licensed assisted living and shared housing establishments "
+                "in Illinois are governed by the Assisted Living and Shared "
+                "Housing Act and by the Illinois Department of Public Health "
+                "rules in Part 295 of the Illinois Administrative Code. The "
+                "Act&rsquo;s definitions say that mandatory services &ldquo;include "
+                "the following&rdquo;:</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;3 meals per day available to the residents prepared "
+                "by the establishment or an outside contractor&rdquo;;</li>"
+                "<li>&ldquo;housekeeping services including, but not limited to, "
+                "vacuuming, dusting, and cleaning the resident's unit&rdquo;;</li>"
+                "<li>&ldquo;personal laundry and linen services available to the "
+                "residents provided or arranged for by the establishment&rdquo;;</li>"
+                "<li>&ldquo;security provided 24 hours each day including, but "
+                "not limited to, locked entrances or building or contract "
+                "security personnel&rdquo;;</li>"
+                "<li>&ldquo;an emergency communication response system, which is "
+                "a procedure in place 24 hours each day by which a resident can "
+                "notify building management, an emergency response vendor, or "
+                "others able to respond to his or her need for "
+                "assistance&rdquo;;</li>"
+                "<li>&ldquo;assistance with activities of daily living as "
+                "required by each resident&rdquo;.</li></ul>",
+                "<p>The Act defines activities of daily living as &ldquo;eating, "
+                "dressing, bathing, toileting, transferring, or personal "
+                "hygiene&rdquo;. IDPH&rsquo;s rule 295.4020 repeats the same six "
+                "and begins: &ldquo;Each establishment shall provide or arrange "
+                "for the following mandatory services&rdquo;.</p>",
+                "<p>These rules apply to licensed assisted living and shared "
+                "housing establishments. The definitions in Part 295 say that an "
+                "assisted living establishment does not mean &ldquo;A supportive "
+                "living facility as described in Section 5-5.01a of the Illinois "
+                "Public Aid Code&rdquo;, so a Supportive Living community follows "
+                "its own program rules, which this guide does not cover.</p>",
+            ]),
+            ("What the rules say about meals", [
+                "<p>IDPH&rsquo;s food service rule, Section 295.8000, applies "
+                "&ldquo;If food service is provided by the establishment or by "
+                "contract with a food service provider&rdquo;. It says "
+                "&ldquo;Meals shall be nutritionally balanced. The establishment "
+                "shall work with residents to accommodate residents' "
+                "preferences.&rdquo; and &ldquo;Menus shall be planned and made "
+                "available at least 48 hours in advance.&rdquo; It also says "
+                "&ldquo;Snacks, fruits and beverages shall be available to "
+                "residents. This may be met by vending machines, appliances in "
+                "the residents' rooms, or provision by the establishment.&rdquo;</p>",
+                "<p>Meals in the apartment are left to each community: &ldquo;The "
+                "establishment shall meet temporary needs for meals delivered to "
+                "residents' rooms according to establishment policy.&rdquo; A "
+                "special diet can cost more. The rule defines a therapeutic diet "
+                "as &ldquo;a diet ordered by a physician as part of a treatment "
+                "for a disease or clinical condition&rdquo;, requires a "
+                "community that offers one to employ or contract with a "
+                "dietician, and says &ldquo;Special dietary services may be "
+                "considered an additional service requiring an additional "
+                "fee.&rdquo; It ends: &ldquo;This Section in no way limits a "
+                "resident's choice regarding his/her diet.&rdquo;</p>",
+            ]),
+            ("What the apartment itself must have", [
+                "<p>Section 295.9005 says each unit shall include, at a minimum, "
+                "&ldquo;A lockable door. The key to the unit is to be kept by the "
+                "resident.&rdquo;, &ldquo;A telephone jack.&rdquo; and an "
+                "emergency communication response system in place 24 hours a day. "
+                "The establishment keeps a key to every lockable door, &ldquo;to "
+                "be used only in the case of an emergency situation&rdquo;. A "
+                "unit must also have a window to the outside or a glass door to "
+                "the outside.</p>",
+                "<p>The Act&rsquo;s definition of an assisted living "
+                "establishment also describes &ldquo;individual living units each "
+                "of which shall accommodate small kitchen appliances and contain "
+                "private bathing, washing, and toilet facilities, or private "
+                "washing and toilet facilities with a common bathing room readily "
+                "accessible to each resident&rdquo;.</p>",
+            ]),
+            ("What can cost extra, and where the contract must say so", [
+                "<p>Section 70 of the Act says: &ldquo;An establishment must "
+                "provide all mandatory services and may provide optional "
+                "services, including medication reminders, supervision of "
+                "self-administered medication and medication "
+                "administration&rdquo;. The <a "
+                "href=\"/guides/assisted-living-medication-help-illinois/\">guide "
+                "to medication help in Illinois assisted living</a> explains "
+                "those three levels.</p>",
+                "<p>Section 295.2030 lists what the contract must include, "
+                "among them &ldquo;The base rate to be paid by the resident and a "
+                "description of the services to be provided as part of this "
+                "rate&rdquo;, &ldquo;A description of any additional services to "
+                "be provided for an additional fee by the establishment directly "
+                "or by a third party provider under arrangement with the "
+                "establishment&rdquo; and &ldquo;The fee schedules outlining the "
+                "cost of any additional services&rdquo;. The rules require the "
+                "mandatory services to be provided or arranged; they do not say "
+                "which of them the base rate must cover, so read the contract for "
+                "that.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>Which of the six mandatory services does the base rate "
+                "cover, and which are billed separately?</li>"
+                "<li>How often is the apartment cleaned, and how often is "
+                "laundry done?</li>"
+                "<li>Where are the menus posted, can our parent choose between "
+                "dishes, and is there a charge for a tray in the apartment?</li>"
+                "<li>If our parent&rsquo;s doctor orders a special diet, do you "
+                "offer it, and what does it cost?</li>"
+                "<li>How does the emergency call system work in the apartment "
+                "and in the bathroom, and who answers it at night?</li>"
+                "<li>Which help with daily activities is in the base rate, and "
+                "how is the price set when our parent needs more?</li>"
+                "<li>May we have the fee schedule for additional services in "
+                "writing?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every community you visit, so the "
+                "answers can be compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you check the rest of "
+                "a quote before you sign, and <a "
+                "href=\"/guides/assisted-living-cost-illinois/\">what assisted "
+                "living costs in Evanston and Illinois</a> gives the published "
+                "cost figures. If you are not yet sure which level of care your "
+                "parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -19003,7 +19168,7 @@ RELATED = {
     "illinois-assisted-living-rate-increase": [
         "assisted-living-quote-checklist-illinois",
         "assisted-living-cost-illinois",
-        "illinois-care-facility-complaint"],
+        "what-illinois-assisted-living-must-provide"],
     "assisted-living-money-runs-out-illinois": [
         "reverse-mortgage-parent-assisted-living-nursing-home",
         "illinois-assisted-living-involuntary-move-out",
@@ -19026,7 +19191,7 @@ RELATED = {
     # checklist here (the checklist keeps three other inbound links).
     "how-long-to-move-into-assisted-living-illinois": [
         "pets-assisted-living-illinois",
-        "illinois-supportive-living-program",
+        "what-illinois-assisted-living-must-provide",
         "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
         "medicare-durable-medical-equipment-coverage",
@@ -19171,6 +19336,13 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living"],
+    # Mandatory services guide, 13 Dec 2026 (ESCG worker ACQ-931): named from
+    # the rate-increase guide (replacing the complaint guide, which keeps three
+    # inbound) and the move-in timeline (replacing Supportive Living).
+    "what-illinois-assisted-living-must-provide": [
+        "assisted-living-quote-checklist-illinois",
+        "assisted-living-cost-illinois",
+        "assisted-living-medication-help-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19981,6 +20153,11 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "what-illinois-assisted-living-must-provide": (
+        "Checking a community",
+        "What must every Illinois assisted living provide?",
+        "The six services every licensed assisted living must provide, what "
+        "the rules say about meals and the apartment, and what can cost extra."),
 }
 
 
