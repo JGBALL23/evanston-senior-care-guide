@@ -37,7 +37,7 @@ body_text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body)))
 for p in m["phrases"]:
     check("phrase is on the guide page: " + p[:50], p in guide)
     check("phrase is on the sheet: " + p[:50], p.lower() in sheet_text.lower())
-check("no figure on the sheet but the 120 days", set(re.findall(r"\$\s?\d[\d,]*|\b\d+(?:\.\d+)?%|\b\d{2,}\b", body_text)) <= {"120", "13", "2026"},
+check("no figure on the sheet but the 120 days", set(re.findall(r"\$\s?\d[\d,]*|\b\d+(?:\.\d+)?%|\b\d{2,}\b", body_text)) <= {"120", "13", "2004", "2026"},
       str(set(re.findall(r"\$\s?\d[\d,]*|\b\d+(?:\.\d+)?%|\b\d{2,}\b", body_text))))
 for title, url in m["src"]:
     check("source is a citation of the guide: " + url, ('href="' + url + '"') in guide_raw)

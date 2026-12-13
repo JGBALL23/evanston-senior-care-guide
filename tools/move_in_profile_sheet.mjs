@@ -68,6 +68,9 @@ export const PHRASES = [
   "gastrostomy feedings",
   "sterile wound care",
   "Ask the community for the form it wants completed",
+  "still names only a physician",
+  "ask who outside the community will give it",
+  "assisted living and shared housing establishments licensed under",
   "Ask for them before the move date, not on it",
   "can ask for a copy of the most recent assessment",
 ];
@@ -90,26 +93,26 @@ export function html(src = SRC) {
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
 <title>About My Parent: The Page to Bring to Every Assisted Living Tour</title>
 <style>
-@page { size: Letter; margin: 0.35in 0.5in; }
+@page { size: Letter; margin: 0.3in 0.5in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9pt; line-height: 1.2; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.7pt; line-height: 1.18; margin: 0; }
 a { color: inherit; text-decoration: none; }
-h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 16.5pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 15.5pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 3pt; color: #3c4a55; }
 h2 { font-weight: 600; font-size: 9.3pt; letter-spacing: .06em; color: #8a5a12; margin: 5pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
 p { margin: 0 0 3pt; }
 sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 .box { margin: 2pt 0 3pt; }
 .box b { font-weight: 600; }
-.lines i { display: block; height: 13pt; border-bottom: 1px solid #cfc8b8; }
+.lines i { display: block; height: 12pt; border-bottom: 1px solid #cfc8b8; }
 .ticks { display: flex; flex-wrap: wrap; gap: 3pt 12pt; margin: 2pt 0 3pt; }
 .tick { display: inline-block; width: 8pt; height: 8pt; border: 1px solid #12324a; margin-right: 4pt; vertical-align: -1pt; }
 .two { display: flex; gap: 14pt; } .two > div { flex: 1; }
 table { width: 100%; border-collapse: collapse; margin-top: 2pt; }
 th, td { border: 1px solid #cfc8b8; padding: 3pt 4pt; vertical-align: top; text-align: left; font-size: 8.6pt; }
 th { font-weight: 600; color: #12324a; background: #f4f0e6; }
-td.q { width: 40%; } tr { height: 22pt; }
-.foot { margin-top: 7pt; border-top: 2px solid #12324a; padding-top: 5pt; display: flex; gap: 16pt; font-size: 7.8pt; color: #44525c; }
+td.q { width: 40%; } tr { height: 20pt; }
+.foot { margin-top: 5pt; border-top: 2px solid #12324a; padding-top: 5pt; display: flex; gap: 16pt; font-size: 7.8pt; color: #44525c; }
 .foot .l { flex: 1.1; } .foot .r { flex: 1; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
 .foot li { display: block; margin: 0; }
@@ -117,7 +120,7 @@ td.q { width: 40%; } tr { height: 22pt; }
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>About my parent: the page to bring to every assisted living tour</h1>
-<p class="lead">Each community you tour will need much the same facts before it can say whether it can serve your parent. Write them once, take a copy to every tour, and note each community&rsquo;s answers in the table. The Illinois rules here are from this site&rsquo;s guide on the steps before a move into assisted living; checked ${CHECKED}. This sheet stays with you: nothing on it is sent anywhere.</p>
+<p class="lead">Each community you tour will need much the same facts before it can say whether it can serve your parent. Write them once, take a copy to every tour, and note each community&rsquo;s answers in the table. The Illinois rules here apply to assisted living and shared housing establishments licensed under the Assisted Living and Shared Housing Act (Supportive Living and nursing homes follow other rules) and come from this site&rsquo;s guide on the steps before a move into assisted living; checked ${CHECKED}. This sheet stays with you: nothing on it is sent anywhere.</p>
 
 <h2>1. DAILY HELP YOUR PARENT NEEDS NOW</h2>
 <div class="ticks">${["Bathing", "Dressing", "Eating", "Using the toilet", "Getting out of bed or a chair", "Walking", "Help at night", "Getting out in an emergency"].map(tick).join("")}</div>
@@ -126,17 +129,18 @@ td.q { width: 40%; } tr { height: 22pt; }
 <h2>2. TREATMENTS AND MEDICINES</h2>
 <p>The guide&rsquo;s advice: tell each community about every treatment your parent needs and ask whether it can provide or secure each one, before you book the assessment.<sup>2</sup> Tick what applies, and note who gives it now.</p>
 <div class="ticks">${["Routine insulin injections", "Gastrostomy feedings", "Intravenous therapy or feedings", "Sterile wound care", "Catheter insertion, sterile irrigation or replacement", "Skilled nursing visits"].map(tick).join("")}</div>
+<p>For intravenous therapy or feedings, gastrostomy feedings, sterile wound care, or catheter insertion, sterile irrigation or replacement that your parent does not do themselves, ask who outside the community will give it, unless your parent is moving in under a life care contract at a campus with both assisted living and a skilled nursing facility.<sup>2</sup></p>
 <p>Medicines: the service plan says whether your parent needs medication reminders, supervision of medication they take themselves, or medication administration.<sup>4</sup> ${["Reminders", "Supervision", "Administration"].map(tick).join(" ")}</p>
-<div class="box"><b>Medicines and who gives them now (or attach a list)</b>${lines(2)}</div>
+<div class="box"><b>Medicines and who gives them now (or attach a list)</b>${lines(1)}</div>
 
 <div class="two"><div>
 <h2>3. THE ASSESSMENT</h2>
-<p>Before admission a comprehensive assessment is completed by a physician, a physician assistant or an advanced practice registered nurse,<sup>1</sup> no more than 120 days before admission, and it includes documentation of the presence or absence of tuberculosis infection.<sup>3</sup> Getting it done is the responsibility of the resident or their representative.<sup>3</sup> Ask the community for the form it wants completed.</p>
+<p>Under the Act, before admission a comprehensive assessment is completed by a physician, a physician assistant or an advanced practice registered nurse.<sup>1</sup> IDPH&rsquo;s rule, last amended in 2004, still names only a physician. It says the assessment is completed no more than 120 days before admission, must reflect your parent&rsquo;s condition at the time of admission, and includes documentation of the presence or absence of tuberculosis infection.<sup>3</sup> Getting it done is the responsibility of the resident or their representative.<sup>3</sup> Ask the community which clinicians it accepts, and ask the community for the form it wants completed.</p>
 <div class="box"><b>Clinician and appointment date</b>${lines(1)}</div>
 </div><div>
 <h2>4. WHO DECIDES WITH YOUR PARENT</h2>
 <p>Your parent and their representative, if there is one, agree the service plan and can ask for a copy of the most recent assessment and of the plan.<sup>1</sup></p>
-<div class="box"><b>Representative, if any, and who else takes part</b>${lines(2)}</div>
+<div class="box"><b>Representative, if any, and who else takes part</b>${lines(1)}</div>
 </div></div>
 
 <h2>5. ASK EVERY COMMUNITY THE SAME FOUR QUESTIONS</h2>
@@ -146,7 +150,7 @@ td.q { width: 40%; } tr { height: 22pt; }
 <div class="foot">
   <div class="l"><div>Sources (the guide&rsquo;s citations, checked ${CHECKED}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
-  Free, sourced guides on senior care. The full guide, &ldquo;How long does it take to move a parent into assisted living in Illinois?,&rdquo; explains each step, the service plan and the contract.<br><br>
+  The full guide explains each step, the service plan and the contract.<br>
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication. It ranks no community: use it on every tour, Westminster Place included. Educational only, not legal or medical advice.<br>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
