@@ -119,6 +119,8 @@ Holiday follow-ups, third set (idea 16; added 13 Dec by cse_014eaiSdTyu3xF9ryGeZ
 
 Hospice follow-ups (PJ27; added 12 Dec 10:1xZ by cse_014eaiSb26MC6TSwLuWUkwZq, ops/proposals/hospice-followups-2026-12-12.md): the one follow-up, each a reply in the thread of its first email, offering the new guide on whether a parent on hospice can stay in Illinois assisted living (package #274), with one question; no credibility line. Tue 15 Dec, after the questions listed for that day: hsp-fu-suncrest (thread of em-1210r04). Thu 17 Dec, after the items listed for that day: hsp-fu-united, hsp-fu-crystal, hsp-fu-moments (threads of em-1210s03, s04, s05). Fri 18 Dec, after the items listed for that day: hsp-fu-vcare (thread of fm-1210-s04). Send only once https://evanstonseniorcareguide.com/guides/hospice-in-assisted-living-illinois/ answers 200; skip any whose organisation has answered, declined or bounced by then.
 
+Every answer, one next step (PJ31; added 13 Dec 2026 by the worker cse_014eaiSdMB7sXcQYVYDk3aeN, ops/proposals/answered-next-step-2026-12-13.md): Wed 16 Dec, after the questions listed for that day: em-1216a01 to em-1216a04, each a reply in the organisation's own open thread (Mesulam Institute, Progress CIL, Wilmette Park District Mallinckrodt, Cornerstone Caregiving Northbrook); one question each; skip any that has answered or said no by then.
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
