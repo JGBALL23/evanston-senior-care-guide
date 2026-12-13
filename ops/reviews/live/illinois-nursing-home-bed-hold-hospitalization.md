@@ -103,3 +103,5 @@ A3. Private-pay parents (residents not covered by Medicare or Medicaid), CMS App
 Quotations checked: 41. Claims scope-checked: 51. Scope defects: 6. Corrections required: 8.
 Verdict: publish-ready after corrections. All 41 quotations are word-perfect, but six are used outside their scope. The Illinois 10-day hold is a Medicaid rule presented as one for every resident (answer box, heading and two paragraphs). The 30-day notice rule is applied to a parent still in the hospital, where CMS gives a different rule. The HFS income rule is read as a limit on paying for a bed-hold. Two further sentences are not supported by their sources as they read today: the 2012 notice "as history" (current rule 89 Ill. Adm. Code 140.523) and "The service is free." The page cannot be called publish-ready until C1-C8 are made.
 Reader: agent in cse_014eaiSewRB7XJMtr3SvQffQ
+
+Corrections applied: main-based branch claude/accuracy-20261213 commit f5fe221 (PR #299), 2026-12-13, cse_014eaiSfCfhphfWA3pzJfmqU. C7 resolved by quotation, not deletion: the cited IDoA page reads "The Services Provided are Free of Charge".

@@ -672,22 +672,22 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-995",
-   "task": "Apply corrections C1-C8 and the three recommended additions from ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md to the live guide in ONE commit on the rolling accuracy review PR (claude/accuracy-<YYYYMMDD>, procedure step 7 Improve; library date rule; re-pin any test that pins old text), then ONE verify-live task by an independent reader",
+   "id": "ACQ-996",
+   "task": "Verify the corrections to illinois-nursing-home-bed-hold-hospitalization (commit f5fe221 on claude/accuracy-20261213, PR #299)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "correct-live:illinois-nursing-home-bed-hold-hospitalization",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:f5fe221",
    "priority": 1,
-   "evidence": "audit ACQ-994, 13 Dec 2026: 6 scope defects incl. a Medicaid-only 10-day bed-hold rule stated for every resident in the answer box (eligibility rule live on main)",
-   "expected_tour_acquisition_value": "a wrong eligibility rule on a live page misleads a family whose parent is in hospital from a nursing home; it is named first among the package's corrections",
-   "impact": 4,
+   "evidence": "correction commit f5fe221, ACQ-995, 13 Dec 2026",
+   "expected_tour_acquisition_value": "no corrected sentence ships before a second reader checks it",
+   "impact": 3,
    "confidence": 4,
-   "effort": 3,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on the accuracy PR with build and all suites passing, packet line 'Corrections applied', and a verify-live task finished with 'Corrections verified' or reopened",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T16:12Z"
+   "found_utc": "2026-12-13T16:23Z"
   }
  ],
  "completed": [
@@ -26202,6 +26202,39 @@
     "ref": "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
    },
    "done_utc": "2026-12-13T16:12Z"
+  },
+  {
+   "id": "ACQ-995",
+   "task": "Apply corrections C1-C8 and the three recommended additions from ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md to the live guide in ONE commit on the rolling accuracy review PR (claude/accuracy-<YYYYMMDD>, procedure step 7 Improve; library date rule; re-pin any test that pins old text), then ONE verify-live task by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct-live:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "audit ACQ-994, 13 Dec 2026: 6 scope defects incl. a Medicaid-only 10-day bed-hold rule stated for every resident in the answer box (eligibility rule live on main)",
+   "expected_tour_acquisition_value": "a wrong eligibility rule on a live page misleads a family whose parent is in hospital from a nursing home; it is named first among the package's corrections",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on the accuracy PR with build and all suites passing, packet line 'Corrections applied', and a verify-live task finished with 'Corrections verified' or reopened",
+   "status": "done",
+   "found_utc": "2026-12-13T16:12Z",
+   "result": "Applied C1-C8 and A1-A3 from the audit packet in one commit (f5fe221) on the new rolling accuracy PR #299 (claude/accuracy-20261213, from main da965db). The 10-day Illinois hold is now stated for Medicaid recipients and applicants only (210 ILCS 45/3-401.1(a-10)), with the private-pay/Medicare case sent to the facility's notice. The in-hospital notice rule is now split from the 30-day rule. The HFS income rule is explained. The 2012 notice is backed by the current rule, 89 Ill. Adm. Code 140.523(a). C7 was kept by quoting the cited IDoA page ('The Services Provided are Free of Charge'), which the audit had missed. Ground D is quoted as written. The 3-403 10-day IDPH hearing, the emergency-transfer return and the private reserve-bed note were added. Library date kept (listed 2026-11-29). All suites pass. quotecheck 47/47 found. The verify-live reader is ACQ-996.",
+   "sources": [
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-401.1.htm",
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-403.htm",
+    "https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001400E05230R.html",
+    "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+    "https://ilaging.illinois.gov/programs/ltcombudsman.html"
+   ],
+   "lesson": "ilga.gov needs ops/certs/sectigo intermediate appended to the CA bundle for curl; an audit's 'unsupported' line can be wrong: re-read the cited page before deleting.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #299 commit f5fe221"
+   },
+   "done_utc": "2026-12-13T16:24Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -26212,7 +26245,7 @@
   "picked": "ACQ-994 done; ACQ-995 ready",
   "why": "Worked: live-accuracy sweep (all live quotations found), bed-hold guide audit found 6 scope defects, correction ACQ-995 queued priority 1; stopped: context-full; resume: next session applies ACQ-995"
  },
- "last_verified_action": "ACQ-994 done 2026-12-13T16:12Z: Audit of live guide illinois-nursing-home-bed-hold-hospitalization (main da965db) by an independent reader agent: 41/41 quotations word-perfect, 51 claims scop…",
+ "last_verified_action": "ACQ-995 done 2026-12-13T16:24Z: Applied C1-C8 and A1-A3 from the audit packet in one commit (f5fe221) on the new rolling accuracy PR #299 (claude/accuracy-20261213, from main da965db). The 10…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27229,9 +27262,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCfhphfWA3pzJfmqU",
-   "utc": "2026-12-13T16:14Z",
+   "utc": "2026-12-13T16:24Z",
    "since_utc": "2026-12-13T16:14Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 10,
+   "deliverables": [
+    "correction:PR #299 commit f5fe221"
+   ],
+   "time_s": {
+    "tasks": 600
+   },
+   "mark_utc": "2026-12-13T16:24:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33537,7 +33578,7 @@
     294
    ],
    "batch": 298,
-   "accuracy": null,
+   "accuracy": 299,
    "out": [],
    "excluded": [
     283
@@ -33784,8 +33825,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     299
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
