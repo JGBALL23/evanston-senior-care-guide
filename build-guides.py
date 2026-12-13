@@ -168,6 +168,10 @@ SRC = {
                              'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
     "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
                      'https://hfs.illinois.gov/medicalproviders/ltss/ltc.html'),
+    # Read 13 Dec 2026 (ESCG worker, local-seo lens): for ZIP 60201 the
+    # locator lists one Family Community Resource Center, Lincolnwood.
+    "idhs_locator_60201": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60201',
+                           'https://dhs.illinois.gov/page.aspx?module=12&officetype=5&county=Cook&zip=60201'),
     "hfs_3195_form": ('Illinois HFS \u2014 HFS 3195, Irrevocable Assignment of Benefits of Life Insurance Policy (form, R-10-23, PDF)',
                       'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs3195.pdf'),
     "medicare_nh_choosing": ('Medicare.gov — Your Guide to Choosing a Nursing Home or Other '
@@ -10454,7 +10458,8 @@ GUIDES = [
                    "families who are only considering a nursing home."),
         "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare", "idph_nh",
                         "idph_nh_selection", "evanston_ombudsman",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions", "hfs_ltss_ltc",
+                        "idhs_locator_60201"),
         "body": [
             ("Rehab or a long-term stay: two different questions", [
                 "<p>Medicare describes skilled nursing facilities as places for "
@@ -10549,7 +10554,16 @@ GUIDES = [
                 "so a few phone calls first can shorten the list. "
                 '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
                 "Medicaid pays for long-term care</a> covers eligibility and "
-                "spend-down.</p>"
+                "spend-down.</p>",
+                "<p>Where to apply: the Illinois Department of Healthcare and "
+                "Family Services&rsquo; long-term care page says: &ldquo;Applicants "
+                "apply through the local DHS Family Community Resource Center "
+                "(FCRC).&rdquo; For the Evanston ZIP codes 60201 and 60202, the "
+                "Illinois Department of Human Services office locator lists one: "
+                "the Lincolnwood FCRC, 7301 N Lincoln Ave, Suite 220, Lincolnwood, "
+                "phone (224) 544-2601. The same listing says you may also apply "
+                "online at ABE.Illinois.gov or call the IDHS Help is Here "
+                "toll-free line, 1-800-843-6154.</p>"
             ]),
             ("How to check an Evanston nursing home before you choose", [
                 "<p>A facility&rsquo;s name tells you little about the care it "
