@@ -24302,10 +24302,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T03:39Z",
-  "event": "Make controller: completion of cse_014eaiSbLZMYG1dJtje7PdiL",
-  "picked": "ACQ-906 done, ACQ-913 done, ACQ-907 done (PR #283), ACQ-914 waiting_on_owner (source hosts), PJ23 step (waiting to 18 Dec), stock: practices +5, financial and tax +5, employer benefits desk / library / care manager empty",
-  "why": "Worked: pay plan stages 2 and 3 done, review PR #283 for the supervising session; 10 stock emails; Skokie sheet researched, waits on a source-host decision; stopped: context-full; resume: next session, open-field lens and stock for 17 Dec"
+  "utc": "2026-12-13T04:02Z",
+  "event": "Make controller: completion of cse_014eaiSf7ZNZU6f38xHVDBQr",
+  "picked": "ACQ-915 done",
+  "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-915 done 2026-12-13T03:56Z: Ported senior-living-no-family-nearby-illinois (drafts d7da318; packet publish-ready after corrections, Corrections verified 12 Dec) into the open publish batc…",
  "last_stop": {
@@ -25322,29 +25322,106 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScieAmBKzULZvaANP1",
-   "utc": "2026-12-13T04:02Z",
-   "since_utc": "2026-12-13T03:40Z",
-   "stock_ready_start": 230,
-   "productive_min": 15,
-   "time_s": {
-    "planning": 176,
-    "tasks": 819,
-    "stock: nothing found": 77,
-    "stock": 249
-   },
-   "mark_utc": "2026-12-13T04:02:01Z",
-   "deliverables": [
-    "publish_pr:PR #279 df29fc00",
-    "stock:retiree and older adults' club +1 (ready 231 of 250)",
-    "stock:funeral home +3 (ready 234 of 250)"
-   ],
-   "stock_ready_last": 234
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScieAmBKzULZvaANP1",
+    "start_utc": "2026-12-13T03:40Z",
+    "end_utc": "2026-12-13T04:02Z",
+    "launch": "completion of cse_014eaiSf7ZNZU6f38xHVDBQr",
+    "time_by_kind": {
+     "planning": 3,
+     "tasks": 14,
+     "stock: nothing found": 1,
+     "stock": 4,
+     "close": 0
+    },
+    "helper": {
+     "calls": 41,
+     "chars": 90306,
+     "status_calls": 3,
+     "status_chars": 79631,
+     "refused": 2
+    },
+    "outcome": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 6,
+    "tasks": "ACQ-915 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T05:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 13.2,
+    "budget_used_hours_7d": 26.3,
+    "productive_min": 15,
+    "deliverables": [
+     "publish_pr:PR #279 df29fc00",
+     "stock:retiree and older adults' club +1 (ready 231 of 250)",
+     "stock:funeral home +3 (ready 234 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "publish-ready: +1 (ACQ-915, worked); draft-review: nothing to review; stock: adult day empty (pool used up), retiree +1, funeral home +2, independent pharmacy +1, still short 38 for 17 Dec; plan due (build, publish) not run; sweeps asset-gaps, live-accuracy, operator-next not run; project discovery lens open-field not run; filled by: four research-agent reports, the 85k-character procedure and addenda, the publish port and its suites. A step re-reading funeral-home pages with a browser user-agent was refused by the permission classifier; not retried, Barr Funeral Home listed as walled.",
+    "resume_when": "now: stock still short for 17 Dec, plan and sweeps due, project discovery due",
+    "sweep_due_left": [
+     "asset-gaps",
+     "live-accuracy",
+     "operator-next"
+    ],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 230,
+     "ready_end": 234,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 38 (first day to fill: 2026-12-17)",
+     "project discovery: lens open-field",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, live-accuracy, operator-next",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
     "start_utc": "2026-12-13T01:51Z",
@@ -30580,61 +30657,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeCv4xcW1GxKSEetYp",
-    "start_utc": "2026-12-09T06:12Z",
-    "end_utc": "2026-12-09T06:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start; I07 inbox check clean (0 tour requests, 0 replies; 02:06Z marked test excluded); stopped: no-worthwhile-work; resume: 06:43Z planner cooldown",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none ready; inspection I07",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T06:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:14Z, next 13:14Z); Make GSC read 2 Dec 20:11Z already recorded; package 9 Dec cut done (#245), recut not due; plan not due (cooldown to 06:43Z); sweeps none due (demand-questions 09:43Z); fallback resting until 12 Dec 01:46Z; frontier not due (0 open); projects and project discovery none due; NEVER IDLE rota: I07 done now (clean), I01 waits for 9 Dec package merge, F-1207 visibility 15:02Z, Google prints/not-shown from 10 Dec",
-    "resume_when": "2026-12-09T06:43Z planner cooldown ends; 09:43Z demand-questions sweep; 11:00Z ACQ-728; merge of package #245; a reply or tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T03:39Z",
-   "eligible_now": 9,
+   "written_utc": "2026-12-13T04:02Z",
+   "eligible_now": 7,
    "next_due": [
     {
      "utc": "2026-12-13T05:00Z",
@@ -30699,7 +30726,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: the open-field lens, the five sweep angles, planning for build and publish, and the stock for 17 Dec (short by 42; employer benefits desk, library and care manager used up today). Waiting on the supervising session: PR #283 (the rebuilt payment tool, its review before any package) and the source-host decision for the Skokie sheet (ACQ-914, NEXT.md section 5). Package cut window opens 12:00Z.",
+  "next_discovery": "Next: stock for 17 Dec (short by 38; adult day used up 13 Dec, along with employer benefits desk, library and care manager), the open-field lens, sweeps asset-gaps, live-accuracy, operator-next, planning for build and publish. Publish batch #279 now holds 2 guides for the 12:00Z package cut. Waiting on the supervising session: PR #283 and the Skokie sheet source-host decision (ACQ-914).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
