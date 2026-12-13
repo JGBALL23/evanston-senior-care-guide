@@ -339,7 +339,7 @@
         what: "The Illinois Department on Aging's Community Care Program helps older adults who might otherwise need nursing home care to stay at home.",
         helps: "It can provide help at home, adult day, an emergency home response button and an automated medication dispenser, so the family does not pay for them privately.",
         worth: "No reliable figure: it depends on the assessed need.",
-        qualifies: "60 or older, an Illinois resident, a U.S. citizen or eligible non-citizen, non-exempt assets of {F:ccp_assets} or less (the home, car and personal furnishings are not counted), an assessed need for long-term care, and an application for Medicaid if eligible.",
+        qualifies: "60 or older, an Illinois resident, a U.S. citizen or eligible non-citizen, non-exempt assets of {F:ccp_assets} or less (the home, car and personal furnishings are not counted), an assessed need for long-term care, and an application for Medicaid and, if eligible, enrollment.",
         start: "Call the Senior HelpLine on {F:ccp_line} and ask for a Community Care Program assessment from the local Care Coordination Unit."
       },
       guide_figures: [],
@@ -526,7 +526,7 @@
         what: "Help at home, with adult day and the Community Care Program, can sometimes meet the same need as assisted living for less.",
         helps: "It can lower the monthly cost of the same help.",
         worth: "For comparison, Illinois medians in 2025 (CareScout): assisted living {F:al_median} a month; help at home {F:inhome_hourly} an hour (the survey's monthly figure, $6,864, is based on 44 hours of care a week); adult day {F:adult_day_daily} a day.",
-        qualifies: "Whether help at home is enough depends on the person's needs. Original Medicare does not pay for 24-hour care at home, so overnight help at home is paid for some other way. The Community Care Program has a savings limit (non-exempt assets of {F:ccp_assets} or less; the home, car and personal furnishings are not counted) and asks the person to apply for Medicaid if eligible; help at home or adult day paid for privately has no such limit.",
+        qualifies: "Whether help at home is enough depends on the person's needs. Original Medicare does not pay for 24-hour care at home, so overnight help at home is paid for some other way. The Community Care Program has a savings limit (non-exempt assets of {F:ccp_assets} or less; the home, car and personal furnishings are not counted) and asks the person to apply for Medicaid and, if eligible, enroll; help at home or adult day paid for privately has no such limit.",
         start: "Answer the site's six care questions to see which level fits, then ask the Senior HelpLine what help at home would be available."
       },
       guide_figures: ["$6,864"],
