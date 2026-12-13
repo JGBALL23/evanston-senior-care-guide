@@ -770,6 +770,27 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-13T22:53Z",
    "waiting_for": "One lettered decision in the next package cut (14 Dec): tag tour-form views by source; needs two test.js tracking assertions re-pinned."
+  },
+  {
+   "id": "ACQ-1011",
+   "task": "Respite guide (live): one sentence in the short answer for the short stay in an assisted living or memory care community, so answer engines that quote the opening name the route that ends in a visit",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-short-answer-short-stay",
+   "priority": 2,
+   "not_before_utc": "2026-12-14T12:00Z",
+   "evidence": "Read 13 Dec 2026. Netlify ai-agent log, last 24 h: /guides/evanston-respite-care/ fetched 9 times, the most of any local page and second of all pages (meta-webindexer, OAI-SearchBot, DuckAssistBot among the agents). Search Console (Make read of 9 Dec): 6 impressions at position 13.8, the site's best local position after the rate-increase guide. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page; no independent explainer. The live short answer names the Caregiver Resource Center, adult day, hospice and VA respite, but not the short stay in a community that the page's own section (99c7269, 11 Dec) covers, so a quoted opening leaves out the only route that ends in a visit to a community. The short answer has not changed since the page went live (last edit 12fd88a, 29 Nov, before publication); the description changed only in the site-wide spelling pass of 8 Dec. No open PR touches the page (#297-#307 checked today). Holiday travel, 20 Dec to early January, is when a family needs a week of care.",
+   "expected_tour_acquisition_value": "a caregiver who books a short stay visits the community first; answer engines and searchers that read the opening now see that route",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/respite-short-answer: one sentence added at the end of the evanston-respite-care short answer, saying that some assisted living and memory care communities take a short (respite) stay and that Illinois requires an assessment no more than 120 days before admission (77 Ill. Adm. Code 295.4000, already in the page's SRC; re-read that day), with an in-page link to the short-stay section; listed date kept; no other change; five checks and quotecheck pass; an independent reader checks the sentence; the PR enters the next package",
+   "score": 9.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-13T23:03Z",
+   "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)"
   }
  ],
  "completed": [
@@ -27622,18 +27643,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdEkfgVwPwqnckEARC",
-   "utc": "2026-12-13T23:00Z",
+   "utc": "2026-12-13T23:03Z",
    "since_utc": "2026-12-13T22:55Z",
    "stock_ready_start": 266,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
-    "audit:ops/reviews/live/moving-parent-to-illinois-from-another-state.md"
+    "audit:ops/reviews/live/moving-parent-to-illinois-from-another-state.md",
+    "lab:local-seo built task:ACQ-1011"
    ],
    "time_s": {
-    "tasks": 336,
-    "discovery": 0
+    "tasks": 344,
+    "discovery": 0,
+    "lab": 157
    },
-   "mark_utc": "2026-12-13T23:00:36Z"
+   "mark_utc": "2026-12-13T23:03:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55970,10 +55993,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-13T18:56Z",
-     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+     "last_utc": "2026-12-13T23:03Z",
+     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
      "project": null,
-     "result": "Lens local-seo, 13 Dec 2026, second sprint today on this lens. It took the reopen step the 16:30Z sprint left: name, from an official source, the FCRC that serves Evanston for \"nursing home Medicaid Evanston\". Read today: the IDHS office locator (Cook County, Family Community Resource Center, ZIP 60201/60202/60203; all three list Lincolnwood, 7301 N Lincoln Ave, Suite 220, (224) 544-2601) and the HFS LTSS long-term care page (\"Applicants apply through the local DHS Family Community Resource Center (FCRC).\"). BUILT: PR #302, one paragraph on nursing-homes-evanston saying where to apply. It cit…",
+     "result": "Lens local-seo, 13 Dec 2026, beyond cadence. I took the better question this sprint proposed: which local page do answer engines already read, and does its opening say what we want quoted? Read outside today: Netlify's ai-agent log for the last 24 hours (about 240 requests, all 200; meta-webindexer leads, then OAI-SearchBot and DuckAssistBot). The most-fetched page is the GUIDE-model page (22, audited 13 Dec: holds). Next is /guides/evanston-respite-care/ (9), the most-fetched local page. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day d…",
      "marker": null
     },
     "retrospective": {
@@ -56013,6 +56036,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T23:03Z",
+     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1011"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens local-seo, 13 Dec 2026, beyond cadence. I took the better question this sprint proposed: which local page do answer engines already read, and does its opening say what we want quoted? Read outside today: Netlify's ai-agent log for the last 24 hours (about 240 requests, all 200; meta-webindexer leads, then OAI-SearchBot and DuckAssistBot). The most-fetched page is the GUIDE-model page (22, audited 13 Dec: holds). Next is /guides/evanston-respite-care/ (9), the most-fetched local page. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page. The live respite page's short answer names four routes but not the short stay in an assisted living or memory care community, which its own section (11 Dec) covers and which is the only route that ends in a visit. An engine quoting the opening leaves it out. Earlier in the sprint I weighed (1) a Bing Webmaster line (too early under PJ13's rule), (2) lifting nursing-homes-evanston (it already answers its query), (3) a new local page (cap used, no DEMAND evidence), (4) link asks (PJ14 and PJ31 have them), and (5) a wider verify-our-line batch (51 outside hosts, none new since 12 Dec, so the pool is still used up). BUILT: task ACQ-1011 (lane search, not before 14 Dec 12:00Z, because today's live-page PR caps are used): one sourced sentence at the end of the respite short answer, linking to its short-stay section, as a review PR with an independent reader. The element checks are written in its evidence. The respite queries are read in Make's Search Console read after the PR is live; the agent fetch count is read in Netlify. Stop rule: PJ20's kill rule (31 Jan 2027). Numbers today: 0 tour requests. Meant to move tour-form views and assessment starts from respite landings."
+    },
     {
      "utc": "2026-12-13T22:53Z",
      "run": "cse_014eaiSb5BeVghLH13uHsdVh",
@@ -56792,20 +56828,6 @@
      "beyond_cadence": false,
      "minutes": 2,
      "result": "Lens seekers, 13 Dec 2026 (UTC night). Looked outside today: (1) web results for Evanston senior news this week (City e-news of 3 Dec: holiday events, nothing for families choosing care; Levy Senior Center pages); (2) results for a family after a parent's fall and hospital discharge near Evanston: provider and directory listings only, plus the Evanston Public Library's community organisations directory, whose senior, nursing-care and hospice pages now answer 404 (retired; already in the PJ23 map); (3) public threads (Reddit and similar) where families near Evanston ask about assisted living: none found, only directories; (4) DuckDuckGo results for seven local queries: the guide not on the first page for the four that answered, then the engine refused automated queries, so answer-engine presence (idea 11) cannot be read from here; (5) Search Console queries of 9 Dec: 'illinois assisted living ombudsman' (15 impressions, 44.2) is already answered by illinois-care-facility-complaint (title 'Ombudsman or IDPH'), so no new page; Rogers Park's next post slot (template A) rests on fb-rp-1122, which drew 0 genuine visitors, so not built. Candidates weighed: a Rogers Park template-A post (weak evidence), an ombudsman page (duplicate), answer-engine fixes (unreadable here), a hospital-discharge outreach (no hospital social-work address near Evanston, record of 12 Dec), and idea bank 6, a town who-to-call sheet. BUILT: task ACQ-914 (gate passed), a Skokie who-to-call page on drafts whose named offices become verify-our-line emails, the frame answered four in ten, at a time the stock pool near Evanston is used up for two classes. Number: genuine visitors who could tour via the sheet's tags and the verify emails; read 14 days after the emails ship."
-    },
-    {
-     "utc": "2026-12-12T14:08Z",
-     "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
-     "lens": "markets",
-     "added": 1,
-     "project": "PJ28",
-     "built": [
-      "project:PJ28",
-      "task:ACQ-901"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens markets, 12 Dec 2026, beyond cadence; sprint in a session that opened with 0.8 of the day's 16 hours left. Looked outside today (12 Dec 2026): results for 'assisted living cost evanston il', the site's only Evanston query (directories disagree, 3,930 to 5,917 a month, nothing beyond ACQ-890 and PJ06); results for a solo ager's question (who signs, power of attorney, emergency contact, Illinois); Census ACS 2020-2024 B09020 for Evanston via Census Reporter (5,042 of 14,153 residents 65+ live alone). Candidates: (1) NEW, in no file: older adults deciding without family nearby (solo agers), the reader is the one who tours: about 5,000 Evanston residents 65+ live alone, a share without family nearby; no Illinois page answers who signs for them. CHOSEN. (2) NEW, in no file: older parents who still care for an adult child with a disability and must plan both moves; real but few near Evanston and far from a tour: watch. (3) Evanston cost searchers: held by ACQ-890 and PJ06, no repeat. (4) High-rise condominium owners on Sheridan Road: explored in the record (no public route), no repeat. (5) LGBTQ+ older adults: F267 watch, no new evidence. BUILT: project (this record) and its first step as a ready build task ACQ-901 with dated evidence; the guide itself is built by the next session with hours (BUILD_MINUTES 75 plus its reader do not fit the 0.8 hours left today)."
     }
    ],
    "lenses": [
@@ -56930,7 +56952,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T22:53Z",
+    "last_utc": "2026-12-13T23:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
