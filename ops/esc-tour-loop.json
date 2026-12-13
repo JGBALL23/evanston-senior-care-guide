@@ -734,6 +734,38 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
+  },
+  {
+   "id": "ACQ-976",
+   "task": "After package #295 is merged: refresh PR #290 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package first, as it is seasonal (20 Dec onward)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "refresh-pr:290",
+   "priority": 1,
+   "not_before_utc": "2026-12-14T10:00Z",
+   "status": "waiting_on_data",
+   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
+   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#290 mergeable against main after #295, checks pass, changed lines verified by a reader",
+   "found_utc": "2026-12-13T12:00Z"
+  },
+  {
+   "id": "ACQ-977",
+   "task": "After package #295 is merged: refresh PR #289 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "refresh-pr:289",
+   "priority": 1,
+   "not_before_utc": "2026-12-14T10:00Z",
+   "status": "waiting_on_data",
+   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
+   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#289 mergeable against main after #295, checks pass, changed lines verified by a reader",
+   "found_utc": "2026-12-13T12:00Z"
   }
  ],
  "completed": [
@@ -25702,6 +25734,28 @@
     "ref": "PR #294; ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
    },
    "done_utc": "2026-12-13T11:11Z"
+  },
+  {
+   "id": "ACQ-975",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261213",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-13T12:00Z",
+   "result": "Package #295 cut at 12:03Z on claude/package-20261213 (head 81504b10, from main 5f43983): 14 pull requests (#279 batch, #278, #280, #281, #282, #284, #285, #286, #287, #288, #291, #292, #293, #294), each with its reader verdict for the head checked in ops/reviews. Seven merged as a SOURCES-LIST UNION (base empty in every hunk, parses, no duplicate key). OUT: #290 (collides with #279) and #289 (collides with #287), each on one related-guides line; refresh tasks queued for after the merge. #283 stays excluded. Suites: test.js 821/821, check-guides 8062/0, test_paying_nav 399/399, 8 mjs and 6 py tests pass, direct_inquiry 29/29, simple_first 371/371; none skipped. owner_review_needed line 1 rewritten; controller/package recorded.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #295"
+   },
+   "done_utc": "2026-12-13T12:00Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -25712,7 +25766,7 @@
   "picked": "ACQ-974 done",
   "why": "Worked: lab built PR #294 (POLST registry due 1 Jan 2027 on the advance directive guide, verified twice) and fixed the quotation checker to read ILGA; stopped: context-full; resume: 11:58Z monitor, 12:00Z package cut"
  },
- "last_verified_action": "ACQ-974 done 2026-12-13T11:11Z: PR #294 (claude/advance-directive-registry-2027, head af3e0dc): the POLST-only Advance Directive Registry due by 1 Jan 2027 (15 ILCS 305/34) added to the live …",
+ "last_verified_action": "ACQ-975 done 2026-12-13T12:00Z: Package #295 cut at 12:03Z on claude/package-20261213 (head 81504b10, from main 5f43983): 14 pull requests (#279 batch, #278, #280, #281, #282, #284, #285, #28…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25747,6 +25801,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 10 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #292, #293), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). It brings more guides that answer questions families ask before a tour. #289 and #290 are OUT (each collides with another guide on one related-guides line) and come in the next package. After the merge nothing else is needed: the publish task deploys it.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word.",
@@ -26728,13 +26783,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBqV3msdWyNUyjpk4",
-   "utc": "2026-12-13T11:22Z",
+   "utc": "2026-12-13T12:00Z",
    "since_utc": "2026-12-13T11:12Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "discover:channels",
-    "since_utc": "2026-12-13T11:12Z"
-   }
+   "productive_min": 1,
+   "deliverables": [
+    "publish_pr:PR #295"
+   ],
+   "time_s": {
+    "tasks": 2936
+   },
+   "mark_utc": "2026-12-13T12:00:56Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32873,25 +32932,38 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 274,
-   "branch": "claude/package-20261212",
-   "head": "73bdb953",
-   "cut_utc": "2026-12-12T09:15Z",
+   "pr": 295,
+   "branch": "claude/package-20261213",
+   "head": "81504b10",
+   "cut_utc": "2026-12-13T12:03Z",
    "contains": [
-    268,
-    266,
-    267,
-    270,
-    271,
-    272,
-    273,
-    275,
-    276,
-    277
+    279,
+    278,
+    280,
+    281,
+    282,
+    284,
+    285,
+    286,
+    287,
+    288,
+    291,
+    292,
+    293,
+    294
    ],
    "batch": 279,
    "accuracy": null,
-   "out": [],
+   "out": [
+    {
+     "n": 290,
+     "why": "collides with #279 in build-guides.py: both replace the falls guide in the same related-guides list"
+    },
+    {
+     "n": 289,
+     "why": "collides with #287 in build-guides.py: both replace illinois-supportive-living-program in the related list of how-long-to-move-into-assisted-living-illinois"
+    }
+   ],
    "excluded": [
     283
    ],
@@ -32905,10 +32977,9 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
    "previous": {
-    "pr": 263,
-    "merged_utc": "2026-12-11T09:57Z"
-   },
-   "merged_utc": "2026-12-12T09:54Z"
+    "pr": 274,
+    "merged_utc": "2026-12-12T09:54Z"
+   }
   },
   "next_discovery": "Next: monitor 11:58Z and the package cut (12:00-15:00Z) should take #294 (reader-verified twice) with #284-#293 as verified; lab lens channels. ACQ-890/ACQ-914 wait on the owner (source hosts). Nothing else waits on Joseph for this work.",
   "addenda": [
@@ -33089,7 +33160,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     279
+     295
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T16:07Z",
