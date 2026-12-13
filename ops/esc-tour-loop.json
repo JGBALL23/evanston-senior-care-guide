@@ -729,25 +729,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T22:08Z",
    "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer."
-  },
-  {
-   "id": "ACQ-1007",
-   "task": "TRACKING FIX for PJ32: the payment tool's two beacons do not carry the arrival tag. In main (d6aa5a0) paying-nav.js beacon() fetches /t/pay-nav-started.txt and /t/pay-nav-completed.txt with no ?s=, while app.js sends landed, completed and planSubmit with ?s=<SOURCE>. Small review PR against main from current main: append ?s=<the same channel() value app.js uses> to both pay-nav beacons (read the value the way app.js does; no new storage), extend tools/test_paying_nav.js (or the tool's own test) with a case that a tagged arrival's start beacon carries the tag and a direct arrival's carries s=direct, run every suite and node tools/simple_first_check.mjs. Tracking fix: flag it under 'Look at these before merging' in the package. Change nothing in the tool's questions, texts or privacy lines.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix:pay-nav-beacon-tag",
-   "priority": 1,
-   "evidence": "13 Dec 2026, iPhone 13 emulation of https://evanstonseniorcareguide.com/?ref=fb-evsk-0107-pay#paying-nav (worker cse_014eaiSdBsnP9nh62VzUhFqH): requests /t/landed.txt?s=fb-evsk-0107-pay, /t/viewed-costs.txt, /t/pay-nav-started.txt (no tag); paying-nav.js lines 26-29 and 201-207 read in main d6aa5a0.",
-   "expected_tour_acquisition_value": "PJ32's measure (navigator starts by tag) becomes readable per post and per email tag, so the posts and emails that bring families into the tool can be told from those that do not.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open with the tag on both pay-nav beacons, the new test case and all suites passing; number added to planner/lanes[id=technical]/open_prs; PJ32 note updated.",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-13T22:13Z"
   }
  ],
  "completed": [
@@ -26493,6 +26474,33 @@
    "lesson": "A new tool's own beacons may not carry the arrival tag even when the landing beacon does; check every beacon of a landing before promising a per-tag measure.",
    "done_utc": "2026-12-13T22:13Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1007",
+   "task": "TRACKING FIX for PJ32: the payment tool's two beacons do not carry the arrival tag. In main (d6aa5a0) paying-nav.js beacon() fetches /t/pay-nav-started.txt and /t/pay-nav-completed.txt with no ?s=, while app.js sends landed, completed and planSubmit with ?s=<SOURCE>. Small review PR against main from current main: append ?s=<the same channel() value app.js uses> to both pay-nav beacons (read the value the way app.js does; no new storage), extend tools/test_paying_nav.js (or the tool's own test) with a case that a tagged arrival's start beacon carries the tag and a direct arrival's carries s=direct, run every suite and node tools/simple_first_check.mjs. Tracking fix: flag it under 'Look at these before merging' in the package. Change nothing in the tool's questions, texts or privacy lines.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix:pay-nav-beacon-tag",
+   "priority": 1,
+   "evidence": "13 Dec 2026, iPhone 13 emulation of https://evanstonseniorcareguide.com/?ref=fb-evsk-0107-pay#paying-nav (worker cse_014eaiSdBsnP9nh62VzUhFqH): requests /t/landed.txt?s=fb-evsk-0107-pay, /t/viewed-costs.txt, /t/pay-nav-started.txt (no tag); paying-nav.js lines 26-29 and 201-207 read in main d6aa5a0.",
+   "expected_tour_acquisition_value": "PJ32's measure (navigator starts by tag) becomes readable per post and per email tag, so the posts and emails that bring families into the tool can be told from those that do not.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the tag on both pay-nav beacons, the new test case and all suites passing; number added to planner/lanes[id=technical]/open_prs; PJ32 note updated.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-13T22:13Z",
+   "result": "Review PR #307 against main (branch claude/pay-nav-beacon-tag from d6aa5a0): paying-nav.js now appends ?s=<arrival channel> to both pay-nav beacons, read exactly as app.js channel() reads it (utm_source/ref, else outside referrer host label; sanitised, 24 chars; direct otherwise), at beacon time, no storage. BEACONS map and its assertion unchanged; no assertion loosened. tools/test_paying_nav.js gained 11 checks (tagged start and completed carry the tag, direct gives s=direct, sanitising, referrer label only, same-site direct, cap, no window, beacon() uses tagged URL, same reading as app.js). All suites pass (test.js 821/821, check-guides 8214/0, test_paying_nav 1039685/0, direct_inquiry 29/29, simple_first 381/381, every tools/test_*). Headless Chromium on the built site: /?ref=fb-evsk-0107-pay start beacon carries the tag; direct carries s=direct. Flag under 'Look at these before merging' (tracking fix) in the 14 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #307"
+   },
+   "lesson": "Keep a pure beaconUrl(name, window) exported so tracking tags can be tested without a DOM.",
+   "done_utc": "2026-12-13T22:22Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -26503,7 +26511,7 @@
   "picked": "ACQ-1006 done, ACQ-1005 waiting_on_data, ACQ-1007 added (ready from 14 Dec 12:00Z)",
   "why": "Worked: payment tool to families (PJ32: posts 10 and 12 Jan, stock sentence, beacon-tag fix ACQ-1007 queued); closure watch SC7; stopped: context-full; resume: next session now"
  },
- "last_verified_action": "ACQ-1006 done 2026-12-13T22:13Z: Done 13 Dec 2026. Project PJ32 opened (measure: tagged visitors, pay-nav starts and completions, then assessment starts and tour-form views; kill rule 31 Jan 2…",
+ "last_verified_action": "ACQ-1007 done 2026-12-13T22:22Z: Review PR #307 against main (branch claude/pay-nav-beacon-tag from d6aa5a0): paying-nav.js now appends ?s=<arrival channel> to both pay-nav beacons, read exact…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27532,9 +27540,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5BeVghLH13uHsdVh",
-   "utc": "2026-12-13T22:15Z",
+   "utc": "2026-12-13T22:22Z",
    "since_utc": "2026-12-13T22:15Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 7,
+   "deliverables": [
+    "pr:PR #307"
+   ],
+   "time_s": {
+    "tasks": 441
+   },
+   "mark_utc": "2026-12-13T22:22:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34879,9 +34895,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      299,
-     304
+     304,
+     307
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
