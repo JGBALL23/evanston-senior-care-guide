@@ -425,6 +425,7 @@
       id: "guide_model", group: "pays", rank: 8, tag: "open", door: "helpline",
       /* Family walk, 13 Dec: on the main list only when the family chose memory care; otherwise one line under "also". */
       main_requires: { care: ["memory"] },
+      also_text: "Medicare's GUIDE Model for people living with dementia who are in Original Medicare (not a Medicare Advantage plan, PACE or hospice) and join a participating program: care navigation, a support line day and night, caregiver training and, for some, respite.",
       show: { care: ["memory", "home", "adult_day", "unsure"], has: ["medicare", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
@@ -525,7 +526,7 @@
         what: "Help at home, with adult day and the Community Care Program, can sometimes meet the same need as assisted living for less.",
         helps: "It can lower the monthly cost of the same help.",
         worth: "For comparison, Illinois medians in 2025 (CareScout): assisted living {F:al_median} a month; help at home {F:inhome_hourly} an hour (the survey's monthly figure, $6,864, is based on 44 hours of care a week); adult day {F:adult_day_daily} a day.",
-        qualifies: "Whether help at home is enough depends on the person's needs. Original Medicare does not pay for 24-hour care at home, so overnight help at home is paid for some other way.",
+        qualifies: "Whether help at home is enough depends on the person's needs. Original Medicare does not pay for 24-hour care at home, so overnight help at home is paid for some other way. The Community Care Program has a savings limit (non-exempt assets of {F:ccp_assets} or less; the home, car and personal furnishings are not counted) and asks the person to apply for Medicaid if eligible; help at home or adult day paid for privately has no such limit.",
         start: "Answer the site's six care questions to see which level fits, then ask the Senior HelpLine what help at home would be available."
       },
       guide_figures: ["$6,864"],

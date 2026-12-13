@@ -112,7 +112,7 @@
       }
       const needs = r.main_requires;
       if (r.also_only || (needs && !Object.keys(needs).every((k) => { const g = given(answers, k); return g && g.some((x) => needs[k].includes(x)); }))) {
-        alsoRes.push({ id: r.id, text: fill(r.parts.what, F), guide: r.guide });
+        alsoRes.push({ id: r.id, text: fill(r.also_text || r.parts.what, F), guide: r.guide });
         continue;
       }
       main.push(r);
