@@ -24467,10 +24467,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T04:02Z",
-  "event": "Make controller: completion of cse_014eaiSf7ZNZU6f38xHVDBQr",
-  "picked": "ACQ-915 done",
-  "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
+  "utc": "2026-12-13T04:41Z",
+  "event": "Make controller: completion of cse_014eaiScieAmBKzULZvaANP1",
+  "picked": "ACQ-916 done, ACQ-917 done, ACQ-918 done, ACQ-919 done (reopened 1), ACQ-920 done, ACQ-921 done (verified), ACQ-922 done (#279 bf9861d)",
+  "why": "Worked: new guide on talking to a parent about assisted living built, reader-verified in two rounds and ported into publish batch #279 (3 guides); 12 operator emails for 17 and 22 Dec; stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-922 done 2026-12-13T04:38Z: Ported talk-to-parent-about-assisted-living-illinois into open publish batch #279 (claude/publish-batch-20261212-1, bf9861d, from drafts 745d733): GUIDES dict,…",
  "last_stop": {
@@ -25487,41 +25487,125 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:39Z",
-   "since_utc": "2026-12-13T04:03Z",
-   "stock_ready_start": 234,
-   "stock_ready_last": 246,
-   "productive_min": 23,
-   "deliverables": [
-    "stock:holiday follow-up +7 (ready 241 of 250)",
-    "guide:drafts c381a25",
-    "lab:open-field built task:ACQ-916",
-    "stock:congregation +1 (ready 242 of 250)",
-    "review_packet:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "correction:drafts 2bba37c",
-    "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "correction:drafts 745d733",
-    "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "stock:senior apartments and resident services +4 (ready 246 of 250)",
-    "publish_pr:#279 bf9861d",
-    "project:PJ15 measure",
-    "lab:retrospective built step:PJ15, task:ACQ-922"
-   ],
-   "time_s": {
-    "stock": 596,
-    "planning": 107,
-    "stock: nothing found": 95,
-    "tasks": 1285,
-    "lab": 37,
-    "projects": 94
-   },
-   "mark_utc": "2026-12-13T04:39:54Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+    "start_utc": "2026-12-13T04:03Z",
+    "end_utc": "2026-12-13T04:41Z",
+    "launch": "completion of cse_014eaiScieAmBKzULZvaANP1",
+    "time_by_kind": {
+     "stock": 10,
+     "planning": 2,
+     "stock: nothing found": 3,
+     "tasks": 21,
+     "lab": 1,
+     "projects": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 93,
+     "chars": 130207,
+     "status_calls": 6,
+     "status_chars": 110214,
+     "refused": 2
+    },
+    "outcome": "Worked: new guide on talking to a parent about assisted living built, reader-verified in two rounds and ported into publish batch #279 (3 guides); 12 operator emails for 17 and 22 Dec; stopped: context-full; resume: next session",
+    "done": 9,
+    "changed": 12,
+    "tasks": "ACQ-916 done, ACQ-917 done, ACQ-918 done, ACQ-919 done (reopened 1), ACQ-920 done, ACQ-921 done (verified), ACQ-922 done (#279 bf9861d)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 27.0,
+    "productive_min": 23,
+    "deliverables": [
+     "stock:holiday follow-up +7 (ready 241 of 250)",
+     "guide:drafts c381a25",
+     "lab:open-field built task:ACQ-916",
+     "stock:congregation +1 (ready 242 of 250)",
+     "review_packet:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+     "correction:drafts 2bba37c",
+     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+     "correction:drafts 745d733",
+     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+     "stock:senior apartments and resident services +4 (ready 246 of 250)",
+     "publish_pr:#279 bf9861d",
+     "project:PJ15 measure",
+     "lab:retrospective built step:PJ15, task:ACQ-922"
+    ],
+    "stop_reason": "context-full",
+    "considered": "stock: holiday follow-up +7, congregation +1, senior apartments and resident services +4 (incl. Haven PTA), independent pharmacy empty, hospital auxiliary and senior centre empty; still short 27. plan build +0 (every top Search Console query has a page), plan publish +0 (both drafts-only pages already in #279). sweeps: asset-gaps +0, operator-next +0 (NEXT.md section 2 extended), live-accuracy +0 (quotecheck --all over 90 live guides: NOT FOUND only on unreadable ilga.gov and PDF sources already reader-checked). lab: open-field built ACQ-916 (talk-to-parent guide); retrospective built a banked January post and PJ15 step (ops/research/retrospective-2026-12-13.md). Not run: lens experiments. …",
+    "resume_when": "next session: stock for 17 Dec and lens experiments now; package cut window 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 234,
+     "ready_end": 246,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ15",
+      "task:ACQ-922",
+      "task:ACQ-916"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 27 (first day to fill: 2026-12-17)",
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScieAmBKzULZvaANP1",
     "start_utc": "2026-12-13T03:40Z",
@@ -30800,73 +30884,23 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf7XPToW1jXaGsFWEQ",
-    "start_utc": "2026-12-09T06:42Z",
-    "end_utc": "2026-12-09T06:44Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: planned distribution and conversion, 0 tasks passed the gate; stopped: no-worthwhile-work; resume: sweep demand-questions 09:43Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T08:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 (texts cover every slot to 16 Dec; 17 Dec text is PJ03's step due 15 Dec; guide-landing beacon fails gate 5); plan conversion +0 (no step near 30 visitors; no tracking defect); build/publish cooling to 17:50Z; demand to 09:44Z; search to 08:36Z; technical to 11 Dec; partnerships to 11 Dec; fallback resting to 12 Dec 01:46Z; frontier not due (1 in 24h); no project step or discovery due; package cut done today. Daily floor: (1) no ready task; (2) 150 first contacts ready (142 email, 8 form) so pool met; (3) live-page improvement #246 in today's package; (4) study block not run, no ready LEARN item; (5) inspect I07 done 06:15Z. GSC read of 2 Dec in payload already recorded.",
-    "resume_when": "sweep demand-questions due 09:43Z; ACQ-728 at 11:00Z; monitor 13:14Z",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T04:02Z",
-   "eligible_now": 7,
+   "written_utc": "2026-12-13T04:41Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-13T05:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-13T06:49Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-12-13T06:24Z",
+     "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-13T07:22Z",
-     "what": "project discovery: lens experiments"
+     "utc": "2026-12-13T06:49Z",
+     "what": "sweep angle search-console"
     },
     {
      "utc": "2026-12-13T10:24Z",
@@ -53127,6 +53161,15 @@
      "added": 4,
      "ready": 246,
      "note": "4 for Thu 17 Dec: Shore Line Place (LSSI senior apartments, Wilmette), CHA Senior Services (resident coordinators in senior buildings), Metropolitan Family Services caregiver support (Howard & Evanston), each one question with no link; Haven Middle School PTA E-News, a January item with the holiday…"
+    },
+    {
+     "utc": "2026-12-13T04:41Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "class": "hospital auxiliary and senior centre",
+     "added": 0,
+     "empty": true,
+     "ready": 246,
+     "note": "13 Dec: a research agent read hospital volunteer offices and auxiliaries (Ascension Saint Joseph, Endeavor/NorthShore, Advocate Lutheran General), City of Chicago DFSS regional and satellite senior centres, Catholic Charities North Center, and North Side aging-in-place villages: the one role addres…"
     }
    ],
    "rest_max_hours": 3,
@@ -53541,6 +53584,21 @@
      "v": "no route",
      "c": "senior apartments and resident services",
      "utc": "2026-12-13"
+    },
+    "2ea2d42ec6dedd94": {
+     "v": "no route",
+     "c": "hospital auxiliary and senior centre",
+     "utc": "2026-12-13"
+    },
+    "04894b808f78d59c": {
+     "v": "no route",
+     "c": "hospital auxiliary and senior centre",
+     "utc": "2026-12-13"
+    },
+    "2b3c7afc8347ef39": {
+     "v": "no route",
+     "c": "hospital auxiliary and senior centre",
+     "utc": "2026-12-13"
     }
    },
    "classes": {
@@ -53573,6 +53631,12 @@
      "used_up_utc": "2026-12-13T04:09Z",
      "tries": 1,
      "note": "13 Dec: a research agent screened about 20 independent and long-term-care pharmacies in Evanston, the North Shore and the North Side; only two show a tie to older adults on their own site and both are already in the stock (em-1215x01, em-1…"
+    },
+    "hospital-auxiliary-and-senior-centre": {
+     "class": "hospital auxiliary and senior centre",
+     "used_up_utc": "2026-12-13T04:41Z",
+     "tries": 1,
+     "note": "13 Dec: a research agent read hospital volunteer offices and auxiliaries (Ascension Saint Joseph, Endeavor/NorthShore, Advocate Lutheran General), City of Chicago DFSS regional and satellite senior centres, Catholic Charities North Center,…"
     }
    }
   },
@@ -54904,5 +54968,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-906 pay-plan stage 2 part 2 (screens, wiring, descriptions, nav tests) on claude/pay-plan 44c22f8; operator stock short by 52 (fill 16 Dec); project PJ23 step; planning due. PRs #281 and #282 verified and ready for the 13 Dec package (12:00Z window)."
+ "next_discovery": "Due next: stock still 27 short for 17 Dec (pool thin: pharmacy, auxiliary and senior-centre classes empty today); lab lens experiments; package cut window from 12:00Z carries #279 (3 guides, the new talk-to-parent guide included). Waiting on Joseph via the package: ACQ-890 (cost guide source), ACQ-914 (Skokie sheet hosts)."
 }
