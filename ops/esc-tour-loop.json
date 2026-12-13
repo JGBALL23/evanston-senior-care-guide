@@ -25488,18 +25488,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-   "utc": "2026-12-13T04:59Z",
+   "utc": "2026-12-13T05:02Z",
    "since_utc": "2026-12-13T04:42Z",
    "stock_ready_start": 246,
    "time_s": {
     "stock: nothing found": 649,
-    "stock": 373
+    "stock": 373,
+    "projects": 189,
+    "lab": 0
    },
-   "mark_utc": "2026-12-13T04:59:02Z",
+   "mark_utc": "2026-12-13T05:02:11Z",
    "stock_ready_last": 247,
    "deliverables": [
-    "stock:financial and tax +1 (ready 247 of 250)"
-   ]
+    "stock:financial and tax +1 (ready 247 of 250)",
+    "project:PJ12 investigate",
+    "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md"
+   ],
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -51271,7 +51276,7 @@
     "metric": "Replies from a person per email sent, by frame (ops/state.json outreach.replies_by_version); outside pages that name or link the guide; visits from the em- ref tags of these texts.",
     "why": "ops/state.json outreach.replies_by_version, counted 10 Dec 2026: verify-our-line 11 of 35; verify frame for a new listing 3 of 6; own texts offering a page or printable 6 of 105; template versions A-D 1 of 64 (a no). Handed over 10 Dec in ops/GROWTH-LOOP.md (retrospective and partners).",
     "plan": "1 (10 Dec, done): the 7 follow-ups due 11 Dec (em-1211f01-f07, first contacts of 4 Dec) rewritten as one question quoting one live line each; guard and disclosure check pass. 2 Read on 18 Dec (4 business days after the 11 Dec send): replies from a person to f01-f07 against the offer texts of the same round. 3 If at least 2 of 7 answer: write every follow-up due from 14 Dec in this frame and draft the next 10 first contacts to organisations not named in the guides as a question too; read again after 10 more. 4 If 0 or 1 of 7: stop the frame for organisations our pages do not name, keep it for verify emails.",
-    "next_step": "replies from a person to em-1211f01-f07, read 18 Dec 2026",
+    "next_step": "Read replies to em-1218v01 and em-1218v02 (and the earlier verify sends) on 22 Dec; a reply with a fix becomes a same-day review PR. For new targets: a new guide or line that names a local organisation, then its verify email.",
     "kill_when": "0 or 1 reply from a person in the first 7, or fewer than 3 in the first 17 question emails to organisations our pages do not name.",
     "lane": "partnerships",
     "id": "PJ12",
@@ -51285,11 +51290,17 @@
       "run": "cse_014eaiScvqeZQZAHyVC7tviE",
       "result": "Step 1 done 10 Dec 2026: em-1211f01-f07 (first contacts of 4 Dec, no reply in Gmail) rewritten as one question each, quoting one line of a live page that touches the recipient's work (hearing aids from VA, Hines blind rehabilitation, APS and stranger scams, the Senior HelpLine as first call, Evanston's 3 cubic yard pick-up, the gift-card warning); ops/proposals/widen-pool-2026-12-10.md and growth.json items (frame field); disclosure_check PASS, similarity_guard 0.72 with 48 sent and 32 queued: none held. Not before 11 Dec 14:30 UTC, replies read 18 Dec.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-13T05:02Z",
+      "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+      "result": "Two more verify-our-line emails for 18 Dec (em-1218v01 IDOI general-information mailbox; em-1218v02 ILHousingSearch); pool from 51 live hosts rebuilt: nearly used up, new targets need new lines naming local organisations",
+      "stage": "investigate"
      }
     ],
     "lens": "partners",
-    "not_before_utc": "2026-12-18T15:00Z",
-    "updated_utc": "2026-12-10T17:32Z"
+    "not_before_utc": "2026-12-22T15:00Z",
+    "updated_utc": "2026-12-13T05:02Z"
    },
    {
     "name": "Get the guide into Bing's index (and so DuckDuckGo, Yahoo and Copilot)",
@@ -51910,10 +51921,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-12T07:22Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+     "last_utc": "2026-12-13T05:02Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
      "project": null,
-     "result": "Lens experiments, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read: X09 (who-to-call sheet offered to referrers) was due today: 15 sent 8-11 Dec, 2 replies from a person (polite thanks; one office said it updated resources but its page showed none of the lines), 0 placements, 0 tagged visitors (cloud.json metrics.per_tag). Decision written in ops/experiments.md: change one thing, offers to referrers become one question about what families ask at their own desk (R1: questions answered about 1 in 3, offers about 1 in 70); stop rule unchanged. Built on the winning frame: two question emails to o…",
+     "result": "Lab sprint, lens experiments (beyond cadence: built, did not re-read the lens evidence). Read: the 13 Dec retrospective (verify-our-line answered 15 of 35; offers 6 of 105). Built: a rebuilt verify-our-line pool from main's 51 outside hosts, pool-checked by domain and by organisation name; two new routes found (Illinois Department of Insurance general-information mailbox, new since 7 Dec when only the webmaster address was known; ILHousingSearch.org's info address, never sent from the 7 Dec form list); our live sentence and the quoted source words re-read and FOUND for both; two verify-our-li…",
      "marker": null
     },
     "local-seo": {
@@ -51959,6 +51970,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T05:02Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ12",
+      "packet:ops/proposals/verify-our-line-2026-12-13.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lab sprint, lens experiments (beyond cadence: built, did not re-read the lens evidence). Read: the 13 Dec retrospective (verify-our-line answered 15 of 35; offers 6 of 105). Built: a rebuilt verify-our-line pool from main's 51 outside hosts, pool-checked by domain and by organisation name; two new routes found (Illinois Department of Insurance general-information mailbox, new since 7 Dec when only the webmaster address was known; ILHousingSearch.org's info address, never sent from the 7 Dec form list); our live sentence and the quoted source words re-read and FOUND for both; two verify-our-line emails for Fri 18 Dec (em-1218v01, em-1218v02; ops/proposals/verify-our-line-2026-12-13.md; NEXT.md section 2, first on 18 Dec). Out: Alzheimer's Association and Guardianship and Advocacy Commission (forms only), IDHR, ISP Silver Search and IDOR (no address reachable), Trulee Evanston (a community). Finding for the supervisor: the verify pool from live pages is nearly used up (2 of 51 hosts left); new verify targets now come only from new lines (new guides naming local organisations, or a line written for an organisation first, as stock rule (2) says). Read date: replies by 22 Dec."
+    },
     {
      "utc": "2026-12-13T04:39Z",
      "run": "cse_014eaiSezGLa5UyZXFocJKSa",
@@ -52609,14 +52634,6 @@
      "added": 0,
      "project": null,
      "result": "Lens experiments (first run), 10 Dec 2026. Built ops/experiments.md, the register ops/GROWTH-LOOP.md asks for; no new experiment started, because nine are running (the lens starts one only when fewer than six run). Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ12 (metric, kill rule, last log entry); ops/state.json experiments E1, E2, E2b, E2c, T1 and outreach.replies_by_version (counted 10 Dec); planner.outcomes (7-day rows to 10 Dec: 12 qualified visitors, 0 inquiries, 3 tour-form views, 17 organisation replies, 0 live placements); merge times of PRs #96, #97, #155 and #224 from the GitHub API. Running: X01 question-frame follow-ups (read 18 Dec), X02 credibility line by version (first look 11 Dec), X03 guide next step g-* tags (read 31 Dec), X04 Medicare page iteration 1 and X05 Evanston memory-care section (Make read about 16 Dec), X06 independent-living title (4 Jan), X07 January reminder (daily; decision 28 Feb), X08 south-border villages (14 Dec, kill 28 Dec), X09 who-to-call sheet offers (12 Dec, kill 31 Dec). None was due for reading today. Not running because they cannot be read: PJ09 and PJ11 wait for posts not shipped. Finished, with lessons: E1 link post (nothing); E2 Lake Forest question post (4 likes, 3 answers) against E2b Wilmette and E2c Winnetka (nothing): the venue, not the form; daily town-group question posts stopped. Email frames: verify-our-line 11 of 35, new-listing verify 3 of 6, offers 6 of 105, linked A-C 1 of 48, no-link D 0 of 16. Next read due: 11 Dec (X02), 12 Dec (X09)."
-    },
-    {
-     "utc": "2026-12-10T17:39Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "result": "Lens markets, 10 Dec 2026. No project today. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md ideas for markets; ops/growth.json and ops/cloud.json reply records (a village library, a village homebound-delivery service and a township van declined a listing because they serve only their own residents; a township supervisor declined; a State representative's office page lists contacts \"adapted from the Evanston Senior Care Guide\"); Search Console queries of the 9 Dec Make read (no query names Skokie, Wilmette, Glenview, Northbrook or Winnetka; one names Evanston); drafts research/north-shore-town-pages.md (27 Nov, watch); main check-guides.js hosts; the Village of Skokie's own pages skokie.org/1534 Human Services, /1544 Senior and Disability Services and /212 Transportation Services; web results for Skokie village and Niles Township senior services. Census QuickFacts refused the request (403) and the Census API redirected, so no age figures were read. Candidates: (A) a who-to-call page for Skokie, the nearest town: the Village's Health and Human Services Department already does this job for its residents (one number, 847-673-0500; social workers for information and referral on home care and housing; SHIP counselling; Benefit Access help; Senior Reassurance; its own transportation guide PDF, Human Services 847-933-8208). A page of ours would mostly restate the Village's own office, and the only offices that could pass it on are that office and others that list their own services first. Weak need, no search demand, and its sources are not citation hosts on drafts. Fails. (B) older adults weighing a move for themselves: the pages exist (independent-living-evanston, illinois-life-plan-contracts, tour checklist); the gap is where they gather, which is the channels lens, not a missing page. (C) children far from a parent in Evanston, language communities, veterans, people leaving a hospital: guides exist for the last three groups (moving-parent-to-illinois-from-another-state, the five VA guides, hospital-discharge and fast-appeal guides); no dated evidence read today of an unmet need. Fails. Reopen when: a Search Console query names a neighbouring town, or an office in another town asks for a sheet for its own residents."
     }
    ],
    "lenses": [
@@ -52741,7 +52758,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T04:39Z",
+    "last_utc": "2026-12-13T05:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
