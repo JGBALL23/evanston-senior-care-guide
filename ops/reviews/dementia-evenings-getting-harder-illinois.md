@@ -63,3 +63,4 @@ Links: all six internal guide links exist on origin/main under `_dist/` (the pub
 Quotations checked: 16. Claims scope-checked: 26. Scope defects: 6. Corrections required: 8.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSawBS65DqZZsAqBxon
+Corrections applied: drafts 43b0f23, 2026-12-13, cse_014eaiSawBS65DqZZsAqBxon (MedlinePlus-based wording not used: medlineplus.gov is not an allowed citation host on drafts; Q1, Q6, C2 and C3 were corrected by limiting scope instead)
