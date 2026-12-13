@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-13T16:02Z",
-  "last_run_utc": "2026-12-13T16:02Z",
+  "updated_utc": "2026-12-13T16:03Z",
+  "last_run_utc": "2026-12-13T16:03Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -1009,6 +1009,145 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
+      "pr": 295,
+      "merged_utc": "2026-12-13T15:21Z",
+      "main": "da965dbd",
+      "tree": "eae54bfd",
+      "suites": "all 19 pass on the exact tree (build reproduces _dist with 105 URLs; test.js 821; check-guides.js 8214)",
+      "browser_gate": "371 of 371 (run by the supervising session, outside the suites)",
+      "new_guides": [
+        "assisted-living-come-and-go-illinois",
+        "dementia-behavior-assisted-living-illinois",
+        "illinois-medicaid-prepaid-funeral",
+        "lgbtq-parent-assisted-living-illinois",
+        "parent-move-in-with-you-or-assisted-living-illinois",
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        "private-caregiver-in-assisted-living-illinois",
+        "senior-living-no-family-nearby-illinois",
+        "talk-to-parent-about-assisted-living-illinois",
+        "tour-assisted-living-holiday-week-evanston",
+        "what-illinois-assisted-living-must-provide"
+      ],
+      "changed_urls": [
+        "/guides/assisted-living-come-and-go-illinois/",
+        "/guides/assisted-living-medication-help-illinois/",
+        "/guides/assisted-living-staffing-night-illinois/",
+        "/guides/dementia-behavior-assisted-living-illinois/",
+        "/guides/dementia-evaluation-parent-illinois/",
+        "/guides/evanston-respite-care/",
+        "/guides/family-meeting-parent-care-siblings-illinois/",
+        "/guides/home-care-or-assisted-living-illinois/",
+        "/guides/how-long-to-move-into-assisted-living-illinois/",
+        "/guides/illinois-advance-directive-power-of-attorney/",
+        "/guides/illinois-assisted-living-involuntary-move-out/",
+        "/guides/illinois-assisted-living-rate-increase/",
+        "/guides/illinois-care-facility-complaint/",
+        "/guides/illinois-family-caregiver-support-program/",
+        "/guides/illinois-home-caregiver-background-check/",
+        "/guides/illinois-medicaid-estate-recovery/",
+        "/guides/illinois-medicaid-look-back-period/",
+        "/guides/illinois-medicaid-prepaid-funeral/",
+        "/guides/illinois-medicare-savings-program/",
+        "/guides/illinois-memory-care-assisted-living/",
+        "/guides/illinois-parent-refuses-to-move-guardianship/",
+        "/guides/illinois-power-of-attorney-for-property/",
+        "/guides/independent-living-evanston/",
+        "/guides/",
+        "/guides/levels-of-senior-care-explained/",
+        "/guides/lgbtq-parent-assisted-living-illinois/",
+        "/guides/licensed-assisted-living-evanston-idph-list/",
+        "/guides/moving-parent-to-illinois-from-another-state/",
+        "/guides/noticed-changes-in-parent-holiday-visit/",
+        "/guides/parent-move-in-with-you-or-assisted-living-illinois/",
+        "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
+        "/guides/pets-assisted-living-illinois/",
+        "/guides/private-caregiver-in-assisted-living-illinois/",
+        "/guides/senior-living-no-family-nearby-illinois/",
+        "/guides/talk-to-parent-about-assisted-living-illinois/",
+        "/guides/tour-assisted-living-holiday-week-evanston/",
+        "/guides/va-aid-and-attendance-benefit/",
+        "/guides/what-illinois-assisted-living-must-provide/"
+      ],
+      "indexnow_first": [
+        "/guides/assisted-living-come-and-go-illinois/",
+        "/guides/dementia-behavior-assisted-living-illinois/",
+        "/guides/illinois-medicaid-prepaid-funeral/",
+        "/guides/lgbtq-parent-assisted-living-illinois/",
+        "/guides/parent-move-in-with-you-or-assisted-living-illinois/",
+        "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
+        "/guides/private-caregiver-in-assisted-living-illinois/",
+        "/guides/senior-living-no-family-nearby-illinois/",
+        "/guides/talk-to-parent-about-assisted-living-illinois/",
+        "/guides/tour-assisted-living-holiday-week-evanston/",
+        "/guides/what-illinois-assisted-living-must-provide/"
+      ],
+      "content": "eleven new guides (a private caregiver, coming and going, what every assisted living must provide, an LGBTQ parent, Parkinson's, touring in a holiday week, moving in with family or assisted living, dementia and aggression, a prepaid funeral before Medicaid, no family nearby, how to talk to a parent); five corrections to live guides (2027 Extra Help costs, Evanston's ombudsman on two guides, the homestead exemptions after a move, the POLST registry due by 1 January 2027); one more local link on four guides; a tracking fix in nav.js (a tagged arrival keeps its tag on the six-questions line)",
+      "check_changes_accepted": [
+        "check-guides.js: LOCAL_AL list gains four slugs (the check itself unchanged)",
+        "check-guides.js: the independent-living guide's sources footnote re-pinned to its new text",
+        "tools/test_guide_ref_carry.mjs: case 6b added, no assertion changed"
+      ],
+      "quotations": "284 on the eleven new and five corrected guide pages; 283 found by the supervising session's own fetch (30 statute, rule and bill pages through ftp.ilga.gov), the one other is the guide's own section title; every figure, phone number and email of the new guides stands on a cited page",
+      "note": "the title said 12 new guides; the package holds 11 and the title was corrected before the merge",
+      "live_checked_utc": "2026-12-13T15:35Z",
+      "live_check": "published 15:31Z (deploy 6b1eba2a); 109 of 109 built files equal the live site, 105 pages, one general footer on 105 pages, the tools paragraph only on /sourcing/, sitemap 105",
+      "announced": "IndexNow 15:40Z: 38 addresses (11 new, 27 changed), HTTP 200. Search Console 15:47 to 16:01Z: each of the eleven new guides was unknown to Google and indexing was requested (ten confirmed, one confirmation not read); sitemap submitted again, read at once with 105 pages"
+    },
+    "corrections_1208": {
+      "pr": 240,
+      "merged_utc": "2026-12-08T21:10Z",
+      "main": "3b5f473",
+      "live_utc": "2026-12-08T21:30Z",
+      "what": "the four changes the offices sent back the same day: the institute's current name (two guides), what the State hearing instrument line is for and its address, the Chicago division's number (two guides); the fourth, a phone number for the who-to-call guide, waits for the printable sheet (ACQ-776)",
+      "live_check": "six pages fetched at 21:30Z equal the main build apart from the privacy link"
+    },
+    "tour_path_test": {
+      "utc": "2026-12-09T02:06Z",
+      "result": "the chain works: page, server record with read-back, notification, beacons",
+      "tag": "test-do-not-count",
+      "counts_as_tour_request": false,
+      "record_deleted": true,
+      "findings": "see the supervising chat of 8 Dec (Chicago): one logic defect in the rehabilitation rule and tracking and layout notes, reported to the owner before any change",
+      "record_deleted_utc": "2026-12-09T09:52Z",
+      "record_deleted_how": "by the supervising session in the owner's signed-in Netlify dashboard, that one record alone, on his word in chat of 8 Dec (Chicago); the store listing was read again after a reload",
+      "older_test_records_in_store": {
+        "count": 4,
+        "references_first8": [
+          "578f2a19",
+          "d68c7e39",
+          "d1b5e790",
+          "25e41e31"
+        ],
+        "stored_utc": [
+          "2026-10-18T18:54Z",
+          "2026-10-22T15:40Z",
+          "2026-10-22T19:00Z",
+          "2026-11-05T16:07Z"
+        ],
+        "identified": "each matched to its notification by reference and stored time; all four are tests, none is a visitor",
+        "status": "listed to the owner on 9 Dec; deleted only on his word",
+        "counts_as_tour_request": false
+      }
+    },
+    "e2e_fixes_1209": {
+      "pr": 244,
+      "merged_utc": "2026-12-09T02:45Z",
+      "main": "90183925",
+      "tree": "09e15fa0",
+      "asked_by": "the owner, in chat, after the marked end-to-end test of 9 Dec",
+      "what": "rehabilitation rule corrected (356 of 5,120 answer combinations now lead with rehabilitation; 4 with nothing else described stay no need); an 'Ask about a tour' button on every matched result; tour links keep a finished result; the confirmation is brought on screen after a save; form view, direct-inquiry form view and Westminster card view are marked when on screen; the no-need result is marked; regression tests",
+      "suites": "17 of 17 on the exact tree (test.js 811, check-guides 6401, tools/test_tour_reach.mjs 47)",
+      "untouched": "form fields, consent sentence, stored consent statement and version, privacy notice, staged files, index.html, guides, both footers",
+      "live_check_utc": "2026-12-09T03:36Z",
+      "live_check": "app.js, assessment.js and styles.css on the live site equal the main build 90183925 (the home page differs only by the host's privacy link); the 47 regression checks and 23 result walks pass against the live site from a labelled test browser whose tally requests and form posts are answered inside the browser; the live assessment file gives the frozen table for all 5,120 combinations"
+    },
+    "last_package_nav": {
+      "pr": 269,
+      "merged_utc": "2026-12-11T18:34Z",
+      "main": "f03f0c40",
+      "live_checked_utc": "2026-12-11T19:05Z: published early on the owner's word (12:49 Chicago) by firing the publish task (its full check: owner merge, rebuild, all suites); live 18:59Z, deploy recorded in ops/live.json; supervising check: 92 of 92 built files equal the live site, sitemap 88"
+    },
+    "last_package_274": {
       "pr": 274,
       "merged_utc": "2026-12-12T09:54Z",
       "main": "5f439832",
@@ -1071,60 +1210,6 @@
       "live_checked_utc": "2026-12-12T15:20Z",
       "live_check": "published 12:30Z; 98 of 98 built files equal the live site, 94 pages, one general footer on 94 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 94 addresses",
       "announced": "IndexNow 15:17Z: 24 addresses (23 pages and the printable), HTTP 200. Search Console 15:19 to 15:30Z: each of the six new guides was unknown to Google and its indexing request was accepted; sitemap submitted again 15:30Z (Google's last read still showed 88)"
-    },
-    "corrections_1208": {
-      "pr": 240,
-      "merged_utc": "2026-12-08T21:10Z",
-      "main": "3b5f473",
-      "live_utc": "2026-12-08T21:30Z",
-      "what": "the four changes the offices sent back the same day: the institute's current name (two guides), what the State hearing instrument line is for and its address, the Chicago division's number (two guides); the fourth, a phone number for the who-to-call guide, waits for the printable sheet (ACQ-776)",
-      "live_check": "six pages fetched at 21:30Z equal the main build apart from the privacy link"
-    },
-    "tour_path_test": {
-      "utc": "2026-12-09T02:06Z",
-      "result": "the chain works: page, server record with read-back, notification, beacons",
-      "tag": "test-do-not-count",
-      "counts_as_tour_request": false,
-      "record_deleted": true,
-      "findings": "see the supervising chat of 8 Dec (Chicago): one logic defect in the rehabilitation rule and tracking and layout notes, reported to the owner before any change",
-      "record_deleted_utc": "2026-12-09T09:52Z",
-      "record_deleted_how": "by the supervising session in the owner's signed-in Netlify dashboard, that one record alone, on his word in chat of 8 Dec (Chicago); the store listing was read again after a reload",
-      "older_test_records_in_store": {
-        "count": 4,
-        "references_first8": [
-          "578f2a19",
-          "d68c7e39",
-          "d1b5e790",
-          "25e41e31"
-        ],
-        "stored_utc": [
-          "2026-10-18T18:54Z",
-          "2026-10-22T15:40Z",
-          "2026-10-22T19:00Z",
-          "2026-11-05T16:07Z"
-        ],
-        "identified": "each matched to its notification by reference and stored time; all four are tests, none is a visitor",
-        "status": "listed to the owner on 9 Dec; deleted only on his word",
-        "counts_as_tour_request": false
-      }
-    },
-    "e2e_fixes_1209": {
-      "pr": 244,
-      "merged_utc": "2026-12-09T02:45Z",
-      "main": "90183925",
-      "tree": "09e15fa0",
-      "asked_by": "the owner, in chat, after the marked end-to-end test of 9 Dec",
-      "what": "rehabilitation rule corrected (356 of 5,120 answer combinations now lead with rehabilitation; 4 with nothing else described stay no need); an 'Ask about a tour' button on every matched result; tour links keep a finished result; the confirmation is brought on screen after a save; form view, direct-inquiry form view and Westminster card view are marked when on screen; the no-need result is marked; regression tests",
-      "suites": "17 of 17 on the exact tree (test.js 811, check-guides 6401, tools/test_tour_reach.mjs 47)",
-      "untouched": "form fields, consent sentence, stored consent statement and version, privacy notice, staged files, index.html, guides, both footers",
-      "live_check_utc": "2026-12-09T03:36Z",
-      "live_check": "app.js, assessment.js and styles.css on the live site equal the main build 90183925 (the home page differs only by the host's privacy link); the 47 regression checks and 23 result walks pass against the live site from a labelled test browser whose tally requests and form posts are answered inside the browser; the live assessment file gives the frozen table for all 5,120 combinations"
-    },
-    "last_package_nav": {
-      "pr": 269,
-      "merged_utc": "2026-12-11T18:34Z",
-      "main": "f03f0c40",
-      "live_checked_utc": "2026-12-11T19:05Z: published early on the owner's word (12:49 Chicago) by firing the publish task (its full check: owner merge, rebuild, all suites); live 18:59Z, deploy recorded in ops/live.json; supervising check: 92 of 92 built files equal the live site, sitemap 88"
     }
   },
   "automation": {
