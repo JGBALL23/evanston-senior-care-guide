@@ -1250,6 +1250,15 @@ SRC = {
     # (CMS Product No. 02154, March 2026), read on medicare.gov.
     "iac_295_2000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2000 \u2014 Residency Requirements (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
+    # 13 Dec 2026 (ESCG worker ACQ-923): the private caregiver guide. Sections
+    # 295.6000 and 295.3040 read with WebFetch on ftp.ilga.gov, and the
+    # Department on Aging's CCRS page, 13 December 2026.
+    "iac_295_6000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
+    "iac_295_3040": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.3040 \u2014 Health Care Worker Background Check (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950C30400R.html'),
+    "idoa_ccrs": ('Illinois Department on Aging \u2014 Comprehensive Care in Residential Settings',
+                  'https://ilaging.illinois.gov/programs/comprehensive-care-in-residential-settings.html'),
     "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
 }
@@ -18375,6 +18384,173 @@ GUIDES = [
             ]),
         ],
     },
+
+    # Private caregiver in assisted living, 13 Dec 2026 (ESCG worker ACQ-923,
+    # cse_014eaiSbqLyhRzJdp1xNgPcd). Every Part 295 section read with WebFetch
+    # on ftp.ilga.gov and the Community Care Program page on ilaging, 13 Dec.
+    {
+        "slug": "private-caregiver-in-assisted-living-illinois",
+        "bridge": ("Whether the aide can come with your parent is one question; "
+                   "whether assisted living with an aide is the right level of "
+                   "care for your parent is another."),
+        "reviewed": "2026-12-13",
+        "title": "Keeping a Private Caregiver in Illinois Assisted Living",
+        "h1": "Can my parent keep a private caregiver after moving into an Illinois assisted living?",
+        "desc": ("Illinois assisted living contracts must affirm a resident&rsquo;s "
+                 "freedom to use outside providers. What the rules say, what they "
+                 "leave open, and what to ask."),
+        "intent": "keep private caregiver home care aide assisted living Illinois",
+        "answer": ("Illinois&rsquo;s rules for licensed assisted living and shared "
+                   "housing point towards yes. Every establishment contract must "
+                   "include a statement affirming the resident&rsquo;s "
+                   "<strong>freedom to receive services from service providers "
+                   "the establishment has no contract with</strong>, and the "
+                   "resident rights include free choice of &ldquo;other service "
+                   "provider&rdquo;, with the resident paying any extra cost. The "
+                   "contract may disclaim the establishment&rsquo;s liability for "
+                   "those services. The rules read for this guide do not say what "
+                   "a community may require of an outside caregiver, so ask each "
+                   "community for its policy in writing before you sign."),
+        "sources": srcs("iac_295_2030", "iac_295_6000", "iac_295_4010",
+                        "iac_295_2000", "iac_295_3040", "idoa_ccp",
+                        "idoa_ccrs"),
+        "body": [
+            ("What the Illinois rules say about care your parent arranges", [
+                "<p>The rules for licensed assisted living and shared housing "
+                "establishments are in Part 295 of the Illinois Administrative "
+                "Code. The section on establishment contracts lists what every "
+                "contract must include. One item is &ldquo;A statement affirming "
+                "the resident&rsquo;s freedom to receive services from service "
+                "providers with whom the establishment does not have a "
+                "contractual arrangement, which may also disclaim liability on the "
+                "part of the establishment for those services&rdquo;. If the "
+                "community has no contract with your parent&rsquo;s aide, that is "
+                "the statement to look for.</p>",
+                "<p>The resident rights section says the same thing from your "
+                "parent&rsquo;s side. Among the rights a resident does not "
+                "forfeit are &ldquo;The right to direct his or her own care and "
+                "negotiate the terms of his or her own care&rdquo; and &ldquo;The "
+                "right to exercise free choice in selecting a primary care "
+                "provider, pharmacy, home health provider, or other service "
+                "provider and to assume responsibility for any additional costs "
+                "incurred as a result of such choices.&rdquo; It adds: "
+                "&ldquo;Nothing in this Part is meant to limit a resident&rsquo;s "
+                "right to choose his or her health care provider.&rdquo;</p>",
+                "<p>Two limits follow from the same words. The cost of a caregiver "
+                "your parent chooses is your parent&rsquo;s responsibility, and "
+                "the contract may say that the community is not liable for the "
+                "services that caregiver gives.</p>",
+            ]),
+            ("What the rules do not settle", [
+                "<p>None of the Part 295 sections cited on this page says whether "
+                "a community may require an outside caregiver to be approved, to "
+                "show a background check, to carry insurance, to sign in, to work "
+                "set hours or to follow house rules. Its background check section "
+                "says only: &ldquo;An establishment shall comply with the Health "
+                "Care Worker Background Check Act and the Health Care Worker "
+                "Background Check Code.&rdquo; It does not say whether that "
+                "reaches a caregiver your family hires.</p>",
+                "<p>So treat each of these as a question for the community, and "
+                "ask for the answer in writing. If you hire an aide directly, "
+                "<a href=\"/guides/illinois-home-caregiver-background-check/\">the "
+                "guide to hiring a caregiver directly in Illinois</a> explains the "
+                "state registry the Illinois Department on Aging tells families to "
+                "check themselves.</p>",
+                "<p>The resident rights section also lists &ldquo;The right to "
+                "privacy with regard to mail, phone calls, and visitors&rdquo;. It "
+                "does not say whether a paid caregiver counts as a visitor.</p>",
+            ]),
+            ("One rule to ask about before the move", [
+                "<p>The residency section of Part 295 says: &ldquo;A person shall "
+                "not be accepted for residency if:&rdquo; and lists conditions. "
+                "One is: &ldquo;The person requires the assistance of more than "
+                "one paid caregiver at any given time with an activity of daily "
+                "living&rdquo;. The same section says: &ldquo;A resident with a "
+                "condition listed in subsection (c) shall have their residency "
+                "terminated in accordance with Section 295.2010.&rdquo;</p>",
+                "<p>The section does not define &ldquo;paid caregiver&rdquo;, and "
+                "it does not say whether a private aide your family pays is "
+                "counted. If your parent needs two people at once for any activity "
+                "of daily living, ask the community how it "
+                "reads this rule for your parent, before you sign. "
+                "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">"
+                "The guide to when an Illinois assisted living can ask a resident "
+                "to leave</a> covers the notice rules.</p>",
+            ]),
+            ("Put it in the contract and the service plan", [
+                "<p>Look for the outside-provider statement in the contract itself "
+                "or its attachments, and read whether it disclaims the "
+                "community&rsquo;s liability. If the community has its own policy "
+                "for private caregivers, ask for it as a written attachment to the "
+                "contract rather than a verbal answer on the tour.</p>",
+                "<p>The service plan is the second place. Part 295 says a written "
+                "service plan is developed and agreed between the establishment "
+                "and the resident, and that &ldquo;The establishment shall respect "
+                "and accept the resident&rsquo;s choices regarding the service "
+                "plan.&rdquo; The people who develop it include &ldquo;The "
+                "resident, resident&rsquo;s representative or any individual "
+                "requested by the resident&rdquo;, so your parent can ask for you, "
+                "or the aide, to take part. The rule also says: &ldquo;The service "
+                "plan shall include all support services provided or arranged for "
+                "by the establishment.&rdquo; It does not say the plan must list "
+                "care your family arranges, so ask the community whether it will "
+                "record what the aide does, and who does what, so that nothing "
+                "falls between the two.</p>",
+            ]),
+            ("Paying for the aide", [
+                "<p>Under the resident rights section, your parent assumes "
+                "responsibility for any additional costs that come from choosing "
+                "an outside provider, so the aide&rsquo;s pay is on top of the "
+                "community&rsquo;s charges.</p>",
+                "<p>The Illinois Department on Aging&rsquo;s Community Care Program "
+                "page says the program helps older adults who might otherwise need "
+                "nursing home care &ldquo;to remain in their homes by providing "
+                "in-home and community-based services.&rdquo; That page does not "
+                "mention assisted living. The Department&rsquo;s page on "
+                "Comprehensive Care in Residential Settings describes &ldquo;a "
+                "demonstration project that offers a social model of affordable "
+                "assisted living in the state of Illinois&rdquo;, with care "
+                "services through the Community Care Program. Neither page says "
+                "whether the program can serve someone living in another assisted "
+                "living, or pay for an aide your family has hired. Ask the "
+                "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966 (711 "
+                "TRS), before you count on it. "
+                "<a href=\"/guides/illinois-community-care-program/\">The guide to "
+                "the Community Care Program</a> sets out who qualifies.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>May our parent keep the caregiver who helps now, and where is "
+                "that written in the contract?</li>"
+                "<li>Do you require anything of a private caregiver: approval, a "
+                "background check, proof of insurance, a sign-in, set hours or an "
+                "orientation? May we have that policy in writing?</li>"
+                "<li>Does the contract disclaim your liability for the "
+                "caregiver&rsquo;s services?</li>"
+                "<li>Would the aide&rsquo;s help be written into the service plan, "
+                "and may the aide attend the service plan meeting if our parent "
+                "asks?</li>"
+                "<li>Which tasks will your staff do, and which may the aide do, "
+                "including help with medications?</li>"
+                "<li>Does having a private aide change our parent&rsquo;s monthly "
+                "charge or care level?</li>"
+                "<li>How do you read the rule on needing more than one paid "
+                "caregiver at a time, and does our aide count?</li>"
+                "</ul>",
+                "<p>Ask every community the same questions, so the answers can be "
+                "compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you see what each "
+                "community&rsquo;s own charges include before you add an aide. If "
+                "you are not yet sure which level of care your parent needs, the "
+                "<a href=\"/\">free six-question assessment</a> on this site asks "
+                "for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -18866,10 +19042,12 @@ RELATED = {
         "va-aid-and-attendance-benefit",
         "va-caregiver-support-program",
         "evanston-respite-care"],
+    # 13 Dec 2026 (ESCG worker ACQ-923): the private caregiver guide replaces
+    # illinois-elder-abuse-reporting here (it keeps five other inbound links).
     "illinois-home-caregiver-background-check": [
         "illinois-community-care-program",
         "illinois-home-care-ombudsman-program",
-        "illinois-elder-abuse-reporting"],
+        "private-caregiver-in-assisted-living-illinois"],
     "va-caregiver-support-program": [
         "va-aid-and-attendance-benefit",
         "va-nursing-home-and-respite-care",
@@ -19155,9 +19333,11 @@ RELATED = {
         "assisted-living-quote-checklist-illinois"],
     # Medication guide, 12 Dec 2026 (ESCG worker ACQ-874): named from the
     # Evanston licensed list and the couples guide.
+    # 13 Dec 2026 (ESCG worker ACQ-923): the private caregiver guide replaces
+    # levels-of-senior-care-explained here (it keeps three other inbound links).
     "assisted-living-medication-help-illinois": [
         "home-care-or-assisted-living-illinois",
-        "levels-of-senior-care-explained",
+        "private-caregiver-in-assisted-living-illinois",
         "licensed-assisted-living-evanston-idph-list"],
     # Language help, ported 2026-12-12 (ESCG worker ACQ-880): named from the
     # Medicare authorization and nursing home resident rights guides.
@@ -19171,6 +19351,12 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living"],
+    # Private caregiver guide, 13 Dec 2026 (ESCG worker ACQ-923): named from
+    # the direct-hire caregiver guide and the medication guide.
+    "private-caregiver-in-assisted-living-illinois": [
+        "illinois-home-caregiver-background-check",
+        "assisted-living-quote-checklist-illinois",
+        "illinois-assisted-living-involuntary-move-out"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19981,6 +20167,11 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "private-caregiver-in-assisted-living-illinois": (
+        "Checking a community",
+        "Can your parent keep a private caregiver in assisted living?",
+        "What Illinois assisted living contracts and resident rights say about "
+        "outside caregivers, what the rules leave open, and what to ask."),
 }
 
 
