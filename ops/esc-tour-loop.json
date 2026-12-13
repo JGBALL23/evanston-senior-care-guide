@@ -25825,10 +25825,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T11:11Z",
-  "event": "Make controller: completion of cse_014eaiSeyXw1psfaWiXYjuAx",
-  "picked": "ACQ-974 done",
-  "why": "Worked: lab built PR #294 (POLST registry due 1 Jan 2027 on the advance directive guide, verified twice) and fixed the quotation checker to read ILGA; stopped: context-full; resume: 11:58Z monitor, 12:00Z package cut"
+  "utc": "2026-12-13T12:16Z",
+  "event": "Make controller: completion of cse_014eaiSewc68YdrJqLkkqhj9",
+  "picked": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
+  "why": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners"
  },
  "last_verified_action": "ACQ-977 dropped 2026-12-13T12:15Z: Not needed: the related-guides collision of #289 was removed on its own branch today (commit 14ed58f, reader-verified under ACQ-979) and #289 entered package #…",
  "last_stop": {
@@ -26847,34 +26847,115 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbBqV3msdWyNUyjpk4",
-   "utc": "2026-12-13T12:15Z",
-   "since_utc": "2026-12-13T11:12Z",
-   "stock_ready_start": 265,
-   "productive_min": 11,
-   "deliverables": [
-    "publish_pr:PR #295",
-    "verdict:STATUS.stock 13 Dec 2026: 265 ready",
-    "verification:760353e",
-    "none:PR #295",
-    "verification:14ed58f",
-    "none:PR #295",
-    "project:PJ15 measure",
-    "lab:channels built step:PJ15, pr:295, pr:290, pr:289"
-   ],
-   "time_s": {
-    "tasks": 3675,
-    "monitor": 72,
-    "planning": 46,
-    "projects": 38,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-13T12:15:51Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbBqV3msdWyNUyjpk4",
+    "start_utc": "2026-12-13T11:12Z",
+    "end_utc": "2026-12-13T12:16Z",
+    "launch": "completion of cse_014eaiSewc68YdrJqLkkqhj9",
+    "time_by_kind": {
+     "tasks": 61,
+     "monitor": 1,
+     "planning": 1,
+     "projects": 1,
+     "lab": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 66,
+     "chars": 108631,
+     "status_calls": 4,
+     "status_chars": 60504,
+     "refused": 3
+    },
+    "outcome": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners",
+    "done": 6,
+    "changed": 10,
+    "tasks": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 0.3,
+    "budget_used_hours_7d": 32.4,
+    "productive_min": 11,
+    "deliverables": [
+     "publish_pr:PR #295",
+     "verdict:STATUS.stock 13 Dec 2026: 265 ready",
+     "verification:760353e",
+     "none:PR #295",
+     "verification:14ed58f",
+     "none:PR #295",
+     "project:PJ15 measure",
+     "lab:channels built step:PJ15, pr:295, pr:290, pr:289"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure read, three package cuts (16 PR merges, union resolutions, full suite runs x3), two reader passes, Netlify and Gmail reads. Package: cut 12:03Z, second cut with #290 after its related links were moved on its own branch (reader-verified), third cut with #289 the same; monitor 12:10Z (1 probable search visitor, 0 funnel steps, 0 tour requests, #274 live); ACQ-822 closed on its stop rule (stock 265 over 250); plan demand and sweep demand-questions +0 (DEMAND.md Open at cap 3, today's new-guide limit exceeded); lab channels: outside look at other fields' booked-visit tactics found nothing the site lacks, then built step:PJ15; lab partners: not run (ever…",
+    "resume_when": "now: next session, lab lens partners with a fresh context; 15:00Z ACQ-076, ACQ-262, ACQ-263 rechecks; package #295 merge then the after-merge task; 14 Dec 12:00Z next package window",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ15",
+      "pr:295",
+      "pr:290",
+      "pr:289"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens partners",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
     "start_utc": "2026-12-13T10:59Z",
@@ -32921,88 +33002,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSafjziPi92yNi321Le",
-    "start_utc": "2026-12-10T01:42Z",
-    "end_utc": "2026-12-10T02:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-807 (reply-rate note, batch 6: 4 first contacts with the credibility line) and ACQ-808 (PR #253: tour questions in view after a jump, gate budgets); I01 clean; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 2,
-    "changed": 5,
-    "tasks": "ACQ-807 done, ACQ-808 done",
-    "next": "no",
-    "wake_minutes": 134,
-    "next_due_utc": "2026-12-10T04:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 9.8,
-    "productive_min": 32,
-    "deliverables": [
-     "email_draft:ops/proposals/pool-batch6-2026-12.md",
-     "pr:#253"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at start; two supervisor tasks arrived at lock time and were worked: ACQ-807 (measurement note in ops/research/pool-2026-12.md; batch 6 by one research agent, ~35 candidates, 4 qualified, disclosure_check 4 PASS, similarity guard 0 held) and ACQ-808 (bisected every main merge since 30 Oct; PR #253 opened, gate 371/371, 17 suites green). INSPECT: I01 after #250/#252 clean; I05/I06/I07 done 40 min earlier by cse_014eaiScWDZpbr1HqpzmyqPk. Daily floor: (1) ready tasks done; (2) partners 16 of 50 today: blocked by the email pool's residue (about 4 qualified per research hour; sixth-pass section); (3)-(4) not started for time-to-value; plan cooling to 05:32Z; sweeps none due (searc…",
-    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut (#251, #253 and rebuilt #247-#249)",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T11:11Z",
+   "written_utc": "2026-12-13T12:16Z",
    "eligible_now": 2,
    "next_due": [
     {
-     "utc": "2026-12-13T11:48Z",
+     "utc": "2026-12-13T15:00Z",
+     "what": "ACQ-076"
+    },
+    {
+     "utc": "2026-12-13T15:00Z",
+     "what": "ACQ-262"
+    },
+    {
+     "utc": "2026-12-13T15:00Z",
+     "what": "ACQ-263"
+    },
+    {
+     "utc": "2026-12-13T15:42Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-13T15:57Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-13T16:07Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-13T11:48Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-13T11:58Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-13T12:00Z",
-     "what": "ACQ-822"
-    },
-    {
-     "utc": "2026-12-13T12:00Z",
-     "what": "operating window starts"
-    },
-    {
-     "utc": "2026-12-13T12:00Z",
-     "what": "daily package cut"
     }
    ]
   },
@@ -33050,7 +33078,7 @@
     "merged_utc": "2026-12-12T09:54Z"
    }
   },
-  "next_discovery": "Next: monitor 11:58Z and the package cut (12:00-15:00Z) should take #294 (reader-verified twice) with #284-#293 as verified; lab lens channels. ACQ-890/ACQ-914 wait on the owner (source hosts). Nothing else waits on Joseph for this work.",
+  "next_discovery": "Next: a fresh session takes the strategy lab (lens partners); 15:00Z rechecks ACQ-076, ACQ-262, ACQ-263; package #295 (16 PRs) waits for its merge, then the after-merge task. Decisions A and B and the RULE CHALLENGE wait in owner_review_needed.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
