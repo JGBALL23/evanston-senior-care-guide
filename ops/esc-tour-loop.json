@@ -24974,10 +24974,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T07:26Z",
-  "event": "Make controller: completion of cse_014eaiSdUbNBWbkBQ7qmAHey",
-  "picked": "ACQ-938 done, ACQ-939 done, ACQ-940 done, ACQ-941 done, ACQ-942 done",
-  "why": "Worked: new guide PR #288 (LGBTQ parent in Illinois assisted living; reviewed, corrected, verified) and audit of nursing-homes-evanston (holds); stopped: context-full; resume: next session, lens seekers"
+  "utc": "2026-12-13T07:32Z",
+  "event": "Make controller: completion of cse_014eaiSbmW345GSNVZd5MMty",
+  "picked": "ACQ-943 waiting_on_data (added)",
+  "why": "Worked: seekers sprint queued ACQ-943 (Cook County tax exemptions after a move to care); ilga.gov unreadable here; stopped: context-full; resume: next session, lens open-field"
  },
  "last_verified_action": "ACQ-939 done 2026-12-13T07:25Z: Review PR #288 (claude/guide-lgbtq-parent-assisted-living, head 280c8cf) adds the guide lgbtq-parent-assisted-living-illinois: 210 ILCS 9/97 with the Human Rig…",
  "last_stop": {
@@ -25994,28 +25994,102 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSccnTBPhp2rJvpAnBp",
-   "utc": "2026-12-13T07:32Z",
-   "since_utc": "2026-12-13T07:27Z",
-   "stock_ready_start": 252,
-   "productive_min": 4,
-   "deliverables": [
-    "lab:seekers built task:ACQ-943"
-   ],
-   "time_s": {
-    "lab": 321,
-    "tasks": 30
-   },
-   "mark_utc": "2026-12-13T07:32:51Z",
-   "current": {
-    "what": "ACQ-943",
-    "since_utc": "2026-12-13T07:32Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
+    "start_utc": "2026-12-13T07:27Z",
+    "end_utc": "2026-12-13T07:32Z",
+    "launch": "completion of cse_014eaiSbmW345GSNVZd5MMty",
+    "time_by_kind": {
+     "lab": 5,
+     "tasks": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 13,
+     "chars": 34909,
+     "status_calls": 1,
+     "status_chars": 27166,
+     "refused": 2
+    },
+    "outcome": "Worked: seekers sprint queued ACQ-943 (Cook County tax exemptions after a move to care); ilga.gov unreadable here; stopped: context-full; resume: next session, lens open-field",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-943 waiting_on_data (added)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T07:59Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.0,
+    "budget_used_hours_7d": 29.5,
+    "productive_min": 4,
+    "deliverables": [
+     "lab:seekers built task:ACQ-943"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure, the full first status with addenda, GROWTH-LOOP.md sections, project and lab logs, the sub-agent's 13-search report, statute lookups. Package: not due (12:00-15:00Z). Ready: none. Stock: full 252/250, resting to 07:59Z. Projects: none due. Frontier: none open. Lab seekers: built ACQ-943 (other candidates: winter heating help, final bill after a death, filial liability, MA network change dropped or watch; the rest covered). ACQ-943 not built: ilga.gov TLS failure and 403, a further probe refused by the permission check, not retried. Lens open-field left for the next session.",
+    "resume_when": "now: a fresh session takes lens open-field and ACQ-943 from 09:30Z if ilga.gov reads; 12:00Z package cut and window",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-943"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens open-field",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbmW345GSNVZd5MMty",
     "start_utc": "2026-12-13T07:03Z",
@@ -31727,60 +31801,10 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbLok5DPJMZkEPmXXf",
-    "start_utc": "2026-12-09T15:12Z",
-    "end_utc": "2026-12-09T15:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: F-1207-01 48-hour visibility inspection (live, kept, 0 reactions; +48 h reading left to the operator); stopped: no-worthwhile-work; resume: 17:00Z ACQ-213",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T17:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0; recheck_due 0; event waits 0. Monitor not due (13:28Z). Make Search Console read of 2 Dec already recorded, skipped. Package 9 Dec cut done, next 10 Dec 05:00Z. Plan cooling to 17:50Z; no sweep angle due (next 17:50Z); backlog fallback resting to 12 Dec 01:46Z; frontier 0 open; projects and project discovery not due. NEVER IDLE inspect rota: F-1207-01 48h visibility done (visible, kept; +48h reading for the operator); I07 and I01 done earlier today; F-1208-01 48h at 10 Dec 15:22Z; weekly rows due 10 Dec.",
-    "resume_when": "2026-12-09T17:00Z ACQ-213 recheck; 17:50Z planner and sweep angles; 10 Dec 05:00Z package; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T07:26Z",
+   "written_utc": "2026-12-13T07:32Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -31790,6 +31814,10 @@
     {
      "utc": "2026-12-13T09:28Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-13T09:30Z",
+     "what": "ACQ-943"
     },
     {
      "utc": "2026-12-13T11:48Z",
@@ -31802,10 +31830,6 @@
     {
      "utc": "2026-12-13T12:00Z",
      "what": "ACQ-822"
-    },
-    {
-     "utc": "2026-12-13T12:00Z",
-     "what": "operating window starts"
     }
    ]
   },
@@ -31846,7 +31870,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: a fresh session takes the next lab lens (local-seo has no unowned query before Make's read of about 16 Dec), stock after 07:59Z, sweep demand-questions 11:48Z, the 12:00Z package cut (PR #284 ready), ACQ-076/262/263 rechecks at 15:00Z (VA pension table still 1 Dec 2025 at 07:00Z), PJ29 check 14 Dec 12:00Z.",
+  "next_discovery": "Next: a fresh session takes lens open-field; ACQ-943 (Cook County senior exemption and freeze after a move to licensed care) from 09:30Z if ilga.gov can be read; stock rest ends 07:59Z; package cut 12:00Z with PR #284-#288 ready; ACQ-076/262/263 rechecks 15:00Z; PJ03 per-tag read 22:15Z.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
