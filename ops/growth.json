@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-03T19:15Z worker F423: P-HP-1211 (unposted) gains one clause, the guide's own checked-against-official-pages fact, as the one thing a reader can repeat; re-read before posting",
   "2026-12-03T19:20Z worker F425: em-1203v and em-1203g (veterans posts, unsent) now carry a note to send them in the same week (complex contagion: two similar sources close together); texts unchanged",
   "2026-12-03T19:25Z worker F426: P-EV-WTC (unposted) now says the who-to-call page is one link or printout to send the rest of the family; re-read before posting",
   "2026-12-03T20:00Z worker F474: P-NSH-1210 (unposted) shows the assisted living median also as about $204 a day (same CareScout figure / 365); re-read before posting",
@@ -1074,7 +1073,8 @@
   "2026-12-10T18:00Z worker ACQ-822: 9 more texts (Lake County 7, older adults' groups 2), not before 14 Dec.",
   "2026-12-12T09:46Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 3 post texts ready for the 27-29 Dec slots (fb-lf-1227 pets, fb-wil-1228 night staff, fb-wnk-1229 medication help), PJ15; each waits for its guide to be live.",
   "2026-12-12T09:50Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 15 holiday follow-ups (idea 16) ready for 16 and 18 Dec, congregations and care ministries; ops/proposals/holiday-followups-2026-12-12.md. Note for the 22:00 block: one sender domain in the inbox (hash 591bfe88c880df96, em-1204e's organisation) has a message not yet recorded under actions.",
-  "2026-12-12T09:51Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 4 more holiday follow-ups (idea 16), elder-law offices, for 16 Dec."
+  "2026-12-12T09:51Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 4 more holiday follow-ups (idea 16), elder-law offices, for 16 Dec.",
+  "2026-12-13T05:52Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ22 packet (2 follow-ups gated on the page going live and the supervisor's 11 Dec thread note; 1 banked post) in ops/proposals/pj22-caregiver-followups-2026-12-13.md"
  ],
  "ready": [
   {
@@ -14996,6 +14996,59 @@
    "chars": 778,
    "project": "PJ01",
    "measure": "genuine visitors with the tag, assessment starts and tour-form views at +48h"
+  },
+  {
+   "type": "followup_draft",
+   "for": "operator",
+   "status": "ready",
+   "class": "home care",
+   "tag": "pc-fu-1210s17",
+   "thread_of": "em-1210s17",
+   "domain_sha256": "a91609c013794349",
+   "page": "/guides/private-caregiver-in-assisted-living-illinois/",
+   "not_before_utc": "2026-12-17T15:10Z",
+   "weekend_ok": false,
+   "condition": "only after /guides/private-caregiver-in-assisted-living-illinois/ answers 200 (PR #284 in a merged package); supervising session: your 11 Dec note on this thread (\"nothing more until the organisation writes again\") decides; withdraw if it stands",
+   "file": "ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+   "source": "PJ22 step 3-4, strategy lab (lens competitors left for a live strategy), cse_014eaiSf8eMr19XW9fB52qaK, 13 Dec 2026",
+   "credibility": false,
+   "created_utc": "2026-12-13T05:52Z",
+   "note": "one follow-up in the open thread (the email rule's one); disclosure_check PASS, similarity_guard ok 13 Dec"
+  },
+  {
+   "type": "followup_draft",
+   "for": "operator",
+   "status": "ready",
+   "class": "home care",
+   "tag": "pc-fu-1210s24",
+   "thread_of": "em-1210s24",
+   "domain_sha256": "871cb09885f93fff",
+   "page": "/guides/private-caregiver-in-assisted-living-illinois/",
+   "not_before_utc": "2026-12-17T15:10Z",
+   "weekend_ok": false,
+   "condition": "only after /guides/private-caregiver-in-assisted-living-illinois/ answers 200 (PR #284 in a merged package); supervising session: your 11 Dec note on this thread (\"nothing more until the organisation writes again\") decides; withdraw if it stands",
+   "file": "ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+   "source": "PJ22 step 3-4, strategy lab (lens competitors left for a live strategy), cse_014eaiSf8eMr19XW9fB52qaK, 13 Dec 2026",
+   "credibility": false,
+   "created_utc": "2026-12-13T05:52Z",
+   "note": "one follow-up in the open thread (the email rule's one); disclosure_check PASS, similarity_guard ok 13 Dec"
+  },
+  {
+   "type": "post_text",
+   "for": "operator",
+   "status": "banked",
+   "venue": "unassigned: an open slot in an Evanston or North Shore group the operator picks (rules read again on the day; one post per group in seven days; no post on moving to assisted living in that group in the last 14 days)",
+   "not_before_utc": "2026-12-14T15:00Z",
+   "tag_rule": "replace <group> with the group's short code and <MMDD> with the posting date; replace <town> with the group's town; lowercase letters, digits and hyphens only, at most 24 characters",
+   "form": "A: text with the link last",
+   "source": "PJ22 step 3-4, strategy lab (lens competitors left for a live strategy), cse_014eaiSf8eMr19XW9fB52qaK, 13 Dec 2026",
+   "banked_utc": "2026-12-13T05:52Z",
+   "action_id": "P-PJ22-PCG",
+   "tag": "fb-<group>-<MMDD>-pcg",
+   "landing": "/guides/private-caregiver-in-assisted-living-illinois/",
+   "condition": "Only after the page answers 200 live (PR #284 merged and published).",
+   "file": "ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+   "claims_checked": "77 Ill. Adm. Code 295.2030(a)(15) and 295.6000 as quoted on the page at PR #284 head (reader: corrections verified 13 Dec); disclosure_check fb PASS"
   }
  ]
 }
