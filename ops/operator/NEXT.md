@@ -35,6 +35,7 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 - fb-rp-1214: the Rogers Park venue note says "next try no earlier than 14 Dec, template A only, or skip" after the 30 Nov Medicare post was removed, and fb-rp-1214 is a Power of Attorney post, not template A. Skip Rogers Park until a template A (tour checklist) text with sources is ready. (12 Dec, worker: not built. cloud.json metrics.per_tag reads 0 genuine visitors for fb-rp-1122, the approved template A post of 23 Nov, and 0 for fb-lkf-1129, the Lake Forest checklist post; with the Medicare post removed there, Rogers Park stays off the plan until a hook that has brought visitors elsewhere can be written to its sources rule.)
 - fb-evsk-wtc, fb-evsk-1216r: Evanston/Skokie has a post pending with its admins since 2 Dec; one post at a time there.
 - The unassigned fall text (tag fb-<group>-<MMDD>-fall) stays banked for a January slot, as written.
+- Banked 13 Dec for a January slot: fb-<group>-<MMDD>-talk (how to raise assisted living with a parent; landing the talk-to-parent guide in publish batch #279; only once that page is live).
 
 ## 2. EMAIL (Mon 14 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
 

@@ -25492,7 +25492,7 @@
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
    "stock_ready_last": 246,
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)",
     "guide:drafts c381a25",
@@ -25504,20 +25504,19 @@
     "correction:drafts 745d733",
     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
     "stock:senior apartments and resident services +4 (ready 246 of 250)",
-    "publish_pr:#279 bf9861d"
+    "publish_pr:#279 bf9861d",
+    "project:PJ15 measure",
+    "lab:retrospective built step:PJ15, task:ACQ-922"
    ],
    "time_s": {
     "stock": 596,
     "planning": 107,
     "stock: nothing found": 95,
     "tasks": 1285,
-    "lab": 37
+    "lab": 37,
+    "projects": 94
    },
-   "mark_utc": "2026-12-13T04:38:20Z",
-   "current": {
-    "what": "discover:retrospective",
-    "since_utc": "2026-12-13T04:38Z"
-   }
+   "mark_utc": "2026-12-13T04:39:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -51317,7 +51316,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "After the merge of #274: PDF fetches and sheet-hol visits from 20 Dec, with assessment starts and tour-form views among them; then tagged visitors for fb-lf-1227, fb-wil-1228 and fb-wnk-1229 at +48 h (29-31 Dec) with the other hol- posts; whole read 5 Jan 2027.",
+    "next_step": "the package merge that publishes #279; then hol- and -talk tagged visitors and tour-path steps at +48h of each send",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -51348,10 +51347,16 @@
       "run": "cse_014eaiSaV1pTmuhgXENen5Kb",
       "result": "Step 3 extended, 12 Dec 2026: the three What's Happening groups (Lake Forest, Wilmette, Winnetka) reopen on 27, 28 and 29 Dec after their holiday posts and had no text, in the week the family is still together. Wrote three link posts, each a tour-stage question answered by a new guide in package #274 (pets: fb-lf-1227; who is awake at night: fb-wil-1228; medication help: fb-wnk-1229), so they differ from the holiday-visit hooks those groups get on 13, 21 and 22 Dec. Claims read today on the guides and on their official sources (77 Ill. Adm. Code 295.4000(m) and 295.3000(l) on ftp.ilga.gov; 210 ILCS 9/70; IDHR reasonable-accommodations guide section 6); one quotation, found word for word. disclosure_check --kind fb flags the employment sentence as general; kept because the network's rule asks for the tie (policy 2.5), as for rate-wil-0111. Entered in ops/growth.json (ready, not before 27/28/29 Dec, each only once its guide is live) and in ops/operator/NEXT.md section 1. Read: tagged visitors and tour-path steps at +48 h, with the other hol- posts on 5 Jan 2027.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T04:39Z",
+      "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+      "result": "13 Dec 2026: the conversation step after the holiday visit. Built and verified the guide talk-to-parent-about-assisted-living-illinois (drafts c381a25, corrections 2bba37c and 745d733, both checked by independent readers) and ported it into publish batch #279 (bf9861d), linked from the holiday-visit guide's related list; banked a January post fb-<group>-<MMDD>-talk landing on it (growth.json, NEXT.md); 7 holiday follow-ups for 17 and 22 Dec and a January item for Haven PTA E-News (em-1217a05)",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-15T15:30Z",
-    "updated_utc": "2026-12-12T09:47Z"
+    "not_before_utc": "2026-12-17T16:00Z",
+    "updated_utc": "2026-12-13T04:39Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -51874,10 +51879,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
+     "last_utc": "2026-12-13T04:39Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
      "project": null,
-     "result": "Lens retrospective, 12 Dec 2026 (second run today). Built: one project parked (step:PJ02) because PJ25, opened this session, made 21 live strategies. Ranked on this morning's evidence (cloud.json per_tag and scoreboard 5-11 Dec: partner emails and the 2-1-1 listing brought the only tour-path steps; Facebook 1 visitor; search 2): PJ02 (local press) is the weakest live strategy by tour requests to expect: two outlets, no reply, no use, no tagged visitor at +7 and +3 days, and it waits on single organisations. Its 14 Dec read is kept. What this session added follows the morning's lesson (give th…",
+     "result": "# Retrospective lens, 13 Dec 2026 (worker cse_014eaiSezGLa5UyZXFocJKSa) Read this session: ops/cloud.json scoreboard.daily (last 14 Chicago dates), ops/state.json outreach.replies_by_version (counted 10 Dec 22:25Z), planner/projects (20 live: 2 active, 18 waiting), ops/GROWTH-LOOP.md \"What has been learned\". ## What the record says - Tour requests: 0 to date. Tour-form views 3 and assessment starts 3 in the last 14 dates, all on one day (6 genuine visitors: referral 3, other 2, facebook 1). Earlier reads agree: every tour-path step so far came from a direct, referral or in-app arrival, none f…",
      "marker": null
     },
     "seekers": {
@@ -51909,6 +51914,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T04:39Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ15",
+      "task:ACQ-922"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "# Retrospective lens, 13 Dec 2026 (worker cse_014eaiSezGLa5UyZXFocJKSa) Read this session: ops/cloud.json scoreboard.daily (last 14 Chicago dates), ops/state.json outreach.replies_by_version (counted 10 Dec 22:25Z), planner/projects (20 live: 2 active, 18 waiting), ops/GROWTH-LOOP.md \"What has been learned\". ## What the record says - Tour requests: 0 to date. Tour-form views 3 and assessment starts 3 in the last 14 dates, all on one day (6 genuine visitors: referral 3, other 2, facebook 1). Earlier reads agree: every tour-path step so far came from a direct, referral or in-app arrival, none from a search landing on a guide and none from the 30 link-post visitors. - Shape of what worked: one small question about the organisation's own work (verify-our-line 15 of 35; verify-for-listing 3 of 6; the 2-1-1 listing went live). Shape of what failed: offers of a page or printable (6 of 105; versions A-D 3 of 64 in all). - Link posts bring visitors (about four a post) but no tour-path step yet; search brings almost none. ## Ranking of the 20 live projects by tour requests to expect (next 30 days) 1. PJ15 holiday visit (families who see the change 20 Dec to mid-Jan; posts, follow-ups, newsletters; new guide on talking to a parent ported 13 Dec into #279 as its next page). 2. PJ12 / PJ18 / PJ26 / PJ24 question emails (the frame that is answered; answers turn into listings and hand-outs). 3. PJ14 / PJ23 / PJ16 resource pages and directories (a line where answer engines and offices send families). 4. PJ17 January rate letters (families already paying and near; reads in January). 5. PJ05 tour path, PJ08 hand-outs, PJ21, PJ22, PJ25, PJ28 (pages and assets; each waits for a visitor source). 6. PJ01, PJ06, PJ13, PJ20 search and Bing (months; keep measuring, no new slots). 7. PJ03 Facebook posts: keep the daily post (visitors), judge by tour-path steps per tag at +48h. Twenty live projects: at the limit, none parked (the rule parks only above twenty). ## What the next month should do differently - Operator slots: questions first, as NEXT.md already orders them, and fewer offers. Where a day must be filled with offers to agencies because the question pool near Evanston is used up, prefer leaving the slot empty over an offer to a home-care agency (1 reply in about 70). For the supervising session: the stock target of 250 assumes a pool that question classes no longer hold. - Judge every project by tour-path steps per tag, not replies or visitors. - Give the guides that serve a family at the moment before a first visit (holiday visit, talking to a parent, quote checklist) the operator's posts and follow-ups, since those landings are where a tour request can come from."
+    },
     {
      "utc": "2026-12-13T04:13Z",
      "run": "cse_014eaiSezGLa5UyZXFocJKSa",
@@ -52553,14 +52572,6 @@
      "added": 0,
      "project": null,
      "result": "Lens markets, 10 Dec 2026. No project today. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md ideas for markets; ops/growth.json and ops/cloud.json reply records (a village library, a village homebound-delivery service and a township van declined a listing because they serve only their own residents; a township supervisor declined; a State representative's office page lists contacts \"adapted from the Evanston Senior Care Guide\"); Search Console queries of the 9 Dec Make read (no query names Skokie, Wilmette, Glenview, Northbrook or Winnetka; one names Evanston); drafts research/north-shore-town-pages.md (27 Nov, watch); main check-guides.js hosts; the Village of Skokie's own pages skokie.org/1534 Human Services, /1544 Senior and Disability Services and /212 Transportation Services; web results for Skokie village and Niles Township senior services. Census QuickFacts refused the request (403) and the Census API redirected, so no age figures were read. Candidates: (A) a who-to-call page for Skokie, the nearest town: the Village's Health and Human Services Department already does this job for its residents (one number, 847-673-0500; social workers for information and referral on home care and housing; SHIP counselling; Benefit Access help; Senior Reassurance; its own transportation guide PDF, Human Services 847-933-8208). A page of ours would mostly restate the Village's own office, and the only offices that could pass it on are that office and others that list their own services first. Weak need, no search demand, and its sources are not citation hosts on drafts. Fails. (B) older adults weighing a move for themselves: the pages exist (independent-living-evanston, illinois-life-plan-contracts, tour checklist); the gap is where they gather, which is the channels lens, not a missing page. (C) children far from a parent in Evanston, language communities, veterans, people leaving a hospital: guides exist for the last three groups (moving-parent-to-illinois-from-another-state, the five VA guides, hospital-discharge and fast-appeal guides); no dated evidence read today of an unmet need. Fails. Reopen when: a Search Console query names a neighbouring town, or an office in another town asks for a sheet for its own residents."
-    },
-    {
-     "utc": "2026-12-10T17:37Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "result": "Lens competitors, 10 Dec 2026. No project from this lens today; its one adoptable practice is handed to the markets lens, taken next in this session. Read this session (10 Dec 2026): eight results pages from the session's web search tool: \"independent living Evanston IL\", \"nursing homes Skokie IL\", \"home care Wilmette IL seniors\", \"how to choose assisted living North Shore Illinois\", \"senior living Glenview IL\", \"memory care Wilmette Winnetka IL\", \"assisted living cost Evanston IL 2026\", \"assisted living Northbrook IL\"; the 28 Nov benchmarks result; ops/research/serp-top10-2026-12-01 and -02; drafts research/north-shore-town-pages.md (27 Nov, verdict watch); main build-guides.py slugs (84 guides) and check-guides.js PRIMARY_HOSTS and OWN_SERVICE_SOURCES. Who wins: on seven of eight pages, national directories and placement services (A Place for Mom, Caring.com, Seniorly, seniorliving.org, Care.com, seniorhousingnet, Assisted Living Magazine, seniors.fyi), each with a page per town and care type, an advertised-price average, a list of communities and a \"talk to a local advisor\" step. Home care: agencies' own town pages. \"How to choose ... North Shore\": one operator's blog (four North Shore posts: touring checklist, step-by-step evaluation, memory care) plus the Department on Aging's \"Choosing a Long-Term Care Facility\" page and Checkbook. Nursing homes Skokie: directories plus ProPublica inspection pages. Practices and verdicts: (1) a page per town: the only practice with clear evidence (it holds every local results page); a copy of /assisted-living-evanston/ per town is a keyword variant, and community lists or price averages are forbidden here. Its rule-abiding form, an official who-to-call page for a neighbouring town, needs township and village hosts that are not citation hosts on drafts: handed to the markets lens. (2) advisor or matching step: placement, forbidden. (3) North Shore decision how-tos (touring, evaluating, memory care): already in the library (tour checklist, quote checklist, how long to move, memory care, inspection records). (4) inspection records: already a guide (check-illinois-inspection-records). (5) reviewed-by and updated lines: done on 1 Dec (byline). Nothing else passes."
     }
    ],
    "lenses": [
@@ -52685,7 +52696,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T04:13Z",
+    "last_utc": "2026-12-13T04:39Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
