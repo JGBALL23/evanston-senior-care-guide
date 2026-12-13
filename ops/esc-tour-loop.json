@@ -709,8 +709,24 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with the paragraph, all suites and the quotation checker passing, verify-live task finished with 'Corrections verified'; PR number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-13T17:52Z",
+   "note": "13 Dec already has eight live-page improvement PRs (#281,#282,#285,#291,#294,#296,#297,#300), past the three a day; open the PR from the 14 Dec window. Not merged on main before then, and the Act starts 1 Jan 2027."
+  },
+  {
+   "id": "ACQ-1002",
+   "task": "Verify the sentences commit 804deee on branch claude/private-caregiver-pa-104-0666 changed in private-caregiver-in-assisted-living-illinois (P.A. 104-0666 section)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:private-caregiver-in-assisted-living-illinois:804deee",
+   "priority": 1,
+   "evidence": "commit 804deee (ACQ-1000)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
    "status": "ready",
-   "found_utc": "2026-12-13T17:52Z"
+   "found_utc": "2026-12-13T18:00Z"
   }
  ],
  "completed": [
@@ -26345,6 +26361,28 @@
    },
    "done_utc": "2026-12-13T17:02Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1001",
+   "task": "Verify the sentences commit fa88c76 on branch claude/private-caregiver-pa-104-0666 changed in private-caregiver-in-assisted-living-illinois (P.A. 104-0666 section)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:private-caregiver-in-assisted-living-illinois:fa88c76",
+   "priority": 1,
+   "evidence": "commit fa88c76 (ACQ-1000)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-13T17:56Z",
+   "result": "Reader agent checked commit fa88c76 (4 quotations, 10 claims): one person-scope defect (the referral rule covers referrals to the resident; the guide applied it to a family member who asks) and two recommended additions (flyer published on the IDPH website; life care facilities' flyer duty). All three applied in one commit 804deee; a second reader pass verifies it (next task).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/private-caregiver-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T18:00Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -26355,7 +26393,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-999 done 2026-12-13T17:02Z: Live accuracy audit of medicare-guide-model-dementia-care, the page AI agents fetched most in the 24 h to 13 Dec 17:00Z (19 of 234 ai-agent requests). Quotatio…",
+ "last_verified_action": "ACQ-1001 done 2026-12-13T18:00Z: Reader agent checked commit fa88c76 (4 quotations, 10 claims): one person-scope defect (the referral rule covers referrals to the resident; the guide applied i…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27373,17 +27411,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFwf5yMMzYTouRv5p",
-   "utc": "2026-12-13T17:52Z",
+   "utc": "2026-12-13T18:00Z",
    "since_utc": "2026-12-13T17:47Z",
    "stock_ready_start": 265,
-   "productive_min": 5,
+   "productive_min": 10,
    "deliverables": [
-    "lab:objectives built task:ACQ-1000"
+    "lab:objectives built task:ACQ-1000",
+    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md"
    ],
    "time_s": {
-    "lab": 344
+    "lab": 344,
+    "tasks": 485
    },
-   "mark_utc": "2026-12-13T17:52:44Z"
+   "mark_utc": "2026-12-13T18:00:49Z",
+   "current": {
+    "what": "ACQ-1002",
+    "since_utc": "2026-12-13T18:00Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
