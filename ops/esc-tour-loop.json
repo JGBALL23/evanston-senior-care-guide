@@ -678,19 +678,19 @@
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
-   "id": "ACQ-924",
-   "task": "Review private-caregiver-in-assisted-living-illinois under the review rules (PR #284, commit 275fdca)",
+   "id": "ACQ-925",
+   "task": "Apply every correction and recommended addition of ops/reviews/private-caregiver-in-assisted-living-illinois.md to PR #284 in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:private-caregiver-in-assisted-living-illinois",
+   "key": "correct:private-caregiver-in-assisted-living-illinois:1",
    "priority": 1,
-   "evidence": "build commit 275fdca on claude/guide-private-caregiver-assisted-living (PR #284), ACQ-923",
+   "evidence": "review packet of 13 Dec 2026 (ACQ-924): 2 scope defects, 5 recommended additions",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/private-caregiver-in-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "one commit on claude/guide-private-caregiver-assisted-living with all corrections and additions, suites and quotecheck passing; 'Corrections applied' line in the packet; verify task added",
    "status": "ready",
-   "found_utc": "2026-12-13T05:31Z"
+   "found_utc": "2026-12-13T05:34Z"
   }
  ],
  "completed": [
@@ -24504,6 +24504,30 @@
    "lesson": "A DEMAND topic resting on Illinois statutes cannot pass drafts' gate; check the cited hosts against drafts' check-guides.js before queueing a topic for the routine, and build such topics as review PRs against main.",
    "done_utc": "2026-12-13T05:31Z",
    "minutes": 19
+  },
+  {
+   "id": "ACQ-924",
+   "task": "Review private-caregiver-in-assisted-living-illinois under the review rules (PR #284, commit 275fdca)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:private-caregiver-in-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 275fdca on claude/guide-private-caregiver-assisted-living (PR #284), ACQ-923",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/private-caregiver-in-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T05:31Z",
+   "result": "Independent reader (agent in this session) reviewed PR #284 at 275fdca: 14 quotations verbatim (checker could not read ftp.ilga.gov; reader fetched the five Part 295 pages itself), 39 claims scope-checked, 2 scope defects (295.2000(c)(4) admission bar quoted without its (g) exception; 295.2000(d) termination quoted without the (f) hospice and (g) exceptions), 5 recommended additions (295.2030(a)(16) Medicaid statement; complaint notice and Ombudsman; outside licensed nurses; medication packaging; Care Coordination Units). Verdict: publish-ready after corrections.",
+   "verdicts": {
+    "private-caregiver-in-assisted-living-illinois": "publish-ready after corrections"
+   },
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/private-caregiver-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T05:34Z"
   }
  ],
  "blocked": [],
@@ -24514,7 +24538,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off"
  },
- "last_verified_action": "ACQ-923 done 2026-12-13T05:31Z: Built the guide private-caregiver-in-assisted-living-illinois as review PR #284 (branch claude/guide-private-caregiver-assisted-living, commit 275fdca) against…",
+ "last_verified_action": "ACQ-924 done 2026-12-13T05:34Z: Independent reader (agent in this session) reviewed PR #284 at 275fdca: 14 quotations verbatim (checker could not read ftp.ilga.gov; reader fetched the five Pa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25530,21 +25554,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-   "utc": "2026-12-13T05:31Z",
+   "utc": "2026-12-13T05:34Z",
    "since_utc": "2026-12-13T05:07Z",
    "stock_ready_start": 249,
    "productive_min": 19,
    "deliverables": [
     "project:PJ29 found (lens assets)",
     "project:PJ29 build",
-    "guide:pr:284 (275fdca)"
+    "guide:pr:284 (275fdca)",
+    "project:PJ22 review",
+    "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
    ],
    "time_s": {
     "lab": 250,
-    "projects": 7,
-    "tasks": 1206
+    "projects": 45,
+    "tasks": 1380
    },
-   "mark_utc": "2026-12-13T05:31:23Z"
+   "mark_utc": "2026-12-13T05:34:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -51705,11 +51731,11 @@
     "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
     "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
     "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
-    "next_step": "13 Dec 12:00Z: topic built on drafts by the routine (DEMAND Done line), else build it under Build.",
+    "next_step": "Reader verdict on PR #284 (ops/reviews/private-caregiver-in-assisted-living-illinois.md); then the next package; once live, the one question to the two home-care agencies that answered on 10 Dec, in their open threads (operator packet).",
     "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
     "id": "PJ22",
     "status": "waiting",
-    "stage": "investigate",
+    "stage": "review",
     "added_utc": "2026-12-11T15:43Z",
     "added_by": "cse_014eaiSeq2iEEjAp7H6tdS5A",
     "log": [
@@ -51718,11 +51744,17 @@
       "run": "cse_014eaiSeq2iEEjAp7H6tdS5A",
       "result": "Step 1 done 11 Dec 2026: DEMAND.md topic on drafts (commit 6861489) with the evidence and the Illinois rules read today (77 Ill. Adm. Code 295.4010(a),(i); 295.2000(c)(4), ilga.gov). The 6 AM drafts routine owns it for 30 hours; after that the worker may build it (Build rule (1)).",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-13T05:32Z",
+      "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
+      "result": "13 Dec 2026: the page is built, as review PR #284 against main (commit 275fdca; ACQ-923), not on drafts: its rules are on ilga.gov, which the drafts gate lacks, so the 6 AM routine could not have passed it. Built around 77 Ill. Adm. Code 295.2030(a)(15) (every contract affirms the resident's freedom to use providers the establishment has no contract with) and 295.6000 (direct own care; free choice of other service provider, resident pays extra cost); what the rules leave open is a list of questions in writing. quotecheck 14/14 FOUND; all suites pass (mobile-nav not run here). DEMAND line moved to Done on drafts 62458cc. Independent reader (ACQ-924) running in this session.",
+      "stage": "review"
      }
     ],
     "lens": "open-field",
-    "not_before_utc": "2026-12-13T12:00Z",
-    "updated_utc": "2026-12-11T15:43Z"
+    "not_before_utc": "2026-12-14T12:00Z",
+    "updated_utc": "2026-12-13T05:32Z"
    },
    {
     "name": "Reputable resource directories: repeat the 2-1-1 listing",
@@ -54038,6 +54070,11 @@
      "utc": "2026-12-13T05:09Z",
      "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
      "text": "When a lab sprint is due, skip reading fallback.recent and the lens evidence it will not use; read fields with python -c, and run a second status only when work changed (second status was 11,039 vs 26,439 characters on 13 Dec)."
+    },
+    {
+     "utc": "2026-12-13T05:32Z",
+     "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
+     "text": "Before queueing a DEMAND topic or building on drafts, check its sources' hosts against drafts' check-guides.js (no ilga.gov there): statute-based guides go as review PRs against main (ACQ-525, 6 Dec; PR #284 on 13 Dec)."
     }
    ],
    "log": [
