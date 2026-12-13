@@ -672,21 +672,6 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-983",
-   "task": "Review dementia-evenings-getting-harder-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:dementia-evenings-getting-harder-illinois",
-   "priority": 1,
-   "evidence": "build commit 6b4f20c on drafts (built by session cse_014eaiSeuDyMzAJVfuBQKkB1, 13 Dec); no packet in ops/reviews/ (sweep draft-review, 13 Dec)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/dementia-evenings-getting-harder-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-13T15:36Z"
-  },
-  {
    "id": "ACQ-985",
    "task": "Keep PR #283 mergeable: merge origin/main into claude/pay-plan",
    "workstream": "technical",
@@ -700,6 +685,21 @@
    "done_when": "branch merged with origin/main and pushed without force with every suite passing, or the colliding source changes named for the next package's OUT",
    "status": "ready",
    "found_utc": "2026-12-13T15:37Z"
+  },
+  {
+   "id": "ACQ-986",
+   "task": "Correct dementia-evenings-getting-harder-illinois on drafts: all 8 corrections and 5 recommended additions of its packet, one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:dementia-evenings-getting-harder-illinois",
+   "priority": 1,
+   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md (13 Dec): 6 scope defects, 2 outdated could-not-find sentences, verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "makes a decision-stage memory-care guide publishable; families deciding on memory care are near a tour",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying every correction and addition with Build's five checks passing; 'Corrections applied' line in the packet; one verify task by a reader that did not write it",
+   "status": "ready",
+   "found_utc": "2026-12-13T15:40Z"
   }
  ],
  "completed": [
@@ -25964,6 +25964,27 @@
    },
    "done_utc": "2026-12-13T15:37Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-983",
+   "task": "Review dementia-evenings-getting-harder-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:dementia-evenings-getting-harder-illinois",
+   "priority": 1,
+   "evidence": "build commit 6b4f20c on drafts (built by session cse_014eaiSeuDyMzAJVfuBQKkB1, 13 Dec); no packet in ops/reviews/ (sweep draft-review, 13 Dec)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/dementia-evenings-getting-harder-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T15:36Z",
+   "result": "Independent reader (agent in this session, fresh context) reviewed dementia-evenings-getting-harder-illinois at drafts 6b4f20c: packet ops/reviews/dementia-evenings-getting-harder-illinois.md. Quotations checked 16 (all FOUND, three sources plus plan PDF re-read). Claims scope-checked 26. Scope defects 6 (reversible-cause line is for suspected dementia, not a diagnosed parent; 24-hour figure is about an elderly person; national figures headed as Illinois data; mental-health-code hospitalization criteria presented as an emergency definition; Supportive Living presented as memory care though only 20 dementia-certified settings qualify). Two 'could not find' sentences now contradicted by MedlinePlus's sundowning page. Corrections required 8; 5 recommended additions. Links all exist on main. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
+   },
+   "done_utc": "2026-12-13T15:40Z"
   }
  ],
  "blocked": [],
@@ -25974,7 +25995,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-984 done 2026-12-13T15:37Z: Package #295 merged 2026-12-13T15:21Z (merge da965db); live.json shows da965db published 15:31Z by the publish-after-merge task. All 16 pull requests in contro…",
+ "last_verified_action": "ACQ-983 done 2026-12-13T15:40Z: Independent reader (agent in this session, fresh context) reviewed dementia-evenings-getting-harder-illinois at drafts 6b4f20c: packet ops/reviews/dementia-eve…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26991,18 +27012,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:38Z",
+   "utc": "2026-12-13T15:40Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
    "productive_min": 2,
    "time_s": {
     "planning": 80,
-    "tasks": 38
+    "tasks": 206
    },
-   "mark_utc": "2026-12-13T15:37:58Z",
+   "mark_utc": "2026-12-13T15:40:46Z",
    "deliverables": [
-    "verification:PR #295"
-   ]
+    "verification:PR #295",
+    "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md"
+   ],
+   "current": {
+    "what": "discover:conversion",
+    "since_utc": "2026-12-13T15:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
