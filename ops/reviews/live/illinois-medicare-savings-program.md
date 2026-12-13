@@ -136,3 +136,16 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 120cbd1; PR #173.
+
+## Reader check 2026-12-13 (commit 04dddb1, branch claude/jan-2027-extra-help)
+
+Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 7 cited pages, 0 unreadable. The commit adds one sentence and one source (extra_help, https://www.medicare.gov/basics/costs/help/drug-costs); it adds no quotation. Medicare.gov page fetched 2026-12-13.
+
+- "For 2027, Medicare.gov's Extra Help page lists, for prescriptions filled at one of a plan's participating pharmacies, up to $5.80 for each generic drug and up to $14.40 for each brand-name drug, with a $0 plan premium and deductible." Source, Medicare.gov drug-costs page, "What you'll pay under Extra Help in 2027": "Plan premium: $0", "Plan deductible: $0", "Prescriptions you fill at one of your plan's participating pharmacies: Up to $5.80 for each generic drug / Up to $14.40 for each brand-name drug". Figures, year and pharmacy condition match. SCOPE DEFECT: the same section also says "If you also get full Medicaid coverage and are in the Qualified Medicare Beneficiary (QMB) program" the cost is no more than $4.90 for each covered drug. The guide's sentence sits in a paragraph about parents in QMB, SLMB or QI and ends "So a parent approved for one of the three also gets help", so a QMB parent with full Medicaid would be told $5.80/$14.40 when the source gives $4.90. The page does not say what SLMB or QI people pay in 2027 (and the 2027 section does not say which income levels the $5.80/$14.40 tier covers), and the guide does not say so. Required: state the $4.90 QMB-with-full-Medicaid figure in that sentence, and say plainly that Medicare.gov's 2027 section does not state the amount for SLMB or QI, or cite another official source for it. Also say the amounts apply only to a person enrolled in a Part D plan.
+- "So a parent approved for one of the three also gets help with prescription drug costs." (unchanged text, now follows the 2027 figures) Source: drug-costs page "Who gets Extra Help automatically?": automatic for state help paying Part B premiums through a Medicare Savings Program. Same scope.
+- Stale footer: "Every figure on this page was read from the source listed above on 17 November 2026." The 2027 figures were read on 12-13 December 2026; the date line should be updated with the new figures. Required.
+- Links: the new source link https://www.medicare.gov/basics/costs/help/drug-costs loads (fetched today) and is already used on another guide on main (line 494 of build-guides.py on main's source list); the other page links are unchanged.
+
+Quotations checked: 12 (re-run FOUND). Scope defects: 1 (QMB $4.90 omitted, SLMB/QI 2027 amount not stated). Corrections required: 2 (scope; footer date).
+
+Reopened: the 2027 sentence gives $5.80/$14.40 as what a parent in QMB, SLMB or QI pays, but Medicare.gov's same section gives $4.90 for QMB with full Medicaid and does not state SLMB or QI amounts; the guide must say so. Also update the "read on 17 November 2026" footer date.

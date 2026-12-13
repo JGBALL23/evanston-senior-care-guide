@@ -657,27 +657,6 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-900",
-   "task": "LOCAL SEARCH (13 Dec's one local-search improvement): add Evanston's own long-term care ombudsman (City of Evanston Ombudsman Unit: hotline 847-448-8696, ombudsman@cityofevanston.org, the page's own words, dated reading) to the live guide illinois-assisted-living-involuntary-move-out, in its section 'Your parent's broader rights as a resident', where the guide sends families to the Long-Term Care Ombudsman Program but names no Evanston office. Same wording and scope as PR #280 (verified 12 Dec); a small review PR against main from current main (after #280 if it is merged, else independent), with an independent reader. First check git log on main that the section was not changed in the last 28 days (the 1-2 Dec changes were the short answer and the emergency notice); if it was, drop with that reason.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:move-out-evanston-ombudsman",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "not_before_utc": "2026-12-13T06:00Z",
-   "evidence": "Make Search Console read 9 Dec 2026: /guides/illinois-assisted-living-involuntary-move-out/ 12 impressions, 0 clicks, position 15.0 (second-best ranked rights page); live page read 12 Dec 2026: 'ombudsman' 10 times, Evanston hotline 0; City of Evanston Ombudsman Unit page read 12 Dec 2026",
-   "expected_tour_acquisition_value": "a family in Evanston whose parent is told to move out finds the local office on a page that already ranks; local relevance for Evanston searches; such a family is about to choose a new community",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the checks and the quotation checker, verified by an independent reader, number in planner/lanes[id=search]/open_prs; or dropped with the 28-day reason",
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-12T14:03Z",
-   "note": "28-day check done 12 Dec 2026 (cse_014eaiSep8sk85FydMbKi8Pt): on main, the section 'Your parent's broader rights as a resident' is unchanged since the guide was published (ae266a5, 23 Nov); the 25 Nov, 1 Dec and 2 Dec commits changed other sections only (git log -S on its HelpLine sentence shows only ae266a5). PR #280 still open, not merged. Left ready for its own date (not_before 13 Dec 06:00Z): today's local-search improvement was #280."
-  },
-  {
    "id": "ACQ-905",
    "task": "PAYMENT TOOL REBUILD, STAGE 1 OF 3: THE CONTENT MODEL (owner, 12 Dec 2026, clarified 15:32 Chicago: someone who arrives thinking \"I can't afford senior care\" must leave knowing options they had not heard of and what to do first). Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. In a new branch off main, claude/pay-plan: the data module (the four questions; every resource with its SIX parts, the answers that put it on a list or set it aside, as data, its tag, its figures by F key, its guide and its official page; the doors, that is the free people to call; the pairs that can be used together; the cautions; what will not pay) and research/pay-plan-evidence.md (for every factual sentence, figure, phone number and pair: the page read that day and the words it rests on; and the resources found but not built, each with its reason). Start from the live guides and the F block, research the brief's candidates, then look further yourself, at federal, State and local level, for help a family rarely hears of: that is the heart of the request. Read every official page again today. An independent reader checks the module against the sources as for a guide, then reads it once more as a family that believes it cannot afford care; fix, then one verify pass. Push the branch; no pull request yet. Then set stage 2 ready: python3 ops/loopctl.py update <its id> --from FILE with {\"status\": \"ready\", \"not_before_utc\": \"<now>\"}.",
    "workstream": "conversion",
@@ -755,6 +734,36 @@
    "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-medicare-savings-program.md",
    "status": "ready",
    "found_utc": "2026-12-13T01:29Z"
+  },
+  {
+   "id": "ACQ-911",
+   "task": "Verify the Evanston ombudsman paragraph added to illinois-assisted-living-involuntary-move-out in PR #282 (claude/move-out-evanston-ombudsman 7481cb1)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:7481cb1",
+   "priority": 1,
+   "evidence": "PR #282, commit 7481cb1",
+   "expected_tour_acquisition_value": "a local office named correctly on a rights page families find in search",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "status": "ready",
+   "found_utc": "2026-12-13T01:39Z"
+  },
+  {
+   "id": "ACQ-912",
+   "task": "PR #280 (claude/complaint-evanston-ombudsman) quotes the City of Evanston ombudsman page: 'For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.' On 13 Dec 2026 that sentence is not on the page (raw HTML: the number appears only as the link tel:18474488696). Re-read the page; if the words are still absent, correct #280's paragraph the way #282 words it (hotline as the page links it, no quotation of the missing sentence), run the checks and the quotation checker, and have the change verified by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "fix-quote:280-evanston-ombudsman",
+   "priority": 1,
+   "evidence": "City of Evanston long_term_care_ombudsman.php read 13 Dec 2026 by curl: no 'For more information' sentence; tel:18474488696 only",
+   "expected_tour_acquisition_value": "a quotation that is no longer on its source must not reach a live page; keeps #280 mergeable in the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#280 corrected and verified, or the sentence found on the page again and recorded",
+   "status": "ready",
+   "found_utc": "2026-12-13T01:40Z"
   }
  ],
  "completed": [
@@ -24112,6 +24121,34 @@
    "lesson": "Medicare.gov posts the next year's Extra Help costs on basics/costs/help/drug-costs before it updates medicare-savings-programs.",
    "done_utc": "2026-12-13T01:30Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-900",
+   "task": "LOCAL SEARCH (13 Dec's one local-search improvement): add Evanston's own long-term care ombudsman (City of Evanston Ombudsman Unit: hotline 847-448-8696, ombudsman@cityofevanston.org, the page's own words, dated reading) to the live guide illinois-assisted-living-involuntary-move-out, in its section 'Your parent's broader rights as a resident', where the guide sends families to the Long-Term Care Ombudsman Program but names no Evanston office. Same wording and scope as PR #280 (verified 12 Dec); a small review PR against main from current main (after #280 if it is merged, else independent), with an independent reader. First check git log on main that the section was not changed in the last 28 days (the 1-2 Dec changes were the short answer and the emergency notice); if it was, drop with that reason.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:move-out-evanston-ombudsman",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "not_before_utc": "2026-12-13T06:00Z",
+   "evidence": "Make Search Console read 9 Dec 2026: /guides/illinois-assisted-living-involuntary-move-out/ 12 impressions, 0 clicks, position 15.0 (second-best ranked rights page); live page read 12 Dec 2026: 'ombudsman' 10 times, Evanston hotline 0; City of Evanston Ombudsman Unit page read 12 Dec 2026",
+   "expected_tour_acquisition_value": "a family in Evanston whose parent is told to move out finds the local office on a page that already ranks; local relevance for Evanston searches; such a family is about to choose a new community",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the checks and the quotation checker, verified by an independent reader, number in planner/lanes[id=search]/open_prs; or dropped with the 28-day reason",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-12T14:03Z",
+   "note": "28-day check done 12 Dec 2026 (cse_014eaiSep8sk85FydMbKi8Pt): on main, the section 'Your parent's broader rights as a resident' is unchanged since the guide was published (ae266a5, 23 Nov); the 25 Nov, 1 Dec and 2 Dec commits changed other sections only (git log -S on its HelpLine sentence shows only ae266a5). PR #280 still open, not merged. Left ready for its own date (not_before 13 Dec 06:00Z): today's local-search improvement was #280.",
+   "result": "Review PR #282 (claude/move-out-evanston-ombudsman, 7481cb1) adds Evanston's own long-term care ombudsman to illinois-assisted-living-involuntary-move-out, section 'Your parent's broader rights as a resident': hotline as the City's page links it (tel:18474488696), ombudsman@cityofevanston.org, the page's own scope words (any long-term care facility; resident defined as 60 or older), and a plain sentence that the page does not say whether assisted living counts, so ask, with the Senior HelpLine for the State program. Section unchanged on main since 23 Nov (28-day check). Quotation checker 11/11 found; all suites pass (check-mobile-nav not run: websockets missing). Independent check queued as ACQ-911. Found: the City's page no longer carries the sentence 'For more information, please call the Ombudsman Hotline at 847-448-8696...' that PR #280 quotes; task added to re-check #280.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "282"
+   },
+   "done_utc": "2026-12-13T01:40Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -24122,7 +24159,7 @@
   "picked": "ACQ-213 ready (recheck)",
   "why": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window"
  },
- "last_verified_action": "ACQ-213 done 2026-12-13T01:30Z: Part (2) done: review PR #281 (claude/jan-2027-extra-help, 04dddb1) adds Medicare.gov's 2027 Extra Help costs to illinois-medicare-savings-program beside the 2…",
+ "last_verified_action": "ACQ-900 done 2026-12-13T01:40Z: Review PR #282 (claude/move-out-evanston-ombudsman, 7481cb1) adds Evanston's own long-term care ombudsman to illinois-assisted-living-involuntary-move-out, sec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25138,18 +25175,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbLZMYG1dJtje7PdiL",
-   "utc": "2026-12-13T01:30Z",
+   "utc": "2026-12-13T01:40Z",
    "since_utc": "2026-12-13T01:12Z",
    "stock_ready_start": 220,
-   "productive_min": 12,
+   "productive_min": 22,
    "deliverables": [
     "review_packet:ops/reviews/pay-plan.md",
-    "pr:281"
+    "pr:281",
+    "pr:282"
    ],
    "time_s": {
-    "tasks": 1087
+    "tasks": 1681
    },
-   "mark_utc": "2026-12-13T01:30:07Z"
+   "mark_utc": "2026-12-13T01:40:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -30613,7 +30651,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     280
+     280,
+     282
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T09:28Z",
