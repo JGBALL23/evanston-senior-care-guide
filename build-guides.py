@@ -19172,20 +19172,28 @@ GUIDES = [
                 "referral as &ldquo;the act of directing a resident, verbally or in "
                 "writing, to a specific service provider with whom the "
                 "establishment does not have a contractual arrangement.&rdquo; So "
-                "from that date, if you ask an assisted living or shared housing "
-                "establishment which home care agency it recommends, an agency it "
-                "names that it has no contract with must be licensed under that "
-                "Act.</p>",
+                "from that date, when an assisted living or shared housing "
+                "establishment directs your parent to a home services provider it "
+                "has no contract with, that provider must be licensed under the "
+                "Home Health, Home Services, and Home Nursing Agency Licensing Act. "
+                "The Act speaks of referrals to residents and does not say whether "
+                "a name given only to a family member counts, so ask the community "
+                "to make its recommendation to your parent as well.</p>",
                 "<p>The same Act has the Illinois Department of Public Health "
-                "publish a one-page flyer, including &ldquo;information on how to "
+                "distribute to each establishment, and publish on its website, a "
+                "one-page flyer, including &ldquo;information on how to "
                 "verify if an agency is licensed through the State of "
                 "Illinois&rdquo;, and says &ldquo;The establishment shall provide "
                 "the flyer to any resident who is referred to home care services or "
                 "who requests a referral for home care services.&rdquo; The Act "
                 "sets these rules for the establishment&rsquo;s referrals; it says "
                 "nothing about a caregiver your family finds and hires on its own. "
-                "Whoever finds the aide, the flyer is the place to learn how to "
-                "check a license once the Department has published it.</p>",
+                "Whoever finds the aide, the flyer on the Department&rsquo;s website "
+                "is the place to learn how to check a license once it is "
+                "published. If your parent lives in a life care (continuing care) "
+                "community, the same Act requires that kind of facility, too, to "
+                "give the flyer to a resident who is referred to home care "
+                "services or asks for a referral.</p>",
             ]),
             ("Paying for the aide", [
                 "<p>Under the resident rights section, your parent assumes "
