@@ -760,19 +760,19 @@
    "found_utc": "2026-12-13T07:59Z"
   },
   {
-   "id": "ACQ-949",
-   "task": "Review tour-assisted-living-holiday-week-evanston under the review rules (PR #290, branch claude/guide-tour-in-a-holiday-week)",
+   "id": "ACQ-952",
+   "task": "Verify the corrections to tour-assisted-living-holiday-week-evanston (commit d23bd5a on claude/guide-tour-in-a-holiday-week)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:tour-assisted-living-holiday-week-evanston",
+   "key": "verify:tour-assisted-living-holiday-week-evanston:d23bd5a",
    "priority": 1,
-   "evidence": "build commit 8775c48 (b56678d) on claude/guide-tour-in-a-holiday-week",
+   "evidence": "commit d23bd5a",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/tour-assisted-living-holiday-week-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T07:59Z"
+   "found_utc": "2026-12-13T08:08Z"
   }
  ],
  "completed": [
@@ -25095,6 +25095,74 @@
     "ref": "PR #289"
    },
    "done_utc": "2026-12-13T07:49Z"
+  },
+  {
+   "id": "ACQ-949",
+   "task": "Review tour-assisted-living-holiday-week-evanston under the review rules (PR #290, branch claude/guide-tour-in-a-holiday-week)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:tour-assisted-living-holiday-week-evanston",
+   "priority": 1,
+   "evidence": "build commit 8775c48 (b56678d) on claude/guide-tour-in-a-holiday-week",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/tour-assisted-living-holiday-week-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T07:59Z",
+   "result": "Independent automated reader (agent in cse_014eaiSdTyu3xF9ryGeZtyN2) reviewed tour-assisted-living-holiday-week-evanston at b56678d: quotations 3/3 FOUND, 16 claims scope-checked, 1 scope defect (Medicare.gov Medicaid sentence used for IDPH-licensed Illinois assisted living; 210 ILCS 9/90(16) says Medicaid does not pay there), 3 corrections required (scope, 120-day figure, complaint wording), six recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": "publish-ready after corrections",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/tour-assisted-living-holiday-week-evanston.md"
+   },
+   "done_utc": "2026-12-13T08:02Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-950",
+   "task": "Apply every correction and recommended addition of ops/reviews/tour-assisted-living-holiday-week-evanston.md to PR #290 (branch claude/guide-tour-in-a-holiday-week), one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:tour-assisted-living-holiday-week-evanston",
+   "priority": 1,
+   "evidence": "packet ops/reviews/tour-assisted-living-holiday-week-evanston.md (ACQ-949)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the PR branch with every correction and addition, suites pass, packet line Corrections applied",
+   "status": "done",
+   "found_utc": "2026-12-13T08:02Z",
+   "result": "Applied in one commit d7ed1f5 on PR #290: (1) scope defect fixed: after the Medicare.gov Medicaid quotation, Illinois 210 ILCS 9/90(16) says medical assistance is not available for services in an establishment, Supportive Living named as the separate program; (2) 120 days of an assessment done during the week, not 'about four months'; (3) complaint wording per 9/90(11). Additions: TB documentation and resident/representative responsibility (295.4000), copies of assessment and plan (9/15), 30 days' written notice of fee changes (295.2030), HelpLine email and Springfield number and holiday-hours caveat; unsourced 'busy in December' clause dropped. All suites pass; quotecheck 3 FOUND, 1 on an unreadable ilga page (reader to check).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "d7ed1f5"
+   },
+   "done_utc": "2026-12-13T08:04Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-951",
+   "task": "Verify the corrections to tour-assisted-living-holiday-week-evanston (commit d7ed1f5 on claude/guide-tour-in-a-holiday-week)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:tour-assisted-living-holiday-week-evanston:d7ed1f5",
+   "priority": 1,
+   "evidence": "commit d7ed1f5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T08:04Z",
+   "result": "Reader check of d7ed1f5 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): every changed sentence holds (120 days, TB record, responsibility, copies, complaint wording, 30-day fee notice, HelpLine hours/email/phone, removed clause); all 4 quotations found word for word (ilga pages read by the reader). Reopened one: the Medicaid sentence said 'each contract' without 9/90(16)'s exclusion for the Comprehensive Care in Residential Settings Demonstration Project. Fixed in d23bd5a; one more verification follows (ACQ-952).",
+   "verdicts": "reopened, fixed in d23bd5a",
+   "deliverable": {
+    "type": "verification",
+    "ref": "d7ed1f5"
+   },
+   "done_utc": "2026-12-13T08:08Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -25105,7 +25173,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-944 done 2026-12-13T07:49Z: Review PR #289 (claude/guide-parkinsons-assisted-living, head 6e463a7) adds the guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)…",
+ "last_verified_action": "ACQ-951 done 2026-12-13T08:08Z: Reader check of d7ed1f5 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): every changed sentence holds (120 days, TB record, responsibility, copies, complaint wording, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26121,12 +26189,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:01Z",
+   "utc": "2026-12-13T08:08Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
+   "productive_min": 12,
+   "deliverables": [
+    "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
+    "correction:d7ed1f5",
+    "verification:d7ed1f5"
+   ],
+   "time_s": {
+    "tasks": 1072
+   },
+   "mark_utc": "2026-12-13T08:08:52Z",
    "current": {
-    "what": "ACQ-949",
-    "since_utc": "2026-12-13T07:59Z"
+    "what": "ACQ-952",
+    "since_utc": "2026-12-13T08:08Z"
    }
   },
   "monitor": {
@@ -32196,7 +32274,7 @@
      289,
      290
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
