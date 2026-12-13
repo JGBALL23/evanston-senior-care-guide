@@ -502,10 +502,11 @@ check("IL guide: a shared phone number is flagged as not the community's, on one
    names that exception as well. */
 /* Re-pinned 2026-12-13 (ESCG worker ACQ-943; reader check of 13 Dec 2026 in
    ops/reviews/live/independent-living-evanston.md): the guide now states the
-   spouse's age of 65 from 35 ILCS 200/15-170, read on 13 December 2026, so the
+   spouse's age of 65 and the end of yearly reapplication in Cook County from
+   35 ILCS 200/15-170, read on 13 December 2026, so the
    footnote names that exception as well. Nothing else in the check changes. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026, and the spouse&rsquo;s age of 65 in the Property Tax Code, read from 35 ILCS 200\/15-170 on 13 December 2026\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026, and the spouse&rsquo;s age of 65 and the end of yearly reapplication in Cook County in the Property Tax Code, read from 35 ILCS 200\/15-170 on 13 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:

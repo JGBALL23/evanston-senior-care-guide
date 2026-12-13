@@ -3431,8 +3431,10 @@ GUIDES = [
                            "Publication 523 on 5 December 2026, the "
                            "ILHousingSearch.org call-center number and hours, "
                            "read from that site on 7 December 2026, and the "
-                           "spouse&rsquo;s age of 65 in the Property Tax Code, "
-                           "read from 35 ILCS 200/15-170 on 13 December 2026"),
+                           "spouse&rsquo;s age of 65 and the end of yearly "
+                           "reapplication in Cook County in the Property Tax "
+                           "Code, read from 35 ILCS 200/15-170 on 13 December "
+                           "2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -3569,12 +3571,10 @@ GUIDES = [
                 "Assessor&rsquo;s Office before counting on either after a "
                 "move. In Cook County the Senior Citizens Homestead Exemption no "
                 "longer has to be reapplied for each year, but Section 15-170 "
-                "says that if the property stops qualifying, for example because "
-                "it is rented or sold, the owner of record must tell the "
-                "Assessor&rsquo;s Office. If your parent moves into a life care "
-                "(entrance-fee) community instead, the same section lets the "
-                "exemption be counted for a resident of 65 or older who, by "
-                "contract, pays the property taxes on the unit.</p>",
+                "says that if the property stops qualifying, the owner of record "
+                "must tell the Assessor&rsquo;s Office. After such a move that "
+                "means a house no longer lived in by a spouse of 65 or older and "
+                "no longer left empty while still owned by your parent.</p>",
                 "<p>The same page describes a Senior Citizens Real Estate Tax "
                 "Deferral Program, for a principal residence, for owners who "
                 "meet the age, income and other qualifications that page sets. "
