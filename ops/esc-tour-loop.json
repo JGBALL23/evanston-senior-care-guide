@@ -27418,9 +27418,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc2m58R243E49cB73K",
-   "utc": "2026-12-13T18:10Z",
+   "utc": "2026-12-13T18:14Z",
    "since_utc": "2026-12-13T18:10Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:assumptions built packet:ops/research/assumption-winter-quiet-2026-12-13.md"
+   ],
+   "time_s": {
+    "lab": 251
+   },
+   "mark_utc": "2026-12-13T18:14:11Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55139,10 +55147,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-13T11:11Z",
-     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
+     "last_utc": "2026-12-13T18:14Z",
+     "run": "cse_014eaiSc2m58R243E49cB73K",
      "project": null,
-     "result": "Lens assumptions, 13 Dec 2026. Taken: a new assumption no list held, \"official statute pages cannot be read from a worker session\", because its failure changes the most work: statute-based answers (assisted living act, Medicaid, the 2027 laws) are the site's best-ranking kind, and every review of them needed a hand fetch. What would show it false: a session reading 15 ILCS 305/34 today. Looked: ilga.gov answered through ops/certs (ACQ-366, done about 1 Dec); check-citations.sh already used ftp.ilga.gov; ops/quotecheck.py did not, and the calendar lens parked the POLST registry update today be…",
+     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence; assumptions 9 and 16 were read by the previous session and not repeated). Took assumption 10, \"Winter is a quiet time\". Read today: Further, \"The Winter Surge Is Real\" (published 8 Dec 2025, 6,500+ communities, Oct 2024-Feb 2025: calls +30-40%, website visits +20-25%, leads +30-35%), re-read in this session; a sub-agent's older operator claims were not re-read and are not relied on. Our stock (growth.json today): 227 of 265 ready items dated 14-18 Dec, 3 dated 28 Dec-8 Jan; the helper fills five days ahead and only 25 Dec and 1 Jan are no-send da…",
      "marker": null
     },
     "operations": {
@@ -55153,6 +55161,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T18:14Z",
+     "run": "cse_014eaiSc2m58R243E49cB73K",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/assumption-winter-quiet-2026-12-13.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence; assumptions 9 and 16 were read by the previous session and not repeated). Took assumption 10, \"Winter is a quiet time\". Read today: Further, \"The Winter Surge Is Real\" (published 8 Dec 2025, 6,500+ communities, Oct 2024-Feb 2025: calls +30-40%, website visits +20-25%, leads +30-35%), re-read in this session; a sub-agent's older operator claims were not re-read and are not relied on. Our stock (growth.json today): 227 of 265 ready items dated 14-18 Dec, 3 dated 28 Dec-8 Jan; the helper fills five days ahead and only 25 Dec and 1 Jan are no-send days. Decision CHANGE: 24 Dec-8 Jan is peak time, not slack; no added holiday rest; texts for 28 Dec-8 Jan lead with what the family saw on the visit (PJ15); January reads count tagged steps only, since the market as a whole rises. Calls rise more than visits: recorded as evidence for assumption 4, not a question to the owner. Built: research note ops/research/assumption-winter-quiet-2026-12-13.md and the GROWTH-LOOP assumption 10 rewrite; no outward asset. Number: tour-form views and assessment starts from tagged holiday and January sends; read 15 Jan 2027; stop if 28 Dec-8 Jan sends draw fewer genuine visitors per item than 14-18 Dec."
+    },
     {
      "utc": "2026-12-13T18:02Z",
      "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
@@ -55919,16 +55940,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens conversion, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens assumptions, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56053,7 +56064,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T18:02Z",
+    "last_utc": "2026-12-13T18:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
