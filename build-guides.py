@@ -18397,12 +18397,14 @@ GUIDES = [
         "reviewed": "2026-12-13",
         "title": "Is an LGBTQ Parent Protected in Illinois Assisted Living?",
         "h1": "Is my LGBTQ parent protected from discrimination in an Illinois assisted living?",
-        "desc": ("Illinois law bars discrimination against assisted living "
-                 "residents, including for sexual orientation and gender "
-                 "identity. What it covers and what to ask."),
+        "desc": ("Illinois law bars discrimination against residents of "
+                 "licensed assisted living, including for sexual orientation "
+                 "and gender identity. What to ask."),
         "intent": "LGBTQ gay lesbian transgender parent assisted living Illinois discrimination",
-        "answer": ("Illinois law protects your parent. The Assisted Living and "
-                   "Shared Housing Act says no resident shall be subjected to "
+        "answer": ("If your parent lives in a licensed assisted living "
+                   "establishment, Illinois law protects them. The Assisted "
+                   "Living and Shared Housing Act says no resident shall be "
+                   "subjected to "
                    "unlawful discrimination, as the Illinois Human Rights Act "
                    "defines it, by anyone who owns, runs or works for an assisted "
                    "living establishment. That definition includes a "
@@ -18413,9 +18415,10 @@ GUIDES = [
                    "broader long-term care bill of rights introduced in 2026 had "
                    "not passed when this page was written, so ask each community "
                    "the questions below."),
-        "sources": srcs("ilcs_al_97", "ihra_1_103", "ilcs_al_95_cur",
+        "sources": srcs("ilcs_al_97", "ilcs_al_10", "ihra_1_103", "ilcs_al_95_cur",
                         "hb4359_status", "idoa_ombudsman_regions",
-                        "evanston_ombudsman", "idoa_helpline"),
+                        "evanston_ombudsman", "idoa_helpline",
+                        "hfs_slp_resident_complaint"),
         "body": [
             ("What the Illinois law says", [
                 "<p>Section 97 of the Assisted Living and Shared Housing Act, in "
@@ -18424,8 +18427,13 @@ GUIDES = [
                 "of the Illinois Human Rights Act by any owner, licensee, "
                 "administrator, employee, or agent of an assisted living "
                 "establishment.&rdquo; The section speaks of an assisted living "
-                "establishment; it does not mention shared housing "
-                "establishments.</p>",
+                "establishment. The Act&rsquo;s definitions say that term does "
+                "not include, among others, &ldquo;A shared housing "
+                "establishment&rdquo; or &ldquo;A supportive living facility as "
+                "described in Section 5-5.01a of the Illinois Public Aid "
+                "Code&rdquo;. The sources on this page do not say what applies in "
+                "those settings, so if your parent lives in one, ask the "
+                "Department on Aging&rsquo;s Senior HelpLine below.</p>",
                 "<p>The Human Rights Act defines unlawful discrimination as "
                 "&ldquo;discrimination against a person because of his or her "
                 "actual or perceived&rdquo; race, color, religion, national "
@@ -18436,9 +18444,13 @@ GUIDES = [
                 "as &ldquo;actual or perceived heterosexuality, homosexuality, "
                 "bisexuality, or gender-related identity, whether or not "
                 "traditionally associated with the person&rsquo;s designated sex "
-                "at birth&rdquo;. The version of those definitions that takes "
-                "effect on 1 January 2027 keeps sexual orientation in the list "
-                "and the same definition.</p>",
+                "at birth&rdquo;. The Act&rsquo;s page also carries two later "
+                "versions of these definitions, one effective 1 January 2027 and "
+                "one effective 1 June 2027. Both keep sexual orientation in the "
+                "list and the same definition of it; from 1 June 2027 the "
+                "definition of unlawful discrimination reads &ldquo;discrimination "
+                "against a person, whether by purpose or effect, because of his "
+                "or her actual or perceived&rdquo;.</p>",
                 "<p>Section 97 has one limit: &ldquo;Unlawful discrimination does "
                 "not include an action by any owner, licensee, administrator, "
                 "employee, or agent of an assisted living establishment that is "
@@ -18487,7 +18499,10 @@ GUIDES = [
                 "Evanston; the rest of suburban Cook County has a different "
                 "office. The City&rsquo;s page says: &ldquo;For more information, "
                 "please call the Ombudsman Hotline at 847-448-8696 or email "
-                "ombudsman@cityofevanston.org.&rdquo;</p>",
+                "ombudsman@cityofevanston.org.&rdquo; The same page notes that "
+                "the Illinois Department on Aging defines a resident as a person "
+                "60 or older who is a current, prospective or former "
+                "resident.</p>",
                 "<p>Outside Evanston, or if you are not sure whom to call, the "
                 "Department on Aging&rsquo;s Senior HelpLine is "
                 "1-800-252-8966 (711 TRS). To report a concern about an assisted "
@@ -18496,6 +18511,13 @@ GUIDES = [
                 "to filing a complaint about an Illinois care facility</a> sets "
                 "out the phone line and the form. Section 95 protects your parent "
                 "from retaliation for complaining.</p>",
+                "<p>A supportive living facility is not an assisted living "
+                "establishment under the Act, as quoted above. HFS&rsquo;s "
+                "complaint overview for the Supportive Living Program gives its "
+                "complaint line as 1-844-528-8444, Monday to Friday, 8:30 a.m. to "
+                "5:00 p.m. <a href=\"/guides/illinois-supportive-living-program/\">"
+                "The Supportive Living Program guide</a> explains how it "
+                "differs.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
