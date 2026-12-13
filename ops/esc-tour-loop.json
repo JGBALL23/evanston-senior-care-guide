@@ -720,21 +720,6 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-971",
-   "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 1 (pull request 283, claude/pay-plan). Read ops/reviews/pay-plan-supervisor-1.md on this branch first, all of it, then the brief (version 2) where a finding points to it. Fix every MUST (M1 to M10) on claude/pay-plan: short names and gists; a plan that opens short (one option open, later calls as rows, six also-rows, four printed pages); calls that say what they open, in the order that matters, with a first line for what the person already has; the HelpLine's words by kind of care; Supportive Living's savings line and what a resident pays in plain words; the wrong 'only'; US spelling; the under-60 pointer; the Veterans' Home and Aid and Attendance; the not-sure plan. Fix every SHOULD (S1 to S9) that needs no new source host, and answer the others in the pull request. The four questions, the six parts, the content rules, the two beacons, the privacy page and the kept sentence do not change. NO question about money, nothing typed, no promise, no financial planning, no tour prompt. An independent reader checks every changed or added sentence against its source, and reads the opened plan for families A, C, G and I on a phone as that family; fix; one verify pass. Every suite, the gate and the browser walk on the final tree.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "conversion:pay-plan-review-round-1",
-   "evidence": "The supervising session's review of 13 Dec 2026 (ops/reviews/pay-plan-supervisor-1.md): suites and gate green, thirteen families walked at two widths, official pages re-read; the content holds, the plan is fifteen phone screens and nine printed pages, cards have no names, and the calls are ranked by count.",
-   "expected_tour_acquisition_value": "The owner's measure: a family that arrives thinking it cannot afford care leaves knowing its options and its first call. A plan it can read on a phone is the condition. Read by: navigator completions and clicks from the plan.",
-   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews it again before it is proposed to the owner, who merges or declines.",
-   "done_when": "every must is fixed and every should fixed or answered; all suites, the gate and the browser walk pass on the final tree; round-2 phone screenshots for families A, C, G and I and the printed plan for A are under ops/proposals/pay-plan-shots/round-2/; the pull request's body says what changed, check by check; NEXT.md section 5 says: pay plan: round 1 fixed, ready for the supervising session.",
-   "status": "ready",
-   "found_utc": "2026-12-13T10:01Z"
-  },
-  {
    "id": "ACQ-972",
    "task": "Open the review pull request against main for the verified guide assisted-living-move-in-specials-illinois (branch claude/guide-move-in-specials, head a39cee5; packet ops/reviews/assisted-living-move-in-specials-illinois.md: publish-ready after corrections, Corrections verified 13 Dec) on the first day whose count of 'New guide' pull requests and drafts builds is under three (supervisor rule of 13 Dec). First git merge origin/main on the branch and rerun the build and every suite; body as PR #284 (packet, verdict, counts, checks, inbound links). Year-end move-in offers make it time-sensitive: offer it before the operator's late-December posts.",
    "workstream": "build",
@@ -25638,6 +25623,56 @@
    "lesson": "Quotecheck cannot read ftp.ilga.gov without the recorded Sectigo intermediate; readers fetched the pages themselves. Passing CURL_CA_BUNDLE with that intermediate fixes it.",
    "done_utc": "2026-12-13T10:03Z",
    "minutes": 17
+  },
+  {
+   "id": "ACQ-973",
+   "task": "Verify the round-1 changes to the payment tool (pull request 283, claude/pay-plan at b5e9e21): every changed or added sentence against its source, and the opened plan for families A, C, G and I read on a phone as that family.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify:pay-plan:b5e9e21",
+   "evidence": "commit b5e9e21 on claude/pay-plan (ACQ-971); ops/reviews/pay-plan-supervisor-1.md",
+   "expected_tour_acquisition_value": "quality gate before the supervising session's round-2 review",
+   "executor": "worker (research and preparation only)",
+   "done_when": "reader check appended to ops/reviews/pay-plan.md with one line per changed sentence and a last line 'Corrections verified' or 'Reopened: ...'",
+   "status": "done",
+   "found_utc": "2026-12-13T10:22Z",
+   "result": "Independent reader (agent in this session) checked 26 changed claims of b5e9e21 against their sources (HFS resident fact sheet, Chicago Veterans' Home page, IRS Pub 503 and free tax page, Medicare.gov hospice, live guides) and walked families A, C, G and I at 390 px: 2 scope defects (dependent-care row: year and who gives free tax help; hospice room and board as Medicare's rule) fixed in ac0eaa1; verify pass on ac0eaa1 reopened 2 optional additions (married-couple savings line; adult day center rule beyond six people), fixed in 3aef8d1; third pass on 3aef8d1: 'Corrections verified', verdict publish-ready. Open recommendations listed in the PR for the supervising session.",
+   "verdicts": [
+    "Corrections verified (3aef8d1)"
+   ],
+   "sources": [
+    "ops/reviews/pay-plan.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/pay-plan.md; claude/pay-plan 3aef8d1"
+   },
+   "done_utc": "2026-12-13T10:51Z",
+   "minutes": 30
+  },
+  {
+   "id": "ACQ-971",
+   "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 1 (pull request 283, claude/pay-plan). Read ops/reviews/pay-plan-supervisor-1.md on this branch first, all of it, then the brief (version 2) where a finding points to it. Fix every MUST (M1 to M10) on claude/pay-plan: short names and gists; a plan that opens short (one option open, later calls as rows, six also-rows, four printed pages); calls that say what they open, in the order that matters, with a first line for what the person already has; the HelpLine's words by kind of care; Supportive Living's savings line and what a resident pays in plain words; the wrong 'only'; US spelling; the under-60 pointer; the Veterans' Home and Aid and Attendance; the not-sure plan. Fix every SHOULD (S1 to S9) that needs no new source host, and answer the others in the pull request. The four questions, the six parts, the content rules, the two beacons, the privacy page and the kept sentence do not change. NO question about money, nothing typed, no promise, no financial planning, no tour prompt. An independent reader checks every changed or added sentence against its source, and reads the opened plan for families A, C, G and I on a phone as that family; fix; one verify pass. Every suite, the gate and the browser walk on the final tree.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "conversion:pay-plan-review-round-1",
+   "evidence": "The supervising session's review of 13 Dec 2026 (ops/reviews/pay-plan-supervisor-1.md): suites and gate green, thirteen families walked at two widths, official pages re-read; the content holds, the plan is fifteen phone screens and nine printed pages, cards have no names, and the calls are ranked by count.",
+   "expected_tour_acquisition_value": "The owner's measure: a family that arrives thinking it cannot afford care leaves knowing its options and its first call. A plan it can read on a phone is the condition. Read by: navigator completions and clicks from the plan.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews it again before it is proposed to the owner, who merges or declines.",
+   "done_when": "every must is fixed and every should fixed or answered; all suites, the gate and the browser walk pass on the final tree; round-2 phone screenshots for families A, C, G and I and the printed plan for A are under ops/proposals/pay-plan-shots/round-2/; the pull request's body says what changed, check by check; NEXT.md section 5 says: pay plan: round 1 fixed, ready for the supervising session.",
+   "status": "done",
+   "found_utc": "2026-12-13T10:01Z",
+   "result": "Round 1 of the supervising review fixed on PR #283 (claude/pay-plan b5e9e21, ac0eaa1, 3aef8d1): M1 names and gists; M2 one option open, later calls as rows, six also rows, print opens calls and the first option and no longer prints the whole page's length (new gate tools/test_pay_plan_layout.mjs: A 5,984 px/3 pages, E 5,558/4, I 5,494/3); M3 calls merged by line with Ask for lines, 'This call can check', order by first option, first-use line (G starts with the policy); M4 three HelpLine scripts; M5 Supportive Living savings line and HFS's terms; M6 pair fixed; M7 spelling and wider checks; M8 under-60 line (DHS host not approved); M9 Veterans' Home A&A charge and pair; M10 not-sure plan. S1, S3 to S7 fixed; S2 answered; S8 drafted in the PR body; S9 phone list in the evidence file. All suites, Simple First 381/381 and wf5 262/262 pass on 3aef8d1; reader: Corrections verified. NEXT.md section 5 updated.",
+   "lesson": "A height gate on a phone page meets the site's 19 px rule only through structure (closed rows, run-in labels, merged calls), not smaller text: check simple_first_check's font rules before shrinking type.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
+   },
+   "done_utc": "2026-12-13T10:51Z"
   }
  ],
  "blocked": [],
@@ -25648,7 +25683,7 @@
   "picked": "ACQ-968 done, ACQ-969 done, ACQ-970 done, ACQ-972 waiting_on_data",
   "why": "Worked: built and verified a guide on assisted living move-in specials (branch claude/guide-move-in-specials, PR held to 14 Dec by the 3-a-day rule); search plan +0. stopped: context-full; resume: 11:48Z sweep, 12:00Z package cut"
  },
- "last_verified_action": "ACQ-970 done 2026-12-13T10:03Z: Round 1 (aa3bf46): the required correction (30-day notice exception, 295.2030(b)(4)) and three recommended additions (absence-day charges 295.2030(b)(2), yearl…",
+ "last_verified_action": "ACQ-971 done 2026-12-13T10:51Z: Round 1 of the supervising review fixed on PR #283 (claude/pay-plan b5e9e21, ac0eaa1, 3aef8d1): M1 names and gists; M2 one option open, later calls as rows, si…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26664,13 +26699,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd9vT54Rsbjvu1yjzW",
-   "utc": "2026-12-13T10:19Z",
+   "utc": "2026-12-13T10:51Z",
    "since_utc": "2026-12-13T10:05Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "ACQ-971",
-    "since_utc": "2026-12-13T10:05Z"
-   }
+   "productive_min": 30,
+   "deliverables": [
+    "verification:ops/reviews/pay-plan.md; claude/pay-plan 3aef8d1",
+    "pr:PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
+   ],
+   "time_s": {
+    "tasks": 2806
+   },
+   "mark_utc": "2026-12-13T10:51:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
