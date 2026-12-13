@@ -26294,10 +26294,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T16:39Z",
-  "event": "Make controller: completion of cse_014eaiSfCfhphfWA3pzJfmqU",
-  "picked": "ACQ-997 done; ACQ-998 waiting_on_data (15 Dec 00:00Z)",
-  "why": "Worked: SC5 recheck (2 map items to act); markets sprint queued younger-onset dementia guide (DEMAND drafts c41127e, ACQ-998); seekers look found nothing; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-13T16:46Z",
+  "event": "Make controller: completion of cse_014eaiSfAUzJgkbqvyoj3KTu",
+  "picked": "none (no ready task; ACQ-998 waiting to 15 Dec)",
+  "why": "Worked: seekers sprint looked outside, every candidate covered or capped; filed proposal on full outlets; stopped: context-full; resume: next lens"
  },
  "last_verified_action": "ACQ-997 done 2026-12-13T16:33Z: SC5 recheck 13 Dec: tested the written reopen condition of every watch, waiting, owner and drop map item (58). None reopened to open. D-stephen-ministry and D-…",
  "last_stop": {
@@ -27316,19 +27316,91 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc4dgHgdNiV2avmWj9",
-   "utc": "2026-12-13T16:46Z",
-   "since_utc": "2026-12-13T16:40Z",
-   "stock_ready_start": 265,
-   "current": {
-    "what": "discover:seekers",
-    "since_utc": "2026-12-13T16:40Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc4dgHgdNiV2avmWj9",
+    "start_utc": "2026-12-13T16:40Z",
+    "end_utc": "2026-12-13T16:46Z",
+    "launch": "completion of cse_014eaiSfAUzJgkbqvyoj3KTu",
+    "time_by_kind": {
+     "close": 7
+    },
+    "helper": {
+     "calls": 12,
+     "chars": 48708,
+     "status_calls": 1,
+     "status_chars": 28680,
+     "refused": 4
+    },
+    "outcome": "Worked: seekers sprint looked outside, every candidate covered or capped; filed proposal on full outlets; stopped: context-full; resume: next lens",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (no ready task; ACQ-998 waiting to 15 Dec)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 33.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "Lens seekers (beyond cadence): outside look today at December Evanston senior-living news, City snow-shoveling program (already on main), Reddit family threads (none), care-home closures near Evanston (newest Aug 2025, known), library caregiver events (PJ26 owns), Alzheimer's Association resource finder (L14), Saint Francis Hospital case-management line (host not allowed), the two Evanston-named Facebook groups (posts pending since 13 Nov and 2 Dec), unsent verify-email domains on live guides (none new). Nothing passed; empty-sprint record refused as under 10 minutes. Outlets full: stock 265/250, posts booked to 29 Dec, DEMAND Open 3/3, live-page improvements 3/3 today. Filed ops/improve/pr…",
+    "resume_when": "next lab lens (operations 19:42Z, open-field 19:49Z), PJ03 read 22:15Z, monitor 00:02Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "seekers"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens seekers",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfAUzJgkbqvyoj3KTu",
     "start_utc": "2026-12-13T16:31Z",
@@ -33602,60 +33674,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSduyqjnphPNZNG1km4",
-    "start_utc": "2026-12-10T07:12Z",
-    "end_utc": "2026-12-10T07:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, I07 inbox clean (0 tour requests, 0 new replies); stopped: no-worthwhile-work; resume: planner and demand-questions sweep 09:43Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 121,
-    "next_due_utc": "2026-12-10T09:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at start; ready none; recheck and event waits none; plan cooling to 09:43Z; sweeps none due (demand-questions 09:43Z); monitor not due (01:01Z, next 13:01Z); payload GSC read 2026-12-09T19:41Z already recorded; package 10 Dec cut, recut not due; frontier 0 open, not due; projects and project discovery not due (next 14:00Z); backlog fallback resting to 12 Dec 01:46Z. NEVER IDLE inspect: I07 run (clean); other rota rows within interval. Daily floor: partner pool exhausted per 05:12Z close; local-search and study blocks fall to sessions after 09:43Z when search and demand lanes reopen.",
-    "resume_when": "planner cooldown and demand-questions sweep 09:43Z; monitor 13:01Z; project steps 14:00Z; a merge of #254, a reply from a person or a tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T16:39Z",
+   "written_utc": "2026-12-13T16:46Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -33729,7 +33751,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Next: a fresh session takes the strategy lab (lens partners); 15:00Z rechecks ACQ-076, ACQ-262, ACQ-263; package #295 (16 PRs) waits for its merge, then the after-merge task. Decisions A and B and the RULE CHALLENGE wait in owner_review_needed.",
+  "next_discovery": "Lab lens seekers is offered again (outlets full: stock 265/250, posts booked to 29 Dec, DEMAND Open 3/3, live improvements 3/3 today; see ops/improve/proposals/2026-12-13-lab-when-outlets-are-full.md); operations lens 19:42Z, open-field 19:49Z, PJ03 read 22:15Z, monitor 00:02Z. Waiting on the owner: decisions A and B and the citation-host rule challenge.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
