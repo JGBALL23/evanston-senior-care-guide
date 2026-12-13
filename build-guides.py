@@ -1254,6 +1254,8 @@ SRC = {
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
     # Come-and-go guide, 13 Dec 2026 (ESCG worker ACQ-929): IDPH's resident
     # rights rule, read on ftp.ilga.gov with the Act's Section 95.
+    "iac_295_4020_security": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4020 \u2014 Mandatory Services (Assisted Living and Shared Housing Establishment Code)',
+                              'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40200R.html'),
     "iac_295_6000_rights": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (Assisted Living and Shared Housing Establishment Code)',
                             'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
 }
@@ -18391,8 +18393,11 @@ GUIDES = [
                  "each community sets in its own contract, and tour questions on "
                  "cars, guests and signing out."),
         "intent": "can you come and go as you please in assisted living",
-        "answer": ("Illinois&rsquo;s Assisted Living and Shared Housing Act lists "
-                   "rights a resident does not lose by moving in, among them "
+        "answer": ("For a licensed assisted living or shared housing "
+                   "establishment (not a Supportive Living community, which "
+                   "follows its own program rules), Illinois&rsquo;s Assisted "
+                   "Living and Shared Housing Act lists rights a resident does "
+                   "not lose by moving in, among them "
                    "&ldquo;the right to 24 hours access to the "
                    "establishment&rdquo; and &ldquo;the right to privacy with "
                    "regard to mail, phone calls, and visitors&rdquo;. The "
@@ -18405,8 +18410,9 @@ GUIDES = [
                    "occupancy, including resident responsibilities and "
                    "obligations&rdquo;, so ask for them in writing on the "
                    "tour."),
-        "sources": srcs("ilcs_al_95_cur", "iac_295_6000_rights", "iac_al_2030",
-                        "iac_295_4060", "iac_295_200", "idoa_resident_rights_brochure",
+        "sources": srcs("ilcs_al_95_cur", "pa_104_0191", "iac_295_6000_rights",
+                        "iac_al_2030", "iac_295_4020_security", "iac_295_4060",
+                        "iac_295_200", "idoa_resident_rights_brochure",
                         "idoa_ltc_rights_page"),
         "body": [
             ("What Illinois law protects for every assisted living resident", [
@@ -18432,7 +18438,10 @@ GUIDES = [
                 "<li>&ldquo;the right to be free of chemical and physical "
                 "restraints&rdquo;.</li></ul>",
                 "<p>IDPH&rsquo;s rule on resident rights, Section 295.6000, "
-                "repeats that list and adds to it. It includes &ldquo;The right "
+                "repeats most of that list and adds to it; it does not yet include "
+                "the Act&rsquo;s newest item, &ldquo;the right to not be "
+                "unlawfully transferred or discharged&rdquo;, which Public Act "
+                "104-0191 added from 1 January 2026. The rule includes &ldquo;The right "
                 "to live in an environment that promotes and supports each "
                 "resident's dignity, individuality, independence, "
                 "self-determination, privacy, and choice and to be treated with "
@@ -18463,8 +18472,8 @@ GUIDES = [
                 "do not mention driving, keeping a car, parking, signing out "
                 "when leaving, a curfew, overnight guests or alcohol. Both "
                 "protect &ldquo;24 hour access&rdquo; to the establishment, "
-                "which is about getting in at any hour; neither spells out how "
-                "a resident leaves or whether staff must be told. So on these "
+                "and the rule adds all common areas; neither says anything about "
+                "leaving, signing out or whether staff must be told. So on these "
                 "points the answer is in each community&rsquo;s own contract "
                 "and house rules, and it can differ from one community to the "
                 "next.</p>",
@@ -18480,8 +18489,22 @@ GUIDES = [
                 "establishment, the resident does not forfeit those "
                 "rights&rdquo;. And: &ldquo;Any modifications to the contract "
                 "shall be made in writing and signed by both parties.&rdquo; "
+                "The rule also says &ldquo;A copy of the establishment contract "
+                "shall be given to the resident or the resident's "
+                "representative.&rdquo; The contract must describe &ldquo;the "
+                "establishment's complaint resolution process available to "
+                "residents&rdquo;, and it must include &ldquo;A statement "
+                "describing the assisted living or shared housing establishment "
+                "license status of the establishment&rdquo;, which tells you "
+                "whether these rules apply to your parent&rsquo;s home at all. "
                 "Ask for the contract and any house rules before move-in, and "
                 "read them for the points above.</p>",
+                "<p>Every licensed establishment must also provide "
+                "&ldquo;Security provided 24 hours each day including, but not "
+                "limited to, locked entrances or building or contract security "
+                "personnel&rdquo; (Section 295.4020). Where a community meets that "
+                "with locked entrances, ask how a resident gets in and out when "
+                "they are locked.</p>",
                 "<p>Whether a parent is still safe to drive is a separate "
                 "question from whether the community allows a car. <a "
                 "href=\"/guides/illinois-parent-unsafe-driving-family-report/\">"
@@ -18525,14 +18548,24 @@ GUIDES = [
                 "living&rdquo;, gives the Senior HelpLine, "
                 "<strong>1-800-252-8966</strong>, and lists the Long-Term Care "
                 "Ombudsman number for the City of Evanston as "
-                "<strong>1-847-448-8696</strong>. Its back cover adds: "
+                "<strong>1-847-448-8696</strong> and, for the rest of its Area "
+                "13, <strong>1-888-401-8200</strong>; the numbers for other "
+                "areas are on the same back cover, which adds: "
                 "&ldquo;Long-Term Care Ombudsman services available under the "
                 "Older Americans Act are provided at no charge&rdquo;.</p>",
+                "<p>The same brochure names a second route: &ldquo;Call the "
+                "Central Complaint Registry at 800-252-4343.&rdquo; It says "
+                "&ldquo;Illinois has a formal Central Complaint Registry in the "
+                "Illinois Department of Public Health&rdquo; and &ldquo;IDPH will "
+                "investigate your grievance and issue a citation if a violation "
+                "has been found.&rdquo;</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
                 "<li>Can residents come and go on their own at any hour? Is "
                 "there a sign-out sheet, and why?</li>"
+                "<li>Are the entrances locked at night, and how does a resident "
+                "get in and out then: a key, a fob or a code?</li>"
                 "<li>Can a resident keep a car here? Is there parking, and what "
                 "does it cost? Do you ask for proof of a license or "
                 "insurance?</li>"
