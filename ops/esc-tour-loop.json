@@ -24623,10 +24623,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T06:03Z",
-  "event": "Make controller: completion of cse_014eaiSf8eMr19XW9fB52qaK",
-  "picked": "none (lab sprint pr:285; plan distribution +0)",
-  "why": "Worked: lab search-demand built PR #285 (Evanston assisted living page linked from 4 more guides); distribution +0; Evanston group pending-post check for the operator; stopped: context-full; resume: lens assumptions"
+  "utc": "2026-12-13T06:13Z",
+  "event": "Make controller: completion of cse_014eaiSciF7QfRcp4ZNyocnu",
+  "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
+  "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
  },
  "last_verified_action": "ACQ-926 done 2026-12-13T05:45Z: A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov p…",
  "last_stop": {
@@ -25643,25 +25643,114 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaxxqrgvUUisaiuoq5",
-   "utc": "2026-12-13T06:13Z",
-   "since_utc": "2026-12-13T06:04Z",
-   "stock_ready_start": 252,
-   "productive_min": 5,
-   "deliverables": [
-    "lab:assumptions built task:ACQ-927",
-    "lab:channels built task:ACQ-928",
-    "lab:partners built task:ACQ-929"
-   ],
-   "time_s": {
-    "lab": 546
-   },
-   "mark_utc": "2026-12-13T06:13:06Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
+    "start_utc": "2026-12-13T06:04Z",
+    "end_utc": "2026-12-13T06:13Z",
+    "launch": "completion of cse_014eaiSciF7QfRcp4ZNyocnu",
+    "time_by_kind": {
+     "lab": 9,
+     "close": 0
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 60458,
+     "status_calls": 3,
+     "status_chars": 49285,
+     "refused": 5
+    },
+    "outcome": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T06:49Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 28.3,
+    "productive_min": 5,
+    "deliverables": [
+     "lab:assumptions built task:ACQ-927",
+     "lab:channels built task:ACQ-928",
+     "lab:partners built task:ACQ-929"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure, ops/GROWTH-LOOP.md, the full first status with addenda and fallback log, record searches across the loop file, and web reads (ILGA P.A. 104-0509 and HB3392, autocomplete, AgingCare, EPL directory, live guide pages). Lenses: assumptions built ACQ-927 (2027 laws: cameras in PJ29, 104-0589 cited, closure guide dated fix); channels built ACQ-928 and drafts DEMAND 0d313ee (parent wants to leave assisted living; geriatric practices dropped, EPL directory still 404, directories all decided in PJ23/ACQ-031/ACQ-034); partners built ACQ-929 (come and go, car, visitors; ready). ACQ-929 left ready for a fresh context because a full build with its reader would …",
+    "resume_when": "now: ACQ-929 ready for the next session; package window 12:00Z; PJ29 build 14 Dec 11:10Z; ACQ-928 from 14 Dec 12:15Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-929",
+      "task:ACQ-928",
+      "task:ACQ-927"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-929",
+     "project discovery: lens conversion",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
     "start_utc": "2026-12-13T05:54Z",
@@ -31185,61 +31274,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe8NDsyX4v6X6T3w5G",
-    "start_utc": "2026-12-09T12:42Z",
-    "end_utc": "2026-12-09T12:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: start 30 min after the last close; Gmail tour check clean (only the marked 9 Dec test), site 4 x 200; stopped: no-worthwhile-work; resume: monitor 13:14Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-09T13:14Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready none; monitor not due (last 01:14Z, next 13:14Z); Make GSC read 2026-12-02T20:11Z already recorded (no row); package 9 Dec cut done (#245), no recut; plan and angles draft-review, publish-ready, asset-gaps cooling to 17:50Z; fallback resting to 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; INSPECT I07: Tour Inquiry newer_than:3d = 1, the excluded marked test (hash matched), inbox 1d 11 org/delivery messages all already recorded by hash, no ALERT; site home, ?tour=form, /assisted-living-evanston/, checklist PDF all 200; drafts pushes barred 10:45-13:15Z; partner sends are the supervising session's 14:30Z pass",
-    "resume_when": "monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles at 17:50Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T06:03Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-13T06:13Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-13T06:49Z",
@@ -31254,16 +31293,16 @@
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-13T10:28Z",
-     "what": "project discovery: lens channels"
-    },
-    {
-     "utc": "2026-12-13T10:31Z",
-     "what": "project discovery: lens partners"
-    },
-    {
      "utc": "2026-12-13T11:48Z",
      "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-13T11:58Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-13T12:00Z",
+     "what": "ACQ-822"
     }
    ]
   },
@@ -55626,5 +55665,5 @@
    ]
   }
  },
- "next_discovery": "Next: lens assumptions (handed over, nothing recorded), sweep search-console 06:49Z, package cut 12:00-15:00Z with PR #285 ready for it. Waiting on Joseph: ACQ-890 (CareScout host), ACQ-914 (Skokie source hosts)."
+ "next_discovery": "ACQ-929 (come-and-go guide) is ready for the next session; the daily package window opens 12:00Z; PJ29 camera guide from 14 Dec 11:10Z and ACQ-928 from 14 Dec 12:15Z if the 6 AM routine has not written them. Waiting on the supervising session: ACQ-890 and ACQ-914 host decisions."
 }
