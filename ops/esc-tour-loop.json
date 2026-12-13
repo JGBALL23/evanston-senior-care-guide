@@ -25917,10 +25917,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T12:16Z",
-  "event": "Make controller: completion of cse_014eaiSewc68YdrJqLkkqhj9",
-  "picked": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
-  "why": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners"
+  "utc": "2026-12-13T15:35Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
+  "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-982 done 2026-12-13T15:34Z: PR #296 (claude/caregiver-crc-north-shore): reader on c78ec3e: sentences hold, no scope defect; findings: duplicate idoa_crc2 SRC key, respite quotation punctu…",
  "last_stop": {
@@ -26939,29 +26939,112 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb52UMJaQZ9XzVPA78",
-   "utc": "2026-12-13T15:35Z",
-   "since_utc": "2026-12-13T14:42Z",
-   "stock_ready_start": 265,
-   "productive_min": 24,
-   "deliverables": [
-    "verification:ops/reviews/pay-plan.md",
-    "pr:#283 at 3277e49",
-    "verdict:C1",
-    "verdict:C2",
-    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-    "lab:partners built pr:296, task:ACQ-982"
-   ],
-   "time_s": {
-    "tasks": 3178,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-13T15:34:58Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
+    "start_utc": "2026-12-13T14:42Z",
+    "end_utc": "2026-12-13T15:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "tasks": 53,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 38,
+     "chars": 88614,
+     "status_calls": 3,
+     "status_chars": 69459,
+     "refused": 2
+    },
+    "outcome": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session",
+    "done": 5,
+    "changed": 8,
+    "tasks": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T16:07Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 1.2,
+    "budget_used_hours_7d": 32.8,
+    "productive_min": 24,
+    "deliverables": [
+     "verification:ops/reviews/pay-plan.md",
+     "pr:#283 at 3277e49",
+     "verdict:C1",
+     "verdict:C2",
+     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+     "lab:partners built pr:296, task:ACQ-982"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure, the payment tool's data, builder, renderer, print CSS and tests read for R1-R7, three print-layout iterations, and four independent-reader reports. Checked: package cut today (not due); ready ACQ-980 and its verify done; recheck ACQ-262/263 done; monitor not due; Make GSC read of 9 Dec already recorded; stock 265 of 250; no project step due; lab partners: library directory 404, no hospital list, NSSC follow-up used, Skokie sheet waits on ACQ-914, pay-plan handout waits on #283; built #296. Local search: today's improvement done (ACQ-900).",
+    "resume_when": "Next session at once (lab open, 0.8 of 16 hours used): next lab sprint; PJ03 read 22:15Z; PJ08, PJ02, PJ29 on 14 Dec; #283 for the supervising session; #296 into tomorrow's package",
+    "sweep_due_left": [
+     "draft-review",
+     "publish-ready"
+    ],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "conversion"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:296",
+      "task:ACQ-982"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens conversion",
+     "sweep angles: draft-review, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdC1hqfXoSnnTRVQn9",
     "start_utc": "2026-12-13T12:17Z",
@@ -33016,135 +33099,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdcDF8EUKXovnU51jW",
-    "start_utc": "2026-12-10T02:57Z",
-    "end_utc": "2026-12-10T02:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 30 min after the last close; I07 inbox: 0 tour requests, no new replies; stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T04:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 9.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at start; ready none; plan cooling to 05:32Z; sweeps none due (search-console 04:57Z); monitor not due (last 01:01Z); payload GSC read 2026-12-09T19:41Z already recorded; frontier 0 open, not due; projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z; package cut window opens 05:00Z. Idle-start check: I07 inbox run (clean, nothing new since 02:27Z). Daily floor for Chicago 9 Dec met per earlier closes.",
-    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut; or a tour request or reply",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSckc14krKzzq8ZBFha",
-    "start_utc": "2026-12-10T02:27Z",
-    "end_utc": "2026-12-10T02:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 13 min after the last close; I07 inbox clean (0 tour requests, 1 automatic FHA survey recorded by hash); stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T04:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 9.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at start; ready none; plan cooling to 05:32Z; sweeps none due (search-console 04:57Z); monitor not due (01:01Z); payload GSC read 2026-12-09T19:41Z already recorded; frontier 0 open, not due; projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z; package cut window opens 05:00Z. NEVER IDLE: I07 run (clean); I01/I05/I06 and same-day sends inspected by the two previous sessions within the last 90 min. Daily floor for Chicago 9 Dec met per earlier closes (pool, local-search #246, study ACQ-728); partners pool residue named by ACQ-797/807.",
-    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut (#251, #253, rebuilt #247-#249); or a tour request or reply",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T12:16Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-13T15:35Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-13T15:00Z",
-     "what": "ACQ-076"
-    },
-    {
-     "utc": "2026-12-13T15:00Z",
-     "what": "ACQ-262"
-    },
-    {
-     "utc": "2026-12-13T15:00Z",
-     "what": "ACQ-263"
-    },
-    {
-     "utc": "2026-12-13T15:42Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-13T15:57Z",
-     "what": "sweep angle draft-review"
-    },
     {
      "utc": "2026-12-13T16:07Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-13T16:07Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-13T16:13Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-13T16:28Z",
+     "what": "SC5"
+    },
+    {
+     "utc": "2026-12-13T19:32Z",
+     "what": "project discovery: lens seekers"
+    },
+    {
+     "utc": "2026-12-13T19:42Z",
+     "what": "project discovery: lens operations"
     }
    ]
   },
