@@ -718,6 +718,40 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
+  },
+  {
+   "id": "ACQ-956",
+   "task": "Build the guide: should our parent move in with us, or into assisted living? (Illinois: Medicare home health limits, Community Care Program eligibility and services, adult day, Family Caregiver Support Program, what to settle first). Review PR against main with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-move-in-with-you-or-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "13 Dec 2026: a public family question on a caregiving Q&A site ('What should I do if my aging parent wants to move in with me?'); the results page for moving a parent in or choosing assisted living shows only national directories, operators and media, none Illinois-specific. Site check 13 Dec: home-care-or-assisted-living-illinois compares paid home care with assisted living, no page covers the parent living in the family's home. Sources read 13 Dec 2026: medicare.gov home-health-services; ilaging.illinois.gov CCP, Family Caregiver Support Program and Adult Day Service pages.",
+   "expected_tour_acquisition_value": "a son or daughter near Evanston at the decision between taking a parent in and assisted living sees what home care really requires and what pays, then the six questions; moves assessment starts and tour-form views from search and shared links",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T08:48Z"
+  },
+  {
+   "id": "ACQ-957",
+   "task": "Review parent-move-in-with-you-or-assisted-living-illinois under the review rules (branch claude/guide-parent-move-in-or-assisted-living)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-move-in-with-you-or-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit d93ad95 on claude/guide-parent-move-in-or-assisted-living",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T08:48Z"
   }
  ],
  "completed": [
@@ -26282,7 +26316,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:44Z",
+   "utc": "2026-12-13T08:50Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
    "productive_min": 41,
@@ -26310,7 +26344,11 @@
     "stock": 892
    },
    "mark_utc": "2026-12-13T08:44:21Z",
-   "stock_ready_last": 265
+   "stock_ready_last": 265,
+   "current": {
+    "what": "ACQ-957",
+    "since_utc": "2026-12-13T08:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
