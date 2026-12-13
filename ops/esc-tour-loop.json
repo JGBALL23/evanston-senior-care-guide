@@ -670,25 +670,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
-  },
-  {
-   "id": "ACQ-993",
-   "task": "Publish batch: port dementia-evenings-getting-harder-illinois (packet publish-ready after corrections, Corrections verified twice) into one review PR against main",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261213-2",
-   "priority": 1,
-   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md: counts line, verdict publish-ready after corrections, reader checks of 43b0f23 and f0e50bf both 'Corrections verified' (13 Dec); page on drafts f0e50bf, not on main, in no open publish PR",
-   "expected_tour_acquisition_value": "puts a memory-care decision guide in front of families whose parent's evenings are worsening, a step before a memory-care tour",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR 'Publish batch: 1 guide' open against main with every suite and the quotation checker passing; controller/package/batch set",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T15:54Z"
   }
  ],
  "completed": [
@@ -26145,6 +26126,32 @@
     "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
    },
    "done_utc": "2026-12-13T15:54Z"
+  },
+  {
+   "id": "ACQ-993",
+   "task": "Publish batch: port dementia-evenings-getting-harder-illinois (packet publish-ready after corrections, Corrections verified twice) into one review PR against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261213-2",
+   "priority": 1,
+   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md: counts line, verdict publish-ready after corrections, reader checks of 43b0f23 and f0e50bf both 'Corrections verified' (13 Dec); page on drafts f0e50bf, not on main, in no open publish PR",
+   "expected_tour_acquisition_value": "puts a memory-care decision guide in front of families whose parent's evenings are worsening, a step before a memory-care tour",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR 'Publish batch: 1 guide' open against main with every suite and the quotation checker passing; controller/package/batch set",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-13T15:54Z",
+   "result": "Publish batch PR #298 (claude/publish-batch-20261213-2, from main) ports dementia-evenings-getting-harder-illinois: packet publish-ready after corrections with both rounds Corrections verified (13 Dec). GUIDES dict, CARDS entry (no longer says Illinois own data), new SRC va_dementia_sleep, named from the wandering and dementia-evaluation guides (displaced picks keep 2 and 3 inbound). Port-only edits: description to 160 chars, US spelling outside quotations. test.js 821/821, check-guides 8290/0, mobile-nav ok, paying_nav, direct_inquiry and every tools test pass; citations: 3 dead on untouched pages (environment); quotecheck 32/32. controller/package/batch = 298 for the 14 Dec cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #298"
+   },
+   "done_utc": "2026-12-13T16:01Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -26155,7 +26162,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-991 done 2026-12-13T15:54Z: Independent reader (agent, fresh context) checked every sentence drafts f0e50bf changed in dementia-evenings-getting-harder-illinois: quotecheck 32/32 found, 4…",
+ "last_verified_action": "ACQ-993 done 2026-12-13T16:01Z: Publish batch PR #298 (claude/publish-batch-20261213-2, from main) ports dementia-evenings-getting-harder-illinois: packet publish-ready after corrections with…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27172,16 +27179,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:54Z",
+   "utc": "2026-12-13T16:01Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
-   "productive_min": 6,
+   "productive_min": 13,
    "time_s": {
     "planning": 80,
-    "tasks": 985,
-    "projects": 33
+    "tasks": 1392,
+    "projects": 33,
+    "lab": 0
    },
-   "mark_utc": "2026-12-13T15:54:18Z",
+   "mark_utc": "2026-12-13T16:01:05Z",
    "deliverables": [
     "verification:PR #295",
     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
@@ -27193,12 +27201,10 @@
     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
     "project:PJ30 search",
     "pr:PR #297",
-    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-993",
-    "since_utc": "2026-12-13T15:54Z"
-   }
+    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+    "publish_pr:PR #298",
+    "lab:conversion built step:PJ30, pr:297, pr:298"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33413,7 +33419,7 @@
     293,
     294
    ],
-   "batch": 279,
+   "batch": 298,
    "accuracy": null,
    "out": [],
    "excluded": [
@@ -33608,8 +33614,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     298
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Corrections verified and both already ported into open publish batch #279 (mergeable clean); nothing new to port",
@@ -54474,10 +54482,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-13T06:55Z",
-     "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
+     "last_utc": "2026-12-13T16:01Z",
+     "run": "cse_014eaiSawBS65DqZZsAqBxon",
      "project": null,
-     "result": "Lens conversion, 13 Dec 2026, beyond cadence. The lens's evidence has not changed since its three runs on 12 Dec (no Search Console read before about 16 Dec; no per-tag read due before this afternoon), so this sprint did not re-read it. I left the lens for a better step and built from evidence read outside this repository today. BUILT: PR #287, the guide what-illinois-assisted-living-must-provide (review PR against main; reader 1 publish-ready after corrections; one correction and five additions applied in 4cb17de; second reader: Corrections verified (ACQ-937)). Evidence: search autocomplete …",
+     "result": "Conversion lens (beyond cadence: its evidence unchanged since its last read, so not re-read). This sprint's lab time went to the supervising session's priority-1 project PJ30 (pages near page one), which lifts pages families already find: built review PR #297 (estate recovery page answers its query in title, description and first sentence; two true inbound links; reader-verified after one reopened sentence). Also put the verified dementia-evenings guide in front of families via publish batch #298. The conversion lens itself (walk from the commonest landings to the tour form) was not walked th…",
      "marker": null
     },
     "competitors": {
@@ -54544,6 +54552,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T16:01Z",
+     "run": "cse_014eaiSawBS65DqZZsAqBxon",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ30",
+      "pr:297",
+      "pr:298"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Conversion lens (beyond cadence: its evidence unchanged since its last read, so not re-read). This sprint's lab time went to the supervising session's priority-1 project PJ30 (pages near page one), which lifts pages families already find: built review PR #297 (estate recovery page answers its query in title, description and first sentence; two true inbound links; reader-verified after one reopened sentence). Also put the verified dementia-evenings guide in front of families via publish batch #298. The conversion lens itself (walk from the commonest landings to the tour form) was not walked this session; it stays due for the next sprint."
+    },
     {
      "utc": "2026-12-13T15:34Z",
      "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
@@ -55290,16 +55313,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens channels, 12 Dec 2026: empty sprint, nothing built. Beyond cadence. Checked what the records already hold: town-group link posts are the only channel measured to bring visitors (about four a post), and NEXT.md already fills every open group slot to 26 Dec within the one-post-a-day and seven-in-seven caps; Rogers Park stays off (its checklist post fb-rp-1122 read 0 genuine visitors, its Medicare post was removed); new groups need joins on the owner's account. Press (PJ02) has its kill check on 14 Dec; directories (PJ23) wait for the operator's 12 Dec block; newsletters (PJ16) wait for replies 21-23 Dec. A language-press tip for PJ25 (Chicago's Korean-language papers) was considered and not built: PJ02's tip route is unread until 14 Dec, and the language page is not live yet. Proposed better question for this lens: which channel already sends a visitor who reaches a tour-path step (per cloud.json per_tag), and how do we get three more of that exact kind this week."
-    },
-    {
-     "utc": "2026-12-12T01:14Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens open-field, 12 Dec 2026: empty sprint, nothing built. Beyond cadence, so no new reading of the lens's evidence; checked what the lab already holds for an unbuilt transfer: the 11 Dec open-field and seekers runs closed the events calendar (upkeep), tear-off flyers (owner's time), the Community Resource Finder (account) and the Evanston cost answer (no allowed metro source); their one open thread, a Korean-language route (\"dropped again, no local organisation found\"), was reopened and built this session as PJ25 under the markets lens (HANA Center found, plus three organisations already in stock, all four now one-question emails for 15 Dec), so it is not counted twice here. The care-home-closing idea is already a live-bound review PR (#266, ACQ-851). No other transfer had evidence read today. Number targeted by this session's lab work: replies from organisations that interpret for families near Evanston, then visitors to the language page once live; 0 tour requests today."
     }
    ],
    "lenses": [
@@ -55424,7 +55437,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T15:34Z",
+    "last_utc": "2026-12-13T16:01Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
