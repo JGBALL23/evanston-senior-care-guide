@@ -27358,12 +27358,14 @@
    "stock_ready_start": 265,
    "productive_min": 2,
    "deliverables": [
-    "audit:ops/reviews/live/medicare-guide-model-dementia-care.md"
+    "audit:ops/reviews/live/medicare-guide-model-dementia-care.md",
+    "lab:open-field built task:ACQ-999"
    ],
    "time_s": {
-    "tasks": 275
+    "tasks": 275,
+    "lab": 8
    },
-   "mark_utc": "2026-12-13T17:02:35Z"
+   "mark_utc": "2026-12-13T17:02:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54925,10 +54927,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-13T07:49Z",
-     "run": "cse_014eaiSemYrHN3kS5S742pYR",
+     "last_utc": "2026-12-13T17:02Z",
+     "run": "cse_014eaiSdKqWEmT4je1tow92e",
      "project": null,
-     "result": "Lens open-field, 13 Dec 2026, beyond cadence: did not re-read the lens's evidence; built the reopen of a watched frontier question whose condition was met today. Looked outside this repository today (13 Dec 2026): search autocomplete (en-US) for 24 decision-stage seeds on conditions and care needs (waiting lists, trial stay, Hoyer lift, two-person assist, oxygen, insulin, stroke, Parkinson's, Evanston senior living). Candidates: (1) Hoyer lift / two-person assist in assisted living: answered by the move-in steps guide's Section 75 list (how-long-to-move-into-assisted-living-illinois) and the …",
+     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Transfer checked, found in no file for this site: an /llms.txt summary file for answer engines, as the nearby operator Mather (matherlifeways.com/llms.txt) and A Place for Mom publish (curl 13 Dec: both 200; caring.com, medicare.gov, illinois.gov, alz.org, payingforseniorcare.com 404). Evidence read today by a research sub-agent: llmstxt.org (proposal, 3 Sep 2024); Google's Mueller, 2 Jun 2026 (searchenginejournal.com): \"none of the AI systems use it\"; Google Search Central AI features page: no new machine-readable file…",
      "marker": null
     },
     "assumptions": {
@@ -54946,6 +54948,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T17:02Z",
+     "run": "cse_014eaiSdKqWEmT4je1tow92e",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-999"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Transfer checked, found in no file for this site: an /llms.txt summary file for answer engines, as the nearby operator Mather (matherlifeways.com/llms.txt) and A Place for Mom publish (curl 13 Dec: both 200; caring.com, medicare.gov, illinois.gov, alz.org, payingforseniorcare.com 404). Evidence read today by a research sub-agent: llmstxt.org (proposal, 3 Sep 2024); Google's Mueller, 2 Jun 2026 (searchenginejournal.com): \"none of the AI systems use it\"; Google Search Central AI features page: no new machine-readable files are needed; Ahrefs log study, 15 Jun 2026: \"97% of those files received zero traffic in May 2026\", 77% of fetchers not AI tools; no primary statement by OpenAI, Anthropic, Perplexity or Microsoft that they read it. Our own Netlify logs, last 24 h (read 13 Dec): one request for /llms.txt (404); ai-agent category 234 requests, all 200 or 301 (meta-webindexer 223, OAI-SearchBot 7 (robots.txt only), DuckAssistBot 3 (robots.txt and /assisted-living-evanston/ 13 Dec 03:02Z), ChatGPT-User 1 (home page, 12 Dec 21:01Z: a person's ChatGPT fetched the site live)); most-fetched by AI agents: medicare-guide-model-dementia-care 19, parent-dental-dentures 10, medicaid redetermination 9, nursing-home resident rights 9, medicare home health 9; no chatgpt/perplexity/copilot referrer among browser referrers. Verdict: DROP llms.txt (no engine reads it; it would be a site-wide file for no measured gain). No fault found in what answer-engine agents fetch (no 404 or error). Evidence handed to PJ13's 18 Dec panel read: answer-engine agents already read the guides; the question is citation, not access. Number it would have moved: genuine visitors from answer engines (13 Dec: 0 referrals seen). BUILT instead, from the same log read: task ACQ-999, live accuracy audit of the page AI agents fetch most (medicare-guide-model-dementia-care): 27/27 quotations found today, 13 claims scope-checked, 0 defects, verdict holds (ops/reviews/live/medicare-guide-model-dementia-care.md). Number: genuine visitors from answer engines, read with PJ13 on 18 Dec."
+    },
     {
      "utc": "2026-12-13T16:57Z",
      "run": "cse_014eaiSarzAFrscWo9RCjS3S",
@@ -55697,16 +55712,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens calendar, 12 Dec 2026: empty sprint, nothing built. Beyond cadence. The dated moments of the next four weeks are already carried: 1 Jan 2027 Medicare figures (PR #236, verified, ACQ-043/762), Supportive Living and Medicare Savings figures (ACQ-789 done, ACQ-213 waiting for HFS), HFS 2027 spousal standards (ACQ-201 waiting), OPM 2027 locality tables (ACQ-810), the holiday visit (PJ15, posts to 26 Dec), the family meeting (PJ21), January rate letters (PJ17, step 2 after 5 Jan), the 2027 assisted-living closing-notice change (PR #266) and the retroactive-Medicaid change (PJ04 parked to 13 Jan). Checked this session against the live build: build-guides.py on main still carries $1,736 in 8 places, which PR #236 replaces. No new dated moment found that lacks an owner."
-    },
-    {
-     "utc": "2026-12-12T01:38Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens experiments, 12 Dec 2026: empty sprint, nothing built. No row's read date has come at 01:40Z: X09 (who-to-call sheet, PJ08) is read after 15:00Z today, X01 on 18 Dec, X10 on 24 Dec, X11 weekly from 18 Dec. Registered today's two new tests so they are read on their own numbers: X12 (PJ25: one question about language help to four language-community organisations, read 22 Dec) and X13 (PR #270: the Benefit Access guide's Evanston help line and link, read 28 days after live). Proposed better question for this lens when nothing is due: which running test can be widened this week so that its read date yields a number large enough to decide on."
     }
    ],
    "lenses": [
@@ -55829,9 +55834,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 10,
-    "last_utc": "2026-12-13T16:57Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-13T17:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
