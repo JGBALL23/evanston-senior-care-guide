@@ -5352,7 +5352,8 @@ GUIDES = [
         "bridge": ("Qualifying for help with a Medicare premium says nothing "
                "about what kind of care your parent actually needs, or "
                "whether assisted living is even the right next step."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-13",
+        "listed": "2026-11-17",
         "title": "Illinois Medicare Savings Programs: QMB, SLMB and QI Explained",
         "h1": "Can Illinois help pay my parent's Medicare premium? QMB, SLMB and QI, explained",
         "desc": ("Three Illinois programs (QMB, SLMB, QI) use Medicaid to pay "
@@ -5448,9 +5449,12 @@ GUIDES = [
                 "prescription drug costs. For 2026, Medicare.gov gives that cap as "
                 "<strong>no more than $12.65 for each covered drug</strong>. For 2027, "
                 "Medicare.gov's Extra Help page lists, for prescriptions filled at one "
-                "of a plan's participating pharmacies, <strong>up to $5.80 for each "
+                "of a Medicare drug plan's participating pharmacies, <strong>up to $5.80 for each "
                 "generic drug and up to $14.40 for each brand-name drug</strong>, with a "
-                "$0 plan premium and deductible. So a parent approved for one of the three also gets help with prescription drug costs.</p>",
+                "$0 plan premium and deductible; the same section says someone who also "
+                "has full Medicaid coverage and is in QMB pays <strong>no more than $4.90 "
+                "for each covered drug</strong>. That 2027 section gives no separate "
+                "amounts for SLMB or QI. So a parent approved for one of the three also gets help with prescription drug costs.</p>",
             ]),
             ("How to apply", [
                 "<p>Illinois's QMB brochure directs applicants to their nearest "
