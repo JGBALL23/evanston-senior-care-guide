@@ -53,4 +53,13 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 | Barr Funeral Home | Edgewater, Chicago | funeral home | https://www.barrfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |
 | Thompson Funeral & Cremation | Evanston | funeral home | https://www.thompsonfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |
 | Suerth Funeral Home | Edison Park, Chicago | funeral home | https://www.suerthfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |
-- 13 Dec 2026 (cse_014eaiSdTyu3xF9ryGeZtyN2), congregation screen, 403 or no content to automated reading: Skokie Valley Agudath Jacob, Skokie (congregation) https://www.svaj.org/; Kehilat Chovevei Tzion, Skokie https://www.skokieshul.org/; Kol Sasson, Skokie https://www.kolsasson.org/; Congregation Or Torah, Skokie https://www.ortorah.org/; Congregation Yehuda Moshe, Lincolnwood https://www.yehudamoshe.org/; Temple Beth Israel, Skokie https://www.tbiskokie.org/; Mary Seat of Wisdom, Park Ridge https://mswparish.org; Our Lady of Ransom, Niles https://olransom.org; St. Catherine Labouré, Glenview https://stcatherinelaboure.com; Chabad of Glenview https://www.chabadofglenview.com
+| Skokie Valley Agudath Jacob | Skokie | congregation | https://www.svaj.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Kehilat Chovevei Tzion | Skokie | congregation | https://www.skokieshul.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Kol Sasson | Skokie | congregation | https://www.kolsasson.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Congregation Or Torah | Skokie | congregation | https://www.ortorah.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Congregation Yehuda Moshe | Lincolnwood | congregation | https://www.yehudamoshe.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Temple Beth Israel | Skokie | congregation | https://www.tbiskokie.org/ | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Mary Seat of Wisdom | Park Ridge | congregation | https://mswparish.org | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Our Lady of Ransom | Niles | congregation | https://olransom.org | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| St. Catherine Labouré | Glenview | congregation | https://stcatherinelaboure.com | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
+| Chabad of Glenview | Glenview | congregation | https://www.chabadofglenview.com | 13 Dec 2026, cse_014eaiSdTyu3xF9ryGeZtyN2 (403 or no content to automated reading) |
