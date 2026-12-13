@@ -111,23 +111,37 @@
     }).join("");
     const links = [guideLink(r.guide, "Our guide"), officialLink(r.official)].filter(Boolean).join("");
     return '<details class="more paynav__res"' + (r.open ? " open" : "") + ' data-res="' + esc(r.id) + '">' +
-      '<summary><span class="paynav__res-title">' + esc(r.parts.what) + '</span>' + tag + '</summary>' +
+      '<summary><span class="paynav__res-title">' + esc(r.name) + '</span>' +
+      '<span class="paynav__gist">' + esc(r.gist) + '</span>' + tag + '</summary>' +
       '<div class="more-body">' + local + parts +
       (links ? '<p class="paynav__links">' + links + '</p>' : '') + '</div></details>';
   }
 
+  /* M3: a call says what it can check and, when several doors share the
+     line, whom to ask for about which options. The first call is shown in
+     full; later calls are rows that open, with name and number visible. */
   function renderCall(c, first) {
     const have = (c.have || []).length
-      ? '<p class="paynav__say-h">Have at hand</p><ul class="paynav__have">' + c.have.map((h) => '<li>' + esc(h) + '</li>').join("") + '</ul>' : "";
-    const also = c.also_ask && c.also_ask.length
-      ? '<p class="paynav__also-ask">On the same call, also ask about: ' + c.also_ask.map(esc).join("; ") + '.</p>' : "";
-    return '<li class="paynav__call' + (first ? " paynav__call--first" : "") + '" data-call="' + esc(c.id) + '">' +
-      '<h5>' + esc(c.name) + '</h5>' +
-      (c.phone ? '<p class="paynav__phone">' + phoneLink(c.phone) + (c.phone_note ? ' <span class="paynav__phone-note">' + esc(c.phone_note) + '</span>' : '') + '</p>' : '') +
-      '<p>' + esc(c.does) + '</p>' +
+      ? '<p class="paynav__have-line"><strong>Have at hand:</strong> ' + c.have.map((h, i) => esc(i ? h.charAt(0).toLowerCase() + h.slice(1) : h)).join("; ") + '.</p>' : "";
+    /* One line per door behind the line when several share it (whom to
+       ask for, about which options); otherwise one "can check" line. */
+    const n = (c.checks || []).length;
+    const checks = (c.ask_for || []).length
+      ? '<p class="paynav__checks"><strong>This call can check ' + n + (n === 1 ? ' option' : ' options') + ' on this plan. Ask for:</strong></p><ul class="paynav__ask-for">' + c.ask_for.map((a) =>
+        '<li><strong>' + esc(a.who) + '</strong>' + (a.about.length ? ', about ' + a.about.map(esc).join("; ") : '') + '</li>').join("") + '</ul>'
+      : (n ? '<p class="paynav__checks"><strong>This call can check:</strong> ' + c.checks.map(esc).join("; ") + '.</p>' : "");
+    const askFor = "";
+    const phone = c.phone ? '<p class="paynav__phone">' + phoneLink(c.phone) + (c.phone_note ? ' <span class="paynav__phone-note">' + esc(c.phone_note) + '</span>' : '') + '</p>' : '';
+    const body = (first ? phone : (c.phone_note ? '<p class="paynav__phone-note">' + esc(c.phone_note) + '</p>' : '')) +
+      checks + ((c.ask_for || []).length ? '' : '<p>' + esc(c.does) + '</p>') + askFor +
       (c.say ? '<p class="paynav__say-h">What to say</p><p class="paynav__say">&ldquo;' + esc(c.say) + '&rdquo;</p>' : '') +
-      have + also +
-      '<p class="paynav__links">' + [guideLink(c.guide, "Our guide"), officialLink(c.official)].filter(Boolean).join("") + '</p></li>';
+      have +
+      '<p class="paynav__links">' + [guideLink(c.guide, "Our guide"), officialLink(c.official)].filter(Boolean).join("") + '</p>';
+    if (first) return '<li class="paynav__call paynav__call--first" data-call="' + esc(c.id) + '"><h5>' + esc(c.name) + '</h5>' + body + '</li>';
+    return '<li class="paynav__call paynav__call--later" data-call="' + esc(c.id) + '"><details class="more paynav__call-row">' +
+      '<summary><span class="paynav__res-title">' + esc(c.name) + '</span>' +
+      (c.phone ? '<span class="paynav__phone">' + phoneLink(c.phone) + '</span>' : '') + '</summary>' +
+      '<div class="more-body">' + body + '</div></details></li>';
   }
 
   function renderPlan(data, plan) {
@@ -136,14 +150,20 @@
       '<section class="paynav__group" data-group="' + esc(g.id) + '"><h4>' + esc(g.title) + '</h4>' +
       g.resources.map((r) => renderResource(r, data)).join("") + '</section>').join("");
     const li = (arr, fn) => arr.length ? '<ul class="paynav__list">' + arr.map(fn).join("") + '</ul>' : "";
-    const also = plan.also.length ? '<section class="paynav__block" data-block="also"><h4>Also worth asking about</h4>' +
-      li(plan.also, (a) => '<li>' + esc(a.text) + ' ' + [guideLink(a.guide, "Our guide"), officialLink(a.official)].filter(Boolean).join(" ") + '</li>') + '</section>' : "";
-    const together = plan.together.length ? '<section class="paynav__block" data-block="together"><h4>What can be used together</h4>' +
-      li(plan.together, (p) => '<li>' + esc(p.text) + '</li>') + '</section>' : "";
+    const also = plan.also.length ? '<details class="more paynav__aside" data-block="also"><summary>Also worth asking about (' + plan.also.length + ')</summary><div class="more-body">' +
+      li(plan.also, (a) => '<li>' + esc(a.text) + ' ' + [guideLink(a.guide, "Our guide"), officialLink(a.official)].filter(Boolean).join(" ") + '</li>') + '</div></details>' : "";
+    /* M2: short lists that are not a next step are closed rows that open. */
+    const together = plan.together.length ? '<details class="more paynav__aside" data-block="together"><summary>What can be used together (' + plan.together.length + ')</summary><div class="more-body">' +
+      li(plan.together, (p) => '<li>' + esc(p.text) + '</li>') + '</div></details>' : "";
     const cautions = '<section class="paynav__block" data-block="cautions"><h4>Before you sign or pay anyone</h4>' +
-      li(plan.cautions, (c) => '<li>' + esc(c.text) + (c.guide ? ' ' + guideLink(c.guide, "Our guide") : '') + '</li>') + '</section>';
-    const wnp = plan.will_not_pay.length ? '<section class="paynav__block" data-block="will-not-pay"><h4>What will not pay</h4>' +
-      li(plan.will_not_pay, (w) => '<li>' + esc(w.text) + (w.guide ? ' ' + guideLink(w.guide, "Our guide") : '') + '</li>') + '</section>' : "";
+      li(plan.cautions.concat([{ text: plan.outside_tool, guide: null, outside: true }]), (c) => '<li' + (c.outside ? ' class="paynav__outside"' : '') + '>' + esc(c.text) + (c.guide ? ' ' + guideLink(c.guide, "Our guide") : '') + '</li>') + '</section>';
+    const wnp = plan.will_not_pay.length ? '<details class="more paynav__aside" data-block="will-not-pay"><summary>What will not pay (' + plan.will_not_pay.length + ')</summary><div class="more-body">' +
+      li(plan.will_not_pay, (w) => '<li>' + esc(w.text) + (w.guide ? ' ' + guideLink(w.guide, "Our guide") : '') + '</li>') + '</div></details>' : "";
+    const dispute = plan.dispute ? '<details class="more paynav__aside" data-block="dispute"><summary>' + esc(plan.dispute.title) + '</summary><div class="more-body">' +
+      '<p><strong>' + esc(plan.dispute.name) + '</strong></p>' +
+      (plan.dispute.phone ? '<p class="paynav__phone">' + phoneLink(plan.dispute.phone) + '</p>' : '') +
+      (plan.dispute.phone_note ? '<p class="paynav__phone-note">' + esc(plan.dispute.phone_note) + '</p>' : '') +
+      '<p>' + esc(plan.dispute.does) + '</p><p class="paynav__links">' + [guideLink(plan.dispute.guide, "Our guide"), officialLink(plan.dispute.official)].filter(Boolean).join("") + '</p></div></details>' : "";
     const aside = plan.set_aside.length ? '<details class="more paynav__aside" data-block="set-aside"><summary>Set aside for now (' + plan.set_aside.length + ')</summary><div class="more-body">' +
       li(plan.set_aside, (s) => '<li><strong>' + esc(s.title) + '</strong> ' + esc(s.why) + ' What would change it: ' + esc(s.changes) + '</li>') + '</div></details>' : "";
     const sheet = '<section class="paynav__worksheet" data-block="worksheet"><h4>' + esc(data.print.worksheet_title) + ' (optional)</h4>' +
@@ -152,12 +172,14 @@
     return '<p class="paynav__progress">Your plan</p>' +
       '<h3 class="paynav__question" tabindex="-1">' + esc(plan.headline) + '</h3>' +
       (plan.context ? '<p class="paynav__context">' + esc(plan.context) + '</p>' : '') +
-      '<section class="paynav__block" data-block="calls"><h4>Start with a free call</h4><ol class="paynav__calls">' + calls + '</ol>' +
+      (plan.narrow ? '<p class="paynav__carried paynav__narrow">' + esc(plan.narrow) + ' <button type="button" class="paynav__change" data-pay-change>Change</button></p>' : '') +
+      '<section class="paynav__block" data-block="calls"><h4>Start with a free call</h4>' +
+      (plan.first_use ? '<p class="paynav__first-use">' + esc(plan.first_use) + '</p>' : '') +
+      '<ol class="paynav__calls">' + calls + '</ol>' +
       '</section>' +
       sheet +
       '<section class="paynav__block" data-block="options"><h4 class="paynav__options-h">Your options, by kind of help</h4>' + groups + '</section>' +
-      also + together + cautions + wnp + aside +
-      '<p class="paynav__outside">' + esc(plan.outside_tool) + '</p>' +
+      also + cautions + together + wnp + dispute + aside +
       '<div class="paynav__actions">' +
       '<button type="button" class="paynav__print" data-pay-print>Print this plan</button>' +
       '<button type="button" class="paynav__back" data-pay-back>&larr; Back</button>' +
@@ -219,12 +241,16 @@
     return true;
   }
   function printPlan() {
-    /* A closed <details> prints closed: open every one for the printout
-       and put back what the visitor had afterwards. */
+    /* A closed <details> prints closed. The printout opens the calls and
+       the first option only (M2: four pages at most); every other option
+       prints as its row (name, gist, tag), and the guides hold the rest.
+       What the visitor had open is put back afterwards. */
     const all = Array.from(widget.querySelectorAll("details"));
     const was = all.map((x) => x.open);
     const body = root.document.body;
-    all.forEach((x) => { x.open = true; });
+    all.forEach((x) => { if (x.classList.contains("paynav__call-row")) x.open = true; });
+    const firstRes = widget.querySelector("details.paynav__res");
+    if (firstRes) firstRes.open = true;
     body.classList.add("paynav-printing");
     try { root.print(); } catch (e) { /* printing is best-effort */ }
     body.classList.remove("paynav-printing");

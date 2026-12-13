@@ -84,8 +84,25 @@
     rehab: { key: "snf_coins", text: "Rehabilitation in a skilled nursing facility under Original Medicare in 2026: $0 a day for days 1 to 20 after the Part A deductible, then {F:snf_coins} a day for days 21 to 100; from day 101, all costs." }
   };
 
+  function firstSentence(text) {
+    const m = String(text || "").match(/^.*?[.?!](?=\s|$)/);
+    return m ? m[0] : String(text || "");
+  }
+
+  /* Strict: the family gave one of these answers (a neutral answer or no
+     answer does not count). */
+  function said(answers, rule) {
+    return Object.keys(rule || {}).every((k) => { const g = given(answers, k); return !!g && g.some((x) => rule[k].includes(x)); });
+  }
+
+  /* A name inside a sentence: "Your ..." and "A ..." lose the capital. */
+  function inSentence(name) {
+    return /^(Your|A) /.test(name) ? name.charAt(0).toLowerCase() + name.slice(1) : name;
+  }
+
   function buildPlan(data, F, answers) {
     answers = answers || {};
+    const caps = data.caps;
     const groupOrder = data.groups.map((g) => g.id);
     const asideRules = data.set_aside || [];
     const main = [];
@@ -93,6 +110,7 @@
     const ordered = data.resources.slice().sort((a, b) =>
       groupOrder.indexOf(a.group) - groupOrder.indexOf(b.group) || a.rank - b.rank);
     const alsoRes = [];
+    const rowText = (r) => fill(r.also_text || (r.name + ": " + r.gist), F);
     for (const r of ordered) {
       const rule = asideRules.find((x) => x.resource === r.id && ruledOut(x.when, answers));
       if (rule) {
@@ -100,7 +118,7 @@
            rule's own answers aside, the rest of `show` must hold. */
         const rest = Object.assign({}, answers);
         for (const k of Object.keys(rule.when)) delete rest[k];
-        if (matches(r.show, rest)) aside.push({ id: r.id, title: fill(r.parts.what, F), why: rule.why, changes: rule.changes });
+        if (matches(r.show, rest)) aside.push({ id: r.id, title: r.name, why: rule.why, changes: rule.changes });
         continue;
       }
       if (!matches(r.show, answers)) continue;
@@ -110,47 +128,77 @@
         const g = given(answers, "has");
         if (!g || !g.some((x) => r.show.has.includes(x))) continue;
       }
-      const needs = r.main_requires;
-      if (r.also_only || (needs && !Object.keys(needs).every((k) => { const g = given(answers, k); return g && g.some((x) => needs[k].includes(x)); }))) {
-        alsoRes.push({ id: r.id, text: fill(r.also_text || r.parts.what, F), guide: r.guide });
+      if (r.also_requires && !said(answers, r.also_requires)) continue;
+      if (r.also_only || (r.main_requires && !said(answers, r.main_requires))) {
+        alsoRes.push({ id: r.id, text: rowText(r), guide: r.guide });
         continue;
       }
       main.push(r);
     }
-    const shown = main.slice(0, data.caps.main_list);
-    const overflow = main.slice(data.caps.main_list);
 
-    /* The calls: the doors behind the listed resources, most used first,
-       ties in the order of DOORS. At most caps.calls. */
-    const count = new Map();
-    for (const r of shown) count.set(r.door, (count.get(r.door) || 0) + 1);
-    const doorOrder = data.doors.map((d) => d.id);
+    /* NOT SURE (supervising review, 13 Dec, M10): when the kind of help is
+       "Not sure", only what the person already has and the broad programs,
+       at most caps.not_sure_main, and a line that asks for the first answer. */
+    const notSure = answers.care === "unsure";
+    let listed = main;
+    if (notSure) listed = main.filter((r) => r.group === "already" || r.broad).slice(0, caps.not_sure_main);
+    const shown = listed.slice(0, caps.main_list);
+    const overflow = notSure ? [] : listed.slice(caps.main_list);
+
+    /* THE CALLS (M3). Doors that share one telephone number are one call,
+       named after the line, with one "Ask for" line per door behind it.
+       Every call lists the options on this plan that it can check. Order:
+       the call behind the first option comes first; after a hospital stay
+       the discharge planner leads, and otherwise it comes last. */
     const callRules = data.calls || { not_a_call: [], first_by_care: {} };
-    for (const id of callRules.not_a_call) count.delete(id);
     const careAns = given(answers, "care");
-    const firstDoor = careAns && callRules.first_by_care[careAns[0]];
-    if (firstDoor && count.has(firstDoor)) count.set(firstDoor, 1e6);
-    /* Doors that share one telephone number are one call: the first keeps
-       it and names the others as "also ask about" (SHIP is reached through
-       the Senior HelpLine). */
+    const leadDoor = careAns && callRules.first_by_care[careAns[0]];
     const calls = [];
-    for (const id of [...count.keys()].sort((a, b) => count.get(b) - count.get(a) || doorOrder.indexOf(a) - doorOrder.indexOf(b))) {
-      const d = data.doors.find((x) => x.id === id);
-      if (!d) continue;
+    shown.forEach((r, i) => {
+      /* What the person already has is started with its own insurer, plan
+         or care team (M3(d)), not through these calls. */
+      if (r.own_first || callRules.not_a_call.includes(r.door)) return;
+      const d = data.doors.find((x) => x.id === r.door);
+      if (!d) return;
       const phone = fill(d.phone, F);
-      const same = phone && calls.find((c) => c.phone === phone);
-      if (same) { same.also_ask.push(d.name); continue; }
-      if (calls.length >= data.caps.calls) continue;
-      calls.push(Object.assign({}, d, { phone, phone_note: fill(d.phone_note, F), also_ask: [] }));
-    }
-    if (!calls.length) {
-      const h = data.doors.find((d) => d.id === "helpline");
-      calls.push(Object.assign({}, h, { phone: fill(h.phone, F), phone_note: fill(h.phone_note, F), also_ask: [] }));
-    }
+      const key = phone || ("door:" + d.id);
+      let c = calls.find((x) => x.key === key);
+      if (!c) { c = { key, pos: i, doors: [] }; calls.push(c); }
+      let entry = c.doors.find((x) => x.id === d.id);
+      if (!entry) { entry = { id: d.id, pos: i, names: [] }; c.doors.push(entry); }
+      entry.names.push(inSentence(r.name));
+    });
+    const rankOf = (c) => c.doors.some((x) => x.id === leadDoor) ? -1
+      : (c.doors.some((x) => x.id === "discharge") ? 1e6 + c.pos : c.pos);
+    calls.sort((a, b) => rankOf(a) - rankOf(b));
+    if (!calls.length) calls.push({ key: "helpline", pos: 0, doors: [{ id: "helpline", pos: 0, names: [] }] });
+    const care = careAns ? careAns[0] : null;
+    const scriptFor = (d) => {
+      const s = (d.say_by_care || []).find((x) => care && x.care.includes(care));
+      return s ? s.say : d.say;
+    };
+    const callObjs = calls.slice(0, caps.calls).map((c) => {
+      const doors = c.doors.map((e) => data.doors.find((x) => x.id === e.id));
+      /* The call carries the line's own name: the Senior HelpLine when the
+         number is the HelpLine's, otherwise the first door's. */
+      const line = c.doors.length > 1 ? (data.doors.find((x) => x.id === "helpline" && fill(x.phone, F) === c.key) || doors[0]) : doors[0];
+      const checks = [];
+      for (const e of c.doors) for (const n of e.names) if (!checks.includes(n)) checks.push(n);
+      return Object.assign({}, line, {
+        phone: fill(line.phone, F), phone_note: fill(line.phone_note, F),
+        say: fill(scriptFor(line), F),
+        checks,
+        ask_for: c.doors.length > 1 ? c.doors.map((e) => {
+          const d = data.doors.find((x) => x.id === e.id);
+          return { who: d.ask_for || d.name, about: e.names };
+        }) : []
+      });
+    });
 
     const ids = new Set(shown.map((r) => r.id));
     const resources = shown.map((r, i) => ({
-      id: r.id, group: r.group, open: i < data.caps.open_first,
+      id: r.id, group: r.group, open: i < caps.open_first,
+      name: r.name, gist: r.gist,
       tag: data.tags[r.tag], local: r.local || null,
       fit: fitLine(data, r, answers),
       parts: {
@@ -161,28 +209,44 @@
       call: r.door, guide: r.guide, official: r.official
     }));
 
-    const care = given(answers, "care");
-    const ctx = care && COST_CONTEXT[care[0]];
+    /* M3(d): when the first option is something the person already has and
+       its first step is not a call to a door, say so above the calls. */
+    const lead = shown[0];
+    const first_use = lead && lead.own_first
+      ? "First, use what the person already has: " + inSentence(lead.name) + ". " + firstSentence(fill(lead.parts.start, F)) : null;
+
+    const dispute = data.dispute && said(answers, data.dispute.show) ? (() => {
+      const d = data.doors.find((x) => x.id === data.dispute.door);
+      return Object.assign({}, d, { title: data.dispute.title, phone: fill(d.phone, F), phone_note: fill(d.phone_note, F) });
+    })() : null;
+
+    const ctx = care && COST_CONTEXT[care];
+    const also = overflow.map((r) => ({ id: r.id, text: rowText(r), guide: r.guide })).concat(alsoRes)
+      .concat(data.also.filter((a) => matches(a.show, answers)).map((a) => ({ id: a.id, text: fill(a.text, F), guide: a.guide, official: a.official || null })))
+      .slice(0, caps.also);
     return {
       headline: resources.length + (resources.length === 1 ? " option" : " options") + " to check. " +
-        calls.length + (calls.length === 1 ? " call." : " calls."),
+        callObjs.length + (callObjs.length === 1 ? " call." : " calls."),
       context: ctx ? fill(ctx.text, F) : null,
-      first_call: calls[0],
-      calls,
+      narrow: notSure ? data.not_sure_line : null,
+      first_use,
+      first_call: callObjs[0],
+      calls: callObjs,
       groups: data.groups.map((g) => ({ id: g.id, title: g.title, resources: resources.filter((r) => r.group === g.id) }))
         .filter((g) => g.resources.length),
-      also: overflow.map((r) => ({ id: r.id, text: fill(r.parts.what, F), guide: r.guide })).concat(alsoRes)
-        .concat(data.also.filter((a) => matches(a.show, answers)).map((a) => ({ id: a.id, text: fill(a.text, F), guide: a.guide, official: a.official || null }))),
+      also,
       together: data.pairs.filter((p) => ids.has(p.a) && ids.has(p.b)).map((p) => ({ kind: p.kind, text: fill(p.text, F) })),
       cautions: data.cautions.map((c) => ({ id: c.id, text: fill(c.text, F), guide: c.guide })),
-      will_not_pay: data.will_not_pay.filter((w) => matches(w.show, answers)).map((w) => ({ id: w.id, text: fill(w.text, F), guide: w.guide })),
+      will_not_pay: data.will_not_pay.filter((w) => matches(w.show, answers) && (!w.only_with || also.some((a) => a.id === w.only_with) || ids.has(w.only_with)))
+        .map((w) => ({ id: w.id, text: fill(w.text, F), guide: w.guide })),
+      dispute,
       set_aside: aside,
       outside_tool: data.outside_tool,
       print: data.print
     };
   }
 
-  const API = { buildPlan, matches, ruledOut, fill };
+  const API = { buildPlan, matches, ruledOut, fill, firstSentence };
   if (typeof module === "object" && module.exports) module.exports = API;
   else root.PAY_PLAN_BUILD = API;
 })(typeof self !== "undefined" ? self : this);

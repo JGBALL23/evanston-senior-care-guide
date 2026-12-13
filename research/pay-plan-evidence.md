@@ -189,3 +189,49 @@ pay-plan.js too (nh_semi was missing and a nursing-home plan failed to build), a
 that file; the tag text is printed as TAGS has it (C20); the unsourced benefits-check line under the calls is removed
 (C19); the rehab cost line says days 21 to 100 and from day 101 all costs; hospice is shown again for assisted living and
 help at home (the row says it can be given there); the Medicare Advantage 3-day waiver is added (R1).
+
+## Supervising review, round 1 (13 Dec 2026): sources read for the changes
+
+Read on 13 Dec 2026 by the worker (session cse_014eaiSd9vT54Rsbjvu1yjzW), with a research agent for the first pass and the
+quoted sentences re-read by the worker on the page itself.
+
+- M5, Supportive Living (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html): "All countable income minus allowable
+  deductions (medical expenses, health insurance premiums, personal needs allowance (PNA), and SLP room and board) will be used
+  to calculate the patient liability/group care credit." "The only time a SLP resident will not have a GCC is when their
+  income is equal to the SSI amount." "Additionally, all excess resources will be counted towards the cost of care." The page
+  prints no savings figure: the $17,500 is Medicaid's rule for people who are aged, blind or disabled as the live guide
+  illinois-medicaid-long-term-care carries it (and F's ccp_assets has the same value). Bureau of Long-Term Care: "217-782-0545
+  or 844-528-8444 (toll free)".
+- M9, Chicago Veterans' Home (veterans.illinois.gov/services-benefits/homes/chicago-veterans-home.html): "Those residents who
+  qualify for the Aid & Attendance allowance from the US DVA will pay an additional Aid & Attendance charge, in addition to the
+  monthly maintenance charge." "The Aid & Attendance charge is equal to the amount of the allowance provided by the US DVA."
+  "Phone: (773) 794-3763".
+- M8, Home Services Program: dhs.state.il.us/page.aspx?item=29738 says "We serve people with severe disabilities under age 60
+  ... (For those 60 and over, please contact the Illinois Department on Aging.)" dhs.state.il.us is not in PRIMARY_HOSTS, so
+  no row; the comment is corrected and the Community Care Program's limits say someone under 60 is outside it.
+- S1, IRS Publication 503 (irs.gov/publications/p503): "You (and your spouse if filing jointly) must have earned income during
+  the year." "You must pay child and dependent care expenses so you (or your spouse if filing jointly) can work or look for
+  work." A qualifying person includes "A person who wasn't physically or mentally able to care for themselves, lived with you
+  for more than half the year, and either: Was your dependent, or Would have been your dependent except that..." "You can
+  count the cost of care provided outside your home if the care is for your dependent under age 13 or any other qualifying
+  person who regularly spends at least 8 hours each day in your home."
+- S2: neither the resident fact sheet nor a live guide states that Illinois Medicaid does not pay in a licensed assisted
+  living community outside the Supportive Living Program; the line is not added (answered in the pull request).
+- S6, City of Evanston (cityofevanston.org/.../senior_services/benefit_access_program.php): "City's Senior Services office
+  (847) 866-2919"; "Please call Senior Services at (847) 866-2919 if you need help accessing this information." The Senior
+  Services index page did not print the number on 13 Dec, so the call links the Benefit Access page.
+
+### S9: every telephone number in the tool and the page that prints it (13 Dec 2026)
+
+| Number | Where the tool uses it | Page that prints it, read 13 Dec 2026 |
+|---|---|---|
+| 1-800-252-8966 | Senior HelpLine, SHIP, legal aid route, meals | ilaging.illinois.gov: "Senior HelpLine: 1-800-252-8966 (711 TRS)"; ilaging.illinois.gov/ship.html: "711(TRS) 1-800-252-8966" |
+| 847-866-2919 | City of Evanston Senior Services; SHIP appointments | cityofevanston.org Benefit Access Program page: "(847) 866-2919" (City Senior Social Services page, as in section Doors) |
+| 1-847-448-8696 | Ombudsman (dispute row) | City ombudsman page: the Ombudsman Hotline link is tel:18474488696; the page shows the link text, not the digits |
+| 800-906-9887 | IRS Tax Counseling for the Elderly | irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers: "call 800-906-9887" |
+| (866) 445-5364 | Long-term-care policy refusals | idoi.illinois.gov/consumers.html: "Consumer Assistance Hotline 866-445-5364" |
+| 1-800-843-6154 | DHS Helpline (Medicare Savings Program application) | dhs.state.il.us page item=29738 footer: "IDHS Help Line 1-800-843-6154" (not an approved host; the number is also on the live guide illinois-medicare-savings-program) |
+| 217-782-0545, 844-528-8444 | Supportive Living questions | HFS resident fact sheet (above) |
+| 1-855-260-3274 | VA Caregiver Support Line | va.gov/family-and-caregiver-benefits: "Caregiver support line: 855-260-3274" |
+| (773) 794-3763 | Illinois Veterans' Home at Chicago | Chicago Veterans' Home page (above) |
+| 847-864-3721 | North Shore Senior Center's Caregiver Resource Center | Live guide evanston-respite-care: "The Illinois Department on Aging lists North Shore Senior Center in Niles, 847-864-3721, as the resource center for Evanston and Niles Townships". Not confirmed on an official page on 13 Dec: nssc.org refused the request (403) and the Department's crc page did not print it; a Glenview Senior Services flyer seen only as a search summary lists it for the Niles office, 7900A Milwaukee Ave. The tool keeps the guide's wording ("in Niles"); re-check on nssc.org. |

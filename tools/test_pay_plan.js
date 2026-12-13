@@ -136,6 +136,51 @@ fam("L", { care: "adult_day", married: "single", service: "no", has: ["medicare"
 const empty = buildPlan(DATA, F, {});
 ok(empty.calls.length >= 1, "no answers at all still gives a call");
 
+/* 5. Supervising review, round 1 (13 Dec 2026, ops/reviews/pay-plan-supervisor-1.md). */
+for (const r of DATA.resources) {
+  ok(typeof r.name === "string" && r.name.length > 3 && r.name.length <= 48 && !/\.$/.test(r.name), "M1 short name for " + r.id);
+  ok(typeof r.gist === "string" && r.gist.length > 10 && r.gist.length <= 110, "M1 gist of at most 110 characters for " + r.id);
+}
+ok(DATA.caps.open_first === 1 && DATA.caps.also === 6 && DATA.caps.not_sure_main === 5, "M2/M10 caps: one open, six also rows, five when not sure");
+const BRIT_DATA = /\b(\w*(?:subsid|organ|recogn|real|minim|maxim|priorit|special|social|item|penal|author|summar|apolog|final|util|emphas|categor|critic|standard|custom|optim|memor|legal|central|familiar|character|modern|normal|personal|mobil|stabil)is(?:e|es|ed|ing)|\w+isations?|programmes?|centres?|counsell\w*|enrol|enrols|enrolment|licences?|analys(?:e|es|ed|ing))\b/i;
+const dataText = JSON.stringify(DATA);
+ok(!BRIT_DATA.test(dataText), "M7 US spelling in the whole content model " + (dataText.match(BRIT_DATA) || [""])[0]);
+ok(!/only through an enrolled person/.test(dataText), "M6 no wrong 'only' about the paid family helper");
+ok(!/pointed to the Home Services Program row/.test(fs.readFileSync(path.join(ROOT, "pay-plan-data.js"), "utf8")), "M8 no pointer to a row that does not exist");
+for (const care of choice("care")) for (const married of choice("married")) for (const service of choice("service")) for (const has of subsets) {
+  const ans = { care, married, service, has };
+  const tag = JSON.stringify(ans);
+  const p = buildPlan(DATA, F, ans);
+  const all = p.groups.flatMap((g) => g.resources);
+  ok(all.filter((r) => r.open).length <= 1 && (!all.length || all[0].open), "M2 only the first option opens " + tag);
+  ok(p.also.length <= 6, "M2 six also rows at most " + tag);
+  ok(new Set(p.calls.map((c) => c.phone).filter(Boolean)).size === p.calls.filter((c) => c.phone).length, "M3 one call per telephone number " + tag);
+  const named = new Set(all.map((r) => /^(Your|A) /.test(r.name) ? r.name.charAt(0).toLowerCase() + r.name.slice(1) : r.name));
+  for (const c of p.calls) ok(c.checks.every((n) => named.has(n)), "M3 a call checks only options on this plan " + tag);
+  const callable = all.filter((r) => !DATA.calls.not_a_call.includes(r.call));
+  if (callable.length && care !== "rehab") {
+    const lead = callable.find((r) => !DATA.resources.find((x) => x.id === r.id).own_first);
+    const firstDoorCall = lead && p.calls.find((c) => c.checks.some((n) => n.toLowerCase() === lead.name.toLowerCase()));
+    ok(!firstDoorCall || p.calls[0] === firstDoorCall || (lead && lead.call === "discharge"), "M3 the call behind the first option comes first " + tag);
+  }
+  if (care === "unsure") {
+    ok(all.length <= 5 && p.narrow === "Answer the first question to narrow this list.", "M10 not sure: five options at most and the narrowing line " + tag);
+  } else ok(!p.narrow, "M10 the narrowing line only when not sure " + tag);
+  if (p.will_not_pay.some((w) => w.id === "hospice_room_board")) ok(p.also.some((a) => a.id === "hospice") || all.some((r) => r.id === "hospice"), "S3 hospice room and board only with the hospice row " + tag);
+  if (care !== "memory" && care !== "nursing") ok(!p.also.some((a) => a.id === "hospice"), "S3 hospice row only for memory care and a nursing home " + tag);
+  ok(!p.also.some((a) => a.id === "benefits_check") || care === "home" || care === "adult_day" || care === "unsure", "S5 Benefit Access only for help at home and adult day " + tag);
+  ok(!!p.dispute === ["assisted", "memory", "nursing", "rehab"].includes(care), "S7 the dispute row for care homes and rehabilitation " + tag);
+}
+const Cn = buildPlan(DATA, F, { care: "nursing", married: "spouse_home", service: "no", has: ["medicare", "medicaid"] });
+ok(Cn.calls[0].name.startsWith("Illinois Senior HelpLine") && Cn.calls[0].ask_for.some((a) => /legal aid/.test(a.who) && a.about.includes("Medicaid, protecting a husband or wife at home")), "M3 family C: the HelpLine first, asking legal aid about the protections at home");
+ok(/Supportive Living/.test(Cn.calls[0].say), "M4 family C: the script for a care home");
+const Gn = buildPlan(DATA, F, { care: "assisted", married: "both_need", service: "no", has: ["medicare", "ltci"] });
+ok(/^First, use what the person already has: your long-term-care policy\. Call the insurer/.test(Gn.first_use || ""), "M3(d) family G begins with the policy");
+const En = buildPlan(DATA, F, { care: "home", married: "single", service: "self", has: ["va_health", "medicare"] });
+ok(/Community Care Program assessment/.test(En.calls.find((c) => c.id === "helpline" || c.ask_for.length).say), "M4 help at home: the Community Care Program script");
+const Vh = buildPlan(DATA, F, { care: "nursing", married: "single", service: "self", has: ["medicare"] });
+ok(Vh.together.some((t) => /Aid and Attendance allowance pays an additional charge/.test(t.text)), "M9 the Veterans' Home and Aid and Attendance pair");
+
 console.log(fail ? fails.join("\n") : "");
 console.log(`${pass} passed, ${fail} failed   (pay plan, ${combos} answer combinations)`);
 process.exit(fail ? 1 : 0);

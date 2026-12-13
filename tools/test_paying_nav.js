@@ -68,7 +68,9 @@ const PLANNING = /\b(sell|selling|borrow|cash in|cash out|surrender|spend(ing)? 
 const TOUR = /tour|#tour|\?tour=|westminster|data-tour/i;
 /* The site's US-spelling rule (check-guides.js) cannot see text drawn in
    the browser, so the same list is held here on every rendered screen. */
-const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*|(?:itemis|penalis|specialis|socialis)(?:e|es|ed|ing))\b/i;
+/* Extended 13 Dec 2026 (supervising review M7: "subsidised" was missed):
+   -ise verbs of the z family, -isation, enrol and analyse as well. */
+const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrol|enrols|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*|\w+isations?|analys(?:e|es|ed|ing)|(?:itemis|penalis|specialis|socialis|subsidis|realis|minimis|maximis|prioritis|apologis|finalis|utilis|emphasis|categoris|criticis|standardis|customis|optimis|memoris|legalis|centralis|familiaris|characteris|modernis|normalis|personalis|mobilis|stabilis)(?:e|es|ed|ing))\b/i;
 const FIG = /\$[0-9]{1,3}(,[0-9]{3})*(\.[0-9]+)?|[0-9]+(\.[0-9]+)?%/g;
 const FVALS = new Set(Object.values(F));
 const guideFigs = new Map(DATA.resources.map((r) => [r.id, new Set(r.guide_figures || [])]));
