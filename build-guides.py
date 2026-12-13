@@ -1313,6 +1313,13 @@ SRC = {
     # Senior HelpLine page read on ilaging.illinois.gov, 13 December 2026.
     "idoa_helpline_hours": ('Illinois Department on Aging \u2014 Senior HelpLine',
                             'https://ilaging.illinois.gov/resources/helpline-main.html'),
+    # 13 Dec 2026 (ESCG worker, lab sprint open-field): the Parkinson's guide.
+    # 77 Ill. Adm. Code 295.4030 read on ftp.ilga.gov and VA's Agent Orange page
+    # read on va.gov, 13 December 2026.
+    "iac_295_4030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4030 \u2014 Special Safety and Service Needs of Individuals Who Are Quadriplegic or Paraplegic, or Who Have Neuro-Muscular Diseases',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40300R.html'),
+    "va_agent_orange": ('VA.gov \u2014 Agent Orange exposure and disability compensation',
+                        'https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/'),
 }
 
 
@@ -20313,6 +20320,215 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parkinsons-assisted-living-or-nursing-home-illinois",
+        "bridge": ("What a community can do for a parent with Parkinson&rsquo;s "
+                   "depends on the help your parent needs today, not on the "
+                   "diagnosis."),
+        "reviewed": "2026-12-13",
+        "title": "Parkinson&rsquo;s: Illinois Assisted Living or Nursing Home?",
+        "h1": "My parent has Parkinson&rsquo;s: can an Illinois assisted living take them, or is it a nursing home?",
+        "desc": ("What the Illinois assisted living law says about the help a "
+                 "parent with Parkinson&rsquo;s may need, what Medicare and the VA "
+                 "pay, and what to ask on a tour."),
+        "intent": "parkinson's assisted living or nursing home Illinois",
+        "answer": ("Illinois law does not name Parkinson&rsquo;s disease. Whether an "
+                   "Illinois assisted living can take your parent depends on the help "
+                   "your parent needs. The Assisted Living and Shared Housing Act bars "
+                   "accepting a person who needs total assistance with 2 or more "
+                   "activities of daily living, the help of more than one paid "
+                   "caregiver at a time with one of them, or more than minimal help to "
+                   "reach a safe area in an emergency. The Act lifts those three bars "
+                   "for people with neuro-muscular diseases &ldquo;or other chronic "
+                   "diseases and conditions as defined by rule&rdquo; who can "
+                   "communicate their needs and do not need help with complex medical "
+                   "problems, when the community can accommodate them. Neither the Act "
+                   "nor the state&rsquo;s rule says whether Parkinson&rsquo;s counts, so "
+                   "ask each community in writing. Medicare does not pay for long-term "
+                   "care."),
+        "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "iac_295_4030",
+                        "mltc", "mpt", "va_agent_orange"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and the rules the Illinois Department of Public "
+                "Health (IDPH) has written for them. It is not medical advice: what "
+                "your parent needs, and how that will change, is a question for "
+                "your parent&rsquo;s doctor.</p>",
+            ]),
+            ("What the Illinois law says about the help your parent needs", [
+                "<p>Section 75 of the Act begins: &ldquo;No individual shall be "
+                "accepted for residency or remain in residence if the establishment "
+                "cannot provide or secure appropriate services&rdquo;. Subsection (c) "
+                "then lists people who may not be accepted. Three items on that list "
+                "are about the kind of help a person needs with moving and daily "
+                "care. A person may not be accepted if the person:</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>&ldquo;requires the assistance of more than one paid caregiver "
+                "at any given time with an activity of daily living&rdquo;;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;.</li></ul>",
+                "<p>Subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated&rdquo;, and "
+                "subsection (e) says the community must tell the resident, and the "
+                "resident&rsquo;s representative if the resident has one, "
+                "&ldquo;when there is a significant "
+                "change in the resident&rsquo;s condition that affects the "
+                "establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs&rdquo;. So the question is not only whether a community will "
+                "take your parent now, but what it will do if your parent&rsquo;s "
+                "needs grow. <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and appeal rules.</p>",
+            ]),
+            ("The exception that may apply", [
+                "<p>Subsection (g) says those three items, and the catheter item, "
+                "&ldquo;shall not apply to a quadriplegic, paraplegic, or individual "
+                "with neuro-muscular diseases, such as muscular dystrophy and "
+                "multiple sclerosis, or other chronic diseases and conditions as "
+                "defined by rule if the individual is able to communicate his or her "
+                "needs and does not require assistance with complex medical "
+                "problems, and the establishment is able to accommodate the "
+                "individual&rsquo;s needs.&rdquo; IDPH&rsquo;s residency rule, 77 "
+                "Ill. Adm. Code 295.2000, repeats the exception.</p>",
+                "<p>If a community accepts a person who is quadriplegic or "
+                "paraplegic or who has a neuro-muscular disease, IDPH&rsquo;s rule "
+                "295.4030 says: "
+                "&ldquo;The resident and the establishment shall enter into a written "
+                "agreement describing how the special needs of the resident shall be "
+                "met. Assistance by more than one person is allowed for safety "
+                "reasons or if, once transferred, the resident can exit the building "
+                "with minimal or no assistance in a wheelchair or motorized "
+                "scooter.&rdquo; The rule names only those groups; it does not "
+                "mention the &ldquo;other chronic diseases and conditions&rdquo; in "
+                "the Act&rsquo;s exception.</p>",
+                "<p>Neither the Act nor these two rules names Parkinson&rsquo;s "
+                "disease, and neither says whether it counts as a neuro-muscular "
+                "disease or as one of the other chronic conditions. The exception "
+                "is also not a right to be admitted: it applies only when "
+                "&ldquo;the establishment is able to accommodate the "
+                "individual&rsquo;s needs&rdquo;. Ask each community whether it "
+                "would accept your parent under this exception, and, whether or not "
+                "it treats Parkinson&rsquo;s as a neuro-muscular disease, ask it to "
+                "put in writing how it will meet your parent&rsquo;s needs.</p>",
+            ]),
+            ("If your parent is on hospice", [
+                "<p>Subsection (f) of Section 75 says the move-out rule in subsection "
+                "(d) does not apply to terminally ill residents who receive or would "
+                "qualify for hospice care coordinated by a licensed hospice program "
+                "or a licensed home health agency&rsquo;s professional, when "
+                "&ldquo;the establishment and all parties agree to the continued "
+                "residency.&rdquo; <a "
+                "href=\"/guides/hospice-in-assisted-living-illinois/\">Hospice in "
+                "Illinois assisted living</a> explains what that means and what "
+                "Medicare hospice pays for there.</p>",
+            ]),
+            ("What Medicare pays, and what it does not", [
+                "<p>Medicare.gov says: &ldquo;Medicare doesn&rsquo;t pay for long-term "
+                "care&rdquo;. It describes long-term care as help with &ldquo;basic "
+                "personal tasks of everyday life&rdquo;, such as dressing, bathing and "
+                "using the bathroom, and says that you can get it at home, in the "
+                "community, in an assisted living facility or in a nursing home. So "
+                "Medicare does not pay the monthly charge of an assisted living "
+                "community. Medicare.gov adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible for "
+                "it through Medicaid (if you meet eligibility requirements in your "
+                "state), or you can choose to buy private long-term care "
+                "insurance.&rdquo; <a "
+                "href=\"/guides/illinois-medicaid-long-term-care/\">The Illinois "
+                "Medicaid long-term care guide</a> and <a "
+                "href=\"/guides/illinois-supportive-living-program/\">the Supportive "
+                "Living guide</a> explain the Illinois options.</p>",
+                "<p>Medicare.gov also says: &ldquo;Long-term care is different from "
+                "skilled nursing facility care.&rdquo; A short stay in a nursing home "
+                "for rehabilitation after a hospital stay is a separate, limited "
+                "Medicare benefit with its own rules; <a "
+                "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">the "
+                "rehab guide</a> explains it.</p>",
+                "<p>Therapy is different. Medicare.gov says Part B helps pay for "
+                "medically necessary outpatient physical therapy, and that "
+                "&ldquo;You can also get this therapy to help improve or maintain "
+                "your current function, or slow your rate of decline.&rdquo; A "
+                "doctor or other health care provider must certify that your parent "
+                "needs it, and after the Part B deductible your parent pays 20% of "
+                "the Medicare-approved amount. Medicare.gov adds: &ldquo;There&rsquo;s "
+                "no limit on how much Medicare pays for your medically necessary "
+                "outpatient therapy services in one calendar year.&rdquo; That is "
+                "Original Medicare&rsquo;s rule; if your parent is in a Medicare "
+                "Advantage plan, ask the plan what it covers and which therapists "
+                "it uses. <a "
+                "href=\"/guides/does-medicare-pay-for-senior-care/\">Does Medicare "
+                "pay for senior care?</a> covers the rest.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA says that it presumes certain illnesses are caused by Agent "
+                "Orange, and its list of &ldquo;Other illnesses caused by Agent Orange "
+                "exposure&rdquo; includes Parkinsonism and Parkinson&rsquo;s disease. "
+                "VA says a veteran may be eligible for disability compensation based "
+                "on Agent Orange exposure if both of these are true: the veteran has "
+                "a health condition caused by exposure to Agent Orange, and served "
+                "in a location that exposed them to it. VA says: &ldquo;Compensation "
+                "provides tax-free monthly payments.&rdquo;</p>",
+                "<p>VA lists the places and dates that count. For example: "
+                "&ldquo;Between January 9, 1962, and May 7, 1975, you must have served "
+                "for any length of time in at least 1 of these locations&rdquo;, "
+                "starting with &ldquo;In the Republic of Vietnam&rdquo;. Its list also "
+                "names certain vessels, bases in Thailand, Laos, places in Cambodia, "
+                "Guam or American Samoa, Johnston Atoll and service in or near the "
+                "Korean DMZ, each with its own dates, so check the VA page for the "
+                "veteran&rsquo;s own service. On how to apply, VA says: &ldquo;You can "
+                "file a new claim online now. You can also file by mail, in person, "
+                "or with the help of a trained professional.&rdquo; It adds: "
+                "&ldquo;If you get a disability rating, you may also be eligible for "
+                "VA healthcare and other benefits.&rdquo;</p>",
+                "<p>VA added Parkinsonism to the list in 2021 and says that if it "
+                "denied a claim for it in the past, it will review the case again "
+                "without a new claim. <a "
+                "href=\"/guides/va-aid-and-attendance-benefit/\">The VA Aid and "
+                "Attendance guide</a> explains a separate VA payment for veterans and "
+                "surviving spouses who need help with daily activities.</p>",
+            ]),
+            ("Questions to ask a community before you choose it", [
+                "<ul>"
+                "<li>Have you accepted residents with Parkinson&rsquo;s before, and "
+                "under which part of Section 75?</li>"
+                "<li>Would you accept our parent under the Section 75(g) exception? "
+                "Do you treat Parkinson&rsquo;s as a neuro-muscular disease under rule "
+                "295.4030, and will you put in writing how you will meet our "
+                "parent&rsquo;s needs?</li>"
+                "<li>How many staff are on duty at night, and who helps with a "
+                "transfer at 3 a.m.?</li>"
+                "<li>How would you get our parent to a safe area in an "
+                "emergency?</li>"
+                "<li>Who gives medications, and at what times? Can doses be given at "
+                "the times our parent&rsquo;s doctor sets?</li>"
+                "<li>Can outside physical, occupational or speech therapists come "
+                "to our parent&rsquo;s apartment?</li>"
+                "<li>What change in our parent&rsquo;s condition would make you say "
+                "you can no longer meet our parent&rsquo;s needs, and how much notice "
+                "would you give?</li>"
+                "</ul>",
+                "<p>Ask every community the same questions, so the answers can be "
+                "compared side by side. <a "
+                "href=\"/guides/assisted-living-medication-help-illinois/\">The "
+                "medication guide</a> explains what Illinois allows assisted living "
+                "staff to do with medications.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels of "
+                "senior care explained</a> sets out where assisted living ends and "
+                "nursing care begins, and <a "
+                "href=\"/guides/parent-keeps-falling-at-home-illinois/\">the guide for "
+                "a parent who keeps falling at home</a> covers what to do first. If "
+                "you are not yet sure which level of care your parent needs, the <a "
+                "href=\"/\">free six-question assessment</a> on this site asks for no "
+                "name, no email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -20721,7 +20937,9 @@ RELATED = {
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 4 inbound).
-        "how-long-to-move-into-assisted-living-illinois",
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces the move-in
+        # steps guide here (that guide keeps at least two inbound links).
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -20754,9 +20972,11 @@ RELATED = {
         "levels-of-senior-care-explained",
         "assisted-living-cost-illinois",
         "illinois-life-plan-contracts"],
+    # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces
+    # assisted-living-cost-illinois here (it keeps five other inbound links).
     "va-aid-and-attendance-benefit": [
         "va-veteran-directed-care-program",
-        "assisted-living-cost-illinois",
+        "parkinsons-assisted-living-or-nursing-home-illinois",
         "va-nursing-home-and-respite-care"],
     "va-veteran-directed-care-program": [
         "va-home-based-primary-care-and-aide",
@@ -21209,6 +21429,12 @@ RELATED = {
         "noticed-changes-in-parent-holiday-visit",
         "licensed-assisted-living-evanston-idph-list",
         "assisted-living-quote-checklist-illinois"],
+    # Parkinson's guide, 13 Dec 2026 (ESCG worker): named from the move-in
+    # steps guide and the VA Aid and Attendance guide.
+    "parkinsons-assisted-living-or-nursing-home-illinois": [
+        "how-long-to-move-into-assisted-living-illinois",
+        "hospice-in-assisted-living-illinois",
+        "va-aid-and-attendance-benefit"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -22071,6 +22297,11 @@ CARDS = {
         "Home for a week: touring assisted living",
         "What to check before you arrive, the assessment Illinois requires, "
         "the papers to take home, and who helps after you leave."),
+    "parkinsons-assisted-living-or-nursing-home-illinois": (
+        "Checking a community",
+        "Parkinson's: assisted living or nursing home?",
+        "What the Illinois assisted living law says about the help a parent "
+        "with Parkinson's may need, what Medicare and the VA pay, and what to ask."),
 }
 
 
