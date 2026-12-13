@@ -741,19 +741,19 @@
    "note": "13 Dec 2026 (cse_014eaiSdTyu3xF9ryGeZtyN2): the data it waited for is there: 35 ILCS 200/15-170 and 15-172 read today on ftp.ilga.gov with the route of ops/research/ilga-reading-route-2026-12-01.md (HTTP 200)."
   },
   {
-   "id": "ACQ-954",
-   "task": "Verify the corrections to independent-living-evanston (commit fab3f68 on claude/tax-exemption-after-move)",
+   "id": "ACQ-955",
+   "task": "Verify the corrections to independent-living-evanston (commit b790297 on claude/tax-exemption-after-move)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:independent-living-evanston:fab3f68",
+   "key": "verify-live:independent-living-evanston:b790297",
    "priority": 1,
-   "evidence": "commit fab3f68",
+   "evidence": "commit b790297",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T08:37Z"
+   "found_utc": "2026-12-13T08:42Z"
   }
  ],
  "completed": [
@@ -25217,6 +25217,29 @@
    },
    "done_utc": "2026-12-13T08:37Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-954",
+   "task": "Verify the corrections to independent-living-evanston (commit fab3f68 on claude/tax-exemption-after-move)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:fab3f68",
+   "priority": 1,
+   "evidence": "commit fab3f68",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T08:37Z",
+   "result": "Reader check of fab3f68 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2) reopened 3: 'rented or sold' examples not in 15-170; life care sentence a scope defect (only Life Care Facilities Act facilities, taxes on the property, reduction not said to reach the resident); footnote missing the 2019 Cook County read. Fixed together in b790297: notice duty tied to 15-170(i) and (c), life care sentence removed, footnote and its pinned assertion extended. One more verification follows.",
+   "verdicts": "reopened, fixed in b790297",
+   "deliverable": {
+    "type": "verification",
+    "ref": "fab3f68"
+   },
+   "done_utc": "2026-12-13T08:42Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -25227,7 +25250,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-953 done 2026-12-13T08:37Z: Reader check of fa94d60 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): the two statute sentences, the five Acts, the spouse's age under 15-170 and none under 15-172,…",
+ "last_verified_action": "ACQ-954 done 2026-12-13T08:42Z: Reader check of fab3f68 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2) reopened 3: 'rented or sold' examples not in 15-170; life care sentence a scope defect (only Li…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26243,10 +26266,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:37Z",
+   "utc": "2026-12-13T08:42Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
-   "productive_min": 33,
+   "productive_min": 39,
    "deliverables": [
     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
     "correction:d7ed1f5",
@@ -26259,19 +26282,20 @@
     "stock:congregation +3 (ready 265 of 250)",
     "project:PJ15 measure",
     "lab:experiments built step:PJ15, packet:ops/operator/NEXT.md",
-    "verification:fa94d60"
+    "verification:fa94d60",
+    "verification:fab3f68"
    ],
    "time_s": {
-    "tasks": 1726,
+    "tasks": 2050,
     "projects": 142,
     "lab": 14,
     "stock": 892
    },
-   "mark_utc": "2026-12-13T08:37:14Z",
+   "mark_utc": "2026-12-13T08:42:38Z",
    "stock_ready_last": 265,
    "current": {
-    "what": "ACQ-954",
-    "since_utc": "2026-12-13T08:37Z"
+    "what": "ACQ-955",
+    "since_utc": "2026-12-13T08:42Z"
    }
   },
   "monitor": {
