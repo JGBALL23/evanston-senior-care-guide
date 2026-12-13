@@ -24816,10 +24816,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T06:13Z",
-  "event": "Make controller: completion of cse_014eaiSciF7QfRcp4ZNyocnu",
-  "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
-  "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
+  "utc": "2026-12-13T06:56Z",
+  "event": "Make controller: completion of cse_014eaiSaxxqrgvUUisaiuoq5",
+  "picked": "ACQ-929 done, ACQ-930 done, ACQ-931 done, ACQ-932 done, ACQ-933 done, ACQ-934 done, ACQ-935 done, ACQ-936 done, ACQ-937 done",
+  "why": "Worked: two new guides built and verified by independent readers (PR #286 come-and-go, PR #287 mandatory services), both ready for the 13 Dec package; stopped: context-full; resume: next session takes lens local-seo"
  },
  "last_verified_action": "ACQ-936 done 2026-12-13T06:55Z: A third independent reader (fresh agent in this session) checked commit 3be84f2 on PR #286: the only change, the pa_104_0191 source label, matches the Public A…",
  "last_stop": {
@@ -25836,34 +25836,118 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:56Z",
-   "since_utc": "2026-12-13T06:14Z",
-   "stock_ready_start": 252,
-   "productive_min": 42,
-   "deliverables": [
-    "guide:PR #286 (63cce82)",
-    "review_packet:ops/reviews/assisted-living-come-and-go-illinois.md",
-    "guide:PR #287 (f69e227)",
-    "correction:PR #286 d79ccd5",
-    "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md",
-    "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
-    "correction:PR #287 4cb17de",
-    "verification:ops/reviews/what-illinois-assisted-living-must-provide.md",
-    "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
-    "lab:conversion built pr:287, pr:286"
-   ],
-   "time_s": {
-    "tasks": 2361,
-    "discovery": 156,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-13T06:55:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
+    "start_utc": "2026-12-13T06:14Z",
+    "end_utc": "2026-12-13T06:56Z",
+    "launch": "completion of cse_014eaiSaxxqrgvUUisaiuoq5",
+    "time_by_kind": {
+     "tasks": 39,
+     "discovery": 3,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 53,
+     "chars": 56671,
+     "status_calls": 2,
+     "status_chars": 43393,
+     "refused": 1
+    },
+    "outcome": "Worked: two new guides built and verified by independent readers (PR #286 come-and-go, PR #287 mandatory services), both ready for the 13 Dec package; stopped: context-full; resume: next session takes lens local-seo",
+    "done": 9,
+    "changed": 12,
+    "tasks": "ACQ-929 done, ACQ-930 done, ACQ-931 done, ACQ-932 done, ACQ-933 done, ACQ-934 done, ACQ-935 done, ACQ-936 done, ACQ-937 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T07:59Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 29.0,
+    "productive_min": 42,
+    "deliverables": [
+     "guide:PR #286 (63cce82)",
+     "review_packet:ops/reviews/assisted-living-come-and-go-illinois.md",
+     "guide:PR #287 (f69e227)",
+     "correction:PR #286 d79ccd5",
+     "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md",
+     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
+     "correction:PR #287 4cb17de",
+     "verification:ops/reviews/what-illinois-assisted-living-must-provide.md",
+     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
+     "lab:conversion built pr:287, pr:286"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Ready task ACQ-929 built (PR #286). Needs avenue needs:assisted-living-what-is-included: 1 of 3 candidates passed (ACQ-931, PR #287); assessment/'do I qualify' dropped as near-duplicate of the move-in timeline guide. Lab lens conversion: beyond cadence, left for the needs gap; recorded built pr:286, pr:287. Lens local-seo now offered: not started here. Package not due until 12:00Z; monitor due 11:58Z; sweep search-console due 06:49Z, not run here. filled by: two guide builds with five independent reader cycles (agent briefs about 4 KB each, packets and suite outputs) inside about 45 minutes.",
+    "resume_when": "Next session at once: lab lens local-seo, sweep angle search-console (due 06:49Z); operator stock rest ends 07:59Z; package cut at 12:00Z takes PRs #286 and #287",
+    "sweep_due_left": [
+     "search-console"
+    ],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "needs"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:287",
+      "pr:286"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens local-seo",
+     "sweep angles: search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
     "start_utc": "2026-12-13T06:04Z",
@@ -31435,69 +31519,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaXC3PKJjyGPQQ2xPf",
-    "start_utc": "2026-12-09T13:27Z",
-    "end_utc": "2026-12-09T13:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (2 genuine visitors, 0 tour requests), package #245 merged and live, after-merge check, #239 found superseded by #242; stopped: no-worthwhile-work; resume: 17:00Z ACQ-213",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-786 done, ACQ-787 done",
-    "next": "no",
-    "wake_minutes": 180,
-    "next_due_utc": "2026-12-09T17:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.5,
-    "productive_min": 1,
-    "deliverables": [
-     "verification:c38fd31",
-     "verdict:PR #239"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done (site OK, Netlify 01:12Z-13:27Z, Gmail tour and reply checks, PR states, outcomes recorded); Search Console read of 2 Dec already recorded (skipped); plan not due (cooldown to 17:50Z); sweep angles none due (next 17:50Z); backlog discovery resting until 12 Dec 01:46Z; frontier not due (0 open questions); projects and project discovery not due; package cut done today (next 10 Dec 05:00Z); ACQ-213 waits until 17:00Z; daily floor met today (partner pool over 150 ready, local-search PR #246, study ACQ-728); #237/#241 already recorded as source conflicts (ACQ-781/782)",
-    "resume_when": "2026-12-09T17:00Z ACQ-213 recheck, then 17:50Z planner and sweep angles",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T06:13Z",
+   "written_utc": "2026-12-13T06:56Z",
    "eligible_now": 3,
    "next_due": [
-    {
-     "utc": "2026-12-13T06:49Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-13T07:59Z",
      "what": "operator stock: its rest ends"
@@ -31517,6 +31544,10 @@
     {
      "utc": "2026-12-13T12:00Z",
      "what": "ACQ-822"
+    },
+    {
+     "utc": "2026-12-13T12:00Z",
+     "what": "operating window starts"
     }
    ]
   },
@@ -55886,5 +55917,5 @@
    ]
   }
  },
- "next_discovery": "ACQ-929 (come-and-go guide) is ready for the next session; the daily package window opens 12:00Z; PJ29 camera guide from 14 Dec 11:10Z and ACQ-928 from 14 Dec 12:15Z if the 6 AM routine has not written them. Waiting on the supervising session: ACQ-890 and ACQ-914 host decisions."
+ "next_discovery": "Next: lab lens local-seo and the search-console sweep (due 06:49Z); the 12:00Z package cut takes PRs #286 (come-and-go guide) and #287 (mandatory services guide), both verified. Waiting on Joseph: decisions A, ACQ-890 (CareScout host) and ACQ-914 (Skokie source hosts)."
 }
