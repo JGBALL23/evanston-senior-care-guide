@@ -26207,10 +26207,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T16:01Z",
-  "event": "Make controller: completion of cse_014eaiSb52UMJaQZ9XzVPA78",
-  "picked": "ACQ-983 done, ACQ-984 done, ACQ-985 done, ACQ-986 done, ACQ-988 done, ACQ-987 done, ACQ-989 done, ACQ-990 done (reopened, fixed), ACQ-991 done, ACQ-992 done, ACQ-993 done",
-  "why": "Worked: package #295 found merged and live; dementia-evenings guide reviewed, corrected twice, verified and put in publish batch #298; PJ30 opened with page 1 PR #297 verified; stopped: context-full; resume: next session"
+  "utc": "2026-12-13T16:13Z",
+  "event": "Make controller: completion of cse_014eaiSawBS65DqZZsAqBxon",
+  "picked": "ACQ-994 done; ACQ-995 ready",
+  "why": "Worked: live-accuracy sweep (all live quotations found), bed-hold guide audit found 6 scope defects, correction ACQ-995 queued priority 1; stopped: context-full; resume: next session applies ACQ-995"
  },
  "last_verified_action": "ACQ-994 done 2026-12-13T16:12Z: Audit of live guide illinois-nursing-home-bed-hold-hospitalization (main da965db) by an independent reader agent: 41/41 quotations word-perfect, 51 claims scop…",
  "last_stop": {
@@ -27228,24 +27228,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSewRB7XJMtr3SvQffQ",
-   "utc": "2026-12-13T16:12Z",
-   "since_utc": "2026-12-13T16:02Z",
-   "stock_ready_start": 265,
-   "productive_min": 4,
-   "time_s": {
-    "planning": 484,
-    "tasks": 165
-   },
-   "mark_utc": "2026-12-13T16:12:49Z",
-   "deliverables": [
-    "audit:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSewRB7XJMtr3SvQffQ",
+    "start_utc": "2026-12-13T16:02Z",
+    "end_utc": "2026-12-13T16:13Z",
+    "launch": "completion of cse_014eaiSawBS65DqZZsAqBxon",
+    "time_by_kind": {
+     "planning": 8,
+     "tasks": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 46195,
+     "status_calls": 2,
+     "status_chars": 40680,
+     "refused": 0
+    },
+    "outcome": "Worked: live-accuracy sweep (all live quotations found), bed-hold guide audit found 6 scope defects, correction ACQ-995 queued priority 1; stopped: context-full; resume: next session applies ACQ-995",
+    "done": 1,
+    "changed": 5,
+    "tasks": "ACQ-994 done; ACQ-995 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 1.8,
+    "budget_used_hours_7d": 33.4,
+    "productive_min": 4,
+    "deliverables": [
+     "audit:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 86k-character procedure read, a 29k status, the site-wide quotecheck run and two agent reports. Checked: live-accuracy sweep +1 (quotecheck --all on main da965db, 1 false-positive NOT FOUND); ACQ-994 audit (independent reader agent: 6 scope defects); plan build +0 (3/day guide cap passed, DEMAND Open topics scheduled 14 Dec); plan publish +0 (only verified page already in #298); asset-gaps +0 (no family-question evidence for two possible gaps). Not done here: ACQ-995 correction, local-seo lab sprint (beyond cadence), fallback avenues; all for the next session. Aims at: tour-form views and assessment starts via correct pages families are sent to.",
+    "resume_when": "now: ACQ-995 ready at priority 1, then the lab sprint and fallback",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-995",
+     "scouts: SC5",
+     "project discovery: lens local-seo",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSawBS65DqZZsAqBxon",
     "start_utc": "2026-12-13T15:36Z",
@@ -33405,66 +33478,11 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf7QCW3uNHiw831Nks",
-    "start_utc": "2026-12-10T05:12Z",
-    "end_utc": "2026-12-10T05:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: package #254 cut (6 PRs incl. new Medicaid renewal guide) and second cut with audit fix #255; stopped: no-worthwhile-work; resume: project step 06:00Z, demand-questions sweep 09:43Z",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-809 done, ACQ-811 done, ACQ-812 done, ACQ-813 done, ACQ-810 added waiting_on_data",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.0,
-    "budget_used_hours_7d": 9.6,
-    "productive_min": 5,
-    "deliverables": [
-     "publish_pr:254",
-     "audit:ops/reviews/live/illinois-power-of-attorney-for-property.md",
-     "correction:PR #255, 5ed44a7d",
-     "verification:ops/reviews/live/illinois-power-of-attorney-for-property.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package cut (done, #254) and second cut (+#255); plan build +0 and publish +0 (9 Dec Search Console read maps every query to a live guide; one live-page gap queued as ACQ-810 in search, waiting on OPM 2027 tables); sweeps asset-gaps 0, draft-review 0, search-console 0 (read of 9 Dec already used), live-accuracy +3 (POA property audit, fix, verify), publish-ready 0; demand and search lanes cooling to 09:43Z / 11 Dec; fallback resting until 12 Dec 01:46Z; frontier not due (2 answered in 24h); no project step due; monitor next 13:01Z. Daily floor: (1) ready tasks done; (2) partners: 104 email + 6 form texts ready vs 150, pool research of 6-9 Dec found the reachable email pool near Evanston nea…",
-    "resume_when": "project step due 06:00Z; demand-questions sweep and planner cooldown 09:43Z; monitor 13:01Z; Joseph's merge of #254",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T16:01Z",
-   "eligible_now": 6,
+   "written_utc": "2026-12-13T16:13Z",
+   "eligible_now": 4,
    "next_due": [
     {
      "utc": "2026-12-13T19:32Z",
@@ -58126,5 +58144,5 @@
    ]
   }
  },
- "next_discovery": "12:00Z: daily package cut, operating window and monitor; ACQ-822 ready then. Town coverage decided (ops/research/town-coverage-2026-12-13.md): Skokie sheet ACQ-914 waits on the supervisor citation-host decision; ACQ-890 waits for its lettered decision; search pages wait for the Make read about 16 Dec."
+ "next_discovery": "ACQ-995 (priority 1): correct the live bed-hold guide (Medicaid-only 10-day hold stated for everyone, 30-day notice misapplied) on the rolling accuracy PR, then one reader check. Then the local-seo lab sprint and backlog discovery; PJ29, PJ30 page 2 and ACQ-928/972 come due 14 Dec 12:00Z."
 }
