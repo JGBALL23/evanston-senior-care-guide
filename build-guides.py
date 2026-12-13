@@ -19111,12 +19111,12 @@ RELATED = {
         "adult-day-care-medicare-illinois-va",
         "home-modifications-stair-lift-ramp-illinois",
         "senior-care-cost-calculator"],
-    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
-    # illinois-medicaid-long-term-care here (it keeps six inbound links).
     "moving-parent-to-illinois-from-another-state": [
         "tour-assisted-living-holiday-week-evanston",
         "illinois-nursing-home-preadmission-screening",
         "illinois-senior-health-insurance-program"],
+    # (13 Dec 2026, ESCG worker: the holiday-week touring guide above replaces
+    # illinois-medicaid-long-term-care, which keeps six inbound links.)
     "medicare-guide-model-dementia-care": [
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-memory-care-assisted-living",
