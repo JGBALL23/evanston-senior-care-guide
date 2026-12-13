@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T21:13Z",
-  "event": "Make controller: completion of cse_014eaiSfBq6w1XY1zH3ei7LU",
-  "picked": "none (stock batches and an experiments read)",
-  "why": "Worked: operator stock filled for 14-18 Dec (+12 in 9 class batches: holiday follow-up, civic club, elder law, home modification, OLLI, 2 SRES agents for PJ18, 3 exercise programmes, 1 home-care question for PJ22); X02 read recorded; stopped: context-full; resume: PJ03 read 21:45Z"
+  "utc": "2026-12-13T21:19Z",
+  "event": "Make controller: completion of cse_014eaiSduRMBNr9Xb8GWFbma",
+  "picked": "none (no ready tasks); PJ03 step waiting to 15 Dec 16:00Z",
+  "why": "Worked: experiments read (fb-nsh-1210 ended ~5 readers, 0 onward; hol-lf-1213 2 FB clicks early; cal-jan hits are a crawler), PJ03 stepped, Lunar New Year 6 Feb 2027 added to the calendar; stopped: context-full; resume: next session takes the calendar lens or the 00:02Z monitor"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,29 +27461,103 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf5XbR8bUiE6qQjvKS",
-   "utc": "2026-12-13T21:19Z",
-   "since_utc": "2026-12-13T21:14Z",
-   "stock_ready_start": 265,
-   "productive_min": 0,
-   "deliverables": [
-    "project:PJ03 execute",
-    "lab:experiments built step:PJ03"
-   ],
-   "time_s": {
-    "projects": 253,
-    "lab": 7
-   },
-   "mark_utc": "2026-12-13T21:18:20Z",
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-13T21:18Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
+    "start_utc": "2026-12-13T21:14Z",
+    "end_utc": "2026-12-13T21:19Z",
+    "launch": "completion of cse_014eaiSduRMBNr9Xb8GWFbma",
+    "time_by_kind": {
+     "projects": 4,
+     "lab": 0,
+     "close": 2
+    },
+    "helper": {
+     "calls": 18,
+     "chars": 74422,
+     "status_calls": 3,
+     "status_chars": 67997,
+     "refused": 2
+    },
+    "outcome": "Worked: experiments read (fb-nsh-1210 ended ~5 readers, 0 onward; hol-lf-1213 2 FB clicks early; cal-jan hits are a crawler), PJ03 stepped, Lunar New Year 6 Feb 2027 added to the calendar; stopped: context-full; resume: next session takes the calendar lens or the 00:02Z monitor",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (no ready tasks); PJ03 step waiting to 15 Dec 16:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T00:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 33.5,
+    "productive_min": 0,
+    "deliverables": [
+     "project:PJ03 execute",
+     "lab:experiments built step:PJ03"
+    ],
+    "stop_reason": "context-full",
+    "considered": "package done today (next cut window 14 Dec 12:00Z); no ready tasks, stock not due (265 of 250), no project step due except PJ03 (done); lab lens experiments recorded (built step:PJ03); lens calendar looked at (Lunar New Year added; sprint under the helper's 10 minutes, not recorded; its test waits on PJ25 replies 22 Dec); ACQ-890 and ACQ-914 waiting on the supervising session; no new guide (8 New guide PRs today). Filled by: the 85,822-character procedure read from Airtable unfiltered (100,150 characters), the status output, and Netlify request logs read in full JSON",
+    "resume_when": "now: the calendar lens and further lab sprints; monitor at 14 Dec 00:02Z; package cut 14 Dec 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 46,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ03"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens calendar",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSduRMBNr9Xb8GWFbma",
     "start_utc": "2026-12-13T20:45Z",
@@ -34280,66 +34354,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScUWNPAJ8L9r1CpKVt",
-    "start_utc": "2026-12-11T06:22Z",
-    "end_utc": "2026-12-11T06:24Z",
-    "launch": "completion of cse_014eaiSeFKB2ZzDaZJoKiSoA",
-    "outcome": "Worked: planned distribution (+1: ACQ-848 after-holiday post texts for 27-29 Dec, waits for the 15-17 Dec post reads); stopped: no-worthwhile-work; resume: sweep demand-questions 11 Dec 11:28Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-848 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 169,
-    "next_due_utc": "2026-12-11T09:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 11.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "distribution planned (+1 ACQ-848; Rogers Park 17 Dec slot dropped: 0 tagged visitors from fb-rp-1122 and fb-rp-1130; no open group 12, 17, 23-25 Dec); build, publish cooling until 17:24Z; demand until 11:30Z; search until 09:43Z; technical until 18:49Z; conversion until 12 Dec 06:43Z; partnerships until 14 Dec 05:47Z; no sweep angle due (next demand-questions 11:28Z); no project step due; project discovery: no lens due (conversion next 11:59Z, seekers 13:58Z); frontier not due (0 open); backlog fallback resting until 12 Dec 01:46Z; package cut done today; monitor not due (next 12:29Z). Numbers today (cloud.json 11 Dec 00:29Z): 0 tour requests; work aimed at genuine visitors who could tour v…",
-    "resume_when": "11 Dec 11:28Z sweep angle demand-questions, then 11:59Z project discovery lens conversion and 12:00Z ACQ-822; ACQ-848 from 17 Dec 16:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T21:13Z",
+   "written_utc": "2026-12-13T21:19Z",
    "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-13T22:15Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-14T00:02Z",
      "what": "monitor"
@@ -34359,6 +34379,10 @@
     {
      "utc": "2026-12-14T03:37Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-14T04:00Z",
+     "what": "night watch: monitoring pass"
     }
    ]
   },
