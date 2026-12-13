@@ -670,6 +670,25 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
+  },
+  {
+   "id": "ACQ-994",
+   "task": "Accuracy audit of the live guide illinois-nursing-home-bed-hold-hospitalization under the review rules (scope rule included), packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-nursing-home-bed-hold-hospitalization",
+   "evidence": "live-accuracy sweep 2026-12-13: quotecheck --all on main da965db, 41/41 quotations found; guide reviewed 2026-11-29, no live packet in ops/reviews/live/; carries Medicaid bed-hold eligibility rules and day counts a family acts on during a hospital stay",
+   "expected_tour_acquisition_value": "a wrong bed-hold rule on a live page would mislead a family at a nursing-home decision; a holding audit keeps the page safe to send families to",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-13T16:06Z"
   }
  ],
  "completed": [
@@ -27179,9 +27198,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewRB7XJMtr3SvQffQ",
-   "utc": "2026-12-13T16:02Z",
+   "utc": "2026-12-13T16:06Z",
    "since_utc": "2026-12-13T16:02Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 3,
+   "time_s": {
+    "planning": 258
+   },
+   "mark_utc": "2026-12-13T16:06:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34226,10 +34250,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-13T04:13Z",
-    "next_check_utc": "2026-12-13T16:13Z",
-    "last_result": "13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced: quotations from ilga.gov statutes and rules (Part 295, the Assisted Living Act) and PDFs the checker cannot read (medication help, night st…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-13T16:06Z",
+    "next_check_utc": "2026-12-14T04:06Z",
+    "last_result": "quotecheck --all on main da965db (13 Dec): every live guide's quotations FOUND except one NOT FOUND in independent-living-evanston, a false positive (the Sources note names the guide's own heading 'If the house will pay for the move'); short-term misses are page terms, not quotations. Added one ris…",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -34384,6 +34408,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-13T16:06Z live-accuracy +1: quotecheck --all on main da965db (13 Dec): every live guide's quotations FOUND except one NOT FOUND in independent-living-evanston, a false positive (the Sourc…",
    "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…",
    "2026-12-13T15:36Z draft-review +1: 13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker ses…",
    "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…",
@@ -34442,8 +34467,7 @@
    "2026-12-08T17:43Z publish-ready +0: 8 Dec 2026: 0 pages on drafts not on main; no publish batch open (#227 merged in #231). Nothing to package.",
    "2026-12-08T17:43Z draft-review +0: 8 Dec 2026: slugs in drafts build-guides.py vs main: 0 pages on drafts not on main, so nothing needs a review packet. DEMAND.md Open holds one worker topic (Me…",
    "2026-12-08T09:43Z demand-questions +0: 8 Dec 2026: answered inside the demand plan pass of this session (same evidence, same date); its survivor is counted there (ACQ-758).",
-   "2026-12-08T06:07Z live-accuracy +0: 8 Dec 2026: quotecheck --all on main 8980e62, 80 live guides. First pass misses all on pages the checker could not read (ilga.gov chain); re-run of the 12 affe…",
-   "2026-12-08T06:04Z site-health +0: Checked 8 Dec 2026: live sitemap 84 URLs, all HTTP 200 with a phone agent; tour checklist PDF, who-to-call PDF, January .ics and /?tour=form 200. live.json mai…"
+   "2026-12-08T06:07Z live-accuracy +0: 8 Dec 2026: quotecheck --all on main 8980e62, 80 live guides. First pass misses all on pages the checker could not read (ilga.gov chain); re-run of the 12 affe…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
