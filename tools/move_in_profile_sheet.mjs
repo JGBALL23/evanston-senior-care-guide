@@ -112,7 +112,7 @@ sup { font-size: 6.5pt; color: #6b7780; margin-left: 1pt; }
 table { width: 100%; border-collapse: collapse; margin-top: 2pt; }
 th, td { border: 1px solid #cfc8b8; padding: 3pt 4pt; vertical-align: top; text-align: left; font-size: 8.6pt; }
 th { font-weight: 600; color: #12324a; background: #f4f0e6; }
-td.q { width: 40%; } tr { height: 20pt; }
+td.q { width: 40%; } tr { height: 19pt; }
 .foot { margin-top: 5pt; border-top: 2px solid #12324a; padding-top: 5pt; display: flex; gap: 16pt; font-size: 7.8pt; color: #44525c; }
 .foot .l { flex: 1.1; } .foot .r { flex: 1; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
@@ -146,7 +146,7 @@ td.q { width: 40%; } tr { height: 20pt; }
 
 <h2>5. ASK EVERY COMMUNITY THE SAME FOUR QUESTIONS</h2>
 <table><tr><th>Question</th><th>Community 1</th><th>Community 2</th><th>Community 3</th></tr>${rows}</table>
-<p>Contract and fee schedules: ask for them before the move date, not on it.<sup>5</sup> For costs, staff and inspection records, use the free tour checklist alongside this page.</p>
+<p>Contract and fee schedules: ask for them before the move date, not on it.<sup>5</sup></p>
 
 <div class="foot">
   <div class="l"><div>Sources (the guide&rsquo;s citations, checked ${CHECKED}):</div><ol>${sources}</ol></div>
