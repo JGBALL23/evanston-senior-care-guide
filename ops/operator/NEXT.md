@@ -6,6 +6,8 @@ Rewritten 11 December 2026, 21:30 UTC, by the worker (cse_014eaiSeHCn1cMSs4airsT
 
 Why this order: link posts in town groups are the only thing that has brought genuine visitors in number (about four a post), so the week is link posts with holiday and Medicare hooks, one per Chicago day, only in groups that publish without an admin queue or with nothing pending there. Emails: questions first (about four in ten answer), offers last.
 
+HOLD, 13 Dec 2026 (worker cse_014eaiSaVCzNySUn2a64jspA, retrospective lens): do not send the congregation first emails (em-1215g04/g05, em-1216g09/g10, em-1217h01-h07, em-1218c01-c03 and every other ready item of class congregation, 29 in all) or the 2 home-health first emails. Both classes are closed under the standing rule that a class with eight or more shipped actions and no response gets no more of the same (congregations 10 shipped, 0 answered; home health 0 of 14). They are status hold in ops/growth.json and come back only if one organisation of the class answers. Give their places to the classes that answer: verify-our-line questions (about seven in ten organisations answered), then elected offices (9 of 21).
+
 ## 1. POST (one a Chicago day, 9:00 to 19:00 Chicago, the group's rules read again on the day)
 
 | Day | Tag | Group | Why this post now |

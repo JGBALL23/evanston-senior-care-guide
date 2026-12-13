@@ -27462,9 +27462,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaVCzNySUn2a64jspA",
-   "utc": "2026-12-13T19:45Z",
+   "utc": "2026-12-13T19:48Z",
    "since_utc": "2026-12-13T19:45Z",
-   "stock_ready_start": 270
+   "stock_ready_start": 270,
+   "productive_min": 3,
+   "deliverables": [
+    "lab:retrospective built packet:ops/operator/NEXT.md"
+   ],
+   "time_s": {
+    "lab": 181
+   },
+   "mark_utc": "2026-12-13T19:48:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55425,10 +55433,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-13T17:03Z",
-     "run": "cse_014eaiSdKqWEmT4je1tow92e",
+     "last_utc": "2026-12-13T19:48Z",
+     "run": "cse_014eaiSaVCzNySUn2a64jspA",
      "project": null,
-     "result": "Lens retrospective, 13 Dec 2026 (evening). Read: planner/projects (21 live), PJ16 and PJ28 logs, scoreboard last 7 rows (tour requests 0; the only tour-path steps on a referral-led day), Netlify ai-agent counts 24 h to 13 Dec 17:00Z (234 requests, all 200/301; no AI-engine referrers). Ranked live strategies by tour requests to expect; parked the weakest, PJ16 (premise shown false by its own step 1; its three written follow-ups stay in stock, read by nl- tags 21 Dec). Next month: audit and measure by the ai-agent category; give operator slots to referral-shaped asks. Built: ops/research/retros…",
+     "result": "Lens retrospective, 13 Dec 2026 (beyond cadence; lens evidence not re-read beyond ops/growth.json ready stock and ops/operator/NEXT.md). Question taken: which strategy should give up the operator's slots. Live projects: 20 (PJ20 was parked at 19:44Z), so none parked here. The 13 Dec assumption-9 read gives answer rates by class: verify-our-line 24 of 35 organisations, elected offices 9 of 21, congregations 0 of 7, home health 0 of 14, home care 2 of 19. growth.json today: congregation 10 shipped, 29 more ready for 14-18 Dec; home health 2 ready. Decision, applying the procedure's standing rul…",
      "marker": null
     },
     "seekers": {
@@ -55461,6 +55469,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T19:48Z",
+     "run": "cse_014eaiSaVCzNySUn2a64jspA",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/operator/NEXT.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens retrospective, 13 Dec 2026 (beyond cadence; lens evidence not re-read beyond ops/growth.json ready stock and ops/operator/NEXT.md). Question taken: which strategy should give up the operator's slots. Live projects: 20 (PJ20 was parked at 19:44Z), so none parked here. The 13 Dec assumption-9 read gives answer rates by class: verify-our-line 24 of 35 organisations, elected offices 9 of 21, congregations 0 of 7, home health 0 of 14, home care 2 of 19. growth.json today: congregation 10 shipped, 29 more ready for 14-18 Dec; home health 2 ready. Decision, applying the procedure's standing rule (a class with eight or more shipped actions and no response is closed to more of the same): the 29 congregation and 2 home-health first emails set to status hold with the reason and a reopen condition (any reply from that class in ops/state.json), and a HOLD note at the top of ops/operator/NEXT.md giving their places to verify-our-line and elected-office questions. What was built is the operator change itself (the hold and the NEXT.md note); no outside look today and no new asset for families. Next month: send by measured answer rate per class, and close a class at the rule's threshold automatically instead of queueing a week of it."
+    },
     {
      "utc": "2026-12-13T19:44Z",
      "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
@@ -56249,20 +56270,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens competitors, 12 Dec 2026, beyond cadence: built from what the lab knows. Took the question the 00:49Z sprint proposed for this lens (which resource directory that helplines and answer engines draw on takes a free listing we have not asked for) and finished PJ23's map with it, outside this repository today: 211illinois.org (provider listing, list-with-211, Inclusion & Exclusion Guidelines May 2024), search.211illinois.org (403 to automated clients via Connect211, whose AI search serves 211 data), epl.org's old community organizations directory (404), CJE SeniorLife's caregiver resources (own programs only). Candidates weighed: (1) 211 Illinois statewide listing: fails minimum criteria now (more than one year in business; non-residential business location and state registration are owner facts), dated 19 Oct 2027, replaces row 4's date; (2) CJE lists: no outside listings, drop; (3) EPL directory: gone, drop; (4) Endeavor Health Evanston Hospital's referral tool: no public directory found in one search, nothing to build; (5) the statewide search sharing the Metro Chicago record: unreadable by tool, left as an optional look for the supervising session. Built: step:PJ23 (map rows 8-10, map closed). Numbers: genuine visitors with ls- tags and their tour-path steps (0 today). No new packet: nothing listable beyond ls-1211a and ls-1211b, already with the operator. Better question for this lens next time: which practice that wins first visits for communities near Evanston (open houses, respite stays, lunch-and-tour) has an honest equivalent a guide can offer."
-    },
-    {
-     "utc": "2026-12-12T09:10Z",
-     "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:277",
-      "step:PJ15"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens assets, beyond cadence: built from what the lab knows. Weighed today: (1) title fixes for top-10 pages with no clicks (held by the 28-day rule after PR #198 and the early-December ladder changes); (2) idea 9, a closing home (already built: PR #266); (3) a printable for PJ15, the holiday visit, named in its own step 3 and unbuilt, time-critical before 20 Dec; (4) a hospital-discharge bundle for social workers (no social-work address near Evanston, per the stock pool note); (5) more who-to-call town sheets (idea 6; PJ14 replies pending). Built (3): review PR #277, the one-page holiday-visit printable, checked by two independent reader agents (one scope defect found and fixed, then verified)."
     }
    ],
    "lenses": [
@@ -56387,7 +56394,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T19:44Z",
+    "last_utc": "2026-12-13T19:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
