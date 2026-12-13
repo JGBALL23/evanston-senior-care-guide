@@ -2927,3 +2927,11 @@ main { overflow-wrap: break-word; }
   body.paynav-printing #paying-nav-widget a[href^="/"]::after { content: " (evanstonseniorcareguide.com" attr(href) ")"; font-size: 9pt; }
   body.paynav-printing .paynav__print-site { display: block; font-size: 8.5pt; margin-top: 4pt; }
 }
+/* Supervising review, round 3 (13 Dec 2026): on a phone a closed call row put
+   its chevron on a line of its own above the name. The call row now lays out
+   like the option rows: the chevron floats, the name runs beside it, and the
+   number follows without being split. */
+.paynav__call-row > summary { display: block; }
+.paynav__call-row > summary::before { float: left; margin: 6px 10px 0 0; }
+.paynav__call-row > summary .paynav__res-title { display: inline; margin-right: 10px; }
+.paynav__call-row > summary .paynav__phone { display: inline-block; }
