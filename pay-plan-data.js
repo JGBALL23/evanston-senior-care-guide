@@ -782,6 +782,10 @@
   ];
 
   const PRINT = {
+    /* Reader check of e71b74f, P1: the printout carries the site's address,
+       and every guide link prints its full address (styles.css). */
+    site: "evanstonseniorcareguide.com",
+    site_line: "Printed from evanstonseniorcareguide.com, where the six care questions are on the home page and every guide named here can be read.",
     worksheet_title: "Your own numbers, on paper",
     worksheet_rows: ["The price you were quoted, each month", "What comes in each month", "The difference"],
     footer: [

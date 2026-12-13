@@ -2920,3 +2920,10 @@ main { overflow-wrap: break-word; }
   body.paynav-printing .paynav__links a { display: inline; margin: 0 8pt 0 0; padding: 0; min-height: 0; }
   body.paynav-printing .paynav__call { margin: 0 0 4pt; padding: 4pt 6pt; }
 }
+/* Reader check of e71b74f (13 Dec 2026), P1: on paper a guide link prints
+   its full address, and the site's address prints once at the end. */
+.paynav__print-site { display: none; }
+@media print {
+  body.paynav-printing #paying-nav-widget a[href^="/"]::after { content: " (evanstonseniorcareguide.com" attr(href) ")"; font-size: 9pt; }
+  body.paynav-printing .paynav__print-site { display: block; font-size: 8.5pt; margin-top: 4pt; }
+}

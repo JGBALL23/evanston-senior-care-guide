@@ -6,7 +6,8 @@
    US letter pages at most, printed through the tool's own preparePrint.
    Round 2 (13 Dec 2026, R3): (c) every printed option row carries its
    "How to start", (d) the short lists print open and (e) "Set aside for
-   now" is left off. SHOTS_DIR=<dir> also saves each printed plan as a PDF. Needs Playwright's Chromium; without it, exit 2 (SKIP). */
+   now" is left off; (f) every guide link prints its address and the site's
+   address prints once (reader check of e71b74f, P1). SHOTS_DIR=<dir> also saves each printed plan as a PDF. Needs Playwright's Chromium; without it, exit 2 (SKIP). */
 import { createServer } from "node:http";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { join, extname, resolve, dirname } from "node:path";
@@ -84,11 +85,17 @@ for (const [name, ans] of Object.entries(FAMILIES)) {
     });
     const lists = ["also", "together", "will-not-pay", "dispute"].map((b) => w.querySelector('[data-block="' + b + '"]')).filter(Boolean);
     const aside = w.querySelector('[data-block="set-aside"]');
-    return { rows: rows.length, closedOk, openOk, listsOpen: lists.every((d) => d.open && shown(d)), lists: lists.length,
+    /* Reader check of e71b74f, P1: every guide link prints its address;
+       the site's address prints once. */
+    const rel = Array.from(w.querySelectorAll('a[href^="/"]')).filter((x) => shown(x));
+    const relOk = rel.every((x) => getComputedStyle(x, "::after").content.includes("evanstonseniorcareguide.com"));
+    const siteOk = shown(w.querySelector(".paynav__print-site")) && /evanstonseniorcareguide\.com/.test(w.querySelector(".paynav__print-site").textContent);
+    return { rows: rows.length, closedOk, openOk, rel: rel.length, relOk, siteOk, listsOpen: lists.every((d) => d.open && shown(d)), lists: lists.length,
       asideOff: !aside || !shown(aside) };
   });
   line(pr.rows > 0 && pr.closedOk && pr.openOk, "family " + name + ": every printed option row carries its How to start (" + pr.rows + " options)");
   line(pr.listsOpen, "family " + name + ": the " + pr.lists + " short lists print open");
+  line(pr.rel > 0 && pr.relOk && pr.siteOk, "family " + name + ": the " + pr.rel + " guide links print their address, and the site's address prints");
   line(pr.asideOff, "family " + name + ": Set aside for now is left off the printout");
   const pdf = await page.pdf({ format: "Letter", printBackground: false });
   const pages = (pdf.toString("latin1").match(/\/Type\s*\/Page[^s]/g) || []).length;

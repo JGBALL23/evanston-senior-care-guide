@@ -117,7 +117,9 @@
       (links ? '<p class="paynav__links">' + links + '</p>' : '') + '</div></details>' +
       /* Round 2, R3(a): on paper nobody can tap. A closed option prints its
          "How to start" under its name and gist (print only). */
-      '<p class="paynav__print-start" data-print-start="' + esc(r.id) + '"><strong>How to start:</strong> ' + esc(r.parts.start) + '</p>';
+      '<p class="paynav__print-start" data-print-start="' + esc(r.id) + '"><strong>How to start:</strong> ' + esc(r.parts.start) +
+      /* Reader check of e71b74f, P1: the paper names the guide's address. */
+      (r.guide ? ' Our guide: ' + esc(data.print.site + r.guide) : '') + '</p>';
   }
 
   /* M3: a call says what it can check and, when several doors share the
@@ -187,7 +189,9 @@
       '<button type="button" class="paynav__print" data-pay-print>Print this plan</button>' +
       '<button type="button" class="paynav__back" data-pay-back>&larr; Back</button>' +
       '<button type="button" class="paynav__restart" data-pay-restart>Start again</button></div>' +
-      data.print.footer.map((f) => '<p class="paynav__fine">' + esc(f) + '</p>').join("");
+      data.print.footer.map((f) => '<p class="paynav__fine">' + esc(f) + '</p>').join("") +
+      /* P1: on paper, where the site and its pages are. */
+      '<p class="paynav__print-site">' + esc(data.print.site_line) + '</p>';
   }
 
   /* ---------- the live widget ---------- */
