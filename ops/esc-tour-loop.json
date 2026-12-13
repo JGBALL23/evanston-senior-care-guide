@@ -718,6 +718,25 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
+  },
+  {
+   "id": "ACQ-943",
+   "task": "Live-page addition: what happens to a parent's Senior Citizens Homestead Exemption and Senior Freeze in Cook County after the move to a licensed assisted living or nursing home (the home empty, or a spouse still in it). One sourced paragraph where the site already explains these exemptions (independent-living-evanston, 'Check the tax line' paragraph) and, if it fits, one line in selling-parents-house-illinois-medicaid; small review PR against main from claude/<name>, reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "lab-seekers-tax-exemption-after-move",
+   "priority": 2,
+   "evidence": "Search-presence finding 13 Dec 2026 (sub-agent searches, read 13 Dec): 'Cook County senior freeze exemption ... mom moved to assisted living house vacant property taxes' shows government pages and old county forms, none written for a family with a vacated home. Web results 13 Dec 2026: 35 ILCS 200/15-170 subsection on a holder residing in a facility licensed under the Assisted Living and Shared Housing Act or the Nursing Home Care Act (continues while the home is unoccupied and still owned, or occupied by a spouse, per older versions; current text NOT read: ilga.gov refused this environment's fetch and curl, 13 Dec); Cook County Assessor Senior Freeze form 2020 (prodassets.cookcountyassessor.com) states the facility rule for the freeze (unoccupied or occupied by the spouse). tax.illinois.gov/localgovernments/property/taxrelief.html, cited on independent-living-evanston, read 13 Dec: no sentence on facility residents. Site grep 13 Dec (main and drafts): 'homestead' only in independent-living-evanston (exemptions while at home) and Medicaid home-equity lines; no page answers the after-move question. Builder: read the CURRENT 15-170 and 15-172 text and check cookcountyassessoril.gov against check-guides.js allowed hosts; cite only allowed hosts, else ilga.gov via a review PR against main (methods note, ACQ-525).",
+   "expected_tour_acquisition_value": "Removes a money fear at the moving decision (\"we'd lose Mom's tax break if the house sits empty\") for Cook County families with a parent who owns a home, the families who can tour; gives the decision-stage local guide an answer directories do not give.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the sourced paragraph (current statute or Assessor text, scope stated: Cook County, licensed facility, home unoccupied or spouse in it, owner still holds title), every suite passing, independent reader check of the changed sentences; or a verdict that no allowed source states the rule today",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-13T07:32Z"
   }
  ],
  "completed": [
@@ -25974,9 +25993,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSccnTBPhp2rJvpAnBp",
-   "utc": "2026-12-13T07:27Z",
+   "utc": "2026-12-13T07:32Z",
    "since_utc": "2026-12-13T07:27Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "productive_min": 4,
+   "deliverables": [
+    "lab:seekers built task:ACQ-943"
+   ],
+   "time_s": {
+    "lab": 321
+   },
+   "mark_utc": "2026-12-13T07:32:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52837,10 +52864,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-13T03:03Z",
-     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
+     "last_utc": "2026-12-13T07:32Z",
+     "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
      "project": null,
-     "result": "Lens seekers, 13 Dec 2026 (UTC night). Looked outside today: (1) web results for Evanston senior news this week (City e-news of 3 Dec: holiday events, nothing for families choosing care; Levy Senior Center pages); (2) results for a family after a parent's fall and hospital discharge near Evanston: provider and directory listings only, plus the Evanston Public Library's community organisations directory, whose senior, nursing-care and hospice pages now answer 404 (retired; already in the PJ23 map); (3) public threads (Reddit and similar) where families near Evanston ask about assisted living: …",
+     "result": "Lens seekers, 13 Dec 2026. Built task ACQ-943 (gate passed). Looked outside today: local senior-care news this month (directories only, no closing, opening or rate story); Illinois assisted living laws from 1 Jan 2027 (P.A. 104-0509, 104-0589, 104-0494, 104-0826: all already on live guides; the move-in guide states the new physician, PA or APRN assessment, reviewed 10 Dec); a sub-agent ran 13 searches in a family's words (rate increase, hospital discharge, falls on ice, respite over Christmas, Medicaid in Cook County, gifting before 31 Dec, a parent dying in a facility, filial liability, a pa…",
      "marker": null
     },
     "open-field": {
@@ -52865,6 +52892,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T07:32Z",
+     "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-943"
+     ],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "result": "Lens seekers, 13 Dec 2026. Built task ACQ-943 (gate passed). Looked outside today: local senior-care news this month (directories only, no closing, opening or rate story); Illinois assisted living laws from 1 Jan 2027 (P.A. 104-0509, 104-0589, 104-0494, 104-0826: all already on live guides; the move-in guide states the new physician, PA or APRN assessment, reviewed 10 Dec); a sub-agent ran 13 searches in a family's words (rate increase, hospital discharge, falls on ice, respite over Christmas, Medicaid in Cook County, gifting before 31 Dec, a parent dying in a facility, filial liability, a parent's vacant house). Candidates: (1) Cook County senior exemption and freeze after the move into licensed care, home empty or spouse in it: no page answers it (the exemptions are explained only for a parent still at home); 35 ILCS 200/15-170 and the Assessor's freeze form keep them under conditions: BUILT as ACQ-943, a small review PR on the page that already explains the exemptions; (2) winter heating help (LIHEAP) and snow removal for a parent alone: not a tour decision, dropped; (3) a parent died in a facility, the resident fund and final bill: after the decision, dropped; (4) filial liability: weak source (750 ILCS 15 unverified), overlaps responsible-party guide, watch; (5) Medicare Advantage network change 1 Jan: no North Shore evidence, dropped; (6) rate increase, respite, discharge, falls, gifting, family meeting, holiday changes: all covered. Who it reaches: Cook County homeowners' families at the moving decision. Read date: the PR's page views and onward steps at +14 days after merge. Stop rule: no answer an allowed source states today = verdict."
+    },
     {
      "utc": "2026-12-13T07:25Z",
      "run": "cse_014eaiSbmW345GSNVZd5MMty",
@@ -53580,14 +53620,6 @@
      "added": 0,
      "project": null,
      "result": "Lens local-seo (second run), 11 Dec 2026. Outcome: an assumption decided with evidence; nothing built, on purpose. Number meant to move: Search Console clicks on local decision queries, then genuine search visitors who could tour. Read this session (11 Dec 2026): the Make Search Console read of 9 Dec (period 9 Nov-6 Dec; fire payload): one query names Evanston with a care type and a decision, \"assisted living cost evanston il\" (14 impressions, position 74.2), plus \"respite care evanston\" (3, 13.0); pages /assisted-living-evanston/ (10, 51.0), /guides/assisted-living-cost-illinois/ (3, 54.0), /guides/evanston-respite-care/ (6, 13.8). Today's results page for \"assisted living cost evanston il\": seniorliving.org (five pages of its own list), caring.com (three), seniorly.com, aplaceformom.com and a pages.dev copy site; every top result is a directory list with its own Evanston average (from $3,930 to $5,917 a month, none with a stated method). Our page main 6e57994: title \"Assisted Living Cost in Evanston, IL and Across Illinois\", sections on the Illinois median, the four costs after move-in and \"What this means in Evanston\". Decision: the one local cost query already has a page in its words (ACQ-706, PR #221, merged by 8 Dec), inside its 28-day window to about 5 Jan; respite is PJ20 (read 16 Dec), the Evanston memory-care section PJ06 (16 Dec), Bing PJ13 (18 Dec), the independent-living title X06 (4 Jan). A second change to any of these now would break the one-change rule and cannot be read. What would make our page the best answer is the thing the directories lack (a method and what the average leaves out), which the page already gives; the gap is rank, which this read cannot move. Proposal for the next run: start from the first Make read whose period ends after 13 Dec (about 16 Dec) and from the Bing read of 18 Dec, not from the same 9 Dec rows."
-    },
-    {
-     "utc": "2026-12-11T17:56Z",
-     "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "result": "Lens experiments (second run), 11 Dec 2026. Outcome: an existing strategy moved a step (a test registered and baselined), nothing new built; no read date has come today. Read this session (11 Dec 2026): ops/experiments.md (X01-X10, finished E1-E2c, R1); ops/cloud.json metrics (window to 11 Dec 12:03Z, per_tag) and scoreboard.daily 8-11 Dec; planner/projects PJ08, PJ10, PJ23; ops/growth.json ready. Reads due: none today. X09 reads 12 Dec (+48-72 h of the 9-10 Dec sends), X08 14 Dec, X01 18 Dec, X03 31 Dec, X06 4 Jan; X07 is a daily read with its decision by 28 Feb (0 genuine .ics or cal-jan so far). Numbers today: genuine visitors 6, 3, 1 on 8-10 Dec; tour-form views 3 (8 Dec), 0 since; tour requests 0. What moved: the 2-1-1 Metro Chicago listing, live 11 Dec, already shows 1 genuine visitor with its tag ls-1205a and 1 tour-questions view (metrics.per_tag at 12:03Z), the first tour-path step from a directory. Registered as X11 (directory listings; number, baseline, weekly read from 18 Dec, owner's stop rule) and its next version prepared this session under PJ23: AgeOptions' helpline database (ls-1211a) and findhelp.org (ls-1211b) packets for the supervising session, so the follow-up ships in the week the first result is read. Next: X09 at 12 Dec 15:00Z; X11 weekly from 18 Dec."
     }
    ],
    "lenses": [
@@ -53712,7 +53744,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T07:25Z",
+    "last_utc": "2026-12-13T07:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
