@@ -124,3 +124,16 @@ Reopened: the Part B "20% of the Medicare-approved amount" sentence ("It adds: â
 Reader: agent in cse_014eaiSe5W5MQM4TtwnqbtVo
 
 Corrections applied: claude/guide-dementia-behavior-assisted-living 861593d, 2026-12-13, cse_014eaiSe5W5MQM4TtwnqbtVo (Part B sentence limited to Original Medicare)
+
+## Reader check 2026-12-13 (commit 861593d)
+
+Commit 861593d on claude/guide-dementia-behavior-assisted-living, read in /tmp/reader-dementia-behavior-assisted-living-illinois-v3. No repository file was changed. The commit changes one sentence, in both _dist/guides/dementia-behavior-assisted-living-illinois/index.html and build-guides.py, and the two carry the same text. quotecheck.py: 30 of 30 quotations FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 short terms, 6 cited pages, 0 unreadable. I fetched Medicare.gov (mental-health-care-inpatient) myself today. The changed sentence has no links and no new figures.
+
+- Body, "If a stay in a psychiatric unit is suggested": "Under Original Medicare, it adds: "You also pay 20% of the Medicare-approved amount for mental health services you get from providers while you're a hospital inpatient."" Source: Medicare.gov, Mental health care (inpatient), heading "Costs", last line after "After Day 150: You pay all costs.": "You also pay 20% of the Medicare-approved amount for mental health services you get from providers while you're a hospital inpatient." The quotation is exact. The Costs block is set out per "benefit period", which the page's glossary defines as "The way that Original Medicare measures your use of hospital and skilled nursing facility (SNF) services". Provider services are Part B, per "Coverage details": "Medicare Part B (Medical Insurance) covers the services you get from a doctor or other health care provider while you're in the hospital." The scope is the same: Original Medicare, hospital inpatient, provider services, and the guide now says so in the same sentence. The next sentence still sends Medicare Advantage readers to their plan.
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: agent in cse_014eaiSe5W5MQM4TtwnqbtVo
+Corrections verified
+
+Reader: agent in cse_014eaiSe5W5MQM4TtwnqbtVo
+Corrections verified: 2026-12-13, independent automated reader (agent in cse_014eaiSe5W5MQM4TtwnqbtVo), head 861593d
