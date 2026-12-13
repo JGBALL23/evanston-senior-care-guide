@@ -718,6 +718,21 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
+  },
+  {
+   "id": "ACQ-961",
+   "task": "Review dementia-behavior-assisted-living-illinois under the review rules (PR #293, branch claude/guide-dementia-behavior-assisted-living, commit d80adab)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:dementia-behavior-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit d80adab on claude/guide-dementia-behavior-assisted-living (PR #293)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/dementia-behavior-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T09:06Z"
   }
  ],
  "completed": [
@@ -25351,6 +25366,37 @@
    },
    "lesson": "State Original Medicare in the very sentence of each Medicare rule, including the short answer.",
    "done_utc": "2026-12-13T08:55Z"
+  },
+  {
+   "id": "ACQ-960",
+   "task": "Build the guide: my parent with dementia has become aggressive or hard to manage in an Illinois assisted living or memory care: can they be made to leave, what the community must try first, what if it will not take them back from the hospital, and where they can go next (210 ILCS 9/150 (c), (d), (e); 9/75 (c)(1), (c)(6), (d), (e); 9/80 (c), (g), (h); 9/10 emergency situation; Medicare.gov inpatient mental health care). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:dementia-behavior-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Public family questions on a caregiver forum, found by web search 13 Dec 2026: an assisted living refused readmittance after a hospital stay, 'where do we go now'; a parent with dementia asked to leave for aggression. Illinois public-radio reporting on violence and sedation in dementia care (2024, 2026), seen in the same search. Sources read 13 Dec 2026 on ftp.ilga.gov: 210 ILCS 9/10, 9/75, 9/80, 9/150; medicare.gov/coverage/mental-health-care-inpatient. No guide on main or in an open PR covers dementia behaviour: the memory care guide has no line on danger, change in condition or hospital return; the move-out guide does not mention dementia.",
+   "expected_tour_acquisition_value": "a family near Evanston whose parent's dementia behaviour puts the current place in doubt must choose a memory care program or nursing home within weeks: the page gives the Illinois rules, what to ask a memory care program on a tour, then the six questions",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T08:59Z",
+   "result": "Review PR #293 (claude/guide-dementia-behavior-assisted-living, d80adab) adds dementia-behavior-assisted-living-illinois: 210 ILCS 9/150 (c),(d) dementia-program danger test and change-in-condition assessment (a family member can identify the change; physician signs); 9/75 (c)(1),(c)(6),(d); 9/80 (b),(c),(d),(g),(h) attempt to resolve first, 30-day notice, hearing stays the move, limits on emergency termination after a hospital stay, readmission order; 9/10 emergency situation; Medicare.gov inpatient mental health (Part A, 190-day psychiatric hospital limit, Medicare Advantage told to ask the plan); IDoA ombudsman; memory care tour questions. Named from the move-out and dementia-evaluation guides. Checks: test.js 821/821, check-guides 7454/0, paying_nav 391/391, direct_inquiry 29/29, all tools/test_* pass, simple_first 371/371, quotecheck 22/22 FOUND. Review ACQ-961 by an independent reader agent in this session.",
+   "sources": [
+    "ftp.ilga.gov 210 ILCS 9/10, 9/75, 9/80, 9/150 (read 13 Dec 2026)",
+    "medicare.gov/coverage/mental-health-care-inpatient (13 Dec 2026)",
+    "ilaging.illinois.gov LTC Ombudsman Program (13 Dec 2026)"
+   ],
+   "lesson": "ftp.ilga.gov serves an incomplete chain: quotecheck reads it with CURL_CA_BUNDLE set to the proxy bundle plus ops/certs/sectigo-*.pem. check-guides' 'no modal' test also trips on the statute word 'modalities': end the quotation before it.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #293"
+   },
+   "done_utc": "2026-12-13T09:08Z"
   }
  ],
  "blocked": [],
@@ -25361,7 +25407,7 @@
   "picked": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
   "why": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-956 done 2026-12-13T08:55Z: Review PR #292 (claude/guide-parent-move-in-or-assisted-living, head 900fad4) adds parent-move-in-with-you-or-assisted-living-illinois: what decides it, Origin…",
+ "last_verified_action": "ACQ-960 done 2026-12-13T09:08Z: Review PR #293 (claude/guide-dementia-behavior-assisted-living, d80adab) adds dementia-behavior-assisted-living-illinois: 210 ILCS 9/150 (c),(d) dementia-progr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26377,9 +26423,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5W5MQM4TtwnqbtVo",
-   "utc": "2026-12-13T08:56Z",
+   "utc": "2026-12-13T09:08Z",
    "since_utc": "2026-12-13T08:56Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "current": {
+    "what": "ACQ-961",
+    "since_utc": "2026-12-13T09:06Z"
+   },
+   "deliverables": [
+    "guide:PR #293"
+   ],
+   "time_s": {
+    "tasks": 755
+   },
+   "mark_utc": "2026-12-13T09:08:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32521,9 +32578,10 @@
      288,
      289,
      290,
-     292
+     292,
+     293
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
