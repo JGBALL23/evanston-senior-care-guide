@@ -1252,7 +1252,14 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
     "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
+    # 13 Dec 2026 (ESCG worker ACQ-943): the homestead exemptions after a move
+    # to a licensed facility; current text read on ftp.ilga.gov 13 Dec 2026.
+    "ilcs_ptc_15_170": ('Property Tax Code, 35 ILCS 200/15-170 \u2014 Senior Citizens Homestead Exemption (current text)',
+                        'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-170.html'),
+    "ilcs_ptc_15_172": ('Property Tax Code, 35 ILCS 200/15-172 \u2014 Low-Income Senior Citizens Assessment Freeze Homestead Exemption (current text)',
+                        'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-172.html'),
 }
+
 
 
 def srcs(*keys):
@@ -3446,7 +3453,7 @@ GUIDES = [
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about"),
+                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about", "ilcs_ptc_15_170", "ilcs_ptc_15_172"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -3539,6 +3546,26 @@ GUIDES = [
                 "&ldquo;The tax bill may still increase if any tax rates are "
                 "increased or if improvements are added that increase the value "
                 "of the property.&rdquo;</p>",
+                # 13 Dec 2026, ESCG worker ACQ-943: what happens to the two
+                # exemptions when a parent later moves to a licensed facility
+                # and keeps the house; 35 ILCS 200/15-170(c) and 15-172 read on
+                # ftp.ilga.gov 13 Dec 2026.
+                "<p>If your parent later moves to a licensed assisted living or "
+                "a nursing home and keeps the house, Illinois law can keep both "
+                "exemptions. Section 15-170 of the Property Tax Code says that when "
+                "a person who has the Senior Citizens Homestead Exemption becomes a "
+                "resident of a facility licensed under the Assisted Living and "
+                "Shared Housing Act or the Nursing Home Care Act (or three other "
+                "care Acts it names), the exemption continues while the home is "
+                "occupied by the person&rsquo;s spouse, if the spouse is 65 or "
+                "older, or while it stays unoccupied and is still owned by the "
+                "person who qualified. Section 15-172 says the assessment freeze "
+                "is granted in later years on the same terms, except that it does "
+                "not set an age for the spouse. Neither section names an "
+                "independent living apartment, and in Cook County the freeze "
+                "still has to be applied for each year, so ask the Cook County "
+                "Assessor&rsquo;s Office before counting on either after a "
+                "move.</p>",
                 "<p>The same page describes a Senior Citizens Real Estate Tax "
                 "Deferral Program, for a principal residence, for owners who "
                 "meet the age, income and other qualifications that page sets. "
