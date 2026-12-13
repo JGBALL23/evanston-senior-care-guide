@@ -739,19 +739,19 @@
    "found_utc": "2026-12-13T08:48Z"
   },
   {
-   "id": "ACQ-957",
-   "task": "Review parent-move-in-with-you-or-assisted-living-illinois under the review rules (branch claude/guide-parent-move-in-or-assisted-living)",
+   "id": "ACQ-959",
+   "task": "Verify the corrections to parent-move-in-with-you-or-assisted-living-illinois (commit 900fad4 on claude/guide-parent-move-in-or-assisted-living)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-move-in-with-you-or-assisted-living-illinois",
+   "key": "verify:parent-move-in-with-you-or-assisted-living-illinois:900fad4",
    "priority": 1,
-   "evidence": "build commit d93ad95 on claude/guide-parent-move-in-or-assisted-living",
+   "evidence": "commit 900fad4",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T08:48Z"
+   "found_utc": "2026-12-13T08:53Z"
   }
  ],
  "completed": [
@@ -25290,6 +25290,51 @@
    },
    "lesson": "Additions offered as 'recommended' need the same scope care as the main text: the life care sentence went beyond 15-170(b) and was removed.",
    "done_utc": "2026-12-13T08:44Z"
+  },
+  {
+   "id": "ACQ-957",
+   "task": "Review parent-move-in-with-you-or-assisted-living-illinois under the review rules (branch claude/guide-parent-move-in-or-assisted-living)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-move-in-with-you-or-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit d93ad95 on claude/guide-parent-move-in-or-assisted-living",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T08:48Z",
+   "result": "Independent automated reader (agent in cse_014eaiSdTyu3xF9ryGeZtyN2) reviewed parent-move-in-with-you-or-assisted-living-illinois at d93ad95: 7 quotations checked (5 source quotations found; 'nobody' wrongly in quotation marks), 19 claims scope-checked, 2 scope defects (Medicare rules stated for all Medicare, not Original Medicare), 4 corrections required, 4 recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": "publish-ready after corrections",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T08:51Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-958",
+   "task": "Apply every correction and recommended addition of ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md (branch claude/guide-parent-move-in-or-assisted-living), one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-move-in-with-you-or-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "packet ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md (ACQ-957)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the PR branch with every correction and addition, suites pass, packet line Corrections applied",
+   "status": "done",
+   "found_utc": "2026-12-13T08:51Z",
+   "result": "Applied in one commit 900fad4: Original Medicare scope in the short answer and the Medicare paragraph (with the plan instruction for Medicare Advantage and other Medicare health plans), the page's scope line, 'nobody' no longer in quotation marks; additions: 8 hours a day and 28 a week, home health while attending adult day, exempt assets beside the $17,500 figure, Caregiver Resource Center for evenings and weekends. All suites pass; quotecheck 5/5.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "900fad4"
+   },
+   "done_utc": "2026-12-13T08:53Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -25300,7 +25345,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-943 done 2026-12-13T08:44Z: Review PR #291 (claude/tax-exemption-after-move, head b790297): independent-living-evanston now says what happens to the Senior Citizens Homestead Exemption an…",
+ "last_verified_action": "ACQ-958 done 2026-12-13T08:53Z: Applied in one commit 900fad4: Original Medicare scope in the short answer and the Medicare paragraph (with the plan instruction for Medicare Advantage and oth…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26316,10 +26361,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:50Z",
+   "utc": "2026-12-13T08:53Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
-   "productive_min": 41,
+   "productive_min": 47,
    "deliverables": [
     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
     "correction:d7ed1f5",
@@ -26335,19 +26380,21 @@
     "verification:fa94d60",
     "verification:fab3f68",
     "verification:b790297",
-    "pr:PR #291"
+    "pr:PR #291",
+    "review_packet:ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md",
+    "correction:900fad4"
    ],
    "time_s": {
-    "tasks": 2153,
+    "tasks": 2704,
     "projects": 142,
     "lab": 14,
     "stock": 892
    },
-   "mark_utc": "2026-12-13T08:44:21Z",
+   "mark_utc": "2026-12-13T08:53:32Z",
    "stock_ready_last": 265,
    "current": {
-    "what": "ACQ-957",
-    "since_utc": "2026-12-13T08:48Z"
+    "what": "ACQ-959",
+    "since_utc": "2026-12-13T08:53Z"
    }
   },
   "monitor": {
