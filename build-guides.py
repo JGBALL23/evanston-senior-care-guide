@@ -10573,7 +10573,7 @@ GUIDES = [
                 "toll-free line, 1-800-843-6154; the locator&rsquo;s own page "
                 "points to that website and number for medical assistance. "
                 "If your parent lives outside Evanston, the locator "
-                "finds the office for their county and ZIP code.</p>"
+                "finds the office by county and, in Cook County, by ZIP code.</p>"
             ]),
             ("How to check an Evanston nursing home before you choose", [
                 "<p>A facility&rsquo;s name tells you little about the care it "
