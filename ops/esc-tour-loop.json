@@ -697,6 +697,27 @@
    "not_before": "Public Act 104-0509 in force (1 January 2027); the PR is cut from main that day",
    "score": 8.0,
    "found_utc": "2026-12-13T06:06Z"
+  },
+  {
+   "id": "ACQ-928",
+   "task": "If the 6 AM drafts routine has not written it by 14 Dec 2026 12:15Z (30 hours after drafts 0d313ee): build under Build (the 30-hour exception) the DEMAND topic 'My parent moved into assisted living and now wants to leave or go home (or hates it)'. Answer what a family does first (find the reason; a dementia 'go home' is often not about the house), what the resident's contract and Illinois rules allow, who helps (the long-term care ombudsman), and when comparing other places makes sense, every rule from an allowed host (IDPH, Illinois Department on Aging, City of Evanston ombudsman); statute text from ilga.gov is not an allowed host on drafts, so if a needed rule rests only on the statute, build it as a review PR against main instead (methods, 13 Dec). Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-wants-to-leave-assisted-living",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'parent wants to leave assisted living' -> 'mom wants to leave assisted living', 'elderly parent wants to leave assisted living', 'parent with dementia wants to leave assisted living', 'what to do when parent wants to leave assisted living', 'mom wants to go home from assisted living'; 'mom hates assisted living' -> 'my mom hates assisted living'. Four AgingCare forum questions (2019-2020) read 13 Dec. No h1 on main or drafts covers it (13 Dec). DEMAND.md Open line added in drafts 0d313ee.",
+   "expected_tour_acquisition_value": "A family whose parent is unhappy in a community is near and already paying for this care; when the reason cannot be fixed they compare other places and tour. Families still deciding ask the same question in advance ('what if she hates it'), so the page also answers a worry that stalls a decision.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
+   "not_before_utc": "2026-12-14T12:15Z",
+   "status": "waiting_on_data",
+   "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
+   "score": 3.0,
+   "found_utc": "2026-12-13T06:11Z"
   }
  ],
  "completed": [
@@ -25604,17 +25625,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaxxqrgvUUisaiuoq5",
-   "utc": "2026-12-13T06:06Z",
+   "utc": "2026-12-13T06:12Z",
    "since_utc": "2026-12-13T06:04Z",
    "stock_ready_start": 252,
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
-    "lab:assumptions built task:ACQ-927"
+    "lab:assumptions built task:ACQ-927",
+    "lab:channels built task:ACQ-928"
    ],
    "time_s": {
-    "lab": 165
+    "lab": 485
    },
-   "mark_utc": "2026-12-13T06:06:45Z"
+   "mark_utc": "2026-12-13T06:12:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52231,10 +52253,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-12T10:28Z",
-     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
+     "last_utc": "2026-12-13T06:12Z",
+     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
      "project": null,
-     "result": "Lens channels, 12 Dec 2026, beyond cadence (third offer today; two empty before): built from what the lab knows, a small step. Looked outside today: web search for sister \"What's Happening in <town>\" groups (Northbrook, Glencoe, Deerfield, Highland Park, Kenilworth): only Patch, Daily Herald and The Record pages; Facebook groups need a logged-in browser. Records: last venue scan 18 Nov; resident service coordinators, hospital case management, verify-our-line and the stock classes near Evanston already explored or used up (ops/research/stock-pool-check-2026-12-12.md). Built: step:PJ03, a GROUP…",
+     "result": "Lens channels, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (the channel question is worn out on directories and classes until PJ23's 18 Dec read and the stock's 27 Dec reopenings). Looked today outside this repository: geriatric and house-call practices near Evanston (results page: directories and health systems only, no printed address: drop); Evanston Public Library directory (curl: still 404, as on 1 Dec); senior resource guides (JUF watch ACQ-031, municipal printed guides drop ACQ-034, PJ23 map complete); live tour path on five landing guides (tour links switc…",
      "marker": null
     },
     "partners": {
@@ -52315,6 +52337,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T06:12Z",
+     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-928"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens channels, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (the channel question is worn out on directories and classes until PJ23's 18 Dec read and the stock's 27 Dec reopenings). Looked today outside this repository: geriatric and house-call practices near Evanston (results page: directories and health systems only, no printed address: drop); Evanston Public Library directory (curl: still 404, as on 1 Dec); senior resource guides (JUF watch ACQ-031, municipal printed guides drop ACQ-034, PJ23 map complete); live tour path on five landing guides (tour links switch the footer disclosure; rate-increase waits on PJ17; couple guide has its next step); NEXT.md POST planned to 29 Dec, limited by eligible groups. Then a family question no file here had: a parent who moved into assisted living and now wants to leave, go home or hates it. Evidence read today: search autocomplete ('parent wants to leave assisted living' -> mom / elderly parent / parent with dementia wants to leave assisted living, what to do when parent wants to leave assisted living, mom wants to go home from assisted living; 'mom hates assisted living' -> my mom hates assisted living) and four AgingCare forum questions (2019-2020); no h1 on main or drafts covers it. Built: the topic under drafts DEMAND.md Open (0d313ee) for the 6 AM routine, and task ACQ-928 to build it under the 30-hour exception from 14 Dec 12:15Z if the routine has not. Number it moves: genuine visitors from search who are near and already paying for assisted living, then tour-form views among them (a family whose parent is unhappy compares other places). Read date: first Search Console read after the page is live. Stop rule: no impressions for the page's queries 28 days after it is live."
+    },
     {
      "utc": "2026-12-13T06:06Z",
      "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
@@ -53003,14 +53038,6 @@
      "added": 0,
      "project": null,
      "result": "Lens seekers (second run of 11 Dec 2026), short sprint (corrected: not cut by the usage reserve, 4.2 of 6 hours used; it ended because no candidate passed). Outcome: assumptions decided with evidence, nothing built. Read today: results pages for \"Evanston caregiver support group December\", \"does medicare pay for assisted living in illinois\" and \"North Shore senior living holiday visit signs parent\"; communityresourcefinder.org home page (Alzheimer's Association and AARP); the CareScout 2025 Cost of Care Survey PDF; the live /assisted-living-evanston/ page on main; the 9 Dec Make Search Console read. Candidates: (1) Community Resource Finder listing: DROP. Listings come only from a \"free Provider Profile\" behind provider registration (an account), and an educational guide is not a provider category. (2) An Evanston-area cost answer for \"assisted living cost evanston il\" (14 impressions, position 74.2): WATCH. The CareScout PDF, the site's only cost source, gives state medians only (Illinois $6,219 a month); no metro or Evanston figure on an allowed host. Reopens when an allowed source gives a Chicago-area figure. (3) Caregiver support groups meeting this month (Evanston library, a community's monthly group, a dementia group): already a dropped class (D8, R2); not reopened. (4) Holiday-visit articles from North Shore providers and local news sites (submitted content): the route needs the owner's name or accounts (GROWTH-LOOP closed routes); not reopened. (5) The Illinois Medicare query (26 impressions, position 71.3) belongs to PJ01's page; left to PJ01, not duplicated. What moved instead this session: PJ11 got its first runnable form-B post (hol-nsh-1218b, 18 Dec, paired with hol-lf-1213), and PR #267 (VA guide additions) is reader-verified for the next package. Numbers it targets: genuine visitors who could tour, by tag, from the holiday posts. Today: 0 tour requests. A better question for this lens next time: which outside page that families near Evanston already use this month (a village, library or hospital page) lists resources and takes suggestions without an account."
-    },
-    {
-     "utc": "2026-12-11T03:59Z",
-     "run": "cse_014eaiScq49BmBYCqkPvctgh",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "result": "Lens conversion (second run), 11 Dec 2026. Outcome: an existing strategy moved a step, not a new project. Sources opened this session (11 Dec 2026): ops/GROWTH-LOOP.md; main app.js tour form, lead and thank-you text (plan-visit section); main index.html tour section; the community's own contact page (presbyterianliving.org Westminster Place contact, linked from our Evanston page) and three directory pages for assisted living in Evanston (aplaceformom.com, caring.com, seniorliving.org), fetched as a phone; the 9 Dec Make Search Console read (fire payload); map item L02a and its notes; owner_review_needed and owner_decisions. What she meets at the ask, read today: all three directories say what happens next and when (\"One of our expert advisors will be calling you shortly\", \"Expect a call from our advisor soon\", \"free, no-obligation care and budget consultation\"); the community's own form says it schedules a tour and connects to its team, with no time. Ours says carefully who reads it and that nothing is booked, but never when she will hear back. Candidates: (1) L02a, a reply-time sentence in Joseph's own words above the tour button and in the thank-you: its decision has been status owner since 1 Dec, five businesses read since then support it, about six later studies are parked behind it, and it is in neither owner_review_needed nor owner_decisions: it never reached him. ACT: one lettered decision in today's package cut. (2) Directories offer tours at several places and call it free; our ask is one community by design: owner's structure, DROP. (3) A tour link on the benefit-access guide (the top click page, 4 of 21 clicks): how Westminster Place appears on benefits guides, owner's call, same as ACQ-445: DROP. (4) 'assisted living cost evanston il' (14 impressions, position 74): already ACQ-706: not new. (5) A tour-day question sheet on the thank-you screen (idea bank 12): it moves nothing before the ask, and the thank-you text is the owner's; WATCH until the first tour request. Numbers it is meant to move: tour requests per tour-form view (today 0 of about 3 genuine views since 26 Nov). Read date: 30 tour-form views after a yes ships, or PJ05's measure. Stop rule: if the owner says no, the line stays closed and the studies parked behind L02a are dropped. Proposed better question for this lens after two runs with no build: 'Which of the four numbers moves if one visitor source doubles, and what at the ask would the visitors from that source need?' (the ask cannot be judged on 3 views)."
     }
    ],
    "lenses": [
@@ -53135,7 +53162,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T06:06Z",
+    "last_utc": "2026-12-13T06:12Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
