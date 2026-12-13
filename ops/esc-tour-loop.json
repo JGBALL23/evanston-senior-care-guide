@@ -27418,9 +27418,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWhdrGLWC6dWaeVrR",
-   "utc": "2026-12-13T18:03Z",
+   "utc": "2026-12-13T18:06Z",
    "since_utc": "2026-12-13T18:03Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 2,
+   "deliverables": [
+    "project:PJ22 distribution"
+   ],
+   "time_s": {
+    "projects": 188
+   },
+   "mark_utc": "2026-12-13T18:06:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54714,7 +54722,7 @@
     "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
     "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
     "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
-    "next_step": "Once the PR is live, the operator's pc-fu follow-ups to the two licensed home-care agencies can name the 1 Jan rule as a reason to hand the page to client families.",
+    "next_step": "Send day (not before 17 Dec 15:10Z): operator checks the live page for 104-0666 and sends the follow-ups with or without section 4; read pc-fu-* tagged visitors and tour-path steps at +7 days.",
     "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
     "id": "PJ22",
     "status": "waiting",
@@ -54745,11 +54753,17 @@
       "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
       "result": "13 Dec 2026: Public Act 104-0666 (eff. 1 Jan 2027, read at ftp.ilga.gov) limits an assisted living establishment's referrals to licensed home services providers and requires the IDPH flyer. Added to the live guide private-caregiver-in-assisted-living-illinois on branch claude/private-caregiver-pa-104-0666 (804deee), verified by two independent automated readers; review PR opens 14 Dec (ACQ-1000).",
       "stage": "distribution"
+     },
+     {
+      "utc": "2026-12-13T18:06Z",
+      "run": "cse_014eaiSeWhdrGLWC6dWaeVrR",
+      "result": "13 Dec 2026: next step prepared. Section 4 of ops/proposals/pj22-caregiver-followups-2026-12-13.md adds one paragraph for both agency follow-ups (pc-fu-1210s17, pc-fu-1210s24) naming Public Act 104-0666 (eff. 1 Jan 2027: an assisted living or shared housing establishment refers only to licensed home services providers when it directs a resident to a provider it has no contract with, and gives the IDPH flyer to a resident it refers or who asks). Gated: used only if the live page contains \"104-0666\" on the send day (ACQ-1000 review PR opens 14 Dec); otherwise texts 1 and 2 go unchanged. First independent reader reopened four scope defects, all fixed together; second reader: Corrections verified (Act read at ftp.ilga.gov). disclosure_check PASS 2/2, similarity_guard ok.",
+      "stage": "distribution"
      }
     ],
     "lens": "open-field",
-    "not_before_utc": null,
-    "updated_utc": "2026-12-13T18:02Z"
+    "not_before_utc": "2026-12-17T15:10Z",
+    "updated_utc": "2026-12-13T18:06Z"
    },
    {
     "name": "Reputable resource directories: repeat the 2-1-1 listing",

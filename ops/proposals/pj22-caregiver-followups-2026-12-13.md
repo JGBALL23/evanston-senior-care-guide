@@ -57,3 +57,17 @@ Families in <town> planning a move to assisted living often ask whether Mom's ca
 I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.
 
 https://evanstonseniorcareguide.com/guides/private-caregiver-in-assisted-living-illinois/?ref=fb-<group>-<MMDD>-pcg
+
+## 4. The 1 January 2027 sentence (PJ22 next step; added 13 Dec 2026, cse_014eaiSeWhdrGLWC6dWaeVrR)
+
+USE ONLY IF, on the send day, the live page contains "104-0666" (check: curl -s https://evanstonseniorcareguide.com/guides/private-caregiver-in-assisted-living-illinois/ | grep -c 104-0666 prints 1 or more). That paragraph comes from ACQ-1000 (branch claude/private-caregiver-pa-104-0666, verified 13 Dec, review PR from 14 Dec). If it is not live, send texts 1 and 2 exactly as above.
+
+When it is live, insert this paragraph in BOTH emails, directly after the paragraph that holds the link and before "If your families ask..." / "If it is useful...":
+
+From 1 January 2027, a new Illinois law (Public Act 104-0666) says a licensed assisted living or shared housing establishment may refer residents only to home services providers licensed under the state's Home Health, Home Services, and Home Nursing Agency Licensing Act, when it directs them, verbally or in writing, to a provider it has no contract with. It must also give the state's one-page flyer (on choosing caregivers, licensed and unlicensed providers, and how to check an agency's license) to any resident it refers to home care services or who asks for a referral. The page now explains what that means for a family keeping its own aide.
+
+Source: Public Act 104-0666, 210 ILCS 9/30.5(a),(b) and 9/81(b); Section 99 (effective 1 January 2027); words in ops/research/pa-104-0666-home-services-referrals-2026-12-13.md. Scope kept: the establishment's referrals only; nothing about a family's own hire.
+
+Reader check 13 Dec 2026 (Reader: agent in cse_014eaiSeWhdrGLWC6dWaeVrR): first wording reopened (flyer duty omitted residents who request a referral; flyer contents understated; 'licensed by the state' vague; 'verbally or in writing' missing). All four corrected together in the paragraph above.
+
+Reader check 13 Dec 2026, second reader (Reader: agent in cse_014eaiSeWhdrGLWC6dWaeVrR), Act read at ftp.ilga.gov: effective date, referral definition, licensing rule, flyer duty and flyer contents each same scope as 210 ILCS 9/30.5, 9/81 and Section 99. Corrections verified
