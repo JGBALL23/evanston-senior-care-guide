@@ -125,6 +125,8 @@ Every answer, one next step (PJ31; added 13 Dec 2026 by the worker cse_014eaiSdM
 
 Mon 14 Dec, after the public offices of item 4: em-1214x01 to em-1214x03 (Chicago 39th Ward; Cook County 10th and 9th District commissioners' offices: the who-to-call sheet, no credibility line; two to cookcountyil.gov that day). Tue 15 Dec, among the public offices: em-1215x04 (City of Park Ridge police social worker; route (b): read the address on the page at send time) and em-1215x05 (Veterans Assistance Commission of Cook County: may our VA Aid and Attendance guide name it?). Tue 15 Dec, among the questions: em-1215r05 (Loyola Chicago Retiree Association; route (b); ops/proposals/retiree-associations-2026-12-13.md). ops/proposals/elected-offices-2026-12-13.md; added 13 Dec by cse_014eaiSey9cE5Wpbe8hiC9Gy.
 
+Tue 15 Dec, after em-1215v01: em-1215r06, em-1215r07 (SAM Group IL, retired men over 55 around Evanston; Grandparents for Social Action, Deerfield: one question each, no link; r07 is route (b): read the address printed beside the Executive Director on the contact page at send time; ops/proposals/older-adult-clubs-questions-2026-12-13.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
