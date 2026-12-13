@@ -670,6 +670,36 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
+  },
+  {
+   "id": "ACQ-983",
+   "task": "Review dementia-evenings-getting-harder-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:dementia-evenings-getting-harder-illinois",
+   "priority": 1,
+   "evidence": "build commit 6b4f20c on drafts (built by session cse_014eaiSeuDyMzAJVfuBQKkB1, 13 Dec); no packet in ops/reviews/ (sweep draft-review, 13 Dec)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/dementia-evenings-getting-harder-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T15:36Z"
+  },
+  {
+   "id": "ACQ-985",
+   "task": "Keep PR #283 mergeable: merge origin/main into claude/pay-plan",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:283",
+   "priority": 1,
+   "evidence": "gh api pulls/283 mergeable_state dirty on 2026-12-13 after package #295 merged",
+   "expected_tour_acquisition_value": "keeps the rebuilt payment tool ready for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with every suite passing, or the colliding source changes named for the next package's OUT",
+   "status": "ready",
+   "found_utc": "2026-12-13T15:37Z"
   }
  ],
  "completed": [
@@ -25912,6 +25942,28 @@
    },
    "done_utc": "2026-12-13T15:34Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-984",
+   "task": "After the merge of package #295: sort out what it contained",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:295",
+   "priority": 1,
+   "evidence": "PR #295 merged 2026-12-13T15:21Z (merge da965db); ops/live.json shows da965db live 15:31Z",
+   "expected_tour_acquisition_value": "keeps the lanes' open pull request counts true so planning resumes in lanes that were waiting on the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each PR in controller/package/contains checked: finished ones in controller/package/superseded and out of the lanes' open_prs; any with later commits named; one page the package added checked live",
+   "status": "done",
+   "found_utc": "2026-12-13T15:37Z",
+   "result": "Package #295 merged 2026-12-13T15:21Z (merge da965db); live.json shows da965db published 15:31Z by the publish-after-merge task. All 16 pull requests in controller/package/contains (279, 278, 280-282, 284-294) now show merged on GitHub, so none holds later commits and none needed a superseded entry. Lanes updated: build open_prs [] (owner_open 1 = dementia-evenings draft not on main), search [296], technical [], publish []. Live check: /guides/illinois-medicaid-prepaid-funeral/ returns 200 and matches main's _dist except Netlify's pretty-URL rewrite of the privacy link. Remaining open worker PRs: #296 (clean), #283 (dirty: conflicts with main after the merge; refresh task added).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #295"
+   },
+   "done_utc": "2026-12-13T15:37Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -25922,7 +25974,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-982 done 2026-12-13T15:34Z: PR #296 (claude/caregiver-crc-north-shore): reader on c78ec3e: sentences hold, no scope defect; findings: duplicate idoa_crc2 SRC key, respite quotation punctu…",
+ "last_verified_action": "ACQ-984 done 2026-12-13T15:37Z: Package #295 merged 2026-12-13T15:21Z (merge da965db); live.json shows da965db published 15:31Z by the publish-after-merge task. All 16 pull requests in contro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25957,7 +26009,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 12 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #289, #290, #292, #293; #290 is the holiday-week touring guide for families home from 20 Dec), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). After the merge nothing else is needed: the publish task deploys it.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "B. May the cost guide cite www.carescout.com/cost-of-care (the survey's own regional tool) for the Chicago-area figure only? Yes = one review PR adds CareScout's 2025 Chicago-Naperville-Elgin assisted living median ($7,350 a month, read 12 Dec) to 'What the median actually measures' and corrects the sentence saying no regional median is published; the host is added to the citation gate for that page. 1 minute. Tried: both CareScout PDFs on the allowed host assets.carescout.com (state tables only); stopped by: a new citation host is your yes (ops/proposals/chicago-metro-cost-figure-2026-12-12.md).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -26940,9 +26991,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:36Z",
+   "utc": "2026-12-13T15:38Z",
    "since_utc": "2026-12-13T15:36Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 80,
+    "tasks": 38
+   },
+   "mark_utc": "2026-12-13T15:37:58Z",
+   "deliverables": [
+    "verification:PR #295"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33175,7 +33235,8 @@
    "previous": {
     "pr": 274,
     "merged_utc": "2026-12-12T09:54Z"
-   }
+   },
+   "merged_utc": "2026-12-13T15:21Z"
   },
   "next_discovery": "Next: a fresh session takes the strategy lab (lens partners); 15:00Z rechecks ACQ-076, ACQ-262, ACQ-263; package #295 (16 PRs) waits for its merge, then the after-merge task. Decisions A and B and the RULE CHALLENGE wait in owner_review_needed.",
   "addenda": [
@@ -33334,17 +33395,8 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     284,
-     286,
-     287,
-     288,
-     289,
-     290,
-     292,
-     293
-    ],
-    "owner_open": 11,
+    "open_prs": [],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
@@ -33360,10 +33412,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     295
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Corrections verified and both already ported into open publish batch #279 (mergeable clean); nothing new to port",
@@ -33396,14 +33446,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     280,
-     282,
-     285,
-     291,
-     294,
      296
     ],
-    "owner_open": 5,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -33417,11 +33462,8 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     278,
-     281
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
@@ -33911,10 +33953,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-13T03:42Z",
-    "next_check_utc": "2026-12-13T15:42Z",
-    "last_result": "13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-illinois has packet with counts line, publish-ready after corrections, Corrections verified 12 Dec, and is in no open publish PR -> ACQ-915 (…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-13T15:37Z",
+    "next_check_utc": "2026-12-14T03:37Z",
+    "last_result": "13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, which has no packet yet (review ACQ-983 running) -> nothing qualifies.",
+    "last_added": 0
    },
    {
     "id": "draft-review",
@@ -33926,10 +33968,10 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-13T03:57Z",
-    "next_check_utc": "2026-12-13T15:57Z",
-    "last_result": "13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both have packets with counts line and verified corrections, both now in publish batch #279; nothing to review.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-13T15:36Z",
+    "next_check_utc": "2026-12-14T03:36Z",
+    "last_result": "13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker session) -> review task added.",
+    "last_added": 1
    },
    {
     "id": "live-accuracy",
@@ -34099,6 +34141,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…",
+   "2026-12-13T15:36Z draft-review +1: 13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker ses…",
    "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…",
    "2026-12-13T06:57Z search-console +0: 13 Dec: newest Search Console read is still Make's of 9 Dec (period to 6 Dec), already used; no gsc payload this session (payload is a completion label). Nothi…",
    "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…",
@@ -34156,9 +34200,7 @@
    "2026-12-08T17:43Z draft-review +0: 8 Dec 2026: slugs in drafts build-guides.py vs main: 0 pages on drafts not on main, so nothing needs a review packet. DEMAND.md Open holds one worker topic (Me…",
    "2026-12-08T09:43Z demand-questions +0: 8 Dec 2026: answered inside the demand plan pass of this session (same evidence, same date); its survivor is counted there (ACQ-758).",
    "2026-12-08T06:07Z live-accuracy +0: 8 Dec 2026: quotecheck --all on main 8980e62, 80 live guides. First pass misses all on pages the checker could not read (ilga.gov chain); re-run of the 12 affe…",
-   "2026-12-08T06:04Z site-health +0: Checked 8 Dec 2026: live sitemap 84 URLs, all HTTP 200 with a phone agent; tour checklist PDF, who-to-call PDF, January .ics and /?tour=form 200. live.json mai…",
-   "2026-12-08T05:22Z search-console +0: Checked 8 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
-   "2026-12-08T05:19Z asset-gaps +0: 8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medi…"
+   "2026-12-08T06:04Z site-health +0: Checked 8 Dec 2026: live sitemap 84 URLs, all HTTP 200 with a phone agent; tour checklist PDF, who-to-call PDF, January .ics and /?tour=form 200. live.json mai…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
