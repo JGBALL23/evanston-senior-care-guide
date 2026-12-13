@@ -25890,6 +25890,28 @@
    },
    "done_utc": "2026-12-13T15:08Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-982",
+   "task": "Verify the sentences commit c78ec3e on claude/caregiver-crc-north-shore (PR #296) changed in illinois-family-caregiver-support-program",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:c78ec3e",
+   "priority": 1,
+   "evidence": "commit c78ec3e, PR #296 (Department on Aging crc2.html read 13 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before the North Shore caregiver centers reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/illinois-family-caregiver-support-program.md",
+   "status": "done",
+   "found_utc": "2026-12-13T15:27Z",
+   "result": "PR #296 (claude/caregiver-crc-north-shore): reader on c78ec3e: sentences hold, no scope defect; findings: duplicate idoa_crc2 SRC key, respite quotation punctuation, recommended AgeOptions line. All applied in 256c141; verify pass on 256c141: Corrections verified. Packet ops/reviews/live/illinois-family-caregiver-support-program.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-family-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-13T15:34Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -25900,7 +25922,7 @@
   "picked": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
   "why": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners"
  },
- "last_verified_action": "ACQ-263 done 2026-12-13T15:08Z: Arrival-tag fix (PRs #79, #84, live 28 Nov 21:30Z). 14 days after (29 Nov-12 Dec): tour-form views 3, tour requests 0; per-tag split of those views is not kept…",
+ "last_verified_action": "ACQ-982 done 2026-12-13T15:34Z: PR #296 (claude/caregiver-crc-north-shore): reader on c78ec3e: sentences hold, no scope defect; findings: duplicate idoa_crc2 SRC key, respite quotation punctu…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26918,20 +26940,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb52UMJaQZ9XzVPA78",
-   "utc": "2026-12-13T15:08Z",
+   "utc": "2026-12-13T15:35Z",
    "since_utc": "2026-12-13T14:42Z",
    "stock_ready_start": 265,
-   "productive_min": 16,
+   "productive_min": 24,
    "deliverables": [
     "verification:ops/reviews/pay-plan.md",
     "pr:#283 at 3277e49",
     "verdict:C1",
-    "verdict:C2"
+    "verdict:C2",
+    "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
+    "lab:partners built pr:296, task:ACQ-982"
    ],
    "time_s": {
-    "tasks": 1598
+    "tasks": 3178,
+    "lab": 0
    },
-   "mark_utc": "2026-12-13T15:08:38Z"
+   "mark_utc": "2026-12-13T15:34:58Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33390,9 +33415,10 @@
      282,
      285,
      291,
-     294
+     294,
+     296
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -54193,10 +54219,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-13T06:13Z",
-     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
+     "last_utc": "2026-12-13T15:34Z",
+     "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
      "project": null,
-     "result": "Lens partners, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (partner classes are in the stock pool, full at 252 of 250, and PJ08/PJ14/PJ18/PJ23 wait for reads between 14 and 28 Dec). Looked today outside this repository: search autocomplete (suggestqueries, en-US) for twenty decision-stage seeds about choosing assisted living (touring, deposits and fees, move-in, couples, levels, contracts, when it is time, independence). Most are answered by live guides (quote checklist and cost guide carry community fees and refunds; couples, levels, involuntary move-out, when to…",
+     "result": "Lens partners, 13 Dec 2026, beyond cadence (lens evidence not re-read). Looked outside today: web searches for hospital case-management resource lists and Evanston older-adult directories; the Evanston Public Library directory still 404 (dropped 3 Dec); no public Evanston Hospital list; North Shore Senior Center already contacted, its one follow-up used (em-1207vb, no reply). Candidates weighed: (1) library directory listing: dead; (2) hospital discharge staff: no general route; (3) NSSC again: closed by the one-follow-up rule; (4) Skokie sheet: waits on the supervising session's source-host …",
      "marker": null
     },
     "conversion": {
@@ -54270,6 +54296,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T15:34Z",
+     "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:296",
+      "task:ACQ-982"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens partners, 13 Dec 2026, beyond cadence (lens evidence not re-read). Looked outside today: web searches for hospital case-management resource lists and Evanston older-adult directories; the Evanston Public Library directory still 404 (dropped 3 Dec); no public Evanston Hospital list; North Shore Senior Center already contacted, its one follow-up used (em-1207vb, no reply). Candidates weighed: (1) library directory listing: dead; (2) hospital discharge staff: no general route; (3) NSSC again: closed by the one-follow-up rule; (4) Skokie sheet: waits on the supervising session's source-host decision (ACQ-914); (5) the pay plan's printable for SHIP and HelpLine counsellors: waits on #283 going live; (6) found today on the Department on Aging's Regions 7-13 page: the live caregiver-support guide named no local Caregiver Resource Center although its own answer sends families to one. Built (6): review PR #296 adds North Shore Senior Center's Niles office (Evanston and Niles Townships, 847-864-3721), its Northfield office (Maine, New Trier and Northfield Townships, 847-784-6000) and AgeOptions (all of suburban Cook, 708-383-0258), each as the State's list prints it; reader-verified (ACQ-982). It reaches caregivers in Evanston, Skokie, Wilmette, Winnetka, Glenview, Northbrook and Park Ridge once merged with tomorrow's package. Read: the guide's Search Console rows and landings after it is live (3 impressions in the 9 Dec read)."
+    },
     {
      "utc": "2026-12-13T12:15Z",
      "run": "cse_014eaiSbBqV3msdWyNUyjpk4",
@@ -55012,16 +55052,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens open-field, 12 Dec 2026: empty sprint, nothing built. Beyond cadence, so no new reading of the lens's evidence; checked what the lab already holds for an unbuilt transfer: the 11 Dec open-field and seekers runs closed the events calendar (upkeep), tear-off flyers (owner's time), the Community Resource Finder (account) and the Evanston cost answer (no allowed metro source); their one open thread, a Korean-language route (\"dropped again, no local organisation found\"), was reopened and built this session as PJ25 under the markets lens (HANA Center found, plus three organisations already in stock, all four now one-question emails for 15 Dec), so it is not counted twice here. The care-home-closing idea is already a live-bound review PR (#266, ACQ-851). No other transfer had evidence read today. Number targeted by this session's lab work: replies from organisations that interpret for families near Evanston, then visitors to the language page once live; 0 tour requests today."
-    },
-    {
-     "utc": "2026-12-12T01:13Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens seekers, 12 Dec 2026: empty sprint, nothing built. Beyond cadence; one look outside today: a results page for caregiver and assisted-living events near Evanston in December 2026 shows only caregiver support groups (one held at Westminster Place, which the guide must not promote, others dated November) and older workshop listings; no public event this week or next where the guide could be put in families' hands without the owner's time. The other seeker moment named on 11 Dec (winter falls and discharge after a hospital stay) is already answered by live guides (hospital-discharge-not-safe-to-go-home, medicare-fast-appeal-hospital-rehab-discharge, rehab-hospital-or-nursing-home-rehab-medicare, nursing-homes-evanston) and carried by the posts' observation-status hook; nothing new to build. This session's seeker work went into PJ25 (families whose parent speaks little English: guide on drafts verified, four question emails for 15 Dec). Better question for this lens next time: which families started looking in the last 7 days according to our own tagged visitors and Search Console rows, rather than a fresh results-page skim."
     }
    ],
    "lenses": [
@@ -55146,7 +55176,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T12:15Z",
+    "last_utc": "2026-12-13T15:34Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
