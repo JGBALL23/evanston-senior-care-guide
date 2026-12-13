@@ -12801,9 +12801,13 @@ GUIDES = [
                 "thorough review of your cognitive function and check for conditions "
                 "like dementia, depression, anxiety, or delirium.&rdquo; Under Part B "
                 "your parent pays nothing for the Wellness visit itself if the "
-                "provider accepts assignment, but Medicare.gov says coinsurance and "
-                "the Part B deductible may apply to additional tests or services in "
-                "the same visit.</p>",
+                "provider accepts assignment. Medicare.gov says coinsurance may be "
+                "due, and &ldquo;the Part B deductible may apply if your provider "
+                "performs additional tests or services during the same visit that "
+                "Medicare doesn't cover under this preventive benefit.&rdquo; It "
+                "adds: &ldquo;If Medicare doesn't cover the additional tests or "
+                "services (like a routine physical exam), you may have to pay the "
+                "full amount.&rdquo;</p>",
                 "<p>Medicare.gov also says: &ldquo;If you have specific concerns "
                 "about your health, you should schedule a separate appointment to "
                 "discuss those, so your &ldquo;Wellness&rdquo; visit stays focused on "
