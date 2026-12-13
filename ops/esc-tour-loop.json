@@ -26417,10 +26417,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T18:31Z",
-  "event": "Make controller: completion of cse_014eaiSeCTnMcvXG1zhHZPeJ",
-  "picked": "-",
-  "why": "Worked: lab partners built PJ31 (4 in-thread questions to warm answerers for 16 Dec); conversion sprint empty; stopped: context-full; resume: next session takes the lab"
+  "utc": "2026-12-13T18:56Z",
+  "event": "Make controller: completion of cse_014eaiSdMB7sXcQYVYDk3aeN",
+  "picked": "ACQ-1003 done",
+  "why": "Worked: built PR #301 (named next step on four near-page-one guides) and PR #302 (where Evanston families apply for nursing-home Medicaid, reader-verified); stopped: context-full; resume: next lens markets"
  },
  "last_verified_action": "ACQ-1003 done 2026-12-13T18:56Z: Reader checks of the where-to-apply addition to nursing-homes-evanston: reopened twice (Medicaid scope, ZIP 60203, read date; then the locator's Cook-only ZIP …",
  "last_stop": {
@@ -27439,28 +27439,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbggaF9rEHEECCt4eW",
-   "utc": "2026-12-13T18:56Z",
-   "since_utc": "2026-12-13T18:31Z",
-   "stock_ready_start": 269,
-   "deliverables": [
-    "project:PJ05 measure",
-    "lab:conversion built step:PJ05, pr:301",
-    "verification:PR #302, ops/reviews/live/nursing-homes-evanston.md",
-    "lab:local-seo built pr:302, task:ACQ-1003"
-   ],
-   "time_s": {
-    "projects": 488,
-    "lab": 1,
-    "tasks": 1050
-   },
-   "mark_utc": "2026-12-13T18:56:39Z",
-   "productive_min": 19
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+    "start_utc": "2026-12-13T18:31Z",
+    "end_utc": "2026-12-13T18:56Z",
+    "launch": "completion of cse_014eaiSdMB7sXcQYVYDk3aeN",
+    "time_by_kind": {
+     "projects": 8,
+     "lab": 0,
+     "tasks": 18,
+     "close": 0
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 57864,
+     "status_calls": 3,
+     "status_chars": 48805,
+     "refused": 1
+    },
+    "outcome": "Worked: built PR #301 (named next step on four near-page-one guides) and PR #302 (where Evanston families apply for nursing-home Medicaid, reader-verified); stopped: context-full; resume: next lens markets",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1003 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 33.6,
+    "productive_min": 19,
+    "deliverables": [
+     "project:PJ05 measure",
+     "lab:conversion built step:PJ05, pr:301",
+     "verification:PR #302, ops/reviews/live/nursing-homes-evanston.md",
+     "lab:local-seo built pr:302, task:ACQ-1003"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85k-character procedure read from Airtable, two full status outputs, phone walks and three independent-reader rounds. Conversion lens: phone walk, PR #301 (PJ05 step, read 28 Dec). Local-seo lens: FCRC reopen step answered, PR #302. Not started: lens markets (next due), lens operations at 19:42Z.",
+    "resume_when": "now: next session takes lens markets, then operations",
+    "sweep_due_left": [],
+    "sessions_24h": 38,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 269,
+     "ready_end": 269,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:302",
+      "task:ACQ-1003",
+      "step:PJ05",
+      "pr:301"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens markets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdMB7sXcQYVYDk3aeN",
     "start_utc": "2026-12-13T18:23Z",
@@ -34005,62 +34090,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbBcM9yn96ApvQBwke",
-    "start_utc": "2026-12-10T20:42Z",
-    "end_utc": "2026-12-10T20:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ11 step checked (form-B posts fb-edg-1205b, fb-lf-1207b still unposted; nothing to measure). stopped: no-worthwhile-work; resume: monitor 11 Dec 00:44Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (project step PJ11 waiting, resume 11 Dec 15:00Z)",
-    "next": "no",
-    "wake_minutes": 212,
-    "next_due_utc": "2026-12-11T00:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.3,
-    "budget_used_hours_7d": 10.6,
-    "productive_min": 1,
-    "deliverables": [
-     "project:PJ11 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Queue 0 ready. Monitor not due (last 12:44Z, next 00:44Z). Make GSC read 2026-12-09T19:41Z already in scoreboard (no commit). PJ11 (only due item): both form-B posts still status ready, no ship time; recorded, resume 11 Dec 15:00Z. Other projects all wait on dated events: PJ03/PJ09 11 Dec 15:00Z, PJ05/PJ08 12 Dec, PJ02/PJ07 14 Dec, PJ14 sends 14-16 Dec, PJ01/PJ06 ~16 Dec Make read, PJ12 18 Dec, PJ13 supervisor IndexNow, PJ04 Jan 2027, PJ10 next Netlify read. Experiments: no read date reached (X02 11 Dec; the 20:41Z agency reply was answered by the supervising session and counts in X02's read). Lenses: none due. Frontier not due (0 open). Fallback resting to 12 Dec 01:46Z. Planner and sweeps…",
-    "resume_when": "Monitor 2026-12-11T00:44Z; package cut 2026-12-11T05:00Z; planner/sweeps 05:07Z; X02 read 11 Dec; PJ03/PJ09/PJ11 11 Dec 15:00Z; or a tour request, reply or merge",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T18:31Z",
+   "written_utc": "2026-12-13T18:56Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -58816,5 +58849,5 @@
    ]
   }
  },
- "next_discovery": "Next: strategy lab (lens assumptions, then operations from 19:42Z) and backlog discovery; ACQ-1000 review PR opens from 14 Dec 12:00Z; PJ22 follow-ups not before 17 Dec 15:10Z (section 4 used only if 104-0666 is live). Waiting on Joseph: decisions A and B in owner_review_needed."
+ "next_discovery": "Next: lens markets, then lens operations (19:42Z), project step 22:15Z, monitor 00:02Z. Waiting: PR #301 and #302 for the 14 Dec package; ACQ-890 and ACQ-914 on source-host decisions."
 }
