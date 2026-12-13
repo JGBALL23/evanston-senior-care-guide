@@ -27287,7 +27287,7 @@
      "id": "SC7",
      "name": "Closure watch",
      "question": "Is a nursing home, assisted living, memory care or supportive living setting within about 10 miles of Evanston closing, closing a unit, or changing hands with resident moves?",
-     "evidence": "Method in ops/research/closure-watch-2026-12-13.md: local news pass (sub-agent) and the newest CMS Skilled Nursing Facility Change of Ownership file joined to Care Compare by CCN.",
+     "evidence": "Method in ops/research/closure-watch-2026-12-13.md: local news pass (sub-agent) and python3 -I ops/research/closure_watch.py --since <last file date> (CMS SNF change-of-ownership joined to Care Compare by CCN).",
      "interval_days": 14,
      "last_run_utc": "2026-12-13T22:01Z",
      "next_due_utc": "2026-12-27T22:01Z",
@@ -27473,7 +27473,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBsnP9nh62VzUhFqH",
-   "utc": "2026-12-13T22:02Z",
+   "utc": "2026-12-13T22:05Z",
    "since_utc": "2026-12-13T21:57Z",
    "stock_ready_start": 265,
    "current": {
