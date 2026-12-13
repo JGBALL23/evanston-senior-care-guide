@@ -25488,14 +25488,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-   "utc": "2026-12-13T04:53Z",
+   "utc": "2026-12-13T04:59Z",
    "since_utc": "2026-12-13T04:42Z",
    "stock_ready_start": 246,
    "time_s": {
-    "stock: nothing found": 291,
+    "stock: nothing found": 649,
     "stock": 373
    },
-   "mark_utc": "2026-12-13T04:53:04Z",
+   "mark_utc": "2026-12-13T04:59:02Z",
    "stock_ready_last": 247,
    "deliverables": [
     "stock:financial and tax +1 (ready 247 of 250)"
@@ -53216,6 +53216,33 @@
      "empty": true,
      "ready": 247,
      "note": "13 Dec screen: Endeavor (5 hospitals), Northwestern Medicine geriatrics and memory, Ascension Saint Francis, Weiss, Advocate Lutheran General, Shirley Ryan: no role mailbox for social work or case management (phone only or individual staff); Mesulam office is on northwestern.edu, already written to"
+    },
+    {
+     "utc": "2026-12-13T04:59Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "class": "condo / co-op management",
+     "added": 0,
+     "empty": true,
+     "ready": 247,
+     "note": "13 Dec screen of lakefront and North Shore condo/co-op associations: ~20 searches, ~30 building domains; association sites are login-only portals, deactivated, or absent; none printed a role address with resident resources"
+    },
+    {
+     "utc": "2026-12-13T04:59Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "class": "park district",
+     "added": 0,
+     "empty": true,
+     "ready": 247,
+     "note": "13 Dec screen of park districts and recreation departments, Evanston to Highland Park and the far North Side: Skokie and Evanston already in the stock or written to, Highland Park on record; Park Ridge form only; Wilmette, Winnetka, Deerfield, Lincolnwood, Glencoe, Niles no programme address; North…"
+    },
+    {
+     "utc": "2026-12-13T04:59Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "class": "senior apartments and resident services",
+     "added": 0,
+     "empty": true,
+     "ready": 247,
+     "note": "13 Dec screen of independent senior apartment buildings near Evanston: Heiwa Terrace's domain has no MX; four Evergreen-managed buildings print only leasing mailboxes with no service text (no fit); CJE, Senior Lifestyle and CCRCs out; the rest phone only"
     }
    ],
    "rest_max_hours": 3,
@@ -53231,9 +53258,9 @@
     "2027-01-01"
    ],
    "target_was": "150 items in all until 2026-12-12T04:39Z; since then every one of the next five sending days is filled to 50 (helper v4.9.2)",
-   "rest_until_utc": "2026-12-12T18:03Z",
-   "rest_set_utc": "2026-12-12T15:03Z",
-   "rest_reason": "three classes in a row gave nothing on 12 Dec (cse_014eaiScHoSKKwGoJ3RSdEg4): funeral home (pool contacted or out of area), library and park district (no address, unreachable or 403), employer benefits desk (school districts 403; listed in walled-sites.md)",
+   "rest_until_utc": "2026-12-13T07:59Z",
+   "rest_set_utc": "2026-12-13T04:59Z",
+   "rest_reason": "13 Dec 05:05Z: condo / co-op management, park district and senior apartments and resident services gave nothing in a row (after newsletter (PTA), funeral home and hospital social work also gave nothing; financial and tax gave 1). The near-Evanston pool for these classes is used up at one email per organisation.",
    "class_recheck_days": 14,
    "screened": {
     "5c614ad549b895ad": {
@@ -53690,6 +53717,16 @@
      "v": "no fit",
      "c": "financial and tax",
      "utc": "2026-12-13"
+    },
+    "cfdde5678334467f": {
+     "v": "no route",
+     "c": "senior apartments and resident services",
+     "utc": "2026-12-13"
+    },
+    "c64f5c8380cbe749": {
+     "v": "no fit",
+     "c": "senior apartments and resident services",
+     "utc": "2026-12-13"
     }
    },
    "classes": {
@@ -53746,6 +53783,24 @@
      "used_up_utc": "2026-12-13T04:53Z",
      "tries": 1,
      "note": "13 Dec screen: Endeavor (5 hospitals), Northwestern Medicine geriatrics and memory, Ascension Saint Francis, Weiss, Advocate Lutheran General, Shirley Ryan: no role mailbox for social work or case management (phone only or individual staff…"
+    },
+    "condo-co-op-management": {
+     "class": "condo / co-op management",
+     "used_up_utc": "2026-12-13T04:59Z",
+     "tries": 1,
+     "note": "13 Dec screen of lakefront and North Shore condo/co-op associations: ~20 searches, ~30 building domains; association sites are login-only portals, deactivated, or absent; none printed a role address with resident resources"
+    },
+    "park-district": {
+     "class": "park district",
+     "used_up_utc": "2026-12-13T04:59Z",
+     "tries": 1,
+     "note": "13 Dec screen of park districts and recreation departments, Evanston to Highland Park and the far North Side: Skokie and Evanston already in the stock or written to, Highland Park on record; Park Ridge form only; Wilmette, Winnetka, Deerfi…"
+    },
+    "senior-apartments-and-resident-services": {
+     "class": "senior apartments and resident services",
+     "used_up_utc": "2026-12-13T04:59Z",
+     "tries": 1,
+     "note": "13 Dec screen of independent senior apartment buildings near Evanston: Heiwa Terrace's domain has no MX; four Evergreen-managed buildings print only leasing mailboxes with no service text (no fit); CJE, Senior Lifestyle and CCRCs out; the …"
     }
    }
   },
