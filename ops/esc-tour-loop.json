@@ -24811,6 +24811,45 @@
    },
    "done_utc": "2026-12-13T06:55Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-938",
+   "task": "Accuracy audit of the live guide nursing-homes-evanston (never audited; local decision page for rehab and nursing-home choices in Evanston): quotation checker, then the review rules including scope, against its sources as they read today; packet at ops/reviews/live/nursing-homes-evanston.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:nursing-homes-evanston",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "evidence": "Main 73bdb95: the guide has no packet under ops/reviews/live (one of 26 live guides never audited); it carries dated Medicare figures (2026 and 2027) and local ombudsman contacts that change; read 13 Dec 2026",
+   "expected_tour_acquisition_value": "a family choosing rehab or a nursing home in Evanston acts on correct costs and contacts; a wrong figure on a local decision page loses trust at the step before a tour",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/nursing-homes-evanston.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-13T07:07Z",
+   "result": "Audit of live guide nursing-homes-evanston at main 73bdb95 against its 8 cited pages as read 13 Dec 2026 (Medicare.gov SNF care, Skilled Nursing Facilities, Long-term care, Care Compare; IDPH Nursing Homes and Selecting a nursing home; Department on Aging regional ombudsman list; City of Evanston Ombudsman Unit). Quotation checker 1/1 FOUND, 0 unreadable. 18 claims scope-checked (2026 and 2027 SNF figures, Original Medicare vs Medicare Advantage scope, 3-day rule and its exceptions, IDPH Medicaid/Medicare statements, hotline, City ombudsman contacts, meeting): all same scope, 0 defects, 0 corrections. Verdict: holds. Also confirmed today that the City ombudsman page still carries the hotline sentence (ACQ-912 dropped correctly).",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care",
+    "https://www.medicare.gov/providers-services/original-medicare/skilled-nursing",
+    "https://www.medicare.gov/coverage/long-term-care",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/selection.html",
+    "https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html",
+    "https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php"
+   ],
+   "lesson": "Guides carrying next-year Medicare figures in brackets stay correct across the 1 Jan change only until Medicare.gov drops the 2026 figures; re-audit such pages in early January.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/nursing-homes-evanston.md"
+   },
+   "done_utc": "2026-12-13T07:07Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -24821,7 +24860,7 @@
   "picked": "none",
   "why": "Worked: search-console sweep (+0); local-seo lab look found nothing unowned to build; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-936 done 2026-12-13T06:55Z: A third independent reader (fresh agent in this session) checked commit 3be84f2 on PR #286: the only change, the pa_104_0191 source label, matches the Public A…",
+ "last_verified_action": "ACQ-938 done 2026-12-13T07:07Z: Audit of live guide nursing-homes-evanston at main 73bdb95 against its 8 cited pages as read 13 Dec 2026 (Medicare.gov SNF care, Skilled Nursing Facilities, Lo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25837,9 +25876,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmW345GSNVZd5MMty",
-   "utc": "2026-12-13T07:03Z",
+   "utc": "2026-12-13T07:07Z",
    "since_utc": "2026-12-13T07:03Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "productive_min": 0,
+   "deliverables": [
+    "audit:ops/reviews/live/nursing-homes-evanston.md"
+   ],
+   "time_s": {
+    "tasks": 256,
+    "discovery": 1
+   },
+   "mark_utc": "2026-12-13T07:07:17Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32584,6 +32632,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-13T07:07Z",
+     "run": "cse_014eaiSbmW345GSNVZd5MMty",
+     "key": "quality-audit-nursing-homes-evanston",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Live guides never audited listed from ops/reviews/live against main's slugs (26 of 90). Chose nursing-homes-evanston (local decision page, dated Medicare figures, local contacts). Its 8 cited pages read 13 Dec 2026; audit ACQ-938 done, verdict holds, 0 corrections."
+    },
+    {
      "utc": "2026-12-13T06:30Z",
      "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
      "key": "needs-assisted-living-what-is-included",
@@ -34207,17 +34265,6 @@
      "added": 0,
      "result": "4 Dec 2026: aleydasolis.com home and local SEO page answered 403 (curl and web fetch); learningseo.io Specialize > Local SEO read: her own item is a video (Crawling Mondays), the written guides are others' (Moz, Ahrefs, BrightLocal, Backlinko), already covered by F731, F593, F763; one web search found no written check…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:56Z",
-     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-     "key": "frontier-f806",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 4 Dec 2026: ilmason.org locator (script, unreadable); Bisnow Chicago 16 Mar 2022 (Evanston Masonic temple 1453 Maple sold for apartments; Wilmette temple 1010 Central converted); Patch Wilmette 2011 lodge centennial; one web search for Elks/K of C councils in Evanston, Wilmette, Skokie (only historic items). No c…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
