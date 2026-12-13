@@ -103,8 +103,7 @@
 
   function renderResource(r, data) {
     const isOpen = r.tag === data.tags.open;
-    const tag = '<span class="paynav__tag paynav__tag--' + (isOpen ? "open" : "lines") + '">' + esc(r.tag) +
-      (isOpen ? "" : ": the lines are shown") + '</span>';
+    const tag = '<span class="paynav__tag paynav__tag--' + (isOpen ? "open" : "lines") + '">' + esc(r.tag) + '</span>';
     const local = r.local ? '<p class="paynav__local">' + esc(r.local) + '</p>' : "";
     const parts = PART_LABELS.map(([k, label]) => {
       const text = k === "fit" ? r.fit : r.parts[k];
@@ -154,7 +153,7 @@
       '<h3 class="paynav__question" tabindex="-1">' + esc(plan.headline) + '</h3>' +
       (plan.context ? '<p class="paynav__context">' + esc(plan.context) + '</p>' : '') +
       '<section class="paynav__block" data-block="calls"><h4>Start with a free call</h4><ol class="paynav__calls">' + calls + '</ol>' +
-      '<p class="paynav__fine">A full benefits check on that call can also find help with other costs, such as property tax, transport, utilities and food.</p></section>' +
+      '</section>' +
       sheet +
       '<section class="paynav__block" data-block="options"><h4 class="paynav__options-h">Your options, and the call that opens each</h4>' + groups + '</section>' +
       also + together + cautions + wnp + aside +

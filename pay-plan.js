@@ -81,7 +81,7 @@
     nursing: { key: "nh_semi", text: "A nursing home in Illinois: a median of {F:nh_semi} a month for a shared room (CareScout Cost of Care Survey, 2025)." },
     home: { key: "inhome_hourly", text: "Help at home in Illinois: a median of {F:inhome_hourly} an hour (CareScout Cost of Care Survey, 2025)." },
     adult_day: { key: "adult_day_daily", text: "Adult day in Illinois: a median of {F:adult_day_daily} a day (CareScout Cost of Care Survey, 2025)." },
-    rehab: { key: "snf_coins", text: "Rehabilitation in a skilled nursing facility under Original Medicare in 2026: $0 a day for days 1 to 20 after the Part A deductible, then {F:snf_coins} a day." }
+    rehab: { key: "snf_coins", text: "Rehabilitation in a skilled nursing facility under Original Medicare in 2026: $0 a day for days 1 to 20 after the Part A deductible, then {F:snf_coins} a day for days 21 to 100; from day 101, all costs." }
   };
 
   function buildPlan(data, F, answers) {

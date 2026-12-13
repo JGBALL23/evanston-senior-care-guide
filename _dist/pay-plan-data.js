@@ -247,8 +247,8 @@
         what: "Medicare Part A covers a short stay in a skilled nursing facility for rehabilitation after a qualifying hospital stay. It does not cover long-term custodial care.",
         helps: "Under Original Medicare it pays for the rehabilitation stay: $0 a day for the first 20 days after the Part A deductible, and in part after that; a Medicare Advantage plan may charge copayments in the first 20 days.",
         worth: "Under Original Medicare in 2026: {F:partA_deductible} deductible ({F:partA_deductible_2027} in 2027), then $0 a day for days 1 to 20 and {F:snf_coins} a day ({F:snf_coins_2027} in 2027) for days 21 to 100; from day 101, all costs.",
-        qualifies: "The person must need daily skilled care, and Part A limits coverage to 100 days in each benefit period. Under Original Medicare the deductible is not charged again if it was already paid for a hospital stay in the same benefit period, and time under observation or in the emergency room before admission does not count toward the 3-day hospital stay. A Medicare Advantage plan may charge copayments in the first 20 days: ask the plan. When coverage is ending, there is a fast appeal with a noon deadline.",
-        start: "Ask the hospital's discharge planner what Medicare may pay for after discharge and for how long. If you are told coverage is ending and you disagree, follow the fast-appeal steps on the notice straight away. If the noon deadline is missed: with Original Medicare, the BFCC-QIO can still review the case under different rules and time frames; in a Medicare Advantage or other Medicare health plan, ask the plan for a fast reconsideration."
+        qualifies: "The person must need daily skilled care, and Part A limits coverage to 100 days in each benefit period. Under Original Medicare the deductible is not charged again if it was already paid for a hospital stay in the same benefit period, and time under observation or in the emergency room before admission does not count toward the 3-day hospital stay. Medicare.gov adds that Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay: ask the plan. A Medicare Advantage plan may charge copayments in the first 20 days: ask the plan. When coverage is ending, there is a fast appeal with a noon deadline.",
+        start: "Ask the hospital's discharge planner what Medicare may pay for after discharge and for how long. If you are told coverage is ending and you disagree, follow the fast-appeal steps on the notice straight away. If the noon deadline is missed in a Medicare Advantage or other Medicare health plan, ask the plan for a fast reconsideration; Medicare.gov does not say what applies after a missed deadline with Original Medicare, so ask the discharge planner or a SHIP counselor."
       },
       guide_figures: ["$0"],
       guide: "/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
@@ -354,7 +354,7 @@
         what: "Illinois Medicaid pays for long-term nursing home care for people who qualify, and protects part of the couple's savings and income for a husband or wife who stays at home.",
         helps: "Medicaid pays the nursing home; the husband or wife at home may keep resources and an income allowance up to the State's standards.",
         worth: "2026 standards: the Community Spouse Resource Allowance is {F:csra_2026}, and the Community Spouse Maintenance Needs Allowance is {F:csmna_2026} a month (a husband or wife with income of their own receives the difference, not the full amount). The standards change each year, but in HFS's words \"The CSRA determination only occurs once.\"",
-        qualifies: "Medicaid has income and savings limits: for savings, HFS's rule for people who are aged, blind or disabled leaves $17,500 uncounted for a single person or married couple, beside the protections above for a husband or wife at home. There is also a look-back at transfers. After death the State may claim against an estate for what it paid, with automatic protections (for example while a husband or wife is alive). Speak to the free legal help before moving any money or property.",
+        qualifies: "Medicaid has income and savings limits: for savings, HFS's rule for people who are aged, blind or disabled leaves $17,500 uncounted for a single person or married couple; the guide's source does not say how this works together with the protections above for a husband or wife at home, so ask the DHS caseworker. There is also a look-back at transfers. After death the State may claim against an estate for what it paid, with automatic protections (for example while a husband or wife is alive). Speak to the free legal help before moving any money or property.",
         start: "Ask the Senior HelpLine for the legal aid service in your area, and ask how the protections for a husband or wife at home work before applying."
       },
       guide_figures: ["$17,500"],
@@ -369,7 +369,7 @@
         what: "Illinois Medicaid pays for long-term nursing home care for people who qualify. Eligibility usually begins with the month of application and can reach back up to three months before it (two months from 1 January 2027).",
         helps: "Medicaid pays the nursing home; the resident contributes their income minus a personal needs allowance.",
         worth: "No reliable figure: what the resident contributes depends on their income.",
-        qualifies: "Medicaid has income and savings limits, which the DHS caseworker or the Senior HelpLine can give for the current year, and a look-back at transfers; the State may claim against an estate after death. Ask the nursing home whether it accepts Medicaid and how it handles a resident whose application is pending.",
+        qualifies: "Medicaid has income and savings limits, which the DHS caseworker can give for the current year (for savings, HFS's rule for people who are aged, blind or disabled leaves $17,500 uncounted for a single person), and a look-back at transfers; the State may claim against an estate after death. Ask the nursing home whether it accepts Medicaid and how it handles a resident whose application is pending.",
         start: "Ask the nursing home's business office whether it is certified for Medicaid and how residents apply; the Senior HelpLine can explain the application."
       },
       guide_figures: [],
@@ -438,7 +438,7 @@
     },
     {
       id: "hospice", group: "pays", rank: 9, tag: "open", door: "helpline",
-      show: { care: ["memory", "nursing"], has: ["medicare", "ma_plan", "unsure"] },
+      show: { care: ["memory", "nursing", "assisted", "home"], has: ["medicare", "ma_plan", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
         what: "Medicare's hospice benefit, for someone whose doctor certifies a terminal illness, can be given where the person lives, including assisted living and a nursing home.",

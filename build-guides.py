@@ -20322,8 +20322,11 @@ def write_pay_plan_figures():
     Only the keys the data module names, and only string values. Added 13
     Dec 2026 with the rebuilt payment tool (brief version 2)."""
     import json
+    # Every key named in the data module AND in the builder (its cost
+    # context lines): a key missing here makes the plan fail to build.
     keys = sorted(set(re.findall(r"\{F:([A-Za-z0-9_]+)\}",
-                                 io.open("pay-plan-data.js", encoding="utf-8").read())))
+                                 io.open("pay-plan-data.js", encoding="utf-8").read() +
+                                 io.open("pay-plan.js", encoding="utf-8").read())))
     figs = dict((k, F[k]) for k in keys if isinstance(F.get(k), str))
     text = ("/* Written by build-guides.py from its F block. Do not edit. */\n"
             "(function (root) {\n  \"use strict\";\n  const F = Object.freeze(" +

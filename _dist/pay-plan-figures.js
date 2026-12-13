@@ -16,6 +16,7 @@
     "hospice_rx_copay": "$5",
     "hospice_zero": "$0",
     "inhome_hourly": "$36",
+    "nh_semi": "$8,304",
     "partA_deductible": "$1,736",
     "partA_deductible_2027": "$1,776",
     "pna": "$120",

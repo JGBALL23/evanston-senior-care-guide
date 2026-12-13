@@ -41,7 +41,7 @@ const fBlock = py.slice(py.indexOf("\nF = {"), py.indexOf("\n}", py.indexOf("\nF
 const F = {};
 for (const m of fBlock.matchAll(/^\s+"([A-Za-z0-9_]+)":\s*"([^"]+)"/gm)) F[m[1]] = m[2];
 for (const k of Object.keys(FIGS)) ok(FIGS[k] === F[k], "pay-plan-figures.js " + k + " equals F");
-const used = new Set([...read("pay-plan-data.js").matchAll(/\{F:([A-Za-z0-9_]+)\}/g)].map((m) => m[1]).filter((k) => k in F));
+const used = new Set([...(read("pay-plan-data.js") + read("pay-plan.js")).matchAll(/\{F:([A-Za-z0-9_]+)\}/g)].map((m) => m[1]).filter((k) => k in F));
 for (const k of used) ok(k in FIGS, "figures file carries " + k);
 for (const f of ["pay-plan-data.js", "pay-plan.js", "pay-plan-figures.js", "paying-nav.js"])
   ok(fs.existsSync(path.join(ROOT, "_dist", f)) && read(f) === read(path.join("_dist", f)), "_dist/" + f + " is the same as the root copy");
@@ -101,7 +101,10 @@ const hrefs = new Set();
 for (const care of choice("care")) for (const married of choice("married")) for (const service of choice("service")) for (const has of subsets) {
   const ans = { care, married, service, has };
   const tag = JSON.stringify(ans);
-  const plan = buildPlan(DATA, F, ans);
+  /* Built with the figures file the browser gets, not with F itself, so
+     a key the build leaves out fails here as it would for a visitor. */
+  let plan;
+  try { plan = buildPlan(DATA, FIGS, ans); } catch (e) { ok(false, "plan builds with pay-plan-figures.js " + tag + ": " + e.message); continue; }
   const html = NAV.renderPlan(DATA, plan);
   combos++;
   const text = strip(html);
@@ -137,7 +140,7 @@ for (const h of hrefs) {
 }
 
 /* 3. The families, rendered (brief, "The families"). */
-const famHtml = (ans) => NAV.renderPlan(DATA, buildPlan(DATA, F, ans));
+const famHtml = (ans) => NAV.renderPlan(DATA, buildPlan(DATA, FIGS, ans));
 const fam = (ans) => strip(famHtml(ans));
 const A = fam({ care: "assisted", married: "single", service: "no", has: ["medicare"] });
 ok(/Supportive Living/.test(A) && /Medicare Savings Program/.test(A) && /Extra Help/.test(A), "family A sees Supportive Living, the Medicare Savings Program and Extra Help");

@@ -160,9 +160,12 @@ to (read in this branch's _dist on 13 Dec 2026, built from main's text) or on th
 - medicare_snf.qualifies (R1): guide rehab-hospital-or-nursing-home-rehab-medicare: the deductible "is not charged again
   if your parent already paid it for a hospital stay in the same benefit period"; "Time spent under observation or in
   the emergency room before admission does not count".
-- medicare_snf.start (R2): guide medicare-fast-appeal-hospital-rehab-discharge, Medicare.gov: "If you miss the deadline
-  for a fast appeal, you can still ask the BFCC-QIO to review your case, but different rules and time frames apply";
-  in a Medicare health plan "you can request a fast reconsideration from your plan".
+- medicare_snf.start (R2, as corrected in reader round 3): Medicare.gov Fast appeals, "In other settings:" (the SNF
+  noon deadline): "If you miss the deadline for requesting a fast appeal from the BFCC-QIO, you can request a fast
+  reconsideration from your plan, but services will only be covered if there's a decision issued in your favor." The
+  late BFCC-QIO review sentence stands under "In a hospital:" only, so it is not used for a skilled nursing facility;
+  for Original Medicare after a missed SNF deadline the page says nothing, and the row sends the family to the discharge
+  planner or SHIP. Medicare.gov SNF: "Medicare Advantage Plans may also waive the 3-day minimum inpatient hospital stay."
 - also.ess (family finding 6): the first step for a family not yet in the Community Care Program is the Senior HelpLine
   and its Care Coordination Unit (the door already sourced for the CCP assessment); the CSFA page names the Care
   Coordination Units as the route.
@@ -175,3 +178,14 @@ guide first. R12 (Tax-Aide at the Evanston Public Library, simple returns only) 
 carries. The legal door: no official page read prints a direct legal-aid number for suburban Cook; the Department's
 page routes through the Area Agency on Aging, as the door already says. Adult day and help-at-home fit rules: not added
 (no sentence of levels-of-senior-care-explained was applied in this round).
+
+## Reader round 3 fixes (13 Dec 2026)
+
+All findings of round 3 fixed together: the SNF late-appeal sentence limited to what Medicare.gov says for other
+settings; the $17,500 disregard no longer said to sit "beside" the spouse protections (the guide's source does not say
+how they combine: ask the DHS caseworker); medicaid_nh_single names only the DHS caseworker for the current limits and
+gives the $17,500 disregard from illinois-medicaid-long-term-care; pay-plan-figures.js now carries the keys named in
+pay-plan.js too (nh_semi was missing and a nursing-home plan failed to build), and the screen test builds every plan from
+that file; the tag text is printed as TAGS has it (C20); the unsourced benefits-check line under the calls is removed
+(C19); the rehab cost line says days 21 to 100 and from day 101 all costs; hospice is shown again for assisted living and
+help at home (the row says it can be given there); the Medicare Advantage 3-day waiver is added (R1).
