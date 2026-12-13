@@ -27418,9 +27418,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbggaF9rEHEECCt4eW",
-   "utc": "2026-12-13T18:31Z",
+   "utc": "2026-12-13T18:39Z",
    "since_utc": "2026-12-13T18:31Z",
-   "stock_ready_start": 269
+   "stock_ready_start": 269,
+   "deliverables": [
+    "project:PJ05 measure",
+    "lab:conversion built step:PJ05, pr:301"
+   ],
+   "time_s": {
+    "projects": 488,
+    "lab": 0
+   },
+   "mark_utc": "2026-12-13T18:39:08Z",
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34345,9 +34355,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     283
+     283,
+     301
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
@@ -53959,7 +53970,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "Per-tag tour-path steps for hol-lf-1213, fb-wil-1208, fb-wnk-1213 and the 18-22 Dec posts (cloud.json metrics.per_tag)",
+    "next_step": "Read g-slp, g-complaint, g-fidesnp, g-lookback starts in metrics.per_tag about 28 Dec, after #301 is live",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -53983,10 +53994,16 @@
       "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
       "result": "Funnel 26 Nov-11 Dec 2026 (cloud.json scoreboard.daily, Chicago dates, 16 days): 40 genuine visitors (facebook 19, other 12, referral 5, search 4); checklist opens 2; assessment starts 4; tour-form views 4; tour requests 0. Arrival is the only step past 30. Per assumption 5's reading (11 Dec), all 4 assessment starts and the genuine tour-form views came from direct home-page, partner-tag or in-app arrivals, none from a guide landing or a link-post visitor. Hypothesis for the first step with 30: a visitor who lands on a guide from a town-group link post leaves from that guide; the guide's next step (bridge line to the six questions) is not what a link-post reader wants on arrival. Not yet acted: guide landings from link posts number about 30 only across many different guides, so no single page has 30; the next read adds the hol- and fb- posts of 13-22 Dec (PJ15, PJ11), each read by tag.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T18:39Z",
+      "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+      "result": "Conversion-lens sprint 13 Dec: phone walk found four near-page-one guides with their first next step 2.3-5.0 screens down; built PR #301 (ANSWER_NEXT line, tags g-slp, g-complaint, g-fidesnp, g-lookback).",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-23T15:00Z",
-    "updated_utc": "2026-12-12T06:11Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-13T18:39Z"
    },
    {
     "priority": 2,
@@ -55193,10 +55210,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-13T16:01Z",
-     "run": "cse_014eaiSawBS65DqZZsAqBxon",
+     "last_utc": "2026-12-13T18:39Z",
+     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
      "project": null,
-     "result": "Conversion lens (beyond cadence: its evidence unchanged since its last read, so not re-read). This sprint's lab time went to the supervising session's priority-1 project PJ30 (pages near page one), which lifts pages families already find: built review PR #297 (estate recovery page answers its query in title, description and first sentence; two true inbound links; reader-verified after one reopened sentence). Also put the verified dementia-evenings guide in front of families via publish batch #298. The conversion lens itself (walk from the commonest landings to the tour form) was not walked th…",
+     "result": "Lens conversion, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Walked today, outside this repository, the live site on an iPhone 13 profile and a 1366px laptop (own beacons blocked): the home page, the estate-recovery guide (the one genuine search landing of 12-13 Dec), the Medicaid long-term-care guide, then the four guides nearest Google's first page in the Make read of 9 Dec that have no named next step under the short answer. Found: supportive living (position 9.5) first next step at 5.0 screens, care-facility complaint (11.4) at 2.3, FIDE-SNP (19.5, 200 impressions) at…",
      "marker": null
     },
     "competitors": {
@@ -55263,6 +55280,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T18:39Z",
+     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ05",
+      "pr:301"
+     ],
+     "beyond_cadence": true,
+     "minutes": 7,
+     "result": "Lens conversion, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Walked today, outside this repository, the live site on an iPhone 13 profile and a 1366px laptop (own beacons blocked): the home page, the estate-recovery guide (the one genuine search landing of 12-13 Dec), the Medicaid long-term-care guide, then the four guides nearest Google's first page in the Make read of 9 Dec that have no named next step under the short answer. Found: supportive living (position 9.5) first next step at 5.0 screens, care-facility complaint (11.4) at 2.3, FIDE-SNP (19.5, 200 impressions) at 3.2, look-back (20.8) at 3.3; the eight ACQ-445 guides carry it at about 1.5. BUILT: PR #301, the same ANSWER_NEXT line with tags g-slp, g-complaint, g-fidesnp, g-lookback (no new fact, no form, consent or Westminster Place change); all suites pass, tests changed none. Number moved: assessment starts (today 0 from these pages), read via per_tag about 28 Dec; stop rule at the 4 Jan read. Not built: a tour ask on the Medicaid guides (how Westminster Place is presented, not mine to propose)."
+    },
     {
      "utc": "2026-12-13T18:26Z",
      "run": "cse_014eaiSdMB7sXcQYVYDk3aeN",
@@ -56039,16 +56070,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens channels, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens open-field, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56173,7 +56194,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T18:26Z",
+    "last_utc": "2026-12-13T18:39Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
