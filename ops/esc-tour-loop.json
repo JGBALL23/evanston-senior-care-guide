@@ -26714,20 +26714,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewc68YdrJqLkkqhj9",
-   "utc": "2026-12-13T11:09Z",
+   "utc": "2026-12-13T11:11Z",
    "since_utc": "2026-12-13T10:59Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "ACQ-974",
-    "since_utc": "2026-12-13T11:05Z"
-   },
    "deliverables": [
-    "lab:search-demand built pr:294, task:ACQ-974"
+    "lab:search-demand built pr:294, task:ACQ-974",
+    "lab:assumptions built packet:ops/quotecheck.py, packet:ops/improve/LOG.md"
    ],
    "time_s": {
-    "lab": 654
+    "lab": 742
    },
-   "mark_utc": "2026-12-13T11:09:54Z"
+   "mark_utc": "2026-12-13T11:11:22Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -53920,10 +53918,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-13T06:06Z",
-     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
+     "last_utc": "2026-12-13T11:11Z",
+     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
      "project": null,
-     "result": "Lens assumptions, 13 Dec 2026, beyond cadence (the assumptions list was not re-read as evidence; GROWTH-LOOP.md read for its limits and idea bank). Assumption taken: 10 'Winter is a quiet time', in a form no record had tested: that nothing changes for families on 1 January. What would show it false: Illinois laws in force from 1 January 2027 that change what a family near Evanston is told when choosing or leaving assisted living. Looked today, outside this repository: a results page for new Illinois laws of 1 January 2027 on seniors, assisted living and nursing homes; ILGA Public Act 104-0509…",
+     "result": "Lens assumptions, 13 Dec 2026. Taken: a new assumption no list held, \"official statute pages cannot be read from a worker session\", because its failure changes the most work: statute-based answers (assisted living act, Medicaid, the 2027 laws) are the site's best-ranking kind, and every review of them needed a hand fetch. What would show it false: a session reading 15 ILCS 305/34 today. Looked: ilga.gov answered through ops/certs (ACQ-366, done about 1 Dec); check-citations.sh already used ftp.ilga.gov; ops/quotecheck.py did not, and the calendar lens parked the POLST registry update today be…",
      "marker": null
     },
     "operations": {
@@ -53934,6 +53932,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T11:11Z",
+     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/quotecheck.py",
+      "packet:ops/improve/LOG.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens assumptions, 13 Dec 2026. Taken: a new assumption no list held, \"official statute pages cannot be read from a worker session\", because its failure changes the most work: statute-based answers (assisted living act, Medicaid, the 2027 laws) are the site's best-ranking kind, and every review of them needed a hand fetch. What would show it false: a session reading 15 ILCS 305/34 today. Looked: ilga.gov answered through ops/certs (ACQ-366, done about 1 Dec); check-citations.sh already used ftp.ilga.gov; ops/quotecheck.py did not, and the calendar lens parked the POLST registry update today because ilga \"refuses connections\". Decision: drop the assumption. Built: ops/quotecheck.py now maps ilga.gov to ftp.ilga.gov and adds the verified intermediate (13/13 FOUND on the advance directive guide, 12/13 before); the new assumption 15 is in GROWTH-LOOP.md with its result; ops/improve/LOG.md records the change and the stray .ilga-bundle.pem lesson. What changes from tomorrow: readers and audits of statute guides get every ILGA quotation checked by the tool; no item may be parked as \"ilga unreachable\" again. Searched the loop file for other items parked on an ilga refusal: none open besides the registry moment (now PR #294)."
+    },
     {
      "utc": "2026-12-13T11:09Z",
      "run": "cse_014eaiSewc68YdrJqLkkqhj9",
@@ -54669,16 +54681,6 @@
      ],
      "beyond_cadence": true,
      "result": "Lens conversion, 12 Dec 2026, beyond cadence: left the lens for a better step on a live strategy (said so). Conversion candidates checked first: the tour path was walked on 3 Dec (nothing broken) and its changes wait for PJ05's 30-visitor rule; the nursing-home rights guide already states the right to information in a language the resident understands, so no live-page fix there. Built instead: PJ25 widened from 1 to 4 organisations (step:PJ25): three offer emails written 7 Dec to the same language-community organisations (em-1210s29, s30, s32) withdrawn and replaced by one question each (em-1215k02-k04, Tue 15 Dec), pages and addresses re-read today, Gmail clear, disclosure and similarity checks PASS (ops/proposals/pj-language-questions-2026-12-12.md, growth.json, NEXT.md). The number it moves: replies from people who interpret for families near Evanston, then visitors to the language page once live; read 22 Dec."
-    },
-    {
-     "utc": "2026-12-12T01:11Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens assumptions, 12 Dec 2026: empty sprint, nothing built. Beyond cadence, so built from what the lab knows: looked for an unbuilt idea-bank item or a named fix. Checked: idea 7 (caregiver groups) is already in outreach (em-1205c, em-1211d, em-1211g shipped; em-1214a ready); idea 10 is covered by PJ14 and the follow-up stock; idea 12 (the ask itself) was walked on 3 Dec (ops/research/tour-path-check and path-to-tour, nothing broken) and its changes wait for PJ05's 30-visitor rule; Niles Township and Skokie offices already contacted. The one named fix found, a template A (tour checklist) text for Rogers Park (NEXT.md), was not built: cloud.json metrics.per_tag reads 0 genuine visitors for fb-rp-1122 (that group's approved checklist post of 23 Nov) and fb-lkf-1129 (Lake Forest checklist post), so another checklist post there would be filler. Decision written where it acts: NEXT.md (Rogers Park stays off the plan until a hook that has brought visitors can be written to its sources rule) and two assumptions added to ops/GROWTH-LOOP.md (12: the checklist is the hook that brings families, shown weak; 13: language-help families reach us through English channels, tested by PJ25). Four numbers: 0 tour requests; no change expected from this sprint."
     }
    ],
    "lenses": [
@@ -54803,7 +54805,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T11:09Z",
+    "last_utc": "2026-12-13T11:11Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

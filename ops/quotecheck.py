@@ -146,12 +146,59 @@ def blocks_of(markup, _depth=0):
     return out
 
 
+def ilga_repo(url):
+    """13 Dec 2026 (ESCG worker): the same mapping check-citations.sh uses.
+    www.ilga.gov refuses automated clients; ILGA's public file repository
+    (ftp.ilga.gov, synchronized nightly) carries the same statute and Public
+    Act texts. Returns the repository address, or None."""
+    u = url.split("#")[0]
+    m = re.match(r"https?://(?:www\.)?ilga\.gov/Documents/legislation/ilcs/documents/((\d{4})(\d{4})[^/]*)\.htm$", u, re.I)
+    if m:
+        return "https://ftp.ilga.gov/ILCS/Ch%%20%s/Act%%20%s/%s.html" % (m.group(2), m.group(3), m.group(1))
+    m = re.match(r"https?://(?:www\.)?ilga\.gov/ftp/(.+)$", u, re.I)
+    if m:
+        return "https://ftp.ilga.gov/" + m.group(1)
+    m = re.match(r"https?://(?:www\.)?ilga\.gov/Legislation/PublicActs/View/((\d+)-\d+)$", u, re.I)
+    if m:
+        return "https://ftp.ilga.gov/Public%%20Acts/%s/%s.htm" % (m.group(2), m.group(1))
+    if re.match(r"https://ftp\.ilga\.gov/", u, re.I):
+        return u
+    return None
+
+
+def ilga_bundle(cache):
+    """The system CA file plus ILGA's missing intermediate (ops/certs), used
+    only after openssl proves the intermediate chains to a system root, as in
+    check-citations.sh. Kept in the cache directory, never in a site clone."""
+    inter = os.path.join(os.path.dirname(os.path.abspath(__file__)), "certs",
+                         "sectigo-public-server-authentication-ca-ov-r40.pem")
+    sys_ca = next((c for c in (os.environ.get("CURL_CA_BUNDLE"), os.environ.get("SSL_CERT_FILE"),
+                               "/etc/ssl/certs/ca-certificates.crt", "/etc/pki/tls/certs/ca-bundle.crt")
+                   if c and os.path.exists(c)), None)
+    if not (sys_ca and os.path.exists(inter) and shutil.which("openssl")):
+        return None
+    try:
+        ok = subprocess.run(["openssl", "verify", "-CAfile", sys_ca, inter], capture_output=True, timeout=30).returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        ok = False
+    if not ok:
+        return None
+    out = os.path.join(cache, "ilga-bundle.pem")
+    with open(out, "wb") as f:
+        f.write(open(sys_ca, "rb").read() + b"\n" + open(inter, "rb").read())
+    return out
+
+
 def fetch(url, cache):
     """Return (kind, text_or_blocks, note). kind: html | pdf | unreadable."""
     os.makedirs(cache, exist_ok=True)
     path = os.path.join(cache, hashlib.sha256(url.encode()).hexdigest()[:24])
     if not (os.path.exists(path) and os.path.getsize(path) > 0):
         cmd = ["curl", "-sS", "-L", "--compressed", "--max-time", "45", "-A", UA, "-o", path, "-w", "%{http_code}", url.split("#")[0]]
+        repo = ilga_repo(url)
+        if repo:
+            bundle = ilga_bundle(cache)
+            cmd = cmd[:-1] + (["--cacert", bundle] if bundle else []) + [repo]
         try:
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=70)
             code = (r.stdout or "").strip()[-3:]
