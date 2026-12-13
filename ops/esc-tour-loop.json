@@ -26390,6 +26390,28 @@
    },
    "done_utc": "2026-12-13T18:02Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1003",
+   "task": "Verify the addition to nursing-homes-evanston (where to apply, commit 0ab09eb on claude/nh-evanston-where-to-apply)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:nursing-homes-evanston:0ab09eb",
+   "priority": 1,
+   "evidence": "commit 0ab09eb, 13 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T18:45Z",
+   "result": "Reader checks of the where-to-apply addition to nursing-homes-evanston: reopened twice (Medicaid scope, ZIP 60203, read date; then the locator's Cook-only ZIP scope); every finding applied (c1bb8aa, 1d468aa); third reader wrote Corrections verified. Review PR #302 against main opened.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #302, ops/reviews/live/nursing-homes-evanston.md"
+   },
+   "done_utc": "2026-12-13T18:56Z",
+   "minutes": 12
   }
  ],
  "blocked": [],
@@ -26400,7 +26422,7 @@
   "picked": "-",
   "why": "Worked: lab partners built PJ31 (4 in-thread questions to warm answerers for 16 Dec); conversion sprint empty; stopped: context-full; resume: next session takes the lab"
  },
- "last_verified_action": "ACQ-1002 done 2026-12-13T18:02Z: Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666…",
+ "last_verified_action": "ACQ-1003 done 2026-12-13T18:56Z: Reader checks of the where-to-apply addition to nursing-homes-evanston: reopened twice (Medicaid scope, ZIP 60203, read date; then the locator's Cook-only ZIP …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27418,19 +27440,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbggaF9rEHEECCt4eW",
-   "utc": "2026-12-13T18:39Z",
+   "utc": "2026-12-13T18:56Z",
    "since_utc": "2026-12-13T18:31Z",
    "stock_ready_start": 269,
    "deliverables": [
     "project:PJ05 measure",
-    "lab:conversion built step:PJ05, pr:301"
+    "lab:conversion built step:PJ05, pr:301",
+    "verification:PR #302, ops/reviews/live/nursing-homes-evanston.md",
+    "lab:local-seo built pr:302, task:ACQ-1003"
    ],
    "time_s": {
     "projects": 488,
-    "lab": 0
+    "lab": 1,
+    "tasks": 1050
    },
-   "mark_utc": "2026-12-13T18:39:08Z",
-   "productive_min": 7
+   "mark_utc": "2026-12-13T18:56:39Z",
+   "productive_min": 19
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34321,9 +34346,10 @@
     "open_prs": [
      296,
      297,
-     300
+     300,
+     302
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -54002,7 +54028,7 @@
       "stage": "measure"
      }
     ],
-    "not_before_utc": null,
+    "not_before_utc": "2026-12-28T15:00Z",
     "updated_utc": "2026-12-13T18:39Z"
    },
    {
@@ -55238,10 +55264,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-13T16:30Z",
-     "run": "cse_014eaiSfCfhphfWA3pzJfmqU",
+     "last_utc": "2026-12-13T18:56Z",
+     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
      "project": null,
-     "result": "Lens local-seo, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I looked at today's first results pages outside the repository, through a sub-agent web search (unranked lists) of eight local decision queries: adult day care Evanston IL; respite care Evanston; memory care Skokie IL; assisted living Wilmette; senior home care Evanston cost; nursing home Medicaid Evanston; senior living Glenview IL; and the site's own name. Findings: none of the eight has an independent sourced explainer, and the site appears for none of them, including its own name in that tool. The weakest pag…",
+     "result": "Lens local-seo, 13 Dec 2026, second sprint today on this lens. It took the reopen step the 16:30Z sprint left: name, from an official source, the FCRC that serves Evanston for \"nursing home Medicaid Evanston\". Read today: the IDHS office locator (Cook County, Family Community Resource Center, ZIP 60201/60202/60203; all three list Lincolnwood, 7301 N Lincoln Ave, Suite 220, (224) 544-2601) and the HFS LTSS long-term care page (\"Applicants apply through the local DHS Family Community Resource Center (FCRC).\"). BUILT: PR #302, one paragraph on nursing-homes-evanston saying where to apply. It cit…",
      "marker": null
     },
     "retrospective": {
@@ -55280,6 +55306,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T18:56Z",
+     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:302",
+      "task:ACQ-1003"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens local-seo, 13 Dec 2026, second sprint today on this lens. It took the reopen step the 16:30Z sprint left: name, from an official source, the FCRC that serves Evanston for \"nursing home Medicaid Evanston\". Read today: the IDHS office locator (Cook County, Family Community Resource Center, ZIP 60201/60202/60203; all three list Lincolnwood, 7301 N Lincoln Ave, Suite 220, (224) 544-2601) and the HFS LTSS long-term care page (\"Applicants apply through the local DHS Family Community Resource Center (FCRC).\"). BUILT: PR #302, one paragraph on nursing-homes-evanston saying where to apply. It cites the locator on dhs.illinois.gov, a primary host. Independent readers: reopened twice, corrected, verified (ACQ-1003). Number moved: genuine local visitors from search (query \"nursing home Medicaid Evanston\"); read at the first Make Search Console read after it goes live; stop rule: none needed, a factual addition."
+    },
     {
      "utc": "2026-12-13T18:39Z",
      "run": "cse_014eaiSbggaF9rEHEECCt4eW",
@@ -56060,16 +56100,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens partners, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens channels, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56194,7 +56224,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T18:39Z",
+    "last_utc": "2026-12-13T18:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
