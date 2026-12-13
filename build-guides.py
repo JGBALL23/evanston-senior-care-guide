@@ -12699,6 +12699,135 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "talk-to-parent-about-assisted-living-illinois",
+        "bridge": ("How to raise the subject is a different question from what "
+                   "kind of help your parent actually needs, and it is easier to "
+                   "talk about the second once you have a rough answer to it."),
+        "reviewed": "2026-12-13",
+        "title": "How to Talk to a Parent About Assisted Living in Illinois",
+        "h1": "How to talk to your parent about assisted living: first steps Illinois already offers",
+        "desc": ("Raising assisted living with a parent in Illinois: start with "
+                 "what they want, let the free Senior HelpLine or the yearly "
+                 "Medicare Wellness visit open the subject, try help at home or "
+                 "adult day first, and make the first visit a meal, not a "
+                 "decision."),
+        "intent": "how to talk to parent about assisted living convince mom move senior living conversation Illinois",
+        "answer": ("Start with what your parent wants their days to look like, "
+                   "not with a place. Let someone outside the family look at the "
+                   "needs: the Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, says it can &ldquo;evaluate your needs and answer "
+                   "your questions&rdquo;, and Medicare&rsquo;s yearly "
+                   "&ldquo;Wellness&rdquo; visit is described by Medicare.gov as "
+                   "&ldquo;a conversation-based visit&rdquo;. If your parent wants to "
+                   "stay at home, help at home or adult day service may be the "
+                   "first step. When you do look at communities, check the licence "
+                   "together and make the first visit about a meal or an activity, "
+                   "with nothing to decide that day."),
+        "sources": srcs("idoa_helpline", "idoa_ccp", "medicare_awv",
+                        "idoa_caregiver", "idph_al_div"),
+        "body": [
+            ("Start with what your parent wants, not with a place", [
+                "<p>Most of what makes this conversation hard is that it can sound "
+                "like a verdict on your parent. It goes better as a question about "
+                "the life they want: where they want to spend their days, what has "
+                "become tiring or worrying, and what they would miss. Ask, listen, "
+                "and write down their own words. Those answers are what any later "
+                "choice, at home or elsewhere, has to serve.</p>",
+                "<p>Say what you have noticed plainly and without a list of "
+                "failures, and say why it matters to you. If you saw changes during "
+                "a visit, the guide to <a href=\"/guides/noticed-changes-in-parent-holiday-visit/\">"
+                "noticing changes in a parent over the holidays</a> covers what to "
+                "write down first. If brothers and sisters need to agree before "
+                "anyone talks to your parent, see <a href=\"/guides/family-meeting-parent-care-siblings-illinois/\">"
+                "holding a family meeting about a parent&rsquo;s care</a>.</p>",
+            ]),
+            ("Let someone outside the family look at the needs", [
+                "<p>A parent who will not hear it from a son or daughter may hear "
+                "it from someone neutral. The Illinois Department on Aging runs a "
+                "Senior HelpLine at 1-800-252-8966. Its page says: &ldquo;We can "
+                "help you locate services in your community, evaluate your needs "
+                "and answer your questions, connect you with local care "
+                "coordination services, and provide helpful information, "
+                "assistance, and literature.&rdquo; It gives its hours as "
+                "&ldquo;Monday through Friday, from 8:30 a.m. to 5:00 p.m.&rdquo;, "
+                "and says the HelpLine links &ldquo;individuals aged 60 and older "
+                "and their caregivers to local resources and support services in "
+                "their communities.&rdquo; Your parent can make the call, or you "
+                "can make it together.</p>",
+                "<p>The local care coordination services it mentions belong to the "
+                "Department&rsquo;s Community Care Program. In the Department&rsquo;s "
+                "words, its services &ldquo;are coordinated on a community level by "
+                "local organizations called Care Coordination Units (CCUs) that are "
+                "part of our Aging Network.&rdquo; The programme&rsquo;s page lists "
+                "who qualifies, including people &ldquo;60 years old or older&rdquo;, "
+                "&ldquo;Residents of Illinois&rdquo;, with &ldquo;non-exempt assets "
+                "of $17,500 or less&rdquo; and &ldquo;an assessed need for long-term "
+                "care&rdquo;. Whether or not your parent qualifies, the assessment "
+                "conversation gives the family a shared, outside view of what help "
+                "is needed.</p>",
+            ]),
+            ("The doctor&rsquo;s visit as a natural opening", [
+                "<p>If your parent has Medicare Part B, the yearly "
+                "&ldquo;Wellness&rdquo; visit is a calmer setting for the subject "
+                "than the kitchen table. Medicare.gov calls it &ldquo;a "
+                "conversation-based visit&rdquo; and says &ldquo;It isn&rsquo;t a "
+                "routine physical exam.&rdquo; During the visit the provider will "
+                "&ldquo;Perform a cognitive assessment to look for signs of "
+                "dementia, including Alzheimer&rsquo;s disease&rdquo; and will "
+                "&ldquo;Offer to talk with you about creating advance "
+                "directives.&rdquo;</p>",
+                "<p>Medicare.gov also says: &ldquo;If you have specific concerns "
+                "about your health, you should schedule a separate appointment to "
+                "discuss those, so your &ldquo;Wellness&rdquo; visit stays focused on "
+                "prevention.&rdquo; If what worries you is a specific change, ask "
+                "your parent whether you may come along to that separate "
+                "appointment.</p>",
+            ]),
+            ("If your parent wants to stay at home, start there", [
+                "<p>Many parents hear &ldquo;assisted living&rdquo; as the only "
+                "option on the table. It is not, and saying so can lower the "
+                "temperature. The Community Care Program&rsquo;s services "
+                "&ldquo;include comprehensive care coordination, adult day "
+                "services, in-home services, emergency home response services, and "
+                "automated medication dispenser service.&rdquo;</p>",
+                "<p>Adult day service can be a first step out of the house. The "
+                "Department describes it as &ldquo;designed especially for older "
+                "adults who want to remain in the community but who cannot be home "
+                "alone during the day due to a physical, social, and/or mental "
+                "impairment&rdquo;, and says &ldquo;Nutritious lunches and snacks are "
+                "served&rdquo;. For the family member doing the caring, the "
+                "Department&rsquo;s caregiver page answers the question of help "
+                "during evenings or weekends with: &ldquo;Inquire at your local "
+                "Caregiver Resource Center about respite care.&rdquo;</p>",
+                "<p>If help at home is tried and is not enough, that experience "
+                "becomes part of the next conversation, and it is your "
+                "parent&rsquo;s experience, not your opinion. The guide to <a "
+                "href=\"/guides/home-care-or-assisted-living-illinois/\">home care "
+                "or assisted living in Illinois</a> compares the two.</p>",
+            ]),
+            ("When you look at communities: a visit, not a decision", [
+                "<p>Check together that a community is licensed. The Illinois "
+                "Department of Public Health says its Division of Assisted Living "
+                "&ldquo;is responsible for all state licensure and survey processes "
+                "for Assisted Living and Shared Housing establishments.&rdquo; The "
+                "guide to <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">"
+                "licensed assisted living near Evanston</a> shows how to read the "
+                "state&rsquo;s list.</p>",
+                "<p>Make the first visit about something your parent would enjoy, "
+                "such as a meal or an activity, and agree beforehand that nobody "
+                "decides anything that day. Let your parent ask the questions that "
+                "matter to them; the <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "checklist for an assisted living quote</a> covers the costs to ask "
+                "about. If your parent says no to every step, the guide to <a "
+                "href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">a "
+                "parent who refuses to move</a> explains what Illinois says to try "
+                "first. If you are not sure which level of care fits, the <a "
+                "href=\"/\">free six-question assessment</a> on this site asks for no "
+                "name, no email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13449,6 +13578,12 @@ CARDS = {
         "Planning a move with no family nearby",
         "Who decides if you cannot, where a close friend stands in Illinois, "
         "choosing your own agent, and what to settle before you tour."),
+    "talk-to-parent-about-assisted-living-illinois": (
+        "Getting oriented",
+        "Talking to a parent about assisted living",
+        "Start with what your parent wants, let the Senior HelpLine or the "
+        "Wellness visit open the subject, try help at home first, and make the "
+        "first visit a meal."),
 }
 
 
