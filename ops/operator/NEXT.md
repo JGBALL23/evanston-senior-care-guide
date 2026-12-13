@@ -45,6 +45,7 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 - The unassigned fall text (tag fb-<group>-<MMDD>-fall) stays banked for a January slot, as written.
 - Banked 13 Dec for a January slot: fb-<group>-<MMDD>-talk (how to raise assisted living with a parent; landing the talk-to-parent guide in publish batch #279; only once that page is live).
 - Banked 13 Dec for January to mid-March: fb-<group>-<MMDD>-maoep (P-JAN-MAOEP: the Medicare Advantage Open Enrollment Period, 1 January to 31 March, landing does-medicare-pay-for-senior-care; from 2 January only; not in a group with a Medicare post in the last 14 days).
+- Banked 13 Dec (cse_014eaiSdjY2oCKZoq4zsW31U) for January to mid-March: fb-<group>-<MMDD>-aet (P-JAN-AETNA, ops/proposals/P-JAN-AETNA-2026-12-13.md: Endeavor Health, Evanston Hospital's system, out of network for Aetna Medicare Advantage plans from 1 January 2027, and the 1 January to 31 March window; landing does-medicare-pay-for-senior-care; from 4 January only; in a group nearest Evanston, never the same group or week as P-JAN-MAOEP; re-read both sources the week before).
 
 ## 2. EMAIL (Mon 14 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
 

@@ -27462,9 +27462,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdjY2oCKZoq4zsW31U",
-   "utc": "2026-12-13T21:26Z",
+   "utc": "2026-12-13T21:30Z",
    "since_utc": "2026-12-13T21:26Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 4,
+   "deliverables": [
+    "lab:calendar built packet:ops/proposals/P-JAN-AETNA-2026-12-13.md"
+   ],
+   "time_s": {
+    "lab": 241
+   },
+   "mark_utc": "2026-12-13T21:30:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55546,10 +55554,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-13T17:26Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
+     "last_utc": "2026-12-13T21:30Z",
+     "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
      "project": null,
-     "result": "Empty sprint (lens calendar, beyond cadence; nothing built). Read today, 13 Dec 2026: strategy/calendar (13 moments) against the queue, the completed tasks and main's built pages. Candidates weighed: (a) new-year figures (1 Jan 2027): already live on main; the 2027 Part A deductible ($1,776) and SNF coinsurance ($222) stand beside the 2026 figures on ten Medicare guides (ACQ-043, ACQ-762, ACQ-213, ACQ-789 done); HFS 2027 spousal standards wait on HFS's notice (ACQ-201) and tax season on IRS Publications 501/502 (ACQ-887). (b) Medicare Advantage Open Enrollment (1 Jan-31 Mar): post P-JAN-MAOEP…",
+     "result": "Lens calendar, 13 Dec 2026 (beyond cadence; lens records not re-read beyond the calendar moments and today's earlier calendar sprints). Looked outside the repository today: NWS alerts for Cook (ILZ014) and Lake (ILZ006): none, forecast only chances of light snow, so the winter-weather event post stays banked; irs.gov Publications 502 and 501 still the 2025 editions (ACQ-887 waits); web search and endeavorhealth.org Medicare resources page (curl): \"Beginning Jan. 1, 2027, Endeavor Health will no longer be in-network for Aetna Medicare Advantage plans\" (TRAIL and Aetna PPO ESA not affected); Ev…",
      "marker": null
     },
     "assets": {
@@ -55652,6 +55660,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T21:30Z",
+     "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/P-JAN-AETNA-2026-12-13.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "result": "Lens calendar, 13 Dec 2026 (beyond cadence; lens records not re-read beyond the calendar moments and today's earlier calendar sprints). Looked outside the repository today: NWS alerts for Cook (ILZ014) and Lake (ILZ006): none, forecast only chances of light snow, so the winter-weather event post stays banked; irs.gov Publications 502 and 501 still the 2025 editions (ACQ-887 waits); web search and endeavorhealth.org Medicare resources page (curl): \"Beginning Jan. 1, 2027, Endeavor Health will no longer be in-network for Aetna Medicare Advantage plans\" (TRAIL and Aetna PPO ESA not affected); Evanston Hospital page; Medicare.gov joining-a-plan (MA OEP 1 Jan-31 Mar wording). Candidates: (1) Endeavor/Aetna network exit, local, dated, no asset or outreach of ours (no mention in main's build-guides.py or the loop file): BUILT banked post P-JAN-AETNA (ops/proposals/P-JAN-AETNA-2026-12-13.md; growth.json banked; NEXT.md banked line; disclosure_check PASS; tag fb-<group>-<MMDD>-aet, from 4 Jan, landing does-medicare-pay-for-senior-care; read at +48 h on tagged visitors, assessment starts, tour-form views). (2) A sentence about it on the live Medicare guide: not built, a hospital network fact for one insurer goes stale and the guide already covers the window. (3) Winter-weather post: no event. (4) Tax-season update: IRS editions not out. (5) Alzheimer's treatment coverage 2027: dropped on scope earlier today, not reopened. Number moved: genuine visitors who could tour (Evanston families with a parent in an Aetna MA plan) and, through the landing page, assessment starts; value today 0 tour requests. Calendar moment endeavor-aetna-ma-2027 added with its source."
+    },
     {
      "utc": "2026-12-13T21:18Z",
      "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
@@ -56439,20 +56460,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens search-demand, 12 Dec 2026, beyond cadence (third offer today; two empty sprints on it already, and the evidence is still Make's read of 9 Dec): left the lens for the next asset of a live strategy. Looked outside the repository today: web search for Evanston senior-living news in December 2026 (directories and 2023-2026 trade items only, nothing new) and for 2027 Medicare Advantage exits in Illinois (statewide plan count down, not a tour-stage need; needs-medicare-advantage explored 8 Dec). Candidates weighed: (1) a 'how to see a community before you fly home' guide: near-duplicate of the tour checklist and hol-nsh-1226; (2) answer-first structured data: already in Article/Breadcrumb work; (3) a Skokie who-to-call sheet: closed 10 Dec, no new evidence; (4) a Medicare Advantage exit page: not tour-stage; (5) post texts for the empty 27-29 Dec slots in the three What's Happening groups, the only channel that has brought visitors in number, in the week families are still together. Built (5): three link posts (fb-lf-1227, fb-wil-1228, fb-wnk-1229), each a tour-stage question answered by a new guide of package #274, claims read today on the official sources, disclosure-checked, in growth.json and NEXT.md (PJ15 step). Number moved: genuine North Shore visitors and tour-path steps by tag, read at +48 h and on 5 Jan 2027."
-    },
-    {
-     "utc": "2026-12-12T09:32Z",
-     "run": "cse_014eaiSdJLDMRBCxRUCGcsES",
-     "lens": "objectives",
-     "added": 1,
-     "project": "PJ26",
-     "built": [
-      "project:PJ26",
-      "packet:ops/proposals/caregiver-group-questions-2026-12-12.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 9,
-     "result": "Lens objectives, 12 Dec 2026, beyond cadence (two empty sprints on this lens today, so its question is worn out: left it for idea bank 7, which serves Q1-4 local reach beyond one channel). Proposed better question for the objectives lens: \"Which Q1 objective has had no measured movement in the last 14 days despite its projects, and what is the cheapest test that would move it?\" Outside this repository today: a research agent read the caregiver, dementia, Parkinson's and stroke group pages of about 30 organisations near Evanston on their own sites (nssc.org caregiver-support and memory-care pages, familyserviceofglencoe.org events, stphilipglenview.org memory-loss, evchicago.org programs, ucevanston.org support-groups, parkinsons.northwestern.edu support groups, endeavorhealth.org neurosciences support groups, advocatehealth.com memory center groups, brain.northwestern.edu, wilmette.libnet.info and hplibrary.org events); I re-read the two clean pages with curl. Candidates weighed: (1) question emails to group hosts with a role address: 8 found, 5 already in contact (domain hash in growth.json/state.json), 2 clean and built; (2) one follow-up group question to the 5 in contact: waits for a reply that allows it (step 4); (3) phone-only groups (Endeavor Glenbrook Parkinson's and memory loss, Advocate Memory Center, Mesulam, library groups): no role address, left out; (4) a memory-cafe printable: memory cafes already in two live guides, not repeated; (5) a Parkinson's-to-assisted-living page: not built before a host says families ask it. Built: new project PJ26 and its first test, two question emails (em-1216s01 Northwestern Medicine Parkinson's care partner group; em-1216s02 Endeavor Health virtual stroke group) in ops/proposals/caregiver-group-questions-2026-12-12.md, growth.json ready, NEXT.md Wed 16 Dec; disclosure_check and similarity_guard PASS; Gmail in:sent clean. Moves: tour-form views and assessment starts via a sheet an answer asks for; read 23 Dec; today 0 tour requests."
     }
    ],
    "lenses": [
@@ -56577,7 +56584,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T21:18Z",
+    "last_utc": "2026-12-13T21:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -59425,6 +59432,13 @@
      "when": "Tue 26 Jan 2027, 10:30-12:00 (also 23 Mar and 25 May 2027)",
      "what": "CJE SeniorLife caregiver social hour for families caring for someone with dementia, Evanston Public Library, Falcon Room; a dated local gathering of PJ26 audiences",
      "source": "cje.net/?p=19877, read 13 Dec 2026"
+    },
+    {
+     "id": "endeavor-aetna-ma-2027",
+     "when": "1 January 2027 (and the Medicare Advantage Open Enrollment Period, 1 January to 31 March)",
+     "what": "Endeavor Health, Evanston Hospital's system, is out of network for Aetna Medicare Advantage plans from 1 Jan 2027 (TRAIL and Aetna PPO ESA not affected); a parent near Evanston who kept such a plan past 7 Dec has one more switch from 1 January",
+     "source": "endeavorhealth.org/patients-visitors/billing-insurance/insurance/medicare-resources, read 13 Dec 2026",
+     "note": "13 Dec 2026 (calendar lens, cse_014eaiSdjY2oCKZoq4zsW31U): banked post P-JAN-AETNA (ops/proposals/P-JAN-AETNA-2026-12-13.md), from 4 Jan, landing does-medicare-pay-for-senior-care."
     }
    ]
   },
