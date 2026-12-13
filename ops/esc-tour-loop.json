@@ -26562,9 +26562,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarXdSyiqArPLpNddC",
-   "utc": "2026-12-13T09:25Z",
+   "utc": "2026-12-13T09:26Z",
    "since_utc": "2026-12-13T09:25Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-13T09:25Z"
+   },
+   "time_s": {
+    "planning": 59
+   },
+   "mark_utc": "2026-12-13T09:25:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32816,9 +32824,9 @@
      291
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-13T09:28Z",
-    "last_planned_utc": "2026-12-11T09:28Z",
-    "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
+    "cooldown_until_utc": "2026-12-15T09:25Z",
+    "last_planned_utc": "2026-12-13T09:25Z",
+    "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
    },
    {
     "id": "technical",
@@ -33236,6 +33244,7 @@
    }
   ],
   "log": [
+   "2026-12-13T09:25Z search +0: 13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with c…",
    "2026-12-13T06:01Z distribution +0: 13 Dec 2026: ops/growth.json holds 28 post_text items ready (plus 17 banked) for the open Evanston, Skokie, Edgewater, Rogers Park, Lake Forest, Highland Park,…",
    "2026-12-13T04:07Z publish +0: 13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Correctio…",
    "2026-12-13T04:07Z build +0: 13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA careg…",
@@ -33274,8 +33283,7 @@
    "2026-12-08T09:44Z demand +0: 8 Dec 2026 second pass: Google suggestions read 8 Dec for Illinois Medicaid spend down (10, covered by illinois-medicaid-long-term-care incl. monthly spenddown…",
    "2026-12-08T09:43Z demand +1: 8 Dec 2026: Google suggestions read 8 Dec. Passed: Illinois Medicaid renewal/redetermination for a parent in long-term care (10+10+6 suggestions; no guide cove…",
    "2026-12-08T06:09Z partnerships +0: 8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send ca…",
-   "2026-12-08T06:07Z partnerships +1: 8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) ha…",
-   "2026-12-08T05:19Z publish +0: 8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies."
+   "2026-12-08T06:07Z partnerships +1: 8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) ha…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
