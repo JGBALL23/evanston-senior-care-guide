@@ -25495,20 +25495,17 @@
     "stock: nothing found": 649,
     "stock": 373,
     "projects": 189,
-    "lab": 0
+    "lab": 125
    },
-   "mark_utc": "2026-12-13T05:02:11Z",
+   "mark_utc": "2026-12-13T05:04:16Z",
    "stock_ready_last": 247,
    "deliverables": [
     "stock:financial and tax +1 (ready 247 of 250)",
     "project:PJ12 investigate",
-    "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md"
+    "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md",
+    "lab:calendar built packet:ops/operator/NEXT.md"
    ],
-   "productive_min": 3,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-13T05:02Z"
-   }
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -51869,10 +51866,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-12T07:23Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
+     "last_utc": "2026-12-13T05:04Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
      "project": null,
-     "result": "Lens calendar, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read strategy/calendar against the next 75 days and opened today: irs.gov publications/p502 and p501 (both 'For use in preparing 2025 Returns', last updated 30 Apr 2026; about-publication-502 updated 9 Dec 2026) and the live guide assisted-living-tax-deduction-parent on main (all rules stated 'for 2025 returns (the returns filed in 2026)', dependency figure 'gross income of $5,200 or more in 2025'). From late January families file 2026 returns; the page would be a year out of date in tax season and nothing in the queue updated it. Bui…",
+     "result": "Lab sprint, lens calendar. Read today: strategy/calendar; Medicare.gov joining-a-plan (curl, 13 Dec: the Medicare Advantage Open Enrollment Period \"January 1-March 31\", \"only if you're already in a Medicare Advantage Plan\"); the live guides on main for the dated moments of the next 75 days. Candidates: (1) Medicare Advantage Open Enrollment, 1 Jan-31 Mar: covered on does-medicare-pay-for-senior-care, no outreach planned: BUILT a banked January post P-JAN-MAOEP (fb-<group>-<MMDD>-maoep; disclosure_check PASS; claims re-read on Medicare.gov; NEXT.md section 1). (2) Illinois advance directive re…",
      "marker": null
     },
     "assets": {
@@ -51974,6 +51971,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T05:04Z",
+     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/operator/NEXT.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lab sprint, lens calendar. Read today: strategy/calendar; Medicare.gov joining-a-plan (curl, 13 Dec: the Medicare Advantage Open Enrollment Period \"January 1-March 31\", \"only if you're already in a Medicare Advantage Plan\"); the live guides on main for the dated moments of the next 75 days. Candidates: (1) Medicare Advantage Open Enrollment, 1 Jan-31 Mar: covered on does-medicare-pay-for-senior-care, no outreach planned: BUILT a banked January post P-JAN-MAOEP (fb-<group>-<MMDD>-maoep; disclosure_check PASS; claims re-read on Medicare.gov; NEXT.md section 1). (2) Illinois advance directive registry by 1 Jan 2027: the live guide does not mention it, but ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from here (curl and web fetch), so no line can be sourced: noted on the calendar moment for a reader who can open them. (3) Illinois Alzheimer's treatment coverage for state-regulated plans from 1 Jan 2027 (P.A. 104-0001): same source wall; not built. (4) 1 Jan Medicare figures: already handled by earlier tasks (ACQ-213, ACQ-910). (5) Tax season: waits on IRS 2026-return editions (ACQ-887). Read date for the post: +48h after it ships in January."
+    },
     {
      "utc": "2026-12-13T05:02Z",
      "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
@@ -52630,14 +52640,6 @@
      "added": 1,
      "project": "PJ13",
      "result": "Lens local-seo, 10 Dec 2026. Project found: get the guide into Bing's index. Read this session (10 Dec 2026): ops/GROWTH-LOOP.md (the Bing and DuckDuckGo idea); ops/cloud.json scoreboard.outside_links (27 Nov: 0 placements) and search_console_queries/pages (Make read of 9 Dec); map items S8 and S10 with the F17 (27 Nov) and F380 (3 Dec) evidence; bing.com results for site:evanstonseniorcareguide.com (unrelated results only, no page of the site) and for \"Evanston Senior Care Guide\" (\"There are no results\"); DuckDuckGo (not reachable from here); main robots.txt (allows all, names the sitemap), sitemap.xml (87 URLs), tools/publish.py and data/indexnow-ledger.json (IndexNow step, last used 18 Nov), the live key file (200). Candidates: (A) Bing presence: strongest evidence (zero pages in one of the two indexes US searchers use, which also feeds DuckDuckGo, Yahoo and Copilot), free, no account, first step prepared today; result readable within 14 days. Chosen. (B) a page-two Google query to push up: the Medicare page (PJ01), the Evanston memory-care section (PJ06) and the independent-living title (T1) are all inside their measurement windows; the next Make read is about 16 Dec. Wait, not a new project. (C) resource pages that could list the guide: the partner pool (ACQ-822, 30 to 40 organisations read a day) and PJ07, PJ08 and PJ12 already work this. Not new. Why the S10 decision is a project now: drafted on 27 Nov for a package, never shown or answered; under the owner's word of 28 and 30 Nov a free step is the supervising session's to carry out, so it goes in the next package as a line for the supervisor, not as a question to the owner."
-    },
-    {
-     "utc": "2026-12-10T17:40Z",
-     "run": "cse_014eaiSd7cJYrryEnfBb3PGK",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "result": "Lens experiments (first run), 10 Dec 2026. Built ops/experiments.md, the register ops/GROWTH-LOOP.md asks for; no new experiment started, because nine are running (the lens starts one only when fewer than six run). Read this session (10 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ12 (metric, kill rule, last log entry); ops/state.json experiments E1, E2, E2b, E2c, T1 and outreach.replies_by_version (counted 10 Dec); planner.outcomes (7-day rows to 10 Dec: 12 qualified visitors, 0 inquiries, 3 tour-form views, 17 organisation replies, 0 live placements); merge times of PRs #96, #97, #155 and #224 from the GitHub API. Running: X01 question-frame follow-ups (read 18 Dec), X02 credibility line by version (first look 11 Dec), X03 guide next step g-* tags (read 31 Dec), X04 Medicare page iteration 1 and X05 Evanston memory-care section (Make read about 16 Dec), X06 independent-living title (4 Jan), X07 January reminder (daily; decision 28 Feb), X08 south-border villages (14 Dec, kill 28 Dec), X09 who-to-call sheet offers (12 Dec, kill 31 Dec). None was due for reading today. Not running because they cannot be read: PJ09 and PJ11 wait for posts not shipped. Finished, with lessons: E1 link post (nothing); E2 Lake Forest question post (4 likes, 3 answers) against E2b Wilmette and E2c Winnetka (nothing): the venue, not the form; daily town-group question posts stopped. Email frames: verify-our-line 11 of 35, new-listing verify 3 of 6, offers 6 of 105, linked A-C 1 of 48, no-link D 0 of 16. Next read due: 11 Dec (X02), 12 Dec (X09)."
     }
    ],
    "lenses": [
@@ -52762,7 +52764,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T05:02Z",
+    "last_utc": "2026-12-13T05:04Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
