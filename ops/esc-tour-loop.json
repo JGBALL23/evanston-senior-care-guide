@@ -25643,10 +25643,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T09:24Z",
-  "event": "Make controller: completion of cse_014eaiSdTyu3xF9ryGeZtyN2",
-  "picked": "ACQ-960 done, ACQ-961 done, ACQ-962 done, ACQ-963 done (reopened), ACQ-964 done, ACQ-965 done (reopened), ACQ-966 done, ACQ-967 done",
-  "why": "Worked: lab sprint built guide PR #293 (dementia behaviour and Illinois assisted living/memory care), reader-reviewed, corrected and verified; stopped: context-full; resume: next session at once for the next lab sprint"
+  "utc": "2026-12-13T10:04Z",
+  "event": "Make controller: completion of cse_014eaiSe5W5MQM4TtwnqbtVo",
+  "picked": "ACQ-968 done, ACQ-969 done, ACQ-970 done, ACQ-972 waiting_on_data",
+  "why": "Worked: built and verified a guide on assisted living move-in specials (branch claude/guide-move-in-specials, PR held to 14 Dec by the 3-a-day rule); search plan +0. stopped: context-full; resume: 11:48Z sweep, 12:00Z package cut"
  },
  "last_verified_action": "ACQ-970 done 2026-12-13T10:03Z: Round 1 (aa3bf46): the required correction (30-day notice exception, 295.2030(b)(4)) and three recommended additions (absence-day charges 295.2030(b)(2), yearl…",
  "last_stop": {
@@ -26663,29 +26663,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSarXdSyiqArPLpNddC",
-   "utc": "2026-12-13T10:03Z",
-   "since_utc": "2026-12-13T09:25Z",
-   "stock_ready_start": 265,
-   "time_s": {
-    "planning": 59,
-    "discovery: nothing found": 177,
-    "tasks": 2076,
-    "lab": 12
-   },
-   "mark_utc": "2026-12-13T10:03:44Z",
-   "productive_min": 23,
-   "deliverables": [
-    "guide:claude/guide-move-in-specials d170674",
-    "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md",
-    "correction:claude/guide-move-in-specials a39cee5",
-    "lab:competitors built task:ACQ-968, task:ACQ-970"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSarXdSyiqArPLpNddC",
+    "start_utc": "2026-12-13T09:25Z",
+    "end_utc": "2026-12-13T10:04Z",
+    "launch": "completion of cse_014eaiSe5W5MQM4TtwnqbtVo",
+    "time_by_kind": {
+     "planning": 1,
+     "discovery: nothing found": 3,
+     "tasks": 35,
+     "lab": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 46,
+     "chars": 41893,
+     "status_calls": 1,
+     "status_chars": 26008,
+     "refused": 2
+    },
+    "outcome": "Worked: built and verified a guide on assisted living move-in specials (branch claude/guide-move-in-specials, PR held to 14 Dec by the 3-a-day rule); search plan +0. stopped: context-full; resume: 11:48Z sweep, 12:00Z package cut",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-968 done, ACQ-969 done, ACQ-970 done, ACQ-972 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T11:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 30.7,
+    "productive_min": 23,
+    "deliverables": [
+     "guide:claude/guide-move-in-specials d170674",
+     "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md",
+     "correction:claude/guide-move-in-specials a39cee5",
+     "lab:competitors built task:ACQ-968, task:ACQ-970"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,821-character procedure, ops/GROWTH-LOOP.md (35,298), the full first status with addenda, a live sitemap crawl, three sub-agent reports and two reader checks. Search lane planned +0 (no new gap; #285 pending). Lens competitors: built ACQ-968 from community sites and autocomplete read today; reviewed, corrected twice, verified. Lens objectives: Q1-4 visitors flat at about 1 a day; posts are limited by group rules and admin approvals (operator's Facebook), the town report exists on drafts, today's local-search improvement is #285; nothing buildable here without fresh reads. Explored needs (2027 laws), channels (aging-in-place villages; F533 equipment stores) and search (memo…",
+    "resume_when": "11:48Z demand-questions sweep, 11:58Z monitor, 12:00Z package cut and window start",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-968",
+      "task:ACQ-970"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-971",
+     "project discovery: lens objectives",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe5W5MQM4TtwnqbtVo",
     "start_utc": "2026-12-13T08:56Z",
@@ -32583,72 +32667,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScYF6njhHa9SDP12JC",
-    "start_utc": "2026-12-09T20:12Z",
-    "end_utc": "2026-12-09T20:15Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: recorded the 9 Dec Search Console read (3807 impr, 13 clicks); measured PJ01 (Medicare page est. position ~48 in its first week after #96, down), PJ04, PJ06; search-demand lens: no project; stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none (project steps PJ01, PJ04, PJ06 waiting; discovery search-demand recorded)",
-    "next": "no",
-    "wake_minutes": 208,
-    "next_due_utc": "2026-12-10T00:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 9.4,
-    "productive_min": 1,
-    "deliverables": [
-     "project:PJ01 measure",
-     "project:PJ04 measure",
-     "project:PJ06 measure",
-     "discovery:search-demand no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0; recheck_due 0; event waits none. GSC read 9 Dec recorded (step 5e). Projects: PJ01, PJ04 (due 20:35Z) and PJ06 (21:00Z, in grace) measured; others not due (PJ02/07 10 Dec 14:00Z, PJ03/08 15:00Z, PJ10 06:00Z, PJ11 20:35Z 10 Dec, PJ05 12 Dec, PJ09 11 Dec). Project discovery search-demand: no project (5 candidates, each covered, in a 28-day window, national or tiny). Plan not due; sweeps none due (channel-yield 00:13Z, search-console 04:57Z); frontier not due (0 open); fallback resting until 12 Dec 01:46Z; package cut done today, next window 10 Dec 05:00Z; monitor done 13:28Z, inbox inspected 19:13Z by the previous session.",
-    "resume_when": "2026-12-10T00:13Z channel-yield sweep; 01:28Z monitor; 05:00Z package cut; Make's next weekly Search Console read (about 16 Dec) for PJ01/PJ06 decisions",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T09:24Z",
+   "written_utc": "2026-12-13T10:04Z",
    "eligible_now": 3,
    "next_due": [
+    {
+     "utc": "2026-12-13T11:48Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-13T11:48Z",
      "what": "sweep angle demand-questions"
@@ -32668,10 +32696,6 @@
     {
      "utc": "2026-12-13T12:00Z",
      "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-13T15:00Z",
-     "what": "ACQ-076"
     }
    ]
   },
@@ -57236,5 +57260,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-943 (Cook County exemption PR) from 09:30Z; the window opens 12:00Z with the package cut 12:00-15:00Z (PR #289 Parkinson guide is verified and ready for it); stock rest ended 07:59Z. Waiting on Joseph: decision A (phone number) and the source-host decisions of ACQ-890 and ACQ-914."
+ "next_discovery": "Due next: demand-questions sweep 11:48Z, monitor 11:58Z, daily package cut and the operating window at 12:00Z, ACQ-822 at 12:00Z. ACQ-972 (open the review PR for the verified move-in specials guide, branch claude/guide-move-in-specials a39cee5) from 14 Dec 12:00Z under the three-new-guides-a-day rule. ACQ-890 and ACQ-914 wait on source-host decisions in the package."
 }
