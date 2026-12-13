@@ -18673,6 +18673,16 @@ LOCAL_AL_GUIDES = [
     # engines to other parts of a site, and link text says what the linked
     # page contains. Same quiet sentence, no new claim.
     "does-medicare-pay-for-senior-care",
+    # 13 Dec 2026 (ESCG worker, strategy lab, lens search-demand): the local
+    # page stood at position 51 (Make's Search Console read of 9 Dec) with
+    # links from the homepage and five guides only; the site's own Evanston
+    # list of licensed residences, the Evanston respite guide and the two
+    # guides a family reads while weighing memory care or home care against
+    # assisted living did not link to it. Same quiet sentence, no new claim.
+    "licensed-assisted-living-evanston-idph-list",
+    "evanston-respite-care",
+    "illinois-memory-care-assisted-living",
+    "home-care-or-assisted-living-illinois",
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
 
