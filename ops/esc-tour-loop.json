@@ -711,22 +711,7 @@
    "score": 6.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T17:52Z",
-   "note": "13 Dec already has eight live-page improvement PRs (#281,#282,#285,#291,#294,#296,#297,#300), past the three a day; open the PR from the 14 Dec window. Not merged on main before then, and the Act starts 1 Jan 2027."
-  },
-  {
-   "id": "ACQ-1002",
-   "task": "Verify the sentences commit 804deee on branch claude/private-caregiver-pa-104-0666 changed in private-caregiver-in-assisted-living-illinois (P.A. 104-0666 section)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:private-caregiver-in-assisted-living-illinois:804deee",
-   "priority": 1,
-   "evidence": "commit 804deee (ACQ-1000)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
-   "status": "ready",
-   "found_utc": "2026-12-13T18:00Z"
+   "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved."
   }
  ],
  "completed": [
@@ -26383,6 +26368,28 @@
    },
    "done_utc": "2026-12-13T18:00Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1002",
+   "task": "Verify the sentences commit 804deee on branch claude/private-caregiver-pa-104-0666 changed in private-caregiver-in-assisted-living-illinois (P.A. 104-0666 section)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:private-caregiver-in-assisted-living-illinois:804deee",
+   "priority": 1,
+   "evidence": "commit 804deee (ACQ-1000)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-13T18:00Z",
+   "result": "Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666 (210 ILCS 9/30.5, 9/81, 40/10.5); 27/27 quotations found; Corrections verified. One optional recommended addition left for a later round: the life care referral licensing rule in 210 ILCS 40/10.4(f-5).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/private-caregiver-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T18:02Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -26393,7 +26400,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1001 done 2026-12-13T18:00Z: Reader agent checked commit fa88c76 (4 quotations, 10 claims): one person-scope defect (the referral rule covers referrals to the resident; the guide applied i…",
+ "last_verified_action": "ACQ-1002 done 2026-12-13T18:02Z: Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27411,23 +27418,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFwf5yMMzYTouRv5p",
-   "utc": "2026-12-13T18:00Z",
+   "utc": "2026-12-13T18:02Z",
    "since_utc": "2026-12-13T17:47Z",
    "stock_ready_start": 265,
-   "productive_min": 10,
+   "productive_min": 14,
    "deliverables": [
     "lab:objectives built task:ACQ-1000",
-    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md"
+    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+    "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
+    "project:PJ22 distribution",
+    "lab:search-demand built step:PJ22, task:ACQ-1000"
    ],
    "time_s": {
     "lab": 344,
-    "tasks": 485
+    "tasks": 594,
+    "projects": 0
    },
-   "mark_utc": "2026-12-13T18:00:49Z",
-   "current": {
-    "what": "ACQ-1002",
-    "since_utc": "2026-12-13T18:00Z"
-   }
+   "mark_utc": "2026-12-13T18:02:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54677,7 +54684,7 @@
     "metric": "Genuine visitors on the guide by ref tag from agency hand-offs and posts; assessment starts and tour-form views among them; agencies that pass it on (counted, not named here).",
     "why": "11 Dec 2026, read this session: idea bank 15 (supervising session, from two home-care agencies that answered on 10 Dec). Results page for the family's question (11 Dec) shows national forum threads, one trade-association guidance PDF and agency blogs, with no Illinois answer. The Illinois code answers parts of it: 77 Ill. Adm. Code 295.4010(i) 'Nothing in this Part limits a resident's ability to direct his or her own care and negotiate the terms of his or her own care.'; 295.4010(a) 'The establishment shall respect and accept the resident's choices regarding the service plan.'; 295.2000(c)(4) a person is not accepted who 'requires the assistance of more than one paid caregiver at any given time with an activity of daily living' (ilga.gov, read 11 Dec 2026). A family keeping its aide is a family choosing a community now, and the agency is the one in the house when it starts to choose. Not known: what communities near here ask of an outside caregiver.",
     "plan": "1. DEMAND.md topic on drafts (done 11 Dec, 6861489) so the 6 AM drafts routine writes the guide; if it has not by 13 Dec 06:00 Chicago, the worker builds it after 30 hours (Build rule (1) exception). 2. Independent reader review, then the publish batch in a daily package. 3. When live: one follow-up in each of the two open agency threads, asking what their clients ask about keeping a caregiver after a move, with the page as something to hand a family (text files under ops/proposals, operator sends). 4. One post text for a town group once live. Measure by tag.",
-    "next_step": "Next: the operator ships pc-fu-1210s17 and pc-fu-1210s24 from 17 Dec 15:10Z in their threads (unless the supervising session lets its 11 Dec note stand) and posts P-PJ22-PCG in an open group slot once the page answers 200; read the tags and tour-path steps at +7 days.",
+    "next_step": "Once the PR is live, the operator's pc-fu follow-ups to the two licensed home-care agencies can name the 1 Jan rule as a reason to hand the page to client families.",
     "kill_when": "By 31 Jan 2027: the page live, handed to at least two agencies, and fewer than 5 genuine visitors from those hand-offs and posts with no tour-path step.",
     "id": "PJ22",
     "status": "waiting",
@@ -54702,11 +54709,17 @@
       "run": "cse_014eaiSf8eMr19XW9fB52qaK",
       "result": "13 Dec 2026: steps 3 and 4 prepared ahead of go-live (packet ops/proposals/pj22-caregiver-followups-2026-12-13.md; growth.json items pc-fu-1210s17 and pc-fu-1210s24 status ready, not before 17 Dec 15:10Z, and post P-PJ22-PCG banked; NEXT.md section 4 entry). Two one-question follow-ups in the open threads of the two home-care agencies that answered on 10 Dec, asking whether their clients' families ask about keeping the caregiver after a move, with the page tagged; one town-group post text. disclosure_check PASS (3 texts), similarity_guard ok. Gated on the page answering 200 and on the supervising session's 11 Dec thread note, which it may let stand (then both emails are withdrawn). Read: pc-fu-* and fb-*-pcg tagged visitors and tour-path steps at +7 days of each send.",
       "stage": "distribution"
+     },
+     {
+      "utc": "2026-12-13T18:02Z",
+      "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
+      "result": "13 Dec 2026: Public Act 104-0666 (eff. 1 Jan 2027, read at ftp.ilga.gov) limits an assisted living establishment's referrals to licensed home services providers and requires the IDPH flyer. Added to the live guide private-caregiver-in-assisted-living-illinois on branch claude/private-caregiver-pa-104-0666 (804deee), verified by two independent automated readers; review PR opens 14 Dec (ACQ-1000).",
+      "stage": "distribution"
      }
     ],
     "lens": "open-field",
-    "not_before_utc": "2026-12-17T15:10Z",
-    "updated_utc": "2026-12-13T05:49Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-13T18:02Z"
    },
    {
     "name": "Reputable resource directories: repeat the 2-1-1 listing",
@@ -54982,10 +54995,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-13T11:09Z",
-     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
+     "last_utc": "2026-12-13T18:02Z",
+     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
      "project": null,
-     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the 9 Dec Make read was not re-read as new evidence; the earlier session found no title or description step). Built from what the lab already knew: the calendar moment il-advance-directive-registry-2027, parked on 13 Dec only because ilga.gov refused connections. Through the certificate in ops/certs, read 15 ILCS 305/34 on ilga.gov today: unamended since P.A. 103-908 (eff. 1-1-25), registry due by 1 Jan 2027, POLST form only, EMS and hospital access, no duty to search. P.A. 104-0051 (IDPH 2310-600) does not change it. No opening notice from the…",
+     "result": "Lens search-demand (beyond cadence; the 9 Dec Search Console read was not re-read for new clusters: 'assisted living cost evanston il' is held by PJ06, the Medicare cluster by PJ01 and PJ30). Rather than repeat it, this sprint built the next asset of a live strategy (PJ22): the P.A. 104-0666 paragraph for the live private-caregiver guide, read today at ftp.ilga.gov, on branch claude/private-caregiver-pa-104-0666 at 804deee, all suites passing, corrections verified by two independent automated readers. The PR opens 14 Dec under the daily limit. Number: tagged visitors and tour-path steps from …",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -55108,6 +55121,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T18:02Z",
+     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ22",
+      "task:ACQ-1000"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens search-demand (beyond cadence; the 9 Dec Search Console read was not re-read for new clusters: 'assisted living cost evanston il' is held by PJ06, the Medicare cluster by PJ01 and PJ30). Rather than repeat it, this sprint built the next asset of a live strategy (PJ22): the P.A. 104-0666 paragraph for the live private-caregiver guide, read today at ftp.ilga.gov, on branch claude/private-caregiver-pa-104-0666 at 804deee, all suites passing, corrections verified by two independent automated readers. The PR opens 14 Dec under the daily limit. Number: tagged visitors and tour-path steps from that page (today 0); read 28 days after it is live."
+    },
     {
      "utc": "2026-12-13T17:52Z",
      "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
@@ -55870,16 +55897,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens assumptions, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens markets, 12 Dec 2026 (second offer this session): empty sprint, nothing built. This lens built PJ25 an hour ago (families whose parent speaks little English: guide verified on drafts, four organisations asked for 15 Dec). The research agent of that sprint found no Spanish, Greek, Polish, Vietnamese or Filipino organisation near Evanston with its own working site and an older-adult service, so no second language group can be reached this week; the far-away family segment failed as PJ19 on 11 Dec. Resume on PJ25's replies (22 Dec)."
     }
    ],
    "lenses": [
@@ -56004,7 +56021,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T17:52Z",
+    "last_utc": "2026-12-13T18:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
