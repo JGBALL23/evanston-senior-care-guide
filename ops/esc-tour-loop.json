@@ -94,50 +94,6 @@
    "found_utc": "2026-11-27T20:17Z"
   },
   {
-   "id": "ACQ-262",
-   "task": "Measure the checklist-PDF tour line (PR #86, live 28 Nov 21:30Z): compare checklist opens and tour-form views reached from the checklist in the 14 days after with the days before, from cloud.json scoreboard and metrics.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "map_item": "C1",
-   "source": "followup",
-   "key": "measure:C1-checklist-tour-line",
-   "priority": 2,
-   "evidence": "PR #86 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
-   "expected_tour_acquisition_value": "tells whether the disclosed tour line on the checklist PDF turns checklist readers into tour-form views; keeps or drops the route",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "before/after counts recorded in C1's note with the verdict keep, change (one lettered decision) or too little data (new date)",
-   "status": "waiting_on_data",
-   "found_utc": "2026-11-29T16:50Z",
-   "not_before_utc": "2026-12-13T15:00Z",
-   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)",
-   "note_2026_12_12": "Rechecked 12 Dec 14:58Z: the 14 days after the 28 Nov 21:30Z deploy end 12 Dec 21:30Z, and the 12 Dec scoreboard row is not complete until after Chicago midnight. Postponed 24 hours (first postponement)."
-  },
-  {
-   "id": "ACQ-263",
-   "task": "Measure the arrival-tag fix (PRs #79 and #84, live 28 Nov 21:30Z): share of tour-form views and tour clicks that now carry their ref tag instead of counting as direct, from cloud.json metrics per_tag in the 14 days after.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "map_item": "C2",
-   "source": "followup",
-   "key": "measure:C2-arrival-tag-tour-click",
-   "priority": 2,
-   "evidence": "PRs #79 and #84 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
-   "expected_tour_acquisition_value": "lets every later channel decision see which channel produced tour clicks; without it posts and emails cannot be credited",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "per-tag counts of tour clicks recorded in C2's note with the verdict works, broken (a technical task) or too little data (new date)",
-   "status": "waiting_on_data",
-   "found_utc": "2026-11-29T16:50Z",
-   "not_before_utc": "2026-12-13T15:00Z",
-   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)",
-   "note_2026_12_12": "Rechecked 12 Dec 14:58Z: the 14 days after the 28 Nov 21:30Z deploy end 12 Dec 21:30Z, and the 12 Dec scoreboard row is not complete until after Chicago midnight. Postponed 24 hours (first postponement)."
-  },
-  {
    "id": "ACQ-394",
    "task": "Before the January reminder date passes, prepare a review PR against main that replaces the one reminder line (homepage tour section, assessment result in app.js, holiday-visit guide in build-guides.py) and /downloads/remind-me-january.ics with the next dated moment on strategy/calendar (or removes the line if none fits), keeping its promise: one reminder, nothing collected, link back with a ref tag; update tools/test_reminder_link.py in the same PR with a dated comment. Read cal-jan arrivals in the request log first and record them in the PR body.",
    "workstream": "conversion",
@@ -25870,6 +25826,70 @@
    },
    "lesson": "A print layout check should print through the tool's own print function, not a copy of it; and on paper a relative link needs its address.",
    "done_utc": "2026-12-13T15:07Z"
+  },
+  {
+   "id": "ACQ-262",
+   "task": "Measure the checklist-PDF tour line (PR #86, live 28 Nov 21:30Z): compare checklist opens and tour-form views reached from the checklist in the 14 days after with the days before, from cloud.json scoreboard and metrics.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "C1",
+   "source": "followup",
+   "key": "measure:C1-checklist-tour-line",
+   "priority": 2,
+   "evidence": "PR #86 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
+   "expected_tour_acquisition_value": "tells whether the disclosed tour line on the checklist PDF turns checklist readers into tour-form views; keeps or drops the route",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "before/after counts recorded in C1's note with the verdict keep, change (one lettered decision) or too little data (new date)",
+   "status": "done",
+   "found_utc": "2026-11-29T16:50Z",
+   "not_before_utc": "2026-12-13T15:00Z",
+   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)",
+   "note_2026_12_12": "Rechecked 12 Dec 14:58Z: the 14 days after the 28 Nov 21:30Z deploy end 12 Dec 21:30Z, and the 12 Dec scoreboard row is not complete until after Chicago midnight. Postponed 24 hours (first postponement).",
+   "result": "Checklist-PDF tour line (PR #86, live 28 Nov 21:30Z). Before (26-28 Nov): checklist opens 1, tour-form views 1. After (29 Nov-12 Dec): checklist opens 1, tour-form views from the checklist 0, tour requests 0 (cloud.json scoreboard.daily). Verdict: too little data; re-measure from 2027-01-10. Recorded in map item C1 (status watch).",
+   "verdicts": {
+    "C1": "too little data"
+   },
+   "deliverable": {
+    "type": "verdict",
+    "ref": "C1"
+   },
+   "done_utc": "2026-12-13T15:08Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-263",
+   "task": "Measure the arrival-tag fix (PRs #79 and #84, live 28 Nov 21:30Z): share of tour-form views and tour clicks that now carry their ref tag instead of counting as direct, from cloud.json metrics per_tag in the 14 days after.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "C2",
+   "source": "followup",
+   "key": "measure:C2-arrival-tag-tour-click",
+   "priority": 2,
+   "evidence": "PRs #79 and #84 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
+   "expected_tour_acquisition_value": "lets every later channel decision see which channel produced tour clicks; without it posts and emails cannot be credited",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "per-tag counts of tour clicks recorded in C2's note with the verdict works, broken (a technical task) or too little data (new date)",
+   "status": "done",
+   "found_utc": "2026-11-29T16:50Z",
+   "not_before_utc": "2026-12-13T15:00Z",
+   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)",
+   "note_2026_12_12": "Rechecked 12 Dec 14:58Z: the 14 days after the 28 Nov 21:30Z deploy end 12 Dec 21:30Z, and the 12 Dec scoreboard row is not complete until after Chicago midnight. Postponed 24 hours (first postponement).",
+   "result": "Arrival-tag fix (PRs #79, #84, live 28 Nov 21:30Z). 14 days after (29 Nov-12 Dec): tour-form views 3, tour requests 0; per-tag split of those views is not kept day by day (metrics.per_tag holds the latest window only). Verdict: too little data; re-measure from 2027-01-10. Recorded in map item C2 (status watch).",
+   "verdicts": {
+    "C2": "too little data"
+   },
+   "deliverable": {
+    "type": "verdict",
+    "ref": "C2"
+   },
+   "done_utc": "2026-12-13T15:08Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -25880,7 +25900,7 @@
   "picked": "ACQ-975 done, ACQ-822 done, ACQ-978 done, ACQ-979 done, ACQ-976 dropped, ACQ-977 dropped",
   "why": "Worked: package #295 cut 3 times (all 16 open worker PRs incl. holiday-week guide), monitor, ACQ-822 closed; stopped: context-full; resume: next session takes lens partners"
  },
- "last_verified_action": "ACQ-980 done 2026-12-13T15:07Z: Round 2 fixed on claude/pay-plan (PR #283): e71b74f R1 VA caution only when service is not No; R2 quote questions in no call; R3 printout stands on its own (Ho…",
+ "last_verified_action": "ACQ-263 done 2026-12-13T15:08Z: Arrival-tag fix (PRs #79, #84, live 28 Nov 21:30Z). 14 days after (29 Nov-12 Dec): tour-form views 3, tour requests 0; per-tag split of those views is not kept…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26228,17 +26248,17 @@
     "id": "C1",
     "lane": "conversion",
     "class": "tour route on the checklist PDF",
-    "status": "queued",
-    "note": "PR #86 merged and deployed; then compare tour-form views before and after. Joseph approved a review-only change 22 Nov; PR #86 (claude/checklist-pdf-tour-line) open, tested, not merged. Do not open another PR or queue it. | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PR #86 merged 28 Nov 21:16Z, live with deploy of 28 Nov 21:30Z (ops/live.json). Next: before/after comparison of tour-form views, queued as a measurement task once 14 days of data exist (from 12 Dec).",
-    "checked_utc": "2026-11-29T16:50Z"
+    "status": "watch",
+    "note": "PR #86 merged and deployed; then compare tour-form views before and after. Joseph approved a review-only change 22 Nov; PR #86 (claude/checklist-pdf-tour-line) open, tested, not merged. Do not open another PR or queue it. | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PR #86 merged 28 Nov 21:16Z, live with deploy of 28 Nov 21:30Z (ops/live.json). Next: before/after comparison of tour-form views, queued as a measurement task once 14 days of data exist (from 12 Dec). | 13 Dec 2026 (ACQ-262, cse_014eaiSb52UMJaQZ9XzVPA78): before (26-28 Nov, 3 days): checklist opens 1, tour-form views 1 (not from the checklist). After (29 Nov-12 Dec, 14 days, cloud.json scoreboard.daily; 12 Dec genuine visitors unread): checklist opens 1, tour-form views from the checklist 0, all tour-form views 3, tour requests 0. Verdict: too little data. Re-measure from 2027-01-10 (after 30 genuine checklist opens or that date).",
+    "checked_utc": "2026-12-13T15:15Z"
    },
    {
     "id": "C2",
     "lane": "conversion",
     "class": "arrival tag kept through the tour click",
-    "status": "queued",
-    "note": "PRs #79 and #84 await merge | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PRs #79 and #84 merged 28 Nov 21:16Z and live 28 Nov 21:30Z. Next: measure ref-tag attribution of tour clicks after 14 days of data (from 12 Dec).",
-    "checked_utc": "2026-11-29T16:50Z"
+    "status": "watch",
+    "note": "PRs #79 and #84 await merge | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PRs #79 and #84 merged 28 Nov 21:16Z and live 28 Nov 21:30Z. Next: measure ref-tag attribution of tour clicks after 14 days of data (from 12 Dec). | 13 Dec 2026 (ACQ-263, cse_014eaiSb52UMJaQZ9XzVPA78): 14 days after (29 Nov-12 Dec): tour-form views 3 (all on 8 Dec), tour requests 0; metrics.per_tag holds only the latest window (12-13 Dec: every tag 0), so per-tag attribution of those 3 is not recorded day by day. Verdict: too little data. Re-measure from 2027-01-10.",
+    "checked_utc": "2026-12-13T15:15Z"
    },
    {
     "id": "C3",
@@ -26898,18 +26918,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb52UMJaQZ9XzVPA78",
-   "utc": "2026-12-13T15:07Z",
+   "utc": "2026-12-13T15:08Z",
    "since_utc": "2026-12-13T14:42Z",
    "stock_ready_start": 265,
-   "productive_min": 14,
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/pay-plan.md",
-    "pr:#283 at 3277e49"
+    "pr:#283 at 3277e49",
+    "verdict:C1",
+    "verdict:C2"
    ],
    "time_s": {
-    "tasks": 1559
+    "tasks": 1598
    },
-   "mark_utc": "2026-12-13T15:07:59Z"
+   "mark_utc": "2026-12-13T15:08:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
