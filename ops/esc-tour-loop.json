@@ -685,6 +685,21 @@
    "done_when": "one drafts commit applying every correction and addition with Build's five checks passing; 'Corrections applied' line in the packet; one verify task by a reader that did not write it",
    "status": "ready",
    "found_utc": "2026-12-13T15:40Z"
+  },
+  {
+   "id": "ACQ-987",
+   "task": "PAGES NEAR PAGE ONE: open this as a project and ship its first page today. Seven guides already rank between positions 8 and 15 in Google and get almost no clicks (Make's Search Console read of 9 Dec, 9 Nov to 6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery (122, 8.0, 1), illinois-medicaid-long-term-care (22, 8.0, 0), illinois-supportive-living-program (35, 9.5, 1), illinois-care-facility-complaint (49, 11.4, 0), illinois-nursing-home-preadmission-screening (184, 11.7, 1), illinois-assisted-living-involuntary-move-out (12, 15.0, 0), illinois-benefit-access-program (290, 15.2, 4). A page that moves from the foot of page one into the first five results gets several times the clicks; a new guide starts at nothing. ONE PAGE A DAY, in that order unless the 16 Dec read changes it, each as its own review pull request for the day's package. For each page: (1) read its own queries in the Search Console payload and search the main query once: what do the first three results say in their title and first lines that ours does not; (2) the title and the meta description use the query's words and give the answer (no bait, no promise); (3) the first two sentences of the short answer answer the query outright; (4) three links to this page, in words that say what it answers, from the guides with the most impressions (the Medicare guide first), only where the sentence is true on that page; (5) every fact you touch is read again at its source, and 'Last reviewed' moves only if you did. NOT in this project: a new guide, a claim without a source, a changed figure, structured-data tricks, the tour form, the privacy page. The owner's pinned checks stay as they are; a check that pins a title is changed in the pull request and named under Tests changed. An independent reader checks every changed sentence. RECORD in the project: this baseline, the day each page shipped, and at each Search Console read (16, 23 and 30 Dec, 4 Jan) the position, impressions and clicks of each page. KILL: if at the 4 Jan read no shipped page has gained three positions or doubled its clicks, stop and write what the results pages rewarded instead.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "search:pages-near-page-one",
+   "evidence": "13 Dec 2026: with the email stock full and new guides capped at three a day, a session found nothing it judged worth building and stopped (12:22Z). The Search Console read of 9 Dec shows the cheapest organic gain the site has: seven live guides Google already places at positions 8 to 15. Last 7 days: 14 qualified visitors, 2 from search, 0 inquiries.",
+   "expected_tour_acquisition_value": "More families arriving from search on decision-stage pages (paying for care, a move-out notice, a complaint, Supportive Living), each with the six questions under the short answer. Read by: clicks and position per page at the Search Console reads, and assessment starts and tour-form views among search visitors.",
+   "executor": "worker (review pull requests only; the supervising session merges the day's package)",
+   "done_when": "the project stands in planner.projects with the baseline, the plan and the kill rule; the first page's review pull request is open with its reader check and listed for the package; the second page is the project's next step for tomorrow.",
+   "status": "ready",
+   "found_utc": "2026-12-13T15:43Z"
   }
  ],
  "completed": [
