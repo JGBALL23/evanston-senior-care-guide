@@ -48,3 +48,8 @@ Five opened; one email written. The list is not a reserve: most of what could no
 | City of Des Plaines (senior services) | Des Plaines | library | https://www.desplaines.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
 | Village of Glencoe (senior services) | Glencoe | library | https://www.villageofglencoe.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
 | Park Ridge Public Library | Park Ridge | library | https://www.parkridgelibrary.org | 13 Dec 2026, cse_014eaiSf7ZNZU6f38xHVDBQr |
+
+Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief support or pre-planning, never written to; refuse automated reading):
+| Barr Funeral Home | Edgewater, Chicago | funeral home | https://www.barrfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |
+| Thompson Funeral & Cremation | Evanston | funeral home | https://www.thompsonfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |
+| Suerth Funeral Home | Edison Park, Chicago | funeral home | https://www.suerthfuneralhome.com/ | 13 Dec 2026, cse_014eaiScieAmBKzULZvaANP1 (403 to curl) |

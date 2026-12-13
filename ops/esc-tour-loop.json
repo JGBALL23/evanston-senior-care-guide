@@ -25323,22 +25323,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScieAmBKzULZvaANP1",
-   "utc": "2026-12-13T03:57Z",
+   "utc": "2026-12-13T04:02Z",
    "since_utc": "2026-12-13T03:40Z",
    "stock_ready_start": 230,
-   "productive_min": 14,
+   "productive_min": 15,
    "time_s": {
-    "planning": 143,
+    "planning": 176,
     "tasks": 819,
     "stock: nothing found": 77,
-    "stock": 1
+    "stock": 249
    },
-   "mark_utc": "2026-12-13T03:57:20Z",
+   "mark_utc": "2026-12-13T04:02:01Z",
    "deliverables": [
     "publish_pr:PR #279 df29fc00",
-    "stock:retiree and older adults' club +1 (ready 231 of 250)"
+    "stock:retiree and older adults' club +1 (ready 231 of 250)",
+    "stock:funeral home +3 (ready 234 of 250)"
    ],
-   "stock_ready_last": 231
+   "stock_ready_last": 234
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31411,9 +31412,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-12T06:11Z",
-    "next_check_utc": "2026-12-12T18:11Z",
-    "last_result": "12 Dec: drafts e2f99c0 vs main f03f0c4: the only guide on drafts not on main (parent-limited-english-interpreter-illinois) has a packet (ops/reviews/parent-limited-english-interpreter-illinois.md) with reader check; nothing to review.",
+    "last_checked_utc": "2026-12-13T03:57Z",
+    "next_check_utc": "2026-12-13T15:57Z",
+    "last_result": "13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both have packets with counts line and verified corrections, both now in publish batch #279; nothing to review.",
     "last_added": 0
    },
    {
@@ -31584,6 +31585,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-13T03:57Z draft-review +0: 13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both hav…",
    "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…",
    "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
    "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
@@ -31642,8 +31644,7 @@
    "2026-12-08T05:19Z search-presence +0: 8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does…",
    "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…",
    "2026-12-08T00:13Z channel-yield +0: Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec:…",
-   "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
-   "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …"
+   "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -52848,6 +52849,14 @@
      "added": 1,
      "ready": 231,
      "note": "1 email (em-1217r01, Northwestern Emeriti Organization) for Thu 17 Dec, question frame, no link; NTRA already in stock, Loyola retirees print no address, IRTA locals and Skokie retired educators have no own site."
+    },
+    {
+     "utc": "2026-12-13T04:02Z",
+     "run": "cse_014eaiScieAmBKzULZvaANP1",
+     "class": "funeral home",
+     "added": 3,
+     "ready": 234,
+     "note": "2 emails (em-1217u01, u02) for Thu 17 Dec, question frame, no link; 12 homes already written to; Barr, Thompson, Suerth and Dignity homes walled; Chicagoland Cremation Options out of area; Haliburton form only."
     }
    ],
    "rest_max_hours": 3,
@@ -53216,6 +53225,26 @@
     "b7b6d17e34fc3476": {
      "v": "no route",
      "c": "retiree and older adults' club",
+     "utc": "2026-12-13"
+    },
+    "c573079d606aa7ba": {
+     "v": "no fit",
+     "c": "independent pharmacy",
+     "utc": "2026-12-13"
+    },
+    "f99ff671e5af1533": {
+     "v": "walled",
+     "c": "funeral home",
+     "utc": "2026-12-13"
+    },
+    "4bc48695ee659911": {
+     "v": "out of area",
+     "c": "funeral home",
+     "utc": "2026-12-13"
+    },
+    "0c9150dffb2bccb0": {
+     "v": "no route",
+     "c": "funeral home",
      "utc": "2026-12-13"
     }
    },
