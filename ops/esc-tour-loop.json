@@ -691,25 +691,6 @@
    "not_before": "the 6 AM drafts routine's turn on 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T16:34Z"
-  },
-  {
-   "id": "ACQ-999",
-   "task": "Accuracy audit of the live guide medicare-guide-model-dementia-care under the review rules (scope rule included), as its sources read today",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:medicare-guide-model-dementia-care",
-   "priority": 2,
-   "evidence": "Netlify observability, 24 h to 13 Dec 2026 17:00Z: the most-fetched page by ai-agent user agents (19 of 234; meta-webindexer, OAI-SearchBot, DuckAssistBot, ChatGPT-User fetch the site); no packet in ops/reviews/live/ for it; built ACQ-223 (late Nov), never audited live; the CMS GUIDE model is a dated federal program whose terms can change",
-   "expected_tour_acquisition_value": "the page answer engines read most must be right, or they repeat a wrong rule to families choosing dementia care; a correct page is the one they can cite",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/medicare-guide-model-dementia-care.md ending 'Verdict: holds' or listing each correction with the source sentence behind it",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-13T17:01Z"
   }
  ],
  "completed": [
@@ -26308,6 +26289,42 @@
    "lesson": "Waiting items whose reopen date is a stock-hold date are usually already worked by the stock batches; check growth.json by class before reopening.",
    "done_utc": "2026-12-13T16:33Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-999",
+   "task": "Accuracy audit of the live guide medicare-guide-model-dementia-care under the review rules (scope rule included), as its sources read today",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:medicare-guide-model-dementia-care",
+   "priority": 2,
+   "evidence": "Netlify observability, 24 h to 13 Dec 2026 17:00Z: the most-fetched page by ai-agent user agents (19 of 234; meta-webindexer, OAI-SearchBot, DuckAssistBot, ChatGPT-User fetch the site); no packet in ops/reviews/live/ for it; built ACQ-223 (late Nov), never audited live; the CMS GUIDE model is a dated federal program whose terms can change",
+   "expected_tour_acquisition_value": "the page answer engines read most must be right, or they repeat a wrong rule to families choosing dementia care; a correct page is the one they can cite",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/medicare-guide-model-dementia-care.md ending 'Verdict: holds' or listing each correction with the source sentence behind it",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-13T17:01Z",
+   "result": "Live accuracy audit of medicare-guide-model-dementia-care, the page AI agents fetched most in the 24 h to 13 Dec 17:00Z (19 of 234 ai-agent requests). Quotation checker 13 Dec: 27/27 FOUND, 9 sources readable. 13 claims scope-checked against CMS model page, FAQ (Patients and Caregivers; Payment Methodology), payment methodology paper ($2,625 cap PY from 1 Jul 2026), overview fact sheet, participant list (Last updated October 2026; file Last-Modified 24 Nov 2026), Medicare.gov hospice, IDoA FCSP: no scope defect, no stale figure; 7 internal links live on main. Verdict: holds. No correction, no PR.",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "https://www.cms.gov/priorities/innovation/innovation-models/guide",
+    "https://www.cms.gov/priorities/innovation/guide/faqs",
+    "https://www.cms.gov/priorities/innovation/files/guide-payment-methodology-paper.pdf",
+    "https://www.cms.gov/priorities/innovation/files/guide-participant-list.xlsx"
+   ],
+   "lesson": "Netlify's ai-agent user-agent category shows which pages answer engines read; audit by that order when the quality avenue is taken.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/medicare-guide-model-dementia-care.md"
+   },
+   "done_utc": "2026-12-13T17:02Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -26318,7 +26335,7 @@
   "picked": "none (no ready task; lab sprint seekers recorded empty)",
   "why": "Worked: seekers lab sprint (live landing walk, IDHS office lookup, news and threads, hol-lf-1213 first loads) found nothing to build; stopped: context-full; resume: next session takes lens open-field"
  },
- "last_verified_action": "ACQ-997 done 2026-12-13T16:33Z: SC5 recheck 13 Dec: tested the written reopen condition of every watch, waiting, owner and drop map item (58). None reopened to open. D-stephen-ministry and D-…",
+ "last_verified_action": "ACQ-999 done 2026-12-13T17:02Z: Live accuracy audit of medicare-guide-model-dementia-care, the page AI agents fetched most in the 24 h to 13 Dec 17:00Z (19 of 234 ai-agent requests). Quotatio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27336,13 +27353,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdKqWEmT4je1tow92e",
-   "utc": "2026-12-13T17:01Z",
+   "utc": "2026-12-13T17:02Z",
    "since_utc": "2026-12-13T16:58Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "ACQ-999",
-    "since_utc": "2026-12-13T17:01Z"
-   }
+   "productive_min": 2,
+   "deliverables": [
+    "audit:ops/reviews/live/medicare-guide-model-dementia-care.md"
+   ],
+   "time_s": {
+    "tasks": 275
+   },
+   "mark_utc": "2026-12-13T17:02:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
