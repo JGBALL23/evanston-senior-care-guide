@@ -424,6 +424,10 @@ SRC = {
                 'https://ilaging.illinois.gov/programs/caregiver/crc.html'),
     "idoa_caregiver_links": ('Illinois Department on Aging — Family and Caregiver Services',
                              'https://ilaging.illinois.gov/programs/caregiver/caregiver-links.html'),
+    # 2026-12-13 (ESCG worker, cse_014eaiSb52UMJaQZ9XzVPA78): the Department's
+    # Caregiver Resource Centers for Regions 7-13 (suburban Cook), read 13 Dec 2026.
+    "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers, Regions 7-13',
+                  'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
     # 2026-12-05 (ESCG worker ACQ-455): both read 5 Dec 2026.
     "idoa_medicare_choices_2026": ('Illinois Department on Aging — Medicare Choices Guide for 2026 (SHIP)',
                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf'),
@@ -4195,7 +4199,7 @@ GUIDES = [
         "bridge": ("Finding help for yourself as the caregiver is a different "
                "question from knowing whether your parent's needs have moved "
                "past what any amount of help at home can cover."),
-        "reviewed": "2026-12-06",
+        "reviewed": "2026-12-13",
         "listed": "2026-10-29",
         "title": "Illinois Family Caregiver Support Program, Explained",
         "h1": "Is there help for the caregiver, not just the parent, in Illinois?",
@@ -4216,8 +4220,8 @@ GUIDES = [
                    "Centers and the 13 Area Agencies on Aging, not a single "
                    "statewide office &mdash; so the way in is the Senior "
                    "HelpLine, not a form."),
-        "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_caregiver_links",
-                        "ageoptions_trualta"),
+        "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_crc2",
+                        "idoa_caregiver_links", "ageoptions_trualta"),
         "body": [
             ("What the program actually is", [
                 "<p>The Illinois Department on Aging says this program grew "
@@ -4283,10 +4287,10 @@ GUIDES = [
                 "services.&rdquo;</p>",
             ]),
             ("What this guide could not pin down", [
-                "<p>None of the three Department pages this guide read states "
+                "<p>None of the four Department pages this guide read states "
                 "an income limit for the Family Caregiver Support Program, a "
                 "cost to the caregiver, a cap on respite hours, or a formal "
-                "application form. The Resource Centers page lists services "
+                "application form. The Resource Centers pages list services "
                 "and regional contacts and nothing about eligibility or fees "
                 "at all. The Department&rsquo;s caregiver questions and answers "
                 "send families, again and again, to the local Caregiver "
@@ -4310,6 +4314,15 @@ GUIDES = [
                 "Center or Area Agency on Aging that covers your parent's "
                 "address, since services are organized locally rather than "
                 "from one statewide office.</p>",
+                "<p>Near Evanston, the Department&rsquo;s list of Caregiver "
+                "Resource Centers for suburban Cook County names North Shore "
+                "Senior Center for two areas. For &ldquo;Evanston &amp; Niles "
+                "Townships&rdquo; it lists the center&rsquo;s Niles office, "
+                "7900 N. Milwaukee Avenue, Suite 2-20B, Niles, "
+                "<strong>847-864-3721</strong>. For &ldquo;Maine, New Trier "
+                "&amp; Northfield Townships&rdquo; it lists the Northfield "
+                "office, 161 Northfield Road, Northfield, "
+                "<strong>847-784-6000</strong>.</p>",
                 "<p>If <em>you</em> live outside Illinois and your parent lives "
                 "here, the Department's own guidance is to contact a "
                 "Caregiver Resource Center near your parent's home, or the "
