@@ -718,6 +718,40 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
+  },
+  {
+   "id": "ACQ-939",
+   "task": "Build the guide: is an LGBTQ parent protected from discrimination in an Illinois assisted living, and what to ask on a tour (210 ILCS 9/97, in force since P.A. 101-325 of 9 Aug 2019, read with the Illinois Human Rights Act's definition of unlawful discrimination, which includes sexual orientation, defined to include gender-related identity; resident rights 9/95; the pending HB4359 named as not law). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:lgbtq-parent-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago', 'lgbt assisted living facilities'. Statute read 13 Dec 2026: 210 ILCS 9/97 (ilga.gov), 775 ILCS 5/1-103 (Q) and (O-1), all three versions; HB4359 bill status (last action 17 Apr 2026, re-referred to Rules). No guide on main or drafts mentions sexual orientation or LGBTQ residents; frontier F267 (3 Dec, watch) read Center on Halsted's older-adult pages but no law.",
+   "expected_tour_acquisition_value": "an adult child near Evanston whose parent fears not being safe or welcome in care is at the decision stage; the page gives the law and the tour questions to ask, then the tour path",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T07:11Z"
+  },
+  {
+   "id": "ACQ-940",
+   "task": "Review lgbtq-parent-assisted-living-illinois under the review rules (review PR branch claude/guide-lgbtq-parent-assisted-living, commit 03b1189)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:lgbtq-parent-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 03b1189 on claude/guide-lgbtq-parent-assisted-living (ACQ-939)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/lgbtq-parent-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T07:17Z"
   }
  ],
  "completed": [
@@ -25876,7 +25910,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmW345GSNVZd5MMty",
-   "utc": "2026-12-13T07:08Z",
+   "utc": "2026-12-13T07:20Z",
    "since_utc": "2026-12-13T07:03Z",
    "stock_ready_start": 252,
    "productive_min": 1,
@@ -25890,7 +25924,11 @@
     "discovery: nothing found": 28,
     "lab": 57
    },
-   "mark_utc": "2026-12-13T07:08:42Z"
+   "mark_utc": "2026-12-13T07:08:42Z",
+   "current": {
+    "what": "ACQ-940",
+    "since_utc": "2026-12-13T07:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
