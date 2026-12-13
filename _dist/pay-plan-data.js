@@ -203,7 +203,7 @@
     },
   ];
 
-  const OUTSIDE_TOOL = "Deciding what to do with a home, savings or an insurance policy is outside this tool. It is a matter for the family and, if they wish, a lawyer or adviser of their own choosing; the free legal help above is one place to start.";
+  const OUTSIDE_TOOL = "Deciding what to do with a home, savings or an insurance policy is outside this tool. It is a matter for the family and, if they wish, a lawyer or adviser of their own choosing; free legal help, reached through the Senior HelpLine, is one place to start.";
 
   /* THE RESOURCES. parts = the owner's six: what, fit (the why line is
      composed from `fit` by the tool), helps, worth, qualifies, start. */
@@ -255,7 +255,7 @@
       official: "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care"
     },
     {
-      id: "medicare_home_health", group: "already", rank: 4, tag: "open", door: "discharge",
+      id: "medicare_home_health", group: "already", rank: 4, tag: "open", door: "ship",
       show: { care: ["home", "rehab", "unsure"], has: ["medicare", "ma_plan", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
@@ -305,7 +305,7 @@
       fit: ["service", "has:va_health", "care"],
       parts: {
         what: "VA health care can bring care home: Home Based Primary Care (a VA team that visits) and Homemaker and Home Health Aide care, and through Veteran Directed Care a budget the Veteran uses to hire their own helpers.",
-        helps: "VA provides or pays for the help itself, though a copay may apply to some services.",
+        helps: "VA can provide or pay for the help itself, though a copay may apply to some services.",
         worth: "No reliable figure: VA sets the amount of help after its own assessment.",
         qualifies: "The Veteran must be enrolled in VA health care and VA must find a need; a service is offered only where it is available near the Veteran.",
         start: "Ask the Veteran's VA primary care team for a referral for help at home and for Veteran Directed Care. Not yet enrolled? Apply for VA health care first."
@@ -322,7 +322,7 @@
       fit: ["care", "has:medicaid"],
       parts: {
         what: "Illinois's Supportive Living Program: apartments with assisted-living-style help, where Medicaid can pay for the care and the resident pays a room and board charge set by the State.",
-        helps: "The care is paid by Medicaid; the resident pays the State's room and board charge plus a share worked out from their own income, and keeps a personal needs allowance.",
+        helps: "The care can be paid by Medicaid; the resident pays the State's room and board charge plus a share worked out from their own income, and keeps a personal needs allowance.",
         worth: "Room and board in 2026: {F:hfs_room_board} a month single, {F:hfs_double} double; from 1 January 2027, {F:hfs_room_board_2027} and {F:hfs_double_2027}. The resident keeps {F:pna} a month.",
         qualifies: "For people 65 or older, or 22 or older with a physical disability, who qualify for Medicaid and need the help. Medicaid has income and savings limits; the community explains them, and HFS says a resident's income should be at least the SSI amount, so that room and board and the personal needs allowance can be paid. Few sites are near Evanston: the State's Cook County list, read on 17 November 2026, showed none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge, and some sites are certified for dementia. Ask about a waiting list. In a notice of 8 May 2026, HFS told providers that admission rules requiring residents to pay privately for a set period before applying for Medicaid are not allowed.",
         start: "Look at the State's Supportive Living list for Cook County and call the sites that fit. Ask: are you taking Medicaid residents now, is there a waiting list, and is this a dementia care setting? The Senior HelpLine can explain the Medicaid application, and HFS's Bureau of Long-Term Care answers questions on 217-782-0545, or 844-528-8444 toll free."
@@ -352,7 +352,7 @@
       fit: ["care", "married"],
       parts: {
         what: "Illinois Medicaid pays for long-term nursing home care for people who qualify, and protects part of the couple's savings and income for a husband or wife who stays at home.",
-        helps: "Medicaid pays the nursing home; the husband or wife at home may keep resources and an income allowance up to the State's standards.",
+        helps: "Medicaid can pay the nursing home; the husband or wife at home may keep resources and an income allowance up to the State's standards.",
         worth: "2026 standards: the Community Spouse Resource Allowance is {F:csra_2026}, and the Community Spouse Maintenance Needs Allowance is {F:csmna_2026} a month (a husband or wife with income of their own receives the difference, not the full amount). The standards change each year, but in HFS's words \"The CSRA determination only occurs once.\"",
         qualifies: "Medicaid has income and savings limits: for savings, HFS's rule for people who are aged, blind or disabled leaves $17,500 uncounted for a single person or married couple; the guide's source does not say how this works together with the protections above for a husband or wife at home, so ask the DHS caseworker. There is also a look-back at transfers. After death the State may claim against an estate for what it paid, with automatic protections (for example while a husband or wife is alive). Speak to the free legal help before moving any money or property.",
         start: "Ask the Senior HelpLine for the legal aid service in your area, and ask how the protections for a husband or wife at home work before applying."
@@ -367,7 +367,7 @@
       fit: ["care"],
       parts: {
         what: "Illinois Medicaid pays for long-term nursing home care for people who qualify. Eligibility usually begins with the month of application and can reach back up to three months before it (two months from 1 January 2027).",
-        helps: "Medicaid pays the nursing home; the resident contributes their income minus a personal needs allowance.",
+        helps: "Medicaid can pay the nursing home; the resident contributes their income minus a personal needs allowance.",
         worth: "No reliable figure: what the resident contributes depends on their income.",
         qualifies: "Medicaid has income and savings limits, which the DHS caseworker can give for the current year (for savings, HFS's rule for people who are aged, blind or disabled leaves $17,500 uncounted for a single person), and a look-back at transfers; the State may claim against an estate after death. Ask the nursing home whether it accepts Medicaid and how it handles a resident whose application is pending.",
         start: "Ask the nursing home's business office whether it is certified for Medicaid and how residents apply; the Senior HelpLine can explain the application."
@@ -423,6 +423,8 @@
     },
     {
       id: "guide_model", group: "pays", rank: 8, tag: "open", door: "helpline",
+      /* Family walk, 13 Dec: on the main list only when the family chose memory care; otherwise one line under "also". */
+      main_requires: { care: ["memory"] },
       show: { care: ["memory", "home", "adult_day", "unsure"], has: ["medicare", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
@@ -438,6 +440,8 @@
     },
     {
       id: "hospice", group: "pays", rank: 9, tag: "open", door: "helpline",
+      /* Family walk, 13 Dec: no answer says the illness is terminal, so hospice is one line under "also", never a main option. */
+      also_only: true,
       show: { care: ["memory", "nursing", "assisted", "home"], has: ["medicare", "ma_plan", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
@@ -514,7 +518,7 @@
       official: null
     },
     {
-      id: "home_or_al", group: "lower", rank: 5, tag: "open", door: "helpline",
+      id: "home_or_al", group: "lower", rank: 5, tag: "lines", door: "helpline",
       show: { care: ["assisted", "memory", "unsure"] },
       fit: ["care"],
       parts: {
@@ -594,7 +598,7 @@
 
     /* ---------- quote ---------- */
     {
-      id: "quote_questions", group: "quote", rank: 1, tag: "open", door: "ombudsman",
+      id: "quote_questions", group: "quote", rank: 1, tag: "open", door: "helpline",
       show: { care: ["assisted", "memory", "unsure"] },
       fit: ["care"],
       parts: {
@@ -654,7 +658,7 @@
   /* SET ASIDE FOR NOW: rules that move a resource off the main list, with
      the reason and what would change it. Shown collapsed, never hidden. */
   const SET_ASIDE = [
-    { resource: "medicaid_nh_spouse", when: { married: ["single"] }, why: "It protects a husband or wife who stays at home.", changes: "If the person is married." },
+    { resource: "medicaid_nh_spouse", when: { married: ["single"] }, why: "These are the protections for a husband or wife who stays at home, so they do not apply to a single person.", changes: "If the person is married and the husband or wife will stay at home." },
     { resource: "va_pension_aa", when: { service: ["no"] }, why: "It is for wartime Veterans and their surviving husbands and wives.", changes: "If the person or their husband or wife served." },
     { resource: "va_caregiver", when: { service: ["no", "spouse"] }, why: "It supports the caregiver of a Veteran.", changes: "If the person cared for is a Veteran." },
     { resource: "va_health_home", when: { service: ["no", "spouse"] }, why: "It is VA health care for the Veteran.", changes: "If the person cared for is a Veteran enrolled in VA health care." },
@@ -674,12 +678,17 @@
 
   const CAPS = { main_list: 8, open_first: 4, calls: 3 };
 
+  /* Family walk, 13 Dec: free tax help is named inside the tax row, never
+     as one of the plan's calls; after a hospital stay the discharge planner
+     is the first call. */
+  const CALLS = { not_a_call: ["tce"], first_by_care: { rehab: "discharge" } };
+
   const PAY_PLAN = Object.freeze({
     version: "stage-1 content model, 13 Dec 2026",
     questions: QUESTIONS, tags: TAGS, groups: GROUPS, doors: DOORS,
     outside_tool: OUTSIDE_TOOL, resources: RESOURCES, also: ALSO,
     pairs: PAIRS, cautions: CAUTIONS, will_not_pay: WILL_NOT_PAY,
-    set_aside: SET_ASIDE, print: PRINT, caps: CAPS
+    set_aside: SET_ASIDE, print: PRINT, caps: CAPS, calls: CALLS
   });
 
   if (typeof module === "object" && module.exports) module.exports = PAY_PLAN;

@@ -97,6 +97,13 @@ for (const care of choice("care")) for (const married of choice("married")) for 
     ok(/^You |^Worth checking/.test(r.fit), "fit line " + r.id);
   }
   if (care !== "unsure") ok(!!plan.context, "cost context for " + care);
+  /* Family walk of 13 Dec 2026 (ops/reviews/pay-plan-families.md). */
+  ok(!all.some((r) => r.id === "hospice"), "hospice is never a main option " + tag);
+  ok(!all.some((r) => r.id === "guide_model") || care === "memory", "GUIDE on the main list only for memory care " + tag);
+  ok(!plan.calls.some((c) => c.id === "tce"), "free tax help is not one of the calls " + tag);
+  if (care === "rehab" && all.some((r) => r.door === "discharge")) ok(plan.calls[0].id === "discharge", "after a hospital stay the discharge planner is the first call " + tag);
+  const ticked = has.filter((h) => h !== "unsure");
+  ok(all.filter((r) => r.group === "already").every((r) => !(DATA.resources.find((x) => x.id === r.id).show || {}).has || DATA.resources.find((x) => x.id === r.id).show.has.some((h) => ticked.includes(h))), "'already' lists only what was ticked " + tag);
   ok(/^\d+ options? to check\. \d calls?\.$/.test(plan.headline), "headline shape " + tag);
 }
 ok(combos === 7 * 4 * 4 * 128, "every combination built (" + combos + ")");

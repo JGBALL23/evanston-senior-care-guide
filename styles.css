@@ -2807,7 +2807,13 @@ main { overflow-wrap: break-word; }
   body.paynav-printing #paying-nav-widget { position: absolute; left: 0; top: 0; width: 100%; border: none; box-shadow: none; padding: 0; margin: 0; font-size: 12pt; }
   body.paynav-printing .paynav__actions, body.paynav-printing .paynav__progress { display: none !important; }
   body.paynav-printing .paynav__worksheet { display: block; break-after: page; page-break-after: always; }
-  body.paynav-printing .paynav__call, body.paynav-printing .paynav__res { break-inside: avoid; }
+  body.paynav-printing .paynav__calls { display: block; }
+  body.paynav-printing .paynav__call { display: block; break-inside: avoid; margin: 0 0 8pt; padding: 6pt 8pt; box-shadow: none; }
+  body.paynav-printing .paynav__call p, body.paynav-printing .paynav__call li, body.paynav-printing .paynav__part p, body.paynav-printing .paynav__list li { font-size: 11pt; line-height: 1.35; margin: 2pt 0; }
+  body.paynav-printing .paynav__tel { min-height: 0; padding: 0; }
+  body.paynav-printing .paynav__question { font-size: 18pt; margin: 0 0 6pt; }
+  body.paynav-printing .paynav__res > summary { min-height: 0; }
+  body.paynav-printing #paying-nav { padding: 0; }
   body.paynav-printing #paying-nav-widget a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; }
 }
 .paynav__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

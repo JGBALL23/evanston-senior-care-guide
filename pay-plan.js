@@ -62,7 +62,7 @@
       if (f.startsWith("has:")) {
         const id = f.slice(4);
         const g = given(answers, "has");
-        if (g && g.includes(id)) bits.push("ticked " + label(data, "has", id));
+        if (g && g.includes(id)) { const l = label(data, "has", id); bits.push("ticked " + (/^(A |Life )/.test(l) ? l.charAt(0).toLowerCase() + l.slice(1) : l)); }
       } else {
         const g = given(answers, f);
         if (!g) continue;
@@ -92,10 +92,29 @@
     const aside = [];
     const ordered = data.resources.slice().sort((a, b) =>
       groupOrder.indexOf(a.group) - groupOrder.indexOf(b.group) || a.rank - b.rank);
+    const alsoRes = [];
     for (const r of ordered) {
       const rule = asideRules.find((x) => x.resource === r.id && ruledOut(x.when, answers));
-      if (rule) { aside.push({ id: r.id, title: fill(r.parts.what, F), why: rule.why, changes: rule.changes }); continue; }
+      if (rule) {
+        /* Set aside only what the family would otherwise have seen: the
+           rule's own answers aside, the rest of `show` must hold. */
+        const rest = Object.assign({}, answers);
+        for (const k of Object.keys(rule.when)) delete rest[k];
+        if (matches(r.show, rest)) aside.push({ id: r.id, title: fill(r.parts.what, F), why: rule.why, changes: rule.changes });
+        continue;
+      }
       if (!matches(r.show, answers)) continue;
+      /* "What the person may already have" lists only what the family
+         actually ticked: a neutral answer never says they have it. */
+      if (r.group === "already" && r.show && r.show.has) {
+        const g = given(answers, "has");
+        if (!g || !g.some((x) => r.show.has.includes(x))) continue;
+      }
+      const needs = r.main_requires;
+      if (r.also_only || (needs && !Object.keys(needs).every((k) => { const g = given(answers, k); return g && g.some((x) => needs[k].includes(x)); }))) {
+        alsoRes.push({ id: r.id, text: fill(r.parts.what, F), guide: r.guide });
+        continue;
+      }
       main.push(r);
     }
     const shown = main.slice(0, data.caps.main_list);
@@ -106,6 +125,11 @@
     const count = new Map();
     for (const r of shown) count.set(r.door, (count.get(r.door) || 0) + 1);
     const doorOrder = data.doors.map((d) => d.id);
+    const callRules = data.calls || { not_a_call: [], first_by_care: {} };
+    for (const id of callRules.not_a_call) count.delete(id);
+    const careAns = given(answers, "care");
+    const firstDoor = careAns && callRules.first_by_care[careAns[0]];
+    if (firstDoor && count.has(firstDoor)) count.set(firstDoor, 1e6);
     /* Doors that share one telephone number are one call: the first keeps
        it and names the others as "also ask about" (SHIP is reached through
        the Senior HelpLine). */
@@ -147,7 +171,7 @@
       calls,
       groups: data.groups.map((g) => ({ id: g.id, title: g.title, resources: resources.filter((r) => r.group === g.id) }))
         .filter((g) => g.resources.length),
-      also: overflow.map((r) => ({ id: r.id, text: fill(r.parts.what, F), guide: r.guide }))
+      also: overflow.map((r) => ({ id: r.id, text: fill(r.parts.what, F), guide: r.guide })).concat(alsoRes)
         .concat(data.also.filter((a) => matches(a.show, answers)).map((a) => ({ id: a.id, text: fill(a.text, F), guide: a.guide, official: a.official || null }))),
       together: data.pairs.filter((p) => ids.has(p.a) && ids.has(p.b)).map((p) => ({ kind: p.kind, text: fill(p.text, F) })),
       cautions: data.cautions.map((c) => ({ id: c.id, text: fill(c.text, F), guide: c.guide })),

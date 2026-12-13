@@ -8,14 +8,15 @@
    the binary named in BROWSER_BIN. Submits NOTHING: the navigator never
    calls /api, and the assessment is completed only to reach its result.
 
-   What it proves that tools/test_paying_nav.js cannot: the DOM order of the
-   five options matches getRoutes for all 54 answer combinations, Back and
-   Start again behave at every stage, both beacons fire exactly once per
-   visit, every assessment level hands its care type across and shows it,
-   "Not sure" after a prefill never produces a care level, the assessment's
-   own result DOM and resultLevelId are untouched by the navigator, page
-   load does not steal focus, the entry link scrolls the navigator into view
-   on a second click, and touch targets are at least 44px on a phone. */
+   What it proves that tools/test_paying_nav.js cannot (rewritten 13 Dec 2026
+   for the rebuilt payment tool): the plan on screen is the builder's plan in
+   the builder's order for a walk of answer combinations, Back, ticks, Change
+   and Start again behave at every stage, both beacons fire exactly once per
+   visit and nothing else is sent, stored or put in the address, every
+   assessment level hands its care type across, the assessment's own result
+   DOM and resultLevelId are untouched by the tool, page load does not steal
+   focus, the entry link scrolls the tool into view on a second click, and
+   touch targets are at least 56px on a phone. */
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync, mkdtempSync } from "node:fs";
 import { tmpdir, homedir } from "node:os";
@@ -31,7 +32,15 @@ import { createRequire } from "node:module";
 const HARNESS_UA = "ESCG-harness/1 (automated test; +https://evanstonseniorcareguide.com/)";
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
-const P = createRequire(import.meta.url)(join(ROOT, "paying-nav.js"));
+/* The payment tool rebuilt on 13 Dec 2026 (brief version 2): the expected
+   plan for each walked combination comes from the same pure builder the page
+   runs, with the same figures file the page loads. */
+const REQ = createRequire(import.meta.url);
+const P = REQ(join(ROOT, "paying-nav.js"));
+const DATA = REQ(join(ROOT, "pay-plan-data.js"));
+const { buildPlan } = REQ(join(ROOT, "pay-plan.js"));
+const FIGS = REQ(join(ROOT, "pay-plan-figures.js"));
+const Q1 = "What kind of help";
 
 /* ---------- browser ---------- */
 function findBrowser() {
@@ -169,64 +178,51 @@ async function main() {
 
       /* 1. initial state */
       await fresh();
-      check("widget renders question 1", (await heading()).includes("What kind of care"));
-      check("six care choices", await count(".paynav__choice") === 6);
-      check("page load does not move focus into the navigator", !String(await ev(`(document.activeElement&&document.activeElement.className)||'body'`)).includes("paynav"));
+      check("widget renders question 1", (await heading()).includes(Q1));
+      check("seven kinds of help, Not sure included", await count(".paynav__choice") === 7 && await count('[data-pay-value="unsure"]') === 1);
+      check("no input element anywhere in the tool", await count("input, textarea, select") === 0);
+      check("page load does not move focus into the tool", !String(await ev(`(document.activeElement&&document.activeElement.className)||'body'`)).includes("paynav"));
       check("no beacon fired before interaction", !seen().some((b) => b.includes("pay-nav")));
       check("no-JS fallback text replaced", !(await ev(`${W}.textContent`)).includes("Enable JavaScript"));
 
-      /* 2. all 54 combinations */
+      /* 2. a walk of combinations: every kind of help with the commonest
+         answers, plus the neutral and married and Veteran cases; the DOM
+         holds the builder's plan in the builder's order */
       await fresh();
-      let combos = 0, orderOk = 0, countOk = 0, headingOk = 0;
-      for (const care of Object.keys(P.CARE)) for (const vet of ["yes", "no", "unsure"]) for (const pol of ["yes", "no", "unsure"]) {
-        if (!(await heading()).includes("What kind of care")) await click("[data-pay-restart]");
+      const WALK = DATA.questions[0].choices.map((c) => [c.id, "single", "no", ["medicare"]]).concat([
+        ["unsure", "rather_not", "unsure", ["unsure"]], ["nursing", "spouse_home", "no", ["medicare", "medicaid"]],
+        ["assisted", "single", "spouse", ["medicare"]], ["home", "single", "self", ["va_health", "medicare"]],
+        ["assisted", "both_need", "no", ["medicare", "ltci"]], ["memory", "single", "no", ["medicare", "life"]]]);
+      let combos = 0, orderOk = 0, callsOk = 0, headOk = 0;
+      for (const [care, married, service, has] of WALK) {
+        if (!(await heading()).includes(Q1)) await click("[data-pay-restart]");
         await choose(care);
         if (mobile && combos === 0) check("mobile: question 2 heading is in view after answering question 1", await headingInView());
-        await choose(vet); await choose(pol);
-        const titles = await routeTitles();
+        await choose(married); await choose(service);
+        for (const h of has) await choose(h);
+        await click("[data-pay-next]");
+        const plan = buildPlan(DATA, FIGS, { care, married, service, has });
+        const ids = await ev(`Array.from(${W}.querySelectorAll('.paynav__res')).map(d=>d.getAttribute('data-res'))`);
+        const calls = await ev(`Array.from(${W}.querySelectorAll('.paynav__call')).map(d=>d.getAttribute('data-call'))`);
         combos++;
-        if (titles.length === 5) countOk++;
-        if (JSON.stringify(titles) === JSON.stringify(P.getRoutes(care, vet, pol).map((r) => r.title))) orderOk++;
-        const h = (await heading()).trim();
-        if (h === (care === "unsure" ? "Nothing assumed about the type of care" : P.CARE[care])) headingOk++;
-        if (mobile && combos === 1) check("mobile: results heading is in view after answering question 3", await headingInView());
+        if (JSON.stringify(ids) === JSON.stringify(plan.groups.flatMap((g) => g.resources.map((r) => r.id)))) orderOk++;
+        if (JSON.stringify(calls) === JSON.stringify(plan.calls.map((c) => c.id))) callsOk++;
+        if ((await heading()).trim() === plan.headline) headOk++;
+        if (mobile && combos === 1) { await sleep(600); check("mobile: the plan's heading is in view after the last answer", await headingInView(), String(await ev(`Math.round(${W}.querySelector('.paynav__question').getBoundingClientRect().top)`))); }
       }
-      check("54 combinations walked", combos === 54, String(combos));
-      check("every result shows exactly 5 options", countOk === 54, countOk + "/54");
-      check("DOM order matches getRoutes for every combination", orderOk === 54, orderOk + "/54");
-      check("results heading names the chosen care, or says nothing was assumed", headingOk === 54, headingOk + "/54");
+      check(WALK.length + " combinations walked", combos === WALK.length, String(combos));
+      check("the options on screen are the builder's, in its order", orderOk === combos, orderOk + "/" + combos);
+      check("the calls on screen are the builder's", callsOk === combos, callsOk + "/" + combos);
+      check("the plan's heading is the builder's headline", headOk === combos, headOk + "/" + combos);
       check("start beacon fired exactly once for the visit", seen().filter((b) => b === "/t/pay-nav-started.txt").length === 1, seen().filter((b) => b.includes("started")).length + "x");
       check("completed beacon fired exactly once for the visit", seen().filter((b) => b === "/t/pay-nav-completed.txt").length === 1, seen().filter((b) => b.includes("completed")).length + "x");
-      const links = await ev(`Array.from(${W}.querySelectorAll('.paynav__links a')).map(a=>({href:a.getAttribute('href'),target:a.getAttribute('target'),rel:a.getAttribute('rel')}))`);
+      check("no request but the two beacons carries the tool's name, and none has a query", seen().filter((b) => b.includes("pay")).every((b) => b === "/t/pay-nav-started.txt" || b === "/t/pay-nav-completed.txt"));
+      check("nothing stored and nothing in the address", (await ev(`localStorage.length + sessionStorage.length + document.cookie.length + location.search.length`)) === 0);
+      const links = await ev(`Array.from(${W}.querySelectorAll('a[href]')).map(a=>({href:a.getAttribute('href'),target:a.getAttribute('target'),rel:a.getAttribute('rel')}))`);
       check("external links open in a new tab with noopener", links.filter((l) => l.href.startsWith("http")).every((l) => l.target === "_blank" && /noopener/.test(l.rel || "")));
       check("site links stay in the same tab", links.filter((l) => l.href.startsWith("/")).every((l) => !l.target));
-      check("no 404 among the pages the navigator links to", await ev(`(async()=>{var hs=${JSON.stringify(links.filter((l) => l.href.startsWith("/") && !l.href.startsWith("/#")).map((l) => l.href))}; for (var h of hs){ var r=await fetch(h,{method:'GET',cache:'no-store'}); if(!r.ok) return h+' -> '+r.status; } return 'ok';})()`) === "ok");
-
-      /* 2b. the order is explained, never asserted; links fit the care type */
-      await fresh();
-      await choose("unsure"); await choose("no"); await choose("no");
-      let wtext = await ev(`${W}.textContent`);
-      check("'Not sure' results say they are in no particular order", wtext.includes("In no particular order"));
-      check("'Not sure' results mark nothing as worth checking first", !wtext.includes("Worth checking first") && !wtext.includes("Start here") && await count(".paynav__route--lead") === 0);
-      check("'Not sure' results carry the reason for the order", wtext.includes("nothing here is ranked"));
-      await click("[data-pay-restart]");
-      await choose("unsure"); await choose("yes"); await choose("no");
-      wtext = await ev(`${W}.textContent`);
-      check("a 'yes' on 'Not sure' moves VA up and says why, in the visitor's own answer", (await routeTitles())[0] === "VA benefits" && wtext.includes("Moved up because you answered Yes") && await count(".paynav__route--lead") === 1);
-      await click("[data-pay-restart]");
-      await choose("skilled"); await choose("no"); await choose("no");
-      wtext = await ev(`${W}.textContent`);
-      const skilledHrefs = await ev(`Array.from(${W}.querySelectorAll('.paynav__links a')).map(a=>a.getAttribute('href'))`);
-      check("skilled nursing: nothing links to assisted-living costs", !skilledHrefs.includes("/guides/assisted-living-cost-illinois/"), skilledHrefs.join(" "));
-      check("skilled nursing: private pay names the nursing-home figures", wtext.includes("What a nursing home usually costs"));
-      check("skilled nursing: Medicare links its skilled-nursing-facility page", skilledHrefs.some((h) => /skilled-nursing-facility/.test(h)));
-      check("skilled nursing: the first card is 'worth checking first', not 'start here'", wtext.includes("Worth checking first") && !wtext.includes("Start here"));
-      check("skilled nursing: the order is explained for this care type", wtext.includes("Ordered for skilled nursing") && wtext.includes("Long-stay nursing-home care"));
-      await click("[data-pay-restart]");
-      await choose("rehab"); await choose("no"); await choose("no");
-      const rehabHrefs = await ev(`Array.from(${W}.querySelectorAll('.paynav__links a')).map(a=>a.getAttribute('href'))`);
-      check("rehabilitation: nothing links to assisted-living costs", !rehabHrefs.includes("/guides/assisted-living-cost-illinois/"));
-      check("rehabilitation: the cost-section link resolves on this page", await ev(`!!document.getElementById('cost')`) && rehabHrefs.includes("/#cost"));
+      check("no link to the tour form", !links.some((l) => /tour/i.test(l.href)));
+      check("no 404 among the pages the tool links to", await ev(`(async()=>{var hs=${JSON.stringify(links.filter((l) => l.href.startsWith("/") && !l.href.startsWith("/#")).map((l) => l.href))}; for (var h of hs){ var r=await fetch(h,{method:'GET',cache:'no-store'}); if(!r.ok) return h+' -> '+r.status; } return 'ok';})()`) === "ok");
 
       /* 2c. discoverable from the site without a second call to action */
       await fresh();
@@ -243,7 +239,7 @@ async function main() {
       check("guide -> navigator: lands on the home page at the navigator", (await ev(`location.pathname + location.hash`)) === "/#paying-nav");
       const gtop = await sectionTop();
       check("guide -> navigator: section is in view", gtop > -40 && gtop < 200, String(gtop));
-      check("guide -> navigator: the navigator is at its own question one, nothing assumed", (await heading()).includes("What kind of care"));
+      check("guide -> navigator: the tool is at its own question one, nothing assumed", (await heading()).includes(Q1));
       check("guide -> navigator: counted as the third guide pathway, not as the assessment", seen().includes("/t/guide-choice-pay.txt") && !seen().includes("/t/guide-choice-assessment.txt") && !seen().includes("/t/guide-choice-tour.txt"));
       check("guide -> navigator: the six questions still open as usual", await ev(`!!document.querySelector('#quiz [data-aud="parent"]')`));
       await send("Page.navigate", { url: base + "/guides/check-illinois-inspection-records/" }); await sleep(1000);
@@ -275,87 +271,85 @@ async function main() {
         check("phone: the bar link is hidden and the menu carries it instead", !b.payShown && b.rows === 0 && b.docOverflow <= 0, JSON.stringify(b));
       }
 
-      /* 3. Back at every stage, Change, restart, keyboard */
+      /* 3. Back at every stage, Change, ticks, restart, keyboard */
       await fresh();
       check("question 1 has no Back control", await count("[data-pay-back]") === 0);
       await choose("memory");
-      check("question 2 shows the chosen care type", (await ev(`${W}.textContent`)).includes("Memory Care"));
+      check("question 2 shows the chosen kind of help", (await ev(`${W}.textContent`)).includes("Memory care"));
       await click("[data-pay-back]");
-      check("Back from question 2 returns to question 1", (await heading()).includes("What kind of care"));
+      check("Back from question 2 returns to question 1", (await heading()).includes(Q1));
       check("the earlier answer is still marked on question 1", await ev(`!!${W}.querySelector('[data-pay-value="memory"][aria-pressed="true"]')`));
-      await choose("skilled"); await choose("yes");
+      await choose("nursing"); await choose("spouse_home");
       await click("[data-pay-back]");
-      check("Back from question 3 returns to question 2", (await heading()).includes("Veteran"));
-      check("the earlier Veteran answer is still marked", await ev(`!!${W}.querySelector('[data-pay-value="yes"][aria-pressed="true"]')`));
-      await choose("no"); await choose("unsure");
-      check("results shown", await count(".paynav__route") === 5);
+      check("Back from question 3 returns to question 2", (await heading()).includes("married"));
+      check("the earlier marriage answer is still marked", await ev(`!!${W}.querySelector('[data-pay-value="spouse_home"][aria-pressed="true"]')`));
+      await choose("spouse_home"); await choose("no");
+      await choose("medicare"); await choose("ltci");
+      check("ticks show as pressed and stay on the screen", await count('[aria-pressed="true"]') === 2 && (await heading()).includes("already have"));
+      await choose("unsure");
+      check("'None, or not sure' clears the other ticks", await count('[aria-pressed="true"]') === 1);
+      await choose("medicare");
+      check("a real tick clears 'None, or not sure'", await count('[aria-pressed="true"]') === 1 && await ev(`!!${W}.querySelector('[data-pay-value="medicare"][aria-pressed="true"]')`));
+      await click("[data-pay-next]");
+      check("the plan is shown", await count(".paynav__res") >= 1 && await count(".paynav__call") >= 1);
       await click("[data-pay-back]");
-      check("Back from results returns to question 3", (await heading()).includes("long-term-care insurance"));
-      await choose("yes");
-      check("changing question 3 after Back changes the result", (await routeTitles())[0] === "Long-term-care insurance");
+      check("Back from the plan returns to question 4 with the ticks kept", (await heading()).includes("already have") && await ev(`!!${W}.querySelector('[data-pay-value="medicare"][aria-pressed="true"]')`));
       await fresh(); await choose("assisted");
       await click("[data-pay-change]");
-      check("Change on question 2 returns to question 1 with the care marked", (await heading()).includes("What kind of care") && await ev(`!!${W}.querySelector('[data-pay-value="assisted"][aria-pressed="true"]')`));
-      await choose("rehab"); await choose("no"); await choose("no");
+      check("Change on question 2 returns to question 1 with the care marked", (await heading()).includes(Q1) && await ev(`!!${W}.querySelector('[data-pay-value="assisted"][aria-pressed="true"]')`));
+      await choose("rehab"); await choose("single"); await choose("no"); await click("[data-pay-next]");
       await click("[data-pay-restart]");
-      check("Start again returns to question 1 with nothing marked", (await heading()).includes("What kind of care") && await count('[aria-pressed="true"]') === 0);
+      check("Start again returns to question 1 with nothing marked", (await heading()).includes(Q1) && await count('[aria-pressed="true"]') === 0);
       await ev(`${W}.querySelector('[data-pay-value="assisted"]').focus()`);
       await send("Input.dispatchKeyEvent", { type: "keyDown", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" });
       await send("Input.dispatchKeyEvent", { type: "keyUp", key: "Enter", code: "Enter", windowsVirtualKeyCode: 13 });
       await sleep(150);
-      check("keyboard Enter activates a choice", (await heading()).includes("Veteran"));
+      check("keyboard Enter activates a choice", (await heading()).includes("married"));
 
-      /* 4. prefill from every assessment level; invariance */
+      /* 4. the entry from every assessment level; invariance */
       for (const [level, answers] of Object.entries(LEVEL_ANSWERS)) {
         await fresh();
         await completeAssessment(answers);
         const before = await ev(`document.getElementById('quiz').innerHTML`);
         const levelBefore = await ev(`resultLevelId`);
         const expectCare = level === "no_need" ? "unsure" : level;
+        const mapped = P.normalizeCare(expectCare);
         check(`${level}: the result offers the payment entry`, await ev(`document.querySelectorAll('#quiz [data-pay-nav-care]').length`) === 1);
         check(`${level}: the entry carries only the care id`, await ev(`document.querySelector('#quiz [data-pay-nav-care]').getAttribute('data-pay-nav-care')`) === expectCare);
         await ev(`document.querySelector('#quiz [data-pay-nav-care]').click()`); await sleep(1800);
         check(`${level}: hash moved to #paying-nav`, await ev(`location.hash`) === "#paying-nav");
         const top = await sectionTop();
-        check(`${level}: navigator scrolled into view`, top > -40 && top < 200, String(top));
+        check(`${level}: the tool scrolled into view`, top > -40 && top < 200, String(top));
         const h = await heading();
-        if (expectCare === "unsure") check(`${level}: starts at question 1, nothing assumed`, h.includes("What kind of care"), h.trim());
+        if (!mapped) check(`${level}: starts at question 1, nothing assumed`, h.includes(Q1), h.trim());
         else {
-          check(`${level}: skips to question 2`, h.includes("Veteran"), h.trim());
-          check(`${level}: the carried-over care type is visible`, (await ev(`${W}.textContent`)).includes(P.CARE[level]));
-          check(`${level}: the carried-over care type can be changed`, await count("[data-pay-change]") === 1);
+          check(`${level}: skips to question 2`, h.includes("married"), h.trim());
+          check(`${level}: the carried-over kind of help is visible and can be changed`, await count("[data-pay-change]") === 1);
         }
-        check(`${level}: start beacon fired on prefill`, seen().includes("/t/pay-nav-started.txt"));
-        if (expectCare === "unsure") await choose("unsure");
-        await choose("unsure"); await choose("unsure");
-        check(`${level}: results rendered`, await count(".paynav__route") === 5);
-        check(`${level}: assessment result DOM unchanged by the navigator`, (await ev(`document.getElementById('quiz').innerHTML`)) === before);
+        check(`${level}: start beacon fired on the entry`, seen().includes("/t/pay-nav-started.txt"));
+        if (!mapped) await choose("unsure");
+        await choose("rather_not"); await choose("unsure"); await choose("unsure"); await click("[data-pay-next]");
+        check(`${level}: a plan rendered`, await count(".paynav__call") >= 1);
+        check(`${level}: assessment result DOM unchanged by the tool`, (await ev(`document.getElementById('quiz').innerHTML`)) === before);
         check(`${level}: resultLevelId unchanged (${levelBefore})`, (await ev(`resultLevelId`)) === levelBefore);
-        if (expectCare !== "unsure") {
-          await click("[data-pay-back]"); await click("[data-pay-back]"); await click("[data-pay-back]");
-          check(`${level}: Back reaches question 1 with the result's care marked`, (await heading()).includes("What kind of care") && await ev(`!!${W}.querySelector('[data-pay-value="${level}"][aria-pressed="true"]')`));
-          await choose("unsure"); await choose("unsure"); await choose("unsure");
-          check(`${level}: 'Not sure' after a prefill yields 'nothing assumed', not ${level}`, (await heading()).trim() === "Nothing assumed about the type of care");
-          check(`${level}: resultLevelId still unchanged after 'Not sure'`, (await ev(`resultLevelId`)) === levelBefore);
-        }
         await ev(`window.scrollTo(0,0)`); await sleep(200);
         await ev(`document.querySelector('#quiz [data-pay-nav-care]').click()`); await sleep(1800);
         const top2 = await sectionTop();
-        check(`${level}: a second click on the entry still scrolls to the navigator`, top2 > -40 && top2 < 200, String(top2));
+        check(`${level}: a second click on the entry still scrolls to the tool`, top2 > -40 && top2 < 200, String(top2));
       }
 
       /* 5. phone ergonomics */
       if (mobile) {
         await fresh();
         const sizes = await ev(`Array.from(${W}.querySelectorAll('button')).map(b=>({t:b.textContent.trim().slice(0,20),h:b.getBoundingClientRect().height}))`);
-        check("every choice is at least 44px tall", sizes.every((s) => s.h >= 44), JSON.stringify(sizes.filter((s) => s.h < 44)));
+        check("every choice is at least 56px tall", sizes.every((s) => s.h >= 56), JSON.stringify(sizes.filter((s) => s.h < 56)));
         await choose("assisted");
         const back = await ev(`(function(){var b=${W}.querySelector('[data-pay-back]');var r=b.getBoundingClientRect();return {h:r.height,w:r.width};})()`);
-        check("Back is at least 44px tall and full width", back.h >= 44 && back.w >= 300, JSON.stringify(back));
-        await choose("no"); await choose("no");
-        const acts = await ev(`Array.from(${W}.querySelectorAll('.paynav__actions button')).map(b=>({t:b.textContent.trim(),h:b.getBoundingClientRect().height}))`);
-        check("result action controls are at least 44px tall", acts.every((a) => a.h >= 44), JSON.stringify(acts));
-        check("no horizontal overflow on the results view", !(await ev(`document.documentElement.scrollWidth > window.innerWidth + 1`)));
+        check("Back is at least 56px tall and full width", back.h >= 56 && back.w >= 300, JSON.stringify(back));
+        await choose("single"); await choose("no"); await choose("medicare"); await click("[data-pay-next]");
+        const acts = await ev(`Array.from(${W}.querySelectorAll('.paynav__actions button, details > summary')).map(b=>({t:b.textContent.trim().slice(0,20),h:b.getBoundingClientRect().height}))`);
+        check("the plan's buttons and rows are at least 56px tall", acts.every((a) => a.h >= 56), JSON.stringify(acts.filter((a) => a.h < 56)));
+        check("no horizontal overflow on the plan", !(await ev(`document.documentElement.scrollWidth > window.innerWidth + 1`)));
       }
       await send("Page.close").catch(() => {});
     }

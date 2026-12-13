@@ -155,7 +155,7 @@
       '<section class="paynav__block" data-block="calls"><h4>Start with a free call</h4><ol class="paynav__calls">' + calls + '</ol>' +
       '</section>' +
       sheet +
-      '<section class="paynav__block" data-block="options"><h4 class="paynav__options-h">Your options, and the call that opens each</h4>' + groups + '</section>' +
+      '<section class="paynav__block" data-block="options"><h4 class="paynav__options-h">Your options, by kind of help</h4>' + groups + '</section>' +
       also + together + cautions + wnp + aside +
       '<p class="paynav__outside">' + esc(plan.outside_tool) + '</p>' +
       '<div class="paynav__actions">' +
