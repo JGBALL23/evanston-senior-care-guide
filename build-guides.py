@@ -18525,7 +18525,169 @@ GUIDES = [
                 "phone number to see your results.</p>",
             ]),
         ],
-    },]
+    },
+    {
+        "slug": "senior-living-no-family-nearby-illinois",
+        "bridge": ("Deciding who will speak for you is a separate question from "
+                   "deciding what kind of care and help you need now, and the "
+                   "second one is worth settling before you compare places."),
+        "reviewed": "2026-12-12",
+        "title": "Senior Living With No Family Nearby: Who Decides and Signs in Illinois",
+        "h1": "Planning a move to senior living with no family nearby: who decides and signs in Illinois",
+        "desc": ("No spouse or children close by? Who makes health care "
+                 "decisions in Illinois if you cannot, where a close friend "
+                 "stands, and what to settle before you tour."),
+        "intent": "no family senior living who signs power of attorney close friend solo ager Illinois",
+        "answer": ("If you cannot make health care decisions and have no advance "
+                   "directive, Illinois law lets a health care surrogate be "
+                   "chosen, in an order of priority that starts with a guardian "
+                   "and family members and reaches a close friend only after "
+                   "them. A health care power of attorney lets you choose the "
+                   "person yourself while you can, and the Illinois Department of "
+                   "Public Health says the agent cannot be your health care "
+                   "provider. Guardianship goes through a court, and the State "
+                   "Guardian serves only when no other person is suitable and "
+                   "willing. Settling these papers first lets you compare and tour "
+                   "communities on your own terms."),
+        "sources": srcs("idph_adv_directives", "gac_faq", "gac_fact_sheet",
+                        "idoa_ombudsman"),
+        "body": [
+            ("Who decides if you cannot, when no one has been named", [
+                "<p>The Illinois Department of Public Health explains what happens "
+                "when a person cannot make health care decisions and has no "
+                "advance directive: &ldquo;If you cannot make health care decisions "
+                "for yourself, a health care &ldquo;surrogate&rdquo; may be chosen "
+                "for you.&rdquo; It adds that &ldquo;two doctors must certify that "
+                "you cannot make health care decisions for yourself before a health "
+                "care surrogate can be appointed.&rdquo;</p>",
+                "<p>The surrogate comes from a fixed list. In the Department&rsquo;s "
+                "words, a surrogate &ldquo;can be one of the following persons (in "
+                "order of priority): guardian of the person, spouse, any adult "
+                "child(ren), either parent, any adult brother or sister, any adult "
+                "grandchild(ren), a close friend, or guardian of the estate.&rdquo; "
+                "If you have no guardian of the person, spouse, adult children, "
+                "living parent, brothers, sisters or adult grandchildren, a close "
+                "friend is on that list, but only after every person ahead of "
+                "them on it.</p>",
+                "<p>A surrogate&rsquo;s authority has limits. The same page says a "
+                "surrogate &ldquo;cannot tell your health care professional to "
+                "withdraw or withhold life-sustaining treatment unless you have a "
+                "&ldquo;qualifying condition&rdquo;&rdquo;, and that there are "
+                "limits for certain mental health treatments. Its advice is "
+                "plain: &ldquo;To avoid the decision-making limitations of a health "
+                "care surrogate, you may want to consider having one or more "
+                "advance directives.&rdquo;</p>",
+            ]),
+            ("Choosing the person yourself: a health care power of attorney", [
+                "<p>The Department describes the health care power of attorney as "
+                "the document that &ldquo;lets you choose someone to make health "
+                "care decisions for you in the future, if you are no longer able to "
+                "make these decisions for yourself.&rdquo; It also says: &ldquo;So "
+                "long as you are able to make these decisions, you will have the "
+                "power to do so.&rdquo;</p>",
+                "<p>Points from the same page that matter when you have no family "
+                "to fall back on:</p>",
+                "<ul>"
+                "<li>&ldquo;The agent you choose cannot be your health care "
+                "professional or other health care provider.&rdquo;</li>"
+                "<li>&ldquo;You should have someone who is not your agent witness "
+                "your signing of the power of attorney.&rdquo;</li>"
+                "<li>&ldquo;You can name a backup agent to act if the first one "
+                "cannot or will not take action.&rdquo;</li>"
+                "<li>&ldquo;You may use a standard health care power of attorney "
+                "form or write your own.&rdquo;</li>"
+                "</ul>",
+                "<p>If the person you choose lives far away, the Department "
+                "notes: &ldquo;Illinois law also allows you or your agent to "
+                "present an electronic copy of an executed health care power of "
+                "attorney if the original document is not available.&rdquo;</p>",
+                "<p>The Department also suggests giving copies to your health care "
+                "professionals and to the people you have appointed. "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
+                "Illinois advance directives and the power of attorney for health "
+                "care</a> walks through the forms, and "
+                "<a href=\"/guides/illinois-power-of-attorney-for-property/\">the "
+                "Illinois power of attorney for property</a> covers money and "
+                "bills.</p>",
+            ]),
+            ("Why guardianship is the last step, not the plan", [
+                "<p>The Illinois Guardianship and Advocacy Commission says "
+                "&ldquo;Guardianship always means the involvement of a court, with "
+                "the likelihood of a public examination of one's private "
+                "affairs.&rdquo; Its fact sheet for the Office of State Guardian "
+                "says &ldquo;Guardianship should be considered a last resort&rdquo; "
+                "and that &ldquo;By law, the Office of State Guardian serves as "
+                "guardian only when no other person is suitable and willing to "
+                "serve.&rdquo; The same fact sheet says: &ldquo;In addition to "
+                "serving as guardian, the State Guardian offers guidance and advice "
+                "to persons requesting such assistance.&rdquo; It gives its intake "
+                "line as &ldquo;1-866-274-8023 (If outside the State of Illinois "
+                "please dial 1-708-338-7500)&rdquo;.</p>",
+                "<p>If a court ever has to appoint a guardian, a relative is not "
+                "the only possibility. The fact sheet says &ldquo;Public and "
+                "private not-for profit agencies also are eligible and encouraged "
+                "to participate in the guardianship role&rdquo;, though &ldquo;Only "
+                "agencies providing residential services to disabled persons "
+                "residing in their facilities cannot serve as guardians.&rdquo; It "
+                "adds that &ldquo;the disabled person may express a preference as "
+                "to his guardian&rdquo; and that the judge &ldquo;will give "
+                "consideration to the disabled person&rdquo;, but also that "
+                "&ldquo;the Judge appoints whomever will make the best guardian "
+                "and act in the best interest of the disabled person&rdquo;.</p>",
+                "<p>The Commission lists ways that &ldquo;may avoid the need for "
+                "guardianship&rdquo;, among them &ldquo;representative or "
+                "protective payee ships, financial counseling and bill paying "
+                "assistance programs, living trusts, homemaker and other in-home "
+                "support programs, and other advocacy services&rdquo;. It also "
+                "says a power of attorney&rsquo;s &ldquo;execution of the form "
+                "requires no court involvement, and forms are readily "
+                "available.&rdquo; "
+                "<a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
+                "When a parent refuses to move</a> explains how guardianship "
+                "works if it ever comes to that.</p>",
+            ]),
+            ("When you move in: who signs, and who speaks up for you", [
+                "<p>Before you sign anything, ask each community whom it needs as "
+                "an emergency contact, whether anyone else must sign the contract "
+                "with you, and what that person would be agreeing to. <a href=\"/guides/illinois-nursing-home-responsible-party/\">"
+                "Signing as a nursing home&rsquo;s responsible party</a> explains "
+                "what that signature can mean in a nursing home.</p>",
+                "<p>Once you live in a long-term care setting, the Illinois "
+                "Long-Term Care Ombudsman Program is on your side. The Illinois "
+                "Department on Aging says ombudsmen &ldquo;make every reasonable "
+                "effort to assist, empower, represent and intervene on behalf of "
+                "the resident&rdquo; and that &ldquo;Ombudsman work is directed by "
+                "the resident.&rdquo;</p>",
+                "<p>You do not have to wait until you move in. Under the heading "
+                "&ldquo;The Services Provided are Free of Charge&rdquo;, the "
+                "Department lists, among others, a &ldquo;prospective "
+                "resident&rdquo; of a long-term care facility and "
+                "&ldquo;Individuals and families who are considering long-term "
+                "care facility placement as a long-term care option&rdquo;.</p>",
+            ]),
+            ("Before you tour on your own", [
+                "<ul>"
+                "<li>Settle who your health care agent and backup agent are, and "
+                "give them and your doctor copies.</li>"
+                "<li>Decide who will handle money and bills if you cannot, and put "
+                "it in a power of attorney for property.</li>"
+                "<li>Ask each community whom it needs as an emergency contact, and "
+                "whether anyone else must sign the contract.</li>"
+                "<li>Take a written list of questions; "
+                "<a href=\"/guides/assisted-living-quote-checklist-illinois/\">the "
+                "assisted living quote checklist</a> sets out what to ask about "
+                "the price.</li>"
+                "</ul>",
+                "<p>For the state offices that help older adults, see "
+                "<a href=\"/guides/illinois-who-to-call/\">who to call in "
+                "Illinois</a>. If you are not sure which level of care fits you, "
+                "the <a href=\"/\">free six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
+]
 
 
 # --------------------------------------------------------------------------
@@ -18856,6 +19018,10 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "senior-living-no-family-nearby-illinois": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "assisted-living-quote-checklist-illinois"],
     "illinois-medicaid-prepaid-funeral": [
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-estate-recovery",
@@ -18873,7 +19039,7 @@ RELATED = {
         "check-illinois-inspection-records",
         "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
-        "illinois-advance-directive-power-of-attorney",
+        "senior-living-no-family-nearby-illinois",
         "call-medicare-for-parent-authorization",
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
@@ -18985,7 +19151,7 @@ RELATED = {
         "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
-        "illinois-money-management-program",
+        "senior-living-no-family-nearby-illinois",
         "illinois-power-of-attorney-for-property",
         "illinois-nursing-home-responsible-party"],
     "illinois-medicare-savings-program": [
@@ -20145,6 +20311,11 @@ CARDS = {
         "How HFS counts a prepaid funeral or burial contract, the burial "
         "space, life insurance assigned to a funeral home, and why the month "
         "you buy it matters."),
+    "senior-living-no-family-nearby-illinois": (
+        "Legal and planning",
+        "Planning a move with no family nearby",
+        "Who decides if you cannot, where a close friend stands in Illinois, "
+        "choosing your own agent, and what to settle before you tour."),
 }
 
 
