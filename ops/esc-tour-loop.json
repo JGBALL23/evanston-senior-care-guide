@@ -672,21 +672,6 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-985",
-   "task": "Keep PR #283 mergeable: merge origin/main into claude/pay-plan",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:283",
-   "priority": 1,
-   "evidence": "gh api pulls/283 mergeable_state dirty on 2026-12-13 after package #295 merged",
-   "expected_tour_acquisition_value": "keeps the rebuilt payment tool ready for the next package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with origin/main and pushed without force with every suite passing, or the colliding source changes named for the next package's OUT",
-   "status": "ready",
-   "found_utc": "2026-12-13T15:37Z"
-  },
-  {
    "id": "ACQ-986",
    "task": "Correct dementia-evenings-getting-harder-illinois on drafts: all 8 corrections and 5 recommended additions of its packet, one commit",
    "workstream": "build",
@@ -25985,6 +25970,27 @@
     "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
    },
    "done_utc": "2026-12-13T15:40Z"
+  },
+  {
+   "id": "ACQ-985",
+   "task": "Keep PR #283 mergeable: merge origin/main into claude/pay-plan",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:283",
+   "priority": 1,
+   "evidence": "gh api pulls/283 mergeable_state dirty on 2026-12-13 after package #295 merged",
+   "expected_tour_acquisition_value": "keeps the rebuilt payment tool ready for the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with origin/main and pushed without force with every suite passing, or the colliding source changes named for the next package's OUT",
+   "status": "done",
+   "found_utc": "2026-12-13T15:37Z",
+   "result": "PR #283 was dirty after package #295. Merged origin/main into claude/pay-plan in a clone: only built files conflicted (_dist estate-recovery and VA pages), resolved by rebuilding; test.js 821/821, check-guides.js 8214, test_paying_nav.js, direct_inquiry_consistency 29/29 and every tools/test_*.mjs and test_*.py passed. The push was rejected because the branch had moved: another session had already merged main (0c3ae2c) and added b0a552e; GitHub now shows #283 mergeable_state clean at b0a552e, so my merge was dropped unpushed.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #283"
+   },
+   "done_utc": "2026-12-13T15:41Z"
   }
  ],
  "blocked": [],
@@ -25995,7 +26001,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-983 done 2026-12-13T15:40Z: Independent reader (agent in this session, fresh context) reviewed dementia-evenings-getting-harder-illinois at drafts 6b4f20c: packet ops/reviews/dementia-eve…",
+ "last_verified_action": "ACQ-985 done 2026-12-13T15:41Z: PR #283 was dirty after package #295. Merged origin/main into claude/pay-plan in a clone: only built files conflicted (_dist estate-recovery and VA pages), res…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27012,18 +27018,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:40Z",
+   "utc": "2026-12-13T15:41Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
    "productive_min": 2,
    "time_s": {
     "planning": 80,
-    "tasks": 206
+    "tasks": 246
    },
-   "mark_utc": "2026-12-13T15:40:46Z",
+   "mark_utc": "2026-12-13T15:41:26Z",
    "deliverables": [
     "verification:PR #295",
-    "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md"
+    "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+    "verification:PR #283"
    ],
    "current": {
     "what": "discover:conversion",
