@@ -676,21 +676,6 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
-  },
-  {
-   "id": "ACQ-921",
-   "task": "Verify the corrections to talk-to-parent-about-assisted-living-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:talk-to-parent-about-assisted-living-illinois:745d733",
-   "priority": 1,
-   "evidence": "drafts 745d733 (ACQ-920)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T04:20Z"
   }
  ],
  "completed": [
@@ -24433,6 +24418,28 @@
    },
    "done_utc": "2026-12-13T04:20Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-921",
+   "task": "Verify the corrections to talk-to-parent-about-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:talk-to-parent-about-assisted-living-illinois:745d733",
+   "priority": 1,
+   "evidence": "drafts 745d733 (ACQ-920)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T04:20Z",
+   "result": "Independent reader (agent in this session) checked drafts 745d733: 27 of 27 quotations FOUND; the three changed sentences on the Wellness visit's cost have the source's scope. Corrections verified. The page's packet now carries the counts line, 'publish-ready after corrections' and 'Corrections verified', so it qualifies for the publish batch.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T04:21Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -24443,7 +24450,7 @@
   "picked": "ACQ-915 done",
   "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-920 done 2026-12-13T04:20Z: Applied the reader check's reopened correction in drafts 745d733: the Wellness-visit cost sentence now quotes Medicare.gov's limit ('the Part B deductible may …",
+ "last_verified_action": "ACQ-921 done 2026-12-13T04:21Z: Independent reader (agent in this session) checked drafts 745d733: 27 of 27 quotations FOUND; the three changed sentences on the Wellness visit's cost have the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25459,11 +25466,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:21Z",
+   "utc": "2026-12-13T04:26Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
-   "stock_ready_last": 242,
-   "productive_min": 9,
+   "stock_ready_last": 246,
+   "productive_min": 10,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)",
     "guide:drafts c381a25",
@@ -25472,20 +25479,18 @@
     "review_packet:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
     "correction:drafts 2bba37c",
     "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "correction:drafts 745d733"
+    "correction:drafts 745d733",
+    "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+    "stock:senior apartments and resident services +4 (ready 246 of 250)"
    ],
    "time_s": {
-    "stock": 345,
+    "stock": 596,
     "planning": 107,
     "stock: nothing found": 95,
-    "tasks": 486,
+    "tasks": 550,
     "lab": 37
    },
-   "mark_utc": "2026-12-13T04:20:50Z",
-   "current": {
-    "what": "ACQ-921",
-    "since_utc": "2026-12-13T04:21Z"
-   }
+   "mark_utc": "2026-12-13T04:26:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -53076,6 +53081,14 @@
      "added": 1,
      "ready": 242,
      "note": "1 first contact (em-1217a01, Cornerstone Anglican's weekly nursing-home ministry at Park View Rehab, Edgewater) for Thu 17 Dec, question frame, no link; a research agent screened about 25 North Side and Park Ridge to Skokie congregations: 4 already written to, 1 personal free-mail only, 1 too thin,…"
+    },
+    {
+     "utc": "2026-12-13T04:26Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "class": "senior apartments and resident services",
+     "added": 4,
+     "ready": 246,
+     "note": "4 for Thu 17 Dec: Shore Line Place (LSSI senior apartments, Wilmette), CHA Senior Services (resident coordinators in senior buildings), Metropolitan Family Services caregiver support (Howard & Evanston), each one question with no link; Haven Middle School PTA E-News, a January item with the holiday…"
     }
    ],
    "rest_max_hours": 3,
@@ -53479,6 +53492,16 @@
     "d9d9063291ca628c": {
      "v": "walled",
      "c": "congregation",
+     "utc": "2026-12-13"
+    },
+    "ac0e966c22998503": {
+     "v": "no route",
+     "c": "senior apartments and resident services",
+     "utc": "2026-12-13"
+    },
+    "e0e53cfa25bbda34": {
+     "v": "no route",
+     "c": "senior apartments and resident services",
      "utc": "2026-12-13"
     }
    },

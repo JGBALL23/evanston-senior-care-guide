@@ -93,3 +93,15 @@ Reopened: the Wellness-visit cost sentence drops "that Medicare doesn't cover un
 Reader: agent in cse_014eaiSezGLa5UyZXFocJKSa
 
 Corrections applied: drafts 745d733, 2026-12-13, cse_014eaiSezGLa5UyZXFocJKSa (the reopened Wellness-visit cost sentence, as the reader check wrote it, with only the word 'coinsurance' paraphrased because the source links it).
+
+## Reader check 2026-12-13
+
+Commit 745d733 on branch drafts, read in a fresh clone; no repository file changed. Quotecheck: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. The commit changes only the Wellness-visit cost sentence (the built page and build-guides.py match) and adds no links.
+
+- "Under Part B your parent pays nothing for the Wellness visit itself if the provider accepts assignment." Source: Medicare.gov yearly-wellness-visits, "Costs": "You pay nothing if your provider accepts assignment." Same scope (Part B, named in the sentence).
+- "Medicare.gov says coinsurance may be due, and "the Part B deductible may apply if your provider performs additional tests or services during the same visit that Medicare doesn't cover under this preventive benefit."" Source: "Costs": "However, you may have to pay coinsurance, and the Part B deductible may apply if your provider performs additional tests or services during the same visit that Medicare doesn't cover under this preventive benefit." Quotation FOUND word for word; the limit "that Medicare doesn't cover under this preventive benefit" is restored and the coinsurance clause keeps the source's sentence structure. Same scope.
+- "It adds: "If Medicare doesn't cover the additional tests or services (like a routine physical exam), you may have to pay the full amount."" Source: "Costs", the next sentence, verbatim. Same scope (Part B, set by the sentence before; the Medicare Advantage case is already sent to the plan earlier in the paragraph).
+
+Corrections verified
+Reader: agent in cse_014eaiSezGLa5UyZXFocJKSa
+Corrections verified: 2026-12-13, agent in cse_014eaiSezGLa5UyZXFocJKSa
