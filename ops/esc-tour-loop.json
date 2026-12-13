@@ -733,21 +733,6 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-13T06:53Z"
-  },
-  {
-   "id": "ACQ-937",
-   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit 4cb17de on PR #287)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:what-illinois-assisted-living-must-provide:4cb17de",
-   "priority": 1,
-   "evidence": "correction commit",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T06:53Z"
   }
  ],
  "completed": [
@@ -24798,6 +24783,27 @@
    },
    "done_utc": "2026-12-13T06:53Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-937",
+   "task": "Verify the corrections to what-illinois-assisted-living-must-provide (commit 4cb17de on PR #287)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:what-illinois-assisted-living-must-provide:4cb17de",
+   "priority": 1,
+   "evidence": "correction commit",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T06:53Z",
+   "result": "A second independent reader (fresh agent in this session) checked every sentence changed by 4cb17de on PR #287: the in-room meals correction and all five additions hold in wording and scope (quotecheck 33/33 FOUND, 9 pages readable; 295.8000, 295.9005, 295.9010, 295.9020, 295.2030 re-read). Corrections verified. The page qualifies for the next package (publish-ready after corrections, corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-13T06:55Z"
   }
  ],
  "blocked": [],
@@ -24808,7 +24814,7 @@
   "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
   "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
  },
- "last_verified_action": "ACQ-935 done 2026-12-13T06:53Z: Applied the one scope correction (in-room meals: 295.8000(a)(5) covers temporary needs, by establishment policy; longer-term trays and charges not addressed, s…",
+ "last_verified_action": "ACQ-937 done 2026-12-13T06:55Z: A second independent reader (fresh agent in this session) checked every sentence changed by 4cb17de on PR #287: the in-room meals correction and all five addit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25824,7 +25830,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:53Z",
+   "utc": "2026-12-13T06:55Z",
    "since_utc": "2026-12-13T06:14Z",
    "stock_ready_start": 252,
    "productive_min": 39,
@@ -25835,13 +25841,18 @@
     "correction:PR #286 d79ccd5",
     "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md",
     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
-    "correction:PR #287 4cb17de"
+    "correction:PR #287 4cb17de",
+    "verification:ops/reviews/what-illinois-assisted-living-must-provide.md"
    ],
    "time_s": {
-    "tasks": 2235,
+    "tasks": 2344,
     "discovery": 156
    },
-   "mark_utc": "2026-12-13T06:53:51Z"
+   "mark_utc": "2026-12-13T06:55:40Z",
+   "current": {
+    "what": "ACQ-936",
+    "since_utc": "2026-12-13T06:53Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
