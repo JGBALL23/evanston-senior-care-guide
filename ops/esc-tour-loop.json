@@ -25323,18 +25323,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:06Z",
+   "utc": "2026-12-13T04:08Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
    "stock_ready_last": 241,
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)"
    ],
    "time_s": {
-    "stock": 210
+    "stock": 210,
+    "planning": 85
    },
-   "mark_utc": "2026-12-13T04:06:30Z"
+   "mark_utc": "2026-12-13T04:07:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -30891,9 +30892,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 2,
-    "cooldown_until_utc": "2026-12-12T18:49Z",
-    "last_planned_utc": "2026-12-12T06:49Z",
-    "last_plan_result": "12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
+    "cooldown_until_utc": "2026-12-13T16:07Z",
+    "last_planned_utc": "2026-12-13T04:07Z",
+    "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -30910,9 +30911,9 @@
      279
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-12T18:47Z",
-    "last_planned_utc": "2026-12-12T06:47Z",
-    "last_plan_result": "12 Dec 06:5xZ: drafts@HEAD vs main build-guides.py slugs: one drafts page not on main (parent-limited-english-interpreter-illinois), already in open batch #275 inside package #274 cut 06:08Z; nothing else to batch.",
+    "cooldown_until_utc": "2026-12-13T16:07Z",
+    "last_planned_utc": "2026-12-13T04:07Z",
+    "last_plan_result": "13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Corrections verified and both already ported into open publish batch #279 (mergeable clean); nothing new to port",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -31366,6 +31367,8 @@
    }
   ],
   "log": [
+   "2026-12-13T04:07Z publish +0: 13 Dec: drafts vs main build-guides.py: two drafts-only slugs (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois), both with Correctio…",
+   "2026-12-13T04:07Z build +0: 13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA careg…",
    "2026-12-12T11:48Z demand +0: Planned on the same evidence as sweep demand-questions in this session (which added ACQ-892); no further candidate passed: trial stay = respite variant, other …",
    "2026-12-12T06:49Z build +0: 12 Dec: build lane evidence read in this session's asset-gaps sweep; its one survivor was added there as ACQ-881 (not counted twice).",
    "2026-12-12T06:47Z conversion +0: 12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured con…",
@@ -31403,9 +31406,7 @@
    "2026-12-08T06:09Z partnerships +0: 8 Dec 2026 second look after ACQ-757: the six R14 sites are refused from this environment (watch); 156 unsent ready emails exceed the 150 floor and the send ca…",
    "2026-12-08T06:07Z partnerships +1: 8 Dec 2026: ready email stock 156 unsent (above the floor's 150), so no new generic first contacts; ACT items read: R14 (one placement from one send, 7 Dec) ha…",
    "2026-12-08T05:19Z publish +0: 8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
-   "2026-12-08T05:19Z build +0: 8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No …",
-   "2026-12-07T17:27Z publish +0: 7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for pa…",
-   "2026-12-07T17:27Z build +0: 7 Dec 2026 17:3xZ: re-read main (80 slugs) and drafts (69 slugs), DEMAND.md (Open empty; the one open topic, palliative care, built on drafts 3f6dfa7 at 12:15Z…"
+   "2026-12-08T05:19Z build +0: 8 Dec 2026 05:2xZ: re-read main (81 slugs) and drafts (70), DEMAND.md (Open empty) and Make's Search Console read of 2 Dec (same read as the 7 Dec passes). No …"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -31420,10 +31421,10 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-12T06:48Z",
-    "next_check_utc": "2026-12-12T18:48Z",
-    "last_result": "12 Dec 2026: no Search Console read newer than Make's 9 Dec (already matched). Fresh search-autocomplete probes (10 stems): 'hospice in assisted living' 10 suggestions with no Illinois answer on main/drafts/open PRs -> ACQ-881 (build, PR against main). Not added: 'adjusting to assisted living' / 'm…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-13T04:07Z",
+    "next_check_utc": "2026-12-13T16:07Z",
+    "last_result": "13 Dec: Search Console queries (Make read 9 Dec, top 40) each map to a live guide; drafts-only pages are both in publish batch #279; DEMAND.md Open holds nothing new; the family questions recorded this week (pets, night staffing, medication help, language help, no family nearby) were built 12 Dec. …",
+    "last_added": 0
    },
    {
     "id": "publish-ready",
@@ -31616,13 +31617,15 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-11T21:13Z",
-    "next_check_utc": "2026-12-12T17:13Z",
+    "last_checked_utc": "2026-12-13T04:07Z",
+    "next_check_utc": "2026-12-14T00:07Z",
     "last_added": 0,
-    "last_result": "Rewrote ops/operator/NEXT.md for the next block from state.json (11 Dec block: 50 emails shipped 15:26-15:49Z, 1 bounce, fb-nsh-1210 pending admins), growth.json ready items and planner/projects. Posts 12-26 Dec: hol-lf-1213 Sun, fb-wil-1208 Mon, fb-wnk-1213 Tue; hol-nsh-1218b now waits for fb-nsh-…"
+    "last_result": "13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per item, no bounced domain); section 2 extended with this session's 7 holiday follow-ups (17 and 22 Dec, gmail.com cap kept); section 1 posts u…"
    }
   ],
   "sweep_log": [
+   "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …",
+   "2026-12-13T04:07Z asset-gaps +0: 13 Dec: Search Console queries (Make read 9 Dec, top 40) each map to a live guide; drafts-only pages are both in publish batch #279; DEMAND.md Open holds nothi…",
    "2026-12-13T03:57Z draft-review +0: 13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both hav…",
    "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…",
    "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
@@ -31680,9 +31683,7 @@
    "2026-12-08T05:19Z asset-gaps +0: 8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medi…",
    "2026-12-08T05:19Z draft-review +0: 8 Dec 2026: drafts 3173bcd has one guide not on main, illinois-who-to-call, which has a packet (publish-ready, corrections verified 7 Dec) and is ported into b…",
    "2026-12-08T05:19Z search-presence +0: 8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does…",
-   "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…",
-   "2026-12-08T00:13Z channel-yield +0: Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec:…",
-   "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…"
+   "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
