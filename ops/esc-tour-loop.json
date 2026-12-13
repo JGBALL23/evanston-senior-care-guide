@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T21:19Z",
-  "event": "Make controller: completion of cse_014eaiSduRMBNr9Xb8GWFbma",
-  "picked": "none (no ready tasks); PJ03 step waiting to 15 Dec 16:00Z",
-  "why": "Worked: experiments read (fb-nsh-1210 ended ~5 readers, 0 onward; hol-lf-1213 2 FB clicks early; cal-jan hits are a crawler), PJ03 stepped, Lunar New Year 6 Feb 2027 added to the calendar; stopped: context-full; resume: next session takes the calendar lens or the 00:02Z monitor"
+  "utc": "2026-12-13T21:25Z",
+  "event": "Make controller: completion of cse_014eaiSf5XbR8bUiE6qQjvKS",
+  "picked": "none",
+  "why": "Worked: calendar lens looked twice outside the repo; 2 dated moments recorded, 7 candidates weighed, none buildable; stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,19 +27461,91 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbMMVHHtUYAuCRXNw9",
-   "utc": "2026-12-13T21:22Z",
-   "since_utc": "2026-12-13T21:20Z",
-   "stock_ready_start": 265,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-13T21:21Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbMMVHHtUYAuCRXNw9",
+    "start_utc": "2026-12-13T21:20Z",
+    "end_utc": "2026-12-13T21:25Z",
+    "launch": "completion of cse_014eaiSf5XbR8bUiE6qQjvKS",
+    "time_by_kind": {
+     "close": 6
+    },
+    "helper": {
+     "calls": 14,
+     "chars": 47222,
+     "status_calls": 1,
+     "status_chars": 28618,
+     "refused": 5
+    },
+    "outcome": "Worked: calendar lens looked twice outside the repo; 2 dated moments recorded, 7 candidates weighed, none buildable; stopped: context-full; resume: next session",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T00:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 33.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,822-character Control-row procedure (unfiltered 100,150-character read), the first status (28,629 characters), two research hand-backs. Calendar lens: tax-deferral deadline (already named live; 2027 date unposted), LIHEAP (open since 1 Oct), CJE Care Collective 26 Jan at EPL (cje.net not an allowed host; page already lists Dementia Friendly Evanston supports), Cook County 2027 installment dates (unpublished), Assessor exemption pages (403), 'assisted living cost evanston il' (held by ACQ-890), 'illinois assisted living ombudsman' (home-care ombudsman guide already points to the complaint guide), DEMAND Open full (3, all added today), PJ30 page 2 due 14 Dec (one search lift…",
+    "resume_when": "next session: next lab lens other than calendar; monitor 00:02Z; sweeps operator-next 00:07Z, channel-yield 00:38Z",
+    "sweep_due_left": [],
+    "sessions_24h": 47,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens calendar",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
     "start_utc": "2026-12-13T21:14Z",
@@ -34308,62 +34380,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSajKYNy78yZzUXbuUx",
-    "start_utc": "2026-12-11T07:57Z",
-    "end_utc": "2026-12-11T08:02Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idea-bank 9 sprint, care-home closing; rules verified, research report on drafts e68432f; page blocked because drafts gate lacks ilga.gov (supervisor). stopped: no-worthwhile-work; resume: planner cooldown ends 09:43Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-849 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-11T09:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 11.0,
-    "productive_min": 3,
-    "deliverables": [
-     "research_report:drafts e68432f research/care-home-closing-illinois.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "STATUS: no ready task, plan cooling to 09:43Z, no sweep angle due (demand-questions 11:28Z), project discovery next lens conversion 11:59Z, frontier not due (991 explored), fallback resting to 12 Dec 01:46Z, package cut done today, monitor next 12:29Z, GSC read of 9 Dec already recorded. Took idea bank 9 (home closing) as a Strategy Lab sprint under the 10 Dec addendum: checked for local closures (none in 2026 found), verified rules, queued and worked ACQ-849; idea bank 13 veterans skipped (ACQ explored 0 ACT earlier).",
-    "resume_when": "planner cooldown ends 2026-12-11T09:43Z; drafts check-guides.js allowing ilga.gov reopens the closing guide; a closure within ten miles announced",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T21:19Z",
+   "written_utc": "2026-12-13T21:25Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -59422,5 +59442,5 @@
    ]
   }
  },
- "next_discovery": "13 Dec 19:15Z: lab lens open-field due now (records show ECMC, paratransit, food pantry and the idea 12 thank-you screen held or blocked: look outside for a transfer), then lens operations from 19:42Z; PR #303 and em-1218v03 wait for the 14 Dec package and the 18 Dec send block."
+ "next_discovery": "Calendar lens looked twice on 13 Dec with nothing buildable; the next session should take another lens. Monitor 00:02Z, sweeps from 00:07Z; ACQ-890 and ACQ-914 wait on decisions."
 }
