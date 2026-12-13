@@ -1,0 +1,89 @@
+# Pay plan: evidence for the content model (stage 1)
+
+Built by the ESCG worker, task ACQ-905, 13 Dec 2026, for `pay-plan-data.js` on branch `claude/pay-plan`.
+Specification: `ops/proposals/pay-plan-brief-2026-12-12.md` (version 2) on `ops/operator-state`.
+
+How this was read. Official pages were read on 13 Dec 2026 by the worker and by three research sub-agents that
+fetched each page and returned the words quoted below. The worker re-read the pages marked (W) itself that day.
+Where a sentence in the module rests on a live guide, the guide is named: its own sources and checks
+(`check-guides.js`, the quotation checker, an independent reader) already cover it, and the figures it carries are
+listed in the resource's `guide_figures` so the stage-2 figures test can find them on that guide. Every other figure is
+an F key from `build-guides.py`.
+
+## Doors
+
+| Door | Phone in the module | Page and words |
+|---|---|---|
+| Senior HelpLine | {F:ccp_line} = 1-800-252-8966 | ilaging.illinois.gov home and /programs/ccp.html: "Senior HelpLine: 1-800-252-8966 (711 TRS)". /resources/helpline-main.html: "We can help you locate services in your community, evaluate your needs and answer your questions"; "Monday through Friday, from 8:30 a.m. to 5:00 p.m." Care Coordination Units: /programs/ccp.html "Community Care Program services are coordinated on a community level by local organizations" |
+| SHIP | 1-800-252-8966; Evanston 847-866-2919 | ilaging.illinois.gov/ship.html: "a free statewide health insurance counseling service for Medicare beneficiaries and their caregivers", "1-800-252-8966". City of Evanston Senior Social Services page: "To make an appointment with a SHIP volunteer, please call 847-866-2919." Same page: help applying for the Benefit Access Program, "(847) 866-2919" |
+| City of Evanston Senior Services | 847-866-2919 | Live guide evanston-who-to-call: "Senior Services division, 847-866-2919, knows the local options for older adults, though it does not provide care itself." |
+| Long-Term Care Ombudsman (W) | 1-847-448-8696 | cityofevanston.org .../long_term_care_ombudsman.php: "Ombudsman Hotline", "ombudsman@cityofevanston.org", link "tel:18474488696" (the number is printed only as that link); "If you have questions or concerns regarding a nursing home that is NOT located in Evanston, please call the number listed below and you will be referred to the Ombudsman office in the correct jurisdiction." Stage 2 must show the number as the page links it, and the reader should confirm the format is acceptable. |
+| Legal aid (W) | via 1-800-252-8966 | ilaging.illinois.gov/programs/legalassistance.html: "provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives"; "Legal aid representatives may help with a wide variety of civil law issues."; "To learn what is available in your area, contact your local AAA using our map tool." The page states no age rule, so the module does not say "60 and older" (the brief did). |
+| VA accredited representative / IDVA service officer | none (lookup) | va.gov/get-help-from-accredited-representative/: "the services an accredited VSO representative provides on your VA benefit claims are always free." veterans.illinois.gov/serviceoffices.html: "trained and accredited by the US Department of Veterans Affairs", "to provide free assistance to veterans and their dependents and survivors". No phone printed. |
+| IRS TCE (W) | 800-906-9887 | irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers: "To locate the nearest VITA or TCE site near you, use the VITA Locator Tool or call 800-906-9887." Sub-agent: "particularly for those who are 60 years of age and older" (module: "Mainly people 60 and older"). |
+| Discharge planner | none | Live guide rehab-hospital-or-nursing-home-rehab-medicare. |
+
+## Resources
+
+| Resource | Rests on |
+|---|---|
+| ltc_policy | Live guide long-term-care-insurance-assisted-living-illinois (benefit triggers, elimination period "20, 30, 60, 90 or 100 days"). |
+| life_benefit | Live guide life-insurance-pay-for-assisted-living-illinois (IDOI: "You should check with your insurance agent or company to find out if this option is available"; Medicaid warning; 50% to 80% of face value). Selling, surrender and loans are not in the module. |
+| medicare_snf | F partA_deductible(_2027), snf_coins(_2027); live guide rehab-hospital-or-nursing-home-rehab-medicare ("Part A limits SNF coverage to 100 days in each benefit period"; plan copayments in the first 20 days). |
+| medicare_home_health | Live guide medicare-home-health-care ("You pay nothing for covered home health services"; skilled need and homebound). |
+| ma_extras | medicare.gov compare-original-medicare-medicare-advantage: "Plans may also offer extra benefits that Original Medicare doesn't cover – like some vision, hearing and dental services." The page says nothing about calling the plan; the "how to start" step is the module's, and the SHIP referral rests on the same site's "Contact your local State Health Insurance Assistance Program (SHIP)". |
+| medicaid_caseworker | F pna; HFS SLP resident fact sheet; live guide illinois-medicaid-long-term-care (renewal: "If you do not respond, your coverage will automatically end."). |
+| va_health_home | va.gov/health-care/about-va-health-benefits/long-term-care/ (Homemaker and Home Health Aide: signed up for VA health care, VA finds the need, available nearby); va.gov/geriatrics Veteran-Directed_Care: "Veterans in this program are given a budget for services that is managed by the Veteran or the Veteran's representative", "find out if it is available in your location"; live guides va-home-based-primary-care-and-aide and va-veteran-directed-care-program. |
+| supportive_living | hfs.illinois.gov SLP resident fact sheet: "Medicaid will pay the remainder"; "All SLP residents will have a monthly room and board charge"; "contribute all but $120 (PNA)"; "older persons (65 +) or persons with physical disabilities (ages 22-64)". Notice prn261207a: "$874.00 ... to $909.00", "$625.50 ... to $652.00". F hfs_room_board, hfs_double, _2027, pna. Cook County list and dementia settings: live guide (list read 17 Nov 2026). |
+| ccp | ilaging.illinois.gov/programs/ccp.html: "helps older adults who might otherwise need nursing home care"; "60 years old or older"; "have non-exempt assets of $17,500 or less"; services In-Home, Adult Day, Emergency Home Response, Automated Medication Dispenser. F ccp_assets, ccp_line. |
+| medicaid_nh_spouse | HFS notice prn260122a, "Prevention of Spousal Impoverishment Standards for 2026": CSRA "$143,172.00", CSMNA "$4,066.50". F csra_2026, csmna_2026. Estate recovery protections: live guide illinois-medicaid-estate-recovery. Note: a sub-agent saw an ilaging PDF snippet giving a different resource figure; it was not opened. The HFS notice is the State's Medicaid agency and matches F. |
+| medicaid_nh_single | Live guide illinois-medicaid-pending-nursing-home. |
+| va_pension_aa | va.gov/pension/veterans-pension-rates/ and survivors-pension-rates/, read 13 Dec 2026: still "From December 1, 2025, to November 30, 2026"; $29,093 Veteran A&A no dependents; $18,697 surviving spouse A&A no dependents; net worth limit $163,699. All equal F. VA has not posted the next year's rates, so F is unchanged; stage 2 re-reads before the PR. |
+| va_caregiver | Live guide va-caregiver-support-program (Caregiver Support Line 1-855-260-3274). |
+| il_veterans_home (W) | veterans.illinois.gov chicago-veterans-home.html: "Phone: (773) 794-3763"; "(NOTE: The inability to contribute to the cost of care does not prevent admission into the Home.) The monthly cost is based only on the monthly income of the Veteran and spouse and does not include other assets." homes-faq.html: "maximum monthly contribution is $1,659"; "70%-100% service-connected disability rating ... do not pay a monthly maintenance charge"; spouses "entitled to admission to the Illinois Veterans' Homes at Anna and Quincy, based on availability". $1,659 and 70%-100% also stand on live guide va-nursing-home-and-respite-care. |
+| guide_model | cms.gov GUIDE model page: "up to $2,500 annually per eligible patient". Live guide medicare-guide-model-dementia-care: payment paper "The annual respite cap is $2,625" for the year from 1 July 2026; residential-community and memory-care limits. |
+| hospice | F hospice_zero, hospice_rx_copay, hospice_respite_coins; medicare.gov/coverage/hospice-care: "You can usually get Medicare-approved hospice care in your home or other facility where you live"; "Medicare doesn't cover room and board if you get hospice care in your home or if you live in a nursing home". |
+| adult_day | F adult_day_daily (CareScout 2025); ilaging CCP page (Adult Day Service); live guide adult-day-care-medicare-illinois-va. |
+| hire_family | Live guide illinois-hire-family-member-caregiver. |
+| caregiver_support | Live guides illinois-family-caregiver-support-program and evanston-respite-care (North Shore Senior Center, 847-864-3721). |
+| meals | Live guide illinois-home-delivered-meals. |
+| home_or_al | F al_median, inhome_hourly, adult_day_daily; live guide home-care-or-assisted-living-illinois. |
+| senior_housing | Live guide independent-living-evanston ("the resident pays 30% of their income toward rent"); thehacc.org. |
+| msp | hfs.illinois.gov HFS 3757 brochure (programmes QMB, SLMB, QI-1; "1-800-843-6154"). The brochure's own income table says "2023 levels" and is not used; the 2026 lines ($1,330, $9,950) stand on live guide illinois-medicare-savings-program, from the Department on Aging's 2026 chart. |
+| extra_help | medicare.gov/basics/costs/help/drug-costs ("pay Medicare drug coverage (Part D) premiums, deductibles, coinsurance, and other costs"); 2026 limits and 2027 costs on live guide medicare-extra-help-prescription-drug-costs. |
+| tax_medical | irs.gov/publications/p502: "You can include in medical expenses the cost of medical care in a nursing home, home for the aged, or similar institution"; qualified long-term care services; live guide assisted-living-tax-deduction-parent (7.5% floor, reimbursed amounts excluded). |
+| quote_questions | Live guides assisted-living-quote-checklist-illinois and assisted-living-money-runs-out-illinois. |
+
+## Pairs
+
+| Pair | Rests on |
+|---|---|
+| msp + extra_help (W) | medicare.gov publication 11445: "You automatically qualify for Extra Help if you qualify for Medicaid, one of the Medicare Savings Programs, or SSI." |
+| medicare_snf then Medicaid | Live guide rehab-hospital-or-nursing-home-rehab-medicare; medicare.gov long-term-care: "Medicare doesn't pay for long-term care". |
+| va_pension_aa reduced by Medicaid nursing home | F va_nh_medicaid_rate; live guide va-aid-and-attendance-benefit. |
+| hospice beside room and board | medicare.gov hospice page, above. |
+| ltc_policy and tax_medical | Live guide assisted-living-tax-deduction-parent: "You can't include medical expenses that were paid by insurance companies or other sources." |
+| ccp + adult_day; ccp + hire_family | ilaging CCP page; live guide illinois-hire-family-member-caregiver. |
+| life_benefit and Medicaid | Live guide life-insurance (IDOI: "you may become ineligible for Medicaid or other governmental benefits"). |
+
+## Also worth asking about (one-line rows)
+
+- Emergency Senior Services (W): omb.illinois.gov CSFA 2556: "Demonstrate an urgent financial need that is significantly affecting the participant's ability to remain in their current HCBS place of residence"; "Funds are meant to provide short-term assistance and are not meant to be utilized on an ongoing basis"; requests are processed by Care Coordination Units. Hence "ask the care coordinator". Income and asset lines exist (200% of the 2025 poverty level; liquid assets $17,500) but are not shown: the row carries no figure.
+- VA Medical Foster Homes: va.gov/geriatrics Medical_Foster_Homes: "A Medical Foster Home can serve as an alternative to a nursing home"; "Medical Foster Homes are not provided or paid for by VA." Lovell FHCC lists a programme ("To be eligible for a MFH, Veterans need to be enrolled in home based primary care, and a home needs to be available."). The national page's charge range is not shown (not in F, no live guide).
+- DIC with Aid and Attendance: va.gov survivor-rates page: added amount when "You have a disability and need help with regular daily activities (like eating, bathing, or dressing)". The amount is not shown (not in F, no live guide).
+- PACE: live guide illinois-pace-program; HFS designated-organizations page read 13 Dec lists no Evanston zip code.
+
+## Found but not built, and why
+
+- Illinois Department of Insurance as a door: no consumer-facing page was read on 13 Dec (only a provider-complaint page). Refused claims go to the legal aid door instead. Next session: read idoi.illinois.gov's consumer complaint page and add the door.
+- Child and Dependent Care Credit (IRS Publication 503) for a parent at adult day: the qualifying-person rule was read (W: "Physically or mentally not able to care for oneself", a person who lived with you more than half the year), but the work-related and dependency tests were not read in full, and no live guide covers it. Needs its own guide before it can be a resource.
+- Illinois Home Services Program (under 60): its pages are on dhs.state.il.us (not in PRIMARY_HOSTS) and returned 503/404 on 13 Dec. Needs the owner: a new source host.
+- HUD Section 202: hud.gov confirmed "62 years of age or older"; "very low income" was not found on the page read; the Evanston HACC row already covers subsidised senior housing locally.
+- VA Community Residential Care: va.gov says Veterans "pay for their rent from VA compensation, VA pension, Social Security or other retirement or income sources"; no local programme page was read. Candidate for the next session.
+- Illinois income-tax credit for family caregivers: brief, 12 Dec: no enacted credit (bills in House Rules). Not listed.
+- NOT IN THE TOOL by the owner's rule: reverse mortgages, selling or renting a home, life settlements and viatical settlements, annuities, spending down.
+
+## No fifth question
+
+An age question was weighed. The ages that matter (60, 62, 65 or 22-64 with a physical disability) sit inside each
+resource's "who qualifies" line; almost every family using the tool is past them.
