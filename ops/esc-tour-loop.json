@@ -676,6 +676,27 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
+  },
+  {
+   "id": "ACQ-927",
+   "task": "On or after 1 January 2027, when Public Act 104-0509 is in force: a small review pull request against main on the live guide parent-nursing-home-assisted-living-closing-illinois that brings its time-bound sentences to the law as it then reads. Today the guide says 'From 1 January 2027, Public Act 104-0509 adds the Office of the State Long Term Care Ombudsman to that list for assisted living too' and 'an assisted living does not have to until 1 January 2027, so your call may be how the ombudsman learns of the closing'; from 1 January both read as a future that has passed, and the second gives a reason for calling that no longer holds for assisted living. Re-read 210 ILCS 9/100 as ILGA shows it that day, quote the in-force notice list for assisted living with its scope (voluntary closing; residents whose residency must be terminated), keep the advice to call the ombudsman on the first day with the reason the sources still support (the ombudsman manual's 24-hour contact and 48-hour visit; an assisted living outside Evanston has a different regional office), keep the library date under the LIBRARY DATE rule, run quotecheck, the build and every suite, and queue the verify-live reader task.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:closing-guide-pa104-0509-in-force",
+   "priority": 2,
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "evidence": "Public Act 104-0509 read 13 Dec 2026 on ilga.gov (Legislation/PublicActs/View/104-0509): amends 210 ILCS 9/100 so the notice of closure also goes 'to the Office of the State Long Term Care Ombudsman'; Effective Date 1/1/2027. Live guide text read 13 Dec 2026 in main's _dist (build-guides.py line about 17538: 'have to until 1 January 2027, so your call may be how the ...').",
+   "expected_tour_acquisition_value": "Families whose parent's home is closing must find a new place within weeks and are the most active seekers near Evanston (idea bank 9); the guide they land on must give them the rule in force, or it loses their trust at the moment they choose where to tour.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main changing only the time-bound sentences of that guide with the in-force text quoted and scoped, quotecheck FOUND, build and all suites pass, library date kept, verify-live reader task queued; or verdict 'holds' if ILGA shows the law not in force",
+   "not_before_utc": "2027-01-02T15:00Z",
+   "status": "waiting_on_data",
+   "not_before": "Public Act 104-0509 in force (1 January 2027); the PR is cut from main that day",
+   "score": 8.0,
+   "found_utc": "2026-12-13T06:06Z"
   }
  ],
  "completed": [
@@ -25583,9 +25604,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaxxqrgvUUisaiuoq5",
-   "utc": "2026-12-13T06:04Z",
+   "utc": "2026-12-13T06:06Z",
    "since_utc": "2026-12-13T06:04Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "productive_min": 2,
+   "deliverables": [
+    "lab:assumptions built task:ACQ-927"
+   ],
+   "time_s": {
+    "lab": 165
+   },
+   "mark_utc": "2026-12-13T06:06:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52272,10 +52301,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-12T10:24Z",
-     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
+     "last_utc": "2026-12-13T06:06Z",
+     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
      "project": null,
-     "result": "Lens assumptions, 12 Dec 2026, beyond cadence: built from what the lab knows. Assumption taken: 5 and a new one under it, \"our per-tag counts see every tour-path step a tagged visitor takes\" (failure would change every project read by tag: PJ03, PJ05, PJ09, PJ11, PJ15). What would show it false: a path from a tagged landing to a tour-path step on which the tag is lost. Looked today in main (5f43983, after package #274): nav.js carries the arrival tag onto same-site links of guides but leaves an already-tagged link alone; build-guides.py ANSWER_NEXT gives nine guides (Medicare, holiday visit, …",
+     "result": "Lens assumptions, 13 Dec 2026, beyond cadence (the assumptions list was not re-read as evidence; GROWTH-LOOP.md read for its limits and idea bank). Assumption taken: 10 'Winter is a quiet time', in a form no record had tested: that nothing changes for families on 1 January. What would show it false: Illinois laws in force from 1 January 2027 that change what a family near Evanston is told when choosing or leaving assisted living. Looked today, outside this repository: a results page for new Illinois laws of 1 January 2027 on seniors, assisted living and nursing homes; ILGA Public Act 104-0509…",
      "marker": null
     },
     "operations": {
@@ -52286,6 +52315,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T06:06Z",
+     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-927"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens assumptions, 13 Dec 2026, beyond cadence (the assumptions list was not re-read as evidence; GROWTH-LOOP.md read for its limits and idea bank). Assumption taken: 10 'Winter is a quiet time', in a form no record had tested: that nothing changes for families on 1 January. What would show it false: Illinois laws in force from 1 January 2027 that change what a family near Evanston is told when choosing or leaving assisted living. Looked today, outside this repository: a results page for new Illinois laws of 1 January 2027 on seniors, assisted living and nursing homes; ILGA Public Act 104-0509 (read 13 Dec 2026: closure notice for assisted living also goes to the Office of the State Long Term Care Ombudsman, effective 1/1/2027); ILGA bill status of HB3392 (Public Act 104-0589: comprehensive assessment by a physician, PA or APRN; dementia assessment approval widened; director credentials). Candidates: (1) a 2027 law-changes page for families: dropped, the three acts that matter (104-0494 cameras, 104-0509, 104-0589) are already cited on live guides (PJ29 holds the camera page); (2) a guide on the new admission assessment rule: dropped, 104-0589 already cited three times; (3) the closure guide's two sentences that become a passed future on 1 January ('does not have to until 1 January 2027, so your call may be how the ombudsman learns'): passed the gate as ACQ-927 (technical, not before 2 Jan 2027). Decision: assumption 10 kept as CHANGED in part: the January law changes are already covered; the seasonal work is the holiday visit (PJ15) and rate letters (PJ17). Number it moves: tour-path steps of visitors landing on the closure guide (families with weeks to choose). Built: task:ACQ-927."
+    },
     {
      "utc": "2026-12-13T06:01Z",
      "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
@@ -52969,14 +53011,6 @@
      "added": 0,
      "project": null,
      "result": "Lens conversion (second run), 11 Dec 2026. Outcome: an existing strategy moved a step, not a new project. Sources opened this session (11 Dec 2026): ops/GROWTH-LOOP.md; main app.js tour form, lead and thank-you text (plan-visit section); main index.html tour section; the community's own contact page (presbyterianliving.org Westminster Place contact, linked from our Evanston page) and three directory pages for assisted living in Evanston (aplaceformom.com, caring.com, seniorliving.org), fetched as a phone; the 9 Dec Make Search Console read (fire payload); map item L02a and its notes; owner_review_needed and owner_decisions. What she meets at the ask, read today: all three directories say what happens next and when (\"One of our expert advisors will be calling you shortly\", \"Expect a call from our advisor soon\", \"free, no-obligation care and budget consultation\"); the community's own form says it schedules a tour and connects to its team, with no time. Ours says carefully who reads it and that nothing is booked, but never when she will hear back. Candidates: (1) L02a, a reply-time sentence in Joseph's own words above the tour button and in the thank-you: its decision has been status owner since 1 Dec, five businesses read since then support it, about six later studies are parked behind it, and it is in neither owner_review_needed nor owner_decisions: it never reached him. ACT: one lettered decision in today's package cut. (2) Directories offer tours at several places and call it free; our ask is one community by design: owner's structure, DROP. (3) A tour link on the benefit-access guide (the top click page, 4 of 21 clicks): how Westminster Place appears on benefits guides, owner's call, same as ACQ-445: DROP. (4) 'assisted living cost evanston il' (14 impressions, position 74): already ACQ-706: not new. (5) A tour-day question sheet on the thank-you screen (idea bank 12): it moves nothing before the ask, and the thank-you text is the owner's; WATCH until the first tour request. Numbers it is meant to move: tour requests per tour-form view (today 0 of about 3 genuine views since 26 Nov). Read date: 30 tour-form views after a yes ships, or PJ05's measure. Stop rule: if the owner says no, the line stays closed and the studies parked behind L02a are dropped. Proposed better question for this lens after two runs with no build: 'Which of the four numbers moves if one visitor source doubles, and what at the ask would the visitors from that source need?' (the ask cannot be judged on 3 views)."
-    },
-    {
-     "utc": "2026-12-11T02:27Z",
-     "run": "cse_014eaiSapv9DvM8GzKCYaWRa",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "result": "Lens assumptions, 11 Dec 2026. Ended in an assumption decided with evidence: assumption 2 'Families start on Google' CHANGED. Read today: ops/GROWTH-LOOP.md; projects PJ01-PJ21; cloud.json scoreboard 22 Nov-10 Dec and outside_links; state.json outreach replies and proofs; growth.json replies; Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories ~66% of AI sources, operators' sites ~13%; 34% of assistant users contacted or toured a community it named); Search Influence survey of 23 Oct 2026 (43% start with search or AI). Panel of five local questions through an AI search tool: the guide cited 0 of 5, not returned for its own name; library and City resource pages and directories cited instead (the removed EPL directory in 3 of 5). Positive repliers' pages re-read: Olickal citation still live; 49th, 40th, 4th Ward pages no mention (1 placement in 6; assumption 7 already tested by PJ14 on 10 Dec, not repeated). Changes from 12 Dec: the answer panel joins PJ13's 18 and 25 Dec reads (project-step PJ13); listing lines on resource pages that answers already cite rank above click offers, with tagged links; the name search is checked with Bing indexing. Assumption 11 added to the list. No page edit follows (who-to-call already answers first). File: ops/research/assumption-families-start-on-google-2026-12-11.md. Numbers aimed at: genuine visitors who could tour, then tour-form views (today 0 requests, 3 views, 4 starts, ~58 visitors in 19 days)."
     }
    ],
    "lenses": [
@@ -53101,7 +53135,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T06:01Z",
+    "last_utc": "2026-12-13T06:06Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
