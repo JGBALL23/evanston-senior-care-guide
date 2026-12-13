@@ -687,19 +687,19 @@
    "found_utc": "2026-12-13T15:43Z"
   },
   {
-   "id": "ACQ-988",
-   "task": "Verify the corrections to dementia-evenings-getting-harder-illinois",
+   "id": "ACQ-989",
+   "task": "Second round on dementia-evenings-getting-harder-illinois: apply the reader check's two recommended additions (va.gov sundowning and delirium page; SLP room and board) in one drafts commit, then one verify",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:dementia-evenings-getting-harder-illinois:43b0f23",
-   "priority": 1,
-   "evidence": "drafts commit 43b0f23 (ACQ-986)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:dementia-evenings-getting-harder-illinois:r2",
+   "priority": 2,
+   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md, Reader check 2026-12-13 (corrections verified; two recommended additions)",
+   "expected_tour_acquisition_value": "a federal sundowning definition and the delirium warning make the memory-care decision guide answer the search question directly",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "one drafts commit with both additions, five checks passing, verified by a reader that did not write it",
    "status": "ready",
-   "found_utc": "2026-12-13T15:44Z"
+   "found_utc": "2026-12-13T15:48Z"
   }
  ],
  "completed": [
@@ -26028,6 +26028,27 @@
    },
    "lesson": "medlineplus.gov is not an allowed host on drafts: a reader's correction that cites it must be met by narrowing scope with allowed sources.",
    "done_utc": "2026-12-13T15:44Z"
+  },
+  {
+   "id": "ACQ-988",
+   "task": "Verify the corrections to dementia-evenings-getting-harder-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:dementia-evenings-getting-harder-illinois:43b0f23",
+   "priority": 1,
+   "evidence": "drafts commit 43b0f23 (ACQ-986)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T15:44Z",
+   "result": "Independent reader (agent in this session, fresh context) checked every sentence drafts 43b0f23 changed in dementia-evenings-getting-harder-illinois: quotecheck 26/26 found, all 3 sources re-fetched, six scope defects fixed, added sentences in scope, narrowed could-not-find sentences true, links exist on main. Packet: 'Reader check 2026-12-13' ending 'Corrections verified'. Two new recommended additions listed (a va.gov sundowning/delirium page, an allowed host; SLP room and board paid by the resident) for a second round.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
+   },
+   "done_utc": "2026-12-13T15:48Z"
   }
  ],
  "blocked": [],
@@ -26038,7 +26059,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-986 done 2026-12-13T15:44Z: Applied all 8 required corrections and the 5 recommended additions of ops/reviews/dementia-evenings-getting-harder-illinois.md in one drafts commit 43b0f23. Sc…",
+ "last_verified_action": "ACQ-988 done 2026-12-13T15:48Z: Independent reader (agent in this session, fresh context) checked every sentence drafts 43b0f23 changed in dementia-evenings-getting-harder-illinois: quotechec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27055,24 +27076,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:44Z",
+   "utc": "2026-12-13T15:48Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
    "productive_min": 2,
    "time_s": {
     "planning": 80,
-    "tasks": 446
+    "tasks": 678
    },
-   "mark_utc": "2026-12-13T15:44:46Z",
+   "mark_utc": "2026-12-13T15:48:38Z",
    "deliverables": [
     "verification:PR #295",
     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
     "verification:PR #283",
-    "correction:drafts 43b0f23"
+    "correction:drafts 43b0f23",
+    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md"
    ],
    "current": {
-    "what": "discover:conversion",
-    "since_utc": "2026-12-13T15:40Z"
+    "what": "ACQ-987",
+    "since_utc": "2026-12-13T15:45Z"
    }
   },
   "monitor": {
