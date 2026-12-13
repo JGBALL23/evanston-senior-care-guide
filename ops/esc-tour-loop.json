@@ -735,8 +735,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main adding the sourced paragraph (current statute or Assessor text, scope stated: Cook County, licensed facility, home unoccupied or spouse in it, owner still holds title), every suite passing, independent reader check of the changed sentences; or a verdict that no allowed source states the rule today",
    "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-13T07:32Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-13T07:32Z",
+   "not_before_utc": "2026-12-13T09:30Z",
+   "note": "13 Dec 2026 07:3xZ (cse_014eaiSccnTBPhp2rJvpAnBp): not built here. The current text of 35 ILCS 200/15-170 and 15-172 could not be read in this session: ilga.gov and ftp.ilga.gov failed (curl TLS error; WebFetch HTTP 403), and a further connection probe was refused by this environment's permission check (not retried). cookcountyassessoril.gov is not an allowed citation host in check-guides.js. A later session that can read ilga.gov (earlier sessions today could) builds it from current main."
   }
  ],
  "completed": [
@@ -26001,9 +26003,14 @@
     "lab:seekers built task:ACQ-943"
    ],
    "time_s": {
-    "lab": 321
+    "lab": 321,
+    "tasks": 30
    },
-   "mark_utc": "2026-12-13T07:32:21Z"
+   "mark_utc": "2026-12-13T07:32:51Z",
+   "current": {
+    "what": "ACQ-943",
+    "since_utc": "2026-12-13T07:32Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
