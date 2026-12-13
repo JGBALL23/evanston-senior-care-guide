@@ -25678,10 +25678,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T10:04Z",
-  "event": "Make controller: completion of cse_014eaiSe5W5MQM4TtwnqbtVo",
-  "picked": "ACQ-968 done, ACQ-969 done, ACQ-970 done, ACQ-972 waiting_on_data",
-  "why": "Worked: built and verified a guide on assisted living move-in specials (branch claude/guide-move-in-specials, PR held to 14 Dec by the 3-a-day rule); search plan +0. stopped: context-full; resume: 11:48Z sweep, 12:00Z package cut"
+  "utc": "2026-12-13T10:52Z",
+  "event": "Make controller: completion of cse_014eaiSarXdSyiqArPLpNddC",
+  "picked": "ACQ-971 done, ACQ-973 done",
+  "why": "Worked: pay plan round 1 fixed and verified on PR #283 (3aef8d1), all suites green; stopped: context-full; resume: next session takes the strategy lab (lens objectives)"
  },
  "last_verified_action": "ACQ-971 done 2026-12-13T10:51Z: Round 1 of the supervising review fixed on PR #283 (claude/pay-plan b5e9e21, ac0eaa1, 3aef8d1): M1 names and gists; M2 one option open, later calls as rows, si…",
  "last_stop": {
@@ -26698,24 +26698,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd9vT54Rsbjvu1yjzW",
-   "utc": "2026-12-13T10:51Z",
-   "since_utc": "2026-12-13T10:05Z",
-   "stock_ready_start": 265,
-   "productive_min": 30,
-   "deliverables": [
-    "verification:ops/reviews/pay-plan.md; claude/pay-plan 3aef8d1",
-    "pr:PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
-   ],
-   "time_s": {
-    "tasks": 2806
-   },
-   "mark_utc": "2026-12-13T10:51:46Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd9vT54Rsbjvu1yjzW",
+    "start_utc": "2026-12-13T10:05Z",
+    "end_utc": "2026-12-13T10:52Z",
+    "launch": "completion of cse_014eaiSarXdSyiqArPLpNddC",
+    "time_by_kind": {
+     "tasks": 47,
+     "close": 0
+    },
+    "helper": {
+     "calls": 13,
+     "chars": 41299,
+     "status_calls": 2,
+     "status_chars": 37669,
+     "refused": 0
+    },
+    "outcome": "Worked: pay plan round 1 fixed and verified on PR #283 (3aef8d1), all suites green; stopped: context-full; resume: next session takes the strategy lab (lens objectives)",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-971 done, ACQ-973 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T11:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 31.5,
+    "productive_min": 30,
+    "deliverables": [
+     "verification:ops/reviews/pay-plan.md; claude/pay-plan 3aef8d1",
+     "pr:PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the pay plan's code (data 700 lines, builder, screens, tests) read and edited, three independent-reader passes and four full suite runs with the browser walk and the new layout gate. Checked: ready tasks (ACQ-971 worked; ACQ-973 added and done); package not due until 12:00Z; no project step, stock batch, plan, sweep, monitor or frontier due; strategy lab (lens objectives, beyond cadence) due and left for a fresh session; ACQ-890 and ACQ-914 wait on the supervising session.",
+    "resume_when": "now: the strategy lab sprint (lens objectives) is due; the daily package cut at 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens objectives",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSarXdSyiqArPLpNddC",
     "start_utc": "2026-12-13T09:25Z",
@@ -32663,61 +32734,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbpdZvVTvwxcr4uhUN",
-    "start_utc": "2026-12-09T22:12Z",
-    "end_utc": "2026-12-09T22:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start, inbox inspected: 0 tour requests, 2 new partner replies recorded (township declines van listing; city 311 confirms the General Assistance line); stopped: no-worthwhile-work; resume: 00:13Z channel-yield sweep",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T00:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.9,
-    "budget_used_hours_7d": 9.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready 0; recheck_due 0; event waits 0 (ACQ-798 not before 10 Dec 05:00Z). Monitor not due (13:28Z, next 01:28Z). Make Search Console read 9 Dec 19:41Z already recorded, skipped. Package 9 Dec cut done, next window 10 Dec 05:00Z. Plan not due; sweeps none due (channel-yield 00:13Z, search-console 04:57Z); frontier not due (0 open); projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z. NEVER IDLE inspect: I07 run (2 new replies from a person hashed, org_replies 17; operator's 22:11Z reply clean; the van sentence is on no page). Daily floor: partner pool of role-email routes exhausted per the 18:21Z close; local-search and study done earlier today.",
-    "resume_when": "2026-12-10T00:13Z channel-yield sweep; 01:28Z monitor; 05:00Z package cut and ACQ-798; or a new reply or tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T10:04Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-13T10:52Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-13T11:48Z",
@@ -57306,5 +57327,5 @@
    ]
   }
  },
- "next_discovery": "Due next: demand-questions sweep 11:48Z, monitor 11:58Z, daily package cut and the operating window at 12:00Z, ACQ-822 at 12:00Z. ACQ-972 (open the review PR for the verified move-in specials guide, branch claude/guide-move-in-specials a39cee5) from 14 Dec 12:00Z under the three-new-guides-a-day rule. ACQ-890 and ACQ-914 wait on source-host decisions in the package."
+ "next_discovery": "Strategy lab (lens objectives, beyond cadence) is due now; the daily package cut opens at 12:00Z. Pay plan PR #283 round 1 is fixed and verified, waiting for the supervising session; ACQ-890 and ACQ-914 wait on it too."
 }
