@@ -1294,7 +1294,14 @@ SRC = {
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/077500050K1-103.htm'),
     "hb4359_status": ('Illinois General Assembly \u2014 Bill Status for HB4359, 104th General Assembly (Long-Term Care Bill of Rights)',
                       'https://www.ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB4359.html'),
+    # 13 Dec 2026 (ESCG worker ACQ-943): the homestead exemptions after a move
+    # to a licensed facility; current text read on ftp.ilga.gov 13 Dec 2026.
+    "ilcs_ptc_15_170": ('Property Tax Code, 35 ILCS 200/15-170 \u2014 Senior Citizens Homestead Exemption (current text)',
+                        'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-170.html'),
+    "ilcs_ptc_15_172": ('Property Tax Code, 35 ILCS 200/15-172 \u2014 Low-Income Senior Citizens Assessment Freeze Homestead Exemption (current text)',
+                        'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-172.html'),
 }
+
 
 
 def srcs(*keys):
@@ -3478,9 +3485,13 @@ GUIDES = [
                            "Evanston&rdquo;, which were read from those websites "
                            "the same day, the IRS figures under &ldquo;If the "
                            "house will pay for the move&rdquo;, read from IRS "
-                           "Publication 523 on 5 December 2026, and the "
+                           "Publication 523 on 5 December 2026, the "
                            "ILHousingSearch.org call-center number and hours, "
-                           "read from that site on 7 December 2026"),
+                           "read from that site on 7 December 2026, and the "
+                           "spouse&rsquo;s age of 65 and the end of yearly "
+                           "reapplication in Cook County in the Property Tax "
+                           "Code, read from 35 ILCS 200/15-170 on 13 December "
+                           "2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -3503,7 +3514,7 @@ GUIDES = [
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about"),
+                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about", "ilcs_ptc_15_170", "ilcs_ptc_15_172"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -3596,6 +3607,31 @@ GUIDES = [
                 "&ldquo;The tax bill may still increase if any tax rates are "
                 "increased or if improvements are added that increase the value "
                 "of the property.&rdquo;</p>",
+                # 13 Dec 2026, ESCG worker ACQ-943: what happens to the two
+                # exemptions when a parent later moves to a licensed facility
+                # and keeps the house; 35 ILCS 200/15-170(c) and 15-172 read on
+                # ftp.ilga.gov 13 Dec 2026.
+                "<p>If your parent later moves to a licensed assisted living or "
+                "a nursing home and keeps the house, Illinois law can keep both "
+                "exemptions. Section 15-170 of the Property Tax Code says that when "
+                "a person who has the Senior Citizens Homestead Exemption becomes a "
+                "resident of a facility licensed under the Assisted Living and "
+                "Shared Housing Act or the Nursing Home Care Act (or three other "
+                "care Acts it names), the exemption continues while the home is "
+                "occupied by the person&rsquo;s spouse, if the spouse is 65 or "
+                "older, or while it stays unoccupied and is still owned by the "
+                "person who qualified. Section 15-172 says the assessment freeze "
+                "is granted in later years on the same terms, except that it does "
+                "not set an age for the spouse. Neither section names an "
+                "independent living apartment, and in Cook County the freeze "
+                "still has to be applied for each year, so ask the Cook County "
+                "Assessor&rsquo;s Office before counting on either after a "
+                "move. In Cook County the Senior Citizens Homestead Exemption no "
+                "longer has to be reapplied for each year, but Section 15-170 "
+                "says that if the property stops qualifying, the owner of record "
+                "must tell the Assessor&rsquo;s Office. After such a move that "
+                "means a house no longer lived in by a spouse of 65 or older and "
+                "no longer left empty while still owned by your parent.</p>",
                 "<p>The same page describes a Senior Citizens Real Estate Tax "
                 "Deferral Program, for a principal residence, for owners who "
                 "meet the age, income and other qualifications that page sets. "
