@@ -672,19 +672,23 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-991",
-   "task": "Verify the round-2 additions to dementia-evenings-getting-harder-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:dementia-evenings-getting-harder-illinois:f0e50bf",
+   "id": "ACQ-993",
+   "task": "Publish batch: port dementia-evenings-getting-harder-illinois (packet publish-ready after corrections, Corrections verified twice) into one review PR against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261213-2",
    "priority": 1,
-   "evidence": "drafts commit f0e50bf (ACQ-989)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md: counts line, verdict publish-ready after corrections, reader checks of 43b0f23 and f0e50bf both 'Corrections verified' (13 Dec); page on drafts f0e50bf, not on main, in no open publish PR",
+   "expected_tour_acquisition_value": "puts a memory-care decision guide in front of families whose parent's evenings are worsening, a step before a memory-care tour",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "review PR 'Publish batch: 1 guide' open against main with every suite and the quotation checker passing; controller/package/batch set",
+   "score": 6.0,
    "status": "ready",
-   "found_utc": "2026-12-13T15:52Z"
+   "found_utc": "2026-12-13T15:54Z"
   }
  ],
  "completed": [
@@ -26120,6 +26124,27 @@
     "ref": "PR #297"
    },
    "done_utc": "2026-12-13T15:53Z"
+  },
+  {
+   "id": "ACQ-991",
+   "task": "Verify the round-2 additions to dementia-evenings-getting-harder-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:dementia-evenings-getting-harder-illinois:f0e50bf",
+   "priority": 1,
+   "evidence": "drafts commit f0e50bf (ACQ-989)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T15:52Z",
+   "result": "Independent reader (agent, fresh context) checked every sentence drafts f0e50bf changed in dementia-evenings-getting-harder-illinois: quotecheck 32/32 found, 4 sources readable; VA sundowning definition and delirium passage in scope (persons with dementia, any setting), narrowed could-not-find sentences still true, SLP room-and-board sentence in scope; links exist on main. Corrections verified. One further recommended addition listed (VA evening tips), not a bar.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
+   },
+   "done_utc": "2026-12-13T15:54Z"
   }
  ],
  "blocked": [],
@@ -26130,7 +26155,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-987 done 2026-12-13T15:53Z: Project PJ30 Pages near page one opened with the 9 Dec baseline for all seven pages, the one-page-a-day plan, the read dates (16, 23, 30 Dec, 4 Jan) and the ki…",
+ "last_verified_action": "ACQ-991 done 2026-12-13T15:54Z: Independent reader (agent, fresh context) checked every sentence drafts f0e50bf changed in dementia-evenings-getting-harder-illinois: quotecheck 32/32 found, 4…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27147,16 +27172,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:53Z",
+   "utc": "2026-12-13T15:54Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
    "productive_min": 6,
    "time_s": {
     "planning": 80,
-    "tasks": 961,
+    "tasks": 985,
     "projects": 33
    },
-   "mark_utc": "2026-12-13T15:53:54Z",
+   "mark_utc": "2026-12-13T15:54:18Z",
    "deliverables": [
     "verification:PR #295",
     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
@@ -27167,8 +27192,13 @@
     "correction:drafts f0e50bf",
     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
     "project:PJ30 search",
-    "pr:PR #297"
-   ]
+    "pr:PR #297",
+    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-993",
+    "since_utc": "2026-12-13T15:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
