@@ -676,21 +676,6 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
-  },
-  {
-   "id": "ACQ-926",
-   "task": "Verify the corrections to private-caregiver-in-assisted-living-illinois (commit ba7ffa1 on PR #284)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:private-caregiver-in-assisted-living-illinois:ba7ffa1",
-   "priority": 1,
-   "evidence": "correction commit ba7ffa1 (ACQ-925)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T05:43Z"
   }
  ],
  "completed": [
@@ -24550,6 +24535,28 @@
    },
    "done_utc": "2026-12-13T05:43Z",
    "minutes": 9
+  },
+  {
+   "id": "ACQ-926",
+   "task": "Verify the corrections to private-caregiver-in-assisted-living-illinois (commit ba7ffa1 on PR #284)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:private-caregiver-in-assisted-living-illinois:ba7ffa1",
+   "priority": 1,
+   "evidence": "correction commit ba7ffa1 (ACQ-925)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T05:43Z",
+   "result": "A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov pages fetched by hand), both corrections and all five additions in scope, the new hospice-guide link live on main. Corrections verified. Two optional notes, not defects: name 'the Community Care Program page' in the CCU sentence; the page's CCU map tool as a possible addition. The page qualifies for the next package (publish-ready after corrections, corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/private-caregiver-in-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T05:45Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -24560,7 +24567,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off"
  },
- "last_verified_action": "ACQ-925 done 2026-12-13T05:43Z: Applied both scope corrections (295.2000(g) exception to the paid-caregiver bar; 295.2000(f) hospice and (g) exceptions to the termination rule, with the advic…",
+ "last_verified_action": "ACQ-926 done 2026-12-13T05:45Z: A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25576,24 +25583,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-   "utc": "2026-12-13T05:43Z",
+   "utc": "2026-12-13T05:45Z",
    "since_utc": "2026-12-13T05:07Z",
    "stock_ready_start": 249,
-   "productive_min": 28,
+   "productive_min": 30,
    "deliverables": [
     "project:PJ29 found (lens assets)",
     "project:PJ29 build",
     "guide:pr:284 (275fdca)",
     "project:PJ22 review",
     "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md",
-    "correction:ba7ffa1 (PR #284)"
+    "correction:ba7ffa1 (PR #284)",
+    "verification:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
    ],
    "time_s": {
     "lab": 250,
     "projects": 45,
-    "tasks": 1910
+    "tasks": 2039
    },
-   "mark_utc": "2026-12-13T05:43:45Z"
+   "mark_utc": "2026-12-13T05:45:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
