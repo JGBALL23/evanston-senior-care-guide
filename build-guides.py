@@ -269,6 +269,11 @@ SRC = {
     "ilcs_al_15": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 '
                    'assessment and service plan',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K15.htm'),
+    # 15 ILCS 305/34 (P.A. 103-908, eff. 1-1-25), read on ilga.gov 13 Dec 2026:
+    # the POLST-only Advance Directive Registry due by 1 January 2027.
+    "ilcs_sos_34": ('Secretary of State Act, 15 ILCS 305/34 \u2014 '
+                    'Advance Directive Registry',
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     "ilcs_al_85": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
@@ -5224,7 +5229,7 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-13",
         "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
@@ -5247,7 +5252,8 @@ GUIDES = [
                    "Illinois Department of Public Health</a>."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
                         "ilaging_legal_assistance", "idph_poa_form",
-                        "lac_how_we_help", "lac_eligible"),
+                        "lac_how_we_help", "lac_eligible",
+                        "ilcs_sos_34"),
         "body": [
             ("The four advance directives Illinois recognizes", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -5378,6 +5384,25 @@ GUIDES = [
                 "without every required signature. It can record, among other "
                 "things, that cardiopulmonary resuscitation should not be "
                 "attempted if your parent&rsquo;s heart or breathing stops.</p>",
+                "<p>A signed POLST is also getting a state registry. Illinois "
+                "law (15 ILCS 305/34) says: &ldquo;By January 1, 2027, the "
+                "Secretary of State shall establish an electronic registry, to "
+                "be known as the Advance Directive Registry,&rdquo; where "
+                "Illinois residents may deposit a completed Department of "
+                "Public Health Uniform POLST form, and emergency medical "
+                "services personnel and hospital administrators can see what "
+                "is in it. The registry in the law is for the POLST form only, "
+                "not for a power of attorney or a living will. The same section "
+                "also says it does not require a health care professional or "
+                "provider, paramedics included, to ask whether a patient has a "
+                "POLST form on the registry or to search it, so a registered "
+                "copy is no promise that anyone will look for it. Filing it "
+                "does not stop your parent from changing or revoking the POLST "
+                "later: the section says nothing in it limits the right to "
+                "amend or revoke a POLST form already filed. We could not "
+                "find a notice from the Secretary of State that the registry "
+                "has opened (checked 13 December 2026); look on the Secretary "
+                "of State&rsquo;s website before you count on it.</p>",
             ]),
             ("What a nursing home or hospital must do — and must never do", [
                 "<p>The Illinois Department of Public Health says information about the right to make an advance directive is given &ldquo;upon admission to a facility or when provision of care begins.&rdquo; No health care facility can make signing one a condition of treating your parent.</p>",
