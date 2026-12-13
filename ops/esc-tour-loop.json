@@ -672,7 +672,7 @@
    "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
    "done_when": "the tool works on the branch for every family in the brief and asks nothing about money; tools/test_paying_nav.js is rewritten and passes with every other unit suite; stage 3 is set to ready.",
    "found_utc": "2026-12-12T21:14Z",
-   "note": "Stage 1 done 13 Dec 2026 (ACQ-905, claude/pay-plan 2514b50, packet ops/reviews/pay-plan.md). Carry into stage 2: (1) TAGS.lines now reads 'Has income or savings limits' (C20): show each programme's own line where F or a live guide carries it (CCP ccp_assets; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 disregard on illinois-medicaid-long-term-care; HACC's figure if a live guide carries it), else say the agency gives the current line. (2) The packet's recommended additions R1-R16 and family findings not yet applied: a first number for Supportive Living (the State's Cook County list), a direct legal-aid number for suburban Cook if an official page prints one, a wife as the paid home care aide under CCP, Emergency Senior Services first step for families not yet in CCP, $90 VA rate for survivors, the worksheet marked optional, Tax-Aide limits, missed noon-appeal step. Each needs its source sentence and goes through one reader round. (3) The fit rules for adult day and help at home were removed as unsourced; add them only with levels-of-senior-care-explained's own sentences."
+   "note": "Stage 1 done 13 Dec 2026 (ACQ-905, claude/pay-plan 2514b50, packet ops/reviews/pay-plan.md). Carry into stage 2: (1) TAGS.lines now reads 'Has income or savings limits' (C20): show each programme's own line where F or a live guide carries it (CCP ccp_assets; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 disregard on illinois-medicaid-long-term-care; HACC's figure if a live guide carries it), else say the agency gives the current line. (2) The packet's recommended additions R1-R16 and family findings not yet applied: a first number for Supportive Living (the State's Cook County list), a direct legal-aid number for suburban Cook if an official page prints one, a wife as the paid home care aide under CCP, Emergency Senior Services first step for families not yet in CCP, $90 VA rate for survivors, the worksheet marked optional, Tax-Aide limits, missed noon-appeal step. Each needs its source sentence and goes through one reader round. (3) The fit rules for adult day and help at home were removed as unsourced; add them only with levels-of-senior-care-explained's own sentences. | 13 Dec 2026 01:49Z (cse_014eaiSbLZMYG1dJtje7PdiL): PART 1 DONE on claude/pay-plan 44c22f8: pay-plan.js (pure buildPlan(data, F, answers): main list capped at 8 in group order, set-aside rules, calls = doors of listed resources deduplicated by telephone number (SHIP folds into the Senior HelpLine), at most 3, cost context from F per care type, pairs, cautions, will-not-pay) and tools/test_pay_plan.js (all 14,336 answer combinations: caps, no money question, nothing typed, no promise, no planning words outside the caution, no tour link, six parts, every figure from F or the linked guide, links to live guides and PRIMARY_HOSTS; families A-L; 459,366 passed, 0 failed). Hospice now shows only for memory care and a nursing home. NEXT: the screens (one question per screen, SIMPLE-FIRST, print with worksheet marked optional), wiring into the #paying-nav band in place of paying-nav.js, the four descriptions of the tool rewritten (index.html band and no-JS line, app.js paragraph, build-guides.py pay_nav_line), tools/test_paying_nav.js and simple_first_check navigator checks rewritten and listed, plus the carry-over items above."
   },
   {
    "id": "ACQ-907",
@@ -690,21 +690,6 @@
    "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
    "done_when": "every suite and the gate are green on the final tree; the screenshots are on the state branch; the reader's walk is recorded for every family and its findings fixed; one review pull request against main is open; NEXT.md section 5 says so.",
    "found_utc": "2026-12-12T21:14Z"
-  },
-  {
-   "id": "ACQ-911",
-   "task": "Verify the Evanston ombudsman paragraph added to illinois-assisted-living-involuntary-move-out in PR #282 (claude/move-out-evanston-ombudsman 7481cb1)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-assisted-living-involuntary-move-out:7481cb1",
-   "priority": 1,
-   "evidence": "PR #282, commit 7481cb1",
-   "expected_tour_acquisition_value": "a local office named correctly on a rights page families find in search",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-   "status": "ready",
-   "found_utc": "2026-12-13T01:39Z"
   }
  ],
  "completed": [
@@ -24177,6 +24162,27 @@
    },
    "lesson": "A sonnet first-read returns extracted quotes, not page text: the opus reader found 10 scope defects the build missed, mostly payer scope (Original Medicare vs plan, VSO vs attorney). Brief the build with the scope rule up front.",
    "done_utc": "2026-12-13T01:47Z"
+  },
+  {
+   "id": "ACQ-911",
+   "task": "Verify the Evanston ombudsman paragraph added to illinois-assisted-living-involuntary-move-out in PR #282 (claude/move-out-evanston-ombudsman 7481cb1)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:7481cb1",
+   "priority": 1,
+   "evidence": "PR #282, commit 7481cb1",
+   "expected_tour_acquisition_value": "a local office named correctly on a rights page families find in search",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "status": "done",
+   "found_utc": "2026-12-13T01:39Z",
+   "result": "Round 1 check of PR #282 (7481cb1) reopened two points: a duplicate evanston_ombudsman SRC key with the other City page's URL (main already defines the key with the ombudsman_unit page) and the review date. Fixed in 469aa03: the paragraph now quotes the page main already cites (hotline sentence and resident definition, 10/10 quotations found), the duplicate key is gone, reviewed 13 Dec (listed 23 Nov kept). Round 2 reader: Corrections verified. PR #282 is ready for the package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+   },
+   "done_utc": "2026-12-13T01:50Z"
   }
  ],
  "blocked": [],
@@ -24187,7 +24193,7 @@
   "picked": "ACQ-213 ready (recheck)",
   "why": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window"
  },
- "last_verified_action": "ACQ-905 done 2026-12-13T01:47Z: claude/pay-plan (3054602, 24731d8, 2514b50; pushed, no PR) holds pay-plan-data.js: 4 questions with no money question and nothing typed; 26 resources in 5 grou…",
+ "last_verified_action": "ACQ-911 done 2026-12-13T01:50Z: Round 1 check of PR #282 (7481cb1) reopened two points: a duplicate evanston_ombudsman SRC key with the other City page's URL (main already defines the key wit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25203,7 +25209,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbLZMYG1dJtje7PdiL",
-   "utc": "2026-12-13T01:47Z",
+   "utc": "2026-12-13T01:50Z",
    "since_utc": "2026-12-13T01:12Z",
    "stock_ready_start": 220,
    "productive_min": 23,
@@ -25214,12 +25220,17 @@
     "verification:ops/reviews/pay-plan.md",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
     "verdict:280",
-    "data:claude/pay-plan 2514b50"
+    "data:claude/pay-plan 2514b50",
+    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
    ],
    "time_s": {
-    "tasks": 2113
+    "tasks": 2290
    },
-   "mark_utc": "2026-12-13T01:47:13Z"
+   "mark_utc": "2026-12-13T01:50:10Z",
+   "current": {
+    "what": "ACQ-906",
+    "since_utc": "2026-12-13T01:47Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -53903,5 +53914,5 @@
    ]
   }
  },
- "next_discovery": "Next: the work window opens 13 Dec 12:00Z (6 AM Chicago); ACQ-905 (payment tool stage 1, multi-hour build), ACQ-213 (2027 Extra Help figures now posted on Medicare.gov), ACQ-900 (from 06:00Z), the operator stock (short by 52 for 16-18 Dec) and PJ23. Waiting on Joseph: decision A (fallback phone number) and ACQ-890 in the 13 Dec package."
+ "next_discovery": "Next: ACQ-906 pay-plan stage 2 part 2 (screens, wiring, descriptions, nav tests) on claude/pay-plan 44c22f8; operator stock short by 52 (fill 16 Dec); project PJ23 step; planning due. PRs #281 and #282 verified and ready for the 13 Dec package (12:00Z window)."
 }

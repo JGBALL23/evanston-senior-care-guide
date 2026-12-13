@@ -120,3 +120,22 @@ Reader: agent in cse_014eaiSf7sUzjxM5qn5CNqCg
 - Footer "Every figure on this page was read from the source listed above on 1 December 2026" now sits under a paragraph read on 13 December 2026; make it say both dates or the later date.
 
 Reopened: remove the duplicate evanston_ombudsman key at build-guides.py line 376 (wrong URL, overridden by line 780), and correct the "read on 1 December 2026" footer to cover the 13 December reading. Quotations and scope are otherwise verified.
+
+## Reader check 2026-12-13 (round 2)
+
+Commit 469aa03, independent reader, clone /tmp/reader-move-out-2 (nothing changed, committed or pushed). quotecheck: 10/10 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 11 cited pages, 4 unreadable (the four ftp.ilga.gov pages, HTTP 000 to the checker and to me today); none of the changed sentences rests on them. curl to the City page returned 403 through the proxy, so I read it with WebFetch (HTTP ok), including the whole About section.
+
+- "In Evanston, the City runs a long-term care ombudsman office. Its page, read on 13 December 2026, says: "For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org."" | City of Evanston Long-Term Care Ombudsman page (ombudsman_unit/index.php), heading "About", last paragraph after the nursing-home paragraph: "For more information, please call the Ombudsman Hotline at 847-448-8696 or email ombudsman@cityofevanston.org." (number and email are links in the page) | Same scope: the sentence is general (a separate paragraph, not limited to nursing homes), quoted word for word; FOUND by the checker and by my own read.
+- "The same page notes: "The Illinois Department on Aging defines a resident as a person 60 or older who is either a current resident, a prospective resident, or a former resident of a long-term care facility."" | same page, "About", asterisk note to "Residents* of any long-term care facility" | Same scope: exact words, attributed to the City page, which is where they are; the parent of the reader is 60+ so the age limit does not exclude. (The State ombudsman page uses a different age; harmless here, no correction.)
+- "Its referral to other offices is written for a nursing home outside Evanston" | same page, "About": "If you have questions or concerns regarding a nursing home that is NOT located in Evanston, please call the number listed below, and you will be referred to the Ombudsman office in the correct jurisdiction." | Same scope: the referral is limited to a nursing home not in Evanston, and the guide says so; it does not present it as covering assisted living or Evanston residents.
+- "the page does not say whether it treats an assisted living establishment as a long-term care facility, so ask when you call; the Senior HelpLine above reaches the State's program either way" | same page: no mention of assisted living anywhere in About (confirmed on today's fetch; it says only "long-term care facilities" and "nursing home") | Same scope; the "could not find" sentence holds today; advice (call the hotline and ask, or the State HelpLine 1-800-252-8966, cited to the Department on Aging) is right for an Evanston family.
+- Sources list: "evanston_ombudsman" added to the guide's srcs(...) | build-guides.py has exactly one evanston_ombudsman key (line 775, URL .../ombudsman_unit/index.php, identical to origin/main); the duplicate key and its wrong URL are gone; the built page links that URL once | Holds.
+- Link /guides/evanston-who-to-call/ | exists on origin/main (slug evanston-who-to-call) | Holds.
+- "Last reviewed 13 December 2026" (byline, footer, dateModified, sitemap, reviewed 2026-12-13) and "Every figure on this page was read from the source listed above on 13 December 2026" | the IDPH form, Department on Aging pages and City page were re-read today by the checker; the four ILGA statute pages could not be opened by the checker or by me today (the earlier reader opened them on 2 December with the Sectigo intermediate) and no changed sentence depends on them | Holds for the changed sentences; note only: the footer date for the statute pages rests on the owner's own reading, which I could not repeat.
+
+Corrections verified
+
+Reader: independent reader, round 2
+
+Reader: agent in cse_014eaiSbLZMYG1dJtje7PdiL
+Corrections verified: 2026-12-13, agent in cse_014eaiSbLZMYG1dJtje7PdiL (round 2, claude/move-out-evanston-ombudsman 469aa03)
