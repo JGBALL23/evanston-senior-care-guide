@@ -712,6 +712,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T17:52Z",
    "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved."
+  },
+  {
+   "id": "ACQ-1004",
+   "task": "Verify the sentences of the about-my-parent sheet (PR #304, commit 68b74bc) against the guide's sources",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:how-long-to-move-into-assisted-living-illinois:68b74bc",
+   "priority": 1,
+   "evidence": "PR #304, branch claude/move-in-profile-sheet, commit 68b74bc",
+   "expected_tour_acquisition_value": "quality gate before a printable that families take to tours goes into a package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each sentence of the sheet re-read against its source; 'Reader check' lines and verdict added to ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
+   "status": "ready",
+   "found_utc": "2026-12-13T19:26Z"
   }
  ],
  "completed": [
@@ -27440,9 +27455,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdmCzRyJhqVpxEDrVf",
-   "utc": "2026-12-13T19:16Z",
+   "utc": "2026-12-13T19:26Z",
    "since_utc": "2026-12-13T19:16Z",
-   "stock_ready_start": 270
+   "stock_ready_start": 270,
+   "current": {
+    "what": "ACQ-1004",
+    "since_utc": "2026-12-13T19:26Z"
+   },
+   "deliverables": [
+    "lab:open-field built pr:304, task:ACQ-1004"
+   ],
+   "time_s": {
+    "lab": 655
+   },
+   "mark_utc": "2026-12-13T19:26:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34438,7 +34464,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     299
+     299,
+     304
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-14T18:18Z",
@@ -55366,10 +55393,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-13T17:02Z",
-     "run": "cse_014eaiSdKqWEmT4je1tow92e",
+     "last_utc": "2026-12-13T19:26Z",
+     "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
      "project": null,
-     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Transfer checked, found in no file for this site: an /llms.txt summary file for answer engines, as the nearby operator Mather (matherlifeways.com/llms.txt) and A Place for Mom publish (curl 13 Dec: both 200; caring.com, medicare.gov, illinois.gov, alz.org, payingforseniorcare.com 404). Evidence read today by a research sub-agent: llmstxt.org (proposal, 3 Sep 2024); Google's Mueller, 2 Jun 2026 (searchenginejournal.com): \"none of the AI systems use it\"; Google Search Central AI features page: no new machine-readable file…",
+     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I took a transfer that is in no file here: the college Common App, which collects the same information once instead of every school asking again. Its honest equivalent is a fill-in sheet a family writes once and takes to every assisted living tour. A keyword check of the loop file found no \"parent profile\", \"common app\", \"about my parent\" or \"care profile\". Outside look today (a research sub-agent, 13 Dec 2026, through search results, because ilga.gov and caring.com refused its fetch): the only \"about me\" sheets…",
      "marker": null
     },
     "assumptions": {
@@ -55387,6 +55414,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T19:26Z",
+     "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:304",
+      "task:ACQ-1004"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I took a transfer that is in no file here: the college Common App, which collects the same information once instead of every school asking again. Its honest equivalent is a fill-in sheet a family writes once and takes to every assisted living tour. A keyword check of the loop file found no \"parent profile\", \"common app\", \"about my parent\" or \"care profile\". Outside look today (a research sub-agent, 13 Dec 2026, through search results, because ilga.gov and caring.com refused its fetch): the only \"about me\" sheets found are the Alzheimer's Society UK \"This is me\", the Alzheimer Society of Canada \"All About Me\" and a UW Health sheet for hospital visits. None is Illinois-specific or built for tours. Caring.com's answers page \"what information is needed to move someone into assisted living\" shows that families ask about this; no forum thread was found. An Arbor Terrace Glenview inquiry form asks for the move timeframe. Candidates weighed: (1) the about-my-parent tour sheet: built; (2) a December open-house listing: rejected before (it would name and rank communities); (3) a QR code on printables: the checklist already has one, and tagging the tour line is a tracking decision (assumption 16); (4) lunch-and-tour and open-day transfers: done by the channels sprint at 12:15Z; (5) a \"trial stay\" printable: PJ20 holds it. BUILT: review PR #304 against main. It adds a one-page PDF (tools/move_in_profile_sheet.mjs, test tools/test_move_in_profile_pdf.py) offered under \"Before you tour\" on how-long-to-move-into-assisted-living-illinois. Every rule on it is a phrase the guide prints, and its sources are the guide's citations. It carries ref=sheet-prof, the untagged tour line and the full disclosure. check-guides.js sets aside its one dl-link block as it does for the holiday sheet, plus 3 new checks; all suites pass. An independent reader check was started as ACQ-1004. Number it should move: tour-form views and assessment starts from families already touring (sheet-prof visitors and PDF fetches), today 0. Read 27 Dec 2026. Stop rule: no fetch by 27 Jan 2027 → remove the link."
+    },
     {
      "utc": "2026-12-13T19:14Z",
      "run": "cse_014eaiSdJYrtgECijzcxS2jg",
@@ -56175,19 +56216,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens calendar, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read strategy/calendar against the next 75 days and opened today: irs.gov publications/p502 and p501 (both 'For use in preparing 2025 Returns', last updated 30 Apr 2026; about-publication-502 updated 9 Dec 2026) and the live guide assisted-living-tax-deduction-parent on main (all rules stated 'for 2025 returns (the returns filed in 2026)', dependency figure 'gross income of $5,200 or more in 2025'). From late January families file 2026 returns; the page would be a year out of date in tax season and nothing in the queue updated it. Built: task ACQ-887 (gate passed, waiting for the IRS 2026-return editions, weekly recheck from 21 Dec; ends in a review PR with re-pinned tests or one package line by 31 Jan). Other moments: advance-directive registry 1 Jan 2027 already queued (ACQ-456); Medicare Advantage open enrollment explored 8 Dec (needs-medicare-advantage-open-enrollment-jan-mar, added 0); 2027 Medicare figures held in ops/reviews/live/medicare-2027-figures.md; holiday visits covered by PJ15 posts through 26 Dec."
-    },
-    {
-     "utc": "2026-12-12T07:22Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/older-adults-groups-questions-2026-12-12.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens experiments, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read: X09 (who-to-call sheet offered to referrers) was due today: 15 sent 8-11 Dec, 2 replies from a person (polite thanks; one office said it updated resources but its page showed none of the lines), 0 placements, 0 tagged visitors (cloud.json metrics.per_tag). Decision written in ops/experiments.md: change one thing, offers to referrers become one question about what families ask at their own desk (R1: questions answered about 1 in 3, offers about 1 in 70); stop rule unchanged. Built on the winning frame: two question emails to older adults' own groups (The Village Chicago 15 Dec, Chicago PrimeTimers 16 Dec), the first test of the experiments.md waiting idea \"older adults weighing a move for themselves\", packet ops/proposals/older-adults-groups-questions-2026-12-12.md. Screened two more classes for the stock (17 of 18 qualifying organisations already contacted or queued: ops/research/stock-pool-check-2026-12-12.md). Numbers today: 0 tour requests; 4 assessment starts and 4 tour-form views in the last 20 scoreboard days."
     }
    ],
    "lenses": [
@@ -56312,7 +56340,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T19:14Z",
+    "last_utc": "2026-12-13T19:26Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
