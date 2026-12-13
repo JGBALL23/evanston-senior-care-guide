@@ -24953,10 +24953,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T07:02Z",
-  "event": "Make controller: completion of cse_014eaiSdTpyMZnoVpbmpFos6",
-  "picked": "none",
-  "why": "Worked: search-console sweep (+0); local-seo lab look found nothing unowned to build; stopped: context-full; resume: next session"
+  "utc": "2026-12-13T07:26Z",
+  "event": "Make controller: completion of cse_014eaiSdUbNBWbkBQ7qmAHey",
+  "picked": "ACQ-938 done, ACQ-939 done, ACQ-940 done, ACQ-941 done, ACQ-942 done",
+  "why": "Worked: new guide PR #288 (LGBTQ parent in Illinois assisted living; reviewed, corrected, verified) and audit of nursing-homes-evanston (holds); stopped: context-full; resume: next session, lens seekers"
  },
  "last_verified_action": "ACQ-939 done 2026-12-13T07:25Z: Review PR #288 (claude/guide-lgbtq-parent-assisted-living, head 280c8cf) adds the guide lgbtq-parent-assisted-living-illinois: 210 ILCS 9/97 with the Human Rig…",
  "last_stop": {
@@ -25973,32 +25973,119 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbmW345GSNVZd5MMty",
-   "utc": "2026-12-13T07:25Z",
-   "since_utc": "2026-12-13T07:03Z",
-   "stock_ready_start": 252,
-   "productive_min": 11,
-   "deliverables": [
-    "audit:ops/reviews/live/nursing-homes-evanston.md",
-    "lab:local-seo built task:ACQ-938",
-    "review_packet:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
-    "correction:280c8cf",
-    "verification:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
-    "guide:288",
-    "lab:markets built pr:288, task:ACQ-939"
-   ],
-   "time_s": {
-    "tasks": 1283,
-    "discovery": 1,
-    "discovery: nothing found": 28,
-    "lab": 67
-   },
-   "mark_utc": "2026-12-13T07:25:59Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbmW345GSNVZd5MMty",
+    "start_utc": "2026-12-13T07:03Z",
+    "end_utc": "2026-12-13T07:26Z",
+    "launch": "completion of cse_014eaiSdUbNBWbkBQ7qmAHey",
+    "time_by_kind": {
+     "tasks": 21,
+     "discovery": 0,
+     "discovery: nothing found": 0,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 42,
+     "chars": 60868,
+     "status_calls": 2,
+     "status_chars": 42162,
+     "refused": 3
+    },
+    "outcome": "Worked: new guide PR #288 (LGBTQ parent in Illinois assisted living; reviewed, corrected, verified) and audit of nursing-homes-evanston (holds); stopped: context-full; resume: next session, lens seekers",
+    "done": 5,
+    "changed": 6,
+    "tasks": "ACQ-938 done, ACQ-939 done, ACQ-940 done, ACQ-941 done, ACQ-942 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T07:59Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 29.4,
+    "productive_min": 11,
+    "deliverables": [
+     "audit:ops/reviews/live/nursing-homes-evanston.md",
+     "lab:local-seo built task:ACQ-938",
+     "review_packet:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
+     "correction:280c8cf",
+     "verification:ops/reviews/lgbtq-parent-assisted-living-illinois.md",
+     "guide:288",
+     "lab:markets built pr:288, task:ACQ-939"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure read once, the full status, the growth loop document, and two independent reader briefs with their full source reads (ilga.gov statutes, Human Rights Act definitions in three versions). Package: not due (12:00-15:00Z). Ready tasks: none at start. Stock full 252/250, resting to 07:59Z. Projects: none due. Lab: local-seo (beyond cadence; today's local-search improvement already #285; five Evanston results pages and autocomplete read, all answered by live guides or owned by PJ06; left the lens, built audit task ACQ-938, holds); markets (F267 watch reopened on new evidence: 210 ILCS 9/97 has been in force since 2019; built PR #288, reviewed, corrected a…",
+    "resume_when": "now: lens seekers is due for the next session; 07:59Z stock rest ends; 09:28Z planner; 11:48Z sweep demand-questions; 12:00Z package window (PR #288 is ready for it)",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "needs",
+      "quality"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      },
+      {
+       "lens": "local-seo",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "seekers"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 252,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:288",
+      "task:ACQ-939",
+      "task:ACQ-938"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens seekers",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdUbNBWbkBQ7qmAHey",
     "start_utc": "2026-12-13T06:57Z",
@@ -31654,60 +31741,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSczxhVcFq9fvkwVpHX",
-    "start_utc": "2026-12-09T14:12Z",
-    "end_utc": "2026-12-09T14:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: I07 tour and reply check and same-day sends check clean (0 tour requests, 0 new replies, 0 new sends); stopped: no-worthwhile-work; resume: 15:02Z F-1207-01 check, 17:00Z ACQ-213",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 138,
-    "next_due_utc": "2026-12-09T17:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 28 min after cse_014eaiSeTbMmrT7EY9Lh2k8g closed no-worthwhile-work. Ready 0; recheck_due 0; event waits 0. Monitor not due (13:28Z). Make Search Console read of 2 Dec already recorded, skipped. Package 9 Dec cut done, next 10 Dec 05:00Z. Plan cooling to 17:50Z; no sweep angle due (next 17:50Z); backlog fallback resting to 12 Dec 01:46Z; frontier 0 open; projects and project discovery not due. NEVER IDLE inspect rota: I07 tour requests, inbox and sent folder clean; I01 after #245 done 13:42Z; F-1207-01 48-hour check not due before 15:02Z; weekly rows due 10 Dec.",
-    "resume_when": "2026-12-09T15:02Z F-1207-01 post check; 17:00Z ACQ-213 recheck; 17:50Z planner and sweep angles; or a tour request, partner reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T07:02Z",
+   "written_utc": "2026-12-13T07:26Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -56112,5 +56149,5 @@
    ]
   }
  },
- "next_discovery": "Next: lab lens local-seo and the search-console sweep (due 06:49Z); the 12:00Z package cut takes PRs #286 (come-and-go guide) and #287 (mandatory services guide), both verified. PJ29 camera guide from 14 Dec 11:10Z and ACQ-928 from 14 Dec 12:15Z if the 6 AM routine has not written them. Waiting on the supervising session: ACQ-890 and ACQ-914 host decisions."
+ "next_discovery": "Next: lens seekers (due now), operator stock rest ends 07:59Z, planner 09:28Z, sweep demand-questions 11:48Z, package window 12:00Z with PR #288 (LGBTQ parent guide, verified) ready to enter it. Nothing waits on Joseph from this session."
 }
