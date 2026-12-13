@@ -678,19 +678,19 @@
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
-   "id": "ACQ-917",
-   "task": "Review talk-to-parent-about-assisted-living-illinois under the review rules",
+   "id": "ACQ-919",
+   "task": "Verify the corrections to talk-to-parent-about-assisted-living-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:talk-to-parent-about-assisted-living-illinois",
+   "key": "verify:talk-to-parent-about-assisted-living-illinois:2bba37c",
    "priority": 1,
-   "evidence": "build commit drafts c381a25 (ACQ-916)",
+   "evidence": "drafts 2bba37c (ACQ-918)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/talk-to-parent-about-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T04:12Z"
+   "found_utc": "2026-12-13T04:17Z"
   }
  ],
  "completed": [
@@ -24346,6 +24346,49 @@
    "lesson": "Official hosts hold enough for a conversation guide when it is built on the steps the state offers (HelpLine, assessment, Wellness visit, adult day) rather than on advice.",
    "done_utc": "2026-12-13T04:12Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-917",
+   "task": "Review talk-to-parent-about-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:talk-to-parent-about-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts c381a25 (ACQ-916)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/talk-to-parent-about-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T04:12Z",
+   "result": "Independent reader (agent in this session, fresh context) reviewed talk-to-parent-about-assisted-living-illinois at drafts c381a25: packet ops/reviews/talk-to-parent-about-assisted-living-illinois.md. Quotations checked 21, claims scope-checked 25, scope defects 4, corrections required 4 (Community Care Program eligibility cut short; 'whether or not your parent qualifies' unsupported; the Wellness visit's 12-month rule and Part B scope; CCP services shown without eligibility limits); four recommended additions. Verdict: publish-ready after corrections. Corrections follow as one task in this session.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T04:16Z"
+  },
+  {
+   "id": "ACQ-918",
+   "task": "Apply the four required corrections and four recommended additions in ops/reviews/talk-to-parent-about-assisted-living-illinois.md to the drafts page, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:talk-to-parent-about-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "review packet of 13 Dec 2026 (ACQ-917), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying every correction and addition with checks passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-13T04:16Z",
+   "result": "Applied in one drafts commit (2bba37c) every required correction and recommended addition from the packet: Community Care Program eligibility quoted in full (citizenship, exempt assets, the DON-assessment need, Medicaid application); the unsupported 'whether or not your parent qualifies' sentence replaced by the page's silence and the HelpLine's 'Professional staff briefly assess needs'; the Wellness visit's 12-month rule, once-every-12-months coverage and Part B scope (Medicare Advantage: ask the plan); CCP services limited to a parent who meets the rules; additions: what to have ready for the HelpLine and 711 relay, a family member outside Illinois, the separate cognitive visit, the visit's cost under Part B. Checks pass; quotecheck 25 of 25 FOUND. Verify task follows.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 2bba37c"
+   },
+   "done_utc": "2026-12-13T04:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -24356,7 +24399,7 @@
   "picked": "ACQ-915 done",
   "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-916 done 2026-12-13T04:12Z: Built talk-to-parent-about-assisted-living-illinois on drafts (c381a25): start with what the parent wants; the Senior HelpLine and Community Care Program's car…",
+ "last_verified_action": "ACQ-918 done 2026-12-13T04:17Z: Applied in one drafts commit (2bba37c) every required correction and recommended addition from the packet: Community Care Program eligibility quoted in full (c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25372,27 +25415,30 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:13Z",
+   "utc": "2026-12-13T04:18Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
-   "stock_ready_last": 241,
-   "productive_min": 3,
+   "stock_ready_last": 242,
+   "productive_min": 6,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)",
     "guide:drafts c381a25",
-    "lab:open-field built task:ACQ-916"
+    "lab:open-field built task:ACQ-916",
+    "stock:congregation +1 (ready 242 of 250)",
+    "review_packet:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+    "correction:drafts 2bba37c"
    ],
    "time_s": {
-    "stock": 210,
-    "planning": 85,
+    "stock": 345,
+    "planning": 107,
     "stock: nothing found": 95,
-    "tasks": 193,
+    "tasks": 311,
     "lab": 37
    },
-   "mark_utc": "2026-12-13T04:13:20Z",
+   "mark_utc": "2026-12-13T04:17:55Z",
    "current": {
-    "what": "ACQ-917",
-    "since_utc": "2026-12-13T04:12Z"
+    "what": "ACQ-919",
+    "since_utc": "2026-12-13T04:18Z"
    }
   },
   "monitor": {
@@ -31524,10 +31570,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-12T06:53Z",
-    "next_check_utc": "2026-12-12T18:53Z",
-    "last_result": "12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unreadable here (quote-checklist 12, couple 21, how-long 2, life-plan 4, medicaid-ltc 12, unsafe-driving 19, wandering 8), independent-living's …",
-    "last_added": 1
+    "last_checked_utc": "2026-12-13T04:13Z",
+    "next_check_utc": "2026-12-13T16:13Z",
+    "last_result": "13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced: quotations from ilga.gov statutes and rules (Part 295, the Assisted Living Act) and PDFs the checker cannot read (medication help, night st…",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -31682,6 +31728,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…",
    "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …",
    "2026-12-13T04:07Z asset-gaps +0: 13 Dec: Search Console queries (Make read 9 Dec, top 40) each map to a live guide; drafts-only pages are both in publish batch #279; DEMAND.md Open holds nothi…",
    "2026-12-13T03:57Z draft-review +0: 13 Dec: drafts d7da318 vs main 5f43983: two guides on drafts not on main (illinois-medicaid-prepaid-funeral, senior-living-no-family-nearby-illinois); both hav…",
@@ -31740,8 +31787,7 @@
    "2026-12-08T05:22Z search-console +0: Checked 8 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-08T05:19Z asset-gaps +0: 8 Dec 2026: no Search Console read newer than Make's of 2 Dec (repeated in this start's payload); its queries with impressions all map to existing guides (Medi…",
    "2026-12-08T05:19Z draft-review +0: 8 Dec 2026: drafts 3173bcd has one guide not on main, illinois-who-to-call, which has a packet (publish-ready, corrections verified 7 Dec) and is ported into b…",
-   "2026-12-08T05:19Z search-presence +0: 8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does…",
-   "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…"
+   "2026-12-08T05:19Z search-presence +0: 8 Dec 2026, research web-search index (not Google): 'assisted living cost evanston il', 'who to call illinois elderly parent needs help senior helpline', 'does…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -52976,6 +53022,14 @@
      "empty": true,
      "ready": 241,
      "note": "13 Dec: a research agent screened about 20 independent and long-term-care pharmacies in Evanston, the North Shore and the North Side; only two show a tie to older adults on their own site and both are already in the stock (em-1215x01, em-1215x03); eight have no site of their own (phone only); one C…"
+    },
+    {
+     "utc": "2026-12-13T04:15Z",
+     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
+     "class": "congregation",
+     "added": 1,
+     "ready": 242,
+     "note": "1 first contact (em-1217a01, Cornerstone Anglican's weekly nursing-home ministry at Park View Rehab, Edgewater) for Thu 17 Dec, question frame, no link; a research agent screened about 25 North Side and Park Ridge to Skokie congregations: 4 already written to, 1 personal free-mail only, 1 too thin,…"
     }
    ],
    "rest_max_hours": 3,
@@ -53369,6 +53423,16 @@
     "7bc228c20562b74d": {
      "v": "no fit",
      "c": "independent pharmacy",
+     "utc": "2026-12-13"
+    },
+    "db6367113f673364": {
+     "v": "no route",
+     "c": "congregation",
+     "utc": "2026-12-13"
+    },
+    "d9d9063291ca628c": {
+     "v": "walled",
+     "c": "congregation",
      "utc": "2026-12-13"
     }
    },
