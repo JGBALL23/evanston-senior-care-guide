@@ -27440,19 +27440,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJYrtgECijzcxS2jg",
-   "utc": "2026-12-13T19:02Z",
+   "utc": "2026-12-13T19:14Z",
    "since_utc": "2026-12-13T18:57Z",
    "stock_ready_start": 269,
-   "productive_min": 0,
+   "productive_min": 13,
    "deliverables": [
     "project:PJ12 investigate",
-    "lab:markets built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13b.md"
+    "lab:markets built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13b.md",
+    "lab:seekers built pr:303"
    ],
    "time_s": {
     "projects": 324,
-    "lab": 1
+    "lab": 738
    },
-   "mark_utc": "2026-12-13T19:02:25Z"
+   "mark_utc": "2026-12-13T19:14:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34427,9 +34428,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      283,
-     301
+     301,
+     303
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
@@ -54546,7 +54548,7 @@
      }
     ],
     "lens": "partners",
-    "not_before_utc": null,
+    "not_before_utc": "2026-12-22T15:00Z",
     "updated_utc": "2026-12-13T19:02Z"
    },
    {
@@ -55329,10 +55331,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-13T16:57Z",
-     "run": "cse_014eaiSarzAFrscWo9RCjS3S",
+     "last_utc": "2026-12-13T19:14Z",
+     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
      "project": null,
-     "result": "Lens seekers, 13 Dec 2026 (beyond cadence; lens evidence not re-read; 14 sprints today already built guides past the three-a-day cap, so no page). Left the lens for idea bank 12 (the ask itself) on the pages genuine visitors reached in the last week (cloud.json notes 7-13 Dec: home, estate recovery from Google, VA caregiver, cost, /assisted-living-evanston/). Looked outside today: a sub-agent walked the five live landings with curl and requested all 117 internal paths plus /?tour=form: every one 200, no placeholder, no past date shown as upcoming. Candidates: (1) one action under several name…",
+     "result": "Lens seekers, 13 Dec 2026 (beyond cadence). Looked outside the repository today for families deciding this week or next and a place to be in front of them within seven days at no cost. Read today: web results for caregiver and senior-living events in Evanston, Skokie and Wilmette for December 2026 and January 2027 (Evanston Public Library event pages, juf.org/cje.net Care Collective listing, communityresourcefinder.org support-group listings, patch.com calendar results, evanstonmade.org Levy Longevity listing); WebFetch of the EPL event \"Building a Circle of Care\" (it took place 15 Jan 2026, …",
      "marker": null
     },
     "open-field": {
@@ -55357,6 +55359,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T19:14Z",
+     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:303"
+     ],
+     "beyond_cadence": true,
+     "minutes": 12,
+     "result": "Lens seekers, 13 Dec 2026 (beyond cadence). Looked outside the repository today for families deciding this week or next and a place to be in front of them within seven days at no cost. Read today: web results for caregiver and senior-living events in Evanston, Skokie and Wilmette for December 2026 and January 2027 (Evanston Public Library event pages, juf.org/cje.net Care Collective listing, communityresourcefinder.org support-group listings, patch.com calendar results, evanstonmade.org Levy Longevity listing); WebFetch of the EPL event \"Building a Circle of Care\" (it took place 15 Jan 2026, past); curl of epl.org/memory-care (404 today, as on its earlier check). Candidates weighed: (1) EPL / CJE Care Collective on 26 Jan 2027: CJE already contacted (growth.json, info@cje.net); the event needs a person present, which is the owner's time: not ours. (2) Levy Longevity talks on changing care needs: already in growth.json (Levy Senior Center Foundation item). (3) EPL memory-care list: still 404; DROP stands. (4) Hospital discharge planners in winter: 30+ records already (map and growth.json); nothing new. (5) Dementia support groups at Evanston communities: run by senior living operators, not written to; one is the owner's employer (never speak for it). This week's answer to the lens question remains the holiday visit (PJ15) and its posts and follow-ups already scheduled in NEXT.md to 6 Jan; so the sprint BUILT on that strategy instead: a phone walk today (iPhone 13 profile, live site) of the six pages the scheduled holiday posts of 13 Dec to 29 Dec land on measured screens to the first '6 questions' link: touring-in-a-holiday-week 2.3, holiday-visit 2.1 (already in ANSWER_NEXT), pets 2.9, family-meeting 3.1, night staff 4.4, medications 4.6 (ANSWER_NEXT guides about 1.5). BUILT: PR #303 (branch claude/answer-next-holiday-landings from main da965db), the named next step under the short answer on the four guides at 2.9-4.6, own ref tags g-family, g-pets, g-night, g-meds; every suite passes; citations as main. Moves assessment starts from post visitors; read per_tag at +48 h after hol-fm-1226, fb-lf-1227, fb-wil-1228, fb-wnk-1229 (31 Dec); stop rule 15 Jan 2027."
+    },
     {
      "utc": "2026-12-13T19:02Z",
      "run": "cse_014eaiSdJYrtgECijzcxS2jg",
@@ -56145,16 +56160,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens experiments, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read: X09 (who-to-call sheet offered to referrers) was due today: 15 sent 8-11 Dec, 2 replies from a person (polite thanks; one office said it updated resources but its page showed none of the lines), 0 placements, 0 tagged visitors (cloud.json metrics.per_tag). Decision written in ops/experiments.md: change one thing, offers to referrers become one question about what families ask at their own desk (R1: questions answered about 1 in 3, offers about 1 in 70); stop rule unchanged. Built on the winning frame: two question emails to older adults' own groups (The Village Chicago 15 Dec, Chicago PrimeTimers 16 Dec), the first test of the experiments.md waiting idea \"older adults weighing a move for themselves\", packet ops/proposals/older-adults-groups-questions-2026-12-12.md. Screened two more classes for the stock (17 of 18 qualifying organisations already contacted or queued: ops/research/stock-pool-check-2026-12-12.md). Numbers today: 0 tour requests; 4 assessment starts and 4 tour-form views in the last 20 scoreboard days."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens local-seo, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56279,7 +56284,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T19:02Z",
+    "last_utc": "2026-12-13T19:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
