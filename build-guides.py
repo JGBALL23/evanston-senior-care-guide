@@ -18549,7 +18549,8 @@ GUIDES = [
                 "that for each benefit period in 2026: &ldquo;Days 1&ndash;60: After "
                 "you pay the $1,736 deductible ($1,776 in 2027), you pay $0 each "
                 "day.&rdquo; Those are Original Medicare&rsquo;s 2026 and 2027 figures. "
-                "It adds: &ldquo;You also pay 20% of the Medicare-approved amount for "
+                "Under Original Medicare, it adds: &ldquo;You also pay 20% of the "
+                "Medicare-approved amount for "
                 "mental health services you get from providers while you&rsquo;re a "
                 "hospital inpatient.&rdquo; If your parent is in a Medicare Advantage plan, "
                 "ask the plan what it pays and which hospitals it uses.</p>",
