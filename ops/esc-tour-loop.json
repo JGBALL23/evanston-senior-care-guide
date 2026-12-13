@@ -750,6 +750,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T22:32Z",
    "note": "Held only by the six-fix-PRs-a-day cap of 13 Dec (#300, #301, #303, #305, #306, #307); open the PR in the 14 Dec window."
+  },
+  {
+   "id": "ACQ-1009",
+   "task": "DECISION for the 14 Dec package (one lettered line, tracking): tag the two tour-form-view marks with the arrival channel. In main d6aa5a0 app.js wirePlanForm() fires /t/plan-visit-form-view.txt and /t/direct-inquiry-form-view.txt with no ?s=, while assessment-started, assessment-completed, plan-visit-submitted and plan-visit-saved carry ?s=<channel>; so tour-form views (the goal's number 2) cannot be read by source. The change is two lines (append \"?s=\" + SOURCE to both calls) plus a check in tools/test_tour_reach.mjs (built and passing 49/49 on 13 Dec); it needs test.js lines 2727-2732 re-pinned from the literal beacon(FUNNEL.planView) / beacon(FUNNEL.directFormView) to the tagged calls, which are tracking assertions on the tour form, so it is Joseph's yes, not a worker PR. Line: 'X. Tag tour-form views by source (two beacons, two test lines re-pinned): yes lets us read which post or email brings families to the form; 1 minute.' On yes: review PR against main from claude/tour-form-view-tag with 'Tests changed' listing both assertions.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "decision:tour-form-view-tag",
+   "priority": 2,
+   "evidence": "13 Dec 2026: phone walk (iPhone 13, local build) from /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01 to the form: beacons landed, assessment-started and -completed carry s=em-1221x01, plan-visit-form-view carries none; app.js lines 1072-1075 and test.js 2727-2732 read in main d6aa5a0.",
+   "expected_tour_acquisition_value": "Tour-form views become readable per post and email tag, so the channels that bring families to the ask can be told from those that bring readers only.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the decision line stands in the next package; on yes, the review PR is open with all suites passing.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "score": 12.0,
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-13T22:53Z",
+   "waiting_for": "One lettered decision in the next package cut (14 Dec): tag tour-form views by source; needs two test.js tracking assertions re-pinned."
   }
  ],
  "completed": [
@@ -27561,23 +27581,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5BeVghLH13uHsdVh",
-   "utc": "2026-12-13T22:47Z",
+   "utc": "2026-12-13T22:53Z",
    "since_utc": "2026-12-13T22:15Z",
    "stock_ready_start": 265,
-   "productive_min": 23,
+   "productive_min": 30,
    "deliverables": [
     "pr:PR #307",
     "project:PJ32 investigate",
     "lab:assumptions built task:ACQ-1008",
     "lab:channels built task:ACQ-1008",
-    "lab:partners built packet:ops/proposals/loan-closet-question-2026-12-13.md"
+    "lab:partners built packet:ops/proposals/loan-closet-question-2026-12-13.md",
+    "lab:conversion built task:ACQ-1009"
    ],
    "time_s": {
-    "tasks": 810,
+    "tasks": 1208,
     "projects": 9,
-    "lab": 1109
+    "lab": 1120
    },
-   "mark_utc": "2026-12-13T22:47:08Z"
+   "mark_utc": "2026-12-13T22:53:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55846,10 +55867,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-13T18:39Z",
-     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
+     "last_utc": "2026-12-13T22:53Z",
+     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
      "project": null,
-     "result": "Lens conversion, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Walked today, outside this repository, the live site on an iPhone 13 profile and a 1366px laptop (own beacons blocked): the home page, the estate-recovery guide (the one genuine search landing of 12-13 Dec), the Medicaid long-term-care guide, then the four guides nearest Google's first page in the Make read of 9 Dec that have no named next step under the short answer. Found: supportive living (position 9.5) first next step at 5.0 screens, care-facility complaint (11.4) at 2.3, FIDE-SNP (19.5, 200 impressions) at…",
+     "result": "Lens conversion, 13 Dec 2026. The source that will double this week is the operator's email stock: about 85 ready emails land on eight guides (assumptions and channels sprints of this session). Walked it today on an iPhone 13 profile, against a local build of branch claude/answer-next-most-sent-landings, not the live site, so no false visitor: /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01, then the six questions, the result, \"Ask about a tour\" and the form on screen. The path works, and the email tag carries through to landed, assessment-started and assessment-completed. But …",
      "marker": null
     },
     "competitors": {
@@ -55917,6 +55938,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T22:53Z",
+     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1009"
+     ],
+     "beyond_cadence": true,
+     "minutes": 6,
+     "result": "Lens conversion, 13 Dec 2026. The source that will double this week is the operator's email stock: about 85 ready emails land on eight guides (assumptions and channels sprints of this session). Walked it today on an iPhone 13 profile, against a local build of branch claude/answer-next-most-sent-landings, not the live site, so no false visitor: /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01, then the six questions, the result, \"Ask about a tour\" and the form on screen. The path works, and the email tag carries through to landed, assessment-started and assessment-completed. But plan-visit-form-view (and direct-inquiry-form-view) fire with no ?s=, so the goal's number 2, tour-form views, cannot be read by source. Built the fix on a local branch: app.js, two calls tagged; tools/test_tour_reach.mjs, two new checks, 49/49. Every other suite passed except test.js, where two assertions (lines 2727-2732) pin the untagged literal calls. Those are tracking assertions on the tour form, which the procedure reserves for Joseph. So the branch was dropped unpushed, and the change goes to him as one lettered decision in the 14 Dec package (task ACQ-1009, waiting_on_owner, with the exact line and what a yes builds). Said plainly: nothing reached families from this sprint; it made a decision ready."
+    },
     {
      "utc": "2026-12-13T22:47Z",
      "run": "cse_014eaiSb5BeVghLH13uHsdVh",
@@ -56697,19 +56731,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens markets, 12 Dec 2026, beyond cadence; sprint in a session that opened with 0.8 of the day's 16 hours left. Looked outside today (12 Dec 2026): results for 'assisted living cost evanston il', the site's only Evanston query (directories disagree, 3,930 to 5,917 a month, nothing beyond ACQ-890 and PJ06); results for a solo ager's question (who signs, power of attorney, emergency contact, Illinois); Census ACS 2020-2024 B09020 for Evanston via Census Reporter (5,042 of 14,153 residents 65+ live alone). Candidates: (1) NEW, in no file: older adults deciding without family nearby (solo agers), the reader is the one who tours: about 5,000 Evanston residents 65+ live alone, a share without family nearby; no Illinois page answers who signs for them. CHOSEN. (2) NEW, in no file: older parents who still care for an adult child with a disability and must plan both moves; real but few near Evanston and far from a tour: watch. (3) Evanston cost searchers: held by ACQ-890 and PJ06, no repeat. (4) High-rise condominium owners on Sheridan Road: explored in the record (no public route), no repeat. (5) LGBTQ+ older adults: F267 watch, no new evidence. BUILT: project (this record) and its first step as a ready build task ACQ-901 with dated evidence; the guide itself is built by the next session with hours (BUILD_MINUTES 75 plus its reader do not fit the 0.8 hours left today)."
-    },
-    {
-     "utc": "2026-12-12T14:03Z",
-     "run": "cse_014eaiSb1SfVQXjavf2W16J2",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-900"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens local-seo, 12 Dec 2026, beyond cadence (two empty runs on it earlier today): built from what the lab already knows, not from a new reading of its evidence. The day's one local-search improvement was shipped by the conversion sprint just before (PR #280: Evanston's own ombudsman hotline on the complaint guide, verified), so this sprint prepares the next day's instead of a second one today. Read this session (12 Dec 2026): Make's Search Console page rows of 9 Dec for the rights and complaint pages; the live move-out guide (ombudsman named 10 times, no Evanston office; sections and its 1-2 Dec change history in the queue: short answer and emergency notice); the City of Evanston Ombudsman Unit page. Candidates: (1) the same verified local line on illinois-assisted-living-involuntary-move-out (position 15.0, 12 impressions): queued as ACQ-900 for 13 Dec after the 28-day check; (2) the nursing-home resident-rights guide (position 24.3, 7 impressions) already prints the Evanston number once: no gap; (3) the home-care ombudsman guide (position 29, 51 impressions) is a different ombudsman program (home care), so the City's LTC office does not apply: not a fit; (4) the elder-abuse guide: community APS, not the LTC ombudsman: not a fit. Number it moves: clicks from local rights searches, read with PR #280 on the first Make read 28 days after it is live."
     }
    ],
    "lenses": [
@@ -56834,7 +56855,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T22:47Z",
+    "last_utc": "2026-12-13T22:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
