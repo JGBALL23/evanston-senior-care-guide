@@ -27462,9 +27462,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScpSRxfZa7eBhNkXgQ",
-   "utc": "2026-12-13T19:40Z",
+   "utc": "2026-12-13T19:42Z",
    "since_utc": "2026-12-13T19:40Z",
-   "stock_ready_start": 270
+   "stock_ready_start": 270,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ20 measure"
+   ],
+   "time_s": {
+    "projects": 143
+   },
+   "mark_utc": "2026-12-13T19:42:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54899,10 +54907,10 @@
     "metric": "Search impressions, clicks and position of /guides/evanston-respite-care/ for respite and short-stay queries (Search Console via Make, weekly); genuine visitors to the guide and tour-checklist opens or tour-form views after it. Baseline, Search Console read of 9 Dec 2026 (9 Nov to 6 Dec): the guide 6 impressions, 0 clicks, position 13.8; query 'respite care evanston' 3 impressions, position 13.0.",
     "why": "Lens seekers, 11 Dec 2026. Search Console (read 9 Dec via Make): 'respite care evanston' at position 13, the guide at 13.8, the best local position the site has after the rate-increase guide. The results page for 'respite care Evanston IL short stay assisted living' (searched 11 Dec 2026) is directories (SeniorHousingNet, Care.com, Caring.com, Seniorly) listing communities with 'respite care-short term stay', and the Evanston Public Library's directory; our guide covers state, hospice and VA respite but not a privately paid short stay in a community. Illinois law read 11 Dec on ftp.ilga.gov: no separate short-stay rule in 210 ILCS 9/10; an assessment before any admission (9/15), no more than 120 days before, with tuberculosis documentation (77 Ill. Adm. Code 295.4000). Holiday travel makes the need dated. Idea bank item 8 (ops/GROWTH-LOOP.md).",
     "plan": "1 BUILT 11 Dec: review PR adding the short-stay section to the respite guide (what Illinois requires before admission; what to ask before booking; the tour questions), checked by an independent reader. 2 Once merged: request indexing through the operator (Search Console) and IndexNow. 3 Who sends families needing a week of care: the Caregiver Resource Center for Evanston and Niles Townships, adult day programs, hospital discharge planners; one question each through the operator where a route is unused. 4 MEASURE the guide's queries weekly to 31 Jan 2027.",
-    "next_step": "Read /guides/evanston-respite-care/ and 'respite care evanston' in the next Make Search Console row (weekly) and after PR #261 is live; list the page for IndexNow in NEXT.md OTHER when it is live; if position does not improve by 31 Jan, apply the kill rule.",
+    "next_step": "Reopen if a Make Search Console read shows 'respite' queries for Evanston with impressions in the top 20, or a partner asks for a respite hand-out. PJ06's weekly read covers the page.",
     "kill_when": "By 31 Jan 2027 the guide has no click and no position better than 13 for respite or short-stay queries, and no tour-path step after a visit to it.",
     "id": "PJ20",
-    "status": "waiting",
+    "status": "parked",
     "stage": "measure",
     "added_utc": "2026-12-11T01:58Z",
     "added_by": "cse_014eaiSeyTU4zAVeETYFWM1h",
@@ -54918,11 +54926,17 @@
       "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
       "result": "Step 3, 11 Dec 2026: the referrers the City of Evanston's Dementia Friendly Evanston Resources page lists for adult day and caregiver respite (read today) are CJE Adult Day Services and North Shore Senior Center's House of Welcome. North Shore Senior Center (the Caregiver Resource Center for Evanston and Niles Townships) has had its first email (18 Nov) and its one follow-up (em-1207vb, 7 Dec): closed to more. CJE was judged DROP on 29 Nov (it is itself a senior living and services provider; no outside-links list) and no new evidence reopens it. So no unused route: nothing written. The strategy now rests on search: PR #261 in the next package, then IndexNow and a Search Console request through the operator, then the weekly read.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T19:42Z",
+      "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
+      "result": "Parked 13 Dec 2026 by the retrospective lens: 21 strategies live, rule parks the weakest above twenty. Looked today (web search tool, approximate positions): 'respite care Evanston IL' and 'short term respite stay assisted living Evanston' show directories (care.com, seniorhousingnet, caring.com), home-care operators and national operators; evanstonseniorcareguide.com in neither result set. The live page /guides/evanston-respite-care/ loads with tour link and the six questions. Search-only strategy with months to a read and no referral route of its own: lowest tour requests to expect among the 21 (ranking of 13 Dec 04:39Z put search/Bing last; PJ06 and PJ13 keep the local and Bing reads).",
+      "stage": "measure"
      }
     ],
     "lens": "seekers",
-    "not_before_utc": "2026-12-16T20:00Z",
-    "updated_utc": "2026-12-11T02:04Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-13T19:42Z"
    },
    {
     "name": "The family meeting: brothers and sisters deciding together over the holidays",
