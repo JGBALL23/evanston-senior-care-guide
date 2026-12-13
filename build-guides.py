@@ -455,6 +455,8 @@ SRC = {
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
                        'https://ilaging.illinois.gov/press-release.27028.html'),
+    "va_dementia_sleep": ('VA \u2014 Dementia caregiver topics: Sleep, Illness and Pain',
+                          'https://www.dementia.cindrr.research.va.gov/caregiver_topics/problem_behaviors/sleep_illness_pain.asp'),
     "idoa_alz_dementia": ('Illinois Department on Aging \u2014 Alzheimer\u2019s and Dementia',
                           'https://ilaging.illinois.gov/programs/alzheimersanddementia.html'),
     "idph_alz_programs": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease Programs and Services',
@@ -12894,14 +12896,21 @@ GUIDES = [
                    "diagnosis&rdquo;, and that if an elderly person is not found within 24 "
                    "hours, &ldquo;there is a 50% chance he/she will suffer "
                    "serious injury or die.&rdquo;"),
-        "sources": srcs("idoa_alz_dementia", "idph_alz_plan", "idoa_caregiver"),
+        "sources": srcs("idoa_alz_dementia", "idph_alz_plan", "idoa_caregiver",
+                        "va_dementia_sleep"),
         "body": [
             ("There is no official test for &ldquo;it&rsquo;s time&rdquo;", [
                 "<p>We looked for an Illinois or Medicare.gov page that defines "
                 "&ldquo;sundowning&rdquo; or gives a checklist for when evening "
                 "symptoms mean a parent needs memory care, and did not find one "
                 "on the Illinois Department on Aging, Illinois Department of "
-                "Public Health or Medicare.gov pages this library can cite. That "
+                "Public Health or Medicare.gov pages this library can cite. A "
+                "federal VA caregiver page does define the word: "
+                "&ldquo;This term refers to late-day confusion experienced in "
+                "persons with dementia, which disrupts the body&rsquo;s "
+                "sleep-wake cycle, and causes more behavioral problems late in "
+                "the day.&rdquo; But none of these agencies gives a checklist "
+                "for when that means a move. That "
                 "is not this guide dodging the question &mdash; a bright-line "
                 "test does not appear to be published by these agencies. What "
                 "they do publish is what to rule out first, and what the "
@@ -12921,6 +12930,16 @@ GUIDES = [
                 "dementia before a diagnosis; the state page does not address a "
                 "new worsening in a parent who is already diagnosed. Take that "
                 "change, and when it started, to your parent&rsquo;s doctor.</p>",
+                "<p>The VA&rsquo;s caregiver page on sleep, illness and pain in "
+                "dementia explains why a sudden change matters. Delirium, a "
+                "medical condition, &ldquo;can go unrecognized because the "
+                "symptoms are so similar to dementia and "
+                "&ldquo;sundowning&rdquo;&rdquo;. Its symptoms include "
+                "&ldquo;An ABRUPT confusion (developing over a few days or weeks) "
+                "that represents a sudden change from a person&rsquo;s previous "
+                "course of dementia&rdquo;, and the page&rsquo;s first tip for "
+                "managing it at home is &ldquo;First, you should tell your loved "
+                "one&rsquo;s healthcare provider.&rdquo;</p>",
                 "<p>The same page says what a dementia diagnosis itself rests on: "
                 "&ldquo;A diagnosis of dementia requires impairment in two (2) or "
                 "more core mental functions: memory, language skills, visual "
@@ -12953,8 +12972,9 @@ GUIDES = [
                 "inappropriateness, and self-harming behaviors.&rdquo; It does "
                 "not single out the evening as a trigger for these, and this "
                 "guide could not verify from the Illinois and Medicare.gov pages it can cite that "
-                "evenings specifically worsen them &mdash; only that the "
-                "behaviours themselves are documented as common in dementia.</p>",
+                "evenings specifically worsen them. The VA caregiver page quoted "
+                "above is the federal source that ties sundowning to "
+                "&ldquo;more behavioral problems late in the day.&rdquo;</p>",
             ]),
             ("When it becomes a safety emergency", [
                 "<p>The state plan sets out the Illinois mental health code "
@@ -13049,7 +13069,9 @@ GUIDES = [
                 "Program&rsquo;s certified dementia care settings, for a "
                 "low-income parent who qualifies for Medicaid. The state plan "
                 "says &ldquo;There are currently 20 SLP dementia care settings "
-                "with approximately 520 apartments.&rdquo; "
+                "with approximately 520 apartments.&rdquo; It adds that "
+                "&ldquo;The resident is responsible for paying the cost of room "
+                "and board to the SLP provider.&rdquo; "
                 "<a href=\"/guides/illinois-supportive-living-program/\">Illinois "
                 "Supportive Living Program, explained</a> lists the Cook "
                 "County ones.</p>",
