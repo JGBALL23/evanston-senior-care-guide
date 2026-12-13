@@ -26542,6 +26542,47 @@
    "lesson": "Keep a pure beaconUrl(name, window) exported so tracking tags can be tested without a DOM.",
    "done_utc": "2026-12-13T22:22Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-1010",
+   "task": "Accuracy audit of the live guide moving-parent-to-illinois-from-another-state under the review rules (scope rule included)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:moving-parent-to-illinois-from-another-state",
+   "priority": 2,
+   "evidence": "Backlog fallback avenue (iv), 13 Dec 2026: 33 of 101 live guides have no packet in ops/reviews/live; this is the unaudited guide with the most decision-stage fit (a family moving a parent to the Evanston area is a touring family) and 5 Search Console impressions at position 23.0 in Make's 9 Dec read.",
+   "expected_tour_acquisition_value": "a family arranging a parent's move here acts on its deadlines, Medicaid and Medicare rules; a wrong one costs trust at the step before a tour",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/moving-parent-to-illinois-from-another-state.md ending 'Verdict: holds' or listing each correction with its source sentence; corrections, if any, as one commit on the rolling accuracy PR branch",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-13T22:59Z",
+   "result": "Accuracy audit of the live guide moving-parent-to-illinois-from-another-state (main). Quotation checker: 21 of 21 FOUND, 9 cited pages all readable. Scope rule applied to 20 claims with the sources re-read today (Medicare.gov SEP 'You change where you live', compare page, address change, Medigap switch/drop, Medicare Savings Programs; Choosing a Medigap Policy section 3 table; HFS Intro to Medicaid, LTC FAQ of 6 Nov 2014, LTC page): every payer, setting and timing limit matches, including 'the timing is the same in both cases' (both When? answers identical today) and the 60-day/63-day Medigap window. Internal links resolve. Verdict: holds, 0 corrections; nothing for the accuracy PR.",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "medicare.gov special-enrollment-periods",
+    "medicare.gov compare-original-medicare-medicare-advantage",
+    "medicare.gov change-address",
+    "medicare.gov medigap switch-drop",
+    "medicare.gov medicare-savings-programs",
+    "medicare.gov 02110 Medigap guide PDF",
+    "hfs.illinois.gov introtomedicaid",
+    "hfs.illinois.gov ltc_faq.pdf",
+    "hfs.illinois.gov medicalclients/ltc"
+   ],
+   "lesson": "medicare.gov PDFs return HTML to plain curl; read them through quotecheck.fetch(url, cache_dir).",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/moving-parent-to-illinois-from-another-state.md"
+   },
+   "done_utc": "2026-12-13T23:00Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -26552,7 +26593,7 @@
   "picked": "ACQ-1007 done (PR #307); ACQ-1008 waiting_on_data until 2026-12-14T12:00Z (branch claude/answer-next-most-sent-landings e890d7a); ACQ-1009 waiting_on_owner (decision for 14 Dec package)",
   "why": "Worked: PR #307 tags pay-nav beacons; next-step fix for 8 most-emailed guides on branch (ACQ-1008, PR 14 Dec); lending-closet question em-1221l01; tour-form-view tag decision ACQ-1009; stopped: context-full; resume: next lens local-seo now"
  },
- "last_verified_action": "ACQ-1007 done 2026-12-13T22:22Z: Review PR #307 against main (branch claude/pay-nav-beacon-tag from d6aa5a0): paying-nav.js now appends ?s=<arrival channel> to both pay-nav beacons, read exact…",
+ "last_verified_action": "ACQ-1010 done 2026-12-13T23:00Z: Accuracy audit of the live guide moving-parent-to-illinois-from-another-state (main). Quotation checker: 21 of 21 FOUND, 9 cited pages all readable. Scope rule…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27581,9 +27622,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdEkfgVwPwqnckEARC",
-   "utc": "2026-12-13T22:55Z",
+   "utc": "2026-12-13T23:00Z",
    "since_utc": "2026-12-13T22:55Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 2,
+   "deliverables": [
+    "audit:ops/reviews/live/moving-parent-to-illinois-from-another-state.md"
+   ],
+   "time_s": {
+    "tasks": 336,
+    "discovery": 0
+   },
+   "mark_utc": "2026-12-13T23:00:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -35728,6 +35778,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-13T23:00Z",
+     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
+     "key": "quality-audit-moving-parent-to-illinois",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "33 of 101 live guides unaudited (ops/reviews/live vs main build-guides.py, 13 Dec 2026); chose moving-parent-to-illinois-from-another-state (decision-stage, 5 impressions at 23.0, Make read 9 Dec). Audit ACQ-1010 done: 21/21 quotations found, 20 claims scope-checked against sources read 13 Dec 2026, verdict holds, 0 c…"
+    },
+    {
      "utc": "2026-12-13T09:28Z",
      "run": "cse_014eaiSarXdSyiqArPLpNddC",
      "key": "channels-aging-in-place-villages-north-shore",
@@ -37346,17 +37406,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Web search (4 Dec 2026): directory listings only (Avvo, Cornell LII, Justia, Martindale) and Evanston Public Library's estate-planning handout (epl.org PDF), which points to the Cook County Clerk's Self Help Center. No Evanston elder law firm page with an outside-resources list surfaced; the one careg…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f811",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Web search (4 Dec 2026): only third-party summaries and AI digests (skool.com, 11x.ai, recapio, beehiiv); a transcript page of The Game episode 735 exists on podscripts.co but was not read. By README rule 1 a summary is a pointer, not a source. Verdict: Reopens when Hormozi's own transcript or lesson …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
