@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T19:39Z",
-  "event": "Make controller: completion of cse_014eaiSdJYrtgECijzcxS2jg",
-  "picked": "ACQ-1004 done",
-  "why": "Worked: open-field sprint built PR #304 (about-my-parent tour sheet); reader check passed after 3 rounds; stopped: context-full; resume: next lens"
+  "utc": "2026-12-13T19:44Z",
+  "event": "Make controller: completion of cse_014eaiSdmCzRyJhqVpxEDrVf",
+  "picked": "none",
+  "why": "Worked: parked PJ20 (21 live > 20); operations lens: procedure core/annex proposal and Control-row method line. stopped: context-full; resume: PJ03 read 22:15Z"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,25 +27461,103 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScpSRxfZa7eBhNkXgQ",
-   "utc": "2026-12-13T19:44Z",
-   "since_utc": "2026-12-13T19:40Z",
-   "stock_ready_start": 270,
-   "productive_min": 1,
-   "deliverables": [
-    "project:PJ20 measure",
-    "lab:operations built packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
-   ],
-   "time_s": {
-    "projects": 143,
-    "lab": 105
-   },
-   "mark_utc": "2026-12-13T19:44:08Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
+    "start_utc": "2026-12-13T19:40Z",
+    "end_utc": "2026-12-13T19:44Z",
+    "launch": "completion of cse_014eaiSdmCzRyJhqVpxEDrVf",
+    "time_by_kind": {
+     "projects": 2,
+     "lab": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 19,
+     "chars": 45903,
+     "status_calls": 1,
+     "status_chars": 28457,
+     "refused": 3
+    },
+    "outcome": "Worked: parked PJ20 (21 live > 20); operations lens: procedure core/annex proposal and Control-row method line. stopped: context-full; resume: PJ03 read 22:15Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T22:15Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 33.3,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ20 measure",
+     "lab:operations built packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,822-character Airtable procedure read whole, the first status, project/lab/session records and one sub-agent web look. Ready tasks 0; package cut done today; stock 270/250; no project step due (PJ03 22:15Z, PJ29/PJ30 14 Dec 12:00Z). Lab: retrospective lens parked PJ20 after today's respite results (directories and operators only, guide absent); operations lens filed ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md and a method line; second retrospective look: operator ready stock 215 emails/52 follow-ups/32 posts already ordered questions-first in NEXT.md; epl.org (ranks for respite) already on record. No further sprint would build anything but filler while o…",
+    "resume_when": "2026-12-13T22:15Z PJ03 +48h read, or the next lab lens with new evidence",
+    "sweep_due_left": [],
+    "sessions_24h": 41,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 270,
+     "ready_end": 270,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
     "start_utc": "2026-12-13T19:16Z",
@@ -34117,81 +34195,12 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-    "start_utc": "2026-12-11T02:05Z",
-    "end_utc": "2026-12-11T02:22Z",
-    "launch": "completion of cse_014eaiSeyTU4zAVeETYFWM1h",
-    "outcome": "Worked: open-field sprint built PJ21, a family-meeting guide for siblings deciding over the holidays, reader-verified on drafts 816121e; stopped: no-worthwhile-work; resume: assumptions lens next session, package cut 05:00Z",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-839 done, ACQ-840 done, ACQ-841 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-11T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 11.4,
-    "productive_min": 7,
-    "deliverables": [
-     "project:PJ21 found (lens open-field)",
-     "review_packet:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-     "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-     "verification:ops/reviews/family-meeting-parent-care-siblings-illinois.md",
-     "project:PJ21 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Strategy Lab open-field (due, never run): 5 candidates; family meeting built as PJ21 (guide family-meeting-parent-care-siblings-illinois, drafts 08650be, corrected 0211c76 and 816121e, three reader passes, Corrections verified); events calendar not built (upkeep, listings read before); tear-off flyers dropped (owner's time); 211/findhelp done 5-6 Dec; Korean-language sheet dropped (no organisation, no query). Lens assumptions: data read (assumption 5, scoreboard 22 Nov-10 Dec: 0 tour-path steps after a guide landing), note added to ops/GROWTH-LOOP.md, but project-discover refused it this session (PJ21 found here); next session takes it. No ready task, sweep, plan, frontier, fallback (restin…",
-    "resume_when": "next session: lens assumptions (helper-reserved); 11 Dec 05:00Z daily package cut, which should port the family-meeting guide into the publish batch",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": "PJ21"
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "project discovery: lens assumptions"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T19:39Z",
+   "written_utc": "2026-12-13T19:44Z",
    "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-13T19:42Z",
-     "what": "project discovery: lens operations"
-    },
     {
      "utc": "2026-12-13T22:15Z",
      "what": "project step"
@@ -34211,6 +34220,10 @@
     {
      "utc": "2026-12-14T03:36Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-14T03:37Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
