@@ -678,23 +678,19 @@
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
-   "id": "ACQ-923",
-   "task": "Build the guide: keeping a private caregiver or home-care aide after a parent moves into an Illinois assisted living (DEMAND topic added by the ESCG worker 2026-12-11, open more than 30 hours after a routine run)",
+   "id": "ACQ-924",
+   "task": "Review private-caregiver-in-assisted-living-illinois under the review rules (PR #284, commit 275fdca)",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:private-caregiver-after-move-assisted-living-illinois",
+   "source": "followup",
+   "key": "review:private-caregiver-in-assisted-living-illinois",
    "priority": 1,
-   "evidence": "drafts DEMAND.md Open line of 2026-12-11 (search-presence finding, 2026-12-11; 77 Ill. Adm. Code 295.4010(i) and 295.2000(c)(4)); project PJ22; idea bank 15 (two home-care agencies that answered on 10 Dec)",
-   "expected_tour_acquisition_value": "Gives a home-care agency a reason of its own to hand a family this page at the moment the family starts to look at communities; the family is near and choosing (PJ22).",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "evidence": "build commit 275fdca on claude/guide-private-caregiver-assisted-living (PR #284), ACQ-923",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide on drafts built by build-guides.py with the five checks passing and the quotation checker all FOUND; DEMAND line moved to Done in the build commit; review task added",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/private-caregiver-in-assisted-living-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-13T05:12Z"
+   "found_utc": "2026-12-13T05:31Z"
   }
  ],
  "completed": [
@@ -24481,6 +24477,33 @@
    },
    "done_utc": "2026-12-13T04:38Z",
    "minutes": 12
+  },
+  {
+   "id": "ACQ-923",
+   "task": "Build the guide: keeping a private caregiver or home-care aide after a parent moves into an Illinois assisted living (DEMAND topic added by the ESCG worker 2026-12-11, open more than 30 hours after a routine run)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:private-caregiver-after-move-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "drafts DEMAND.md Open line of 2026-12-11 (search-presence finding, 2026-12-11; 77 Ill. Adm. Code 295.4010(i) and 295.2000(c)(4)); project PJ22; idea bank 15 (two home-care agencies that answered on 10 Dec)",
+   "expected_tour_acquisition_value": "Gives a home-care agency a reason of its own to hand a family this page at the moment the family starts to look at communities; the family is near and choosing (PJ22).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts built by build-guides.py with the five checks passing and the quotation checker all FOUND; DEMAND line moved to Done in the build commit; review task added",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T05:12Z",
+   "result": "Built the guide private-caregiver-in-assisted-living-illinois as review PR #284 (branch claude/guide-private-caregiver-assisted-living, commit 275fdca) against main, not on drafts: its rules are on ilga.gov, which drafts' citation gate lacks (6 Dec decision ACQ-525: such guides go as PRs against main). Built around 77 Ill. Adm. Code 295.2030(a)(15) and 295.6000 (the DEMAND line's 295.4010(i) is about refusing services, not outside caregivers); 295.2000(c)(4) and 295.3040 presented as questions; what the rules leave open listed as questions in writing. Checks: build clean, test.js 821/821, check-guides.js 7454/0, citations 7/7 for this guide (3 known dead elsewhere), mobile-nav not run here (websockets), paying_nav 391/391, direct_inquiry 29/29, simple_first 371/371, all other tools suites pass; quotecheck 14/14 FOUND. Built by a builder agent in this session; review by an independent reader follows.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "pr:284 (275fdca)"
+   },
+   "lesson": "A DEMAND topic resting on Illinois statutes cannot pass drafts' gate; check the cited hosts against drafts' check-guides.js before queueing a topic for the routine, and build such topics as review PRs against main.",
+   "done_utc": "2026-12-13T05:31Z",
+   "minutes": 19
   }
  ],
  "blocked": [],
@@ -24491,7 +24514,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off"
  },
- "last_verified_action": "ACQ-922 done 2026-12-13T04:38Z: Ported talk-to-parent-about-assisted-living-illinois into open publish batch #279 (claude/publish-batch-20261212-1, bf9861d, from drafts 745d733): GUIDES dict,…",
+ "last_verified_action": "ACQ-923 done 2026-12-13T05:31Z: Built the guide private-caregiver-in-assisted-living-illinois as review PR #284 (branch claude/guide-private-caregiver-assisted-living, commit 275fdca) against…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25507,23 +25530,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-   "utc": "2026-12-13T05:12Z",
+   "utc": "2026-12-13T05:31Z",
    "since_utc": "2026-12-13T05:07Z",
    "stock_ready_start": 249,
-   "productive_min": 0,
+   "productive_min": 19,
    "deliverables": [
     "project:PJ29 found (lens assets)",
-    "project:PJ29 build"
+    "project:PJ29 build",
+    "guide:pr:284 (275fdca)"
    ],
    "time_s": {
     "lab": 250,
-    "projects": 7
+    "projects": 7,
+    "tasks": 1206
    },
-   "mark_utc": "2026-12-13T05:11:17Z",
-   "current": {
-    "what": "ACQ-923",
-    "since_utc": "2026-12-13T05:12Z"
-   }
+   "mark_utc": "2026-12-13T05:31:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31191,8 +31212,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 3,
+    "open_prs": [
+     284
+    ],
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
