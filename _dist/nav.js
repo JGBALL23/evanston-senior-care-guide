@@ -79,7 +79,15 @@
    Guide pages and the /assisted-living-evanston/ search landing page
    only: on the homepage "/#..." links are same-page jumps, and app.js
    handles its own /? links. A link that already carries a
-   tag is left alone, and a broken href never breaks the click. */
+   tag is left alone, and a broken href never breaks the click.
+   12 Dec 2026 (ESCG worker, review PR): ONE EXCEPTION. Nine guides put a
+   page tag on the "6 questions" line under the short answer
+   (/?ref=g-<guide>#assessment, build-guides.py ANSWER_NEXT). When the
+   visitor arrived through a TAGGED link (ref or utm_source: a post, an
+   email, a listing), that page tag hid the arrival tag on the most visible
+   step, so the per-tag tour-path read counted the step under g-<guide>.
+   Such a visitor's own tag now replaces a g- tag; a search or other
+   referrer arrival and a direct visit keep the g- tag as before. */
 (function () {
   "use strict";
   var LANDINGS = ["/guides/", "/assisted-living-evanston/"];
@@ -91,10 +99,12 @@
   }
   if (!isLanding(window.location.pathname)) { return; }
 
+  var TAGGED = false;
   function token() {
     try {
       var params = new URLSearchParams(window.location.search);
       var raw = params.get("utm_source") || params.get("ref") || "";
+      TAGGED = !!raw;
       if (!raw && document.referrer) {
         var host = new URL(document.referrer).hostname;
         if (host && host !== window.location.hostname) {
@@ -118,7 +128,9 @@
     try {
       var url = new URL(href, window.location.origin);
       if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }
-      if (url.searchParams.has("ref") || url.searchParams.has("utm_source")) { return; }
+      var own = url.searchParams.get("ref") || "";
+      var pageTag = TAGGED && /^g-/.test(own) && !url.searchParams.has("utm_source");
+      if (!pageTag && (url.searchParams.has("ref") || url.searchParams.has("utm_source"))) { return; }
       url.searchParams.set("ref", SOURCE);
       t.setAttribute("href", url.pathname + url.search + url.hash);
     } catch (err) { /* a broken href must never break the click */ }
