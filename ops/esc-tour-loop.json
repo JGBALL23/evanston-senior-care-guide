@@ -30458,7 +30458,8 @@
    {
     "utc": "2026-12-12T19:42Z",
     "by": "supervisor",
-    "rule": "HOURS AND ORDER (owner, 11 and 12 Dec 2026: about 16 hours of real work a day in a fixed window, 6 AM to 10 PM Chicago). STATUS.window shows it. INSIDE: a session works until ELAPSED reaches SESSION_MINUTES minus 15 and closes with stop-reason time; NEXT yes starts the next at once. ORDER: package; ready tasks; STATUS.stock.due (stock.how); project steps due; then STRATEGY LAB sprints, one after another. Every sprint BUILDS (project-discover --built pr:N, packet:PATH, task:ID, step:PJnn, or --from); one that built nothing is recorded empty. Never close no-worthwhile-work while stock or a lens is due. One local-search improvement a day. OUTSIDE the window only the night watch: if STATUS.monitor.due, lock, step 5 MONITOR (ALERT unchanged), close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\". A usage limit: stop-reason usage-limit, the words usage limit in OUTCOME. Gates stay."
+    "rule": "HOURS AND ORDER (owner, 11 and 12 Dec 2026: about 16 hours of real work a day, window 6 AM to 10 PM Chicago). WHILE STATUS.window.active is false the rolling 24 hours hold: work as INSIDE, at any hour, while budget.over is false; a task longer than the room is started and the next session continues it; usage-reserve only when over is true. INSIDE: a session works until ELAPSED reaches SESSION_MINUTES minus 15 (stop-reason time); NEXT yes starts the next. ORDER: package; ready tasks; STATUS.stock.due (stock.how); project steps due; then STRATEGY LAB sprints. Every sprint BUILDS; one that built nothing is recorded empty. One local-search improvement a day. OUTSIDE the window only the night watch: if STATUS.monitor.due, lock, step 5 MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\". A real limit: stop-reason usage-limit, the words usage limit in OUTCOME.",
+    "revised_utc": "2026-12-13T00:33Z"
    },
    {
     "utc": "2026-12-12T19:42Z",
@@ -52564,6 +52565,17 @@
      "read_on": "2026-12-19",
      "key": "lens-operations",
      "utc": "2026-12-12T19:42Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "a close with usage-reserve is refused while the helper's budget is not over and work is eligible; the hours rule says what holds before the window is in force",
+     "number": "sessions closed with usage-reserve while budget.over was false; hours worked between the day's pause and the window's opening",
+     "before": "1 of 1 on 12 Dec 23:57Z (2 minutes of session, 100 minutes of room unused)",
+     "expect": "none; the first ready task is started the same night",
+     "read_on": "2026-12-13",
+     "key": "reserve-close",
+     "utc": "2026-12-13T00:33Z",
      "by": "supervisor",
      "verdict": null
     }

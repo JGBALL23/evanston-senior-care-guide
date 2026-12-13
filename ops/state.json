@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-12T22:03Z",
-  "last_run_utc": "2026-12-12T22:03Z",
+  "updated_utc": "2026-12-13T00:33Z",
+  "last_run_utc": "2026-12-13T00:33Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -689,7 +689,6 @@
     ]
   },
   "log": [
-    "2026-12-08T22:54Z supervising session: one more answer at 22:54Z, a short thank-you to the ward office that says it updated its resources, asked for by the owner in chat. Six answers sent on 8 Dec; the seventh reply (a ward office that will keep the sheet on hand) needs none.",
     "2026-12-09T01:43Z supervising session, evening run: identity confirmed. Test E2c (Winnetka) at +10.2 h: 0 reactions and 0 comments, still published. Test E2b (Wilmette) at +34.6 h: 0 and 0, still published (last reading +48 h, 9 Dec 15:02Z). The post in Everything Evanston is still pending with the admins. Lead scan of the 11 groups: 490 posts, 5 used a care word (4 his own, 1 with no request for help), no lead; no reply posted. Next: readings in the 9 Dec 15:10Z block (Wilmette +48 h, Winnetka +24 h); the next lead scan in the 22:00Z evening block.",
     "2026-12-09T02:08Z supervising session: MARKED TEST, NOT A TOUR REQUEST. The owner asked in chat for one end-to-end test of the assessment and tour request path. It ran from his own Chrome at 02:04 to 02:06Z with the arrival tag test-do-not-count: result Assisted Living, one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), server answer stored and verified, notification delivered to his own address one second later with matching details. Do not count its notification, POST or beacons as a visitor or a tour request (action T-tourpath-1208 lists them). Tour requests stay 0.",
     "2026-12-09T02:47Z supervising session: pull request 244 merged at 02:45Z on the owner's word (main 90183925): the four faults the marked test found are corrected, with regression tests (rehabilitation rule; a button from each result to the tour form and tour links that keep a finished result; the confirmation brought on screen after a save; form view and card view marked when on screen, the no-need result marked). 17 of 17 suites on the exact tree. FOR THE MONITOR: from the publish of 9 Dec 03:27Z plan-visit-form-view means a form actually on screen, and direct-inquiry-form-view is a subset of it (never add the two); westminster-card-view means the card on screen; result-no_need now exists.",
@@ -728,7 +727,8 @@
     "2026-12-12T19:42Z supervising session: helper v4.11, measure and spare (owner, 12 Dec 13:22 Chicago, continuous improvement): complete time accounting, status texts once per session, remembered empty searches (stock-batch --empty, pool-check, pool-add), efficiency view, lens operations, ops/improve/LOG.md with the baseline of the first 16-hour day",
     "2026-12-12T21:14Z supervising session: the payment tool is to be rebuilt around affording care (owner, 12 Dec 15:02 Chicago): brief ops/proposals/pay-plan-brief-2026-12-12.md, tasks ACQ-905 (ready, first), ACQ-906 and ACQ-907 (each set ready by the one before); review and family tests by the supervising session before it is proposed to the owner",
     "2026-12-12T21:48Z supervising session: the payment tool's specification is now version 2 (owner, 12 Dec 15:32 Chicago): no question about money, no financial planning, six parts for every resource, free help named, no tour prompt; brief ops/proposals/pay-plan-brief-2026-12-12.md replaced in place, tasks ACQ-905, ACQ-906 and ACQ-907 rewritten before any work began",
-    "2026-12-12T22:03Z supervising session EVENING BLOCK (Sat 12 Dec): no reply from a person since the day block; one delay notice (em-1210s26: Gmail is still trying, not a bounce); Facebook identity ok, fb-evsk-1202 and the Everything Evanston post are still with the admins; the worker's last start is still 15:41Z and it resumes about 23:47Z; payment tool: version 2 of the brief is live, ACQ-905 ready and first in line"
+    "2026-12-12T22:03Z supervising session EVENING BLOCK (Sat 12 Dec): no reply from a person since the day block; one delay notice (em-1210s26: Gmail is still trying, not a bounce); Facebook identity ok, fb-evsk-1202 and the Everything Evanston post are still with the admins; the worker's last start is still 15:41Z and it resumes about 23:47Z; payment tool: version 2 of the brief is live, ACQ-905 ready and first in line",
+    "2026-12-13T00:33Z supervising session: helper v4.11.1. The first session after the day's pause (12 Dec 23:57Z) did the monitoring pass and closed with usage-reserve after two minutes while 100 minutes of room were open, leaving ACQ-905 and the stock for the window twelve hours later. A close with usage-reserve is now refused while budget.over is false and work is eligible; status and the hours rule say that the rolling 24 hours hold until the window is in force (13 Dec 12:00Z). Sandbox: 22 of 22 new checks, 32 of 32 window checks"
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",

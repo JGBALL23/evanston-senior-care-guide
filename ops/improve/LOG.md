@@ -19,3 +19,7 @@ Kept by the supervising session. One entry per change: what changed, the number 
 4. A close for a full context inside 45 minutes names what filled it. Number: causes named. Read 14 Dec.
 5. Lens operations once a day, and method lines. Number: one measured improvement a day, kept or undone. Read 19 Dec.
 6. Ten standing rules are shown (nine were active since 18:52 UTC and the oldest was cut off; no session ran in between); the two rules on hours are one.
+
+## 13 Dec 2026 (helper v4.11.1)
+
+1. Found at the 00:25 UTC check: the first session after the day's pause (12 Dec 23:57 UTC) did the monitoring pass and closed with usage-reserve after two minutes, with 100 minutes of room (55 above the margin). Two causes: the session judged the first ready task longer than the room, and the hours rule spoke of inside and outside the window without saying that the rolling 24 hours hold until the window is in force (the supervising session's wording). Changed: a close with usage-reserve is refused while budget.over is false and work is eligible; status says in one line what holds; the rule says it too. Number: usage-reserve closes while not over. Before: 1 of 1. Expected: none. Read 13 Dec.

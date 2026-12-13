@@ -138,7 +138,13 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.11 (12 Dec 2026)"
+HELPER_VERSION = "4.11.1 (13 Dec 2026)"
+# v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
+# and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
+# first ready task longer than the room and, reading the window rule before the window was in force, left the
+# stock and the lab for the opening twelve hours later. Now (a) a close with usage-reserve is refused while
+# budget.over is false, work is eligible and RESERVE_CLOSE_MIN minutes or more are open; (b) STATUS.budget.rule
+# says in one line what holds; (c) STATUS.window.until_then says what holds before the window is in force.
 # v4.11: MEASURE AND SPARE (owner, 12 Dec 2026: "High quantity", "High speed", "High quality"; "Do not assume all
 # unrecorded time is wasted. Establish an accurate baseline first."). The cycle of 11-12 Dec showed 14.8 hours of
 # sessions and 5.9 "productive": productive_min counted only work between start and its end, so the stock (37% of
@@ -237,6 +243,7 @@ KIND_OF = {"monitor-done": "monitor", "stock-batch": "stock", "project-discover"
            "plan-done": "planning", "sweep-done": "planning"}       # add and frontier-add queue work: the next record takes the time
 STOCK_CLASS_RECHECK_D = 14
 CONTEXT_EARLY_MIN = 45
+RESERVE_CLOSE_MIN = 20
 METHODS_MAX, METHOD_CHARS = 12, 260
 SCREENED_MAX = 4000
 
@@ -1446,6 +1453,8 @@ def window_state(d, now):
         res = {"active": False}
         if cfg is not None:
             res["starts_utc"] = fmt(cfg["from"])
+            res["until_then"] = ("the rolling 24 hours hold (STATUS.budget): work as inside the window, at any hour, "
+                                 "whenever budget.over is false")
         return res
     is_open, o, c, nxt = window_times(cfg, now)
     return {"active": True, "open": is_open,
@@ -1508,6 +1517,9 @@ def budget_view(d, now, extra_start=None, extra_end=None):
         if limit is not None:
             res["room_minutes_24h"] = max(0, int(round((limit - used) * 60)))
         # The window is the day's limit (16 hours of window for 16 hours of work): no margin, no "over" inside it.
+        if wst.get("open"):
+            res["rule"] = ("inside the window there is no reserve: work until the window closes. A close with "
+                           "usage-reserve is refused while work is eligible")
         return res
     res = {"over": False, "resume_utc": None, "wake_minutes": None}
     resume = None
@@ -1546,6 +1558,10 @@ def budget_view(d, now, extra_start=None, extra_end=None):
     if resume:
         res["resume_utc"] = fmt(resume)
         res["wake_minutes"] = wake_minutes(fmt(resume), now)
+    if not res["over"] and res.get("room_minutes_24h") is not None:
+        res["rule"] = ("not over: work. A task longer than the room is started all the same: commit as you go, record "
+                       "where you are, and the next session continues it. A close with usage-reserve is for over = "
+                       "true only")
     return res
 
 
@@ -2720,6 +2736,29 @@ def main():
                            "usage limit in OUTCOME), store-error or permission-refused."
                            % (elapsed, "; ".join(eligible_work(st)[:4]) or "see status"),
                  "elapsed_minutes": elapsed, "floor_minutes": floor_t}, 6)
+        # RESERVE (v4.11.1). usage-reserve is the helper's word for budget.over, not a session's estimate that a
+        # task is longer than the room.
+        if a.stop_reason == "usage-reserve" and st["eligible"] > 0 and not st["budget"]["over"]:
+            b_ = st["budget"]
+            if b_.get("mode") == "operating window":
+                w_ = b_.get("window") or {}
+                usable = int(w_.get("minutes_left") or 0) if w_.get("open") else 0
+            elif b_.get("room_minutes_24h") is None:
+                usable = None
+            else:
+                usable = int(b_["room_minutes_24h"]) - int(b_.get("margin_minutes") or 0)
+            if usable is None or usable >= RESERVE_CLOSE_MIN:
+                out({"refused": True, "wrote": "nothing",
+                     "reason": "THE RESERVE HAS ROOM: budget.over is false%s. usage-reserve closes a session only when "
+                               "status shows budget.over true. That a task is longer than the room is no reason to "
+                               "stop: start it, commit as you go, record where you are with update, and the next "
+                               "session continues it. Eligible now: %s. Go on with the first of them. If something "
+                               "else ends this session, name it: --stop-reason time (ELAPSED has reached "
+                               "SESSION_MINUTES minus 15), context-full, usage-limit (a real limit: put the words "
+                               "usage limit in OUTCOME), store-error or permission-refused."
+                               % ((" and about %d minutes are open" % usable) if usable is not None else "",
+                                  "; ".join(eligible_work(st)[:4]) or "see status"),
+                     "usable_minutes": usable}, 6)
         if (a.stop_reason == "context-full" and elapsed is not None and elapsed < CONTEXT_EARLY_MIN
                 and st["eligible"] > 0 and "filled by" not in (a.considered or "").lower()):
             out({"refused": True, "wrote": "nothing",
