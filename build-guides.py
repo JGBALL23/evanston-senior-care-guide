@@ -18375,7 +18375,141 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-move-in-with-you-or-assisted-living-illinois",
+        "bridge": ("Which choice fits depends on the help your parent needs "
+                   "today, and on who will give it."),
+        "reviewed": "2026-12-13",
+        "title": "Move a Parent In With You, or Assisted Living? (Illinois)",
+        "h1": "Should our parent move in with us, or into assisted living? What Illinois families should check first",
+        "desc": ("What Medicare and Illinois pay for when a parent lives with "
+                 "you, help for you as the caregiver, and the questions to "
+                 "settle before the move."),
+        "intent": "move elderly parent in with me or assisted living Illinois",
+        "answer": ("No rule decides it. What decides it is how much help your "
+                   "parent needs, by day and by night, and who will give it. "
+                   "Medicare does not pay for 24-hour care at home, or for help "
+                   "with bathing and dressing when that is the only care needed. "
+                   "In Illinois, the Department on Aging&rsquo;s Community Care "
+                   "Program can bring in-home help and adult day service to a "
+                   "parent who qualifies, and its Family Caregiver Support "
+                   "Program helps the family member giving the care."),
+        "sources": srcs("mhha", "idoa_ccp", "idoa_caregiver", "idoa_adult_day"),
+        "body": [
+            ("Who this page is for", [
+                "<p>This page is for a son or daughter in Illinois weighing two "
+                "choices for a parent who can no longer live alone: moving the "
+                "parent into the family&rsquo;s home, or into an assisted living "
+                "community. It sets out what public programs pay for in each "
+                "case. It is not medical or legal advice, and it does not "
+                "recommend any community.</p>",
+            ]),
+            ("The question that decides it", [
+                "<p>Write down what help your parent needs now, hour by hour, "
+                "and then who in your household would give it:</p>"
+                '<ul class="res__list">'
+                "<li>Help with bathing, dressing, the toilet or moving from bed "
+                "to chair, and whether one person can do it safely.</li>"
+                "<li>Medicines: who sets them out and checks they are taken.</li>"
+                "<li>Nights: whether your parent wakes, wanders or needs help, "
+                "and who would get up.</li>"
+                "<li>Days: whether anyone is home while the adults of the house "
+                "are at work.</li>"
+                "<li>The house itself: stairs, a bathroom on the main floor, a "
+                "room that can be your parent&rsquo;s own.</li></ul>",
+                "<p>If the honest answer to the nights or the days is "
+                "&ldquo;nobody&rdquo;, the move in with you only works with paid "
+                "or program help, and the rest of this page is about what that "
+                "costs and who pays.</p>",
+            ]),
+            ("What Medicare pays for at home, and what it does not", [
+                "<p>Medicare&rsquo;s home health benefit is for a person who needs "
+                "part-time or intermittent skilled services and is "
+                "&ldquo;homebound&rdquo;, as Medicare.gov defines it. It can "
+                "include part-time or intermittent home health aide care, but "
+                "only alongside skilled nursing or therapy. Medicare.gov lists "
+                "what Medicare does not pay for, including &ldquo;24-hour-a-day "
+                "care at your home&rdquo; and &ldquo;Custodial or personal care "
+                "that helps you with daily living activities (like bathing, "
+                "dressing, or using the bathroom), when this is the only care "
+                "you need&rdquo;. That is Original Medicare&rsquo;s rule; a parent "
+                "in a Medicare Advantage plan should ask the plan what it covers. "
+                "<a href=\"/guides/medicare-home-health-care/\">The Medicare home "
+                "health guide</a> explains the benefit in full.</p>",
+            ]),
+            ("What Illinois can bring into your home", [
+                "<p>The Illinois Department on Aging&rsquo;s Community Care "
+                "Program provides in-home and community-based services to help "
+                "older adults who might otherwise need nursing home care stay at "
+                "home. Its page lists in-home service (household tasks and "
+                "personal care such as dressing and bathing), adult day service, "
+                "emergency home response and an automated medication dispenser. "
+                "The page says a person is eligible who is 60 or older, a U.S. "
+                "citizen or eligible non-citizen, an Illinois resident, has "
+                "&ldquo;non-exempt assets of $17,500 or less&rdquo;, has an assessed "
+                "need for long-term care measured by the Determination of Need "
+                "assessment, and applies for and, if eligible, enrolls in "
+                "Medicaid. The page does not say whether living in a "
+                "relative&rsquo;s home changes what the program provides, so ask "
+                "the local Care Coordination Unit before the move. <a "
+                "href=\"/guides/illinois-community-care-program/\">The Community "
+                "Care Program guide</a> explains how to apply.</p>",
+                "<p>Adult day service matters most when everyone in the house "
+                "works. The Department&rsquo;s page says: &ldquo;Adult day service "
+                "also provides respite for family caregivers, especially those "
+                "who are employed outside the home, and socialization for "
+                "isolated adults.&rdquo; <a "
+                "href=\"/guides/adult-day-care-medicare-illinois-va/\">The adult "
+                "day guide</a> says what Medicare, Illinois and the VA pay.</p>",
+            ]),
+            ("Help for you, the family caregiver", [
+                "<p>The Department on Aging&rsquo;s Family Caregiver Support "
+                "Program is for the person giving the care. Its page says the "
+                "program is meant to give family caregivers information about "
+                "services, help in reaching them, counseling, support groups or "
+                "caregiver training, respite care so that they can be "
+                "&ldquo;temporarily relieved from their caregiving "
+                "responsibilities&rdquo;, and supplemental services on a limited "
+                "basis. <a "
+                "href=\"/guides/illinois-family-caregiver-support-program/\">The "
+                "caregiver support guide</a> says where to ask near Evanston, and "
+                "<a href=\"/guides/illinois-hire-family-member-caregiver/\">the "
+                "guide on paying a family member</a> says when a relative can be "
+                "paid for the care.</p>",
+            ]),
+            ("Settle these before the move", [
+                '<ul class="res__list">'
+                "<li>Who pays for what: food, a share of the bills, changes to "
+                "the house, paid help. <a "
+                "href=\"/guides/home-modifications-stair-lift-ramp-illinois/\">"
+                "The home modifications guide</a> covers grab bars, ramps and "
+                "stair lifts.</li>"
+                "<li>What happens to your parent&rsquo;s own home, and what that "
+                "does to Medicaid later. <a "
+                "href=\"/guides/selling-parents-house-illinois-medicaid/\">The "
+                "guide on selling a parent&rsquo;s house</a> explains it.</li>"
+                "<li>Who can act for your parent: <a "
+                "href=\"/guides/illinois-advance-directive-power-of-attorney/\">the "
+                "power of attorney for health care</a> and <a "
+                "href=\"/guides/illinois-power-of-attorney-for-property/\">for "
+                "property</a>.</li>"
+                "<li>A plan B: what you will do if the care grows beyond what "
+                "the household can give. A short stay is one way to try a "
+                "community first; <a href=\"/guides/evanston-respite-care/\">"
+                "respite care in Evanston</a> explains it, and <a "
+                "href=\"/guides/home-care-or-assisted-living-illinois/\">home "
+                "care or assisted living</a> compares the costs.</li></ul>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you are not yet sure which level of care your parent "
+                "needs, the <a href=\"/\">free six-question assessment</a> on "
+                "this site asks for no name, no email and no phone number to see "
+                "your results.</p>",
+            ]),
+        ],
+    },
 ]
+
 
 
 # --------------------------------------------------------------------------
@@ -18795,9 +18929,11 @@ RELATED = {
         "va-home-based-primary-care-and-aide",
         "va-nursing-home-and-respite-care",
         "va-caregiver-support-program"],
+    # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
+    # medicare-guide-model-dementia-care here.
     "illinois-family-caregiver-support-program": [
         "evanston-respite-care",
-        "medicare-guide-model-dementia-care",
+        "parent-move-in-with-you-or-assisted-living-illinois",
         "illinois-hire-family-member-caregiver"],
     "illinois-senior-health-insurance-program": [
         "illinois-fide-snp-explained",
@@ -18930,10 +19066,12 @@ RELATED = {
         "dementia-evaluation-parent-illinois"],
     # 2026-11-30: the care cost calculator replaces the Supportive Living
     # guide here (still named from other guides).
+    # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
+    # senior-care-cost-calculator here.
     "home-care-or-assisted-living-illinois": [
         "adult-day-care-medicare-illinois-va",
         "home-modifications-stair-lift-ramp-illinois",
-        "senior-care-cost-calculator"],
+        "parent-move-in-with-you-or-assisted-living-illinois"],
     "moving-parent-to-illinois-from-another-state": [
         "illinois-medicaid-long-term-care",
         "illinois-nursing-home-preadmission-screening",
@@ -19171,6 +19309,12 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living"],
+    # Move-in-or-assisted-living guide, 13 Dec 2026 (ESCG worker): named from
+    # the home-care-or-assisted-living and caregiver support guides.
+    "parent-move-in-with-you-or-assisted-living-illinois": [
+        "home-care-or-assisted-living-illinois",
+        "illinois-community-care-program",
+        "illinois-family-caregiver-support-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19981,7 +20125,13 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "parent-move-in-with-you-or-assisted-living-illinois": (
+        "Getting oriented",
+        "Move a parent in, or assisted living?",
+        "What Medicare and Illinois pay for when a parent lives with you, "
+        "help for the caregiver, and what to settle first."),
 }
+
 
 
 def esc_attr(s):
