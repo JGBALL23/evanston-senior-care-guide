@@ -69,3 +69,4 @@ Every source here is Illinois law: the Assisted Living and Shared Housing Act (2
 Quotations checked: 26. Claims scope-checked: 40. Scope defects: 1. Corrections required: 1.
 Verdict: publish-ready after corrections (one scope defect: the in-room meals sentence in "What the rules say about meals" turns the 295.8000(a)(5) duty to meet temporary needs into a matter left to each community; use the corrected sentence above).
 Reader: agent in cse_014eaiSdTpyMZnoVpbmpFos6
+Corrections applied: claude/al-mandatory-services-guide 4cb17de, 2026-12-13, cse_014eaiSdTpyMZnoVpbmpFos6 (the correction and all five recommended additions)
