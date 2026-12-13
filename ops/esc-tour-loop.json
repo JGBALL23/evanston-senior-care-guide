@@ -25323,18 +25323,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScieAmBKzULZvaANP1",
-   "utc": "2026-12-13T03:56Z",
+   "utc": "2026-12-13T03:57Z",
    "since_utc": "2026-12-13T03:40Z",
    "stock_ready_start": 230,
    "productive_min": 14,
    "time_s": {
     "planning": 143,
-    "tasks": 819
+    "tasks": 819,
+    "stock: nothing found": 77,
+    "stock": 1
    },
-   "mark_utc": "2026-12-13T03:56:02Z",
+   "mark_utc": "2026-12-13T03:57:20Z",
    "deliverables": [
-    "publish_pr:PR #279 df29fc00"
-   ]
+    "publish_pr:PR #279 df29fc00",
+    "stock:retiree and older adults' club +1 (ready 231 of 250)"
+   ],
+   "stock_ready_last": 231
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -52827,6 +52831,23 @@
      "empty": true,
      "ready": 230,
      "note": "13 Dec 2026: a research agent read about 25 geriatric care managers, patient advocates and adult day programs near Evanston; six printed a role address with a fit, and pool-check found all of them already written to, in the stock, or withdrawn (options4aging, aceseniorcare, avoahealth, hamdardhealt…"
+    },
+    {
+     "utc": "2026-12-13T03:57Z",
+     "run": "cse_014eaiScieAmBKzULZvaANP1",
+     "class": "adult day",
+     "added": 0,
+     "empty": true,
+     "ready": 231,
+     "note": "13 Dec: a research agent read adult day programmes in Evanston, the North Shore and the North Side; every one with an own site and printed address is already written to (CJE, NSSC, JASC, CMSS/Hartwell Place) or reachable only by phone (Advocate Lutheran General); the rest have no own site (Great Op…"
+    },
+    {
+     "utc": "2026-12-13T03:57Z",
+     "run": "cse_014eaiScieAmBKzULZvaANP1",
+     "class": "retiree and older adults' club",
+     "added": 1,
+     "ready": 231,
+     "note": "1 email (em-1217r01, Northwestern Emeriti Organization) for Thu 17 Dec, question frame, no link; NTRA already in stock, Loyola retirees print no address, IRTA locals and Skokie retired educators have no own site."
     }
    ],
    "rest_max_hours": 3,
@@ -53181,6 +53202,21 @@
      "v": "no route",
      "c": "financial and tax",
      "utc": "2026-12-13"
+    },
+    "a08c1c0c4d78208d": {
+     "v": "no route",
+     "c": "adult day",
+     "utc": "2026-12-13"
+    },
+    "5a429fd485330800": {
+     "v": "no fit",
+     "c": "adult day",
+     "utc": "2026-12-13"
+    },
+    "b7b6d17e34fc3476": {
+     "v": "no route",
+     "c": "retiree and older adults' club",
+     "utc": "2026-12-13"
     }
    },
    "classes": {
@@ -53201,6 +53237,12 @@
      "used_up_utc": "2026-12-13T03:39Z",
      "tries": 1,
      "note": "13 Dec 2026: a research agent read about 25 geriatric care managers, patient advocates and adult day programs near Evanston; six printed a role address with a fit, and pool-check found all of them already written to, in the stock, or withd…"
+    },
+    "adult-day": {
+     "class": "adult day",
+     "used_up_utc": "2026-12-13T03:57Z",
+     "tries": 1,
+     "note": "13 Dec: a research agent read adult day programmes in Evanston, the North Shore and the North Side; every one with an own site and printed address is already written to (CJE, NSSC, JASC, CMSS/Hartwell Place) or reachable only by phone (Adv…"
     }
    }
   },
