@@ -22,8 +22,9 @@
      - Westminster Place is named in the tour form's heading, and the
        homepage's "Ask about a tour" shortcut counts as a form view, not as
        a guide pathway;
-     - the payment navigator's question 1 explains each choice in plain
-       words and each result card leads with one plain line;
+     - the payment tool (rebuilt 13 Dec 2026) asks four questions, none
+       about money, with no input element, and its plan carries the six
+       parts for every option, the free call first and no tour link;
      - no beacon path named in app.js or paying-nav.js is missing from _dist/t;
      - nothing scrolls sideways. */
 import { spawn } from "node:child_process";
