@@ -107,3 +107,5 @@ Quotations checked: 14. Claims scope-checked: 39. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections. All 14 quotations are verbatim on the cited Part 295 and IDoA pages (fetched by hand where the checker could not read them), and links and figures hold. The residency section is quoted without its own exceptions in 295.2000(f) and (g), which change the rule for hospice residents and for people with paraplegia, quadriplegia, neuromuscular or other chronic conditions. Corrections 1 and 2 must be applied before this page is published.
 
 Reader: agent in cse_014eaiSbqLyhRzJdp1xNgPcd
+
+Corrections applied: claude/guide-private-caregiver-assisted-living ba7ffa1, 2026-12-13, cse_014eaiSbqLyhRzJdp1xNgPcd (both corrections and all five recommended additions in one commit; quotecheck 23/23 FOUND).

@@ -678,19 +678,19 @@
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
-   "id": "ACQ-925",
-   "task": "Apply every correction and recommended addition of ops/reviews/private-caregiver-in-assisted-living-illinois.md to PR #284 in one commit",
+   "id": "ACQ-926",
+   "task": "Verify the corrections to private-caregiver-in-assisted-living-illinois (commit ba7ffa1 on PR #284)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:private-caregiver-in-assisted-living-illinois:1",
+   "key": "verify:private-caregiver-in-assisted-living-illinois:ba7ffa1",
    "priority": 1,
-   "evidence": "review packet of 13 Dec 2026 (ACQ-924): 2 scope defects, 5 recommended additions",
+   "evidence": "correction commit ba7ffa1 (ACQ-925)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on claude/guide-private-caregiver-assisted-living with all corrections and additions, suites and quotecheck passing; 'Corrections applied' line in the packet; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T05:34Z"
+   "found_utc": "2026-12-13T05:43Z"
   }
  ],
  "completed": [
@@ -24528,6 +24528,28 @@
     "ref": "ops/reviews/private-caregiver-in-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-13T05:34Z"
+  },
+  {
+   "id": "ACQ-925",
+   "task": "Apply every correction and recommended addition of ops/reviews/private-caregiver-in-assisted-living-illinois.md to PR #284 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:private-caregiver-in-assisted-living-illinois:1",
+   "priority": 1,
+   "evidence": "review packet of 13 Dec 2026 (ACQ-924): 2 scope defects, 5 recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/guide-private-caregiver-assisted-living with all corrections and additions, suites and quotecheck passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-13T05:34Z",
+   "result": "Applied both scope corrections (295.2000(g) exception to the paid-caregiver bar; 295.2000(f) hospice and (g) exceptions to the termination rule, with the advice rescoped) and all five recommended additions (295.2030(a)(16) Medicaid statement; 295.2030(a)(11) complaint process with Senior Helpline and Ombudsman and 295.6000(a)(18); 295.2000(c)(7)-(11) and (h) outside licensed professionals; 295.6000(a)(9) medication packaging; Care Coordination Units from the Community Care Program page) in one commit ba7ffa1 on PR #284. Suites pass as before (mobile-nav not run here); quotecheck 23/23 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "ba7ffa1 (PR #284)"
+   },
+   "done_utc": "2026-12-13T05:43Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -24538,7 +24560,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off"
  },
- "last_verified_action": "ACQ-924 done 2026-12-13T05:34Z: Independent reader (agent in this session) reviewed PR #284 at 275fdca: 14 quotations verbatim (checker could not read ftp.ilga.gov; reader fetched the five Pa…",
+ "last_verified_action": "ACQ-925 done 2026-12-13T05:43Z: Applied both scope corrections (295.2000(g) exception to the paid-caregiver bar; 295.2000(f) hospice and (g) exceptions to the termination rule, with the advic…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25554,23 +25576,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-   "utc": "2026-12-13T05:34Z",
+   "utc": "2026-12-13T05:43Z",
    "since_utc": "2026-12-13T05:07Z",
    "stock_ready_start": 249,
-   "productive_min": 19,
+   "productive_min": 28,
    "deliverables": [
     "project:PJ29 found (lens assets)",
     "project:PJ29 build",
     "guide:pr:284 (275fdca)",
     "project:PJ22 review",
-    "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
+    "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md",
+    "correction:ba7ffa1 (PR #284)"
    ],
    "time_s": {
     "lab": 250,
     "projects": 45,
-    "tasks": 1380
+    "tasks": 1910
    },
-   "mark_utc": "2026-12-13T05:34:55Z"
+   "mark_utc": "2026-12-13T05:43:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
