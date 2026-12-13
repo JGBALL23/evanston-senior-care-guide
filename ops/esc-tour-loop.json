@@ -27440,9 +27440,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJYrtgECijzcxS2jg",
-   "utc": "2026-12-13T18:57Z",
+   "utc": "2026-12-13T19:02Z",
    "since_utc": "2026-12-13T18:57Z",
-   "stock_ready_start": 269
+   "stock_ready_start": 269,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ12 investigate",
+    "lab:markets built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13b.md"
+   ],
+   "time_s": {
+    "projects": 324,
+    "lab": 1
+   },
+   "mark_utc": "2026-12-13T19:02:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54507,7 +54517,7 @@
     "metric": "Replies from a person per email sent, by frame (ops/state.json outreach.replies_by_version); outside pages that name or link the guide; visits from the em- ref tags of these texts.",
     "why": "ops/state.json outreach.replies_by_version, counted 10 Dec 2026: verify-our-line 11 of 35; verify frame for a new listing 3 of 6; own texts offering a page or printable 6 of 105; template versions A-D 1 of 64 (a no). Handed over 10 Dec in ops/GROWTH-LOOP.md (retrospective and partners).",
     "plan": "1 (10 Dec, done): the 7 follow-ups due 11 Dec (em-1211f01-f07, first contacts of 4 Dec) rewritten as one question quoting one live line each; guard and disclosure check pass. 2 Read on 18 Dec (4 business days after the 11 Dec send): replies from a person to f01-f07 against the offer texts of the same round. 3 If at least 2 of 7 answer: write every follow-up due from 14 Dec in this frame and draft the next 10 first contacts to organisations not named in the guides as a question too; read again after 10 more. 4 If 0 or 1 of 7: stop the frame for organisations our pages do not name, keep it for verify emails.",
-    "next_step": "Read replies to em-1218v01 and em-1218v02 (and the earlier verify sends) on 22 Dec; a reply with a fix becomes a same-day review PR. For new targets: a new guide or line that names a local organisation, then its verify email.",
+    "next_step": "Replies to em-1218v01/v02/v03 read on 22 Dec; a reply with a rule becomes a same-day review PR",
     "kill_when": "0 or 1 reply from a person in the first 7, or fewer than 3 in the first 17 question emails to organisations our pages do not name.",
     "lane": "partnerships",
     "id": "PJ12",
@@ -54527,11 +54537,17 @@
       "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
       "result": "Two more verify-our-line emails for 18 Dec (em-1218v01 IDOI general-information mailbox; em-1218v02 ILHousingSearch); pool from 51 live hosts rebuilt: nearly used up, new targets need new lines naming local organisations",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-13T19:02Z",
+      "run": "cse_014eaiSdJYrtgECijzcxS2jg",
+      "result": "13 Dec 2026 (lens markets sprint). The verify pool of 05:02Z was built from main before package #295 went live at 15:31Z. Diffed outside URLs on main today (5f43983 vs da965db): 20 new, of which two are organisations' own pages (ilaging.illinois.gov CCRS page, hfs.illinois.gov LTC pages), the rest statutes. Built em-1218v03: one-question verify email to the Illinois Department on Aging's general Senior HelpLine mailbox (printed on ilaging.illinois.gov/contactus.html, read 13 Dec), asking whether our line on the new private-caregiver guide is fair: that the Department's pages do not say whether the Community Care Program can serve someone in a licensed assisted living that is not a CCRS or pay for an aide the family hired. Live sentences re-read; CCRS source sentence FOUND (curl 13 Dec). disclosure_check PASS, similarity_guard PASS with v01/v02. File ops/proposals/verify-our-line-2026-12-13b.md; growth.json ready; NEXT.md 18 Dec line. HFS LTC pages: our new lines quote HFS for Medicaid rules already verified in review; no open question to ask, not used.",
+      "stage": "investigate"
      }
     ],
     "lens": "partners",
-    "not_before_utc": "2026-12-22T15:00Z",
-    "updated_utc": "2026-12-13T05:02Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-13T19:02Z"
    },
    {
     "name": "Get the guide into Bing's index (and so DuckDuckGo, Yahoo and Copilot)",
@@ -55285,10 +55301,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-13T16:34Z",
-     "run": "cse_014eaiSfAUzJgkbqvyoj3KTu",
+     "last_utc": "2026-12-13T19:02Z",
+     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
      "project": null,
-     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Group: families of someone with YOUNGER-ONSET dementia (began before 65): a spouse in their 50s or 60s or an adult child. Looked outside today: Google autocomplete (suggestqueries, 13 Dec): 'assisted living for early onset dementia', 'early onset alzheimer care facilities', 'memory care for early onset alzheimer's', 'dementia care for under 65'; a national dementia caregivers' forum thread (Aug 2021) where a spouse asks for supervised assisted living not full of much older residents; a research sub-agent read hfs.illinois.…",
+     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Looked for a group of families near Evanston that no local page or office serves and that no project, frontier answer or guide already holds. Checked the records first (only to avoid repeats): LGBTQ parents (guide live since #295, F267), Parkinson's (guide live, PJ26 groups), younger-onset dementia (queued build for 15 Dec), solo agers (PJ28), language (PJ25), veterans (PJ24), far-away children (PJ19 failed), low income (HACC building covered, F331), Fifth Ward congregations (F511 drop), families of older adults wi…",
      "marker": null
     },
     "experiments": {
@@ -55341,6 +55357,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T19:02Z",
+     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ12",
+      "packet:ops/proposals/verify-our-line-2026-12-13b.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Looked for a group of families near Evanston that no local page or office serves and that no project, frontier answer or guide already holds. Checked the records first (only to avoid repeats): LGBTQ parents (guide live since #295, F267), Parkinson's (guide live, PJ26 groups), younger-onset dementia (queued build for 15 Dec), solo agers (PJ28), language (PJ25), veterans (PJ24), far-away children (PJ19 failed), low income (HACC building covered, F331), Fifth Ward congregations (F511 drop), families of older adults with mental illness (F453 watch). Candidates: (1) F453 reopen, NAMI Cook County North Suburban's senior resources page: the reopen condition is that the page can be read; this session's attempt to read it was refused by the platform, so it stays watch, not retried. (2) Deaf parents who sign (ASL) moving to assisted living: no guide covers it (the hearing-loss and interpreter guides mention 711 and hospital interpreters only). Web search today: only national directory pages (seniorliving.org deaf page) and general Chicago listings; no Search Console query, no public question from a family near Evanston, no local Deaf-specific senior housing. Fails the gate (no local demand evidence); not queued. (3) Evanston Public Library community-organizations directory, senior category: already worked 1 Dec (map). (4) Hospital-discharge families: guides exist. (5) Grandparent caregivers: not a senior-living decision. BUILT instead, from what the lab knows (the next asset of PJ12, the verify frame answered by 24 of 35): the verify pool of 05:02Z predated package #295 (live 15:31Z), so outside pages added by #295 were diffed and one new organisation with an open question on our page got a verify email: em-1218v03, Illinois Department on Aging Senior HelpLine mailbox, on the private-caregiver guide's Community Care Program line (ops/proposals/verify-our-line-2026-12-13b.md, growth.json ready, NEXT.md 18 Dec). Moves: placements and sourced corrections on a page families read while comparing communities; read 22 Dec. Better question for this lens after repeated saturation: which group's need shows up in OUR OWN tour-path data (assessment answers by care type, tour-form views by landing) that the pages do not follow up, rather than which demographic group is unserved."
+    },
     {
      "utc": "2026-12-13T18:56Z",
      "run": "cse_014eaiSbggaF9rEHEECCt4eW",
@@ -56125,16 +56155,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens local-seo, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens partners, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56259,7 +56279,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T18:56Z",
+    "last_utc": "2026-12-13T19:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

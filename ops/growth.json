@@ -1035,7 +1035,6 @@
   ]
  },
  "log": [
-  "2026-12-03T19:25Z worker F426: P-EV-WTC (unposted) now says the who-to-call page is one link or printout to send the rest of the family; re-read before posting",
   "2026-12-03T20:00Z worker F474: P-NSH-1210 (unposted) shows the assisted living median also as about $204 a day (same CareScout figure / 365); re-read before posting",
   "2026-12-04 worker cse_014eaiScTZ5XXpMqkfkYmgyp: F568 (after-action review) added a visibility precondition to P-NSH-1210, P-RP-1214 and P-EVSK-1216-AS.",
   "2026-12-04 worker cse_014eaiScTZ5XXpMqkfkYmgyp: F571 added a no-sign-up line to P-WIL-1208.",
@@ -1074,7 +1073,8 @@
   "2026-12-12T09:50Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 15 holiday follow-ups (idea 16) ready for 16 and 18 Dec, congregations and care ministries; ops/proposals/holiday-followups-2026-12-12.md. Note for the 22:00 block: one sender domain in the inbox (hash 591bfe88c880df96, em-1204e's organisation) has a message not yet recorded under actions.",
   "2026-12-12T09:51Z worker cse_014eaiSaV1pTmuhgXENen5Kb: 4 more holiday follow-ups (idea 16), elder-law offices, for 16 Dec.",
   "2026-12-13T05:52Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ22 packet (2 follow-ups gated on the page going live and the supervisor's 11 Dec thread note; 1 banked post) in ops/proposals/pj22-caregiver-followups-2026-12-13.md",
-  "2026-12-13T06:00Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ28 one-question email em-1218L01 (18 Dec, after the solo-ager page is live); class of visiting programmes near Evanston found thin (1 of 9 qualified)"
+  "2026-12-13T06:00Z worker cse_014eaiSf8eMr19XW9fB52qaK: PJ28 one-question email em-1218L01 (18 Dec, after the solo-ager page is live); class of visiting programmes near Evanston found thin (1 of 9 qualified)",
+  "2026-12-13T19:05Z worker cse_014eaiSdJYrtgECijzcxS2jg: em-1218v03 ready (verify-our-line, Illinois Department on Aging, private-caregiver guide; not before 18 Dec 14:30Z)"
  ],
  "ready": [
   {
@@ -15671,6 +15671,32 @@
    "follow_up_to": "em-1201c",
    "in_thread": true,
    "frame": "one question about their own work, to an organisation that already answered (idea bank 10)"
+  },
+  {
+   "type": "email_draft",
+   "for": "operator",
+   "status": "ready",
+   "file": "ops/proposals/verify-our-line-2026-12-13b.md",
+   "created_utc": "2026-12-13T19:05Z",
+   "source": "Strategy lab, lens markets: verify-our-line on a page added by package #295 (cse_014eaiSdJYrtgECijzcxS2jg)",
+   "class": "verify-our-line",
+   "version": "verify",
+   "frame": "verify one line of ours that names the organisation",
+   "not_before_utc": "2026-12-18T14:30Z",
+   "weekend_ok": false,
+   "credibility": false,
+   "credibility_rule": "resource verification request",
+   "tag": "em-1218v03",
+   "org": "Illinois Department on Aging, Senior HelpLine mailbox",
+   "send_to": "aging.ilsenior@illinois.gov",
+   "send_to_page": "https://ilaging.illinois.gov/contactus.html",
+   "subject": "Community Care Program and assisted living: is our line right?",
+   "page": "/guides/private-caregiver-in-assisted-living-illinois/",
+   "large_domain": "illinois.gov (counts to the three a day for that domain; second on 18 Dec after em-1218v01)",
+   "domain_sha256": "b1a7d92d3a8b107f",
+   "project": "PJ12",
+   "note": "Our sentences re-read live and the quoted CCRS source sentence FOUND on ilaging.illinois.gov 13 Dec 2026 (curl); address is the 'Contact the Senior HelpLine' button on the contact page (general mailbox); not in growth.json, state.json or the loop file; disclosure_check PASS; similarity_guard PASS with em-1218v01/v02. Operator: Gmail in:sent to the address first. A reply with a rule becomes a same-day review PR.",
+   "chars": 1135
   }
  ]
 }
