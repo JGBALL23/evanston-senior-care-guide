@@ -370,6 +370,11 @@ SRC = {
                         'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260122a.html'),
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 — Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
+    # The City of Evanston's own ombudsman page, read 13 Dec 2026 (ESCG worker
+    # ACQ-900). Same key and URL as review PR #280, so the two merge as a
+    # sources-list union.
+    "evanston_ombudsman": ('City of Evanston \u2014 Long-Term Care Ombudsman',
+                           'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/long_term_care_ombudsman.php'),
     "idoa_ombudsman": ('Illinois Department on Aging — Long-Term Care Ombudsman Program',
                        'https://ilaging.illinois.gov/programs/ltcombudsman.html'),
     "idoa_ombudsman_contact": ('Illinois Department on Aging — Office of the State Long-Term Care Ombudsman, contact information',
@@ -7492,7 +7497,7 @@ GUIDES = [
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
-        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact",
+        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
                         "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
@@ -7626,6 +7631,22 @@ GUIDES = [
                 "<strong>Senior HelpLine at 1-800-252-8966 (711 TRS)</strong>, "
                 "and the Department lists involuntary transfers or discharges "
                 "among the reasons to contact an ombudsman.</p>",
+                "<p>In Evanston, the City runs a long-term care ombudsman office. "
+                "Its page, read on 13 December 2026, lists an Ombudsman Hotline "
+                "(its link dials 847-448-8696) and ombudsman@cityofevanston.org, "
+                "and says the program is available to &ldquo;Residents* of any "
+                "long-term care facility&rdquo; and to &ldquo;Friends and relatives "
+                "of persons who live in long-term care facilities&rdquo;; its note "
+                "adds that the Illinois Department on Aging &ldquo;defines a "
+                "resident as a person 60 or older who is either a current "
+                "resident, a prospective resident, or a former resident of a "
+                "long-term care facility.&rdquo; The page does not say whether it "
+                "treats an assisted living establishment as a long-term care "
+                "facility, so ask when you call; the Senior HelpLine above "
+                "reaches the State&rsquo;s program either way. "
+                '<a href="/guides/evanston-who-to-call/">Who to call in '
+                "Evanston</a> lists the City&rsquo;s other offices for older "
+                "adults.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page covers assisted living and shared housing "
