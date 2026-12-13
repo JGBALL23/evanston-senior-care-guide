@@ -720,19 +720,19 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-965",
-   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit 323acea on claude/guide-dementia-behavior-assisted-living, PR #293)",
+   "id": "ACQ-967",
+   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit 861593d on claude/guide-dementia-behavior-assisted-living, PR #293)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:dementia-behavior-assisted-living-illinois:323acea",
+   "key": "verify:dementia-behavior-assisted-living-illinois:861593d",
    "priority": 1,
-   "evidence": "correction commit 323acea",
+   "evidence": "correction commit 861593d",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T09:18Z"
+   "found_utc": "2026-12-13T09:22Z"
   }
  ],
  "completed": [
@@ -25485,6 +25485,50 @@
    },
    "done_utc": "2026-12-13T09:18Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-965",
+   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit 323acea on claude/guide-dementia-behavior-assisted-living, PR #293)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:dementia-behavior-assisted-living-illinois:323acea",
+   "priority": 1,
+   "evidence": "correction commit 323acea",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T09:18Z",
+   "result": "Reader agent checked 323acea: 75(e), 75(f) and the Original Medicare deductible sentence hold; reopened one: the Part B 20% sentence named no payer. Fixed in 861593d (Under Original Medicare, it adds ...); final check ACQ-967.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/dementia-behavior-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T09:22Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-966",
+   "task": "Apply the reader check of 323acea (Part B 20% sentence scope) to dementia-behavior-assisted-living-illinois (PR #293)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:dementia-behavior-assisted-living-illinois:323acea",
+   "priority": 1,
+   "evidence": "Reader check 2026-12-13 (commit 323acea)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "fixed in one commit, checks passing",
+   "status": "done",
+   "found_utc": "2026-12-13T09:22Z",
+   "result": "Commit 861593d: Part B 20% sentence now begins Under Original Medicare. All suites pass; quotecheck 30/30 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "861593d"
+   },
+   "done_utc": "2026-12-13T09:22Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -25495,7 +25539,7 @@
   "picked": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
   "why": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-964 done 2026-12-13T09:18Z: Fixed all four reopened points and the Part B 20% addition in one commit 323acea on PR #293: Medicare quotation now 'Days 1–60: ...' limited to Original Medica…",
+ "last_verified_action": "ACQ-966 done 2026-12-13T09:22Z: Commit 861593d: Part B 20% sentence now begins Under Original Medicare. All suites pass; quotecheck 30/30 FOUND.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26511,7 +26555,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5W5MQM4TtwnqbtVo",
-   "utc": "2026-12-13T09:18Z",
+   "utc": "2026-12-13T09:22Z",
    "since_utc": "2026-12-13T08:56Z",
    "stock_ready_start": 265,
    "deliverables": [
@@ -26519,16 +26563,18 @@
     "review_packet:ops/reviews/dementia-behavior-assisted-living-illinois.md",
     "correction:b85b14a",
     "verification:ops/reviews/dementia-behavior-assisted-living-illinois.md",
-    "correction:323acea"
+    "correction:323acea",
+    "verification:ops/reviews/dementia-behavior-assisted-living-illinois.md",
+    "correction:861593d"
    ],
    "time_s": {
-    "tasks": 1340
+    "tasks": 1583
    },
-   "mark_utc": "2026-12-13T09:18:20Z",
-   "productive_min": 10,
+   "mark_utc": "2026-12-13T09:22:23Z",
+   "productive_min": 14,
    "current": {
-    "what": "ACQ-965",
-    "since_utc": "2026-12-13T09:18Z"
+    "what": "ACQ-967",
+    "since_utc": "2026-12-13T09:22Z"
    }
   },
   "monitor": {
