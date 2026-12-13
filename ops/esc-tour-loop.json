@@ -27462,9 +27462,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd7DUfVWqa9F4xZqGw",
-   "utc": "2026-12-13T21:42Z",
+   "utc": "2026-12-13T21:50Z",
    "since_utc": "2026-12-13T21:42Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 9,
+   "deliverables": [
+    "lab:competitors built pr:305"
+   ],
+   "time_s": {
+    "lab": 512
+   },
+   "mark_utc": "2026-12-13T21:50:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -34752,9 +34760,10 @@
     "open_prs": [
      283,
      301,
-     303
+     303,
+     305
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
@@ -55631,10 +55640,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-13T17:46Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
+     "last_utc": "2026-12-13T21:50Z",
+     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
      "project": null,
-     "result": "Empty sprint (lens competitors, beyond cadence; nothing built). The lens's evidence was read at 10:03Z today by cse_014eaiSarXdSyiqArPLpNddC (Three Crowns Park and Trulee Evanston home pages, move-in specials autocomplete) and is not re-read, per the beyond-cadence rule; what it named was built (move-in specials guide, ACQ-968/970, PR waiting for 14 Dec under the three-a-day rule, ACQ-972). Today's outside look in this session (sub-agent web search, 13 Dec) adds: the results for respite, memory care and holiday assisted living in Evanston are held by directories and home-care franchises whose…",
+     "result": "Lens competitors, 13 Dec 2026 (beyond cadence; earlier competitor reads of 10:03Z and 17:46Z not repeated: Three Crowns Park, Trulee, move-in specials). Looked outside the repository today through a sub-agent: aplaceformom.com, seniorliving.org and carescout.com Evanston pages (calls to action: advisor, quote, quiz, compare tool, calculator, a licensure PDF); belmontvillage.com/glenview (quiz and two downloads beside \"Schedule a Tour\"); arborcompany.com checklist page (\"Compare senior living communities side by side\", gated behind a form); brookdale.com ungated community-visit checklist PDFs;…",
      "marker": null
     },
     "markets": {
@@ -55695,6 +55704,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T21:50Z",
+     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:305"
+     ],
+     "beyond_cadence": true,
+     "minutes": 8,
+     "result": "Lens competitors, 13 Dec 2026 (beyond cadence; earlier competitor reads of 10:03Z and 17:46Z not repeated: Three Crowns Park, Trulee, move-in specials). Looked outside the repository today through a sub-agent: aplaceformom.com, seniorliving.org and carescout.com Evanston pages (calls to action: advisor, quote, quiz, compare tool, calculator, a licensure PDF); belmontvillage.com/glenview (quiz and two downloads beside \"Schedule a Tour\"); arborcompany.com checklist page (\"Compare senior living communities side by side\", gated behind a form); brookdale.com ungated community-visit checklist PDFs; neutral printable checklists (ahcancal.org, lec.org, county pages). Mather Evanston 503, caring.com 403, Sunrise Wilmette 404: not read. No current holiday or January offers found. Practice most common that this guide can offer honestly: an ungated side-by-side comparison sheet. The guide already has it (senior-living-tour-checklist.pdf, three columns, linked from 11 pages), so the gap was where it is offered: six live guides tell families to compare the answers side by side and did not link it, among them the holiday-week touring guide that the 20 Dec to early Jan posts lead to. Built: review PR #305 (one sentence and link on six guides; all suites pass; no test, date or sitemap change; fix count today within six). Candidates not built: (2) a comparison sheet on the licensed Evanston list page: it already links /assisted-living-evanston/, which carries the sheet; second link not worth a PR today; (3) a quiz or calculator: already live; (4) a gated download: against the guide's no-data rule; (5) holiday open-house listing: no current events found. Number it moves: checklist PDF requests from these six pages, then tour-form views from those visitors; today 0 tour requests."
+    },
     {
      "utc": "2026-12-13T21:41Z",
      "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
@@ -56479,20 +56501,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens open-field, 12 Dec 2026, beyond cadence: built from what the lab knows (a page that went into main this morning and five unanswered first contacts), not from a new reading of the lens's evidence. Transfer: the business that is in the house when the family decides (as PJ22 did for home-care agencies), here the hospice team. Read this session (12 Dec 2026): package #274 merged 09:54Z; the built page hospice-in-assisted-living-illinois on main (short answer, Section 75, Section 150, Medicare sections); growth.json and the proposals files for the five hospice first emails (em-1210r04, em-1210s03-s05, fm-1210-s04; offers or ask-for-link, 7-11 Dec); state.json actions and outreach by domain hash; Gmail search for replies or bounces from the five domains (none). Candidates: (1) hospice follow-ups with the new guide: BUILT, new strategy with its first test, five in-thread follow-ups, disclosure_check 5 PASS, similarity_guard none held, growth.json hsp-fu-*, NEXT.md 15, 17, 18 Dec, send once the guide is live; (2) a wider hospice pool: waits for this read (stop rule); (3) the Chicago-area cost figure: built earlier this session as ACQ-890; (4) a who-to-call sheet for another town: no new evidence, PJ14 pending; (5) home-health agencies with the hospice page: they do not meet the stay-or-move decision; not built. Number it moves: genuine visitors who could tour from hospice hand-offs, then assessment starts and tour-form views; today 0 tour requests."
-    },
-    {
-     "utc": "2026-12-12T09:57Z",
-     "run": "cse_014eaiSb26MC6TSwLuWUkwZq",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-890",
-      "packet:ops/proposals/chicago-metro-cost-figure-2026-12-12.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens seekers, 12 Dec 2026, beyond cadence: built from a watch the lab already held (the Evanston-area cost answer, watch since 11 Dec: \"reopens when an allowed source gives a Chicago-area figure\"). Looked outside the repository today: results pages for caregiver events near Evanston in December, North Shore senior-centre January newsletters, Evanston care-home closings or sales in 2026, and a Chicago-metro cost figure; chicagofed.org Chicago Fed Insights \"elder care part 2\" (July 2026: national medians only); both CareScout 2025 PDFs on assets.carescout.com (state tables only; the Methodology names 434 MSA-based regions, Illinois \"Chicago, Naperville, Elgin\"); carescout.com/cost-of-care in a browser for Evanston, IL and its API: Chicago Metropolitan Area 2025 assisted living $7,350 a month, about 18% above the $6,219 state median the live cost guide prints while saying CareScout has no regional figure covering Evanston. Candidates: (1) Chicago-area median on the cost guide: BUILT as task ACQ-890 (gate passed) with packet ops/proposals/chicago-metro-cost-figure-2026-12-12.md (decision text, reproduction call, draft sentences); waiting on one yes because www.carescout.com is a new citation host (ROUTINE.md allows assets.carescout.com only); one lettered decision in the 13 Dec cut. (2) Caregiver groups this month: dropped class, PJ26 covers. (3) Two Evanston communities sold in 2026: naming them is the owner's yes, no route to their families, PJ17 carries rate letters. (4) Newsletter notes: PJ16 has no route left. (5) Search titles: held by PJ01/PJ06 and the 28-day rule. Number it moves: genuine local visitors from the one local cost query, then tour-checklist and tour-form steps from the cost guide; today 0 tour requests."
     }
    ],
    "lenses": [
@@ -56615,9 +56623,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 11,
-    "last_utc": "2026-12-13T21:41Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-13T21:50Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
