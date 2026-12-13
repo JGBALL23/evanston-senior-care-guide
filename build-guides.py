@@ -1252,6 +1252,15 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
     "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
+    # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide. 210 ILCS 9/97,
+    # 775 ILCS 5/1-103 (all three versions on the page) and the HB4359 bill
+    # status read on ilga.gov, 13 December 2026.
+    "ilcs_al_97": ('Assisted Living and Shared Housing Act, 210 ILCS 9/97 \u2014 Unlawful discrimination',
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K97.htm'),
+    "ihra_1_103": ('Illinois Human Rights Act, 775 ILCS 5/1-103 \u2014 General definitions',
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/077500050K1-103.htm'),
+    "hb4359_status": ('Illinois General Assembly \u2014 Bill Status for HB4359, 104th General Assembly (Long-Term Care Bill of Rights)',
+                      'https://www.ilga.gov/ftp/legislation/104/BillStatus/HTML/10400HB4359.html'),
 }
 
 
@@ -18375,6 +18384,152 @@ GUIDES = [
             ]),
         ],
     },
+
+    # LGBTQ parent in assisted living, 13 Dec 2026 (ESCG worker ACQ-939,
+    # cse_014eaiSbmW345GSNVZd5MMty). 210 ILCS 9/97 and 9/95, 775 ILCS 5/1-103
+    # and the HB4359 bill status read on ilga.gov; the ombudsman, HelpLine and
+    # City of Evanston pages read 13 December 2026.
+    {
+        "slug": "lgbtq-parent-assisted-living-illinois",
+        "bridge": ("Whether a community will treat your parent fairly is one "
+                   "question; whether assisted living is the right level of care "
+                   "for your parent is another."),
+        "reviewed": "2026-12-13",
+        "title": "Is an LGBTQ Parent Protected in Illinois Assisted Living?",
+        "h1": "Is my LGBTQ parent protected from discrimination in an Illinois assisted living?",
+        "desc": ("Illinois law bars discrimination against assisted living "
+                 "residents, including for sexual orientation and gender "
+                 "identity. What it covers and what to ask."),
+        "intent": "LGBTQ gay lesbian transgender parent assisted living Illinois discrimination",
+        "answer": ("Illinois law protects your parent. The Assisted Living and "
+                   "Shared Housing Act says no resident shall be subjected to "
+                   "unlawful discrimination, as the Illinois Human Rights Act "
+                   "defines it, by anyone who owns, runs or works for an assisted "
+                   "living establishment. That definition includes a "
+                   "person&rsquo;s actual or perceived <strong>sexual "
+                   "orientation</strong>, which the Human Rights Act defines to "
+                   "include gender-related identity. The law does not say how a "
+                   "community must train its staff or keep its records, and a "
+                   "broader long-term care bill of rights introduced in 2026 had "
+                   "not passed when this page was written, so ask each community "
+                   "the questions below."),
+        "sources": srcs("ilcs_al_97", "ihra_1_103", "ilcs_al_95_cur",
+                        "hb4359_status", "idoa_ombudsman_regions",
+                        "evanston_ombudsman", "idoa_helpline"),
+        "body": [
+            ("What the Illinois law says", [
+                "<p>Section 97 of the Assisted Living and Shared Housing Act, in "
+                "force since 9 August 2019, reads: &ldquo;No resident shall be "
+                "subjected to unlawful discrimination as defined in Section 1-103 "
+                "of the Illinois Human Rights Act by any owner, licensee, "
+                "administrator, employee, or agent of an assisted living "
+                "establishment.&rdquo; The section speaks of an assisted living "
+                "establishment; it does not mention shared housing "
+                "establishments.</p>",
+                "<p>The Human Rights Act defines unlawful discrimination as "
+                "&ldquo;discrimination against a person because of his or her "
+                "actual or perceived&rdquo; race, color, religion, national "
+                "origin, ancestry, age, sex, marital status, order of protection "
+                "status, disability, military status, sexual orientation, "
+                "pregnancy, reproductive health decisions, or unfavorable "
+                "discharge from military service. It defines sexual orientation "
+                "as &ldquo;actual or perceived heterosexuality, homosexuality, "
+                "bisexuality, or gender-related identity, whether or not "
+                "traditionally associated with the person&rsquo;s designated sex "
+                "at birth&rdquo;. The version of those definitions that takes "
+                "effect on 1 January 2027 keeps sexual orientation in the list "
+                "and the same definition.</p>",
+                "<p>Section 97 has one limit: &ldquo;Unlawful discrimination does "
+                "not include an action by any owner, licensee, administrator, "
+                "employee, or agent of an assisted living establishment that is "
+                "required by this Act or rules adopted under this Act.&rdquo;</p>",
+            ]),
+            ("Rights every assisted living resident keeps", [
+                "<p>Section 95 of the same Act says that living in an "
+                "establishment does not take away a resident&rsquo;s rights under "
+                "the law or the Illinois and United States constitutions, and it "
+                "lists rights a resident does not forfeit. Among them:</p>",
+                "<ul>"
+                "<li>&ldquo;the right to respect for bodily privacy and dignity at "
+                "all times, especially during care and treatment&rdquo;;</li>"
+                "<li>&ldquo;the right to privacy with regard to mail, phone calls, "
+                "and visitors&rdquo;;</li>"
+                "<li>&ldquo;the right to uncensored access to the State Ombudsman "
+                "or his or her designee&rdquo;;</li>"
+                "<li>&ldquo;the right to be free of retaliation for criticizing "
+                "the establishment or making complaints to appropriate "
+                "agencies&rdquo;.</li>"
+                "</ul>",
+            ]),
+            ("What the law does not settle", [
+                "<p>Section 97 does not say what training a community must give "
+                "its staff, how it records a resident&rsquo;s name, pronouns or "
+                "gender, or how it assigns rooms or roommates. Treat each of "
+                "these as a question for the community, and ask for the answer "
+                "in writing.</p>",
+                "<p>A bill introduced in the Illinois House, HB4359, would go "
+                "further. Its synopsis says it &ldquo;Creates the Sexual "
+                "Orientation, Gender Identity, and Gender Expression in "
+                "Long-Term Care Bill of Rights Act&rdquo; and &ldquo;Sets forth "
+                "provisions concerning gender identity in client records; "
+                "required training for all long-term care facilities and home "
+                "care providers&rdquo;. The bill status page, read on 13 December "
+                "2026, shows its last action as &ldquo;4/17/2026 - House: Rule "
+                "19(a) / Re-referred to Rules Committee&rdquo;. It had not become "
+                "law, so nothing on this page relies on it.</p>",
+            ]),
+            ("If something goes wrong", [
+                "<p>Every resident has the right of access to the State "
+                "Ombudsman quoted above. The Illinois Department on Aging&rsquo;s "
+                "list of regional ombudsman programs names the City of "
+                "Evanston&rsquo;s Health and Human Services department, 909 "
+                "Davis Street, as the regional ombudsman for the City of "
+                "Evanston; the rest of suburban Cook County has a different "
+                "office. The City&rsquo;s page says: &ldquo;For more information, "
+                "please call the Ombudsman Hotline at 847-448-8696 or email "
+                "ombudsman@cityofevanston.org.&rdquo;</p>",
+                "<p>Outside Evanston, or if you are not sure whom to call, the "
+                "Department on Aging&rsquo;s Senior HelpLine is "
+                "1-800-252-8966 (711 TRS). To report a concern about an assisted "
+                "living to the state, "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">the guide "
+                "to filing a complaint about an Illinois care facility</a> sets "
+                "out the phone line and the form. Section 95 protects your parent "
+                "from retaliation for complaining.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>Is your nondiscrimination policy written down, and does it "
+                "name sexual orientation and gender identity? May we have a "
+                "copy?</li>"
+                "<li>What training do your staff get on treating LGBTQ residents "
+                "with respect, and how often?</li>"
+                "<li>How will you record our parent&rsquo;s name, pronouns and "
+                "gender, and will every shift use them?</li>"
+                "<li>May our parent&rsquo;s partner or spouse visit, stay "
+                "overnight, or share a room or apartment?</li>"
+                "<li>Who in the building handles a complaint about how a resident "
+                "is treated by staff or by another resident, and how quickly?</li>"
+                "<li>Do you have other LGBTQ residents, or groups or activities "
+                "where our parent would feel welcome?</li>"
+                "</ul>",
+                "<p>Ask every community the same questions, so the answers can be "
+                "compared side by side. A community&rsquo;s answers are its own; "
+                "this guide does not name, rate or recommend any community.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>This page covers assisted living. For a nursing home, see "
+                "<a href=\"/guides/illinois-nursing-home-resident-rights/\">resident "
+                "rights in an Illinois nursing home</a>. The "
+                "<a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you compare what each "
+                "community charges. If you are not yet sure which level of care "
+                "your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -18768,9 +18923,11 @@ RELATED = {
         "illinois-medicaid-estate-recovery",
         "illinois-medicaid-redetermination-renewal",
         "illinois-medicaid-pending-nursing-home"],
+    # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
+    # illinois-elder-abuse-reporting here (it keeps five other inbound links).
     "illinois-care-facility-complaint": [
         "illinois-who-to-call",
-        "illinois-elder-abuse-reporting",
+        "lgbtq-parent-assisted-living-illinois",
         "illinois-nursing-home-resident-rights"],
     "illinois-medicaid-estate-recovery": [
         "illinois-medicaid-long-term-care",
@@ -19098,9 +19255,11 @@ RELATED = {
         "illinois-community-care-program"],
     # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces assisted-living-cost-illinois
     # here (it keeps six other inbound links).
+    # 13 Dec 2026 (ESCG worker ACQ-939): the LGBTQ parent guide replaces
+    # illinois-memory-care-assisted-living here (it keeps six other inbound links).
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
-        "illinois-memory-care-assisted-living",
+        "lgbtq-parent-assisted-living-illinois",
         "assisted-living-medication-help-illinois"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
@@ -19171,6 +19330,12 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living"],
+    # LGBTQ parent guide, 13 Dec 2026 (ESCG worker ACQ-939): named from the
+    # complaint guide and the Evanston licensed list.
+    "lgbtq-parent-assisted-living-illinois": [
+        "illinois-care-facility-complaint",
+        "assisted-living-quote-checklist-illinois",
+        "licensed-assisted-living-evanston-idph-list"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19981,6 +20146,11 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "lgbtq-parent-assisted-living-illinois": (
+        "Checking a community",
+        "Is an LGBTQ parent protected in Illinois assisted living?",
+        "What Illinois law says about discrimination against assisted living "
+        "residents, what it leaves open, and what to ask on a tour."),
 }
 
 
