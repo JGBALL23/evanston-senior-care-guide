@@ -145,6 +145,8 @@ Thu 17 Dec, among the questions: em-1217m11, em-1217m12 (PJ18: two Seniors Real 
 
 Thu 17 Dec, among the questions: em-1217p11 (Movement Revolution, Rock Steady Boxing, Evanston gym), em-1217p12 (Bodystar Fitness, Wilmette; route (b)), em-1217p13 (TASH Wellness, Glenview, women 50+; route (b)): one question each, no link; for route (b) read the address on the page named in the item at send time; ops/proposals/fitness-older-adults-questions-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma.
 
+Fri 18 Dec, after the items listed for that day: em-1218hc1 (North Shore Compassionate Care, Highland Park, an independent home-care agency: one question about keeping a caregiver after a move to assisted living, no link; open https://northshorecaring.com/location/highland-park/ in the browser and use the general address in its footer; ops/proposals/home-care-question-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
