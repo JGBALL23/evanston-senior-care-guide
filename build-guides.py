@@ -1309,6 +1309,10 @@ SRC = {
     # guide. Medicare.gov inpatient mental health care read 13 December 2026.
     "mh_inpatient": ('Medicare.gov \u2014 Mental health care (inpatient)',
                      'https://www.medicare.gov/coverage/mental-health-care-inpatient'),
+    # 13 Dec 2026 (ESCG worker, lab sprint): the holiday-week touring guide.
+    # Senior HelpLine page read on ilaging.illinois.gov, 13 December 2026.
+    "idoa_helpline_hours": ('Illinois Department on Aging \u2014 Senior HelpLine',
+                            'https://ilaging.illinois.gov/resources/helpline-main.html'),
 }
 
 
@@ -20138,6 +20142,177 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "tour-assisted-living-holiday-week-evanston",
+        "bridge": ("A week is enough to see a few communities and leave with "
+                   "the papers you need to decide from home."),
+        "reviewed": "2026-12-13",
+        "title": "Home for a Week: Touring Assisted Living Near Evanston",
+        "h1": "Home for the holidays for a week: how to look at assisted living near Evanston before you fly back",
+        "desc": ("A plan for a short visit: what to check first, the "
+                 "assessment Illinois requires, the papers to take home, and "
+                 "who helps after you leave."),
+        "intent": "tour assisted living during a holiday visit near Evanston",
+        "answer": ("Check each community&rsquo;s Illinois license before you "
+                   "arrive, see two or three yourself early in the week, and take "
+                   "your parent to the one or two you like best. Before you fly "
+                   "back, book the doctor&rsquo;s assessment Illinois requires "
+                   "before a move into assisted living, and ask each community for "
+                   "its contract and fee list to read at home. Medicare does not "
+                   "pay the monthly charge. The Illinois Senior HelpLine answers on "
+                   "weekdays only, so call it before the holiday."),
+        "sources": srcs("ilcs_al_15_cur", "iac_al_4000", "ilcs_al_90_cur",
+                        "iac_al_2030", "mltc", "idoa_helpline_hours"),
+        "body": [
+            ("Who this page is for", [
+                "<p>This page is for a son or daughter who lives away and is home "
+                "near Evanston for a short holiday visit, has seen that a parent "
+                "may need more help, and wants to use the week to look at "
+                "assisted living. It does not recommend any community. It is about "
+                "assisted living and shared housing establishments licensed by the "
+                "Illinois Department of Public Health (IDPH). If you are not yet "
+                "sure what you saw means, start with <a "
+                "href=\"/guides/noticed-changes-in-parent-holiday-visit/\">what "
+                "to do after you notice changes during a holiday visit</a>.</p>",
+            ]),
+            ("Before you arrive: check the license and the record", [
+                "<p>Make a short list before the trip. <a "
+                "href=\"/guides/licensed-assisted-living-evanston-idph-list/\">"
+                "Which assisted living establishments Illinois licenses in "
+                "Evanston</a> shows how to read the state&rsquo;s own list, and <a "
+                "href=\"/guides/check-illinois-inspection-records/\">how to check "
+                "Illinois inspection records</a> shows where to look for problems "
+                "the state has found. Doing this from home saves a tour day.</p>",
+                "<p>Decide which kind of care you are looking at. <a "
+                "href=\"/guides/levels-of-senior-care-explained/\">The levels of "
+                "senior care explained</a> sets out where assisted living ends and "
+                "memory care and nursing care begin. "
+                "Call ahead for a tour time rather than arriving unannounced.</p>",
+            ]),
+            ("Early in the week: see them yourself, then bring your parent", [
+                "<p>A plan that fits a short visit is to see two or three "
+                "communities on your own in the first days, then take your parent "
+                "to the one or two you liked best, ideally at a meal. That spares "
+                "your parent a string of tours, and your parent&rsquo;s own view of "
+                "the place counts most. Ask every community the same questions, "
+                "so you can compare the answers at home.</p>",
+            ]),
+            ("Book the doctor&rsquo;s assessment before you leave", [
+                "<p>Illinois law requires a comprehensive assessment before a "
+                "person is admitted to an assisted living or shared housing "
+                "establishment. Section 15 of the Assisted Living and Shared "
+                "Housing Act says it covers the person&rsquo;s physical, cognitive "
+                "and psychosocial condition and is completed by a physician, a "
+                "physician assistant or an advanced practice registered nurse. "
+                "The establishment and the resident, with the resident&rsquo;s "
+                "representative if there is one, then agree a written service "
+                "plan based on it, and that plan is the basis of the contract.</p>",
+                "<p>IDPH&rsquo;s rule, 77 Ill. Adm. Code 295.4000, says this "
+                "assessment may be done no more than 120 days before admission and "
+                "must reflect the resident&rsquo;s condition at the time of "
+                "admission. So an assessment done during your week can still "
+                "count if the move happens within 120 days of it (not four "
+                "calendar months, which can run a day or two longer), and it is "
+                "one step you can start while you are here. The same rule says "
+                "the assessment must record whether your parent has a "
+                "tuberculosis infection, so ask the doctor to include that, as a "
+                "test result can take days, and it makes getting the assessment "
+                "done the job of the resident or the resident&rsquo;s "
+                "representative. Section 15 says the resident and the "
+                "representative can ask for a copy of the most recent assessment "
+                "and of the service plan. Ask each community which form its "
+                "assessment uses. <a "
+                "href=\"/guides/how-long-to-move-into-assisted-living-illinois/\">"
+                "How long it takes to move a parent into assisted living</a> "
+                "lists the other steps that set the pace.</p>",
+            ]),
+            ("Take the papers home: the contract and the fees", [
+                "<p>Section 90 of the Act lists what an Illinois assisted living "
+                "contract must contain. It includes the base rate and the services "
+                "it covers, the extra services available and their fees, how the "
+                "contract can be changed or ended, the community&rsquo;s own "
+                "complaint process and notice that the Senior HelpLine takes "
+                "complaints, the admission and move-out criteria, and whether "
+                "there is a community fee, how much it is and whether it can be "
+                "refunded. The section does not say when you must be given the "
+                "contract, so ask each community you are considering for a copy "
+                "of its contract and fee schedule to read after you leave. "
+                "IDPH&rsquo;s contract rule, 77 Ill. Adm. Code 295.2030, adds that "
+                "the contract must state the community&rsquo;s duty to give at "
+                "least 30 days&rsquo; written notice before a fee or charge "
+                "changes, except for a resident whose service needs change as "
+                "documented in the service plan. <a "
+                "href=\"/guides/assisted-living-quote-checklist-illinois/\">The "
+                "quote checklist</a> helps you compare them line by line.</p>",
+            ]),
+            ("What Medicare pays, and what it does not", [
+                "<p>Medicare.gov says: &ldquo;Medicare doesn&rsquo;t pay for "
+                "long-term care&rdquo;, and lists an assisted living facility "
+                "among the places where non-medical long-term care is given. It "
+                "adds: &ldquo;Although you&rsquo;re not eligible for long-term care "
+                "under Medicare, you may be eligible for it through Medicaid (if "
+                "you meet eligibility requirements in your state), or you can "
+                "choose to buy private long-term care insurance.&rdquo; In "
+                "Illinois that Medicaid route does not reach the assisted living "
+                "establishments this page is about: Section 90 of the Act requires "
+                "each contract to state that medical assistance under the Illinois "
+                "Public Aid Code &ldquo;is not available for payment for services "
+                "provided in an establishment&rdquo;, except in establishments "
+                "taking part in the Department on Aging&rsquo;s Comprehensive Care "
+                "in Residential Settings Demonstration Project. <a "
+                "href=\"/guides/illinois-supportive-living-program/\">The "
+                "Supportive Living guide</a> explains the separate Illinois "
+                "program that Medicaid can pay for, and <a "
+                "href=\"/guides/assisted-living-cost-illinois/\">the cost "
+                "guide</a> what families pay.</p>",
+            ]),
+            ("Before you fly back: who helps once you have left", [
+                "<p>Settle who can act for your parent if your parent wants "
+                "that: <a "
+                "href=\"/guides/illinois-advance-directive-power-of-attorney/\">the "
+                "power of attorney for health care</a> and <a "
+                "href=\"/guides/illinois-power-of-attorney-for-property/\">the "
+                "power of attorney for property</a> are easier to sign while you "
+                "are in the same room.</p>",
+                "<p>The Illinois Department on Aging&rsquo;s Senior HelpLine "
+                "connects families with local care coordination services. Its "
+                "page says: &ldquo;If you need assistance, call our Senior "
+                "HelpLine at 1-800-252-8966, Monday through Friday, from 8:30 a.m. "
+                "to 5:00 p.m.&rdquo; It does not answer on weekends, and the page "
+                "does not say whether it answers on state holidays (25 December "
+                "2026 and 1 January 2027 are Fridays), so call it on another "
+                "weekday while you are still in town. Once you are home, the same "
+                "page also lists an email address, aging.ilsenior@illinois.gov, "
+                "and a Springfield number, 217-524-6911.</p>",
+                "<p>If you want your parent to try a community before deciding, "
+                "or need cover while you are away, <a "
+                "href=\"/guides/evanston-respite-care/\">respite care in "
+                "Evanston</a> explains short stays.</p>",
+            ]),
+            ("Questions to ask on every tour", [
+                "<ul>"
+                "<li>Is the establishment licensed by IDPH as assisted living, "
+                "shared housing or memory care, and may we see the license?</li>"
+                "<li>Which assessment form do you use, and how recent must it "
+                "be?</li>"
+                "<li>What does the base rate cover, and what costs extra? May we "
+                "take the contract and fee schedule home?</li>"
+                "<li>Is there a community fee, how much is it, and is it "
+                "refundable?</li>"
+                "<li>What change in our parent&rsquo;s needs would mean you could "
+                "no longer meet them, and how much notice would you give?</li>"
+                "<li>Whom do we call with a question once we are back home, and "
+                "how do you keep a family that lives away informed?</li>"
+                "</ul>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you are not yet sure which level of care your parent needs, "
+                "the <a href=\"/\">free six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -20743,9 +20918,11 @@ RELATED = {
         "home-modifications-stair-lift-ramp-illinois",
         "parent-move-in-with-you-or-assisted-living-illinois"],
     "moving-parent-to-illinois-from-another-state": [
-        "illinois-medicaid-long-term-care",
+        "tour-assisted-living-holiday-week-evanston",
         "illinois-nursing-home-preadmission-screening",
         "illinois-senior-health-insurance-program"],
+    # (13 Dec 2026, ESCG worker: the holiday-week touring guide above replaces
+    # illinois-medicaid-long-term-care, which keeps six inbound links.)
     "medicare-guide-model-dementia-care": [
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-memory-care-assisted-living",
@@ -20943,10 +21120,13 @@ RELATED = {
         "illinois-supportive-living-program"],
     # Family meeting, ported 2026-12-11 (ESCG worker ACQ-842): named from the
     # holiday-visit and parent-refuses-to-move guides.
+    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
+    # illinois-parent-refuses-to-move-guardianship here (it keeps at least
+    # two other inbound links, the check's minimum).
     "family-meeting-parent-care-siblings-illinois": [
         "call-medicare-for-parent-authorization",
         "illinois-advance-directive-power-of-attorney",
-        "illinois-parent-refuses-to-move-guardianship"],
+        "tour-assisted-living-holiday-week-evanston"],
     # Closing guide, 11 Dec 2026 (ESCG worker ACQ-851): named from the
     # involuntary move-out and inspection-records guides.
     "parent-nursing-home-assisted-living-closing-illinois": [
@@ -21023,6 +21203,12 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "illinois-assisted-living-involuntary-move-out",
         "parent-with-dementia-wandering-missing-illinois"],
+    # Holiday-week touring guide, 13 Dec 2026 (ESCG worker): named from the
+    # holiday-visit guide and the licensed-list guide.
+    "tour-assisted-living-holiday-week-evanston": [
+        "noticed-changes-in-parent-holiday-visit",
+        "licensed-assisted-living-evanston-idph-list",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -21880,6 +22066,11 @@ CARDS = {
         "Dementia and aggression: must my parent leave?",
         "What Illinois law says when a parent with dementia becomes aggressive "
         "in assisted living or memory care, and what the community must try first."),
+    "tour-assisted-living-holiday-week-evanston": (
+        "Checking a community",
+        "Home for a week: touring assisted living",
+        "What to check before you arrive, the assessment Illinois requires, "
+        "the papers to take home, and who helps after you leave."),
 }
 
 
