@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-13T14:08Z",
-  "last_run_utc": "2026-12-13T14:08Z",
+  "updated_utc": "2026-12-13T15:38Z",
+  "last_run_utc": "2026-12-13T15:38Z",
   "facebook": {
     "access": {
       "value": "yes",
       "utc": "2026-12-02T03:36Z"
     },
-    "last_access_ok_utc": "2026-12-12T22:03Z",
-    "last_checks_utc": "2026-12-12T22:03Z",
+    "last_access_ok_utc": "2026-12-13T15:38Z",
+    "last_checks_utc": "2026-12-13T15:38Z",
     "unreachable_reported_utc": null,
     "blocker": null
   },
@@ -181,9 +181,9 @@
       "status": "pending admin approval",
       "utc": "2026-12-02T15:14Z",
       "template": "B (costs; first line 'Evanston and Skokie families')",
-      "checked_utc": "2026-12-12T22:03Z",
+      "checked_utc": "2026-12-13T15:37Z",
       "note": "CORRECTION 6 Dec 2026: recorded as live on 2 Dec, but the group's pending list still shows it on 6 Dec 15:35Z (two posts are published there: 17 Nov and 25 Nov). It has never been visible to members, so it has no reactions or comments to read. Leave it; never resubmit.",
-      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z"
+      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 15:37Z: still pending with the group's admins (Pending 1); left as it is: a post of his is never withdrawn or resubmitted."
     },
     {
       "tag": "fb-nsh-1203",
@@ -256,6 +256,19 @@
       "note": "rules re-read today (rule 3 invites promoting a business); each figure re-read on the live page; the group's admins approve posts (3 Dec: about seven hours)",
       "visible_utc": "approved by the admins between 15:55Z and 22:15Z on 11 Dec (seen in Published at 22:15Z)",
       "read_due_utc": "2026-12-13T22:15Z"
+    },
+    {
+      "tag": "hol-lf-1213",
+      "venue": "group:1032686255213309",
+      "status": "live",
+      "submitted_utc": "2026-12-13T15:36Z",
+      "visible_utc": "2026-12-13T15:36Z",
+      "template": "holiday visit: changes seen all at once (PJ15, form A for PJ11); the two Medicare.gov sentences and the Senior HelpLine; the default line with #affiliated (a tag the group's own rule names); link last with its tag; the guide's own link card",
+      "project": "PJ15",
+      "members_on_post_day": 1600,
+      "read_at": "tagged visitors and tour-path steps at +48 h and +7 days (not reactions)",
+      "read_due_utc": "2026-12-15T15:36Z",
+      "note": "published at once, no admin review; the group's ten rules were read again first, word for word: the disclosure rule asks for a relationship with the business that is referred to be disclosed, and the business referred to here is the guide, so the post says who runs it and carries #affiliated; the employer is not named (the linked page has no tour request and names no community; the owner's rule of 7 Dec for general texts). Each fact was read again today on Medicare.gov's yearly Wellness visit page and the Senior HelpLine page; the landing page answered 200. Published 3 in this group afterwards, nothing pending."
     }
   ],
   "venues": [
@@ -389,12 +402,12 @@
       "member": true,
       "joined_utc": "2026-11-18T16:40Z",
       "eligible": true,
-      "rules": "read again 6 Dec 2026: licensed businesses only for offers of services; employment and business relationships disclosed (#affiliated, #employed, #sponsored); advertising at most 2-3 times a week; no bumping; no content from competitors of the group's publisher; admins may remove at their discretion",
-      "notes": "public, 1,532 members on 6 Dec 2026 (+55 in the last week), 171 posts in the last month; joined with no questions",
+      "rules": "read again 13 Dec 2026 (ten rules, unchanged): licensed businesses only for offers of services; a relationship with a business that is referred to must be disclosed (#affiliated, #employed, #sponsored); one recommendation comment per person per post; advertising at most 2-3 times a week; no bumping; no content from competitors of the group's publisher; admins may remove at their discretion",
+      "notes": "public, 1.6K members on 13 Dec 2026, 215 posts in the last month; joined with no questions",
       "min_gap_days": 7,
-      "next_ok_utc": "2026-12-13T15:28Z",
-      "checked_utc": "2026-12-06T15:41Z",
-      "last_post_utc": "2026-12-06T15:28Z"
+      "next_ok_utc": "2026-12-20T15:36Z",
+      "checked_utc": "2026-12-13T15:38Z",
+      "last_post_utc": "2026-12-13T15:36Z"
     },
     {
       "id": "group:glenviewil",
@@ -689,7 +702,6 @@
     ]
   },
   "log": [
-    "2026-12-09T09:54Z supervising session: the test record of 9 Dec was deleted from the store on the owner's word; nothing of the test is left there.",
     "2026-12-09T09:54Z supervising session, DAILY CHECK: package pull request 245 merged 09:46Z (main c38fd313; the merged tree 5a8113eb equals the tested tree; all 17 suites pass, test.js 811 checks; every quotation on the five pages with changed passages matched against my own fetch of the cited pages): the worker's pull requests 235, 236, 238, 242, 243 and 246, no new pages (Medicare 2027 figures read on Medicare.gov, accuracy corrections, a shoes-and-feet paragraph in the falls guide, palliative care additions, the Progress Center number on the page and the printable, US spelling with a spelling check; 76 built files differ, most by spelling alone). Live after the 12:27Z publish run; the live check belongs to the 15:10Z day block. Pull requests 237, 239 and 241 stay open (superseded by 240). TEST RECORD: the owner signed in to Netlify, so the one marked test record of 9 Dec (reference e8a32a23) was deleted from the store at about 09:52Z on his word of 8 Dec, and the store was read again after a reload: it is gone. Four older test records remain there (references 578f2a19 of 18 Oct, d68c7e39 and d1b5e790 of 22 Oct, 25e41e31 of 5 Nov; each matched to its notification by reference and stored time; none is a visitor and none counts as a tour request). They were listed to the owner and are deleted only on his word. Worker: 26 sessions and 2.2 hours of work in the last 24 hours, most sessions closed with no worthwhile work; ACQ-761, 776, 777 and 780 done. The usage meter can no longer be read from his Chrome (the browser tool now refuses the Claude settings pages); not retried. Counts: 121 partner emails sent, 8 contact forms and 1 listing, 11 replies from a person, 0 tour requests.",
     "2026-12-09T15:54Z supervising session, DAY BLOCK: (1) package 245 checked live at 15:13Z: all 76 changed built files equal the main build c38fd313 (72 pages differ only in the host's form of the privacy link), the two-footer rule holds on every one of them, sitemap 86. (2) Facebook 15:25Z: the Wilmette question post at +48 h and the Winnetka one at +24 h both have 0 reactions and 0 comments; no post today. (3) Partner emails: 49 first contacts sent 15:30 to 15:52Z from Gmail's own window, each after the guard and a checksum of recipient, subject and body, 49 copies in Sent: 8 elected offices first (two Evanston ward offices, six State legislators' district offices), 8 verify-our-line emails (three to the State's domain), 6 in the verify frame for a new listing, 3 resource-page offices, 4 other own texts, and 20 of batch 1 in its linked versions A, B and C. Before the round: disclosure check 50 of 50; every address read today on the organisation's own page; no earlier email to any of them in Sent (five queries, each control returned); the nine verify quotes are on the live pages; every landing page answers. Held back: 14 texts the similarity guard flagged over the day's 65 together (one elected office, 13 of batch 1), one verify email whose quoted line changed with package 245, one whose own page could not be read today, one whose address has no mail records, and one waiting for the three-a-day limit on the State's domain; a rewrite task is with the worker. Six texts were corrected before sending (a doubled word; US usage such as 'in the hospital' and 'counselor'). 1 bounce (the domain of an address printed on a home nursing agency's own page has no mail service), 3 automatic acknowledgments. The City's service desk logged the 7 Dec question about the General Assistance Office as a service request for the department: no answer yet. Counts: 170 partner emails sent in all, 11 replies from a person, 10 automatic replies, 2 bounces, 0 tour requests.",
     "2026-12-09T22:24Z supervising session, EVENING BLOCK: eight replies from a person since the afternoon (19 in all). Verify emails: two State programs and the City's department confirm their lines (two offer an email address for the page). New-listing emails: a park district says yes to its line; a library and a township say no because their services are for their own residents only (both closed for good, nothing listed). A State representative's district office will keep the who-to-call sheet. The 2-1-1 referral directory built a record of the guide: reviewed field by field through its own link, legal status corrected from nonprofit to none (an independent project, free, no revenue), a note added that the guide gives written information only, then verified; it goes live after the directory's staff look at it. Six answers sent 22:09 to 22:13Z from Gmail's own window, each in its thread after a checksum and a recipient check. One task for the worker (the park district's line, the two email addresses, the lesson on residents-only services). Facebook: identity ok; the Winnetka question post at +31 h still has 0 reactions and 0 comments; the Everything Evanston post and the Edgewater review are still pending (not touched); the day's one lead scan read 493 posts in 11 groups: 0 leads; no new answer under the Lake Forest post. Counts: 170 partner emails sent, 19 replies from a person, 10 automatic replies, 2 bounces, 0 tour requests.",
@@ -728,7 +740,8 @@
     "2026-12-13T09:46Z supervising session DAILY CHECK (Sun 13 Dec): the worker ran 8.2 hours in 17 sessions from 01:12Z after helper v4.11.1 (the 23:57Z stop was a fault, fixed); the payment tool's three stages are done, review pull request 283 is with the supervising session and excluded from every package; stock 265 ready, the next five sending days at 50; eleven guides in one night: new guides held to three a day; citation live; no mail from a person in 12 hours; no usage limit",
     "2026-12-13T10:01Z supervising session: independent review of the payment tool, round 1 (pull request 283): suites, gate and a thirteen-family browser walk pass and the official pages re-read agree; ten must-fix findings on how the plan reads (names, length, the calls, Supportive Living's line) in ops/reviews/pay-plan-supervisor-1.md, task ACQ-971",
     "2026-12-13T12:54Z supervising session: review of the payment tool, round 2 (pull request 283 at 3aef8d1): round 1 accepted (the plan opens at under half its former length; suites, gate and a thirteen-family walk pass); seven small findings, the printed plan first, in ops/reviews/pay-plan-supervisor-2.md, task ACQ-980",
-    "2026-12-13T14:08Z supervising session: the worker was idle from 12:23Z to its own wake at 14:35Z: the 12:17Z session met a refused close (the lab was open), left its lock to expire and reported to the controller with a wake of its own, so it ended without a close. Standing rule added (a session ends only through close); task ACQ-980 (payment tool, round 2) has been ready since 12:54Z and is first in line"
+    "2026-12-13T14:08Z supervising session: the worker was idle from 12:23Z to its own wake at 14:35Z: the 12:17Z session met a refused close (the lab was open), left its lock to expire and reported to the controller with a wake of its own, so it ended without a close. Standing rule added (a session ends only through close); task ACQ-980 (payment tool, round 2) has been ready since 12:54Z and is first in line",
+    "2026-12-13T15:38Z supervising session: day block. Package #295 merged 15:21Z after my own checks on its exact tree (19 suites, the browser gate, every quotation of the 11 new and 5 corrected guides matched by my own fetch) and LIVE 15:31Z (main da965db; 109 files equal the build, sitemap 105). Post hol-lf-1213 live in the Lake Forest group 15:36Z. fb-evsk-1202 still pending. Payment tool: round 2 checked on the tree merged with the new main."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -925,7 +938,7 @@
     "last_scan_utc": "2026-12-08T01:46Z"
   },
   "due": {
-    "post_next": "2026-12-13T15:30Z: hol-lf-1213 in the Lake Forest group (Sat 12 Dec: no group is open). Then Mon 14 Dec after 15:05Z fb-wil-1208, Tue 15 Dec after 15:25Z fb-wnk-1213, as in ops/operator/NEXT.md. One post a day where a group is open (cap 7 in 7 days, one per group in 7 days); each post is read by tagged visitors and tour-path steps at +48 h, not by reactions. fb-nsh-1210 went to the North Shore group's admins on 11 Dec 15:55Z: look for its approval at the evening block and note visible_utc.",
+    "post_next": "2026-12-14 after 15:05Z: fb-wil-1208 in the Wilmette group, then Tue 15 Dec after 15:25Z fb-wnk-1213, as in ops/operator/NEXT.md. hol-lf-1213 went live in the Lake Forest group on 13 Dec 15:36Z (read its tagged visitors at +48 h: 15 Dec 15:36Z). One post a day where a group is open (cap 7 in 7 days, one per group in 7 days). fb-evsk-1202 is still pending in the Evanston/Skokie group (13 Dec): nothing else is submitted there until it clears.",
     "fb_checks": "none running: the Winnetka post ended at +48 h with nothing (10 Dec 15:46Z); the Wilmette post ended with nothing on 9 Dec",
     "lead_scan": "weekly from Mon 14 Dec 2026: a keyword search inside each group (assisted living, memory care, senior living), newest first; the daily scan of the feeds is ended",
     "metrics": "2026-11-19T00:05Z",
@@ -6034,6 +6047,16 @@
       "utc": "2026-12-12T15:41Z",
       "venue": "group:thenorthbrookneighbors",
       "kind": "joined a public North Shore group under his rule of 16-17 Nov; its participation questions were not answered",
+      "by": "supervising session"
+    },
+    {
+      "id": "F-1213-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-12-13T15:36Z",
+      "venue": "group:1032686255213309",
+      "tag": "hol-lf-1213",
+      "kind": "group post with a link: the holiday-visit guide (live at once)",
       "by": "supervising session"
     }
   ],
