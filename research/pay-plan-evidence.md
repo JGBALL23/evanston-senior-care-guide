@@ -111,3 +111,14 @@ Removed as unsourced: the fit rules for adult day and help at home (nights alone
 shared room costs less". The brief wanted them from levels-of-senior-care-explained; the next round may add them only
 with that guide's own sentences.
 Recommended additions R1 to R16 in the packet are not applied in this round; they go to stage 2's task.
+
+## Reader round 2 (13 Dec 2026)
+
+The verify reader (agent in cse_014eaiSbLZMYG1dJtje7PdiL) checked 24731d8: 33 changed sentences, all but six held;
+reopened on six points, all fixed together in the next commit: the Illinois Veterans' Homes FAQ sentence now follows
+the FAQ ("A widow, widower, or spouse of an honorably discharged veteran who was a resident of the State of Illinois
+for a continuous period of one (1) year immediately before applying who has no adequate means of support and unable to
+earn a living is entitled to admission to the Illinois Veterans' Homes at Anna and Quincy, based on availability.");
+the set-aside line names widowers; the tax row names a husband or wife who pays (IRS Pub 502, section Spouse); the
+money-management row drops "free" (no source states the cost) and says "substantiated"; the Benefit Access row gives the
+State's disability rule ("at least 16 and totally and permanently disabled", live guide illinois-benefit-access-program).
