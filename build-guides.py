@@ -7493,7 +7493,7 @@ GUIDES = [
         "bridge": ("Knowing the notice and appeal process is a different question "
                "from knowing whether your parent actually needs a higher level of "
                "care than this community can give."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-13",
         "listed": "2026-11-23",
         "title": "Can an Illinois Assisted Living Make Your Parent Move Out?",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
@@ -7521,7 +7521,7 @@ GUIDES = [
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
-        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact",
+        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman",
                         "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
@@ -7655,6 +7655,21 @@ GUIDES = [
                 "<strong>Senior HelpLine at 1-800-252-8966 (711 TRS)</strong>, "
                 "and the Department lists involuntary transfers or discharges "
                 "among the reasons to contact an ombudsman.</p>",
+                "<p>In Evanston, the City runs a long-term care ombudsman office. "
+                "Its page, read on 13 December 2026, says: &ldquo;For more "
+                "information, please call the Ombudsman Hotline at 847-448-8696 or "
+                "email ombudsman@cityofevanston.org.&rdquo; The same page notes: "
+                "&ldquo;The Illinois Department on Aging defines a resident as a "
+                "person 60 or older who is either a current resident, a prospective "
+                "resident, or a former resident of a long-term care facility.&rdquo; "
+                "Its referral to other offices is written for a nursing home outside "
+                "Evanston, and the page does not say whether it treats an assisted "
+                "living establishment as a long-term care facility, so ask when you "
+                "call; the Senior HelpLine above reaches the State&rsquo;s program "
+                "either way. "
+                '<a href="/guides/evanston-who-to-call/">Who to call in '
+                "Evanston</a> lists the City&rsquo;s other offices for older "
+                "adults.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page covers assisted living and shared housing "
