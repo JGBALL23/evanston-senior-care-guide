@@ -1300,6 +1300,10 @@ SRC = {
                         'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-170.html'),
     "ilcs_ptc_15_172": ('Property Tax Code, 35 ILCS 200/15-172 \u2014 Low-Income Senior Citizens Assessment Freeze Homestead Exemption (current text)',
                         'https://ftp.ilga.gov/ILCS/Ch%200035/Act%200200/003502000K15-172.html'),
+    # 13 Dec 2026 (ESCG worker, lab sprint assets): the dementia behaviour
+    # guide. Medicare.gov inpatient mental health care read 13 December 2026.
+    "mh_inpatient": ('Medicare.gov \u2014 Mental health care (inpatient)',
+                     'https://www.medicare.gov/coverage/mental-health-care-inpatient'),
 }
 
 
@@ -19888,6 +19892,227 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "dementia-behavior-assisted-living-illinois",
+        "bridge": ("Whether a parent with dementia can stay depends on what the "
+                   "community has tried, not only on what happened."),
+        "reviewed": "2026-12-13",
+        "title": "Dementia and Aggression: Must My Parent Leave Assisted Living?",
+        "h1": "My parent with dementia has become aggressive: can an Illinois assisted living or memory care make them leave?",
+        "desc": ("What Illinois law says when a parent with dementia becomes "
+                 "aggressive in assisted living or memory care: what must be tried "
+                 "first, notice, and the hospital."),
+        "intent": "dementia aggressive asked to leave assisted living memory care Illinois",
+        "answer": ("Sometimes, but not at once and not without steps. For a dementia "
+                   "program, the Illinois Assisted Living and Shared Housing Act bars "
+                   "keeping a person who &ldquo;is dangerous to self or others and the "
+                   "establishment would be unable to eliminate the danger through the "
+                   "use of appropriate treatment&rdquo;. Before an involuntary move-out "
+                   "the community must give 30 days&rsquo; written notice with a right "
+                   "to appeal, and it must try to resolve the problem and document that "
+                   "effort, before or during the notice period but before the move. An "
+                   "appeal stops the move until the state decides. In an "
+                   "&ldquo;emergency situation&rdquo;, which the Act defines as "
+                   "&ldquo;imminent danger of death or serious physical harm to a "
+                   "resident of an establishment&rdquo;, the Act lets the 30-day period "
+                   "and the duty to try to resolve the problem be waived. It does not "
+                   "say the written notice or the right to appeal may be waived. After "
+                   "a hospital stay the Act limits when a community may refuse to take "
+                   "a resident back."),
+        "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
+                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, including the Alzheimer and dementia programs "
+                "(memory care) the Act regulates in Section 150. Nursing homes are "
+                "licensed under a different Illinois law with its own rules, which "
+                "this page does not cover. It is not medical or legal advice: a "
+                "change in your parent&rsquo;s behavior is a question for your "
+                "parent&rsquo;s doctor, and a notice to move out can be taken to "
+                "the people named below.</p>",
+            ]),
+            ("What the law says about a dementia program and danger", [
+                "<p>Section 150 of the Act is headed &ldquo;Alzheimer and dementia "
+                "programs&rdquo;. Subsection (d) says: &ldquo;No person shall be "
+                "accepted for residency or remain in residence if the person is "
+                "dangerous to self or others and the establishment would be unable "
+                "to eliminate the danger through the use of appropriate "
+                "treatment&rdquo; (the Act&rsquo;s sentence ends with a word for kinds "
+                "of treatment). So, for a dementia program, the test in the law "
+                "is not only whether your parent was aggressive, but whether the "
+                "program could remove the danger with appropriate treatment.</p>",
+                "<p>Subsection (c) adds a second test for these programs: no person "
+                "shall be accepted or remain &ldquo;if the person&rsquo;s mental or "
+                "physical condition has so deteriorated to render residency in such "
+                "a program to be detrimental to the health, welfare or safety of the "
+                "person or of other residents of the establishment.&rdquo;</p>",
+                "<p>For any assisted living, dementia program or not, Section 75 "
+                "says a person shall not be accepted if &ldquo;the person poses a "
+                "serious threat to himself or herself or to others&rdquo;, and "
+                "subsection (d) says a resident with a condition on that list "
+                "&ldquo;shall have his or her residency terminated&rdquo;. Section "
+                "75 also bars people with a &ldquo;severe mental illness&rdquo;, "
+                "but says that term &ldquo;does not mean Alzheimer&rsquo;s disease "
+                "and other forms of dementia based on organic or physical "
+                "disorders&rdquo;. Dementia alone is therefore not a reason under "
+                "that item.</p>",
+                "<p>Section 75(e) also says: &ldquo;The establishment shall notify "
+                "the resident and the resident&rsquo;s representative, if any, when "
+                "there is a significant change in the resident&rsquo;s condition that "
+                "affects the establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs. The requirements of subsection (c) of Section 80 shall then "
+                "apply.&rdquo; That is the duty to try to resolve the problem, "
+                "described below.</p>",
+                "<p>If your parent is terminally ill, Section 75(f) says that Section "
+                "75(d), the move-out rule above, &ldquo;shall not apply to terminally ill residents who receive or "
+                "would qualify for hospice care&rdquo; when that care is coordinated "
+                "by a licensed hospice program or other licensed health care "
+                "professional employed by a licensed home health agency &ldquo;and the "
+                "establishment and all parties agree to the continued "
+                "residency.&rdquo; It applies only with that agreement, and it does not "
+                "mention the dementia-program tests in Section 150(c) and (d). <a "
+                "href=\"/guides/hospice-in-assisted-living-illinois/\">The hospice in "
+                "assisted living guide</a> explains it.</p>",
+            ]),
+            ("The assessment when your parent changes", [
+                "<p>For dementia programs, Section 150(c) requires an assessment "
+                "with a validated dementia-specific standard before a person moves "
+                "in, every year, and &ldquo;at such time that a change in the "
+                "resident&rsquo;s condition is identified by a family member, staff "
+                "of the establishment, or the resident&rsquo;s physician, physician "
+                "assistant, or advanced practice registered nurse.&rdquo; It also "
+                "says: &ldquo;Assessments completed annually or due to a change in "
+                "the resident&rsquo;s condition must be signed by a "
+                "physician.&rdquo;</p>",
+                "<p>So a family member can be the one who identifies the change. "
+                "If your parent&rsquo;s behavior has changed, ask the program in "
+                "writing when the new assessment will be done, who will sign it, "
+                "and what it changes in your parent&rsquo;s care.</p>",
+            ]),
+            ("What the community must do before a move-out", [
+                "<p>Section 80 lists the only reasons residency may be ended "
+                "against a resident&rsquo;s wishes, starting with &ldquo;as provided "
+                "in Section 75 of this Act&rdquo;. Before it ends, subsection (c) "
+                "says: &ldquo;The establishment shall attempt to resolve with the "
+                "resident or the resident&rsquo;s representative, if any, "
+                "circumstances that if not remedied have the potential of resulting "
+                "in an involuntary termination of residency and shall document those "
+                "efforts in the resident&rsquo;s file.&rdquo; It adds: &ldquo;This "
+                "action may occur prior to or during the 30-day notice period, but "
+                "must occur prior to the termination of the residency.&rdquo; Ask to "
+                "see what was tried and what was written down.</p>",
+                "<p>Subsection (b) requires &ldquo;A 30-day written notice of "
+                "residency termination&rdquo; to the resident, the resident&rsquo;s "
+                "representative, or both, the Illinois Department of Public Health "
+                "and the long term care ombudsman, with the reason, the date of the "
+                "proposed move and the right to appeal. Subsection (d) says: "
+                "&ldquo;A request for a hearing shall stay an involuntary termination "
+                "of residency until a decision has been rendered by the "
+                "Department&rdquo;, and adds: &ldquo;During this time period, the "
+                "establishment may not terminate or reduce any service without the "
+                "consent of the resident or the resident&rsquo;s representative, if "
+                "any, for the purpose of making it more difficult or impossible for "
+                "the resident to remain in the establishment.&rdquo; <a "
+                "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
+                "move-out guide</a> explains the notice and the appeal step by "
+                "step.</p>",
+                "<p>The exception is an emergency. Section 10 defines an "
+                "&ldquo;Emergency situation&rdquo; as &ldquo;imminent danger of death "
+                "or serious physical harm to a resident of an establishment.&rdquo; "
+                "In such a situation the Act says &ldquo;the 30-day provision of the "
+                "written notice may be waived&rdquo;, and so may the duty to try to "
+                "resolve the problem first; it does not waive the written notice "
+                "itself or the right to appeal.</p>",
+            ]),
+            ("If your parent went to the hospital and the community will not take them back", [
+                "<p>Section 80(g) says a community &ldquo;may not initiate a "
+                "termination of residency due to an emergency situation if the "
+                "establishment is able to safely care for the resident&rdquo; and "
+                "one of two things is true. The first: &ldquo;the resident has been "
+                "hospitalized and the resident&rsquo;s physician, the "
+                "establishment&rsquo;s manager, and the establishment&rsquo;s director "
+                "of nursing state that returning to the establishment would not "
+                "create an imminent danger of death or serious physical harm to the "
+                "resident&rdquo;. The second: &ldquo;the emergency can be negated by "
+                "changes in activities, health care, personal care, or available "
+                "rooming accommodations, consistent with the license and services of "
+                "the establishment.&rdquo;</p>",
+                "<p>If you request a hearing because the community will not readmit "
+                "your parent after a hospital stay and the Department finds the "
+                "termination does not meet the Act, Section 80(h) says it "
+                "&ldquo;shall order the immediate readmission of the resident to the "
+                "establishment unless a condition which would have allowed transfer "
+                "or discharge develops within that time frame.&rdquo;</p>",
+                "<p>While your parent is in the hospital, ask the hospital&rsquo;s "
+                "discharge planner to speak with the community before discharge, "
+                "and ask the community for its decision in writing.</p>",
+            ]),
+            ("If a stay in a psychiatric unit is suggested", [
+                "<p>Doctors sometimes suggest a short hospital stay to look at "
+                "behavior and medicines together. Medicare.gov says: &ldquo;Medicare "
+                "Part A (Hospital Insurance) covers mental health care services you "
+                "get when you&rsquo;re admitted as a hospital inpatient.&rdquo; It "
+                "says you can get these services in a general hospital or a "
+                "psychiatric hospital, and: &ldquo;If you&rsquo;re in a psychiatric "
+                "hospital (instead of a general hospital), Part A only pays for up "
+                "to 190 days of inpatient psychiatric hospital services during your "
+                "lifetime.&rdquo; If your parent has Original Medicare, the page says "
+                "that for each benefit period in 2026: &ldquo;Days 1&ndash;60: After "
+                "you pay the $1,736 deductible ($1,776 in 2027), you pay $0 each "
+                "day.&rdquo; Those are Original Medicare&rsquo;s 2026 and 2027 figures. "
+                "Under Original Medicare, it adds: &ldquo;You also pay 20% of the "
+                "Medicare-approved amount for "
+                "mental health services you get from providers while you&rsquo;re a "
+                "hospital inpatient.&rdquo; If your parent is in a Medicare Advantage plan, "
+                "ask the plan what it pays and which hospitals it uses.</p>",
+            ]),
+            ("Who can help, free", [
+                "<p>The Illinois Long-Term Care Ombudsman Program is one of the "
+                "offices the Act says must receive a move-out notice. The Illinois "
+                "Department on Aging says: &ldquo;Ombudsmen work to resolve problems "
+                "of individual residents&rdquo;. Its page says you can reach an "
+                "ombudsman by calling the Department&rsquo;s Senior HelpLine, "
+                "1-800-252-8966, by email, or through the regional Long-Term Care "
+                "Ombudsman Program for your area. <a "
+                "href=\"/guides/illinois-care-facility-complaint/\">The complaint "
+                "guide</a> explains how to file a complaint about a licensed care "
+                "facility with the state.</p>",
+            ]),
+            ("Questions to ask a memory care program before you choose it", [
+                "<ul>"
+                "<li>What behaviors have led you to ask a resident to leave, and "
+                "what do you try first?</li>"
+                "<li>What treatment and approaches do you use when a resident "
+                "becomes upset or aggressive, and who decides on them?</li>"
+                "<li>Who does the dementia assessment when a resident changes, and "
+                "which physician signs it?</li>"
+                "<li>How many staff are on duty in the program at night?</li>"
+                "<li>If our parent goes to the hospital, how do you decide whether "
+                "our parent can come back, and will you tell us in writing?</li>"
+                "<li>Can we see the disclosure you must give under the "
+                "Alzheimer&rsquo;s Disease and Related Dementias Special Care "
+                "Disclosure Act?</li>"
+                "</ul>",
+                "<p>Ask every program the same questions, so the answers can be "
+                "compared side by side. <a "
+                "href=\"/guides/illinois-memory-care-assisted-living/\">The memory "
+                "care guide</a> explains the training and disclosure Illinois "
+                "requires.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/levels-of-senior-care-explained/\">The levels "
+                "of senior care explained</a> sets out where assisted living ends "
+                "and nursing care begins, and <a "
+                "href=\"/guides/dementia-evaluation-parent-illinois/\">the dementia "
+                "evaluation guide</a> covers getting a diagnosis. If you are not yet "
+                "sure which level of care your parent needs, the <a "
+                "href=\"/\">free six-question assessment</a> on this site asks for no "
+                "name, no email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -20428,9 +20653,11 @@ RELATED = {
         "incontinence-supplies-medicare-medicaid-illinois"],
     # 11 Dec 2026 (ESCG worker ACQ-851): the closing guide replaces the quote
     # checklist here (the checklist keeps four other inbound links).
+    # 13 Dec 2026 (ESCG worker): the dementia behaviour guide replaces
+    # illinois-care-facility-complaint here (it keeps three other inbound links).
     "illinois-assisted-living-involuntary-move-out": [
         "parent-nursing-home-assisted-living-closing-illinois",
-        "illinois-care-facility-complaint",
+        "dementia-behavior-assisted-living-illinois",
         "illinois-assisted-living-rate-increase"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
@@ -20510,9 +20737,11 @@ RELATED = {
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
         "illinois-care-facility-complaint"],
+    # 13 Dec 2026 (ESCG worker): the dementia behaviour guide replaces
+    # medicare-guide-model-dementia-care here (it keeps three other inbound links).
     "dementia-evaluation-parent-illinois": [
         "illinois-memory-care-assisted-living",
-        "medicare-guide-model-dementia-care",
+        "dementia-behavior-assisted-living-illinois",
         "noticed-changes-in-parent-holiday-visit"],
     "life-insurance-pay-for-assisted-living-illinois": [
         "long-term-care-insurance-assisted-living-illinois",
@@ -20763,6 +20992,12 @@ RELATED = {
         "home-care-or-assisted-living-illinois",
         "illinois-community-care-program",
         "illinois-family-caregiver-support-program"],
+    # Dementia behaviour guide, 13 Dec 2026 (ESCG worker): named from the
+    # move-out guide and the dementia evaluation guide.
+    "dementia-behavior-assisted-living-illinois": [
+        "illinois-memory-care-assisted-living",
+        "illinois-assisted-living-involuntary-move-out",
+        "parent-with-dementia-wandering-missing-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -21615,6 +21850,11 @@ CARDS = {
         "Move a parent in, or assisted living?",
         "What Medicare and Illinois pay for when a parent lives with you, "
         "help for the caregiver, and what to settle first."),
+    "dementia-behavior-assisted-living-illinois": (
+        "Checking a community",
+        "Dementia and aggression: must my parent leave?",
+        "What Illinois law says when a parent with dementia becomes aggressive "
+        "in assisted living or memory care, and what the community must try first."),
 }
 
 
