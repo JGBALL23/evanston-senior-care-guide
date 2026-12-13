@@ -720,34 +720,34 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-932",
-   "task": "Review what-illinois-assisted-living-must-provide under the review rules (PR #287, commit f69e227)",
+   "id": "ACQ-934",
+   "task": "Verify the corrections to assisted-living-come-and-go-illinois (commit d79ccd5 on PR #286)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:what-illinois-assisted-living-must-provide",
+   "key": "verify:assisted-living-come-and-go-illinois:d79ccd5",
    "priority": 1,
-   "evidence": "build commit f69e227 on claude/al-mandatory-services-guide (PR #287)",
+   "evidence": "correction commit d79ccd5",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/what-illinois-assisted-living-must-provide.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T06:39Z"
+   "found_utc": "2026-12-13T06:44Z"
   },
   {
-   "id": "ACQ-933",
-   "task": "Apply every correction and recommended addition of ops/reviews/assisted-living-come-and-go-illinois.md to PR #286 in one commit, then one independent verify",
+   "id": "ACQ-935",
+   "task": "Apply every correction and recommended addition of ops/reviews/what-illinois-assisted-living-must-provide.md to PR #287 in one commit, then one independent verify",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:assisted-living-come-and-go-illinois:1",
+   "key": "correct:what-illinois-assisted-living-must-provide:1",
    "priority": 1,
-   "evidence": "reader packet of 13 Dec 2026: 3 corrections, 5 recommended additions",
+   "evidence": "reader packet of 13 Dec 2026: 1 correction, recommended additions",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on PR #286 with all corrections and additions, checks and quotecheck pass, verify task added",
+   "done_when": "one commit on PR #287 with all corrections and additions, checks and quotecheck pass, verify task added",
    "status": "ready",
-   "found_utc": "2026-12-13T06:39Z"
+   "found_utc": "2026-12-13T06:44Z"
   }
  ],
  "completed": [
@@ -24712,6 +24712,49 @@
    },
    "done_utc": "2026-12-13T06:39Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-933",
+   "task": "Apply every correction and recommended addition of ops/reviews/assisted-living-come-and-go-illinois.md to PR #286 in one commit, then one independent verify",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:assisted-living-come-and-go-illinois:1",
+   "priority": 1,
+   "evidence": "reader packet of 13 Dec 2026: 3 corrections, 5 recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on PR #286 with all corrections and additions, checks and quotecheck pass, verify task added",
+   "status": "done",
+   "found_utc": "2026-12-13T06:39Z",
+   "result": "Applied all three corrections (licensed scope and Supportive Living exclusion in the short answer; 295.6000 lacks the Act's item 16, added by P.A. 104-0191 from 1 Jan 2026, verified on the Public Act text; 24-hour access sentence rescoped) and all five recommended additions (Area 13 ombudsman 1-888-401-8200; Central Complaint Registry 800-252-4343; 295.2030(c) contract copy, (a)(11) complaint process, (a)(5) license status; 295.4020(d) locked entrances with a tour question) in one commit d79ccd5 on PR #286. Checks: test.js 821/821, check-guides 7454/0, paying_nav 391/391, all tools suites, direct_inquiry 29/29, simple_first 371/371; quotecheck 32/32 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #286 d79ccd5"
+   },
+   "done_utc": "2026-12-13T06:44Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-932",
+   "task": "Review what-illinois-assisted-living-must-provide under the review rules (PR #287, commit f69e227)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:what-illinois-assisted-living-must-provide",
+   "priority": 1,
+   "evidence": "build commit f69e227 on claude/al-mandatory-services-guide (PR #287)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/what-illinois-assisted-living-must-provide.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T06:39Z",
+   "result": "Independent reader (fresh agent in this session) reviewed what-illinois-assisted-living-must-provide at f69e227 (PR #287): 26 quotations FOUND, 40 claims scope-checked, 1 scope defect (295.8000(a)(5) in-room meals: a duty to meet temporary needs, only the manner is by establishment policy), 1 correction required; recommended additions: 295.2030(b)(4) 30-day notice of fee change with its exception, (b)(2) fees for days away, (a)(16) Medicaid statement, 295.9005(a)(1) lock can be disabled per service plan, bathroom rules 295.9010/9020. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-13T06:44Z"
   }
  ],
  "blocked": [],
@@ -24722,7 +24765,7 @@
   "picked": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
   "why": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929"
  },
- "last_verified_action": "ACQ-931 done 2026-12-13T06:39Z: Built the general guide what-illinois-assisted-living-must-provide (names no community) as review PR #287 against main from claude/al-mandatory-services-guide …",
+ "last_verified_action": "ACQ-932 done 2026-12-13T06:44Z: Independent reader (fresh agent in this session) reviewed what-illinois-assisted-living-must-provide at f69e227 (PR #287): 26 quotations FOUND, 40 claims scope…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25738,20 +25781,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTpyMZnoVpbmpFos6",
-   "utc": "2026-12-13T06:39Z",
+   "utc": "2026-12-13T06:44Z",
    "since_utc": "2026-12-13T06:14Z",
    "stock_ready_start": 252,
-   "productive_min": 23,
+   "productive_min": 29,
    "deliverables": [
     "guide:PR #286 (63cce82)",
     "review_packet:ops/reviews/assisted-living-come-and-go-illinois.md",
-    "guide:PR #287 (f69e227)"
+    "guide:PR #287 (f69e227)",
+    "correction:PR #286 d79ccd5",
+    "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md"
    ],
    "time_s": {
-    "tasks": 1368,
+    "tasks": 1682,
     "discovery": 156
    },
-   "mark_utc": "2026-12-13T06:39:24Z"
+   "mark_utc": "2026-12-13T06:44:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"

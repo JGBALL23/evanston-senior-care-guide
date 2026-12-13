@@ -73,3 +73,4 @@ Checker: `python3 /tmp/loop/ops/quotecheck.py --site /tmp/reader-assisted-living
 Quotations checked: 24. Claims scope-checked: 39. Scope defects: 1. Corrections required: 3.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSdTpyMZnoVpbmpFos6
+Corrections applied: claude/come-and-go-assisted-living-guide d79ccd5, 2026-12-13, cse_014eaiSdTpyMZnoVpbmpFos6 (all 3 corrections and all 5 recommended additions)
