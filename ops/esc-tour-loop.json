@@ -24275,10 +24275,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T01:50Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
-  "why": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23"
+  "utc": "2026-12-13T03:39Z",
+  "event": "Make controller: completion of cse_014eaiSbLZMYG1dJtje7PdiL",
+  "picked": "ACQ-906 done, ACQ-913 done, ACQ-907 done (PR #283), ACQ-914 waiting_on_owner (source hosts), PJ23 step (waiting to 18 Dec), stock: practices +5, financial and tax +5, employer benefits desk / library / care manager empty",
+  "why": "Worked: pay plan stages 2 and 3 done, review PR #283 for the supervising session; 10 stock emails; Skokie sheet researched, waits on a source-host decision; stopped: context-full; resume: next session, open-field lens and stock for 17 Dec"
  },
  "last_verified_action": "ACQ-907 done 2026-12-13T03:00Z: Stage 3 done; review PR #283 (claude/pay-plan 0eb952c) open against main, not merged. Twelve families walked in a real browser at 390 and 1280 px (ops/proposal…",
  "last_stop": {
@@ -25295,34 +25295,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-   "utc": "2026-12-13T03:32Z",
-   "since_utc": "2026-12-13T01:51Z",
-   "stock_ready_start": 220,
-   "productive_min": 8,
-   "deliverables": [
-    "project:PJ23 investigate",
-    "verification:ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b",
-    "pr:claude/pay-plan b9a055b",
-    "pr:#283",
-    "lab:seekers built task:ACQ-914",
-    "stock:physician, audiology or therapy practice +5 (ready 225 of 250)",
-    "stock:financial and tax +5 (ready 230 of 250)"
-   ],
-   "time_s": {
-    "projects": 1101,
-    "tasks": 2342,
-    "stock: nothing found": 1245,
-    "lab": 196,
-    "stock": 1221
-   },
-   "mark_utc": "2026-12-13T03:32:45Z",
-   "stock_ready_last": 230
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
+    "start_utc": "2026-12-13T01:51Z",
+    "end_utc": "2026-12-13T03:39Z",
+    "launch": "completion of cse_014eaiSbLZMYG1dJtje7PdiL",
+    "time_by_kind": {
+     "projects": 18,
+     "tasks": 39,
+     "stock: nothing found": 27,
+     "lab": 3,
+     "stock": 20,
+     "close": 0
+    },
+    "helper": {
+     "calls": 74,
+     "chars": 159650,
+     "status_calls": 8,
+     "status_chars": 136607,
+     "refused": 1
+    },
+    "outcome": "Worked: pay plan stages 2 and 3 done, review PR #283 for the supervising session; 10 stock emails; Skokie sheet researched, waits on a source-host decision; stopped: context-full; resume: next session, open-field lens and stock for 17 Dec",
+    "done": 6,
+    "changed": 14,
+    "tasks": "ACQ-906 done, ACQ-913 done, ACQ-907 done (PR #283), ACQ-914 waiting_on_owner (source hosts), PJ23 step (waiting to 18 Dec), stock: practices +5, financial and tax +5, employer benefits desk / library / care manager empty",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T05:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 13.2,
+    "budget_used_hours_7d": 26.2,
+    "productive_min": 8,
+    "deliverables": [
+     "project:PJ23 investigate",
+     "verification:ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b",
+     "pr:claude/pay-plan b9a055b",
+     "pr:#283",
+     "lab:seekers built task:ACQ-914",
+     "stock:physician, audiology or therapy practice +5 (ready 225 of 250)",
+     "stock:financial and tax +5 (ready 230 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Ready tasks: ACQ-906 (stage 2, three reader rounds), ACQ-907 (stage 3: family walk, reader rounds 6-8, wf5 rewrite, PR #283), ACQ-913 verify. Project step PJ23 recorded. Stock: five classes tried (employer benefits desk and library used up, pool already written to; physician/audiology/therapy +5; financial and tax +5; care manager empty). Lab: seekers sprint built ACQ-914 (Skokie who-to-call), whose build stopped on check-guides PRIMARY_HOSTS (skokie.org, nilestownshipgov.com), decision in NEXT.md section 5. Not taken: open-field lens, sweeps (asset-gaps, draft-review, live-accuracy, operator-next, publish-ready), planning for build/publish, stock for 17 Dec: all eligible for the next sessi…",
+    "resume_when": "Now: the open-field lens, the sweeps and the stock for 17 Dec are due; the package cut window opens 12:00Z; PR #283 waits for the supervising session's review",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "operator-next",
+     "publish-ready"
+    ],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 220,
+     "ready_end": 230,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-914"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 42 (first day to fill: 2026-12-17)",
+     "project discovery: lens open-field",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbLZMYG1dJtje7PdiL",
     "start_utc": "2026-12-13T01:12Z",
@@ -30501,66 +30587,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdXBdYCWesXy2ppwF2",
-    "start_utc": "2026-12-09T05:41Z",
-    "end_utc": "2026-12-09T05:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: falls-guide shoes-and-feet PR #246 reader-verified twice and added to package #245 by a second cut; PJ10 measured; stopped: no-worthwhile-work; resume: 06:43Z planner cooldown, 09:43Z demand sweep",
-    "done": 3,
-    "changed": 9,
-    "tasks": "ACQ-615 done, ACQ-784 done, ACQ-785 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T06:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.4,
-    "budget_used_hours_7d": 8.7,
-    "productive_min": 1,
-    "deliverables": [
-     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
-     "project:PJ10 investigate",
-     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
-     "pr:246"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: ACQ-615 (recheck due 06:00Z) worked to PR #246 with two reader rounds; package: second cut done (#245 head 44ae5572 holds #246); projects: PJ10 step (0 genuine .ics, 0 cal-jan landings), no other project due (next PJ11 18:00Z, PJ01/PJ04 20:35Z with the next Make Search Console read); plan: build +0 and publish +0 (no new evidence; drafts has 0 pages not on main); sweeps: draft-review +0, publish-ready +0, asset-gaps +0, live-accuracy +0 (74 NOT FOUND all on ftp.ilga.gov pages unreadable here today, HTTP 000; 8 Dec run had 0); demand, search, technical, conversion lanes cooling (search until 08:36Z, demand until 09:44Z); frontier not due (no open questions, 1 answered in 24h); b…",
-    "resume_when": "2026-12-09T06:43Z planner cooldown ends; 09:43Z demand-questions sweep; 11:00Z ACQ-728; 13:14Z monitor; a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T01:50Z",
-   "eligible_now": 10,
+   "written_utc": "2026-12-13T03:39Z",
+   "eligible_now": 9,
    "next_due": [
     {
      "utc": "2026-12-13T05:00Z",
@@ -30625,7 +30656,7 @@
    },
    "merged_utc": "2026-12-12T09:54Z"
   },
-  "next_discovery": "Next: the lab (lens conversion or the next), ACQ-892 after 13:20Z (DEMAND topic on drafts), ACQ-814 at 13:30Z, PJ03/PJ08/PJ09 tag reads from 15:00Z, stock after 14:47Z; package cut 13 Dec 05:00Z. Nothing waits on Joseph beyond the open package lines.",
+  "next_discovery": "Next: the open-field lens, the five sweep angles, planning for build and publish, and the stock for 17 Dec (short by 42; employer benefits desk, library and care manager used up today). Waiting on the supervising session: PR #283 (the rebuilt payment tool, its review before any package) and the source-host decision for the Skokie sheet (ACQ-914, NEXT.md section 5). Package cut window opens 12:00Z.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -52749,6 +52780,15 @@
      "added": 5,
      "ready": 230,
      "note": "13 Dec 2026: 5 first contacts for 17 Dec (question frame, no link): Krinsky CPA and Lorant Welles (Skokie), Nella Consulting (Glenview), Mandell Hahm (Northbrook), Kimmet & Associates (Lincoln Square area). About thirty practices read; one already written to; several named mailboxes only; two walle…"
+    },
+    {
+     "utc": "2026-12-13T03:39Z",
+     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
+     "class": "care manager",
+     "added": 0,
+     "empty": true,
+     "ready": 230,
+     "note": "13 Dec 2026: a research agent read about 25 geriatric care managers, patient advocates and adult day programs near Evanston; six printed a role address with a fit, and pool-check found all of them already written to, in the stock, or withdrawn (options4aging, aceseniorcare, avoahealth, hamdardhealt…"
     }
    ],
    "rest_max_hours": 3,
@@ -53117,6 +53157,12 @@
      "used_up_utc": "2026-12-13T02:37Z",
      "tries": 1,
      "note": "13 Dec 2026: a research agent read the older-adult pages of about 40 park districts, public libraries, villages, townships and senior centers in Evanston, the North Shore and the far North Side. Thirteen qualified on their own pages, but p…"
+    },
+    "care-manager": {
+     "class": "care manager",
+     "used_up_utc": "2026-12-13T03:39Z",
+     "tries": 1,
+     "note": "13 Dec 2026: a research agent read about 25 geriatric care managers, patient advocates and adult day programs near Evanston; six printed a role address with a fit, and pool-check found all of them already written to, in the stock, or withd…"
     }
    }
   },
