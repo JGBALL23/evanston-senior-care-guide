@@ -424,10 +424,6 @@ SRC = {
                 'https://ilaging.illinois.gov/programs/caregiver/crc.html'),
     "idoa_caregiver_links": ('Illinois Department on Aging — Family and Caregiver Services',
                              'https://ilaging.illinois.gov/programs/caregiver/caregiver-links.html'),
-    # 2026-12-13 (ESCG worker, cse_014eaiSb52UMJaQZ9XzVPA78): the Department's
-    # Caregiver Resource Centers for Regions 7-13 (suburban Cook), read 13 Dec 2026.
-    "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers, Regions 7-13',
-                  'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
     # 2026-12-05 (ESCG worker ACQ-455): both read 5 Dec 2026.
     "idoa_medicare_choices_2026": ('Illinois Department on Aging — Medicare Choices Guide for 2026 (SHIP)',
                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf'),
@@ -4275,7 +4271,7 @@ GUIDES = [
                 "looking for, and the Department's Family and Caregiver "
                 "Services page describes it plainly: &ldquo;Respite services "
                 "are intended to provide caregivers with short-term "
-                "relief.&rdquo; It says the length and setting vary &mdash; "
+                "relief&rdquo;. It says the length and setting vary &mdash; "
                 "respite &ldquo;may be provided for an afternoon, several "
                 "days, at home, or in a facility-based setting.&rdquo;</p>",
                 "<p>The same page says Area Agencies on Aging assess a "
@@ -4322,7 +4318,10 @@ GUIDES = [
                 "<strong>847-864-3721</strong>. For &ldquo;Maine, New Trier "
                 "&amp; Northfield Townships&rdquo; it lists the Northfield "
                 "office, 161 Northfield Road, Northfield, "
-                "<strong>847-784-6000</strong>.</p>",
+                "<strong>847-784-6000</strong>. The same list names "
+                "AgeOptions in Oak Park, <strong>708-383-0258</strong>, for "
+                "&ldquo;All of Suburban Cook County&rdquo;, with its TCARE "
+                "caregiver assessment.</p>",
                 "<p>If <em>you</em> live outside Illinois and your parent lives "
                 "here, the Department's own guidance is to contact a "
                 "Caregiver Resource Center near your parent's home, or the "
