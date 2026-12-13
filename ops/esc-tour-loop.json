@@ -657,54 +657,22 @@
    "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay)."
   },
   {
-   "id": "ACQ-906",
-   "task": "PAYMENT TOOL REBUILD, STAGE 2 OF 3: THE TOOL. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. On claude/pay-plan, from stage 1's data module: the questions; the plan (the headline with the typical price from F; the free call first; the options grouped under the call that opens them, six parts each; what can be used together; before you sign or pay anyone; what will not pay; set aside for now); the printed plan, page one the action plan with its blank paper worksheet; the four places that describe the old tool rewritten to be true of the new one (index.html's band sentence and no-JavaScript line, the paragraph above the entry button in app.js, pay_nav_line in build-guides.py) while \"Nothing is decided and no financial details are asked for.\" stays word for word; the privacy page untouched; the entry button, the address and the two beacons unchanged. Rewrite tools/test_paying_nav.js for the new tool: the plan for every family in the brief; no financial question and no text or number input; no financial planning; no promise; the six parts present for every resource; the figures test against F and _dist; the caps; the privacy test (no request but the two beacons, no storage, nothing in the address); no tour link; links exist, hosts allowed. Every other unit suite still passes. Then set stage 3 ready the same way.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 1,
-   "status": "ready",
-   "waiting_for": "stage 1 (ACQ-905) done; that task sets this one ready, do not wait for the date",
-   "not_before_utc": "2026-12-13T01:47Z",
-   "key": "conversion:pay-plan-rebuild-stage-2",
-   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
-   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
-   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
-   "done_when": "the tool works on the branch for every family in the brief and asks nothing about money; tools/test_paying_nav.js is rewritten and passes with every other unit suite; stage 3 is set to ready.",
-   "found_utc": "2026-12-12T21:14Z",
-   "note": "Stage 1 done 13 Dec 2026 (ACQ-905, claude/pay-plan 2514b50, packet ops/reviews/pay-plan.md). Carry into stage 2: (1) TAGS.lines now reads 'Has income or savings limits' (C20): show each programme's own line where F or a live guide carries it (CCP ccp_assets; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 disregard on illinois-medicaid-long-term-care; HACC's figure if a live guide carries it), else say the agency gives the current line. (2) The packet's recommended additions R1-R16 and family findings not yet applied: a first number for Supportive Living (the State's Cook County list), a direct legal-aid number for suburban Cook if an official page prints one, a wife as the paid home care aide under CCP, Emergency Senior Services first step for families not yet in CCP, $90 VA rate for survivors, the worksheet marked optional, Tax-Aide limits, missed noon-appeal step. Each needs its source sentence and goes through one reader round. (3) The fit rules for adult day and help at home were removed as unsourced; add them only with levels-of-senior-care-explained's own sentences. | 13 Dec 2026 01:49Z (cse_014eaiSbLZMYG1dJtje7PdiL): PART 1 DONE on claude/pay-plan 44c22f8: pay-plan.js (pure buildPlan(data, F, answers): main list capped at 8 in group order, set-aside rules, calls = doors of listed resources deduplicated by telephone number (SHIP folds into the Senior HelpLine), at most 3, cost context from F per care type, pairs, cautions, will-not-pay) and tools/test_pay_plan.js (all 14,336 answer combinations: caps, no money question, nothing typed, no promise, no planning words outside the caution, no tour link, six parts, every figure from F or the linked guide, links to live guides and PRIMARY_HOSTS; families A-L; 459,366 passed, 0 failed). Hospice now shows only for memory care and a nursing home. NEXT: the screens (one question per screen, SIMPLE-FIRST, print with worksheet marked optional), wiring into the #paying-nav band in place of paying-nav.js, the four descriptions of the tool rewritten (index.html band and no-JS line, app.js paragraph, build-guides.py pay_nav_line), tools/test_paying_nav.js and simple_first_check navigator checks rewritten and listed, plus the carry-over items above. | 13 Dec 2026 02:06Z (cse_014eaiSf7ZNZU6f38xHVDBQr): PART 2 DONE on claude/pay-plan f627da2: paying-nav.js rewritten as the new tool (four question screens, buttons only; the plan with calls, optional worksheet, six parts, together, cautions, will-not-pay, set aside; print), pay-plan-figures.js written from F by build-guides.py, four descriptions rewritten, tools/test_paying_nav.js rewritten (1,047,599 passed), simple_first_check navigator block rewritten (381/381), every unit suite green. NEXT in this task: the carry-over content items (1)-(3) with one reader round; US spelling in pay-plan-data.js (22 'programme(s)' shown to visitors; check-guides enforces US spelling on built pages). wf5_browser_walk.mjs still uses the old API (stage 3)."
-  },
-  {
    "id": "ACQ-907",
    "task": "PAYMENT TOOL REBUILD, STAGE 3 OF 3: THE PROOF. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. On claude/pay-plan: rewrite the navigator's checks in tools/simple_first_check.mjs for the new tool (the owner's regression checks stay); every suite and the gate green on the final tree; walk every family in the brief in a real browser at phone and desktop width and save a screenshot of each plan and of one printed page under ops/proposals/pay-plan-shots/ on this branch; an independent reader walks each one AS THAT FAMILY and records what they learned that they did not know, what they would do first, what was unclear, wrong, missing or frightening, and anything that felt like being asked about money; fix; one verify pass. Then ONE review pull request against main with: the scenario table, every changed or removed check, the rewritten descriptions of the tool, the statement (with the diff to show it) that no privacy text and no counted step changed, the resources found but not built including any that need a new source host, and anything else that needs the owner. Say in ops/operator/NEXT.md section 5 that it is ready for the supervising session.",
    "workstream": "conversion",
    "lane": "conversion",
    "source": "supervisor",
    "priority": 1,
-   "status": "waiting_on_data",
+   "status": "ready",
    "waiting_for": "stage 2 (ACQ-906) done; that task sets this one ready, do not wait for the date",
-   "not_before_utc": "2026-12-20T00:00Z",
+   "not_before_utc": "2026-12-13T02:45Z",
    "key": "conversion:pay-plan-rebuild-stage-3",
    "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
    "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
    "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
    "done_when": "every suite and the gate are green on the final tree; the screenshots are on the state branch; the reader's walk is recorded for every family and its findings fixed; one review pull request against main is open; NEXT.md section 5 says so.",
-   "found_utc": "2026-12-12T21:14Z"
-  },
-  {
-   "id": "ACQ-913",
-   "task": "Verify the sentences changed in the pay plan since the last verified text (claude/pay-plan 2514b50..44d4cea): the carry-over additions in pay-plan-data.js, the tool's own fixed sentences in paying-nav.js, and the rewritten descriptions of the tool (index.html band and no-JavaScript line, app.js entry paragraph, pay_nav_line in build-guides.py)",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "verify:pay-plan:44d4cea",
-   "priority": 1,
-   "evidence": "claude/pay-plan f627da2 and 44d4cea (ACQ-906, cse_014eaiSf7ZNZU6f38xHVDBQr); research/pay-plan-evidence.md 'Stage 2 additions'",
-   "expected_tour_acquisition_value": "quality gate before the pay plan is proposed: no sentence ships before a second reader verified it",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/pay-plan.md",
-   "status": "ready",
-   "found_utc": "2026-12-13T02:06Z"
+   "found_utc": "2026-12-12T21:14Z",
+   "note": "13 Dec 2026 (cse_014eaiSf7ZNZU6f38xHVDBQr): set ready by ACQ-906. Already done in stage 2: simple_first_check.mjs navigator block rewritten (20 checks, 381/381 passing). Left for stage 3: tools/wf5_browser_walk.mjs still requires the old API (getRoutes); the families walked in a browser with screenshots; reader walks as each family; the PR. Not built: R3, R11, R12, R15, R16 (need an F key or guide)."
   }
  ],
  "completed": [
@@ -24198,6 +24166,74 @@
     "ref": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
    },
    "done_utc": "2026-12-13T01:50Z"
+  },
+  {
+   "id": "ACQ-913",
+   "task": "Verify the sentences changed in the pay plan since the last verified text (claude/pay-plan 2514b50..44d4cea): the carry-over additions in pay-plan-data.js, the tool's own fixed sentences in paying-nav.js, and the rewritten descriptions of the tool (index.html band and no-JavaScript line, app.js entry paragraph, pay_nav_line in build-guides.py)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:pay-plan:44d4cea",
+   "priority": 1,
+   "evidence": "claude/pay-plan f627da2 and 44d4cea (ACQ-906, cse_014eaiSf7ZNZU6f38xHVDBQr); research/pay-plan-evidence.md 'Stage 2 additions'",
+   "expected_tour_acquisition_value": "quality gate before the pay plan is proposed: no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/pay-plan.md",
+   "status": "done",
+   "found_utc": "2026-12-13T02:06Z",
+   "result": "Three reader rounds by independent agents inside this session, one verify task (addendum of 28 Nov). Round 3 (2514b50..44d4cea) reopened 7 points: 2 scope defects (SNF late appeal applied the hospital-only BFCC-QIO rule; the $17,500 disregard said to combine with the spouse protections), a crash (nh_semi missing from pay-plan-figures.js: every nursing-home plan failed to build), C20 and C19 regressions in paying-nav.js, the rehab cost line, and medicaid_nh_single naming the HelpLine for limits. All fixed together in db53ad5; round 4 confirmed all but the missed-deadline sentence; fixed in b9a055b; round 5: Corrections verified.",
+   "verdicts": [
+    "round 3 reopened",
+    "round 4 reopened (1)",
+    "round 5 Corrections verified"
+   ],
+   "sources": [
+    "medicare.gov fast appeals",
+    "medicare.gov SNF care",
+    "HFS prn260122a",
+    "live guides in _dist"
+   ],
+   "lesson": "quotecheck.py cannot read the pay plan (not a guide page); readers check by hand. Test the browser's actual inputs (the generated figures file), not the build's source of them.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b"
+   },
+   "done_utc": "2026-12-13T02:16Z"
+  },
+  {
+   "id": "ACQ-906",
+   "task": "PAYMENT TOOL REBUILD, STAGE 2 OF 3: THE TOOL. Read ops/proposals/pay-plan-brief-2026-12-12.md on this branch first, all of it: VERSION 2 is the specification and replaces version 1. NO question, choice or field about income, savings, assets, a home, a car or any amount, and nothing typed; no advice to sell, borrow, cash in, cut back or spend down; never a promise of eligibility, coverage, availability or savings; no prompt toward a tour. On claude/pay-plan, from stage 1's data module: the questions; the plan (the headline with the typical price from F; the free call first; the options grouped under the call that opens them, six parts each; what can be used together; before you sign or pay anyone; what will not pay; set aside for now); the printed plan, page one the action plan with its blank paper worksheet; the four places that describe the old tool rewritten to be true of the new one (index.html's band sentence and no-JavaScript line, the paragraph above the entry button in app.js, pay_nav_line in build-guides.py) while \"Nothing is decided and no financial details are asked for.\" stays word for word; the privacy page untouched; the entry button, the address and the two beacons unchanged. Rewrite tools/test_paying_nav.js for the new tool: the plan for every family in the brief; no financial question and no text or number input; no financial planning; no promise; the six parts present for every resource; the figures test against F and _dist; the caps; the privacy test (no request but the two beacons, no storage, nothing in the address); no tour link; links exist, hosts allowed. Every other unit suite still passes. Then set stage 3 ready the same way.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "status": "done",
+   "waiting_for": "stage 1 (ACQ-905) done; that task sets this one ready, do not wait for the date",
+   "not_before_utc": "2026-12-13T01:47Z",
+   "key": "conversion:pay-plan-rebuild-stage-2",
+   "evidence": "The owner's messages of 12 Dec 2026, 15:02 and 15:32 Chicago (quoted in the brief, version 2). paying-nav.js on main re-orders five payer cards on three answers and puts private payment first for assisted living. The site holds some ninety verified guides, many on benefits, insurance, VA, tax and lower-cost care, and the F block's dated figures, which the tool does not use.",
+   "expected_tour_acquisition_value": "The owner set the measure on 12 Dec: the visitor's interest comes before tour inquiries. A family that arrives believing it cannot afford care and leaves knowing real options and a first call trusts the guide and returns when it compares communities. Read by: navigator starts and completions, and clicks from the plan into guides and official pages.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews and tests it independently before it is proposed to the owner, who merges or declines.",
+   "done_when": "the tool works on the branch for every family in the brief and asks nothing about money; tools/test_paying_nav.js is rewritten and passes with every other unit suite; stage 3 is set to ready.",
+   "found_utc": "2026-12-12T21:14Z",
+   "note": "Stage 1 done 13 Dec 2026 (ACQ-905, claude/pay-plan 2514b50, packet ops/reviews/pay-plan.md). Carry into stage 2: (1) TAGS.lines now reads 'Has income or savings limits' (C20): show each programme's own line where F or a live guide carries it (CCP ccp_assets; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 disregard on illinois-medicaid-long-term-care; HACC's figure if a live guide carries it), else say the agency gives the current line. (2) The packet's recommended additions R1-R16 and family findings not yet applied: a first number for Supportive Living (the State's Cook County list), a direct legal-aid number for suburban Cook if an official page prints one, a wife as the paid home care aide under CCP, Emergency Senior Services first step for families not yet in CCP, $90 VA rate for survivors, the worksheet marked optional, Tax-Aide limits, missed noon-appeal step. Each needs its source sentence and goes through one reader round. (3) The fit rules for adult day and help at home were removed as unsourced; add them only with levels-of-senior-care-explained's own sentences. | 13 Dec 2026 01:49Z (cse_014eaiSbLZMYG1dJtje7PdiL): PART 1 DONE on claude/pay-plan 44c22f8: pay-plan.js (pure buildPlan(data, F, answers): main list capped at 8 in group order, set-aside rules, calls = doors of listed resources deduplicated by telephone number (SHIP folds into the Senior HelpLine), at most 3, cost context from F per care type, pairs, cautions, will-not-pay) and tools/test_pay_plan.js (all 14,336 answer combinations: caps, no money question, nothing typed, no promise, no planning words outside the caution, no tour link, six parts, every figure from F or the linked guide, links to live guides and PRIMARY_HOSTS; families A-L; 459,366 passed, 0 failed). Hospice now shows only for memory care and a nursing home. NEXT: the screens (one question per screen, SIMPLE-FIRST, print with worksheet marked optional), wiring into the #paying-nav band in place of paying-nav.js, the four descriptions of the tool rewritten (index.html band and no-JS line, app.js paragraph, build-guides.py pay_nav_line), tools/test_paying_nav.js and simple_first_check navigator checks rewritten and listed, plus the carry-over items above. | 13 Dec 2026 02:06Z (cse_014eaiSf7ZNZU6f38xHVDBQr): PART 2 DONE on claude/pay-plan f627da2: paying-nav.js rewritten as the new tool (four question screens, buttons only; the plan with calls, optional worksheet, six parts, together, cautions, will-not-pay, set aside; print), pay-plan-figures.js written from F by build-guides.py, four descriptions rewritten, tools/test_paying_nav.js rewritten (1,047,599 passed), simple_first_check navigator block rewritten (381/381), every unit suite green. NEXT in this task: the carry-over content items (1)-(3) with one reader round; US spelling in pay-plan-data.js (22 'programme(s)' shown to visitors; check-guides enforces US spelling on built pages). wf5_browser_walk.mjs still uses the old API (stage 3).",
+   "result": "Stage 2 done on claude/pay-plan (f627da2, 44d4cea, db53ad5, b9a055b). paying-nav.js rewritten as the new tool in #paying-nav-widget: four question screens (buttons only, no input), the plan from pay-plan.js (headline, cost context, free calls with what to say and what to have, optional paper worksheet, options by group with six parts, together, cautions, will-not-pay, set aside, print with every row open). build-guides.py writes pay-plan-figures.js from F. Four descriptions rewritten; the home page keeps 'Nothing is decided and no financial details are asked for.'; privacy page untouched; beacons unchanged. Carry-over additions R1, R2, R4, R6-R10, R13, R14, C20 lines, ESS first step, US spelling; reader rounds 3-5 verified. Not applied: R3, R11, R12, R15, R16 (need an F key or guide).",
+   "verdicts": [
+    "done_when met",
+    "stage 3 ACQ-907 set ready"
+   ],
+   "sources": [
+    "ops/proposals/pay-plan-brief-2026-12-12.md",
+    "ops/reviews/pay-plan.md"
+   ],
+   "lesson": "A nursing-home plan crashed in the browser while every unit test passed, because the tests read F from build-guides.py. The screen test now builds from the shipped figures file.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "claude/pay-plan b9a055b"
+   },
+   "checks": "test.js 821/821; check-guides 7378/0; test_pay_plan 482908/0; test_paying_nav 1085567/0; simple_first_check 381/381; all tools/test_* pass; check-mobile-nav not run here (websockets missing); wf5_browser_walk.mjs still old API (stage 3)",
+   "done_utc": "2026-12-13T02:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -24208,7 +24244,7 @@
   "picked": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
   "why": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23"
  },
- "last_verified_action": "ACQ-911 done 2026-12-13T01:50Z: Round 1 check of PR #282 (7481cb1) reopened two points: a duplicate evanston_ombudsman SRC key with the other City page's URL (main already defines the key wit…",
+ "last_verified_action": "ACQ-906 done 2026-12-13T02:16Z: Stage 2 done on claude/pay-plan (f627da2, 44d4cea, db53ad5, b9a055b). paying-nav.js rewritten as the new tool in #paying-nav-widget: four question screens (but…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25224,17 +25260,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-   "utc": "2026-12-13T02:09Z",
+   "utc": "2026-12-13T02:16Z",
    "since_utc": "2026-12-13T01:51Z",
    "stock_ready_start": 220,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
-    "project:PJ23 investigate"
+    "project:PJ23 investigate",
+    "verification:ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b",
+    "pr:claude/pay-plan b9a055b"
    ],
    "time_s": {
-    "projects": 1101
+    "projects": 1101,
+    "tasks": 445
    },
-   "mark_utc": "2026-12-13T02:09:21Z"
+   "mark_utc": "2026-12-13T02:16:46Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
