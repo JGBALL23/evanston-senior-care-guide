@@ -24188,10 +24188,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-12T23:59Z",
+  "utc": "2026-12-13T01:50Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-213 ready (recheck)",
-  "why": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window"
+  "picked": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
+  "why": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23"
  },
  "last_verified_action": "ACQ-911 done 2026-12-13T01:50Z: Round 1 check of PR #282 (7481cb1) reopened two points: a duplicate evanston_ombudsman SRC key with the other City page's URL (main already defines the key wit…",
  "last_stop": {
@@ -25208,34 +25208,112 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbLZMYG1dJtje7PdiL",
-   "utc": "2026-12-13T01:50Z",
-   "since_utc": "2026-12-13T01:12Z",
-   "stock_ready_start": 220,
-   "productive_min": 23,
-   "deliverables": [
-    "review_packet:ops/reviews/pay-plan.md",
-    "pr:281",
-    "pr:282",
-    "verification:ops/reviews/pay-plan.md",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
-    "verdict:280",
-    "data:claude/pay-plan 2514b50",
-    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
-   ],
-   "time_s": {
-    "tasks": 2290
-   },
-   "mark_utc": "2026-12-13T01:50:10Z",
-   "current": {
-    "what": "ACQ-906",
-    "since_utc": "2026-12-13T01:47Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbLZMYG1dJtje7PdiL",
+    "start_utc": "2026-12-13T01:12Z",
+    "end_utc": "2026-12-13T01:50Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "tasks": 38,
+     "close": 0
+    },
+    "helper": {
+     "calls": 42,
+     "chars": 51586,
+     "status_calls": 2,
+     "status_chars": 38905,
+     "refused": 0
+    },
+    "outcome": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23",
+    "done": 7,
+    "changed": 14,
+    "tasks": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T05:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 13.2,
+    "budget_used_hours_7d": 24.4,
+    "productive_min": 23,
+    "deliverables": [
+     "review_packet:ops/reviews/pay-plan.md",
+     "pr:281",
+     "pr:282",
+     "verification:ops/reviews/pay-plan.md",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
+     "verdict:280",
+     "data:claude/pay-plan 2514b50",
+     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: three research sub-agent reports (~12,000 characters each) and four reader reports, the 85,000-character procedure read whole, the 30,000-character pay-plan brief, and the full module written twice. Worked: ready tasks ACQ-905, ACQ-213, ACQ-900 and their reader tasks; ACQ-906 started (part 1). Not done here: stock (due, short by 52 for 16 Dec), project PJ23 step, planning (due), frontier not due; package not due (window 12:00Z). GSC read of 9 Dec already recorded; monitor not due (last 23:58Z).",
+    "resume_when": "now: ACQ-906 part 2 and the operator stock are ready for the next session",
+    "sweep_due_left": [
+     "asset-gaps",
+     "draft-review",
+     "live-accuracy",
+     "operator-next",
+     "publish-ready"
+    ],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "seekers",
+      "open-field"
+     ],
+     "waiting_for": "a project step is due: develop what exists before looking for more"
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 220,
+     "ready_end": 220,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-906",
+     "operator stock: short by 52 (first day to fill: 2026-12-16)",
+     "project steps: PJ23",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbktb1EBv6uJdVg1FT",
     "start_utc": "2026-12-12T23:57Z",
@@ -30370,60 +30448,10 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeMD8TkyBgWvxYLYZx",
-    "start_utc": "2026-12-09T05:12Z",
-    "end_utc": "2026-12-09T05:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: #244 live check clean (app.js, assessment.js, styles.css equal main); stopped: no-worthwhile-work; resume: planner and sweeps 05:43Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none ready; inspection #244 live",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-09T05:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; monitor not due (last 01:14Z); Make GSC read of 2 Dec 20:11Z already recorded; package 9 Dec cut done (#245), recut not due; plan not due (cooldown to 05:43Z); sweeps none due (asset-gaps, draft-review, live-accuracy, publish-ready 05:43Z); ACQ-615 due 06:00Z; fallback resting until 12 Dec 01:46Z; frontier not due (0 open); projects and project discovery none due; NEVER IDLE rota: #244 live check after the 03:30Z publish done (clean), I01 waits for the 9 Dec package merge, I07 done 02:57Z, F-1207 visibility at 15:02Z, Google prints/not-shown from 10 Dec",
-    "resume_when": "2026-12-09T05:43Z planner cooldown and four sweep angles end; ACQ-615 at 06:00Z; merge of package #245",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-12T23:59Z",
+   "written_utc": "2026-12-13T01:50Z",
    "eligible_now": 10,
    "next_due": [
     {
