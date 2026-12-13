@@ -25831,7 +25831,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 10 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #292, #293), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). It brings more guides that answer questions families ask before a tour. #289 and #290 are OUT (each collides with another guide on one related-guides line) and come in the next package. After the merge nothing else is needed: the publish task deploys it.",
+  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 11 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #290, #292, #293; #290 is the holiday-week touring guide for families home from 20 Dec), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). #289 is OUT (it collides with #287 on one related-guides line) and comes in the next package. After the merge nothing else is needed: the publish task deploys it.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "B. May the cost guide cite www.carescout.com/cost-of-care (the survey's own regional tool) for the Chicago-area figure only? Yes = one review PR adds CareScout's 2025 Chicago-Naperville-Elgin assisted living median ($7,350 a month, read 12 Dec) to 'What the median actually measures' and corrects the sentence saying no regional median is published; the host is added to the citation gate for that page. 1 minute. Tried: both CareScout PDFs on the allowed host assets.carescout.com (state tables only); stopped by: a new citation host is your yes (ops/proposals/chicago-metro-cost-figure-2026-12-12.md).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -26814,7 +26814,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBqV3msdWyNUyjpk4",
-   "utc": "2026-12-13T12:09Z",
+   "utc": "2026-12-13T12:10Z",
    "since_utc": "2026-12-13T11:12Z",
    "stock_ready_start": 265,
    "productive_min": 6,
@@ -32969,8 +32969,8 @@
   "package": {
    "pr": 295,
    "branch": "claude/package-20261213",
-   "head": "81504b10",
-   "cut_utc": "2026-12-13T12:03Z",
+   "head": "37705bf5",
+   "cut_utc": "2026-12-13T12:09Z",
    "contains": [
     279,
     278,
@@ -32982,6 +32982,7 @@
     286,
     287,
     288,
+    290,
     291,
     292,
     293,
@@ -32990,10 +32991,6 @@
    "batch": 279,
    "accuracy": null,
    "out": [
-    {
-     "n": 290,
-     "why": "collides with #279 in build-guides.py: both replace the falls guide in the same related-guides list"
-    },
     {
      "n": 289,
      "why": "collides with #287 in build-guides.py: both replace illinois-supportive-living-program in the related list of how-long-to-move-into-assisted-living-illinois"
