@@ -438,7 +438,7 @@
     },
     {
       id: "hospice", group: "pays", rank: 9, tag: "open", door: "helpline",
-      show: { care: ["memory", "nursing", "assisted", "home", "unsure"], has: ["medicare", "ma_plan", "unsure"] },
+      show: { care: ["memory", "nursing"], has: ["medicare", "ma_plan", "unsure"] },
       fit: ["care", "has:medicare"],
       parts: {
         what: "Medicare's hospice benefit, for someone whose doctor certifies a terminal illness, can be given where the person lives, including assisted living and a nursing home.",
