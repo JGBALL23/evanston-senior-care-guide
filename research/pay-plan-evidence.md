@@ -18,8 +18,8 @@ an F key from `build-guides.py`.
 | SHIP | 1-800-252-8966; Evanston 847-866-2919 | ilaging.illinois.gov/ship.html: "a free statewide health insurance counseling service for Medicare beneficiaries and their caregivers", "1-800-252-8966". City of Evanston Senior Social Services page: "To make an appointment with a SHIP volunteer, please call 847-866-2919." Same page: help applying for the Benefit Access Program, "(847) 866-2919" |
 | City of Evanston Senior Services | 847-866-2919 | Live guide evanston-who-to-call: "Senior Services division, 847-866-2919, knows the local options for older adults, though it does not provide care itself." |
 | Long-Term Care Ombudsman (W) | 1-847-448-8696 | cityofevanston.org .../long_term_care_ombudsman.php: "Ombudsman Hotline", "ombudsman@cityofevanston.org", link "tel:18474488696" (the number is printed only as that link); "If you have questions or concerns regarding a nursing home that is NOT located in Evanston, please call the number listed below and you will be referred to the Ombudsman office in the correct jurisdiction." Stage 2 must show the number as the page links it, and the reader should confirm the format is acceptable. |
-| Legal aid (W) | via 1-800-252-8966 | ilaging.illinois.gov/programs/legalassistance.html: "provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives"; "Legal aid representatives may help with a wide variety of civil law issues."; "To learn what is available in your area, contact your local AAA using our map tool." The page states no age rule, so the module does not say "60 and older" (the brief did). |
-| VA accredited representative / IDVA service officer | none (lookup) | va.gov/get-help-from-accredited-representative/: "the services an accredited VSO representative provides on your VA benefit claims are always free." veterans.illinois.gov/serviceoffices.html: "trained and accredited by the US Department of Veterans Affairs", "to provide free assistance to veterans and their dependents and survivors". No phone printed. |
+| Legal aid (W) | via 1-800-252-8966 | ilaging.illinois.gov/programs/legalassistance.html: "provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives"; "Legal aid representatives may help with a wide variety of civil law issues."; "To learn what is available in your area, contact your local AAA using our map tool." The page states no age rule, so after the reader's correction C11 the module nowhere says "60 and older" for legal aid (the brief did). |
+| VA accredited representative / IDVA service officer | none (lookup) | va.gov/get-help-from-accredited-representative/: "the services an accredited VSO representative provides on your VA benefit claims are always free. But an accredited attorney or claims agent can charge you fees for their services." Scope: "always free" covers VSO representatives (and State service officers), not attorneys or claims agents; the door and the caution say so. veterans.illinois.gov/serviceoffices.html: "trained and accredited by the US Department of Veterans Affairs", "to provide free assistance to veterans and their dependents and survivors". No phone printed. |
 | IRS TCE (W) | 800-906-9887 | irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers: "To locate the nearest VITA or TCE site near you, use the VITA Locator Tool or call 800-906-9887." Sub-agent: "particularly for those who are 60 years of age and older" (module: "Mainly people 60 and older"). |
 | Discharge planner | none | Live guide rehab-hospital-or-nursing-home-rehab-medicare. |
 
@@ -32,7 +32,7 @@ an F key from `build-guides.py`.
 | medicare_snf | F partA_deductible(_2027), snf_coins(_2027); live guide rehab-hospital-or-nursing-home-rehab-medicare ("Part A limits SNF coverage to 100 days in each benefit period"; plan copayments in the first 20 days). |
 | medicare_home_health | Live guide medicare-home-health-care ("You pay nothing for covered home health services"; skilled need and homebound). |
 | ma_extras | medicare.gov compare-original-medicare-medicare-advantage: "Plans may also offer extra benefits that Original Medicare doesn't cover – like some vision, hearing and dental services." The page says nothing about calling the plan; the "how to start" step is the module's, and the SHIP referral rests on the same site's "Contact your local State Health Insurance Assistance Program (SHIP)". |
-| medicaid_caseworker | F pna; HFS SLP resident fact sheet; live guide illinois-medicaid-long-term-care (renewal: "If you do not respond, your coverage will automatically end."). |
+| medicaid_caseworker | F pna; HFS SLP resident fact sheet; live guide illinois-medicaid-long-term-care (renewal: "If you do not respond, your coverage will automatically end."). Scope: that HFS page is written for HealthChoice Illinois plan members; the module says so and sends everyone else to the DHS caseworker. |
 | va_health_home | va.gov/health-care/about-va-health-benefits/long-term-care/ (Homemaker and Home Health Aide: signed up for VA health care, VA finds the need, available nearby); va.gov/geriatrics Veteran-Directed_Care: "Veterans in this program are given a budget for services that is managed by the Veteran or the Veteran's representative", "find out if it is available in your location"; live guides va-home-based-primary-care-and-aide and va-veteran-directed-care-program. |
 | supportive_living | hfs.illinois.gov SLP resident fact sheet: "Medicaid will pay the remainder"; "All SLP residents will have a monthly room and board charge"; "contribute all but $120 (PNA)"; "older persons (65 +) or persons with physical disabilities (ages 22-64)". Notice prn261207a: "$874.00 ... to $909.00", "$625.50 ... to $652.00". F hfs_room_board, hfs_double, _2027, pna. Cook County list and dementia settings: live guide (list read 17 Nov 2026). |
 | ccp | ilaging.illinois.gov/programs/ccp.html: "helps older adults who might otherwise need nursing home care"; "60 years old or older"; "have non-exempt assets of $17,500 or less"; services In-Home, Adult Day, Emergency Home Response, Automated Medication Dispenser. F ccp_assets, ccp_line. |
@@ -69,7 +69,7 @@ an F key from `build-guides.py`.
 ## Also worth asking about (one-line rows)
 
 - Emergency Senior Services (W): omb.illinois.gov CSFA 2556: "Demonstrate an urgent financial need that is significantly affecting the participant's ability to remain in their current HCBS place of residence"; "Funds are meant to provide short-term assistance and are not meant to be utilized on an ongoing basis"; requests are processed by Care Coordination Units. Hence "ask the care coordinator". Income and asset lines exist (200% of the 2025 poverty level; liquid assets $17,500) but are not shown: the row carries no figure.
-- VA Medical Foster Homes: va.gov/geriatrics Medical_Foster_Homes: "A Medical Foster Home can serve as an alternative to a nursing home"; "Medical Foster Homes are not provided or paid for by VA." Lovell FHCC lists a programme ("To be eligible for a MFH, Veterans need to be enrolled in home based primary care, and a home needs to be available."). The national page's charge range is not shown (not in F, no live guide).
+- VA Medical Foster Homes: va.gov/geriatrics Medical_Foster_Homes: "A Medical Foster Home can serve as an alternative to a nursing home"; "Medical Foster Homes are not provided or paid for by VA." Lovell FHCC lists a programme (https://www.va.gov/lovell-federal-health-care-va/programs-va/va-medical-foster-home-program/: "To be eligible for a MFH, Veterans need to be enrolled in home based primary care, and a home needs to be available."). The national page's charge range is not shown (not in F, no live guide).
 - DIC with Aid and Attendance: va.gov survivor-rates page: added amount when "You have a disability and need help with regular daily activities (like eating, bathing, or dressing)". The amount is not shown (not in F, no live guide).
 - PACE: live guide illinois-pace-program; HFS designated-organizations page read 13 Dec lists no Evanston zip code.
 
@@ -87,3 +87,27 @@ an F key from `build-guides.py`.
 
 An age question was weighed. The ages that matter (60, 62, 65 or 22-64 with a physical disability) sit inside each
 resource's "who qualifies" line; almost every family using the tool is past them.
+
+## Reader round 1 (13 Dec 2026)
+
+An independent reader (agent in cse_014eaiSbLZMYG1dJtje7PdiL) reviewed commit 3054602: packet ops/reviews/pay-plan.md
+on ops/operator-state. 72 quotations found; 10 scope defects; 22 corrections required, all applied in the next
+commit with the source sentences the packet gives. New sources used by the corrections: medicare.gov SNF Costs ("If
+you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days"); medicare.gov home
+health ("You pay nothing for covered services (other costs may apply)"); va.gov long-term care ("You may still need to
+pay a copay for some covered services"; "The service (or space in the care setting) is available near you"); va.gov
+A&A ("You're a patient in a nursing home due to the loss of mental or physical abilities related to a disability");
+IDVA homes FAQ (spouse and widow admission at Anna and Quincy, "based on availability"); IRS Pub 502 (dependants and
+"would have been your dependent except that"); live guides illinois-medicaid-pending-nursing-home (backdating, "from 3
+months to 2 months" from 1 January 2027), illinois-benefit-access-program, illinois-money-management-program,
+home-care-or-assisted-living-illinois ("Original Medicare doesn't pay for 24-hour-a-day care at home") and
+adult-day-care-medicare-illinois-va ("cannot be home alone during the day due to a physical, social and/or mental
+impairment").
+
+C20 (tags): the tag now reads "Has income or savings limits". Stage 2 must show each programme's own line where a live
+guide or F carries it (CCP {F:ccp_assets}; MSP and Extra Help 2026 lines; VA net worth; Medicaid's $17,500 resource
+disregard on illinois-medicaid-long-term-care) and say "the agency gives the current line" where none is published.
+Removed as unsourced: the fit rules for adult day and help at home (nights alone, wandering, two-person help) and "a
+shared room costs less". The brief wanted them from levels-of-senior-care-explained; the next round may add them only
+with that guide's own sentences.
+Recommended additions R1 to R16 in the packet are not applied in this round; they go to stage 2's task.

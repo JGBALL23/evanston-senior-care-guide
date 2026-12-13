@@ -90,7 +90,7 @@
 
   const TAGS = {
     open: "Does not look at income or savings",
-    lines: "Has income or savings limits: the lines are shown"
+    lines: "Has income or savings limits"
   };
 
   const GROUPS = [
@@ -144,10 +144,10 @@
       id: "ombudsman",
       name: "Long-Term Care Ombudsman",
       phone: "1-847-448-8696",
-      phone_note: "The City of Evanston's Ombudsman Hotline (the number its page links; also ombudsman@cityofevanston.org). For a home outside Evanston, the same line refers you to the right office.",
+      phone_note: "The City of Evanston's Ombudsman Hotline (the number its page links; also ombudsman@cityofevanston.org). For a nursing home outside Evanston, the same line refers you to the right office. For assisted living or Supportive Living, reach the State's Long-Term Care Ombudsman Program through the Senior HelpLine, {F:ccp_line}.",
       local: "For a care home in Evanston",
-      who: "Residents of nursing homes, assisted living and Supportive Living, and their families.",
-      does: "Speaks up for a resident, free, when money runs out, a move-out is threatened or a bill or a right is in dispute.",
+      who: "Residents 60 or older of long-term care facilities in Evanston (the City's page names nursing homes), people considering a move to one, and their families.",
+      does: "Speaks up for a nursing home resident, free, when money runs out, a move-out is threatened or a bill or a right is in dispute.",
       say: "My parent lives in a care community and we have a question about their rights over a bill or a move.",
       have: ["The contract or the notice you were given"],
       guide: "/guides/assisted-living-money-runs-out-illinois/",
@@ -171,7 +171,7 @@
       phone: null,
       phone_note: "Find a State service officer by county on the Illinois Department of Veterans' Affairs page, or an accredited representative on VA's page.",
       who: "Veterans and their husbands, wives and surviving husbands and wives.",
-      does: "Prepares and files a VA claim with you, free.",
+      does: "A Veterans Service Organization's accredited representative or a State service officer prepares and files a VA claim with you, free; an accredited attorney or claims agent can charge fees.",
       say: "We want to apply for VA pension with Aid and Attendance (or another VA benefit). Can you help us file?",
       have: ["The discharge papers (DD214)", "The marriage certificate for a husband or wife", "A note from a doctor about the help needed each day"],
       guide: "/guides/va-aid-and-attendance-benefit/",
@@ -232,7 +232,7 @@
         what: "Some life insurance policies include a living benefit (an accelerated death benefit, or a long-term-care or chronic-illness rider) that pays part of the policy while the person is alive.",
         helps: "Where the policy has such a benefit and the person meets its conditions, part of the face value can be paid toward care.",
         worth: "No reliable figure: it depends on the policy. The guide reports the Illinois Department of Insurance's table: accelerated death benefits usually pay 50% to 80% of the face value.",
-        qualifies: "Many older policies have no such benefit, and an accelerated benefit is usually for a terminal illness. The Department of Insurance warns that taking one may affect Medicaid or other benefits and may be taxable, so ask the free help before claiming.",
+        qualifies: "Some older policies have no such benefit, and an accelerated benefit is usually for a terminal illness. The Department of Insurance warns that taking one may affect Medicaid or other benefits and may be taxable, so ask the free help before claiming.",
         start: "Call the insurer and ask one question: does this policy have an accelerated death benefit or a long-term-care or chronic-illness rider, and how is it claimed? Have the policy number at hand."
       },
       guide_figures: ["50%", "80%"],
@@ -245,12 +245,12 @@
       fit: ["care", "has:medicare"],
       parts: {
         what: "Medicare Part A covers a short stay in a skilled nursing facility for rehabilitation after a qualifying hospital stay. It does not cover long-term custodial care.",
-        helps: "It pays for the rehabilitation stay itself, in full for the first 20 days and in part after that.",
+        helps: "Under Original Medicare it pays for the rehabilitation stay: $0 a day for the first 20 days after the Part A deductible, and in part after that; a Medicare Advantage plan may charge copayments in the first 20 days.",
         worth: "Under Original Medicare in 2026: {F:partA_deductible} deductible ({F:partA_deductible_2027} in 2027), then $0 a day for days 1 to 20 and {F:snf_coins} a day ({F:snf_coins_2027} in 2027) for days 21 to 100; from day 101, all costs.",
-        qualifies: "The person must need daily skilled care, and coverage is limited to 100 days in each benefit period. A Medicare Advantage plan may charge copayments in the first 20 days: ask the plan. When coverage is ending, there is a fast appeal with a noon deadline.",
+        qualifies: "The person must need daily skilled care, and Part A limits coverage to 100 days in each benefit period. A Medicare Advantage plan may charge copayments in the first 20 days: ask the plan. When coverage is ending, there is a fast appeal with a noon deadline.",
         start: "Ask the hospital's discharge planner what Medicare may pay for after discharge and for how long. If you are told coverage is ending and you disagree, follow the fast-appeal steps on the notice straight away."
       },
-      guide_figures: [],
+      guide_figures: ["$0"],
       guide: "/guides/rehab-hospital-or-nursing-home-rehab-medicare/",
       official: "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care"
     },
@@ -260,7 +260,7 @@
       fit: ["care", "has:medicare"],
       parts: {
         what: "Medicare's home health benefit sends a nurse or therapist to the home for a skilled need.",
-        helps: "It pays for part-time skilled nursing and therapy visits at home, so those visits are not a cost to the family.",
+        helps: "With Original Medicare, covered part-time skilled nursing and therapy visits cost nothing (Medicare.gov adds that other costs may apply); in a Medicare Advantage plan, ask the plan.",
         worth: "With Original Medicare, $0 for a covered home health visit from a Medicare-certified agency; in a Medicare Advantage plan, check with the plan.",
         qualifies: "A doctor must certify a skilled need and that the person is homebound; it is part-time or intermittent, not ongoing daily help or someone to stay with the person.",
         start: "Ask the person's doctor, or the hospital's discharge planner, whether they would order home health, and ask which Medicare-certified agencies serve the address."
@@ -275,9 +275,9 @@
       fit: ["has:ma_plan"],
       parts: {
         what: "A Medicare Advantage plan may offer extra benefits that Original Medicare does not cover, such as some vision, hearing and dental services.",
-        helps: "Depending on the plan, extras can lower other bills or bring some help at home.",
+        helps: "Depending on the plan, extras such as some vision, hearing and dental services can lower other bills; whether a plan offers any help at home is a question for the plan.",
         worth: "No reliable figure: it depends on the plan and the year.",
-        qualifies: "Each plan sets its own extras each year; some are only for members with certain conditions.",
+        qualifies: "Each plan sets its own extras; ask the plan what it offers this year.",
         start: "Call the member services number on the plan card and ask: what extra benefits does this plan have this year for help at home, meals, transport or adult day? A SHIP counsellor can help you compare."
       },
       guide_figures: [],
@@ -292,7 +292,7 @@
         what: "Someone who already has Illinois Medicaid may be able to use it for care beyond doctor visits: help at home through the Community Care Program, or a Supportive Living community instead of a nursing home.",
         helps: "Medicaid can pay for the care itself in those settings, while the person keeps a personal needs allowance.",
         worth: "In Supportive Living the resident keeps {F:pna} a month as a personal needs allowance.",
-        qualifies: "Each setting has its own assessment and rules, and not every community takes part. Keep the Medicaid renewal letters answered: the State's page says coverage ends automatically if a renewal is not returned.",
+        qualifies: "Each setting has its own assessment and rules, and not every community takes part. Answer every Medicaid renewal letter. HFS's renewal page, which is written for people in a HealthChoice Illinois health plan, says: \"If you do not respond, your coverage will automatically end.\" For anyone else, ask the DHS caseworker how renewal works.",
         start: "Call the Senior HelpLine and ask for a Community Care Program assessment, and ask the Medicaid caseworker or the health plan's care coordinator about Supportive Living."
       },
       guide_figures: [],
@@ -305,9 +305,9 @@
       fit: ["service", "has:va_health", "care"],
       parts: {
         what: "VA health care can bring care home: Home Based Primary Care (a VA team that visits) and Homemaker and Home Health Aide care, and through Veteran Directed Care a budget the Veteran uses to hire their own helpers.",
-        helps: "VA provides or pays for the help itself, so it is not a bill to the family.",
+        helps: "VA provides or pays for the help itself, though a copay may apply to some services.",
         worth: "No reliable figure: VA sets the amount of help after its own assessment.",
-        qualifies: "The Veteran must be enrolled in VA health care and VA must find a need; some programmes have waiting lists or a copay based on VA's own rules.",
+        qualifies: "The Veteran must be enrolled in VA health care and VA must find a need; a service is offered only where it is available near the Veteran.",
         start: "Ask the Veteran's VA primary care team for a referral for help at home and for Veteran Directed Care. Not yet enrolled? Apply for VA health care first."
       },
       guide_figures: [],
@@ -324,7 +324,7 @@
         what: "Illinois's Supportive Living Program: apartments with assisted-living-style help, where Medicaid can pay for the care and the resident pays a room and board charge set by the State.",
         helps: "The care is paid by Medicaid; the resident pays the State's room and board charge plus a share worked out from their own income, and keeps a personal needs allowance.",
         worth: "Room and board in 2026: {F:hfs_room_board} a month single, {F:hfs_double} double; from 1 January 2027, {F:hfs_room_board_2027} and {F:hfs_double_2027}. The resident keeps {F:pna} a month.",
-        qualifies: "For people 65 or older, or 22 or older with a physical disability, who qualify for Medicaid and need the help. Medicaid has income and savings limits; the community explains them. Few sites are near Evanston: the State's Cook County list shows none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge, and some sites are certified for dementia. Ask about a waiting list.",
+        qualifies: "For people 65 or older, or 22 or older with a physical disability, who qualify for Medicaid and need the help. Medicaid has income and savings limits; the community explains them. Few sites are near Evanston: the State's Cook County list, read on 17 November 2026, showed none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge, and some sites are certified for dementia. Ask about a waiting list.",
         start: "Look at the State's Supportive Living list for Cook County and call the sites that fit. Ask: are you taking Medicaid residents now, is there a waiting list, and is this a dementia care setting? The Senior HelpLine can explain the Medicaid application."
       },
       guide_figures: [],
@@ -355,7 +355,7 @@
         helps: "Medicaid pays the nursing home; the husband or wife at home may keep resources and an income allowance up to the State's standards.",
         worth: "2026 standards: the Community Spouse Resource Allowance is {F:csra_2026}, and the Community Spouse Maintenance Needs Allowance is {F:csmna_2026} a month (a husband or wife with income of their own receives the difference, not the full amount).",
         qualifies: "Medicaid has income and savings limits and a look-back at transfers. After death the State may claim against an estate for what it paid, with automatic protections (for example while a husband or wife is alive). Speak to the free legal help before moving any money or property.",
-        start: "Call free legal help for people 60 and older, or the Senior HelpLine, and ask how the protections for a husband or wife at home work before applying."
+        start: "Ask the Senior HelpLine for the legal aid service in your area, and ask how the protections for a husband or wife at home work before applying."
       },
       guide_figures: [],
       guide: "/guides/illinois-medicaid-long-term-care/",
@@ -366,7 +366,7 @@
       show: { care: ["nursing", "unsure"], married: ["single", "rather_not"] },
       fit: ["care"],
       parts: {
-        what: "Illinois Medicaid pays for long-term nursing home care for people who qualify; many residents start paying privately and apply when their money runs low.",
+        what: "Illinois Medicaid pays for long-term nursing home care for people who qualify. Eligibility usually begins with the month of application and can reach back up to three months before it (two months from 1 January 2027).",
         helps: "Medicaid pays the nursing home; the resident contributes their income minus a personal needs allowance.",
         worth: "No reliable figure: what the resident contributes depends on their income.",
         qualifies: "Medicaid has income and savings limits and a look-back at transfers, and the State may claim against an estate after death. Ask the nursing home whether it accepts Medicaid and how it handles a resident whose application is pending.",
@@ -381,11 +381,11 @@
       show: { service: ["self", "spouse", "unsure"] },
       fit: ["service", "care"],
       parts: {
-        what: "VA pension with Aid and Attendance: a monthly payment for a wartime Veteran, or a surviving husband or wife, who needs help with daily activities or lives in a care setting because of a disability.",
+        what: "VA pension with Aid and Attendance: a monthly payment for a wartime Veteran, or a surviving husband or wife, who needs help with daily activities or is a patient in a nursing home because of a disability.",
         helps: "A monthly payment that can go toward assisted living, help at home or a nursing home.",
-        worth: "A ceiling, reduced by income (care costs can lower the income VA counts): up to {F:va_mapr_aa_single} a year for a Veteran with no dependents, and up to {F:va_survivor_aa_single} a year for a surviving husband or wife with no dependents (rates from 1 December 2025).",
-        qualifies: "Wartime service and other VA rules, a need for daily help, and VA's net worth limit of {F:va_networth_limit} (which counts a husband's or wife's net worth). A Veteran with no dependents in a Medicaid-covered nursing home has the pension reduced to {F:va_nh_medicaid_rate} a month.",
-        start: "Ask a VA-accredited representative or an Illinois Department of Veterans' Affairs service officer to file with you, free. Never pay anyone to file a VA claim."
+        worth: "A ceiling, reduced by income (care costs can lower the income VA counts): up to {F:va_mapr_aa_single} a year for a Veteran with no dependents, and up to {F:va_survivor_aa_single} a year for a surviving husband or wife with no dependents (VA's rates for 1 December 2025 to 30 November 2026; VA had not posted the next year's rates when this was read on 13 December 2026).",
+        qualifies: "Wartime service and other VA rules, a need for daily help, and VA's net worth limit of {F:va_networth_limit} for the same period (which counts a husband's or wife's net worth). A Veteran with no dependents in a Medicaid-covered nursing home has the pension reduced to {F:va_nh_medicaid_rate} a month.",
+        start: "Ask an accredited Veterans Service Organization representative or an Illinois Department of Veterans' Affairs service officer to file with you, free; ask before paying anyone."
       },
       guide_figures: [],
       guide: "/guides/va-aid-and-attendance-benefit/",
@@ -414,7 +414,7 @@
         what: "The State's Illinois Veterans' Homes give skilled nursing care to honorably discharged Veterans; one of the five homes is in Chicago.",
         helps: "The monthly charge is based only on the monthly income of the Veteran and their husband or wife, not on other assets, and being unable to contribute does not prevent admission.",
         worth: "The live guide reports the State's maximum monthly contribution of $1,659; Veterans with a 70%-100% service-connected disability rating pay no monthly charge.",
-        qualifies: "Honorably discharged, with Illinois service credit or a year living in Illinois before applying, and needing the care; admission depends on a bed. Husbands and wives are admitted only at the Anna and Quincy homes.",
+        qualifies: "Honorably discharged with qualifying service, who entered the service as an Illinois resident or lived in Illinois for the year before applying, and who because of disability is unable to earn a living; admission depends on a bed. The State's FAQ says a husband, wife or widow of such a Veteran who lived in Illinois for the year before applying and has no adequate means of support is entitled to admission at the Anna and Quincy homes, based on availability.",
         start: "Call the Illinois Veterans' Home at Chicago on (773) 794-3763 and ask about admission and the waiting time; a service officer can help with the application."
       },
       guide_figures: ["$1,659", "70%", "100%"],
@@ -461,7 +461,7 @@
         what: "Adult day: a day programme with care, meals and activities for someone who cannot be home alone during the day.",
         helps: "Care during the day costs less than full-time care, and it gives the family caregiver time to work or rest. It can be paid through the Community Care Program or, for Veterans, VA's Adult Day Health Care.",
         worth: "In Illinois, the 2025 median was {F:adult_day_daily} a day (CareScout Cost of Care Survey), before any programme pays.",
-        qualifies: "It fits when nights at home are safe and someone is there in the evening; it does not fit nights alone or wandering. Programme rules apply to who pays.",
+        qualifies: "For older adults who cannot be home alone during the day because of a physical, social or mental impairment, as the Department on Aging describes it; programme rules decide who pays.",
         start: "Ask the Senior HelpLine for adult day providers near the address and whether the Community Care Program could pay."
       },
       guide_figures: [],
@@ -506,7 +506,7 @@
         what: "Home-delivered meals for older adults through the Department on Aging's nutrition programme.",
         helps: "Meals delivered to the home, so one daily task does not need paid help.",
         worth: "No reliable figure: it depends on the local provider.",
-        qualifies: "Generally for people 60 and older who have difficulty preparing meals; the local provider decides.",
+        qualifies: "For people 60 and older, the Department's page says; it states no income test, and the local provider decides.",
         start: "Call the Senior HelpLine on {F:ccp_line} or the local Area Agency on Aging."
       },
       guide_figures: [],
@@ -518,10 +518,10 @@
       show: { care: ["assisted", "memory", "unsure"] },
       fit: ["care"],
       parts: {
-        what: "Help at home, with adult day and the Community Care Program, can sometimes meet the same need as assisted living for less, and a shared room costs less than a private one.",
+        what: "Help at home, with adult day and the Community Care Program, can sometimes meet the same need as assisted living for less.",
         helps: "It can lower the monthly cost of the same help.",
         worth: "For comparison, Illinois medians in 2025 (CareScout): assisted living {F:al_median} a month; help at home {F:inhome_hourly} an hour; adult day {F:adult_day_daily} a day.",
-        qualifies: "It fits when nights alone are safe and one person can give the help; it does not fit someone who wanders, needs two people to move, or cannot be left alone at night.",
+        qualifies: "Whether help at home is enough depends on the person's needs. Original Medicare does not pay for 24-hour care at home, so overnight help at home is paid for some other way.",
         start: "Answer the site's six care questions to see which level fits, then ask the Senior HelpLine what help at home would be available."
       },
       guide_figures: [],
@@ -581,7 +581,7 @@
       show: { care: ["assisted", "memory", "nursing", "home", "adult_day", "unsure"] },
       fit: ["care"],
       parts: {
-        what: "Part or all of the cost of care can count as a medical expense on a federal tax return, for the person or for a family member who pays.",
+        what: "Part or all of the cost of care can count as a medical expense on a federal tax return: on the person's own return, or on the return of a family member who pays, if the person was that family member's dependent (or would have been except for their income).",
         helps: "An itemised deduction lowers income tax, which leaves more for care.",
         worth: "No reliable figure: only the part of medical expenses above 7.5% of adjusted gross income counts, on an itemised return.",
         qualifies: "Only on an itemised return, only above the floor, and only what insurance or another source did not pay. In assisted living, the part that counts depends on whether the person is there mainly for medical care or is chronically ill under a plan of care.",
@@ -616,12 +616,12 @@
     { id: "incontinence", text: "Incontinence supplies: what Medicare does not pay and what Illinois Medicaid may.", guide: "/guides/incontinence-supplies-medicare-medicaid-illinois/", show: { has: ["medicaid", "medicare", "unsure"] } },
     { id: "home_mods", text: "Help with a ramp, grab bars or a stair lift.", guide: "/guides/home-modifications-stair-lift-ramp-illinois/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "respite_evanston", text: "Respite in Evanston: a short stay or a day programme so the family caregiver can rest.", guide: "/guides/evanston-respite-care/", show: { care: ["home", "memory", "adult_day", "unsure"] } },
-    { id: "money_management", text: "The Money Management Program: free help with paying bills on time.", guide: "/guides/illinois-money-management-program/", show: {} },
+    { id: "money_management", text: "The Volunteer Money Management Program: free volunteer help with a budget and bills for low-income older adults already in the Community Care Program or with an Adult Protective Services case, where a local site covers the area. The State's list did not show one reaching Evanston Township, so ask the Senior HelpLine.", guide: "/guides/illinois-money-management-program/", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "pace", text: "PACE (one programme for all medical and personal care): Illinois runs it in five regions, and the guide found none of Evanston's zip codes on the State's list; worth re-checking.", guide: "/guides/illinois-pace-program/", show: { care: ["home", "adult_day", "nursing", "unsure"] } },
     { id: "ess", text: "Emergency Senior Services: short-term State funds for an older adult in an urgent money crisis that threatens their staying at home; ask the care coordinator about it.", guide: null, official: "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=2556", show: { care: ["home", "adult_day", "unsure"] } },
     { id: "va_mfh", text: "VA Medical Foster Homes: a private home where a trained caregiver looks after a few Veterans, as an alternative to a nursing home; VA does not pay for the home, and Lovell lists the programme. Ask the VA social worker.", guide: null, official: "https://www.va.gov/geriatrics/pages/Medical_Foster_Homes.asp", show: { service: ["self"], care: ["nursing", "assisted", "memory", "unsure"] } },
     { id: "dic_aa", text: "A surviving husband or wife who receives VA Dependency and Indemnity Compensation and needs help with daily activities may get an added amount for Aid and Attendance; ask a service officer.", guide: null, official: "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/", show: { service: ["spouse"] } },
-    { id: "benefits_check", text: "A full benefits check through the Senior HelpLine can also find property-tax relief, transit and utility discounts and food help, which are not about paying for care but leave more for it.", guide: "/guides/illinois-who-to-call/", show: {} }
+    { id: "benefits_check", text: "The Benefit Access Program (a licence plate discount and free rides on public transit, for people 65 or older or with a disability, under an income limit); apply online, with help on {F:ccp_line}. It does not pay for care but leaves more for it.", guide: "/guides/illinois-benefit-access-program/", show: {} }
   ];
 
   /* WHAT CAN BE USED TOGETHER. kind: together | first_then | reduces. Only
@@ -639,7 +639,7 @@
 
   /* BEFORE YOU SIGN OR PAY ANYONE: cautions, not advice. */
   const CAUTIONS = [
-    { id: "va_fee", text: "Never pay anyone to file a VA claim: accredited representatives and State service officers do it free.", guide: "/guides/va-aid-and-attendance-benefit/" },
+    { id: "va_fee", text: "Accredited Veterans Service Organization representatives and Illinois service officers file VA claims free; ask before paying anyone.", guide: "/guides/va-aid-and-attendance-benefit/" },
     { id: "responsible_party", text: "Read what a \"responsible party\" signature means before signing a nursing home or community contract for someone else.", guide: "/guides/illinois-nursing-home-responsible-party/" },
     { id: "moving_money", text: "Before moving money or property, speak to the free help first: some moves can cost eligibility, and this tool does not advise on them.", guide: "/guides/illinois-medicaid-look-back-period/" }
   ];
@@ -658,7 +658,7 @@
     { resource: "va_pension_aa", when: { service: ["no"] }, why: "It is for wartime Veterans and their surviving husbands and wives.", changes: "If the person or their husband or wife served." },
     { resource: "va_caregiver", when: { service: ["no", "spouse"] }, why: "It supports the caregiver of a Veteran.", changes: "If the person cared for is a Veteran." },
     { resource: "va_health_home", when: { service: ["no", "spouse"] }, why: "It is VA health care for the Veteran.", changes: "If the person cared for is a Veteran enrolled in VA health care." },
-    { resource: "il_veterans_home", when: { service: ["no", "spouse"] }, why: "It is for the Veteran; a husband or wife is admitted only at the Anna and Quincy homes, far from Evanston.", changes: "If the person cared for is the Veteran." },
+    { resource: "il_veterans_home", when: { service: ["no", "spouse"] }, why: "The Chicago home is for the Veteran; a husband, wife or widow may be entitled to admission at the Anna and Quincy homes, far from Evanston.", changes: "If the person cared for is the Veteran." },
     { resource: "guide_model", when: { has: ["ma_plan"] }, why: "GUIDE is for people in Original Medicare.", changes: "If the person is in Original Medicare." },
     { resource: "medicare_snf", when: { care: ["assisted", "home", "adult_day", "memory"] }, why: "Medicare pays for a short rehabilitation stay, not for this kind of care.", changes: "After a hospital stay, when a doctor orders rehabilitation." }
   ];
