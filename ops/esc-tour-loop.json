@@ -739,6 +739,40 @@
    "found_utc": "2026-12-13T07:32Z",
    "not_before_utc": "2026-12-13T09:30Z",
    "note": "13 Dec 2026 07:3xZ (cse_014eaiSccnTBPhp2rJvpAnBp): not built here. The current text of 35 ILCS 200/15-170 and 15-172 could not be read in this session: ilga.gov and ftp.ilga.gov failed (curl TLS error; WebFetch HTTP 403), and a further connection probe was refused by this environment's permission check (not retried). cookcountyassessoril.gov is not an allowed citation host in check-guides.js. A later session that can read ilga.gov (earlier sessions today could) builds it from current main."
+  },
+  {
+   "id": "ACQ-944",
+   "task": "Build the guide: my parent has Parkinson's, can an Illinois assisted living take them or is it a nursing home (210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g); 77 Ill. Adm. Code 295.2000 and 295.4030 written agreement; Medicare long-term care and Part B physical therapy to maintain function; VA Agent Orange presumptive Parkinson's disease and Parkinsonism). Statute-based, so a review PR against main (drafts' citation gate lacks ilga.gov, ACQ-525), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parkinsons-assisted-living-or-nursing-home-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete, search engine, 13 Dec 2026: 'parkinson's assisted living or nursing home', 'parkinson's assisted living near me', 'parkinson's assisted living facilities near me', 'can someone with parkinson's live alone', 'should someone with parkinson's live alone', 'does medicare cover parkinson's disease', 'does medicare cover hospice for parkinson's', 'agent orange parkinson's payments'. Frontier F255 (3 Dec, watch) named the reopen condition: a public family question naming Parkinson's. Sources read 13 Dec 2026: 210 ILCS 9/75, 77 IAC 295.2000 and 295.4030 (ftp.ilga.gov), medicare.gov long-term-care and physical-therapy-services, va.gov Agent Orange page. No guide on main or drafts names Parkinson's.",
+   "expected_tour_acquisition_value": "a son or daughter near Evanston whose parent with Parkinson's can no longer live alone is at the decision between assisted living and a nursing home; the page gives the Illinois rule, the written agreement and the tour questions, then the six questions",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T07:41Z"
+  },
+  {
+   "id": "ACQ-945",
+   "task": "Review parkinsons-assisted-living-or-nursing-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parkinsons-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 4905fce on claude/guide-parkinsons-assisted-living (ACQ-944)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T07:41Z"
   }
  ],
  "completed": [
@@ -25995,9 +26029,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemYrHN3kS5S742pYR",
-   "utc": "2026-12-13T07:33Z",
+   "utc": "2026-12-13T07:43Z",
    "since_utc": "2026-12-13T07:33Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "current": {
+    "what": "ACQ-945",
+    "since_utc": "2026-12-13T07:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
