@@ -19101,10 +19101,8 @@ RELATED = {
         "parent-keeps-falling-at-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "home-care-or-assisted-living-illinois"],
-    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
-    # parent-keeps-falling-at-home-illinois here.
     "noticed-changes-in-parent-holiday-visit": [
-        "tour-assisted-living-holiday-week-evanston",
+        "parent-keeps-falling-at-home-illinois",
         "moving-parent-to-illinois-from-another-state",
         "dementia-evaluation-parent-illinois"],
     # 2026-11-30: the care cost calculator replaces the Supportive Living
@@ -19113,8 +19111,10 @@ RELATED = {
         "adult-day-care-medicare-illinois-va",
         "home-modifications-stair-lift-ramp-illinois",
         "senior-care-cost-calculator"],
+    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
+    # illinois-medicaid-long-term-care here (it keeps six inbound links).
     "moving-parent-to-illinois-from-another-state": [
-        "illinois-medicaid-long-term-care",
+        "tour-assisted-living-holiday-week-evanston",
         "illinois-nursing-home-preadmission-screening",
         "illinois-senior-health-insurance-program"],
     "medicare-guide-model-dementia-care": [
@@ -19277,11 +19277,9 @@ RELATED = {
         "illinois-community-care-program"],
     # 12 Dec 2026 (ESCG worker ACQ-874): the medication guide replaces assisted-living-cost-illinois
     # here (it keeps six other inbound links).
-    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
-    # illinois-memory-care-assisted-living here.
     "licensed-assisted-living-evanston-idph-list": [
         "check-illinois-inspection-records",
-        "tour-assisted-living-holiday-week-evanston",
+        "illinois-memory-care-assisted-living",
         "assisted-living-medication-help-illinois"],
     # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
     # (replacing the Supportive Living guide, which keeps 4 inbound) and the
@@ -19312,10 +19310,13 @@ RELATED = {
         "illinois-supportive-living-program"],
     # Family meeting, ported 2026-12-11 (ESCG worker ACQ-842): named from the
     # holiday-visit and parent-refuses-to-move guides.
+    # 13 Dec 2026 (ESCG worker): the holiday-week touring guide replaces
+    # illinois-parent-refuses-to-move-guardianship here (it keeps at least
+    # two other inbound links, the check's minimum).
     "family-meeting-parent-care-siblings-illinois": [
         "call-medicare-for-parent-authorization",
         "illinois-advance-directive-power-of-attorney",
-        "illinois-parent-refuses-to-move-guardianship"],
+        "tour-assisted-living-holiday-week-evanston"],
     # Closing guide, 11 Dec 2026 (ESCG worker ACQ-851): named from the
     # involuntary move-out and inspection-records guides.
     "parent-nursing-home-assisted-living-closing-illinois": [
