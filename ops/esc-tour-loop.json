@@ -27545,12 +27545,14 @@
    "stock_ready_start": 265,
    "productive_min": 7,
    "deliverables": [
-    "pr:PR #307"
+    "pr:PR #307",
+    "project:PJ32 investigate"
    ],
    "time_s": {
-    "tasks": 441
+    "tasks": 441,
+    "projects": 9
    },
-   "mark_utc": "2026-12-13T22:22:21Z"
+   "mark_utc": "2026-12-13T22:22:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55718,7 +55720,7 @@
     "metric": "Per tag: genuine visitors landing on /?ref=<tag>#paying-nav, pay-nav-started and pay-nav-completed (read from Netlify by the request's Referer until the beacons carry ?s=; see ACQ task 'pay-nav beacons carry the tag'), then assessment starts and tour-form views among them. Baseline 13 Dec 2026: tool live since 20:31Z, no outside entrance, 0 tagged visitors.",
     "why": "13 Dec 2026: the owner merged PR #283 (payment tool live 20:31Z); supervising session task ACQ-1006 the same evening. Last 7 days: 14 qualified visitors, 3 assessment starts, 0 inquiries. Link posts in town groups are the only measured source of visitors in number (ops/GROWTH-LOOP.md, about four genuine visitors a post). Landing checked 13 Dec on an iPhone 13 emulation: /?ref=<tag>#paying-nav opens at the tool's first question and the landed beacon carries the tag; pay-nav-started fires without ?s=.",
     "plan": "1 (13 Dec) two post texts for the first free slots after the holiday posts (fb-lf-0110-pay, Lake Forest, 10 Jan: a caregiver program that does not look at income or savings; fb-nsh-0112-pay, North Shore, 12 Jan: care as a medical expense on the tax return), each fact word for word from the tool's sourced lines; one offering sentence for new first-contact stock emails in cost-asking classes (stock method). 2 tracking: a review PR adding ?s=<tag> to the two pay-nav beacons (tomorrow, inside the day's fix cap). 3 read each post at +48 h; read the email sentence's tagged arrivals with the stock on 31 Jan. 4 If a post brings tool starts, give the next free slots in Wilmette and Winnetka one post each.",
-    "next_step": "ACQ-1007 review PR (14 Dec); fb-lf-0110-pay read at +48 h on 12 Jan",
+    "next_step": "fb-lf-0110-pay read at +48 h: pay-nav starts by tag",
     "kill_when": "By 31 Jan 2027 the two posts and the email sentence together bring fewer than 8 genuine tagged visitors and no pay-nav start among them: stop offering the tool outside the site and say so in the log.",
     "id": "PJ32",
     "status": "waiting",
@@ -55731,10 +55733,16 @@
       "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
       "result": "Step 1, 13 Dec 2026 (ACQ-1006): two post texts ready (fb-lf-0110-pay 10 Jan, fb-nsh-0112-pay 12 Jan), the offering sentence in the stock method for new cost-asking first contacts, landing checked on a phone (opens at the tool; landed beacon tagged; pay-nav-started untagged), tracking fix ACQ-1007 queued for 14 Dec.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-13T22:22Z",
+      "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+      "result": "Tracking fix ACQ-1007 done: review PR #307 (both pay-nav beacons carry ?s=<channel>, all suites pass, checked in headless Chromium); it goes into the 14 Dec package. Next step: read pay-nav starts by tag after fb-lf-0110-pay ships 10 Jan (read at +48 h, 12 Jan).",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-14T12:00Z",
-    "updated_utc": "2026-12-13T22:13Z"
+    "not_before_utc": "2027-01-12T18:00Z",
+    "updated_utc": "2026-12-13T22:22Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
