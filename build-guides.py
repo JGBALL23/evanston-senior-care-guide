@@ -164,6 +164,12 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "hfs_ltc_rule_changes": ('Illinois HFS \u2014 Long Term Care: Changes Made to Administrative Rules',
+                             'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
+    "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
+                     'https://hfs.illinois.gov/medicalproviders/ltss/ltc.html'),
+    "hfs_3195_form": ('Illinois HFS \u2014 HFS 3195, Irrevocable Assignment of Benefits of Life Insurance Policy (form, R-10-23, PDF)',
+                      'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs3195.pdf'),
     "medicare_nh_choosing": ('Medicare.gov — Your Guide to Choosing a Nursing Home or Other '
                              'Long-Term Services & Supports (publication 02174)',
                              'https://www.medicare.gov/care-compare/en/assets/resources/'
@@ -18375,6 +18381,472 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-medicaid-prepaid-funeral",
+        "bridge": ("Settling the funeral money is one part of a Medicaid "
+                   "application; the larger question is what kind of care your "
+                   "parent needs now and where it is best given."),
+        "reviewed": "2026-12-12",
+        "title": "Prepaying a Parent's Funeral Before Illinois Medicaid",
+        "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
+        "desc": ("How Illinois Medicaid counts a prepaid funeral or burial "
+                 "contract for long-term care: cash and life insurance "
+                 "contracts, burial space and why the month matters."),
+        "intent": "illinois medicaid prepaid funeral burial contract exempt irrevocable nursing home",
+        "answer": ("Yes, within limits. Under the long-term care rules the "
+                   "Illinois Department of Healthcare and Family Services (HFS) "
+                   "changed in 2012, an irrevocable prepaid funeral and burial "
+                   "contract funded with cash is exempt up to a dollar cap, with no "
+                   "cap on items related to the burial space, and no limit was "
+                   "placed on one funded by the irrevocable assignment of a life "
+                   "insurance policy; either kind must name the State as the "
+                   "remainder beneficiary, up to the amount of medical assistance "
+                   "paid, and list the goods and services and their price. "
+                   "HFS&rsquo;s page gives the 2012 rule, not today&rsquo;s, so ask "
+                   "the caseworker at the local Department of Human Services office "
+                   "handling the application for the cap and the life-insurance "
+                   "conditions in use now. If the contract is bought during the three months "
+                   "before the application, HFS counts it as exempt only from the "
+                   "month it was bought."),
+        "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide"),
+        "body": [
+            ("What HFS says about prepaid funeral and burial contracts", [
+                "<p>HFS keeps a page listing the changes it made to its rules "
+                "on who qualifies for long-term care paid by Illinois Medicaid. "
+                "Its long-term care page dates those changes: &ldquo;Additional "
+                "changes took effect July 1, 2012 as a result of the Saving "
+                "Medicaid and Resources Together (SMART) Act&rdquo;. Under the "
+                "heading &ldquo;Funeral and Burial&rdquo;, the page of changes gives "
+                "what it calls the current rule, meaning the rule as changed "
+                "then:</p>",
+                "<ul>"
+                "<li>&ldquo;Irrevocable prepaid funeral burial contracts funded "
+                "with cash are exempt up to $5874, except there is no cap on the "
+                "purchase of items related to the burial space.&rdquo;</li>"
+                "<li>&ldquo;No limits are placed on prepaid funeral burial "
+                "contracts funded by the irrevocable assignment of life "
+                "insurance.&rdquo;</li>"
+                "<li>&ldquo;To be exempt, either type of contract must name the "
+                "State as the remainder beneficiary (up to the amount of medical "
+                "assistance paid) and specify the goods and services to be "
+                "provided and their price.&rdquo;</li>"
+                "</ul>",
+                "<p>&ldquo;Exempt&rdquo; here means the money in the contract is "
+                "not counted as an asset your parent could use to pay for their "
+                "own care. The same page says the previous rule had a cap of "
+                "$10,000 that covered contracts funded with cash or with life "
+                "insurance alike.</p>",
+                "<p>Treat the $5874 cap and the life-insurance sentence as the "
+                "2012 rule, not as today&rsquo;s figures: the amount and conditions "
+                "in use now are not on the pages this guide cites, so it does "
+                "not state them. The page also describes irrevocable contracts "
+                "only and says nothing about a contract that can still be "
+                "cancelled. HFS&rsquo;s long-term care page says: &ldquo;Applicants "
+                "apply through the local DHS Family Community Resource Center "
+                "(FCRC).&rdquo; Before your parent signs, ask the caseworker there "
+                "what cap applies this year, what conditions apply to a life "
+                "insurance policy assigned to a funeral home, and how a contract "
+                "that can be cancelled would be counted.</p>",
+            ]),
+            ("Why the month you buy it matters", [
+                "<p>HFS also decides eligibility for the three months before the "
+                "month of application. Its page explains that it used "
+                "to ignore money spent on legal fees or prepaid funeral and "
+                "burial contracts in all three of those months, whenever in that "
+                "period it was spent. Under the current rule: &ldquo;Exemptions "
+                "for allowable expenditures will be recognized only for the month "
+                "in which they are made.&rdquo;</p>",
+                "<p>HFS gives an example: if the earlier months are January to "
+                "March and $5,000 is spent in March on a funeral and burial "
+                "contract, that money still counted as available to pay for "
+                "care in January, and the person would not qualify for "
+                "HFS-paid long-term care for January. If you are hoping Medicaid "
+                "will cover those earlier months, buying the contract late does "
+                "not reach back to them.</p>",
+            ]),
+            ("Paying with a life insurance policy", [
+                "<p>The way to fund a contract with life insurance is to sign "
+                "the policy&rsquo;s benefits over to a funeral home for good. "
+                "HFS publishes a form for this, HFS 3195, &ldquo;Irrevocable "
+                "Assignment of Benefits of Life Insurance Policy&rdquo;. On it "
+                "the owner assigns the policy&rsquo;s benefits to a funeral home "
+                "to fund a pre-need burial contract, and gives up, "
+                "among other rights, &ldquo;The right to surrender the policy and "
+                "receive the cash surrender value of the policy.&rdquo; and "
+                "&ldquo;The right to obtain a policy loan.&rdquo;</p>",
+                "<p>The form also says that if the insured person received "
+                "medical assistance from HFS, any policy money left after the "
+                "funeral home is paid for the funeral goods and services goes "
+                "to HFS, up to what was spent on that person&rsquo;s medical "
+                "services. The form lets the owner change which licensed funeral "
+                "home is named, and says the assignment cannot be cancelled, "
+                "though the owner keeps the right to cancel the policy itself "
+                "within the examination period the policy provides. "
+                "<a href=\"/guides/life-insurance-pay-for-assisted-living-illinois/\">"
+                "Using life insurance to pay for assisted living</a> covers the "
+                "other things a family can do with a policy.</p>",
+            ]),
+            ("After your parent dies: the funeral is paid before the state", [
+                "<p>Illinois can claim money back from the estate of a person "
+                "Medicaid paid for. HFS&rsquo;s guide to estate recovery says: "
+                "&ldquo;If the estate has debts, such as funeral costs, legal "
+                "costs, or a home mortgage, those costs are paid before an estate "
+                "recovery claim is paid.&rdquo; The same guide says the state will "
+                "not ask for money back when &ldquo;There is a spouse who is still "
+                "alive.&rdquo; "
+                "<a href=\"/guides/illinois-medicaid-estate-recovery/\">Will "
+                "Illinois take my parent&rsquo;s house after Medicaid pays for "
+                "care?</a> explains what the state can and cannot reach.</p>",
+            ]),
+            ("Before you sign: questions to settle", [
+                "<ul>"
+                "<li>Is the contract irrevocable, and does it name the State as "
+                "the remainder beneficiary, as HFS requires?</li>"
+                "<li>Does it list each funeral good and service and its price?</li>"
+                "<li>Which part of the price is for the burial space, which HFS "
+                "does not cap, and which part is for the funeral itself?</li>"
+                "<li>In which month will the money be paid, and does the "
+                "Medicaid application ask for coverage of months before that?</li>"
+                "<li>What cap applies this year to a contract funded with cash, "
+                "and what conditions apply to one funded by assigning a life "
+                "insurance policy? Ask the caseworker at the local DHS Family "
+                "Community Resource Center.</li>"
+                "</ul>",
+                "<p>Money given away rather than spent on something the rules "
+                "exempt is treated differently; <a href=\"/guides/illinois-medicaid-look-back-period/\">"
+                "the Illinois Medicaid look-back period</a> explains how.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/illinois-medicaid-long-term-care/\">How "
+                "Illinois Medicaid pays for long-term care</a> sets out the "
+                "application itself. If you are still weighing what kind of care "
+                "your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "senior-living-no-family-nearby-illinois",
+        "bridge": ("Deciding who will speak for you is a separate question from "
+                   "deciding what kind of care and help you need now, and the "
+                   "second one is worth settling before you compare places."),
+        "reviewed": "2026-12-12",
+        "title": "Senior Living With No Family Nearby: Who Decides and Signs in Illinois",
+        "h1": "Planning a move to senior living with no family nearby: who decides and signs in Illinois",
+        "desc": ("No spouse or children close by? Who makes health care "
+                 "decisions in Illinois if you cannot, where a close friend "
+                 "stands, and what to settle before you tour."),
+        "intent": "no family senior living who signs power of attorney close friend solo ager Illinois",
+        "answer": ("If you cannot make health care decisions and have no advance "
+                   "directive, Illinois law lets a health care surrogate be "
+                   "chosen, in an order of priority that starts with a guardian "
+                   "and family members and reaches a close friend only after "
+                   "them. A health care power of attorney lets you choose the "
+                   "person yourself while you can, and the Illinois Department of "
+                   "Public Health says the agent cannot be your health care "
+                   "provider. Guardianship goes through a court, and the State "
+                   "Guardian serves only when no other person is suitable and "
+                   "willing. Settling these papers first lets you compare and tour "
+                   "communities on your own terms."),
+        "sources": srcs("idph_adv_directives", "gac_faq", "gac_fact_sheet",
+                        "idoa_ombudsman"),
+        "body": [
+            ("Who decides if you cannot, when no one has been named", [
+                "<p>The Illinois Department of Public Health explains what happens "
+                "when a person cannot make health care decisions and has no "
+                "advance directive: &ldquo;If you cannot make health care decisions "
+                "for yourself, a health care &ldquo;surrogate&rdquo; may be chosen "
+                "for you.&rdquo; It adds that &ldquo;two doctors must certify that "
+                "you cannot make health care decisions for yourself before a health "
+                "care surrogate can be appointed.&rdquo;</p>",
+                "<p>The surrogate comes from a fixed list. In the Department&rsquo;s "
+                "words, a surrogate &ldquo;can be one of the following persons (in "
+                "order of priority): guardian of the person, spouse, any adult "
+                "child(ren), either parent, any adult brother or sister, any adult "
+                "grandchild(ren), a close friend, or guardian of the estate.&rdquo; "
+                "If you have no guardian of the person, spouse, adult children, "
+                "living parent, brothers, sisters or adult grandchildren, a close "
+                "friend is on that list, but only after every person ahead of "
+                "them on it.</p>",
+                "<p>A surrogate&rsquo;s authority has limits. The same page says a "
+                "surrogate &ldquo;cannot tell your health care professional to "
+                "withdraw or withhold life-sustaining treatment unless you have a "
+                "&ldquo;qualifying condition&rdquo;&rdquo;, and that there are "
+                "limits for certain mental health treatments. Its advice is "
+                "plain: &ldquo;To avoid the decision-making limitations of a health "
+                "care surrogate, you may want to consider having one or more "
+                "advance directives.&rdquo;</p>",
+            ]),
+            ("Choosing the person yourself: a health care power of attorney", [
+                "<p>The Department describes the health care power of attorney as "
+                "the document that &ldquo;lets you choose someone to make health "
+                "care decisions for you in the future, if you are no longer able to "
+                "make these decisions for yourself.&rdquo; It also says: &ldquo;So "
+                "long as you are able to make these decisions, you will have the "
+                "power to do so.&rdquo;</p>",
+                "<p>Points from the same page that matter when you have no family "
+                "to fall back on:</p>",
+                "<ul>"
+                "<li>&ldquo;The agent you choose cannot be your health care "
+                "professional or other health care provider.&rdquo;</li>"
+                "<li>&ldquo;You should have someone who is not your agent witness "
+                "your signing of the power of attorney.&rdquo;</li>"
+                "<li>&ldquo;You can name a backup agent to act if the first one "
+                "cannot or will not take action.&rdquo;</li>"
+                "<li>&ldquo;You may use a standard health care power of attorney "
+                "form or write your own.&rdquo;</li>"
+                "</ul>",
+                "<p>If the person you choose lives far away, the Department "
+                "notes: &ldquo;Illinois law also allows you or your agent to "
+                "present an electronic copy of an executed health care power of "
+                "attorney if the original document is not available.&rdquo;</p>",
+                "<p>The Department also suggests giving copies to your health care "
+                "professionals and to the people you have appointed. "
+                "<a href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
+                "Illinois advance directives and the power of attorney for health "
+                "care</a> walks through the forms, and "
+                "<a href=\"/guides/illinois-power-of-attorney-for-property/\">the "
+                "Illinois power of attorney for property</a> covers money and "
+                "bills.</p>",
+            ]),
+            ("Why guardianship is the last step, not the plan", [
+                "<p>The Illinois Guardianship and Advocacy Commission says "
+                "&ldquo;Guardianship always means the involvement of a court, with "
+                "the likelihood of a public examination of one's private "
+                "affairs.&rdquo; Its fact sheet for the Office of State Guardian "
+                "says &ldquo;Guardianship should be considered a last resort&rdquo; "
+                "and that &ldquo;By law, the Office of State Guardian serves as "
+                "guardian only when no other person is suitable and willing to "
+                "serve.&rdquo; The same fact sheet says: &ldquo;In addition to "
+                "serving as guardian, the State Guardian offers guidance and advice "
+                "to persons requesting such assistance.&rdquo; It gives its intake "
+                "line as &ldquo;1-866-274-8023 (If outside the State of Illinois "
+                "please dial 1-708-338-7500)&rdquo;.</p>",
+                "<p>If a court ever has to appoint a guardian, a relative is not "
+                "the only possibility. The fact sheet says &ldquo;Public and "
+                "private not-for profit agencies also are eligible and encouraged "
+                "to participate in the guardianship role&rdquo;, though &ldquo;Only "
+                "agencies providing residential services to disabled persons "
+                "residing in their facilities cannot serve as guardians.&rdquo; It "
+                "adds that &ldquo;the disabled person may express a preference as "
+                "to his guardian&rdquo; and that the judge &ldquo;will give "
+                "consideration to the disabled person&rdquo;, but also that "
+                "&ldquo;the Judge appoints whomever will make the best guardian "
+                "and act in the best interest of the disabled person&rdquo;.</p>",
+                "<p>The Commission lists ways that &ldquo;may avoid the need for "
+                "guardianship&rdquo;, among them &ldquo;representative or "
+                "protective payee ships, financial counseling and bill paying "
+                "assistance programs, living trusts, homemaker and other in-home "
+                "support programs, and other advocacy services&rdquo;. It also "
+                "says a power of attorney&rsquo;s &ldquo;execution of the form "
+                "requires no court involvement, and forms are readily "
+                "available.&rdquo; "
+                "<a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
+                "When a parent refuses to move</a> explains how guardianship "
+                "works if it ever comes to that.</p>",
+            ]),
+            ("When you move in: who signs, and who speaks up for you", [
+                "<p>Before you sign anything, ask each community whom it needs as "
+                "an emergency contact, whether anyone else must sign the contract "
+                "with you, and what that person would be agreeing to. <a href=\"/guides/illinois-nursing-home-responsible-party/\">"
+                "Signing as a nursing home&rsquo;s responsible party</a> explains "
+                "what that signature can mean in a nursing home.</p>",
+                "<p>Once you live in a long-term care setting, the Illinois "
+                "Long-Term Care Ombudsman Program is on your side. The Illinois "
+                "Department on Aging says ombudsmen &ldquo;make every reasonable "
+                "effort to assist, empower, represent and intervene on behalf of "
+                "the resident&rdquo; and that &ldquo;Ombudsman work is directed by "
+                "the resident.&rdquo;</p>",
+                "<p>You do not have to wait until you move in. Under the heading "
+                "&ldquo;The Services Provided are Free of Charge&rdquo;, the "
+                "Department lists, among others, a &ldquo;prospective "
+                "resident&rdquo; of a long-term care facility and "
+                "&ldquo;Individuals and families who are considering long-term "
+                "care facility placement as a long-term care option&rdquo;.</p>",
+            ]),
+            ("Before you tour on your own", [
+                "<ul>"
+                "<li>Settle who your health care agent and backup agent are, and "
+                "give them and your doctor copies.</li>"
+                "<li>Decide who will handle money and bills if you cannot, and put "
+                "it in a power of attorney for property.</li>"
+                "<li>Ask each community whom it needs as an emergency contact, and "
+                "whether anyone else must sign the contract.</li>"
+                "<li>Take a written list of questions; "
+                "<a href=\"/guides/assisted-living-quote-checklist-illinois/\">the "
+                "assisted living quote checklist</a> sets out what to ask about "
+                "the price.</li>"
+                "</ul>",
+                "<p>For the state offices that help older adults, see "
+                "<a href=\"/guides/illinois-who-to-call/\">who to call in "
+                "Illinois</a>. If you are not sure which level of care fits you, "
+                "the <a href=\"/\">free six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "talk-to-parent-about-assisted-living-illinois",
+        "bridge": ("How to raise the subject is a different question from what "
+                   "kind of help your parent actually needs, and it is easier to "
+                   "talk about the second once you have a rough answer to it."),
+        "reviewed": "2026-12-13",
+        "title": "How to Talk to a Parent About Assisted Living in Illinois",
+        "h1": "How to talk to your parent about assisted living: first steps Illinois already offers",
+        "desc": ("Raising assisted living with a parent in Illinois: the free "
+                 "Senior HelpLine, the Medicare Wellness visit, help at home "
+                 "first, and a visit that decides nothing."),
+        "intent": "how to talk to parent about assisted living convince mom move senior living conversation Illinois",
+        "answer": ("Start with what your parent wants their days to look like, "
+                   "not with a place. Let someone outside the family look at the "
+                   "needs: the Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, says it can &ldquo;evaluate your needs and answer "
+                   "your questions&rdquo;, and Medicare&rsquo;s yearly "
+                   "&ldquo;Wellness&rdquo; visit is described by Medicare.gov as "
+                   "&ldquo;a conversation-based visit&rdquo;. If your parent wants to "
+                   "stay at home, help at home or adult day service may be the "
+                   "first step. When you do look at communities, check the license "
+                   "together and make the first visit about a meal or an activity, "
+                   "with nothing to decide that day."),
+        "sources": srcs("idoa_helpline", "idoa_ccp", "medicare_awv",
+                        "idoa_caregiver", "idph_al_div"),
+        "body": [
+            ("Start with what your parent wants, not with a place", [
+                "<p>Most of what makes this conversation hard is that it can sound "
+                "like a verdict on your parent. It goes better as a question about "
+                "the life they want: where they want to spend their days, what has "
+                "become tiring or worrying, and what they would miss. Ask, listen, "
+                "and write down their own words. Those answers are what any later "
+                "choice, at home or elsewhere, has to serve.</p>",
+                "<p>Say what you have noticed plainly and without a list of "
+                "failures, and say why it matters to you. If you saw changes during "
+                "a visit, the guide to <a href=\"/guides/noticed-changes-in-parent-holiday-visit/\">"
+                "noticing changes in a parent over the holidays</a> covers what to "
+                "write down first. If brothers and sisters need to agree before "
+                "anyone talks to your parent, see <a href=\"/guides/family-meeting-parent-care-siblings-illinois/\">"
+                "holding a family meeting about a parent&rsquo;s care</a>.</p>",
+            ]),
+            ("Let someone outside the family look at the needs", [
+                "<p>A parent who will not hear it from a son or daughter may hear "
+                "it from someone neutral. The Illinois Department on Aging runs a "
+                "Senior HelpLine at 1-800-252-8966. Its page says: &ldquo;We can "
+                "help you locate services in your community, evaluate your needs "
+                "and answer your questions, connect you with local care "
+                "coordination services, and provide helpful information, "
+                "assistance, and literature.&rdquo; It gives its hours as "
+                "&ldquo;Monday through Friday, from 8:30 a.m. to 5:00 p.m.&rdquo;, "
+                "and says the HelpLine links &ldquo;individuals aged 60 and older "
+                "and their caregivers to local resources and support services in "
+                "their communities.&rdquo; Your parent can make the call, or you "
+                "can make it together.</p>",
+                "<p>The local care coordination services it mentions belong to the "
+                "Department&rsquo;s Community Care Program. In the Department&rsquo;s "
+                "words, its services &ldquo;are coordinated on a community level by "
+                "local organizations called Care Coordination Units (CCUs) that are "
+                "part of our Aging Network.&rdquo; The program&rsquo;s page lists "
+                "who qualifies: people &ldquo;60 years old or older&rdquo; who are "
+                "U.S. citizens or eligible non-citizens, &ldquo;Residents of "
+                "Illinois&rdquo;, with &ldquo;non-exempt assets of $17,500 or "
+                "less&rdquo; (it adds: &ldquo;Your home, car, or personal "
+                "furnishings are classified as exempt assets.&rdquo;), with "
+                "&ldquo;an assessed need for long-term care (to be at risk for "
+                "nursing facility placement as measured by the Determination of "
+                "Need (DON) assessment)&rdquo;, and who &ldquo;Apply for and, if "
+                "eligible, enroll in Medicaid&rdquo;. The page does not say whether a "
+                "Care Coordination Unit will assess a parent who does not meet these "
+                "requirements. For any parent aged 60 or older, the Senior HelpLine "
+                "page says: &ldquo;Professional staff briefly assess needs, send "
+                "literature, and write referrals&rdquo;.</p>",
+                "<p>Before you call, the HelpLine page says &ldquo;It is helpful to "
+                "have&rdquo; your parent&rsquo;s name, age and address, the services "
+                "they already receive and a daytime telephone number. For people who "
+                "are deaf or have speech impairments it says to &ldquo;dial 711 "
+                "(Illinois Relay)&rdquo;. If you live in another state, the "
+                "Department&rsquo;s caregiver page answers that case: &ldquo;Contact a "
+                "Caregiver Resource Center located near your relative's home and "
+                "inquire about services.&rdquo;</p>",
+            ]),
+            ("The doctor&rsquo;s visit as a natural opening", [
+                "<p>If your parent has had Medicare Part B for more than 12 months, "
+                "the yearly &ldquo;Wellness&rdquo; visit is a calmer setting for the "
+                "subject than the kitchen table. Medicare.gov says the first one "
+                "&ldquo;can&rsquo;t take place within 12 months of your Part B "
+                "enrollment&rdquo; or of the &ldquo;Welcome to Medicare&rdquo; "
+                "preventive visit, and that it is covered once every 12 months. That "
+                "page describes Part B; a parent in a Medicare Advantage plan should "
+                "ask the plan. Medicare.gov calls the visit &ldquo;a "
+                "conversation-based visit&rdquo; and says &ldquo;It isn&rsquo;t a "
+                "routine physical exam.&rdquo; During the visit the provider will "
+                "&ldquo;Perform a cognitive assessment to look for signs of "
+                "dementia, including Alzheimer&rsquo;s disease&rdquo; and will "
+                "&ldquo;Offer to talk with you about creating advance "
+                "directives.&rdquo; If the provider thinks there may be cognitive "
+                "impairment, &ldquo;Medicare covers a separate visit to do a more "
+                "thorough review of your cognitive function and check for conditions "
+                "like dementia, depression, anxiety, or delirium.&rdquo; Under Part B "
+                "your parent pays nothing for the Wellness visit itself if the "
+                "provider accepts assignment. Medicare.gov says coinsurance may be "
+                "due, and &ldquo;the Part B deductible may apply if your provider "
+                "performs additional tests or services during the same visit that "
+                "Medicare doesn't cover under this preventive benefit.&rdquo; It "
+                "adds: &ldquo;If Medicare doesn't cover the additional tests or "
+                "services (like a routine physical exam), you may have to pay the "
+                "full amount.&rdquo;</p>",
+                "<p>Medicare.gov also says: &ldquo;If you have specific concerns "
+                "about your health, you should schedule a separate appointment to "
+                "discuss those, so your &ldquo;Wellness&rdquo; visit stays focused on "
+                "prevention.&rdquo; If what worries you is a specific change, ask "
+                "your parent whether you may come along to that separate "
+                "appointment.</p>",
+            ]),
+            ("If your parent wants to stay at home, start there", [
+                "<p>Many parents hear &ldquo;assisted living&rdquo; as the only "
+                "option on the table. It is not, and saying so can lower the "
+                "temperature. For a parent who meets the eligibility rules above, the "
+                "Community Care Program&rsquo;s services &ldquo;include comprehensive care coordination, adult day "
+                "services, in-home services, emergency home response services, and "
+                "automated medication dispenser service.&rdquo; The Department&rsquo;s "
+                "page does not say what these services cost for someone who does not "
+                "qualify.</p>",
+                "<p>Adult day service can be a first step out of the house. The "
+                "Department describes the program&rsquo;s adult day service as &ldquo;designed especially for older "
+                "adults who want to remain in the community but who cannot be home "
+                "alone during the day due to a physical, social, and/or mental "
+                "impairment&rdquo;, and says &ldquo;Nutritious lunches and snacks are "
+                "served&rdquo;. For the family member doing the caring, the "
+                "Department&rsquo;s caregiver page answers the question of help "
+                "during evenings or weekends with: &ldquo;Inquire at your local "
+                "Caregiver Resource Center about respite care.&rdquo;</p>",
+                "<p>If help at home is tried and is not enough, that experience "
+                "becomes part of the next conversation, and it is your "
+                "parent&rsquo;s experience, not your opinion. The guide to <a "
+                "href=\"/guides/home-care-or-assisted-living-illinois/\">home care "
+                "or assisted living in Illinois</a> compares the two.</p>",
+            ]),
+            ("When you look at communities: a visit, not a decision", [
+                "<p>Check together that a community is licensed. The Illinois "
+                "Department of Public Health says its Division of Assisted Living "
+                "&ldquo;is responsible for all state licensure and survey processes "
+                "for Assisted Living and Shared Housing establishments.&rdquo; The "
+                "guide to <a href=\"/guides/licensed-assisted-living-evanston-idph-list/\">"
+                "licensed assisted living near Evanston</a> shows how to read the "
+                "state&rsquo;s list.</p>",
+                "<p>Make the first visit about something your parent would enjoy, "
+                "such as a meal or an activity, and agree beforehand that nobody "
+                "decides anything that day. Let your parent ask the questions that "
+                "matter to them; the <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "checklist for an assisted living quote</a> covers the costs to ask "
+                "about. If your parent says no to every step, the guide to <a "
+                "href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">a "
+                "parent who refuses to move</a> explains what Illinois says to try "
+                "first. If you are not sure which level of care fits, the <a "
+                "href=\"/\">free six-question assessment</a> on this site asks for no "
+                "name, no email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -18706,6 +19178,20 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
+    # the holiday-visit and parent-refuses-to-move guides.
+    "talk-to-parent-about-assisted-living-illinois": [
+        "noticed-changes-in-parent-holiday-visit",
+        "family-meeting-parent-care-siblings-illinois",
+        "illinois-parent-refuses-to-move-guardianship"],
+    "senior-living-no-family-nearby-illinois": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "assisted-living-quote-checklist-illinois"],
+    "illinois-medicaid-prepaid-funeral": [
+        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-estate-recovery",
+        "illinois-medicaid-look-back-period"],
     "evanston-respite-care": [
         "illinois-family-caregiver-support-program",
         "evanston-who-to-call",
@@ -18719,7 +19205,7 @@ RELATED = {
         "check-illinois-inspection-records",
         "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
-        "illinois-advance-directive-power-of-attorney",
+        "senior-living-no-family-nearby-illinois",
         "call-medicare-for-parent-authorization",
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
@@ -18772,8 +19258,10 @@ RELATED = {
         "illinois-who-to-call",
         "illinois-elder-abuse-reporting",
         "illinois-nursing-home-resident-rights"],
+    # 12 Dec 2026 (ESCG worker ACQ-898): the prepaid funeral guide replaces
+    # illinois-medicaid-long-term-care here (it keeps five other inbound links).
     "illinois-medicaid-estate-recovery": [
-        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-prepaid-funeral",
         "illinois-medicaid-look-back-period",
         "selling-parents-house-illinois-medicaid"],
     # 12 Dec 2026 (ESCG worker ACQ-881): the hospice in assisted living guide
@@ -18818,8 +19306,10 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "illinois-pace-program",
         "nursing-homes-evanston"],
+    # 12 Dec 2026 (ESCG worker ACQ-898): the prepaid funeral guide replaces
+    # illinois-medicaid-long-term-care here (it keeps five other inbound links).
     "illinois-medicaid-look-back-period": [
-        "illinois-medicaid-long-term-care",
+        "illinois-medicaid-prepaid-funeral",
         "illinois-medicaid-estate-recovery",
         "selling-parents-house-illinois-medicaid"],
     "illinois-home-care-ombudsman-program": [
@@ -18827,7 +19317,7 @@ RELATED = {
         "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
-        "illinois-money-management-program",
+        "senior-living-no-family-nearby-illinois",
         "illinois-power-of-attorney-for-property",
         "illinois-nursing-home-responsible-party"],
     "illinois-medicare-savings-program": [
@@ -18900,10 +19390,13 @@ RELATED = {
         "illinois-elder-abuse-reporting",
         "illinois-money-management-program",
         "illinois-power-of-attorney-for-property"],
+    # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
+    # about assisted living replaces the family-meeting guide here (it keeps
+    # two inbound links; the build check holds every guide at two or more).
     "illinois-parent-refuses-to-move-guardianship": [
         "illinois-parent-unsafe-driving-family-report",
         "noticed-changes-in-parent-holiday-visit",
-        "family-meeting-parent-care-siblings-illinois"],
+        "talk-to-parent-about-assisted-living-illinois"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
         "does-medicare-pay-for-senior-care",
         "medicare-home-health-care",
@@ -18924,8 +19417,11 @@ RELATED = {
         "parent-keeps-falling-at-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
         "home-care-or-assisted-living-illinois"],
+    # 13 Dec 2026 (ESCG worker ACQ-922): the guide on talking to a parent
+    # about assisted living replaces the falls guide here (it keeps three
+    # inbound links).
     "noticed-changes-in-parent-holiday-visit": [
-        "parent-keeps-falling-at-home-illinois",
+        "talk-to-parent-about-assisted-living-illinois",
         "moving-parent-to-illinois-from-another-state",
         "dementia-evaluation-parent-illinois"],
     # 2026-11-30: the care cost calculator replaces the Supportive Living
@@ -19981,6 +20477,23 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "illinois-medicaid-prepaid-funeral": (
+        "Paying with Medicaid",
+        "Prepaying a parent's funeral before Illinois Medicaid",
+        "How HFS counts a prepaid funeral or burial contract, the burial "
+        "space, life insurance assigned to a funeral home, and why the month "
+        "you buy it matters."),
+    "senior-living-no-family-nearby-illinois": (
+        "Legal and planning",
+        "Planning a move with no family nearby",
+        "Who decides if you cannot, where a close friend stands in Illinois, "
+        "choosing your own agent, and what to settle before you tour."),
+    "talk-to-parent-about-assisted-living-illinois": (
+        "Getting oriented",
+        "Talking to a parent about assisted living",
+        "Start with what your parent wants, let the Senior HelpLine or the "
+        "Wellness visit open the subject, try help at home first, and make the "
+        "first visit a meal."),
 }
 
 
