@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T19:48Z",
-  "event": "Make controller: completion of cse_014eaiScpSRxfZa7eBhNkXgQ",
-  "picked": "none (lab sprint retrospective)",
-  "why": "Worked: retrospective sprint held 29 congregation + 2 home-health first emails (class closed by the 8-sent-no-answer rule); stopped: context-full; resume: next session, lens experiments"
+  "utc": "2026-12-13T20:02Z",
+  "event": "Make controller: completion of cse_014eaiSaVCzNySUn2a64jspA",
+  "picked": "stock:elected office +4; stock:caregiver group empty; stock:veterans organisation +1; stock:retiree and older adults' club +1",
+  "why": "Worked: operator stock +6 emails in 3 classes (elected office 4, veterans 1, retiree club 1; caregiver group empty); stopped: context-full; resume: next session continues stock for 15 Dec, then lab"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,27 +27461,98 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
-   "utc": "2026-12-13T20:02Z",
-   "since_utc": "2026-12-13T19:49Z",
-   "stock_ready_start": 239,
-   "stock_ready_last": 245,
-   "productive_min": 3,
-   "deliverables": [
-    "stock:elected office +4 (ready 243 of 250)",
-    "stock:veterans organisation +1 (ready 244 of 250)",
-    "stock:retiree and older adults' club +1 (ready 245 of 250)"
-   ],
-   "time_s": {
-    "stock": 643,
-    "stock: nothing found": 141
-   },
-   "mark_utc": "2026-12-13T20:02:04Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
+    "start_utc": "2026-12-13T19:49Z",
+    "end_utc": "2026-12-13T20:02Z",
+    "launch": "completion of cse_014eaiSaVCzNySUn2a64jspA",
+    "time_by_kind": {
+     "stock": 11,
+     "stock: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 88497,
+     "status_calls": 3,
+     "status_chars": 83855,
+     "refused": 0
+    },
+    "outcome": "Worked: operator stock +6 emails in 3 classes (elected office 4, veterans 1, retiree club 1; caregiver group empty); stopped: context-full; resume: next session continues stock for 15 Dec, then lab",
+    "done": 0,
+    "changed": 4,
+    "tasks": "stock:elected office +4; stock:caregiver group empty; stock:veterans organisation +1; stock:retiree and older adults' club +1",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T22:15Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 33.2,
+    "productive_min": 3,
+    "deliverables": [
+     "stock:elected office +4 (ready 243 of 250)",
+     "stock:veterans organisation +1 (ready 244 of 250)",
+     "stock:retiree and older adults' club +1 (ready 245 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Package done today; no ready tasks; no project steps due. Stock (due, short 26 to 20): elected office +4 (11 offices screened out), caregiver group empty (all found already in stock), veterans +1, retiree club +1. Lab sprint (lens experiments) not taken: filled by the 85,822-character procedure plus addenda/status (~40k chars) and three research sub-agent reports; pool near Evanston is thin, about 1.5 items per research pass.",
+    "resume_when": "Now: stock still short for 15-18 Dec and lab lens experiments due",
+    "sweep_due_left": [],
+    "sessions_24h": 43,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 239,
+     "ready_end": 245,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 20 (first day to fill: 2026-12-15)",
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaVCzNySUn2a64jspA",
     "start_utc": "2026-12-13T19:45Z",
@@ -34183,67 +34254,10 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScq49BmBYCqkPvctgh",
-    "start_utc": "2026-12-11T03:57Z",
-    "end_utc": "2026-12-11T03:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: conversion lens sprint surfaced the parked reply-time decision (L02a) for today's package; stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 1,
-    "tasks": "discover:conversion recorded",
-    "next": "no",
-    "wake_minutes": 61,
-    "next_due_utc": "2026-12-11T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 10.8,
-    "productive_min": 2,
-    "deliverables": [
-     "discovery:conversion no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "conversion lens (sprint done, L02a to package); monitor not due (last 00:29Z, GSC read of 9 Dec already recorded); no ready tasks, sweeps, project steps or frontier due; fallback resting until 2026-12-12T01:46Z; package cut window opens 05:00Z",
-    "resume_when": "2026-12-11T05:00Z daily package cut, then project steps and sweeps due from 05:07Z",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T19:48Z",
+   "written_utc": "2026-12-13T20:02Z",
    "eligible_now": 3,
    "next_due": [
     {
