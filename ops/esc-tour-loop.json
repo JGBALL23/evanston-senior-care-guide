@@ -726,8 +726,9 @@
    "expected_tour_acquisition_value": "Shows whether families use the tool and go on; a tool that is used is the site's strongest reason to be recommended. Read by: starts, completions and onward steps.",
    "executor": "worker (read only)",
    "done_when": "the read stands in cloud.json with its numbers and the next read date, and one line in NEXT.md section 5 tells the supervising session.",
-   "status": "ready",
-   "found_utc": "2026-12-13T22:08Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-13T22:08Z",
+   "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer."
   },
   {
    "id": "ACQ-1007",
@@ -27531,20 +27532,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBsnP9nh62VzUhFqH",
-   "utc": "2026-12-13T22:13Z",
+   "utc": "2026-12-13T22:14Z",
    "since_utc": "2026-12-13T21:57Z",
    "stock_ready_start": 265,
    "productive_min": 17,
    "time_s": {
     "lab: nothing found": 720,
     "projects": 232,
-    "tasks": 44
+    "tasks": 60
    },
-   "mark_utc": "2026-12-13T22:13:36Z",
+   "mark_utc": "2026-12-13T22:13:52Z",
    "deliverables": [
     "post_text:ops/growth.json P-LF-0110-PAY, P-NSH-0112-PAY; PJ32; ACQ-1007",
     "project:PJ32 investigate"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1005",
+    "since_utc": "2026-12-13T22:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
