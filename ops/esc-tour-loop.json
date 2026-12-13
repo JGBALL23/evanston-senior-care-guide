@@ -739,6 +739,40 @@
    "found_utc": "2026-12-13T07:32Z",
    "not_before_utc": "2026-12-13T09:30Z",
    "note": "13 Dec 2026 07:3xZ (cse_014eaiSccnTBPhp2rJvpAnBp): not built here. The current text of 35 ILCS 200/15-170 and 15-172 could not be read in this session: ilga.gov and ftp.ilga.gov failed (curl TLS error; WebFetch HTTP 403), and a further connection probe was refused by this environment's permission check (not retried). cookcountyassessoril.gov is not an allowed citation host in check-guides.js. A later session that can read ilga.gov (earlier sessions today could) builds it from current main."
+  },
+  {
+   "id": "ACQ-948",
+   "task": "Build the guide: home for the holidays for a week, how to look at assisted living near Evanston before you fly back (210 ILCS 9/15 assessment before admission, 77 IAC 295.4000 120-day window, 9/90 contract contents, Medicare long-term care, Senior HelpLine weekday hours). Review PR against main (ilga.gov sources), with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:tour-assisted-living-holiday-week-evanston",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "13 Dec 2026: public family question on a caregiving Q&A site (taking parents along to see assisted living); results page for touring assisted living during a short holiday visit shows operators' and a directory's pages only, none Illinois-specific. Idea bank 1 (holiday visit) names 'how to see a community before you fly home'; the live holiday-visit guide has no touring section (headings read 13 Dec). Sources read 13 Dec 2026: medicare.gov long-term-care, ilaging.illinois.gov Senior HelpLine, 210 ILCS 9/15 and 9/90 and 77 IAC 295.4000 (ftp.ilga.gov via web fetch).",
+   "expected_tour_acquisition_value": "a grown child home near Evanston 20 Dec to early Jan who can tour only that week gets a plan that ends in tours and the assessment; moves tour-form views and assessment starts among hol- tagged visitors (PJ15)",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T07:59Z"
+  },
+  {
+   "id": "ACQ-949",
+   "task": "Review tour-assisted-living-holiday-week-evanston under the review rules (PR #290, branch claude/guide-tour-in-a-holiday-week)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:tour-assisted-living-holiday-week-evanston",
+   "priority": 1,
+   "evidence": "build commit 8775c48 (b56678d) on claude/guide-tour-in-a-holiday-week",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/tour-assisted-living-holiday-week-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-13T07:59Z"
   }
  ],
  "completed": [
@@ -26087,9 +26121,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T07:51Z",
+   "utc": "2026-12-13T08:01Z",
    "since_utc": "2026-12-13T07:51Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "current": {
+    "what": "ACQ-949",
+    "since_utc": "2026-12-13T07:59Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32155,7 +32193,8 @@
      286,
      287,
      288,
-     289
+     289,
+     290
     ],
     "owner_open": 8,
     "cooldown_until_utc": "2026-12-13T16:07Z",
