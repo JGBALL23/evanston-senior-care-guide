@@ -712,6 +712,37 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T17:52Z",
    "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved."
+  },
+  {
+   "id": "ACQ-1005",
+   "task": "PAYMENT TOOL, FIRST READ. It is live since 13 Dec 2026 20:31Z (the owner merged pull request 283 himself at 20:07Z). On or after 20 Dec 20:31Z read seven days of its two counters (pay-nav-started, pay-nav-completed) for genuine visitors only (not the owner's own look, not our walks, which ran on a local copy and sent nothing): starts, completions, the completion rate beside the old tool's last 14 days, where the starts came from (the home band, the eight guides with the payment line, a tag), and any onward step by the same visitors (assessment start, tour-form view). Record it as an experiment in cloud.json with the next read at +14 days. Fewer than ten starts: say 'too little data', change nothing in the tool, and name the one entrance that would bring more families to it. A fault a visitor would meet (an error, a dead number, a figure that has moved): a priority-1 task the same day.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "conversion:pay-plan-live-read",
+   "not_before_utc": "2026-12-20T20:31Z",
+   "evidence": "The owner's goal for the tool (12 Dec 2026): a visitor who arrives thinking 'I can't afford senior care' leaves knowing the options and the first call. Until it is read, that is a hope.",
+   "expected_tour_acquisition_value": "Shows whether families use the tool and go on; a tool that is used is the site's strongest reason to be recommended. Read by: starts, completions and onward steps.",
+   "executor": "worker (read only)",
+   "done_when": "the read stands in cloud.json with its numbers and the next read date, and one line in NEXT.md section 5 tells the supervising session.",
+   "status": "ready",
+   "found_utc": "2026-12-13T22:08Z"
+  },
+  {
+   "id": "ACQ-1006",
+   "task": "THE PAYMENT TOOL IS LIVE: PUT IT IN FRONT OF THE FAMILIES IT WAS BUILT FOR. Today it has eight entrances on our own guides and the home band, and nobody outside the site knows it exists. Open a project with a measure (navigator starts and completions by tag) and a kill rule, and build its first step today: (1) TWO Facebook post texts for the next free slots after the holiday posts, built on one fact a family does not expect (for example that some of the programs do not look at income or savings), each fact word for word from the tool's own sourced lines; never a promise and never 'you qualify'; link https://evanstonseniorcareguide.com/?ref=<tag>#paying-nav; the default line; the group's own rule decides the tag. (2) ONE sentence that offers the tool, for NEW first-contact stock emails from now on in the classes whose own families ask about cost (SHIP sites, township and city senior services, hospital and rehab discharge planners, libraries, faith communities' care ministries, home care agencies), only where it fits the email's one question; nobody already written to gets a second email except the one follow-up the rules allow. (3) Check the address as a landing on a phone: it opens at the tool and the tag is kept. NOT in this task: paid placement, a new page, any change to the tool's questions, texts or privacy lines.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "distribution:pay-plan-in-front-of-families",
+   "evidence": "13 Dec 2026: the tool went live at 20:31Z. Last 7 days: 14 qualified visitors, 3 assessment starts, 0 inquiries. A family worried about cost is the largest group the guide can help and the one most likely to pass a useful tool on.",
+   "expected_tour_acquisition_value": "Families near Evanston who are deciding how to pay arrive on a tool that helps them, then meet the six questions and the tour path on the same site. Read by: navigator starts by tag, assessment starts and tour-form views among them.",
+   "executor": "worker (texts and stock only; the supervising session posts and sends)",
+   "done_when": "the project stands in planner.projects with its measure and kill rule; two post texts are in growth.json with dated slots and passed checks; the sentence for new stock emails is written into the stock method; the landing check is recorded.",
+   "status": "ready",
+   "found_utc": "2026-12-13T22:08Z"
   }
  ],
  "completed": [
@@ -34537,9 +34568,7 @@
    "batch": 298,
    "accuracy": 299,
    "out": [],
-   "excluded": [
-    283
-   ],
+   "excluded": [],
    "superseded": [
     90,
     237,
@@ -58614,6 +58643,12 @@
    "source": "supervising chat",
    "words": "Before the worker begins rebuilding the How to Pay for Senior Care navigator, I want to clarify the final vision. The primary objective is to genuinely help people discover how to afford senior care, especially those who have limited resources and believe they cannot afford the care they need. [...] Keep the experience simple and private. [...] Do not make sensitive financial questions necessary to receive meaningful recommendations. Prefer simple, nonintrusive questions that help identify relevant resources. I do not want the tool to become a personal financial planning service. It should not recommend selling someone's home or car, cutting their household expenses, sacrificing their lifestyle, or exhausting their savings. [...] Never guarantee eligibility, coverage, availability, or savings. Maintain our independence and prioritize the visitor's best interests over generating tour inquiries. [...] My ultimate goal is for someone who enters our website thinking, \"I can't afford senior care,\" to leave thinking, \"I didn't know I had all these options, and now I know what to do.\" Update the existing specification and worker queue accordingly. Continue with the planned development, independent review, and testing process before presenting the final proposal for my approval.",
    "applied": "brief ops/proposals/pay-plan-brief-2026-12-12.md rewritten as version 2 and tasks ACQ-905, ACQ-906, ACQ-907 rewritten before any work began (supervising session, 2026-12-12T21:48Z)"
+  },
+  {
+   "utc": "2026-12-13T20:07Z",
+   "source": "GitHub: the owner's own merge of pull request 283",
+   "words": "(no words: Joseph merged pull request 283, the rebuilt payment tool, himself, four hours after the supervising session proposed it with screenshots. By his rule of 26 Nov 2026 his merge is his approval to publish that exact version.)",
+   "effect": "Live 20:31Z on main d6aa5a0, whose tree is the tree the supervising session tested (b0a552e). The question about four source hosts that went with the proposal (skokie.org, nilestownshipgov.com, www.carescout.com, dhs.state.il.us) has no answer: they stay outside PRIMARY_HOSTS, ACQ-914 and ACQ-890 wait, and nobody asks again."
   }
  ],
  "strategy": {

@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-13T16:03Z",
-  "last_run_utc": "2026-12-13T16:03Z",
+  "updated_utc": "2026-12-13T22:08Z",
+  "last_run_utc": "2026-12-13T22:08Z",
   "facebook": {
     "access": {
       "value": "yes",
       "utc": "2026-12-02T03:36Z"
     },
-    "last_access_ok_utc": "2026-12-13T15:38Z",
-    "last_checks_utc": "2026-12-13T15:38Z",
+    "last_access_ok_utc": "2026-12-13T22:08Z",
+    "last_checks_utc": "2026-12-13T22:08Z",
     "unreachable_reported_utc": null,
     "blocker": null
   },
@@ -43,8 +43,8 @@
       "content": "assisted living costs",
       "status": "pending",
       "submitted_utc": "2026-11-13T21:53Z",
-      "checked_utc": "2026-12-12T22:03Z",
-      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z"
+      "checked_utc": "2026-12-13T22:08Z",
+      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 22:08Z: still Pending 1."
     },
     {
       "tag": "north-shore-checklist",
@@ -181,9 +181,9 @@
       "status": "pending admin approval",
       "utc": "2026-12-02T15:14Z",
       "template": "B (costs; first line 'Evanston and Skokie families')",
-      "checked_utc": "2026-12-13T15:37Z",
+      "checked_utc": "2026-12-13T22:08Z",
       "note": "CORRECTION 6 Dec 2026: recorded as live on 2 Dec, but the group's pending list still shows it on 6 Dec 15:35Z (two posts are published there: 17 Nov and 25 Nov). It has never been visible to members, so it has no reactions or comments to read. Leave it; never resubmit.",
-      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 15:37Z: still pending with the group's admins (Pending 1); left as it is: a post of his is never withdrawn or resubmitted."
+      "check_note": "still with the group's admins (my pending list shows 1), read 2026-12-12T22:03Z | 13 Dec 15:37Z: still pending with the group's admins (Pending 1); left as it is: a post of his is never withdrawn or resubmitted. | 13 Dec 22:08Z: still Pending 1."
     },
     {
       "tag": "fb-nsh-1203",
@@ -702,7 +702,6 @@
     ]
   },
   "log": [
-    "2026-12-10T00:33Z supervising session, OWNER'S BRANDING INSTRUCTION of 9 Dec (18:02 Chicago) carried out: PR #250 merged 10 Dec 00:30Z as main ec06420a after all 17 suites passed on the merged tree. Bylines of all 82 guides no longer mention AI tools; each reads 'By Joseph Gonzales. Last reviewed <its own date>. Sources are listed at the end of this guide.' and links the methodology page. That page, /sourcing/ (same address, new title 'How these guides are researched, written and checked'), now opens with who is responsible, that the guides are researched and drafted with AI tools, and that the checks are automated (software and AI tools, not a person reading each line); it also names every kind of source the gate allows (it had not kept up: IRS, HUD, CFPB, the own-service rule), says what 'Last reviewed' means and where to report an error. Every guide links it three times (byline, sources, footer). Site and downloads reviewed: the wording stood only in the bylines and on that page; the three PDFs carry no byline and nothing about AI. Unchanged: both footers' disclosure paragraphs (73 general, 13 full), employment notes, tour form, consent, privacy. check-guides.js: 360 new checks, none changed; they fail on the old site (177) and on nine deliberate breakages. On a phone the byline is one line shorter than before. Worker task filed (rules, rebuild of its open branches #247 to #249 on the new main); ACQ-493 closed as done by this change. Goes live with the 01:27Z publish; live check follows.",
     "2026-12-10T01:41Z supervising session, OWNER'S INSTRUCTION of 9 Dec (19:17 Chicago), RECOGNITION AND CREDIBILITY LINE: the citation on the State representative's office page was read first (01:21Z, his Chrome: the sentence 'Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource.' and its link are there; the site is the office's own). SITE: PR #252 merged 01:34Z as main 7a383d1d after all 17 suites passed: one quiet block at the end of the home page's About section with the approved sentence, one link to that page and the line 'This is a citation, not an endorsement or an affiliation; the guide is independent.'; no button, image or badge; 10 new conditional checks in test.js (removal passes without a test change). EMAILS: the approved line with its link now stands directly under the signature of 80 unsent first contacts (businesses that serve older adults, healthcare, community organisations, libraries, senior centers); 20 ready texts stay without it (12 to elected offices, 8 verification requests); never in replies, follow-ups, form messages, posts, or a text with a tour link; nothing sent is resent. TOOLS: disclosure_check.py checks the line (required, forbidden or optional per item) and similarity_guard.py takes it out before comparing, as the owner asked; nothing else about the guard changed; 57 checks pass. FOUND ON THE WAY: on 9 Dec the supervising session ran a private copy of the guard that had not been updated since 5 Dec; it held 14 texts that the current guard passes (the worker has since rewritten them; 49 of the day's 50 still went out). The send procedure now names the copy in this branch. Policy: disclosure-policy.md section 9 (where the line goes, where not, daily reading of the page, removal the day the citation goes, future listings only after they are public).",
     "2026-12-10T01:41Z supervising session, LIVE CHECK of PR #250 (byline and methodology page): LIVE since the 01:27Z publish (read 2026-12-10T01:31Z). All 86 changed pages fetched with the harness user agent return 200 and 86 of 86 equal the build on main ec06420a (the host's privacy-link form aside). On the live site the words 'AI tools' stand on /sourcing/ only, the old title 'sourced and checked' is on no page, and all 82 guides carry the new byline with the methodology link.",
     "2026-12-10T02:33Z supervising session, LIVE CHECK of PR #252 (home page recognition block): LIVE since the 02:27Z publish (read 2026-12-10T02:33Z). The home page and styles.css fetched with the harness user agent equal the build on main 7a383d1d (the host's privacy-link form aside), as do /sourcing/, /guides/, /assisted-living-evanston/ and one guide. The live home page carries the block once, at the end of About: the approved sentence, exactly one link to the office's page, and the line that a citation is not an endorsement or an affiliation; the office is named in that block and on no other page fetched.",
@@ -741,7 +740,8 @@
     "2026-12-13T15:38Z supervising session: day block. Package #295 merged 15:21Z after my own checks on its exact tree (19 suites, the browser gate, every quotation of the 11 new and 5 corrected guides matched by my own fetch) and LIVE 15:31Z (main da965db; 109 files equal the build, sitemap 105). Post hol-lf-1213 live in the Lake Forest group 15:36Z. fb-evsk-1202 still pending. Payment tool: round 2 checked on the tree merged with the new main.",
     "2026-12-13T15:43Z supervising session: handed the worker the project 'pages near page one' (task ACQ-987): seven live guides at Google positions 8 to 15 with almost no clicks, one page a day (title and description to the query, the answer in the first two sentences, three links in), read at the Search Console reads of 16, 23 and 30 Dec and 4 Jan; kill rule at 4 Jan.",
     "2026-12-13T15:44Z supervising session: payment tool proposed to the owner (pull request 283 at b0a552e, 15:45Z, with four phone screenshots). My check of round 2 passed on the final tree: the branch now holds main da965db (two built pages rebuilt, no source edited by hand) and one CSS fix of mine (a closed call row on a phone); 20 suites, test_pay_plan 699,854, gate 381/381, browser walk 262/262, layout check, my own walk of 13 families at two widths with no finding; R1 to R7 confirmed one by one, the printed plans for A and C read as a family holding only the paper. He merges or declines; nobody else does. The four waiting source hosts were asked in the same message, once.",
-    "2026-12-13T16:02Z supervising session: package #295 announced: IndexNow accepted 38 addresses (11 new, 27 changed); Search Console: indexing requested for the 11 new guides, sitemap submitted again and read with 105 pages."
+    "2026-12-13T16:02Z supervising session: package #295 announced: IndexNow accepted 38 addresses (11 new, 27 changed); Search Console: indexing requested for the 11 new guides, sitemap submitted again and read with 105 pages.",
+    "2026-12-13T22:08Z supervising session: evening block. The owner merged the payment tool (pull request 283) at 20:07Z; live 20:31Z on main d6aa5a0, the tree I tested; live check 233 of 233 files equal (the check now compares every built file and fails loudly without a build); IndexNow for nine addresses; tasks ACQ-1005 (first read, 20 Dec) and ACQ-1006 (put it in front of families). Inbox two days: no reply from a person, one more delay notice for em-1210s26. Facebook: identity ok, no comment under the posts of the last seven days, Everything Evanston and Evanston/Skokie still pending. Rule challenge of 17:50Z answered in NEXT.md."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1210,6 +1210,18 @@
       "live_checked_utc": "2026-12-12T15:20Z",
       "live_check": "published 12:30Z; 98 of 98 built files equal the live site, 94 pages, one general footer on 94 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 94 addresses",
       "announced": "IndexNow 15:17Z: 24 addresses (23 pages and the printable), HTTP 200. Search Console 15:19 to 15:30Z: each of the six new guides was unknown to Google and its indexing request was accepted; sitemap submitted again 15:30Z (Google's last read still showed 88)"
+    },
+    "pay_plan_live": {
+      "pr": 283,
+      "merged_utc": "2026-12-13T20:07Z",
+      "merged_by": "the owner",
+      "main": "d6aa5a0e",
+      "published_utc": "2026-12-13T20:31Z",
+      "tree_equals_tested_head": "b0a552ef",
+      "live_check": "22:03Z: 233 of 233 built files equal the live site (105 pages and every script, style sheet, printable, picture and counter file), sitemap 105, one footer on 105 pages; the home band, the line on the eight guides and the three new script files read on the live site",
+      "announced": "IndexNow 22:04Z: the home page and the eight guides with the payment line, HTTP 200",
+      "first_read_task": "ACQ-1005",
+      "distribution_task": "ACQ-1006"
     }
   },
   "automation": {
@@ -5952,7 +5964,7 @@
       "msg_sha256": "bb8bf93a02c9fa06",
       "kind": "first contact, home care, version A (linked, asks whether it would be useful); with the credibility line (the sentence under the signature, linked to the office's page); round of Fri 11 Dec",
       "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent",
-      "delivery": "delayed: Gmail's notice of 2026-12-12T17:30Z reports a temporary problem at the receiving server and says it will keep trying for 46 more hours; not a bounce; never resent; look for the final notice on 14 Dec"
+      "delivery": "delayed: Gmail's notice of 2026-12-12T17:30Z reports a temporary problem at the receiving server and says it will keep trying for 46 more hours; not a bounce; never resent; look for the final notice on 14 Dec | second delay notice 13 Dec 19:05Z (Gmail retries for 20 more hours); final word by about 14 Dec 15:05Z"
     },
     {
       "id": "E-em-1211f01",
