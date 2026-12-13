@@ -670,24 +670,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
-  },
-  {
-   "id": "ACQ-996",
-   "task": "Verify the corrections to illinois-nursing-home-bed-hold-hospitalization (commit f5fe221 on claude/accuracy-20261213, PR #299)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:f5fe221",
-   "priority": 1,
-   "evidence": "correction commit f5fe221, ACQ-995, 13 Dec 2026",
-   "expected_tour_acquisition_value": "no corrected sentence ships before a second reader checks it",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T16:23Z"
   }
  ],
  "completed": [
@@ -26235,6 +26217,33 @@
    },
    "done_utc": "2026-12-13T16:24Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-996",
+   "task": "Verify the corrections to illinois-nursing-home-bed-hold-hospitalization (commit f5fe221 on claude/accuracy-20261213, PR #299)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-bed-hold-hospitalization:f5fe221",
+   "priority": 1,
+   "evidence": "correction commit f5fe221, ACQ-995, 13 Dec 2026",
+   "expected_tour_acquisition_value": "no corrected sentence ships before a second reader checks it",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T16:23Z",
+   "result": "An independent reader agent (fresh context) checked every sentence that commit f5fe221 changed. quotecheck: 47/47 found, 6 cited pages readable; the 3 ilga.gov pages were fetched in full. C1-C8 and A1-A3 match their sources in wording and scope, all links exist on main, and no new defect was found. The packet carries 'Reader check 2026-12-13' and 'Corrections verified: 2026-12-13'. PR #299 is verified up to f5fe221 and ready for the next daily package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-12-13T16:26Z"
   }
  ],
  "blocked": [],
@@ -26245,7 +26254,7 @@
   "picked": "ACQ-994 done; ACQ-995 ready",
   "why": "Worked: live-accuracy sweep (all live quotations found), bed-hold guide audit found 6 scope defects, correction ACQ-995 queued priority 1; stopped: context-full; resume: next session applies ACQ-995"
  },
- "last_verified_action": "ACQ-995 done 2026-12-13T16:24Z: Applied C1-C8 and A1-A3 from the audit packet in one commit (f5fe221) on the new rolling accuracy PR #299 (claude/accuracy-20261213, from main da965db). The 10…",
+ "last_verified_action": "ACQ-996 done 2026-12-13T16:26Z: An independent reader agent (fresh context) checked every sentence that commit f5fe221 changed. quotecheck: 47/47 found, 6 cited pages readable; the 3 ilga.gov…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27262,17 +27271,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCfhphfWA3pzJfmqU",
-   "utc": "2026-12-13T16:24Z",
+   "utc": "2026-12-13T16:26Z",
    "since_utc": "2026-12-13T16:14Z",
    "stock_ready_start": 265,
    "productive_min": 10,
    "deliverables": [
-    "correction:PR #299 commit f5fe221"
+    "correction:PR #299 commit f5fe221",
+    "verification:PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
    ],
    "time_s": {
-    "tasks": 600
+    "tasks": 735
    },
-   "mark_utc": "2026-12-13T16:24:00Z"
+   "mark_utc": "2026-12-13T16:26:15Z",
+   "current": {
+    "what": "discover:local-seo",
+    "since_utc": "2026-12-13T16:24Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
