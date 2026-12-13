@@ -18394,15 +18394,18 @@ GUIDES = [
                    "program, the Illinois Assisted Living and Shared Housing Act bars "
                    "keeping a person who &ldquo;is dangerous to self or others and the "
                    "establishment would be unable to eliminate the danger through the "
-                   "use of appropriate treatment&rdquo;. Before an "
-                   "involuntary move-out the community must try to resolve the problem "
-                   "and document it, then give 30 days&rsquo; written notice with a "
-                   "right to appeal, and an appeal stops the move until the state "
-                   "decides. Only an &ldquo;emergency situation&rdquo;, which the Act "
-                   "defines as &ldquo;imminent danger of death or serious physical "
-                   "harm&rdquo;, can waive those steps, and after a hospital stay the "
-                   "Act limits when a community may refuse to take a resident "
-                   "back."),
+                   "use of appropriate treatment&rdquo;. Before an involuntary move-out "
+                   "the community must give 30 days&rsquo; written notice with a right "
+                   "to appeal, and it must try to resolve the problem and document that "
+                   "effort, before or during the notice period but before the move. An "
+                   "appeal stops the move until the state decides. In an "
+                   "&ldquo;emergency situation&rdquo;, which the Act defines as "
+                   "&ldquo;imminent danger of death or serious physical harm to a "
+                   "resident of an establishment&rdquo;, the Act lets the 30-day period "
+                   "and the duty to try to resolve the problem be waived. It does not "
+                   "say the written notice or the right to appeal may be waived. After "
+                   "a hospital stay the Act limits when a community may refuse to take "
+                   "a resident back."),
         "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
                         "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman"),
         "body": [
@@ -18442,6 +18445,21 @@ GUIDES = [
                 "and other forms of dementia based on organic or physical "
                 "disorders&rdquo;. Dementia alone is therefore not a reason under "
                 "that item.</p>",
+                "<p>Section 75(e) also says: &ldquo;The establishment shall notify "
+                "the resident and the resident&rsquo;s representative, if any, when "
+                "there is a significant change in the resident&rsquo;s condition that "
+                "affects the establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs. The requirements of subsection (c) of Section 80 shall then "
+                "apply.&rdquo; Those are the steps described below.</p>",
+                "<p>If your parent is terminally ill, Section 75(f) says subsection "
+                "(d) &ldquo;shall not apply to terminally ill residents who receive or "
+                "would qualify for hospice care&rdquo; when that care is coordinated "
+                "by a licensed hospice program or other licensed health care "
+                "professional employed by a licensed home health agency &ldquo;and the "
+                "establishment and all parties agree to the continued "
+                "residency.&rdquo; It applies only with that agreement. <a "
+                "href=\"/guides/hospice-in-assisted-living-illinois/\">The hospice in "
+                "assisted living guide</a> explains it.</p>",
             ]),
             ("The assessment when your parent changes", [
                 "<p>For dementia programs, Section 150(c) requires an assessment "
@@ -18466,8 +18484,10 @@ GUIDES = [
                 "resident or the resident&rsquo;s representative, if any, "
                 "circumstances that if not remedied have the potential of resulting "
                 "in an involuntary termination of residency and shall document those "
-                "efforts in the resident&rsquo;s file.&rdquo; Ask to see what was "
-                "tried and what was written down.</p>",
+                "efforts in the resident&rsquo;s file.&rdquo; It adds: &ldquo;This "
+                "action may occur prior to or during the 30-day notice period, but "
+                "must occur prior to the termination of the residency.&rdquo; Ask to "
+                "see what was tried and what was written down.</p>",
                 "<p>Subsection (b) requires &ldquo;A 30-day written notice of "
                 "residency termination&rdquo; to the resident, the resident&rsquo;s "
                 "representative, or both, the Illinois Department of Public Health "
@@ -18475,16 +18495,21 @@ GUIDES = [
                 "proposed move and the right to appeal. Subsection (d) says: "
                 "&ldquo;A request for a hearing shall stay an involuntary termination "
                 "of residency until a decision has been rendered by the "
-                "Department&rdquo;. <a "
+                "Department&rdquo;, and adds: &ldquo;During this time period, the "
+                "establishment may not terminate or reduce any service without the "
+                "consent of the resident or the resident&rsquo;s representative, if "
+                "any, for the purpose of making it more difficult or impossible for "
+                "the resident to remain in the establishment.&rdquo; <a "
                 "href=\"/guides/illinois-assisted-living-involuntary-move-out/\">The "
                 "move-out guide</a> explains the notice and the appeal step by "
                 "step.</p>",
                 "<p>The exception is an emergency. Section 10 defines an "
                 "&ldquo;Emergency situation&rdquo; as &ldquo;imminent danger of death "
                 "or serious physical harm to a resident of an establishment.&rdquo; "
-                "In such a situation the Act says the 30-day notice &ldquo;may be "
-                "waived&rdquo;, and so may the duty to try to resolve the problem "
-                "first.</p>",
+                "In such a situation the Act says &ldquo;the 30-day provision of the "
+                "written notice may be waived&rdquo;, and so may the duty to try to "
+                "resolve the problem first; it does not waive the written notice "
+                "itself or the right to appeal.</p>",
             ]),
             ("If your parent went to the hospital and the community will not take them back", [
                 "<p>Section 80(g) says a community &ldquo;may not initiate a "
@@ -18518,15 +18543,20 @@ GUIDES = [
                 "psychiatric hospital, and: &ldquo;If you&rsquo;re in a psychiatric "
                 "hospital (instead of a general hospital), Part A only pays for up "
                 "to 190 days of inpatient psychiatric hospital services during your "
-                "lifetime.&rdquo; If your parent is in a Medicare Advantage plan, "
+                "lifetime.&rdquo; For each benefit period, the page says: &ldquo;Days "
+                "1&ndash;60 : After you pay the $1,736 deductible ($1,776 in 2027), "
+                "you pay $0 each day.&rdquo; Those are Medicare&rsquo;s 2026 and 2027 "
+                "figures. If your parent is in a Medicare Advantage plan, "
                 "ask the plan what it pays and which hospitals it uses.</p>",
             ]),
             ("Who can help, free", [
                 "<p>The Illinois Long-Term Care Ombudsman Program is one of the "
                 "offices the Act says must receive a move-out notice. The Illinois "
                 "Department on Aging says: &ldquo;Ombudsmen work to resolve problems "
-                "of individual residents&rdquo;. The Department&rsquo;s Senior "
-                "HelpLine is 1-800-252-8966. <a "
+                "of individual residents&rdquo;. Its page says you can reach an "
+                "ombudsman by calling the Department&rsquo;s Senior HelpLine, "
+                "1-800-252-8966, by email, or through the regional Long-Term Care "
+                "Ombudsman Program for your area. <a "
                 "href=\"/guides/illinois-care-facility-complaint/\">The complaint "
                 "guide</a> explains how to file a complaint about a licensed care "
                 "facility with the state.</p>",
