@@ -26330,10 +26330,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T17:03Z",
-  "event": "Make controller: completion of cse_014eaiSarzAFrscWo9RCjS3S",
-  "picked": "ACQ-999 done",
-  "why": "Worked: open-field sprint dropped llms.txt on evidence and audited the page AI agents read most (holds); retrospective parked PJ16 (21 live); stopped: context-full; resume: next lens experiments"
+  "utc": "2026-12-13T17:47Z",
+  "event": "Make controller: completion of cse_014eaiSdKqWEmT4je1tow92e",
+  "picked": "none (no ready tasks)",
+  "why": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-999 done 2026-12-13T17:02Z: Live accuracy audit of medicare-guide-model-dementia-care, the page AI agents fetched most in the 24 h to 13 Dec 17:00Z (19 of 234 ai-agent requests). Quotatio…",
  "last_stop": {
@@ -27352,20 +27352,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdDcwfZmqHrMmuNiBN",
-   "utc": "2026-12-13T17:46Z",
-   "since_utc": "2026-12-13T17:04Z",
-   "stock_ready_start": 265,
-   "productive_min": 40,
-   "time_s": {
-    "lab: nothing found": 2541
-   },
-   "mark_utc": "2026-12-13T17:46:21Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
+    "start_utc": "2026-12-13T17:04Z",
+    "end_utc": "2026-12-13T17:47Z",
+    "launch": "completion of cse_014eaiSdKqWEmT4je1tow92e",
+    "time_by_kind": {
+     "lab: nothing found": 42,
+     "close": 1
+    },
+    "helper": {
+     "calls": 23,
+     "chars": 39295,
+     "status_calls": 1,
+     "status_chars": 28335,
+     "refused": 2
+    },
+    "outcome": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 5,
+    "tasks": "none (no ready tasks)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 34.5,
+    "productive_min": 40,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 86k-character procedure, the status and state reads, a sub-agent's web look and four sprint records. Package cut done today (next 14 Dec 12:00Z). Ready 0, recheck 0, event waits 2 (ACQ-890, ACQ-914 on the owner's source-host answer). Projects: none due (PJ03 read 22:15Z; PJ29/PJ30 14 Dec 12:00Z). Lab: experiments, calendar, assets, competitors empty (every candidate built, banked, waiting on a dated read or outside the limits); objectives started, not recorded; RULE CHALLENGE in NEXT.md section 5 on the 180-empty-minute rest when all lenses are beyond cadence. Tour requests 0, tour-form views 0 and assessment starts 0 today; visitors about 13 a week.",
+    "resume_when": "a fresh session at once (objectives lens), 19:42Z operations lens, 22:15Z fb-nsh-1210 read",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      },
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 4,
+     "empty_minutes": 40,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens objectives",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdKqWEmT4je1tow92e",
     "start_utc": "2026-12-13T16:58Z",
@@ -33747,62 +33836,10 @@
     "projects_stepped": 4,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScF3W83RGmMbQx77bB",
-    "start_utc": "2026-12-10T12:42Z",
-    "end_utc": "2026-12-10T12:45Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (site OK, 1 genuine visitor, 0 tour requests, 0 new replies) and after-merge check of package #254 (all six PRs merged, live 12:30Z); stopped: no-worthwhile-work; resume: project step 14:00Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-815 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-10T14:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.4,
-    "productive_min": 1,
-    "deliverables": [
-     "verification:PR #254"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done; package #254 merged and live, after-merge ACQ-815 done; ready 0, recheck 0, event waits 0, open map items 0, scouts 0; plan not due (cooldown ends 17:17Z); sweep angles asset-gaps and draft-review due 17:18Z; projects: 11 active, next step due 14:00Z; project discovery not due; frontier: no open questions (refill by monthly review); backlog fallback resting until 12 Dec 01:46Z; package cut done for 10 Dec, next window 11 Dec 05:00Z; drafts push window closed 10:45-13:15Z; daily floor: (1) no ready tasks, (2) 110 partner first contacts ready vs 150 target, new ones need per-organisation verification in the partnerships pass, not started with under the planning cooldown; (3)-(4)…",
-    "resume_when": "2026-12-10T14:00Z project step; 15:00Z ACQ-515/ACQ-522 rechecks; 17:17Z planner cooldown ends",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T17:03Z",
+   "written_utc": "2026-12-13T17:47Z",
    "eligible_now": 2,
    "next_due": [
     {
