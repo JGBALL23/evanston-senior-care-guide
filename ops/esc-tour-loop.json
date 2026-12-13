@@ -26699,9 +26699,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyXw1psfaWiXYjuAx",
-   "utc": "2026-12-13T10:53Z",
+   "utc": "2026-12-13T10:56Z",
    "since_utc": "2026-12-13T10:53Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 2,
+   "deliverables": [
+    "lab:objectives built packet:ops/research/town-coverage-2026-12-13.md"
+   ],
+   "time_s": {
+    "lab": 209
+   },
+   "mark_utc": "2026-12-13T10:56:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -53740,10 +53748,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-13T05:53Z",
-     "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+     "last_utc": "2026-12-13T10:56Z",
+     "run": "cse_014eaiSeyXw1psfaWiXYjuAx",
      "project": null,
-     "result": "Lens objectives, 13 Dec 2026, beyond cadence (objectives not re-read: every Q1 objective has an owner, 12 Dec): built the next asset of a live strategy for Q1-4 (local reach beyond one channel). PJ28 step 3 prepared ahead of go-live: a one-question email (em-1218L01) to Little Brothers - Friends of the Elderly Chicago, whose own page serves people 70+ living alone with limited family nearby, with the solo-ager page (batch #279) tagged; not before 18 Dec, only once live. Research agent read nine new candidates of the class (friendly visiting, isolation programmes; North Shore and North Side): …",
+     "result": "Lens objectives, 13 Dec 2026 (beyond cadence). Took Q1-2's unmet December deliverable (\"town coverage decided by a research report in December\"; 1 Dec review: not written). Read: cloud.json daily notes 22 Nov-12 Dec (located genuine visits: Chicago 9, Skokie 5, Evanston 1, Glenview 1, Palatine 1), the Make Search Console read of 9 Dec (one town-named query, Evanston, position 74), main's build-guides.py (only Evanston town pages); a research agent's web searches the same day (65+ shares from Census snippets, unverified: census.gov refused and a second route was refused by a permission check, …",
      "marker": null
     },
     "intermediaries": {
@@ -53880,6 +53888,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T10:56Z",
+     "run": "cse_014eaiSeyXw1psfaWiXYjuAx",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/town-coverage-2026-12-13.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens objectives, 13 Dec 2026 (beyond cadence). Took Q1-2's unmet December deliverable (\"town coverage decided by a research report in December\"; 1 Dec review: not written). Read: cloud.json daily notes 22 Nov-12 Dec (located genuine visits: Chicago 9, Skokie 5, Evanston 1, Glenview 1, Palatine 1), the Make Search Console read of 9 Dec (one town-named query, Evanston, position 74), main's build-guides.py (only Evanston town pages); a research agent's web searches the same day (65+ shares from Census snippets, unverified: census.gov refused and a second route was refused by a permission check, not retried; top results in nine towns are directories and operators only). Candidates weighed: (1) Skokie who-to-call sheet first (already ACQ-914, blocked only by a citation-host gate decision for the supervisor); (2) 'assisted living in <town>' pages (rejected: no town-named query, new guides last); (3) Glenview/Wilmette sheets next; (4) Lincolnwood/Niles/Morton Grove later; (5) Winnetka/Rogers Park last. Built: ops/research/town-coverage-2026-12-13.md with the decision and three triggers that reopen it. No page, PR or operator packet built; the Skokie step stays with ACQ-914."
+    },
     {
      "utc": "2026-12-13T10:03Z",
      "run": "cse_014eaiSarXdSyiqArPLpNddC",
@@ -54614,16 +54635,6 @@
      ],
      "beyond_cadence": true,
      "result": "Lens markets, 12 Dec 2026 (beyond cadence: the lens's own evidence was not re-read; built from the segment the 10 Dec markets sprint named but left without evidence: language communities). Built: a new guide on drafts, parent-limited-english-interpreter-illinois (e678657), reviewed by an independent reader (ACQ-860: 15 quotations found, 2 scope defects, 1 overstatement), corrected in one commit (ACQ-861, e2f99c0) and verified by a second reader (ACQ-862, Corrections verified); and one question email for the operator (em-1215k01, HANA Center, Tue 15 Dec; ops/proposals/pj-language-questions-2026-12-12.md). Sources read 12 Dec: healthcarereportcard.illinois.gov/legislation, medicare.gov other-languages and your-rights, ilaging.illinois.gov language-accessibility, dph.illinois.gov complaints; ftp.ilga.gov 210 ILCS 87/10 and /15 (not citable on drafts). Candidates considered: (1) a help page for when a care home closes: dropped, drafts already holds a research report on it (e68432f, 11 Dec) and no closure near Evanston in 2026 results; (2) language-community families: built; (3) a Skokie who-to-call sheet: closed on 10 Dec, no new evidence; (4) the Assyrian Cultural Foundation and Hanul as partners: left out (own home-care arms); (5) the three language organisations already in stock: not duplicated, follow-up planned once the page is live. Four numbers today: 0 tour requests; this work aims at visitors who could tour and their tour-path steps, read 28 days after the page is live."
-    },
-    {
-     "utc": "2026-12-12T00:49Z",
-     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens competitors, 12 Dec 2026: empty sprint, nothing built. The lens's evidence was read on 10 Dec (eight results pages; directories with a page per town and an advertised average, operators' blogs) and has not changed, so it was left for a look at where families near Evanston ask in public today: two web searches (Evanston assisted living advice on Reddit; North Shore memory care advice for a parent) returned only directories (Caring.com, A Place for Mom, seniorliving.org, Care.com), an operator's North Shore blog series, Checkbook and a pages.dev copy site; no family's question in a public place. That matches ops/GROWTH-LOOP.md (town groups: about 5,000 posts scanned, no request). No DEMAND topic, page or task can rest on it. Better question for this lens: which directory or resource page that answer engines cite for Evanston questions (PJ13 panel, 18 Dec) accepts a free listing we have not asked for?"
     }
    ],
    "lenses": [
@@ -54748,7 +54759,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T10:03Z",
+    "last_utc": "2026-12-13T10:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
