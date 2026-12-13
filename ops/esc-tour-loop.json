@@ -27462,9 +27462,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf5XbR8bUiE6qQjvKS",
-   "utc": "2026-12-13T21:14Z",
+   "utc": "2026-12-13T21:18Z",
    "since_utc": "2026-12-13T21:14Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ03 execute",
+    "lab:experiments built step:PJ03"
+   ],
+   "time_s": {
+    "projects": 253,
+    "lab": 7
+   },
+   "mark_utc": "2026-12-13T21:18:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54087,7 +54097,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "fb-nsh-1210 +48h read about 13 Dec 22:15Z (tagged visitors, onward steps); venues from the operator's GROUP RE-SCAN; then one post text per new eligible group",
+    "next_step": "hol-lf-1213 +48 h read (15 Dec 15:36Z) with PJ11/PJ15: tagged genuine visitors and any onward beacon; compare with fb-nsh-1210 (cost hook) before choosing the next post hook",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -54177,10 +54187,16 @@
       "run": "cse_014eaiSeUmYb16H42GwAEAAm",
       "result": "+24h read of fb-nsh-1210 (North Shore group, submitted 11 Dec, visible by the operator's evening block), 12 Dec 2026, Netlify observability for the 24 hours to 15:07Z (site e25a95a5; urls_with_query filtered on the tag, and top-30 referrers). Landing page /guides/senior-care-cost-calculator/?ref=fb-nsh-1210: 4 distinct Facebook clicks (4 distinct fbclid values, 1-2 requests each), plus 1 fbclid landing on the calculator without the tag (a re-share or copied link), and 16 plain tagged requests (link previews and crawlers among them, not counted as visitors). Referrer m.facebook.com: 8 requests. Onward steps: no URL carrying the tag other than the calculator (nav.js adds ref to links to / and landing pages, so a tagged home, six-questions or tour-form visit would show): 0 assessment starts, 0 tour-form views, 0 tour requests from this post so far. Reading: about 4-5 visitors from one post, in line with the earlier link-post average of about four a post; the cost-calculator hook brings clicks but no tour-path step yet. Next: +48h read about 13 Dec 22:15Z with the operator's evening block, then the GROUP RE-SCAN venues.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-13T21:18Z",
+      "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
+      "result": "fb-nsh-1210 +48 h read, 13 Dec 2026: Netlify request log for the calculator link with ?ref=fb-nsh-1210, 12 Dec 21:17Z to 13 Dec 21:17Z: 0 requests, no beacon with the tag; with the 12 Dec reading (four to five readers, none further) the post ends at about five readers and 0 onward steps. The calculator page already offers the six questions, checklist and tour link (live page read 13 Dec), so readers who come for a cost figure stop at the figure. Group re-scan (supervising session, 12 Dec): no new eligible group; pool stays at five. Artifact: rows in ops/experiments.md Finished (fb-nsh-1210, hol-lf-1213 early look: two distinct Facebook click ids within five minutes, X07 crawler note).",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-13T22:15Z",
-    "updated_utc": "2026-12-12T15:07Z"
+    "not_before_utc": "2026-12-15T16:00Z",
+    "updated_utc": "2026-12-13T21:18Z"
    },
    {
     "id": "PJ04",
@@ -55530,10 +55546,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-13T17:16Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
+     "last_utc": "2026-12-13T21:18Z",
+     "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
      "project": null,
-     "result": "Empty sprint (lens experiments, beyond cadence; nothing built). Looked today, 13 Dec 2026: (1) the live site after package #295 (live 15:31Z): all 37 pages it touched answer 200, every internal link on them answers 200, each carries the six-questions step and the default line; the three general pages that link /assisted-living-evanston/ do so as a related-guide card, which policy section 5 treats as general, so no fault to fix. (2) Search Console queries of the 9 Dec read: the local decision query \"assisted living cost evanston il\" (14 impressions, position 74.2) depends on the cost guide tha…",
+     "result": "Lens experiments, 13 Dec 2026 (beyond cadence; ops/experiments.md and the Netlify request log read, nothing else re-read). Read-due rows: none new (X02 read earlier today; X08 14 Dec; X01 18 Dec; X04/X05 wait for the ~16 Dec Search Console read). Numbers that moved since the 12:07Z monitor, read from Netlify today: fb-nsh-1210 ended at about five readers and 0 onward steps (0 tagged requests 12 Dec 21:17Z to 13 Dec 21:17Z); hol-lf-1213 drew two distinct Facebook clicks within five minutes and four later requests, left to the monitor and the +48 h read; the three ?ref=cal-jan hits are an hourl…",
      "marker": null
     },
     "local-seo": {
@@ -55580,6 +55596,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T21:18Z",
+     "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ03"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens experiments, 13 Dec 2026 (beyond cadence; ops/experiments.md and the Netlify request log read, nothing else re-read). Read-due rows: none new (X02 read earlier today; X08 14 Dec; X01 18 Dec; X04/X05 wait for the ~16 Dec Search Console read). Numbers that moved since the 12:07Z monitor, read from Netlify today: fb-nsh-1210 ended at about five readers and 0 onward steps (0 tagged requests 12 Dec 21:17Z to 13 Dec 21:17Z); hol-lf-1213 drew two distinct Facebook clicks within five minutes and four later requests, left to the monitor and the +48 h read; the three ?ref=cal-jan hits are an hourly Tencent Cloud crawler (X07 must exclude it). No genuine tour-path beacon with any tag; tour requests 0. Decision: keep every running test; PJ03 moved to the hol-lf-1213 comparison (cost hook vs holiday hook). Built: the read rows and lessons in ops/experiments.md and the PJ03 step. No new page: 8 'New guide' pull requests were opened today, above the three-a-day limit, and the operator stock is above target (265 of 250)."
+    },
     {
      "utc": "2026-12-13T19:48Z",
      "run": "cse_014eaiSaVCzNySUn2a64jspA",
@@ -56368,19 +56397,6 @@
      "beyond_cadence": true,
      "minutes": 9,
      "result": "Lens objectives, 12 Dec 2026, beyond cadence (two empty sprints on this lens today, so its question is worn out: left it for idea bank 7, which serves Q1-4 local reach beyond one channel). Proposed better question for the objectives lens: \"Which Q1 objective has had no measured movement in the last 14 days despite its projects, and what is the cheapest test that would move it?\" Outside this repository today: a research agent read the caregiver, dementia, Parkinson's and stroke group pages of about 30 organisations near Evanston on their own sites (nssc.org caregiver-support and memory-care pages, familyserviceofglencoe.org events, stphilipglenview.org memory-loss, evchicago.org programs, ucevanston.org support-groups, parkinsons.northwestern.edu support groups, endeavorhealth.org neurosciences support groups, advocatehealth.com memory center groups, brain.northwestern.edu, wilmette.libnet.info and hplibrary.org events); I re-read the two clean pages with curl. Candidates weighed: (1) question emails to group hosts with a role address: 8 found, 5 already in contact (domain hash in growth.json/state.json), 2 clean and built; (2) one follow-up group question to the 5 in contact: waits for a reply that allows it (step 4); (3) phone-only groups (Endeavor Glenbrook Parkinson's and memory loss, Advocate Memory Center, Mesulam, library groups): no role address, left out; (4) a memory-cafe printable: memory cafes already in two live guides, not repeated; (5) a Parkinson's-to-assisted-living page: not built before a host says families ask it. Built: new project PJ26 and its first test, two question emails (em-1216s01 Northwestern Medicine Parkinson's care partner group; em-1216s02 Endeavor Health virtual stroke group) in ops/proposals/caregiver-group-questions-2026-12-12.md, growth.json ready, NEXT.md Wed 16 Dec; disclosure_check and similarity_guard PASS; Gmail in:sent clean. Moves: tour-form views and assessment starts via a sheet an answer asks for; read 23 Dec; today 0 tour requests."
-    },
-    {
-     "utc": "2026-12-12T09:19Z",
-     "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ23"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens competitors, 12 Dec 2026, beyond cadence: built from what the lab knows. Took the question the 00:49Z sprint proposed for this lens (which resource directory that helplines and answer engines draw on takes a free listing we have not asked for) and finished PJ23's map with it, outside this repository today: 211illinois.org (provider listing, list-with-211, Inclusion & Exclusion Guidelines May 2024), search.211illinois.org (403 to automated clients via Connect211, whose AI search serves 211 data), epl.org's old community organizations directory (404), CJE SeniorLife's caregiver resources (own programs only). Candidates weighed: (1) 211 Illinois statewide listing: fails minimum criteria now (more than one year in business; non-residential business location and state registration are owner facts), dated 19 Oct 2027, replaces row 4's date; (2) CJE lists: no outside listings, drop; (3) EPL directory: gone, drop; (4) Endeavor Health Evanston Hospital's referral tool: no public directory found in one search, nothing to build; (5) the statewide search sharing the Metro Chicago record: unreadable by tool, left as an optional look for the supervising session. Built: step:PJ23 (map rows 8-10, map closed). Numbers: genuine visitors with ls- tags and their tour-path steps (0 today). No new packet: nothing listable beyond ls-1211a and ls-1211b, already with the operator. Better question for this lens next time: which practice that wins first visits for communities near Evanston (open houses, respite stays, lunch-and-tour) has an honest equivalent a guide can offer."
     }
    ],
    "lenses": [
@@ -56505,7 +56521,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T19:48Z",
+    "last_utc": "2026-12-13T21:18Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
