@@ -729,6 +729,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T22:08Z",
    "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer."
+  },
+  {
+   "id": "ACQ-1008",
+   "task": "Open the review PR for branch claude/answer-next-most-sent-landings (8ed33fb, built and tested 13 Dec by cse_014eaiSb5BeVghLH13uHsdVh; held only by the 6-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on the four guides the ready emails link most', body: evidence (ops/growth.json ready email stock read 13 Dec: home-care-or-assisted-living-illinois 26 links, evanston-who-to-call 21, hospital-discharge-not-safe-to-go-home 13, parent-living-alone-lonely-illinois 11; live pages 13 Dec: first in-article next step at words 563, 384, 338, 405, against 162-195 on guides with the line; built pages: 278, 183, 187, 169), tags g-homecare, g-whotocall, g-discharge, g-alone (nav.js keeps an arrival tag over them since #278), check lines, merges cleanly beside #301 and #303. Append the number to planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "fix:answer-next-most-sent-landings",
+   "priority": 1,
+   "evidence": "13 Dec 2026: ops/growth.json ready stock link counts; curl of the four live guides (in-article link positions); branch claude/answer-next-most-sent-landings 8ed33fb with all suites passing.",
+   "expected_tour_acquisition_value": "About 71 ready emails over the next week land on these four guides; a named six-questions step in the first screen gives each tagged arrival a tour-path step to take (assessment starts by tag g-* and em-*).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "score": 12.0,
+   "status": "ready",
+   "found_utc": "2026-12-13T22:32Z"
   }
  ],
  "completed": [
@@ -27540,19 +27560,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb5BeVghLH13uHsdVh",
-   "utc": "2026-12-13T22:22Z",
+   "utc": "2026-12-13T22:32Z",
    "since_utc": "2026-12-13T22:15Z",
    "stock_ready_start": 265,
-   "productive_min": 7,
+   "productive_min": 18,
    "deliverables": [
     "pr:PR #307",
-    "project:PJ32 investigate"
+    "project:PJ32 investigate",
+    "lab:assumptions built task:ACQ-1008"
    ],
    "time_s": {
     "tasks": 441,
-    "projects": 9
+    "projects": 9,
+    "lab": 607
    },
-   "mark_utc": "2026-12-13T22:22:30Z"
+   "mark_utc": "2026-12-13T22:32:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55877,10 +55899,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-13T18:14Z",
-     "run": "cse_014eaiSc2m58R243E49cB73K",
+     "last_utc": "2026-12-13T22:32Z",
+     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
      "project": null,
-     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence; assumptions 9 and 16 were read by the previous session and not repeated). Took assumption 10, \"Winter is a quiet time\". Read today: Further, \"The Winter Surge Is Real\" (published 8 Dec 2025, 6,500+ communities, Oct 2024-Feb 2025: calls +30-40%, website visits +20-25%, leads +30-35%), re-read in this session; a sub-agent's older operator claims were not re-read and are not relied on. Our stock (growth.json today): 227 of 265 ready items dated 14-18 Dec, 3 dated 28 Dec-8 Jan; the helper fills five days ahead and only 25 Dec and 1 Jan are no-send da…",
+     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence: built from what the lab knows). Took assumption 6, \"the home page is the right first page for every source\": if false, every email and post's landing changes. What shows it false: where the outgoing stock actually lands, and whether those landings carry a next step. Looked: ops/growth.json ready stock (301 ready; ~260 emails in ~80 proposal files): about 200 links go to guides, 3 to the home page; most linked are the holiday guide 59, home-care-or-assisted-living 26, who-to-call 21 (+ PDF 18), hospital discharge 13, living alone 11. Then the live…",
      "marker": null
     },
     "operations": {
@@ -55892,6 +55914,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T22:32Z",
+     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1008"
+     ],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence: built from what the lab knows). Took assumption 6, \"the home page is the right first page for every source\": if false, every email and post's landing changes. What shows it false: where the outgoing stock actually lands, and whether those landings carry a next step. Looked: ops/growth.json ready stock (301 ready; ~260 emails in ~80 proposal files): about 200 links go to guides, 3 to the home page; most linked are the holiday guide 59, home-care-or-assisted-living 26, who-to-call 21 (+ PDF 18), hospital discharge 13, living alone 11. Then the live pages today (curl): the holiday guide carries the short-answer six-questions line (word 195), but home care (563), who-to-call (384), discharge (338) and living alone (405) offer their first in-article step two to three phone screens down. Decision: CHANGE the assumption (GROWTH-LOOP.md item 6 rewritten): the first page is a guide, so each stock landing needs a tour-path step in its first screen. BUILT: branch claude/answer-next-most-sent-landings (8ed33fb): the four guides join ANSWER_NEXT with tags g-homecare, g-whotocall, g-discharge, g-alone; first step now at words 278, 183, 187, 169; every suite passes; merges cleanly beside #301 and #303. The PR waits for tomorrow only because 13 Dec already holds six fix PRs (#300, #301, #303, #305, #306, #307): task ACQ-1008, not before 14 Dec 12:00Z. Number to move: assessment starts by tag from ~71 emails landing on these pages in the next week."
+    },
     {
      "utc": "2026-12-13T22:09Z",
      "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
@@ -56673,19 +56708,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens partners, 12 Dec 2026, beyond cadence. Looked outside today for organisations that meet families at the decision and are not in the records: HUD-approved housing counsellors (web search: Open Communities, already contacted; HODC listed by a third-party site); HODC's own pages (hodc.org, /properties: \"Senior Housing Projects For persons 62 and older\", buildings in Morton Grove, Deerfield, Highland Park); a search for 62-and-over buildings with service coordinators in Evanston, Skokie, Wilmette, Niles, Glenview (CJE, contacted; the Housing Authority's Evanston buildings, no address, explored earlier). Candidates weighed: (1) affordable senior housing operators (new class; 1 qualifies near Evanston: HODC); (2) HECM counsellors (local pool = Open Communities, taken; others national phone lines); (3) grief groups after a spouse's death (mostly congregations and hospices, both classes worked); (4) country and golf clubs' older members (no tie to care on their pages: padding); (5) age-friendly task forces and expo tables (in the records: D11, R8). Built: one question email for Wed 16 Dec (em-1216H01, HODC; text, facts and address read today, Gmail and hashes clear, MX present, disclosure_check and similarity_guard PASS; growth.json and NEXT.md). Said plainly: one email cannot be read on its own; it is read with the questions class (replies from a person, PJ12 frame). The class is used up near Evanston at one organisation. Four numbers: 0 tour requests; aims at replies that put a one-page answer in front of residents' families."
-    },
-    {
-     "utc": "2026-12-12T10:28Z",
-     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ03"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens channels, 12 Dec 2026, beyond cadence (third offer today; two empty before): built from what the lab knows, a small step. Looked outside today: web search for sister \"What's Happening in <town>\" groups (Northbrook, Glencoe, Deerfield, Highland Park, Kenilworth): only Patch, Daily Herald and The Record pages; Facebook groups need a logged-in browser. Records: last venue scan 18 Nov; resident service coordinators, hospital case management, verify-our-line and the stock classes near Evanston already explored or used up (ops/research/stock-pool-check-2026-12-12.md). Built: step:PJ03, a GROUP RE-SCAN handoff in NEXT.md section 4 for the operator's browser (towns, what to record, the owner's join rule), to widen the only channel measured to bring visitors. Proposed better question for this lens: \"Which town groups near Evanston has nobody evaluated since the last venue scan, and which allow a resource link?\" with the operator's browser as the reader. Four numbers: 0 tour requests; aims at genuine visitors by fb- tag."
     }
    ],
    "lenses": [
@@ -56808,9 +56830,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 11,
-    "last_utc": "2026-12-13T22:09Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-13T22:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
