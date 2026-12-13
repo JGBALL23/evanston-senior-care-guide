@@ -276,6 +276,12 @@ SRC = {
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
+    # P.A. 104-0666 (HB 4612), eff. 1-1-27, read 13 Dec 2026 on ftp.ilga.gov
+    # (ESCG worker ACQ-1000): 210 ILCS 9/30.5 and 9/81, referrals to licensed
+    # home services providers and the IDPH flyer.
+    "pa_104_0666": ('Public Act 104-0666 \u2014 adds 210 ILCS 9/30.5 and 9/81 '
+                    '(referrals to licensed home services providers)',
+                    'https://ilga.gov/Legislation/PublicActs/View/104-0666'),
     "ilcs_al_85": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
                    'contract requirements',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K85.htm'),
@@ -19026,7 +19032,7 @@ GUIDES = [
                    "community for its policy in writing before you sign."),
         "sources": srcs("iac_295_2030", "iac_295_6000", "iac_295_4010",
                         "iac_295_2000", "iac_295_3040", "idoa_ccp",
-                        "idoa_ccrs"),
+                        "idoa_ccrs", "pa_104_0666"),
         "body": [
             ("What the Illinois rules say about care your parent arranges", [
                 "<p>The rules for licensed assisted living and shared housing "
@@ -19156,6 +19162,30 @@ GUIDES = [
                 "care your family arranges, so ask the community whether it will "
                 "record what the aide does, and who does what, so that nothing "
                 "falls between the two.</p>",
+            ]),
+            ("If you ask the community to recommend an agency", [
+                "<p>From January 1, 2027, Public Act 104-0666 adds a rule to the "
+                "Assisted Living and Shared Housing Act: &ldquo;An establishment "
+                "shall only make referrals to its residents for home services "
+                "providers that are licensed under the Home Health, Home Services, "
+                "and Home Nursing Agency Licensing Act.&rdquo; The Act defines a "
+                "referral as &ldquo;the act of directing a resident, verbally or in "
+                "writing, to a specific service provider with whom the "
+                "establishment does not have a contractual arrangement.&rdquo; So "
+                "from that date, if you ask an assisted living or shared housing "
+                "establishment which home care agency it recommends, an agency it "
+                "names that it has no contract with must be licensed under that "
+                "Act.</p>",
+                "<p>The same Act has the Illinois Department of Public Health "
+                "publish a one-page flyer, including &ldquo;information on how to "
+                "verify if an agency is licensed through the State of "
+                "Illinois&rdquo;, and says &ldquo;The establishment shall provide "
+                "the flyer to any resident who is referred to home care services or "
+                "who requests a referral for home care services.&rdquo; The Act "
+                "sets these rules for the establishment&rsquo;s referrals; it says "
+                "nothing about a caregiver your family finds and hires on its own. "
+                "Whoever finds the aide, the flyer is the place to learn how to "
+                "check a license once the Department has published it.</p>",
             ]),
             ("Paying for the aide", [
                 "<p>Under the resident rights section, your parent assumes "
