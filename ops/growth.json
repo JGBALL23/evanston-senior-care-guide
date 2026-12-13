@@ -15454,6 +15454,28 @@
    "note": "Read on its own site 13 Dec 2026; pool-check new; MX present; disclosure_check and similarity_guard PASS.",
    "chars": 947,
    "send_to": "mgcc@mgccpresbyterian.org"
+  },
+  {
+   "type": "post_text",
+   "action_id": "hol-rp-1223",
+   "for": "operator",
+   "status": "ready",
+   "venue": "Rogers Park News (state.json venues: 23 Nov template A with sources approved; 30 Nov Medicare-topic post removed; next try no earlier than 14 Dec, template A only). Template A here: a tour-stage checklist with its sources in the text. Read the group's rules again on the day.",
+   "not_before_utc": "2026-12-23T15:10Z",
+   "not_after_utc": "2026-12-31T23:00Z",
+   "tag": "hol-rp-1223",
+   "hook": "home for the holidays: touring assisted living in one week (numbered, sourced)",
+   "project": "PJ15",
+   "condition": "Only once https://evanstonseniorcareguide.com/guides/tour-assisted-living-holiday-week-evanston/ answers 200 (PR #290 in a merged package). If it is not live by 23 Dec, move to the first day it is, before 31 Dec.",
+   "source": "Every claim is taken from the guide tour-assisted-living-holiday-week-evanston (PR #290, reviewed, corrected and verified by independent automated readers 13 Dec 2026): IDPH licensing; 210 ILCS 9/15 assessment before admission; 77 Ill. Adm. Code 295.4000 120 days; Medicare.gov long-term-care; Senior HelpLine hours.",
+   "checks": "disclosure_check.py --kind fb: PASS (13 Dec 2026).",
+   "lane": "distribution",
+   "created_utc": "2026-12-13T08:40Z",
+   "measure": "genuine visitors with this ref at +48 h and +7 days, and assessment starts, tour-form views and tour requests among them (cloud.json metrics.per_tag); PJ15 kill rule applies. Assumption 12 (checklist hooks brought 0 visitors): this is a time-bound hook for out-of-town children, read on its own tag.",
+   "note": "Written for PJ15 by cse_014eaiSdTyu3xF9ryGeZtyN2 (lab sprint, experiments lens left for the next asset of a live strategy).",
+   "text": "Rogers Park families: if you are home for the holidays and want to look at assisted living for a parent before you fly back, a week is enough if you plan it.\n\n1. Before a tour, check the community's Illinois license and inspection record. The Illinois Department of Public Health licenses assisted living.\n2. See two or three places on your own first, then take your parent to the one or two you liked best, ideally at a meal.\n3. Book the doctor. Illinois requires a comprehensive assessment before a move into assisted living, and the state rule (77 Ill. Adm. Code 295.4000) allows it no more than 120 days before admission, so a visit this week can still count.\n4. Ask each place for its contract and fee schedule to read at home. Medicare.gov: \"Medicare doesn't pay for long-term care.\"\n5. Call the Illinois Senior HelpLine before you leave: \"1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m.\"\n\nThe free page I wrote has the questions to ask on every tour and the sources:\nhttps://evanstonseniorcareguide.com/guides/tour-assisted-living-holiday-week-evanston/?ref=hol-rp-1223\n\nI run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions.",
+   "chars": 1222,
+   "claims_checked": "13 Dec 2026: 'Medicare doesn't pay for long-term care' on medicare.gov/coverage/long-term-care (curly apostrophe on the page); '1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m.' on ilaging.illinois.gov/resources/helpline-main.html; 120 days from 77 Ill. Adm. Code 295.4000(a) as read by two independent readers 13 Dec."
   }
  ]
 }
