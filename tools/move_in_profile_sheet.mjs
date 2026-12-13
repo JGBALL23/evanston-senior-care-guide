@@ -70,6 +70,7 @@ export const PHRASES = [
   "Ask the community for the form it wants completed",
   "still names only a physician",
   "ask who outside the community will give it",
+  "(not routine maintenance of a urinary catheter) that your parent does not do themselves",
   "assisted living and shared housing establishments licensed under",
   "Ask for them before the move date, not on it",
   "can ask for a copy of the most recent assessment",
@@ -129,7 +130,7 @@ td.q { width: 40%; } tr { height: 20pt; }
 <h2>2. TREATMENTS AND MEDICINES</h2>
 <p>The guide&rsquo;s advice: tell each community about every treatment your parent needs and ask whether it can provide or secure each one, before you book the assessment.<sup>2</sup> Tick what applies, and note who gives it now.</p>
 <div class="ticks">${["Routine insulin injections", "Gastrostomy feedings", "Intravenous therapy or feedings", "Sterile wound care", "Catheter insertion, sterile irrigation or replacement", "Skilled nursing visits"].map(tick).join("")}</div>
-<p>For intravenous therapy or feedings, gastrostomy feedings, sterile wound care, or catheter insertion, sterile irrigation or replacement that your parent does not do themselves, ask who outside the community will give it, unless your parent is moving in under a life care contract at a campus with both assisted living and a skilled nursing facility.<sup>2</sup></p>
+<p>For intravenous therapy or feedings, gastrostomy feedings, sterile wound care, or catheter insertion, sterile irrigation or replacement (not routine maintenance of a urinary catheter) that your parent does not do themselves, ask who outside the community will give it, unless your parent is moving in under a life care contract at a campus with both assisted living and a skilled nursing facility.<sup>2</sup></p>
 <p>Medicines: the service plan says whether your parent needs medication reminders, supervision of medication they take themselves, or medication administration.<sup>4</sup> ${["Reminders", "Supervision", "Administration"].map(tick).join(" ")}</p>
 <div class="box"><b>Medicines and who gives them now (or attach a list)</b>${lines(1)}</div>
 
