@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-13T09:46Z",
-  "last_run_utc": "2026-12-13T09:46Z",
+  "updated_utc": "2026-12-13T10:01Z",
+  "last_run_utc": "2026-12-13T10:01Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -689,7 +689,6 @@
     ]
   },
   "log": [
-    "2026-12-09T02:08Z supervising session: MARKED TEST, NOT A TOUR REQUEST. The owner asked in chat for one end-to-end test of the assessment and tour request path. It ran from his own Chrome at 02:04 to 02:06Z with the arrival tag test-do-not-count: result Assisted Living, one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), server answer stored and verified, notification delivered to his own address one second later with matching details. Do not count its notification, POST or beacons as a visitor or a tour request (action T-tourpath-1208 lists them). Tour requests stay 0.",
     "2026-12-09T02:47Z supervising session: pull request 244 merged at 02:45Z on the owner's word (main 90183925): the four faults the marked test found are corrected, with regression tests (rehabilitation rule; a button from each result to the tour form and tour links that keep a finished result; the confirmation brought on screen after a save; form view and card view marked when on screen, the no-need result marked). 17 of 17 suites on the exact tree. FOR THE MONITOR: from the publish of 9 Dec 03:27Z plan-visit-form-view means a form actually on screen, and direct-inquiry-form-view is a subset of it (never add the two); westminster-card-view means the card on screen; result-no_need now exists.",
     "2026-12-09T03:36Z supervising session: pull request 244 is live since the 03:27Z publish and checked at 2026-12-09T03:36Z: app.js, assessment.js and styles.css on the live site equal the main build 90183925 (the home page differs only by the host's privacy link); the 47 regression checks and 23 result walks pass against the live site from a labelled test browser whose tally requests and form posts are answered inside the browser; the live assessment file gives the frozen table for all 5,120 combinations.",
     "2026-12-09T09:54Z supervising session: the test record of 9 Dec was deleted from the store on the owner's word; nothing of the test is left there.",
@@ -728,7 +727,8 @@
     "2026-12-12T21:48Z supervising session: the payment tool's specification is now version 2 (owner, 12 Dec 15:32 Chicago): no question about money, no financial planning, six parts for every resource, free help named, no tour prompt; brief ops/proposals/pay-plan-brief-2026-12-12.md replaced in place, tasks ACQ-905, ACQ-906 and ACQ-907 rewritten before any work began",
     "2026-12-12T22:03Z supervising session EVENING BLOCK (Sat 12 Dec): no reply from a person since the day block; one delay notice (em-1210s26: Gmail is still trying, not a bounce); Facebook identity ok, fb-evsk-1202 and the Everything Evanston post are still with the admins; the worker's last start is still 15:41Z and it resumes about 23:47Z; payment tool: version 2 of the brief is live, ACQ-905 ready and first in line",
     "2026-12-13T00:33Z supervising session: helper v4.11.1. The first session after the day's pause (12 Dec 23:57Z) did the monitoring pass and closed with usage-reserve after two minutes while 100 minutes of room were open, leaving ACQ-905 and the stock for the window twelve hours later. A close with usage-reserve is now refused while budget.over is false and work is eligible; status and the hours rule say that the rolling 24 hours hold until the window is in force (13 Dec 12:00Z). Sandbox: 22 of 22 new checks, 32 of 32 window checks",
-    "2026-12-13T09:46Z supervising session DAILY CHECK (Sun 13 Dec): the worker ran 8.2 hours in 17 sessions from 01:12Z after helper v4.11.1 (the 23:57Z stop was a fault, fixed); the payment tool's three stages are done, review pull request 283 is with the supervising session and excluded from every package; stock 265 ready, the next five sending days at 50; eleven guides in one night: new guides held to three a day; citation live; no mail from a person in 12 hours; no usage limit"
+    "2026-12-13T09:46Z supervising session DAILY CHECK (Sun 13 Dec): the worker ran 8.2 hours in 17 sessions from 01:12Z after helper v4.11.1 (the 23:57Z stop was a fault, fixed); the payment tool's three stages are done, review pull request 283 is with the supervising session and excluded from every package; stock 265 ready, the next five sending days at 50; eleven guides in one night: new guides held to three a day; citation live; no mail from a person in 12 hours; no usage limit",
+    "2026-12-13T10:01Z supervising session: independent review of the payment tool, round 1 (pull request 283): suites, gate and a thirteen-family browser walk pass and the official pages re-read agree; ten must-fix findings on how the plan reads (names, length, the calls, Supportive Living's line) in ops/reviews/pay-plan-supervisor-1.md, task ACQ-971"
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",

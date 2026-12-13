@@ -733,6 +733,21 @@
    "done_when": "correction commit pushed, all suites and the quotation checker pass, packet carries 'Corrections applied' and a reader check ending 'Corrections verified' or 'Reopened'",
    "status": "ready",
    "found_utc": "2026-12-13T09:47Z"
+  },
+  {
+   "id": "ACQ-971",
+   "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 1 (pull request 283, claude/pay-plan). Read ops/reviews/pay-plan-supervisor-1.md on this branch first, all of it, then the brief (version 2) where a finding points to it. Fix every MUST (M1 to M10) on claude/pay-plan: short names and gists; a plan that opens short (one option open, later calls as rows, six also-rows, four printed pages); calls that say what they open, in the order that matters, with a first line for what the person already has; the HelpLine's words by kind of care; Supportive Living's savings line and what a resident pays in plain words; the wrong 'only'; US spelling; the under-60 pointer; the Veterans' Home and Aid and Attendance; the not-sure plan. Fix every SHOULD (S1 to S9) that needs no new source host, and answer the others in the pull request. The four questions, the six parts, the content rules, the two beacons, the privacy page and the kept sentence do not change. NO question about money, nothing typed, no promise, no financial planning, no tour prompt. An independent reader checks every changed or added sentence against its source, and reads the opened plan for families A, C, G and I on a phone as that family; fix; one verify pass. Every suite, the gate and the browser walk on the final tree.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "conversion:pay-plan-review-round-1",
+   "evidence": "The supervising session's review of 13 Dec 2026 (ops/reviews/pay-plan-supervisor-1.md): suites and gate green, thirteen families walked at two widths, official pages re-read; the content holds, the plan is fifteen phone screens and nine printed pages, cards have no names, and the calls are ranked by count.",
+   "expected_tour_acquisition_value": "The owner's measure: a family that arrives thinking it cannot afford care leaves knowing its options and its first call. A plan it can read on a phone is the condition. Read by: navigator completions and clicks from the plan.",
+   "executor": "worker, on branch claude/pay-plan (review only; nothing merged). The supervising session reviews it again before it is proposed to the owner, who merges or declines.",
+   "done_when": "every must is fixed and every should fixed or answered; all suites, the gate and the browser walk pass on the final tree; round-2 phone screenshots for families A, C, G and I and the printed plan for A are under ops/proposals/pay-plan-shots/round-2/; the pull request's body says what changed, check by check; NEXT.md section 5 says: pay plan: round 1 fixed, ready for the supervising session.",
+   "status": "ready",
+   "found_utc": "2026-12-13T10:01Z"
   }
  ],
  "completed": [
