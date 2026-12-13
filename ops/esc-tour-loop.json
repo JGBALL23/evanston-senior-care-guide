@@ -720,19 +720,19 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-961",
-   "task": "Review dementia-behavior-assisted-living-illinois under the review rules (PR #293, branch claude/guide-dementia-behavior-assisted-living, commit d80adab)",
+   "id": "ACQ-963",
+   "task": "Verify the corrections to dementia-behavior-assisted-living-illinois (commit b85b14a on claude/guide-dementia-behavior-assisted-living, PR #293)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:dementia-behavior-assisted-living-illinois",
+   "key": "verify:dementia-behavior-assisted-living-illinois:b85b14a",
    "priority": 1,
-   "evidence": "build commit d80adab on claude/guide-dementia-behavior-assisted-living (PR #293)",
+   "evidence": "correction commit b85b14a",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/dementia-behavior-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T09:06Z"
+   "found_utc": "2026-12-13T09:14Z"
   }
  ],
  "completed": [
@@ -25397,6 +25397,50 @@
     "ref": "PR #293"
    },
    "done_utc": "2026-12-13T09:08Z"
+  },
+  {
+   "id": "ACQ-961",
+   "task": "Review dementia-behavior-assisted-living-illinois under the review rules (PR #293, branch claude/guide-dementia-behavior-assisted-living, commit d80adab)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:dementia-behavior-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit d80adab on claude/guide-dementia-behavior-assisted-living (PR #293)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/dementia-behavior-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-13T09:06Z",
+   "result": "Independent reader agent reviewed dementia-behavior-assisted-living-illinois at d80adab: 26 quotations and short terms checked, 36 claims scope-checked, 2 scope defects, 3 corrections required (emergency waiver covers only the 30-day period and the duty to try to resolve, not the written notice or appeal; resolution may come before or during the notice period). Recommended additions R1-R5 (hospice exception 75(f), significant-change notice 75(e), no service cuts during appeal 80(d), how to reach an ombudsman, Original Medicare inpatient cost). Verdict: publish-ready after corrections. Packet ops/reviews/dementia-behavior-assisted-living-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/dementia-behavior-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T09:09Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-962",
+   "task": "Apply every correction and recommended addition of ops/reviews/dementia-behavior-assisted-living-illinois.md to PR #293 (claude/guide-dementia-behavior-assisted-living)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:dementia-behavior-assisted-living-illinois:d80adab",
+   "priority": 1,
+   "evidence": "review packet ops/reviews/dementia-behavior-assisted-living-illinois.md (verdict publish-ready after corrections)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "C1-C3 and R1-R5 applied in one commit with every check passing; packet line 'Corrections applied' added",
+   "status": "done",
+   "found_utc": "2026-12-13T09:09Z",
+   "result": "Applied C1-C3 and R1-R5 from ops/reviews/dementia-behavior-assisted-living-illinois.md to PR #293 in one commit b85b14a: short answer rewritten (notice and appeal not waivable; resolve attempt before or during notice; full emergency definition); 80(b) waiver quoted exactly; 80(c) timing sentence; 80(d) no service cuts during appeal; 75(e) significant-change notice; 75(f) hospice exception with link to the hospice guide; ombudsman contact routes; Original Medicare 2026/2027 deductible. Checks: test.js 821/821, check-guides 7454/0, paying_nav 391/391, direct_inquiry 29/29, all tools tests, simple_first 371/371, quotecheck 29/29 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "b85b14a"
+   },
+   "done_utc": "2026-12-13T09:13Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -25407,7 +25451,7 @@
   "picked": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
   "why": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-960 done 2026-12-13T09:08Z: Review PR #293 (claude/guide-dementia-behavior-assisted-living, d80adab) adds dementia-behavior-assisted-living-illinois: 210 ILCS 9/150 (c),(d) dementia-progr…",
+ "last_verified_action": "ACQ-962 done 2026-12-13T09:13Z: Applied C1-C3 and R1-R5 from ops/reviews/dementia-behavior-assisted-living-illinois.md to PR #293 in one commit b85b14a: short answer rewritten (notice and app…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26423,20 +26467,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5W5MQM4TtwnqbtVo",
-   "utc": "2026-12-13T09:08Z",
+   "utc": "2026-12-13T09:14Z",
    "since_utc": "2026-12-13T08:56Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "ACQ-961",
-    "since_utc": "2026-12-13T09:06Z"
-   },
    "deliverables": [
-    "guide:PR #293"
+    "guide:PR #293",
+    "review_packet:ops/reviews/dementia-behavior-assisted-living-illinois.md",
+    "correction:b85b14a"
    ],
    "time_s": {
-    "tasks": 755
+    "tasks": 1079
    },
-   "mark_utc": "2026-12-13T09:08:35Z"
+   "mark_utc": "2026-12-13T09:13:59Z",
+   "productive_min": 8,
+   "current": {
+    "what": "ACQ-963",
+    "since_utc": "2026-12-13T09:14Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
