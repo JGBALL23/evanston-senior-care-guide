@@ -26629,10 +26629,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T23:04Z",
-  "event": "Make controller: completion of cse_014eaiSb5BeVghLH13uHsdVh",
-  "picked": "ACQ-1010 done; ACQ-1011 waiting_on_data until 2026-12-14T12:00Z",
-  "why": "Worked: audit ACQ-1010 holds (moving-parent guide); lab built ACQ-1011 (respite short answer, 14 Dec); stopped: context-full; resume: next session for 00:02Z monitor and 00:07Z sweep"
+  "utc": "2026-12-13T23:15Z",
+  "event": "Make controller: completion of cse_014eaiSdEkfgVwPwqnckEARC",
+  "picked": "ACQ-1012 waiting_on_data (opens PR 14 Dec 12:00Z)",
+  "why": "Worked: markets sprint built branch claude/answer-next-deadline-landings (named next step on 3 deadline guides), PR via ACQ-1012 on 14 Dec; stopped: context-full; resume: now (lab open, seekers lens)"
  },
  "last_verified_action": "ACQ-1010 done 2026-12-13T23:00Z: Accuracy audit of the live guide moving-parent-to-illinois-from-another-state (main). Quotation checker: 21 of 21 FOUND, 9 cited pages all readable. Scope rule…",
  "last_stop": {
@@ -27662,23 +27662,101 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSchj79sff2FTyw44M5",
-   "utc": "2026-12-13T23:14Z",
-   "since_utc": "2026-12-13T23:04Z",
-   "stock_ready_start": 266,
-   "productive_min": 7,
-   "deliverables": [
-    "lab:markets built task:ACQ-1012"
-   ],
-   "time_s": {
-    "lab": 625
-   },
-   "mark_utc": "2026-12-13T23:14:25Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSchj79sff2FTyw44M5",
+    "start_utc": "2026-12-13T23:04Z",
+    "end_utc": "2026-12-13T23:15Z",
+    "launch": "completion of cse_014eaiSdEkfgVwPwqnckEARC",
+    "time_by_kind": {
+     "lab": 10,
+     "close": 1
+    },
+    "helper": {
+     "calls": 10,
+     "chars": 33117,
+     "status_calls": 1,
+     "status_chars": 29063,
+     "refused": 1
+    },
+    "outcome": "Worked: markets sprint built branch claude/answer-next-deadline-landings (named next step on 3 deadline guides), PR via ACQ-1012 on 14 Dec; stopped: context-full; resume: now (lab open, seekers lens)",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1012 waiting_on_data (opens PR 14 Dec 12:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T00:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.4,
+    "budget_used_hours_7d": 34.3,
+    "productive_min": 7,
+    "deliverables": [
+     "lab:markets built task:ACQ-1012"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the unfiltered Airtable Control row (100,150 characters) plus the 86,000-character procedure, the first status (26,000 characters), suite output and one research agent. Lab markets: built 3bd9b59 (all suites and simple_first pass). Lab seekers: one outside look today by a research agent (caregiver events 14 Dec-10 Jan in seven towns, local news on closures/sales/prices, public family questions): only a caregiver group at Westminster Place (not ours to use), a Trulee Evanston group dated 2027, the Trulee sale (management unchanged), North Shore Senior Center programs (PJ26 class); nothing passed; not recorded because its clock was started after the look (helper refused, 0 minutes)…",
+    "resume_when": "now: the next session takes the seekers lens (window open until 04:00Z); ACQ-1012 at 14 Dec 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 53,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "seekers"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1012"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens seekers",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
     "start_utc": "2026-12-13T22:55Z",
@@ -34720,86 +34798,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbrPEABwb3UDqPWVbb",
-    "start_utc": "2026-12-11T17:27Z",
-    "end_utc": "2026-12-11T17:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: live audit corrected and verified in PR #268; PJ23 directory map with AgeOptions and findhelp listing packets; stopped: no-worthwhile-work; resume: planner cooldown 18:49Z, operator-next 21:29Z",
-    "done": 3,
-    "changed": 14,
-    "tasks": "ACQ-856 done, ACQ-857 done, ACQ-858 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-11T18:49Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 11.7,
-    "productive_min": 32,
-    "deliverables": [
-     "discovery:channels no project",
-     "discovery:partners no project",
-     "audit:ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-     "correction:PR #268, commit 80b136a",
-     "verification:PR #268 d8d65c4; ops/reviews/live/assisted-living-money-runs-out-illinois.md",
-     "project:PJ23 investigate",
-     "discovery:experiments no project",
-     "discovery:local-seo no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweeps: live-accuracy +1 (quotecheck --all on main: 1248/1328 found, misses only on hosts unreadable here; audit ACQ-856 -> PR #268, verified in two reader rounds), draft-review +0 and publish-ready +0 (no drafts page outside main), asset-gaps +0 (9 Dec Search Console read fully covered; fresh search found no new need); plan build +0, publish +0; strategy lab: channels empty (better question proposed), partners decided (63 ready texts exceed the operator's 50 a weekday), experiments (X11 directory listings registered; no read date today; X09 reads 12 Dec), local-seo decided (every local page inside its window); project PJ23 step 1-2 done (waiting for the operator's 12 Dec block); demand, se…",
-    "resume_when": "planner cooldown ends 18:49Z; sweep operator-next 21:29Z; monitor 12 Dec 00:03Z; package cut 12 Dec 05:00Z (PRs #266, #267, #268)",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      },
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T23:04Z",
+   "written_utc": "2026-12-13T23:15Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -59912,5 +59914,5 @@
    ]
   }
  },
- "next_discovery": "Next due: monitor 14 Dec 00:02Z, sweep operator-next 00:07Z and channel-yield 00:38Z; ACQ-1011 (respite short answer PR) from 14 Dec 12:00Z with PJ29 and PJ30 steps. Waiting on Joseph: decisions A and B in the 13 Dec package list; ACQ-890, ACQ-914, ACQ-1009 waiting on lettered decisions or host choice."
+ "next_discovery": "Next: lens seekers (redo the outside look with start first) and backlog discovery tonight; ACQ-1012 opens the deadline-landings PR at 14 Dec 12:00Z; package cut 14 Dec 12:00Z. Waiting on Joseph: ACQ-890, ACQ-914, ACQ-1009 (package letters)."
 }
