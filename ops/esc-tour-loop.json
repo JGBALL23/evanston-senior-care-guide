@@ -25583,9 +25583,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciF7QfRcp4ZNyocnu",
-   "utc": "2026-12-13T05:54Z",
+   "utc": "2026-12-13T06:01Z",
    "since_utc": "2026-12-13T05:54Z",
-   "stock_ready_start": 252
+   "stock_ready_start": 252,
+   "productive_min": 5,
+   "deliverables": [
+    "lab:search-demand built pr:285"
+   ],
+   "time_s": {
+    "lab": 444
+   },
+   "mark_utc": "2026-12-13T06:01:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31402,9 +31410,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      280,
-     282
+     282,
+     285
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-13T09:28Z",
     "last_planned_utc": "2026-12-11T09:28Z",
     "last_plan_result": "11 Dec 2026: read Make Search Console read of 9 Dec (9 Nov-6 Dec; already in scoreboard), strategy ladder, live titles/descriptions on main dcd6d84. The rung-2/3 pages with impressions are taken: does-medicare (#167/#176 pending), advance directive (#264), elder abuse (#265), VA caregiver and medic…"
@@ -52120,10 +52129,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-12T09:47Z",
-     "run": "cse_014eaiSaV1pTmuhgXENen5Kb",
+     "last_utc": "2026-12-13T06:01Z",
+     "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
      "project": null,
-     "result": "Lens search-demand, 12 Dec 2026, beyond cadence (third offer today; two empty sprints on it already, and the evidence is still Make's read of 9 Dec): left the lens for the next asset of a live strategy. Looked outside the repository today: web search for Evanston senior-living news in December 2026 (directories and 2023-2026 trade items only, nothing new) and for 2027 Medicare Advantage exits in Illinois (statewide plan count down, not a tour-stage need; needs-medicare-advantage explored 8 Dec). Candidates weighed: (1) a 'how to see a community before you fly home' guide: near-duplicate of th…",
+     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the Search Console read of 9 Dec was not re-read as a lens; used only for the before-number). Checked what the lens could still reach: the near-page-one guides (benefit access, FIDE SNP, supportive living, care facility complaint, Medicaid long-term care, look-back) had their titles and descriptions changed in PR #198 within 28 days, so they are left alone; the local cost query waits on ACQ-890's host decision. Built instead the local-search improvement of the day from the lab's own knowledge: PR #285 (claude/local-al-links-20261213, cd0a17e) a…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -52246,6 +52255,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T06:01Z",
+     "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:285"
+     ],
+     "beyond_cadence": true,
+     "minutes": 5,
+     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the Search Console read of 9 Dec was not re-read as a lens; used only for the before-number). Checked what the lens could still reach: the near-page-one guides (benefit access, FIDE SNP, supportive living, care facility complaint, Medicaid long-term care, look-back) had their titles and descriptions changed in PR #198 within 28 days, so they are left alone; the local cost query waits on ACQ-890's host decision. Built instead the local-search improvement of the day from the lab's own knowledge: PR #285 (claude/local-al-links-20261213, cd0a17e) adds the existing 'Looking in Evanston itself?' sentence linking /assisted-living-evanston/ (position 51.0, 10 impressions, 0 clicks; linked from the homepage and five guides only) to four more choosing-stage guides: the Evanston licensed list, Evanston respite, memory care in assisted living, home care or assisted living. No new claim; check-guides.js LOCAL_AL list re-pinned (Tests changed); all suites pass, simple_first_check not run here (browser timed out). Moves: genuine local visitors reaching the tour path page. Read: the first Make read whose period ends on or after 10 Jan 2027, against 51.0 / 10, plus referrer paths from the four guides. No look outside the repository this sprint; lens question for next time: which Evanston or North Shore query cluster appears in the 16 Dec read that no page answers."
+    },
     {
      "utc": "2026-12-13T05:53Z",
      "run": "cse_014eaiSf8eMr19XW9fB52qaK",
@@ -52924,14 +52946,6 @@
      "added": 0,
      "project": null,
      "result": "Lens assumptions, 11 Dec 2026. Ended in an assumption decided with evidence: assumption 2 'Families start on Google' CHANGED. Read today: ops/GROWTH-LOOP.md; projects PJ01-PJ21; cloud.json scoreboard 22 Nov-10 Dec and outside_links; state.json outreach replies and proofs; growth.json replies; Argentum research of 3 Dec 2026 (AI answers on 98.8% of 250 senior-living question searches; directories ~66% of AI sources, operators' sites ~13%; 34% of assistant users contacted or toured a community it named); Search Influence survey of 23 Oct 2026 (43% start with search or AI). Panel of five local questions through an AI search tool: the guide cited 0 of 5, not returned for its own name; library and City resource pages and directories cited instead (the removed EPL directory in 3 of 5). Positive repliers' pages re-read: Olickal citation still live; 49th, 40th, 4th Ward pages no mention (1 placement in 6; assumption 7 already tested by PJ14 on 10 Dec, not repeated). Changes from 12 Dec: the answer panel joins PJ13's 18 and 25 Dec reads (project-step PJ13); listing lines on resource pages that answers already cite rank above click offers, with tagged links; the name search is checked with Bing indexing. Assumption 11 added to the list. No page edit follows (who-to-call already answers first). File: ops/research/assumption-families-start-on-google-2026-12-11.md. Numbers aimed at: genuine visitors who could tour, then tour-form views (today 0 requests, 3 views, 4 starts, ~58 visitors in 19 days)."
-    },
-    {
-     "utc": "2026-12-11T02:14Z",
-     "run": "cse_014eaiSbKPAB9ZDnMvW2vF8r",
-     "lens": "open-field",
-     "added": 1,
-     "project": "PJ21",
-     "result": "Lens open-field, 11 Dec 2026. Project found: the family meeting (brothers and sisters deciding together over the holidays). Read this session (11 Dec 2026): ops/GROWTH-LOOP.md; planner/projects PJ01-PJ20; project_discovery state of every lens; ops/cloud.json Search Console read of 9 Dec (queries and pages); grep over ops/ for candidate ideas (family meeting 0 hits; flyers 0; most others already explored: 211, Reddit, Nextdoor, Korean services, events calendars, employers); search autocomplete for sibling and family-meeting phrasings; one results page; six official pages (IDoA Family Caregiver Support Program, Senior HelpLine, Advance Directives; GAC guardianship FAQ; CMS-10106 03/2026; VA PGCSS). Candidates: (1) the family meeting at the holidays: BUILT as guide family-meeting-parent-care-siblings-illinois on drafts 08650be, independent reader started in the session; project opened. (2) a events calendar of free caregiver and Medicare sessions near Evanston: not built, needs monthly upkeep and the library and senior-center listings were read before (event listings only). (3) tear-off flyers on community boards: dropped, needs someone in person (the owner's time). (4) 2-1-1 and findhelp listings: already done 5-6 Dec. (5) a Korean-language sheet: dropped again, no local organisation found before and no query. Number it should move: genuine visitors who could tour and tour-path steps from families deciding together; today 0 (page not live)."
     }
    ],
    "lenses": [
@@ -53056,7 +53070,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T05:53Z",
+    "last_utc": "2026-12-13T06:01Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
