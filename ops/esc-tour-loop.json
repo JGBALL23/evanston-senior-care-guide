@@ -678,19 +678,19 @@
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
-   "id": "ACQ-919",
+   "id": "ACQ-921",
    "task": "Verify the corrections to talk-to-parent-about-assisted-living-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:talk-to-parent-about-assisted-living-illinois:2bba37c",
+   "key": "verify:talk-to-parent-about-assisted-living-illinois:745d733",
    "priority": 1,
-   "evidence": "drafts 2bba37c (ACQ-918)",
+   "evidence": "drafts 745d733 (ACQ-920)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T04:17Z"
+   "found_utc": "2026-12-13T04:20Z"
   }
  ],
  "completed": [
@@ -24389,6 +24389,50 @@
    },
    "done_utc": "2026-12-13T04:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-919",
+   "task": "Verify the corrections to talk-to-parent-about-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:talk-to-parent-about-assisted-living-illinois:2bba37c",
+   "priority": 1,
+   "evidence": "drafts 2bba37c (ACQ-918)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T04:17Z",
+   "result": "Independent reader (agent in this session) checked the 13 sentences drafts 2bba37c changed: 25 of 25 quotations FOUND, 12 sentences same scope; one reopened: the Wellness-visit cost sentence dropped 'that Medicare doesn't cover under this preventive benefit' and the full-amount case. Correction written in the packet; fixed in the next task and verified once more.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-13T04:19Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-920",
+   "task": "Apply the reader check's reopened correction (Wellness-visit cost sentence) to talk-to-parent-about-assisted-living-illinois on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:talk-to-parent-about-assisted-living-illinois:round2",
+   "priority": 1,
+   "evidence": "reader check of 13 Dec 2026 (ACQ-919): Reopened",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying every correction and addition with checks passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-13T04:19Z",
+   "result": "Applied the reader check's reopened correction in drafts 745d733: the Wellness-visit cost sentence now quotes Medicare.gov's limit ('the Part B deductible may apply if your provider performs additional tests or services during the same visit that Medicare doesn't cover under this preventive benefit') and the full-amount case. Checks pass; quotecheck 27 of 27 FOUND. Second verify follows (verify:...:745d733).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 745d733"
+   },
+   "done_utc": "2026-12-13T04:20Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -24399,7 +24443,7 @@
   "picked": "ACQ-915 done",
   "why": "Worked: no-family-nearby guide ported into publish batch #279 (2 guides); 4 operator emails for 17 Dec (emeriti, 2 funeral homes, pharmacy); adult day pool used up. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-918 done 2026-12-13T04:17Z: Applied in one drafts commit (2bba37c) every required correction and recommended addition from the packet: Community Care Program eligibility quoted in full (c…",
+ "last_verified_action": "ACQ-920 done 2026-12-13T04:20Z: Applied the reader check's reopened correction in drafts 745d733: the Wellness-visit cost sentence now quotes Medicare.gov's limit ('the Part B deductible may …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25415,30 +25459,32 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezGLa5UyZXFocJKSa",
-   "utc": "2026-12-13T04:18Z",
+   "utc": "2026-12-13T04:21Z",
    "since_utc": "2026-12-13T04:03Z",
    "stock_ready_start": 234,
    "stock_ready_last": 242,
-   "productive_min": 6,
+   "productive_min": 9,
    "deliverables": [
     "stock:holiday follow-up +7 (ready 241 of 250)",
     "guide:drafts c381a25",
     "lab:open-field built task:ACQ-916",
     "stock:congregation +1 (ready 242 of 250)",
     "review_packet:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
-    "correction:drafts 2bba37c"
+    "correction:drafts 2bba37c",
+    "verification:ops/reviews/talk-to-parent-about-assisted-living-illinois.md",
+    "correction:drafts 745d733"
    ],
    "time_s": {
     "stock": 345,
     "planning": 107,
     "stock: nothing found": 95,
-    "tasks": 311,
+    "tasks": 486,
     "lab": 37
    },
-   "mark_utc": "2026-12-13T04:17:55Z",
+   "mark_utc": "2026-12-13T04:20:50Z",
    "current": {
-    "what": "ACQ-919",
-    "since_utc": "2026-12-13T04:18Z"
+    "what": "ACQ-921",
+    "since_utc": "2026-12-13T04:21Z"
    }
   },
   "monitor": {
