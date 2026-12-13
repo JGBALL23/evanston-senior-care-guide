@@ -672,21 +672,6 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-987",
-   "task": "PAGES NEAR PAGE ONE: open this as a project and ship its first page today. Seven guides already rank between positions 8 and 15 in Google and get almost no clicks (Make's Search Console read of 9 Dec, 9 Nov to 6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery (122, 8.0, 1), illinois-medicaid-long-term-care (22, 8.0, 0), illinois-supportive-living-program (35, 9.5, 1), illinois-care-facility-complaint (49, 11.4, 0), illinois-nursing-home-preadmission-screening (184, 11.7, 1), illinois-assisted-living-involuntary-move-out (12, 15.0, 0), illinois-benefit-access-program (290, 15.2, 4). A page that moves from the foot of page one into the first five results gets several times the clicks; a new guide starts at nothing. ONE PAGE A DAY, in that order unless the 16 Dec read changes it, each as its own review pull request for the day's package. For each page: (1) read its own queries in the Search Console payload and search the main query once: what do the first three results say in their title and first lines that ours does not; (2) the title and the meta description use the query's words and give the answer (no bait, no promise); (3) the first two sentences of the short answer answer the query outright; (4) three links to this page, in words that say what it answers, from the guides with the most impressions (the Medicare guide first), only where the sentence is true on that page; (5) every fact you touch is read again at its source, and 'Last reviewed' moves only if you did. NOT in this project: a new guide, a claim without a source, a changed figure, structured-data tricks, the tour form, the privacy page. The owner's pinned checks stay as they are; a check that pins a title is changed in the pull request and named under Tests changed. An independent reader checks every changed sentence. RECORD in the project: this baseline, the day each page shipped, and at each Search Console read (16, 23 and 30 Dec, 4 Jan) the position, impressions and clicks of each page. KILL: if at the 4 Jan read no shipped page has gained three positions or doubled its clicks, stop and write what the results pages rewarded instead.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "search:pages-near-page-one",
-   "evidence": "13 Dec 2026: with the email stock full and new guides capped at three a day, a session found nothing it judged worth building and stopped (12:22Z). The Search Console read of 9 Dec shows the cheapest organic gain the site has: seven live guides Google already places at positions 8 to 15. Last 7 days: 14 qualified visitors, 2 from search, 0 inquiries.",
-   "expected_tour_acquisition_value": "More families arriving from search on decision-stage pages (paying for care, a move-out notice, a complaint, Supportive Living), each with the six questions under the short answer. Read by: clicks and position per page at the Search Console reads, and assessment starts and tour-form views among search visitors.",
-   "executor": "worker (review pull requests only; the supervising session merges the day's package)",
-   "done_when": "the project stands in planner.projects with the baseline, the plan and the kill rule; the first page's review pull request is open with its reader check and listed for the package; the second page is the project's next step for tomorrow.",
-   "status": "ready",
-   "found_utc": "2026-12-13T15:43Z"
-  },
-  {
    "id": "ACQ-991",
    "task": "Verify the round-2 additions to dementia-evenings-getting-harder-illinois",
    "workstream": "build",
@@ -695,21 +680,6 @@
    "key": "verify:dementia-evenings-getting-harder-illinois:f0e50bf",
    "priority": 1,
    "evidence": "drafts commit f0e50bf (ACQ-989)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T15:52Z"
-  },
-  {
-   "id": "ACQ-992",
-   "task": "Verify the corrected first sentence of illinois-medicaid-estate-recovery",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-estate-recovery:9042d67",
-   "priority": 1,
-   "evidence": "commit 9042d67 on claude/near-page-one-estate-recovery (ACQ-987)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -26107,6 +26077,49 @@
    },
    "done_utc": "2026-12-13T15:52Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-992",
+   "task": "Verify the corrected first sentence of illinois-medicaid-estate-recovery",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:9042d67",
+   "priority": 1,
+   "evidence": "commit 9042d67 on claude/near-page-one-estate-recovery (ACQ-987)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T15:52Z",
+   "result": "Independent reader (agent, fresh context) checked 9042d67 on claude/near-page-one-estate-recovery: the one changed sentence is the earlier reader sentence word for word, in scope against HFS Guide (AABD; what it paid for services) and FAQs (no physical possession; heirs not asked to pay). Quotecheck 14/14. Corrections verified; PR #297 body updated.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-estate-recovery.md"
+   },
+   "done_utc": "2026-12-13T15:53Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-987",
+   "task": "PAGES NEAR PAGE ONE: open this as a project and ship its first page today. Seven guides already rank between positions 8 and 15 in Google and get almost no clicks (Make's Search Console read of 9 Dec, 9 Nov to 6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery (122, 8.0, 1), illinois-medicaid-long-term-care (22, 8.0, 0), illinois-supportive-living-program (35, 9.5, 1), illinois-care-facility-complaint (49, 11.4, 0), illinois-nursing-home-preadmission-screening (184, 11.7, 1), illinois-assisted-living-involuntary-move-out (12, 15.0, 0), illinois-benefit-access-program (290, 15.2, 4). A page that moves from the foot of page one into the first five results gets several times the clicks; a new guide starts at nothing. ONE PAGE A DAY, in that order unless the 16 Dec read changes it, each as its own review pull request for the day's package. For each page: (1) read its own queries in the Search Console payload and search the main query once: what do the first three results say in their title and first lines that ours does not; (2) the title and the meta description use the query's words and give the answer (no bait, no promise); (3) the first two sentences of the short answer answer the query outright; (4) three links to this page, in words that say what it answers, from the guides with the most impressions (the Medicare guide first), only where the sentence is true on that page; (5) every fact you touch is read again at its source, and 'Last reviewed' moves only if you did. NOT in this project: a new guide, a claim without a source, a changed figure, structured-data tricks, the tour form, the privacy page. The owner's pinned checks stay as they are; a check that pins a title is changed in the pull request and named under Tests changed. An independent reader checks every changed sentence. RECORD in the project: this baseline, the day each page shipped, and at each Search Console read (16, 23 and 30 Dec, 4 Jan) the position, impressions and clicks of each page. KILL: if at the 4 Jan read no shipped page has gained three positions or doubled its clicks, stop and write what the results pages rewarded instead.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "search:pages-near-page-one",
+   "evidence": "13 Dec 2026: with the email stock full and new guides capped at three a day, a session found nothing it judged worth building and stopped (12:22Z). The Search Console read of 9 Dec shows the cheapest organic gain the site has: seven live guides Google already places at positions 8 to 15. Last 7 days: 14 qualified visitors, 2 from search, 0 inquiries.",
+   "expected_tour_acquisition_value": "More families arriving from search on decision-stage pages (paying for care, a move-out notice, a complaint, Supportive Living), each with the six questions under the short answer. Read by: clicks and position per page at the Search Console reads, and assessment starts and tour-form views among search visitors.",
+   "executor": "worker (review pull requests only; the supervising session merges the day's package)",
+   "done_when": "the project stands in planner.projects with the baseline, the plan and the kill rule; the first page's review pull request is open with its reader check and listed for the package; the second page is the project's next step for tomorrow.",
+   "status": "done",
+   "found_utc": "2026-12-13T15:43Z",
+   "result": "Project PJ30 Pages near page one opened with the 9 Dec baseline for all seven pages, the one-page-a-day plan, the read dates (16, 23, 30 Dec, 4 Jan) and the kill rule. Page 1 shipped: review PR #297 for illinois-medicaid-estate-recovery (title, description and first answer sentence in the query words and in HFS scope; two true inbound links from the Medicare and pre-admission screening guides), checks pass, independent reader verified after one reopened sentence was corrected. #297 is in the search lane open_prs for the next package cut (14 Dec). Next step: illinois-medicaid-long-term-care on 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #297"
+   },
+   "done_utc": "2026-12-13T15:53Z"
   }
  ],
  "blocked": [],
@@ -26117,7 +26130,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-989 done 2026-12-13T15:52Z: Round 2 on dementia-evenings-getting-harder-illinois in one drafts commit f0e50bf: added the VA dementia caregiver page (www.dementia.cindrr.research.va.gov, a…",
+ "last_verified_action": "ACQ-987 done 2026-12-13T15:53Z: Project PJ30 Pages near page one opened with the 9 Dec baseline for all seven pages, the one-page-a-day plan, the read dates (16, 23, 30 Dec, 4 Jan) and the ki…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27134,16 +27147,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:52Z",
+   "utc": "2026-12-13T15:53Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
-   "productive_min": 4,
+   "productive_min": 6,
    "time_s": {
     "planning": 80,
-    "tasks": 855,
-    "projects": 32
+    "tasks": 961,
+    "projects": 33
    },
-   "mark_utc": "2026-12-13T15:52:07Z",
+   "mark_utc": "2026-12-13T15:53:54Z",
    "deliverables": [
     "verification:PR #295",
     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
@@ -27151,7 +27164,10 @@
     "correction:drafts 43b0f23",
     "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "correction:drafts f0e50bf"
+    "correction:drafts f0e50bf",
+    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+    "project:PJ30 search",
+    "pr:PR #297"
    ]
   },
   "monitor": {
@@ -54333,14 +54349,23 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "One page a day in the order above (unless the 16 Dec read changes it), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "14 Dec: illinois-medicaid-long-term-care (position 8.0), same method; 16 Dec: record the first read after estate recovery shipped.",
+    "next_step": "14 Dec: page 2 illinois-medicaid-long-term-care (position 8.0) as its own review PR; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
-    "status": "active",
-    "stage": "investigate",
+    "status": "waiting",
+    "stage": "search",
     "added_utc": "2026-12-13T15:49Z",
     "added_by": "cse_014eaiSawBS65DqZZsAqBxon",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-13T15:53Z",
+      "run": "cse_014eaiSawBS65DqZZsAqBxon",
+      "result": "Page 1 of 7 shipped as review PR #297 (claude/near-page-one-estate-recovery, head 9042d67) for the next package: illinois-medicaid-estate-recovery title now leads with the query words (\"Illinois Medicaid Estate Recovery: What HFS Can Claim, and From Whom\"), description 158 characters in the query's words, first answer sentence defines estate recovery in HFS's own scope (AABD recipients, what it paid for services), and two true links from does-medicare-pay-for-senior-care (1,479 impressions) and illinois-nursing-home-preadmission-screening (184). A third link was not added: no other high-impression guide had a sentence where it would be true. Results page for \"illinois medicaid estate recovery\" read 13 Dec: HFS pages and Illinois Legal Aid Online lead. Checks: test.js 821/821, check-guides.js 8214/0, citations 4 dead on untouched pages (environment), mobile-nav ok. Independent reader: first check reopened one sentence (AABD scope), fixed word for word, second check Corrections verified. Baseline: 122 impressions, position 8.0, 1 click (9 Nov-6 Dec).",
+      "stage": "search"
+     }
+    ],
+    "not_before_utc": "2026-12-14T12:00Z",
+    "updated_utc": "2026-12-13T15:53Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
