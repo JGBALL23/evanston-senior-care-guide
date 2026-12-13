@@ -18974,7 +18974,9 @@ RELATED = {
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 4 inbound).
-        "how-long-to-move-into-assisted-living-illinois",
+        "parkinsons-assisted-living-or-nursing-home-illinois",
+        # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces the move-in
+        # steps guide here (that guide keeps at least two inbound links).
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -19242,11 +19244,9 @@ RELATED = {
         "home-care-or-assisted-living-illinois"],
     # 12 Dec 2026 (ESCG worker ACQ-865): the pets guide replaces the quote
     # checklist here (the checklist keeps three other inbound links).
-    # 13 Dec 2026 (ESCG worker): the Parkinson's guide replaces
-    # illinois-supportive-living-program here (it keeps five other inbound links).
     "how-long-to-move-into-assisted-living-illinois": [
         "pets-assisted-living-illinois",
-        "parkinsons-assisted-living-or-nursing-home-illinois",
+        "illinois-supportive-living-program",
         "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
         "medicare-durable-medical-equipment-coverage",
