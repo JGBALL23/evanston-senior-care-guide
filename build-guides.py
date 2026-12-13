@@ -18407,7 +18407,9 @@ GUIDES = [
                    "services, whether there is a community fee and whether it is "
                    "refundable, the refund policy for fees, charges and deposits, "
                    "and at least 30 days&rsquo; written notice before a fee or "
-                   "charge changes. So ask for the special in the contract, and "
+                   "charge changes, except for an increase to a resident whose "
+                   "service needs change, as documented in the resident&rsquo;s "
+                   "service plan. So ask for the special in the contract, and "
                    "ask what the monthly bill will be once it ends."),
         "sources": srcs("ilcs_al_90_cur", "ilcs_al_85_cur", "iac_295_2030",
                         "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman"),
@@ -18486,6 +18488,18 @@ GUIDES = [
                 '<a href="/guides/illinois-assisted-living-rate-increase/">The guide '
                 "to rate increases after a reassessment</a> covers the notice rules "
                 "in detail.</p>",
+                "<p>Plan for who pays the full rate. Section 90 requires the "
+                "contract to include &ldquo;a statement that medical assistance "
+                "under Article V or Article VI of the Illinois Public Aid Code is "
+                "not available for payment for services provided in an "
+                "establishment, excluding contracts executed with residents "
+                "residing in licensed establishments participating in the "
+                "Department on Aging&rsquo;s Comprehensive Care in Residential "
+                "Settings Demonstration Project&rdquo;. Outside that project, "
+                "Medicaid will not take over the bill when the special ends. "
+                '<a href="/guides/assisted-living-cost-illinois/">How much does '
+                "assisted living cost in Illinois?</a> has a section on what to "
+                "look at if paying privately is not realistic.</p>",
             ]),
             ("A waived or reduced community fee", [
                 "<p>Section 90 requires &ldquo;a statement outlining whether the "
@@ -18509,6 +18523,12 @@ GUIDES = [
                 "<li>What deposits are there, and what is the refund policy for "
                 "them?</li>"
                 "</ul>",
+                "<p>The same rule requires the contract to state &ldquo;The amount "
+                "and purpose of any fee, charge, and deposit, including any fee or "
+                "charge for any days a resident is absent from the "
+                "establishment&rdquo;. If your parent goes into hospital during the "
+                "discounted months, ask what is charged for those days and whether "
+                "the special still runs.</p>",
                 "<p>On ending the contract, IDPH&rsquo;s rule says: &ldquo;The "
                 "contract may be terminated immediately at any time upon agreement "
                 "of the parties.&rdquo; How your parent can end it otherwise, and "
@@ -18579,6 +18599,10 @@ GUIDES = [
                 "<li>any other fee, charge or deposit in the contract that your "
                 "parent will pay, noting which deposits are refundable.</li>"
                 "</ol>",
+                "<p>IDPH&rsquo;s rule says: &ldquo;Establishment contracts may be "
+                "automatically renewed from year to year.&rdquo; Ask how long the "
+                "first contract runs, whether it renews automatically, and what "
+                "rate applies when it does.</p>",
                 "<p>The larger discount does not always give the lower total. A "
                 "line one community leaves blank is a question to ask before you "
                 "sign. "
