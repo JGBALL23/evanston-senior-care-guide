@@ -26395,10 +26395,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T18:02Z",
-  "event": "Make controller: completion of cse_014eaiSdDcwfZmqHrMmuNiBN",
-  "picked": "ACQ-1000 waiting_on_data (PR 14 Dec), ACQ-1001 done, ACQ-1002 done",
-  "why": "Worked: PA 104-0666 (1 Jan 2027 home-care referral rule) added to the live private-caregiver guide on a verified branch, PR opens 14 Dec; stopped: context-full"
+  "utc": "2026-12-13T18:09Z",
+  "event": "Make controller: completion of cse_014eaiSfFwf5yMMzYTouRv5p",
+  "picked": "project:PJ22 step waiting (resume 17 Dec 15:10Z)",
+  "why": "Worked: PJ22 next step (verified 1 Jan 2027 paragraph for agency follow-ups, gated on live page); assumptions 9 and 16 read; stopped: context-full; resume: next session takes lens assumptions"
  },
  "last_verified_action": "ACQ-1002 done 2026-12-13T18:02Z: Second independent reader (fresh agent) checked commit 804deee: referral-scope correction, IDPH website flyer and life care flyer sentences match P.A. 104-0666…",
  "last_stop": {
@@ -27417,27 +27417,94 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeWhdrGLWC6dWaeVrR",
-   "utc": "2026-12-13T18:09Z",
-   "since_utc": "2026-12-13T18:03Z",
-   "stock_ready_start": 265,
-   "productive_min": 2,
-   "deliverables": [
-    "project:PJ22 distribution"
-   ],
-   "time_s": {
-    "projects": 188
-   },
-   "mark_utc": "2026-12-13T18:06:08Z",
-   "current": {
-    "what": "discover:assumptions",
-    "since_utc": "2026-12-13T18:07Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeWhdrGLWC6dWaeVrR",
+    "start_utc": "2026-12-13T18:03Z",
+    "end_utc": "2026-12-13T18:09Z",
+    "launch": "completion of cse_014eaiSfFwf5yMMzYTouRv5p",
+    "time_by_kind": {
+     "projects": 3,
+     "close": 4
+    },
+    "helper": {
+     "calls": 16,
+     "chars": 48326,
+     "status_calls": 2,
+     "status_chars": 37449,
+     "refused": 3
+    },
+    "outcome": "Worked: PJ22 next step (verified 1 Jan 2027 paragraph for agency follow-ups, gated on live page); assumptions 9 and 16 read; stopped: context-full; resume: next session takes lens assumptions",
+    "done": 1,
+    "changed": 3,
+    "tasks": "project:PJ22 step waiting (resume 17 Dec 15:10Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 33.9,
+    "productive_min": 2,
+    "deliverables": [
+     "project:PJ22 distribution"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure, two full status reads, state-file reads (growth.json, cloud.json, state.json by class), two independent-reader reports. Done: PJ22 step (paragraph reopened by reader 1, fixed, verified by reader 2; disclosure_check and similarity_guard pass). Lab lens assumptions: looked at the live holiday-visit guide and printable (tour path in order, #278 live; printed-sheet tour link untagged by pinned test) and at reply rate by class (verify-our-line 24/35; pool used up today); notes in GROWTH-LOOP assumptions 9 and 16; no sprint recorded (under 10 minutes by helper clock, nothing built). live-accuracy: every guide with Search Console impressions already audit…",
+    "resume_when": "now: next session takes the lab (lens assumptions or operations at 19:42Z) with a fresh context",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens assumptions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
     "start_utc": "2026-12-13T17:47Z",
@@ -33874,95 +33941,10 @@
      "project discovery: lens retrospective"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScvqeZQZAHyVC7tviE",
-    "start_utc": "2026-12-10T16:42Z",
-    "end_utc": "2026-12-10T17:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #257 partner corrections and #258 accuracy additions (all checked by an independent automated reader); PR #256 Back keeps the tour form; 32 partner texts; project PJ12. stopped: project found, remaining lenses to next session; resume: next lens now",
-    "done": 14,
-    "changed": 16,
-    "tasks": "ACQ-816 done, ACQ-817 done, ACQ-818..821 done, ACQ-822 waiting_on_data (day 1 of 5), ACQ-823/824 done, ACQ-825/826 done, ACQ-827 reopened then fixed, ACQ-828 done, ACQ-829 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-10T20:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.0,
-    "budget_used_hours_7d": 10.6,
-    "productive_min": 38,
-    "deliverables": [
-     "pr:257",
-     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-     "pr:256",
-     "audit:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
-     "audit:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-     "correction:258",
-     "correction:258",
-     "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-     "verification:ops/reviews/live/couple-different-care-needs-assisted-living-illinois.md",
-     "verification:ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md",
-     "discovery:channels no project",
-     "project:PJ12 found (lens partners)",
-     "project:PJ12 investigate"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks all worked. plan publish +0 and build +0 (same 9 Dec Search Console read, drafts = main). Sweeps: draft-review +0, publish-ready +0, asset-gaps +0, live-accuracy +2 (two audits, both hold, additions applied in #258). Lens channels: no project (older adults' own groups: 2 of 14 qualified, no reach figures). Lens partners: project PJ12, first step shipped. Lenses conversion, competitors, experiments, local-seo, markets, retrospective left for the next session per the discovery rule. Monitor not due (next 00:44Z). Package cut window closed (next 05:00Z).",
-    "resume_when": "next due lens (conversion) at once; PJ12 read 18 Dec; ACQ-822 day 2 from 11 Dec 12:00Z; monitor 11 Dec 00:44Z; package cut 11 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": "PJ12"
-      },
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion",
-      "competitors",
-      "experiments",
-      "local-seo",
-      "markets",
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "project discovery: lens conversion, competitors, experiments, local-seo, markets, retrospective"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T18:02Z",
+   "written_utc": "2026-12-13T18:09Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -58661,5 +58643,5 @@
    ]
   }
  },
- "next_discovery": "Next: lab lens experiments and backlog discovery (a session can start now); reads due 13 Dec 22:15Z (fb-nsh-1210) and 14 Dec 12:00Z (PJ29, PJ30); package cut 14 Dec 12:00Z. Waiting on Joseph: decisions A (phone number) and B (CareScout host)."
+ "next_discovery": "Next: strategy lab (lens assumptions, then operations from 19:42Z) and backlog discovery; ACQ-1000 review PR opens from 14 Dec 12:00Z; PJ22 follow-ups not before 17 Dec 15:10Z (section 4 used only if 104-0666 is live). Waiting on Joseph: decisions A and B in owner_review_needed."
 }
