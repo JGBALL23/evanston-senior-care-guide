@@ -734,21 +734,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
-  },
-  {
-   "id": "ACQ-974",
-   "task": "Verify the sentences commit 11fc76c on branch claude/advance-directive-registry-2027 changed in the page illinois-advance-directive-power-of-attorney (POLST Advance Directive Registry, 15 ILCS 305/34)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-advance-directive-power-of-attorney:11fc76c",
-   "priority": 1,
-   "evidence": "commit 11fc76c on claude/advance-directive-registry-2027; 15 ILCS 305/34 read on ilga.gov 13 Dec 2026",
-   "expected_tour_acquisition_value": "quality gate before a live-page improvement reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T11:05Z"
   }
  ],
  "completed": [
@@ -25688,6 +25673,35 @@
     "ref": "PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
    },
    "done_utc": "2026-12-13T10:51Z"
+  },
+  {
+   "id": "ACQ-974",
+   "task": "Verify the sentences commit 11fc76c on branch claude/advance-directive-registry-2027 changed in the page illinois-advance-directive-power-of-attorney (POLST Advance Directive Registry, 15 ILCS 305/34)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:11fc76c",
+   "priority": 1,
+   "evidence": "commit 11fc76c on claude/advance-directive-registry-2027; 15 ILCS 305/34 read on ilga.gov 13 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before a live-page improvement reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T11:05Z",
+   "result": "PR #294 (claude/advance-directive-registry-2027, head af3e0dc): the POLST-only Advance Directive Registry due by 1 Jan 2027 (15 ILCS 305/34) added to the live advance-directive guide. Reader 1 (agent, 11fc76c): Corrections verified, one recommended addition from subsection (c); applied as 6af5869; reader 2 (agent): Corrections verified. Stray .ilga-bundle.pem removed in af3e0dc. test.js 821/821, check-guides 7378/0, paying_nav 390/390; quotecheck 13/13 with the ILGA fix. Ready for the next package cut.",
+   "verdicts": [
+    "11fc76c Corrections verified",
+    "6af5869 Corrections verified"
+   ],
+   "sources": [
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm (read 13 Dec 2026)"
+   ],
+   "lesson": "check-citations.sh leaves .ilga-bundle.pem in the site root: never git add -A in a site clone without checking git status.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #294; ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-13T11:11Z"
   }
  ],
  "blocked": [],
@@ -25698,7 +25712,7 @@
   "picked": "none",
   "why": "Worked: lab objectives sprint built the Q1-2 town coverage decision (Skokie first via ACQ-914); stopped: context-full; resume: 12:00Z package cut"
  },
- "last_verified_action": "ACQ-971 done 2026-12-13T10:51Z: Round 1 of the supervising review fixed on PR #283 (claude/pay-plan b5e9e21, ac0eaa1, 3aef8d1): M1 names and gists; M2 one option open, later calls as rows, si…",
+ "last_verified_action": "ACQ-974 done 2026-12-13T11:11Z: PR #294 (claude/advance-directive-registry-2027, head af3e0dc): the POLST-only Advance Directive Registry due by 1 Jan 2027 (15 ILCS 305/34) added to the live …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26719,12 +26733,14 @@
    "stock_ready_start": 265,
    "deliverables": [
     "lab:search-demand built pr:294, task:ACQ-974",
-    "lab:assumptions built packet:ops/quotecheck.py, packet:ops/improve/LOG.md"
+    "lab:assumptions built packet:ops/quotecheck.py, packet:ops/improve/LOG.md",
+    "verification:PR #294; ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
    ],
    "time_s": {
-    "lab": 742
+    "lab": 742,
+    "tasks": 18
    },
-   "mark_utc": "2026-12-13T11:11:22Z",
+   "mark_utc": "2026-12-13T11:11:40Z",
    "productive_min": 1
   },
   "monitor": {
