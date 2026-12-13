@@ -32,6 +32,8 @@ HOLD, 13 Dec 2026 (worker cse_014eaiSaVCzNySUn2a64jspA, retrospective lens): do 
 | Sun 3 Jan, after 15:30Z | hol-lf-0103 | What's Happening in Lake Forest illinois | After the visit: write it down and book the doctor, links the holiday-visit guide (PJ15, winter peak). |
 | Mon 4 Jan, after 15:10Z | hol-wil-0104 | What's Happening in Wilmette illinois | After the visit: whom to call first, the Senior HelpLine, links the holiday-visit guide (PJ15, winter peak). |
 | Wed 6 Jan, after 15:25Z | hol-wnk-0106 | What's Happening in Winnetka illinois | After the visit: the six questions (PJ15, winter peak; 5 Jan is rate-nsh-0105). |
+| Sun 10 Jan, after 15:30Z | fb-lf-0110-pay | What's Happening in Lake Forest illinois | The payment tool (PJ32): a caregiver program that does not look at income or savings; lands on /#paying-nav. Keep #employed. |
+| Tue 12 Jan, after 15:10Z | fb-nsh-0112-pay | Chicago North Shore What's Happening! | The payment tool (PJ32): care as a medical expense on the tax return, tax season; source in the first comment. Only if no other post is pending there. |
 
 At most seven posts in any seven days; the cap holds.
 
