@@ -26,6 +26,10 @@ Why this order: link posts in town groups are the only thing that has brought ge
 | Sun 27 Dec, after 15:30Z | fb-lf-1227 | What's Happening in Lake Forest illinois | After the holidays, a tour-stage question: can the dog or cat come too (pets guide from package #274; PJ15). Only once that guide is live and 7 days have passed since the group's last shipped post. |
 | Mon 28 Dec, after 15:10Z | fb-wil-1228 | What's Happening in Wilmette illinois | After the holidays: who is awake at night in assisted living (night-staff guide from package #274; PJ15). Same two conditions. |
 | Tue 29 Dec, after 15:25Z | fb-wnk-1229 | What's Happening in Winnetka illinois | After the holidays: what help with medications a community gives (medication guide from package #274; PJ15). Same two conditions. |
+| Wed 30 Dec, after 15:10Z | hol-rp-1230 | Rogers Park News | Back home after the visit: three numbered steps with sources, links the holiday-visit guide (PJ15, winter peak). |
+| Sun 3 Jan, after 15:30Z | hol-lf-0103 | What's Happening in Lake Forest illinois | After the visit: write it down and book the doctor, links the holiday-visit guide (PJ15, winter peak). |
+| Mon 4 Jan, after 15:10Z | hol-wil-0104 | What's Happening in Wilmette illinois | After the visit: whom to call first, the Senior HelpLine, links the holiday-visit guide (PJ15, winter peak). |
+| Wed 6 Jan, after 15:25Z | hol-wnk-0106 | What's Happening in Winnetka illinois | After the visit: the six questions (PJ15, winter peak; 5 Jan is rate-nsh-0105). |
 
 At most seven posts in any seven days; the cap holds.
 

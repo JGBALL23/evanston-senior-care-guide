@@ -27418,9 +27418,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
-   "utc": "2026-12-13T18:16Z",
+   "utc": "2026-12-13T18:21Z",
    "since_utc": "2026-12-13T18:16Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ15 measure",
+    "lab:channels built step:PJ15"
+   ],
+   "time_s": {
+    "projects": 346,
+    "lab": 6
+   },
+   "mark_utc": "2026-12-13T18:21:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -54452,7 +54462,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "hol- tags and the holiday-week guide's landings once #295 is live; hol-rp-1223 read about 25 Dec",
+    "next_step": "hol-rp-1230, hol-lf-0103, hol-wil-0104 and hol-wnk-0106 read at +48 h; with PJ15 on 5 Jan and the winter-peak stop rule on 15 Jan 2027",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -54507,10 +54517,16 @@
       "run": "cse_014eaiSbBqV3msdWyNUyjpk4",
       "result": "13 Dec 2026: the holiday-week touring guide (PR #290, 'how to see a community before you fly home', idea bank 1) had been left out of the daily package because one related-guides line collided with the publish batch. Moved its related links on its own branch to two lists no other pending PR changes (moving-from-another-state, family-meeting; commits 35cf85f, 760353e, no prose change), reader-verified (ACQ-978), and added it to package #295 in a second cut, so it can be live about 14 Dec instead of about 15-16 Dec, before families arrive from 20 Dec. Same fix brought #289 in (third cut).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-13T18:21Z",
+      "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
+      "result": "13 Dec 2026: four post texts for the winter peak, filling the open group days 30 Dec to 6 Jan, as the winter-peak decision of the same day asks (texts dated 28 Dec to 8 Jan lead with what the family just saw on the visit): hol-rp-1230 Rogers Park (numbered with sources), hol-lf-0103 Lake Forest (write it down, book the doctor), hol-wil-0104 Wilmette (Senior HelpLine first), hol-wnk-0106 Winnetka (the six questions). Claims read today on the live holiday-visit guide, Medicare.gov and the IDoA HelpLine page; checked by an independent automated reader (4 defects corrected together, then 0 on re-check); disclosure check run on each. In growth.json and NEXT.md section 1.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-17T16:00Z",
-    "updated_utc": "2026-12-13T12:15Z"
+    "updated_utc": "2026-12-13T18:21Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -55075,10 +55091,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-13T12:15Z",
-     "run": "cse_014eaiSbBqV3msdWyNUyjpk4",
+     "last_utc": "2026-12-13T18:21Z",
+     "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
      "project": null,
-     "result": "Lens channels, 13 Dec 2026, beyond cadence: left the worn channel question (said so at 06:12Z and again here) and built from what the lab knows. An outside look first (research agent, today: how seminars, venues, clinics and schools fill first visits; holiday inquiry patterns from operator blogs) found nothing the site lacks: take-home planning sheet, visit at a meal, post-holiday reminder all exist; a prep sheet after the tour request is a tour-path change that waits on 30 visitors. The best move in reach was getting the holiday-visit strategy's own new asset to families sooner: PR #290 (Hom…",
+     "result": "Lens channels, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Looked outside today at one class found in no file, public neighbourhood email lists (groups.io search for Evanston: 7 groups, none for neighbours or caregivers; three Google Groups: only owners or members post): 0 take an outside announcement without joining, and joining needs an account, so this class is dropped. Records showed senior buildings, OLLI, ward newsletters, retiree and service clubs, PTA and employer desks already tried. So the sprint built a wider test of the channel that brings visitors in number (town-gro…",
      "marker": null
     },
     "partners": {
@@ -55159,6 +55175,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T18:21Z",
+     "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ15"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens channels, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Looked outside today at one class found in no file, public neighbourhood email lists (groups.io search for Evanston: 7 groups, none for neighbours or caregivers; three Google Groups: only owners or members post): 0 take an outside announcement without joining, and joining needs an account, so this class is dropped. Records showed senior buildings, OLLI, ward newsletters, retiree and service clubs, PTA and employer desks already tried. So the sprint built a wider test of the channel that brings visitors in number (town-group posts) at the time the winter-peak decision names: PJ15 step, four post texts for 30 Dec to 6 Jan leading with what the family saw on the visit, claims verified by two independent automated readers. Better question for this lens: which organisation that already answered us has a members' list it could forward one resource to (idea 10)?"
+    },
     {
      "utc": "2026-12-13T18:14Z",
      "run": "cse_014eaiSc2m58R243E49cB73K",
@@ -55928,16 +55957,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens seekers, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
-    },
-    {
-     "utc": "2026-12-12T01:40Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens conversion, 12 Dec 2026 (offered again in the same session): empty sprint, nothing built. This lens was worked earlier in this session (cse_014eaiSesrcy91EM5Q8NYM2q) and no evidence it names has changed since (no new Search Console read before about 16 Dec, no reply or tag read due before 15:00Z today). This session's builds: PJ25 (language-help guide on drafts, verified by two readers; four question emails for 15 Dec), two PJ18 questions for 18 Dec, PR #270 (verified), PJ02 parked. Repeating the lens now would be a skim of the same records."
     }
    ],
    "lenses": [
@@ -56062,7 +56081,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T18:14Z",
+    "last_utc": "2026-12-13T18:21Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
