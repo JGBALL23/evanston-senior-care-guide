@@ -972,7 +972,7 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K80.html'),
     "ilcs_al_95_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/95 \u2014 resident rights (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html'),
-    "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/80 and 9/95',
+    "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/10, 9/15, 9/75, 9/80, 9/90 and 9/95 and the Nursing Home Care Act',
                     'https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm'),
     # Parent's driving guide, 3 Dec 2026 (ESCG worker ACQ-469): current texts
     # read on ftp.ilga.gov. 6-911 shows "(Source: P.A. 104-169, eff. 7-1-26.)";
