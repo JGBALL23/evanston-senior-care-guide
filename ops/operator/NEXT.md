@@ -131,6 +131,8 @@ Tue 15 Dec, after em-1215r07: em-1215p01 (Advanced Physical Therapy & Health Ser
 
 Wed 16 Dec, after the questions listed for that day: em-1216f11, em-1216f12 (JT Levin & Associates CPA, Highland Park; Bahramis, Gilbert & Bauman CPAs, Glenview). Thu 17 Dec, after em-1217f06: em-1217f11 to em-1217f13 (David J. Miller & Associates CPAs, Northbrook; Engage Wealth Group, Northfield; ShankerValleau Wealth Advisors, Skokie). One question each about what clients' families ask about paying for care, no link; ops/proposals/financial-practices-questions-2026-12-13.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU.
 
+Holiday follow-up, fourth set (idea 16; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma, ops/proposals/holiday-followups-2026-12-13c.md): Thu 17 Dec, after the items listed for that day: hol-fu-nsymca (North Suburban YMCA Senior Resources page, a reply in the thread of em-1208y; skip if it has answered, declined or bounced by then).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
