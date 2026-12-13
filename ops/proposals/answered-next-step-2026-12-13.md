@@ -6,7 +6,7 @@ Prepared by the ESCG worker (cse_014eaiSdMB7sXcQYVYDk3aeN, lab lens partners, id
 
 - 29 replies from a person are recorded; every thank-you we sent back said 'nothing asked' (state.json actions of type email_reply). Offices are already asked a second question by PJ14 (em-1214q..), the two agencies of 10 Dec by PJ22 (pc-fu-..). These four answered warmly, reach families at or near a care decision, and are in no project: a memory institute's care-partner groups, a centre for independent living's SHIP counsellors, a park district's 50-and-over members, a home care agency that said it would share the guide.
 - Gmail, 13 Dec: no new message in any of the four threads since our thank-you (8-9 Dec).
-- Read today: brain.northwestern.edu support-groups page (monthly virtual groups for care partners, PPA, FTD, younger-onset); progresscil.org services page ('Senior Health Insurance Program (SHIP)'); wilpark.org Mallinckrodt pages; cornerstonecaregiving.com Northbrook page (in-home care only, nothing on assisted living). Our pages answered 200 today; the who-to-call page carries 708-209-1500 and the living-alone page carries the Mallinckrodt line.
+- Read today: brain.northwestern.edu support-groups page (monthly virtual groups for care partners, PPA, FTD, younger-onset); progresscil.org services page ('Senior Health Insurance Program (SHIP)'); wilpark.org Mallinckrodt pages; cornerstonecaregiving.com Northbrook page (in-home care only, nothing on assisted living). Our pages answered 200 today; the who-to-call page carries 708-209-1500 (the printable sheet not yet: PR #239 open) and the living-alone page carries the Mallinckrodt line.
 - The shape that works (GROWTH-LOOP, learned): one small question only they can answer, about their own work. Each text asks one.
 
 ## The texts (not before Wed 16 Dec 2026 15:10Z, the weekday block; skip any that has answered or said no by then)
@@ -35,7 +35,7 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Thank you again for the number; 708-209-1500 is now on the who-to-call page and its printable sheet. One question from your side of the desk: when an older person comes to your SHIP counsellors and asks whether Medicare will pay for assisted living, where do you send them next?
+Thank you again for the number; 708-209-1500 is now on our who-to-call page. One question from your side of the desk: when an older person comes to your SHIP counsellors and asks whether Medicare will pay for assisted living, where do you send them next?
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1216a02
 
