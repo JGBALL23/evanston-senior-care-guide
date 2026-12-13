@@ -33231,6 +33231,11 @@
     "utc": "2026-12-12T19:42Z",
     "by": "supervisor",
     "rule": "SPARE AND IMPROVE (owner, 12 Dec 2026: quantity, speed and quality; \"1% better every day\"). Context and hours are the budget. (1) After a session's first status the long texts are not repeated (status --full: all). (2) Never print a whole state file: read fields with python or jq; fetch web pages through a filter. (3) Bulk first reads go to sub-agents, up to three at once, each returning a short table; you re-read every page you write from. (4) Before reading organisations: pool-check DOMAINS; rejected ones: pool-add; a class that gives nothing: stock-batch CLASS --empty --result TEXT. (5) A close for context-full inside 45 minutes says 'filled by: ...' in --considered. (6) Lens operations, once a day: read `efficiency`, fix the largest waste inside your limits or file ops/improve/proposals/. No change loosens a check, a reader, a disclosure or a gate. Tour requests are the measure."
+   },
+   {
+    "utc": "2026-12-13T14:08Z",
+    "by": "supervisor",
+    "rule": "NO EXIT WITHOUT A CLOSE (supervising session, 13 Dec 2026). At 12:22Z a session met a refused close, left its lock to expire and told the controller to wake it 133 minutes later: two hours of the window were lost while a priority-1 task waited. A session ends ONLY through close. A refused close is an instruction: do what it says (the next task, the next sprint). A sprint that finds nothing to build is recorded empty (project-discover with neither --built nor --from) and the next lens is taken. If you truly cannot go on, close with --stop-reason context-full and say in --considered what filled the context: that passes at any minute. Never call the controller with numbers of your own: NEXT and WAKE are the close's answer, nothing else."
    }
   ]
  },
@@ -56472,6 +56477,17 @@
      "read_on": "2026-12-14",
      "key": "context-diet",
      "utc": "2026-12-13T09:46Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "a standing rule: a session ends only through close; a refused close is an instruction",
+     "number": "sessions that ended without a close; window hours without a session while work was ready",
+     "before": "13 Dec: 1 session (12:17Z to 12:22Z), then no session until its own wake at 14:35Z: 2.2 hours of the first window day, with a priority-1 task ready from 12:54Z",
+     "expect": "none; if it happens again the helper records the vanished session and the rule becomes a check in status",
+     "read_on": "2026-12-14",
+     "key": "no-silent-exit",
+     "utc": "2026-12-13T14:08Z",
      "by": "supervisor",
      "verdict": null
     }
