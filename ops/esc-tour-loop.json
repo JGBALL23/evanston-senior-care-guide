@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T20:02Z",
-  "event": "Make controller: completion of cse_014eaiSaVCzNySUn2a64jspA",
-  "picked": "stock:elected office +4; stock:caregiver group empty; stock:veterans organisation +1; stock:retiree and older adults' club +1",
-  "why": "Worked: operator stock +6 emails in 3 classes (elected office 4, veterans 1, retiree club 1; caregiver group empty); stopped: context-full; resume: next session continues stock for 15 Dec, then lab"
+  "utc": "2026-12-13T20:44Z",
+  "event": "Make controller: completion of cse_014eaiSey9cE5Wpbe8hiC9Gy",
+  "picked": "stock batches: retiree and older adults' club +2, physician/audiology/therapy +2, financial and tax +5",
+  "why": "Worked: operator stock +9 (2 older-adult clubs, 2 practices, 5 financial and tax) for 15-17 Dec; stopped: context-full; resume: next session continues the stock (short 11, fill 17 Dec)"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,26 +27461,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfBq6w1XY1zH3ei7LU",
-   "utc": "2026-12-13T20:44Z",
-   "since_utc": "2026-12-13T20:03Z",
-   "stock_ready_start": 245,
-   "stock_ready_last": 254,
-   "productive_min": 41,
-   "deliverables": [
-    "stock:retiree and older adults' club +2 (ready 247 of 250)",
-    "stock:physician, audiology or therapy practice +2 (ready 249 of 250)",
-    "stock:financial and tax +5 (ready 254 of 250)"
-   ],
-   "time_s": {
-    "stock": 2473
-   },
-   "mark_utc": "2026-12-13T20:44:13Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
+    "start_utc": "2026-12-13T20:03Z",
+    "end_utc": "2026-12-13T20:44Z",
+    "launch": "completion of cse_014eaiSey9cE5Wpbe8hiC9Gy",
+    "time_by_kind": {
+     "stock": 41,
+     "close": 0
+    },
+    "helper": {
+     "calls": 27,
+     "chars": 54058,
+     "status_calls": 2,
+     "status_chars": 47751,
+     "refused": 0
+    },
+    "outcome": "Worked: operator stock +9 (2 older-adult clubs, 2 practices, 5 financial and tax) for 15-17 Dec; stopped: context-full; resume: next session continues the stock (short 11, fill 17 Dec)",
+    "done": 0,
+    "changed": 3,
+    "tasks": "stock batches: retiree and older adults' club +2, physician/audiology/therapy +2, financial and tax +5",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T22:15Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.0,
+    "budget_used_hours_7d": 33.8,
+    "productive_min": 41,
+    "deliverables": [
+     "stock:retiree and older adults' club +2 (ready 247 of 250)",
+     "stock:physician, audiology or therapy practice +2 (ready 249 of 250)",
+     "stock:financial and tax +5 (ready 254 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85k-character procedure row and three research rounds with re-reads (about 45 minutes). Package done today (next window 14 Dec 12:00Z); no ready tasks; no project step due; stock due: three batches done, pool thin in clubs (2 of 22) and practices (2 of 26, most forms need a phone or CAPTCHA); lab sprint (lens experiments) and fallback not started this session",
+    "resume_when": "now: stock still short 11 for 17-18 Dec, then the lab sprint (lens experiments); a fresh session has room",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 245,
+     "ready_end": 254,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "operator stock: short by 11 (first day to fill: 2026-12-17)",
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSey9cE5Wpbe8hiC9Gy",
     "start_utc": "2026-12-13T19:49Z",
@@ -34213,64 +34284,10 @@
      "planning: distribution"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdTjX566QAmEt3hDxU",
-    "start_utc": "2026-12-11T05:12Z",
-    "end_utc": "2026-12-11T05:25Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: package 11 Dec #263 cut (new publish batch #262 + 5 PRs), PJ21 post prepared, holiday-guide audit holds; stopped: no-worthwhile-work; resume: 06:00Z project step and site-health sweep",
-    "done": 2,
-    "changed": 7,
-    "tasks": "ACQ-842 done, ACQ-843 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-11T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 10.9,
-    "productive_min": 14,
-    "deliverables": [
-     "publish_pr:#263",
-     "project:PJ21 investigate",
-     "audit:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package: cut (#263); ready tasks: none; sweeps publish-ready, draft-review, search-console, search-presence, asset-gaps +0, live-accuracy +1 (audit holds); plan build and publish +0; project PJ21 stepped (waiting to 28 Dec); fallback resting until 12 Dec 01:46Z; frontier and project discovery not due; site-health, seasonal and page-ladder angles due from 06:04Z",
-    "resume_when": "2026-12-11T06:00Z project step and site-health sweep; Joseph's merge of #263",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T20:02Z",
+   "written_utc": "2026-12-13T20:44Z",
    "eligible_now": 3,
    "next_due": [
     {
@@ -34344,7 +34361,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Next: lab lens operations (due 19:42Z), PJ03 read about 22:15Z; PJ29 and PJ30 steps on 14 Dec; package cut 14 Dec 12:00Z. Nothing waits on Joseph that blocks work.",
+  "next_discovery": "Operator stock is 11 short for Thu 17 and Fri 18 Dec (fill_first 17 Dec); then the lab sprint, lens experiments. Next package window 14 Dec 12:00Z.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
