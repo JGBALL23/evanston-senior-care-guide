@@ -3122,8 +3122,10 @@ GUIDES = [
                  "$25,000 for deaths since July 2022."),
         "intent": "worry / paying for care",
         "answer": ("Illinois Medicaid estate recovery is a claim Illinois HFS can "
-                   "file against a Medicaid recipient's <strong>estate</strong> after "
-                   "death, to recover what it paid for long-term care; it does not take "
+                   "file, after death, against the <strong>estate</strong> of a person "
+                   "who received Medicaid through the Aid to the Aged, Blind or Disabled "
+                   "(AABD) program, to recover what it paid for their services, "
+                   "including long-term care; it does not take "
                    "the house automatically, and it is never a bill to the family. The "
                    "claim is limited: it &ldquo;will never ask for more money than it paid for "
                    "services,&rdquo; it cannot touch the "
