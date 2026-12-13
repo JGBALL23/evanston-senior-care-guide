@@ -720,21 +720,6 @@
    "found_utc": "2026-12-13T06:11Z"
   },
   {
-   "id": "ACQ-970",
-   "task": "Apply the correction and the three recommended additions from ops/reviews/assisted-living-move-in-specials-illinois.md to the page on branch claude/guide-move-in-specials in one commit, then one independent check of every changed sentence",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "correct:assisted-living-move-in-specials-illinois",
-   "priority": 1,
-   "evidence": "review packet of 13 Dec 2026, verdict publish-ready after corrections",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "correction commit pushed, all suites and the quotation checker pass, packet carries 'Corrections applied' and a reader check ending 'Corrections verified' or 'Reopened'",
-   "status": "ready",
-   "found_utc": "2026-12-13T09:47Z"
-  },
-  {
    "id": "ACQ-971",
    "task": "PAYMENT TOOL, THE SUPERVISING SESSION'S REVIEW, ROUND 1 (pull request 283, claude/pay-plan). Read ops/reviews/pay-plan-supervisor-1.md on this branch first, all of it, then the brief (version 2) where a finding points to it. Fix every MUST (M1 to M10) on claude/pay-plan: short names and gists; a plan that opens short (one option open, later calls as rows, six also-rows, four printed pages); calls that say what they open, in the order that matters, with a first line for what the person already has; the HelpLine's words by kind of care; Supportive Living's savings line and what a resident pays in plain words; the wrong 'only'; US spelling; the under-60 pointer; the Veterans' Home and Aid and Attendance; the not-sure plan. Fix every SHOULD (S1 to S9) that needs no new source host, and answer the others in the pull request. The four questions, the six parts, the content rules, the two beacons, the privacy page and the kept sentence do not change. NO question about money, nothing typed, no promise, no financial planning, no tour prompt. An independent reader checks every changed or added sentence against its source, and reads the opened plan for families A, C, G and I on a phone as that family; fix; one verify pass. Every suite, the gate and the browser walk on the final tree.",
    "workstream": "conversion",
@@ -748,6 +733,22 @@
    "done_when": "every must is fixed and every should fixed or answered; all suites, the gate and the browser walk pass on the final tree; round-2 phone screenshots for families A, C, G and I and the printed plan for A are under ops/proposals/pay-plan-shots/round-2/; the pull request's body says what changed, check by check; NEXT.md section 5 says: pay plan: round 1 fixed, ready for the supervising session.",
    "status": "ready",
    "found_utc": "2026-12-13T10:01Z"
+  },
+  {
+   "id": "ACQ-972",
+   "task": "Open the review pull request against main for the verified guide assisted-living-move-in-specials-illinois (branch claude/guide-move-in-specials, head a39cee5; packet ops/reviews/assisted-living-move-in-specials-illinois.md: publish-ready after corrections, Corrections verified 13 Dec) on the first day whose count of 'New guide' pull requests and drafts builds is under three (supervisor rule of 13 Dec). First git merge origin/main on the branch and rerun the build and every suite; body as PR #284 (packet, verdict, counts, checks, inbound links). Year-end move-in offers make it time-sensitive: offer it before the operator's late-December posts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "pr:assisted-living-move-in-specials-illinois",
+   "priority": 1,
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "evidence": "ACQ-968 build d170674, ACQ-969 packet, ACQ-970 corrections a39cee5 verified 13 Dec 2026",
+   "expected_tour_acquisition_value": "puts a decision-stage page for families comparing move-in offers in front of the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
+   "found_utc": "2026-12-13T10:03Z"
   }
  ],
  "completed": [
@@ -25614,6 +25615,29 @@
    },
    "done_utc": "2026-12-13T09:47Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-970",
+   "task": "Apply the correction and the three recommended additions from ops/reviews/assisted-living-move-in-specials-illinois.md to the page on branch claude/guide-move-in-specials in one commit, then one independent check of every changed sentence",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:assisted-living-move-in-specials-illinois",
+   "priority": 1,
+   "evidence": "review packet of 13 Dec 2026, verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "correction commit pushed, all suites and the quotation checker pass, packet carries 'Corrections applied' and a reader check ending 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-13T09:47Z",
+   "result": "Round 1 (aa3bf46): the required correction (30-day notice exception, 295.2030(b)(4)) and three recommended additions (absence-day charges 295.2030(b)(2), yearly automatic renewal 295.2030(e), Medicaid statement 210 ILCS 9/90(16)) in one commit. Reader check reopened the Medicaid sentence (scope: 'in an establishment'). Round 2 (a39cee5): sentence scoped to licensed assisted living or shared housing establishments, supportive living named as the Medicaid option (hfs.illinois.gov SLP page, existing SRC hfs_slp). Second reader check: Corrections verified. Checks after round 2: test.js 821/821, check-guides.js 7454/0, paying_nav 391/391, direct_inquiry 29/29, simple_first 371/371, other tools tests 0 failures, citations: this page all 200 (4 pre-existing dead on other guides), mobile-nav not run here (websockets missing), quotecheck 20/20 FOUND with the recorded Sectigo intermediate. A further optional addition (room and board under SLP) is noted in the packet and left for a later improvement. Branch head a39cee5 is ready; the review PR is held because 13 Dec already has 8 'New guide' PRs and the supervisor's rule of 13 Dec allows three a day (ACQ-971).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/guide-move-in-specials a39cee5"
+   },
+   "lesson": "Quotecheck cannot read ftp.ilga.gov without the recorded Sectigo intermediate; readers fetched the pages themselves. Passing CURL_CA_BUNDLE with that intermediate fixes it.",
+   "done_utc": "2026-12-13T10:03Z",
+   "minutes": 17
   }
  ],
  "blocked": [],
@@ -25624,7 +25648,7 @@
   "picked": "ACQ-960 done, ACQ-961 done, ACQ-962 done, ACQ-963 done (reopened), ACQ-964 done, ACQ-965 done (reopened), ACQ-966 done, ACQ-967 done",
   "why": "Worked: lab sprint built guide PR #293 (dementia behaviour and Illinois assisted living/memory care), reader-reviewed, corrected and verified; stopped: context-full; resume: next session at once for the next lab sprint"
  },
- "last_verified_action": "ACQ-969 done 2026-12-13T09:47Z: Independent reader (agent in this session, fresh context) reviewed assisted-living-move-in-specials-illinois at d170674: packet ops/reviews/assisted-living-mov…",
+ "last_verified_action": "ACQ-970 done 2026-12-13T10:03Z: Round 1 (aa3bf46): the required correction (30-day notice exception, 295.2030(b)(4)) and three recommended additions (absence-day charges 295.2030(b)(2), yearl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26640,24 +26664,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarXdSyiqArPLpNddC",
-   "utc": "2026-12-13T10:02Z",
+   "utc": "2026-12-13T10:03Z",
    "since_utc": "2026-12-13T09:25Z",
    "stock_ready_start": 265,
    "time_s": {
     "planning": 59,
     "discovery: nothing found": 177,
-    "tasks": 1104
+    "tasks": 2076
    },
-   "mark_utc": "2026-12-13T09:47:20Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-13T10:03:32Z",
+   "productive_min": 23,
    "deliverables": [
     "guide:claude/guide-move-in-specials d170674",
-    "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-970",
-    "since_utc": "2026-12-13T09:47Z"
-   }
+    "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md",
+    "correction:claude/guide-move-in-specials a39cee5"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
