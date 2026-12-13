@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T19:15Z",
-  "event": "Make controller: completion of cse_014eaiSbggaF9rEHEECCt4eW",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: lab sprints built em-1218v03 (IDoA verify email, PJ12) and PR #303 (named next step on four holiday-post landings); stopped: context-full; resume: next lens open-field in a fresh session"
+  "utc": "2026-12-13T19:39Z",
+  "event": "Make controller: completion of cse_014eaiSdJYrtgECijzcxS2jg",
+  "picked": "ACQ-1004 done",
+  "why": "Worked: open-field sprint built PR #304 (about-my-parent tour sheet); reader check passed after 3 rounds; stopped: context-full; resume: next lens"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,28 +27461,104 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdmCzRyJhqVpxEDrVf",
-   "utc": "2026-12-13T19:39Z",
-   "since_utc": "2026-12-13T19:16Z",
-   "stock_ready_start": 270,
-   "current": {
-    "what": "discover:retrospective",
-    "since_utc": "2026-12-13T19:27Z"
-   },
-   "deliverables": [
-    "lab:open-field built pr:304, task:ACQ-1004",
-    "verification:PR #304 @66a534f; ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
-   ],
-   "time_s": {
-    "lab": 655,
-    "tasks": 746
-   },
-   "mark_utc": "2026-12-13T19:39:21Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
+    "start_utc": "2026-12-13T19:16Z",
+    "end_utc": "2026-12-13T19:39Z",
+    "launch": "completion of cse_014eaiSdJYrtgECijzcxS2jg",
+    "time_by_kind": {
+     "lab": 11,
+     "tasks": 12,
+     "close": 0
+    },
+    "helper": {
+     "calls": 5,
+     "chars": 3906,
+     "status_calls": 0,
+     "status_chars": 0,
+     "refused": 0
+    },
+    "outcome": "Worked: open-field sprint built PR #304 (about-my-parent tour sheet); reader check passed after 3 rounds; stopped: context-full; resume: next lens",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-1004 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 33.9,
+    "productive_min": 0,
+    "deliverables": [
+     "lab:open-field built pr:304, task:ACQ-1004",
+     "verification:PR #304 @66a534f; ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Open-field lens: built PR #304 (open-house listing rejected as before; QR on printables exists; lunch-and-tour transfer done 12:15Z; trial stay held by PJ20). Retrospective lens: last run 17:03Z, nothing material changed, not repeated. Operations: efficiency shows 37/38 sessions context-full; the 13 Dec status-trim proposal already covers it, no duplicate. Filled by: the 85k-character Airtable procedure, the first status (~25k), the sheet build and three reader rounds.",
+    "resume_when": "now: next session takes lens retrospective or operations (due 19:42Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 40,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 270,
+     "ready_end": 270,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:304",
+      "task:ACQ-1004"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
     "start_utc": "2026-12-13T18:57Z",
@@ -34094,82 +34170,10 @@
      "project discovery: lens assumptions"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeyTU4zAVeETYFWM1h",
-    "start_utc": "2026-12-11T01:26Z",
-    "end_utc": "2026-12-11T02:04Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: operator plan to 22 Dec (9 posts, 7 new), PRs #260 holiday line and #261 respite short stay (reader-verified), 7 question emails, PJ19 closed, PJ20 opened; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 1,
-    "changed": 16,
-    "tasks": "ACQ-838 done; ACQ-837 waiting_on_data (21 Jan)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-11T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 11.1,
-    "productive_min": 28,
-    "deliverables": [
-     "project:PJ15 build",
-     "project:PJ17 build",
-     "project:PJ16 build",
-     "project:PJ16 measure",
-     "project:PJ18 measure",
-     "project:PJ19 investigate",
-     "project:PJ15 measure",
-     "project:PJ20 found (lens seekers)",
-     "verification:PR #261, 3e6bee3",
-     "project:PJ20 build",
-     "project:PJ20 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep operator-next done (NEXT.md rewritten); projects PJ15 (PR #260, 5 hol- posts; waits 15 Dec read), PJ16 (25 newsletters read, all reachable editors already written; 3 follow-ups), PJ17 (evidence read, 2 January posts; step 2 after 5 Jan, one-change rule), PJ18 (22 businesses, 4 question emails), PJ19 (failed by its kill rule); lens seekers sprint built PJ20 (PR #261). Lenses open-field and assumptions: not this session (one project found per session). Frontier not due; backlog discovery resting until 12 Dec 01:46Z; planning and sweeps cooling until 05:07Z; monitor done 00:29Z.",
-    "resume_when": "the daily package cut window opens 2026-12-11T05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "seekers",
-       "project": "PJ20"
-      }
-     ],
-     "lenses_due_left": [
-      "open-field",
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 9,
-    "next_work": [
-     "project discovery: lens open-field, assumptions"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T19:15Z",
+   "written_utc": "2026-12-13T19:39Z",
    "eligible_now": 2,
    "next_due": [
     {
