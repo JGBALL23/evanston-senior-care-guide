@@ -734,6 +734,21 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
+  },
+  {
+   "id": "ACQ-974",
+   "task": "Verify the sentences commit 11fc76c on branch claude/advance-directive-registry-2027 changed in the page illinois-advance-directive-power-of-attorney (POLST Advance Directive Registry, 15 ILCS 305/34)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:11fc76c",
+   "priority": 1,
+   "evidence": "commit 11fc76c on claude/advance-directive-registry-2027; 15 ILCS 305/34 read on ilga.gov 13 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before a live-page improvement reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-13T11:05Z"
   }
  ],
  "completed": [
@@ -26699,9 +26714,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewc68YdrJqLkkqhj9",
-   "utc": "2026-12-13T10:59Z",
+   "utc": "2026-12-13T11:09Z",
    "since_utc": "2026-12-13T10:59Z",
-   "stock_ready_start": 265
+   "stock_ready_start": 265,
+   "current": {
+    "what": "ACQ-974",
+    "since_utc": "2026-12-13T11:05Z"
+   },
+   "deliverables": [
+    "lab:search-demand built pr:294, task:ACQ-974"
+   ],
+   "time_s": {
+    "lab": 654
+   },
+   "mark_utc": "2026-12-13T11:09:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -33051,9 +33077,10 @@
      280,
      282,
      285,
-     291
+     291,
+     294
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -53781,10 +53808,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-13T06:01Z",
-     "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
+     "last_utc": "2026-12-13T11:09Z",
+     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
      "project": null,
-     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the Search Console read of 9 Dec was not re-read as a lens; used only for the before-number). Checked what the lens could still reach: the near-page-one guides (benefit access, FIDE SNP, supportive living, care facility complaint, Medicaid long-term care, look-back) had their titles and descriptions changed in PR #198 within 28 days, so they are left alone; the local cost query waits on ACQ-890's host decision. Built instead the local-search improvement of the day from the lab's own knowledge: PR #285 (claude/local-al-links-20261213, cd0a17e) a…",
+     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the 9 Dec Make read was not re-read as new evidence; the earlier session found no title or description step). Built from what the lab already knew: the calendar moment il-advance-directive-registry-2027, parked on 13 Dec only because ilga.gov refused connections. Through the certificate in ops/certs, read 15 ILCS 305/34 on ilga.gov today: unamended since P.A. 103-908 (eff. 1-1-25), registry due by 1 Jan 2027, POLST form only, EMS and hospital access, no duty to search. P.A. 104-0051 (IDPH 2310-600) does not change it. No opening notice from the…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -53907,6 +53934,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T11:09Z",
+     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:294",
+      "task:ACQ-974"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the 9 Dec Make read was not re-read as new evidence; the earlier session found no title or description step). Built from what the lab already knew: the calendar moment il-advance-directive-registry-2027, parked on 13 Dec only because ilga.gov refused connections. Through the certificate in ops/certs, read 15 ILCS 305/34 on ilga.gov today: unamended since P.A. 103-908 (eff. 1-1-25), registry due by 1 Jan 2027, POLST form only, EMS and hospital access, no duty to search. P.A. 104-0051 (IDPH 2310-600) does not change it. No opening notice from the Secretary of State was found by web search (ilsos.gov not reachable from here). The page it lifts: illinois-advance-directive-power-of-attorney, 149 impressions, position 47 (queries \"advance directive form illinois\" 23 at 49.3, \"illinois advance directive\" 16 at 92.5, \"medical power of attorney illinois\" 14 at 25.5). Review PR #294 (claude/advance-directive-registry-2027): one paragraph plus the source, reviewed date 13 Dec with listed kept; test.js 821/821, check-guides 7378/0, paying_nav 390/390. Reader agent: Corrections verified on 11fc76c; its recommended addition (subsection (c)) is 6af5869, under a second check (ACQ-974). Also found: quotecheck leaves .ilga-bundle.pem in the site clone; removed from the branch in af3e0dc. Moves: genuine visitors who could tour, through an answer that is timely for 1 Jan 2027; read the page's position in the first Make read after the merge. Candidates considered and not built: Skokie sheet (host gate, owner's yes), CareScout metro median (same), ombudsman query (already answered), a January post on the registry (wait for the Secretary of State's opening notice)."
+    },
     {
      "utc": "2026-12-13T10:56Z",
      "run": "cse_014eaiSeyXw1psfaWiXYjuAx",
@@ -54638,22 +54679,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens assumptions, 12 Dec 2026: empty sprint, nothing built. Beyond cadence, so built from what the lab knows: looked for an unbuilt idea-bank item or a named fix. Checked: idea 7 (caregiver groups) is already in outreach (em-1205c, em-1211d, em-1211g shipped; em-1214a ready); idea 10 is covered by PJ14 and the follow-up stock; idea 12 (the ask itself) was walked on 3 Dec (ops/research/tour-path-check and path-to-tour, nothing broken) and its changes wait for PJ05's 30-visitor rule; Niles Township and Skokie offices already contacted. The one named fix found, a template A (tour checklist) text for Rogers Park (NEXT.md), was not built: cloud.json metrics.per_tag reads 0 genuine visitors for fb-rp-1122 (that group's approved checklist post of 23 Nov) and fb-lkf-1129 (Lake Forest checklist post), so another checklist post there would be filler. Decision written where it acts: NEXT.md (Rogers Park stays off the plan until a hook that has brought visitors can be written to its sources rule) and two assumptions added to ops/GROWTH-LOOP.md (12: the checklist is the hook that brings families, shown weak; 13: language-help families reach us through English channels, tested by PJ25). Four numbers: 0 tour requests; no change expected from this sprint."
-    },
-    {
-     "utc": "2026-12-12T01:09Z",
-     "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
-     "lens": "markets",
-     "added": 1,
-     "project": "PJ25",
-     "built": [
-      "project:PJ25",
-      "task:ACQ-860",
-      "task:ACQ-861",
-      "task:ACQ-862",
-      "packet:ops/proposals/pj-language-questions-2026-12-12.md"
-     ],
-     "beyond_cadence": true,
-     "result": "Lens markets, 12 Dec 2026 (beyond cadence: the lens's own evidence was not re-read; built from the segment the 10 Dec markets sprint named but left without evidence: language communities). Built: a new guide on drafts, parent-limited-english-interpreter-illinois (e678657), reviewed by an independent reader (ACQ-860: 15 quotations found, 2 scope defects, 1 overstatement), corrected in one commit (ACQ-861, e2f99c0) and verified by a second reader (ACQ-862, Corrections verified); and one question email for the operator (em-1215k01, HANA Center, Tue 15 Dec; ops/proposals/pj-language-questions-2026-12-12.md). Sources read 12 Dec: healthcarereportcard.illinois.gov/legislation, medicare.gov other-languages and your-rights, ilaging.illinois.gov language-accessibility, dph.illinois.gov complaints; ftp.ilga.gov 210 ILCS 87/10 and /15 (not citable on drafts). Candidates considered: (1) a help page for when a care home closes: dropped, drafts already holds a research report on it (e68432f, 11 Dec) and no closure near Evanston in 2026 results; (2) language-community families: built; (3) a Skokie who-to-call sheet: closed on 10 Dec, no new evidence; (4) the Assyrian Cultural Foundation and Hanul as partners: left out (own home-care arms); (5) the three language organisations already in stock: not duplicated, follow-up planned once the page is live. Four numbers today: 0 tour requests; this work aims at visitors who could tour and their tour-path steps, read 28 days after the page is live."
     }
    ],
    "lenses": [
@@ -54778,7 +54803,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T10:56Z",
+    "last_utc": "2026-12-13T11:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -57333,7 +57358,7 @@
      "when": "1 January 2027 (verify on the Secretary of State site before use)",
      "what": "Illinois advance directives registry hosted by the Secretary of State, including POLST forms, to be operational by 1 January 2027 (P.A. 103-0908), so paramedics and clinicians can see a directive in an emergency; a timely update for illinois-advance-directive-power-of-attorney and a January post",
      "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)",
-     "note": "13 Dec 2026 (calendar lens, cse_014eaiSe4HeQhPKxt2TJ4Ry9): the live advance-directive guide does not mention the registry. Not built: ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from the worker's environment (curl and web fetch, 13 Dec), and a search summary suggests the deadline was moved once already (to 1 January 2027) with no launch notice found. Needs a reader who can open 15 ILCS 305/34 and the Secretary of State's page (supervising session or the operator's browser) before any line is written."
+     "note": "13 Dec 2026 (calendar lens, cse_014eaiSe4HeQhPKxt2TJ4Ry9): the live advance-directive guide does not mention the registry. Not built: ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from the worker's environment (curl and web fetch, 13 Dec), and a search summary suggests the deadline was moved once already (to 1 January 2027) with no launch notice found. Needs a reader who can open 15 ILCS 305/34 and the Secretary of State's page (supervising session or the operator's browser) before any line is written. 13 Dec 2026 (cse_014eaiSewc68YdrJqLkkqhj9): 15 ILCS 305/34 read on ilga.gov via ops/certs (unamended, POLST only); built review PR #294 for the advance-directive guide. The January post waits for the Secretary of State's opening notice."
     },
     {
      "id": "il-alzheimers-treatment-coverage-2027",
