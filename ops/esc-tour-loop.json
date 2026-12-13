@@ -676,6 +676,25 @@
    "found_utc": "2026-12-13T03:03Z",
    "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
+  },
+  {
+   "id": "ACQ-915",
+   "task": "Port senior-living-no-family-nearby-illinois into the open publish batch #279 (Publish package, step 7)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261213-1",
+   "evidence": "drafts d7da318 vs main 5f43983: senior-living-no-family-nearby-illinois is on drafts and not on main; ops/reviews/senior-living-no-family-nearby-illinois.md has the counts line, 'Verdict: publish-ready after corrections' and 'Corrections verified: 2026-12-12'; PR #279 (claude/publish-batch-20261212-1) holds only illinois-medicaid-prepaid-funeral.",
+   "expected_tour_acquisition_value": "a reviewed guide for families planning a parent's move with no relative nearby reaches search and the site after one merge; moves search clicks and guide visitors who could tour",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported as 'Publish guide: <title>' on claude/publish-batch-20261212-1, build clean, suites and quotation checker pass, PR #279 title and body rewritten; pushed without force",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-13T03:42Z"
   }
  ],
  "completed": [
@@ -25296,9 +25315,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScieAmBKzULZvaANP1",
-   "utc": "2026-12-13T03:40Z",
+   "utc": "2026-12-13T03:42Z",
    "since_utc": "2026-12-13T03:40Z",
-   "stock_ready_start": 230
+   "stock_ready_start": 230,
+   "productive_min": 0,
+   "time_s": {
+    "planning": 143
+   },
+   "mark_utc": "2026-12-13T03:42:23Z"
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -31356,9 +31380,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-12T06:11Z",
-    "next_check_utc": "2026-12-12T18:11Z",
-    "last_result": "12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after corrections, Corrections verified 12 Dec; no open publish batch. Added and worked ACQ-880: batch #275, package #274 re-cut.",
+    "last_checked_utc": "2026-12-13T03:42Z",
+    "next_check_utc": "2026-12-13T15:42Z",
+    "last_result": "13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-illinois has packet with counts line, publish-ready after corrections, Corrections verified 12 Dec, and is in no open publish PR -> ACQ-915 (…",
     "last_added": 1
    },
    {
@@ -31544,6 +31568,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-13T03:42Z publish-ready +1: 13 Dec: drafts d7da318 vs main 5f43983: two drafts pages not on main. illinois-medicaid-prepaid-funeral is in open batch #279; senior-living-no-family-nearby-i…",
    "2026-12-12T11:48Z demand-questions +1: 12 Dec 2026: coverage grep of main 5f43983 guides for decision-stage gaps (sundowning 0 guides, trial stay 0, second opinion 0, hospice revocation 0), then web…",
    "2026-12-12T06:53Z live-accuracy +1: 12 Dec 2026: quotecheck --all on main (clone 12 Dec): 84 guides; NOT FOUND only in guides that already hold a live packet and cite ilga.gov or other pages unre…",
    "2026-12-12T06:49Z search-console +0: 12 Dec 07:2xZ: newest Search Console read is Make's of 9 Dec 19:41Z (period to 6 Dec), already used by the 9-11 Dec sweeps and the search lane plan of 11 Dec; …",
@@ -31602,8 +31627,7 @@
    "2026-12-08T05:14Z publish-ready +1: 8 Dec 2026: illinois-who-to-call qualifies (packet counts line, Verdict publish-ready, Corrections verified 7 Dec at drafts 3173bcd) and is not in open batch #…",
    "2026-12-08T00:13Z channel-yield +0: Read 8 Dec 2026: cloud.json scoreboard.daily 1-7 Dec, metrics.per_tag, growth.json ready posts and the elected-office items. 7-day genuine visitors: 11 (1 Dec:…",
    "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
-   "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
-   "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…"
+   "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
