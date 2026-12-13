@@ -27462,17 +27462,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScpSRxfZa7eBhNkXgQ",
-   "utc": "2026-12-13T19:42Z",
+   "utc": "2026-12-13T19:44Z",
    "since_utc": "2026-12-13T19:40Z",
    "stock_ready_start": 270,
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
-    "project:PJ20 measure"
+    "project:PJ20 measure",
+    "lab:operations built packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
    ],
    "time_s": {
-    "projects": 143
+    "projects": 143,
+    "lab": 105
    },
-   "mark_utc": "2026-12-13T19:42:23Z"
+   "mark_utc": "2026-12-13T19:44:08Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55436,13 +55438,27 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-12T19:42Z",
-     "run": "supervisor",
+     "last_utc": "2026-12-13T19:44Z",
+     "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
      "project": null,
-     "result": "defined by the supervising session on 12 Dec 2026; the first sprint is due a day later"
+     "result": "Lens operations, 13 Dec 2026 (first operations sprint today). Judged the 13 Dec 09:42Z change (sub-agent reports at 2,500 characters; growth document by section): keep, but it did not move its number: efficiency 12 Dec 19:41Z to 13 Dec 19:41Z shows 39 sessions, 38 closed context-full, median 18 minutes, 27 under 30 minutes. Largest waste: the fixed read. 16 of the 17 newest 'filled by' notes name the 85,822-character procedure first; this session measured the Control row at 100,150 characters unfiltered and the procedure by section: a lab-and-close session needs about 22,000 characters of it.…",
+     "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T19:44Z",
+     "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
+     ],
+     "beyond_cadence": false,
+     "minutes": 1,
+     "result": "Lens operations, 13 Dec 2026 (first operations sprint today). Judged the 13 Dec 09:42Z change (sub-agent reports at 2,500 characters; growth document by section): keep, but it did not move its number: efficiency 12 Dec 19:41Z to 13 Dec 19:41Z shows 39 sessions, 38 closed context-full, median 18 minutes, 27 under 30 minutes. Largest waste: the fixed read. 16 of the 17 newest 'filled by' notes name the 85,822-character procedure first; this session measured the Control row at 100,150 characters unfiltered and the procedure by section: a lab-and-close session needs about 22,000 characters of it. The fix lies in the procedure and the routine text (supervising session): filed ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md (core about 22k plus annex fields read per step; nothing reworded or loosened; number, test, undo). Inside the worker's limits: a method line to read the Control row with fieldIds (saves 14,328 characters of ignored fields per whole-row read). Also this session: parked PJ20 under the retrospective lens (21 live > 20; respite results read today show only directories and operators). Moves no customer number directly; tour requests today 0."
+    },
     {
      "utc": "2026-12-13T19:26Z",
      "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
@@ -56232,19 +56248,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens assets, beyond cadence: built from what the lab knows. Weighed today: (1) title fixes for top-10 pages with no clicks (held by the 28-day rule after PR #198 and the early-December ladder changes); (2) idea 9, a closing home (already built: PR #266); (3) a printable for PJ15, the holiday visit, named in its own step 3 and unbuilt, time-critical before 20 Dec; (4) a hospital-discharge bundle for social workers (no social-work address near Evanston, per the stock pool note); (5) more who-to-call town sheets (idea 6; PJ14 replies pending). Built (3): review PR #277, the one-page holiday-visit printable, checked by two independent reader agents (one scope defect found and fixed, then verified)."
-    },
-    {
-     "utc": "2026-12-12T07:23Z",
-     "run": "cse_014eaiSaoeFCJMdE2tuhrFBc",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-887"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens calendar, 12 Dec 2026 (cse_014eaiSaoeFCJMdE2tuhrFBc). Read strategy/calendar against the next 75 days and opened today: irs.gov publications/p502 and p501 (both 'For use in preparing 2025 Returns', last updated 30 Apr 2026; about-publication-502 updated 9 Dec 2026) and the live guide assisted-living-tax-deduction-parent on main (all rules stated 'for 2025 returns (the returns filed in 2026)', dependency figure 'gross income of $5,200 or more in 2025'). From late January families file 2026 returns; the page would be a year out of date in tax season and nothing in the queue updated it. Built: task ACQ-887 (gate passed, waiting for the IRS 2026-return editions, weekly recheck from 21 Dec; ends in a review PR with re-pinned tests or one package line by 31 Jan). Other moments: advance-directive registry 1 Jan 2027 already queued (ACQ-456); Medicare Advantage open enrollment explored 8 Dec (needs-medicare-advantage-open-enrollment-jan-mar, added 0); 2027 Medicare figures held in ops/reviews/live/medicare-2027-figures.md; holiday visits covered by PJ15 posts through 26 Dec."
     }
    ],
    "lenses": [
@@ -56369,7 +56372,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T19:26Z",
+    "last_utc": "2026-12-13T19:44Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -57676,6 +57679,11 @@
      "utc": "2026-12-13T09:46Z",
      "run": "cse_014eaiSarXdSyiqArPLpNddC",
      "text": "Web searches and page reads go to a sub-agent; ask for at most 2,500 characters back: numbered findings, each with its URL and the exact words. Raw results in your own context end the session early (15 of 31 sessions ran under 30 minutes on 13 Dec)."
+    },
+    {
+     "utc": "2026-12-13T19:43Z",
+     "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
+     "text": "Read the Airtable Control row with fieldIds fldYKBf85JwwR1KRX, fldvovalt6zimhJDC, fldQ3sh1cN4cL2YqQ (procedure, enabled, mode): the unfiltered row is 100,150 characters, 14,328 of them fields the procedure ignores."
     }
    ],
    "log": [

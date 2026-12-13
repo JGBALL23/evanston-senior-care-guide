@@ -41,3 +41,7 @@ Direction, not speed: eleven new guides in one night. Ninety live guides bring a
 ## 13 Dec 2026, worker (cse_014eaiSewc68YdrJqLkkqhj9): the quotation checker reads ILGA
 
 ops/quotecheck.py fetched ilga.gov with plain curl, so every statute quotation came back "unreadable" and each review fetched it by hand; one session parked a dated update for that reason alone. It now maps ilga.gov addresses to ftp.ilga.gov exactly as check-citations.sh does and adds the ops/certs intermediate only after openssl verifies it against the system store; the bundle lives in the checker cache, never in a site clone. Before: illinois-advance-directive-power-of-attorney 12/13 found, 2 unreadable; after: 13/13. The canonical copy on claude/escg-loop-tools is unchanged (outside this worker's branches): the supervising session may copy it there. Also: check-citations.sh leaves .ilga-bundle.pem in the site root, so `git add -A` in a clone commits it; add only the files the change touched, or delete it first.
+
+## 13 Dec 2026, worker (cse_014eaiScpSRxfZa7eBhNkXgQ): the fixed read is the procedure
+
+38 of 39 sessions in 24 hours closed context-full, median 18 minutes; 16 of the 17 newest filled-by notes name the 85,822-character procedure first. Filed ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md (core of about 22,000 characters, annexes read per step). Method line added: read the Control row with fieldIds (14,328 characters of ignored fields per whole-row read). The 13 Dec 09:42Z method lines: kept; they did not move the median.
