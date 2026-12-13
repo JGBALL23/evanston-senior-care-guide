@@ -129,6 +129,8 @@ Tue 15 Dec, after em-1215v01: em-1215r06, em-1215r07 (SAM Group IL, retired men 
 
 Tue 15 Dec, after em-1215r07: em-1215p01 (Advanced Physical Therapy & Health Services, Park Ridge, Parkinson's boxing: one question, no link). FORMS, Tue 15 Dec: fm-1215p02 (Michigan Avenue Neuropsychologists, North Shore office in Skokie: contact form, no telephone field and no CAPTCHA on 13 Dec; re-read it on the day). Both in ops/proposals/practices-older-patients-questions-2026-12-13b.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU.
 
+Wed 16 Dec, after the questions listed for that day: em-1216f11, em-1216f12 (JT Levin & Associates CPA, Highland Park; Bahramis, Gilbert & Bauman CPAs, Glenview). Thu 17 Dec, after em-1217f06: em-1217f11 to em-1217f13 (David J. Miller & Associates CPAs, Northbrook; Engage Wealth Group, Northfield; ShankerValleau Wealth Advisors, Skokie). One question each about what clients' families ask about paying for care, no link; ops/proposals/financial-practices-questions-2026-12-13.md; added 13 Dec by cse_014eaiSfBq6w1XY1zH3ei7LU.
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
