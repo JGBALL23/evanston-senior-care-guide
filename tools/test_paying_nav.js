@@ -66,6 +66,9 @@ const MONEY = /income|saving|asset|debt|afford|own (a|the) (home|house|car)|owns
 const PROMISE = /you qualify|you are eligible|you('| wi)ll (save|get|receive)|is covered|will pay\b|guarantee|available to you|you will be accepted/i;
 const PLANNING = /\b(sell|selling|borrow|cash in|cash out|surrender|spend(ing)? down|give away|cut back|reverse mortgage|annuit)/i;
 const TOUR = /tour|#tour|\?tour=|westminster|data-tour/i;
+/* The site's US-spelling rule (check-guides.js) cannot see text drawn in
+   the browser, so the same list is held here on every rendered screen. */
+const BRIT = /\b(centres?|organis\w*|counsell\w*|ageing|programmes?|colours?|favour\w*|neighbour\w*|licences?|enrolment|cheques?|judgement|recognis\w*|authoris\w*|summaris\w*|behaviour\w*|(?:itemis|penalis|specialis|socialis)(?:e|es|ed|ing))\b/i;
 const FIG = /\$[0-9]{1,3}(,[0-9]{3})*(\.[0-9]+)?|[0-9]+(\.[0-9]+)?%/g;
 const FVALS = new Set(Object.values(F));
 const guideFigs = new Map(DATA.resources.map((r) => [r.id, new Set(r.guide_figures || [])]));
@@ -82,6 +85,7 @@ for (let s = 0; s < DATA.questions.length; s++) {
     ok(/data-pay-value="(unsure|rather_not)"/.test(html), "question " + q.id + ": a neutral answer is offered");
     ok((html.match(/class="paynav__choice[ "]/g) || []).length === q.choices.length, "question " + q.id + ": every choice is a button");
     ok(!TOUR.test(html), "question " + q.id + ": no tour link");
+    ok(!BRIT.test(strip(html)), "question " + q.id + ": US spelling");
     ok(s === 0 || (care ? html.includes("data-pay-change") : !html.includes("data-pay-change")), "question " + q.id + ": the carried care type can be changed");
   }
 }
@@ -110,6 +114,7 @@ for (const care of choice("care")) for (const married of choice("married")) for 
   ok(!/<input|<textarea|<select/i.test(html), "no input on the plan " + tag);
   ok(!PROMISE.test(text), "no promise " + tag + " " + (text.match(PROMISE) || [""])[0]);
   ok(!TOUR.test(html), "no tour link and no Westminster Place " + tag);
+  ok(!BRIT.test(text), "US spelling on the plan " + tag + " " + (text.match(BRIT) || [""])[0]);
   const cautionsAt = html.indexOf('data-block="cautions"');
   const noCaution = strip(html.slice(0, cautionsAt) + html.slice(html.indexOf("</section>", cautionsAt)));
   ok(!PLANNING.test(noCaution), "no financial planning outside the caution " + tag + " " + (noCaution.match(PLANNING) || [""])[0]);

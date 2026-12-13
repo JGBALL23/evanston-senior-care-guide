@@ -122,3 +122,56 @@ earn a living is entitled to admission to the Illinois Veterans' Homes at Anna a
 the set-aside line names widowers; the tax row names a husband or wife who pays (IRS Pub 502, section Spouse); the
 money-management row drops "free" (no source states the cost) and says "substantiated"; the Benefit Access row gives the
 State's disability rule ("at least 16 and totally and permanently disabled", live guide illinois-benefit-access-program).
+
+## Stage 2 additions (13 Dec 2026, ESCG worker ACQ-906, cse_014eaiSf7ZNZU6f38xHVDBQr)
+
+Applied from the packet's recommended additions and family findings, each resting on the live guide the resource links
+to (read in this branch's _dist on 13 Dec 2026, built from main's text) or on the packet's own source sentence:
+- supportive_living.qualifies, SSI floor (R4): guide illinois-supportive-living-program, HFS: "The minimum income that a
+  SLP participant can have should be equal to the SSI amount. This is to ensure they can pay for the room and board
+  amount and receive their PNA."
+- supportive_living.qualifies, private pay first not allowed (R4): same guide, HFS provider notice of 8 May 2026: "any
+  admission criteria requiring potential residents to pay privately for a set period prior to applying for Medicaid is
+  not allowed". No community is named (brief: independence), so the packet's dementia-site name is left out.
+- supportive_living.start, HFS numbers (family finding 1): same guide: "HFS's resident fact sheet points families to its
+  Bureau of Long-Term Care: 217-782-0545, or 844-528-8444 toll free."
+- medicaid_nh_spouse.worth (R14): guide illinois-medicaid-long-term-care: "One exception, in HFS's words: \"The CSRA
+  determination only occurs once.\""; the same guide says figures copied once a year has passed should be checked.
+- medicaid_nh_spouse.qualifies, the savings line (C20): same guide: HFS's resource disregard rule (89 Ill. Adm. Code
+  120.382) leaves uncounted, in the medical program for people who are aged, blind or disabled (AABD MANG), "$17,500 for
+  a single person or married couple, along with any dependents." guide_figures: $17,500.
+- medicaid_nh_single.qualifies (C20): the linked guide (illinois-medicaid-pending-nursing-home) prints no savings figure,
+  so the row says the DHS caseworker or the Senior HelpLine gives the current lines.
+- hire_family.qualifies (R6): guide illinois-hire-family-member-caregiver, the Department: providers "may choose to hire
+  any family member (including a spouse), a Power of Attorney, representative payee, legal guardian, friend or neighbor"
+  as a Home Care Aide; the relative must meet the Department's conditions.
+- msp.qualifies (R7): guide illinois-medicare-savings-program, the IDoA chart: "Add $25 to incomes because Illinois
+  automatically disregards $25". guide_figures: $25.
+- ltc_policy.qualifies and start (R8): guide long-term-care-insurance-assisted-living-illinois: "Companies don't pay for
+  care provided by family members during or after the elimination period."; "Its Consumer Assistance line is (866)
+  445-5364, but complaints must be made in writing".
+- life_benefit.worth (R9): guide life-insurance-pay-for-assisted-living-illinois, IDOI: "Illinois law also lets life
+  insurance companies pay up to 75% of the policy's face value for some specific medical conditions, such as heart
+  attack, Alzheimer's Disease, or major organ transplant." guide_figures: 75%.
+- guide_model.qualifies (R10): guide medicare-guide-model-dementia-care: "must have Medicare Parts A and B and not be in a
+  Medicare Advantage plan, PACE or hospice".
+- home_or_al.worth (R13): guide home-care-or-assisted-living-illinois: "its monthly figure of $6,864 is based on 44 hours
+  of care a week". guide_figures: $6,864.
+- medicare_snf.qualifies (R1): guide rehab-hospital-or-nursing-home-rehab-medicare: the deductible "is not charged again
+  if your parent already paid it for a hospital stay in the same benefit period"; "Time spent under observation or in
+  the emergency room before admission does not count".
+- medicare_snf.start (R2): guide medicare-fast-appeal-hospital-rehab-discharge, Medicare.gov: "If you miss the deadline
+  for a fast appeal, you can still ask the BFCC-QIO to review your case, but different rules and time frames apply";
+  in a Medicare health plan "you can request a fast reconsideration from your plan".
+- also.ess (family finding 6): the first step for a family not yet in the Community Care Program is the Senior HelpLine
+  and its Care Coordination Unit (the door already sourced for the CCP assessment); the CSFA page names the Care
+  Coordination Units as the route.
+- US spelling: "programme", "counsellor", "centre", "itemised", "licence" changed to the site's US forms (check-guides.js
+  rule); no quotation contained one.
+
+Not applied, and why: R3 ($90 for survivors) and R16 (DIC Aid and Attendance amount) and R15 (Medical Foster Home charge)
+rest only on va.gov pages not carried by a live guide or F; R11 (HACC income limit) likewise; each needs an F key or a
+guide first. R12 (Tax-Aide at the Evanston Public Library, simple returns only) rests on a City page no live guide
+carries. The legal door: no official page read prints a direct legal-aid number for suburban Cook; the Department's
+page routes through the Area Agency on Aging, as the door already says. Adult day and help-at-home fit rules: not added
+(no sentence of levels-of-senior-care-explained was applied in this round).
