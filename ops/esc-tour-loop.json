@@ -791,6 +791,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-13T23:03Z",
    "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)"
+  },
+  {
+   "id": "ACQ-1012",
+   "task": "Open the review PR for branch claude/answer-next-deadline-landings (built and tested 13 Dec by cse_014eaiSchj79sff2FTyw44M5; held only by the six-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force; ANSWER_NEXT additions beside #301/#303 and the most-sent branch are a SOURCES-LIST UNION), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on three guides read by families on a deadline', body: evidence (curl of main _dist 13 Dec: first in-article tour-path step at word 408 on illinois-assisted-living-involuntary-move-out (Search Console 9 Dec: 12 impressions, position 15.0), 395 on rehab-hospital-or-nursing-home-rehab-medicare (14, 36.1), 424 on pay-for-memory-care-illinois (18, 40.3); guides with the line show it at 134-185), tags g-moveout, g-rehab, g-paymc, check lines. Append the number to planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "fix:answer-next-deadline-landings",
+   "priority": 2,
+   "evidence": "13 Dec 2026: main _dist word positions of the first tour-path link on every guide, ranked by cloud.json search_console_pages (read 9 Dec); branch claude/answer-next-deadline-landings with all suites run.",
+   "expected_tour_acquisition_value": "Families with a move-out notice, a rehab discharge or a memory-care bill must choose a new place within weeks; a named six-questions step in the first screen gives each such arrival a tour-path step (assessment starts by tag g-moveout, g-rehab, g-paymc).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "status": "waiting_on_data",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "score": 8.0,
+   "found_utc": "2026-12-13T23:14Z"
   }
  ],
  "completed": [
@@ -27643,9 +27663,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchj79sff2FTyw44M5",
-   "utc": "2026-12-13T23:04Z",
+   "utc": "2026-12-13T23:14Z",
    "since_utc": "2026-12-13T23:04Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 7,
+   "deliverables": [
+    "lab:markets built task:ACQ-1012"
+   ],
+   "time_s": {
+    "lab": 625
+   },
+   "mark_utc": "2026-12-13T23:14:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -56011,10 +56039,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-13T19:02Z",
-     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
+     "last_utc": "2026-12-13T23:14Z",
+     "run": "cse_014eaiSchj79sff2FTyw44M5",
      "project": null,
-     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Looked for a group of families near Evanston that no local page or office serves and that no project, frontier answer or guide already holds. Checked the records first (only to avoid repeats): LGBTQ parents (guide live since #295, F267), Parkinson's (guide live, PJ26 groups), younger-onset dementia (queued build for 15 Dec), solo agers (PJ28), language (PJ25), veterans (PJ24), far-away children (PJ19 failed), low income (HACC building covered, F331), Fifth Ward congregations (F511 drop), families of older adults wi…",
+     "result": "Lens markets, 13 Dec 2026, beyond cadence (lens evidence not re-read). Family group: those who must find a new place on a deadline (a 30-day move-out notice from assisted living, a discharge from rehab, a memory-care bill they cannot keep paying); no local page speaks to them and they are the most active seekers. Read today: main's built guides (word position of the first tour-path link on each, ranked by the Search Console pages read of 9 Dec) and the ANSWER_NEXT lists on the three open answer-next branches (#301, #303, most-sent). Candidates weighed: (1) the same line on illinois-elder-abus…",
      "marker": null
     },
     "experiments": {
@@ -56068,6 +56096,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T23:14Z",
+     "run": "cse_014eaiSchj79sff2FTyw44M5",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1012"
+     ],
+     "beyond_cadence": true,
+     "minutes": 7,
+     "result": "Lens markets, 13 Dec 2026, beyond cadence (lens evidence not re-read). Family group: those who must find a new place on a deadline (a 30-day move-out notice from assisted living, a discharge from rehab, a memory-care bill they cannot keep paying); no local page speaks to them and they are the most active seekers. Read today: main's built guides (word position of the first tour-path link on each, ranked by the Search Console pages read of 9 Dec) and the ANSWER_NEXT lists on the three open answer-next branches (#301, #303, most-sent). Candidates weighed: (1) the same line on illinois-elder-abuse-reporting (124 impressions, not decision-stage: left); (2) Center for Independent Futures families (F824, dropped 4 Dec: not repeated); (3) the rate-increase guide (PJ17 holds that page until 5 Jan: left); (4) illinois-medicaid-long-term-care (PJ30's 14 Dec PR: left); (5) the three deadline guides, first step at words 408, 395, 424. BUILT: branch claude/answer-next-deadline-landings 3bd9b59 (tags g-moveout, g-rehab, g-paymc; every suite and simple_first_check pass); PR opened by task ACQ-1012 after 14 Dec 12:00Z (six-fix cap of 13 Dec used). Read: assessment starts by those tags, 30 days after it is live. Numbers today: 0 tour requests. Meant to move assessment starts and tour-form views from search landings on these pages."
+    },
     {
      "utc": "2026-12-13T23:03Z",
      "run": "cse_014eaiSdEkfgVwPwqnckEARC",
@@ -56847,19 +56888,6 @@
      "beyond_cadence": false,
      "minutes": 0,
      "result": "Lens open-field, 13 Dec 2026. Looked outside today: web results for Evanston senior and holiday events this December (City bulletins of 3 and 4 Dec: general holiday events, nothing for families choosing care); results for what grown children do before contacting assisted living (Care.com 2026 Talk Report via search: 97% call the talk about future care important, 40% of those with aging loved ones have had it; a health scare or fall and memory changes are the main triggers); Google search suggestions for the conversation itself (eight variants of 'how to talk to parent about assisted living', five of 'how to convince parent to move', and 'when a parent refuses to move'). Candidates: (1) NEW: the conversation as the step before every tour: a guide that turns the state's own free steps (Senior HelpLine, Community Care Program care coordination, the Medicare Wellness visit, adult day, respite) into the openers, ending in a first visit framed as a meal; reaches grown children at the moment before a first visit; number: tour-form views and assessment starts from g-talk landings; read 30 days after publish; stop if no landing in 60 days. BUILT: ACQ-916, drafts c381a25, review ACQ-917 by an independent reader. (2) NEW: the transfer from private schools' 'shadow day': a community visit as a meal rather than a tour, carried inside (1) rather than as a separate page (no evidence of separate demand). (3) Holiday-week touring for families who fly home: rejected (near-duplicate, decided 12 Dec). (4) A December events listing of senior-living open houses: rejected (would name and rank communities). (5) Posts with the conversation hook in town groups once the guide is live: left for the operator-next angle after publish."
-    },
-    {
-     "utc": "2026-12-13T03:03Z",
-     "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-914"
-     ],
-     "beyond_cadence": false,
-     "minutes": 2,
-     "result": "Lens seekers, 13 Dec 2026 (UTC night). Looked outside today: (1) web results for Evanston senior news this week (City e-news of 3 Dec: holiday events, nothing for families choosing care; Levy Senior Center pages); (2) results for a family after a parent's fall and hospital discharge near Evanston: provider and directory listings only, plus the Evanston Public Library's community organisations directory, whose senior, nursing-care and hospice pages now answer 404 (retired; already in the PJ23 map); (3) public threads (Reddit and similar) where families near Evanston ask about assisted living: none found, only directories; (4) DuckDuckGo results for seven local queries: the guide not on the first page for the four that answered, then the engine refused automated queries, so answer-engine presence (idea 11) cannot be read from here; (5) Search Console queries of 9 Dec: 'illinois assisted living ombudsman' (15 impressions, 44.2) is already answered by illinois-care-facility-complaint (title 'Ombudsman or IDPH'), so no new page; Rogers Park's next post slot (template A) rests on fb-rp-1122, which drew 0 genuine visitors, so not built. Candidates weighed: a Rogers Park template-A post (weak evidence), an ombudsman page (duplicate), answer-engine fixes (unreadable here), a hospital-discharge outreach (no hospital social-work address near Evanston, record of 12 Dec), and idea bank 6, a town who-to-call sheet. BUILT: task ACQ-914 (gate passed), a Skokie who-to-call page on drafts whose named offices become verify-our-line emails, the frame answered four in ten, at a time the stock pool near Evanston is used up for two classes. Number: genuine visitors who could tour via the sheet's tags and the verify emails; read 14 days after the emails ship."
     }
    ],
    "lenses": [
@@ -56984,7 +57012,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T23:03Z",
+    "last_utc": "2026-12-13T23:14Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
