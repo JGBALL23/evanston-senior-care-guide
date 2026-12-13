@@ -1816,10 +1816,16 @@ check("local assisted living landing page is canonical and disclosed", (() => {
    living page; no other guide does.
    3 Dec 2026 (ESCG worker F274): the Medicare guide, the site's page with the
    most search impressions, links to it too (same sentence); still exactly
-   one link on each listed guide and none on any other. */
+   one link on each listed guide and none on any other.
+   13 Dec 2026 (ESCG worker): four more guides a family reads while choosing
+   (the Evanston licensed list, Evanston respite, memory care in assisted
+   living, home care or assisted living) carry the same sentence; the check
+   is unchanged: exactly one link on each listed guide, none on any other. */
 const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explained",
   "check-illinois-inspection-records", "independent-living-evanston",
-  "does-medicare-pay-for-senior-care"];
+  "does-medicare-pay-for-senior-care",
+  "licensed-assisted-living-evanston-idph-list", "evanston-respite-care",
+  "illinois-memory-care-assisted-living", "home-care-or-assisted-living-illinois"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
   check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
