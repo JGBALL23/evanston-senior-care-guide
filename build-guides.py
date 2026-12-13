@@ -1258,6 +1258,10 @@ SRC = {
                           'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40200R.html'),
     "iac_295_8000_food": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.8000 \u2014 Food Service (Assisted Living and Shared Housing Establishment Code)',
                           'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950H80000R.html'),
+    "iac_295_9010_al_bath": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.9010 \u2014 Supplemental Physical Plant Requirements for Assisted Living Establishments',
+                             'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950I90100R.html'),
+    "iac_295_9020_sh_bath": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.9020 \u2014 Supplemental Physical Plant Requirements for Shared Housing Establishments',
+                             'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950I90200R.html'),
     "iac_295_9005_units": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.9005 \u2014 Units (Assisted Living and Shared Housing Establishment Code)',
                            'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950I90050R.html'),
 }
@@ -18408,7 +18412,8 @@ GUIDES = [
                    "schedule. So compare quotes by asking which of these the base "
                    "rate covers and what each extra costs."),
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
-                        "iac_295_9005_units", "iac_295_2030", "ilcs_al_70_cur",
+                        "iac_295_9005_units", "iac_295_9010_al_bath",
+                        "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
                         "iac_295_200"),
         "body": [
             ("The six services every licensed assisted living must provide", [
@@ -18458,10 +18463,13 @@ GUIDES = [
                 "&ldquo;Snacks, fruits and beverages shall be available to "
                 "residents. This may be met by vending machines, appliances in "
                 "the residents' rooms, or provision by the establishment.&rdquo;</p>",
-                "<p>Meals in the apartment are left to each community: &ldquo;The "
-                "establishment shall meet temporary needs for meals delivered to "
-                "residents' rooms according to establishment policy.&rdquo; A "
-                "special diet can cost more. The rule defines a therapeutic diet "
+                "<p>For meals in the apartment, the rule covers only a temporary "
+                "need, and the community must meet it in the way its own policy "
+                "sets: &ldquo;The establishment shall meet temporary needs for "
+                "meals delivered to residents' rooms according to establishment "
+                "policy.&rdquo; The rule does not say whether a community must "
+                "bring meals to the apartment for longer, or what it may charge, "
+                "so ask. A special diet can cost more. The rule defines a therapeutic diet "
                 "as &ldquo;a diet ordered by a physician as part of a treatment "
                 "for a disease or clinical condition&rdquo;, requires a "
                 "community that offers one to employ or contract with a "
@@ -18476,7 +18484,9 @@ GUIDES = [
                 "resident.&rdquo;, &ldquo;A telephone jack.&rdquo; and an "
                 "emergency communication response system in place 24 hours a day. "
                 "The establishment keeps a key to every lockable door, &ldquo;to "
-                "be used only in the case of an emergency situation&rdquo;. A "
+                "be used only in the case of an emergency situation&rdquo;, and "
+                "&ldquo;The door lock shall be capable of being disabled if "
+                "required by the resident's service plan.&rdquo; A "
                 "unit must also have a window to the outside or a glass door to "
                 "the outside.</p>",
                 "<p>The Act&rsquo;s definition of an assisted living "
@@ -18484,7 +18494,13 @@ GUIDES = [
                 "of which shall accommodate small kitchen appliances and contain "
                 "private bathing, washing, and toilet facilities, or private "
                 "washing and toilet facilities with a common bathing room readily "
-                "accessible to each resident&rdquo;.</p>",
+                "accessible to each resident&rdquo;. IDPH&rsquo;s rule 295.9010 "
+                "says that in an assisted living establishment &ldquo;Each unit "
+                "shall have a bathroom that provides privacy when in use&rdquo;. "
+                "Shared housing is different: under rule 295.9020, &ldquo;Shared "
+                "housing establishments shall provide at least one tub and/or "
+                "shower for every six residents and one operational toilet and "
+                "one sink for every four residents.&rdquo;</p>",
             ]),
             ("What can cost extra, and where the contract must say so", [
                 "<p>Section 70 of the Act says: &ldquo;An establishment must "
@@ -18502,7 +18518,19 @@ GUIDES = [
                 "be provided for an additional fee by the establishment directly "
                 "or by a third party provider under arrangement with the "
                 "establishment&rdquo; and &ldquo;The fee schedules outlining the "
-                "cost of any additional services&rdquo;. The rules require the "
+                "cost of any additional services&rdquo;. The contract must also "
+                "state &ldquo;The amount and purpose of any fee, charge, and "
+                "deposit, including any fee or charge for any days a resident is "
+                "absent from the establishment&rdquo;, and the "
+                "establishment&rsquo;s duty &ldquo;to provide at least 30 days "
+                "written notice before the effective date of any change in a fee "
+                "or charge&rdquo;; the same rule says &ldquo;A licensee is not "
+                "required to provide 30 days written notice of increase to a "
+                "resident whose service needs change, as documented in the "
+                "resident's service plan&rdquo;. And it must include &ldquo;A "
+                "statement that medical assistance under Article V or Article VI "
+                "of the Illinois Public Aid Code is not available for payment for "
+                "services provided in an establishment&rdquo;. The rules require the "
                 "mandatory services to be provided or arranged; they do not say "
                 "which of them the base rate must cover, so read the contract for "
                 "that.</p>",
