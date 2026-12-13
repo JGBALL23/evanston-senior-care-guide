@@ -26439,10 +26439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T20:44Z",
-  "event": "Make controller: completion of cse_014eaiSey9cE5Wpbe8hiC9Gy",
-  "picked": "stock batches: retiree and older adults' club +2, physician/audiology/therapy +2, financial and tax +5",
-  "why": "Worked: operator stock +9 (2 older-adult clubs, 2 practices, 5 financial and tax) for 15-17 Dec; stopped: context-full; resume: next session continues the stock (short 11, fill 17 Dec)"
+  "utc": "2026-12-13T21:13Z",
+  "event": "Make controller: completion of cse_014eaiSfBq6w1XY1zH3ei7LU",
+  "picked": "none (stock batches and an experiments read)",
+  "why": "Worked: operator stock filled for 14-18 Dec (+12 in 9 class batches: holiday follow-up, civic club, elder law, home modification, OLLI, 2 SRES agents for PJ18, 3 exercise programmes, 1 home-care question for PJ22); X02 read recorded; stopped: context-full; resume: PJ03 read 21:45Z"
  },
  "last_verified_action": "ACQ-1004 done 2026-12-13T19:39Z: Three independent reader rounds were run by agents in this session on the about-my-parent tour sheet (PR #304). Round 1 (68b74bc) reopened 2 scope defects: the…",
  "last_stop": {
@@ -27461,35 +27461,101 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSduRMBNr9Xb8GWFbma",
-   "utc": "2026-12-13T21:13Z",
-   "since_utc": "2026-12-13T20:45Z",
-   "stock_ready_start": 254,
-   "stock_ready_last": 265,
-   "productive_min": 10,
-   "deliverables": [
-    "stock:holiday follow-up +1 (ready 255 of 250)",
-    "stock:civic and service club +1 (ready 256 of 250)",
-    "stock:elder law and estate planning +1 (ready 257 of 250)",
-    "stock:home modification +1 (ready 258 of 250)",
-    "stock:retiree and older adults' club +1 (ready 259 of 250)",
-    "stock:senior move / estate agent +2 (ready 261 of 250)",
-    "stock:physician, audiology or therapy practice +3 (ready 264 of 250)",
-    "stock:home care +1 (ready 265 of 250)"
-   ],
-   "time_s": {
-    "stock": 1598
-   },
-   "mark_utc": "2026-12-13T21:11:38Z",
-   "current": {
-    "what": "discover:experiments",
-    "since_utc": "2026-12-13T21:12Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSduRMBNr9Xb8GWFbma",
+    "start_utc": "2026-12-13T20:45Z",
+    "end_utc": "2026-12-13T21:13Z",
+    "launch": "completion of cse_014eaiSfBq6w1XY1zH3ei7LU",
+    "time_by_kind": {
+     "stock": 27,
+     "close": 2
+    },
+    "helper": {
+     "calls": 62,
+     "chars": 121994,
+     "status_calls": 4,
+     "status_chars": 95464,
+     "refused": 4
+    },
+    "outcome": "Worked: operator stock filled for 14-18 Dec (+12 in 9 class batches: holiday follow-up, civic club, elder law, home modification, OLLI, 2 SRES agents for PJ18, 3 exercise programmes, 1 home-care question for PJ22); X02 read recorded; stopped: context-full; resume: PJ03 read 21:45Z",
+    "done": 0,
+    "changed": 10,
+    "tasks": "none (stock batches and an experiments read)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T22:15Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.5,
+    "budget_used_hours_7d": 34.1,
+    "productive_min": 10,
+    "deliverables": [
+     "stock:holiday follow-up +1 (ready 255 of 250)",
+     "stock:civic and service club +1 (ready 256 of 250)",
+     "stock:elder law and estate planning +1 (ready 257 of 250)",
+     "stock:home modification +1 (ready 258 of 250)",
+     "stock:retiree and older adults' club +1 (ready 259 of 250)",
+     "stock:senior move / estate agent +2 (ready 261 of 250)",
+     "stock:physician, audiology or therapy practice +3 (ready 264 of 250)",
+     "stock:home care +1 (ready 265 of 250)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure field, two full status prints with the stock how text, ten research-agent reports, and a 20,000-character Netlify top-URL listing for the PJ03 read; a fresh session reads PJ03 and runs the lab better. Done: stock +12, short_by 0 (14-18 Dec all 50): civic clubs 1 of ~12 (walled ones listed), elder law 1 of 28, home modification 1 of ~12, retiree/emeriti 1 (NEO, Oakton already queued), SRES 2 of 15, exercise programmes 3 of ~20, home care 1 of ~25, holiday follow-up pool used up (YMCA only). Lab: X02 read into experiments.md (verify 5/8, credibility first contacts 4/54, without 0/9, elected 0/12: keep line, the frame moves the rate); next version of v…",
+    "resume_when": "now: PJ03 fb-nsh-1210 +48h read from 21:45Z, then lab sprints; 14 Dec package window from 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 45,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 254,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
     "start_utc": "2026-12-13T20:03Z",
@@ -34248,69 +34314,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeFKB2ZzDaZJoKiSoA",
-    "start_utc": "2026-12-11T05:42Z",
-    "end_utc": "2026-12-11T06:21Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: page-ladder pass on the 9 Dec Search Console read built two review PRs (#264 advance directive forms, #265 elder abuse hotline title), both reader verified and added to package #263 by a second cut; site-health clean",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-844 done, ACQ-845 done, ACQ-846 done, ACQ-847 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-11T11:28Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 11.5,
-    "productive_min": 14,
-    "deliverables": [
-     "project:PJ10 investigate",
-     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-     "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
-     "pr:264",
-     "pr:265"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "site-health sweep: clean (87 URLs 200, all suites pass); partnerships plan: +0 (114 unsent ready emails, every ACT item has a handoff); seasonal sweep: +0 (every moment to 25 Jan has page and post or dated task); page-ladder sweep: +2 (ACQ-844, ACQ-845), medicare/FIDE/look-back/complaint titles changed 5 Dec so measured only; PJ10 step: 0 genuine reminder uses; package second cut done; fallback resting until 12 Dec 01:46Z; frontier none open; strategy lens not due until 11:59Z; other lanes cooling (build/publish to 17:24Z, demand 11:30Z, search 09:43Z, technical 18:49Z, conversion 12 Dec 06:43Z)",
-    "resume_when": "2026-12-11T11:28Z sweep demand-questions, then lens conversion 11:59Z",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "planning: distribution"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T20:44Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-13T21:13Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-13T22:15Z",
@@ -34383,7 +34391,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Operator stock is 11 short for Thu 17 and Fri 18 Dec (fill_first 17 Dec); then the lab sprint, lens experiments. Next package window 14 Dec 12:00Z.",
+  "next_discovery": "Next: PJ03 fb-nsh-1210 +48h read (due 22:15Z, from 21:45Z with grace), then lab sprints; the 14 Dec package window opens 12:00Z. Operator stock is full for 14-18 Dec. Waiting on Joseph: nothing new from this session.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
