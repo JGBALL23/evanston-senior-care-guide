@@ -24562,10 +24562,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T05:46Z",
-  "event": "Make controller: completion of cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-  "picked": "ACQ-923 done, ACQ-924 done, ACQ-925 done, ACQ-926 done",
-  "why": "Worked: new guide (keeping a private caregiver in assisted living) built, reviewed, corrected and verified as PR #284; new project PJ29 (camera law HB 4517) with DEMAND topic; efficiency proposal; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-13T05:53Z",
+  "event": "Make controller: completion of cse_014eaiSbqLyhRzJdp1xNgPcd",
+  "picked": "-",
+  "why": "Worked: two lab sprints built PJ22 agency follow-ups + banked post and PJ28 one-question email, both gated on go-live; stopped: context-full; resume: next session, lens search-demand"
  },
  "last_verified_action": "ACQ-926 done 2026-12-13T05:45Z: A second independent reader (fresh agent in this session) checked every sentence changed by ba7ffa1 on PR #284: 23 quotations verbatim (the five ftp.ilga.gov p…",
  "last_stop": {
@@ -25582,27 +25582,112 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf8eMr19XW9fB52qaK",
-   "utc": "2026-12-13T05:53Z",
-   "since_utc": "2026-12-13T05:47Z",
-   "stock_ready_start": 249,
-   "deliverables": [
-    "project:PJ22 distribution",
-    "lab:competitors built step:PJ22, packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md",
-    "project:PJ28 distribution",
-    "lab:objectives built step:PJ28, packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
-   ],
-   "time_s": {
-    "projects": 381,
-    "lab": 7
-   },
-   "mark_utc": "2026-12-13T05:53:28Z",
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf8eMr19XW9fB52qaK",
+    "start_utc": "2026-12-13T05:47Z",
+    "end_utc": "2026-12-13T05:53Z",
+    "launch": "completion of cse_014eaiSbqLyhRzJdp1xNgPcd",
+    "time_by_kind": {
+     "projects": 6,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 19,
+     "chars": 43141,
+     "status_calls": 2,
+     "status_chars": 38086,
+     "refused": 2
+    },
+    "outcome": "Worked: two lab sprints built PJ22 agency follow-ups + banked post and PJ28 one-question email, both gated on go-live; stopped: context-full; resume: next session, lens search-demand",
+    "done": 0,
+    "changed": 4,
+    "tasks": "-",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T06:24Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.1,
+    "budget_used_hours_7d": 28.1,
+    "productive_min": 4,
+    "deliverables": [
+     "project:PJ22 distribution",
+     "lab:competitors built step:PJ22, packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md",
+     "project:PJ28 distribution",
+     "lab:objectives built step:PJ28, packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: reading the 85 KB procedure, ops/GROWTH-LOOP.md (35 KB), two full status reads and the lab log. Done: lab competitors (left for PJ22 steps 3-4, built), lab objectives (PJ28 step 3 for Q1-4, built; isolation-programme class thin, 1 of 9). Skipped: stock resting until 07:59Z; package not due until 12:00Z; no ready tasks, no project step due, monitor not due; frontier not due.",
+    "resume_when": "now: next session takes lens search-demand; stock from 07:59Z; package cut from 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "competitors",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "stock": {
+     "ready_start": 249,
+     "ready_end": 252,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ28",
+      "packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md",
+      "step:PJ22",
+      "packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens search-demand",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
     "start_utc": "2026-12-13T05:07Z",
@@ -31038,62 +31123,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbr6NgPLVUDhwMMPcH",
-    "start_utc": "2026-12-09T11:57Z",
-    "end_utc": "2026-12-09T11:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-728 landings per email version written before the 14:30Z send pass (4 orgs landed of 68 linked sends, 0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:14Z",
-    "done": 1,
-    "changed": 1,
-    "tasks": "ACQ-728 done",
-    "next": "no",
-    "wake_minutes": 45,
-    "next_due_utc": "2026-12-09T13:14Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 8.4,
-    "productive_min": 2,
-    "deliverables": [
-     "data:ops/strategy/F-email-landings-2026-12-09.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-728 recheck due -> worked and done. Monitor not due (next 13:14Z); GSC read 2026-12-02T20:11Z in launch already recorded. Package cut done today, no recut due. Plan and sweeps: no lane due, planner cooldown and angles draft-review, publish-ready, asset-gaps until 17:50Z. Backlog fallback rested until 12 Dec 01:46Z after the 8 Dec exhausted conclusion; frontier none open; projects and project discovery none due. Daily floor: partner first contacts and sends are the supervising session's (it reads this file before its 14:30Z pass); drafts pushes are barred 10:45-13:15Z. Tour notice in Gmail 9 Dec is the marked test, not alerted.",
-    "resume_when": "monitor due 13:14Z; ACQ-213 at 17:00Z; planner and sweep angles at 17:50Z",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T05:46Z",
+   "written_utc": "2026-12-13T05:53Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -55460,5 +55493,5 @@
    ]
   }
  },
- "next_discovery": "Next: a fresh session takes the lab (lens assets, then assumptions, channels, partners from 10:24Z); planner cooldown ends 06:24Z and the search-console sweep is due 06:49Z; the operator stock rests until 08:05Z (the near-Evanston pool for six classes is used up); the daily package cut opens 12:00Z and carries publish batch #279. Nothing waits on Joseph beyond the package."
+ "next_discovery": "Next: lab lens search-demand (beyond cadence; the next Make Search Console read about 16 Dec), stock due again from 07:59Z (short 24 for 18 Dec), the package cut 12:00-15:00Z (PR #284 and batch #279 inside). PJ22 and PJ28 hand-offs wait for those pages to go live; the supervising session decides on its 11 Dec note for the two agency threads."
 }
