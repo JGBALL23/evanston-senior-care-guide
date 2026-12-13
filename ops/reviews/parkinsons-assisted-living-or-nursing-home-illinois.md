@@ -84,3 +84,16 @@ Checked commit 6e463a7 on claude/guide-parkinsons-assisted-living (_dist/guides/
 Corrections verified
 Reader: agent in cse_014eaiSemYrHN3kS5S742pYR
 Corrections verified: 2026-12-13, agent in cse_014eaiSemYrHN3kS5S742pYR
+
+## Reader check 2026-12-13 (commit 14ed58f)
+
+Checked commit 14ed58f on claude/guide-parkinsons-assisted-living, read in /tmp/reader-parkinsons-assisted-living-or-nursing-home-illinois; no repository file changed. The commit changes no sentence of the Parkinson's page (git diff 6e463a7 14ed58f on _dist/guides/parkinsons-assisted-living-or-nursing-home-illinois/ is empty); it changes only build-guides.py RELATED and the "Related guides" lists of two other guides. quotecheck.py on the Parkinson's page today: 24 quotations, 24 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 6 cited pages, 0 unreadable, so nothing to fetch by hand. Links checked against origin/main.
+
+- levels-of-senior-care-explained, Related guides: "Parkinson's: assisted living or nursing home?" with "What the Illinois assisted living law says about the help a parent with Parkinson's may need, what Medicare and the VA pay, and what to ask." Source: the Parkinson's page on this branch (not yet on main, ships with it), headings "What the Illinois law says about the help your parent needs", "What Medicare pays, and what it does not", "If your parent is a veteran", "Questions to ask a community before you choose it". Same scope (no figure, payer rule or deadline; description matches the page).
+- how-long-to-move-into-assisted-living-illinois, Related guides: "Illinois Supportive Living Program, explained" with "How Illinois Medicaid pays for assisted-living-style care, and the two separate charges a resident should expect." Source: /guides/illinois-supportive-living-program/ (exists on main), heading "How the money actually works": "Expect two charges, not one. The first is room and board ... The second is the group care credit, also called patient liability." Same scope (Illinois Medicaid SLP resident; the list now equals main's for this guide, and the same description is already used on main by other guides).
+- build-guides.py comment "that guide keeps at least two inbound links": how-long-to-move-into-assisted-living-illinois has 3 inbound guide links on the branch after the change; the Parkinson's guide has 2. Same (internal comment, not published prose).
+
+Corrections verified
+
+Reader: agent in cse_014eaiSbBqV3msdWyNUyjpk4
+Corrections verified: 2026-12-13, independent automated reader (agent in cse_014eaiSbBqV3msdWyNUyjpk4), head 14ed58f

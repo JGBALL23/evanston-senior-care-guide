@@ -714,38 +714,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
    "found_utc": "2026-12-13T10:03Z"
-  },
-  {
-   "id": "ACQ-976",
-   "task": "After package #295 is merged: refresh PR #290 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package first, as it is seasonal (20 Dec onward)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "refresh-pr:290",
-   "priority": 1,
-   "not_before_utc": "2026-12-14T10:00Z",
-   "status": "waiting_on_data",
-   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
-   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#290 mergeable against main after #295, checks pass, changed lines verified by a reader",
-   "found_utc": "2026-12-13T12:00Z"
-  },
-  {
-   "id": "ACQ-977",
-   "task": "After package #295 is merged: refresh PR #289 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "refresh-pr:289",
-   "priority": 1,
-   "not_before_utc": "2026-12-14T10:00Z",
-   "status": "waiting_on_data",
-   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
-   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#289 mergeable against main after #295, checks pass, changed lines verified by a reader",
-   "found_utc": "2026-12-13T12:00Z"
   }
  ],
  "completed": [
@@ -25786,6 +25754,72 @@
    },
    "done_utc": "2026-12-13T12:09Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-976",
+   "task": "After package #295 is merged: refresh PR #290 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package first, as it is seasonal (20 Dec onward)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "refresh-pr:290",
+   "priority": 1,
+   "not_before_utc": "2026-12-14T10:00Z",
+   "status": "dropped",
+   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
+   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#290 mergeable against main after #295, checks pass, changed lines verified by a reader",
+   "found_utc": "2026-12-13T12:00Z",
+   "result": "Not needed: the related-guides collision of #290 was removed on its own branch today (commits 35cf85f, 760353e, reader-verified under ACQ-978) and #290 entered package #295 in the second cut.",
+   "deliverable": {
+    "type": "none",
+    "ref": "PR #295"
+   },
+   "done_utc": "2026-12-13T12:10Z"
+  },
+  {
+   "id": "ACQ-979",
+   "task": "Verify the related-guide change to parkinsons-assisted-living-or-nursing-home-illinois (commit 14ed58f on claude/guide-parkinsons-assisted-living, PR #289): the guide is now named from levels-of-senior-care-explained instead of how-long-to-move-into-assisted-living-illinois; no prose changed",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parkinsons-assisted-living-or-nursing-home-illinois:14ed58f",
+   "priority": 1,
+   "evidence": "commit 14ed58f (13 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before the guide enters today's package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed line re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T12:11Z",
+   "result": "Independent automated reader (agent in this session) checked commit 14ed58f on claude/guide-parkinsons-assisted-living (PR #289): no sentence of the guide changed; levels-of-senior-care-explained now names it, how-long-to-move list equals main again; descriptions match the pages; inbound links 3 and 2. Quotecheck 24/24 FOUND. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "14ed58f"
+   },
+   "done_utc": "2026-12-13T12:15Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-977",
+   "task": "After package #295 is merged: refresh PR #289 against main. Its only conflict is one related-guides line in build-guides.py that another guide in #295 also replaced. In a clone, check out its branch, git merge origin/main; resolve that line by choosing a different related slot for this guide (a new commit on its own branch, the guide's prose unchanged), rebuild, every suite, quotation checker, push without force; then an independent reader checks the changed lines (RECORDS: one verify) and it enters the next package",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "refresh-pr:289",
+   "priority": 1,
+   "not_before_utc": "2026-12-14T10:00Z",
+   "status": "dropped",
+   "evidence": "package #295 cut 13 Dec 2026: OUT with the colliding line named",
+   "expected_tour_acquisition_value": "a finished guide for families at a decision reaches the site instead of waiting on a merge conflict",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#289 mergeable against main after #295, checks pass, changed lines verified by a reader",
+   "found_utc": "2026-12-13T12:00Z",
+   "result": "Not needed: the related-guides collision of #289 was removed on its own branch today (commit 14ed58f, reader-verified under ACQ-979) and #289 entered package #295 in the third cut.",
+   "deliverable": {
+    "type": "none",
+    "ref": "PR #295"
+   },
+   "done_utc": "2026-12-13T12:15Z"
   }
  ],
  "blocked": [],
@@ -25796,7 +25830,7 @@
   "picked": "ACQ-974 done",
   "why": "Worked: lab built PR #294 (POLST registry due 1 Jan 2027 on the advance directive guide, verified twice) and fixed the quotation checker to read ILGA; stopped: context-full; resume: 11:58Z monitor, 12:00Z package cut"
  },
- "last_verified_action": "ACQ-978 done 2026-12-13T12:09Z: Independent automated reader (agent in this session) checked commits 35cf85f and 760353e on claude/guide-tour-in-a-holiday-week (PR #290): no sentence of the g…",
+ "last_verified_action": "ACQ-977 dropped 2026-12-13T12:15Z: Not needed: the related-guides collision of #289 was removed on its own branch today (commit 14ed58f, reader-verified under ACQ-979) and #289 entered package #…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -25831,7 +25865,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 11 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #290, #292, #293; #290 is the holiday-week touring guide for families home from 20 Dec), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). #289 is OUT (it collides with #287 on one related-guides line) and comes in the next package. After the merge nothing else is needed: the publish task deploys it.",
+  "PACKAGE 13 Dec (one merge, 2 minutes): merge #295. It holds 12 new guides (the publish batch #279 with three, and #284, #286, #287, #288, #289, #290, #292, #293; #290 is the holiday-week touring guide for families home from 20 Dec), five corrections to live guides (the POLST registry due by 1 January on the advance directive guide, 2027 Extra Help costs, Evanston's own ombudsman on the complaint and move-out guides, the homestead exemption after a move), four more links to /assisted-living-evanston/ and one tracking fix under 'Look at these' (#278: a tagged visitor keeps the arrival tag on the guides' '6 questions' line; nothing new collected). After the merge nothing else is needed: the publish task deploys it.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "B. May the cost guide cite www.carescout.com/cost-of-care (the survey's own regional tool) for the Chicago-area figure only? Yes = one review PR adds CareScout's 2025 Chicago-Naperville-Elgin assisted living median ($7,350 a month, read 12 Dec) to 'What the median actually measures' and corrects the sentence saying no regional median is published; the host is added to the citation gate for that page. 1 minute. Tried: both CareScout PDFs on the allowed host assets.carescout.com (state tables only); stopped by: a new citation host is your yes (ops/proposals/chicago-metro-cost-figure-2026-12-12.md).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -26814,21 +26848,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBqV3msdWyNUyjpk4",
-   "utc": "2026-12-13T12:10Z",
+   "utc": "2026-12-13T12:15Z",
    "since_utc": "2026-12-13T11:12Z",
    "stock_ready_start": 265,
-   "productive_min": 6,
+   "productive_min": 10,
    "deliverables": [
     "publish_pr:PR #295",
     "verdict:STATUS.stock 13 Dec 2026: 265 ready",
-    "verification:760353e"
+    "verification:760353e",
+    "none:PR #295",
+    "verification:14ed58f",
+    "none:PR #295"
    ],
    "time_s": {
-    "tasks": 3336,
+    "tasks": 3675,
     "monitor": 72,
     "planning": 46
    },
-   "mark_utc": "2026-12-13T12:09:34Z"
+   "mark_utc": "2026-12-13T12:15:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -32969,8 +33006,8 @@
   "package": {
    "pr": 295,
    "branch": "claude/package-20261213",
-   "head": "37705bf5",
-   "cut_utc": "2026-12-13T12:09Z",
+   "head": "a69fb334",
+   "cut_utc": "2026-12-13T12:15Z",
    "contains": [
     279,
     278,
@@ -32982,6 +33019,7 @@
     286,
     287,
     288,
+    289,
     290,
     291,
     292,
@@ -32990,12 +33028,7 @@
    ],
    "batch": 279,
    "accuracy": null,
-   "out": [
-    {
-     "n": 289,
-     "why": "collides with #287 in build-guides.py: both replace illinois-supportive-living-program in the related list of how-long-to-move-into-assisted-living-illinois"
-    }
-   ],
+   "out": [],
    "excluded": [
     283
    ],
