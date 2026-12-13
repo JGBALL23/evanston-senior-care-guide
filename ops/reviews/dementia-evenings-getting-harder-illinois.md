@@ -92,3 +92,4 @@ Recommended additions (Improve; not a bar; verify in a later session):
 
 Corrections verified
 Reader: agent in cse_014eaiSawBS65DqZZsAqBxon
+Corrections applied: drafts f0e50bf, 2026-12-13, cse_014eaiSawBS65DqZZsAqBxon (round 2: the reader check's two recommended additions)

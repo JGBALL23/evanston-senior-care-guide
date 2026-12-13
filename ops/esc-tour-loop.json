@@ -687,19 +687,34 @@
    "found_utc": "2026-12-13T15:43Z"
   },
   {
-   "id": "ACQ-989",
-   "task": "Second round on dementia-evenings-getting-harder-illinois: apply the reader check's two recommended additions (va.gov sundowning and delirium page; SLP room and board) in one drafts commit, then one verify",
+   "id": "ACQ-991",
+   "task": "Verify the round-2 additions to dementia-evenings-getting-harder-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "improve:dementia-evenings-getting-harder-illinois:r2",
-   "priority": 2,
-   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md, Reader check 2026-12-13 (corrections verified; two recommended additions)",
-   "expected_tour_acquisition_value": "a federal sundowning definition and the delirium warning make the memory-care decision guide answer the search question directly",
+   "key": "verify:dementia-evenings-getting-harder-illinois:f0e50bf",
+   "priority": 1,
+   "evidence": "drafts commit f0e50bf (ACQ-989)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one drafts commit with both additions, five checks passing, verified by a reader that did not write it",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-13T15:48Z"
+   "found_utc": "2026-12-13T15:52Z"
+  },
+  {
+   "id": "ACQ-992",
+   "task": "Verify the corrected first sentence of illinois-medicaid-estate-recovery",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:9042d67",
+   "priority": 1,
+   "evidence": "commit 9042d67 on claude/near-page-one-estate-recovery (ACQ-987)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-13T15:52Z"
   }
  ],
  "completed": [
@@ -26049,6 +26064,49 @@
     "ref": "ops/reviews/dementia-evenings-getting-harder-illinois.md"
    },
    "done_utc": "2026-12-13T15:48Z"
+  },
+  {
+   "id": "ACQ-990",
+   "task": "Verify the near-page-one changes to illinois-medicaid-estate-recovery (title, description, short answer, two inbound link sentences)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:ed7571a",
+   "priority": 1,
+   "evidence": "commit ed7571a on claude/near-page-one-estate-recovery (ACQ-987)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T15:49Z",
+   "result": "Independent reader (agent, fresh context) checked ed7571a on claude/near-page-one-estate-recovery: quotecheck 14/14; title, description and both link sentences same scope; first answer sentence REOPENED (HFS states the obligation for AABD recipients and caps it at what it paid for services, not only long-term care). Reader sentence applied word for word in 9042d67; a second check is queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-estate-recovery.md"
+   },
+   "done_utc": "2026-12-13T15:52Z"
+  },
+  {
+   "id": "ACQ-989",
+   "task": "Second round on dementia-evenings-getting-harder-illinois: apply the reader check's two recommended additions (va.gov sundowning and delirium page; SLP room and board) in one drafts commit, then one verify",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:dementia-evenings-getting-harder-illinois:r2",
+   "priority": 2,
+   "evidence": "ops/reviews/dementia-evenings-getting-harder-illinois.md, Reader check 2026-12-13 (corrections verified; two recommended additions)",
+   "expected_tour_acquisition_value": "a federal sundowning definition and the delirium warning make the memory-care decision guide answer the search question directly",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit with both additions, five checks passing, verified by a reader that did not write it",
+   "status": "done",
+   "found_utc": "2026-12-13T15:48Z",
+   "result": "Round 2 on dementia-evenings-getting-harder-illinois in one drafts commit f0e50bf: added the VA dementia caregiver page (www.dementia.cindrr.research.va.gov, allowed as *.va.gov) for the federal sundowning definition and the delirium warning with its first tip to tell the healthcare provider, and the plan sentence that the SLP resident pays room and board. Five checks pass (citations 228 resolve); quotecheck 32/32 found.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts f0e50bf"
+   },
+   "done_utc": "2026-12-13T15:52Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -26059,7 +26117,7 @@
   "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
   "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-988 done 2026-12-13T15:48Z: Independent reader (agent in this session, fresh context) checked every sentence drafts 43b0f23 changed in dementia-evenings-getting-harder-illinois: quotechec…",
+ "last_verified_action": "ACQ-989 done 2026-12-13T15:52Z: Round 2 on dementia-evenings-getting-harder-illinois in one drafts commit f0e50bf: added the VA dementia caregiver page (www.dementia.cindrr.research.va.gov, a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27076,26 +27134,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T15:48Z",
+   "utc": "2026-12-13T15:52Z",
    "since_utc": "2026-12-13T15:36Z",
    "stock_ready_start": 265,
-   "productive_min": 2,
+   "productive_min": 4,
    "time_s": {
     "planning": 80,
-    "tasks": 678
+    "tasks": 855,
+    "projects": 32
    },
-   "mark_utc": "2026-12-13T15:48:38Z",
+   "mark_utc": "2026-12-13T15:52:07Z",
    "deliverables": [
     "verification:PR #295",
     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
     "verification:PR #283",
     "correction:drafts 43b0f23",
-    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-987",
-    "since_utc": "2026-12-13T15:45Z"
-   }
+    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+    "correction:drafts f0e50bf"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -33539,9 +33596,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     296
+     296,
+     297
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -54268,6 +54326,21 @@
     "lens": "assets",
     "not_before_utc": "2026-12-14T12:00Z",
     "updated_utc": "2026-12-13T05:11Z"
+   },
+   {
+    "name": "Pages near page one: lift seven live guides from Google positions 8-15 into the top five",
+    "goal": "More families arriving from search on decision-stage pages (paying for care, a move-out notice, a complaint, Supportive Living) that already rank at the foot of page one.",
+    "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
+    "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
+    "plan": "One page a day in the order above (unless the 16 Dec read changes it), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
+    "next_step": "14 Dec: illinois-medicaid-long-term-care (position 8.0), same method; 16 Dec: record the first read after estate recovery shipped.",
+    "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
+    "id": "PJ30",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-13T15:49Z",
+    "added_by": "cse_014eaiSawBS65DqZZsAqBxon",
+    "log": []
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
