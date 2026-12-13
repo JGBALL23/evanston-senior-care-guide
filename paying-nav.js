@@ -202,7 +202,7 @@
       const navH = nav ? nav.getBoundingClientRect().height : 0;
       const first = (widget && widget.firstElementChild) || heading;
       const top = Math.min(first.getBoundingClientRect().top, heading.getBoundingClientRect().top);
-      if (top < navH + 8) root.scrollBy({top: top - navH - 16, left: 0});
+      if (top < navH + 8) root.scrollBy({top: top - navH - 16, left: 0, behavior: "instant"});
     } catch (e) { /* layout queries are best-effort */ }
   }
   function normalizeCare(level) {
