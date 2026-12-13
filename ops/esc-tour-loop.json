@@ -27504,13 +27504,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdBsnP9nh62VzUhFqH",
-   "utc": "2026-12-13T22:05Z",
+   "utc": "2026-12-13T22:09Z",
    "since_utc": "2026-12-13T21:57Z",
    "stock_ready_start": 265,
-   "current": {
-    "what": "discover:search-demand",
-    "since_utc": "2026-12-13T21:58Z"
-   }
+   "productive_min": 11,
+   "time_s": {
+    "lab: nothing found": 720
+   },
+   "mark_utc": "2026-12-13T22:09:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
@@ -55652,10 +55653,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-13T18:02Z",
-     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
+     "last_utc": "2026-12-13T22:09Z",
+     "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
      "project": null,
-     "result": "Lens search-demand (beyond cadence; the 9 Dec Search Console read was not re-read for new clusters: 'assisted living cost evanston il' is held by PJ06, the Medicare cluster by PJ01 and PJ30). Rather than repeat it, this sprint built the next asset of a live strategy (PJ22): the P.A. 104-0666 paragraph for the live private-caregiver guide, read today at ftp.ilga.gov, on branch claude/private-caregiver-pa-104-0666 at 804deee, all suites passing, corrections verified by two independent automated readers. The PR opens 14 Dec under the daily limit. Number: tagged visitors and tour-path steps from …",
+     "result": "Empty sprint (lens search-demand, beyond cadence; nothing that reaches families built), said plainly. The lens's own evidence (Search Console read of 9 Dec) was not re-read as a fresh look; its clusters are all held by live projects: Medicare page PJ01 (parked to the 16 Dec read), the seven page-one-foot guides PJ30 (next page 14 Dec), Evanston local intent PJ06, and 'assisted living cost evanston il' (14 impressions, position 74.2) by decision B (CareScout host) in the package. So the sprint took the unbuilt half of idea bank 9 instead: the weekly look for a home near Evanston that is closin…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -55779,6 +55780,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T22:09Z",
+     "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint (lens search-demand, beyond cadence; nothing that reaches families built), said plainly. The lens's own evidence (Search Console read of 9 Dec) was not re-read as a fresh look; its clusters are all held by live projects: Medicare page PJ01 (parked to the 16 Dec read), the seven page-one-foot guides PJ30 (next page 14 Dec), Evanston local intent PJ06, and 'assisted living cost evanston il' (14 impressions, position 74.2) by decision B (CareScout host) in the package. So the sprint took the unbuilt half of idea bank 9 instead: the weekly look for a home near Evanston that is closing, whose families are the most active seekers there are. Looked outside the repository today, 13 Dec 2026: three sub-agent passes over local and Chicago news (the third on six North Shore Patch editions and the Daily Herald) (evanstonnow.com, evanstonroundtable.com, patch.com Evanston and Skokie, blockclubchicago.org, chicago.suntimes.com, crainschicago.com, journal-topics.com, cbsnews.com/chicago, chicagoyimby.com): no closing or ownership change with resident moves within about 10 miles announced Sep to Dec 2026; IDPH publishes no closure list. Then the official data myself: data.cms.gov data.json, newest Skilled Nursing Facility Change of Ownership file (SNF_CHOW_2026.09.29.csv, modified 19 Oct 2026), joined by CCN to Care Compare provider information (4pq5-n9py, 663 Illinois homes): one change near Evanston since 1 Jun 2025, a 298-bed Park Ridge nursing home, change of ownership effective 1 Oct 2025, no resident moves stated. Verdict WATCH. Recorded the method and baseline in ops/research/closure-watch-2026-12-13.md and a standing scout SC7 (14 days, next 27 Dec) so a closing is caught within two weeks; a closing found means one line for the owner (naming it is his yes) and an operator packet sending the general closing guide (live) to the ombudsman and township. Second look, today's results pages (sub-agent web search, 13 Dec 2026) for five local queries (respite care evanston il; short term stay assisted living evanston; assisted living cost evanston il; memory care evanston il; what to do when parent can't live alone evanston): the guide appears in none; the pages are national directories (aplaceformom, caring.com, seniorly, seniorliving.org, seniorhousingnet), home-care franchises and two resource pages: the City of Evanston's Dementia Friendly Evanston Resources page (already in the records and cityofevanston.org already emailed, pool-check: shipped) and the Evanston Public Library directory (404 today, known removed). Candidates weighed: (1) closure watch (watch, built as SC7); (2) respite/short-stay page lift (PJ20 parked until a respite query reaches the top 20; today none of ours ranks); (3) Evanston cost page (decision B pending); (4) Dementia Friendly Evanston listing (shipped earlier); (5) Medicare Advantage open enrollment 1 Jan to 31 Mar (four live guides already carry it). Build room today was also checked: 11 review pull requests were opened on 13 Dec (#296 to #306, GitHub read 13 Dec), nine of them live-page improvements or fixes, which fills the 3-a-day improvement and 6-a-day fix limits together, and stock stands at 265 ready against a target of 250, so a further PR or operator text today would be over the caps or stock padding. Also built: ops/research/closure_watch.py, which repeats the CMS read in one command (tested today). Not a project: 20 are live and a rare event does not justify the 21st. Proposed better question for this lens: 'Which page that already gets search visitors from families near Evanston loses them before the six questions, and what one change keeps them?' (read with PJ05's per-tag beacons after 28 Dec). Four numbers today: 0 tour requests; this aims at tour requests from families forced to move, none now."
+    },
     {
      "utc": "2026-12-13T21:56Z",
      "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
@@ -56562,19 +56574,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens channels, 12 Dec 2026, beyond cadence (third offer today; two empty before): built from what the lab knows, a small step. Looked outside today: web search for sister \"What's Happening in <town>\" groups (Northbrook, Glencoe, Deerfield, Highland Park, Kenilworth): only Patch, Daily Herald and The Record pages; Facebook groups need a logged-in browser. Records: last venue scan 18 Nov; resident service coordinators, hospital case management, verify-our-line and the stock classes near Evanston already explored or used up (ops/research/stock-pool-check-2026-12-12.md). Built: step:PJ03, a GROUP RE-SCAN handoff in NEXT.md section 4 for the operator's browser (towns, what to record, the owner's join rule), to widen the only channel measured to bring visitors. Proposed better question for this lens: \"Which town groups near Evanston has nobody evaluated since the last venue scan, and which allow a resource link?\" with the operator's browser as the reader. Four numbers: 0 tour requests; aims at genuine visitors by fb- tag."
-    },
-    {
-     "utc": "2026-12-12T10:24Z",
-     "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:278"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens assumptions, 12 Dec 2026, beyond cadence: built from what the lab knows. Assumption taken: 5 and a new one under it, \"our per-tag counts see every tour-path step a tagged visitor takes\" (failure would change every project read by tag: PJ03, PJ05, PJ09, PJ11, PJ15). What would show it false: a path from a tagged landing to a tour-path step on which the tag is lost. Looked today in main (5f43983, after package #274): nav.js carries the arrival tag onto same-site links of guides but leaves an already-tagged link alone; build-guides.py ANSWER_NEXT gives nine guides (Medicare, holiday visit, cost, VA caregiver, BAP, pre-admission screening, estate recovery, home health, advance directives) a \"6 questions\" line under the short answer with /?ref=g-<guide>#assessment. So a visitor from a tagged post who taps that line, the most visible step, is counted as g-<guide>. The posts of 13, 14 and 15 Dec (hol-lf-1213, fb-wil-1208, fb-wnk-1213) land on three of these guides and PJ05 reads them by tag. Decision: CHANGED (partly false). Built: review PR #278 (nav.js: a tagged arrival's tag replaces a g- page tag; search and direct arrivals keep g-; test_guide_ref_carry case 6b; all suites pass; tracking fix, flagged for the package). From tomorrow: readers of PJ05/PJ15 also read g-* beacons until #278 is live; assumption 14 added to ops/GROWTH-LOOP.md. Four numbers: 0 tour requests; this moves the measurement of tour-form views and assessment starts per post, not their count."
     }
    ],
    "lenses": [
@@ -56697,9 +56696,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-13T21:56Z",
+    "empty_streak": 1,
+    "empty_minutes": 11,
+    "last_utc": "2026-12-13T22:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
