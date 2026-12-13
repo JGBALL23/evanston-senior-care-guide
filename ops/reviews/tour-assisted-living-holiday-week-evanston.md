@@ -83,3 +83,17 @@ Commit d23bd5a on claude/guide-tour-in-a-holiday-week, read in /tmp/reader-tour-
 Corrections verified
 Reader: agent in cse_014eaiSdTyu3xF9ryGeZtyN2
 Corrections verified: 2026-12-13, independent automated reader (agent in cse_014eaiSdTyu3xF9ryGeZtyN2)
+
+## Reader check 2026-12-13 (35cf85f + 760353e)
+
+Commits 35cf85f and 760353e on claude/guide-tour-in-a-holiday-week, read in /tmp/reader-tour-assisted-living-holiday-week-evanston; no repository file changed. Neither commit changes a sentence of the tour page itself: they move its Related-guides links (build-guides.py RELATED plus four rebuilt _dist pages), and 760353e only moves a code comment. Checker: 4 quotations, 4 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. build-guides.py rebuilt in a scratch copy with no diff. All link targets exist: the tour guide on the branch (it is new, not yet on main), the other two on main (5f43983). The guides losing a link still have inbound links (illinois-medicaid-long-term-care 24 pages, illinois-parent-refuses-to-move-guardianship 4).
+
+- moving-parent-to-illinois-from-another-state and family-meeting-parent-care-siblings-illinois, new Related item: "Home for a week: touring assisted living — What to check before you arrive, the assessment Illinois requires, the papers to take home, and who helps after you leave." The source is the tour page's own headings ("Before you arrive: check the license and the record", "Book the doctor's assessment before you leave", "Take the papers home: the contract and the fees", "Before you fly back: who helps once you have left") and its meta description. "The assessment Illinois requires" rests on 210 ILCS 9/15 ("Prior to admission to any establishment covered by this Act"), which covers Illinois IDPH-licensed assisted living, the setting the page covers. Same scope; the text is the same blurb the page already used elsewhere.
+- licensed-assisted-living-evanston-idph-list, restored Related item: "Memory care in Illinois assisted living — Who licenses it, the dementia training staff must take, the program disclosure and what to ask on a tour, read off IDPH." Identical to origin/main. Same.
+- noticed-changes-in-parent-holiday-visit, restored Related item: "My parent keeps falling at home: what now? — What Medicare pays for after a fall, the 3-day hospital rule for rehab, a falls review at the Wellness visit, and Illinois help." Identical to origin/main. Same.
+- Removed from moving-parent-to-illinois-from-another-state: "How Illinois Medicaid pays for long-term care" item; removed from family-meeting-parent-care-siblings-illinois: "Parent refuses to move? Illinois options and guardianship" item. These remove sentences and add none; both guides keep other inbound links.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSbBqV3msdWyNUyjpk4
+Corrections verified: 2026-12-13, independent automated reader (agent in cse_014eaiSbBqV3msdWyNUyjpk4), head 760353e

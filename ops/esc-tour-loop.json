@@ -25764,6 +25764,28 @@
    },
    "done_utc": "2026-12-13T12:02Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-978",
+   "task": "Verify the related-guide changes to tour-assisted-living-holiday-week-evanston (commits 35cf85f and 760353e on claude/guide-tour-in-a-holiday-week, PR #290): the guide is now named from moving-parent-to-illinois-from-another-state and family-meeting-parent-care-siblings-illinois instead of noticed-changes-in-parent-holiday-visit and licensed-assisted-living-evanston-idph-list; no prose changed",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:tour-assisted-living-holiday-week-evanston:760353e",
+   "priority": 1,
+   "evidence": "commits 35cf85f, 760353e (13 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before the seasonal guide enters today's second package cut",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed line re-read; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T12:05Z",
+   "result": "Independent automated reader (agent in this session) checked commits 35cf85f and 760353e on claude/guide-tour-in-a-holiday-week (PR #290): no sentence of the guide changed; the new Related item on two guides matches the page's headings and scope (210 ILCS 9/15, IDPH-licensed assisted living); restored items equal main; guides losing a link keep 24 and 4 inbound. Quotecheck 4/4 FOUND. Corrections verified (packet ops/reviews/tour-assisted-living-holiday-week-evanston.md).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "760353e"
+   },
+   "done_utc": "2026-12-13T12:09Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -25774,7 +25796,7 @@
   "picked": "ACQ-974 done",
   "why": "Worked: lab built PR #294 (POLST registry due 1 Jan 2027 on the advance directive guide, verified twice) and fixed the quotation checker to read ILGA; stopped: context-full; resume: 11:58Z monitor, 12:00Z package cut"
  },
- "last_verified_action": "ACQ-822 done 2026-12-13T12:02Z: Closed on its own stop rule: the task runs 'each day until 150 are ready again', and STATUS.stock on 13 Dec 2026 12:15Z reads 265 ready texts against a target …",
+ "last_verified_action": "ACQ-978 done 2026-12-13T12:09Z: Independent automated reader (agent in this session) checked commits 35cf85f and 760353e on claude/guide-tour-in-a-holiday-week (PR #290): no sentence of the g…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26792,20 +26814,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBqV3msdWyNUyjpk4",
-   "utc": "2026-12-13T12:03Z",
+   "utc": "2026-12-13T12:09Z",
    "since_utc": "2026-12-13T11:12Z",
    "stock_ready_start": 265,
-   "productive_min": 1,
+   "productive_min": 6,
    "deliverables": [
     "publish_pr:PR #295",
-    "verdict:STATUS.stock 13 Dec 2026: 265 ready"
+    "verdict:STATUS.stock 13 Dec 2026: 265 ready",
+    "verification:760353e"
    ],
    "time_s": {
-    "tasks": 2958,
+    "tasks": 3336,
     "monitor": 72,
     "planning": 46
    },
-   "mark_utc": "2026-12-13T12:03:16Z"
+   "mark_utc": "2026-12-13T12:09:34Z"
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
