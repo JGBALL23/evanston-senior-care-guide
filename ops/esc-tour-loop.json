@@ -718,40 +718,6 @@
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T06:11Z"
-  },
-  {
-   "id": "ACQ-956",
-   "task": "Build the guide: should our parent move in with us, or into assisted living? (Illinois: Medicare home health limits, Community Care Program eligibility and services, adult day, Family Caregiver Support Program, what to settle first). Review PR against main with an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:parent-move-in-with-you-or-assisted-living-illinois",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "13 Dec 2026: a public family question on a caregiving Q&A site ('What should I do if my aging parent wants to move in with me?'); the results page for moving a parent in or choosing assisted living shows only national directories, operators and media, none Illinois-specific. Site check 13 Dec: home-care-or-assisted-living-illinois compares paid home care with assisted living, no page covers the parent living in the family's home. Sources read 13 Dec 2026: medicare.gov home-health-services; ilaging.illinois.gov CCP, Family Caregiver Support Program and Adult Day Service pages.",
-   "expected_tour_acquisition_value": "a son or daughter near Evanston at the decision between taking a parent in and assisted living sees what home care really requires and what pays, then the six questions; moves assessment starts and tour-form views from search and shared links",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T08:48Z"
-  },
-  {
-   "id": "ACQ-959",
-   "task": "Verify the corrections to parent-move-in-with-you-or-assisted-living-illinois (commit 900fad4 on claude/guide-parent-move-in-or-assisted-living)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-move-in-with-you-or-assisted-living-illinois:900fad4",
-   "priority": 1,
-   "evidence": "commit 900fad4",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-13T08:53Z"
   }
  ],
  "completed": [
@@ -25335,6 +25301,56 @@
    },
    "done_utc": "2026-12-13T08:53Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-959",
+   "task": "Verify the corrections to parent-move-in-with-you-or-assisted-living-illinois (commit 900fad4 on claude/guide-parent-move-in-or-assisted-living)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-move-in-with-you-or-assisted-living-illinois:900fad4",
+   "priority": 1,
+   "evidence": "commit 900fad4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-13T08:53Z",
+   "result": "Reader check of 900fad4 (agent in cse_014eaiSdTyu3xF9ryGeZtyN2): all four corrections and four additions hold, 5/5 quotations found, no scope defect. Corrections verified.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "900fad4"
+   },
+   "done_utc": "2026-12-13T08:55Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-956",
+   "task": "Build the guide: should our parent move in with us, or into assisted living? (Illinois: Medicare home health limits, Community Care Program eligibility and services, adult day, Family Caregiver Support Program, what to settle first). Review PR against main with an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-move-in-with-you-or-assisted-living-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "13 Dec 2026: a public family question on a caregiving Q&A site ('What should I do if my aging parent wants to move in with me?'); the results page for moving a parent in or choosing assisted living shows only national directories, operators and media, none Illinois-specific. Site check 13 Dec: home-care-or-assisted-living-illinois compares paid home care with assisted living, no page covers the parent living in the family's home. Sources read 13 Dec 2026: medicare.gov home-health-services; ilaging.illinois.gov CCP, Family Caregiver Support Program and Adult Day Service pages.",
+   "expected_tour_acquisition_value": "a son or daughter near Evanston at the decision between taking a parent in and assisted living sees what home care really requires and what pays, then the six questions; moves assessment starts and tour-form views from search and shared links",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main built by build-guides.py with every suite passing and the quotation checker all FOUND, checked by an independent reader, number in planner/lanes[id=build]/open_prs",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-13T08:48Z",
+   "result": "Review PR #292 (claude/guide-parent-move-in-or-assisted-living, head 900fad4) adds parent-move-in-with-you-or-assisted-living-illinois: what decides it, Original Medicare home health limits (with the plan instruction for Medicare Advantage), the Illinois Community Care Program and adult day, the Family Caregiver Support Program, what to settle before the move. All suites pass; quotecheck 5/5. Reviewed (ACQ-957, publish-ready after corrections, 2 scope defects), corrected (ACQ-958), verified (ACQ-959) by independent automated readers.",
+   "verdicts": "build done",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #292"
+   },
+   "lesson": "State Original Medicare in the very sentence of each Medicare rule, including the short answer.",
+   "done_utc": "2026-12-13T08:55Z"
   }
  ],
  "blocked": [],
@@ -25345,7 +25361,7 @@
   "picked": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
   "why": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-958 done 2026-12-13T08:53Z: Applied in one commit 900fad4: Original Medicare scope in the short answer and the Medicare paragraph (with the plan instruction for Medicare Advantage and oth…",
+ "last_verified_action": "ACQ-956 done 2026-12-13T08:55Z: Review PR #292 (claude/guide-parent-move-in-or-assisted-living, head 900fad4) adds parent-move-in-with-you-or-assisted-living-illinois: what decides it, Origin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -26361,10 +26377,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-   "utc": "2026-12-13T08:53Z",
+   "utc": "2026-12-13T08:55Z",
    "since_utc": "2026-12-13T07:51Z",
    "stock_ready_start": 252,
-   "productive_min": 47,
+   "productive_min": 49,
    "deliverables": [
     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
     "correction:d7ed1f5",
@@ -26382,20 +26398,19 @@
     "verification:b790297",
     "pr:PR #291",
     "review_packet:ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md",
-    "correction:900fad4"
+    "correction:900fad4",
+    "verification:900fad4",
+    "guide:PR #292",
+    "lab:calendar built pr:292, task:ACQ-956"
    ],
    "time_s": {
-    "tasks": 2704,
+    "tasks": 2803,
     "projects": 142,
-    "lab": 14,
+    "lab": 15,
     "stock": 892
    },
-   "mark_utc": "2026-12-13T08:53:32Z",
-   "stock_ready_last": 265,
-   "current": {
-    "what": "ACQ-959",
-    "since_utc": "2026-12-13T08:53Z"
-   }
+   "mark_utc": "2026-12-13T08:55:12Z",
+   "stock_ready_last": 265
   },
   "monitor": {
    "last_utc": "2026-12-12T23:58Z"
@@ -32462,9 +32477,10 @@
      287,
      288,
      289,
-     290
+     290,
+     292
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-13T16:07Z",
     "last_planned_utc": "2026-12-13T04:07Z",
     "last_plan_result": "13 Dec: the 40 Search Console queries with most impressions (Make read 9 Dec) all map to live pages (Medicare and assisted living, nursing home costs, VA caregiver programs, advance directive, FIDE-SNP, ombudsman, home-delivered meals, cost in Evanston); DEMAND.md and drafts hold no open topic with…",
@@ -53273,10 +53289,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-13T05:04Z",
-     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
+     "last_utc": "2026-12-13T08:55Z",
+     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
      "project": null,
-     "result": "Lab sprint, lens calendar. Read today: strategy/calendar; Medicare.gov joining-a-plan (curl, 13 Dec: the Medicare Advantage Open Enrollment Period \"January 1-March 31\", \"only if you're already in a Medicare Advantage Plan\"); the live guides on main for the dated moments of the next 75 days. Candidates: (1) Medicare Advantage Open Enrollment, 1 Jan-31 Mar: covered on does-medicare-pay-for-senior-care, no outreach planned: BUILT a banked January post P-JAN-MAOEP (fb-<group>-<MMDD>-maoep; disclosure_check PASS; claims re-read on Medicare.gov; NEXT.md section 1). (2) Illinois advance directive re…",
+     "result": "Lens calendar, 13 Dec 2026, beyond cadence. Looked outside today for dated moments: Illinois laws effective 1 Jan 2027 for assisted living (results page; HB 3392 bill status on ftp.ilga.gov): HB 3392 is Public Act 104-0589, already a source on the site; PA 104-0509 (closure notice) is ACQ-927; the camera law is PJ29; the 2027 Medicare figures are PR #236. Nothing uncovered there, so left the lens for a seeker question found the same hour: a family's public question on a caregiving Q&A site about a parent moving in, answered on the results page only by national directories, operators and media…",
      "marker": null
     },
     "assets": {
@@ -53378,6 +53394,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-13T08:55Z",
+     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:292",
+      "task:ACQ-956"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens calendar, 13 Dec 2026, beyond cadence. Looked outside today for dated moments: Illinois laws effective 1 Jan 2027 for assisted living (results page; HB 3392 bill status on ftp.ilga.gov): HB 3392 is Public Act 104-0589, already a source on the site; PA 104-0509 (closure notice) is ACQ-927; the camera law is PJ29; the 2027 Medicare figures are PR #236. Nothing uncovered there, so left the lens for a seeker question found the same hour: a family's public question on a caregiving Q&A site about a parent moving in, answered on the results page only by national directories, operators and media. Built: review PR #292, new guide parent-move-in-with-you-or-assisted-living-illinois (Original Medicare home health limits, the Illinois Community Care Program, adult day, the Family Caregiver Support Program, what to settle first), tasks ACQ-956 to ACQ-959: reviewed (2 scope defects: Medicare rules not limited to Original Medicare), corrected with four additions, verified. Moves: assessment starts and tour-form views from families at the take-in-or-assisted-living decision (0 tour requests today); read through Search Console impressions for the page after it is live and its g- tag. Stop rule: no impression for the page in the first Search Console read 30 days after it is live."
+    },
     {
      "utc": "2026-12-13T08:27Z",
      "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
@@ -54104,16 +54134,6 @@
      "built": [],
      "beyond_cadence": true,
      "result": "Lens search-demand, 12 Dec 2026: empty sprint, nothing built. The evidence is the same Make Search Console read of 9 Dec (period to 6 Dec) used by the 11 Dec local-seo and calendar sprints; the next read covers days after 13 Dec (about 16 Dec). Checked today against it: the 40 queries in cloud.json scoreboard.search_console_queries; the only unanswered-looking query with a family at a decision, 'illinois assisted living ombudsman' (15 impressions, position 44.2), is answered on live pages (illinois-care-facility-complaint: 6 mentions of the Long-Term Care Ombudsman with assisted living; illinois-assisted-living-involuntary-move-out: 6), and 15 impressions cannot show that a title loses the click; the Medicare cluster (about 1,480 impressions, position 34.9) is PJ01, read 16 Dec; the VA caregiver cluster (548, 52.1) is national with no local family; the one Evanston cost query is inside its 28-day window to about 5 Jan (11 Dec local-seo sprint). A new page or a second change now would be unreadable or a near-duplicate. Better question for this lens: in the first read whose period ends after 13 Dec, which query naming Evanston or a North Shore town gained impressions, and which page answers it on its first screen?"
-    },
-    {
-     "utc": "2026-12-12T00:38Z",
-     "run": "cse_014eaiSdcwQdfsZtSFAd26tQ",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "result": "Lens objectives, 12 Dec 2026: empty sprint, nothing built. Read this session: strategy quarters Q1 (objectives Q1-1 to Q1-7 with their 1 Dec statuses), planner/projects PJ01-PJ24, cloud.json scoreboard.daily 5-11 Dec, drafts research/ list. Every objective has a live project or a finished report behind it: Q1-1 tour-path counts present in every row since 26 Nov (met by 15 Dec if it holds); Q1-2 local intent: PJ06 and PJ20, and the town-coverage report the status says is missing exists on drafts (research/north-shore-town-pages.md); Q1-3 page ladder: PJ01, PJ13; Q1-4 local reach: PJ03, PJ11, PJ15, today's two stock batches; Q1-5 outside listings: now 2 of 3 (the State Representative's seniors page, 2-1-1 Metro Chicago live 11 Dec), PJ23 pursuing more; Q1-6 trust: every guide links 'How these guides are researched, written and checked'; Q1-7 tour requests: all of the above, 0 so far. The objective statuses of 1 Dec are stale (Q1-2 report, Q1-5 count): for the monthly review (strategy-review:202612), not changed here. Better question for this lens: which objective's measure has not moved in 14 days despite its project, and what would a second, different project for it be?"
     }
    ],
    "lenses": [
@@ -54238,7 +54258,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T08:27Z",
+    "last_utc": "2026-12-13T08:55Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
