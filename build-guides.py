@@ -5366,7 +5366,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m", "extra_help"),
         "body": [
             ("Three programs that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -5446,7 +5446,11 @@ GUIDES = [
                 "<p>Medicare.gov says people in QMB, SLMB or QI also get <strong>Extra Help</strong>, the "
                 "federal program that caps what a beneficiary pays toward Part D "
                 "prescription drug costs. For 2026, Medicare.gov gives that cap as "
-                "<strong>no more than $12.65 for each covered drug</strong>. So a parent approved for one of the three also gets help with prescription drug costs.</p>",
+                "<strong>no more than $12.65 for each covered drug</strong>. For 2027, "
+                "Medicare.gov's Extra Help page lists, for prescriptions filled at one "
+                "of a plan's participating pharmacies, <strong>up to $5.80 for each "
+                "generic drug and up to $14.40 for each brand-name drug</strong>, with a "
+                "$0 plan premium and deductible. So a parent approved for one of the three also gets help with prescription drug costs.</p>",
             ]),
             ("How to apply", [
                 "<p>Illinois's QMB brochure directs applicants to their nearest "
