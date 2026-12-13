@@ -1252,6 +1252,10 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20000R.html'),
     "mhospice_booklet": ('Medicare.gov \u2014 Medicare Hospice Benefits (CMS Product No. 02154, March 2026)',
                          'https://www.medicare.gov/publications/02154-medicare-hospice-benefits.pdf'),
+    # Come-and-go guide, 13 Dec 2026 (ESCG worker ACQ-929): IDPH's resident
+    # rights rule, read on ftp.ilga.gov with the Act's Section 95.
+    "iac_295_6000_rights": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.6000 \u2014 Resident Rights (Assisted Living and Shared Housing Establishment Code)',
+                            'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html'),
 }
 
 
@@ -18375,6 +18379,190 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "assisted-living-come-and-go-illinois",
+        "bridge": ("Which freedoms the law protects is one question; how much "
+                   "day-to-day help your parent needs is a different one, and "
+                   "it decides whether assisted living fits at all."),
+        "reviewed": "2026-12-13",
+        "title": "Can Mom Still Come and Go From an Illinois Assisted Living?",
+        "h1": "Can my parent still come and go, keep a car and have visitors in an Illinois assisted living?",
+        "desc": ("What Illinois law protects for an assisted living resident, what "
+                 "each community sets in its own contract, and tour questions on "
+                 "cars, guests and signing out."),
+        "intent": "can you come and go as you please in assisted living",
+        "answer": ("Illinois&rsquo;s Assisted Living and Shared Housing Act lists "
+                   "rights a resident does not lose by moving in, among them "
+                   "&ldquo;the right to 24 hours access to the "
+                   "establishment&rdquo; and &ldquo;the right to privacy with "
+                   "regard to mail, phone calls, and visitors&rdquo;. The "
+                   "Illinois Department of Public Health&rsquo;s rules add "
+                   "&ldquo;The right to exercise free choice in selected "
+                   "activities, schedules, and daily routine&rdquo;. Neither "
+                   "list mentions cars, parking, signing out, overnight guests "
+                   "or alcohol. Those are set by each community in its contract, "
+                   "which the rules require to state the &ldquo;Terms of "
+                   "occupancy, including resident responsibilities and "
+                   "obligations&rdquo;, so ask for them in writing on the "
+                   "tour."),
+        "sources": srcs("ilcs_al_95_cur", "iac_295_6000_rights", "iac_al_2030",
+                        "iac_295_4060", "iac_295_200", "idoa_resident_rights_brochure",
+                        "idoa_ltc_rights_page"),
+        "body": [
+            ("What Illinois law protects for every assisted living resident", [
+                "<p>Licensed assisted living and shared housing establishments "
+                "in Illinois are governed by the Assisted Living and Shared "
+                "Housing Act and by the Illinois Department of Public Health "
+                "(IDPH) rules in Part 295 of the Illinois Administrative Code. "
+                "Section 95 of the Act says no resident may be deprived of rights "
+                "under the law or the Illinois and United States constitutions "
+                "solely because they live in an establishment, and then lists "
+                "rights a resident does not forfeit. The ones that answer "
+                "a parent&rsquo;s fear of losing her independence are:</p>"
+                '<ul class="res__list">'
+                "<li>&ldquo;the right to 24 hours access to the "
+                "establishment&rdquo;;</li>"
+                "<li>&ldquo;the right to privacy with regard to mail, phone "
+                "calls, and visitors&rdquo;;</li>"
+                "<li>&ldquo;the right to retain and use personal property and a "
+                "place to store personal items that is locked and "
+                "secure&rdquo;;</li>"
+                "<li>&ldquo;the right to refuse services and to be advised of "
+                "the consequences of that refusal&rdquo;;</li>"
+                "<li>&ldquo;the right to be free of chemical and physical "
+                "restraints&rdquo;.</li></ul>",
+                "<p>IDPH&rsquo;s rule on resident rights, Section 295.6000, "
+                "repeats that list and adds to it. It includes &ldquo;The right "
+                "to live in an environment that promotes and supports each "
+                "resident's dignity, individuality, independence, "
+                "self-determination, privacy, and choice and to be treated with "
+                "consideration and respect&rdquo;, &ldquo;The right to exercise "
+                "free choice in selected activities, schedules, and daily "
+                "routine&rdquo; and &ldquo;The right to 24 hour access to the "
+                "establishment and all common areas of the establishment&rdquo;. "
+                "It also gives the right &ldquo;to participate or refuse to "
+                "participate in religious, social, recreational, rehabilitative, "
+                "political or community activities&rdquo;.</p>",
+                "<p>The rule words some rights more narrowly than the Act. On "
+                "belongings, it gives the right to retain and use personal "
+                "property &ldquo;unless such use infringes on the health, "
+                "safety, or welfare of other individuals&rdquo;, and its right "
+                "to refuse services applies &ldquo;unless such services are "
+                "court ordered or the health, safety, or welfare of other "
+                "individuals is endangered by the refusal&rdquo;.</p>",
+                "<p>These rights belong to residents of licensed assisted living "
+                "and shared housing establishments. The definitions in Part 295 "
+                "say that an assisted living establishment does not mean "
+                "&ldquo;A supportive living facility as described in Section "
+                "5-5.01a of the Illinois Public Aid Code&rdquo;, so a "
+                "Supportive Living community follows its own program rules, "
+                "which this guide does not cover.</p>",
+            ]),
+            ("What the law does not settle: cars, signing out, guests and alcohol", [
+                "<p>Read closely, Section 95 of the Act and Section 295.6000 "
+                "do not mention driving, keeping a car, parking, signing out "
+                "when leaving, a curfew, overnight guests or alcohol. Both "
+                "protect &ldquo;24 hour access&rdquo; to the establishment, "
+                "which is about getting in at any hour; neither spells out how "
+                "a resident leaves or whether staff must be told. So on these "
+                "points the answer is in each community&rsquo;s own contract "
+                "and house rules, and it can differ from one community to the "
+                "next.</p>",
+                "<p>The rules make sure those terms are written down. Section "
+                "295.2030 says the establishment contract shall include "
+                "&ldquo;Terms of occupancy, including resident responsibilities "
+                "and obligations&rdquo; and &ldquo;The amount and purpose of "
+                "any fee, charge, and deposit, including any fee or charge for "
+                "any days a resident is absent from the establishment&rdquo;. "
+                "It must also include &ldquo;A statement listing the rights "
+                "specified in Section 95 of the Act and acknowledgment that, by "
+                "contracting with the assisted living or shared housing "
+                "establishment, the resident does not forfeit those "
+                "rights&rdquo;. And: &ldquo;Any modifications to the contract "
+                "shall be made in writing and signed by both parties.&rdquo; "
+                "Ask for the contract and any house rules before move-in, and "
+                "read them for the points above.</p>",
+                "<p>Whether a parent is still safe to drive is a separate "
+                "question from whether the community allows a car. <a "
+                "href=\"/guides/illinois-parent-unsafe-driving-family-report/\">"
+                "What a family can do in Illinois about a parent&rsquo;s "
+                "driving</a> covers that.</p>",
+            ]),
+            ("What changes in a memory care (dementia) program", [
+                "<p>An establishment that offers a special program for people "
+                "with Alzheimer&rsquo;s disease and related disorders must also "
+                "follow Section 295.4060, which says such programs "
+                "&ldquo;shall comply with all of the other provisions of the "
+                "Act&rdquo;, so the rights above still apply. The section adds "
+                "duties of its own. The establishment must &ldquo;Develop and "
+                "implement policies and procedures that ensure the continued "
+                "safety of all residents in the establishment including, but "
+                "not limited to, those who: A) May wander; and B) May need "
+                "supervision and assistance when evacuating the building in an "
+                "emergency&rdquo;. It must &ldquo;Ensure that a resident's "
+                "representative is designated for the resident&rdquo; and "
+                "disclose information to a potential or actual resident "
+                "&ldquo;as specified under the Alzheimer's Special Care "
+                "Disclosure Act&rdquo;.</p>",
+                "<p>Section 295.4060 does not say how a program&rsquo;s doors "
+                "must work or when a resident may go out. That is in the "
+                "program&rsquo;s own policies, so ask to see the written "
+                "policy for residents who may wander and the disclosure the "
+                "section requires. The <a "
+                "href=\"/guides/illinois-memory-care-assisted-living/\">guide "
+                "to what Illinois requires of memory care</a> sets out the "
+                "state&rsquo;s other requirements for these programs.</p>",
+            ]),
+            ("If a right is not respected", [
+                "<p>Section 95 gives &ldquo;the right to uncensored access to "
+                "the State Ombudsman or his or her designee&rdquo; and &ldquo;the "
+                "right to be free of retaliation for criticizing the "
+                "establishment or making complaints to appropriate "
+                "agencies&rdquo;. The Illinois Department on Aging&rsquo;s "
+                "brochure <em>Residents&rsquo; Rights for People in Long-Term "
+                "Care Facilities</em>, which its residents&rsquo; rights page "
+                "says is &ldquo;appropriate for nursing homes and assisted "
+                "living&rdquo;, gives the Senior HelpLine, "
+                "<strong>1-800-252-8966</strong>, and lists the Long-Term Care "
+                "Ombudsman number for the City of Evanston as "
+                "<strong>1-847-448-8696</strong>. Its back cover adds: "
+                "&ldquo;Long-Term Care Ombudsman services available under the "
+                "Older Americans Act are provided at no charge&rdquo;.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>Can residents come and go on their own at any hour? Is "
+                "there a sign-out sheet, and why?</li>"
+                "<li>Can a resident keep a car here? Is there parking, and what "
+                "does it cost? Do you ask for proof of a license or "
+                "insurance?</li>"
+                "<li>Is there a charge, or a change in the monthly rate, for "
+                "days our parent is away, for example staying with family over "
+                "a holiday or in hospital?</li>"
+                "<li>Are there visiting hours? Can family stay overnight in "
+                "our parent&rsquo;s apartment, and for how many nights?</li>"
+                "<li>What is the policy on alcohol in the apartment and in the "
+                "dining room?</li>"
+                "<li>Where are these rules written: in the contract, or in "
+                "house rules that can change? May we have a copy of both?</li>"
+                "<li>If our parent later needs memory care, what changes: doors, "
+                "outings, visits? May we see the written policy for residents "
+                "who may wander?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every community you visit, so "
+                "the answers can be compared side by side.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>The <a href=\"/guides/assisted-living-quote-checklist-illinois/\">"
+                "assisted living quote checklist</a> helps you compare what each "
+                "community charges, including any fee for days away. If you are "
+                "not yet sure which level of care your parent needs, the "
+                "<a href=\"/\">free six-question assessment</a> on this site "
+                "asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -19144,14 +19332,14 @@ RELATED = {
     # Pets guide, 12 Dec 2026 (ESCG worker ACQ-865): named from the move-in
     # timeline and belongings guides.
     "pets-assisted-living-illinois": [
-        "assisted-living-quote-checklist-illinois",
+        "assisted-living-come-and-go-illinois",
         "how-long-to-move-into-assisted-living-illinois",
         "parent-belongings-moving-assisted-living-evanston"],
     # Staffing guide, 12 Dec 2026 (ESCG worker ACQ-869): named from the
     # memory care payment guide and the quote checklist.
     "assisted-living-staffing-night-illinois": [
         "illinois-memory-care-assisted-living",
-        "illinois-supportive-living-program",
+        "assisted-living-come-and-go-illinois",
         "assisted-living-quote-checklist-illinois"],
     # Medication guide, 12 Dec 2026 (ESCG worker ACQ-874): named from the
     # Evanston licensed list and the couples guide.
@@ -19171,6 +19359,13 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-memory-care-assisted-living"],
+    # Come-and-go guide, 13 Dec 2026 (ESCG worker ACQ-929): named from the
+    # pets guide (replacing the quote checklist, which keeps four inbound)
+    # and the staffing guide (replacing Supportive Living, which keeps five).
+    "assisted-living-come-and-go-illinois": [
+        "illinois-parent-unsafe-driving-family-report",
+        "illinois-memory-care-assisted-living",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -19981,6 +20176,11 @@ CARDS = {
         "Can a parent on hospice stay in assisted living?",
         "What Illinois law says about hospice in assisted living and memory "
         "care, what Medicare hospice does not pay for, and what to ask."),
+    "assisted-living-come-and-go-illinois": (
+        "Checking a community",
+        "Can your parent still come and go from assisted living?",
+        "What Illinois law protects for a resident, what each community sets in "
+        "its contract, and what to ask about cars, guests and signing out."),
 }
 
 
