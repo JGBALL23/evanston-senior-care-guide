@@ -26157,10 +26157,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T15:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
-  "why": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session"
+  "utc": "2026-12-13T16:01Z",
+  "event": "Make controller: completion of cse_014eaiSb52UMJaQZ9XzVPA78",
+  "picked": "ACQ-983 done, ACQ-984 done, ACQ-985 done, ACQ-986 done, ACQ-988 done, ACQ-987 done, ACQ-989 done, ACQ-990 done (reopened, fixed), ACQ-991 done, ACQ-992 done, ACQ-993 done",
+  "why": "Worked: package #295 found merged and live; dementia-evenings guide reviewed, corrected twice, verified and put in publish batch #298; PJ30 opened with page 1 PR #297 verified; stopped: context-full; resume: next session"
  },
  "last_verified_action": "ACQ-993 done 2026-12-13T16:01Z: Publish batch PR #298 (claude/publish-batch-20261213-2, from main) ports dementia-evenings-getting-harder-illinois: packet publish-ready after corrections with…",
  "last_stop": {
@@ -27178,38 +27178,124 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSawBS65DqZZsAqBxon",
-   "utc": "2026-12-13T16:01Z",
-   "since_utc": "2026-12-13T15:36Z",
-   "stock_ready_start": 265,
-   "productive_min": 13,
-   "time_s": {
-    "planning": 80,
-    "tasks": 1392,
-    "projects": 33,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-13T16:01:05Z",
-   "deliverables": [
-    "verification:PR #295",
-    "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-    "verification:PR #283",
-    "correction:drafts 43b0f23",
-    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "correction:drafts f0e50bf",
-    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "project:PJ30 search",
-    "pr:PR #297",
-    "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-    "publish_pr:PR #298",
-    "lab:conversion built step:PJ30, pr:297, pr:298"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSawBS65DqZZsAqBxon",
+    "start_utc": "2026-12-13T15:36Z",
+    "end_utc": "2026-12-13T16:01Z",
+    "launch": "completion of cse_014eaiSb52UMJaQZ9XzVPA78",
+    "time_by_kind": {
+     "planning": 1,
+     "tasks": 23,
+     "projects": 1,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 82,
+     "chars": 76250,
+     "status_calls": 4,
+     "status_chars": 64968,
+     "refused": 0
+    },
+    "outcome": "Worked: package #295 found merged and live; dementia-evenings guide reviewed, corrected twice, verified and put in publish batch #298; PJ30 opened with page 1 PR #297 verified; stopped: context-full; resume: next session",
+    "done": 11,
+    "changed": 14,
+    "tasks": "ACQ-983 done, ACQ-984 done, ACQ-985 done, ACQ-986 done, ACQ-988 done, ACQ-987 done, ACQ-989 done, ACQ-990 done (reopened, fixed), ACQ-991 done, ACQ-992 done, ACQ-993 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-13T19:32Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.6,
+    "budget_used_hours_7d": 33.2,
+    "productive_min": 13,
+    "deliverables": [
+     "verification:PR #295",
+     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+     "verification:PR #283",
+     "correction:drafts 43b0f23",
+     "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+     "correction:drafts f0e50bf",
+     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+     "project:PJ30 search",
+     "pr:PR #297",
+     "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
+     "publish_pr:PR #298",
+     "lab:conversion built step:PJ30, pr:297, pr:298"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85,000-character procedure read, three rounds of independent-reader briefs and reports, two full suite runs and two site ports (estate recovery PR, publish batch). Done: sweeps draft-review (+1) and publish-ready (+0, then batch built after verification); after-merge of #295; #283 refresh (already done by another session). Not reached: planning (build, publish lanes due), sweeps asset-gaps and live-accuracy, conversion lens walk, backlog fallback avenues - all left due for the next session",
+    "resume_when": "now: planning, the asset-gaps and live-accuracy sweeps, the conversion lens and backlog discovery are due; 14 Dec 12:00Z package cut takes #297 and #298; 14 Dec PJ30 page 2",
+    "sweep_due_left": [
+     "asset-gaps",
+     "live-accuracy"
+    ],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 265,
+     "ready_end": 265,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ30",
+      "pr:297",
+      "pr:298"
+     ]
+    },
+    "next_work": [
+     "scouts: SC5",
+     "project discovery: lens local-seo",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, live-accuracy",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
     "start_utc": "2026-12-13T14:42Z",
@@ -33313,78 +33399,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdj5FosivRzYbYo2pV",
-    "start_utc": "2026-12-10T03:57Z",
-    "end_utc": "2026-12-10T03:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle start 59 min after the last close; I07 inbox: 0 new tour requests, no new replies (16 threads, all already hashed); stopped: no-worthwhile-work; resume: search-console sweep 04:57Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-12-10T04:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at start; ready none; recheck and event waits none; plan cooling to 05:32Z; sweeps none due (search-console 04:57Z); monitor not due (01:01Z); payload GSC read 2026-12-09T19:41Z already recorded; frontier 0 open, not due; projects and project discovery not due; backlog fallback resting to 12 Dec 01:46Z; package cut window opens 05:00Z. Idle-start check: I07 inbox run (1 tour-form notice = marked test already excluded; 15 inbox messages since 9 Dec all already hashed). Daily floor for Chicago 9 Dec met per earlier closes.",
-    "resume_when": "2026-12-10T04:57Z search-console sweep; 05:00Z daily package cut; or a tour request or reply",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T15:35Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-13T16:01Z",
+   "eligible_now": 6,
    "next_due": [
-    {
-     "utc": "2026-12-13T16:07Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-13T16:07Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-13T16:13Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-13T16:28Z",
-     "what": "SC5"
-    },
     {
      "utc": "2026-12-13T19:32Z",
      "what": "project discovery: lens seekers"
@@ -33392,6 +33412,22 @@
     {
      "utc": "2026-12-13T19:42Z",
      "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-13T19:49Z",
+     "what": "project discovery: lens open-field"
+    },
+    {
+     "utc": "2026-12-13T22:15Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-14T00:02Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-14T00:07Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
