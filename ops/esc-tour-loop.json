@@ -672,23 +672,22 @@
    "found_utc": "2026-12-13T10:03Z"
   },
   {
-   "id": "ACQ-994",
-   "task": "Accuracy audit of the live guide illinois-nursing-home-bed-hold-hospitalization under the review rules (scope rule included), packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "id": "ACQ-995",
+   "task": "Apply corrections C1-C8 and the three recommended additions from ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md to the live guide in ONE commit on the rolling accuracy review PR (claude/accuracy-<YYYYMMDD>, procedure step 7 Improve; library date rule; re-pin any test that pins old text), then ONE verify-live task by an independent reader",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "audit:illinois-nursing-home-bed-hold-hospitalization",
-   "evidence": "live-accuracy sweep 2026-12-13: quotecheck --all on main da965db, 41/41 quotations found; guide reviewed 2026-11-29, no live packet in ops/reviews/live/; carries Medicaid bed-hold eligibility rules and day counts a family acts on during a hospital stay",
-   "expected_tour_acquisition_value": "a wrong bed-hold rule on a live page would mislead a family at a nursing-home decision; a holding audit keeps the page safe to send families to",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 2,
+   "source": "followup",
+   "key": "correct-live:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "audit ACQ-994, 13 Dec 2026: 6 scope defects incl. a Medicaid-only 10-day bed-hold rule stated for every resident in the answer box (eligibility rule live on main)",
+   "expected_tour_acquisition_value": "a wrong eligibility rule on a live page misleads a family whose parent is in hospital from a nursing home; it is named first among the package's corrections",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 3,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md ending 'Verdict: holds' or listing each correction with its source sentence",
-   "score": 4.5,
+   "done_when": "one correction commit on the accuracy PR with build and all suites passing, packet line 'Corrections applied', and a verify-live task finished with 'Corrections verified' or reopened",
    "status": "ready",
-   "found_utc": "2026-12-13T16:06Z"
+   "found_utc": "2026-12-13T16:12Z"
   }
  ],
  "completed": [
@@ -26171,6 +26170,38 @@
    },
    "done_utc": "2026-12-13T16:01Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-994",
+   "task": "Accuracy audit of the live guide illinois-nursing-home-bed-hold-hospitalization under the review rules (scope rule included), packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-nursing-home-bed-hold-hospitalization",
+   "evidence": "live-accuracy sweep 2026-12-13: quotecheck --all on main da965db, 41/41 quotations found; guide reviewed 2026-11-29, no live packet in ops/reviews/live/; carries Medicaid bed-hold eligibility rules and day counts a family acts on during a hospital stay",
+   "expected_tour_acquisition_value": "a wrong bed-hold rule on a live page would mislead a family at a nursing-home decision; a holding audit keeps the page safe to send families to",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-13T16:06Z",
+   "result": "Audit of live guide illinois-nursing-home-bed-hold-hospitalization (main da965db) by an independent reader agent: 41/41 quotations word-perfect, 51 claims scope-checked, 6 scope defects, 8 corrections required. Main defects: the Illinois 10-day bed hold (210 ILCS 45/3-401.1(a-10), HFS notice) applies to Medicaid recipients or applicants only, but the answer box, a heading and two paragraphs present it for every resident; the 30-day discharge notice is applied to a refusal to readmit a parent still in hospital, where CMS 483.15 gives a separate rule; an HFS income sentence is misread; the 2012 notice is not the newest statement (89 Ill. Adm. Code 140.523); 'The service is free' is not on the cited page. Three recommended additions (IDPH hearing within 10 days, emergency return right, private payment to reserve the bed). Correction task ACQ-995 queued (rolling accuracy PR, then one reader check).",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   ],
+   "lesson": "A full-site quotation check can pass 100% while a live guide still states a Medicaid-only rule for everyone: scope needs the reader, not only the checker.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-12-13T16:12Z"
   }
  ],
  "blocked": [],
@@ -26181,7 +26212,7 @@
   "picked": "ACQ-983 done, ACQ-984 done, ACQ-985 done, ACQ-986 done, ACQ-988 done, ACQ-987 done, ACQ-989 done, ACQ-990 done (reopened, fixed), ACQ-991 done, ACQ-992 done, ACQ-993 done",
   "why": "Worked: package #295 found merged and live; dementia-evenings guide reviewed, corrected twice, verified and put in publish batch #298; PJ30 opened with page 1 PR #297 verified; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-993 done 2026-12-13T16:01Z: Publish batch PR #298 (claude/publish-batch-20261213-2, from main) ports dementia-evenings-getting-harder-illinois: packet publish-ready after corrections with…",
+ "last_verified_action": "ACQ-994 done 2026-12-13T16:12Z: Audit of live guide illinois-nursing-home-bed-hold-hospitalization (main da965db) by an independent reader agent: 41/41 quotations word-perfect, 51 claims scop…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27198,14 +27229,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewRB7XJMtr3SvQffQ",
-   "utc": "2026-12-13T16:10Z",
+   "utc": "2026-12-13T16:12Z",
    "since_utc": "2026-12-13T16:02Z",
    "stock_ready_start": 265,
    "productive_min": 4,
    "time_s": {
-    "planning": 484
+    "planning": 484,
+    "tasks": 165
    },
-   "mark_utc": "2026-12-13T16:10:04Z"
+   "mark_utc": "2026-12-13T16:12:49Z",
+   "deliverables": [
+    "audit:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-13T12:02Z"
