@@ -133,6 +133,8 @@ Wed 16 Dec, after the questions listed for that day: em-1216f11, em-1216f12 (JT 
 
 Holiday follow-up, fourth set (idea 16; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma, ops/proposals/holiday-followups-2026-12-13c.md): Thu 17 Dec, after the items listed for that day: hol-fu-nsymca (North Suburban YMCA Senior Resources page, a reply in the thread of em-1208y; skip if it has answered, declined or bounced by then).
 
+Thu 17 Dec, among the questions: em-1217s01 (Northbrook Woman's Club, which delivers meals to the homebound: one question, no link; ops/proposals/civic-clubs-questions-2026-12-13.md; added 13 Dec by cse_014eaiSduRMBNr9Xb8GWFbma).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
