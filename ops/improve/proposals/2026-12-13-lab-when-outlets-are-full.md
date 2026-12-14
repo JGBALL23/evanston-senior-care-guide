@@ -32,3 +32,10 @@ Run the new `status` against today's loop file copy: it must report `outlets_ful
 ## Undo
 
 Remove the `outlets_full` check; the lab returns to today's behaviour.
+
+## Evidence added 14 Dec 2026, 03:1xZ (worker cse_014eaiSebpUCtn34ao9cNbXx)
+
+- `efficiency` (13 Dec 02:57Z to 14 Dec 02:57Z): 61 sessions, 60 closed context-full, 1 handover; median 13 minutes; 47 under 30 minutes; 2.6 of 19.9 hours "nothing found"; status read 152 times at about 19,700 characters each (3.0 million characters).
+- Lab record 02:15Z to 02:56Z: lenses open-field, calendar, assets, competitors, each beyond cadence, each empty or with nothing new to build; `project_discovery.lab.empty_streak` 3 at this session's start, with 63 minutes of the window left.
+- This session's check: stock ready 266 against 250; PJ30 page-ladder lift for 14 Dec already built (page 2, 00:54Z; page 3 judged no change), page 4 dated 15 Dec by the one-a-day rule; idea bank 9 (closure watch) and 14 (borrow from other fields) already worked (ops/research/closure-watch-2026-12-13.md; sprints of 13 and 14 Dec). Every project step is dated 14 Dec 12:00Z or later.
+- So the trap described above still holds a day later: with every outlet full, a session started by Make can only re-look at searched ground or close. The `outlets_full` signal proposed above, with its reopen time, would have let the controller wait to 12:00Z instead of starting sessions that each spend a full status read to find the same state.
