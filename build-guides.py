@@ -22666,6 +22666,18 @@ ANSWER_NEXT = {
     # cse_014eaiSarrV48UZWQixsk73m): a new guide whose first in-article
     # next step sat 387 words down on its own branch.
     "parent-wants-to-leave-assisted-living-illinois": "g-leaveal",
+    # 14 Dec 2026 (ESCG worker, strategy lab, retrospective lens,
+    # cse_014eaiSd4DAPhr1cgXkNihWE): the seven guides with browser visits in
+    # Netlify's 24-hour log of 14 Dec (3 to 7 each) that had no line here and
+    # whose first in-article next step sat 285 to 543 words down on main
+    # c2e299d. Guides at about 270 words or less were left as they are.
+    "home-modifications-stair-lift-ramp-illinois": "g-homemod",
+    "parent-belongings-moving-assisted-living-evanston": "g-belongings",
+    "va-aid-and-attendance-benefit": "g-aidattend",
+    "how-long-to-move-into-assisted-living-illinois": "g-movetime",
+    "illinois-who-to-call": "g-ilwhotocall",
+    "parent-nursing-home-assisted-living-closing-illinois": "g-closing",
+    "nursing-homes-evanston": "g-nhevanston",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
