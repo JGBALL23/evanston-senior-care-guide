@@ -181,6 +181,8 @@ Fri 18 Dec, after the items listed for that day: em-1218hc1 (North Shore Compass
 
 Mon 21 Dec: em-1221l01 (Senior Resource Foundation, Evanston, a medical-equipment lending closet: one question about what families ask when they borrow a walker after a fall or a hospital stay, no link; the address is the mailbox behind the "Email Us!" button on its lending-closet page (Cloudflare-protected: open it in the browser), NOT the .org address on its contact page, which has no MX; added 13 Dec by cse_014eaiSb5BeVghLH13uHsdVh, ops/proposals/loan-closet-question-2026-12-13.md).
 
+Mon 21 Dec, holiday follow-ups, fifth set (idea 16, PJ15; in-thread replies, link to the holiday-visit page; send only while its printable answers 200; skip any organisation that has answered, declined or bounced by then; not after 23 Dec): hol-fu-ptc-ss, hol-fu-goodmem, hol-fu-tpoint, hol-fu-apda-il, hol-fu-ncjw-cns, hol-fu-lesturner, hol-fu-vapld-sc, hol-fu-eapl-out, hol-fu-seea, hol-fu-warren-sc, hol-fu-gencenter, hol-fu-levyfdn, hol-fu-libtwp, hol-fu-fremont, hol-fu-ela50, hol-fu-bgpd-ss (Patty Turner Center social services, Good Memories choir, Turning Point Skokie, APDA Illinois, NCJW North Shore, Les Turner ALS, Vernon Area and Ela Area libraries, Southeast Evanston Association, Warren Township Senior Center, GENCenter, Levy Senior Center Foundation, Libertyville, Fremont and Ela townships, Buffalo Grove police social services; each a reply in the thread of its first email of 11 or 14 Dec; added 14 Dec by cse_014eaiSamfw2JTZ9JR7KKiZz, ops/proposals/holiday-followups-2026-12-14.md).
+
 ## 3. FORMS
 
 - Thu 17 Dec: fm-1217s (Stotis & Baird, elder law; plain form, no telephone field, no CAPTCHA; ops/proposals/reopened-routes-2026-12-12.md).
