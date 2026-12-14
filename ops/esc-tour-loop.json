@@ -28564,13 +28564,14 @@
    "stock_ready_start": 266,
    "productive_min": 1,
    "deliverables": [
-    "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
+    "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md",
+    "lab:channels built task:ACQ-1048"
    ],
    "time_s": {
-    "lab": 119,
+    "lab": 127,
     "tasks": 792
    },
-   "mark_utc": "2026-12-14T15:30:11Z"
+   "mark_utc": "2026-12-14T15:30:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57332,10 +57333,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-14T03:43Z",
-     "run": "cse_014eaiSf6KU2dmvvJ1jEtvMY",
+     "last_utc": "2026-12-14T15:30Z",
+     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
      "project": null,
-     "result": "Empty sprint, lens channels, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Candidates weighed: idea bank 9 (a home that closes), a distinct look for the channels not yet tried (discharge planners, care managers, libraries, pharmacies, estate agents, alumni offices, Nextdoor, Reddit), and the closing guide as a page to hand to ombudsman offices. Findings: idea 9 is already built. Its closure watch was made on 13 Dec, with closure_watch.py and its --flags check added earlier on 14 Dec. The live guide /guides/parent-nursing-home-assisted-living-closing-illinois/ (read 14 Dec) already …",
+     "result": "Sprint, lens channels, 14 Dec 2026, said plainly. Question asked in the form proposed in ops/improve/proposals/2026-12-14-lab-channels-question.md: which resource page families near Evanston read does not yet name the guide, and what would its keeper need? Outside look today (sub-agent, pages opened): Glenview Public Library community-resources (links alz.org, AARP, AgeOptions; stamped 9 Dec), Village of Glenview Senior Services, North Shore Senior Center caregiver support, Skokie Public Library community-resources, Morton Grove Family and Senior Services, Northbrook Senior Services; none nam…",
      "marker": null
     },
     "partners": {
@@ -57417,6 +57418,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:30Z",
+     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1048"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens channels, 14 Dec 2026, said plainly. Question asked in the form proposed in ops/improve/proposals/2026-12-14-lab-channels-question.md: which resource page families near Evanston read does not yet name the guide, and what would its keeper need? Outside look today (sub-agent, pages opened): Glenview Public Library community-resources (links alz.org, AARP, AgeOptions; stamped 9 Dec), Village of Glenview Senior Services, North Shore Senior Center caregiver support, Skokie Public Library community-resources, Morton Grove Family and Senior Services, Northbrook Senior Services; none names the guide. pool-check: all six already worked (skokielibrary.info shipped em-1210p03, nssc.org shipped em-1207vb, glenview.il.us ready em-1214n01, mortongroveil.org and northbrook.il.us on record, glenviewpl.org skipped em-1210p05). Glenview library re-read today: still no published general address (only the reCAPTCHA form), so the route that stopped it on 8 Dec is unchanged. Unread (403/404): Glencoe older adult services, New Trier Township directory, epl.org older-adult pages. Evanston Public Library re-checked today: services-for-older-adults and community-organizations-directory return 404, site search and sitemap show no older-adult resource page, so no page there to be listed on. New Trier Township (ready em-1217t01), Glencoe (screened 13 Dec, walled) and epl.org (on record) are already worked. Second look today (sub-agent): Rogers Park, Edgewater, Uptown resource pages: 40th and 49th ward (hold em-1208p32/p30), Edgewater Village (shipped) already worked; three NEW keepers: Howard Brown Health aging services (links eldercare.gov, Alzheimer's Association, AARP, AgeOptions; web form only), Jane Addams Senior Caucus (email shown), Northside Community Resources (email shown); none names the guide. Built: task ACQ-1048 (verdict per keeper from its own page, one PJ14-shaped question each for ACT). Number: placements_live (2)."
+    },
     {
      "utc": "2026-12-14T15:16Z",
      "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
@@ -58175,20 +58189,6 @@
      "beyond_cadence": true,
      "minutes": 7,
      "result": "Lens conversion, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Walked today, outside this repository, the live site on an iPhone 13 profile and a 1366px laptop (own beacons blocked): the home page, the estate-recovery guide (the one genuine search landing of 12-13 Dec), the Medicaid long-term-care guide, then the four guides nearest Google's first page in the Make read of 9 Dec that have no named next step under the short answer. Found: supportive living (position 9.5) first next step at 5.0 screens, care-facility complaint (11.4) at 2.3, FIDE-SNP (19.5, 200 impressions) at 3.2, look-back (20.8) at 3.3; the eight ACQ-445 guides carry it at about 1.5. BUILT: PR #301, the same ANSWER_NEXT line with tags g-slp, g-complaint, g-fidesnp, g-lookback (no new fact, no form, consent or Westminster Place change); all suites pass, tests changed none. Number moved: assessment starts (today 0 from these pages), read via per_tag about 28 Dec; stop rule at the 4 Jan read. Not built: a tour ask on the Medicaid guides (how Westminster Place is presented, not mine to propose)."
-    },
-    {
-     "utc": "2026-12-13T18:26Z",
-     "run": "cse_014eaiSdMB7sXcQYVYDk3aeN",
-     "lens": "partners",
-     "added": 1,
-     "project": "PJ31",
-     "built": [
-      "project:PJ31",
-      "packet:ops/proposals/answered-next-step-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens partners, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Built idea bank 10, which no project held: of 29 replies from a person, every thank-you back said \"nothing asked\"; offices (PJ14) and the two 10 Dec agencies (PJ22) already have a second question, four warm answerers near families at a decision had none. Read today: Gmail (no new message in the four threads), brain.northwestern.edu support-groups page, progresscil.org services page, wilpark.org Mallinckrodt pages, cornerstonecaregiving.com Northbrook page, and our four landing pages (200; who-to-call carries 708-209-1500; living-alone page carries the Mallinckrodt line). Built: four one-question replies in their own threads (em-1216a01..a04; disclosure_check 4 PASS; similarity_guard none held), packet ops/proposals/answered-next-step-2026-12-13.md, growth.json ready items, NEXT.md Wed 16 Dec. Candidates weighed: the four above (taken); Chicago DFSS Senior Services (Chicago, far from the decision for Evanston families: not taken); Clerk's probate division and two waste agencies (no family audience: not taken); PACE operator (not open in Illinois: watch until launch). Number: tour-path steps and visitors on em-1216a tags, 0 today; read 26 Dec; stop rule in the project."
     }
    ],
    "lenses": [
@@ -58313,7 +58313,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:16Z",
+    "last_utc": "2026-12-14T15:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
