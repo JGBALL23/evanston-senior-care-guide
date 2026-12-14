@@ -282,7 +282,7 @@ SRC = {
     "pa_104_0674": ('Public Act 104-0674 \u2014 amends the Abused and Neglected Long '
                     'Term Care Facility Residents Reporting Act and the Adult '
                     'Protective Services Act',
-                    'https://ftp.ilga.gov/Public%20Acts/104/104-0674.htm'),
+                    'https://ilga.gov/Legislation/PublicActs/View/104-0674'),
     "hb4700_status": ('Illinois General Assembly \u2014 Bill Status of HB 4700 '
                       '(104th General Assembly)',
                       'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html'),
@@ -3085,17 +3085,21 @@ GUIDES = [
                 '<a href="/guides/illinois-supportive-living-program/">The Supportive '
                 "Living Program guide</a> explains how these facilities differ from "
                 "licensed assisted living.</p>",
-                "<p><strong>From 1 January 2027</strong>, a second number also applies. "
+                "<p><strong>From 1 January 2027</strong>, a second number also applies "
+                "(the Act and the bill&rsquo;s status page were read on 14 December "
+                "2026). "
                 "Public Act 104-0674 takes supportive living facilities off the list "
                 "of places that the Adult Protective Services Act says are not a "
                 "domestic living situation, the setting its definition of an "
                 "eligible adult depends on; the General Assembly&rsquo;s bill status "
                 "page for the bill, HB 4700, gives its effective date as January 1, "
-                "2027. From that date, suspected abuse, neglect or financial "
-                "exploitation of a person aged 60 or older, or of an adult aged 18 "
-                "through 59 with disabilities, who lives in a supportive living "
-                "facility can also be reported to the Adult Protective Services "
-                "hotline, <strong>1-866-800-1409</strong>. The same Act adds "
+                "2027. From that date, suspected abuse, abandonment, neglect, "
+                "self-neglect or financial exploitation of a person aged 60 or older, "
+                "or of an adult aged 18 through 59 whose disability impairs their "
+                "ability to seek or obtain protection, who lives in a supportive "
+                "living facility can also be reported to the Adult Protective "
+                "Services hotline, <strong>1-866-800-1409</strong>. From the same "
+                "date, the same Act adds "
                 "facilities licensed under the Assisted Living and Shared Housing "
                 "Act to the facilities covered by the law that requires facility "
                 "staff, and the other people it lists, to report suspected abuse or "
@@ -3107,9 +3111,15 @@ GUIDES = [
                 "reading &ldquo;Report Abuse: 1-866-800-1409.&rdquo; The Department on "
                 "Aging's Adult Protective Services page identifies that number as "
                 "&ldquo;the statewide, 24-hour Adult Protective Services Hotline,&rdquo; "
-                "and Adult Protective Services covers adults living in the community, "
-                "not residents of a care facility (from 1 January 2027, residents of a "
-                "supportive living facility as well, as the section above explains). "
+                "and Adult Protective Services covers adults living in the community. "
+                "For a resident of a care facility, the Adult Protective Services Act "
+                "covers only abuse or neglect that happens outside the facility and "
+                "not under its supervision by a family member, caregiver or another "
+                "person with a continuing relationship to the resident, and financial "
+                "exploitation by such a person who is not an employee of the facility "
+                "(from 1 January 2027, residents of a supportive living facility are "
+                "covered as adults living in the community are, as the section above "
+                "explains). "
                 "For a parent who lives at home, see "
                 '<a href="/guides/illinois-elder-abuse-reporting/">What to do about '
                 "suspected elder abuse or neglect at home in Illinois</a>. For a concern "
