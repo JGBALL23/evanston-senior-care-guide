@@ -29146,13 +29146,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYQVP1qBpmxiGJoYR",
-   "utc": "2026-12-14T23:40Z",
+   "utc": "2026-12-14T23:42Z",
    "since_utc": "2026-12-14T23:29Z",
    "stock_ready_start": 242,
    "time_s": {
-    "stock: nothing found": 693
+    "stock: nothing found": 794
    },
-   "mark_utc": "2026-12-14T23:40:33Z"
+   "mark_utc": "2026-12-14T23:42:14Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -59494,14 +59494,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-11T23:55Z",
-     "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
-     "class": "caregiver group",
-     "added": 2,
-     "ready": 74,
-     "note": "2 first contacts (one question each to a caregiver group or memory cafe host, no link) for Thu 17 Dec; 9 hosts read, 2 qualify"
-    },
-    {
      "utc": "2026-12-12T00:01Z",
      "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
      "class": "senior move / estate agent",
@@ -60150,6 +60142,15 @@
      "empty": true,
      "ready": 242,
      "note": "14 Dec about 23:55Z, one sub-agent pass plus direct reads. NURO and North Park University would not load (proxy 502). IRTA (irtaonline.org) is statewide, shows no north Cook unit and prints no address. The D219 Niles Township retirees' site shows only luncheons and profiles, no resources for older …"
+    },
+    {
+     "utc": "2026-12-14T23:42Z",
+     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
+     "class": "financial and tax",
+     "added": 0,
+     "empty": true,
+     "ready": 242,
+     "note": "14 Dec, about 00:00Z. One sub-agent pass found small independent planners and tax firms. One Evanston office fits: a retirement planner whose only printed contact is a named person's mailbox, too few for a batch. Three are out of area (Park Ridge, Palos Heights, Wheeling). One shows no work with ol…"
     }
    ],
    "rest_max_hours": 3,
@@ -60165,9 +60166,9 @@
     "2027-01-01"
    ],
    "target_was": "150 items in all until 2026-12-12T04:39Z; since then every one of the next five sending days is filled to 50 (helper v4.9.2)",
-   "rest_until_utc": "2026-12-14T23:36Z",
-   "rest_set_utc": "2026-12-14T20:36Z",
-   "rest_reason": "14 Dec: veterans organisation, civic and service club, physician/audiology/therapy practice gave nothing near Evanston (no role address, screened before, or one organisation already queued); 16 holiday follow-ups added for 21 Dec first",
+   "rest_until_utc": "2026-12-15T02:42Z",
+   "rest_set_utc": "2026-12-14T23:42Z",
+   "rest_reason": "14 Dec night: three classes in a row gave nothing. Resource-page keepers: 7 of 11 new sites were unreadable (DNS or 503) and the rest had no route or no fit. Alumni and retiree groups: NURO and North Park would not load, IRTA is statewide, and the D219 retirees site has no resources for older members. Financial and tax: one fit in area, with a named mailbox only.",
    "class_recheck_days": 14,
    "screened": {
     "5c614ad549b895ad": {
@@ -60931,7 +60932,7 @@
      "utc": "2026-12-14"
     },
     "bc34cc8547709ec4": {
-     "v": "no fit",
+     "v": "out of area",
      "c": "financial and tax",
      "utc": "2026-12-14"
     },
@@ -61154,6 +61155,31 @@
      "v": "no route",
      "c": "alumni/retiree",
      "utc": "2026-12-14"
+    },
+    "a72d597565e6b59e": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-14"
+    },
+    "5098cbb6081c4d76": {
+     "v": "out of area",
+     "c": "financial and tax",
+     "utc": "2026-12-14"
+    },
+    "3d2d3d1793416922": {
+     "v": "no fit",
+     "c": "financial and tax",
+     "utc": "2026-12-14"
+    },
+    "52229f73622a976f": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-14"
+    },
+    "14440e1a3e8b804f": {
+     "v": "walled",
+     "c": "financial and tax",
+     "utc": "2026-12-14"
     }
    },
    "classes": {
@@ -61264,6 +61290,12 @@
      "used_up_utc": "2026-12-14T23:40Z",
      "tries": 1,
      "note": "14 Dec about 23:55Z, one sub-agent pass plus direct reads. NURO and North Park University would not load (proxy 502). IRTA (irtaonline.org) is statewide, shows no north Cook unit and prints no address. The D219 Niles Township retirees' sit…"
+    },
+    "financial-and-tax": {
+     "class": "financial and tax",
+     "used_up_utc": "2026-12-14T23:42Z",
+     "tries": 1,
+     "note": "14 Dec, about 00:00Z. One sub-agent pass found small independent planners and tax firms. One Evanston office fits: a retirement planner whose only printed contact is a named person's mailbox, too few for a batch. Three are out of area (Par…"
     }
    }
   },
