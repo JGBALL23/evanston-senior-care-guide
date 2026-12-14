@@ -28992,9 +28992,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdhidkc8pTAtRsYr6i",
-   "utc": "2026-12-14T19:09Z",
+   "utc": "2026-12-14T19:12Z",
    "since_utc": "2026-12-14T19:09Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "productive_min": 3,
+   "deliverables": [
+    "lab:open-field built packet:ops/proposals/P-WINTER-2026-12-14.md"
+   ],
+   "time_s": {
+    "lab": 227
+   },
+   "mark_utc": "2026-12-14T19:12:47Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58216,10 +58224,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-14T17:23Z",
-     "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
+     "last_utc": "2026-12-14T19:12Z",
+     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
      "project": null,
-     "result": "14 Dec 2026, open-field lens, empty sprint (nothing built). Looked outside today: how private schools fill open houses without advertising (web search: ISM on parent ambassadors, Finalsite on parent referrals, Gradelink on shared open-house invitations and reminders). Candidates: (1) current-family ambassadors -> needs Westminster Place to speak for it (outside limits); (2) a \"share this with your brother or sister\" step on the tour checklist -> already PJ21 (family meeting); (3) reminder before the visit -> PJ10 remind-me .ics exists; (4) one group visit day instead of single tour requests -…",
+     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read; two empty open-field sprints earlier today, so the lens was left for a gap found in no file). Looked: no live guide on main mentions snow, ice, cold or heat (grep of _dist on main), and there is no winter-safety post beyond P-LIHEAP-1. I read the following outside today with a sub-agent and then re-read them by curl: the City of Evanston Snow Shoveling Program page (current) and its 27 Oct 2025 notice; the ICC winter-rule release of 9 Dec 2025 (83 Ill. Adm. Code 280.135); CDC winter-weather prevention. The warming-centre…",
      "marker": null
     },
     "assumptions": {
@@ -58238,6 +58246,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:12Z",
+     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/P-WINTER-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read; two empty open-field sprints earlier today, so the lens was left for a gap found in no file). Looked: no live guide on main mentions snow, ice, cold or heat (grep of _dist on main), and there is no winter-safety post beyond P-LIHEAP-1. I read the following outside today with a sub-agent and then re-read them by curl: the City of Evanston Snow Shoveling Program page (current) and its 27 Oct 2025 notice; the ICC winter-rule release of 9 Dec 2025 (83 Ill. Adm. Code 280.135); CDC winter-weather prevention. The warming-centre list (Jan 2026) and the ComEd medical certificate form were not used: there is no 2026-27 notice, and the certificate is about non-payment only. Candidates: (1) a winter-safety guide for a parent alone: today's 3 new guides are used (#308, #317, #318) and DEMAND.md Open holds 3, so it was not queued; first read the post's number. (2) a winter section in the holiday-visit guide: PR #320 is pending on that page, so it was not stacked. (3) a post text: BUILT. P-WINTER is ready for the operator: three winter things for a parent who lives alone near Evanston (snow help via 311, the winter disconnection rule, the falls guide as landing), for Evanston groups only, 18 Dec to 31 Jan. It has the tag fb-<group>-<MMDD>-winter, a +48 h read and a stop rule, and passed disclosure_check. Files: ops/proposals/P-WINTER-2026-12-14.md, ops/growth.json, ops/operator/NEXT.md."
+    },
     {
      "utc": "2026-12-14T19:08Z",
      "run": "cse_014eaiScETXHwXFTJLfAHGLN",
@@ -58993,19 +59014,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Empty sprint (lens retrospective, beyond cadence: the lens evidence was not re-read; the 13 Dec evening retrospective already ranked and parked). Left the lens for idea bank 14 (borrow from other fields), never explored. Looked outside today, 14 Dec 2026: webpt.com partnership ideas for clinics (partnering with nonprofits and public agencies); cubecreative.design private-school open-house conversion (offer the next visit immediately to attendees); smartbugmedia.com senior-living lead nurture (five-part email workflow per content piece); netpartners.marketing senior-living holiday tours (10 Dec 2026: families start searching in late December or early January; cites a Harris Poll for A Place for Mom, an old release); waypointconverts.com Q4 senior-living playbook (December family discussions, January post-holiday urgency, downloadable family discussion guides, parent-safety checklists); easyweddings.com.au January boom (fast response). Re-read the two seasonal pages myself with curl (FOUND). Every usable transfer already runs here: third-party handouts (PJ08, PJ14, PJ23), one named next step on the landing (answer-next branches ACQ-1008/1012/1014, PR #278), holiday timing and a visit checklist (PJ15, holiday printable), a family-discussion piece (PJ21). The two that are not here are outside limits: an email nurture series needs the site to collect addresses (what the site collects is not changeable), and fast response needs a person or phone (owner's). Nothing built: outlets are full tonight (six fix PRs queued for 14 Dec 12:00Z, guide cap, stock 266 of 250). Better question for this lens when beyond cadence: what did the last 7 days' tagged visitors do after landing, page by page. Also read cloud.json per_tag and the last 7 scoreboard rows (14 Dec): 15 genuine visitors 7-13 Dec; the only tour-path steps (3 assessment starts, 3 tour-form views) on 8 Dec, a referral-led day; 22 tags, 3 with one genuine visitor each, none with a tour-path step except ls-1205a (one tour-questions view). Confirms the 13 Dec retrospective; no new decision. Then built from what the lab already knows (the next asset of a live strategy): PJ30 page 2, illinois-medicaid-long-term-care search title, description and first answer sentence in the results page's words, branch claude/near-page-one-medicaid-ltc da6358a, all suites passing, independent reader Corrections verified (ACQ-1015); PR opening queued as ACQ-1016 for 14 Dec 12:00Z (six-a-day cap of 13 Dec). Number it should move: search visitors on a decision-stage page and their tour-path steps; today 0 tour requests, 1 genuine visitor on 13 Dec."
-    },
-    {
-     "utc": "2026-12-14T00:42Z",
-     "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1014"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read): left the lens for the next asset of a live strategy (the answer-next line), said plainly. Looked today: Netlify observability, ai-agent requests 13 Dec 00:23Z to 14 Dec 00:35Z (medicare-guide-model 21, parent-living-alone 9, respite 9, nursing-home rights 8; illinois-memory-care-assisted-living 5); main's built guides, word position of the first tour-path link on every guide on none of the five answer-next branches (#301, #303, most-sent, deadline, holiday, near-page-one). Candidates weighed: (1) a landing beacon on guide pages: not a fault, guide pages fire none by the privacy notice (metrics.guide_landing_read, 1 Dec); (2) a winter calendar of free family talks: SC4 scout covers it, dropped 29 Nov, not repeated; (3) library research guides (LibGuides): F190/L10 dropped 3 Dec, not repeated; (4) PJ17's step-2 section: held to 5 Jan by the 28-day rule; (5) BUILT: decision-stage assisted-living and memory-care guides held by no project, first step 333 to 606 words down. Branch claude/answer-next-decision-pages 17297ab: six guides join ANSWER_NEXT (g-couple, g-comego, g-quote, g-mustprovide, g-runsout, g-memcare); first step now at words 138-203; every suite and simple_first_check pass; merges clean with all four sibling branches. PR opened by ACQ-1014 after 14 Dec 12:00Z (13 Dec Chicago-date cap of six fix PRs used). Excluded: PJ30 pages, PJ28's no-family-nearby page, the licensed Evanston list, rate-increase (PJ17). Number: assessment starts by those six tags, read 30 days after it is live; stop rule: remove a tag line that shows 0 starts by 31 Jan 2027 if its page had 20 or more genuine landings. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59130,7 +59138,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:08Z",
+    "last_utc": "2026-12-14T19:12Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
