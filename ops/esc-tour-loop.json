@@ -713,7 +713,8 @@
    "score": 12.0,
    "status": "waiting_on_owner",
    "found_utc": "2026-12-13T22:53Z",
-   "waiting_for": "One lettered decision in the next package cut (14 Dec): tag tour-form views by source; needs two test.js tracking assertions re-pinned."
+   "waiting_for": "One lettered decision in the next package cut (14 Dec): tag tour-form views by source; needs two test.js tracking assertions re-pinned.",
+   "note_1214": "In the 14 Dec package list as decision C (#316 cut, cse_014eaiSarrV48UZWQixsk73m)."
   },
   {
    "id": "ACQ-1013",
@@ -859,21 +860,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T02:15Z",
    "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live"
-  },
-  {
-   "id": "ACQ-1027",
-   "task": "Cut the daily package",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "followup",
-   "key": "package:20261214",
-   "priority": 1,
-   "evidence": "daily package rule",
-   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
-   "status": "ready",
-   "found_utc": "2026-12-14T12:19Z"
   },
   {
    "id": "ACQ-1028",
@@ -27045,6 +27031,28 @@
    },
    "done_utc": "2026-12-14T12:41Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1027",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261214",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-14T12:19Z",
+   "result": "Package 14 Dec cut: PR #316 from main d6aa5a0 merges #298 batch, #299 accuracy (head f5fe221 verified), #296, #297, #300, #301, #303-#315. #302 OUT (sentence collision with #300; refresh task ACQ-1028). Three SOURCES-LIST UNION resolutions (#299, #310, #308: added entries only; parses; no duplicate keys; both new guide pages byte-identical to their branches). Every suite passed (23 of 23, none skipped), simple_first_check 381/381, check-citations 2 pre-existing dead (truleeevanston.com 403). controller/package and owner_review_needed rewritten: B and the RULE CHALLENGE line dropped per the supervising record of 13 Dec ('nobody asks again'); new decision C = ACQ-1009.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #316"
+   },
+   "done_utc": "2026-12-14T12:54Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -27055,7 +27063,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1016 done 2026-12-14T12:41Z: Review PR #315 opened from claude/near-page-one-medicaid-ltc (da6358a, contains current main): title, meta description and first answer sentence in the results…",
+ "last_verified_action": "ACQ-1027 done 2026-12-14T12:54Z: Package 14 Dec cut: PR #316 from main d6aa5a0 merges #298 batch, #299 accuracy (head f5fe221 verified), #296, #297, #300, #301, #303-#315. #302 OUT (sentence c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27090,11 +27098,11 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 14 Dec (one merge, 10 minutes): merge #316. It holds two new guides (dementia evenings; assisted living move-in specials, for year-end offers), six live-guide corrections (bed-hold Medicaid scope, estate recovery and Medicaid long-term care search titles, the 1 January 2027 home-services referral rule, the respite short stay, the North Shore caregiver centers), a named next step under the short answer on 25 guides, and five smaller page fixes; look at #313 (one line on the tour-request confirmation pointing to the free checklist) and #307 (payment tool beacons carry the arrival tag) before merging. After the merge nothing else is needed: the publish task deploys it and notifies you. #302 waits for a refresh (it collides with #300).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
-  "B. May the cost guide cite www.carescout.com/cost-of-care (the survey's own regional tool) for the Chicago-area figure only? Yes = one review PR adds CareScout's 2025 Chicago-Naperville-Elgin assisted living median ($7,350 a month, read 12 Dec) to 'What the median actually measures' and corrects the sentence saying no regional median is published; the host is added to the citation gate for that page. 1 minute. Tried: both CareScout PDFs on the allowed host assets.carescout.com (state tables only); stopped by: a new citation host is your yes (ops/proposals/chicago-metro-cost-figure-2026-12-12.md).",
+  "C. Tag the two tour-form views by source: two beacon calls in app.js get the same ?s=<channel> the other tour-path beacons already carry, and two test.js tracking lines are re-pinned to the tagged calls (built and passing on 13 Dec). Yes = one review PR, and from then on tour-form views can be read by the post or email that brought the family (the goal's number 2). 1 minute. Tried: every other tour-path step is already tagged; stopped by: a tracking assertion on the tour form is yours (ACQ-1009).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
-  "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word.",
-  "RULE CHALLENGE (worker, 12 Dec): citation hosts (ROUTINE.md on drafts; PRIMARY_HOSTS in main check-guides.js) exclude dhs.state.il.us, the IDHS Policy Manual that sets the current Medicaid long-term-care asset figures. Blocks: the prepaid funeral guide (PR #279) can only give HFS 2012 rule text ($5874 cap) and must send families to ask for the 2026 cap ($8,434 from 1 Jan 2026 per IDHS PM 07-02-08-c and MR #26.04, read by the reader 12 Dec); the IDHS funeral and burial benefit cannot be cited at all. Yes = a review PR adding dhs.state.il.us to main PRIMARY_HOSTS (with its NAMED entry) and the same host to the drafts gate, then a correction PR stating the 2026 figures. Tried: hfs.illinois.gov pages, HFS 3195, ilga.gov (no connection here), dhs.illinois.gov (redirects to dhs.state.il.us); stopped by: a new host is the owner's yes."
+  "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -28093,14 +28101,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:44Z",
+   "utc": "2026-12-14T12:54Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1828,
+    "tasks": 2412,
     "projects": 172
    },
-   "mark_utc": "2026-12-14T12:44:20Z",
+   "mark_utc": "2026-12-14T12:54:04Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28112,7 +28120,8 @@
     "pr:PR #313",
     "pr:PR #314",
     "pr:PR #315",
-    "project:PJ30 search"
+    "project:PJ30 search",
+    "publish_pr:PR #316"
    ]
   },
   "monitor": {
@@ -35416,31 +35425,39 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 295,
-   "branch": "claude/package-20261213",
-   "head": "a69fb334",
-   "cut_utc": "2026-12-13T12:15Z",
+   "pr": 316,
+   "branch": "claude/package-20261214",
+   "head": "3e8ab476",
+   "cut_utc": "2026-12-14T12:52Z",
    "contains": [
-    279,
-    278,
-    280,
-    281,
-    282,
-    284,
-    285,
-    286,
-    287,
-    288,
-    289,
-    290,
-    291,
-    292,
-    293,
-    294
+    298,
+    299,
+    296,
+    297,
+    300,
+    301,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315
    ],
    "batch": 298,
    "accuracy": 299,
-   "out": [],
+   "out": [
+    {
+     "n": 302,
+     "why": "its new paragraph and #300 change the same sentence of /guides/nursing-homes-evanston/; refresh task ACQ-1028 (refresh-pr:302)"
+    }
+   ],
    "excluded": [],
    "superseded": [
     90,
@@ -35452,10 +35469,9 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
    "previous": {
-    "pr": 274,
-    "merged_utc": "2026-12-12T09:54Z"
-   },
-   "merged_utc": "2026-12-13T15:21Z"
+    "pr": 295,
+    "merged_utc": "2026-12-13T15:21Z"
+   }
   },
   "next_discovery": "Window opens 12:00Z: ready tasks ACQ-972, 1000, 1008, 1011, 1012 and the daily package cut (12:00-15:00Z). Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
@@ -35642,7 +35658,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     298
+     316
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-14T04:09Z",
