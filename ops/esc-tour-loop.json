@@ -28257,16 +28257,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:33Z",
+   "utc": "2026-12-14T13:42Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
     "tasks": 3329,
     "projects": 526,
-    "planning": 985,
+    "planning": 1524,
     "lab": 99
    },
-   "mark_utc": "2026-12-14T13:33:19Z",
+   "mark_utc": "2026-12-14T13:42:18Z",
    "productive_min": 22,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -35596,8 +35596,8 @@
   "package": {
    "pr": 316,
    "branch": "claude/package-20261214",
-   "head": "8f20d881",
-   "cut_utc": "2026-12-14T13:24Z",
+   "head": "393a7d5e",
+   "cut_utc": "2026-12-14T13:45Z",
    "contains": [
     298,
     299,
@@ -36481,9 +36481,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-11T05:23Z",
-    "next_check_utc": "2026-12-14T05:23Z",
-    "last_result": "11 Dec 2026, research web-search index (not Google): three searches matched to pages changed or added in package #263 and the VA stipend cluster from the 9 Dec Search Console read. Guide appears for none (new pages not yet live). Owners: University of Illinois Extension sibling tip sheets, AARP, FC…",
+    "last_checked_utc": "2026-12-14T13:42Z",
+    "next_check_utc": "2026-12-17T13:42Z",
+    "last_result": "14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), 'illinois medicaid long term care' (hfs.illinois.gov x4, illinois.gov, nolo.com), 'can you put a camera in assisted living room illinois' (i…",
     "last_added": 0
    },
    {
@@ -36578,6 +36578,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …",
    "2026-12-14T13:33Z live-accuracy +0: 14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) indepe…",
    "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…",
    "2026-12-14T13:28Z demand-questions +1: 14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of …",
@@ -36636,8 +36637,7 @@
    "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
    "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…",
    "2026-12-09T17:32Z asset-gaps +0: 9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to exis…",
-   "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…",
-   "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…"
+   "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
