@@ -21765,6 +21765,10 @@ ANSWER_NEXT = {
     "illinois-medicaid-estate-recovery": "g-estate",
     "medicare-home-health-care": "g-homehealth",
     "illinois-advance-directive-power-of-attorney": "g-poa",
+    # 14 Dec 2026 (ESCG worker, strategy lab, conversion lens,
+    # cse_014eaiSarrV48UZWQixsk73m): a new guide whose first in-article
+    # next step sat 428 words down on its own branch.
+    "camera-in-assisted-living-room-illinois": "g-camera",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
