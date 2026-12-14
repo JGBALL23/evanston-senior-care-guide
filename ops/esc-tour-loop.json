@@ -997,19 +997,19 @@
    "found_utc": "2026-12-14T17:29Z"
   },
   {
-   "id": "ACQ-1053",
-   "task": "Verify the corrections to the live guide dementia-evaluation-parent-illinois (commit fe0ebc1 on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
+   "id": "ACQ-1054",
+   "task": "Verify the corrections to the live guide dementia-evaluation-parent-illinois (commit d11f040 on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:dementia-evaluation-parent-illinois:fe0ebc1",
+   "key": "verify-live:dementia-evaluation-parent-illinois:d11f040",
    "priority": 1,
-   "evidence": "commit fe0ebc1 on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
+   "evidence": "commit d11f040 on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-14T17:45Z"
+   "found_utc": "2026-12-14T17:49Z"
   }
  ],
  "completed": [
@@ -27641,6 +27641,28 @@
    "lesson": "Quote a statute's whole operative sentence: limits ride at its end (FDA label, physician).",
    "done_utc": "2026-12-14T17:45Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1053",
+   "task": "Verify the corrections to the live guide dementia-evaluation-parent-illinois (commit fe0ebc1 on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:fe0ebc1",
+   "priority": 1,
+   "evidence": "commit fe0ebc1 on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T17:45Z",
+   "result": "Second independent reader agent checked fe0ebc1: 47/47 FOUND; corrections 1 and 2 and the Medicare paragraph verified; Reopened on one sentence (State Employees date 1 July 2027 missing, 'cities' for 'municipality', school districts wrongly limited to self-insurers). Confirmed against Act Sections 10, 15, 20, 99 and fixed with the reader's sentence, plus its three Medicare.gov additions (scans and tests, outpatient IV setting, Part D), in one commit; third check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-12-14T17:48Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -27651,7 +27673,7 @@
   "picked": "ACQ-1047 done; ACQ-1051 added waiting_on_data to 2026-12-15T12:00Z",
   "why": "Worked: package #321 merge recorded (ACQ-1047); answer-next branch for 10 visited guides built and tested, PR via ACQ-1051 on 15 Dec; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1052 done 2026-12-14T17:45Z: Independent reader agent (fresh context, exact brief) checked commit 78ed3ed: quotecheck 41/41 FOUND, 10 claims scope-checked, 3 scope defects (FDA-label/physi…",
+ "last_verified_action": "ACQ-1053 done 2026-12-14T17:48Z: Second independent reader agent checked fe0ebc1: 47/47 FOUND; corrections 1 and 2 and the Medicare paragraph verified; Reopened on one sentence (State Employee…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28688,20 +28710,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuRKy5NmnYHVZVkij",
-   "utc": "2026-12-14T17:46Z",
+   "utc": "2026-12-14T17:49Z",
    "since_utc": "2026-12-14T17:36Z",
    "stock_ready_start": 226,
-   "productive_min": 4,
+   "productive_min": 8,
    "deliverables": [
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
    ],
    "time_s": {
-    "tasks": 598
+    "tasks": 776
    },
-   "mark_utc": "2026-12-14T17:45:58Z",
+   "mark_utc": "2026-12-14T17:48:56Z",
    "current": {
-    "what": "ACQ-1053",
-    "since_utc": "2026-12-14T17:45Z"
+    "what": "ACQ-1054",
+    "since_utc": "2026-12-14T17:49Z"
    }
   },
   "monitor": {
