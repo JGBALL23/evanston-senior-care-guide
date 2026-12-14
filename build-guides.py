@@ -970,6 +970,15 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
     "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
+    # Camera guide, 14 Dec 2026 (ESCG worker, PJ29, cse_014eaiSarrV48UZWQixsk73m).
+    "ilga_hb4517_status": ('Illinois General Assembly \u2014 Bill Status of HB4517, 104th General Assembly (electronic monitoring)',
+                           'https://ftp.ilga.gov/legislation/104/BillStatus/HTML/10400HB4517.html'),
+    "ilga_hb4517_enr": ('Illinois General Assembly \u2014 HB4517 Enrolled: Authorized Electronic Monitoring in Long-Term Care Facilities Act amendments',
+                        'https://ftp.ilga.gov/legislation/104/HB/10400HB4517enr.htm'),
+    "idoa_cameras_2026": ('Illinois Department on Aging \u2014 New Law Expands Optional Use of Cameras in Long-Term Care Facilities (7 July 2026)',
+                          'https://ilaging.illinois.gov/press-release.32695.html'),
+    "idph_em_form": ('Illinois Department of Public Health \u2014 Electronic Monitoring Notification and Consent Form',
+                     'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/formsohcrem-idph-electronic-monitoring-consent-form.pdf'),
     "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
     # Move-out guide, 1 Dec 2026 (ESCG worker ACQ-350): the Act's own text on
@@ -20529,6 +20538,159 @@ GUIDES = [
             ]),
         ],
     },
+
+    # Camera guide, 14 Dec 2026 (ESCG worker, project PJ29,
+    # cse_014eaiSarrV48UZWQixsk73m). Read that day: HB4517 bill status and
+    # enrolled text on ftp.ilga.gov (Public Act 104-0494, effective January 1,
+    # 2027), the Department on Aging release of 7 July 2026, and IDPH's consent
+    # form. No community is named; no price.
+    {
+        "slug": "camera-in-assisted-living-room-illinois",
+        "bridge": ("A camera can show you what happens in the room; it cannot tell "
+                   "you whether the setting itself still fits what your parent "
+                   "needs."),
+        "reviewed": "2026-12-14",
+        "title": "Can You Put a Camera in an Illinois Assisted Living Room? (2027)",
+        "h1": "Can we put a camera in a parent\u2019s assisted living room in Illinois?",
+        "desc": ("From 1 January 2027 Illinois law lets an assisted living resident "
+                 "use a camera in their own room: who consents, the roommate, the "
+                 "sign, who pays, and the form."),
+        "intent": "camera in assisted living room Illinois electronic monitoring nanny cam roommate consent",
+        "answer": ("<strong>From 1 January 2027, Illinois law lets a resident of a "
+                   "licensed assisted living or shared housing establishment use a "
+                   "camera in their own room, at their own expense.</strong> House "
+                   "Bill 4517, Public Act 104-0494, takes effect that day and adds "
+                   "assisted living establishments to the Authorized Electronic "
+                   "Monitoring in Long-Term Care Facilities Act, which already covered "
+                   "nursing homes. The resident, or someone the Act allows to consent "
+                   "for them, consents in writing; any roommate must consent in "
+                   "writing too; the device goes in a plainly visible place with a "
+                   "sign at the entrance to the room; and monitoring may begin only "
+                   "after the state&rsquo;s notification and consent form has been "
+                   "completed and given to the establishment."),
+        "sources": srcs("ilga_hb4517_status", "ilga_hb4517_enr", "idoa_cameras_2026",
+                        "idph_em_form"),
+        "body": [
+            ("What the new law says, and from when", [
+                "<p>The Illinois General Assembly&rsquo;s status page for House "
+                "Bill 4517 records that the Governor approved it on 26 June 2026, "
+                "that it became Public Act 104-0494, and that its effective date "
+                "is January 1, 2027. It amends the Authorized Electronic "
+                "Monitoring in Long-Term Care Facilities Act. The bill defines an "
+                "establishment as an assisted living establishment as defined in "
+                "the Assisted Living and Shared Housing Act, and it defines a "
+                "resident&rsquo;s room as their private or shared living space, "
+                "apartment or living unit.</p>",
+                "<p>The Illinois Department on Aging&rsquo;s release of 7 July 2026 "
+                "says: &ldquo;The newly signed House Bill 4517 extends these same "
+                "electronic monitoring protections to more than 28,600 residents of "
+                "assisted living and shared housing communities.&rdquo; It also "
+                "says the cameras are optional and are not intended for use by "
+                "facility staff.</p>",
+                "<p>Before 1 January 2027 the Act covers the settings it already "
+                "named, among them nursing homes licensed under the Nursing Home "
+                "Care Act and a facility that provides housing to individuals with "
+                "dementia as the Alzheimer&rsquo;s Disease Assistance Act defines "
+                "it. This guide did not find supportive living facilities named in "
+                "the bill, so a family with a parent in supportive living should "
+                "ask that facility directly. A memory care unit may be licensed "
+                "under any of these laws: ask which license the unit is under.</p>",
+            ]),
+            ("Who consents, and when someone else can sign", [
+                "<p>Under the Act as amended, the resident consents in writing on "
+                "the notification and consent form the Illinois Department of "
+                "Public Health prescribes. If the resident has not objected and "
+                "their physician determines that the resident cannot understand "
+                "and appreciate the nature and consequences of electronic "
+                "monitoring, the Act lists who may consent for them, in order: a "
+                "health care agent named under the Illinois Power of Attorney Act; "
+                "the resident&rsquo;s representative; the spouse; a parent; an adult "
+                "child who has the written consent of the other adult children; or "
+                "an adult brother or sister with the written consent of the other "
+                "adult siblings. A plenary guardian of the person may also consent. "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">The '
+                "Illinois health care power of attorney guide</a> explains how an "
+                "agent is named.</p>",
+                "<p>Before anyone other than a plenary guardian consents for the "
+                "resident, that person must ask the resident, with an employee of "
+                "the establishment present, whether they want the monitoring, and "
+                "explain the type of device, the conditions that can be placed on "
+                "its use, with whom a recording may be shared, and the "
+                "resident&rsquo;s ability to decline all recording. Under the Act a "
+                "resident who declines, by speaking, by a sign or gesture, or with "
+                "an aid, has objected.</p>",
+            ]),
+            ("A roommate&rsquo;s consent", [
+                "<p>In a shared room, the resident must get the written consent of "
+                "any other resident living in the room, on the same form. The "
+                "resident or the roommate may withdraw consent at any time. If a "
+                "roommate does not consent, the Act requires the establishment to "
+                "make a reasonable attempt to accommodate the resident who wants "
+                "the monitoring; it meets that duty by offering to move either "
+                "resident to another shared room that is available at the time. A "
+                "resident who chooses a private room so that a device can be used "
+                "pays the private room rate.</p>",
+            ]),
+            ("Who pays, where it goes, and the sign on the door", [
+                "<ul>"
+                "<li>The resident pays for the device, its installation, upkeep and "
+                "removal. If it uses the internet, the resident arranges the "
+                "internet service.</li>"
+                "<li>The establishment may not charge a fee for the electricity the "
+                "device uses, and must make a reasonable attempt to accommodate the "
+                "installation, for example access to its telecommunications or "
+                "equipment room.</li>"
+                "<li>The device must be placed in a conspicuously visible location "
+                "in the room. The Department on Aging puts it this way: &ldquo;The "
+                "camera must be installed in a visible location&rdquo;.</li>"
+                "<li>A sign is posted at the entrance to the room saying that the "
+                "room is electronically monitored, and the establishment installs "
+                "and maintains it. An assisted living establishment does not have "
+                "to post the separate notice at its building entrances.</li>"
+                "</ul>",
+            ]),
+            ("Recordings, sound, and the form", [
+                "<p>The Act says a facility or establishment may not access any "
+                "video or audio recording made this way without the written consent "
+                "of the resident, or of the person who consented for them. The "
+                "consent form carries a list of standard conditions a resident or "
+                "roommate may choose, among them no audio recording, no "
+                "broadcasting, and turning the device off or blocking the picture "
+                "during an exam or procedure by a health care professional.</p>",
+                "<p>The Illinois Department of Public Health&rsquo;s Electronic "
+                "Monitoring Notification and Consent Form says the Act "
+                "&ldquo;permits a resident of a long-term care facility to conduct "
+                "authorized electronic monitoring of her or his room through the use "
+                "of an electronic monitoring device.&rdquo; The copy read for this "
+                "guide on 14 December 2026 does not mention assisted living, so ask "
+                "the establishment which version of the form it will accept from 1 "
+                "January 2027, and keep a copy of what you submit.</p>",
+            ]),
+            ("What to ask a community before you choose", [
+                "<ul>"
+                "<li>Which form do you accept, and to whom do we give it?</li>"
+                "<li>If my parent shares a room, how do you handle a roommate who "
+                "does not consent?</li>"
+                "<li>Where can a device go in the room so it is plainly visible, "
+                "and what does the room&rsquo;s internet allow?</li>"
+                "<li>Who puts up the sign at the door?</li>"
+                "</ul>",
+                "<p>If an establishment will not follow the Act, <a "
+                "href=\"/guides/illinois-care-facility-complaint/\">how to file a "
+                "complaint about an Illinois care facility</a> explains the state "
+                "routes. This page explains Illinois law in plain words from the "
+                "sources listed below; it is not legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
+                "every Illinois assisted living must provide</a> covers the services "
+                "a resident can count on. If you are not yet sure which level of "
+                "care your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -20841,6 +21003,7 @@ LOCAL_AL_GUIDES = [
     "evanston-respite-care",
     "illinois-memory-care-assisted-living",
     "home-care-or-assisted-living-illinois",
+
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
 
@@ -21390,17 +21553,21 @@ RELATED = {
         "illinois-memory-care-assisted-living"],
     # Private caregiver guide, 13 Dec 2026 (ESCG worker ACQ-923): named from
     # the direct-hire caregiver guide and the medication guide.
+    # 14 Dec 2026 (ESCG worker, PJ29): the camera guide replaces the quote
+    # checklist here (the checklist keeps nine other inbound links).
     "private-caregiver-in-assisted-living-illinois": [
         "illinois-home-caregiver-background-check",
-        "assisted-living-quote-checklist-illinois",
+        "camera-in-assisted-living-room-illinois",
         "illinois-assisted-living-involuntary-move-out"],
     # Come-and-go guide, 13 Dec 2026 (ESCG worker ACQ-929): named from the
     # pets guide (replacing the quote checklist, which keeps four inbound)
     # and the staffing guide (replacing Supportive Living, which keeps five).
+    # 14 Dec 2026 (ESCG worker, PJ29): the camera guide replaces the quote
+    # checklist here (the checklist keeps eight other inbound links).
     "assisted-living-come-and-go-illinois": [
         "illinois-parent-unsafe-driving-family-report",
         "illinois-memory-care-assisted-living",
-        "assisted-living-quote-checklist-illinois"],
+        "camera-in-assisted-living-room-illinois"],
     # Mandatory services guide, 13 Dec 2026 (ESCG worker ACQ-931): named from
     # the rate-increase guide (replacing the complaint guide, which keeps three
     # inbound) and the move-in timeline (replacing Supportive Living).
@@ -21438,6 +21605,12 @@ RELATED = {
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
         "va-aid-and-attendance-benefit"],
+    # Camera guide, 14 Dec 2026 (ESCG worker, PJ29): named from the private
+    # caregiver guide and the come-and-go guide.
+    "camera-in-assisted-living-room-illinois": [
+        "illinois-care-facility-complaint",
+        "illinois-advance-directive-power-of-attorney",
+        "what-illinois-assisted-living-must-provide"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -22305,6 +22478,11 @@ CARDS = {
         "Parkinson's: assisted living or nursing home?",
         "What the Illinois assisted living law says about the help a parent "
         "with Parkinson's may need, what Medicare and the VA pay, and what to ask."),
+    "camera-in-assisted-living-room-illinois": (
+        "Checking a community",
+        "Can we put a camera in a parent's assisted living room?",
+        "From 1 January 2027 Illinois law lets an assisted living resident use a "
+        "camera in their room: consent, the roommate, the sign and who pays."),
 }
 
 
