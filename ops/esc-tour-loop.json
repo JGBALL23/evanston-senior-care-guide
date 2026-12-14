@@ -983,7 +983,7 @@
    "source": "plan",
    "key": "search:inspection-records-sff",
    "priority": 3,
-   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before_utc": "2026-12-31T12:00Z",
    "evidence": "Read 14 Dec 2026 (sub-agent, re-read by the task that day): CMS nursing-homes page (cms.gov/medicare/health-safety-standards/certification-compliance/nursing-homes, 200) links 'SFF Posting with Candidate List - November 2026' (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf), Tables A current SFF, B graduated, C left Medicare/Medicaid, D candidates. CMS's words: 'a list of nursing homes that have a history of serious quality issues and are included in a special program to stimulate improvements in their quality of care'; 'this home is being closely monitored and will be inspected twice as often as other nursing homes'; 'We advise interpreting this information cautiously and supplementing it with information from the ombudsman's office'. One north-side Chicago home (ZIP 60640) is a Table D candidate; no Evanston or North Shore home is on any table. No IDPH or Ombudsman page explains the list to families. The live guide explains Care Compare's star ratings and IDPH violation reports but never the SFF list (grep of main's _dist, 14 Dec). Search Console (9 Dec read): 7 impressions at 9.6, a page near page one (P1 ladder). cms.gov is a primary host in check-guides.js. Open PR #90 also touches this guide: check for overlap first. ADDED 14 Dec (same sprint): Care Compare provider information (data.cms.gov dataset 4pq5-n9py, processing date 1 Nov 2026), read with ops/research/closure_watch.py --flags: 19 of the 72 nursing homes in the North Shore towns and north-side ZIPs near Evanston carry Medicare's abuse icon (Illinois: 185 of 663), one carries 'SFF Candidate'. Neither this guide nor nursing-homes-evanston mentions the abuse icon (grep of main's _dist, 14 Dec). So about one home in four that a family near here compares carries a warning the guide never explains.",
    "expected_tour_acquisition_value": "a family comparing places before tours gets the one federal warning list it would otherwise miss, on a page near Google's first page; read by position and clicks at Make's reads and by tour-path steps from its landings",
    "impact": 3,
@@ -994,7 +994,28 @@
    "score": 6.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T02:08Z",
-   "waiting_for": "the Chicago day of 15 Dec: the 13 Dec live-page PR caps are used"
+   "waiting_for": "28-day window: the guide Care Compare section changed in 9ed1bc6 (2 Dec 2026); a new passage there waits until 30 Dec"
+  },
+  {
+   "id": "ACQ-1025",
+   "task": "/assisted-living-evanston/ (live, the tour landing page): the cost answer on the first screen, one sentence after the short answer with the sourced Illinois median and an in-page link to 'What does assisted living cost in Evanston?', as a review PR",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:al-evanston-cost-first-screen",
+   "priority": 2,
+   "not_before_utc": "2027-01-05T12:00Z",
+   "evidence": "Read 14 Dec 2026 (ops/research/before-first-contact-2026-12-14.md): WelcomeHome 'Voice of the Senior' study, PR Newswire 3 Dec 2026: 'Among older adults open to senior living but not yet searching, 71% say costs and pricing are the information they would want first'; 47% of prospects who ruled a community out after a tour cite pricing or payment options. On main's /assisted-living-evanston/ (14 Dec) the cost section starts 453 words into a 1,361-word page. Today's results page for 'assisted living Evanston IL cost' is directories with conflicting averages ($3,930-$5,917). Element history: first screen changed 5 Dec (f0ffbd7), cost section 8 Dec (a231793), so both are inside the 28-day window until 2 and 5 Jan. ACQ-1023 (title, 15 Dec) must be live and measured separately, and this task waits behind it. January rate letters (PJ17) arrive the same weeks.",
+   "expected_tour_acquisition_value": "the first thing most families want answered sits on the first screen of the page that leads to a tour; read: tour-checklist opens, assessment starts and tour-form views from /assisted-living-evanston/ landings, before and after",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/al-evanston-cost-first: one sentence on the first screen giving the CareScout Illinois median as the cost section states it (same figure, same 'not an Evanston quote' caution) with an in-page link; no new figure, no Westminster Place price, nothing else changed; the WelcomeHome release re-read and named in the PR body, not on the page; every suite and the simple-first budget pass; an independent reader checks the sentence; before-numbers in the PR body; the PR enters the next package",
+   "score": 9.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T02:15Z",
+   "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live"
   }
  ],
  "completed": [
@@ -27952,20 +27973,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawot3t13FarEyLtpb",
-   "utc": "2026-12-14T02:11Z",
+   "utc": "2026-12-14T02:15Z",
    "since_utc": "2026-12-14T02:02Z",
    "stock_ready_start": 266,
-   "productive_min": 11,
+   "productive_min": 16,
    "deliverables": [
     "lab:local-seo built task:ACQ-1023",
     "lab:markets built task:ACQ-1024",
-    "lab:seekers built packet:ops/research/closure_watch.py, task:ACQ-1024"
+    "lab:seekers built packet:ops/research/closure_watch.py, task:ACQ-1024",
+    "lab:open-field built packet:ops/research/before-first-contact-2026-12-14.md, task:ACQ-1025"
    ],
    "time_s": {
     "lab": 230,
-    "tasks": 340
+    "tasks": 581
    },
-   "mark_utc": "2026-12-14T02:11:30Z"
+   "mark_utc": "2026-12-14T02:15:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56431,10 +56453,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-14T00:42Z",
-     "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
+     "last_utc": "2026-12-14T02:15Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
      "project": null,
-     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read): left the lens for the next asset of a live strategy (the answer-next line), said plainly. Looked today: Netlify observability, ai-agent requests 13 Dec 00:23Z to 14 Dec 00:35Z (medicare-guide-model 21, parent-living-alone 9, respite 9, nursing-home rights 8; illinois-memory-care-assisted-living 5); main's built guides, word position of the first tour-path link on every guide on none of the five answer-next branches (#301, #303, most-sent, deadline, holiday, near-page-one). Candidates weighed: (1) a landing beacon on gui…",
+     "result": "Lens open-field, 14 Dec 2026. Two outside looks today (sub-agents). (1) Transfers from small independent guides in other fields (Santa Cruz Free Guide pocket sheet, Brattleboro self-edited library guide, InsideSchools, JustFix intake use, Chicago Cityscape). None was new here: who-to-call sheet, verify-our-line, PJ08 and PJ14 already hold them. (2) What families do just before first contacting a community. Found and confirmed new to the repository: WelcomeHome 'Voice of the Senior', PR Newswire 3 Dec 2026. Among older adults open to senior living but not yet searching, 71% want costs and pric…",
      "marker": null
     },
     "assumptions": {
@@ -56453,6 +56475,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:15Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/before-first-contact-2026-12-14.md",
+      "task:ACQ-1025"
+     ],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "result": "Lens open-field, 14 Dec 2026. Two outside looks today (sub-agents). (1) Transfers from small independent guides in other fields (Santa Cruz Free Guide pocket sheet, Brattleboro self-edited library guide, InsideSchools, JustFix intake use, Chicago Cityscape). None was new here: who-to-call sheet, verify-our-line, PJ08 and PJ14 already hold them. (2) What families do just before first contacting a community. Found and confirmed new to the repository: WelcomeHome 'Voice of the Senior', PR Newswire 3 Dec 2026. Among older adults open to senior living but not yet searching, 71% want costs and pricing first; 47% of prospects who ruled a community out after a tour cite pricing or payment options; an acquaintance who moved in (25%) beats advertising, events and physicians combined (13%). Also Catalyst/SHN 2025: calls book twice the tours web leads do. Meanwhile, on main's /assisted-living-evanston/ the cost answer starts 453 words into the page. BUILT: ops/research/before-first-contact-2026-12-14.md, with confirmed and unconfirmed findings kept apart, and task ACQ-1025 (lane conversion, not before 5 Jan 2027 because of the 28-day windows on the first screen and the cost section; it follows ACQ-1023): one sentence on the first screen giving the sourced Illinois median and an in-page link. Read: checklist opens, assessment starts and tour-form views from that page's landings, before and after. Also re-dated ACQ-1024 to 31 Dec: the Care Compare section changed 2 Dec. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T02:11Z",
      "run": "cse_014eaiSawot3t13FarEyLtpb",
@@ -57228,21 +57264,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens experiments, 13 Dec 2026, beyond cadence: the lens's evidence (tests whose read date has come) was not re-read; the next reads are fb-nsh-1210 at +48 h (13 Dec 22:15Z) and the hol- tags from 16 Dec, none due now. Built the next asset of a live strategy instead (said so): PJ15's post for the one open slot before Christmas, Wed 23 Dec, in Rogers Park News, whose venue note (state.json, read today) allows only template A with sources after a removal on 30 Nov. Text hol-rp-1223: five numbered, sourced steps for a grown child home for a week (license and inspection record, tour alone then with the parent, the Illinois assessment and its 120-day window, contract and fees, Medicare does not pay, the HelpLine's weekday hours), landing the touring guide of PR #290 once live. disclosure_check --kind fb PASS; quotations checked today on medicare.gov and ilaging.illinois.gov. It is read on its own tag (distinct from the hol-wil/hol-wnk/hol-nsh posts: different group, different page, different week). Moves: tour-form views and assessment starts among hol- visitors (0 tour requests today). Stop rule: PJ15's (fewer than 20 genuine hol- visitors by 5 Jan 2027 and no assessment start among them)."
-    },
-    {
-     "utc": "2026-12-13T08:10Z",
-     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15",
-      "pr:290",
-      "task:ACQ-948"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens retrospective, 13 Dec 2026, beyond cadence: the lens's evidence was not re-read (live strategies stand at 20, not over the limit; nothing to park). Left the lens for idea bank 1's unbuilt piece, which is time-critical (grown children home 20 Dec to early Jan): how to see a community before you fly home. Looked outside today: a results page for touring assisted living during a short holiday visit shows only operators' blogs and a directory's tips, none Illinois-specific or independent; a family's public question on a caregiving Q&A site asks whether to take the parents along. The live holiday-visit guide has no touring section (headings read today). Built: review PR #290 (new guide tour-assisted-living-holiday-week-evanston, step on PJ15), with tasks ACQ-948 to ACQ-952: reviewed (publish-ready after corrections: one scope defect, Medicare.gov's Medicaid sentence used for Illinois assisted living where 210 ILCS 9/90(16) says Medicaid does not pay), corrected, reopened once for the demonstration-project exception, fixed and verified. Moves: tour-form views and assessment starts among hol- tagged visitors (today 0 tour requests). Read with PJ15 at +48h of the hol- sends; stop rule: no tour-path step from a visitor who reaches the page by 10 Jan 2027."
     }
    ],
    "lenses": [
@@ -57367,7 +57388,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T02:11Z",
+    "last_utc": "2026-12-14T02:15Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
