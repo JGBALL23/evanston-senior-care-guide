@@ -1185,6 +1185,26 @@
    "priority": 2,
    "found_utc": "2026-12-14T21:28Z",
    "note": "14 Dec 22:05Z: no Search Console read with a period ending on or after 13 Dec yet (newest: Make read of 9 Dec, period to 6 Dec; state.json search_console last 18 Nov). Next Make read expected about 16 Dec."
+  },
+  {
+   "id": "ACQ-1073",
+   "task": "When the hospital and rehabilitation social work class reopens (27 Dec), write that day's items for it around the seven never-sent hospital-to-nursing-home guides that already rank on Google page one or two (Medicaid pending 5.4, Medicare fast appeal 5.9, preadmission screening 11.7 with 184 impressions, bed hold 10.7, involuntary move-out 15.0, Medicaid long-term care 8.0), one question each in the verify-our-line shape, addresses and facts read that day, under the outreach annex",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:ranked-never-sent-hospital-pages",
+   "not_before_utc": "2026-12-27T12:00Z",
+   "evidence": "ops/research/ranked-but-never-sent-2026-12-14.md: Search Console page rows (read period ending 9 Dec 2026) joined with every page named in ops/growth.json; 41 of 106 guides never named; seven ranking hospital-to-nursing-home pages among them. Stock status 14 Dec: class 'hospital and rehabilitation social work' used up until 2026-12-27.",
+   "expected_tour_acquisition_value": "A family leaving hospital for a nursing home or assisted living chooses within days; putting pages that already rank before the social workers who meet them puts the site in front of families at the decision, read by em- tagged visitors and tour-path steps.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "items for the reopened class written and entered in ops/growth.json with tags naming these pages, each address and fact read that day, disclosure_check PASS; or a recorded verdict that the class's organisations near Evanston were already all written to",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-14T22:53Z"
   }
  ],
  "completed": [
@@ -29125,17 +29145,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFyZ7AQLjE54hKGNe",
-   "utc": "2026-12-14T22:49Z",
+   "utc": "2026-12-14T22:53Z",
    "since_utc": "2026-12-14T22:44Z",
    "stock_ready_start": 242,
    "time_s": {
     "tasks": 296,
-    "lab": 10
+    "lab": 249
    },
-   "mark_utc": "2026-12-14T22:49:06Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-14T22:53:05Z",
+   "productive_min": 7,
    "deliverables": [
-    "lab:local-seo built packet:ops/research/adult-day-evanston-sources-2026-12-14.md"
+    "lab:local-seo built packet:ops/research/adult-day-evanston-sources-2026-12-14.md",
+    "lab:markets built task:ACQ-1073"
    ]
   },
   "monitor": {
@@ -58513,10 +58534,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-14T20:47Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "last_utc": "2026-12-14T22:53Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
-     "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance.",
+     "result": "Sprint, lens markets, 14 Dec evening; the look began about 22:57Z, before start was run, so the helper's minutes undercount it). Group checked: families whose parent's home near Evanston closes, closes a unit or changes hands (idea bank 9, no project yet). Looked outside today (one sub-agent web search, June to December 2026, about 10 miles round Evanston: Evanston RoundTable, Patch, Crain's, IDPH): no announced closure, unit closure or forced move at a nursing home, assisted living or memory-care community. Albany Care, Evanston (a psychiatric rehabilitation facility, not senior living): IDP…",
      "marker": null
     },
     "experiments": {
@@ -58570,6 +58591,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T22:53Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1073"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Sprint, lens markets, 14 Dec evening; the look began about 22:57Z, before start was run, so the helper's minutes undercount it). Group checked: families whose parent's home near Evanston closes, closes a unit or changes hands (idea bank 9, no project yet). Looked outside today (one sub-agent web search, June to December 2026, about 10 miles round Evanston: Evanston RoundTable, Patch, Crain's, IDPH): no announced closure, unit closure or forced move at a nursing home, assisted living or memory-care community. Albany Care, Evanston (a psychiatric rehabilitation facility, not senior living): IDPH Level 6 sanction 28 Apr 2026, under appeal; the RoundTable reported on 6 Aug that it 'will shut down within months without new patients', with hearings from mid-November; no move of residents reported. Changes of hand reported only by a broker blog (13 Aug 2026): Arbor Terrace Glenview to Welltower (July), a Niles nursing home to Aperion Care (July). I read Public Act 104-0509 myself today (ftp.ilga.gov with ops/certs): from 1 Jan 2027 assisted living closure notice goes to the Ombudsman. But the live guide parent-nursing-home-assisted-living-closing-illinois (last reviewed 11 Dec) already covers it and cites it. Candidates: (1) closure help page: already live; (2) Albany Care families: not our audience and no closure yet: drop, reopen if IDPH orders residents moved; (3) sold communities (Glenview, Niles): the only source is a broker, and a rate letter after a sale belongs to PJ17, not a new strategy: left; (4) a weekly closure watch: news gives nothing to act on today: left. Also looked (same sprint, own reads today): couples with different care needs (guide at Google position 5.5, 4 impressions; already named in ready retiree-club emails em-1218r04, so no new item); families on Medicaid who need assisted living (the Supportive Living guide already carries HFS's Cook County list read 17 Nov, with no SLP site in Evanston or the near suburbs and the nearest dementia-care site in Des Plaines). The content for these groups exists; what they lack is reach, and reach is the operator's queue (stock 242 of 250, resting until 23:36Z). Next lens sprint: propose a better question for markets: which group's page already exists but has never been put in front of the people who meet that group. BUILT, from what the lab already knows (not one more page): ops/research/ranked-but-never-sent-2026-12-14.md. It joins the Search Console page rows (period ending 9 Dec) with every page named in ops/growth.json. 41 of 106 guides have never been named in any operator item, and seven pages ranking 4 to 15 for hospital-to-nursing-home decisions have never been sent (preadmission screening 11.7 with 184 impressions; Medicaid pending 5.4; fast appeal 5.9). Gated task ACQ-1073 (distribution, not before 27 Dec, when the hospital social-work class reopens) writes that class's items around those pages. Number: tagged visitors and Search Console clicks to the seven pages after the items ship."
+    },
     {
      "utc": "2026-12-14T22:49Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
@@ -59308,20 +59342,6 @@
      "beyond_cadence": false,
      "minutes": 11,
      "result": "Sprint, lens open-field, 14 Dec 2026. EMPTY. Outside look today: one sub-agent pass on how booked-visit businesses (schools, clinics, venues, home-care agencies, senior-living operators) turn web readers into first visits without ads. Evidence was weak: agency case studies (a 2021/2026 assisted-living CRO page claiming +42% form submissions from a CTA after each section), a 2013 video landing-page anecdote, and a self-scheduling study I did not read. Candidates weighed: (1) a tour step after each section, already covered by the named-next-step PRs #301 and #303-#311 now in package #316; (2) 'what happens on a tour' above the form, covered by the tour checklist and PR #313's confirmation; (3) saying what happens after a request (who replies, how fast), which needs a fact only the owner and the community hold and would promise for Westminster Place. ops/research/assumption-tour-ask-2026-12-14.md already names this; no new line for Joseph. At about 60 visitors a month none of these can be read as a test. Nothing new to build."
-    },
-    {
-     "utc": "2026-12-14T14:05Z",
-     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1040",
-      "task:ACQ-1039"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Sprint, lens seekers, 14 Dec 2026. Outside look today: two sub-agent passes. The first covered decision-stage questions with no page (five candidates, all covered or without accepted evidence). The second covered local calendars for 14 Dec to 10 Jan and 14 days of local news: recurring memory cafes and caregiver groups (PJ26 covers them), no closing, no event taking handouts, and an HFS Medicaid-changes page. Following that lead, HFS's federal-changes FAQ (read 14 Dec 2026) says \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.\" The live prepaid-funeral guide (since 12 Dec) still says HFS decides eligibility for \"the three months before the month of application\", with no 2027 change. Families timing a funeral contract before a January application would act on it. Built: ACQ-1040, a priority-1 correction for the accuracy PR in tomorrow's package window. Also from this session's audit: ACQ-1039, the three additions to the life-insurance guide. No new strategy: the lens's families are already reached by PJ15, PJ22, PJ26 and PJ29."
     }
    ],
    "lenses": [
@@ -59446,7 +59466,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T22:49Z",
+    "last_utc": "2026-12-14T22:53Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
