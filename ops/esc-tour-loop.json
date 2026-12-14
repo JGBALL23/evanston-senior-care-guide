@@ -974,6 +974,27 @@
    "score": 6.0,
    "priority": 2,
    "found_utc": "2026-12-14T17:13Z"
+  },
+  {
+   "id": "ACQ-1051",
+   "task": "Open the review pull request for branch claude/answer-next-visited-1215 (commit 362bd9b, built from main c2e299d on 14 Dec): the named next step under the short answer on seven guides with browser visits in Netlify's 14 Dec log. Today's six fix PRs were already used on 14 Dec, so it opens on 15 Dec. First: if main moved, merge main into the branch (no force), rebuild, rerun node test.js, check-guides.js, check-mobile-nav.py, tools/test_guide_ref_carry.mjs and tools/simple_first_check.mjs; then open the PR with gh api (title 'Named next step under the short answer on seven guides families visit', body with the before/after word positions from the commit message and the check lines), append its number to planner/lanes[id=conversion]/open_prs, and record the before-numbers for the read on about 28 Dec (assessment starts per g- tag in metrics.per_tag).",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:answer-next-visited-1215",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "evidence": "Netlify observability 24 h to 14 Dec 2026 17:26Z, browser text/html requests: home-modifications 7, parent-belongings 6, VA aid and attendance 4, how-long-to-move 4, illinois-who-to-call 3, nursing-home/AL closing 3, nursing-homes-evanston 3; none in ANSWER_NEXT on main c2e299d; first in-article next step 285-543 words down, 156-219 after the change (built pages, branch commit 362bd9b).",
+   "expected_tour_acquisition_value": "Visitors already reading these guides meet a named step toward the assessment and tour path in the first screens instead of after 300-540 words; tagged g- starts make the effect readable.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with its checks in the body and number in the conversion lane's open_prs; or a verdict that main changed the pages so the line is no longer needed",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
+   "score": 9.0,
+   "found_utc": "2026-12-14T17:29Z"
   }
  ],
  "completed": [
@@ -28629,16 +28650,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd4DAPhr1cgXkNihWE",
-   "utc": "2026-12-14T17:25Z",
+   "utc": "2026-12-14T17:30Z",
    "since_utc": "2026-12-14T17:24Z",
    "stock_ready_start": 226,
    "deliverables": [
-    "verification:PR #321, main c2e299d"
+    "verification:PR #321, main c2e299d",
+    "project:PJ05 measure",
+    "project:PJ29 build",
+    "lab:retrospective built step:PJ05, task:ACQ-1051"
    ],
    "time_s": {
-    "tasks": 75
+    "tasks": 75,
+    "projects": 297,
+    "lab": 13
    },
-   "mark_utc": "2026-12-14T17:25:15Z"
+   "mark_utc": "2026-12-14T17:30:25Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -56214,7 +56241,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "Read g-slp, g-complaint, g-fidesnp, g-lookback starts in metrics.per_tag about 28 Dec, after #301 is live Also on that read (lab, 14 Dec, ops/research/assumption-tour-ask-2026-12-14.md): what does a family get here at the moment of the ask that the community's own contact page does not give? At 10 genuine form views with no request, the ask becomes a lettered question for the owner.",
+    "next_step": "ACQ-1051 opens the PR for branch claude/answer-next-visited-1215 on 15 Dec; read g-homemod, g-belongings, g-aidattend, g-movetime, g-ilwhotocall, g-closing, g-nhevanston starts in metrics.per_tag about 28 Dec with the g-slp group",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -56244,10 +56271,16 @@
       "run": "cse_014eaiSbggaF9rEHEECCt4eW",
       "result": "Conversion-lens sprint 13 Dec: phone walk found four near-page-one guides with their first next step 2.3-5.0 screens down; built PR #301 (ANSWER_NEXT line, tags g-slp, g-complaint, g-fidesnp, g-lookback).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-14T17:30Z",
+      "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+      "result": "14 Dec 2026 (retrospective lens sprint): the visited guides that still had no named next step. Netlify's 24-hour browser log to 14 Dec 17:26Z showed seven guides with 3-7 visits each outside ANSWER_NEXT whose first in-article next step sat 285-543 words down on main c2e299d. Built: branch claude/answer-next-visited-1215 (commit 362bd9b) adding the line with its own g- tag to all seven (home-modifications g-homemod, parent-belongings g-belongings, VA aid and attendance g-aidattend, how-long-to-move g-movetime, illinois-who-to-call g-ilwhotocall, nursing-home/AL closing g-closing, nursing-homes-evanston g-nhevanston); after the build the step sits 156-219 words down. test.js 821/821, check-guides.js 8521/0, check-mobile-nav exit 0, test_guide_ref_carry 29/0, simple_first_check 381/381. The day's six fix PRs were already used, so ACQ-1051 opens the PR on 15 Dec. Three visited guides at about 270 words or less (SHIP, levels of care, Parkinson's) were left alone.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-28T15:00Z",
-    "updated_utc": "2026-12-13T18:39Z"
+    "updated_utc": "2026-12-14T17:30Z"
    },
    {
     "priority": 2,
@@ -57339,7 +57372,7 @@
     "metric": "Genuine visitors to the page (search and tagged posts), and assessment starts and tour-form views among them, from the day it is live to 28 Feb 2027; Search Console impressions for camera and electronic-monitoring queries. Today: 0 (no page; no such query in the 9 Dec read).",
     "why": "13 Dec 2026: the Illinois Department on Aging release of 7 Jul 2026 (illinois.gov) says House Bill 4517, signed 26 Jun 2026, extends the nursing-home right to an electronic monitoring device in the resident's room to more than 28,600 assisted living and shared housing residents (visible camera, sign outside the door, roommate's consent). Search autocomplete read 13 Dec: 'can you put camera in assisted living room', 'can i put a camera in my mom's assisted living room', 'are cameras allowed in assisted living facilities', 'nanny cam for assisted living'. Results page 13 Dec: statute, law-firm notes, directories; no Illinois answer for families. No guide on main or drafts mentions cameras. A new right is news a town group will read, and a question asked while choosing a community.",
     "plan": "1 TOPIC on drafts DEMAND.md Open (b8e5e03, 13 Dec) for the 6 AM routine; the effective date for assisted living stated only from an allowed host. 2 If the routine has not written it by 14 Dec 12:00Z: build it under Build (the 30-hour exception applies from 14 Dec 11:10Z). 3 Independent reader, then the next package. 4 Once live: one link post per open town group in the week the right applies (fb-<group>-<MMDD>-cam), claims re-read on the release; a reader note for the PJ16 newsletters; the page linked from the complaint and nursing-home rights guides by a review PR. 5 Read per tag at +48h of each post and Search Console monthly.",
-    "next_step": "Package of 14 Dec carries #317; after it is live: the review PR linking the page from the complaint and nursing-home rights guides; the post from 2 Jan, read at +48 h.",
+    "next_step": "28 Dec: review PR adding the camera guide to the resident-rights guide's related links if that list is unchanged since 30 Nov; 10 Jan the same for the complaint guide once #319 is settled; the post P-JAN-CAMERA from 2 Jan, read at +48 h",
     "kill_when": "By 28 Feb 2027 fewer than 10 genuine visitors to the page from all sources and no tour-path step among them: stop posting it and leave the page as reference.",
     "id": "PJ29",
     "status": "waiting",
@@ -57364,11 +57397,17 @@
       "run": "cse_014eaiSarrV48UZWQixsk73m",
       "result": "14 Dec: step 4 prepared early: banked post P-JAN-CAMERA (ops/proposals/P-JAN-CAMERA-2026-12-14.md), disclosure_check PASS, in NEXT.md for the first week of January (from 2 Jan, only once the page answers 200).",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-14T17:30Z",
+      "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+      "result": "14 Dec 2026: the camera guide is live (main c2e299d via #321; /guides/camera-in-assisted-living-room-illinois/ answers 200, read 17:3xZ). The review PR linking it from the complaint and nursing-home rights guides was checked and held back: on main the complaint guide's three related links were last changed 13 Dec (ACQ-939) and PR #319 on the same guide is open; the resident-rights guide's related links were changed 30 Nov (ACQ-322). The rule against a second change to the same element within 28 days blocks both until 28 Dec (resident rights) and 10 Jan (complaint). The camera guide has two inbound related links on main (private caregiver and come-and-go guides). Decision: the link step waits; the post from 2 Jan (P-JAN-CAMERA) is unchanged.",
+      "stage": "build"
      }
     ],
     "lens": "assets",
-    "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T13:20Z"
+    "not_before_utc": "2026-12-28T15:00Z",
+    "updated_utc": "2026-12-14T17:30Z"
    },
    {
     "name": "Pages near page one: lift seven live guides from Google positions 8-15 into the top five",
@@ -57584,10 +57623,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-14T14:28Z",
-     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "last_utc": "2026-12-14T17:30Z",
+     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
      "project": null,
-     "result": "Sprint, lens retrospective, 14 Dec 2026 (beyond cadence: this morning's retrospective, ops/research/retrospective-2026-12-14.md, read the same record, so it was not re-read). EMPTY. Checked: live projects number 20 (none above the cap, nothing to park); tour requests still 0; since this morning the record has gained package #316 with PRs #308-#318 and this session's two accuracy tasks (ACQ-1039, ACQ-1040). Every point of this morning's \"next month\" list is already queued or under a RULE CHALLENGE in owner_review_needed (saturation): cost first, ACQ-1023 and ACQ-1025; measure before lifting, t…",
+     "result": "14 Dec 2026, retrospective lens (beyond cadence: built from what the lab already knows, no re-read of the record). What has worked in the record: lines that put a named step in front of readers who are already on a page (PJ05: 25 guides given the answer-next line in today's package #321). What has not: channels that need a reply first (PJ02 failed; most email projects waiting on replies). So the sprint widened the PJ05 test to the guides families actually visited today. Looked at today's evidence outside the repository: Netlify's 24-hour browser log on the live site. Candidates: (1) answer-ne…",
      "marker": null
     },
     "seekers": {
@@ -57620,6 +57659,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T17:30Z",
+     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ05",
+      "task:ACQ-1051"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "14 Dec 2026, retrospective lens (beyond cadence: built from what the lab already knows, no re-read of the record). What has worked in the record: lines that put a named step in front of readers who are already on a page (PJ05: 25 guides given the answer-next line in today's package #321). What has not: channels that need a reply first (PJ02 failed; most email projects waiting on replies). So the sprint widened the PJ05 test to the guides families actually visited today. Looked at today's evidence outside the repository: Netlify's 24-hour browser log on the live site. Candidates: (1) answer-next line on the seven visited guides without one: BUILT; (2) the same on Parkinson's/SHIP/levels-of-care: rejected, their first step already sits about 270 words down; (3) link the live camera guide from the complaint and resident-rights guides (PJ29): held by the 28-day rule, dated 28 Dec and 10 Jan; (4) the 404s for /pricing, /video, /models etc. in the log: scanner noise, not families; (5) a printable for the most-visited VA caregiver guide: no partner asking for it now, left in the idea bank. Built: branch claude/answer-next-visited-1215 (362bd9b), all suites pass; PR opens 15 Dec via ACQ-1051 (the day's six fix PRs were used)."
+    },
     {
      "utc": "2026-12-14T17:23Z",
      "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
@@ -58368,19 +58421,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens experiments, 13 Dec 2026 (beyond cadence; ops/experiments.md and the Netlify request log read, nothing else re-read). Read-due rows: none new (X02 read earlier today; X08 14 Dec; X01 18 Dec; X04/X05 wait for the ~16 Dec Search Console read). Numbers that moved since the 12:07Z monitor, read from Netlify today: fb-nsh-1210 ended at about five readers and 0 onward steps (0 tagged requests 12 Dec 21:17Z to 13 Dec 21:17Z); hol-lf-1213 drew two distinct Facebook clicks within five minutes and four later requests, left to the monitor and the +48 h read; the three ?ref=cal-jan hits are an hourly Tencent Cloud crawler (X07 must exclude it). No genuine tour-path beacon with any tag; tour requests 0. Decision: keep every running test; PJ03 moved to the hol-lf-1213 comparison (cost hook vs holiday hook). Built: the read rows and lessons in ops/experiments.md and the PJ03 step. No new page: 8 'New guide' pull requests were opened today, above the three-a-day limit, and the operator stock is above target (265 of 250)."
-    },
-    {
-     "utc": "2026-12-13T19:48Z",
-     "run": "cse_014eaiSaVCzNySUn2a64jspA",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/operator/NEXT.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens retrospective, 13 Dec 2026 (beyond cadence; lens evidence not re-read beyond ops/growth.json ready stock and ops/operator/NEXT.md). Question taken: which strategy should give up the operator's slots. Live projects: 20 (PJ20 was parked at 19:44Z), so none parked here. The 13 Dec assumption-9 read gives answer rates by class: verify-our-line 24 of 35 organisations, elected offices 9 of 21, congregations 0 of 7, home health 0 of 14, home care 2 of 19. growth.json today: congregation 10 shipped, 29 more ready for 14-18 Dec; home health 2 ready. Decision, applying the procedure's standing rule (a class with eight or more shipped actions and no response is closed to more of the same): the 29 congregation and 2 home-health first emails set to status hold with the reason and a reopen condition (any reply from that class in ops/state.json), and a HOLD note at the top of ops/operator/NEXT.md giving their places to verify-our-line and elected-office questions. What was built is the operator change itself (the hold and the NEXT.md note); no outside look today and no new asset for families. Next month: send by measured answer rate per class, and close a class at the rule's threshold automatically instead of queueing a week of it."
     }
    ],
    "lenses": [
@@ -58505,7 +58545,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T17:23Z",
+    "last_utc": "2026-12-14T17:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
