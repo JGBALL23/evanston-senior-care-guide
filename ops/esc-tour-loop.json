@@ -1080,6 +1080,24 @@
    "priority": 2,
    "found_utc": "2026-12-14T18:47Z",
    "note": "Held by the three-new-guides-a-day cap (14 Dec's three are used, per the task's own text); ready again 15 Dec 12:00Z."
+  },
+  {
+   "id": "ACQ-1062",
+   "task": "Verify the correction to adult-day-care-medicare-illinois-va on claude/accuracy-20261214 (commit 752a722)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:adult-day-care-medicare-illinois-va:752a722",
+   "priority": 1,
+   "evidence": "commit 752a722; packet ops/reviews/live/adult-day-care-medicare-illinois-va.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-14T18:59Z"
   }
  ],
  "completed": [
@@ -27803,6 +27821,32 @@
    },
    "lesson": "A rides paragraph drew four reader rounds; write scope words (who acts, which program a limit belongs to) into the first draft.",
    "done_utc": "2026-12-14T18:43Z"
+  },
+  {
+   "id": "ACQ-1061",
+   "task": "Accuracy audit of the live guide adult-day-care-medicare-illinois-va (never audited; ACQ-1060 will link to it from 15 Dec): quotation checker, then the review rules including scope, against its sources as they read today; packet ops/reviews/live/adult-day-care-medicare-illinois-va.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:adult-day-care-medicare-illinois-va",
+   "priority": 2,
+   "evidence": "ops/reviews/live has no packet for this slug (checked 14 Dec 2026 against main's 131 slugs); ACQ-1060 (queued 14 Dec) names it as the page the new local adult-day guide links from.",
+   "expected_tour_acquisition_value": "A wrong payer or eligibility line on the page the new local guide sends families to would cost trust at the decision step; the audit keeps the path to the 6 questions sound.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet with counts line and 'Verdict: holds' or listed corrections with source sentences",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-14T18:52Z",
+   "result": "Live accuracy audit of adult-day-care-medicare-illinois-va (main c2e299d) by an independent reader agent: quotation checker 20/20 FOUND, 9 cited pages all read today; 30 claims scope-checked; 1 scope defect: the short answer gave the Community Care Program rules without its citizenship rule ('Either U.S. citizens or eligible non-citizens within the specific categories', ilaging.illinois.gov CCP, Who Is Eligible?). Corrected in one commit on the new rolling accuracy branch claude/accuracy-20261214 (752a722; build, test.js 821/821, check-guides 8521/8521, simple-first 381/381; mobile-nav skipped here, no websockets). 3 recommended additions listed in the packet, not applied. Independent verify queued as ACQ-1062 and started in this session.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722"
+   },
+   "lesson": "A guide's short answer can drop an eligibility condition its body states; check the first screen against the full rule.",
+   "done_utc": "2026-12-14T19:00Z"
   }
  ],
  "blocked": [],
@@ -27813,7 +27857,7 @@
   "picked": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
   "why": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)"
  },
- "last_verified_action": "ACQ-1058 done 2026-12-14T18:43Z: Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free f…",
+ "last_verified_action": "ACQ-1061 done 2026-12-14T19:00Z: Live accuracy audit of adult-day-care-medicare-illinois-va (main c2e299d) by an independent reader agent: quotation checker 20/20 FOUND, 9 cited pages all read…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28850,17 +28894,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T18:51Z",
+   "utc": "2026-12-14T19:00Z",
    "since_utc": "2026-12-14T18:48Z",
    "stock_ready_start": 226,
    "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-14T18:51Z"
+    "what": "ACQ-1062",
+    "since_utc": "2026-12-14T18:59Z"
    },
    "time_s": {
-    "tasks": 63
+    "tasks": 721
    },
-   "mark_utc": "2026-12-14T18:49:03Z"
+   "mark_utc": "2026-12-14T19:00:01Z",
+   "deliverables": [
+    "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
