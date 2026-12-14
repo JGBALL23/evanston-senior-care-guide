@@ -731,6 +731,8 @@ SRC = {
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf'),
     "medicare_awv": ('Medicare.gov — Yearly "Wellness" visits',
                      'https://www.medicare.gov/coverage/yearly-wellness-visits'),
+    "medicare_mab_alz": ('Medicare.gov \u2014 Monoclonal antibodies for treating early Alzheimer\u2019s disease',
+                         'https://www.medicare.gov/coverage/monoclonal-antibodies-for-treating-early-alzheimers-disease'),
     "pa_104_0001": ('Public Act 104-0001 \u2014 adds 215 ILCS 5/356z.80 (coverage for treatments to slow Alzheimer\u2019s disease)',
                         'https://ilga.gov/Legislation/PublicActs/View/104-0001'),
     "medicare_cog": ('Medicare.gov — Cognitive assessment & care plan services',
@@ -11826,7 +11828,8 @@ GUIDES = [
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
                         "idph_alz_programs", "idph_alz_plan", "evanston_dementia",
-                        "mesulam_care", "mesulam_groups", "pa_104_0001"),
+                        "mesulam_care", "mesulam_groups", "pa_104_0001",
+                        "medicare_mab_alz"),
         "body": [
             ("Why a provider should look first, even if you feel sure", [
                 "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
@@ -11996,15 +11999,40 @@ GUIDES = [
                 "provide coverage for all medically necessary diagnostic testing and "
                 "U.S. Food and Drug Administration-approved treatments or medications "
                 "prescribed to slow the progression of Alzheimer&rsquo;s disease or "
-                "another related dementia,&rdquo; and that this coverage &ldquo;shall "
-                "not be subject to step therapy.&rdquo; The same section says it "
-                "&ldquo;shall not apply to managed care plans that are under contract "
-                "with the Department of Healthcare and Family Services.&rdquo; That "
-                "section does not mention Medicare. It matters for a parent covered by such a "
-                "policy, for example through a job or a spouse&rsquo;s job. Because "
-                "it applies when a plan is issued or renewed, ask the plan when its "
-                "next renewal date is and whether the treatment your parent&rsquo;s "
-                "doctor proposes is covered before then.</p>",
+                "another related dementia, in accordance with the U.S. Food and Drug "
+                "Administration label, as determined by a physician licensed to "
+                "practice medicine in all its branches.&rdquo; It also says that "
+                "coverage of those treatments or medications &ldquo;shall not be "
+                "subject to step therapy.&rdquo; The same section says it &ldquo;shall "
+                "not apply to managed care plans that are under contract with the "
+                "Department of Healthcare and Family Services.&rdquo; It matters for a "
+                "parent covered by an insurance policy or managed care plan regulated "
+                "in Illinois, for example a group policy through a job or a "
+                "spouse&rsquo;s job. The Act also applies it to counties, cities and "
+                "school districts that insure their own employees, and to the State "
+                "Employees Group Insurance Program, which the Act says has had to "
+                "cover these treatments &ldquo;Beginning on July 1, 2025&rdquo;. The "
+                "Act does not say whether it applies to a plan that a private employer "
+                "funds itself, so ask the plan whether this Illinois law applies to "
+                "it. Because it applies when a plan is issued or renewed, also ask "
+                "when the plan&rsquo;s next renewal date is.</p>",
+                "<p><strong>If your parent has Medicare.</strong> That section of the "
+                "Illinois Insurance Code does not mention Medicare. For a parent with "
+                "Medicare Part B, Medicare.gov says &ldquo;Part B may cover "
+                "FDA-approved monoclonal antibodies (like Leqembi, generic name "
+                "lecanemab, or Kisunla, generic name donanemab) that target "
+                "beta-amyloid plaques for treating Alzheimer&rsquo;s disease.&rdquo; "
+                "It says the provider must confirm the plaques and diagnose "
+                "&ldquo;Mild cognitive impairment due to Alzheimer&rsquo;s "
+                "disease&rdquo; or &ldquo;Mild dementia due to Alzheimer&rsquo;s "
+                "disease,&rdquo; and that Medicare coverage &ldquo;requires your "
+                "doctor or other health care provider to collect evidence about how "
+                "well the monoclonal antibodies work for a qualifying study or "
+                "registry.&rdquo; On cost: &ldquo;After you meet the Part B "
+                "deductible, you pay 20% of the Medicare-approved amount for Part "
+                "B-covered monoclonal antibodies.&rdquo; The page does not say what a "
+                "Medicare Advantage plan charges, so a parent in one should ask the "
+                "plan.</p>",
                 "<p><strong>Where your parent lives.</strong> A diagnosis does not "
                 "by itself mean a move. If daily life at home is getting harder, "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels of '
