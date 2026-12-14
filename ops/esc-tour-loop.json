@@ -874,22 +874,8 @@
    "done_when": "review PR open against main with the section, all suites and quotecheck passing, verify-live task Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-14T13:28Z",
-   "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used)."
-  },
-  {
-   "id": "ACQ-1038",
-   "task": "Verify commit 4e06f41e on claude/al-care-limits-section (what-illinois-assisted-living-must-provide, ACQ-1035)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:what-illinois-assisted-living-must-provide:4e06f41e",
-   "priority": 1,
-   "evidence": "commit 4e06f41e",
-   "expected_tour_acquisition_value": "quality gate before the section reaches the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "Reader check lines ending Corrections verified or Reopened",
-   "status": "ready",
-   "found_utc": "2026-12-14T13:48Z"
+   "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
+   "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs."
   }
  ],
  "completed": [
@@ -27269,6 +27255,28 @@
    },
    "done_utc": "2026-12-14T13:48Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1038",
+   "task": "Verify commit 4e06f41e on claude/al-care-limits-section (what-illinois-assisted-living-must-provide, ACQ-1035)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:4e06f41e",
+   "priority": 1,
+   "evidence": "commit 4e06f41e",
+   "expected_tour_acquisition_value": "quality gate before the section reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Reader check lines ending Corrections verified or Reopened",
+   "status": "done",
+   "found_utc": "2026-12-14T13:48Z",
+   "result": "Independent reader checked 4e06f41e: 75(h) scoped to the licensed professional, catheter nurse left open, both 75(i) sentences in scope; 33/33 quotations FOUND. Corrections verified. One recommended addition open (last sentence of 75(h)).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-14T13:50Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -27279,7 +27287,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1037 done 2026-12-14T13:48Z: Independent reader checked d3e43364: 75(g), 75(e), 75(i) first sentence, catheter and insulin items, 3 weeks in a row hold; reopened one: the 75(h) sentence ex…",
+ "last_verified_action": "ACQ-1038 done 2026-12-14T13:50Z: Independent reader checked 4e06f41e: 75(h) scoped to the licensed professional, catheter nurse left open, both 75(i) sentences in scope; 33/33 quotations FOUND…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28317,17 +28325,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:48Z",
+   "utc": "2026-12-14T13:50Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 3671,
+    "tasks": 3767,
     "projects": 526,
     "planning": 1524,
     "lab": 136
    },
-   "mark_utc": "2026-12-14T13:48:37Z",
-   "productive_min": 29,
+   "mark_utc": "2026-12-14T13:50:13Z",
+   "productive_min": 31,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28353,12 +28361,9 @@
     "lab:conversion built pr:317, pr:318",
     "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md",
     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md"
-   ],
-   "current": {
-    "what": "ACQ-1038",
-    "since_utc": "2026-12-14T13:48Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
