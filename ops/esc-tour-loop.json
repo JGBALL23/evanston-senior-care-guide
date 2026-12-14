@@ -878,19 +878,19 @@
    "found_utc": "2026-12-14T12:44Z"
   },
   {
-   "id": "ACQ-1031",
-   "task": "Review parent-wants-to-leave-assisted-living-illinois under the review rules (branch claude/guide-parent-wants-to-leave-al, commit 2aaff091)",
+   "id": "ACQ-1033",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 18947b3b)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-wants-to-leave-assisted-living-illinois",
+   "key": "verify:parent-wants-to-leave-assisted-living-illinois:18947b3b",
    "priority": 1,
-   "evidence": "build commit 2aaff091",
+   "evidence": "correction commit 18947b3b",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-wants-to-leave-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-14T13:03Z"
+   "found_utc": "2026-12-14T13:10Z"
   }
  ],
  "completed": [
@@ -27132,6 +27132,27 @@
    },
    "done_utc": "2026-12-14T13:05Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1031",
+   "task": "Review parent-wants-to-leave-assisted-living-illinois under the review rules (branch claude/guide-parent-wants-to-leave-al, commit 2aaff091)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-wants-to-leave-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 2aaff091",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-wants-to-leave-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-14T13:03Z",
+   "result": "Independent reader reviewed parent-wants-to-leave-assisted-living-illinois at 2aaff091: 14 quotations FOUND, 26 claims, 4 scope defects (Evanston number was the meetings contact, not the Ombudsman Hotline 847-448-8696; IDPH complaints page does not list assisted living, the form does, with 24/7 hours; short-answer notice claim wider than sections read; VA wandering tip applied too widely), 4 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-14T13:10Z"
   }
  ],
  "blocked": [],
@@ -27142,7 +27163,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1032 done 2026-12-14T13:05Z: Independent reader checked commit dd56abdf: roommate sentence (must vs may turn off, Sec. 15(c-7)/(d)) and tampering sentence (Sec. 40(a)-(c)) now same scope; …",
+ "last_verified_action": "ACQ-1031 done 2026-12-14T13:10Z: Independent reader reviewed parent-wants-to-leave-assisted-living-illinois at 2aaff091: 14 quotations FOUND, 26 claims, 4 scope defects (Evanston number was th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28180,15 +28201,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:09Z",
+   "utc": "2026-12-14T13:10Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 2793,
+    "tasks": 2849,
     "projects": 380,
     "planning": 320
    },
-   "mark_utc": "2026-12-14T13:09:13Z",
+   "mark_utc": "2026-12-14T13:10:09Z",
    "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28205,8 +28226,13 @@
     "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
-    "project:PJ29 build"
-   ]
+    "project:PJ29 build",
+    "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-1033",
+    "since_utc": "2026-12-14T13:10Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"

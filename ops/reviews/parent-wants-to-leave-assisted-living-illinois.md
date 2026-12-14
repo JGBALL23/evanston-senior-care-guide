@@ -66,3 +66,5 @@ A4. Supportive living is a different program. 210 ILCS 9/10: "'Assisted living e
 
 Quotations checked: 14. Claims scope-checked: 26. Scope defects: 4. Corrections required: 4.
 Verdict: publish-ready after corrections. Four scope defects need fixing: the wrong Evanston ombudsman number, an IDPH hotline cited from a page that does not list assisted living (with conflicting hours), a short-answer claim wider than the sections searched, and a VA "if wandering occurs" tip applied to every parent with dementia. Every quotation is word-perfect.
+Reader: agent in cse_014eaiSarrV48UZWQixsk73m
+Corrections applied: claude/guide-parent-wants-to-leave-al 18947b3b, 2026-12-14, cse_014eaiSarrV48UZWQixsk73m (corrections 1-4 and the four recommended additions, one commit)
