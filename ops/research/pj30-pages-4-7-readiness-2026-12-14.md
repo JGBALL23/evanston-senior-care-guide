@@ -31,3 +31,7 @@ Queries: "can an assisted living evict you illinois"; "illinois assisted living 
 ## Next pages instead of 4, 5, 7 on 15 Dec
 
 Measured, not rebuilt: 4 and 7 at the first Search Console read after 2 Jan, 5 after 24 Dec. The day's remaining PJ30 room can go to the next page in the order with no title change in 28 days.
+
+## Built the same evening (14 Dec)
+
+Branch claude/near-page-one-move-out, commit f447bca, from main: title "Illinois Assisted Living Eviction: 30 Days' Notice and Appeal"; description "Can an Illinois assisted living evict a resident? Only by formal notice: 30 days in writing except in an emergency, and a right to appeal and stay." (147 characters; the first draft said "Only with 30 days'", which the page's own emergency waiver makes false, so it was changed before checks). No fact or body sentence changed. Checks: test.js 821/821, check-guides 8521 passed 0 failed, simple_first 381/381. Independent reader (fresh agent, IDPH ITR form read today; 210 ILCS 9/80 via FindLaw mirror, ilga.gov 403 to it): Verdict holds; notes: "eviction" is the family's word, not the sources' (court process in Illinois law generally), and the stay starts once a hearing is requested. No pull request tonight: the day's live-page allowance is used; the 15 Dec session opens it as the day's first PJ30 PR from this branch, rebased if main moved.

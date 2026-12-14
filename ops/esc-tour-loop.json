@@ -29057,23 +29057,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCtKnVc554pgHciQ7",
-   "utc": "2026-12-14T20:43Z",
+   "utc": "2026-12-14T20:47Z",
    "since_utc": "2026-12-14T20:39Z",
    "stock_ready_start": 242,
    "deliverables": [
     "project:PJ30 search",
-    "lab:local-seo built step:PJ30"
+    "lab:local-seo built step:PJ30",
+    "project:PJ30 search",
+    "lab:markets built step:PJ30"
    ],
    "time_s": {
-    "projects": 170,
+    "projects": 496,
     "lab": 6
    },
-   "mark_utc": "2026-12-14T20:41:56Z",
-   "productive_min": 1,
-   "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-14T20:43Z"
-   }
+   "mark_utc": "2026-12-14T20:47:22Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58136,7 +58134,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "15 Dec: page 6 (illinois-assisted-living-involuntary-move-out) as one review PR from the spec in ops/research/pj30-pages-4-7-readiness-2026-12-14.md, inside the day's live-page allowance; pages 4 and 7 measured from the first read after 2 Jan, page 5 after 24 Dec (28-day rule); 16 Dec: first Search Console read after #297 for per-page positions.",
+    "next_step": "15 Dec: open the review PR from branch claude/near-page-one-move-out (f447bca; rebase on main if it moved, rerun suites) as the day's first PJ30 PR, with the evidence in ops/research/pj30-pages-4-7-readiness-2026-12-14.md; pages 4 and 7 measured from the first read after 2 Jan, page 5 after 24 Dec (28-day rule); 16 Dec: first Search Console read after #297.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -58178,10 +58176,16 @@
       "run": "cse_014eaiSeCtKnVc554pgHciQ7",
       "result": "14 Dec: readiness check for the 15 Dec PJ30 pages, ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Main's git history shows the titles and descriptions of page 4 (care-facility complaint) and page 7 (Benefit Access) changed 5 Dec (366d682, PR #198) and page 5 (preadmission screening) 26 Nov (a5f47a5): the 28-day rule forbids a second title change before 2 Jan and 24 Dec. Page 6 (assisted living move-out) is unchanged since publish and is the only page where the full recipe is allowed on 15 Dec. Results pages for three move-out queries read today: official text (IDPH termination form, 77 Ill. Adm. Code 295.2010, 210 ILCS 9/80) and legal-aid eviction pages; our site absent; titles use termination, discharge, eviction; ours has none. Proposed title, description and first-sentence change for page 6 written down, no fact changed, to be built with the reader on 15 Dec.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-14T20:47Z",
+      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+      "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance.",
+      "stage": "search"
      }
     ],
     "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T20:41Z"
+    "updated_utc": "2026-12-14T20:47Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
@@ -58329,10 +58333,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-14T19:02Z",
-     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
+     "last_utc": "2026-12-14T20:47Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
      "project": null,
-     "result": "Lens markets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Two groups looked at outside today by sub-agent web passes. (A) Older parents with a long-standing serious mental illness: HFS SLP page and notice prn190220a, Part 380 (SMHRF), NAMI Chicago, Thresholds, Metro Family Services read; a build task failed the gate (1.33: small reach, weak path to a tour; the PASRR guide already covers screening); not rephrased. (B) Families whose parent keeps kosher, Sabbath, halal or another religious practice, in Skokie, West Rogers Park and Evanston: 77 Ill. Adm. Code 295.8000 (Cornell copy:…",
+     "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance.",
      "marker": null
     },
     "experiments": {
@@ -58386,6 +58390,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:47Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ30"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance."
+    },
     {
      "utc": "2026-12-14T20:41Z",
      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
@@ -59129,20 +59146,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens open-field, 14 Dec 2026. Two outside looks today (sub-agents). (1) Transfers from small independent guides in other fields (Santa Cruz Free Guide pocket sheet, Brattleboro self-edited library guide, InsideSchools, JustFix intake use, Chicago Cityscape). None was new here: who-to-call sheet, verify-our-line, PJ08 and PJ14 already hold them. (2) What families do just before first contacting a community. Found and confirmed new to the repository: WelcomeHome 'Voice of the Senior', PR Newswire 3 Dec 2026. Among older adults open to senior living but not yet searching, 71% want costs and pricing first; 47% of prospects who ruled a community out after a tour cite pricing or payment options; an acquaintance who moved in (25%) beats advertising, events and physicians combined (13%). Also Catalyst/SHN 2025: calls book twice the tours web leads do. Meanwhile, on main's /assisted-living-evanston/ the cost answer starts 453 words into the page. BUILT: ops/research/before-first-contact-2026-12-14.md, with confirmed and unconfirmed findings kept apart, and task ACQ-1025 (lane conversion, not before 5 Jan 2027 because of the 28-day windows on the first screen and the cost section; it follows ACQ-1023): one sentence on the first screen giving the sourced Illinois median and an in-page link. Read: checklist opens, assessment starts and tour-form views from that page's landings, before and after. Also re-dated ACQ-1024 to 31 Dec: the Care Compare section changed 2 Dec. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T02:11Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/closure_watch.py",
-      "task:ACQ-1024"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens seekers, 14 Dec 2026 (beyond cadence). Looked outside today, two sub-agent passes with page reads, for dated triggers that would make families near Evanston decide between 15 Nov 2026 and 15 Jan 2027. Checked closures, sales, payer changes, programmes ending, Illinois rules effective 1 Jan 2027, Evanston RoundTable for Nov-Dec, the city's news page and the IDPH violator reports. No closure, sale or payer change near Evanston was found in the window. Coverage was thin: RoundTable search returned 429. The 2027 rules are covered or dropped: P.A. 104-0589 is already a source; the camera right is PJ29; P.A. 104-0778 was dropped 13 Dec as a facility duty; P.A. 104-0659 and 104-0826 are not a family decision; the HFS 2027 work rules exclude people 65 and over and AABD. RoundTable items were programming only (Levy dementia talk 10 Nov, benefit volunteers, yoga). I then read the official data behind idea 9 myself: Care Compare provider information (4pq5-n9py, 1 Nov 2026). 19 of the 72 nursing homes in the North Shore towns and north-side ZIPs near Evanston carry Medicare's abuse icon (Illinois: 185 of 663); one is an SFF candidate. No live guide explains the abuse icon. BUILT: (1) ops/research/closure_watch.py --flags, which lists near-Evanston homes with a Special Focus status or the abuse icon, with counts, so scout SC7 sees a home newly marked SFF, the trigger idea 9 waits for, in one command. Names stay in ops; naming a home on the site is the owner's yes. (2) ACQ-1024 widened: the inspection-records passage now covers the abuse icon as well as the SFF list, for about one home in four a family near here compares. Read: position and clicks of check-illinois-inspection-records at Make's reads after it is live; tour-path steps from its landings. Stop rule: PJ30's kill rule at the 4 Jan read."
     }
    ],
    "lenses": [
@@ -59267,7 +59270,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T20:41Z",
+    "last_utc": "2026-12-14T20:47Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
