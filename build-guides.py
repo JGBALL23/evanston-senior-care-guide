@@ -19460,7 +19460,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
                         "iac_295_9005_units", "iac_295_9010_al_bath",
                         "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
-                        "iac_295_200"),
+                        "iac_295_200", "ilcs_al_75_cur"),
         "body": [
             ("The six services every licensed assisted living must provide", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -19580,6 +19580,48 @@ GUIDES = [
                 "mandatory services to be provided or arranged; they do not say "
                 "which of them the base rate must cover, so read the contract for "
                 "that.</p>",
+            ]),
+            # 14 Dec 2026 (ESCG worker ACQ-1035, cse_014eaiSarrV48UZWQixsk73m):
+            # families search what assisted living cannot take on (autocomplete
+            # read 14 Dec: wound care, feeding tube, Hoyer lift, bedridden).
+            # 210 ILCS 9/75(c), (d) and (f) read that day on ftp.ilga.gov.
+            ("Care an Illinois assisted living may not take on", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act lists "
+                "people an establishment may not accept as residents. Among them is "
+                "a person who:</p>"
+                '<ul class="res__list">'
+                "<li>needs total assistance with 2 or more activities of daily "
+                "living;</li>"
+                "<li>needs the help of more than one paid caregiver at a time with "
+                "an activity of daily living;</li>"
+                "<li>needs more than minimal assistance to move to a safe area in an "
+                "emergency;</li>"
+                "<li>needs intravenous therapy or feedings, gastrostomy (feeding "
+                "tube) feedings, sterile wound care or routine insulin injections, "
+                "unless they are self-administered or given by a licensed health "
+                "care professional;</li>"
+                "<li>needs treatment of stage 3 or stage 4 decubitus ulcers "
+                "(pressure sores) or exfoliative dermatitis;</li>"
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks or "
+                "more, except for a course of rehabilitation a physician certifies "
+                "as temporary.</li>"
+                "</ul>",
+                "<p>The list has other items, among them a person who poses a "
+                "serious threat to themselves or others and a person with a severe "
+                "mental illness as the Act defines it, which it says does not mean "
+                "Alzheimer&rsquo;s disease and other dementias. The same section "
+                "says a resident who comes to have one of the listed conditions "
+                "shall have their residency terminated, except a terminally ill "
+                "resident whose hospice care is coordinated as the Act describes, "
+                "where the establishment and all parties agree to the continued "
+                "residency. If your parent&rsquo;s needs are near this line, ask the "
+                "community before you sign. "
+                '<a href="/guides/how-long-to-move-into-assisted-living-illinois/">How '
+                "long it takes to move a parent into assisted living</a> sets out the "
+                "whole list with the assessment before admission, and "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">when '
+                "an Illinois assisted living asks a resident to move out</a> explains "
+                "the notice and appeal.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
