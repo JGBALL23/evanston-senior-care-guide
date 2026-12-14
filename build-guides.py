@@ -22670,7 +22670,7 @@ ANSWER_NEXT = {
     # cse_014eaiSd4DAPhr1cgXkNihWE): the seven guides with browser visits in
     # Netlify's 24-hour log of 14 Dec (3 to 7 each) that had no line here and
     # whose first in-article next step sat 285 to 543 words down on main
-    # c2e299d. Guides at about 270 words or less were left as they are.
+    # c2e299d.
     "home-modifications-stair-lift-ramp-illinois": "g-homemod",
     "parent-belongings-moving-assisted-living-evanston": "g-belongings",
     "va-aid-and-attendance-benefit": "g-aidattend",
@@ -22678,6 +22678,13 @@ ANSWER_NEXT = {
     "illinois-who-to-call": "g-ilwhotocall",
     "parent-nursing-home-assisted-living-closing-illinois": "g-closing",
     "nursing-homes-evanston": "g-nhevanston",
+    # Same day, three more (first step 273, 257 and 271 words down, 112, 117
+    # and 197 with the line): levels of care and SHIP are where the
+    # operator's em-1214b and em-1210s31 links land; Parkinson's had the
+    # most in-site referrals of the new guides.
+    "levels-of-senior-care-explained": "g-levels",
+    "illinois-senior-health-insurance-program": "g-ship",
+    "parkinsons-assisted-living-or-nursing-home-illinois": "g-parkinsons",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
