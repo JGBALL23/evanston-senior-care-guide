@@ -26846,10 +26846,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T01:04Z",
-  "event": "Make controller: completion of cse_014eaiSdNR3AmaSCkkRMChcw",
-  "picked": "ACQ-1017 done, ACQ-1018 waiting_on_data",
-  "why": "Worked: audit of the live cost calculator holds (ACQ-1017); 2027 Medicare Savings Program limits queued (ACQ-1018); stopped: context-full; resume: next session at once (lab lens assets)"
+  "utc": "2026-12-14T01:17Z",
+  "event": "Make controller: completion of cse_014eaiSc4zWoQqQuG2w1qLNa",
+  "picked": "ACQ-1019 waiting_on_owner (new); ACQ-1020 waiting_on_data until 12:00Z PR allowance (built, verified); ACQ-1021 done",
+  "why": "Worked: built ACQ-1019 (guardianship help-desk host decision) and ACQ-1020 (memory-care section, branch claude/talk-parent-memory-care, reader-verified); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
  "last_stop": {
@@ -27888,26 +27888,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-   "utc": "2026-12-14T01:17Z",
-   "since_utc": "2026-12-14T01:04Z",
-   "stock_ready_start": 266,
-   "productive_min": 10,
-   "deliverables": [
-    "lab:assets built task:ACQ-1019",
-    "lab:competitors built task:ACQ-1020",
-    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
-   ],
-   "time_s": {
-    "lab": 519,
-    "tasks": 297
-   },
-   "mark_utc": "2026-12-14T01:17:36Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
+    "start_utc": "2026-12-14T01:04Z",
+    "end_utc": "2026-12-14T01:17Z",
+    "launch": "completion of cse_014eaiSc4zWoQqQuG2w1qLNa",
+    "time_by_kind": {
+     "lab": 9,
+     "tasks": 5,
+     "close": 0
+    },
+    "helper": {
+     "calls": 33,
+     "chars": 75582,
+     "status_calls": 1,
+     "status_chars": 27767,
+     "refused": 6
+    },
+    "refused_by": {
+     "project-discover": 2,
+     "close": 3,
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: built ACQ-1019 (guardianship help-desk host decision) and ACQ-1020 (memory-care section, branch claude/talk-parent-memory-care, reader-verified); stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1019 waiting_on_owner (new); ACQ-1020 waiting_on_data until 12:00Z PR allowance (built, verified); ACQ-1021 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.6,
+    "budget_used_hours_7d": 29.3,
+    "productive_min": 10,
+    "deliverables": [
+     "lab:assets built task:ACQ-1019",
+     "lab:competitors built task:ACQ-1020",
+     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the full procedure and first status with addenda (about 50,000 characters), annexes keep, build and review, three sub-agent reports, Airtable row and suite logs. Ready tasks: none at start (ACQ-1008/1011/1012/1014/1016 wait for the 12:00Z PR allowance; ACQ-1009/1013/890/914 on the supervising session); package not due until 12:00Z; stock 266 of 250; no project step due; lab: assets sprint built ACQ-1019 (311 knowledge base and court guardianship lists dropped: no route), competitors sprint built ACQ-1020 (placement advisors' practices read; only the memory-care conversation was missing); next lens objectives left for a fresh session",
+    "resume_when": "next session at once with a fresh context (lens objectives due); package cut window 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 60,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1020",
+      "task:ACQ-1019"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens objectives",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
     "start_utc": "2026-12-14T00:56Z",
@@ -34914,91 +35011,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSapSsJchSUzUZYAgV3",
-    "start_utc": "2026-12-12T05:09Z",
-    "end_utc": "2026-12-12T05:45Z",
-    "launch": "completion of cse_014eaiSeXBu9WpN66aN5eowt",
-    "outcome": "Worked: 3 operator-stock batches, 10 one-question emails for Tue 15 Dec (condo managers 6, retiree groups 2, care management 2); stopped: context-full; resume: next session continues stock (short 125) and lab",
-    "done": 0,
-    "changed": 3,
-    "tasks": "-",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T06:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 8.4,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 20,
-    "deliverables": [
-     "stock:condo / co-op management +6 (ready 141 of 250)",
-     "stock:alumni/retiree +2 (ready 143 of 250)",
-     "stock:care manager +2 (ready 145 of 250)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "stock: condo / co-op management +6 (about 30 orgs read), alumni/retiree +2 (9 of 11 already written to), care manager +2 (7 of 11 already written to; hospitals print phones only); employer desks skipped (worked earlier today by cse_014eaiSeXBu9WpN66aN5eowt); package done today; no ready tasks; monitor not due until 11:30Z; plan due for build/publish and lab lens experiments left for the next session",
-    "resume_when": "now: stock still short by 125 for 15 Dec; project step due 06:30Z; plan build/publish due; lab lens experiments due",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "publish-ready",
-     "search-console"
-    ],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 135,
-     "ready_end": 145,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 125 (first day to fill: 2026-12-15)",
-     "project discovery: lens experiments",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, publish-ready, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T01:04Z",
+   "written_utc": "2026-12-14T01:17Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -60233,5 +60249,5 @@
    ]
   }
  },
- "next_discovery": "Next: lab lens assets at once; from 14 Dec 12:00Z the seven queued PR openings (ACQ-972, 1000, 1008, 1011, 1012, 1014, 1016), PJ29 cameras and the package cut window (12:00-15:00Z). Waiting on Joseph or the supervising session: ACQ-890 (CareScout host), ACQ-914 (Skokie source hosts), ACQ-1009 (tour-form view tags), ACQ-1013 (search-index submission)."
+ "next_discovery": "Next: lab lens objectives for a fresh session; the 12:00Z package cut and PR allowance open ACQ-1008/1012/1014/1016/1020 (ACQ-1020 first applies the reader's one recommended addition and its verify). Waiting on the supervising session: host decisions ACQ-914 (skokie.org) and ACQ-1019 (cdelaw.org), ACQ-1009 tracking decision, ACQ-1013 index check."
 }
