@@ -1119,8 +1119,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "paragraph built from sources read that day on allowed hosts; build and checks pass; independent reader verified; review PR recorded",
    "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-14T19:08Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T19:08Z",
+   "note": "Today's live-page caps are used."
   }
  ],
  "completed": [
@@ -27949,10 +27950,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T18:48Z",
-  "event": "Make controller: completion of cse_014eaiSeWSGS8x4TEFCNJU6r",
-  "picked": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
-  "why": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)"
+  "utc": "2026-12-14T19:08Z",
+  "event": "Make controller: completion of cse_014eaiSdZ12aRGujy7pM8NmH",
+  "picked": "ACQ-1060 waiting_on_data; ACQ-1061 done; ACQ-1062 done; ACQ-1063 waiting_on_data; ACQ-1064 done; ACQ-1065 done; ACQ-1066 waiting_on_data",
+  "why": "Worked: adult-day live audit, correction and additions verified (PR #325); lab queued ACQ-1063, ACQ-1066; stopped: context-full; resume: next session at once (lens open-field)"
  },
  "last_verified_action": "ACQ-1065 done 2026-12-14T19:07Z: Independent reader agent checked commit 3cf8ea9 (three additions): quotecheck 22/22 FOUND; VA and HFS quotations word for word in scope; the Morton Grove entry…",
  "last_stop": {
@@ -28990,29 +28991,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T19:08Z",
-   "since_utc": "2026-12-14T18:48Z",
-   "stock_ready_start": 226,
-   "time_s": {
-    "tasks": 1079,
-    "lab": 154
-   },
-   "mark_utc": "2026-12-14T19:08:33Z",
-   "deliverables": [
-    "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
-    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
-    "lab:markets built task:ACQ-1063",
-    "correction:claude/accuracy-20261214 3cf8ea9",
-    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
-    "lab:seekers built task:ACQ-1066"
-   ],
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScETXHwXFTJLfAHGLN",
+    "start_utc": "2026-12-14T18:48Z",
+    "end_utc": "2026-12-14T19:08Z",
+    "launch": "completion of cse_014eaiSdZ12aRGujy7pM8NmH",
+    "time_by_kind": {
+     "tasks": 18,
+     "lab": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 61,
+     "chars": 96190,
+     "status_calls": 3,
+     "status_chars": 50985,
+     "refused": 5
+    },
+    "refused_by": {
+     "add: score 1 33 is below 2 00": 1,
+     "project-discover: An empty sprint is the record of": 2,
+     "close: THE LAB IS OPEN a lens is": 1,
+     "close: HANDOVER is the close of a session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: adult-day live audit, correction and additions verified (PR #325); lab queued ACQ-1063, ACQ-1066; stopped: context-full; resume: next session at once (lens open-field)",
+    "done": 5,
+    "changed": 9,
+    "tasks": "ACQ-1060 waiting_on_data; ACQ-1061 done; ACQ-1062 done; ACQ-1063 waiting_on_data; ACQ-1064 done; ACQ-1065 done; ACQ-1066 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.1,
+    "budget_used_hours_7d": 28.8,
+    "productive_min": 2,
+    "deliverables": [
+     "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
+     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
+     "lab:markets built task:ACQ-1063",
+     "correction:claude/accuracy-20261214 3cf8ea9",
+     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
+     "lab:seekers built task:ACQ-1066"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the procedure row and first status (about 45,000 characters), three annexes (25,000), nine sub-agent reports, the adult-day audit and two reader checks; no meter shown. Lanes: build (ACQ-1060, ACQ-1063 held by the three-guides-a-day cap), technical (audit ACQ-1061 with PR #325), search (ACQ-1066 held by the live-page cap); lens markets: SMI group failed the gate (1.33), religious-diet group built ACQ-1063; lens seekers: triggers this week found none, urgent-placement queries built ACQ-1066; stock resting to 20:22Z; no project step due; package cut done; one ilga.gov fetch refused by a permission check, not retried",
+    "resume_when": "now: lens open-field; 19:44Z lens operations; 20:16Z sweep operator-next; 20:22Z stock rest ends; 21:43Z monitor",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      },
+      {
+       "lens": "markets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1066",
+      "task:ACQ-1063"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens open-field",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
     "start_utc": "2026-12-14T18:26Z",
@@ -36700,110 +36799,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbLZMYG1dJtje7PdiL",
-    "start_utc": "2026-12-13T01:12Z",
-    "end_utc": "2026-12-13T01:50Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "tasks": 38,
-     "close": 0
-    },
-    "helper": {
-     "calls": 42,
-     "chars": 51586,
-     "status_calls": 2,
-     "status_chars": 38905,
-     "refused": 0
-    },
-    "outcome": "Worked: pay-plan stage 1 content model built and reader-verified, stage 2 builder+tests; PRs #281 (2027 Extra Help) and #282 (Evanston ombudsman) verified. stopped: context-full; resume: next session continues ACQ-906, stock, PJ23",
-    "done": 7,
-    "changed": 14,
-    "tasks": "ACQ-905 done, ACQ-908 done, ACQ-213 done (PR #281), ACQ-909 done, ACQ-910 done, ACQ-900 done (PR #282), ACQ-911 done, ACQ-912 dropped, ACQ-906 in progress (part 1 committed)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T05:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 24.4,
-    "productive_min": 23,
-    "deliverables": [
-     "review_packet:ops/reviews/pay-plan.md",
-     "pr:281",
-     "pr:282",
-     "verification:ops/reviews/pay-plan.md",
-     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
-     "verdict:280",
-     "data:claude/pay-plan 2514b50",
-     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: three research sub-agent reports (~12,000 characters each) and four reader reports, the 85,000-character procedure read whole, the 30,000-character pay-plan brief, and the full module written twice. Worked: ready tasks ACQ-905, ACQ-213, ACQ-900 and their reader tasks; ACQ-906 started (part 1). Not done here: stock (due, short by 52 for 16 Dec), project PJ23 step, planning (due), frontier not due; package not due (window 12:00Z). GSC read of 9 Dec already recorded; monitor not due (last 23:58Z).",
-    "resume_when": "now: ACQ-906 part 2 and the operator stock are ready for the next session",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "operator-next",
-     "publish-ready"
-    ],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "seekers",
-      "open-field"
-     ],
-     "waiting_for": "a project step is due: develop what exists before looking for more"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 220,
-     "ready_end": 220,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-906",
-     "operator stock: short by 52 (first day to fill: 2026-12-16)",
-     "project steps: PJ23",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T18:48Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T19:08Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-14T19:44Z",
