@@ -28015,10 +28015,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T20:39Z",
-  "event": "Make controller: completion of cse_014eaiSefWxuZSXTzaDCnbG5",
-  "picked": "none queued; stock batch holiday follow-up +16; PJ15 step",
-  "why": "Worked: 16 holiday follow-ups for Mon 21 Dec (PJ15 step; stock 242/250); veterans, civic, practices empty, stock rests to 23:36Z; stopped: context-full; resume: fresh session now"
+  "utc": "2026-12-14T20:56Z",
+  "event": "Make controller: completion of cse_014eaiSamfw2JTZ9JR7KKiZz",
+  "picked": "no queue tasks; lab steps PJ30 x2, PJ08",
+  "why": "Worked: 3 assets built (PJ30 move-out title and description; preadmission inbound link; move-out notice printable), each reader-verified; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1068 done 2026-12-14T19:24Z: A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 correctio…",
  "last_stop": {
@@ -29056,31 +29056,136 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeCtKnVc554pgHciQ7",
-   "utc": "2026-12-14T20:55Z",
-   "since_utc": "2026-12-14T20:39Z",
-   "stock_ready_start": 242,
-   "deliverables": [
-    "project:PJ30 search",
-    "lab:local-seo built step:PJ30",
-    "project:PJ30 search",
-    "lab:markets built step:PJ30",
-    "project:PJ30 search",
-    "lab:seekers built step:PJ30",
-    "project:PJ08 measure",
-    "lab:open-field built step:PJ08"
-   ],
-   "time_s": {
-    "projects": 990,
-    "lab": 7
-   },
-   "mark_utc": "2026-12-14T20:55:37Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+    "start_utc": "2026-12-14T20:39Z",
+    "end_utc": "2026-12-14T20:56Z",
+    "launch": "completion of cse_014eaiSamfw2JTZ9JR7KKiZz",
+    "time_by_kind": {
+     "projects": 16,
+     "lab": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 120866,
+     "status_calls": 5,
+     "status_chars": 93992,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 3,
+     "close: HANDOVER is the close of a session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 17500
+    },
+    "outcome": "Worked: 3 assets built (PJ30 move-out title and description; preadmission inbound link; move-out notice printable), each reader-verified; stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 4,
+    "tasks": "no queue tasks; lab steps PJ30 x2, PJ08",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T21:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.8,
+    "budget_used_hours_7d": 26.7,
+    "productive_min": 6,
+    "deliverables": [
+     "project:PJ30 search",
+     "lab:local-seo built step:PJ30",
+     "project:PJ30 search",
+     "lab:markets built step:PJ30",
+     "project:PJ30 search",
+     "lab:seekers built step:PJ30",
+     "project:PJ08 measure",
+     "lab:open-field built step:PJ08"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: no meter shown; my estimate is well past half the window. The Control procedure (about 25k characters), the first status with addenda, the keep and build annexes, the GROWTH-LOOP sections, the guide texts and seven sub-agent reports. Lenses: local-seo built PJ30 (28-day rule found on pages 4, 5, 7; page 6 spec and branch); markets closure look found nothing current, then left for PJ30; seekers (this week's triggers, public questions) found nothing, then left for the PJ30 page 5 link; open-field built the move-out printable (PJ08); experiments: no test read due (X01 18 Dec, X04/X05 about 16 Dec), P-WINTER facts already read today. Today's live-page allowance was used (#312, #314, …",
+    "resume_when": "now: the next session takes the next lens, or the 21:43Z monitor; PRs from 15 Dec 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 43,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      },
+      {
+       "lens": "seekers",
+       "project": null
+      },
+      {
+       "lens": "markets",
+       "project": null
+      },
+      {
+       "lens": "local-seo",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ08",
+      "step:PJ30",
+      "step:PJ30",
+      "step:PJ30"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
     "start_utc": "2026-12-14T20:30Z",
@@ -36836,106 +36941,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
-    "start_utc": "2026-12-13T05:07Z",
-    "end_utc": "2026-12-13T05:46Z",
-    "launch": "completion of cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-    "time_by_kind": {
-     "lab": 4,
-     "projects": 1,
-     "tasks": 34,
-     "close": 0
-    },
-    "helper": {
-     "calls": 44,
-     "chars": 61102,
-     "status_calls": 3,
-     "status_chars": 49234,
-     "refused": 0
-    },
-    "outcome": "Worked: new guide (keeping a private caregiver in assisted living) built, reviewed, corrected and verified as PR #284; new project PJ29 (camera law HB 4517) with DEMAND topic; efficiency proposal; stopped: context-full; resume: next session at once",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-923 done, ACQ-924 done, ACQ-925 done, ACQ-926 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T06:24Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 28.0,
-    "productive_min": 30,
-    "deliverables": [
-     "project:PJ29 found (lens assets)",
-     "project:PJ29 build",
-     "guide:pr:284 (275fdca)",
-     "project:PJ22 review",
-     "review_packet:ops/reviews/private-caregiver-in-assisted-living-illinois.md",
-     "correction:ba7ffa1 (PR #284)",
-     "verification:ops/reviews/private-caregiver-in-assisted-living-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure read, a 26k first status, and five sub-agent reports (builder x3, reader x2). Lens operations: efficiency read, proposal ops/improve/proposals/2026-12-13-status-first-call.md. Lab: assets lens (beyond cadence) left for a better idea found outside: HB 4517 camera right -> PJ29 + DEMAND topic drafts b8e5e03; dropped PA 104-0778 (facility duty), watched the ALSHA standards update (no allowed-host source), title question not repeated (tests running), discharge printable dropped (no route, class used up). Build: PJ22 caregiver topic open >30h; drafts gate lacks ilga.gov, so built as review PR #284 against main per ACQ-525; reviewed, 2 scope defects + 5 addi…",
-    "resume_when": "now: lens competitors due; 12:00Z package cut (include PR #284); 14 Dec 12:00Z PJ29 check",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": "PJ29"
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 249,
-     "ready_end": 249,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "project:PJ29"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens competitors",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T20:39Z",
+   "written_utc": "2026-12-14T20:56Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -37037,7 +37046,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: monitor 21:43Z; ACQ-998 at 00:00Z; stock rests to 23:36Z (veterans, civic clubs, practices empty near Evanston; 21 Dec short by 20); lab lens local-seo due (EPL directory 404 again 14 Dec; next Search Console read about 16 Dec for PJ06/PJ30). Waiting on Joseph or supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "15 Dec 12:00Z: open the PJ30 PRs from claude/near-page-one-move-out (f447bca) and claude/near-page-one-preadmission-link (3958149), then the move-out printable PR from claude/move-out-notice-sheet (ab6472b) when the allowance has room; 21:43Z monitor; 23:36Z stock rest ends. Waiting on the package or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
