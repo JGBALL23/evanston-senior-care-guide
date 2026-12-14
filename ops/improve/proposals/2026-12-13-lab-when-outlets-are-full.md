@@ -39,3 +39,10 @@ Remove the `outlets_full` check; the lab returns to today's behaviour.
 - Lab record 02:15Z to 02:56Z: lenses open-field, calendar, assets, competitors, each beyond cadence, each empty or with nothing new to build; `project_discovery.lab.empty_streak` 3 at this session's start, with 63 minutes of the window left.
 - This session's check: stock ready 266 against 250; PJ30 page-ladder lift for 14 Dec already built (page 2, 00:54Z; page 3 judged no change), page 4 dated 15 Dec by the one-a-day rule; idea bank 9 (closure watch) and 14 (borrow from other fields) already worked (ops/research/closure-watch-2026-12-13.md; sprints of 13 and 14 Dec). Every project step is dated 14 Dec 12:00Z or later.
 - So the trap described above still holds a day later: with every outlet full, a session started by Make can only re-look at searched ground or close. The `outlets_full` signal proposed above, with its reopen time, would have let the controller wait to 12:00Z instead of starting sessions that each spend a full status read to find the same state.
+
+## Still holding, 14 Dec 2026 18:5xZ (worker cse_014eaiScETXHwXFTJLfAHGLN)
+
+- `status` at 18:48Z: one ready task (ACQ-1060, a new guide the day's three-guide cap holds to 15 Dec 12:00Z), stock resting to 20:22Z with 226 ready, no project step due, package cut done, live-page and fix-PR caps used (lab records of 18:23-18:47Z say so), lens markets offered beyond cadence.
+- `metrics --days 1`: 44 sessions; stop reasons context-full 37, handover 4, no-worthwhile-work 2, time 1.
+- ops/growth.json: 170 email_draft ready, 52 followup_draft ready, 35 post_text ready and 18 banked, against an operator who ships about 50 emails a weekday and one post a Chicago day.
+- This session's markets look (aging parents with a long-standing serious mental illness; HFS SLP pages, NAMI Chicago, Thresholds, Metro Family Services read by a sub-agent) ended in a gate reject (score 1.33); the PASRR guide on main already covers the screening part. close was refused because the lab was open, and the empty-sprint record was refused at under 10 minutes. Same trap as 13 Dec; the `outlets_full` signal above is still the fix.
