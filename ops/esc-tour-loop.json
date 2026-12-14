@@ -869,7 +869,7 @@
    "confidence": 3,
    "effort": 1,
    "score": 6.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-14T00:53Z"
   }
  ],
@@ -27767,14 +27767,19 @@
    "deliverables": [
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
     "project:PJ30 search",
-    "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016"
+    "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016",
+    "project:PJ30 search"
    ],
    "time_s": {
-    "tasks": 651,
-    "projects": 9,
+    "tasks": 672,
+    "projects": 38,
     "lab": 0
    },
-   "mark_utc": "2026-12-14T00:54:00Z"
+   "mark_utc": "2026-12-14T00:54:50Z",
+   "current": {
+    "what": "discover:experiments",
+    "since_utc": "2026-12-14T00:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -55923,7 +55928,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "One page a day in the order above (unless the 16 Dec read changes it), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "15 Dec: page 3 illinois-supportive-living-program (position 9.5) as its own review PR; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
+    "next_step": "15 Dec: page 4 illinois-care-facility-complaint (position 11.4) as its own review PR; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -55941,6 +55946,12 @@
       "utc": "2026-12-14T00:54Z",
       "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
       "result": "Page 2 of 7 built: branch claude/near-page-one-medicaid-ltc da6358a. illinois-medicaid-long-term-care title now 'Illinois Medicaid Long-Term Care: Nursing Homes and Spend-Down' (was 'Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down'), description in the query's words (146 characters), first answer sentence answers the query; no fact changed. Inbound links not added: about 30 guides already link it. Results page for 'illinois medicaid long term care' read 14 Dec: HFS pages, Nolo, medicaidlongtermcare.org lead. Checks: test.js 821/821, check-guides 8214/0, simple_first 381/381, paying_nav 0 failed. Independent reader (agent): 22/22 FOUND, 3 claims same scope, Corrections verified. PR opening queued as ACQ-1016 for 14 Dec 12:00Z (day cap). Baseline: 22 impressions, position 8.0, 0 clicks.",
+      "stage": "search"
+     },
+     {
+      "utc": "2026-12-14T00:54Z",
+      "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
+      "result": "Page 3 checked ahead of its day: results page for 'illinois supportive living program' read 14 Dec is HFS pages almost throughout (provider and resident fact sheets, the program page, the Cook list), with one directory and one planning site. Our title already carries the query words ('Illinois Supportive Living: Medicaid for Assisted-Living-Style Care'), the first answer sentence already answers it, 21 guides already link it, and its description carries the personal needs allowance figure refreshed 9 Dec (inside the 28-day rule). Decision: no change to page 3; it stays measured at the 16 Dec read. Next page in order is 4.",
       "stage": "search"
      }
     ],
