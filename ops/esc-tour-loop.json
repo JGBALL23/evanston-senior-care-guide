@@ -27338,10 +27338,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T13:51Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-09",
-  "picked": "ACQ-972 done #308; ACQ-1008 done #309; ACQ-1012 done #310; ACQ-1014 done #311; ACQ-1011 done #312; ACQ-1022 done #313; ACQ-1000 done #314; ACQ-1016 done #315; ACQ-1026 done; ACQ-1027 done #316; ACQ-1029-1032 done (camera #317); ACQ-928 done #318; ACQ-1031,1033,1034 done; ACQ-1036-1038 done (care-limits verified); ACQ-515, ACQ-928 rescheduled then done, ACQ-1020 to 15 Dec; added ACQ-1028, ACQ-1035",
-  "why": "Worked: package #316 cut (21 PRs incl. 4 new guides: camera right from 1 Jan, move-in specials, parent wants to leave AL, dementia evenings); 11 review PRs opened (#308-#315, #317, #318); stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T14:39Z",
+  "event": "Make controller: completion of cse_014eaiSarrV48UZWQixsk73m",
+  "picked": "ACQ-882 done; ACQ-076 waiting_on_data; ACQ-1039 queued; ACQ-1040 queued",
+  "why": "Worked: ACQ-882 audit holds; found stale 3-month Medicaid rule on prepaid-funeral guide (ACQ-1040); 4 lane plans +0; 3 empty lab sprints; stopped: handover; resume: PJ08 step 15:00Z"
  },
  "last_verified_action": "ACQ-882 done 2026-12-14T14:02Z: ABE help page up on 14 Dec 2026 (it showed the offline page on 12 Dec); both quotations that were NOT FOUND are present. quotecheck at main d6aa5a0: 18/18 FOUN…",
  "last_stop": {
@@ -28380,27 +28380,136 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-   "utc": "2026-12-14T14:28Z",
-   "since_utc": "2026-12-14T13:52Z",
-   "stock_ready_start": 266,
-   "time_s": {
-    "planning": 330,
-    "tasks": 280,
-    "lab": 204,
-    "lab: nothing found": 1369
-   },
-   "mark_utc": "2026-12-14T14:28:23Z",
-   "productive_min": 31,
-   "deliverables": [
-    "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
-    "lab:seekers built task:ACQ-1040, task:ACQ-1039"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+    "start_utc": "2026-12-14T13:52Z",
+    "end_utc": "2026-12-14T14:39Z",
+    "launch": "completion of cse_014eaiSarrV48UZWQixsk73m",
+    "time_by_kind": {
+     "planning": 6,
+     "tasks": 5,
+     "lab": 3,
+     "lab: nothing found": 34,
+     "close": 0
+    },
+    "helper": {
+     "calls": 68,
+     "chars": 178411,
+     "status_calls": 7,
+     "status_chars": 108597,
+     "refused": 3
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 2,
+     "close: THE LAB IS OPEN a lens is": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "package",
+      "review"
+     ],
+     "annex_chars": 34825
+    },
+    "outcome": "Worked: ACQ-882 audit holds; found stale 3-month Medicaid rule on prepaid-funeral guide (ACQ-1040); 4 lane plans +0; 3 empty lab sprints; stopped: handover; resume: PJ08 step 15:00Z",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-882 done; ACQ-076 waiting_on_data; ACQ-1039 queued; ACQ-1040 queued",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.5,
+    "budget_used_hours_7d": 29.2,
+    "productive_min": 42,
+    "deliverables": [
+     "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
+     "lab:seekers built task:ACQ-1040, task:ACQ-1039"
+    ],
+    "stop_reason": "handover",
+    "considered": "plan partnerships +0 (ACT items handed off or stock-held, stock 266/250); demand +0 (5 web candidates covered or without accepted evidence); publish +0 (all in package #316); build +0 (only open topic is the routine's until 22:34Z); lens seekers built ACQ-1040; open-field, retrospective, experiments empty after real looks; sweeps none due; frontier not due; waiting on Joseph: ACQ-890, 914, 1009, 1013, 1019",
+    "resume_when": "PJ08 step 15:00Z today; 15 Dec 12:30Z ACQ-1039/1040 in package window",
+    "sweep_due_left": [
+     "draft-review",
+     "publish-ready"
+    ],
+    "sessions_24h": 47,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      },
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 34,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1040",
+      "task:ACQ-1039"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens calendar",
+     "sweep angles: draft-review, publish-ready",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSarrV48UZWQixsk73m",
     "start_utc": "2026-12-14T12:11Z",
@@ -35655,104 +35764,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeqsKJDKTcep7K5JdS",
-    "start_utc": "2026-12-12T10:32Z",
-    "end_utc": "2026-12-12T11:49Z",
-    "launch": "completion of cse_014eaiSaZf8M9FAmrqXJcuTD",
-    "outcome": "Worked: monitor (site OK, 0 tour requests, package #274 merged, not live yet), demand topic queued (ACQ-892, memory-care timing), ACQ-822 day 3 recorded (pool near Evanston used up); stopped: context-full; resume: next session now",
-    "done": 0,
-    "changed": 5,
-    "tasks": "ACQ-892 added (ready from 13:20Z), ACQ-822 waiting_on_data to 13 Dec 12:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T13:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.3,
-    "budget_used_hours_7d": 21.9,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "Monitor done 11:02Z (site 4/4, Netlify 23:30Z-11:02Z: 1 unclassified direct beacon, 0 funnel beacons; Gmail 0 tour requests, 0 new org replies; PRs #266-#277 merged in #274, #278 open clean; outcomes recorded). Stock due: three classes empty (verify-our-line by domain hash of every live-page link; township/village/park/library senior services; adult day per today's pool check), rested to 14:47Z. Sweep demand-questions +1 (ACQ-892); plan demand +0. Lab lens conversion: beyond cadence, looked at referral source and the who-to-call PDF path, no clear fault; not recorded (helper: 0 minutes). Outbound-link check of live pages: 352 reachable links all 200. Drafts closed 10:45-13:15Z (routine). Pr…",
-    "resume_when": "Now: next session takes the lab (conversion or next lens), ACQ-892 after 13:20Z (DEMAND commit on drafts), ACQ-814 13:30Z, PJ08/PJ09/PJ03 reads from 15:00Z, stock after 14:47Z",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-892",
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T13:51Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T14:39Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-14T14:15Z",
-     "what": "project discovery: lens open-field"
-    },
-    {
-     "utc": "2026-12-14T15:00Z",
-     "what": "ACQ-076"
-    },
-    {
-     "utc": "2026-12-14T15:00Z",
-     "what": "ACQ-882"
-    },
     {
      "utc": "2026-12-14T15:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-14T15:07Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-14T17:32Z",
+     "what": "sweep angle freshness"
     },
     {
-     "utc": "2026-12-14T15:07Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-14T17:41Z",
+     "what": "sweep angle competitor-gaps"
+    },
+    {
+     "utc": "2026-12-14T18:18Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-14T19:44Z",
+     "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-14T20:16Z",
+     "what": "sweep angle operator-next"
     }
    ]
   },
@@ -35809,7 +35849,7 @@
    },
    "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316."
   },
-  "next_discovery": "Window opens 12:00Z: ready tasks ACQ-972, 1000, 1008, 1011, 1012 and the daily package cut (12:00-15:00Z). Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Next: PJ08 sheet offers step (15:00Z today); tomorrow from 12:30Z ACQ-1040 (prepaid-funeral guide, 1 Jan 2027 retroactive change) and ACQ-1039 (life-insurance additions) on the accuracy PR, inside the package window; ACQ-076 VA table recheck 15 Dec 15:00Z; reads PJ03 15 Dec, PJ06 16 Dec. Waiting on Joseph/supervisor: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -57049,10 +57089,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-14T02:21Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "last_utc": "2026-12-14T14:39Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
      "project": null,
-     "result": "Lens experiments, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked the running tests' read dates in ops/experiments.md: none due now (X01 18 Dec, X08 read at 02:20Z by the previous session, X03/X05/X04 wait on Search Console reads of about 16 Dec, X10 24 Dec). Candidates weighed from what the lab already knows: (1) question-frame first contacts, the next version of R1/X01: rejected for now, its own row says start after X01 is read on 18 Dec, and stock is 266 ready against a target of 250; (2) cost on the first screen (retrospective, WelcomeHome 3 Dec): already ACQ-1023 (15 Dec…",
+     "result": "Sprint, lens experiments, 14 Dec 2026 (beyond cadence). EMPTY. Read ops/experiments.md's 13 running tests against their read dates. X08, the only read due today, was already read at 02:20Z (no reply, no listing). X09 was read on 12 Dec and continues under PJ08 (next step 15:00Z today). X01 reads on 18 Dec, X03 on 31 Dec, X05 on about 16 Dec, X06 on 4 Jan, and X10 and X12 after sends on 14-16 Dec. No test's numbers moved since its last read (cloud.json 14 Dec: 0 genuine visitors so far today, 0 tour-path steps), so there is nothing to keep, change or stop, and no winner to build the next versi…",
      "marker": null
     },
     "local-seo": {
@@ -57099,6 +57139,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T14:39Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Sprint, lens experiments, 14 Dec 2026 (beyond cadence). EMPTY. Read ops/experiments.md's 13 running tests against their read dates. X08, the only read due today, was already read at 02:20Z (no reply, no listing). X09 was read on 12 Dec and continues under PJ08 (next step 15:00Z today). X01 reads on 18 Dec, X03 on 31 Dec, X05 on about 16 Dec, X06 on 4 Jan, and X10 and X12 after sends on 14-16 Dec. No test's numbers moved since its last read (cloud.json 14 Dec: 0 genuine visitors so far today, 0 tour-path steps), so there is nothing to keep, change or stop, and no winner to build the next version of. Third sprint in a row without a build in this session: handover."
+    },
     {
      "utc": "2026-12-14T14:28Z",
      "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
@@ -57855,17 +57906,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint (lens assets, beyond cadence; nothing built). Read today, 13 Dec 2026: the Search Console page rows of Make's 9 Dec read (cloud.json) against PJ30's seven pages; the live pages of package #295 (37, all 200, links clean); the holiday printable, the who-to-call sheets and the stock (265 texts ready). Candidates weighed: (a) pages inside the top 10 without clicks outside PJ30: medicaid-pending-nursing-home (12 impressions, 5.4), fast-appeal (7, 5.9), inspection records (7, 9.6), community care program (5, 8.0), wandering (5, 4.4), selling the house (5, 3.8) and others with 1-5 impressions: too few impressions for a title or description to be judged at 0 clicks; dropped until a read shows 30 or more. (b) illinois-fide-snp-explained, 200 impressions at 19.5 without a click: a statewide plan-type query with no tie to a tour near Evanston; below PJ30's local-first order, dropped. (c) a new route for an existing printable: the holiday-visit printable rides the 44 holiday follow-ups (idea 16) and PJ08 holds the who-to-call sheets; nothing unrouted. (d) a bundle for one decision: the holiday-week touring guide and the holiday-visit guide already link each other and the six questions. Verdict: no existing asset lacks a route, and no top-10 page has enough impressions to judge its snippet; nothing to build."
-    },
-    {
-     "utc": "2026-12-13T17:26Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint (lens calendar, beyond cadence; nothing built). Read today, 13 Dec 2026: strategy/calendar (13 moments) against the queue, the completed tasks and main's built pages. Candidates weighed: (a) new-year figures (1 Jan 2027): already live on main; the 2027 Part A deductible ($1,776) and SNF coinsurance ($222) stand beside the 2026 figures on ten Medicare guides (ACQ-043, ACQ-762, ACQ-213, ACQ-789 done); HFS 2027 spousal standards wait on HFS's notice (ACQ-201) and tax season on IRS Publications 501/502 (ACQ-887). (b) Medicare Advantage Open Enrollment (1 Jan-31 Mar): post P-JAN-MAOEP banked for 2 Jan. (c) winter weather: event post P-JAN-S09-L1 banked; falls guide live. (d) holiday visits: PJ15 with posts to 29 Dec and 44 holiday follow-ups in stock. (e) Illinois coverage of FDA-approved Alzheimer's treatments from 1 Jan 2027 (P.A. 104-0001): no page or task mentions it, but it binds state-regulated insurance plans only, not Medicare, so it does not reach the parents this site serves at a care decision; dropped on scope. (f) the advance-directive registry: review PR #294 opened 13 Dec. Verdict: every dated moment in the next 75 days that sends local families looking for help already has an asset or a banked handoff; nothing to build."
     }
    ],
    "lenses": [
@@ -57988,9 +58028,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 23,
-    "last_utc": "2026-12-14T14:28Z",
+    "empty_streak": 3,
+    "empty_minutes": 34,
+    "last_utc": "2026-12-14T14:39Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
