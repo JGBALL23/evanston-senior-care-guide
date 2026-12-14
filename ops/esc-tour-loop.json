@@ -28257,17 +28257,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:28Z",
+   "utc": "2026-12-14T13:30Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
     "tasks": 3329,
     "projects": 526,
-    "planning": 813,
-    "lab": 0
+    "planning": 824,
+    "lab": 99
    },
-   "mark_utc": "2026-12-14T13:28:48Z",
-   "productive_min": 20,
+   "mark_utc": "2026-12-14T13:30:38Z",
+   "productive_min": 22,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28289,7 +28289,8 @@
     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
     "guide:PR #318",
     "project:PJ29 build",
-    "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md"
+    "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
+    "lab:conversion built pr:317, pr:318"
    ]
   },
   "monitor": {
@@ -36374,9 +36375,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-13T16:10Z",
-    "next_check_utc": "2026-12-14T04:10Z",
-    "last_result": "13 Dec: fresh web searches (sub-agent) against the 102 slugs on main and drafts: two possible gaps (community-spouse allowances when one parent enters a nursing home; contesting an Illinois nursing-home discharge notice) but no family-question evidence (no autocomplete/PAA or public question readab…",
+    "last_checked_utc": "2026-12-14T13:28Z",
+    "next_check_utc": "2026-12-15T01:28Z",
+    "last_result": "14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in package #316: no decision-stage need without an asset. The one strong candidate (care assisted living may not take on) is answered inside how-long…",
     "last_added": 0
    },
    {
@@ -36577,6 +36578,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…",
    "2026-12-14T13:28Z demand-questions +1: 14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of …",
    "2026-12-14T12:59Z site-health +0: Clean, 14 Dec 2026: live sitemap 105 URLs, all HTTP 200 with a phone agent, identical to main d6aa5a0's sitemap.xml (live.json: d6aa5a0 published 13 Dec 20:31Z…",
    "2026-12-14T12:58Z search-console +0: 14 Dec: the routine-fire payload carries Make's Search Console read of 9 Dec 19:41Z (period 9 Nov-6 Dec), the same read already used on 13 Dec; no newer read. …",
@@ -36635,8 +36637,7 @@
    "2026-12-09T17:32Z asset-gaps +0: 9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to exis…",
    "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…",
    "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…",
-   "2026-12-09T05:57Z live-accuracy +0: 9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules…",
-   "2026-12-09T05:50Z publish-ready +0: 9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package."
+   "2026-12-09T05:57Z live-accuracy +0: 9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -56862,10 +56863,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-14T02:00Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "last_utc": "2026-12-14T13:30Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
      "project": null,
-     "result": "Lens conversion, 14 Dec 2026. Taken: PJ05's new question from this session's assumptions sprint: what does a family get here at the moment of the ask that the community's own page does not give? Read today in headless Chromium: this site's form (required first and last name, phone or email, interest, consent; the text says it books nothing and offers nothing in return), the confirmation in app.js on main (recorded, not an appointment, no promise), and the community's own page on presbyterianliving.org (required name, phone and email, contact preference, opt-in, and a 'Download Our Guide!' off…",
+     "result": "Sprint, lens conversion, 14 Dec 2026 (beyond cadence: lens evidence not re-read; built from what the lab knows). Assumption 6 (ops/GROWTH-LOOP.md) says families land on guides, not the home page, and the next step must sit in the first screen; the fixes of 13-14 Dec (#301, #303, #309-#311) put a named next step under the short answer on 25 live guides, but this session's two new guides (#317 camera, #318 leave), the first one the landing of the banked January post P-JAN-CAMERA, still showed their first in-article tour-path link 428 and 387 words down (counted on the built pages, 14 Dec). Buil…",
      "marker": null
     },
     "competitors": {
@@ -56933,6 +56934,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T13:30Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:317",
+      "pr:318"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens conversion, 14 Dec 2026 (beyond cadence: lens evidence not re-read; built from what the lab knows). Assumption 6 (ops/GROWTH-LOOP.md) says families land on guides, not the home page, and the next step must sit in the first screen; the fixes of 13-14 Dec (#301, #303, #309-#311) put a named next step under the short answer on 25 live guides, but this session's two new guides (#317 camera, #318 leave), the first one the landing of the banked January post P-JAN-CAMERA, still showed their first in-article tour-path link 428 and 387 words down (counted on the built pages, 14 Dec). Built: ANSWER_NEXT entries on both branches (camera caf1c4eb, tag g-camera; leave d46d6e67, tag g-leaveal), check-guides 8290/0 and test.js 821/821 on each, merged into package #316 (third cut). Number it moves: assessment starts tagged g-camera / g-leaveal; value today 0 (pages not live); read with the first +48 h read of P-JAN-CAMERA in January. Candidates weighed: (1) this line (built); (2) the same line on dementia-evenings and move-in specials (342 and 376 words; left: those branches belong to the batch and to #308 and their next step is within the range of guides already fixed); (3) tagging printed-sheet tour links (a tracking decision, assumption 16: not a worker fix); (4) tour-form-view tags (decision C in today's package); (5) a tour-day question sheet on the confirmation screen (#313 links the checklist instead; read it first)."
+    },
     {
      "utc": "2026-12-14T13:20Z",
      "run": "cse_014eaiSarrV48UZWQixsk73m",
@@ -57684,19 +57699,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Group: families of someone with YOUNGER-ONSET dementia (began before 65): a spouse in their 50s or 60s or an adult child. Looked outside today: Google autocomplete (suggestqueries, 13 Dec): 'assisted living for early onset dementia', 'early onset alzheimer care facilities', 'memory care for early onset alzheimer's', 'dementia care for under 65'; a national dementia caregivers' forum thread (Aug 2021) where a spouse asks for supervised assisted living not full of much older residents; a research sub-agent read hfs.illinois.gov SLP page ('Persons ages 22-64 years with a physical disability or persons aged 65 or over'), ilaging.illinois.gov CCP ('60 years old or older'), Northwestern Mesulam Center support groups (younger-onset under 65, monthly, no fee) and found no independent sourced Illinois explainer in the top results; ssa.gov, medicare.gov and ilga.gov refused it (403), so Compassionate Allowances and the SSDI-to-Medicare wait are left for the build to read itself. Candidates weighed: (1) younger-onset page (age rules, who pays before Medicare, state programs' age lines, the Mesulam group): chosen; (2) Holocaust survivors' families in Skokie: dropped, already served by a dedicated agency and sensitive; (3) hoarding/self-neglect families: no search or public question read today; (4) asking Mesulam's younger-onset group facilitator one question: no role address (phone or named staff only, as PJ26 found 12 Dec); (5) an under-65 line on pay-for-memory-care-illinois as a live review PR: held, a new section is a guide-sized change and today's three-guide cap is used. Built: DEMAND.md Open topic on drafts c41127e (for the 6 AM routine on 14 Dec) and ACQ-998, the 30-hour build fallback from 15 Dec 00:00Z with the facts and sources the build must read. Number: memory-care searches and landings on the new page, then assessment starts and tour-form views from it; read 14 days after it is live. 0 tour requests today."
-    },
-    {
-     "utc": "2026-12-13T16:30Z",
-     "run": "cse_014eaiSfCfhphfWA3pzJfmqU",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:300"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens local-seo, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I looked at today's first results pages outside the repository, through a sub-agent web search (unranked lists) of eight local decision queries: adult day care Evanston IL; respite care Evanston; memory care Skokie IL; assisted living Wilmette; senior home care Evanston cost; nursing home Medicaid Evanston; senior living Glenview IL; and the site's own name. Findings: none of the eight has an independent sourced explainer, and the site appears for none of them, including its own name in that tool. The weakest pages for a family are: (1) senior home care Evanston cost. Caring.com says \"Care cost data for Evanston was not available, so data for the closest city, Chicago, was used\"; the rest are a thin pages.dev range and care.com hourly rates. The only sourced regional figure is blocked by the open CareScout-host decision (ACQ-890). (2) nursing home Medicaid Evanston. Directories contradict each other on income limits, and no HFS or IDoA page appears. Our nursing-homes-evanston page already covers Medicaid (12 mentions, a link to illinois-medicaid-long-term-care), but its title targets Medicare. (3) respite and adult day care Evanston. These are agency marketing pages and marketplaces. Our respite page (position 13.8) was changed 11 Dec and waits on PJ20's 16 Dec read; the adult-day guide's Evanston section dates from 30 Nov. Built: PR #300, a link from nursing-homes-evanston (the local page for the long-stay decision) to the bed-hold guide corrected today in PR #299; the build changes one page, and every suite passes. The page-level changes were held back because: - Seven \"New guide\" PRs were created today, so the three-a-day cap is used. - The nursing-homes-evanston title and the adult-day Evanston section are inside the 28-day window for changed elements. - The city's dementia-friendly resource URL from the search was a 404 when fetched, and the Evanston Public Library community-organizations directory that search engines still list for adult day, respite and senior queries is still a 404 (dropped 11 Dec in pj23-directory-map; no new evidence), so there is no listing-ask target. Next: on or after 27 Dec, when the window ends, a title and description for nursing-homes-evanston that name Medicaid for \"nursing home Medicaid Evanston\". When ACQ-890 is answered, an Evanston home-care cost line. Second candidate tried in this sprint: add \"where to apply\" to nursing-homes-evanston's long-stay Medicaid section, for \"nursing home Medicaid Evanston\". HFS's LTC provider page (hfs.illinois.gov/medicalproviders/ltss/ltc.html, opened 13 Dec) says: \"Applicants apply through the local DHS Family Community Resource Center (FCRC).\" But no official page that was opened names the FCRC serving Evanston. The IDHS office locator is a form: its office pages returned 503 to a sub-agent and only the search form here, and officeid 2562 is a YWCA partner-abuse entry. A search snippet names a Northern FCRC in Skokie, but it is unverified. Nothing built: no sentence ships without an official source. Reopen when the IDHS locator answers a Cook/60201 search (step for a later local-seo sprint)."
     }
    ],
    "lenses": [
@@ -57821,7 +57823,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T13:20Z",
+    "last_utc": "2026-12-14T13:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
