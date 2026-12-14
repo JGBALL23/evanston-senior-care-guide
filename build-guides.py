@@ -21832,6 +21832,14 @@ ANSWER_NEXT = {
     "illinois-medicaid-estate-recovery": "g-estate",
     "medicare-home-health-care": "g-homehealth",
     "illinois-advance-directive-power-of-attorney": "g-poa",
+    # 13 Dec 2026 (ESCG worker, conversion lens, cse_014eaiSbggaF9rEHEECCt4eW):
+    # the guides nearest Google's first page in the Make read of 9 Dec that
+    # had no line here. A phone walk (iPhone 13 profile) that day found their
+    # first next step 2.3 to 5.0 screens down.
+    "illinois-supportive-living-program": "g-slp",
+    "illinois-care-facility-complaint": "g-complaint",
+    "illinois-fide-snp-explained": "g-fidesnp",
+    "illinois-medicaid-look-back-period": "g-lookback",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
