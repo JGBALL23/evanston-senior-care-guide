@@ -1143,6 +1143,27 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:56Z",
    "note": "Held until the next Chicago day: the live-page improvement PRs of 14 Dec (#319, #320, #322, #323, #324) used the day's allowance."
+  },
+  {
+   "id": "ACQ-1070",
+   "task": "Complaint guide: add the nursing-home incident report duty from 1 Jan 2027 (Public Act 104-0778, 210 ILCS 45/3-610.5) as one sourced sentence in the IDPH Central Complaint Registry section, as a review PR against main once PR #319 (same guide, same sources line) is merged or closed",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "improve:complaint-guide-pa-104-0778",
+   "evidence": "Public Act 104-0778 (HB 4868) read 14 Dec 2026 on ftp.ilga.gov/Public Acts/104/104-0778.htm: 'Each facility shall notify the Department of any incident or accident that results in serious physical harm or injury to a resident or any situation in which a resident requires immediate medical attention, including admission to a hospital'; '...notify the appropriate regional office of the Department within 24 hours after each reportable incident or accident'; narrative summary 'within 5 business days'. Bill status XML 10400HB4868.xml read 14 Dec 2026: 'Effective Date January 1, 2027', 'Public Act 104-0778'. Site on main has no mention (grep 0778 / 3-610.5). Complaint guide position 11.4 (PJ30 baseline). Scan: ops/research/illinois-2027-laws-gap-scan-2026-12-14.md",
+   "expected_tour_acquisition_value": "keeps a decision-stage page that ranks near page one current for a law that starts 1 Jan 2027; families whose parent was hurt in a nursing home compare settings, and the page's next step leads to the tour checklist",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the sentence, the two sources (PA 104-0778 and HB 4868 bill status) and an independent reader's verdict holds on the changed sentence; suites pass",
+   "score": 4.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-14T21:03Z",
+   "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main"
   }
  ],
  "completed": [
@@ -29057,12 +29078,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbFmNTcdtumxVAVtsJ",
-   "utc": "2026-12-14T20:57Z",
+   "utc": "2026-12-14T21:04Z",
    "since_utc": "2026-12-14T20:57Z",
-   "stock_ready_start": 242
+   "stock_ready_start": 242,
+   "current": {
+    "what": "discover:experiments",
+    "since_utc": "2026-12-14T20:58Z"
+   },
+   "time_s": {
+    "tasks": 382,
+    "monitor": 86
+   },
+   "mark_utc": "2026-12-14T21:04:48Z"
   },
   "monitor": {
-   "last_utc": "2026-12-14T09:43Z"
+   "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
    {
