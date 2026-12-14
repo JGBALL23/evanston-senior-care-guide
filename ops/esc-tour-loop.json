@@ -27910,26 +27910,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:56Z",
+   "utc": "2026-12-14T02:00Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "productive_min": 38,
+   "productive_min": 45,
    "deliverables": [
     "lab:objectives built packet:ops/cloud.json",
     "lab:search-demand built packet:ops/research/read_211.py",
     "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md",
     "lab:channels built packet:ops/research/placement_watch.py",
-    "lab:partners built packet:ops/research/placement_watch.json"
+    "lab:partners built packet:ops/research/placement_watch.json",
+    "lab:conversion built task:ACQ-1022"
    ],
    "time_s": {
-    "lab": 2203,
+    "lab": 2463,
     "tasks": 106
    },
-   "mark_utc": "2026-12-14T01:56:29Z",
-   "current": {
-    "what": "discover:conversion",
-    "since_utc": "2026-12-14T01:54Z"
-   }
+   "mark_utc": "2026-12-14T02:00:49Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56299,10 +56296,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-13T22:53Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "last_utc": "2026-12-14T02:00Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Lens conversion, 13 Dec 2026. The source that will double this week is the operator's email stock: about 85 ready emails land on eight guides (assumptions and channels sprints of this session). Walked it today on an iPhone 13 profile, against a local build of branch claude/answer-next-most-sent-landings, not the live site, so no false visitor: /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01, then the six questions, the result, \"Ask about a tour\" and the form on screen. The path works, and the email tag carries through to landed, assessment-started and assessment-completed. But …",
+     "result": "Lens conversion, 14 Dec 2026. Taken: PJ05's new question from this session's assumptions sprint: what does a family get here at the moment of the ask that the community's own page does not give? Read today in headless Chromium: this site's form (required first and last name, phone or email, interest, consent; the text says it books nothing and offers nothing in return), the confirmation in app.js on main (recorded, not an appointment, no promise), and the community's own page on presbyterianliving.org (required name, phone and email, contact preference, opt-in, and a 'Download Our Guide!' off…",
      "marker": null
     },
     "competitors": {
@@ -56370,6 +56367,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:00Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1022"
+     ],
+     "beyond_cadence": true,
+     "minutes": 6,
+     "result": "Lens conversion, 14 Dec 2026. Taken: PJ05's new question from this session's assumptions sprint: what does a family get here at the moment of the ask that the community's own page does not give? Read today in headless Chromium: this site's form (required first and last name, phone or email, interest, consent; the text says it books nothing and offers nothing in return), the confirmation in app.js on main (recorded, not an appointment, no promise), and the community's own page on presbyterianliving.org (required name, phone and email, contact preference, opt-in, and a 'Download Our Guide!' offer). Finding: here a family asks less of itself but leaves with nothing for the visit. The text before the form and every sentence about Westminster Place are the owner's, so nothing is proposed there. BUILT: task ACQ-1022 (conversion, gate passed), a review PR adding the free tour checklist and the visit questions to the confirmation screen, with fields, consent, privacy and Westminster Place wording untouched. It is held to 14 Dec 12:00Z by the six-fix-PRs cap of the 13 Dec Chicago date. Notes appended to ops/research/assumption-tour-ask-2026-12-14.md. Number: tour-form views to requests (3 to 0 since 22 Nov), read in PJ05 on 28 Dec. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:54Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57148,19 +57158,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens markets, 13 Dec 2026. Group: families whose parent is LGBTQ and who fear the parent will not be safe or welcome in care (frontier F267, watch since 3 Dec, waited for the 2026 bill of rights, which has not passed). New evidence read today: search autocomplete ('lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago'), and the law the records had missed: 210 ILCS 9/97 (P.A. 101-325, in force since 9 Aug 2019) bars unlawful discrimination as the Human Rights Act defines it, which covers sexual orientation including gender-related identity (775 ILCS 5/1-103, all three versions read). HB4359 bill status: re-referred to Rules on 17 Apr 2026. No page on main or drafts said any of this. Other candidates weighed: senior apartments and housing (covered by independent-living-evanston), driving (covered), Evanston adult day (covered), memory care in Evanston (PJ06, waits for the 16 Dec read). BUILT: review PR #288, the guide lgbtq-parent-assisted-living-illinois, reviewed by an independent automated reader (two scope defects, two additions), corrected in one commit (280c8cf), and verified by a second reader. Path to a tour: a son or daughter near Evanston searching whether a parent will be safe goes from the law to the tour questions, and then to the six questions and the tour link. Number it moves: genuine visitors landing on the guide and the tour-path steps they take. Read 28 days after it is live (Make's Search Console rows for the page, and Netlify for g-lgbtq landings). Stop rule: no impressions for it by the second read after it goes live means no further work on this page; the next step for the group (a listing on an LGBTQ older-adult resource page, operator) is taken only if the page draws impressions."
-    },
-    {
-     "utc": "2026-12-13T07:08Z",
-     "run": "cse_014eaiSbmW345GSNVZd5MMty",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-938"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens local-seo, 13 Dec 2026, beyond cadence: LEFT THE LENS for other eligible work and said so; what this sprint built is task ACQ-938 (accuracy audit of the never-audited local decision page nursing-homes-evanston, packet ops/reviews/live/nursing-homes-evanston.md, verdict holds, 0 corrections), not a local-search change. Today's local-search improvement already exists (PR #285, 13 Dec: the Evanston assisted living page linked from four choosing-stage guides; #282 the day before). Looked outside this repository today (13 Dec 2026): first results pages for 'adult day care Evanston IL', 'memory care Evanston IL how to choose', 'short term rehab nursing home Evanston after hospital', 'respite care Evanston IL' and 'independent living Evanston IL options seniors'; respite and independent living pages are directories and home-care agencies; one directory marks an Evanston residence closed, and no page on main names it (checked). All three are directories and aggregators, plus CJE's own pages and the City's Dementia Friendly Evanston page. Checked each against main: adult day in Evanston is answered on adult-day-care-medicare-illinois-va (CJE SeniorLife, 1015 West Howard Street, from the Department on Aging meal-program list; it matches the provider's own listing today); short-term rehab is answered on nursing-homes-evanston; memory care in Evanston is PJ06, which waits for the Make read of about 16 Dec under its own rule, so I did not build it early. The Evanston Public Library community-organizations directory that answer engines still cite returns 404 today (as on 1 Dec, D10 DROP). The City's dementia resources page refuses curl (403). Candidates: (1) Evanston adult-day page: duplicate of a live section, dropped; (2) memory care in Evanston: PJ06 owns it, waits for 16 Dec; (3) rehab in Evanston: live; (4) library directory listing: dead route; (5) North Shore town care-type pages: they would name communities beyond the Evanston list, which only the owner can allow. Numbers: none moved; the four counts as last read (0 tour requests). Better question for this lens (second proposal): 'For each live local page, which outside page that answer engines cite for its query could list it, and is that page's keeper reachable without the owner?' Also checked after the audit: search autocomplete for eight local seeds (senior apartments/housing covered by independent-living-evanston; driving covered by illinois-parent-unsafe-driving-family-report); the 1 Jan Medicare figure change is already prepared (ACQ-043, PR #236)."
     }
    ],
    "lenses": [
@@ -57285,7 +57282,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:54Z",
+    "last_utc": "2026-12-14T02:00Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
