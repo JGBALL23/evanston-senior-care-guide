@@ -28062,10 +28062,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T21:15Z",
-  "event": "Make controller: completion of cse_014eaiSeCtKnVc554pgHciQ7",
-  "picked": "ACQ-1070 waiting_on_data",
-  "why": "Worked: monitor clean (0 tour requests); PA 104-0778 queued ACQ-1070; built answer-next branch for 4 guides (PJ05); stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T21:23Z",
+  "event": "Make controller: completion of cse_014eaiSbFmNTcdtumxVAVtsJ",
+  "picked": "ACQ-1071 dropped (duplicate of ACQ-943)",
+  "why": "Worked: calendar sprint built banked post P-TAX-EXEMPT; duplicate ACQ-1071 dropped; stopped: context-full; resume: next session takes lens assets"
  },
  "last_verified_action": "ACQ-1071 dropped 2026-12-14T21:21Z: Dropped as a duplicate, said plainly: ACQ-943 (done) already added the Senior Exemption and Senior Freeze after-a-move section to independent-living-evanston (…",
  "last_stop": {
@@ -29103,25 +29103,116 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScGFgMi6z7Du7HAMVm",
-   "utc": "2026-12-14T21:22Z",
-   "since_utc": "2026-12-14T21:16Z",
-   "stock_ready_start": 242,
-   "deliverables": [
-    "none:ACQ-943",
-    "lab:calendar built packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
-   ],
-   "time_s": {
-    "tasks": 309,
-    "lab": 92
-   },
-   "mark_utc": "2026-12-14T21:22:41Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
+    "start_utc": "2026-12-14T21:16Z",
+    "end_utc": "2026-12-14T21:23Z",
+    "launch": "completion of cse_014eaiSbFmNTcdtumxVAVtsJ",
+    "time_by_kind": {
+     "tasks": 5,
+     "lab": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 110218,
+     "status_calls": 2,
+     "status_chars": 63177,
+     "refused": 2
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 1,
+     "close: THE LAB IS OPEN a lens is": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 20256
+    },
+    "outcome": "Worked: calendar sprint built banked post P-TAX-EXEMPT; duplicate ACQ-1071 dropped; stopped: context-full; resume: next session takes lens assets",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-1071 dropped (duplicate of ACQ-943)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T23:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.2,
+    "budget_used_hours_7d": 26.4,
+    "productive_min": 6,
+    "deliverables": [
+     "none:ACQ-943",
+     "lab:calendar built packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Context: no meter shown. Filled by: procedure core (~25k chars), first status with addenda (~17k), annexes keep, outreach and build (~22k), two sub-agent reports, repo and live-page reads for duplicate checks (calendar moments, closure watch, PJ05, growth.json posts, disclosure policy). Keep: 5 event waits all on supervisor decisions, none answered; no ready task, open item or scout due; plan cooling to 01:57Z; package cut done; stock resting to 23:36Z. Lab: calendar sprint built P-TAX-EXEMPT; lens assets offered next, left to a fresh session (its printable/reader build would not fit this context).",
+    "resume_when": "now: lens assets is due in a fresh session; stock rest ends 23:36Z; ACQ-998 at 00:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 43,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
     "start_utc": "2026-12-14T20:57Z",
@@ -36923,99 +37014,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
-    "start_utc": "2026-12-13T05:54Z",
-    "end_utc": "2026-12-13T06:03Z",
-    "launch": "completion of cse_014eaiSf8eMr19XW9fB52qaK",
-    "time_by_kind": {
-     "lab": 7,
-     "planning": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 24,
-     "chars": 59060,
-     "status_calls": 2,
-     "status_chars": 37894,
-     "refused": 1
-    },
-    "outcome": "Worked: lab search-demand built PR #285 (Evanston assisted living page linked from 4 more guides); distribution +0; Evanston group pending-post check for the operator; stopped: context-full; resume: lens assumptions",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none (lab sprint pr:285; plan distribution +0)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T06:49Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 28.2,
-    "productive_min": 5,
-    "deliverables": [
-     "lab:search-demand built pr:285"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure, the first status (27,000 characters), GROWTH-LOOP.md and the search, project and operator records read for two sprints. Ready tasks none; package not due (12:00-15:00Z); stock not due; projects none due; plan distribution +0 (28 post texts ready, five open groups, the operator's venues are the limit); search-demand: near-page-one titles changed in PR #198 within 28 days, local cost query waits on ACQ-890, built PR #285; assumptions: started, operator and per_tag records read, nothing built, so not recorded (under ten minutes, no outside look); one note for the supervising session in NEXT.md (fb-evsk-1202 pending 11 days blocks the Evanston group). …",
-    "resume_when": "at once: lens assumptions in a fresh session; sweep search-console 06:49Z; package cut from 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 252,
-     "ready_end": 252,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:285"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assumptions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T21:15Z",
+   "written_utc": "2026-12-14T21:23Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -37117,7 +37119,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "15 Dec 12:00Z: open the PJ30 PRs from claude/near-page-one-move-out (f447bca) and claude/near-page-one-preadmission-link (3958149), then the move-out printable PR from claude/move-out-notice-sheet (ab6472b) when the allowance has room; 21:43Z monitor; 23:36Z stock rest ends. Waiting on the package or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "Next: lab lens assets in a fresh session; 23:36Z stock rest ends; 00:00Z ACQ-998; 15 Dec 12:00Z open the PJ30 and move-out printable PRs. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source-host and tracking decisions). New banked post P-TAX-EXEMPT waits for the Assessor's 2027 filing dates.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
