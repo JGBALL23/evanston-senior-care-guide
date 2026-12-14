@@ -679,28 +679,6 @@
    "found_utc": "2026-12-13T16:34Z"
   },
   {
-   "id": "ACQ-1000",
-   "task": "Live-page addition (review PR against main) to private-caregiver-in-assisted-living-illinois: from 1 January 2027 Public Act 104-0666 (210 ILCS 9/30.5 and 9/81) lets a licensed assisted living or shared housing establishment refer residents only to home services providers licensed under the Home Health, Home Services, and Home Nursing Agency Licensing Act ('referral' = directing a resident to a provider it has no contract with) and requires it to hand the IDPH one-page flyer to a resident who is referred or asks for a referral. Add one paragraph quoting the Act within its scope (the establishment's referrals; the Act says nothing about a family's own hire; not supportive living or nursing homes), cite https://www.ilga.gov/Legislation/PublicActs/View/104-0666, keep the library date rule, run all checks and the quotation checker, then one verify-live task by an independent reader. Sources: ops/research/pa-104-0666-home-services-referrals-2026-12-13.md.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:private-caregiver-pa-104-0666",
-   "priority": 2,
-   "not_before_utc": "2026-12-14T12:00Z",
-   "evidence": "Public Act 104-0666 read 13 Dec 2026 at ftp.ilga.gov (Section 99: takes effect January 1, 2027); main's build-guides.py read 13 Dec 2026: the live guide has no mention of it; seniorlivingnews/hcaoa/legilist search results 13 Dec 2026 pointed to the Act.",
-   "expected_tour_acquisition_value": "Families keeping a private aide after a move into assisted living near Evanston get the 1 Jan 2027 rule before it starts; licensed home-care agencies (PJ22 follow-ups pc-fu-1210s17/s24 from 17 Dec) gain a reason to hand the page to client families at the moment they compare communities; moves tagged visitors and tour-path steps from that page.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the paragraph, all suites and the quotation checker passing, verify-live task finished with 'Corrections verified'; PR number in planner/lanes[id=search]/open_prs",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T17:52Z",
-   "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved.",
-   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
-  },
-  {
    "id": "ACQ-1005",
    "task": "PAYMENT TOOL, FIRST READ. It is live since 13 Dec 2026 20:31Z (the owner merged pull request 283 himself at 20:07Z). On or after 20 Dec 20:31Z read seven days of its two counters (pay-nav-started, pay-nav-completed) for genuine visitors only (not the owner's own look, not our walks, which ran on a local copy and sent nothing): starts, completions, the completion rate beside the old tool's last 14 days, where the starts came from (the home band, the eight guides with the payment line, a tag), and any onward step by the same visitors (assessment start, tour-form view). Record it as an experiment in cloud.json with the next read at +14 days. Fewer than ten starts: say 'too little data', change nothing in the tool, and name the one entrance that would bring more families to it. A fault a visitor would meet (an error, a dead number, a figure that has moved): a priority-1 task the same day.",
    "workstream": "conversion",
@@ -27015,6 +26993,35 @@
    },
    "done_utc": "2026-12-14T12:36Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1000",
+   "task": "Live-page addition (review PR against main) to private-caregiver-in-assisted-living-illinois: from 1 January 2027 Public Act 104-0666 (210 ILCS 9/30.5 and 9/81) lets a licensed assisted living or shared housing establishment refer residents only to home services providers licensed under the Home Health, Home Services, and Home Nursing Agency Licensing Act ('referral' = directing a resident to a provider it has no contract with) and requires it to hand the IDPH one-page flyer to a resident who is referred or asks for a referral. Add one paragraph quoting the Act within its scope (the establishment's referrals; the Act says nothing about a family's own hire; not supportive living or nursing homes), cite https://www.ilga.gov/Legislation/PublicActs/View/104-0666, keep the library date rule, run all checks and the quotation checker, then one verify-live task by an independent reader. Sources: ops/research/pa-104-0666-home-services-referrals-2026-12-13.md.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:private-caregiver-pa-104-0666",
+   "priority": 2,
+   "not_before_utc": "2026-12-14T12:00Z",
+   "evidence": "Public Act 104-0666 read 13 Dec 2026 at ftp.ilga.gov (Section 99: takes effect January 1, 2027); main's build-guides.py read 13 Dec 2026: the live guide has no mention of it; seniorlivingnews/hcaoa/legilist search results 13 Dec 2026 pointed to the Act.",
+   "expected_tour_acquisition_value": "Families keeping a private aide after a move into assisted living near Evanston get the 1 Jan 2027 rule before it starts; licensed home-care agencies (PJ22 follow-ups pc-fu-1210s17/s24 from 17 Dec) gain a reason to hand the page to client families at the moment they compare communities; moves tagged visitors and tour-path steps from that page.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the paragraph, all suites and the quotation checker passing, verify-live task finished with 'Corrections verified'; PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-13T17:52Z",
+   "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved.",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready.",
+   "result": "Review PR #314 opened from claude/private-caregiver-pa-104-0666 (merged with current main): the Public Act 104-0666 paragraph, verified by independent readers ACQ-1001/1002 on 13 Dec. Every suite passed 14 Dec; quotecheck 27/27 FOUND. Live-page improvement 2 of 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #314"
+   },
+   "done_utc": "2026-12-14T12:37Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -27025,7 +27032,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1022 done 2026-12-14T12:36Z: Review PR #313 opened from claude/confirmation-tour-checklist (2eba638c, from current main): one paragraph below the confirmation linking #tour (free checklist…",
+ "last_verified_action": "ACQ-1000 done 2026-12-14T12:37Z: Review PR #314 opened from claude/private-caregiver-pa-104-0666 (merged with current main): the Public Act 104-0666 paragraph, verified by independent readers …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28063,13 +28070,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:36Z",
+   "utc": "2026-12-14T12:37Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1556
+    "tasks": 1568
    },
-   "mark_utc": "2026-12-14T12:36:56Z",
+   "mark_utc": "2026-12-14T12:37:08Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28078,7 +28085,8 @@
     "pr:PR #310",
     "pr:PR #311",
     "pr:PR #312",
-    "pr:PR #313"
+    "pr:PR #313",
+    "pr:PR #314"
    ]
   },
   "monitor": {
@@ -35647,9 +35655,10 @@
      297,
      300,
      302,
-     312
+     312,
+     314
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
