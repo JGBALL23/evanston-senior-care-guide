@@ -1101,6 +1101,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:02Z",
    "note": "Guide cap: 14 Dec used, 15 Dec taken by ACQ-1060."
+  },
+  {
+   "id": "ACQ-1066",
+   "task": "Live-page improvement (review PR against main): add to evanston-respite-care a short 'If the caregiver is suddenly sick or in hospital' paragraph on Illinois emergency respite (320 ILCS 10/2 defines 'emergency respite care'; the Illinois Respite Coalition's Emergency Respite Care Program, a one-time funding for caregivers with no other respite funding), cited only from hosts check-guides.js allows (ilaging.illinois.gov, the statute) or after a source-host decision for dscc.uic.edu; with an independent reader; from 15 Dec 13:15Z (today's live-page caps are used).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-emergency-section",
+   "not_before_utc": "2026-12-15T13:15Z",
+   "priority": 2,
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint seekers, sub-agent web search): 'emergency respite care Evanston' and 'where can mom go when caregiver is sick Illinois' are held by directories, providers and thin government pages; the site appears in neither. UIC DSCC page for the Illinois Respite Coalition (read by the sub-agent 14 Dec): 'The Emergency Respite Care Program offers funding and resources to support caregivers who are not receiving any respite services and have an urgent need for respite care in the absence of any other funding source.' main c2e299d: evanston-respite-care does not mention emergency respite (grep 14 Dec).",
+   "expected_tour_acquisition_value": "Caregivers who fall ill over the holidays need a place within days; the Evanston respite page (already ranking) answering the emergency case can turn that search into a short stay and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "paragraph built from sources read that day on allowed hosts; build and checks pass; independent reader verified; review PR recorded",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-14T19:08Z"
   }
  ],
  "completed": [
@@ -28971,20 +28991,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T19:07Z",
+   "utc": "2026-12-14T19:08Z",
    "since_utc": "2026-12-14T18:48Z",
    "stock_ready_start": 226,
    "time_s": {
     "tasks": 1079,
-    "lab": 82
+    "lab": 154
    },
-   "mark_utc": "2026-12-14T19:07:21Z",
+   "mark_utc": "2026-12-14T19:08:33Z",
    "deliverables": [
     "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
     "lab:markets built task:ACQ-1063",
     "correction:claude/accuracy-20261214 3cf8ea9",
-    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
+    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
+    "lab:seekers built task:ACQ-1066"
    ],
    "productive_min": 2
   },
@@ -58186,10 +58207,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-14T16:27Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "last_utc": "2026-12-14T19:08Z",
+     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
      "project": null,
-     "result": "Sprint, lens seekers, 14 Dec 2026 (the 14:05 sprint already read calendars, news and decision-stage questions). New angle: public threads from 14 Nov to 14 Dec 2026 where a family asks about care for a parent in Evanston or a North Shore town (sub-agent web search). Result: none in the window. Reddit (r/evanston, r/AgingParents, r/dementia, r/CaregiverSupport, r/chicago) cannot be reached from a worker session, either by search or by fetch. Searches naming the towns return only directories and operators' blogs. Quora and City-Data threads are old (City-Data's Evanston caregiver and assisted-l…",
+     "result": "Lens seekers, 14 Dec 2026 (third and fourth seekers looks today took new angles, not the earlier ones). Two sub-agent passes outside today: (1) triggers for 14-24 Dec near Evanston (respiratory illness in Illinois, winter weather notices, December local media on older adults alone or discharge delays, Medicare changes from 1 Jan 2027): nothing dated December for Illinois; the 2027 Medicare amounts are already handled (ACQ-043, PR #236). (2) What families type when they need a place within days ('emergency respite care Evanston', 'short term assisted living stay north shore holidays', 'memory …",
      "marker": null
     },
     "open-field": {
@@ -58215,6 +58236,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:08Z",
+     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1066"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens seekers, 14 Dec 2026 (third and fourth seekers looks today took new angles, not the earlier ones). Two sub-agent passes outside today: (1) triggers for 14-24 Dec near Evanston (respiratory illness in Illinois, winter weather notices, December local media on older adults alone or discharge delays, Medicare changes from 1 Jan 2027): nothing dated December for Illinois; the 2027 Medicare amounts are already handled (ACQ-043, PR #236). (2) What families type when they need a place within days ('emergency respite care Evanston', 'short term assisted living stay north shore holidays', 'memory care immediate availability Evanston', 'where can mom go when caregiver is sick Illinois', 'assisted living waitlist Evanston'): directories and chain providers hold page one; the site is in none; the Illinois Respite Coalition's Emergency Respite Care Program (one-time funding when the caregiver is ill or hospitalized and no other funding exists) is on thin pages only, and our Evanston respite guide does not mention it (main grep). Candidates: (a) emergency-respite paragraph on the live Evanston respite guide (KEPT; gate passed; live-page caps used today, so from 15 Dec 13:15Z; source-host rule noted: dscc.uic.edu is not an allowed host); (b) a 72-hour placement guide (a fourth new guide today: left, the cap); (c) vacancy or waitlist information (would present particular communities: dropped); (d) a holiday short-stay post (P-DRIVE and hol-* fill the slots: left); (e) respiratory-season hook (no Illinois data: dropped). BUILT: task ACQ-1066. Number: impressions for emergency respite + Evanston queries after merge (baseline 0); respite page to 6-questions clicks. Stop rule: no impressions in 45 days means no further emergency pages."
+    },
     {
      "utc": "2026-12-14T19:02Z",
      "run": "cse_014eaiScETXHwXFTJLfAHGLN",
@@ -58970,20 +59004,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read): left the lens for the next asset of a live strategy (the answer-next line), said plainly. Looked today: Netlify observability, ai-agent requests 13 Dec 00:23Z to 14 Dec 00:35Z (medicare-guide-model 21, parent-living-alone 9, respite 9, nursing-home rights 8; illinois-memory-care-assisted-living 5); main's built guides, word position of the first tour-path link on every guide on none of the five answer-next branches (#301, #303, most-sent, deadline, holiday, near-page-one). Candidates weighed: (1) a landing beacon on guide pages: not a fault, guide pages fire none by the privacy notice (metrics.guide_landing_read, 1 Dec); (2) a winter calendar of free family talks: SC4 scout covers it, dropped 29 Nov, not repeated; (3) library research guides (LibGuides): F190/L10 dropped 3 Dec, not repeated; (4) PJ17's step-2 section: held to 5 Jan by the 28-day rule; (5) BUILT: decision-stage assisted-living and memory-care guides held by no project, first step 333 to 606 words down. Branch claude/answer-next-decision-pages 17297ab: six guides join ANSWER_NEXT (g-couple, g-comego, g-quote, g-mustprovide, g-runsout, g-memcare); first step now at words 138-203; every suite and simple_first_check pass; merges clean with all four sibling branches. PR opened by ACQ-1014 after 14 Dec 12:00Z (13 Dec Chicago-date cap of six fix PRs used). Excluded: PJ30 pages, PJ28's no-family-nearby page, the licensed Evanston list, rate-increase (PJ17). Number: assessment starts by those six tags, read 30 days after it is live; stop rule: remove a tag line that shows 0 starts by 31 Jan 2027 if its page had 20 or more genuine landings. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-13T23:20Z",
-     "run": "cse_014eaiSeasutg2h5Qfsh51W1",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1013",
-      "packet:ops/research/independent-search-index-absence-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens seekers, 13 Dec 2026 (beyond cadence; lens evidence not re-read, a fresh outside look instead). Looked outside today with web search: Evanston senior-living news this month (none dated Dec 2026; latest Trulee sale, berkadia.com 8 Sep 2026); North Shore closures and sales 2026 (sales only; Brookdale Lake View already recorded 11-12 Dec); seven things a deciding family types (rehab discharge in Evanston, 30-day assisted-living notice in Illinois, respite stay in Evanston, memory care cost in Evanston, moving a father here from another state, the site's domain, its quoted name). Candidates: (1) closure help line: no closure near Evanston; (2) move-out guide addition: the live guide already has the notice, 217-782-2448, the hearing form and the stay-while-appealing rule; (3) EPL community directory listing: removed (F384); (4) respite opening: already ACQ-1011; (5) NEW: the search tool's index holds no page of the site, not even for its own name, while every family query returns directories; Brave's crawler page (curl today) offers a re-fetch submission and no console; robots.txt allows all. BUILT: ops/research/independent-search-index-absence-2026-12-13.md and task ACQ-1013 for the supervising session (announcing to a search engine is the owner's publishing step and a form, never the worker's): check Brave for the site and request re-fetch of six key pages. Not confirmed: which index backs the tool, and Brave's own result (429 here). Number: genuine visitors from answer tools, read by the worker's search for the site's name on 27 Dec; stop on 10 Jan 2027 if still absent. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59108,7 +59128,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:02Z",
+    "last_utc": "2026-12-14T19:08Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -62300,5 +62320,5 @@
    ]
   }
  },
- "next_discovery": "Next: lens markets (offered; this session checked LGBTQ parents, lift-assist calls, widowed parents living alone: all already in files or guides), lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z, monitor 21:43Z; ACQ-1055/1056/1057/1060 from 15 Dec 12:00-13:15Z. PR #324 (reader-verified) is over the 14 Dec live-page cap: count it against 15 Dec. P-DRIVE post is banked for once #324 is live. Waiting on Joseph or the supervisor: ACQ-890, 914, 1009, 1013, 1019."
+ "next_discovery": "Next: lens seekers/partners as offered, lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z, monitor 21:43Z; ACQ-1060 from 15 Dec 12:00Z and ACQ-1063 (religious diet and practice in assisted living) from 16 Dec 12:00Z. PR #325 (rolling accuracy, adult-day guide, verified) goes into the 15 Dec package."
 }
