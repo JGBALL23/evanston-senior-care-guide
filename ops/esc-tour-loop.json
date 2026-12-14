@@ -27739,10 +27739,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T18:09Z",
-  "event": "Make controller: completion of cse_014eaiSdnjWzYjNzXYcWrqkP",
-  "picked": "ACQ-1055 added (to 15 Dec 13:15Z); ACQ-1056 added (to 15 Dec 13:15Z); ACQ-1035 note updated",
-  "why": "Worked: three lab sprints built ACQ-1055 (sibling share line), a DEMAND topic (North Shore licensed list) and ACQ-1056 (who qualifies guide); stopped: context-full; resume: next session, lens assumptions"
+  "utc": "2026-12-14T18:25Z",
+  "event": "Make controller: completion of cse_014eaiSc1xwrNH789e3gvq8V",
+  "picked": "ACQ-1057 added (waiting_on_data to 15 Dec 12:00Z)",
+  "why": "Worked: built PR #323 (next step on SHIP and VA guides where email readers landed today), queued ACQ-1057, proposed judging guide visitors by network; stopped: context-full; resume: now"
  },
  "last_verified_action": "ACQ-1054 done 2026-12-14T17:50Z: Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.go…",
  "last_stop": {
@@ -28780,25 +28780,122 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeWSGS8x4TEFCNJU6r",
-   "utc": "2026-12-14T18:24Z",
-   "since_utc": "2026-12-14T18:10Z",
-   "stock_ready_start": 226,
-   "productive_min": 15,
-   "deliverables": [
-    "lab:assumptions built pr:323",
-    "lab:channels built task:ACQ-1057"
-   ],
-   "time_s": {
-    "lab": 830,
-    "tasks": 61
-   },
-   "mark_utc": "2026-12-14T18:24:51Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
+    "start_utc": "2026-12-14T18:10Z",
+    "end_utc": "2026-12-14T18:25Z",
+    "launch": "completion of cse_014eaiSc1xwrNH789e3gvq8V",
+    "time_by_kind": {
+     "lab": 14,
+     "tasks": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 36,
+     "chars": 94494,
+     "status_calls": 3,
+     "status_chars": 50120,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 2,
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: built PR #323 (next step on SHIP and VA guides where email readers landed today), queued ACQ-1057, proposed judging guide visitors by network; stopped: context-full; resume: now",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-1057 added (waiting_on_data to 15 Dec 12:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 28.2,
+    "productive_min": 15,
+    "deliverables": [
+     "lab:assumptions built pr:323",
+     "lab:channels built task:ACQ-1057"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the procedure row and core status (about 45,000 characters), Netlify request logs and top-k dumps (about 40,000), build annex; no meter shown. Lens assumptions: built PR #323 and proposal; lens channels: built ACQ-1057 (second PR not opened, fix-PR cap of six for 14 Dec already exceeded; #323 itself may be over it); lens partners: looked, PJ08/14/18/31 all wait on sends or reads dated 16-27 Dec, the two organisations that read guides today were first emailed today, nothing to build before their follow-up window, not recorded (under 10 minutes); event waits ACQ-890, 914, 1009, 1013, 1019 wait on the supervising session; stock resting to 20:22Z; monitor due 21:43Z; package cut done",
+    "resume_when": "now: a fresh session takes the next lab lens (partners or operations 19:44Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1057",
+      "pr:323"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens partners",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
     "start_utc": "2026-12-14T17:59Z",
@@ -36444,79 +36541,10 @@
      "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe8k35KdVJK4Eky9cE",
-    "start_utc": "2026-12-12T15:09Z",
-    "end_utc": "2026-12-12T15:09Z",
-    "launch": "completion of cse_014eaiSeUmYb16H42GwAEAAm",
-    "outcome": "Worked: no task due; stopped: usage-reserve (15.7 of 16 worker hours in 24h, too little left for a sprint that builds); resume: when the reserve has room",
-    "done": 0,
-    "changed": 0,
-    "tasks": "ACQ-900 ready (not_before 2026-12-13T06:00Z, today's local-search improvement was #280); ACQ-890 waiting_on_owner",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-12T16:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "ACQ-900: not before 13 Dec 06:00Z (one local-search improvement a day; #280 was today's). ACQ-890 waits on the 13 Dec package decision. Monitor not due (last 11:02Z). Package done today; next cut 13 Dec 05:00Z. Plan, sweeps, frontier: not due. Stock resting until 18:03Z. Project discovery lens retrospective due, beyond cadence: skipped because about 18 minutes remain of the 16-hour daily reserve, less than one sprint that builds something",
-    "resume_when": "the rolling 24-hour reserve has room again; project step due 16:00Z; operator stock rest ends 18:03Z; package cut 13 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 218,
-     "ready_end": 218,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T18:09Z",
+   "written_utc": "2026-12-14T18:25Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -36618,7 +36646,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: lens assumptions at once, lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z. From 15 Dec 13:15Z: ACQ-1044, ACQ-1055 fix PRs and ACQ-1056 guide (then ACQ-1035 links to it). Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Lab lenses continue (next: partners, then operations at 19:44Z); ACQ-1057 (answer-next on three email-linked guides) from 15 Dec 12:00Z; monitor 21:43Z should judge guide hits by network per ops/improve/proposals/2026-12-14-guide-reader-classification.md. Waiting on the supervising session: PR #323 (may exceed the day fix-PR cap of six), ACQ-890/914/1009/1013/1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
