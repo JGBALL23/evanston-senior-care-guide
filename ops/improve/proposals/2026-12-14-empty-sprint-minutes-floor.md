@@ -22,3 +22,7 @@ For 24 hours after the change: refusals under 10, and sprints_empty as a share o
 
 ## Undo
 Restore the minutes check in project-discover. No data changes.
+
+## Further evidence (14 Dec 2026, evening, session cse_014eaiSdmBWKYt7NbDMfW3hp)
+- Lens assets: two sub-agent looks (6 search queries, then 5 local queries plus page reads) finished in under 3 helper minutes; the empty record was refused at 0 minutes, and the sprint was then recorded with --built task:ACQ-1072, a follow-up task that is useful but small. Option (c) of this proposal happened, in its milder form.
+- Lens competitors: one sub-agent look read 5 community sites and 3 directory pages (December tour reasons near Evanston) in about 40 seconds; the empty record was refused at 1 minute. A second look was started to complete what the first could not open, not to pass the floor; the record follows it.
