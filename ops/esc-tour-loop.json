@@ -967,8 +967,28 @@
    "expected_tour_acquisition_value": "Four new guides (two time-sensitive for 1 January), six corrections and the named next step on 25 guides reach families today instead of waiting; the site's privacy notice stays true.",
    "executor": "worker (review pull requests only; the supervising session merges the day's package)",
    "done_when": "#316's head is a branch without #307's commits whose tree differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js; every suite and the gate pass on it; #316's text and controller/package say so; owner_review_needed carries the one lettered line with the privacy sentence quoted; #307 is open with its comment.",
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-14T15:20Z",
+   "waiting_for": "Supervising session: the rebuilt tree is ready on branch claude/package-20261214-no307 (head 9a7168d, from main d6aa5a0, same merges in the same order, each merge's own resolved tree kept; differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, as on main; 0 of #307's commits inside; 21 of 21 suites pass, build-guides.py leaves git status clean; browser-test.mjs not run here: Edge harness, the same failure on 393a7d5e with local Chromium). Done by the worker: line C of owner_review_needed replaced by the one lettered line with the privacy sentence quoted; controller/package/no307_rebuild records the checks. NOT done, outside the worker's limits: (1) moving #316's head to 9a7168d needs a force-push of claude/package-20261214 (the worker never force-pushes); (3) #316's text and controller/package head/contains/out stay until the head moves, or they would be untrue; (5) the comment on #307 (the worker never comments). After the force-update: set controller/package head 9a7168d, contains without 307, out +307 with the privacy reason, and #316's text."
+  },
+  {
+   "id": "ACQ-1048",
+   "task": "Three resource-page keepers on Chicago's north lakefront, new to the records (pool-check 14 Dec: howardbrown.org, seniorcaucus.org, northsidecommunityresources.org): read each one's older-adult or community-resources page today, decide ACT, WATCH or DROP per keeper (ACT only where the page is a list families read that already links outside information sites), and for each ACT prepare one PJ14-shaped question (about their own list, one small ask, something useful first, the default disclosure line, checked with disclosure_check.py and addrcheck.py) as a stock item for the operator, or for a form-only site a form_message for the supervising session; pool-add every DROP.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:lakefront-resource-keepers-1214",
+   "priority": 3,
+   "evidence": "Lab sprint, lens channels, 14 Dec 2026 (sub-agent read today): Howard Brown Health aging services page links eldercare.gov, Alzheimer's Association, AARP and AgeOptions (web form, no email on the page); Jane Addams Senior Caucus (email shown; internal Tools and Resources page not yet read); Northside Community Resources, Rogers Park (email shown; Community Resources page not yet read). None names the guide. Assumption 17 (ops/improve/proposals/2026-12-14-email-yield-assumption.md): placements on pages families read are the outreach result that still sends families (2 live).",
+   "expected_tour_acquisition_value": "a listing on a resource page Rogers Park, Edgewater and Uptown families already read; placements_live is the number (2 today), read with placement_watch.py at +14 days",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the three keepers has a verdict backed by its own page read that day; each ACT has one checked item in ops/growth.json ready (or a form_message) with its tag; each DROP is pool-added",
+   "score": 3.0,
    "status": "ready",
-   "found_utc": "2026-12-14T15:20Z"
+   "found_utc": "2026-12-14T15:22Z"
   }
  ],
  "completed": [
@@ -27538,7 +27558,7 @@
  "owner_review_needed": [
   "PACKAGE 14 Dec (one merge, 10 minutes): merge #316. It holds four new guides (a camera in a parent's assisted living room, legal from 1 January 2027; assisted living move-in specials, for year-end offers; a parent who wants to leave assisted living; dementia evenings), six live-guide corrections (bed-hold Medicaid scope, estate recovery and Medicaid long-term care search titles, the 1 January 2027 home-services referral rule, the respite short stay, the North Shore caregiver centers), a named next step under the short answer on 25 guides, and five smaller page fixes; look at #313 (one line on the tour-request confirmation pointing to the free checklist) and #307 (payment tool beacons carry the arrival tag) before merging. After the merge nothing else is needed: the publish task deploys it and notifies you. #302 waits for a refresh (it collides with #300).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
-  "C. Tag the two tour-form views by source: two beacon calls in app.js get the same ?s=<channel> the other tour-path beacons already carry, and two test.js tracking lines are re-pinned to the tagged calls (built and passing on 13 Dec). Yes = one review PR, and from then on tour-form views can be read by the post or email that brought the family (the goal's number 2). 1 minute. Tried: every other tour-path step is already tagged; stopped by: a tracking assertion on the tour form is yours (ACQ-1009).",
+  "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
  ],
@@ -28539,7 +28559,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdzmZnX9XKypJtyiGq",
-   "utc": "2026-12-14T15:17Z",
+   "utc": "2026-12-14T15:30Z",
    "since_utc": "2026-12-14T15:15Z",
    "stock_ready_start": 266,
    "productive_min": 1,
@@ -28547,9 +28567,10 @@
     "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
    ],
    "time_s": {
-    "lab": 119
+    "lab": 119,
+    "tasks": 792
    },
-   "mark_utc": "2026-12-14T15:16:59Z"
+   "mark_utc": "2026-12-14T15:30:11Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36086,7 +36107,18 @@
     "merged_utc": "2026-12-13T15:21Z"
    },
    "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316.",
-   "supervisor_note": "2026-12-14T15:20Z: #307 comes out (the privacy notice's list of what carries the arrival note ends 'That is the whole list.'); everything else in head 393a7d5e passed the supervising session's review; task ACQ-1047 cuts the package again; the merge follows on the new head."
+   "supervisor_note": "2026-12-14T15:20Z: #307 comes out (the privacy notice's list of what carries the arrival note ends 'That is the whole list.'); everything else in head 393a7d5e passed the supervising session's review; task ACQ-1047 cuts the package again; the merge follows on the new head.",
+   "no307_rebuild": {
+    "branch": "claude/package-20261214-no307",
+    "head": "9a7168d",
+    "from": "main d6aa5a0",
+    "built_utc": "2026-12-14",
+    "tree_vs_393a7d5e": "differs only in _dist/paying-nav.js, paying-nav.js, tools/test_paying_nav.js (as on main)",
+    "pr307_commits_in_branch": 0,
+    "suites": "21 of 21 pass (test.js, check-guides.js, test_paying_nav.js, 9 tools/test_*.mjs, 7 tools/test_*.py, direct_inquiry_consistency.mjs, simple_first_check.mjs); build-guides.py leaves git status clean",
+    "not_run_here": "browser-test.mjs (Edge harness; with local Chromium it fails at question 1 identically on 393a7d5e, so environment); check-mobile-nav.py skipped (no websockets)",
+    "pr316_head_not_moved": "moving #316 to this tree needs a force-push of claude/package-20261214, which the worker never does; supervising session: force-update #316 head to 9a7168d (or point a replacement PR at claude/package-20261214-no307), then set head, contains and out"
+   }
   },
   "next_discovery": "Next: ACQ-1042 (elder-abuse guide, PA 104-0674, before 1 Jan), ACQ-1043 (assisted living doctors guide, review PR against main), ACQ-1044 (share the six-question result) from 15 Dec 13:15Z within that day's caps; PJ29 and PJ30 pages 4-6 (page 4 overlaps open PR #319); Search Console read about 16 Dec. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
