@@ -28738,17 +28738,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc1xwrNH789e3gvq8V",
-   "utc": "2026-12-14T18:03Z",
+   "utc": "2026-12-14T18:06Z",
    "since_utc": "2026-12-14T17:59Z",
    "stock_ready_start": 226,
-   "productive_min": 3,
+   "productive_min": 6,
    "deliverables": [
-    "lab:competitors built task:ACQ-1055"
+    "lab:competitors built task:ACQ-1055",
+    "lab:objectives built packet:ops/research/q1-2-question-gaps-2026-12-14.md"
    ],
    "time_s": {
-    "lab": 280
+    "lab": 435
    },
-   "mark_utc": "2026-12-14T18:03:40Z"
+   "mark_utc": "2026-12-14T18:06:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57718,10 +57719,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-14T15:12Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "last_utc": "2026-12-14T18:06Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
      "project": null,
-     "result": "Sprint, lens objectives, 14 Dec 2026. Read: metrics --days 14 (26 qualified visitors: Facebook 9, referral 5, search 3, other 9; tour-form views 3; assessment starts 3; checklist opens 0; inquiries 0), cloud.json metrics and per_tag (checklist_opens 0 in every window and tag since 17 Nov), main's app.js, index.html and build-guides.py today. Objective with no measured movement: Q1-1 (the tour path is measurable) and through it Q1-7. Cause found: checklist_opens counts only the /t/checklist-click beacon of the home page's link; guides link the tour checklist PDF directly and fire no beacon by …",
+     "result": "Lens objectives, 14 Dec 2026 (beyond cadence; earlier objectives reads today not repeated). Objective taken: Q1-2 (every decision-stage question an Evanston family searches has one page that answers it). Look outside today (sub-agent): searches for assisted living and memory care in Evanston, Skokie and Wilmette, Illinois Medicaid and cost questions, and tour-question pages (seniorliving.org Skokie and Wilmette pages, seniorly.com, miradorliving.com, thehacc.org, affordablehousingonline.com, caring.com memory-care questions, alz.org tip sheet, illinois.gov licensing page), checked against the…",
      "marker": null
     },
     "intermediaries": {
@@ -57859,6 +57860,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:06Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/q1-2-question-gaps-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens objectives, 14 Dec 2026 (beyond cadence; earlier objectives reads today not repeated). Objective taken: Q1-2 (every decision-stage question an Evanston family searches has one page that answers it). Look outside today (sub-agent): searches for assisted living and memory care in Evanston, Skokie and Wilmette, Illinois Medicaid and cost questions, and tour-question pages (seniorliving.org Skokie and Wilmette pages, seniorly.com, miradorliving.com, thehacc.org, affordablehousingonline.com, caring.com memory-care questions, alz.org tip sheet, illinois.gov licensing page), checked against the live /guides/ index and sitemap. 21 questions covered; 4 not: (1) licensed assisted living in Skokie, Wilmette and neighbouring towns, and how to check a license: KEPT, local intent next to Evanston, IDPH is an official source; (2) shared housing vs assisted living establishment: dropped, niche, the license guide can carry it; (3) subsidized senior apartment waitlists: dropped for now, it does not lead toward an assisted living tour; (4) a memory care community's antipsychotic policy: dropped for now, no Illinois assisted living source found, needs a source read first. Built: DEMAND.md topic on drafts (commit c8d0b2d), for the build plan, not a fourth new guide today. Number: Search Console impressions for Skokie or Wilmette assisted living queries (baseline 0 recorded), read after the page is live."
+    },
     {
      "utc": "2026-12-14T18:03Z",
      "run": "cse_014eaiSc1xwrNH789e3gvq8V",
@@ -58612,19 +58626,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint (lens search-demand, beyond cadence; nothing that reaches families built), said plainly. The lens's own evidence (Search Console read of 9 Dec) was not re-read as a fresh look; its clusters are all held by live projects: Medicare page PJ01 (parked to the 16 Dec read), the seven page-one-foot guides PJ30 (next page 14 Dec), Evanston local intent PJ06, and 'assisted living cost evanston il' (14 impressions, position 74.2) by decision B (CareScout host) in the package. So the sprint took the unbuilt half of idea bank 9 instead: the weekly look for a home near Evanston that is closing, whose families are the most active seekers there are. Looked outside the repository today, 13 Dec 2026: three sub-agent passes over local and Chicago news (the third on six North Shore Patch editions and the Daily Herald) (evanstonnow.com, evanstonroundtable.com, patch.com Evanston and Skokie, blockclubchicago.org, chicago.suntimes.com, crainschicago.com, journal-topics.com, cbsnews.com/chicago, chicagoyimby.com): no closing or ownership change with resident moves within about 10 miles announced Sep to Dec 2026; IDPH publishes no closure list. Then the official data myself: data.cms.gov data.json, newest Skilled Nursing Facility Change of Ownership file (SNF_CHOW_2026.09.29.csv, modified 19 Oct 2026), joined by CCN to Care Compare provider information (4pq5-n9py, 663 Illinois homes): one change near Evanston since 1 Jun 2025, a 298-bed Park Ridge nursing home, change of ownership effective 1 Oct 2025, no resident moves stated. Verdict WATCH. Recorded the method and baseline in ops/research/closure-watch-2026-12-13.md and a standing scout SC7 (14 days, next 27 Dec) so a closing is caught within two weeks; a closing found means one line for the owner (naming it is his yes) and an operator packet sending the general closing guide (live) to the ombudsman and township. Second look, today's results pages (sub-agent web search, 13 Dec 2026) for five local queries (respite care evanston il; short term stay assisted living evanston; assisted living cost evanston il; memory care evanston il; what to do when parent can't live alone evanston): the guide appears in none; the pages are national directories (aplaceformom, caring.com, seniorly, seniorliving.org, seniorhousingnet), home-care franchises and two resource pages: the City of Evanston's Dementia Friendly Evanston Resources page (already in the records and cityofevanston.org already emailed, pool-check: shipped) and the Evanston Public Library directory (404 today, known removed). Candidates weighed: (1) closure watch (watch, built as SC7); (2) respite/short-stay page lift (PJ20 parked until a respite query reaches the top 20; today none of ours ranks); (3) Evanston cost page (decision B pending); (4) Dementia Friendly Evanston listing (shipped earlier); (5) Medicare Advantage open enrollment 1 Jan to 31 Mar (four live guides already carry it). Build room today was also checked: 11 review pull requests were opened on 13 Dec (#296 to #306, GitHub read 13 Dec), nine of them live-page improvements or fixes, which fills the 3-a-day improvement and 6-a-day fix limits together, and stock stands at 265 ready against a target of 250, so a further PR or operator text today would be over the caps or stock padding. Also built: ops/research/closure_watch.py, which repeats the CMS read in one command (tested today). Not a project: 20 are live and a rare event does not justify the 21st. Proposed better question for this lens: 'Which page that already gets search visitors from families near Evanston loses them before the six questions, and what one change keeps them?' (read with PJ05's per-tag beacons after 28 Dec). Four numbers today: 0 tour requests; this aims at tour requests from families forced to move, none now."
-    },
-    {
-     "utc": "2026-12-13T21:56Z",
-     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:306"
-     ],
-     "beyond_cadence": true,
-     "minutes": 6,
-     "result": "Lens objectives, 13 Dec 2026 (beyond cadence; objectives already read by three sprints today, not re-read). Took the question proposed after the two empty assets sprints: which page a partner already links lands visitors without a clear next step. Looked outside the repository today: staterepkevinolickal.com/seniors-older-adults/ (200) prints \"Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource\" and links /guides/ (the guide's one known outside credit, Q1-5); the 2-1-1 Metro Chicago record 98001918 renders its link by script, so it was not readable here. On main's /guides/ the who-to-call page those contacts came from is card 49 of 101, below the first screen. Candidates: (1) name the who-to-call page and printable on the library's first screen: BUILT, review PR #306 (one line; all suites pass; no date, sitemap or test change); (2) ask the office to link the who-to-call page itself: not built, the office has had its email and follow-up (PJ08/PJ14 hold that route); (3) a referrer-aware banner on /guides/: no, site-wide script for one referrer; (4) the 2-1-1 landing: the home page with its tag, already has the assessment and checklist; (5) the licensed Evanston list linking the tour checklist: it links /assisted-living-evanston/, which carries it. Number it moves: who-to-call page and PDF requests with the representative's page as referrer, then assessment starts and tour-form views; today 0 tour requests. Fix PRs today: 6 of 6 with #305 and #306."
     }
    ],
    "lenses": [
@@ -58749,7 +58750,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:03Z",
+    "last_utc": "2026-12-14T18:06Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
