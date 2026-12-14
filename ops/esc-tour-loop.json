@@ -27530,6 +27530,28 @@
    },
    "done_utc": "2026-12-14T15:32Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1049",
+   "task": "Verify the added sentence on noticed-changes-in-parent-holiday-visit (PR #320, commit 0e8bba0)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:noticed-changes-in-parent-holiday-visit:0e8bba0",
+   "priority": 1,
+   "evidence": "PR #320 opened 14 Dec 2026 by the lab sprint (lens conversion); one sentence linking the holiday-week touring guide",
+   "expected_tour_acquisition_value": "the sentence ships in the package only after an independent reader checked it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed sentence re-read against the target page by a reader that did not write it; packet line in ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+   "status": "done",
+   "found_utc": "2026-12-14T15:54Z",
+   "result": "Independent reader (fresh-context agent in this session) checked the one sentence commit 0e8bba0 adds to noticed-changes-in-parent-holiday-visit (PR #320): quotecheck 17/17 found, link exists on main, the sentence matches the linked guide's own scope line and 'A plan that fits a short visit' passage; no claim of cost, deadline or eligibility. 'Corrections verified' appended to ops/reviews/live/noticed-changes-in-parent-holiday-visit.md with 'Reader: agent in cse_014eaiSe6Mfzs9KUnJVpdPML'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/noticed-changes-in-parent-holiday-visit.md"
+   },
+   "done_utc": "2026-12-14T15:55Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -27540,7 +27562,7 @@
   "picked": "ACQ-1047 waiting_on_owner (force-push needed), ACQ-1048 done",
   "why": "Worked: package rebuilt without #307 on claude/package-20261214-no307 (21/21 suites), line C rewritten; Senior Caucus question em-1217z01; assumption 17 proposal; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1048 done 2026-12-14T15:32Z: Three new resource-page keepers read 14 Dec 2026 (sub-agent read, then my own re-read of the page I wrote from). Jane Addams Senior Caucus: ACT. Its Tools & Re…",
+ "last_verified_action": "ACQ-1049 done 2026-12-14T15:55Z: Independent reader (fresh-context agent in this session) checked the one sentence commit 0e8bba0 adds to noticed-changes-in-parent-holiday-visit (PR #320): quo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28578,21 +28600,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-   "utc": "2026-12-14T15:39Z",
+   "utc": "2026-12-14T15:56Z",
    "since_utc": "2026-12-14T15:33Z",
    "stock_ready_start": 267,
-   "productive_min": 0,
+   "productive_min": 12,
    "deliverables": [
-    "project:PJ02 execute"
+    "project:PJ02 execute",
+    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+    "lab:conversion built pr:320, task:ACQ-1049"
    ],
    "time_s": {
-    "projects": 75
+    "projects": 75,
+    "lab: nothing found": 724,
+    "tasks": 572,
+    "lab": 0
    },
-   "mark_utc": "2026-12-14T15:34:15Z",
-   "current": {
-    "what": "discover:partners",
-    "since_utc": "2026-12-14T15:36Z"
-   }
+   "mark_utc": "2026-12-14T15:55:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36436,9 +36459,10 @@
      309,
      310,
      311,
-     313
+     313,
+     320
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
@@ -57389,17 +57413,17 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-14T13:20Z",
-     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "last_utc": "2026-12-14T15:46Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
      "project": null,
-     "result": "Sprint, lens partners, 14 Dec 2026. Read ops/state.json outreach (262 sent, 30 replies from a person; replies by version: verify-our-line 15 of 35, offers 6 of 105) and the partner projects PJ14, PJ16, PJ18, PJ22, PJ26: every class of organisation that answers already has its next step queued with a read date (24-28 Dec), and the pool of movers near Evanston is exhausted at 13. A further partner batch now would only add stock above target (266 ready, 250 wanted) to classes that do not answer. Left the lens for a better idea, as the lab allows: the dated moment this session's camera guide (PR …",
+     "result": "Sprint, lens partners, 14 Dec 2026, empty, said plainly. Records first: every warm answerer in state.json (29 replies from a person) was checked against growth.json; each one not refused already has its next step queued or shipped (PJ14 q-items, PJ31 a-items, em-1208r7, em-1209r3), so the answerer half of the lens question has nothing new. Outside look today (sub-agent, pages opened): organisations that see the moment a home stops working for an older adult (home repair, home modification, fall prevention, home-safety evaluation) in the ten North Shore towns. Found: Rebuilding Together North …",
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-14T13:30Z",
-     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "last_utc": "2026-12-14T15:55Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
      "project": null,
-     "result": "Sprint, lens conversion, 14 Dec 2026 (beyond cadence: lens evidence not re-read; built from what the lab knows). Assumption 6 (ops/GROWTH-LOOP.md) says families land on guides, not the home page, and the next step must sit in the first screen; the fixes of 13-14 Dec (#301, #303, #309-#311) put a named next step under the short answer on 25 live guides, but this session's two new guides (#317 camera, #318 leave), the first one the landing of the banked January post P-JAN-CAMERA, still showed their first in-article tour-path link 428 and 387 words down (counted on the built pages, 14 Dec). Buil…",
+     "result": "Sprint, lens conversion, 14 Dec 2026. Source that doubles: the holiday-visit landing (Netlify 24 h today: first among guide URLs, 91 requests bare plus hol-lf-1213 Facebook visits; about 95 sends and follow-ups for 14-23 Dec land on it). Walked it today on an iPhone 13 profile: the header '6 questions' is on the first screen and the in-article g-holiday step is about 1.7 screens down. But the page names no route to the live holiday-week touring guide (Home for a Week: Touring Assisted Living Near Evanston); only the family-meeting and moving-from-another-state guides link to it. A family home…",
      "marker": null
     },
     "competitors": {
@@ -57467,6 +57491,31 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:55Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:320",
+      "task:ACQ-1049"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens conversion, 14 Dec 2026. Source that doubles: the holiday-visit landing (Netlify 24 h today: first among guide URLs, 91 requests bare plus hol-lf-1213 Facebook visits; about 95 sends and follow-ups for 14-23 Dec land on it). Walked it today on an iPhone 13 profile: the header '6 questions' is on the first screen and the in-article g-holiday step is about 1.7 screens down. But the page names no route to the live holiday-week touring guide (Home for a Week: Touring Assisted Living Near Evanston); only the family-meeting and moving-from-another-state guides link to it. A family home for a few days who saw changes has no named step towards seeing communities before they leave. Built: review PR #320 (branch claude/holiday-visit-tour-week-link, 0e8bba0 from main). It adds one sentence in 'Where this fits', is not a related-guides change (that list was changed 13 Dec), adds no new fact, and passes every suite: test.js 821, check-guides 8214, simple_first 381, all tools tests; citations show the same 3 dead links as main. Read 28 Dec: referrals from the holiday-visit guide to the holiday-week guide, and the tour-path steps after them. Stop rule: under 3 by 15 Jan 2027, remove it. The ask itself: 13 tour-form loads in today's 24 h log include tests; as in assumption 3, judge the ask only at 10 genuine form views."
+    },
+    {
+     "utc": "2026-12-14T15:46Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 10,
+     "result": "Sprint, lens partners, 14 Dec 2026, empty, said plainly. Records first: every warm answerer in state.json (29 replies from a person) was checked against growth.json; each one not refused already has its next step queued or shipped (PJ14 q-items, PJ31 a-items, em-1208r7, em-1209r3), so the answerer half of the lens question has nothing new. Outside look today (sub-agent, pages opened): organisations that see the moment a home stops working for an older adult (home repair, home modification, fall prevention, home-safety evaluation) in the ten North Shore towns. Found: Rebuilding Together North Suburban Chicago, CJE SeniorLife, Northwestern Medicine fall prevention, Northfield Township; pool-check: all four already in the stock file (shipped em-1211q09; ready em-1216s01 and em-1215s01; duplicate em-1207w). North West Housing Partnership Senior Handyman is outside the area: pool-add rejected. Evanston's senior-services page answered 403; Evanston's minor-repair program and Skokie's home-repair grant came only as search snippets, not read. Nothing built: no new organisation and no new next step passed. Better question for the lens if the next sprint is empty too: which pages that answer engines already cite for Evanston senior-care questions do not yet list the guide (PJ13 panel), rather than more organisation classes. Also checked after the first look: the live Evanston who-to-call sheet already names the City's Handyman program (when available), so the minor-repair snippet adds nothing. Second candidate weighed: independent pharmacies (they keep a customer who moves into assisted living only if the community accepts an outside pharmacy; the medication guide asks 'from which pharmacy?'). Rejected as a repeat: growth.json already holds six independent-pharmacy items (em-1208p23 shipped; em-1215x01-x03, em-1216x01, em-1217x01 ready) and the stock record of 13-14 Dec calls that pool empty. Rejected also: stairlift and medical-alert sellers (their business runs against a move). Third look, idea bank 14 (borrow from other fields; sub-agent opened school, university, dental and venue pages): booking ahead, two or three visits in the first days and a what-to-bring list are already on the live holiday-week tour guide (changed 13 Dec, so not changed again within 28 days); siblings are PJ21's. Proposal for a better lens question filed: ops/improve/proposals/2026-12-14-lab-partners-saturated.md."
+    },
     {
      "utc": "2026-12-14T15:30Z",
      "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
@@ -58210,34 +58259,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Looked for a group of families near Evanston that no local page or office serves and that no project, frontier answer or guide already holds. Checked the records first (only to avoid repeats): LGBTQ parents (guide live since #295, F267), Parkinson's (guide live, PJ26 groups), younger-onset dementia (queued build for 15 Dec), solo agers (PJ28), language (PJ25), veterans (PJ24), far-away children (PJ19 failed), low income (HACC building covered, F331), Fifth Ward congregations (F511 drop), families of older adults with mental illness (F453 watch). Candidates: (1) F453 reopen, NAMI Cook County North Suburban's senior resources page: the reopen condition is that the page can be read; this session's attempt to read it was refused by the platform, so it stays watch, not retried. (2) Deaf parents who sign (ASL) moving to assisted living: no guide covers it (the hearing-loss and interpreter guides mention 711 and hospital interpreters only). Web search today: only national directory pages (seniorliving.org deaf page) and general Chicago listings; no Search Console query, no public question from a family near Evanston, no local Deaf-specific senior housing. Fails the gate (no local demand evidence); not queued. (3) Evanston Public Library community-organizations directory, senior category: already worked 1 Dec (map). (4) Hospital-discharge families: guides exist. (5) Grandparent caregivers: not a senior-living decision. BUILT instead, from what the lab knows (the next asset of PJ12, the verify frame answered by 24 of 35): the verify pool of 05:02Z predated package #295 (live 15:31Z), so outside pages added by #295 were diffed and one new organisation with an open question on our page got a verify email: em-1218v03, Illinois Department on Aging Senior HelpLine mailbox, on the private-caregiver guide's Community Care Program line (ops/proposals/verify-our-line-2026-12-13b.md, growth.json ready, NEXT.md 18 Dec). Moves: placements and sourced corrections on a page families read while comparing communities; read 22 Dec. Better question for this lens after repeated saturation: which group's need shows up in OUR OWN tour-path data (assessment answers by care type, tour-form views by landing) that the pages do not follow up, rather than which demographic group is unserved."
-    },
-    {
-     "utc": "2026-12-13T18:56Z",
-     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:302",
-      "task:ACQ-1003"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens local-seo, 13 Dec 2026, second sprint today on this lens. It took the reopen step the 16:30Z sprint left: name, from an official source, the FCRC that serves Evanston for \"nursing home Medicaid Evanston\". Read today: the IDHS office locator (Cook County, Family Community Resource Center, ZIP 60201/60202/60203; all three list Lincolnwood, 7301 N Lincoln Ave, Suite 220, (224) 544-2601) and the HFS LTSS long-term care page (\"Applicants apply through the local DHS Family Community Resource Center (FCRC).\"). BUILT: PR #302, one paragraph on nursing-homes-evanston saying where to apply. It cites the locator on dhs.illinois.gov, a primary host. Independent readers: reopened twice, corrected, verified (ACQ-1003). Number moved: genuine local visitors from search (query \"nursing home Medicaid Evanston\"); read at the first Make Search Console read after it goes live; stop rule: none needed, a factual addition."
-    },
-    {
-     "utc": "2026-12-13T18:39Z",
-     "run": "cse_014eaiSbggaF9rEHEECCt4eW",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ05",
-      "pr:301"
-     ],
-     "beyond_cadence": true,
-     "minutes": 7,
-     "result": "Lens conversion, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Walked today, outside this repository, the live site on an iPhone 13 profile and a 1366px laptop (own beacons blocked): the home page, the estate-recovery guide (the one genuine search landing of 12-13 Dec), the Medicaid long-term-care guide, then the four guides nearest Google's first page in the Make read of 9 Dec that have no named next step under the short answer. Found: supportive living (position 9.5) first next step at 5.0 screens, care-facility complaint (11.4) at 2.3, FIDE-SNP (19.5, 200 impressions) at 3.2, look-back (20.8) at 3.3; the eight ACQ-445 guides carry it at about 1.5. BUILT: PR #301, the same ANSWER_NEXT line with tags g-slp, g-complaint, g-fidesnp, g-lookback (no new fact, no form, consent or Westminster Place change); all suites pass, tests changed none. Number moved: assessment starts (today 0 from these pages), read via per_tag about 28 Dec; stop rule at the 4 Jan read. Not built: a tour ask on the Medicaid guides (how Westminster Place is presented, not mine to propose)."
     }
    ],
    "lenses": [
@@ -58362,18 +58383,14 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:30Z",
+    "last_utc": "2026-12-14T15:55Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026), revised 12 Dec (v4.9.1). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from). An empty sprint is a real look of ten minutes or more; three hours of sprints that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z",
    "rest_after_empty_minutes": 180,
-   "empty_min_look": 10,
-   "replace_failed": {
-    "utc": "2026-12-14T15:34Z",
-    "project": "PJ02"
-   }
+   "empty_min_look": 10
   },
   "learn_hours_per_day": 16,
   "idle_wake_floor_minutes": 0,

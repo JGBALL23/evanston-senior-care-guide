@@ -59,3 +59,11 @@ Commit b059d2a on claude/holiday-visit-sheet-1212 (cloned to /tmp/reader-noticed
 Corrections verified
 Reader: agent in cse_014eaiSdJuhaVAdzihL3DQNr
 Corrections verified: 2026-12-12, agent in cse_014eaiSdJuhaVAdzihL3DQNr (b059d2a)
+
+## Reader check 2026-12-14
+
+Commit 0e8bba0 on claude/holiday-visit-tour-week-link (cloned to /tmp/reader-noticed-changes-in-parent-holiday-visit), read by an independent reader who did not write it. quotecheck: 17 quotations, 17 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. The commit changes one paragraph under "Where this fits with the rest of this site" (build-guides.py and the built _dist page agree): it adds one sentence and changes no quotation, figure or other link.
+
+- Page, under "Where this fits with the rest of this site": "If you are home only for the holidays and want to see places before you leave, how to tour assisted living in Evanston during a holiday week sets out a plan that fits a short visit." Behind it is the linked guide on main, /guides/tour-assisted-living-holiday-week-evanston/ (it exists on main). Its scope line reads: "This page is for a son or daughter who lives away and is home near Evanston for a short holiday visit, has seen that a parent may need more help, and wants to use the week to look at assisted living." Under "Early in the week: see them yourself, then bring your parent" it says: "A plan that fits a short visit is to see two or three communities on your own in the first days, then take your parent to the one or two you liked best". Same scope: a reader home for the holidays, assisted living, Evanston (Illinois), as the link text says. The sentence makes no claim about cost, deadline or eligibility.
+Corrections verified
+Reader: agent in cse_014eaiSe6Mfzs9KUnJVpdPML
