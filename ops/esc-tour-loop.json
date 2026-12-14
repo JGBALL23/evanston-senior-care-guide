@@ -29147,14 +29147,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYQVP1qBpmxiGJoYR",
-   "utc": "2026-12-14T23:43Z",
+   "utc": "2026-12-14T23:54Z",
    "since_utc": "2026-12-14T23:29Z",
    "stock_ready_start": 242,
    "time_s": {
     "stock: nothing found": 794,
-    "tasks": 84
+    "tasks": 84,
+    "lab: nothing found": 630
    },
-   "mark_utc": "2026-12-14T23:43:38Z"
+   "mark_utc": "2026-12-14T23:54:08Z",
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58565,10 +58567,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-14T21:15Z",
-     "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
+     "last_utc": "2026-12-14T23:54Z",
+     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
      "project": null,
-     "result": "Lens retrospective, left for a wider test of a live strategy, said plainly: the record was read four times today and has not changed. What has worked: a named step in front of readers already on a page (PJ05). Looked today outside the repository: Netlify's request log since 09:43Z for guide pages, and the live pages themselves (curl of 37 requested guides, word count from the H1 to the first tour-path link). Eight requested guides had no named step under the short answer; four are decision-stage pages for families choosing care (dementia evenings, Evanston respite, move-in specials, LGBTQ par…",
+     "result": "Empty sprint, said plainly (lens retrospective, 14 Dec, late evening). Outside look today by a sub-agent. A web search tool and Bing were read; DuckDuckGo showed a CAPTCHA. Queries: site:evanstonseniorcareguide.com and seven family queries (assisted living Evanston IL, memory care Evanston, respite care Evanston, who to call elderly parent Evanston, senior living tour checklist, assisted living rate increase Illinois, parent noticed changes holiday visit). The guide appeared in none. Directories lead the local queries (seniorliving.org, caring.com, aplaceformom.com, seniorly.com). Home-care f…",
      "marker": null
     },
     "seekers": {
@@ -58601,6 +58603,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T23:54Z",
+     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Empty sprint, said plainly (lens retrospective, 14 Dec, late evening). Outside look today by a sub-agent. A web search tool and Bing were read; DuckDuckGo showed a CAPTCHA. Queries: site:evanstonseniorcareguide.com and seven family queries (assisted living Evanston IL, memory care Evanston, respite care Evanston, who to call elderly parent Evanston, senior living tour checklist, assisted living rate increase Illinois, parent noticed changes holiday visit). The guide appeared in none. Directories lead the local queries (seniorliving.org, caring.com, aplaceformom.com, seniorly.com). Home-care franchises lead respite. Statute and state pages lead the rate-increase query. For 'who to call elderly parent Evanston', epl.org holds three of the top eight places and cityofevanston.org one: the library's own resource pages are where that searcher lands. Pool-check epl.org shows it was already written to (on record in state.json; ops/proposals/resource-page-offices-2026-12.md). One email per organisation means no new item. Bing's site: operator was ignored by the fetch, so the PJ13 read stays on 18 Dec as planned. Candidates weighed: a second ask to the library (not allowed), a page for the 'who to call' query (the live who-to-call guide and PDF already exist), and a respite or directory listing (PJ23 owns it, read 18 Dec). Nothing built. Follow-up the same sprint: the library's community organisations directory (the Senior Services category that the 29 Nov record names) answers 404 at three URLs today (BiblioCommons site), so a listing there is not possible. This matches assumption 11's note that the directory has been removed since 1 Dec. Second look the same sprint (sub-agent, 17 non-commercial pages opened today, from seven local searches). No page names the guide. Only two point families to independent printables. One is the City of Evanston's Dementia Friendly Evanston resources page (an Alzheimer's Association home-safety checklist, a Medicare nursing-home checklist PDF, a free legal-help PDF). The other is the Illinois Department on Aging caregiver-links page (AARP guides, a state-programs PDF; phones only, no address). The Levy Senior Center resources page, North Shore Senior Center, Morton Grove, CHA and JUF point to providers or their own forms. Candidate weighed: ask the city's aging division whether our who-to-call or holiday-visit printable fits the dementia-friendly list. It falls under one organisation, one email: cityofevanston.org was already written to, and a placement ask there belongs in an open thread (PJ31 / PJ14), not a new first email. The state page prints no address. Nothing built. Proposed better question for this lens: 'which page a family reaches first already links printables, and is any thread with its keeper open?' Third check: the city thread. The City's Senior Services (Dementia Friendly Evanston) item went out 30 Nov, and its one follow-up went out 3 Dec (em-1128c). Six other city addresses were written to between 7 and 11 Dec, and the 311 answer of 9 Dec closed the verify request. No thread is open for a new ask. What next month should do differently, from today's reads: the near-Evanston pool of non-commercial pages that families reach is written to almost entirely; three stock classes gave nothing tonight and 7 of 11 new sites would not load through the proxy; and the guide shows for none of seven family queries. Operator slots should move from new first emails to the open threads that already answered (PJ14, PJ31) and to post tests read by tagged visitors, with search left to PJ06, PJ13 and PJ30 until their reads on 16 to 18 Dec."
+    },
     {
      "utc": "2026-12-14T23:29Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
@@ -59338,20 +59351,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Sprint, lens assets, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked first what the lab already knows: today's review PRs (#308-#319) already use the day's three new guides (#308, #317, #318) and the live-page and fix allowances, the email stock is above target (266 of 250), the discharge printable was dropped earlier (no route), PJ17 (rate-increase guide) is locked until 5 Jan by the 28-day rule, and PJ30 owns the \"top-10 pages without clicks\" half of this lens (pages 4-6 due 15 Dec). Note for PJ30: page 4 (illinois-care-facility-complaint) has review PR #319 open since today; its title/description PR must be cut so it does not conflict with #319. Outside look today: a sub-agent web search for decision-stage questions not covered by the 102 slugs on main and drafts or the 49 DEMAND lines (forum pages unreadable: one 403; no dated public question confirmed), then Google autocomplete read directly for 11 stems (assisted living Illinois, memory care Illinois, can assisted living, Medicare and assisted living, assisted living vs, choosing, moving a parent, touring, contract, Evanston). Candidates: (1) capacity to sign a power of attorney with dementia: near-duplicate of the POA and guardianship guides, rejected; (2) do assisted living communities have doctors / can a parent keep their own doctor: autocomplete today shows 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities'; no guide answers it (own-doctor right stated only for nursing homes): KEPT; also weighed from autocomplete: 'can assisted living do wound care', 'can assisted living have hoyer lifts' (what care Illinois assisted living may give; close to the move-out and must-provide guides and to the doctors topic, so not added separately), tax deduction, contracts, supportive living under 65, taking the house (each already has a guide or DEMAND line); (3) adjustment period after a move: covered by the open parent-wants-to-leave guide (#318) and no official source, rejected. Result: one DEMAND.md topic under ## Open on drafts, commit bfa626f, for the 6 AM routine (cites must be allowed hosts; the Illinois rule text is on ilga.gov, which drafts' gate lacks, so the routine may need a review PR against main per ACQ-525). Source then read at ftp.ilga.gov: 210 ILCS 9/75(h) keeps the resident's right to choose a health care provider (DEMAND line updated, 79269e8). Because drafts' gate lacks ilga.gov, the routine cannot build it there: queued as build task ACQ-1043 (review PR against main, not before 15 Dec 13:15Z, within that day's three new guides)."
-    },
-    {
-     "utc": "2026-12-14T15:01Z",
-     "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:319",
-      "task:ACQ-1041"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Sprint, lens calendar, 14 Dec 2026. BUILT review PR #319. Outside look today: ftp.ilga.gov (Public Act 104-0674, HB 4700 bill status, 320 ILCS 20/2, 210 ILCS 30/4), house.gov and senate.gov casework pages, NWS alerts, va.gov and irs.gov editions, local caregiver-event calendars (sub-agents). Candidates: (1) Illinois laws effective 1 Jan 2027 not yet on our pages: PA 104-0674 changes whom a family calls about abuse of a parent in supportive living (APS from 1 Jan) and brings assisted living under the facility-abuse reporting law; our complaint guide (position about 11) said APS does not cover facility residents. BUILT: addition and correction on illinois-care-facility-complaint, three independent reader passes, Corrections verified on e0b6588, PR #319 for the next package. (2) federal casework offices change hands 2-3 Jan: calendar moment federal-office-turnover-2027, watch from 12 Jan (PJ08). (3) VA pension and IRS editions not yet republished (ACQ-076, ACQ-887 wait). (4) winter-weather post: no NWS alert. (5) Jan-Feb caregiver events: only CJE 26 Jan, already on the calendar. Next for this find: the elder-abuse guide (illinois-elder-abuse-reporting) carries the same \"facility residents go elsewhere\" answer and should get the same dated supportive-living line in a later live-page improvement; the reader's open recommended addition (APS line beside \"use the two channels above\"). Read: package merge, then genuine visitors to the complaint guide."
     }
    ],
    "lenses": [
@@ -59474,9 +59473,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 34,
-    "last_utc": "2026-12-14T23:29Z",
+    "empty_streak": 4,
+    "empty_minutes": 44,
+    "last_utc": "2026-12-14T23:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
