@@ -28031,6 +28031,32 @@
    },
    "done_utc": "2026-12-14T19:24Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1071",
+   "task": "Keep-or-sell-the-house question, Cook County: does a parent keep the Senior Exemption (35 ILCS 200/15-170) and the Senior Freeze (35 ILCS 200/15-172) after moving into assisted living or a nursing home? Read both sections word for word by the ftp.ilga.gov route that ops/quotecheck.py and check-citations.sh use, and the Cook County Assessor's senior-exemption and senior-freeze pages; if the facility provision is confirmed (home unoccupied or occupied by a spouse) and no live guide states it (selling-parents-house-illinois-medicaid and independent-living-evanston checked 14 Dec: they do not), prepare one review PR against main adding a short cited section to selling-parents-house-illinois-medicaid (the page where a family decides whether to keep the house), with the reader and quotation checker as the review annex requires. If not confirmed, verdict with what the sources say.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:senior-exemption-after-move",
+   "evidence": "14 Dec 2026, strategy lab calendar lens (county-senior-exemptions moment had no plan): two sub-agent searches; ilga.gov 15-170 and Assessor pages refused the sub-agent (403), so only search snippets: 15-170(c) 'When a homestead exemption has been granted under this Section and the person qualifying subsequently becomes a resident of a facility licensed under the Assisted Living and Shared Housing Act, the Nursing Home Care Act...'; Assessor Senior Freeze form snippet 'If you previously received this exemption and now reside in a nursing home and if your property is unoccupied, or is occupied by your spouse, you may be eligible'. Live site grep 14 Dec: no page mentions keeping the senior exemption after a move. Both exemptions are renewed yearly; the Assessor's filing season is usually late winter to spring (2025 Senior Freeze deadline 21 Apr 2025, snippet).",
+   "expected_tour_acquisition_value": "A family deciding whether to keep or sell a parent's Cook County house before an assisted-living move learns the tax exemptions need not be lost; removes one money objection at the decision stage, on a guide that already ranks for decision questions (Q1-2).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "statute and Assessor wording read and quoted from the pages themselves; either a review PR against main with the cited section and the reader's packet, or a verdict naming what the sources say",
+   "priority": 3,
+   "score": 4.5,
+   "status": "dropped",
+   "found_utc": "2026-12-14T21:21Z",
+   "result": "Dropped as a duplicate, said plainly: ACQ-943 (done) already added the Senior Exemption and Senior Freeze after-a-move section to independent-living-evanston (branch claude/tax-exemption-after-move, verified by ACQ-953-955). The 14 Dec sessions' site grep found the page but only the selling-house guide was checked before queueing. No new work.",
+   "deliverable": {
+    "type": "none",
+    "ref": "ACQ-943"
+   },
+   "lesson": "Run dupes with the topic's words (exemption) before add, not after.",
+   "done_utc": "2026-12-14T21:21Z"
   }
  ],
  "blocked": [],
@@ -28041,7 +28067,7 @@
   "picked": "ACQ-1070 waiting_on_data",
   "why": "Worked: monitor clean (0 tour requests); PA 104-0778 queued ACQ-1070; built answer-next branch for 4 guides (PJ05); stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1068 done 2026-12-14T19:24Z: A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 correctio…",
+ "last_verified_action": "ACQ-1071 dropped 2026-12-14T21:21Z: Dropped as a duplicate, said plainly: ACQ-943 (done) already added the Senior Exemption and Senior Freeze after-a-move section to independent-living-evanston (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29078,9 +29104,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGFgMi6z7Du7HAMVm",
-   "utc": "2026-12-14T21:16Z",
+   "utc": "2026-12-14T21:21Z",
    "since_utc": "2026-12-14T21:16Z",
-   "stock_ready_start": 242
+   "stock_ready_start": 242,
+   "current": {
+    "what": "discover:calendar",
+    "since_utc": "2026-12-14T21:17Z"
+   },
+   "deliverables": [
+    "none:ACQ-943"
+   ],
+   "time_s": {
+    "tasks": 309
+   },
+   "mark_utc": "2026-12-14T21:21:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
