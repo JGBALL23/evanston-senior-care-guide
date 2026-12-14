@@ -911,6 +911,25 @@
    "waiting_for": "Supervising session: a source-host decision. May the guardianship guide cite cdelaw.org (the Center for Disability and Elder Law, a Cook County legal-aid nonprofit) for its own Adult Guardianship Help Desk only, by an OWN_SERVICE_SOURCES entry in check-guides.js? The sentence and sources are ready in this task.",
    "score": 8.0,
    "found_utc": "2026-12-14T01:09Z"
+  },
+  {
+   "id": "ACQ-1020",
+   "task": "Live guide talk-to-parent-about-assisted-living-illinois: add one short section for the family whose parent has dementia and the move is to memory care (how the conversation differs when a parent cannot weigh the choice; who can decide in Illinois, linking the live power-of-attorney and guardianship guides; asking the doctor for the dementia evaluation first, linking dementia-evaluation-parent-illinois; what memory care must provide, linking illinois-memory-care-assisted-living), every claim from a source already cited on main or an official page read that day; small tested review PR against main from claude/talk-parent-memory-care, the changed sentences verified by an independent reader before the PR opens.",
+   "workstream": "improve",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:talk-parent-memory-care",
+   "priority": "3",
+   "evidence": "Competitor-gap finding, 14 Dec 2026: the CarePatrol Chicagoland North office (Park Ridge) site links a local page 'talking-to-parent-about-memory-care-chicago-il' (carepatrol.com/chicagoland-north, read 14 Dec). Search autocomplete, 14 Dec 2026: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. The live guide talk-to-parent-about-assisted-living-illinois (read 14 Dec) never mentions memory care (0 matches) and names dementia only in the Medicare wellness-visit quotation. DEMAND.md Open already holds three topics, so it could not be queued there; it is a live-page addition, not a new guide.",
+   "expected_tour_acquisition_value": "Memory care is the first local-intent priority (PJ06); a family telling a parent with dementia about a move is at the decision itself. The existing page gets the question it lacks, with links into the memory-care pages that lead to the six questions.",
+   "impact": "3",
+   "confidence": "3",
+   "effort": "2",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch claude/talk-parent-memory-care built from current main with the section, all suites passing, quotation checker run, the changed sentences verified by an independent reader, and the review PR opened (or queued to open when the day's PR allowance has room)",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-14T01:12Z"
   }
  ],
  "completed": [
@@ -27837,17 +27856,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-   "utc": "2026-12-14T01:09Z",
+   "utc": "2026-12-14T01:12Z",
    "since_utc": "2026-12-14T01:04Z",
    "stock_ready_start": 266,
-   "productive_min": 4,
+   "productive_min": 7,
    "deliverables": [
-    "lab:assets built task:ACQ-1019"
+    "lab:assets built task:ACQ-1019",
+    "lab:competitors built task:ACQ-1020"
    ],
    "time_s": {
-    "lab": 354
+    "lab": 519
    },
-   "mark_utc": "2026-12-14T01:09:54Z"
+   "mark_utc": "2026-12-14T01:12:39Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56195,10 +56215,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-13T21:50Z",
-     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
+     "last_utc": "2026-12-14T01:12Z",
+     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
      "project": null,
-     "result": "Lens competitors, 13 Dec 2026 (beyond cadence; earlier competitor reads of 10:03Z and 17:46Z not repeated: Three Crowns Park, Trulee, move-in specials). Looked outside the repository today through a sub-agent: aplaceformom.com, seniorliving.org and carescout.com Evanston pages (calls to action: advisor, quote, quiz, compare tool, calculator, a licensure PDF); belmontvillage.com/glenview (quiz and two downloads beside \"Schedule a Tour\"); arborcompany.com checklist page (\"Compare senior living communities side by side\", gated behind a form); brookdale.com ungated community-visit checklist PDFs;…",
+     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; the 13 Dec reads of communities and directories not repeated). New target: senior-living placement advisors serving Evanston and the North Shore, as a family meets them before calling. Read outside today (sub-agent and own curl): seniorcareauthority.com northern-illinois about-us (free consultation; podcast, 'Is it Time for Senior Care?', FAQs, glossary; no events, no named partners); carepatrol.com/chicagoland-north and its link list (care assessment tool, cost pages for Chicago, senior housing guidebook, respite and Alzheimer's guides, a local …",
      "marker": null
     },
     "markets": {
@@ -56259,6 +56279,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:12Z",
+     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1020"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; the 13 Dec reads of communities and directories not repeated). New target: senior-living placement advisors serving Evanston and the North Shore, as a family meets them before calling. Read outside today (sub-agent and own curl): seniorcareauthority.com northern-illinois about-us (free consultation; podcast, 'Is it Time for Senior Care?', FAQs, glossary; no events, no named partners); carepatrol.com/chicagoland-north and its link list (care assessment tool, cost pages for Chicago, senior housing guidebook, respite and Alzheimer's guides, a local page on talking to a parent about memory care; events page 'No event found!'); Oasis Chicago North and Assisted Living Locators North Shore (403; snippets only). Search autocomplete today: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. Candidates: (1) assessment tool, (2) guidebook download, (3) Chicago cost pages: all held by live pages and projects (six questions, printables PJ08, cost guide and calculator PJ09); (4) advisors' public events: DROP, none Dec 2026 or Jan 2027 and appearing needs the owner; (5) the conversation about memory care: our live talk-to-parent guide has no memory-care or dementia-conversation section (0 matches) while a local advisor publishes one: BUILT as task ACQ-1020 (a sourced section as a review PR against main, reader-verified). DEMAND.md Open already holds three, so no new guide."
+    },
     {
      "utc": "2026-12-14T01:09Z",
      "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
@@ -57038,20 +57071,6 @@
      "beyond_cadence": true,
      "minutes": 5,
      "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the Search Console read of 9 Dec was not re-read as a lens; used only for the before-number). Checked what the lens could still reach: the near-page-one guides (benefit access, FIDE SNP, supportive living, care facility complaint, Medicaid long-term care, look-back) had their titles and descriptions changed in PR #198 within 28 days, so they are left alone; the local cost query waits on ACQ-890's host decision. Built instead the local-search improvement of the day from the lab's own knowledge: PR #285 (claude/local-al-links-20261213, cd0a17e) adds the existing 'Looking in Evanston itself?' sentence linking /assisted-living-evanston/ (position 51.0, 10 impressions, 0 clicks; linked from the homepage and five guides only) to four more choosing-stage guides: the Evanston licensed list, Evanston respite, memory care in assisted living, home care or assisted living. No new claim; check-guides.js LOCAL_AL list re-pinned (Tests changed); all suites pass, simple_first_check not run here (browser timed out). Moves: genuine local visitors reaching the tour path page. Read: the first Make read whose period ends on or after 10 Jan 2027, against 51.0 / 10, plus referrer paths from the four guides. No look outside the repository this sprint; lens question for next time: which Evanston or North Shore query cluster appears in the 16 Dec read that no page answers."
-    },
-    {
-     "utc": "2026-12-13T05:53Z",
-     "run": "cse_014eaiSf8eMr19XW9fB52qaK",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ28",
-      "packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens objectives, 13 Dec 2026, beyond cadence (objectives not re-read: every Q1 objective has an owner, 12 Dec): built the next asset of a live strategy for Q1-4 (local reach beyond one channel). PJ28 step 3 prepared ahead of go-live: a one-question email (em-1218L01) to Little Brothers - Friends of the Elderly Chicago, whose own page serves people 70+ living alone with limited family nearby, with the solo-ager page (batch #279) tagged; not before 18 Dec, only once live. Research agent read nine new candidates of the class (friendly visiting, isolation programmes; North Shore and North Side): one qualified, five recorded with pool-add (no fit or dead domain), one unreadable, one excluded as a home-care seller. disclosure_check PASS with the credibility line. Number meant to move: genuine visitors who could tour (solo agers deciding themselves), then assessment starts; read 25 Dec. Lesson: the isolation-programme class near Evanston is thin; do not screen it again before new evidence."
     }
    ],
    "lenses": [
@@ -57176,7 +57195,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:09Z",
+    "last_utc": "2026-12-14T01:12Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
