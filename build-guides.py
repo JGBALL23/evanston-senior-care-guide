@@ -970,6 +970,11 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
     "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
+    # Parent-wants-to-leave guide, 14 Dec 2026 (ESCG worker ACQ-928, cse_014eaiSarrV48UZWQixsk73m).
+    "va_dementia_residential": ('VA Dementia Caregiver Web Support \u2014 Residential care: tips for a smooth transition',
+                                'https://www.dementia.cindrr.research.va.gov/DEMENTIACINDRR/caregiver_topics/caregiver_support/residential_care.asp'),
+    "va_dementia_wandering": ('VA Dementia Caregiver Web Support \u2014 Wandering and hoarding',
+                              'https://www.dementia.cindrr.research.va.gov/DEMENTIACINDRR/caregiver_topics/problem_behaviors/wandering_hoarding.asp'),
     "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
     # Move-out guide, 1 Dec 2026 (ESCG worker ACQ-350): the Act's own text on
@@ -20529,6 +20534,146 @@ GUIDES = [
             ]),
         ],
     },
+
+    # Parent-wants-to-leave guide, 14 Dec 2026 (ESCG worker ACQ-928,
+    # cse_014eaiSarrV48UZWQixsk73m). DEMAND topic of 13 Dec (search
+    # autocomplete; family questions on a national caregiver forum). Read that
+    # day: 210 ILCS 9/80, 9/90 and 9/95 and 77 Ill. Adm. Code 295.2030 on
+    # ftp.ilga.gov; the Department on Aging ombudsman page; the City of
+    # Evanston ombudsman page; IDPH complaints; two VA dementia caregiver pages.
+    {
+        "slug": "parent-wants-to-leave-assisted-living-illinois",
+        "bridge": ("Whether to stay, adjust or move is easier to settle once you "
+                   "know what level of care your parent needs now, which may have "
+                   "changed since the move."),
+        "reviewed": "2026-12-14",
+        "title": "My Parent Wants to Leave Assisted Living: What to Do First (Illinois)",
+        "h1": "My parent moved into assisted living and wants to leave: what to do first in Illinois",
+        "desc": ("A parent who hates assisted living or keeps asking to go home: "
+                 "find the reason, read the contract's termination and refund terms, "
+                 "and call the free ombudsman."),
+        "intent": "parent wants to leave assisted living hates it wants to go home Illinois contract ombudsman",
+        "answer": ("<strong>Start by finding the reason before anyone gives notice: "
+                   "a parent may be adjusting to a new place, unhappy about something "
+                   "that can be fixed, or, with dementia, asking for a home that is "
+                   "not really the house.</strong> In Illinois, an assisted living "
+                   "establishment&rsquo;s contract must describe how it can be "
+                   "terminated and the establishment&rsquo;s policy for refunding "
+                   "fees, charges or deposits, so read those parts first. The state "
+                   "sets no notice period for a resident who chooses to leave; the "
+                   "contract does. The Long-Term Care Ombudsman Program is free: "
+                   "call the Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, or in Evanston the City&rsquo;s ombudsman, "
+                   "847-866-2921."),
+        "sources": srcs("ilcs_al_90_cur", "iac_295_2030", "ilcs_al_95_cur",
+                        "ilcs_al_80_cur", "idoa_ombudsman", "evanston_ombudsman",
+                        "idph_ccr", "va_dementia_residential", "va_dementia_wandering"),
+        "body": [
+            ("First, find out what is behind it", [
+                "<p>Ask your parent, and ask the staff who see them every day, "
+                "what is hard: the food, a roommate or neighbor, the noise, the "
+                "care they get or do not get, missing friends, a car, or a pet. "
+                "Many of these can be raised with the community and fixed without "
+                "a move. Write down what you hear and when.</p>",
+                "<p>If your parent has dementia, asking to go home may not be "
+                "about the house. VA&rsquo;s dementia caregiver pages "
+                "say a person with dementia may be at risk of wandering if they "
+                "are &ldquo;looking for something or someone, or believes he or "
+                "she needs to go to a particular place (such as work or "
+                "home).&rdquo; The same page suggests trying &ldquo;to identify "
+                "what was happening prior to the wandering, as well as any other "
+                "changes in circumstances, routines, health, or medications that "
+                "might be affecting your loved one.&rdquo; A sudden change is worth "
+                "raising with your parent&rsquo;s doctor.</p>",
+                "<p>For the first weeks after a move, VA&rsquo;s tips for a move "
+                "into a residential care facility for a person with dementia "
+                "include: &ldquo;Allow time for adjustments to the unfamiliar "
+                "setting&rdquo;, &ldquo;Avoid changing the routine that you used "
+                "at home (medication schedule, meal times, routine daily "
+                "activities)&rdquo; and &ldquo;Bring familiar objects to the "
+                "facility.&rdquo; VA adds that you should check first with the "
+                "facility that the objects are allowed.</p>",
+            ]),
+            ("What the contract says about leaving", [
+                "<p>Every Illinois assisted living or shared housing establishment "
+                "licensed under the Assisted Living and Shared Housing Act must "
+                "have a written contract with each resident. Section 90 of the Act "
+                "requires it to include &ldquo;a description of the process through "
+                "which the contract may be modified, amended, or terminated&rdquo; "
+                "and a statement of whether the establishment charges a community "
+                "fee, the amount, and whether it is refundable. The Illinois "
+                "Department of Public Health&rsquo;s rule, Section 295.2030, adds "
+                "&ldquo;The establishment's policy for refunding fees, charges, or "
+                "deposits&rdquo; and any fee or charge for days a resident is "
+                "absent.</p>",
+                "<p>This guide did not find a notice period for a resident who "
+                "chooses to leave, or a refund amount, in the Act&rsquo;s Section 90 "
+                "or in Section 295.2030: both are set by the contract. Before your "
+                "parent gives notice, find the termination clause, the notice it "
+                "asks for, how the last month is charged, and what is refunded and "
+                "when, and get any answer you rely on in writing.</p>",
+            ]),
+            ("Your parent&rsquo;s rights while they decide", [
+                "<p>Section 95 of the Act lists residents&rsquo; rights, among them "
+                "&ldquo;the right to refuse services and to be advised of the "
+                "consequences of that refusal&rdquo;, &ldquo;the right to uncensored "
+                "access to the State Ombudsman or his or her designee&rdquo; and "
+                "&ldquo;the right to be free of retaliation for criticizing the "
+                "establishment or making complaints to appropriate agencies&rdquo;. "
+                "So a resident can complain about what makes them want to leave "
+                "without fear of being punished for it.</p>",
+                "<p>If it is the establishment that wants your parent to leave, "
+                "different rules apply, with a minimum of 30 days&rsquo; notice in "
+                "most cases and a right to appeal: "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">when '
+                "an Illinois assisted living asks a resident to move out</a> "
+                "explains them.</p>",
+            ]),
+            ("Who can help, at no cost", [
+                "<p>The Illinois Department on Aging&rsquo;s Long-Term Care "
+                "Ombudsman Program says ombudsmen &ldquo;will work to resolve "
+                "complaints to the satisfaction of residents&rdquo; and that "
+                "&ldquo;Ombudsmen may not discuss or disclose any information "
+                "without the individual's permission.&rdquo; It says &ldquo;The "
+                "Services Provided are Free of Charge&rdquo;, and it serves current, "
+                "prospective and former residents and their friends and relatives. "
+                "Its page points to the Senior HelpLine, 1-800-252-8966 (711 "
+                "TRS).</p>",
+                "<p>In Evanston, the City&rsquo;s Long-Term Care Ombudsman page says "
+                "the ombudsman &ldquo;advocates for the rights, dignity, and quality "
+                "of life of individuals residing in long-term care facilities, "
+                "including nursing homes and similar settings&rdquo;, and lists "
+                "847-866-2921. Ask whether they cover your parent&rsquo;s "
+                "community; the page says callers about a nursing home outside "
+                "Evanston are referred to the right office.</p>",
+                "<p>If you believe your parent is not safe or not getting the care "
+                "the contract promises, the Illinois Department of Public Health "
+                "takes complaints on its Central Complaint Registry Hotline, "
+                "800-252-4343, Monday to Friday, 8:30 a.m. to 4:30 p.m. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file a '
+                "complaint about an Illinois care facility</a> explains the "
+                "routes.</p>",
+            ]),
+            ("When it is time to look at another place", [
+                "<p>If the reason cannot be fixed where your parent is, or your "
+                "parent now needs more or different care than the community gives, "
+                "compare other places before anyone gives notice, so the move is "
+                "planned rather than rushed. Visit with the same questions at each "
+                "one, and read the new contract&rsquo;s termination and refund terms "
+                "before signing. If your parent has dementia and asks to leave, "
+                '<a href="/guides/parent-with-dementia-wandering-missing-illinois/">the '
+                "guide on wandering and going missing</a> covers the safety side.</p>",
+                "<p>This page explains Illinois rules in plain words from the sources "
+                "listed below; it is not legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If you are not yet sure which level of care your parent needs "
+                "now, the <a href=\"/\">free six-question assessment</a> on this "
+                "site asks for no name, no email and no phone number to see your "
+                "results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -20876,8 +21021,10 @@ def local_al_line(g):
 RELATED = {
     # Talking to a parent, ported 2026-12-13 (ESCG worker ACQ-922): named from
     # the holiday-visit and parent-refuses-to-move guides.
+    # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
+    # replaces the holiday-visit guide here (it keeps three other inbound links).
     "talk-to-parent-about-assisted-living-illinois": [
-        "noticed-changes-in-parent-holiday-visit",
+        "parent-wants-to-leave-assisted-living-illinois",
         "family-meeting-parent-care-siblings-illinois",
         "illinois-parent-refuses-to-move-guardianship"],
     "senior-living-no-family-nearby-illinois": [
@@ -21422,8 +21569,10 @@ RELATED = {
         "illinois-family-caregiver-support-program"],
     # Dementia behaviour guide, 13 Dec 2026 (ESCG worker): named from the
     # move-out guide and the dementia evaluation guide.
+    # 14 Dec 2026 (ESCG worker ACQ-928): the parent-wants-to-leave guide
+    # replaces the memory care guide here (it keeps seven other inbound links).
     "dementia-behavior-assisted-living-illinois": [
-        "illinois-memory-care-assisted-living",
+        "parent-wants-to-leave-assisted-living-illinois",
         "illinois-assisted-living-involuntary-move-out",
         "parent-with-dementia-wandering-missing-illinois"],
     # Holiday-week touring guide, 13 Dec 2026 (ESCG worker): named from the
@@ -21438,6 +21587,12 @@ RELATED = {
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
         "va-aid-and-attendance-benefit"],
+    # Parent-wants-to-leave guide, 14 Dec 2026 (ESCG worker ACQ-928): named
+    # from the dementia behaviour guide and the talking-to-a-parent guide.
+    "parent-wants-to-leave-assisted-living-illinois": [
+        "illinois-assisted-living-involuntary-move-out",
+        "parent-with-dementia-wandering-missing-illinois",
+        "illinois-care-facility-complaint"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -22305,6 +22460,11 @@ CARDS = {
         "Parkinson's: assisted living or nursing home?",
         "What the Illinois assisted living law says about the help a parent "
         "with Parkinson's may need, what Medicare and the VA pay, and what to ask."),
+    "parent-wants-to-leave-assisted-living-illinois": (
+        "Checking a community",
+        "My parent wants to leave assisted living",
+        "Find the reason first, read the contract's termination and refund "
+        "terms, and call the free ombudsman before anyone gives notice."),
 }
 
 
