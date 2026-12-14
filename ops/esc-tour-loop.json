@@ -878,21 +878,6 @@
    "found_utc": "2026-12-14T12:44Z"
   },
   {
-   "id": "ACQ-1030",
-   "task": "Verify the corrections to camera-in-assisted-living-room-illinois (commit d3335879 on claude/guide-camera-assisted-living)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:camera-in-assisted-living-room-illinois:d3335879",
-   "priority": 1,
-   "evidence": "correction commit d3335879",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T13:01Z"
-  },
-  {
    "id": "ACQ-1031",
    "task": "Review parent-wants-to-leave-assisted-living-illinois under the review rules (branch claude/guide-parent-wants-to-leave-al, commit 2aaff091)",
    "workstream": "build",
@@ -906,6 +891,21 @@
    "done_when": "packet at ops/reviews/parent-wants-to-leave-assisted-living-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-14T13:03Z"
+  },
+  {
+   "id": "ACQ-1032",
+   "task": "Verify the corrections to camera-in-assisted-living-room-illinois (commit dd56abdf)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:camera-in-assisted-living-room-illinois:dd56abdf",
+   "priority": 1,
+   "evidence": "correction commit dd56abdf",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-14T13:04Z"
   }
  ],
  "completed": [
@@ -27104,6 +27104,27 @@
     "ref": "ops/reviews/camera-in-assisted-living-room-illinois.md"
    },
    "done_utc": "2026-12-14T13:01Z"
+  },
+  {
+   "id": "ACQ-1030",
+   "task": "Verify the corrections to camera-in-assisted-living-room-illinois (commit d3335879 on claude/guide-camera-assisted-living)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:camera-in-assisted-living-room-illinois:d3335879",
+   "priority": 1,
+   "evidence": "correction commit d3335879",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T13:01Z",
+   "result": "Independent reader checked commit d3335879: short answer, shared-housing sentence, two-week re-check and recording-sharing sentences hold; reopened two: roommate sentence (Sec. 15(c-7) shall vs 15(d) may turn off) and tampering sentence (Sec. 40 also names the person who consented). Both fixed together in one commit; one more check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/camera-in-assisted-living-room-illinois.md"
+   },
+   "done_utc": "2026-12-14T13:04Z"
   }
  ],
  "blocked": [],
@@ -27114,7 +27135,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1029 done 2026-12-14T13:01Z: Independent reader agent reviewed camera-in-assisted-living-room-illinois at 7034df4d: 3 quotations FOUND, 18 claims scope-checked, 1 scope defect (short answe…",
+ "last_verified_action": "ACQ-1030 done 2026-12-14T13:04Z: Independent reader checked commit d3335879: short answer, shared-housing sentence, two-week re-check and recording-sharing sentences hold; reopened two: roomma…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28152,15 +28173,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:03Z",
+   "utc": "2026-12-14T13:04Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 2527,
+    "tasks": 2691,
     "projects": 172,
     "planning": 320
    },
-   "mark_utc": "2026-12-14T13:01:19Z",
+   "mark_utc": "2026-12-14T13:04:03Z",
    "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28174,11 +28195,12 @@
     "pr:PR #315",
     "project:PJ30 search",
     "publish_pr:PR #316",
-    "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md"
+    "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
+    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md"
    ],
    "current": {
-    "what": "ACQ-1031",
-    "since_utc": "2026-12-14T13:03Z"
+    "what": "ACQ-1032",
+    "since_utc": "2026-12-14T13:04Z"
    }
   },
   "monitor": {
