@@ -27608,10 +27608,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T17:24Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
-  "picked": "ACQ-1050 added waiting_on_data (2027-01-04)",
-  "why": "Worked: freshness +1 (ACQ-1050, 2027 home equity limit), competitor-gaps 0, stock 3 classes empty (rest to 20:22Z), lab built PJ17 rate-letter reader note; stopped: context-full; resume: now, lab lens retrospective"
+  "utc": "2026-12-14T17:35Z",
+  "event": "Make controller: completion of cse_014eaiSda4GLCq6tLfT8XJ58",
+  "picked": "ACQ-1047 done; ACQ-1051 added waiting_on_data to 2026-12-15T12:00Z",
+  "why": "Worked: package #321 merge recorded (ACQ-1047); answer-next branch for 10 visited guides built and tested, PR via ACQ-1051 on 15 Dec; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1047 done 2026-12-14T17:25Z: Event checked 14 Dec 2026: the rebuilt package branch claude/package-20261214-no307 (head 9a7168d) was merged into main by pull request #321 ('Approval package…",
  "last_stop": {
@@ -28649,34 +28649,128 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd4DAPhr1cgXkNihWE",
-   "utc": "2026-12-14T17:35Z",
-   "since_utc": "2026-12-14T17:24Z",
-   "stock_ready_start": 226,
-   "deliverables": [
-    "verification:PR #321, main c2e299d",
-    "project:PJ05 measure",
-    "project:PJ29 build",
-    "lab:retrospective built step:PJ05, task:ACQ-1051",
-    "project:PJ05 measure",
-    "lab:experiments built step:PJ05, task:ACQ-1051"
-   ],
-   "time_s": {
-    "tasks": 75,
-    "projects": 508,
-    "lab": 13
-   },
-   "mark_utc": "2026-12-14T17:33:56Z",
-   "productive_min": 1,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-14T17:34Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+    "start_utc": "2026-12-14T17:24Z",
+    "end_utc": "2026-12-14T17:35Z",
+    "launch": "completion of cse_014eaiSda4GLCq6tLfT8XJ58",
+    "time_by_kind": {
+     "tasks": 1,
+     "projects": 8,
+     "lab": 0,
+     "close": 2
+    },
+    "helper": {
+     "calls": 37,
+     "chars": 74108,
+     "status_calls": 2,
+     "status_chars": 39568,
+     "refused": 4
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 17500
+    },
+    "outcome": "Worked: package #321 merge recorded (ACQ-1047); answer-next branch for 10 visited guides built and tested, PR via ACQ-1051 on 15 Dec; stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 5,
+    "tasks": "ACQ-1047 done; ACQ-1051 added waiting_on_data to 2026-12-15T12:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T18:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 27.5,
+    "productive_min": 1,
+    "deliverables": [
+     "verification:PR #321, main c2e299d",
+     "project:PJ05 measure",
+     "project:PJ29 build",
+     "lab:retrospective built step:PJ05, task:ACQ-1051",
+     "project:PJ05 measure",
+     "lab:experiments built step:PJ05, task:ACQ-1051"
+    ],
+    "stop_reason": "context-full",
+    "considered": "event_waits: ACQ-1047 done (PR #321 merged 16:07Z); ACQ-890, 914, 1009, 1013, 1019 wait on the supervising session. Lab: retrospective sprint built claude/answer-next-visited-1215 (7 guides, 362bd9b); experiments sprint extended it to 10 (032f400) and corrected ACQ-1051 evidence (part of the visits are email-tagged); calendar sprint (sub-agent look) added the 26 Jan 2027 Care Collective moment, nothing built yet, not recorded as a sprint. PJ29 link step dated 28 Dec / 10 Jan by the 28-day rule. Fix-PR allowance for 14 Dec used (#309-#313, #315, #319, #320). Stock resting to 20:22Z; planner cooldown to 18:18Z. filled by: the 50k-character procedure row, two full Netlify top-k logs (urls and …",
+    "resume_when": "a fresh session now (calendar lens continues; planner cooldown ends 18:18Z; stock rest ends 20:22Z; ACQ-1051 from 2026-12-15T12:00Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 45,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ05",
+      "task:ACQ-1051",
+      "step:PJ05",
+      "task:ACQ-1051"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens calendar",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
     "start_utc": "2026-12-14T17:11Z",
@@ -36168,80 +36262,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd1tkMSAdLDoFqfico",
-    "start_utc": "2026-12-12T14:57Z",
-    "end_utc": "2026-12-12T14:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 measurement rechecks postponed (data windows not complete); stopped: usage-reserve (15.6 of 16 h used, a stock batch needs ~40 min); resume: reserve frees",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-012 waiting_on_data to 17 Dec; ACQ-262 and ACQ-263 waiting_on_data to 13 Dec 15:00Z; ACQ-900 left ready for 13 Dec (its own date, one local-search improvement a day, 12 Dec's was #280)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T15:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.6,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "GSC read 9 Dec already recorded (no commit); monitor not due (11:02Z); package cut done today; recheck_due: 3 postponed; ACQ-900 not_before 13 Dec 06:00Z; stock due (short 55, fill_first 16 Dec) and lab lens retrospective due but not started: about 24 minutes remain of the 16-hour daily reserve and a batch of 10-15 researched emails takes about 40 minutes; plan, sweep, frontier not due",
-    "resume_when": "the 24-hour usage reserve frees hours; then stock batch (fill 16 Dec), ACQ-900 at 13 Dec 06:00Z, ACQ-262/263 at 13 Dec 15:00Z, package cut 13 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "operator stock: short by 55 (first day to fill: 2026-12-16)",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T17:24Z",
+   "written_utc": "2026-12-14T17:35Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -36343,7 +36367,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: lab lens retrospective and backlog discovery now; planner cooldown ends 18:18Z; stock rests until 20:22Z after three empty classes (financial and tax, congregations, practices), so the next stock batch needs a different class. Waiting on Joseph or the supervisor: ACQ-890, 914, 1009, 1013, 1019, 1047.",
+  "next_discovery": "Next: calendar lens sprint and backlog discovery (now); planner cooldown ends 18:18Z, stock rest 20:22Z; ACQ-1051 opens the answer-next PR (10 guides) from 15 Dec 12:00Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
