@@ -50,6 +50,7 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 - Banked 13 Dec for a January slot: fb-<group>-<MMDD>-talk (how to raise assisted living with a parent; landing the talk-to-parent guide in publish batch #279; only once that page is live).
 - Banked 13 Dec for January to mid-March: fb-<group>-<MMDD>-maoep (P-JAN-MAOEP: the Medicare Advantage Open Enrollment Period, 1 January to 31 March, landing does-medicare-pay-for-senior-care; from 2 January only; not in a group with a Medicare post in the last 14 days).
 - Banked 13 Dec (cse_014eaiSdjY2oCKZoq4zsW31U) for January to mid-March: fb-<group>-<MMDD>-aet (P-JAN-AETNA, ops/proposals/P-JAN-AETNA-2026-12-13.md: Endeavor Health, Evanston Hospital's system, out of network for Aetna Medicare Advantage plans from 1 January 2027, and the 1 January to 31 March window; landing does-medicare-pay-for-senior-care; from 4 January only; in a group nearest Evanston, never the same group or week as P-JAN-MAOEP; re-read both sources the week before).
+- Banked 14 Dec (cse_014eaiSarrV48UZWQixsk73m) for the first week of January: fb-<group>-<MMDD>-cam (P-JAN-CAMERA, ops/proposals/P-JAN-CAMERA-2026-12-14.md: a camera in a parent's assisted living room is legal in Illinois from 1 January 2027; landing camera-in-assisted-living-room-illinois, review PR #317 in the 14 Dec package; from 2 January only, and only once that page answers 200; one group first, read at +48 h; PJ29).
 
 ## 2. EMAIL (Mon 14 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
 

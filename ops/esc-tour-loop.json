@@ -28237,16 +28237,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:18Z",
+   "utc": "2026-12-14T13:20Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
     "tasks": 3329,
-    "projects": 380,
-    "planning": 320
+    "projects": 526,
+    "planning": 320,
+    "lab": 0
    },
-   "mark_utc": "2026-12-14T13:18:09Z",
-   "productive_min": 16,
+   "mark_utc": "2026-12-14T13:20:35Z",
+   "productive_min": 18,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28266,7 +28267,9 @@
     "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-    "guide:PR #318"
+    "guide:PR #318",
+    "project:PJ29 build",
+    "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md"
    ]
   },
   "monitor": {
@@ -56627,7 +56630,7 @@
     "metric": "Genuine visitors to the page (search and tagged posts), and assessment starts and tour-form views among them, from the day it is live to 28 Feb 2027; Search Console impressions for camera and electronic-monitoring queries. Today: 0 (no page; no such query in the 9 Dec read).",
     "why": "13 Dec 2026: the Illinois Department on Aging release of 7 Jul 2026 (illinois.gov) says House Bill 4517, signed 26 Jun 2026, extends the nursing-home right to an electronic monitoring device in the resident's room to more than 28,600 assisted living and shared housing residents (visible camera, sign outside the door, roommate's consent). Search autocomplete read 13 Dec: 'can you put camera in assisted living room', 'can i put a camera in my mom's assisted living room', 'are cameras allowed in assisted living facilities', 'nanny cam for assisted living'. Results page 13 Dec: statute, law-firm notes, directories; no Illinois answer for families. No guide on main or drafts mentions cameras. A new right is news a town group will read, and a question asked while choosing a community.",
     "plan": "1 TOPIC on drafts DEMAND.md Open (b8e5e03, 13 Dec) for the 6 AM routine; the effective date for assisted living stated only from an allowed host. 2 If the routine has not written it by 14 Dec 12:00Z: build it under Build (the 30-hour exception applies from 14 Dec 11:10Z). 3 Independent reader, then the next package. 4 Once live: one link post per open town group in the week the right applies (fb-<group>-<MMDD>-cam), claims re-read on the release; a reader note for the PJ16 newsletters; the page linked from the complaint and nursing-home rights guides by a review PR. 5 Read per tag at +48h of each post and Search Console monthly.",
-    "next_step": "Enters the 15 Dec package (#317). Once live: link posts per open town group in the week of 1 Jan (fb-<group>-<MMDD>-cam), and the page linked from the complaint and nursing-home rights guides by a review PR; DEMAND.md line moved to Done on drafts after 13:15Z today.",
+    "next_step": "Package of 14 Dec carries #317; after it is live: the review PR linking the page from the complaint and nursing-home rights guides; the post from 2 Jan, read at +48 h.",
     "kill_when": "By 28 Feb 2027 fewer than 10 genuine visitors to the page from all sources and no tour-path step among them: stop posting it and leave the page as reference.",
     "id": "PJ29",
     "status": "waiting",
@@ -56646,11 +56649,17 @@
       "run": "cse_014eaiSarrV48UZWQixsk73m",
       "result": "14 Dec: the 6 AM routine had not written the camera topic, so it was built under Build as review PR #317 against main (Public Act 104-0494 effective 1 Jan 2027 is stated only on ilga.gov). Reviewed by an independent reader (1 scope defect: shared housing), corrections in two rounds, Corrections verified; every suite passes; quotecheck 3/3.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-14T13:20Z",
+      "run": "cse_014eaiSarrV48UZWQixsk73m",
+      "result": "14 Dec: step 4 prepared early: banked post P-JAN-CAMERA (ops/proposals/P-JAN-CAMERA-2026-12-14.md), disclosure_check PASS, in NEXT.md for the first week of January (from 2 Jan, only once the page answers 200).",
+      "stage": "build"
      }
     ],
     "lens": "assets",
     "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T13:09Z"
+    "updated_utc": "2026-12-14T13:20Z"
    },
    {
     "name": "Pages near page one: lift seven live guides from Google positions 8-15 into the top five",
@@ -56824,10 +56833,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-14T01:54Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "last_utc": "2026-12-14T13:20Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
      "project": null,
-     "result": "Lens partners, 14 Dec 2026. Partner projects are all waiting on replies (PJ12 22 Dec, PJ14 24 Dec, PJ18 27 Dec, PJ22 17 Dec, PJ24 23 Dec, PJ26 23 Dec, PJ31 26 Dec), so the sprint built what their reads will need: whether a partner put the guide on its own page. PJ31's four warm answerers had been read on 13 Dec by domain only. Their pages were found and fetched today (sub-agent and own curl): the memory institute's care-partner support-groups page, the independent-living centre's services page (SHIP), the park district's Mallinckrodt Center page (the domain is wilmettepark.org; wilpark.org on…",
+     "result": "Sprint, lens partners, 14 Dec 2026. Read ops/state.json outreach (262 sent, 30 replies from a person; replies by version: verify-our-line 15 of 35, offers 6 of 105) and the partner projects PJ14, PJ16, PJ18, PJ22, PJ26: every class of organisation that answers already has its next step queued with a read date (24-28 Dec), and the pool of movers near Evanston is exhausted at 13. A further partner batch now would only add stock above target (266 ready, 250 wanted) to classes that do not answer. Left the lens for a better idea, as the lab allows: the dated moment this session's camera guide (PR …",
      "marker": null
     },
     "conversion": {
@@ -56902,6 +56911,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T13:20Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ29",
+      "packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Sprint, lens partners, 14 Dec 2026. Read ops/state.json outreach (262 sent, 30 replies from a person; replies by version: verify-our-line 15 of 35, offers 6 of 105) and the partner projects PJ14, PJ16, PJ18, PJ22, PJ26: every class of organisation that answers already has its next step queued with a read date (24-28 Dec), and the pool of movers near Evanston is exhausted at 13. A further partner batch now would only add stock above target (266 ready, 250 wanted) to classes that do not answer. Left the lens for a better idea, as the lab allows: the dated moment this session's camera guide (PR #317) opens. Built: P-JAN-CAMERA, a banked town-group post text for the first week of January (Illinois assisted living residents may use a camera in their room from 1 January 2027), quoting the Department on Aging release word for word (checked against the page read today), disclosure_check --kind fb PASS, entered in ops/operator/NEXT.md with its conditions (from 2 Jan, only once the page answers 200, one group, read at +48 h, stop at 0 tagged visitors). Candidate moves weighed: (1) partner follow-ups (all queued); (2) the camera right as a reason for caregiver groups to pass the page on (waits for PJ26's replies, 23-27 Dec); (3) the camera post (built); (4) the leave-assisted-living guide (#318) as a reply topic for the ombudsman offices that answered (they are verify-line contacts; a second email now is not useful before the page is live); (5) whether any live guide prints the City ombudsman page's meetings number (847-866-2921) instead of its hotline (847-448-8696): checked main, none does."
+    },
     {
      "utc": "2026-12-14T03:43Z",
      "run": "cse_014eaiSf6KU2dmvvJ1jEtvMY",
@@ -57652,21 +57675,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens local-seo, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I looked at today's first results pages outside the repository, through a sub-agent web search (unranked lists) of eight local decision queries: adult day care Evanston IL; respite care Evanston; memory care Skokie IL; assisted living Wilmette; senior home care Evanston cost; nursing home Medicaid Evanston; senior living Glenview IL; and the site's own name. Findings: none of the eight has an independent sourced explainer, and the site appears for none of them, including its own name in that tool. The weakest pages for a family are: (1) senior home care Evanston cost. Caring.com says \"Care cost data for Evanston was not available, so data for the closest city, Chicago, was used\"; the rest are a thin pages.dev range and care.com hourly rates. The only sourced regional figure is blocked by the open CareScout-host decision (ACQ-890). (2) nursing home Medicaid Evanston. Directories contradict each other on income limits, and no HFS or IDoA page appears. Our nursing-homes-evanston page already covers Medicaid (12 mentions, a link to illinois-medicaid-long-term-care), but its title targets Medicare. (3) respite and adult day care Evanston. These are agency marketing pages and marketplaces. Our respite page (position 13.8) was changed 11 Dec and waits on PJ20's 16 Dec read; the adult-day guide's Evanston section dates from 30 Nov. Built: PR #300, a link from nursing-homes-evanston (the local page for the long-stay decision) to the bed-hold guide corrected today in PR #299; the build changes one page, and every suite passes. The page-level changes were held back because: - Seven \"New guide\" PRs were created today, so the three-a-day cap is used. - The nursing-homes-evanston title and the adult-day Evanston section are inside the 28-day window for changed elements. - The city's dementia-friendly resource URL from the search was a 404 when fetched, and the Evanston Public Library community-organizations directory that search engines still list for adult day, respite and senior queries is still a 404 (dropped 11 Dec in pj23-directory-map; no new evidence), so there is no listing-ask target. Next: on or after 27 Dec, when the window ends, a title and description for nursing-homes-evanston that name Medicaid for \"nursing home Medicaid Evanston\". When ACQ-890 is answered, an Evanston home-care cost line. Second candidate tried in this sprint: add \"where to apply\" to nursing-homes-evanston's long-stay Medicaid section, for \"nursing home Medicaid Evanston\". HFS's LTC provider page (hfs.illinois.gov/medicalproviders/ltss/ltc.html, opened 13 Dec) says: \"Applicants apply through the local DHS Family Community Resource Center (FCRC).\" But no official page that was opened names the FCRC serving Evanston. The IDHS office locator is a form: its office pages returned 503 to a sub-agent and only the search form here, and officeid 2562 is a YWCA partner-abuse entry. A search snippet names a Northern FCRC in Skokie, but it is unverified. Nothing built: no sentence ships without an official source. Reopen when the IDHS locator answers a Cook/60201 search (step for a later local-seo sprint)."
-    },
-    {
-     "utc": "2026-12-13T16:01Z",
-     "run": "cse_014eaiSawBS65DqZZsAqBxon",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ30",
-      "pr:297",
-      "pr:298"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Conversion lens (beyond cadence: its evidence unchanged since its last read, so not re-read). This sprint's lab time went to the supervising session's priority-1 project PJ30 (pages near page one), which lifts pages families already find: built review PR #297 (estate recovery page answers its query in title, description and first sentence; two true inbound links; reader-verified after one reopened sentence). Also put the verified dementia-evenings guide in front of families via publish batch #298. The conversion lens itself (walk from the commonest landings to the tour form) was not walked this session; it stays due for the next sprint."
     }
    ],
    "lenses": [
@@ -57789,9 +57797,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 7,
-    "empty_minutes": 78,
-    "last_utc": "2026-12-14T03:43Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-14T13:20Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
