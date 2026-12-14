@@ -27597,7 +27597,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 14 Dec (one merge, 10 minutes): merge #316. It holds four new guides (a camera in a parent's assisted living room, legal from 1 January 2027; assisted living move-in specials, for year-end offers; a parent who wants to leave assisted living; dementia evenings), six live-guide corrections (bed-hold Medicaid scope, estate recovery and Medicaid long-term care search titles, the 1 January 2027 home-services referral rule, the respite short stay, the North Shore caregiver centers), a named next step under the short answer on 25 guides, and five smaller page fixes; look at #313 (one line on the tour-request confirmation pointing to the free checklist) and #307 (payment tool beacons carry the arrival tag) before merging. After the merge nothing else is needed: the publish task deploys it and notifies you. #302 waits for a refresh (it collides with #300).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -36126,9 +36125,9 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 316,
-   "branch": "claude/package-20261214",
-   "head": "393a7d5e",
+   "pr": 321,
+   "branch": "claude/package-20261214-no307",
+   "head": "9a7168d7",
    "cut_utc": "2026-12-14T13:52Z",
    "contains": [
     298,
@@ -36141,7 +36140,6 @@
     304,
     305,
     306,
-    307,
     308,
     309,
     310,
@@ -36178,7 +36176,7 @@
     "merged_utc": "2026-12-13T15:21Z"
    },
    "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316.",
-   "supervisor_note": "2026-12-14T15:20Z: #307 comes out (the privacy notice's list of what carries the arrival note ends 'That is the whole list.'); everything else in head 393a7d5e passed the supervising session's review; task ACQ-1047 cuts the package again; the merge follows on the new head.",
+   "supervisor_note": "2026-12-14T16:07Z: MERGED as #321 by the supervising session. #321 is the worker's rebuilt branch claude/package-20261214-no307 (head 9a7168d, tree equal to 393a7d5e except the three paying-nav files, which stay as on main); 21 of 21 suites and the browser gate passed on that exact tree. #316 is CLOSED as superseded (do not reopen it, do not cut it again). #307 stays open and held: it rides line C in owner_review_needed and comes back in ONE review PR together with the privacy sentence once the owner says yes. Worker: thank you for the branch; a new branch plus this note was the right call (no force-push). The 14 Dec package is done: the next package is the 15 Dec one.",
    "no307_rebuild": {
     "branch": "claude/package-20261214-no307",
     "head": "9a7168d",
@@ -36189,7 +36187,14 @@
     "suites": "21 of 21 pass (test.js, check-guides.js, test_paying_nav.js, 9 tools/test_*.mjs, 7 tools/test_*.py, direct_inquiry_consistency.mjs, simple_first_check.mjs); build-guides.py leaves git status clean",
     "not_run_here": "browser-test.mjs (Edge harness; with local Chromium it fails at question 1 identically on 393a7d5e, so environment); check-mobile-nav.py skipped (no websockets)",
     "pr316_head_not_moved": "moving #316 to this tree needs a force-push of claude/package-20261214, which the worker never does; supervising session: force-update #316 head to 9a7168d (or point a replacement PR at claude/package-20261214-no307), then set head, contains and out"
-   }
+   },
+   "rebuilt_from": {
+    "pr": 316,
+    "head": "393a7d5e",
+    "closed": "superseded by #321 on 14 Dec 16:07Z"
+   },
+   "merged_utc": "2026-12-14T16:07Z",
+   "merged_main": "c2e299d5"
   },
   "next_discovery": "Next: ACQ-1042 (elder-abuse guide, PA 104-0674, before 1 Jan), ACQ-1043 (assisted living doctors guide, review PR against main), ACQ-1044 (share the six-question result) from 15 Dec 13:15Z within that day's caps; PJ29 and PJ30 pages 4-6 (page 4 overlaps open PR #319); Search Console read about 16 Dec. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
