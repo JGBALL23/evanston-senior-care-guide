@@ -138,7 +138,7 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.12.2 (14 Dec 2026)"
+HELPER_VERSION = "4.12.3 (14 Dec 2026)"
 # v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
 # and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
 # first ready task longer than the room and, reading the window rule before the window was in force, left the
@@ -296,7 +296,11 @@ def side_count(text, obj=None):
             k_ = str(CTX.get("cmd") or "?")
             if isinstance(obj.get("annexes"), list):
                 k_ += " (annex not read)"
-            rb_[k_] = int(rb_.get(k_) or 0) + 1
+            else:
+                why_ = re.sub(r"[^A-Za-z0-9 ]+", " ", str(obj.get("reason") or obj.get("error") or ""))
+                k_ += ": " + " ".join(why_.split()[:7])[:48]
+            if k_ in rb_ or len(rb_) < 12:
+                rb_[k_] = int(rb_.get(k_) or 0) + 1
         side_put()
     except Exception:
         pass
