@@ -26930,10 +26930,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T02:56Z",
-  "event": "Make controller: completion of cse_014eaiSawot3t13FarEyLtpb",
-  "picked": "none ready",
-  "why": "Worked: built ops/research/tag_read.py for consistent tag reads (PJ03 step); calendar, assets, competitors sprints empty; stopped: handover; resume: next session at once"
+  "utc": "2026-12-14T03:29Z",
+  "event": "Make controller: completion of cse_014eaiSazmyRSjX94QGKUWi9",
+  "picked": "none",
+  "why": "Worked: sweeps draft-review and publish-ready +0, three empty lab sprints, assumption 4 read; stopped: handover; resume: live-accuracy sweep now, 12:00Z package"
  },
  "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
  "last_stop": {
@@ -27973,21 +27973,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSebpUCtn34ao9cNbXx",
-   "utc": "2026-12-14T03:29Z",
-   "since_utc": "2026-12-14T02:57Z",
-   "stock_ready_start": 266,
-   "productive_min": 33,
-   "time_s": {
-    "lab: nothing found": 1931,
-    "planning": 26
-   },
-   "mark_utc": "2026-12-14T03:29:37Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSebpUCtn34ao9cNbXx",
+    "start_utc": "2026-12-14T02:57Z",
+    "end_utc": "2026-12-14T03:29Z",
+    "launch": "completion of cse_014eaiSazmyRSjX94QGKUWi9",
+    "time_by_kind": {
+     "lab: nothing found": 32,
+     "planning": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 151476,
+     "status_calls": 7,
+     "status_chars": 81946,
+     "refused": 5
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 1,
+     "start (annex not read)": 3
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: sweeps draft-review and publish-ready +0, three empty lab sprints, assumption 4 read; stopped: handover; resume: live-accuracy sweep now, 12:00Z package",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T04:06Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.7,
+    "budget_used_hours_7d": 27.4,
+    "productive_min": 33,
+    "deliverables": [],
+    "stop_reason": "handover",
+    "considered": "Event waits ACQ-890/914/1009/1013/1019: no answers. Sweeps draft-review +0 (only drafts-only page has its packet) and publish-ready +0 (it is in open PR #298, unchanged). Lab: objectives empty (Q1-6 trust elements live, status line stale; no current local print directory with an inclusion route); search-demand empty (uncovered top-10 pages at 7-12 impressions, official sources hold the results); assumptions empty (assumption 4 holds in part, research file written). Improvement proposal outlets-full: evidence of 14 Dec appended. Not taken: live-accuracy (due 03:36Z), asset-gaps (04:10Z), planner (04:09Z).",
+    "resume_when": "now: live-accuracy sweep due 03:36Z; otherwise 12:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 63,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      },
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 6,
+     "empty_minutes": 67,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens channels",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
     "start_utc": "2026-12-14T02:18Z",
@@ -35137,98 +35236,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd8JiexN8yE9cNf2Mi",
-    "start_utc": "2026-12-12T09:16Z",
-    "end_utc": "2026-12-12T09:22Z",
-    "launch": "completion of cse_014eaiSdJuhaVAdzihL3DQNr",
-    "outcome": "Worked: PJ23 directory map finished (statewide 211 Illinois fails its 1-year rule, dated Oct 2027; CJE and EPL lists dropped); stopped: context-full; resume: next session at once for the lab, 15:00-16:00Z project reads",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T11:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.3,
-    "budget_used_hours_7d": 20.6,
-    "productive_min": 4,
-    "deliverables": [
-     "project:PJ23 investigate",
-     "lab:competitors built step:PJ23"
-    ],
-    "stop_reason": "context-full",
-    "considered": "lens competitors (beyond cadence): built step:PJ23; lens objectives: every Q1 objective has a live project; outside search for the site's name found no new placement; Q1-3 ladder candidates already handled (ACQ-005/102) or held before the 16 Dec read; employer work-life pages and caregiver groups already covered; sprint not recorded (helper clock under 10 min). Projects none due (PJ08/PJ23 15:00-16:00Z, PJ03/PJ09 15:30Z); stock resting to 11:44Z; package done today; monitor 11:30Z; frontier not due; planner cooling to 11:52Z",
-    "resume_when": "now: the next session takes the lab with fresh context; 11:30Z monitor; 11:44Z stock; 11:52Z planner and sweep demand-questions; 12:00Z ACQ-822",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 192,
-     "ready_end": 192,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ23"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T02:56Z",
+   "written_utc": "2026-12-14T03:29Z",
    "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-14T03:36Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-14T03:37Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-14T04:06Z",
      "what": "sweep angle live-accuracy"
@@ -35244,6 +35257,14 @@
     {
      "utc": "2026-12-14T05:14Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-14T05:23Z",
+     "what": "sweep angle search-presence"
+    },
+    {
+     "utc": "2026-12-14T05:46Z",
+     "what": "sweep angle site-health"
     }
    ]
   },
@@ -35290,7 +35311,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Next: sweeps draft-review and publish-ready from 03:36Z; window closes 04:00Z, then night watch at 05:14Z; at 12:00Z the held review PRs (ACQ-1011, 1012, 1014, 1016, 1020, 1022) and the 14 Dec package cut; PJ03 hol-lf-1213 read 15 Dec with ops/research/tag_read.py. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Next: live-accuracy sweep (due 03:36Z with grace) and asset-gaps; the window closes 04:00Z, so the night watch monitor runs at 05:14Z; 12:00Z brings the package cut and the PJ29 and PJ30 page-4 steps. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
