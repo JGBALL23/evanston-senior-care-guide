@@ -28383,7 +28383,12 @@
    "holder": "cse_014eaiSeTPx4zBSazubGTBSJ",
    "utc": "2026-12-14T14:40Z",
    "since_utc": "2026-12-14T14:40Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 42
+   },
+   "mark_utc": "2026-12-14T14:40:42Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36597,9 +36602,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-14T03:07Z",
-    "next_check_utc": "2026-12-14T15:07Z",
-    "last_result": "14 Dec: the only drafts-only page, dementia-evenings-getting-harder-illinois (packet: counts line, publish-ready after corrections, Corrections verified), is already in open publish PR #298; drafts head c41127e changes DEMAND.md only, so its text is unchanged since the port -> nothing to package.",
+    "last_checked_utc": "2026-12-14T14:40Z",
+    "next_check_utc": "2026-12-15T02:40Z",
+    "last_result": "14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in open publish PR #298; drafts head b515724 changes DEMAND.md only, so its text is unchanged since the port -> nothing to package.",
     "last_added": 0
    },
    {
@@ -36612,9 +36617,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-14T03:07Z",
-    "next_check_utc": "2026-12-14T15:07Z",
-    "last_result": "14 Dec: drafts c41127e (DEMAND only since 13 Dec 16:34Z) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already has its packet with counts line and verdict -> nothing to review.",
+    "last_checked_utc": "2026-12-14T14:40Z",
+    "next_check_utc": "2026-12-15T02:40Z",
+    "last_result": "14 Dec 14:40Z: drafts b515724 (DEMAND.md only since c41127e) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already has its packet with counts line and verdict -> nothing to review.",
     "last_added": 0
    },
    {
@@ -36785,6 +36790,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T14:40Z publish-ready +0: 14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in…",
+   "2026-12-14T14:40Z draft-review +0: 14 Dec 14:40Z: drafts b515724 (DEMAND.md only since c41127e) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already h…",
    "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …",
    "2026-12-14T13:33Z live-accuracy +0: 14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) indepe…",
    "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…",
@@ -36842,9 +36849,7 @@
    "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…",
    "2026-12-09T17:53Z publish-ready +0: 9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this sess…",
    "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
-   "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…",
-   "2026-12-09T17:32Z asset-gaps +0: 9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to exis…",
-   "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…"
+   "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
