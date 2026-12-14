@@ -21820,6 +21820,14 @@ def bridge_block(g):
 ANSWER_NEXT = {
     "does-medicare-pay-for-senior-care": "g-medicare",
     "noticed-changes-in-parent-holiday-visit": "g-holiday",
+    # 13 Dec 2026 (ESCG worker, strategy lab, cse_014eaiSdJYrtgECijzcxS2jg):
+    # the guides the operator's scheduled holiday posts of 26-29 Dec land on
+    # (ops/operator/NEXT.md). A phone walk (iPhone 13 profile) that day found
+    # their first next step 2.9 to 4.6 screens down.
+    "family-meeting-parent-care-siblings-illinois": "g-family",
+    "pets-assisted-living-illinois": "g-pets",
+    "assisted-living-staffing-night-illinois": "g-night",
+    "assisted-living-medication-help-illinois": "g-meds",
     # 3 Dec 2026 (ESCG worker ACQ-445, ops/research/path-to-tour-2026-12-03.md
     # on ops/operator-state): the same line on the other guides with the most
     # Search Console impressions (Make read of 2 Dec) and the cost guide. A
