@@ -28036,10 +28036,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T20:56Z",
-  "event": "Make controller: completion of cse_014eaiSamfw2JTZ9JR7KKiZz",
-  "picked": "no queue tasks; lab steps PJ30 x2, PJ08",
-  "why": "Worked: 3 assets built (PJ30 move-out title and description; preadmission inbound link; move-out notice printable), each reader-verified; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T21:15Z",
+  "event": "Make controller: completion of cse_014eaiSeCtKnVc554pgHciQ7",
+  "picked": "ACQ-1070 waiting_on_data",
+  "why": "Worked: monitor clean (0 tour requests); PA 104-0778 queued ACQ-1070; built answer-next branch for 4 guides (PJ05); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1068 done 2026-12-14T19:24Z: A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 correctio…",
  "last_stop": {
@@ -29077,28 +29077,124 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbFmNTcdtumxVAVtsJ",
-   "utc": "2026-12-14T21:15Z",
-   "since_utc": "2026-12-14T20:57Z",
-   "stock_ready_start": 242,
-   "time_s": {
-    "tasks": 382,
-    "monitor": 86,
-    "lab: nothing found": 225,
-    "projects": 433,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-14T21:15:46Z",
-   "productive_min": 12,
-   "deliverables": [
-    "project:PJ05 measure",
-    "lab:retrospective built step:PJ05"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
+    "start_utc": "2026-12-14T20:57Z",
+    "end_utc": "2026-12-14T21:15Z",
+    "launch": "completion of cse_014eaiSeCtKnVc554pgHciQ7",
+    "time_by_kind": {
+     "tasks": 6,
+     "monitor": 1,
+     "lab: nothing found": 4,
+     "projects": 7,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 26,
+     "chars": 73307,
+     "status_calls": 1,
+     "status_chars": 28660,
+     "refused": 2
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 1,
+     "close: THE LAB IS OPEN a lens is": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "outreach"
+     ],
+     "annex_chars": 30067
+    },
+    "outcome": "Worked: monitor clean (0 tour requests); PA 104-0778 queued ACQ-1070; built answer-next branch for 4 guides (PJ05); stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 4,
+    "tasks": "ACQ-1070 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T23:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.1,
+    "budget_used_hours_7d": 26.4,
+    "productive_min": 12,
+    "deliverables": [
+     "project:PJ05 measure",
+     "lab:retrospective built step:PJ05"
+    ],
+    "stop_reason": "context-full",
+    "considered": "context: no meter shown; filled by: full first status (~25k chars), two annex reads, Airtable procedure, two Netlify topk dumps (~20k chars of JSON). keep: no new owner answers; monitor done 21:04Z; lab experiments sprint empty (2027 law scan, ACQ-1070 queued, blocked by #319); retrospective sprint built claude/answer-next-visited-1214b; stock resting until 23:36Z; no sweeps due; package done today",
+    "resume_when": "now: next session takes the next lab lens; ACQ-1070 when #319 settles; 15 Dec PRs per PJ05/PJ08/PJ30",
+    "sweep_due_left": [],
+    "sessions_24h": 43,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "calendar"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ05"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens calendar",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
     "start_utc": "2026-12-14T20:39Z",
@@ -36878,115 +36974,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf8eMr19XW9fB52qaK",
-    "start_utc": "2026-12-13T05:47Z",
-    "end_utc": "2026-12-13T05:53Z",
-    "launch": "completion of cse_014eaiSbqLyhRzJdp1xNgPcd",
-    "time_by_kind": {
-     "projects": 6,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 19,
-     "chars": 43141,
-     "status_calls": 2,
-     "status_chars": 38086,
-     "refused": 2
-    },
-    "outcome": "Worked: two lab sprints built PJ22 agency follow-ups + banked post and PJ28 one-question email, both gated on go-live; stopped: context-full; resume: next session, lens search-demand",
-    "done": 0,
-    "changed": 4,
-    "tasks": "-",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T06:24Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 28.1,
-    "productive_min": 4,
-    "deliverables": [
-     "project:PJ22 distribution",
-     "lab:competitors built step:PJ22, packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md",
-     "project:PJ28 distribution",
-     "lab:objectives built step:PJ28, packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: reading the 85 KB procedure, ops/GROWTH-LOOP.md (35 KB), two full status reads and the lab log. Done: lab competitors (left for PJ22 steps 3-4, built), lab objectives (PJ28 step 3 for Q1-4, built; isolation-programme class thin, 1 of 9). Skipped: stock resting until 07:59Z; package not due until 12:00Z; no ready tasks, no project step due, monitor not due; frontier not due.",
-    "resume_when": "now: next session takes lens search-demand; stock from 07:59Z; package cut from 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "objectives",
-       "project": null
-      },
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "search-demand"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 249,
-     "ready_end": 252,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ28",
-      "packet:ops/proposals/pj28-solo-ager-question-2026-12-13.md",
-      "step:PJ22",
-      "packet:ops/proposals/pj22-caregiver-followups-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens search-demand",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T20:56Z",
+   "written_utc": "2026-12-14T21:15Z",
    "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-14T21:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-14T23:36Z",
      "what": "operator stock: its rest ends"
@@ -37006,6 +36999,10 @@
     {
      "utc": "2026-12-15T01:57Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-15T02:40Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -62586,5 +62583,5 @@
    ]
   }
  },
- "next_discovery": "Next: operator stock (rest ended 20:22Z; short by 36 for 21 Dec), monitor 21:43Z, package cut 15 Dec 12:00Z, ACQ-1069 (look-back exempt transfers) from 15 Dec 12:00Z. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019; helper proposal on the empty-sprint minutes floor (ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md)."
+ "next_discovery": "Next: lab lens calendar and backlog discovery; 15 Dec PRs (PJ30 pages 5-6, PJ08 move-out sheet, PJ05 claude/answer-next-visited-1214b) within the day allowance; ACQ-1070 after #319 settles. Waiting on Joseph: ACQ-890, ACQ-1009 (package decisions)."
 }
