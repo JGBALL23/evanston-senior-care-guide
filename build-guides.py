@@ -7685,11 +7685,10 @@ GUIDES = [
                "care than this community can give."),
         "reviewed": "2026-12-13",
         "listed": "2026-11-23",
-        "title": "Can an Illinois Assisted Living Make Your Parent Move Out?",
+        "title": "Illinois Assisted Living Eviction: 30 Days' Notice and Appeal",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
-        "desc": ("IDPH's form requires 30 days' written notice and a right to "
-                 "appeal before an Illinois assisted living can end a stay. The "
-                 "process, from the state's paperwork."),
+        "desc": ("Can an Illinois assisted living evict a resident? Only by formal notice: "
+                 "30 days in writing except in an emergency, and a right to appeal and stay."),
         "intent": "worry / resident rights",
         "answer": ("<strong>Only through a formal process &mdash; not simply by "
                    "being asked to leave.</strong> The Illinois Department of "
