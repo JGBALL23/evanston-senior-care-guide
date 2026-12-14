@@ -1038,6 +1038,27 @@
    "note": "Coordinate with ACQ-1035 (section on what-illinois-assisted-living-must-provide): build this first, then 1035 points here. Counts toward 15 Dec's three new guides.",
    "score": 3.0,
    "found_utc": "2026-12-14T18:09Z"
+  },
+  {
+   "id": "ACQ-1057",
+   "task": "Named next step under the short answer on three more guides the email stock links (Medicaid-pending nursing home, talking to a parent about assisted living, unsafe driving): one review PR from current main adding them to ANSWER_NEXT",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:answer-next-email-guides-3",
+   "evidence": "14 Dec 2026: ops/growth.json links these guides from email items; built main pages measured that day: first tour-path link at 456, 330 and 420 words down, with no answer-next line; same fault fixed on 19 guides by #309-#311 and #323. Not done on 14 Dec because that day's fix PRs already exceeded six (addendum of 1 Dec).",
+   "expected_tour_acquisition_value": "Readers arriving from emails on these guides see the assessment step on the first screen instead of 330-456 words down; assessment starts are the step before a tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review PR against main from current main adding the three slugs to ANSWER_NEXT with g- tags, build and test.js, check-guides.js, check-mobile-nav.py and simple_first_check pass; PR number in the conversion lane's open_prs; skip any slug changed by an open PR or in the last 28 days",
+   "score": 9.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T18:24Z",
+   "note": "waits for the next Chicago day: the fix-PR cap of six for 14 Dec is used"
   }
  ],
  "completed": [
@@ -28760,17 +28781,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWSGS8x4TEFCNJU6r",
-   "utc": "2026-12-14T18:23Z",
+   "utc": "2026-12-14T18:24Z",
    "since_utc": "2026-12-14T18:10Z",
    "stock_ready_start": 226,
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
-    "lab:assumptions built pr:323"
+    "lab:assumptions built pr:323",
+    "lab:channels built task:ACQ-1057"
    ],
    "time_s": {
-    "lab": 829
+    "lab": 830,
+    "tasks": 61
    },
-   "mark_utc": "2026-12-14T18:23:49Z"
+   "mark_utc": "2026-12-14T18:24:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57840,10 +57863,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-14T15:30Z",
-     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
+     "last_utc": "2026-12-14T18:24Z",
+     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
      "project": null,
-     "result": "Sprint, lens channels, 14 Dec 2026, said plainly. Question asked in the form proposed in ops/improve/proposals/2026-12-14-lab-channels-question.md: which resource page families near Evanston read does not yet name the guide, and what would its keeper need? Outside look today (sub-agent, pages opened): Glenview Public Library community-resources (links alz.org, AARP, AgeOptions; stamped 9 Dec), Village of Glenview Senior Services, North Shore Senior Center caregiver support, Skokie Public Library community-resources, Morton Grove Family and Senior Services, Northbrook Senior Services; none nam…",
+     "result": "Lens channels, 14 Dec 2026 (beyond cadence: built from what the lab knows instead of re-reading the lens evidence; lens left for the next asset of a live strategy, the email channel's landings). Read today: ops/growth.json links to guides, counted per guide, against main's ANSWER_NEXT list (build-guides.py, main at c2e299d); built main pages measured for the first tour-path link: respite 414 (skipped: its short answer changed in #312 today), independent living 172 (has a tour link), Medicaid-pending 456, talk-to-parent 330, unsafe driving 420, holiday-week touring 247 (new today, skipped), co…",
      "marker": null
     },
     "partners": {
@@ -57925,6 +57948,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:24Z",
+     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1057"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens channels, 14 Dec 2026 (beyond cadence: built from what the lab knows instead of re-reading the lens evidence; lens left for the next asset of a live strategy, the email channel's landings). Read today: ops/growth.json links to guides, counted per guide, against main's ANSWER_NEXT list (build-guides.py, main at c2e299d); built main pages measured for the first tour-path link: respite 414 (skipped: its short answer changed in #312 today), independent living 172 (has a tour link), Medicaid-pending 456, talk-to-parent 330, unsafe driving 420, holiday-week touring 247 (new today, skipped), cost calculator 383 (a tool, skipped), nursing homes (open #302, skipped), rate increase (PJ17 holds it to 5 Jan). Candidates weighed: (1) a second answer-next PR now (rejected: the day's fix PRs already exceed six, addendum of 1 Dec; #323 itself may be over the cap and is the supervising session's to hold); (2) queue it for tomorrow (built: ACQ-1057, waits to 15 Dec 12:00Z); (3) a respite line (rejected, element changed today); (4) a calculator line (rejected, tool page); (5) re-reading channel yields (rejected, beyond cadence)."
+    },
     {
      "utc": "2026-12-14T18:23Z",
      "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
@@ -58680,19 +58716,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens partners, 13 Dec 2026. The stock is above target (265 of 250), so the sprint did not widen old classes. It looked for people who meet families at the moment of a fall or a discharge and that no record names. A first research agent read free senior legal aid, nonprofit social-service agencies and equipment suppliers: all six domains were already in the pool or had no route (pool-add allmedequipment.com). Two web searches found that Evanston equipment shops have no site with a mailbox. A second agent read Elderwerks' \"Lending Closets 2025\" list: nine closets near Evanston, seven of them run by village, township and park offices (a tried class), plus St. Gertrude (already in stock, em-1215g01) and the Senior Resource Foundation, Evanston (new). Read on its own pages today: free loans of walkers, wheelchairs, bath benches and more for up to three months; its resources page lists only three links; the mailbox behind its Email Us! button is organisation-named, and the .org address on its contact page has no MX. Gmail in:sent: none. BUILT: one question email for the operator (em-1221l01, not before 21 Dec; ops/proposals/loan-closet-question-2026-12-13.md; growth.json ready; NEXT.md). The question: \"what do families ask when they pick up equipment that you have no handout for?\" disclosure_check PASS; similarity_guard ok against the 21-22 Dec batch; attribution read live. A new class (equipment lending closet), so at most three before a response. If they answer, the handout they lack is the next asset (falls and hospital-discharge guides, both now with a first-screen next step on branch claude/answer-next-most-sent-landings). Read: a reply from a person, then a placement at the closet."
-    },
-    {
-     "utc": "2026-12-13T22:38Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1008"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens channels, 13 Dec 2026 (beyond cadence). Left the lens's question for a better idea, said plainly: the channel map holds 68 items and every class the question points to is tried, waiting or dropped with its reason (town groups D1-D2, Reddit D5, Nextdoor D6 owner, news-site routes D7 owner, notice boards D8, employers D9, newsletters D10, fairs D11, bulletins D12, hospital social work R3, care managers R4, home care R5, move managers R6, memory clinics R7, villages R8/R12, veterans R9, AAA R10, cable D14, Q&A venues D15, service coordinators R13, offices' resource pages R14), and a new one this week would need an account, a call or the owner. The channel that already runs (about 260 operator emails) loses families at the landing. So the sprint widened the assumptions sprint's fix to the next four guides that stock lands on, read on the built pages today: community care program (7 links, first next step at word 327), private caregiver (7, 424), hospice in assisted living (6, 338), falls (5, 860). BUILT: branch claude/answer-next-most-sent-landings now e890d7a, eight guides with the short-answer six-questions line (tags g-ccp, g-aide, g-hospiceal, g-falls added; first step now at words 126, 150, 161, 221); every suite passes; merges cleanly beside #301 and #303. ACQ-1008 opens the PR in the 14 Dec window (the 13 Dec cap of six fix PRs is reached). About 85 ready emails land on the eight pages. Number: assessment starts by g-* and em-* tag on these pages, read a week after it is live."
     }
    ],
    "lenses": [
@@ -58817,7 +58840,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:23Z",
+    "last_utc": "2026-12-14T18:24Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
