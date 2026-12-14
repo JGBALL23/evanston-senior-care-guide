@@ -300,6 +300,11 @@ SRC = {
     "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
                      'Establishment Contracts (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
+    # 13 Dec 2026 (ESCG worker ACQ-968): Section 85, current text, read with
+    # curl from ftp.ilga.gov, "(Source: P.A. 91-656, eff. 1-1-01.)".
+    "ilcs_al_85_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
+                       'contract requirements (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K85.html'),
     # 2026-12-02 (ESCG worker ACQ-377): the couples guide. Sections 10, 75 and
     # 150 of the Act and Sections 295.200 and 295.4010 of the IDPH rules, all
     # read with curl from ILGA's public file repository (ftp.ilga.gov), full
@@ -20905,6 +20910,271 @@ GUIDES = [
             ]),
         ],
     },
+
+    # Move-in specials guide, 13 Dec 2026 (ESCG worker ACQ-968,
+    # cse_014eaiSarXdSyiqArPLpNddC). 210 ILCS 9/10, 9/85 and 9/90 and 77 Ill.
+    # Adm. Code 295.2030 read with curl from ftp.ilga.gov (full certificate
+    # validation, the Sectigo intermediate recorded in ops/certs), and the
+    # IDPH Assisted Living and IDoA Ombudsman pages, 13 December 2026. None of
+    # those texts mentions specials, discounts or promotions; the page says so.
+    {
+        "slug": "assisted-living-move-in-specials-illinois",
+        "bridge": ("A good offer settles what the first months will cost; it does "
+                   "not settle whether assisted living is the level of care your "
+                   "parent needs."),
+        "reviewed": "2026-12-13",
+        "title": "Assisted Living Move-In Specials in Illinois: What to Check",
+        "h1": "Assisted living move-in specials in Illinois: what to check before you sign",
+        "desc": ("A discount for the first months or a waived community fee: what "
+                 "an Illinois assisted living contract must state, what the law "
+                 "leaves open, and what to ask."),
+        "intent": "assisted living move in special discount waived community fee Illinois contract",
+        "answer": ("<strong>Illinois law does not regulate whether a community "
+                   "offers a move-in special, but it does say what the written "
+                   "contract must state.</strong> For a licensed assisted living or "
+                   "shared housing establishment, that includes the base rate and "
+                   "the services it covers, the fee schedules for additional "
+                   "services, whether there is a community fee and whether it is "
+                   "refundable, the refund policy for fees, charges and deposits, "
+                   "and at least 30 days&rsquo; written notice before a fee or "
+                   "charge changes, except for an increase to a resident whose "
+                   "service needs change, as documented in the resident&rsquo;s "
+                   "service plan. So ask for the special in the contract, and "
+                   "ask what the monthly bill will be once it ends."),
+        "sources": srcs("ilcs_al_90_cur", "ilcs_al_85_cur", "iac_295_2030",
+                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman",
+                        "hfs_slp"),
+        "body": [
+            ("What Illinois law says about move-in specials", [
+                "<p>Nothing in the Illinois rules read for this guide mentions "
+                "move-in specials, discounts or promotions. Section 90 of the "
+                "Assisted Living and Shared Housing Act, which lists what a "
+                "resident&rsquo;s contract must contain, does not, and neither does "
+                "the Illinois Department of Public Health&rsquo;s rule on these "
+                "contracts, Section 295.2030 of Part 295 of the Illinois "
+                "Administrative Code. Whether to offer a special, and on what "
+                "terms, is the community&rsquo;s decision.</p>",
+                "<p>What the law does control is the paperwork. Section 85 of the "
+                "Act says no one may run an establishment &ldquo;unless a written "
+                "service delivery contract is executed between the establishment "
+                "and each resident or resident&rsquo;s representative in accordance "
+                "with Section 90&rdquo;, and unless the establishment operates in "
+                "accordance with the terms of the contract. Section 90 says the "
+                "contract shall include its required elements &ldquo;in the body or "
+                "through supporting documents or attachments&rdquo;. Section 90 "
+                "reads as amended by Public Act 104-191, effective 1 January "
+                "2026.</p>",
+                "<p>These rules cover assisted living and shared housing "
+                "establishments licensed by IDPH under that Act; IDPH&rsquo;s "
+                "Division of Assisted Living is responsible for their licensing and "
+                "surveys. The Act&rsquo;s definitions leave out nursing homes "
+                "licensed under the Nursing Home Care Act and supportive living "
+                "facilities, which work under other rules. A life care community "
+                "is covered only for the part licensed as assisted living under the "
+                "Act.</p>",
+            ]),
+            ("Get the special written into the contract", [
+                "<p>Among the items Section 90 requires are &ldquo;the base rate to "
+                "be paid by the resident and a description of the services to be "
+                "provided as part of this rate&rdquo;, &ldquo;the duration of the "
+                "contract&rdquo;, and &ldquo;a description of the process through "
+                "which the contract may be modified, amended, or "
+                "terminated&rdquo;. IDPH&rsquo;s rule adds &ldquo;The amount and "
+                "purpose of any fee, charge, and deposit&rdquo;.</p>",
+                "<p>A special changes at least one of those figures, so ask for it "
+                "to be written into the contract or a signed attachment, not left "
+                "in a brochure, an email or a conversation on the tour. The "
+                "written terms should show:</p>"
+                '<ul class="res__list">'
+                "<li>what is discounted or waived, and by how much;</li>"
+                "<li>which months it covers, with the dates it starts and ends;</li>"
+                "<li>whether it applies to the base rate only, or to care-level "
+                "and service charges too;</li>"
+                "<li>any condition attached to it, such as a move-in date or a "
+                "minimum stay, and what happens if that condition is not met.</li>"
+                "</ul>",
+                "<p>Section 85 says: &ldquo;The resident or the resident&rsquo;s "
+                "representative shall be given a complete copy of the contract and "
+                "all supporting documents and attachments and any changes whenever "
+                "changes are made.&rdquo; IDPH&rsquo;s rule adds: &ldquo;Any "
+                "modifications to the contract shall be made in writing and signed "
+                "by both parties.&rdquo; If the special is agreed after the contract "
+                "is drafted, ask for it in a written, signed change and keep your "
+                "copy.</p>",
+            ]),
+            ("What the monthly rate becomes after the special ends", [
+                "<p>A discount on the first months tells you little about the bill "
+                "in month four or month thirteen. Ask the community to write the "
+                "full base rate into the contract beside the discounted one, so "
+                "that the figure your parent pays after the special is not left to "
+                "be worked out later.</p>",
+                "<p>IDPH&rsquo;s rule says the contract must include &ldquo;The "
+                "establishment&rsquo;s responsibility to provide at least 30 days "
+                "written notice before the effective date of any change in a fee or "
+                "charge.&rdquo; The rule does not say whether a discount ending on a "
+                "date already written in the contract counts as a change that needs "
+                "that notice. Ask the community how it handles the end of the "
+                "special, and when it next plans to raise the base rate, so you know "
+                "whether an increase is due soon after the discounted months end. "
+                '<a href="/guides/illinois-assisted-living-rate-increase/">The guide '
+                "to rate increases after a reassessment</a> covers the notice rules "
+                "in detail.</p>",
+                "<p>Plan for who pays the full rate. Section 90 requires the "
+                "contract to include &ldquo;a statement that medical assistance "
+                "under Article V or Article VI of the Illinois Public Aid Code is "
+                "not available for payment for services provided in an "
+                "establishment, excluding contracts executed with residents "
+                "residing in licensed establishments participating in the "
+                "Department on Aging&rsquo;s Comprehensive Care in Residential "
+                "Settings Demonstration Project&rdquo;. Outside that project, "
+                "Medicaid will not take over the bill at a licensed assisted living "
+                "or shared housing establishment when the special ends; "
+                "Illinois&rsquo;s Medicaid option is a supportive living facility, "
+                "which works under other rules. "
+                '<a href="/guides/assisted-living-cost-illinois/">How much does '
+                "assisted living cost in Illinois?</a> has a section on what to "
+                "look at if paying privately is not realistic.</p>",
+            ]),
+            ("A waived or reduced community fee", [
+                "<p>Section 90 requires &ldquo;a statement outlining whether the "
+                "establishment charges a community fee and, if so, the amount of "
+                "the fee and whether it is refundable; if the fee is refundable, "
+                "the contract must describe the conditions under which it is "
+                "refundable and how the amount of the refund is determined&rdquo;. "
+                "IDPH&rsquo;s rule adds &ldquo;The establishment&rsquo;s policy for "
+                "refunding fees, charges, or deposits&rdquo;.</p>",
+                "<p>The law does not say whether a community fee must be "
+                "refundable, or how much of it must come back if a stay ends early. "
+                "It requires the contract to say. So if the fee is waived or "
+                "reduced as part of a special, read the community fee statement and "
+                "the refund policy together, and ask:</p>"
+                '<ul class="res__list">'
+                "<li>Is the full fee waived, or only part of it?</li>"
+                "<li>Can the waived amount be charged back later, for example if "
+                "your parent moves out within a set time?</li>"
+                "<li>If your parent paid a reduced fee, is any of it refundable, "
+                "under what conditions, and how is the refund worked out?</li>"
+                "<li>What deposits are there, and what is the refund policy for "
+                "them?</li>"
+                "</ul>",
+                "<p>The same rule requires the contract to state &ldquo;The amount "
+                "and purpose of any fee, charge, and deposit, including any fee or "
+                "charge for any days a resident is absent from the "
+                "establishment&rdquo;. If your parent goes into hospital during the "
+                "discounted months, ask what is charged for those days and whether "
+                "the special still runs.</p>",
+                "<p>On ending the contract, IDPH&rsquo;s rule says: &ldquo;The "
+                "contract may be terminated immediately at any time upon agreement "
+                "of the parties.&rdquo; How your parent can end it otherwise, and "
+                "with how much notice, is part of the process Section 90 requires "
+                "the contract to describe. A move-out the community starts is "
+                "covered in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">the '
+                "guide to when an Illinois assisted living can ask a resident to "
+                "leave</a>.</p>",
+            ]),
+            ("Care-level and service charges are separate", [
+                "<p>Section 90 treats the base rate and the cost of other services "
+                "as separate items. Alongside the base rate, the contract must "
+                "include &ldquo;a description of any additional services to be "
+                "provided for an additional fee by the establishment directly or "
+                "by a third party provider under arrangement with the "
+                "establishment&rdquo; and &ldquo;the fee schedules outlining the "
+                "cost of any additional services&rdquo;.</p>",
+                "<p>A special described as a discount on rent may leave those "
+                "charges unchanged. Ask in writing whether the discount applies to "
+                "the base rate, to care-level or service charges, or to both, and "
+                "what the care-level charge will be once your parent has been "
+                "assessed. The rule&rsquo;s 30-day notice has one exception: "
+                "&ldquo;A licensee is not required to provide 30 days written "
+                "notice of increase to a resident whose service needs change, as "
+                "documented in the resident&rsquo;s service plan&rdquo;. So if your "
+                "parent&rsquo;s documented needs change, a higher care charge can "
+                "start without that 30-day notice, whatever the special says about "
+                "rent.</p>",
+            ]),
+            ("Questions to ask on the tour", [
+                "<ul>"
+                "<li>What exactly is the special, and will you write it into the "
+                "contract or a signed attachment?</li>"
+                "<li>What will the full monthly base rate be once the special "
+                "ends, and in which month does that start?</li>"
+                "<li>When did the base rate last go up, and when is the next "
+                "increase planned?</li>"
+                "<li>Does the discount cover care-level and service charges, or the "
+                "base rate only?</li>"
+                "<li>Is the community fee waived in full or in part, is any of it "
+                "refundable, and can a waived amount be charged later?</li>"
+                "<li>Does the special depend on a move-in date or a minimum stay? "
+                "What happens if our parent leaves, goes into hospital or moves to a "
+                "different level of care before then?</li>"
+                "<li>How do you tell residents about the end of the special and "
+                "about any change in a fee or charge?</li>"
+                "</ul>",
+                "<p>Ask every community the same questions and keep the written "
+                "answers. The free tour checklist covers the rest of the visit: "
+                '<a href="/downloads/senior-living-tour-checklist.pdf">download the '
+                "tour checklist (PDF)</a>.</p>",
+            ]),
+            ("Compare two offers on the full cost over 12 months", [
+                "<p>Two offers with different specials are easier to compare as a "
+                "year&rsquo;s total than as a first-month figure. For each "
+                "community, take the written figures and add up:</p>"
+                '<ol class="res__list">'
+                "<li>the community fee your parent will actually pay, after any "
+                "waiver or reduction;</li>"
+                "<li>the base rate for each discounted month, at the discounted "
+                "figure;</li>"
+                "<li>the base rate for each of the remaining months, at the full "
+                "figure, including any increase the community has told you is "
+                "planned;</li>"
+                "<li>the care-level or service charges for 12 months, from the fee "
+                "schedule, for the level your parent is expected to need;</li>"
+                "<li>any other fee, charge or deposit in the contract that your "
+                "parent will pay, noting which deposits are refundable.</li>"
+                "</ol>",
+                "<p>IDPH&rsquo;s rule says: &ldquo;Establishment contracts may be "
+                "automatically renewed from year to year.&rdquo; Ask how long the "
+                "first contract runs, whether it renews automatically, and what "
+                "rate applies when it does.</p>",
+                "<p>The larger discount does not always give the lower total. A "
+                "line one community leaves blank is a question to ask before you "
+                "sign. "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">The '
+                "assisted living quote checklist</a> lists what a complete quote "
+                "should show, and "
+                '<a href="/guides/assisted-living-cost-illinois/">How much does '
+                "assisted living cost in Illinois?</a> explains why a statewide "
+                "figure cannot price any one community.</p>",
+            ]),
+            ("Where to ask for help", [
+                "<p>IDPH&rsquo;s rule says the contract must include &ldquo;A "
+                "description of the establishment&rsquo;s complaint resolution "
+                "process available to residents and notice of the availability of "
+                "the Department on Aging&rsquo;s Senior Helpline and the Long-Term "
+                "Care Ombudsman Program for assistance with complaint "
+                "resolution&rdquo;. The Long-Term Care Ombudsman Program is free, "
+                "and the Department on Aging lists among the people it serves "
+                "&ldquo;Individuals and families who are considering long-term "
+                "care facility placement as a long-term care option&rdquo;, so you "
+                "can ask before you sign. Call the <strong>Senior HelpLine at "
+                "1-800-252-8966 (711 TRS)</strong>.</p>",
+                "<p>IDPH&rsquo;s Assisted Living page links to a complaint form, "
+                "online and as a PDF. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file a '
+                "complaint about an Illinois care facility</a> explains the state "
+                "routes. This page explains Illinois rules in plain words from the "
+                "sources listed below; it is not legal advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A special is worth weighing only once you know assisted living "
+                "is the right setting. If you are not yet sure which level of care "
+                "your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -21285,10 +21555,13 @@ RELATED = {
     # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
     # Evanston establishments replaces the quote checklist here (the
     # checklist keeps 5 inbound).
+    # 14 Dec 2026 (ESCG worker ACQ-972, merge of main): the move-in specials
+    # guide replaces the licensed list here (the list keeps four other inbound
+    # links; the cost calculator keeps this one, which it needs).
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "licensed-assisted-living-evanston-idph-list"],
+        "assisted-living-move-in-specials-illinois"],
     # 5 Dec 2026 (ESCG worker ACQ-636): the dental guide, named from this
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
@@ -21588,8 +21861,11 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-home-caregiver-background-check",
         "home-care-or-assisted-living-illinois"],
+    # 14 Dec 2026 (ESCG worker ACQ-972, merge of main): the move-in specials
+    # guide replaces the quote checklist here (the checklist keeps ten other
+    # inbound links).
     "illinois-assisted-living-rate-increase": [
-        "assisted-living-quote-checklist-illinois",
+        "assisted-living-move-in-specials-illinois",
         "assisted-living-cost-illinois",
         "what-illinois-assisted-living-must-provide"],
     "assisted-living-money-runs-out-illinois": [
@@ -21824,6 +22100,12 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "parent-with-dementia-wandering-missing-illinois",
         "dementia-evaluation-parent-illinois"],
+    # Move-in specials guide, 13 Dec 2026 (ESCG worker ACQ-968): named from
+    # the rate-increase guide and the cost guide.
+    "assisted-living-move-in-specials-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "illinois-assisted-living-rate-increase",
+        "assisted-living-cost-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -22746,6 +23028,11 @@ CARDS = {
         "There is no official test for ‘it’s time’ — what to "
         "rule out first, the wandering risk the state plan describes, "
         "and when it becomes a safety emergency."),
+    "assisted-living-move-in-specials-illinois": (
+        "Costs",
+        "Checking an assisted living move-in special",
+        "What an Illinois assisted living contract must state about the base "
+        "rate, community fee, refunds and notice, and what to ask about a special."),
 }
 
 
