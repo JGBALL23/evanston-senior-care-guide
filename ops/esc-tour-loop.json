@@ -995,6 +995,21 @@
    "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
    "score": 9.0,
    "found_utc": "2026-12-14T17:29Z"
+  },
+  {
+   "id": "ACQ-1052",
+   "task": "Verify the addition to the live guide dementia-evaluation-parent-illinois (commit 78ed3ed on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:78ed3ed",
+   "priority": 1,
+   "evidence": "commit 78ed3ed on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-14T17:41Z"
   }
  ],
  "completed": [
@@ -28650,9 +28665,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuRKy5NmnYHVZVkij",
-   "utc": "2026-12-14T17:36Z",
+   "utc": "2026-12-14T17:44Z",
    "since_utc": "2026-12-14T17:36Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "current": {
+    "what": "ACQ-1052",
+    "since_utc": "2026-12-14T17:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -61703,7 +61722,8 @@
      "id": "il-alzheimers-treatment-coverage-2027",
      "when": "1 January 2027",
      "what": "Illinois requires all state-regulated insurance plans to cover FDA-approved Alzheimer’s treatments from 1 January 2027 (P.A. 104-0001; state employee plans from 1 January 2026); relevant to the memory care and dementia evaluation pages, scoped to state-regulated plans only (not Medicare)",
-     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)"
+     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)",
+     "note": "14 Dec 2026 (calendar lens, cse_014eaiScuRKy5NmnYHVZVkij): P.A. 104-0001 read on ftp.ilga.gov (Public Acts/104/104-0001.htm) and the ilga.gov PDF: Section 25 adds 215 ILCS 5/356z.80, group or individual policies and managed care plans amended, delivered, issued or renewed on or after 1 Jan 2027; no step therapy; not HFS-contracted managed care plans; the State Employees plan from 1 July 2025 (not 1 Jan 2026 as the source line above said). No live page named it. Built: review branch claude/alz-treatment-coverage-2027 (78ed3ed), one paragraph in dementia-evaluation-parent-illinois; verify task ACQ-1052. January post possible once live."
     },
     {
      "id": "lunar-new-year-2027",
