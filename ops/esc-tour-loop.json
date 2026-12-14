@@ -855,6 +855,26 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs."
+  },
+  {
+   "id": "ACQ-1039",
+   "task": "Apply the three recommended additions of ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md (R1 HFS AABD asset limit with its scope and a pointer to the Medicaid long-term care guide; R2 insurers limit accelerated death benefits to certain policies; R3 the Department's list of licensed viatical settlement providers or a broker) as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, early in a session inside the package window so the second cut can carry it",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "additions:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "Audit ACQ-882, 14 Dec 2026, packet ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md: verdict holds, 3 recommended additions each with its source sentence (HFS Medical Benefits 'Asset Limits'; IDOI comparison table), read 14 Dec 2026",
+   "expected_tour_acquisition_value": "a family weighing a parent's whole-life policy against Medicaid eligibility sees the actual asset limit and which policies qualify, so it can plan how to pay for assisted living",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the accuracy PR with the three additions, verified by an independent reader (packet line 'Corrections verified'), and the commit in the next package cut",
+   "not_before_utc": "2026-12-15T12:30Z",
+   "status": "waiting_on_data",
+   "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
+   "found_utc": "2026-12-14T14:04Z"
   }
  ],
  "completed": [
@@ -28341,7 +28361,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-   "utc": "2026-12-14T14:02Z",
+   "utc": "2026-12-14T14:04Z",
    "since_utc": "2026-12-14T13:52Z",
    "stock_ready_start": 266,
    "time_s": {
@@ -28352,7 +28372,11 @@
    "productive_min": 4,
    "deliverables": [
     "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
-   ]
+   ],
+   "current": {
+    "what": "discover:seekers",
+    "since_utc": "2026-12-14T14:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
