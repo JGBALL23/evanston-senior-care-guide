@@ -27734,6 +27734,54 @@
    },
    "done_utc": "2026-12-14T17:50Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1059",
+   "task": "Verify the addition to illinois-parent-unsafe-driving-family-report (commit 10e72f5 on claude/unsafe-driving-rides)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-unsafe-driving-family-report:10e72f5",
+   "priority": 1,
+   "evidence": "commit 10e72f5 on claude/unsafe-driving-rides (ACQ-1058)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T18:32Z",
+   "result": "Four independent-reader checks on branch claude/unsafe-driving-rides: 10e72f5 reopened (2 scope defects: Ride Free steps, Access Evanston household scope), 231a400 reopened (income-limit sentence scope), 41e3d91 reopened (who resubmits Benefit Access), 35343aa Corrections verified. Each round's findings were applied together in one commit. Packet lines are in ops/reviews/live/illinois-parent-unsafe-driving-family-report.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-unsafe-driving-family-report.md"
+   },
+   "done_utc": "2026-12-14T18:43Z",
+   "minutes": 11
+  },
+  {
+   "id": "ACQ-1058",
+   "task": "Improve the live unsafe-driving guide with a short section 'When the evaluation says stop: getting around, and what comes next' (Evanston and North Shore ride options from official pages read that day, then the tour path), as one review PR against main with an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:unsafe-driving-after-stop",
+   "evidence": "ops/research/driver-rehab-partners-2026-12-14.md (program pages read 14 Dec 2026: none tells a family what follows a stop result; live guide read 14 Dec 2026 has no such section)",
+   "expected_tour_acquisition_value": "A family whose parent has just been told to stop driving is close to a living decision. A next-steps section on the page that already answers that search leads them to the 6 questions and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main; every new fact cited to an official page read that day; independent reader pass recorded; before-number (word position of the first tour-path link) recorded",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-14T18:29Z",
+   "result": "Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free for Benefit Access enrollees (two steps, IDOA income limits, renewal every other year) and Access Evanston taxi coupons (60201/60202, enrolled riders 65+, $5 a ride, one-person income tiers, Levy Center number). Sources were re-read on 14 Dec 2026 and three srcs added. Checks: test 821/821, check-guides 8521/0, mobile nav OK, simple_first 381/381, quotecheck 19/19, new citations 200. Independent reader verified after three rounds (ACQ-1059). Before-number: the first tour-path link is above this section and unchanged. Evidence: none of four Chicago-area driver-rehab program pages tells a family what follows a stop result.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "324"
+   },
+   "lesson": "A rides paragraph drew four reader rounds; write scope words (who acts, which program a limit belongs to) into the first draft.",
+   "done_utc": "2026-12-14T18:43Z"
   }
  ],
  "blocked": [],
@@ -27744,7 +27792,7 @@
   "picked": "ACQ-1057 added (waiting_on_data to 15 Dec 12:00Z)",
   "why": "Worked: built PR #323 (next step on SHIP and VA guides where email readers landed today), queued ACQ-1057, proposed judging guide visitors by network; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1054 done 2026-12-14T17:50Z: Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.go…",
+ "last_verified_action": "ACQ-1058 done 2026-12-14T18:43Z: Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28781,9 +28829,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZ12aRGujy7pM8NmH",
-   "utc": "2026-12-14T18:26Z",
+   "utc": "2026-12-14T18:43Z",
    "since_utc": "2026-12-14T18:26Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "productive_min": 11,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
+    "pr:324",
+    "lab:partners built pr:324, task:ACQ-1058"
+   ],
+   "time_s": {
+    "tasks": 1022,
+    "lab": 7
+   },
+   "mark_utc": "2026-12-14T18:43:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36876,9 +36935,10 @@
      302,
      312,
      314,
-     315
+     315,
+     324
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
@@ -57900,10 +57960,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-14T15:46Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "last_utc": "2026-12-14T18:43Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
      "project": null,
-     "result": "Sprint, lens partners, 14 Dec 2026, empty, said plainly. Records first: every warm answerer in state.json (29 replies from a person) was checked against growth.json; each one not refused already has its next step queued or shipped (PJ14 q-items, PJ31 a-items, em-1208r7, em-1209r3), so the answerer half of the lens question has nothing new. Outside look today (sub-agent, pages opened): organisations that see the moment a home stops working for an older adult (home repair, home modification, fall prevention, home-safety evaluation) in the ten North Shore towns. Found: Rebuilding Together North …",
+     "result": "Lens partners, 14 Dec 2026 (beyond cadence: the lens evidence was not read again; instead a class found in no file here). Class: clinical driver-rehabilitation programs (a parent told to stop driving is often near a move). Read today by one sub-agent pass: program pages of NM Marianjoy, Rush, Ascension Alexian Brothers, the Shirley Ryan LIFE Center listing and Endeavor/NorthShore. Result: none publishes a general email (phone or physician order only), and phoning is off limits, so the class is DROP as an email class (pool-add for 3 new domains). Found: no program page and not our live unsafe-…",
      "marker": null
     },
     "conversion": {
@@ -57978,6 +58038,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:43Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:324",
+      "task:ACQ-1058"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens partners, 14 Dec 2026 (beyond cadence: the lens evidence was not read again; instead a class found in no file here). Class: clinical driver-rehabilitation programs (a parent told to stop driving is often near a move). Read today by one sub-agent pass: program pages of NM Marianjoy, Rush, Ascension Alexian Brothers, the Shirley Ryan LIFE Center listing and Endeavor/NorthShore. Result: none publishes a general email (phone or physician order only), and phoning is off limits, so the class is DROP as an email class (pool-add for 3 new domains). Found: no program page and not our live unsafe-driving guide tells a family what to do after a stop result. Queued ACQ-1058 (search lane: a next-steps section on the live guide as a review PR). File: ops/research/driver-rehab-partners-2026-12-14.md. BUILT from that finding in the same sprint: review PR #324 adds a rides paragraph to the live unsafe-driving guide (NITA reduced fare, Ride Free steps and limits, Access Evanston coupons). Independent reader verified it after three rounds (ACQ-1058, ACQ-1059). Read date: tagged and organic visitors to the guide 28 days after merge. Stop rule: if no visitor reaches the 6 questions from it in 60 days, the paragraph stays for its own use but nothing more is built on this theme."
+    },
     {
      "utc": "2026-12-14T18:24Z",
      "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
@@ -58733,19 +58807,6 @@
      "beyond_cadence": true,
      "minutes": 6,
      "result": "Lens conversion, 13 Dec 2026. The source that will double this week is the operator's email stock: about 85 ready emails land on eight guides (assumptions and channels sprints of this session). Walked it today on an iPhone 13 profile, against a local build of branch claude/answer-next-most-sent-landings, not the live site, so no false visitor: /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01, then the six questions, the result, \"Ask about a tour\" and the form on screen. The path works, and the email tag carries through to landed, assessment-started and assessment-completed. But plan-visit-form-view (and direct-inquiry-form-view) fire with no ?s=, so the goal's number 2, tour-form views, cannot be read by source. Built the fix on a local branch: app.js, two calls tagged; tools/test_tour_reach.mjs, two new checks, 49/49. Every other suite passed except test.js, where two assertions (lines 2727-2732) pin the untagged literal calls. Those are tracking assertions on the tour form, which the procedure reserves for Joseph. So the branch was dropped unpushed, and the change goes to him as one lettered decision in the 14 Dec package (task ACQ-1009, waiting_on_owner, with the exact line and what a yes builds). Said plainly: nothing reached families from this sprint; it made a decision ready."
-    },
-    {
-     "utc": "2026-12-13T22:47Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/loan-closet-question-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens partners, 13 Dec 2026. The stock is above target (265 of 250), so the sprint did not widen old classes. It looked for people who meet families at the moment of a fall or a discharge and that no record names. A first research agent read free senior legal aid, nonprofit social-service agencies and equipment suppliers: all six domains were already in the pool or had no route (pool-add allmedequipment.com). Two web searches found that Evanston equipment shops have no site with a mailbox. A second agent read Elderwerks' \"Lending Closets 2025\" list: nine closets near Evanston, seven of them run by village, township and park offices (a tried class), plus St. Gertrude (already in stock, em-1215g01) and the Senior Resource Foundation, Evanston (new). Read on its own pages today: free loans of walkers, wheelchairs, bath benches and more for up to three months; its resources page lists only three links; the mailbox behind its Email Us! button is organisation-named, and the .org address on its contact page has no MX. Gmail in:sent: none. BUILT: one question email for the operator (em-1221l01, not before 21 Dec; ops/proposals/loan-closet-question-2026-12-13.md; growth.json ready; NEXT.md). The question: \"what do families ask when they pick up equipment that you have no handout for?\" disclosure_check PASS; similarity_guard ok against the 21-22 Dec batch; attribution read live. A new class (equipment lending closet), so at most three before a response. If they answer, the handout they lack is the next asset (falls and hospital-discharge guides, both now with a first-screen next step on branch claude/answer-next-most-sent-landings). Read: a reply from a person, then a placement at the closet."
     }
    ],
    "lenses": [
@@ -58870,7 +58931,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:24Z",
+    "last_utc": "2026-12-14T18:43Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -60417,6 +60478,21 @@
     "eb0ca690fe3e7901": {
      "v": "walled",
      "c": "physician, audiology or therapy practice",
+     "utc": "2026-12-14"
+    },
+    "a3daa0226adc103f": {
+     "v": "phone or form only",
+     "c": "driver rehabilitation program",
+     "utc": "2026-12-14"
+    },
+    "bd07faabf80932ff": {
+     "v": "phone or form only",
+     "c": "driver rehabilitation program",
+     "utc": "2026-12-14"
+    },
+    "f7a18b9127406156": {
+     "v": "phone or form only",
+     "c": "driver rehabilitation program",
      "utc": "2026-12-14"
     }
    },
