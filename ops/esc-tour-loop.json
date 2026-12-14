@@ -29057,21 +29057,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCtKnVc554pgHciQ7",
-   "utc": "2026-12-14T20:47Z",
+   "utc": "2026-12-14T20:52Z",
    "since_utc": "2026-12-14T20:39Z",
    "stock_ready_start": 242,
    "deliverables": [
     "project:PJ30 search",
     "lab:local-seo built step:PJ30",
     "project:PJ30 search",
-    "lab:markets built step:PJ30"
+    "lab:markets built step:PJ30",
+    "project:PJ30 search",
+    "lab:seekers built step:PJ30"
    ],
    "time_s": {
-    "projects": 496,
+    "projects": 783,
     "lab": 6
    },
-   "mark_utc": "2026-12-14T20:47:22Z",
-   "productive_min": 1
+   "mark_utc": "2026-12-14T20:52:09Z",
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58134,7 +58136,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "15 Dec: open the review PR from branch claude/near-page-one-move-out (f447bca; rebase on main if it moved, rerun suites) as the day's first PJ30 PR, with the evidence in ops/research/pj30-pages-4-7-readiness-2026-12-14.md; pages 4 and 7 measured from the first read after 2 Jan, page 5 after 24 Dec (28-day rule); 16 Dec: first Search Console read after #297.",
+    "next_step": "15 Dec: open two review PRs within that day's allowance: claude/near-page-one-move-out (f447bca, page 6 title and description) and claude/near-page-one-preadmission-link (3958149, page 5 inbound link); rebase on main if it moved and rerun suites; evidence in ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Pages 4 and 7 measured from the first read after 2 Jan, page 5's title after 24 Dec. 16 Dec: first Search Console read after #297.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -58182,10 +58184,16 @@
       "run": "cse_014eaiSeCtKnVc554pgHciQ7",
       "result": "Built page 6 of PJ30 ahead of its PR day: branch claude/near-page-one-move-out (f447bca), title and description of illinois-assisted-living-involuntary-move-out in the words today's results pages use (eviction, 30 days' notice, appeal, emergency exception), no fact changed; suites pass; independent reader verdict holds (IDPH form read today). PR to be opened on 15 Dec within that day's allowance.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-14T20:52Z",
+      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+      "result": "Seekers lens: two outside looks (this week's triggers near Evanston; public family questions Oct-Dec 2026) found no new group to build for; left the lens for PJ30, the live local-search strategy, and built page 5's allowed element: branch claude/near-page-one-preadmission-link (3958149), a true inbound link to the pre-admission screening guide (184 impressions, position 11.7, only 5 inbound links) from the Medicaid long-term care guide; reader holds; suites pass; PR on 15 Dec.",
+      "stage": "search"
      }
     ],
     "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T20:47Z"
+    "updated_utc": "2026-12-14T20:52Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
@@ -58361,10 +58369,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-14T19:08Z",
-     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
+     "last_utc": "2026-12-14T20:52Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
      "project": null,
-     "result": "Lens seekers, 14 Dec 2026 (third and fourth seekers looks today took new angles, not the earlier ones). Two sub-agent passes outside today: (1) triggers for 14-24 Dec near Evanston (respiratory illness in Illinois, winter weather notices, December local media on older adults alone or discharge delays, Medicare changes from 1 Jan 2027): nothing dated December for Illinois; the 2027 Medicare amounts are already handled (ACQ-043, PR #236). (2) What families type when they need a place within days ('emergency respite care Evanston', 'short term assisted living stay north shore holidays', 'memory …",
+     "result": "Seekers lens: two outside looks (this week's triggers near Evanston; public family questions Oct-Dec 2026) found no new group to build for; left the lens for PJ30, the live local-search strategy, and built page 5's allowed element: branch claude/near-page-one-preadmission-link (3958149), a true inbound link to the pre-admission screening guide (184 impressions, position 11.7, only 5 inbound links) from the Medicaid long-term care guide; reader holds; suites pass; PR on 15 Dec.",
      "marker": null
     },
     "open-field": {
@@ -58390,6 +58398,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:52Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ30"
+     ],
+     "beyond_cadence": true,
+     "minutes": 4,
+     "result": "Seekers lens: two outside looks (this week's triggers near Evanston; public family questions Oct-Dec 2026) found no new group to build for; left the lens for PJ30, the live local-search strategy, and built page 5's allowed element: branch claude/near-page-one-preadmission-link (3958149), a true inbound link to the pre-admission screening guide (184 impressions, position 11.7, only 5 inbound links) from the Medicaid long-term care guide; reader holds; suites pass; PR on 15 Dec."
+    },
     {
      "utc": "2026-12-14T20:47Z",
      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
@@ -59132,20 +59153,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens retrospective, 14 Dec 2026. Read: planner/projects (21 live) with their last log entries, the lab log for 13-14 Dec, PRs #285-#307 and the 9 Dec Search Console scoreboard. Outside evidence from this session's open-field look: WelcomeHome, PR Newswire 3 Dec 2026. Decision: parked PJ25, language help, the weakest by tour requests to expect. Its emails stay queued and its reopen read is 22 Dec. PJ13 was kept because it holds the answer-engine panel reads; PJ26 and PJ21 were kept for their queued sends and link post. BUILT: ops/research/retrospective-2026-12-14.md, saying what the next month should do differently: cost on the first screen of every tour-path page (71% want pricing first; 47% drop a community over pricing after a tour); give the operator's slots to strategies that reach people who know a resident (an acquaintance who moved in, 25%, beats advertising, events and physicians, 13%); measure before lifting again, because tonight's lifts all hit 28-day windows on the same pages; and the night lab is saturated. Also a RULE CHALLENGE in owner_review_needed: let a session hand over when its only builds are tasks dated for later days. Tour requests: 0."
-    },
-    {
-     "utc": "2026-12-14T02:15Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/before-first-contact-2026-12-14.md",
-      "task:ACQ-1025"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens open-field, 14 Dec 2026. Two outside looks today (sub-agents). (1) Transfers from small independent guides in other fields (Santa Cruz Free Guide pocket sheet, Brattleboro self-edited library guide, InsideSchools, JustFix intake use, Chicago Cityscape). None was new here: who-to-call sheet, verify-our-line, PJ08 and PJ14 already hold them. (2) What families do just before first contacting a community. Found and confirmed new to the repository: WelcomeHome 'Voice of the Senior', PR Newswire 3 Dec 2026. Among older adults open to senior living but not yet searching, 71% want costs and pricing first; 47% of prospects who ruled a community out after a tour cite pricing or payment options; an acquaintance who moved in (25%) beats advertising, events and physicians combined (13%). Also Catalyst/SHN 2025: calls book twice the tours web leads do. Meanwhile, on main's /assisted-living-evanston/ the cost answer starts 453 words into the page. BUILT: ops/research/before-first-contact-2026-12-14.md, with confirmed and unconfirmed findings kept apart, and task ACQ-1025 (lane conversion, not before 5 Jan 2027 because of the 28-day windows on the first screen and the cost section; it follows ACQ-1023): one sentence on the first screen giving the sourced Illinois median and an in-page link. Read: checklist opens, assessment starts and tour-form views from that page's landings, before and after. Also re-dated ACQ-1024 to 31 Dec: the Care Compare section changed 2 Dec. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59270,7 +59277,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T20:47Z",
+    "last_utc": "2026-12-14T20:52Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
