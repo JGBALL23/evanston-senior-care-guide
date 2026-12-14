@@ -12611,14 +12611,22 @@ GUIDES = [
                 "customers who get their waiver services through an Illinois "
                 "Medicaid Managed Care Organization &ldquo;should contact their "
                 "care coordinator about the need for in home services and for "
-                "assistance with a referral.&rdquo;</p>",
+                "assistance with a referral.&rdquo; If you ask the local Care "
+                "Coordination Unit for a referral directly instead, HFS asks you "
+                "to &ldquo;inform the intake person about your enrollment in "
+                "managed care&rdquo; and to give them the name of the plan.</p>",
             ]),
             ("What the VA pays through Adult Day Health Care", [
                 "<p>The VA&rsquo;s related benefit is Adult Day Health Care "
                 "(ADHC). Its geriatrics page says: &ldquo;All enrolled Veterans "
                 "are eligible for Adult Day Health Care IF they are eligible for "
                 "community care&rdquo;, meet the clinical criteria for the "
-                "service, and it is available where they live. Programs run "
+                "service, and it is available where they live. The page says "
+                "who it is meant for: &ldquo;The program is for Veterans who need "
+                "help with activities of daily living. Examples include help with "
+                "bathing, dressing, or fixing meals. This program is also for "
+                "Veterans who are isolated or their caregiver is experiencing "
+                "burden.&rdquo; Programs run "
                 "&ldquo;at VA medical centers, State Veterans Homes, or community "
                 "organizations&rdquo;, offering &ldquo;social activities, peer "
                 "support, companionship, and recreation&rdquo;, and the page adds "
@@ -12645,6 +12653,9 @@ GUIDES = [
                 "<p><strong>CJE SeniorLife</strong><br>"
                 "1015 West Howard Street, Evanston, IL 60202<br>"
                 "(847) 492-1400</p>",
+                "<p><strong>Center for Seniors Lincoln Center</strong><br>"
+                "5844 Lincoln Avenue, Morton Grove, Illinois 60053<br>"
+                "(847) 965-2010</p>",
                 "<p>That list names only the organizations in the meal program, not "
                 "every adult day provider. The Department on Aging&rsquo;s Adult "
                 "Day Service page says: &ldquo;To find an ADS provider that "
