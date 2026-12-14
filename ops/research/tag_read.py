@@ -23,7 +23,7 @@ with the 13 Dec notes of experiments.md):
   preview     Meta and other link-preview fetchers (posting a link fetches it ~15 times)
   bot         crawlers, search and AI agents, curl/python, the site's own publish check
   worker      the worker's own Playwright phone walk (iPhone OS 15_0 ... Version/26.6)
-  datacentre  (detail only) a browser agent from a known crawler address or a cloud
+  datacentre  an iPhone OS 13 browser agent (always), or (detail only) a browser agent from a known crawler address or a cloud
               region (Ashburn, Boardman, Council Bluffs, Santa Clara with iPhone OS 13)
   fb_inapp    Facebook or Instagram in-app browser: a person who tapped the link
   browser     any other ordinary browser agent: a person, unless the detail says otherwise
@@ -87,8 +87,10 @@ def classify(agent, address=None, region=None, extra_bad=()):
             return "datacentre"
         if region and region.lower() in CLOUD_REGIONS and kind == "browser":
             return "datacentre"
-        if "iPhone OS 13_" in a and kind == "browser":
-            return "datacentre"
+    if "iPhone OS 13_" in a and kind == "browser":
+        # an iOS 13 agent in Dec 2026 has so far only been the hourly cloud crawler (X07 note, 13 Dec):
+        # count it apart even when no address is known; a request-detail read can still show it genuine
+        return "datacentre"
     return kind
 
 
