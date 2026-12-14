@@ -29057,7 +29057,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCtKnVc554pgHciQ7",
-   "utc": "2026-12-14T20:52Z",
+   "utc": "2026-12-14T20:55Z",
    "since_utc": "2026-12-14T20:39Z",
    "stock_ready_start": 242,
    "deliverables": [
@@ -29066,14 +29066,16 @@
     "project:PJ30 search",
     "lab:markets built step:PJ30",
     "project:PJ30 search",
-    "lab:seekers built step:PJ30"
+    "lab:seekers built step:PJ30",
+    "project:PJ08 measure",
+    "lab:open-field built step:PJ08"
    ],
    "time_s": {
-    "projects": 783,
-    "lab": 6
+    "projects": 990,
+    "lab": 7
    },
-   "mark_utc": "2026-12-14T20:52:09Z",
-   "productive_min": 5
+   "mark_utc": "2026-12-14T20:55:37Z",
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57117,7 +57119,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Read em-1214x01-x03 and em-1215x04 tags at +48 h (16-17 Dec) in Netlify's 24-hour log with request detail, and replies in Gmail; from 12 Jan 2027 check whether the new IL-9 House office and the new Senator's Illinois office publish a district office and contact route, then one form message each for the operator.",
+    "next_step": "Open the review PR from claude/move-out-notice-sheet (ab6472b) when a day's allowance has room after the PJ30 PRs; once the PDF is live, one offer of it in an open thread with an office that meets families holding a move-out notice (ombudsman, elder-law), prepared under ANNEX outreach; read sheet-moveout visitors at +14 days.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -57231,10 +57233,16 @@
       "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
       "result": "Step 14 Dec 2026 (cse_014eaiSeTPx4zBSazubGTBSJ). Chose the next offers of the government/elected-office class: near Evanston the class is nearly used up (21 sheet offers shipped; the 13 Dec stock screen of 15 offices kept four, em-1214x01-x03 and em-1215x04, ready and sending 14-15 Dec, so no new texts were needed). The only offices never written to are federal: read today, the IL-9 House office takes no new federal-agency cases and closes 2 Jan, and Sen. Duckworth's office reports an unusually high casework volume; the incoming House member and Senator have no published office yet; every federal route is a web form. Artifact: ops/research/federal-office-turnover-2026-12-14.md and calendar moment federal-office-turnover-2027 (WATCH, reopen from 12 Jan). Offices offered the sheet so far: 21 shipped + 4 sending, with one reply (em-1209g01) and one genuine kept open (em-1209g03), so the 20-offer kill mark is passed without the kill (it needs no reply).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-14T20:55Z",
+      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+      "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untagged tour line) and tools/test_move_out_notice_pdf.py (every rule sentence and phone number word for word on the guide page; sources are the guide's citations); test.js 821/821. Independent reader: defects in the first version (Evanston hotline without the guide's 'ask whether it covers assisted living'; unpaid charges read as the only reason; form vs notice wording), all fixed, re-read: holds. Families reached: those holding a move-out notice, who will soon look for another place; handed out by ombudsman volunteers, care managers and elder-law offices. PR when the next day's allowance has room (after the PJ30 PRs); the operator offer waits until the PDF is live.",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-14T14:43Z",
-    "not_before_utc": "2026-12-16T15:00Z",
+    "updated_utc": "2026-12-14T20:55Z",
+    "not_before_utc": "2026-12-15T12:00Z",
     "priority": 1
    },
    {
@@ -58376,10 +58384,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-14T19:12Z",
-     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
+     "last_utc": "2026-12-14T20:55Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
      "project": null,
-     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read; two empty open-field sprints earlier today, so the lens was left for a gap found in no file). Looked: no live guide on main mentions snow, ice, cold or heat (grep of _dist on main), and there is no winter-safety post beyond P-LIHEAP-1. I read the following outside today with a sub-agent and then re-read them by curl: the City of Evanston Snow Shoveling Program page (current) and its 27 Oct 2025 notice; the ICC winter-rule release of 9 Dec 2025 (83 Ill. Adm. Code 280.135); CDC winter-weather prevention. The warming-centre…",
+     "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untag…",
      "marker": null
     },
     "assumptions": {
@@ -58398,6 +58406,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:55Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ08"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untagged tour line) and tools/test_move_out_notice_pdf.py (every rule sentence and phone number word for word on the guide page; sources are the guide's citations); test.js 821/821. Independent reader: defects in the first version (Evanston hotline without the guide's 'ask whether it covers assisted living'; unpaid charges read as the only reason; form vs notice wording), all fixed, re-read: holds. Families reached: those holding a move-out notice, who will soon look for another place; handed out by ombudsman volunteers, care managers and elder-law offices. PR when the next day's allowance has room (after the PJ30 PRs); the operator offer waits until the PDF is live."
+    },
     {
      "utc": "2026-12-14T20:52Z",
      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
@@ -59140,19 +59161,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens experiments, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked the running tests' read dates in ops/experiments.md: none due now (X01 18 Dec, X08 read at 02:20Z by the previous session, X03/X05/X04 wait on Search Console reads of about 16 Dec, X10 24 Dec). Candidates weighed from what the lab already knows: (1) question-frame first contacts, the next version of R1/X01: rejected for now, its own row says start after X01 is read on 18 Dec, and stock is 266 ready against a target of 250; (2) cost on the first screen (retrospective, WelcomeHome 3 Dec): already ACQ-1023 (15 Dec) and ACQ-1025 (5 Jan), held by the 28-day window; (3) reorder operator slots toward people who know a resident: the 14 Dec email list is already cut and ordered; (4) a tag-read tool: every tag read (fb-nsh-1210, hol-lf-1213, cal-jan of X07, em-/ls- tags) has been sorted by hand, and the 13 Dec cal-jan hits were a crawler first read as readers. Chose (4): it makes the coming reads of PJ03, PJ11, PJ15 (15-17 Dec) and PJ10 (11 Jan) one cheap call plus one consistent rule. BUILT ops/research/tag_read.py, tested on today's Netlify get-topk for the hol-lf-1213 address (3 genuine of 23 requests: 18 Meta previews, 2 bots) and on request-detail samples (data-centre and worker-walk rows excluded, distinct visitors counted). Pointer added to cloud.json metrics/guide_landing_read; recorded as a step on PJ03."
-    },
-    {
-     "utc": "2026-12-14T02:16Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/retrospective-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens retrospective, 14 Dec 2026. Read: planner/projects (21 live) with their last log entries, the lab log for 13-14 Dec, PRs #285-#307 and the 9 Dec Search Console scoreboard. Outside evidence from this session's open-field look: WelcomeHome, PR Newswire 3 Dec 2026. Decision: parked PJ25, language help, the weakest by tour requests to expect. Its emails stay queued and its reopen read is 22 Dec. PJ13 was kept because it holds the answer-engine panel reads; PJ26 and PJ21 were kept for their queued sends and link post. BUILT: ops/research/retrospective-2026-12-14.md, saying what the next month should do differently: cost on the first screen of every tour-path page (71% want pricing first; 47% drop a community over pricing after a tour); give the operator's slots to strategies that reach people who know a resident (an acquaintance who moved in, 25%, beats advertising, events and physicians, 13%); measure before lifting again, because tonight's lifts all hit 28-day windows on the same pages; and the night lab is saturated. Also a RULE CHALLENGE in owner_review_needed: let a session hand over when its only builds are tasks dated for later days. Tour requests: 0."
     }
    ],
    "lenses": [
@@ -59277,7 +59285,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T20:52Z",
+    "last_utc": "2026-12-14T20:55Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
