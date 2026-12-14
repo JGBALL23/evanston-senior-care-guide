@@ -760,27 +760,6 @@
    "note_1214": "14 Dec: date has come; ready (third live-page improvement of 14 Dec)."
   },
   {
-   "id": "ACQ-1012",
-   "task": "Open the review PR for branch claude/answer-next-deadline-landings (built and tested 13 Dec by cse_014eaiSchj79sff2FTyw44M5; held only by the six-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force; ANSWER_NEXT additions beside #301/#303 and the most-sent branch are a SOURCES-LIST UNION), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on three guides read by families on a deadline', body: evidence (curl of main _dist 13 Dec: first in-article tour-path step at word 408 on illinois-assisted-living-involuntary-move-out (Search Console 9 Dec: 12 impressions, position 15.0), 395 on rehab-hospital-or-nursing-home-rehab-medicare (14, 36.1), 424 on pay-for-memory-care-illinois (18, 40.3); guides with the line show it at 134-185), tags g-moveout, g-rehab, g-paymc, check lines. Append the number to planner/lanes[id=conversion]/open_prs.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "fix:answer-next-deadline-landings",
-   "priority": 2,
-   "evidence": "13 Dec 2026: main _dist word positions of the first tour-path link on every guide, ranked by cloud.json search_console_pages (read 9 Dec); branch claude/answer-next-deadline-landings with all suites run.",
-   "expected_tour_acquisition_value": "Families with a move-out notice, a rehab discharge or a memory-care bill must choose a new place within weeks; a named six-questions step in the first screen gives each such arrival a tour-path step (assessment starts by tag g-moveout, g-rehab, g-paymc).",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "status": "ready",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "score": 8.0,
-   "found_utc": "2026-12-13T23:14Z",
-   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
-  },
-  {
    "id": "ACQ-1013",
    "task": "For the supervising session: the site is absent from an independent web index (this worker's search tool returns no page even for the site's own name); check Brave Search for the site and, if absent, request re-fetch of six key pages",
    "workstream": "search",
@@ -26987,6 +26966,34 @@
    },
    "done_utc": "2026-12-14T12:26Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1012",
+   "task": "Open the review PR for branch claude/answer-next-deadline-landings (built and tested 13 Dec by cse_014eaiSchj79sff2FTyw44M5; held only by the six-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force; ANSWER_NEXT additions beside #301/#303 and the most-sent branch are a SOURCES-LIST UNION), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on three guides read by families on a deadline', body: evidence (curl of main _dist 13 Dec: first in-article tour-path step at word 408 on illinois-assisted-living-involuntary-move-out (Search Console 9 Dec: 12 impressions, position 15.0), 395 on rehab-hospital-or-nursing-home-rehab-medicare (14, 36.1), 424 on pay-for-memory-care-illinois (18, 40.3); guides with the line show it at 134-185), tags g-moveout, g-rehab, g-paymc, check lines. Append the number to planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "fix:answer-next-deadline-landings",
+   "priority": 2,
+   "evidence": "13 Dec 2026: main _dist word positions of the first tour-path link on every guide, ranked by cloud.json search_console_pages (read 9 Dec); branch claude/answer-next-deadline-landings with all suites run.",
+   "expected_tour_acquisition_value": "Families with a move-out notice, a rehab discharge or a memory-care bill must choose a new place within weeks; a named six-questions step in the first screen gives each such arrival a tour-path step (assessment starts by tag g-moveout, g-rehab, g-paymc).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "status": "done",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "score": 8.0,
+   "found_utc": "2026-12-13T23:14Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready.",
+   "result": "Review PR #310 opened from claude/answer-next-deadline-landings (contains current main). Every suite passed 14 Dec: test.js 821/821, check-guides 8214/0, simple_first_check 381/381, all tools tests. Fix PR 2 of 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #310"
+   },
+   "done_utc": "2026-12-14T12:31Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -26997,7 +27004,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1008 done 2026-12-14T12:26Z: Review PR #309 opened from claude/answer-next-most-sent-landings (contains current main; no new merge needed). Every suite passed 14 Dec: test.js 821/821, chec…",
+ "last_verified_action": "ACQ-1012 done 2026-12-14T12:31Z: Review PR #310 opened from claude/answer-next-deadline-landings (contains current main). Every suite passed 14 Dec: test.js 821/821, check-guides 8214/0, simpl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28035,18 +28042,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:26Z",
+   "utc": "2026-12-14T12:31Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 952
+    "tasks": 1240
    },
-   "mark_utc": "2026-12-14T12:26:52Z",
-   "productive_min": 3,
+   "mark_utc": "2026-12-14T12:31:40Z",
+   "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
-    "pr:PR #309"
+    "pr:PR #309",
+    "pr:PR #310"
    ]
   },
   "monitor": {
@@ -35654,9 +35662,10 @@
      303,
      305,
      306,
-     309
+     309,
+     310
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
