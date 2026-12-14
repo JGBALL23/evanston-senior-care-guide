@@ -2074,7 +2074,10 @@ GUIDES = [
                 "<li><strong>Illinois Medicaid long-term care</strong>, for a parent who "
                 "needs nursing home care: "
                 '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois Medicaid '
-                "pays for long-term care, and what spend-down means</a></li>"
+                "pays for long-term care, and what spend-down means</a>; and, for what "
+                "the state can claim after a parent dies, "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois Medicaid '
+                "estate recovery: what HFS can claim, and from whom</a></li>"
                 "<li><strong>VA care</strong>, for a parent who is a veteran: "
                 '<a href="/guides/va-nursing-home-and-respite-care/">Can the VA provide '
                 "nursing home care, or give a family caregiver a break?</a></li></ul>",
@@ -3114,16 +3117,19 @@ GUIDES = [
         # above (accuracy audit, b73f29c, verified 26 Nov 2026). Keeps the
         # library-level dates where they were.
         "listed": "2026-10-24",
-        "title": "Illinois Medicaid Estate Recovery: Is the House Safe?",
+        "title": "Illinois Medicaid Estate Recovery: What HFS Can Claim, and From Whom",
         "h1": "Will Illinois take my parent&rsquo;s house after Medicaid pays for care?",
-        "desc": ("After a Medicaid recipient dies, Illinois can claim only against the "
-                 "estate, never heirs' own money, and the first $25,000 is protected. "
-                 "What it can reach."),
+        "desc": ("Illinois Medicaid estate recovery: HFS claims only against a "
+                 "recipient's estate, never heirs' own money, and not the first "
+                 "$25,000 for deaths since July 2022."),
         "intent": "worry / paying for care",
-        "answer": ("Not automatically, and never from your own pocket. Illinois HFS can "
-                   "file a claim against a Medicaid recipient's <strong>estate</strong> "
-                   "after death to recover what it paid for long-term care &mdash; "
-                   "but it &ldquo;will never ask for more money than it paid for "
+        "answer": ("Illinois Medicaid estate recovery is a claim Illinois HFS can "
+                   "file, after death, against the <strong>estate</strong> of a person "
+                   "who received Medicaid through the Aid to the Aged, Blind or Disabled "
+                   "(AABD) program, to recover what it paid for their services, "
+                   "including long-term care; it does not take "
+                   "the house automatically, and it is never a bill to the family. The "
+                   "claim is limited: it &ldquo;will never ask for more money than it paid for "
                    "services,&rdquo; it cannot touch the "
                    "<strong>first $25,000</strong> of any estate with a death on or "
                    "after 1 July 2022, and it does not pursue a claim at all while a "
@@ -4959,7 +4965,11 @@ GUIDES = [
                 "difference?</a> If the question is how Medicaid pays once admission is "
                 "settled, including what spend-down means, see "
                 '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
-                "Medicaid pays for long-term care, and what spend-down means</a>.</p>",
+                "Medicaid pays for long-term care, and what spend-down means</a>. If "
+                "the worry is what Illinois can claim from your parent&rsquo;s estate "
+                "after Medicaid has paid, see "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois '
+                "Medicaid estate recovery: what HFS can claim, and from whom</a>.</p>",
                 "<p>If you are not sure which of those questions you are actually "
                 'asking, the <a href="/">free six-question assessment</a> on this site '
                 "walks through the specifics and shows the reasoning behind its answer. "
