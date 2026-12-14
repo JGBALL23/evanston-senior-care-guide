@@ -27797,17 +27797,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc4zWoQqQuG2w1qLNa",
-   "utc": "2026-12-14T01:01Z",
+   "utc": "2026-12-14T01:02Z",
    "since_utc": "2026-12-14T00:56Z",
    "stock_ready_start": 266,
    "productive_min": 1,
    "deliverables": [
-    "audit:ops/reviews/live/senior-care-cost-calculator.md"
+    "audit:ops/reviews/live/senior-care-cost-calculator.md",
+    "lab:experiments built task:ACQ-1017, packet:ops/reviews/live/senior-care-cost-calculator.md"
    ],
    "time_s": {
-    "tasks": 353
+    "tasks": 353,
+    "lab": 20
    },
-   "mark_utc": "2026-12-14T01:01:53Z"
+   "mark_utc": "2026-12-14T01:02:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56153,10 +56155,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-13T21:18Z",
-     "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
+     "last_utc": "2026-12-14T01:02Z",
+     "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
      "project": null,
-     "result": "Lens experiments, 13 Dec 2026 (beyond cadence; ops/experiments.md and the Netlify request log read, nothing else re-read). Read-due rows: none new (X02 read earlier today; X08 14 Dec; X01 18 Dec; X04/X05 wait for the ~16 Dec Search Console read). Numbers that moved since the 12:07Z monitor, read from Netlify today: fb-nsh-1210 ended at about five readers and 0 onward steps (0 tagged requests 12 Dec 21:17Z to 13 Dec 21:17Z); hol-lf-1213 drew two distinct Facebook clicks within five minutes and four later requests, left to the monitor and the +48 h read; the three ?ref=cal-jan hits are an hourl…",
+     "result": "Sprint (lens experiments, beyond cadence: the lens evidence was not re-read; the 00:54Z sprint read per_tag and the last 7 scoreboard rows, no number has moved since). Looked outside today, 14 Dec 2026: web search for Evanston senior-services news (City Senior Social Services page: Senior Congregate Meal Program closed as of August 2026; City e-news of 10 Dec, nothing for seniors; CJE Zoller/Kaplan cognitive services centre, June 2026; Aging Well Expo 7 May 2027) and for Evanston caregiver groups and workshops in January 2027 (communityresourcefinder listings; JUF/CJE Care Collective at EPL 2…",
      "marker": null
     },
     "local-seo": {
@@ -56203,6 +56205,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:02Z",
+     "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1017",
+      "packet:ops/reviews/live/senior-care-cost-calculator.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint (lens experiments, beyond cadence: the lens evidence was not re-read; the 00:54Z sprint read per_tag and the last 7 scoreboard rows, no number has moved since). Looked outside today, 14 Dec 2026: web search for Evanston senior-services news (City Senior Social Services page: Senior Congregate Meal Program closed as of August 2026; City e-news of 10 Dec, nothing for seniors; CJE Zoller/Kaplan cognitive services centre, June 2026; Aging Well Expo 7 May 2027) and for Evanston caregiver groups and workshops in January 2027 (communityresourcefinder listings; JUF/CJE Care Collective at EPL 26 Jan 2027; EPL memory-care page). Candidates: (1) the meal-program closure on live pages: evanston-who-to-call already quotes it, home-delivered-meals and living-alone speak of statewide sites only: holds, nothing to fix; (2) a January caregiver-group calendar for the holiday guide: groups are held by PJ26 (replies read 23-27 Dec) and one group is hosted by Westminster Place, which the guide may not present: drop; (3) next version of the verify-our-line frame from organisations added by package #295: already built 13 Dec (em-1218v03, verify-our-line-2026-12-13b.md); (4) Medicare 2027 figures: PR #236 and #281 already carry them; (5) employer desks (Northwestern HR): D9 dropped 22 Nov, HR page already shipped. Outlets tonight: guide cap and DEMAND Open (3) full, six fix PRs queued for 14 Dec 12:00Z, stock 266 of 250. Then left the lens for the one build inside the limits tonight, said plainly: an accuracy audit of the never-audited live guide with the most search impressions, senior-care-cost-calculator (19 impressions, landing of fb-nsh-1210, dollar figures families act on): task ACQ-1017, both CareScout 2025 PDFs read today, 14 claims, 0 defects, verdict holds (ops/reviews/live/senior-care-cost-calculator.md). Number it protects: trust of the cost-calculator visitors; tour requests today: 0. Also read today: the Evanston Public Library community-organizations directory, which today's search engine still lists (epl.org/.../wpbdp_category/senior and /nursing-care/): curl 14 Dec, all three URLs answer 404, so PJ23's drop of 12 Dec stands. X08 read date (14 Dec) has come: evchicago.org /housing, /social-services-support and /resources (curl 14 Dec, all 200): no link to the guide; PJ07 stays parked to its 28 Dec kill clock, as the 12 Dec retrospective decided. Post channel (the one that has brought visitors in number): growth.json holds 34 post texts ready, about 14 of them dated 2-13 Dec and not shipped; state.json shows 10 group posts shipped since 29 Nov, the last two fb-nsh-1210 (11 Dec) and hol-lf-1213 (13 Dec). Every slot from 14 Dec to 12 Jan already has a written text, so a new post text would only queue behind the operator: not built. Lesson: the post test is limited by shipping, not by texts; the stale December items are the operator's to retire (FOR THE OPERATOR at the next cut)."
+    },
     {
      "utc": "2026-12-14T00:54Z",
      "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
@@ -56983,19 +56999,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lab sprint, lens assets (beyond cadence; the lens evidence was not re-read: an assets sprint was recorded empty at 05:0x today). Left the lens's two questions for a better idea found outside the repository today, and said so. Read 13 Dec 2026: web results for new Illinois laws taking effect 1 Jan 2027 for nursing homes and assisted living, and for Evanston senior living news (no local news this month); the Illinois Department on Aging release of 7 Jul 2026 on House Bill 4517 (illinois.gov PDF, read in full); the IDPH Electronic Monitoring Notification and Consent Form (dph.illinois.gov PDF, first page); search autocomplete for camera and nanny-cam phrasings (four assisted-living suggestions); main and drafts build-guides.py and DEMAND.md (no guide mentions cameras or electronic monitoring). Candidates: (1) cameras in assisted living rooms, the new right extended by HB 4517: BUILT as a DEMAND.md topic on drafts b8e5e03 for today's 6 AM routine, with its allowed-host sources and the warning that the effective date is in neither; opened as a project with the build fallback dated 14 Dec. (2) Nursing home incident reporting within 5 business days (PA 104-0778): a facility duty, not a family decision; drop. (3) Assisted Living Act standards update (pre-admission evaluation, enforcement for repeat violations), from senators' releases only: no allowed-host source read; watch until IDPH or the Department on Aging publishes it. (4) The lens's title question: title tests already running (PJ01, PJ06); no new Search Console read since 9 Dec; not repeated. (5) A bundle printable for hospital discharge: the discharge class has no web route (ACQ-024) and hospital social work is used up until 27 Dec; drop. Number it should move: genuine visitors who could tour and their tour-path steps; today 0 tour requests."
-    },
-    {
-     "utc": "2026-12-13T05:04Z",
-     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/operator/NEXT.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lab sprint, lens calendar. Read today: strategy/calendar; Medicare.gov joining-a-plan (curl, 13 Dec: the Medicare Advantage Open Enrollment Period \"January 1-March 31\", \"only if you're already in a Medicare Advantage Plan\"); the live guides on main for the dated moments of the next 75 days. Candidates: (1) Medicare Advantage Open Enrollment, 1 Jan-31 Mar: covered on does-medicare-pay-for-senior-care, no outreach planned: BUILT a banked January post P-JAN-MAOEP (fb-<group>-<MMDD>-maoep; disclosure_check PASS; claims re-read on Medicare.gov; NEXT.md section 1). (2) Illinois advance directive registry by 1 Jan 2027: the live guide does not mention it, but ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from here (curl and web fetch), so no line can be sourced: noted on the calendar moment for a reader who can open them. (3) Illinois Alzheimer's treatment coverage for state-regulated plans from 1 Jan 2027 (P.A. 104-0001): same source wall; not built. (4) 1 Jan Medicare figures: already handled by earlier tasks (ACQ-213, ACQ-910). (5) Tax season: waits on IRS 2026-return editions (ACQ-887). Read date for the post: +48h after it ships in January."
     }
    ],
    "lenses": [
@@ -57120,7 +57123,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T00:54Z",
+    "last_utc": "2026-12-14T01:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
