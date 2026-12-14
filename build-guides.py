@@ -21869,6 +21869,17 @@ ANSWER_NEXT = {
     "parent-keeps-falling-at-home-illinois": "g-falls",
     "va-caregiver-support-program": "g-va",
     "illinois-benefit-access-program": "g-bap",
+    # 14 Dec 2026 (ESCG worker, strategy lab, cse_014eaiSdkWKgWvC5cLitsGC2):
+    # six guides for a family already weighing assisted living or memory care,
+    # on none of the other answer-next branches. Measured on main's built pages
+    # that day: the first tour-path link sat 333 to 606 words down. The memory
+    # care guide was fetched 5 times by answer engines in the 24 hours before.
+    "couple-different-care-needs-assisted-living-illinois": "g-couple",
+    "assisted-living-come-and-go-illinois": "g-comego",
+    "assisted-living-quote-checklist-illinois": "g-quote",
+    "what-illinois-assisted-living-must-provide": "g-mustprovide",
+    "assisted-living-money-runs-out-illinois": "g-runsout",
+    "illinois-memory-care-assisted-living": "g-memcare",
     "illinois-nursing-home-preadmission-screening": "g-pas",
     "illinois-medicaid-estate-recovery": "g-estate",
     "medicare-home-health-care": "g-homehealth",
