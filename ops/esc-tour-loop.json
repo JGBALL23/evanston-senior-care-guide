@@ -27675,10 +27675,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T17:51Z",
-  "event": "Make controller: completion of cse_014eaiSd4DAPhr1cgXkNihWE",
-  "picked": "ACQ-1052 done, ACQ-1053 done, ACQ-1054 done",
-  "why": "Worked: calendar sprint built PR #322 (Illinois Alzheimer's treatment coverage from 1 Jan 2027 + Medicare Part B rule on the dementia-evaluation guide), verified in three reader rounds; stopped: context-full; resume: at once, lens assets"
+  "utc": "2026-12-14T17:58Z",
+  "event": "Make controller: completion of cse_014eaiScuRKy5NmnYHVZVkij",
+  "picked": "none (no ready tasks)",
+  "why": "Worked: clean live crawl (technical +0) and banked post P-JAN-ALZ; stopped: context-full; resume: next session at once (lens operations 19:44Z)"
  },
  "last_verified_action": "ACQ-1054 done 2026-12-14T17:50Z: Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.go…",
  "last_stop": {
@@ -28716,24 +28716,114 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdnjWzYjNzXYcWrqkP",
-   "utc": "2026-12-14T17:56Z",
-   "since_utc": "2026-12-14T17:51Z",
-   "stock_ready_start": 226,
-   "time_s": {
-    "planning": 123,
-    "lab": 212
-   },
-   "mark_utc": "2026-12-14T17:56:35Z",
-   "productive_min": 2,
-   "deliverables": [
-    "lab:assets built packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
+    "start_utc": "2026-12-14T17:51Z",
+    "end_utc": "2026-12-14T17:58Z",
+    "launch": "completion of cse_014eaiScuRKy5NmnYHVZVkij",
+    "time_by_kind": {
+     "planning": 2,
+     "lab": 4,
+     "close": 2
+    },
+    "helper": {
+     "calls": 27,
+     "chars": 65766,
+     "status_calls": 1,
+     "status_chars": 29145,
+     "refused": 4
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 2,
+     "close: THE LAB IS OPEN a lens is": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7523
+    },
+    "outcome": "Worked: clean live crawl (technical +0) and banked post P-JAN-ALZ; stopped: context-full; resume: next session at once (lens operations 19:44Z)",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (no ready tasks)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 27.8,
+    "productive_min": 2,
+    "deliverables": [
+     "lab:assets built packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "no meter shown; filled by: first status (26k chars), crawl output of 618 links, annexes keep and outreach, project and post-stock listings, PR #322 diff, a sub-agent report. Lanes: technical planned +0 (cooling to 17 Dec); build/publish to 15 Dec 01:57Z; demand to 15 Dec 13:56Z; search to 15 Dec 09:25Z; conversion to 15 Dec 06:47Z; distribution to 15 Dec 06:01Z; partnerships to 17 Dec. Lab: assets built packet P-JAN-ALZ; competitors new angle (free January caregiver events, read on cje.net and nssc.org today) found only what PJ26 and em-1207vb hold, sprint record refused under 10 minutes. Stock resting to 20:22Z; no project step due; event waits on the supervising session.",
+    "resume_when": "at once: lens operations 19:44Z, sweep operator-next 20:16Z, stock 20:22Z",
+    "sweep_due_left": [],
+    "sessions_24h": 46,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "competitors"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens competitors",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScuRKy5NmnYHVZVkij",
     "start_utc": "2026-12-14T17:36Z",
@@ -36304,80 +36394,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSep8sk85FydMbKi8Pt",
-    "start_utc": "2026-12-12T15:04Z",
-    "end_utc": "2026-12-12T15:05Z",
-    "launch": "completion of cse_014eaiScHoSKKwGoJ3RSdEg4",
-    "outcome": "Worked: ACQ-900 28-day check recorded (section unchanged since 23 Nov), left ready for 13 Dec; stopped: usage-reserve (15.7 of 16 worker hours in 24h); resume: reserve resets",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-900 ready (checked, not_before 13 Dec 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T15:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "ACQ-900: only ready task, scheduled as 13 Dec's one local-search improvement (today's was #280), 28-day check done and kept ready; strategy lab lens retrospective due but not started: 0.3 worker hours left of 16 in 24h, too little for a sprint that builds; project step due 15:30Z, ACQ-213 17:00Z, sweeps operator-next 17:13Z and draft-review/publish-ready 18:11Z, stock resting until 18:03Z; package done today, next cut 13 Dec 05:00Z; frontier not due; monitor last 11:02Z, not due",
-    "resume_when": "the 24-hour usage reserve has room (oldest of the last 24h of sessions rolling off), then the project step, lab lens retrospective and ACQ-900 at 13 Dec 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 218,
-     "ready_end": 218,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T17:51Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T17:58Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-14T19:44Z",
@@ -36478,7 +36499,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: lab lens assets and the technical planning pass (18:18Z), stock rest ends 20:22Z, monitor 21:43Z. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019, and review PR #322.",
+  "next_discovery": "Next: lens operations 19:44Z, sweep operator-next 20:16Z, operator stock rest ends 20:22Z, monitor 21:43Z, package cut 15 Dec 12:00Z (PR #322 Alzheimer coverage in it). Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019. Lab note 14 Dec 18:00Z: competitors lens new angle (January caregiver events) found only what PJ26 and earlier NSSC email already hold.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
