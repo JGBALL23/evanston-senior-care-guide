@@ -27675,10 +27675,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T17:35Z",
-  "event": "Make controller: completion of cse_014eaiSda4GLCq6tLfT8XJ58",
-  "picked": "ACQ-1047 done; ACQ-1051 added waiting_on_data to 2026-12-15T12:00Z",
-  "why": "Worked: package #321 merge recorded (ACQ-1047); answer-next branch for 10 visited guides built and tested, PR via ACQ-1051 on 15 Dec; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T17:51Z",
+  "event": "Make controller: completion of cse_014eaiSd4DAPhr1cgXkNihWE",
+  "picked": "ACQ-1052 done, ACQ-1053 done, ACQ-1054 done",
+  "why": "Worked: calendar sprint built PR #322 (Illinois Alzheimer's treatment coverage from 1 Jan 2027 + Medicare Part B rule on the dementia-evaluation guide), verified in three reader rounds; stopped: context-full; resume: at once, lens assets"
  },
  "last_verified_action": "ACQ-1054 done 2026-12-14T17:50Z: Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.go…",
  "last_stop": {
@@ -28716,27 +28716,117 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScuRKy5NmnYHVZVkij",
-   "utc": "2026-12-14T17:50Z",
-   "since_utc": "2026-12-14T17:36Z",
-   "stock_ready_start": 226,
-   "productive_min": 10,
-   "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "publish_pr:PR #322",
-    "lab:calendar built pr:322, task:ACQ-1054"
-   ],
-   "time_s": {
-    "tasks": 883,
-    "lab": 1
-   },
-   "mark_utc": "2026-12-14T17:50:44Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScuRKy5NmnYHVZVkij",
+    "start_utc": "2026-12-14T17:36Z",
+    "end_utc": "2026-12-14T17:51Z",
+    "launch": "completion of cse_014eaiSd4DAPhr1cgXkNihWE",
+    "time_by_kind": {
+     "tasks": 15,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 31,
+     "chars": 60172,
+     "status_calls": 1,
+     "status_chars": 29003,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: calendar sprint built PR #322 (Illinois Alzheimer's treatment coverage from 1 Jan 2027 + Medicare Part B rule on the dementia-evaluation guide), verified in three reader rounds; stopped: context-full; resume: at once, lens assets",
+    "done": 3,
+    "changed": 5,
+    "tasks": "ACQ-1052 done, ACQ-1053 done, ACQ-1054 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 27.8,
+    "productive_min": 10,
+    "deliverables": [
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "publish_pr:PR #322",
+     "lab:calendar built pr:322, task:ACQ-1054"
+    ],
+    "stop_reason": "context-full",
+    "considered": "No meter shown. Filled by: the 26k-character first status, annexes keep, build and review (25k), the Act's text and three full reader reports. Checked: event waits ACQ-890/914/1009/1013/1019 (no new answer in owner_decisions; 15 entries without applied are older supervisor-style records with effects already written); monitor not due (next 21:43Z); package done today; stock resting until 20:22Z; frontier not due; sweep none due; planner cooling until 18:18Z; lab lens calendar: built PR #322; next lens assets left for the next session.",
+    "resume_when": "now: lens assets and the 18:18Z planner pass are due",
+    "sweep_due_left": [],
+    "sessions_24h": 45,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:322",
+      "task:ACQ-1054"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "planning: technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
     "start_utc": "2026-12-14T17:24Z",
@@ -36272,87 +36362,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScHoSKKwGoJ3RSdEg4",
-    "start_utc": "2026-12-12T14:58Z",
-    "end_utc": "2026-12-12T15:04Z",
-    "launch": "completion of cse_014eaiSd1tkMSAdLDoFqfico",
-    "outcome": "Worked: 1 stock email (em-1216t03, in-home speech therapist, 16 Dec); three stock classes empty, stock rests to 18:05Z; stopped: usage-reserve (15.6 of 16 worker hours in 24h); resume: reserve frees or 18:05Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-900 ready (not before 13 Dec 06:00Z, one local-search improvement a day)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T15:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 2,
-    "deliverables": [
-     "stock:physician, audiology or therapy practice +1 (ready 218 of 250)"
-    ],
-    "stop_reason": "usage-reserve",
-    "considered": "package: cut done today; ready: ACQ-900 not before 13 Dec 06:00Z; stock: practices +1, funeral homes 0, libraries and park districts 0, employer benefits desks 0 (walls listed), stock rests to 18:05Z; projects: none due; lab sprint (retrospective lens, beyond cadence) skipped: 15.6 of 16 worker hours used in 24h leaves no room to build; ACQ-890 waits on the 13 Dec package; sweeps and planning cooling until 17:13Z-18:47Z",
-    "resume_when": "the 24-hour usage reserve frees; stock rest ends 18:05Z; ACQ-900 at 13 Dec 06:00Z; package cut 13 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 218,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T17:35Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-14T17:51Z",
+   "eligible_now": 3,
    "next_due": [
-    {
-     "utc": "2026-12-14T18:18Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-14T19:44Z",
      "what": "project discovery: lens operations"
@@ -36372,6 +36387,10 @@
     {
      "utc": "2026-12-15T00:00Z",
      "what": "ACQ-998"
+    },
+    {
+     "utc": "2026-12-15T01:28Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -36448,7 +36467,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: calendar lens sprint and backlog discovery (now); planner cooldown ends 18:18Z, stock rest 20:22Z; ACQ-1051 opens the answer-next PR (10 guides) from 15 Dec 12:00Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Next: lab lens assets and the technical planning pass (18:18Z), stock rest ends 20:22Z, monitor 21:43Z. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019, and review PR #322.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
