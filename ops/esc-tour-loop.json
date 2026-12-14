@@ -26930,10 +26930,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T02:17Z",
-  "event": "Make controller: completion of cse_014eaiSefyzCP6vqeRWXKhWL",
-  "picked": "ACQ-1023 waiting_on_data (15 Dec), ACQ-1024 waiting_on_data (31 Dec), ACQ-1025 waiting_on_data (5 Jan)",
-  "why": "Worked: five lab sprints; built ACQ-1023, ACQ-1024, ACQ-1025, closure_watch --flags and two research notes; PJ25 parked; X08 read; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T02:56Z",
+  "event": "Make controller: completion of cse_014eaiSawot3t13FarEyLtpb",
+  "picked": "none ready",
+  "why": "Worked: built ops/research/tag_read.py for consistent tag reads (PJ03 step); calendar, assets, competitors sprints empty; stopped: handover; resume: next session at once"
  },
  "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
  "last_stop": {
@@ -27973,29 +27973,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSazmyRSjX94QGKUWi9",
-   "utc": "2026-12-14T02:25Z",
-   "since_utc": "2026-12-14T02:18Z",
-   "stock_ready_start": 266,
-   "productive_min": 0,
-   "deliverables": [
-    "project:PJ03 execute",
-    "lab:experiments built step:PJ03"
-   ],
-   "time_s": {
-    "projects": 206,
-    "lab": 12
-   },
-   "mark_utc": "2026-12-14T02:21:38Z",
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-14T02:21Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+    "start_utc": "2026-12-14T02:18Z",
+    "end_utc": "2026-12-14T02:56Z",
+    "launch": "completion of cse_014eaiSawot3t13FarEyLtpb",
+    "time_by_kind": {
+     "projects": 3,
+     "lab": 0,
+     "lab: nothing found": 35,
+     "close": 0
+    },
+    "helper": {
+     "calls": 24,
+     "chars": 49175,
+     "status_calls": 1,
+     "status_chars": 28138,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 2,
+     "project-discover: An empty sprint is the record of": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 4767
+    },
+    "outcome": "Worked: built ops/research/tag_read.py for consistent tag reads (PJ03 step); calendar, assets, competitors sprints empty; stopped: handover; resume: next session at once",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.2,
+    "budget_used_hours_7d": 27.5,
+    "productive_min": 35,
+    "deliverables": [
+     "project:PJ03 execute",
+     "lab:experiments built step:PJ03"
+    ],
+    "stop_reason": "handover",
+    "considered": "Ready 0; event waits 5 (ACQ-890, 914, 1009, 1013, 1019) on Joseph or the supervisor, no owner_decisions entry for the worker unapplied; stock full 266/250; no project step due; lab experiments: built tag_read.py (step PJ03); lab calendar empty (no NWS alert; IRS 502 still 2025; MSP still 2026; HFS work rules, HB3392, CY2027 HH rule already weighed); lab assets empty (partner landings / and /guides/ have clear next steps); lab competitors empty (independent regional guides: print, newsletter, listings all outside limits or held); sweeps none due before 03:36Z; package next 12:00Z",
+    "resume_when": "next session at once (lens objectives), then sweeps from 03:36Z",
+    "sweep_due_left": [],
+    "sessions_24h": 62,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      },
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "objectives"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 35,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ03"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens objectives",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSawot3t13FarEyLtpb",
     "start_utc": "2026-12-14T02:02Z",
@@ -35109,92 +35207,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdJuhaVAdzihL3DQNr",
-    "start_utc": "2026-12-12T08:39Z",
-    "end_utc": "2026-12-12T09:15Z",
-    "launch": "completion of cse_014eaiSaoeFCJMdE2tuhrFBc",
-    "outcome": "Worked: holiday-visit printable PR #277 built, reader-checked (1 scope fix, verified) and added to package #274 (fourth cut); 1 stock email (16 Dec). stopped: context-full; resume: next session takes lab lens competitors",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-888 done, ACQ-889 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T11:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.2,
-    "budget_used_hours_7d": 20.5,
-    "productive_min": 9,
-    "deliverables": [
-     "stock:congregation +1 (ready 192 of 250)",
-     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
-     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
-     "project:PJ15 measure",
-     "lab:assets built pr:277, step:PJ15"
-    ],
-    "stop_reason": "context-full",
-    "considered": "stock: congregations +1 (MCC; about 25 mosque and synagogue domains, most walled), civic and service clubs 0 (Kiwanis bot wall; Lions personal mailbox), estate-sale and downsizing 0; stock rested to 11:44Z. Lab lens assets: top-10 no-click pages held by the 28-day rule (PR #198 and ladder changes); idea 9 already built (PR #266); built PJ15 printable PR #277. Package: fourth cut added #277 to #274. Not done: lens competitors (next), fallback avenues (lab replaces them this session), monitor (due 11:30Z).",
-    "resume_when": "now: lab lens competitors is due; stock rest ends 11:44Z; monitor 11:30Z; PJ15 read 15 Dec 15:30Z",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 191,
-     "ready_end": 192,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:277",
-      "step:PJ15"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens competitors",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T02:17Z",
+   "written_utc": "2026-12-14T02:56Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -35266,7 +35282,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Next: lab lens local-seo now (window open to 04:00Z); sweeps draft-review and publish-ready from 03:36Z; at 12:00Z the held review PRs (ACQ-1011, 1012, 1014, 1016, 1020, 1022) and the 14 Dec package cut. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source hosts, tracking decision, Brave re-fetch).",
+  "next_discovery": "Next: sweeps draft-review and publish-ready from 03:36Z; window closes 04:00Z, then night watch at 05:14Z; at 12:00Z the held review PRs (ACQ-1011, 1012, 1014, 1016, 1020, 1022) and the 14 Dec package cut; PJ03 hol-lf-1213 read 15 Dec with ops/research/tag_read.py. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -56416,17 +56432,17 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-14T01:03Z",
-     "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
+     "last_utc": "2026-12-14T02:32Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
      "project": null,
-     "result": "Lens calendar, 14 Dec 2026, beyond cadence (strategy/calendar read only to avoid repeats; it already holds 17 moments). Question taken: a dated figure on a live page with no plan of ours. Read today: main's built guides for every page naming the federal poverty level (advance-directive, Medicaid long-term care, Medicare Savings Programs); the queue and finished tasks for 2027 figure refreshes (ACQ-043 Medicare costs, ACQ-076 VA, ACQ-201 spousal standards, ACQ-213 SLP room and board and the Extra Help cap); Medicare.gov's Medicare Savings Programs page (curl, 14 Dec: still 'Monthly income and …",
+     "result": "Empty sprint, lens calendar, 14 Dec 2026 (beyond cadence; three calendar sprints since 13 Dec 17:26Z already). Looked outside today: NWS active alerts for Cook (ILZ014, ILZ103) and Lake (ILZ006): none, so the banked winter post stays banked; irs.gov Publication 502 still 'For use in preparing 2025 Returns'; Medicare.gov Medicare Savings Programs still 'Monthly income and resource limits for 2026'. Two sub-agent web passes: (1) Illinois and federal changes effective 15 Dec 2026 to 28 Feb 2027: HFS page on HR1 Medicaid work requirements from 1 Jan 2027 (adults 19-64; Medicare and AABD enrollees…",
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T01:09Z",
-     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
+     "last_utc": "2026-12-14T02:44Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
      "project": null,
-     "result": "Lens assets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Question taken: a new route for existing assets through two public answer points no record had read, then the asset those routes would carry. Read outside today: Evanston 311's public knowledge base (category 411 and articles 952, 953, updated 3 May 2026: City numbers only, no outside links, no entry for assisted living or in-home care, no suggestion route but a feedback form a worker may not submit); cookcountycourtil.gov probate-division and adult-guardianship pages (resources: state hotlines, AgeOptions, one CVLS link; '…",
+     "result": "Empty sprint, lens assets, 14 Dec 2026 (beyond cadence; three assets sprints since 13 Dec 17:36Z). I took the better question the 13 Dec 21:41Z sprint proposed: does a page that a partner already links send its visitors on with no clear next step? Partner links on record: the 2-1-1 Metro Chicago record links the home page with ?ref=ls-1205a; the State representative's seniors page links /guides/. I read both live pages today (curl, 14 Dec). Home page: the first screen is 'How this works', then the six-question assessment ('Which kind of care fits?'), then cost and paying. The next step is cle…",
      "marker": null
     },
     "benchmarks": {
@@ -56458,10 +56474,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-14T01:12Z",
-     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
+     "last_utc": "2026-12-14T02:56Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
      "project": null,
-     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; the 13 Dec reads of communities and directories not repeated). New target: senior-living placement advisors serving Evanston and the North Shore, as a family meets them before calling. Read outside today (sub-agent and own curl): seniorcareauthority.com northern-illinois about-us (free consultation; podcast, 'Is it Time for Senior Care?', FAQs, glossary; no events, no named partners); carepatrol.com/chicagoland-north and its link list (care assessment tool, cost pages for Chicago, senior housing guidebook, respite and Alzheimer's guides, a local …",
+     "result": "Empty sprint, lens competitors, 14 Dec 2026 (beyond cadence). New angle, not read before: independent single-region senior care guides in other US regions and how they turn readers into contact with providers. A sub-agent read the sites' own pages today: Lane Senior Guide (laneseniorguide.org; free online guide plus a print directory of about 23,000 copies, supporter businesses, 'Advertise' and 'Manage Listing'); Sacramento Senior Guide (sacramento-senior-guide.pages.dev; 'Get free local help' form, with a disclosed share of placement fees, which is lead selling); The Beacon's Montgomery Coun…",
      "marker": null
     },
     "markets": {
@@ -56522,6 +56538,39 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:56Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 12,
+     "result": "Empty sprint, lens competitors, 14 Dec 2026 (beyond cadence). New angle, not read before: independent single-region senior care guides in other US regions and how they turn readers into contact with providers. A sub-agent read the sites' own pages today: Lane Senior Guide (laneseniorguide.org; free online guide plus a print directory of about 23,000 copies, supporter businesses, 'Advertise' and 'Manage Listing'); Sacramento Senior Guide (sacramento-senior-guide.pages.dev; 'Get free local help' form, with a disclosed share of placement fees, which is lead selling); The Beacon's Montgomery County Seniors' Resource Guide (40,000 print copies, ads, a 50+ Expo); Elderwerks (elderwerks.org; free advisory phone line, newsletter, symposium). Candidates: (1) a print edition with pickup points: dropped, because printing costs money and is the owner's decision; our free printables already go out through PJ08 and the who-to-call sheets with partners handing them out; (2) a newsletter sign-up: dropped, because it changes what the site collects (ROLE AND LIMITS); (3) free listings with providers' own contact lines: dropped, because ranking or listing communities is forbidden, and the who-to-call sheets already list public services; (4) a local event: dropped, because it needs the owner's time and fairs are a dropped class (exhibitor fees); (5) Elderwerks as a partner: already on record (the Kildeer expo was dropped as out of area and commercial; it is named on a city list). Nothing built."
+    },
+    {
+     "utc": "2026-12-14T02:44Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 12,
+     "result": "Empty sprint, lens assets, 14 Dec 2026 (beyond cadence; three assets sprints since 13 Dec 17:36Z). I took the better question the 13 Dec 21:41Z sprint proposed: does a page that a partner already links send its visitors on with no clear next step? Partner links on record: the 2-1-1 Metro Chicago record links the home page with ?ref=ls-1205a; the State representative's seniors page links /guides/. I read both live pages today (curl, 14 Dec). Home page: the first screen is 'How this works', then the six-question assessment ('Which kind of care fits?'), then cost and paying. The next step is clear, so there is no fault. /guides/ (101 guides, about 4,000 words): the six-question step and the tour link are in its first 330 characters (anchors /#assessment and /#tour in the page nav), and 'Who to call' appears four times. There is no fault there either. The lens's second question, top-10 pages without clicks, waits for the Search Console read of about 16 Dec, the same as at 13 Dec 17:36Z. Candidates: (1) a next-step line on /guides/ for partner visitors: dropped, already present; (2) a partner-specific landing: dropped, since PJ23 reads ls-1205a visitors on 18 Dec and a landing built before that read would have nothing to measure against; (3) snippet fixes: dropped until the read. Nothing built."
+    },
+    {
+     "utc": "2026-12-14T02:32Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, lens calendar, 14 Dec 2026 (beyond cadence; three calendar sprints since 13 Dec 17:26Z already). Looked outside today: NWS active alerts for Cook (ILZ014, ILZ103) and Lake (ILZ006): none, so the banked winter post stays banked; irs.gov Publication 502 still 'For use in preparing 2025 Returns'; Medicare.gov Medicare Savings Programs still 'Monthly income and resource limits for 2026'. Two sub-agent web passes: (1) Illinois and federal changes effective 15 Dec 2026 to 28 Feb 2027: HFS page on HR1 Medicaid work requirements from 1 Jan 2027 (adults 19-64; Medicare and AABD enrollees exempt), already weighed and dropped by earlier sprints as not reaching the parent; HB 3392 assisted-living standards, already read in an earlier session; the CY2027 home health payment rule, a payment rule with no family decision in it; no closure, sale or payer change near Evanston was found. (2) City of Evanston, Cook County and township programs with dates in the window: only AARP Tax-Aide appointments at the library from January (a tax service, already covered by the tax-season moment), plus North Shore Senior Center series dated 2026 with nothing posted for 2027. Candidates: Medicaid work-rule caregiver exemption (dropped: no tour path), Tax-Aide (dropped: covered by tax-season), Levy winter schedule (dropped: not readable, and library talks are a dropped class D8/R2). Nothing built."
+    },
     {
      "utc": "2026-12-14T02:21Z",
      "run": "cse_014eaiSazmyRSjX94QGKUWi9",
@@ -57268,47 +57317,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the 9 Dec Make read was not re-read as new evidence; the earlier session found no title or description step). Built from what the lab already knew: the calendar moment il-advance-directive-registry-2027, parked on 13 Dec only because ilga.gov refused connections. Through the certificate in ops/certs, read 15 ILCS 305/34 on ilga.gov today: unamended since P.A. 103-908 (eff. 1-1-25), registry due by 1 Jan 2027, POLST form only, EMS and hospital access, no duty to search. P.A. 104-0051 (IDPH 2310-600) does not change it. No opening notice from the Secretary of State was found by web search (ilsos.gov not reachable from here). The page it lifts: illinois-advance-directive-power-of-attorney, 149 impressions, position 47 (queries \"advance directive form illinois\" 23 at 49.3, \"illinois advance directive\" 16 at 92.5, \"medical power of attorney illinois\" 14 at 25.5). Review PR #294 (claude/advance-directive-registry-2027): one paragraph plus the source, reviewed date 13 Dec with listed kept; test.js 821/821, check-guides 7378/0, paying_nav 390/390. Reader agent: Corrections verified on 11fc76c; its recommended addition (subsection (c)) is 6af5869, under a second check (ACQ-974). Also found: quotecheck leaves .ilga-bundle.pem in the site clone; removed from the branch in af3e0dc. Moves: genuine visitors who could tour, through an answer that is timely for 1 Jan 2027; read the page's position in the first Make read after the merge. Candidates considered and not built: Skokie sheet (host gate, owner's yes), CareScout metro median (same), ombudsman query (already answered), a January post on the registry (wait for the Secretary of State's opening notice)."
-    },
-    {
-     "utc": "2026-12-13T10:56Z",
-     "run": "cse_014eaiSeyXw1psfaWiXYjuAx",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/town-coverage-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens objectives, 13 Dec 2026 (beyond cadence). Took Q1-2's unmet December deliverable (\"town coverage decided by a research report in December\"; 1 Dec review: not written). Read: cloud.json daily notes 22 Nov-12 Dec (located genuine visits: Chicago 9, Skokie 5, Evanston 1, Glenview 1, Palatine 1), the Make Search Console read of 9 Dec (one town-named query, Evanston, position 74), main's build-guides.py (only Evanston town pages); a research agent's web searches the same day (65+ shares from Census snippets, unverified: census.gov refused and a second route was refused by a permission check, not retried; top results in nine towns are directories and operators only). Candidates weighed: (1) Skokie who-to-call sheet first (already ACQ-914, blocked only by a citation-host gate decision for the supervisor); (2) 'assisted living in <town>' pages (rejected: no town-named query, new guides last); (3) Glenview/Wilmette sheets next; (4) Lincolnwood/Niles/Morton Grove later; (5) Winnetka/Rogers Park last. Built: ops/research/town-coverage-2026-12-13.md with the decision and three triggers that reopen it. No page, PR or operator packet built; the Skokie step stays with ACQ-914."
-    },
-    {
-     "utc": "2026-12-13T10:03Z",
-     "run": "cse_014eaiSarXdSyiqArPLpNddC",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-968",
-      "task:ACQ-970"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens competitors, 13 Dec 2026: left the directories (already read) for the communities near Evanston as a family would see them today (threecrownspark.org and truleeevanston.com home pages, read 13 Dec): their calls to action are a tour, a personalized video tour, a brochure, a budget tool and 'exclusive promotions' / move-in specials answered only by phone. Search autocomplete the same day: 'assisted living move in specials', 'senior living move in specials', 'assisted living specials', 'assisted living community fee'. No page on main covered move-in offers. Candidates weighed: (1) a family's guide to checking a move-in special (built); (2) a video-tour page for distant families (F260 watch, no allowed host); (3) a budget tool (the cost calculator exists); (4) a brochure equivalent (planner and checklist PDFs exist); (5) an advisor callback (needs the owner's phone and time). BUILT: guide 'Assisted Living Move-In Specials in Illinois: What to Check' on claude/guide-move-in-specials (ACQ-968, d170674), independent review (ACQ-969, publish-ready after corrections), one correction round plus three additions and a reopened sentence fixed (ACQ-970, a39cee5, Corrections verified). Number it moves: tour-form views and assessment starts from families comparing year-end offers; read 28 days after it is live (search landings and per-tag visitors from any post that uses it). Stop rule: under 10 impressions in 28 days live and no tagged visitor. The PR waits for 14 Dec (three-a-day rule, ACQ-972)."
-    },
-    {
-     "utc": "2026-12-13T09:23Z",
-     "run": "cse_014eaiSe5W5MQM4TtwnqbtVo",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:293",
-      "task:ACQ-960"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens assets, 13 Dec 2026 (beyond cadence). The lens's second question (top-10 pages with no clicks because of title or description) was left: the evidence is the Make Search Console read of 9 Dec, unchanged, and the titles of the best-placed pages (estate recovery, pre-admission screening, elder abuse, cost, independent living) were already rewritten (ACQ-005, ACQ-102, ACQ-705/706, ACQ-845); the next read covers days after 13 Dec. Left the lens for a better step and said so: looked outside today for a decision-stage need no guide answers. Web searches 13 Dec 2026 found public family questions on a caregiver forum (an assisted living refused to readmit after a hospital stay; a parent with dementia asked to leave for aggression) and Illinois public-radio reporting on violence and sedation in dementia care. Checked coverage: the memory care guide says nothing on danger, change in condition or hospital return; the move-out guide never mentions dementia. Built: review PR #293, guide dementia-behavior-assisted-living-illinois (210 ILCS 9/10, 9/75, 9/80, 9/150 read on ftp.ilga.gov; Medicare.gov inpatient mental health; IDoA ombudsman; memory care tour questions), reviewed by an independent reader agent (publish-ready after corrections), corrected in three rounds (b85b14a, 323acea, 861593d), corrections verified. Number it should move: tour-form views and assessment starts from families who must choose memory care or a nursing home within weeks; read with the next Search Console row and per-page visitors after it is live. Stop rule: no impressions for its queries 28 days after it is live."
     }
    ],
    "lenses": [
@@ -57431,9 +57439,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-14T02:21Z",
+    "empty_streak": 3,
+    "empty_minutes": 35,
+    "last_utc": "2026-12-14T02:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
