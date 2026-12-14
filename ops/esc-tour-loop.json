@@ -1059,6 +1059,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T18:24Z",
    "note": "waits for the next Chicago day: the fix-PR cap of six for 14 Dec is used"
+  },
+  {
+   "id": "ACQ-1060",
+   "task": "Build a local guide for families near Evanston weighing adult day services (what adult day is, who it fits, how it is paid in Illinois, how to find licensed or funded programs near Evanston from official pages, and when it is a step before assisted living), as a review PR against main or on drafts under ROUTINE.md, with an independent reader; not before 15 Dec 12:00Z (14 Dec's three new guides are used)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:adult-day-evanston",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint local-seo, sub-agent web search): page one for 'adult day care Evanston IL' is caring.com x4, bbb.org, epl.org library directory, cje.net provider pages and a low-quality directory, with no independent guide; the site appears in none of four local queries. Existing page adult-day-care-medicare-illinois-va is statewide and payer-focused, with no Evanston content (main c2e299d slugs).",
+   "expected_tour_acquisition_value": "Adult day families are months from a residential decision. A local page that page one lacks brings search visitors from Evanston who can be led to the 6 questions and, later, the tour path.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built with every source fetched and checked; five checks and the quotation checker pass; independent reader packet; PR or drafts commit recorded; the statewide adult-day guide links to it",
+   "score": 2.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-14T18:47Z"
   }
  ],
  "completed": [
@@ -28829,21 +28849,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZ12aRGujy7pM8NmH",
-   "utc": "2026-12-14T18:46Z",
+   "utc": "2026-12-14T18:47Z",
    "since_utc": "2026-12-14T18:26Z",
    "stock_ready_start": 226,
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
     "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
     "pr:324",
     "lab:partners built pr:324, task:ACQ-1058",
-    "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md"
+    "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md",
+    "lab:local-seo built task:ACQ-1060"
    ],
    "time_s": {
     "tasks": 1022,
-    "lab": 191
+    "lab": 263
    },
-   "mark_utc": "2026-12-14T18:46:13Z"
+   "mark_utc": "2026-12-14T18:47:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57996,10 +58017,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-14T16:06Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "last_utc": "2026-12-14T18:47Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
      "project": null,
-     "result": "Sprint, lens local-seo, 14 Dec 2026. Search Console evidence is unchanged since 9 Dec and was not re-read. Today's one local-search improvement was already made (13:42 sprint, camera guide). Looked outside today (sub-agent web search, top 8 results, non-directory pages opened) at four town queries no earlier sprint had read: 'assisted living Skokie IL' and 'assisted living Wilmette IL' show only directories (seniorliving.org, seniorly.com, aplaceformom.com), so zero independent, local, sourced results; 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page…",
+     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; Search Console has no read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (one sub-agent web-search pass): 'assisted living cost Evanston IL' (8 of 8 directories: seniorliving.org, caring.com), 'adult day care Evanston IL' (caring.com, bbb.org, the library directory epl.org, provider cje.net, a low-quality directory), 'senior living Glenview IL' (8 of 8 directories) and 'nursing home or assisted living Evanston which one' (8 of 8 directories). The site appears in none of the four. Candidates: (1) Evanston cost: th…",
      "marker": null
     },
     "retrospective": {
@@ -58039,6 +58060,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:47Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1060"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; Search Console has no read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (one sub-agent web-search pass): 'assisted living cost Evanston IL' (8 of 8 directories: seniorliving.org, caring.com), 'adult day care Evanston IL' (caring.com, bbb.org, the library directory epl.org, provider cje.net, a low-quality directory), 'senior living Glenview IL' (8 of 8 directories) and 'nursing home or assisted living Evanston which one' (8 of 8 directories). The site appears in none of the four. Candidates: (1) Evanston cost: the cost guide's Evanston figures wait on ACQ-890 (source decision): left; (2) Glenview senior living: no guide, but a town page for a fourth town before Skokie/Wilmette (DEMAND c8d0b2d) is built would spread thin: left; (3) nursing home vs assisted living in Evanston: nursing-homes-evanston is live and in open #302: left, element pending; (4) adult day near Evanston: page one has no independent guide, our adult-day page is statewide and payer-only: KEPT; (5) answer engines for these queries: PJ13 reads Bing on 18 Dec: left. BUILT: task ACQ-1060 (lane build, not before 15 Dec 12:00Z because 14 Dec's three new guides are used): a local adult-day guide under ROUTINE.md with an independent reader, linked from the statewide adult-day guide. Number: impressions and clicks for adult day + Evanston queries in Search Console after it is live (baseline 0, not in any result set today)."
+    },
     {
      "utc": "2026-12-14T18:46Z",
      "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
@@ -58795,19 +58829,6 @@
      "beyond_cadence": true,
      "minutes": 7,
      "result": "Lens markets, 13 Dec 2026, beyond cadence (lens evidence not re-read). Family group: those who must find a new place on a deadline (a 30-day move-out notice from assisted living, a discharge from rehab, a memory-care bill they cannot keep paying); no local page speaks to them and they are the most active seekers. Read today: main's built guides (word position of the first tour-path link on each, ranked by the Search Console pages read of 9 Dec) and the ANSWER_NEXT lists on the three open answer-next branches (#301, #303, most-sent). Candidates weighed: (1) the same line on illinois-elder-abuse-reporting (124 impressions, not decision-stage: left); (2) Center for Independent Futures families (F824, dropped 4 Dec: not repeated); (3) the rate-increase guide (PJ17 holds that page until 5 Jan: left); (4) illinois-medicaid-long-term-care (PJ30's 14 Dec PR: left); (5) the three deadline guides, first step at words 408, 395, 424. BUILT: branch claude/answer-next-deadline-landings 3bd9b59 (tags g-moveout, g-rehab, g-paymc; every suite and simple_first_check pass); PR opened by task ACQ-1012 after 14 Dec 12:00Z (six-fix cap of 13 Dec used). Read: assessment starts by those tags, 30 days after it is live. Numbers today: 0 tour requests. Meant to move assessment starts and tour-form views from search landings on these pages."
-    },
-    {
-     "utc": "2026-12-13T23:03Z",
-     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1011"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens local-seo, 13 Dec 2026, beyond cadence. I took the better question this sprint proposed: which local page do answer engines already read, and does its opening say what we want quoted? Read outside today: Netlify's ai-agent log for the last 24 hours (about 240 requests, all 200; meta-webindexer leads, then OAI-SearchBot and DuckAssistBot). The most-fetched page is the GUIDE-model page (22, audited 13 Dec: holds). Next is /guides/evanston-respite-care/ (9), the most-fetched local page. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page. The live respite page's short answer names four routes but not the short stay in an assisted living or memory care community, which its own section (11 Dec) covers and which is the only route that ends in a visit. An engine quoting the opening leaves it out. Earlier in the sprint I weighed (1) a Bing Webmaster line (too early under PJ13's rule), (2) lifting nursing-homes-evanston (it already answers its query), (3) a new local page (cap used, no DEMAND evidence), (4) link asks (PJ14 and PJ31 have them), and (5) a wider verify-our-line batch (51 outside hosts, none new since 12 Dec, so the pool is still used up). BUILT: task ACQ-1011 (lane search, not before 14 Dec 12:00Z, because today's live-page PR caps are used): one sourced sentence at the end of the respite short answer, linking to its short-stay section, as a review PR with an independent reader. The element checks are written in its evidence. The respite queries are read in Make's Search Console read after the PR is live; the agent fetch count is read in Netlify. Stop rule: PJ20's kill rule (31 Jan 2027). Numbers today: 0 tour requests. Meant to move tour-form views and assessment starts from respite landings."
     }
    ],
    "lenses": [
@@ -58932,7 +58953,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:46Z",
+    "last_utc": "2026-12-14T18:47Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
