@@ -28381,22 +28381,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-   "utc": "2026-12-14T14:05Z",
+   "utc": "2026-12-14T14:16Z",
    "since_utc": "2026-12-14T13:52Z",
    "stock_ready_start": 266,
    "time_s": {
     "planning": 330,
-    "tasks": 280
+    "tasks": 280,
+    "lab": 204,
+    "lab: nothing found": 642
    },
-   "mark_utc": "2026-12-14T14:02:10Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-14T14:16:16Z",
+   "productive_min": 19,
    "deliverables": [
-    "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
-   ],
-   "current": {
-    "what": "discover:seekers",
-    "since_utc": "2026-12-14T14:02Z"
-   }
+    "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
+    "lab:seekers built task:ACQ-1040, task:ACQ-1039"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57071,17 +57070,17 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-14T02:11Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "last_utc": "2026-12-14T14:05Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
      "project": null,
-     "result": "Lens seekers, 14 Dec 2026 (beyond cadence). Looked outside today, two sub-agent passes with page reads, for dated triggers that would make families near Evanston decide between 15 Nov 2026 and 15 Jan 2027. Checked closures, sales, payer changes, programmes ending, Illinois rules effective 1 Jan 2027, Evanston RoundTable for Nov-Dec, the city's news page and the IDPH violator reports. No closure, sale or payer change near Evanston was found in the window. Coverage was thin: RoundTable search returned 429. The 2027 rules are covered or dropped: P.A. 104-0589 is already a source; the camera righ…",
+     "result": "Sprint, lens seekers, 14 Dec 2026. Outside look today: two sub-agent passes. The first covered decision-stage questions with no page (five candidates, all covered or without accepted evidence). The second covered local calendars for 14 Dec to 10 Jan and 14 days of local news: recurring memory cafes and caregiver groups (PJ26 covers them), no closing, no event taking handouts, and an HFS Medicaid-changes page. Following that lead, HFS's federal-changes FAQ (read 14 Dec 2026) says \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medic…",
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-14T02:15Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "last_utc": "2026-12-14T14:16Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
      "project": null,
-     "result": "Lens open-field, 14 Dec 2026. Two outside looks today (sub-agents). (1) Transfers from small independent guides in other fields (Santa Cruz Free Guide pocket sheet, Brattleboro self-edited library guide, InsideSchools, JustFix intake use, Chicago Cityscape). None was new here: who-to-call sheet, verify-our-line, PJ08 and PJ14 already hold them. (2) What families do just before first contacting a community. Found and confirmed new to the repository: WelcomeHome 'Voice of the Senior', PR Newswire 3 Dec 2026. Among older adults open to senior living but not yet searching, 71% want costs and pric…",
+     "result": "Sprint, lens open-field, 14 Dec 2026. EMPTY. Outside look today: one sub-agent pass on how booked-visit businesses (schools, clinics, venues, home-care agencies, senior-living operators) turn web readers into first visits without ads. Evidence was weak: agency case studies (a 2021/2026 assisted-living CRO page claiming +42% form submissions from a CTA after each section), a 2013 video landing-page anecdote, and a self-scheduling study I did not read. Candidates weighed: (1) a tour step after each section, already covered by the named-next-step PRs #301 and #303-#311 now in package #316; (2) '…",
      "marker": null
     },
     "assumptions": {
@@ -57100,6 +57099,31 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T14:16Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": false,
+     "minutes": 11,
+     "result": "Sprint, lens open-field, 14 Dec 2026. EMPTY. Outside look today: one sub-agent pass on how booked-visit businesses (schools, clinics, venues, home-care agencies, senior-living operators) turn web readers into first visits without ads. Evidence was weak: agency case studies (a 2021/2026 assisted-living CRO page claiming +42% form submissions from a CTA after each section), a 2013 video landing-page anecdote, and a self-scheduling study I did not read. Candidates weighed: (1) a tour step after each section, already covered by the named-next-step PRs #301 and #303-#311 now in package #316; (2) 'what happens on a tour' above the form, covered by the tour checklist and PR #313's confirmation; (3) saying what happens after a request (who replies, how fast), which needs a fact only the owner and the community hold and would promise for Westminster Place. ops/research/assumption-tour-ask-2026-12-14.md already names this; no new line for Joseph. At about 60 visitors a month none of these can be read as a test. Nothing new to build."
+    },
+    {
+     "utc": "2026-12-14T14:05Z",
+     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1040",
+      "task:ACQ-1039"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Sprint, lens seekers, 14 Dec 2026. Outside look today: two sub-agent passes. The first covered decision-stage questions with no page (five candidates, all covered or without accepted evidence). The second covered local calendars for 14 Dec to 10 Jan and 14 days of local news: recurring memory cafes and caregiver groups (PJ26 covers them), no closing, no event taking handouts, and an HFS Medicaid-changes page. Following that lead, HFS's federal-changes FAQ (read 14 Dec 2026) says \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.\" The live prepaid-funeral guide (since 12 Dec) still says HFS decides eligibility for \"the three months before the month of application\", with no 2027 change. Families timing a funeral contract before a January application would act on it. Built: ACQ-1040, a priority-1 correction for the accuracy PR in tomorrow's package window. Also from this session's audit: ACQ-1039, the three additions to the life-insurance guide. No new strategy: the lens's families are already reached by PJ15, PJ22, PJ26 and PJ29."
+    },
     {
      "utc": "2026-12-14T13:51Z",
      "run": "cse_014eaiSarrV48UZWQixsk73m",
@@ -57842,32 +57866,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint (lens experiments, beyond cadence; nothing built). Looked today, 13 Dec 2026: (1) the live site after package #295 (live 15:31Z): all 37 pages it touched answer 200, every internal link on them answers 200, each carries the six-questions step and the default line; the three general pages that link /assisted-living-evanston/ do so as a related-guide card, which policy section 5 treats as general, so no fault to fix. (2) Search Console queries of the 9 Dec read: the local decision query \"assisted living cost evanston il\" (14 impressions, position 74.2) depends on the cost guide that waits on the owner's source-host answer (ACQ-890); the VA caregiver queries (about 130 impressions, positions 34-77) are national and outrank nothing local; the near-page-one pages are PJ30's, one a day, page 2 due 14 Dec. (3) Coverage: falls, discharge and rehab guides exist (5 slugs of 101). Nothing passed: no new page (101 live, three-a-day cap and saturation), no fix (no fault found), no post slot open (NEXT.md full to 29 Dec where groups are open). Noted for the operator-next sweep: the touring guide (#290) and the #279/#284 pages now answer 200, so the conditions on hol-rp-1223, em-1218L01 and the PJ22 announcements are met. Outside look (13 Dec, by a sub-agent through web search; re-checked here against the pool): results for respite care, assisted living (holiday), senior-living open house and memory care in Evanston are held by directories, home-care franchises and operators; no hospital or news page. Candidates weighed: (a) the City of Evanston's Dementia Friendly Evanston resources page, which ranks for memory care Evanston and lists respite and caregiver resources: its office is already in the stock file as shipped (pool-check cityofevanston.org), so it is no new target; (b) the epl.org community-organizations directory pages that still rank for respite return 404: no channel; (c) the Evanston RoundTable (CitySpark) and Patch calendars take events only, and Patch promotion is paid: no fit without a real event; (d) communityresourcefinder.org (AARP/Alzheimer's Association) takes listings only through a provider account: closed (accounts); (e) no local senior-care Q&A column exists. Verdict: no free, account-free resource page that accepts listings from the public; nothing to build from this lens today."
-    },
-    {
-     "utc": "2026-12-13T17:03Z",
-     "run": "cse_014eaiSdKqWEmT4je1tow92e",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/retrospective-2026-12-13-evening.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens retrospective, 13 Dec 2026 (evening). Read: planner/projects (21 live), PJ16 and PJ28 logs, scoreboard last 7 rows (tour requests 0; the only tour-path steps on a referral-led day), Netlify ai-agent counts 24 h to 13 Dec 17:00Z (234 requests, all 200/301; no AI-engine referrers). Ranked live strategies by tour requests to expect; parked the weakest, PJ16 (premise shown false by its own step 1; its three written follow-ups stay in stock, read by nl- tags 21 Dec). Next month: audit and measure by the ai-agent category; give operator slots to referral-shaped asks. Built: ops/research/retrospective-2026-12-13-evening.md. Live strategies: 20."
-    },
-    {
-     "utc": "2026-12-13T17:02Z",
-     "run": "cse_014eaiSdKqWEmT4je1tow92e",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-999"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Transfer checked, found in no file for this site: an /llms.txt summary file for answer engines, as the nearby operator Mather (matherlifeways.com/llms.txt) and A Place for Mom publish (curl 13 Dec: both 200; caring.com, medicare.gov, illinois.gov, alz.org, payingforseniorcare.com 404). Evidence read today by a research sub-agent: llmstxt.org (proposal, 3 Sep 2024); Google's Mueller, 2 Jun 2026 (searchenginejournal.com): \"none of the AI systems use it\"; Google Search Central AI features page: no new machine-readable files are needed; Ahrefs log study, 15 Jun 2026: \"97% of those files received zero traffic in May 2026\", 77% of fetchers not AI tools; no primary statement by OpenAI, Anthropic, Perplexity or Microsoft that they read it. Our own Netlify logs, last 24 h (read 13 Dec): one request for /llms.txt (404); ai-agent category 234 requests, all 200 or 301 (meta-webindexer 223, OAI-SearchBot 7 (robots.txt only), DuckAssistBot 3 (robots.txt and /assisted-living-evanston/ 13 Dec 03:02Z), ChatGPT-User 1 (home page, 12 Dec 21:01Z: a person's ChatGPT fetched the site live)); most-fetched by AI agents: medicare-guide-model-dementia-care 19, parent-dental-dentures 10, medicaid redetermination 9, nursing-home resident rights 9, medicare home health 9; no chatgpt/perplexity/copilot referrer among browser referrers. Verdict: DROP llms.txt (no engine reads it; it would be a site-wide file for no measured gain). No fault found in what answer-engine agents fetch (no 404 or error). Evidence handed to PJ13's 18 Dec panel read: answer-engine agents already read the guides; the question is citation, not access. Number it would have moved: genuine visitors from answer engines (13 Dec: 0 referrals seen). BUILT instead, from the same log read: task ACQ-999, live accuracy audit of the page AI agents fetch most (medicare-guide-model-dementia-care): 27/27 quotations found today, 13 claims scope-checked, 0 defects, verdict holds (ops/reviews/live/medicare-guide-model-dementia-care.md). Number: genuine visitors from answer engines, read with PJ13 on 18 Dec."
     }
    ],
    "lenses": [
@@ -57990,9 +57988,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-14T13:51Z",
+    "empty_streak": 1,
+    "empty_minutes": 11,
+    "last_utc": "2026-12-14T14:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
