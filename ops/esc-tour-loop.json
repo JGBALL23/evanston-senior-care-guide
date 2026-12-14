@@ -27874,6 +27874,56 @@
     "ref": "ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
    },
    "done_utc": "2026-12-14T19:01Z"
+  },
+  {
+   "id": "ACQ-1064",
+   "task": "Apply the three recommended additions in ops/reviews/live/adult-day-care-medicare-illinois-va.md to the rolling accuracy PR #325",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:adult-day-care-medicare-illinois-va:additions-20261214",
+   "priority": 2,
+   "evidence": "packet ops/reviews/live/adult-day-care-medicare-illinois-va.md, Recommended additions 1-3 (14 Dec 2026)",
+   "expected_tour_acquisition_value": "the page ACQ-1060 will link from answers who VA adult day fits and names both listed programs near Evanston",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/accuracy-20261214 with checks passing; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-14T19:06Z",
+   "result": "Applied the packet's three recommended additions in one commit 3cf8ea9 on claude/accuracy-20261214 (PR #325): VA ADHC 'The program is for Veterans who need help with activities of daily living...'; HFS 'inform the intake person about your enrollment in managed care'; the second PSA 12 CACFP list entry, Center for Seniors Lincoln Center, Morton Grove. build, test.js 821/821, check-guides 8521/8521, simple-first 381/381, quotecheck 22/22 FOUND. Verify queued ACQ-1065.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/accuracy-20261214 3cf8ea9"
+   },
+   "done_utc": "2026-12-14T19:06Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-1065",
+   "task": "Verify the additions to adult-day-care-medicare-illinois-va on claude/accuracy-20261214 (commit 3cf8ea9)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:adult-day-care-medicare-illinois-va:3cf8ea9",
+   "priority": 1,
+   "evidence": "commit 3cf8ea9",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T19:06Z",
+   "result": "Independent reader agent checked commit 3cf8ea9 (three additions): quotecheck 22/22 FOUND; VA and HFS quotations word for word in scope; the Morton Grove entry matches the CACFP 2025-2026 release PSA 12 (PDF read today). Corrections verified. Optional note: HFS third step (have the ID number ready) could be added later.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
+   },
+   "done_utc": "2026-12-14T19:07Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -27884,7 +27934,7 @@
   "picked": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
   "why": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)"
  },
- "last_verified_action": "ACQ-1062 done 2026-12-14T19:01Z: Independent reader agent (fresh context) checked commit 752a722 on claude/accuracy-20261214: one changed sentence (the short answer's Community Care Program ru…",
+ "last_verified_action": "ACQ-1065 done 2026-12-14T19:07Z: Independent reader agent checked commit 3cf8ea9 (three additions): quotecheck 22/22 FOUND; VA and HFS quotations word for word in scope; the Morton Grove entry…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28921,20 +28971,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T19:02Z",
+   "utc": "2026-12-14T19:07Z",
    "since_utc": "2026-12-14T18:48Z",
    "stock_ready_start": 226,
    "time_s": {
-    "tasks": 795,
+    "tasks": 1079,
     "lab": 82
    },
-   "mark_utc": "2026-12-14T19:02:37Z",
+   "mark_utc": "2026-12-14T19:07:21Z",
    "deliverables": [
     "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
-    "lab:markets built task:ACQ-1063"
+    "lab:markets built task:ACQ-1063",
+    "correction:claude/accuracy-20261214 3cf8ea9",
+    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
    ],
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"

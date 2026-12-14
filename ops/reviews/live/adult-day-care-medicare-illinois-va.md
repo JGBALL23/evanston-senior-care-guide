@@ -60,3 +60,16 @@ Independent reader, read-only clone of claude/accuracy-20261214 at 752a722 in /t
 Corrections verified
 
 Corrections verified: 14 Dec 2026, agent in cse_014eaiScETXHwXFTJLfAHGLN
+Additions applied: claude/accuracy-20261214 3cf8ea9, 14 Dec 2026, cse_014eaiScETXHwXFTJLfAHGLN
+
+## Reader check 14 Dec 2026
+
+Independent reader, read-only clone of claude/accuracy-20261214 at 3cf8ea9 in /tmp/reader-adult-day-care-medicare-illinois-va. Commit changes three passages (same text in build-guides.py and _dist). quotecheck: 22 quotations, 22 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 9 cited pages, 0 unreadable. CACFP 2025-2026 release PDF fetched by this reader today, HTTP 200. Commit adds no links; all 7 internal pages, /privacy.html and 6 home anchors on the page present on main c2e299d.
+
+- Changed sentence (CCP section, managed care): "If you ask the local Care Coordination Unit for a referral directly instead, HFS asks you to "inform the intake person about your enrollment in managed care" and to give them the name of the plan." Source, HFS Elderly waiver, "Managed Care": "If an MCO customer requests a referral directly from the local CCU, please inform the intake person about your enrollment in managed care, give them the name of your MCO and have your identification number available." Quotation FOUND, exact. Same scope (Illinois Medicaid managed care members seeking waiver services; the sentence follows and continues "If your parent already gets Medicaid through a managed care plan" and itself names "enrollment in managed care"). Not wrong; the source's third step ("have your identification number available") is left out and could be added at a later Improve.
+- Changed sentence (VA section): "The page says who it is meant for: "The program is for Veterans who need help with activities of daily living. Examples include help with bathing, dressing, or fixing meals. This program is also for Veterans who are isolated or their caregiver is experiencing burden."" Source, VA geriatrics Adult Day Health Care, "What is Adult Day Health Care?": same three sentences, word for word. Same scope (veterans considering VA ADHC; the eligibility test stays the separate "Am I eligible" quotation just before).
+- Changed entry (Finding a program near Evanston): "Center for Seniors Lincoln Center / 5844 Lincoln Avenue, Morton Grove, Illinois 60053 / (847) 965-2010". Source, IDoA CACFP 2025-2026 public media release (PDF dated 9 Jan 2026), PSA "12 Counties: City of Chicago and Cook": "Center for Seniors Lincoln Center 5844 Lincoln Avenue Morton Grove, Illinois 60053 (847) 965-2010". Same scope (2025-2026 release, City of Chicago and Cook, meal-program adult day organizations, as the lead-in sentence says); name, address and phone match.
+
+Corrections verified
+
+Corrections verified: 14 Dec 2026, agent in cse_014eaiScETXHwXFTJLfAHGLN (additions 3cf8ea9)
