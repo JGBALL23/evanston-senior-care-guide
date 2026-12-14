@@ -27889,21 +27889,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:29Z",
+   "utc": "2026-12-14T01:35Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "productive_min": 11,
+   "productive_min": 17,
    "deliverables": [
-    "lab:objectives built packet:ops/cloud.json"
+    "lab:objectives built packet:ops/cloud.json",
+    "lab:search-demand built packet:ops/research/read_211.py"
    ],
    "time_s": {
-    "lab": 672
+    "lab": 1024
    },
-   "mark_utc": "2026-12-14T01:29:12Z",
-   "current": {
-    "what": "discover:search-demand",
-    "since_utc": "2026-12-14T01:29Z"
-   }
+   "mark_utc": "2026-12-14T01:35:04Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56217,10 +56214,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-13T22:09Z",
-     "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
+     "last_utc": "2026-12-14T01:35Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Empty sprint (lens search-demand, beyond cadence; nothing that reaches families built), said plainly. The lens's own evidence (Search Console read of 9 Dec) was not re-read as a fresh look; its clusters are all held by live projects: Medicare page PJ01 (parked to the 16 Dec read), the seven page-one-foot guides PJ30 (next page 14 Dec), Evanston local intent PJ06, and 'assisted living cost evanston il' (14 impressions, position 74.2) by decision B (CareScout host) in the package. So the sprint took the unbuilt half of idea bank 9 instead: the weekly look for a home near Evanston that is closin…",
+     "result": "Lens search-demand, 14 Dec 2026: left for a better idea, said plainly. Its evidence (the 9 Dec Make Search Console read) was used by the 13 Dec sprint (PR #285, PJ30); the next read is due about 16 Dec, so it was not re-read. Built instead, from this session's first sprint: PJ23's and the scoreboard's read of the 2-1-1 Metro Chicago record no longer needs a browser. The record page is script-drawn and did not render in headless Chromium; 2-1-1's own public API (found in the page's script bundle) returns the record. ops/research/read_211.py reads it and prints only the name, whether the tagged…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -56344,6 +56341,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:35Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/read_211.py"
+     ],
+     "beyond_cadence": true,
+     "minutes": 6,
+     "result": "Lens search-demand, 14 Dec 2026: left for a better idea, said plainly. Its evidence (the 9 Dec Make Search Console read) was used by the 13 Dec sprint (PR #285, PJ30); the next read is due about 16 Dec, so it was not re-read. Built instead, from this session's first sprint: PJ23's and the scoreboard's read of the 2-1-1 Metro Chicago record no longer needs a browser. The record page is script-drawn and did not render in headless Chromium; 2-1-1's own public API (found in the page's script bundle) returns the record. ops/research/read_211.py reads it and prints only the name, whether the tagged link is present and modified_at. Read today: HTTP 200, 'Evanston Senior Care Guide', ?ref=ls-1205a present, modified 11 Dec. scoreboard outside_links now shows both placements read on 14 Dec (commit 34bce8a). Use: PJ23's 18 Dec re-read and every later outside-links check run it instead of a browser; the same API can confirm any further 2-1-1 records the directory project wins. Number: placements_live 2 (Q1-5), read at each check; tagged ls-1205a visitors in metrics.per_tag. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:29Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57123,19 +57133,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens channels, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (the channel question is worn out on directories and classes until PJ23's 18 Dec read and the stock's 27 Dec reopenings). Looked today outside this repository: geriatric and house-call practices near Evanston (results page: directories and health systems only, no printed address: drop); Evanston Public Library directory (curl: still 404, as on 1 Dec); senior resource guides (JUF watch ACQ-031, municipal printed guides drop ACQ-034, PJ23 map complete); live tour path on five landing guides (tour links switch the footer disclosure; rate-increase waits on PJ17; couple guide has its next step); NEXT.md POST planned to 29 Dec, limited by eligible groups. Then a family question no file here had: a parent who moved into assisted living and now wants to leave, go home or hates it. Evidence read today: search autocomplete ('parent wants to leave assisted living' -> mom / elderly parent / parent with dementia wants to leave assisted living, what to do when parent wants to leave assisted living, mom wants to go home from assisted living; 'mom hates assisted living' -> my mom hates assisted living) and four AgingCare forum questions (2019-2020); no h1 on main or drafts covers it. Built: the topic under drafts DEMAND.md Open (0d313ee) for the 6 AM routine, and task ACQ-928 to build it under the 30-hour exception from 14 Dec 12:15Z if the routine has not. Number it moves: genuine visitors from search who are near and already paying for assisted living, then tour-form views among them (a family whose parent is unhappy compares other places). Read date: first Search Console read after the page is live. Stop rule: no impressions for the page's queries 28 days after it is live."
-    },
-    {
-     "utc": "2026-12-13T06:06Z",
-     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-927"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens assumptions, 13 Dec 2026, beyond cadence (the assumptions list was not re-read as evidence; GROWTH-LOOP.md read for its limits and idea bank). Assumption taken: 10 'Winter is a quiet time', in a form no record had tested: that nothing changes for families on 1 January. What would show it false: Illinois laws in force from 1 January 2027 that change what a family near Evanston is told when choosing or leaving assisted living. Looked today, outside this repository: a results page for new Illinois laws of 1 January 2027 on seniors, assisted living and nursing homes; ILGA Public Act 104-0509 (read 13 Dec 2026: closure notice for assisted living also goes to the Office of the State Long Term Care Ombudsman, effective 1/1/2027); ILGA bill status of HB3392 (Public Act 104-0589: comprehensive assessment by a physician, PA or APRN; dementia assessment approval widened; director credentials). Candidates: (1) a 2027 law-changes page for families: dropped, the three acts that matter (104-0494 cameras, 104-0509, 104-0589) are already cited on live guides (PJ29 holds the camera page); (2) a guide on the new admission assessment rule: dropped, 104-0589 already cited three times; (3) the closure guide's two sentences that become a passed future on 1 January ('does not have to until 1 January 2027, so your call may be how the ombudsman learns'): passed the gate as ACQ-927 (technical, not before 2 Jan 2027). Decision: assumption 10 kept as CHANGED in part: the January law changes are already covered; the seasonal work is the holiday visit (PJ15) and rate letters (PJ17). Number it moves: tour-path steps of visitors landing on the closure guide (families with weeks to choose). Built: task:ACQ-927."
     }
    ],
    "lenses": [
@@ -57260,7 +57257,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:29Z",
+    "last_utc": "2026-12-14T01:35Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
