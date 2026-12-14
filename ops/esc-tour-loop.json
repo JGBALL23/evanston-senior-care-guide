@@ -27577,10 +27577,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T16:27Z",
-  "event": "Make controller: completion of cse_014eaiSdzmZnX9XKypJtyiGq",
-  "picked": "ACQ-1049 done; PJ02 failed",
-  "why": "Worked: PJ02 closed (kill rule met); review PR #320 links the holiday-week touring guide from the top landing, reader-verified; 3 empty lab sprints; stopped: handover; resume: next session now"
+  "utc": "2026-12-14T17:24Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
+  "picked": "ACQ-1050 added waiting_on_data (2027-01-04)",
+  "why": "Worked: freshness +1 (ACQ-1050, 2027 home equity limit), competitor-gaps 0, stock 3 classes empty (rest to 20:22Z), lab built PJ17 rate-letter reader note; stopped: context-full; resume: now, lab lens retrospective"
  },
  "last_verified_action": "ACQ-1049 done 2026-12-14T15:55Z: Independent reader (fresh-context agent in this session) checked the one sentence commit 0e8bba0 adds to noticed-changes-in-parent-holiday-visit (PR #320): quo…",
  "last_stop": {
@@ -28618,26 +28618,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSda4GLCq6tLfT8XJ58",
-   "utc": "2026-12-14T17:23Z",
-   "since_utc": "2026-12-14T17:11Z",
-   "stock_ready_start": 226,
-   "productive_min": 3,
-   "time_s": {
-    "planning": 175,
-    "projects": 590,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-14T17:23:45Z",
-   "deliverables": [
-    "project:PJ17 build",
-    "lab:open-field built step:PJ17, packet:ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
+    "start_utc": "2026-12-14T17:11Z",
+    "end_utc": "2026-12-14T17:24Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
+    "time_by_kind": {
+     "planning": 3,
+     "projects": 10,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 54,
+     "chars": 83618,
+     "status_calls": 2,
+     "status_chars": 47033,
+     "refused": 5
+    },
+    "refused_by": {
+     "help: True": 1,
+     "close: OPERATOR STOCK is short by 36 the": 1,
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 1,
+     "close: CONTEXT FULL AFTER 12 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7523
+    },
+    "outcome": "Worked: freshness +1 (ACQ-1050, 2027 home equity limit), competitor-gaps 0, stock 3 classes empty (rest to 20:22Z), lab built PJ17 rate-letter reader note; stopped: context-full; resume: now, lab lens retrospective",
+    "done": 0,
+    "changed": 6,
+    "tasks": "ACQ-1050 added waiting_on_data (2027-01-04)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T18:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 27.4,
+    "productive_min": 3,
+    "deliverables": [
+     "project:PJ17 build",
+     "lab:open-field built step:PJ17, packet:ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the Airtable procedure (about 25,000 characters), the routine payload's Search Console read (about 12,000), the first status print and its stock and lab instructions printed whole (about 15,000), two sub-agent reports (about 5,000), the refused-close messages repeating the stock instructions (about 9,000), and six web-search summaries; no meter shown. Worked: sweep freshness +1 ACQ-1050 (MSP limits already ACQ-1018, CSRA/CSMNA ACQ-201, SLP done ACQ-213); sweep competitor-gaps 0 (pay-chart gap ACQ-810, medicare guide ACQ-620, titles ACQ-492); stock: financial and tax, congregations, physician/audiology/therapy practices gave 0 -> rest until 20:22Z, 22 pool records, 5 walled sites;…",
+    "resume_when": "now: lab lens retrospective; planner cooldown ends 18:18Z; stock rest ends 20:22Z",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "retrospective"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ17",
+      "packet:ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens retrospective",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
     "start_utc": "2026-12-14T15:33Z",
@@ -36092,89 +36186,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeaLAjWYCS4ggS4eob",
-    "start_utc": "2026-12-12T14:24Z",
-    "end_utc": "2026-12-12T14:25Z",
-    "launch": "completion of cse_014eaiScLAZmbbwos9BBWaBV",
-    "outcome": "Worked: ACQ-900 left for 13 Dec (it is that day's one local-search improvement; 12 Dec's was #280). stopped: usage-reserve (15.5 of 16 h used in 24 h, too little for a lab sprint that builds); resume: reserve has room, or 13 Dec 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "ACQ-900 ready (not_before 13 Dec 06:00Z)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-12T14:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.6,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "ACQ-900: held to its date by the one-local-search-improvement-a-day rule (#280 was today's). Monitor: not due (last 11:02Z). Package: cut done today, next 13 Dec 05:00Z. Stock: resting until 14:47Z. Projects: none due (PJ23 16:00Z, PJ28 13 Dec). Lab lens retrospective due but beyond_cadence; a sprint needs about an hour and only about 30 minutes of the 16-hour daily reserve remained. Frontier not due. Fallback skipped for the same budget reason.",
-    "resume_when": "usage reserve has room again (rolling 24 h), or 13 Dec 05:00Z package cut, ACQ-900 at 13 Dec 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T16:27Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T17:24Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-14T17:32Z",
-     "what": "sweep angle freshness"
-    },
-    {
-     "utc": "2026-12-14T17:41Z",
-     "what": "sweep angle competitor-gaps"
-    },
     {
      "utc": "2026-12-14T18:18Z",
      "what": "planner cooldown ends"
@@ -36188,8 +36205,16 @@
      "what": "sweep angle operator-next"
     },
     {
+     "utc": "2026-12-14T20:22Z",
+     "what": "operator stock: its rest ends"
+    },
+    {
      "utc": "2026-12-14T21:43Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-15T00:00Z",
+     "what": "ACQ-998"
     }
    ]
   },
@@ -36266,7 +36291,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: ACQ-1042 (elder-abuse guide, PA 104-0674, before 1 Jan), ACQ-1043 (assisted living doctors guide, review PR against main), ACQ-1044 (share the six-question result) from 15 Dec 13:15Z within that day's caps; PJ29 and PJ30 pages 4-6 (page 4 overlaps open PR #319); Search Console read about 16 Dec. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "Next: lab lens retrospective and backlog discovery now; planner cooldown ends 18:18Z; stock rests until 20:22Z after three empty classes (financial and tax, congregations, practices), so the next stock batch needs a different class. Waiting on Joseph or the supervisor: ACQ-890, 914, 1009, 1013, 1019, 1047.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
