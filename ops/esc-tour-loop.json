@@ -28083,10 +28083,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T22:01Z",
-  "event": "Make controller: completion of cse_014eaiScGFgMi6z7Du7HAMVm",
-  "picked": "ACQ-1072 added (waiting, not before 16 Dec)",
-  "why": "Worked: 4 lab sprints (assets built ACQ-1072; competitors, objectives, search-demand empty); stopped: handover after three empty sprints; resume: next session, fresh eyes"
+  "utc": "2026-12-14T22:08Z",
+  "event": "Make controller: completion of cse_014eaiSdmBWKYt7NbDMfW3hp",
+  "picked": "ACQ-1072 waiting_on_data",
+  "why": "Worked: ACQ-1072 waiting_on_data; lab built banked post P-CLOSER (assumption 19); channels look found only tried or account-gated routes; stopped: context-full; resume: next session now, stock rest ends 23:36Z"
  },
  "last_verified_action": "ACQ-1071 dropped 2026-12-14T21:21Z: Dropped as a duplicate, said plainly: ACQ-943 (done) already added the Senior Exemption and Senior Freeze after-a-move section to independent-living-evanston (…",
  "last_stop": {
@@ -29124,24 +29124,115 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSarXdvt3P5ZGECuvbG",
-   "utc": "2026-12-14T22:05Z",
-   "since_utc": "2026-12-14T22:02Z",
-   "stock_ready_start": 242,
-   "time_s": {
-    "tasks": 56,
-    "lab": 157
-   },
-   "mark_utc": "2026-12-14T22:05:33Z",
-   "productive_min": 3,
-   "deliverables": [
-    "lab:assumptions built packet:ops/proposals/P-CLOSER-2026-12-14.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSarXdvt3P5ZGECuvbG",
+    "start_utc": "2026-12-14T22:02Z",
+    "end_utc": "2026-12-14T22:08Z",
+    "launch": "completion of cse_014eaiSdmBWKYt7NbDMfW3hp",
+    "time_by_kind": {
+     "tasks": 1,
+     "lab": 3,
+     "close": 3
+    },
+    "helper": {
+     "calls": 44,
+     "chars": 120010,
+     "status_calls": 2,
+     "status_chars": 40000,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 1,
+     "close: HANDOVER is the close of a session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7523
+    },
+    "outcome": "Worked: ACQ-1072 waiting_on_data; lab built banked post P-CLOSER (assumption 19); channels look found only tried or account-gated routes; stopped: context-full; resume: next session now, stock rest ends 23:36Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1072 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T23:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.0,
+    "budget_used_hours_7d": 26.8,
+    "productive_min": 3,
+    "deliverables": [
+     "lab:assumptions built packet:ops/proposals/P-CLOSER-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "no meter shown. Filled by: the procedure row (about 20,000 characters), the first status with lens texts and addenda (about 26,000), annexes keep and outreach, GROWTH-LOOP sections Assumptions and Idea bank, the project list, two sub-agent reports, live page reads. Work: ACQ-1072 deferred to 16 Dec 21:00Z (no Search Console read after 9 Dec). Event waits ACQ-890/914/1009/1013/1019 on the supervising session. Plan, sweep, scouts, map items, projects, package: none due. Lab assumptions: BUILT P-CLOSER. Lab channels: real look (sub-agent plus own curls): RoundTable news@ (PJ02 failed), Evanston Now and RoundTable calendars CitySpark login (account), Patch bizpost composer (account, F280), Nort…",
+    "resume_when": "now: a fresh session takes the channels lens or the next; 2026-12-14T23:36Z stock rest ends; 2026-12-15T00:00Z ACQ-998",
+    "sweep_due_left": [],
+    "sessions_24h": 42,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "channels"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/P-CLOSER-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens channels",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
     "start_utc": "2026-12-14T21:23Z",
@@ -36954,116 +37045,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
-    "start_utc": "2026-12-13T06:14Z",
-    "end_utc": "2026-12-13T06:56Z",
-    "launch": "completion of cse_014eaiSaxxqrgvUUisaiuoq5",
-    "time_by_kind": {
-     "tasks": 39,
-     "discovery": 3,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 53,
-     "chars": 56671,
-     "status_calls": 2,
-     "status_chars": 43393,
-     "refused": 1
-    },
-    "outcome": "Worked: two new guides built and verified by independent readers (PR #286 come-and-go, PR #287 mandatory services), both ready for the 13 Dec package; stopped: context-full; resume: next session takes lens local-seo",
-    "done": 9,
-    "changed": 12,
-    "tasks": "ACQ-929 done, ACQ-930 done, ACQ-931 done, ACQ-932 done, ACQ-933 done, ACQ-934 done, ACQ-935 done, ACQ-936 done, ACQ-937 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T07:59Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 29.0,
-    "productive_min": 42,
-    "deliverables": [
-     "guide:PR #286 (63cce82)",
-     "review_packet:ops/reviews/assisted-living-come-and-go-illinois.md",
-     "guide:PR #287 (f69e227)",
-     "correction:PR #286 d79ccd5",
-     "review_packet:ops/reviews/what-illinois-assisted-living-must-provide.md",
-     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
-     "correction:PR #287 4cb17de",
-     "verification:ops/reviews/what-illinois-assisted-living-must-provide.md",
-     "verification:ops/reviews/assisted-living-come-and-go-illinois.md",
-     "lab:conversion built pr:287, pr:286"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Ready task ACQ-929 built (PR #286). Needs avenue needs:assisted-living-what-is-included: 1 of 3 candidates passed (ACQ-931, PR #287); assessment/'do I qualify' dropped as near-duplicate of the move-in timeline guide. Lab lens conversion: beyond cadence, left for the needs gap; recorded built pr:286, pr:287. Lens local-seo now offered: not started here. Package not due until 12:00Z; monitor due 11:58Z; sweep search-console due 06:49Z, not run here. filled by: two guide builds with five independent reader cycles (agent briefs about 4 KB each, packets and suite outputs) inside about 45 minutes.",
-    "resume_when": "Next session at once: lab lens local-seo, sweep angle search-console (due 06:49Z); operator stock rest ends 07:59Z; package cut at 12:00Z takes PRs #286 and #287",
-    "sweep_due_left": [
-     "search-console"
-    ],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "needs"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 252,
-     "ready_end": 252,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:287",
-      "pr:286"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens local-seo",
-     "sweep angles: search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T22:01Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T22:08Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-14T23:36Z",
@@ -62674,5 +62660,5 @@
    ]
   }
  },
- "next_discovery": "Next due: operator stock rest ends 14 Dec 23:36Z; ACQ-998 from 15 Dec 00:00Z; sweeps asset-gaps, live-accuracy and draft-review from 01:28Z; 15 Dec 12:00Z package window with the PJ05, PJ08 and PJ30 review PRs; first Search Console read after 13 Dec (about 16 Dec) feeds PJ06, PJ30 and ACQ-1072. Waiting on the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019."
+ "next_discovery": "Next: lab lens channels (fresh session), stock rest ends 23:36Z (fill 21 Dec, short 20), ACQ-998 at 00:00Z, Search Console read about 16 Dec for ACQ-1072, PJ01, PJ06. Banked P-CLOSER from 20 Dec. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019."
 }
