@@ -26649,10 +26649,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-13T23:27Z",
-  "event": "Make controller: completion of cse_014eaiSeasutg2h5Qfsh51W1",
-  "picked": "-",
-  "why": "Worked: open-field look (5 transfer candidates, none buildable inside limits: 2 change the tour form, 3 already covered); Gmail 0 tour requests; stopped: context-full; resume: next session takes the 00:02Z monitor and the next lens"
+  "utc": "2026-12-14T00:20Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none (no ready task; ACQ-1008 and ACQ-1012 ready 14 Dec 12:00Z)",
+  "why": "Worked: monitor (1 genuine Facebook visitor, 0 tour requests, site up), sweeps operator-next and channel-yield (Facebook link-post yield down; stop rule in NEXT.md); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1010 done 2026-12-13T23:00Z: Accuracy audit of the live guide moving-parent-to-illinois-from-another-state (main). Quotation checker: 21 of 21 FOUND, 9 cited pages all readable. Scope rule…",
  "last_stop": {
@@ -27691,21 +27691,93 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbyLRym2fvkhSnEMaq",
-   "utc": "2026-12-14T00:16Z",
-   "since_utc": "2026-12-14T00:12Z",
-   "stock_ready_start": 266,
-   "time_s": {
-    "monitor": 170,
-    "planning": 89
-   },
-   "mark_utc": "2026-12-14T00:16:19Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbyLRym2fvkhSnEMaq",
+    "start_utc": "2026-12-14T00:12Z",
+    "end_utc": "2026-12-14T00:20Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 3,
+     "planning": 1,
+     "close": 4
+    },
+    "helper": {
+     "calls": 19,
+     "chars": 85263,
+     "status_calls": 4,
+     "status_chars": 82690,
+     "refused": 2
+    },
+    "outcome": "Worked: monitor (1 genuine Facebook visitor, 0 tour requests, site up), sweeps operator-next and channel-yield (Facebook link-post yield down; stop rule in NEXT.md); stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (no ready task; ACQ-1008 and ACQ-1012 ready 14 Dec 12:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.7,
+    "budget_used_hours_7d": 34.0,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "monitor: done (site 200 x4; 1 genuine Facebook visitor hol-lf-1213; harness and Anthropic-address loads excluded; 0 tour requests; 0 new org replies; open PRs 296-307 clean; #283 cleared as merged; GSC read of 9 Dec already recorded). sweeps: operator-next +0 (NEXT.md current; fb-nsh-1210 resolved, 0 visitors at +48 h; yield check and stop rule added), channel-yield +0 (recorded in channel_yield). lab open-field (beyond cadence): looked at 6 candidates (Community Resource Finder: account; caregiver events post: only one verified Jan 2027 event and host naming rule; VA pay chart: ACQ-810; PJ20 respite: no new evidence; pharmacies: stock class; guide landed beacon: by design); helper refused …",
+    "resume_when": "next session at once: lab sprint on a better open-field question (what the visitors who reached the six questions or the tour form had in common); 14 Dec 12:00Z ACQ-1008 and ACQ-1012 ready and the daily package window; 15 Dec 15:36Z hol-lf…",
+    "sweep_due_left": [],
+    "sessions_24h": 55,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project discovery: lens open-field",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeNkeZPs4txJCsVtQV",
     "start_utc": "2026-12-13T23:22Z",
@@ -34817,110 +34889,12 @@
      "project discovery: lens markets"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf38UeaiCNg2g8D8LB",
-    "start_utc": "2026-12-11T23:27Z",
-    "end_utc": "2026-12-12T00:10Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (0 tour requests, 0 genuine tour-form views); stock +14 in 5 batches for 15-17 Dec (PJ18 to 11 of 15; new PJ24 veterans; caregiver groups); stopped: context full; resume: next session at once",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none ready; stock elder-law +3, veterans +4 (PJ24 opened), caregiver groups +2, PJ18 trust/SRES +1, reopened routes +4",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T00:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.7,
-    "budget_used_hours_7d": 12.5,
-    "productive_min": 39,
-    "deliverables": [
-     "stock:elder law and estate planning +3 (ready 68 of 150)",
-     "project:PJ18 measure",
-     "project:PJ24 found (lens calendar)",
-     "project:PJ24 investigate",
-     "stock:veterans organisation +4 (ready 72 of 150)",
-     "stock:caregiver group +2 (ready 74 of 150)",
-     "project:PJ18 measure",
-     "stock:senior move / estate agent +1 (ready 75 of 150)",
-     "stock:reopened routes (named business mailbox… +4 (ready 79 of 150)",
-     "project:PJ18 measure"
-    ],
-    "stop_reason": "context-full",
-    "considered": "monitor done (site 200x4; Netlify 12:03Z-23:30Z: 1 probable genuine visitor, form-view beacons were Microsoft link scanners; Gmail: only the marked test); package not due (next window 05:00Z); no ready tasks or due project steps; stock: 5 classes read by research agents (elder law 21, veterans 18, caregiver groups 9, trust/SRES/fiduciary 14, reopened 9) -> 14 texts; lab: lens calendar left for idea 13 (PJ24); GSC read of 9 Dec already recorded; PRs #266-#268 open and clean",
-    "resume_when": "now: stock 79 of 150 and lens assets due; next: named-mailbox move managers and estate-sale firms of 11 Dec (route rule), congregation bulletins, the next sprint",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": "PJ24"
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 4,
-    "stock": {
-     "ready_start": 65,
-     "ready_end": 79,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "rest_after_empty": 8,
-     "resting_until": null,
-     "built_this_session": [
-      "project:PJ24",
-      "packet:ops/proposals/pj-veterans-questions-2026-12-11.md"
-     ]
-    },
-    "next_work": [
-     "operator stock: 79 ready of 150",
-     "project discovery: lens assets"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-13T23:27Z",
+   "written_utc": "2026-12-14T00:20Z",
    "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-14T00:02Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-14T00:07Z",
-     "what": "sweep angle operator-next"
-    },
-    {
-     "utc": "2026-12-14T00:38Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-14T03:36Z",
      "what": "sweep angle draft-review"
@@ -34930,7 +34904,19 @@
      "what": "sweep angle publish-ready"
     },
     {
-     "utc": "2026-12-14T04:00Z",
+     "utc": "2026-12-14T04:06Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-14T04:09Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-14T04:10Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-14T05:14Z",
      "what": "night watch: monitoring pass"
     }
    ]
