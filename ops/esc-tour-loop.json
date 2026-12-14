@@ -29124,18 +29124,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-   "utc": "2026-12-14T21:39Z",
+   "utc": "2026-12-14T21:50Z",
    "since_utc": "2026-12-14T21:23Z",
    "stock_ready_start": 242,
-   "productive_min": 14,
+   "productive_min": 25,
    "deliverables": [
     "lab:assets built task:ACQ-1072"
    ],
    "time_s": {
     "lab": 309,
-    "lab: nothing found": 654
+    "lab: nothing found": 1327
    },
-   "mark_utc": "2026-12-14T21:39:03Z"
+   "mark_utc": "2026-12-14T21:50:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58384,10 +58384,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-14T19:55Z",
-     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "last_utc": "2026-12-14T21:50Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
-     "result": "Empty sprint, lens objectives, 14 Dec 2026 (beyond cadence; this lens's three reads today, at 03:07Z, 15:12Z and 18:06Z, were not repeated). Outside check today with curl: staterepkevinolickal.com seniors page HTTP 200 with the guide's credit present; the home page, the Evanston respite guide and the tour checklist PDF all HTTP 200. Weighed: Q1-5 listings (the two live placements still hold, and 2-1-1 is read by PJ23 on 18 Dec); Q1-1 and Q1-7 tour path (ACQ-1045 counts PDF opens from the 15:12Z sprint; PJ05 reads its tags on 28 Dec); Q1-3 page ladder (PJ30, next pages on 15 Dec); Q1-4 reach (…",
+     "result": "Empty sprint, said plainly (lens objectives, beyond cadence; Q1-2 was taken by an earlier sprint today, ops/research/q1-2-question-gaps-2026-12-14.md). Objective taken: Q1-6 (families and search systems can see who writes and reviews the guide and how it is sourced), whose recorded status (1 Dec: 'no trust elements recorded as live') looked stale. Looked today at the live site: /sourcing/ ('How these guides are researched, written and checked') answers 200; every guide's byline and the home page link it; each guide's Article JSON-LD names the author with url /sourcing/ (read on evanston-who-t…",
      "marker": null
     },
     "intermediaries": {
@@ -58525,6 +58525,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T21:50Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, said plainly (lens objectives, beyond cadence; Q1-2 was taken by an earlier sprint today, ops/research/q1-2-question-gaps-2026-12-14.md). Objective taken: Q1-6 (families and search systems can see who writes and reviews the guide and how it is sourced), whose recorded status (1 Dec: 'no trust elements recorded as live') looked stale. Looked today at the live site: /sourcing/ ('How these guides are researched, written and checked') answers 200; every guide's byline and the home page link it; each guide's Article JSON-LD names the author with url /sourcing/ (read on evanston-who-to-call). So the parts of Q1-6 that need no decision are live; the objective's status line is for the monthly review (strategy-review:202612) to rewrite, not for a sprint. Candidates weighed: (1) add /sourcing/ to sitemap.xml (it is not listed; build-guides.py says 'the sitemap is unchanged' by design): dropped, every page links it, so crawlers already reach it, and 19 PRs were opened today; (2) an Organization or reviewedBy block in the structured data: dropped, it would describe review by a person, which the owner's rule of 9 Dec forbids implying; (3) a Q1-1 'met' record (tour-path counts in every scoreboard row, target 15 Dec): for the monthly review, not a sprint. Nothing built."
+    },
     {
      "utc": "2026-12-14T21:39Z",
      "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
@@ -59273,17 +59284,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint, lens assumptions, 14 Dec 2026. Took assumption 4 (\"People this age ask online at all\"), the one untested assumption that bears on the tour form. A sub-agent looked outside today at Aline benchmarks (search summary), Invoca, Hyperleap and USR Engage: web inquiries are material and growing (independent-living call-ins fell from 36% to 14%, Q3 2024 to Q3 2025, per a summary of Aline); adult daughters are the inquirer 71% of the time; phone is still a large route to tours (60%+ of tours from inbound calls, an old vendor figure); answer speed is the stated lever. Verdict: holds in part; recorded in ops/research/assumption-ask-online-2026-12-14.md and as a READ line under assumption 4 in GROWTH-LOOP.md. A phone number is the owner's decision, and answer speed belongs to Westminster Place: no rule challenge on vendor figures, nothing inside the limits to build."
-    },
-    {
-     "utc": "2026-12-14T03:18Z",
-     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint, lens search-demand, 14 Dec 2026 (beyond cadence: newest Search Console read is 9 Dec, so the read was used, not re-read). Weighed every page or cluster with a reachable gain that no live project covers: the Medicare-and-assisted-living cluster (1,479 impressions, position 34.9) is PJ01, parked; \"assisted living cost evanston il\" (14, 74.2) is F723, ACQ-890 and ACQ-1023; positions 8 to 15 are PJ30. Two top-10 pages with no clicks were left. A sub-agent read today's first results pages and both live pages: illinois-medicaid-pending-nursing-home (5.4, 12 impressions) and medicare-fast-appeal-hospital-rehab-discharge (5.9, 7). Results for both queries are held by official sources (HFS notices, ilga.gov, the Comptroller; Medicare.gov, a CMS QIO, Nolo), and our site is in none of the four searches' top 8 in that engine. Possible title changes: HFS's own term \"Provisional Eligibility\" and the 45-day clock for A; \"Medicare\" plus the deadline for B. At 7 to 12 impressions in four weeks, neither is worth today's single live-page slot (already used by PJ30 page 2) or a queued task. Nothing built."
     }
    ],
    "lenses": [
@@ -59406,9 +59406,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 11,
-    "last_utc": "2026-12-14T21:39Z",
+    "empty_streak": 2,
+    "empty_minutes": 22,
+    "last_utc": "2026-12-14T21:50Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
