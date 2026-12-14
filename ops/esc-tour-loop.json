@@ -29057,19 +29057,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSamfw2JTZ9JR7KKiZz",
-   "utc": "2026-12-14T20:36Z",
+   "utc": "2026-12-14T20:38Z",
    "since_utc": "2026-12-14T20:30Z",
    "stock_ready_start": 226,
    "stock_ready_last": 242,
    "productive_min": 1,
    "deliverables": [
-    "stock:holiday follow-up +16 (ready 242 of 250)"
+    "stock:holiday follow-up +16 (ready 242 of 250)",
+    "project:PJ15 measure",
+    "lab:conversion built step:PJ15, packet:ops/proposals/holiday-followups-2026-12-14.md"
    ],
    "time_s": {
     "stock": 331,
-    "stock: nothing found": 84
+    "stock: nothing found": 84,
+    "projects": 74,
+    "lab": 0
    },
-   "mark_utc": "2026-12-14T20:36:55Z"
+   "mark_utc": "2026-12-14T20:38:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57531,7 +57535,7 @@
     "metric": "Genuine visitors with a hol- ref tag (posts, reader notes, follow-ups), assessment starts and completions, tour-form views and tour requests from them, 15 Dec 2026 to 20 Jan 2027. Baseline, all sources together, 26 Nov to 10 Dec: 38 genuine visitors, 4 assessment starts, 4 tour-form views, 0 requests.",
     "why": "Supervising session, 11 Dec 2026. Scoreboard 10 Dec: about 2 genuine visitors a day, 0 tour requests. Map item D13 (ACQ-033, 22 Nov): trade sources put the year's inquiry peak just after the holiday visits and local outlets carry such pieces each year; it has waited as 'ready for operator' as a single post hook. Link posts in town groups brought 30 genuine visitors with everyday hooks (22 Nov to 10 Dec). The window opens within days and comes once a year. The evidence to read first is in the plan; if it does not hold, close this.",
     "plan": "1 EVIDENCE today: what the allowed official hosts tell families to look for when they visit an older relative; what local outlets and communities near Evanston ran in December and January of the last two years; the D13 record. 2 BUILD: (a) if the allowed sources carry it, 'The holiday visit: what to notice, and who to call near Evanston', a short page with a one-page printable, every point sourced, ending in the six questions (tag hol-); if they do not, no page: the six questions are the landing; (b) one seasonal line above the six questions on the home page for 18 Dec to 20 Jan, inside the home page's word budget, taken out on 21 Jan. 3 HAND TO THE OPERATOR through ops/operator/NEXT.md: a post for each open group between 18 Dec and 4 Jan (one per group, different first lines: before the visit what to look for, after it what you noticed and the six questions); a reader note for the newsletters project; where an organisation has answered us, its one follow-up is unused and it fits, a follow-up that gives it the printable for the families it will see in January. 4 MEASURE each post at +48 h by tag, and the whole each week. 5 JANUARY: 'how to see a community before you fly home' with the tour checklist; decide from the numbers what continues.",
-    "next_step": "hol-rp-1230, hol-lf-0103, hol-wil-0104 and hol-wnk-0106 read at +48 h; with PJ15 on 5 Jan and the winter-peak stop rule on 15 Jan 2027",
+    "next_step": "hol-rp-1230, hol-lf-0103, hol-wil-0104 and hol-wnk-0106 read at +48 h; the 21 Dec set of 16 hol-fu- follow-ups (ops/proposals/holiday-followups-2026-12-14.md) read for replies and tagged visitors; all with PJ15 on 5 Jan and the winter-peak stop rule on 15 Jan 2027",
     "kill_when": "By 5 Jan 2027 fewer than 20 genuine hol- visitors in all and no assessment start among them.",
     "id": "PJ15",
     "status": "waiting",
@@ -57592,10 +57596,16 @@
       "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
       "result": "13 Dec 2026: four post texts for the winter peak, filling the open group days 30 Dec to 6 Jan, as the winter-peak decision of the same day asks (texts dated 28 Dec to 8 Jan lead with what the family just saw on the visit): hol-rp-1230 Rogers Park (numbered with sources), hol-lf-0103 Lake Forest (write it down, book the doctor), hol-wil-0104 Wilmette (Senior HelpLine first), hol-wnk-0106 Winnetka (the six questions). Claims read today on the live holiday-visit guide, Medicare.gov and the IDoA HelpLine page; checked by an independent automated reader (4 defects corrected together, then 0 on re-check); disclosure check run on each. In growth.json and NEXT.md section 1.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-14T20:38Z",
+      "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+      "result": "14 Dec 2026: the one holiday follow-up widened to the first emails of 11 to 14 Dec. Script over ops/state.json actions found 48 organisations with one email, no reply, decline or bounce and no follow-up queued; 16 in idea 16's classes kept (senior centres and a senior-centre foundation, two libraries, three townships, a village's social services, caregiver and care-partner groups, a resource list, a neighbourhood association, a civic club's dementia salon), 32 left out (agencies that sell care, funeral homes, movers, elected and ward offices, closed congregation class). Gmail: no message from any of the 16 domains; own pages re-read with curl today. Texts written one by one, disclosure_check 16 PASS, similarity_guard 0 held of 1830 pairs with the 45 earlier follow-ups. Dated Mon 21 Dec 14:30Z, not after 23 Dec, in ops/growth.json and ops/operator/NEXT.md. PJ15 now carries 61 in-thread follow-ups to the holiday-visit page. Read hol-fu- tagged visitors and replies with PJ15 on 5 Jan 2027.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-17T16:00Z",
-    "updated_utc": "2026-12-13T18:21Z"
+    "updated_utc": "2026-12-14T20:38Z"
    },
    {
     "name": "Reader notes in newsletters that older North Shore households already receive",
@@ -58294,10 +58304,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-14T18:46Z",
-     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+     "last_utc": "2026-12-14T20:38Z",
+     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
      "project": null,
-     "result": "Lens conversion, 14 Dec 2026 (beyond cadence; the 13 Dec walk of the email landing is not repeated). Source taken: the unsafe-driving guide, which PR #324 (this session) makes a better landing for families whose parent has been told to stop driving. Walked it today on an iPhone 13 profile against a local build of claude/unsafe-driving-rides (no live visit, so no false visitor; beacons blocked). The named step \"Which care fits? 6 questions\" is 3.8 screens down; \"Take the free assessment\" is at 18.9; the header has \"6 questions\" and \"Tour questions\" on screen one. Suspected fault: the in-body \"…",
+     "result": "14 Dec 2026: the one holiday follow-up widened to the first emails of 11 to 14 Dec. Script over ops/state.json actions found 48 organisations with one email, no reply, decline or bounce and no follow-up queued; 16 in idea 16's classes kept (senior centres and a senior-centre foundation, two libraries, three townships, a village's social services, caregiver and care-partner groups, a resource list, a neighbourhood association, a civic club's dementia salon), 32 left out (agencies that sell care, funeral homes, movers, elected and ward offices, closed congregation class). Gmail: no message from…",
      "marker": null
     },
     "competitors": {
@@ -58365,6 +58375,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:38Z",
+     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ15",
+      "packet:ops/proposals/holiday-followups-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "14 Dec 2026: the one holiday follow-up widened to the first emails of 11 to 14 Dec. Script over ops/state.json actions found 48 organisations with one email, no reply, decline or bounce and no follow-up queued; 16 in idea 16's classes kept (senior centres and a senior-centre foundation, two libraries, three townships, a village's social services, caregiver and care-partner groups, a resource list, a neighbourhood association, a civic club's dementia salon), 32 left out (agencies that sell care, funeral homes, movers, elected and ward offices, closed congregation class). Gmail: no message from any of the 16 domains; own pages re-read with curl today. Texts written one by one, disclosure_check 16 PASS, similarity_guard 0 held of 1830 pairs with the 45 earlier follow-ups. Dated Mon 21 Dec 14:30Z, not after 23 Dec, in ops/growth.json and ops/operator/NEXT.md. PJ15 now carries 61 in-thread follow-ups to the holiday-visit page. Read hol-fu- tagged visitors and replies with PJ15 on 5 Jan 2027."
+    },
     {
      "utc": "2026-12-14T20:29Z",
      "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
@@ -59108,19 +59132,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens markets, 14 Dec 2026 (beyond cadence). Group looked for: families whose parent lives in a nursing home near Evanston that CMS has put in its Special Focus Facility programme or on the candidate list. Such homes have a record of serious quality problems, and families there are among the most motivated to move a parent. No record here had explored it ('special focus' 0 hits in the loop and growth files; no live guide mentions it). Read outside today (sub-agent): CMS nursing-homes page (cms.gov, 200), 'SFF Posting with Candidate List - November 2026' PDF (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf; Tables A current, B graduated, C left Medicare/Medicaid, D candidates; the October text is identical). Result: none of the 13 North Shore and near-west towns appears in any table. One north-side Chicago home in ZIP 60640 has been a Table D candidate for 1 month; every other Illinois entry is far from Evanston. CMS's own words to residents: 'this home is being closely monitored and will be inspected twice as often'. No IDPH or Ombudsman page explains the list to families. Verdict: too few families within reach to build for now. Naming a home would need the owner's yes, and one candidate is not a programme member. The two alternatives, a guide sentence on check-illinois-inspection-records and a new page, would serve almost nobody near here and were not built. BUILT instead, for every family comparing places near Evanston: task ACQ-1024 (lane search, not before 15 Dec 12:00Z), a sourced Special Focus paragraph naming no facility on check-illinois-inspection-records (position 9.6, 7 impressions, 9 Dec read), which explains star ratings but not the list. Number: position and clicks at Make's reads, and tour-path steps from its landings. WATCH: reopen when a home in Evanston, Skokie, Wilmette, Niles, Lincolnwood, Morton Grove, Glenview or ZIPs 60626/60645/60659/60660 enters Table A or D in CMS's monthly posting."
-    },
-    {
-     "utc": "2026-12-14T02:05Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
-     "lens": "local-seo",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1023"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; lens evidence not re-read beyond the 9 Dec Search Console rows). Looked outside today (sub-agent web search, ranked lists without snippets) at five local queries the 13 Dec sprints had not read: independent living Evanston IL; senior apartments Evanston IL; assisted living Evanston IL cost; hospice Evanston IL; Evanston senior services. All five first pages are directories, rental sites, marketplaces or official listing pages; the site appears in none; no independent sourced explainer ranks. Weighed: (1) independent living and (2) senior apartments: independent-living-evanston on main already answers both (housing, not care; the HACC income-restricted Evanston building; ILHousingSearch), so more would duplicate it. (3) cost: the only Evanston query with impressions (14, position 74.2, 9 Dec read). Directories quote $3,930 to $5,917 and Caring.com says it used Chicago data. /assisted-living-evanston/ already answers it, but its title never says cost. The title is unchanged since 21 Nov and no test pins it; the description (1 Dec) and the cost section (8 Dec) are inside the 28-day window and stay. (4) hospice: low tour value; guides exist; PJ27 parked. (5) senior services: evanston-who-to-call covers it; the city page answered 403 and the epl.org categories still 404, so there is no new listing target. BUILT: task ACQ-1023 (lane search, not before 15 Dec 12:00Z: the 13 Dec PR caps are used and ACQ-1011 is 14 Dec's one local-search improvement). It is a review PR retitling the page 'Assisted Living in Evanston, IL: Costs, Licenses and Tours', with before-numbers. Number: query position and impressions at Make's reads after it is live; tour-path steps from search landings. Stop rule: if no movement by the 4 Jan read, record it with PJ30's kill rule. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59243,9 +59254,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 31,
-    "last_utc": "2026-12-14T20:29Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-14T20:38Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
