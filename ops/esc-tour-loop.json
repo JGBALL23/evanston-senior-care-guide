@@ -27974,15 +27974,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebpUCtn34ao9cNbXx",
-   "utc": "2026-12-14T03:18Z",
+   "utc": "2026-12-14T03:29Z",
    "since_utc": "2026-12-14T02:57Z",
    "stock_ready_start": 266,
-   "productive_min": 21,
+   "productive_min": 33,
    "time_s": {
-    "lab: nothing found": 1239,
+    "lab: nothing found": 1931,
     "planning": 26
    },
-   "mark_utc": "2026-12-14T03:18:05Z"
+   "mark_utc": "2026-12-14T03:29:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56531,10 +56531,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-14T01:41Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "last_utc": "2026-12-14T03:29Z",
+     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
      "project": null,
-     "result": "Lens assumptions, 14 Dec 2026. Taken: assumption 3, \"a family asks an independent guide for a tour of one community\", the one whose failure changes the most (the whole tour path ends in that ask). False if published evidence shows families reaching a community only through its own form or phone, or through paid advisers. Read outside today: Senior Housing News 12 Feb 2024 (rechecked in the page text: 85% of one operator's inquiries web-based, 88% of move-ins from web traffic, 22% inquiry-to-tour in 2023 mystery shops), the Aline Q3 2025 benchmark through a vendor summary (web inquiries 57-64%…",
+     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Took assumption 4 (\"People this age ask online at all\"), the one untested assumption that bears on the tour form. A sub-agent looked outside today at Aline benchmarks (search summary), Invoca, Hyperleap and USR Engage: web inquiries are material and growing (independent-living call-ins fell from 36% to 14%, Q3 2024 to Q3 2025, per a summary of Aline); adult daughters are the inquirer 71% of the time; phone is still a large route to tours (60%+ of tours from inbound calls, an old vendor figure); answer speed is the stated lever. Verdict: holds in pa…",
      "marker": null
     },
     "operations": {
@@ -56546,6 +56546,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T03:29Z",
+     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Took assumption 4 (\"People this age ask online at all\"), the one untested assumption that bears on the tour form. A sub-agent looked outside today at Aline benchmarks (search summary), Invoca, Hyperleap and USR Engage: web inquiries are material and growing (independent-living call-ins fell from 36% to 14%, Q3 2024 to Q3 2025, per a summary of Aline); adult daughters are the inquirer 71% of the time; phone is still a large route to tours (60%+ of tours from inbound calls, an old vendor figure); answer speed is the stated lever. Verdict: holds in part; recorded in ops/research/assumption-ask-online-2026-12-14.md and as a READ line under assumption 4 in GROWTH-LOOP.md. A phone number is the owner's decision, and answer speed belongs to Westminster Place: no rule challenge on vendor figures, nothing inside the limits to build."
+    },
     {
      "utc": "2026-12-14T03:18Z",
      "run": "cse_014eaiSebpUCtn34ao9cNbXx",
@@ -57303,22 +57314,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens partners, 13 Dec 2026, beyond cadence (lens evidence not re-read). Looked outside today: web searches for hospital case-management resource lists and Evanston older-adult directories; the Evanston Public Library directory still 404 (dropped 3 Dec); no public Evanston Hospital list; North Shore Senior Center already contacted, its one follow-up used (em-1207vb, no reply). Candidates weighed: (1) library directory listing: dead; (2) hospital discharge staff: no general route; (3) NSSC again: closed by the one-follow-up rule; (4) Skokie sheet: waits on the supervising session's source-host decision (ACQ-914); (5) the pay plan's printable for SHIP and HelpLine counsellors: waits on #283 going live; (6) found today on the Department on Aging's Regions 7-13 page: the live caregiver-support guide named no local Caregiver Resource Center although its own answer sends families to one. Built (6): review PR #296 adds North Shore Senior Center's Niles office (Evanston and Niles Townships, 847-864-3721), its Northfield office (Maine, New Trier and Northfield Townships, 847-784-6000) and AgeOptions (all of suburban Cook, 708-383-0258), each as the State's list prints it; reader-verified (ACQ-982). It reaches caregivers in Evanston, Skokie, Wilmette, Winnetka, Glenview, Northbrook and Park Ridge once merged with tomorrow's package. Read: the guide's Search Console rows and landings after it is live (3 impressions in the 9 Dec read)."
-    },
-    {
-     "utc": "2026-12-13T12:15Z",
-     "run": "cse_014eaiSbBqV3msdWyNUyjpk4",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15",
-      "pr:295",
-      "pr:290",
-      "pr:289"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens channels, 13 Dec 2026, beyond cadence: left the worn channel question (said so at 06:12Z and again here) and built from what the lab knows. An outside look first (research agent, today: how seminars, venues, clinics and schools fill first visits; holiday inquiry patterns from operator blogs) found nothing the site lacks: take-home planning sheet, visit at a meal, post-holiday reminder all exist; a prep sheet after the tour request is a tour-path change that waits on 30 visitors. The best move in reach was getting the holiday-visit strategy's own new asset to families sooner: PR #290 (Home for a week: touring assisted living near Evanston) was OUT of today's package over one related-guides line. Built: its links moved on its own branch to two uncontested lists (35cf85f, 760353e), reader-verified, second package cut; the same fix for #289 (14ed58f, verified, third cut). Package #295 now holds every open worker PR but #283 (excluded). Four numbers: 0 tour requests; aims at holiday visitors (hol- tags) reaching tour-form views from 20 Dec."
     }
    ],
    "lenses": [
@@ -57441,9 +57436,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 56,
-    "last_utc": "2026-12-14T03:18Z",
+    "empty_streak": 6,
+    "empty_minutes": 67,
+    "last_utc": "2026-12-14T03:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
