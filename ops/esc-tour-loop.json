@@ -28599,10 +28599,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-   "utc": "2026-12-14T16:06Z",
+   "utc": "2026-12-14T16:16Z",
    "since_utc": "2026-12-14T15:33Z",
    "stock_ready_start": 267,
-   "productive_min": 22,
+   "productive_min": 33,
    "deliverables": [
     "project:PJ02 execute",
     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
@@ -28610,15 +28610,11 @@
    ],
    "time_s": {
     "projects": 75,
-    "lab: nothing found": 1358,
+    "lab: nothing found": 1983,
     "tasks": 572,
     "lab": 0
    },
-   "mark_utc": "2026-12-14T16:06:25Z",
-   "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-14T16:06Z"
-   }
+   "mark_utc": "2026-12-14T16:16:50Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57443,10 +57439,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-14T13:51Z",
-     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "last_utc": "2026-12-14T16:16Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
      "project": null,
-     "result": "Sprint, lens markets, 14 Dec 2026. Group taken: families whose parent already lives in an assisted living community near Evanston and who, on the holiday visit, find the parent unhappy or asking to go home. Need no local page or office answers (autocomplete read 13 Dec; DEMAND topic of 13 Dec); this session's guide #318 now answers it (in package #316). Smallest thing for them this week: built P-JAN-LEAVE, a banked town-group post for 4-15 January (two Department on Aging ombudsman quotations and one 77 Ill. Adm. Code 295.2030 quotation, each checked against the page read today; disclosure_ch…",
+     "result": "Sprint, lens markets, 14 Dec 2026 (the 13:51 sprint today took families with a parent already in a community). Two groups weighed against today's traffic and the records. (1) Older parents who still care for an adult child with an intellectual or developmental disability, whose own move to senior living raises what happens to the child: explored 4 Dec in F824 (Center for Independent Futures, Evanston: no aging or senior-care category on its resource list), with nothing new since. (2) Families facing Parkinson's: in Netlify's 24 h log today the Parkinson's assisted-living-or-nursing-home guide…",
      "marker": null
     },
     "experiments": {
@@ -57500,6 +57496,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T16:16Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Sprint, lens markets, 14 Dec 2026 (the 13:51 sprint today took families with a parent already in a community). Two groups weighed against today's traffic and the records. (1) Older parents who still care for an adult child with an intellectual or developmental disability, whose own move to senior living raises what happens to the child: explored 4 Dec in F824 (Center for Independent Futures, Evanston: no aging or senior-care category on its resource list), with nothing new since. (2) Families facing Parkinson's: in Netlify's 24 h log today the Parkinson's assisted-living-or-nursing-home guide drew 18 requests plus 10 referrals from inside the site, rising. But the organisations that meet these families are already worked: growth.json holds APDA Illinois (em-1214b shipped), the Northwestern movement disorders center's care-partner group (em-1216s01), Rock Steady Boxing in Evanston (em-1217p11) and two Parkinson's physical-therapy practices (em-1215p01, em-1216t02). Nothing new to put in their hands this week: empty, said plainly. Read: the em-1214b, em-1215p01, em-1216s01, em-1216t02 and em-1217p11 tags with Parkinson's-guide visits at their +7-day reads."
+    },
     {
      "utc": "2026-12-14T16:06Z",
      "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
@@ -58252,19 +58259,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens open-field, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I took a transfer that is in no file here: the college Common App, which collects the same information once instead of every school asking again. Its honest equivalent is a fill-in sheet a family writes once and takes to every assisted living tour. A keyword check of the loop file found no \"parent profile\", \"common app\", \"about my parent\" or \"care profile\". Outside look today (a research sub-agent, 13 Dec 2026, through search results, because ilga.gov and caring.com refused its fetch): the only \"about me\" sheets found are the Alzheimer's Society UK \"This is me\", the Alzheimer Society of Canada \"All About Me\" and a UW Health sheet for hospital visits. None is Illinois-specific or built for tours. Caring.com's answers page \"what information is needed to move someone into assisted living\" shows that families ask about this; no forum thread was found. An Arbor Terrace Glenview inquiry form asks for the move timeframe. Candidates weighed: (1) the about-my-parent tour sheet: built; (2) a December open-house listing: rejected before (it would name and rank communities); (3) a QR code on printables: the checklist already has one, and tagging the tour line is a tracking decision (assumption 16); (4) lunch-and-tour and open-day transfers: done by the channels sprint at 12:15Z; (5) a \"trial stay\" printable: PJ20 holds it. BUILT: review PR #304 against main. It adds a one-page PDF (tools/move_in_profile_sheet.mjs, test tools/test_move_in_profile_pdf.py) offered under \"Before you tour\" on how-long-to-move-into-assisted-living-illinois. Every rule on it is a phrase the guide prints, and its sources are the guide's citations. It carries ref=sheet-prof, the untagged tour line and the full disclosure. check-guides.js sets aside its one dl-link block as it does for the holiday sheet, plus 3 new checks; all suites pass. An independent reader check was started as ACQ-1004. Number it should move: tour-form views and assessment starts from families already touring (sheet-prof visitors and PDF fetches), today 0. Read 27 Dec 2026. Stop rule: no fetch by 27 Jan 2027 → remove the link."
-    },
-    {
-     "utc": "2026-12-13T19:14Z",
-     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:303"
-     ],
-     "beyond_cadence": true,
-     "minutes": 12,
-     "result": "Lens seekers, 13 Dec 2026 (beyond cadence). Looked outside the repository today for families deciding this week or next and a place to be in front of them within seven days at no cost. Read today: web results for caregiver and senior-living events in Evanston, Skokie and Wilmette for December 2026 and January 2027 (Evanston Public Library event pages, juf.org/cje.net Care Collective listing, communityresourcefinder.org support-group listings, patch.com calendar results, evanstonmade.org Levy Longevity listing); WebFetch of the EPL event \"Building a Circle of Care\" (it took place 15 Jan 2026, past); curl of epl.org/memory-care (404 today, as on its earlier check). Candidates weighed: (1) EPL / CJE Care Collective on 26 Jan 2027: CJE already contacted (growth.json, info@cje.net); the event needs a person present, which is the owner's time: not ours. (2) Levy Longevity talks on changing care needs: already in growth.json (Levy Senior Center Foundation item). (3) EPL memory-care list: still 404; DROP stands. (4) Hospital discharge planners in winter: 30+ records already (map and growth.json); nothing new. (5) Dementia support groups at Evanston communities: run by senior living operators, not written to; one is the owner's employer (never speak for it). This week's answer to the lens question remains the holiday visit (PJ15) and its posts and follow-ups already scheduled in NEXT.md to 6 Jan; so the sprint BUILT on that strategy instead: a phone walk today (iPhone 13 profile, live site) of the six pages the scheduled holiday posts of 13 Dec to 29 Dec land on measured screens to the first '6 questions' link: touring-in-a-holiday-week 2.3, holiday-visit 2.1 (already in ANSWER_NEXT), pets 2.9, family-meeting 3.1, night staff 4.4, medications 4.6 (ANSWER_NEXT guides about 1.5). BUILT: PR #303 (branch claude/answer-next-holiday-landings from main da965db), the named next step under the short answer on the four guides at 2.9-4.6, own ref tags g-family, g-pets, g-night, g-meds; every suite passes; citations as main. Moves assessment starts from post visitors; read per_tag at +48 h after hol-fm-1226, fb-lf-1227, fb-wil-1228, fb-wnk-1229 (31 Dec); stop rule 15 Jan 2027."
     }
    ],
    "lenses": [
@@ -58387,9 +58381,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 1,
-    "empty_minutes": 10,
-    "last_utc": "2026-12-14T16:06Z",
+    "empty_streak": 2,
+    "empty_minutes": 20,
+    "last_utc": "2026-12-14T16:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
