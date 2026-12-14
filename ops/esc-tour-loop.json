@@ -342,8 +342,9 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T19:24Z",
-   "not_before_utc": "2026-12-14T07:00Z",
-   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging. Recheck 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF), postponement 1: scoreboard.daily 26 Nov-10 Dec shows 4 assessment starts (38 genuine visitors), far from 30; this is an optimisation chosen by measurement, not a fault, so the 1 Dec 'a fix is not a test' addendum does not apply. Next read after PJ05's 12 Dec measure. Recheck 12 Dec 06:50Z (cse_014eaiSaoeFCJMdE2tuhrFBc), postponement 2: scoreboard.daily last 20 rows still show 4 assessment starts in total, far from 30; held. Third postponement goes to the package as one lettered decision."
+   "not_before_utc": "2026-12-15T12:00Z",
+   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging. Recheck 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF), postponement 1: scoreboard.daily 26 Nov-10 Dec shows 4 assessment starts (38 genuine visitors), far from 30; this is an optimisation chosen by measurement, not a fault, so the 1 Dec 'a fix is not a test' addendum does not apply. Next read after PJ05's 12 Dec measure. Recheck 12 Dec 06:50Z (cse_014eaiSaoeFCJMdE2tuhrFBc), postponement 2: scoreboard.daily last 20 rows still show 4 assessment starts in total, far from 30; held. Third postponement goes to the package as one lettered decision.",
+   "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task)."
   },
   {
    "id": "ACQ-526",
@@ -649,11 +650,12 @@
    "expected_tour_acquisition_value": "A family whose parent is unhappy in a community is near and already paying for this care; when the reason cannot be fixed they compare other places and tour. Families still deciding ask the same question in advance ('what if she hates it'), so the page also answers a worry that stalls a decision.",
    "executor": "worker (research and preparation only)",
    "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
-   "not_before_utc": "2026-12-14T12:15Z",
+   "not_before_utc": "2026-12-14T13:20Z",
    "status": "waiting_on_data",
    "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
    "score": 3.0,
-   "found_utc": "2026-12-13T06:11Z"
+   "found_utc": "2026-12-13T06:11Z",
+   "note_1214": "14 Dec 12:2xZ: the 6 AM drafts routine runs 10:45-13:15 UTC (no drafts push then, and it may still write the topic); rechecked after it."
   },
   {
    "id": "ACQ-972",
@@ -663,13 +665,14 @@
    "source": "followup",
    "key": "pr:assisted-living-move-in-specials-illinois",
    "priority": 1,
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-14T12:00Z",
    "evidence": "ACQ-968 build d170674, ACQ-969 packet, ACQ-970 corrections a39cee5 verified 13 Dec 2026",
    "expected_tour_acquisition_value": "puts a decision-stage page for families comparing move-in offers in front of the package",
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
-   "found_utc": "2026-12-13T10:03Z"
+   "found_utc": "2026-12-13T10:03Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-998",
@@ -709,9 +712,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with the paragraph, all suites and the quotation checker passing, verify-live task finished with 'Corrections verified'; PR number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-13T17:52Z",
-   "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved."
+   "note": "Branch claude/private-caregiver-pa-104-0666 at 804deee is built, all suites pass, quotecheck 27/27, corrections verified by two independent automated readers (ACQ-1001, ACQ-1002) on 13 Dec. Remaining step: open the review PR against main from the 14 Dec window (13 Dec is past the three live-page improvements a day), add it to planner/lanes[id=search]/open_prs; merge origin/main first if main moved.",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-1005",
@@ -747,9 +751,10 @@
    "confidence": 4,
    "effort": 1,
    "score": 12.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-13T22:32Z",
-   "note": "Held only by the six-fix-PRs-a-day cap of 13 Dec (#300, #301, #303, #305, #306, #307); open the PR in the 14 Dec window."
+   "note": "Held only by the six-fix-PRs-a-day cap of 13 Dec (#300, #301, #303, #305, #306, #307); open the PR in the 14 Dec window.",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-1009",
@@ -788,9 +793,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main from claude/respite-short-answer: one sentence added at the end of the evanston-respite-care short answer, saying that some assisted living and memory care communities take a short (respite) stay and that Illinois requires an assessment no more than 120 days before admission (77 Ill. Adm. Code 295.4000, already in the page's SRC; re-read that day), with an in-page link to the short-stay section; listed date kept; no other change; five checks and quotecheck pass; an independent reader checks the sentence; the PR enters the next package",
    "score": 9.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-13T23:03Z",
-   "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)"
+   "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)",
+   "note_1214": "14 Dec: date has come; ready (third live-page improvement of 14 Dec)."
   },
   {
    "id": "ACQ-1012",
@@ -805,12 +811,13 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
    "not_before_utc": "2026-12-14T12:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "score": 8.0,
-   "found_utc": "2026-12-13T23:14Z"
+   "found_utc": "2026-12-13T23:14Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-1013",
@@ -849,8 +856,9 @@
    "confidence": 4,
    "effort": 1,
    "score": 8.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-14T00:42Z"
+   "status": "ready",
+   "found_utc": "2026-12-14T00:42Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-1016",
@@ -869,8 +877,9 @@
    "confidence": 3,
    "effort": 1,
    "score": 6.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-14T00:53Z"
+   "status": "ready",
+   "found_utc": "2026-12-14T00:53Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
   },
   {
    "id": "ACQ-1018",
@@ -930,8 +939,9 @@
    "score": 4.5,
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T01:12Z",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "note": "14 Dec 2026 01:20Z: section built and verified; PR waits for 12:00Z allowance like ACQ-1014."
+   "not_before_utc": "2026-12-15T12:00Z",
+   "note": "14 Dec 2026 01:20Z: section built and verified; PR waits for 12:00Z allowance like ACQ-1014.",
+   "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date."
   },
   {
    "id": "ACQ-1022",
@@ -949,10 +959,11 @@
    "done_when": "review PR open against main with the one added line, suites passing, before/after screenshot of the confirmation in the PR body; its number appended to planner/lanes[id=conversion]/open_prs",
    "not_before_utc": "2026-12-14T12:00Z",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-14T01:56Z",
-   "note": "held by the six-fix-PRs-a-day cap of the 13 Dec Chicago date, like ACQ-1012/1014"
+   "note": "held by the six-fix-PRs-a-day cap of the 13 Dec Chicago date, like ACQ-1012/1014",
+   "note_1214": "14 Dec: date has come; ready (fix PR 4 of 6 for 14 Dec)."
   },
   {
    "id": "ACQ-1023",
@@ -27973,9 +27984,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:11Z",
+   "utc": "2026-12-14T12:13Z",
    "since_utc": "2026-12-14T12:11Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "time_s": {
+    "tasks": 126
+   },
+   "mark_utc": "2026-12-14T12:13:06Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
