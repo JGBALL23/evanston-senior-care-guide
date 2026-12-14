@@ -29104,20 +29104,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGFgMi6z7Du7HAMVm",
-   "utc": "2026-12-14T21:21Z",
+   "utc": "2026-12-14T21:22Z",
    "since_utc": "2026-12-14T21:16Z",
    "stock_ready_start": 242,
-   "current": {
-    "what": "discover:calendar",
-    "since_utc": "2026-12-14T21:17Z"
-   },
    "deliverables": [
-    "none:ACQ-943"
+    "none:ACQ-943",
+    "lab:calendar built packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
    ],
    "time_s": {
-    "tasks": 309
+    "tasks": 309,
+    "lab": 92
    },
-   "mark_utc": "2026-12-14T21:21:09Z"
+   "mark_utc": "2026-12-14T21:22:41Z",
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58387,10 +58386,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-14T19:15Z",
-     "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
+     "last_utc": "2026-12-14T21:22Z",
+     "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
      "project": null,
-     "result": "Lens calendar, 14 Dec 2026 (beyond cadence). Moment taken: winter-weather (December to March, on the event), whose only asset was P-JAN-S09-L1, a fall-and-Medicare text fired on an NWS advisory or snow emergency. Outside look today: api.weather.gov active alerts for Cook zone ILZ014: none, so the event text is not due. Found: this session's P-WINTER and P-WINTER-SKO land on the same falls guide as S09, so posts in one group could collide. Built: (1) spacing in growth.json and the proposal file: never the same group or week as S09; P-WINTER goes first, before the weather, and S09 waits for the…",
+     "result": "Lens calendar (beyond cadence), built one banked post. Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026): (1) dated moments 15 Dec 2026 to 28 Feb 2027 near Evanston beyond the 19 tracked: none confirmed on an opened page (EPL dementia workshop and Evanston Memory Cafe only as recurring patterns in snippets, epl.org/memory-care 404; EPL caregiver group page dated 2025; hfs.illinois.gov SLP resident fact sheet: no 2027 change, already handled by ACQ-213). (2) The county-senior-exemptions moment (no plan on the calendar): Cook County Senior Exemption and Sen…",
      "marker": null
     },
     "assets": {
@@ -58493,6 +58492,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T21:22Z",
+     "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/P-TAX-EXEMPT-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 5,
+     "result": "Lens calendar (beyond cadence), built one banked post. Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026): (1) dated moments 15 Dec 2026 to 28 Feb 2027 near Evanston beyond the 19 tracked: none confirmed on an opened page (EPL dementia workshop and Evanston Memory Cafe only as recurring patterns in snippets, epl.org/memory-care 404; EPL caregiver group page dated 2025; hfs.illinois.gov SLP resident fact sheet: no 2027 change, already handled by ACQ-213). (2) The county-senior-exemptions moment (no plan on the calendar): Cook County Senior Exemption and Senior Freeze after a move to assisted living; ilga.gov and the Assessor pages refused the sub-agent (403), snippets only. Queued as ACQ-1071, then found it duplicates ACQ-943 (PR #291 merged 13 Dec; the section is live on /guides/independent-living-evanston/, read by curl today) and dropped it. Candidates also weighed in the repo: winter respiratory peak -> discharge (duplicate of banked P-JAN-S12-DISCH), memory cafe organisers (City Senior Services emailed 3 Dec), Lunar New Year (waits on PJ25 read 22 Dec), tax deferral (reminder line only). BUILT: banked post P-TAX-EXEMPT (ops/proposals/P-TAX-EXEMPT-2026-12-14.md, growth.json, NEXT.md): Cook County families keeping a parent's house during an assisted-living move, landing the live exemption section of /guides/independent-living-evanston/, tag fb-<group>-<MMDD>-tax, held until the Assessor posts its 2027 filing period; claims from the live page read today, disclosure_check fb PASS. Better question for this lens: which tracked moment has a live asset but no operator slot or post in its window (the exemption section of #291 for the Assessor's spring filing season is one; dates not yet posted)."
+    },
     {
      "utc": "2026-12-14T21:15Z",
      "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
@@ -59237,17 +59249,6 @@
      "beyond_cadence": true,
      "minutes": 12,
      "result": "Empty sprint, lens competitors, 14 Dec 2026 (beyond cadence). New angle, not read before: independent single-region senior care guides in other US regions and how they turn readers into contact with providers. A sub-agent read the sites' own pages today: Lane Senior Guide (laneseniorguide.org; free online guide plus a print directory of about 23,000 copies, supporter businesses, 'Advertise' and 'Manage Listing'); Sacramento Senior Guide (sacramento-senior-guide.pages.dev; 'Get free local help' form, with a disclosed share of placement fees, which is lead selling); The Beacon's Montgomery County Seniors' Resource Guide (40,000 print copies, ads, a 50+ Expo); Elderwerks (elderwerks.org; free advisory phone line, newsletter, symposium). Candidates: (1) a print edition with pickup points: dropped, because printing costs money and is the owner's decision; our free printables already go out through PJ08 and the who-to-call sheets with partners handing them out; (2) a newsletter sign-up: dropped, because it changes what the site collects (ROLE AND LIMITS); (3) free listings with providers' own contact lines: dropped, because ranking or listing communities is forbidden, and the who-to-call sheets already list public services; (4) a local event: dropped, because it needs the owner's time and fairs are a dropped class (exhibitor fees); (5) Elderwerks as a partner: already on record (the Kildeer expo was dropped as out of area and commercial; it is named on a city list). Nothing built."
-    },
-    {
-     "utc": "2026-12-14T02:44Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 12,
-     "result": "Empty sprint, lens assets, 14 Dec 2026 (beyond cadence; three assets sprints since 13 Dec 17:36Z). I took the better question the 13 Dec 21:41Z sprint proposed: does a page that a partner already links send its visitors on with no clear next step? Partner links on record: the 2-1-1 Metro Chicago record links the home page with ?ref=ls-1205a; the State representative's seniors page links /guides/. I read both live pages today (curl, 14 Dec). Home page: the first screen is 'How this works', then the six-question assessment ('Which kind of care fits?'), then cost and paying. The next step is clear, so there is no fault. /guides/ (101 guides, about 4,000 words): the six-question step and the tour link are in its first 330 characters (anchors /#assessment and /#tour in the page nav), and 'Who to call' appears four times. There is no fault there either. The lens's second question, top-10 pages without clicks, waits for the Search Console read of about 16 Dec, the same as at 13 Dec 17:36Z. Candidates: (1) a next-step line on /guides/ for partner visitors: dropped, already present; (2) a partner-specific landing: dropped, since PJ23 reads ls-1205a visitors on 18 Dec and a landing built before that read would have nothing to measure against; (3) snippet fixes: dropped until the read. Nothing built."
     }
    ],
    "lenses": [
@@ -59372,7 +59373,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T21:15Z",
+    "last_utc": "2026-12-14T21:22Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
