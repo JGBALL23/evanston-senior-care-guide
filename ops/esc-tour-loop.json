@@ -27428,6 +27428,15 @@
     "inquiries": 0,
     "as_of_utc": "2026-11-22T17:49Z",
     "decision": "dropped: government/VSO-only lists, no executable referral route"
+   },
+   {
+    "class": "D1 town-group link posts, 6-13 Dec",
+    "shipped": 5,
+    "responses": null,
+    "genuine_visitors": 2,
+    "inquiries": 0,
+    "as_of_utc": "2026-12-14T00:40Z",
+    "decision": "yield down from about 4 a post (22 Nov-3 Dec) to about 0.4 (fb-nsh-1210 0 at +48 h; hol-lf-1213 1 at +9 h); keep this week's ready posts as tests; stop rule in ops/operator/NEXT.md (fewer than 3 genuine visitors from hol-lf-1213, fb-wil-1208 and fb-wnk-1213 by 17 Dec 15:30Z)"
    }
   ],
   "discovery": {
@@ -27683,13 +27692,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbyLRym2fvkhSnEMaq",
-   "utc": "2026-12-14T00:14Z",
+   "utc": "2026-12-14T00:16Z",
    "since_utc": "2026-12-14T00:12Z",
    "stock_ready_start": 266,
    "time_s": {
-    "monitor": 170
+    "monitor": 170,
+    "planning": 89
    },
-   "mark_utc": "2026-12-14T00:14:50Z"
+   "mark_utc": "2026-12-14T00:16:19Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -35755,9 +35766,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-12T00:38Z",
-    "next_check_utc": "2026-12-14T00:38Z",
-    "last_result": "Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 Dec 3, 8 Dec 6, 9 Dec 3, 10 Dec 1, 11 Dec 1; 5-6 Dec 0). By channel: partner emails 3 (em-1207vb, em-1207vn, em-1207q; the em-1207q visitor …",
+    "last_checked_utc": "2026-12-14T00:16Z",
+    "next_check_utc": "2026-12-16T00:16Z",
+    "last_result": "Read 14 Dec: scoreboard.daily 6-13 Dec and per_tag; Netlify 24 h. 7-day genuine visitors about 14 to 15 (8 Dec 6, 9 Dec 3), Facebook 2 (8 Dec 1, 13 Dec hol-lf-1213 1), referral 5 (partner emails 7-9 Dec), search 2; 0 tour-form views from people, 0 tour requests. fb-nsh-1210 0 at +48 h. Next authori…",
     "last_added": 0
    },
    {
@@ -35875,13 +35886,15 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-13T04:07Z",
-    "next_check_utc": "2026-12-14T00:07Z",
+    "last_checked_utc": "2026-12-14T00:16Z",
+    "next_check_utc": "2026-12-14T20:16Z",
     "last_added": 0,
-    "last_result": "13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per item, no bounced domain); section 2 extended with this session's 7 holiday follow-ups (17 and 22 Dec, gmail.com cap kept); section 1 posts u…"
+    "last_result": "14 Dec: NEXT.md checked against state.json posts and growth.json: fb-nsh-1210 visible since 11 Dec 22:15Z (12 Dec line resolved; 18 Dec North Shore condition met); Mon 14 Dec fb-wil-1208 and Tue 15 Dec fb-wnk-1213 texts ready, links 200; Mon email block of 50 unchanged (no sends since 11 Dec); yiel…"
    }
   ],
   "sweep_log": [
+   "2026-12-14T00:16Z channel-yield +0: Read 14 Dec: scoreboard.daily 6-13 Dec and per_tag; Netlify 24 h. 7-day genuine visitors about 14 to 15 (8 Dec 6, 9 Dec 3), Facebook 2 (8 Dec 1, 13 Dec hol-lf-…",
+   "2026-12-14T00:16Z operator-next +0: 14 Dec: NEXT.md checked against state.json posts and growth.json: fb-nsh-1210 visible since 11 Dec 22:15Z (12 Dec line resolved; 18 Dec North Shore condition m…",
    "2026-12-13T16:10Z asset-gaps +0: 13 Dec: fresh web searches (sub-agent) against the 102 slugs on main and drafts: two possible gaps (community-spouse allowances when one parent enters a nursin…",
    "2026-12-13T16:06Z live-accuracy +1: quotecheck --all on main da965db (13 Dec): every live guide's quotations FOUND except one NOT FOUND in independent-living-evanston, a false positive (the Sourc…",
    "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…",
@@ -35939,9 +35952,7 @@
    "2026-12-09T04:57Z search-console +0: Checked 9 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-08T17:43Z live-accuracy +2: 8 Dec 2026: the morning's quotecheck --all on main (80 guides) found 0 NOT FOUND, so no mandatory audits; 30 of 82 live guides have no packet in ops/reviews/li…",
    "2026-12-08T17:43Z asset-gaps +0: 8 Dec 2026 17:45Z: no newer evidence since this angle's 05:19Z run: the only Search Console read is still Make's of 2 Dec (repeated in this start's payload); i…",
-   "2026-12-08T17:43Z publish-ready +0: 8 Dec 2026: 0 pages on drafts not on main; no publish batch open (#227 merged in #231). Nothing to package.",
-   "2026-12-08T17:43Z draft-review +0: 8 Dec 2026: slugs in drafts build-guides.py vs main: 0 pages on drafts not on main, so nothing needs a review packet. DEMAND.md Open holds one worker topic (Me…",
-   "2026-12-08T09:43Z demand-questions +0: 8 Dec 2026: answered inside the demand plan pass of this session (same evidence, same date); its survivor is counted there (ACQ-758)."
+   "2026-12-08T17:43Z publish-ready +0: 8 Dec 2026: 0 pages on drafts not on main; no publish batch open (#227 merged in #231). Nothing to package."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
