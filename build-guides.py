@@ -21743,6 +21743,10 @@ ANSWER_NEXT = {
     "illinois-medicaid-estate-recovery": "g-estate",
     "medicare-home-health-care": "g-homehealth",
     "illinois-advance-directive-power-of-attorney": "g-poa",
+    # 14 Dec 2026 (ESCG worker, strategy lab, conversion lens,
+    # cse_014eaiSarrV48UZWQixsk73m): a new guide whose first in-article
+    # next step sat 387 words down on its own branch.
+    "parent-wants-to-leave-assisted-living-illinois": "g-leaveal",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
