@@ -27333,6 +27333,36 @@
    },
    "done_utc": "2026-12-14T14:02Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1041",
+   "task": "Verify the corrections to illinois-care-facility-complaint (commit 92187a2 on claude/supportive-living-aps-2027: supportive living residents and APS from 1 Jan 2027, Public Act 104-0674)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-care-facility-complaint:92187a2",
+   "priority": 1,
+   "evidence": "commit 92187a2 on branch claude/supportive-living-aps-2027; Public Act 104-0674 and HB 4700 bill status read 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T14:53Z",
+   "result": "Three independent reader passes (agents in cse_014eaiSeTPx4zBSazubGTBSJ) over the PA 104-0674 addition to illinois-care-facility-complaint: 92187a2 reopened (APS sentence too broad for facility residents per 320 ILCS 20/2(e); undated assisted-living sentence; 18-59 disability qualifier; page date; stray CA bundle in commit), all fixed in 4aecd83; 4aecd83 reopened (abandonment missing), fixed in e0b6588; e0b6588: Corrections verified. Quotecheck 8/8 found, 9 cited pages readable. Review PR #319 opened against main.",
+   "verdicts": [
+    "Corrections verified (e0b6588)"
+   ],
+   "sources": [
+    "https://ftp.ilga.gov/Public%20Acts/104/104-0674.htm",
+    "https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html"
+   ],
+   "lesson": "quotecheck.py can leave .ilga-bundle.pem in the site clone; check git status --porcelain before committing a main-branch PR.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md"
+   },
+   "done_utc": "2026-12-14T15:01Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -27343,7 +27373,7 @@
   "picked": "ACQ-882 done; ACQ-076 waiting_on_data; ACQ-1039 queued; ACQ-1040 queued",
   "why": "Worked: ACQ-882 audit holds; found stale 3-month Medicaid rule on prepaid-funeral guide (ACQ-1040); 4 lane plans +0; 3 empty lab sprints; stopped: handover; resume: PJ08 step 15:00Z"
  },
- "last_verified_action": "ACQ-882 done 2026-12-14T14:02Z: ABE help page up on 14 Dec 2026 (it showed the offline page on 12 Dec); both quotations that were NOT FOUND are present. quotecheck at main d6aa5a0: 18/18 FOUN…",
+ "last_verified_action": "ACQ-1041 done 2026-12-14T15:01Z: Three independent reader passes (agents in cse_014eaiSeTPx4zBSazubGTBSJ) over the PA 104-0674 addition to illinois-care-facility-complaint: 92187a2 reopened (A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28381,17 +28411,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeTPx4zBSazubGTBSJ",
-   "utc": "2026-12-14T14:43Z",
+   "utc": "2026-12-14T15:01Z",
    "since_utc": "2026-12-14T14:40Z",
    "stock_ready_start": 266,
-   "productive_min": 4,
+   "productive_min": 12,
    "time_s": {
     "planning": 42,
-    "projects": 156
+    "projects": 156,
+    "tasks": 1091,
+    "lab": 9
    },
-   "mark_utc": "2026-12-14T14:43:18Z",
+   "mark_utc": "2026-12-14T15:01:38Z",
    "deliverables": [
-    "project:PJ08 measure"
+    "project:PJ08 measure",
+    "verification:PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md",
+    "lab:calendar built pr:319, task:ACQ-1041"
    ]
   },
   "monitor": {
@@ -36107,9 +36141,10 @@
     "open_prs": [
      299,
      304,
-     307
+     307,
+     319
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
@@ -57050,10 +57085,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-14T02:32Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "last_utc": "2026-12-14T15:01Z",
+     "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
      "project": null,
-     "result": "Empty sprint, lens calendar, 14 Dec 2026 (beyond cadence; three calendar sprints since 13 Dec 17:26Z already). Looked outside today: NWS active alerts for Cook (ILZ014, ILZ103) and Lake (ILZ006): none, so the banked winter post stays banked; irs.gov Publication 502 still 'For use in preparing 2025 Returns'; Medicare.gov Medicare Savings Programs still 'Monthly income and resource limits for 2026'. Two sub-agent web passes: (1) Illinois and federal changes effective 15 Dec 2026 to 28 Feb 2027: HFS page on HR1 Medicaid work requirements from 1 Jan 2027 (adults 19-64; Medicare and AABD enrollees…",
+     "result": "Sprint, lens calendar, 14 Dec 2026. BUILT review PR #319. Outside look today: ftp.ilga.gov (Public Act 104-0674, HB 4700 bill status, 320 ILCS 20/2, 210 ILCS 30/4), house.gov and senate.gov casework pages, NWS alerts, va.gov and irs.gov editions, local caregiver-event calendars (sub-agents). Candidates: (1) Illinois laws effective 1 Jan 2027 not yet on our pages: PA 104-0674 changes whom a family calls about abuse of a parent in supportive living (APS from 1 Jan) and brings assisted living under the facility-abuse reporting law; our complaint guide (position about 11) said APS does not cover …",
      "marker": null
     },
     "assets": {
@@ -57156,6 +57191,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:01Z",
+     "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:319",
+      "task:ACQ-1041"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens calendar, 14 Dec 2026. BUILT review PR #319. Outside look today: ftp.ilga.gov (Public Act 104-0674, HB 4700 bill status, 320 ILCS 20/2, 210 ILCS 30/4), house.gov and senate.gov casework pages, NWS alerts, va.gov and irs.gov editions, local caregiver-event calendars (sub-agents). Candidates: (1) Illinois laws effective 1 Jan 2027 not yet on our pages: PA 104-0674 changes whom a family calls about abuse of a parent in supportive living (APS from 1 Jan) and brings assisted living under the facility-abuse reporting law; our complaint guide (position about 11) said APS does not cover facility residents. BUILT: addition and correction on illinois-care-facility-complaint, three independent reader passes, Corrections verified on e0b6588, PR #319 for the next package. (2) federal casework offices change hands 2-3 Jan: calendar moment federal-office-turnover-2027, watch from 12 Jan (PJ08). (3) VA pension and IRS editions not yet republished (ACQ-076, ACQ-887 wait). (4) winter-weather post: no NWS alert. (5) Jan-Feb caregiver events: only CJE 26 Jan, already on the calendar. Next for this find: the elder-abuse guide (illinois-elder-abuse-reporting) carries the same \"facility residents go elsewhere\" answer and should get the same dated supportive-living line in a later live-page improvement; the reader's open recommended addition (APS line beside \"use the two channels above\"). Read: package merge, then genuine visitors to the complaint guide."
+    },
     {
      "utc": "2026-12-14T14:39Z",
      "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
@@ -57912,17 +57961,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint (lens competitors, beyond cadence; nothing built). The lens's evidence was read at 10:03Z today by cse_014eaiSarXdSyiqArPLpNddC (Three Crowns Park and Trulee Evanston home pages, move-in specials autocomplete) and is not re-read, per the beyond-cadence rule; what it named was built (move-in specials guide, ACQ-968/970, PR waiting for 14 Dec under the three-a-day rule, ACQ-972). Today's outside look in this session (sub-agent web search, 13 Dec) adds: the results for respite, memory care and holiday assisted living in Evanston are held by directories and home-care franchises whose path to a first visit is a phone advisor or a provider account; the only public resource page among them (City of Evanston's Dementia Friendly Evanston resources) belongs to an office already contacted. Candidates weighed: (1) an advisor callback: needs the owner's phone and time, closed; (2) a personalised video tour: F260 watch, no allowed host; (3) per-community price or ranking pages: forbidden (no ranking, no Westminster Place prices); (4) a side-by-side comparison printable: the tour checklist and planner PDFs exist; (5) holiday-week first-visit content: live since #295. Verdict: no practice that wins first visits for others is both missing here and doable inside the limits; nothing to build."
-    },
-    {
-     "utc": "2026-12-13T17:36Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint (lens assets, beyond cadence; nothing built). Read today, 13 Dec 2026: the Search Console page rows of Make's 9 Dec read (cloud.json) against PJ30's seven pages; the live pages of package #295 (37, all 200, links clean); the holiday printable, the who-to-call sheets and the stock (265 texts ready). Candidates weighed: (a) pages inside the top 10 without clicks outside PJ30: medicaid-pending-nursing-home (12 impressions, 5.4), fast-appeal (7, 5.9), inspection records (7, 9.6), community care program (5, 8.0), wandering (5, 4.4), selling the house (5, 3.8) and others with 1-5 impressions: too few impressions for a title or description to be judged at 0 clicks; dropped until a read shows 30 or more. (b) illinois-fide-snp-explained, 200 impressions at 19.5 without a click: a statewide plan-type query with no tie to a tour near Evanston; below PJ30's local-first order, dropped. (c) a new route for an existing printable: the holiday-visit printable rides the 44 holiday follow-ups (idea 16) and PJ08 holds the who-to-call sheets; nothing unrouted. (d) a bundle for one decision: the holiday-week touring guide and the holiday-visit guide already link each other and the six questions. Verdict: no existing asset lacks a route, and no top-10 page has enough impressions to judge its snippet; nothing to build."
     }
    ],
    "lenses": [
@@ -58045,9 +58083,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 34,
-    "last_utc": "2026-12-14T14:39Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-14T15:01Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
