@@ -27889,22 +27889,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:36Z",
+   "utc": "2026-12-14T01:41Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "productive_min": 17,
+   "productive_min": 24,
    "deliverables": [
     "lab:objectives built packet:ops/cloud.json",
-    "lab:search-demand built packet:ops/research/read_211.py"
+    "lab:search-demand built packet:ops/research/read_211.py",
+    "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md"
    ],
    "time_s": {
-    "lab": 1024
+    "lab": 1416
    },
-   "mark_utc": "2026-12-14T01:35:04Z",
-   "current": {
-    "what": "discover:assumptions",
-    "since_utc": "2026-12-14T01:35Z"
-   }
+   "mark_utc": "2026-12-14T01:41:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -54980,7 +54977,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "Read g-slp, g-complaint, g-fidesnp, g-lookback starts in metrics.per_tag about 28 Dec, after #301 is live",
+    "next_step": "Read g-slp, g-complaint, g-fidesnp, g-lookback starts in metrics.per_tag about 28 Dec, after #301 is live Also on that read (lab, 14 Dec, ops/research/assumption-tour-ask-2026-12-14.md): what does a family get here at the moment of the ask that the community's own contact page does not give? At 10 genuine form views with no request, the ask becomes a lettered question for the owner.",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -56330,10 +56327,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-13T22:32Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "last_utc": "2026-12-14T01:41Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence: built from what the lab knows). Took assumption 6, \"the home page is the right first page for every source\": if false, every email and post's landing changes. What shows it false: where the outgoing stock actually lands, and whether those landings carry a next step. Looked: ops/growth.json ready stock (301 ready; ~260 emails in ~80 proposal files): about 200 links go to guides, 3 to the home page; most linked are the holiday guide 59, home-care-or-assisted-living 26, who-to-call 21 (+ PDF 18), hospital discharge 13, living alone 11. Then the live…",
+     "result": "Lens assumptions, 14 Dec 2026. Taken: assumption 3, \"a family asks an independent guide for a tour of one community\", the one whose failure changes the most (the whole tour path ends in that ask). False if published evidence shows families reaching a community only through its own form or phone, or through paid advisers. Read outside today: Senior Housing News 12 Feb 2024 (rechecked in the page text: 85% of one operator's inquiries web-based, 88% of move-ins from web traffic, 22% inquiry-to-tour in 2023 mystery shops), the Aline Q3 2025 benchmark through a vendor summary (web inquiries 57-64%…",
      "marker": null
     },
     "operations": {
@@ -56345,6 +56342,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:41Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/assumption-tour-ask-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 6,
+     "result": "Lens assumptions, 14 Dec 2026. Taken: assumption 3, \"a family asks an independent guide for a tour of one community\", the one whose failure changes the most (the whole tour path ends in that ask). False if published evidence shows families reaching a community only through its own form or phone, or through paid advisers. Read outside today: Senior Housing News 12 Feb 2024 (rechecked in the page text: 85% of one operator's inquiries web-based, 88% of move-ins from web traffic, 22% inquiry-to-tour in 2023 mystery shops), the Aline Q3 2025 benchmark through a vendor summary (web inquiries 57-64% to tour against 26-37% for paid aggregators), and press on paid referral sites (search summaries only). No source shows families asking a non-commercial third party for a tour. Decision: CHANGED in part. BUILT: ops/research/assumption-tour-ask-2026-12-14.md, and the note under assumption 3 in ops/GROWTH-LOOP.md. From tomorrow: no change to the owner's form is proposed. PJ05's 28 Dec read adds the question \"what does a family get here at the moment of the ask that the community's own page does not give\". Measure: tour-form views to requests. At 10 genuine views with no request, the ask itself becomes a lettered question for the owner. Today: 3 views, 0 requests. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:35Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57124,19 +57134,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Lens partners, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (partner classes are in the stock pool, full at 252 of 250, and PJ08/PJ14/PJ18/PJ23 wait for reads between 14 and 28 Dec). Looked today outside this repository: search autocomplete (suggestqueries, en-US) for twenty decision-stage seeds about choosing assisted living (touring, deposits and fees, move-in, couples, levels, contracts, when it is time, independence). Most are answered by live guides (quote checklist and cost guide carry community fees and refunds; couples, levels, involuntary move-out, when to move). One worry that stalls decisions has no page here: whether a parent can still come and go, drive and keep a car, and have visitors and overnight guests (autocomplete: 'can you come and go as you please in assisted living', 'can assisted living residents leave on their own', 'can you have a car in assisted living', 'can you have overnight guests in assisted living facilities'; 0 matches for come and go, sign out or curfew on main or drafts). DEMAND.md Open is full (3), so it is the worker's to build. Built: task ACQ-929 (ready, lane build), queued for the next session's fresh context: a full build with its independent reader does not fit well in this session's remaining context. Number it moves: search visitors near Evanston at the start of a decision and their tour-questions views, then tour-form views; read at the first Search Console read after it is live; stop rule: no impressions for its queries 28 days after it is live."
-    },
-    {
-     "utc": "2026-12-13T06:12Z",
-     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-928"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens channels, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (the channel question is worn out on directories and classes until PJ23's 18 Dec read and the stock's 27 Dec reopenings). Looked today outside this repository: geriatric and house-call practices near Evanston (results page: directories and health systems only, no printed address: drop); Evanston Public Library directory (curl: still 404, as on 1 Dec); senior resource guides (JUF watch ACQ-031, municipal printed guides drop ACQ-034, PJ23 map complete); live tour path on five landing guides (tour links switch the footer disclosure; rate-increase waits on PJ17; couple guide has its next step); NEXT.md POST planned to 29 Dec, limited by eligible groups. Then a family question no file here had: a parent who moved into assisted living and now wants to leave, go home or hates it. Evidence read today: search autocomplete ('parent wants to leave assisted living' -> mom / elderly parent / parent with dementia wants to leave assisted living, what to do when parent wants to leave assisted living, mom wants to go home from assisted living; 'mom hates assisted living' -> my mom hates assisted living) and four AgingCare forum questions (2019-2020); no h1 on main or drafts covers it. Built: the topic under drafts DEMAND.md Open (0d313ee) for the 6 AM routine, and task ACQ-928 to build it under the 30-hour exception from 14 Dec 12:15Z if the routine has not. Number it moves: genuine visitors from search who are near and already paying for assisted living, then tour-form views among them (a family whose parent is unhappy compares other places). Read date: first Search Console read after the page is live. Stop rule: no impressions for the page's queries 28 days after it is live."
     }
    ],
    "lenses": [
@@ -57261,7 +57258,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:35Z",
+    "last_utc": "2026-12-14T01:41Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
