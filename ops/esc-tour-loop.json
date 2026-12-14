@@ -891,21 +891,6 @@
    "done_when": "packet at ops/reviews/parent-wants-to-leave-assisted-living-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-14T13:03Z"
-  },
-  {
-   "id": "ACQ-1032",
-   "task": "Verify the corrections to camera-in-assisted-living-room-illinois (commit dd56abdf)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:camera-in-assisted-living-room-illinois:dd56abdf",
-   "priority": 1,
-   "evidence": "correction commit dd56abdf",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T13:04Z"
   }
  ],
  "completed": [
@@ -27125,6 +27110,28 @@
     "ref": "ops/reviews/camera-in-assisted-living-room-illinois.md"
    },
    "done_utc": "2026-12-14T13:04Z"
+  },
+  {
+   "id": "ACQ-1032",
+   "task": "Verify the corrections to camera-in-assisted-living-room-illinois (commit dd56abdf)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:camera-in-assisted-living-room-illinois:dd56abdf",
+   "priority": 1,
+   "evidence": "correction commit dd56abdf",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T13:04Z",
+   "result": "Independent reader checked commit dd56abdf: roommate sentence (must vs may turn off, Sec. 15(c-7)/(d)) and tampering sentence (Sec. 40(a)-(c)) now same scope; 3/3 quotations FOUND. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/camera-in-assisted-living-room-illinois.md"
+   },
+   "done_utc": "2026-12-14T13:05Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -27135,7 +27142,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1030 done 2026-12-14T13:04Z: Independent reader checked commit d3335879: short answer, shared-housing sentence, two-week re-check and recording-sharing sentences hold; reopened two: roomma…",
+ "last_verified_action": "ACQ-1032 done 2026-12-14T13:05Z: Independent reader checked commit dd56abdf: roommate sentence (must vs may turn off, Sec. 15(c-7)/(d)) and tampering sentence (Sec. 40(a)-(c)) now same scope; …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28173,16 +28180,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:04Z",
+   "utc": "2026-12-14T13:09Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 2691,
-    "projects": 172,
+    "tasks": 2793,
+    "projects": 380,
     "planning": 320
    },
-   "mark_utc": "2026-12-14T13:04:03Z",
-   "productive_min": 9,
+   "mark_utc": "2026-12-14T13:09:13Z",
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28196,12 +28203,10 @@
     "project:PJ30 search",
     "publish_pr:PR #316",
     "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
-    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1032",
-    "since_utc": "2026-12-14T13:04Z"
-   }
+    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
+    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
+    "project:PJ29 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -35718,9 +35723,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     308
+     308,
+     317
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-14T04:09Z",
     "last_planned_utc": "2026-12-13T16:09Z",
     "last_plan_result": "13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md Open holds the two worker topics (cameras PJ29, parent wants to leave ACQ-928) both scheduled for the 30-hour exception on 14 Dec; no furth…",
@@ -56559,7 +56565,7 @@
     "metric": "Genuine visitors to the page (search and tagged posts), and assessment starts and tour-form views among them, from the day it is live to 28 Feb 2027; Search Console impressions for camera and electronic-monitoring queries. Today: 0 (no page; no such query in the 9 Dec read).",
     "why": "13 Dec 2026: the Illinois Department on Aging release of 7 Jul 2026 (illinois.gov) says House Bill 4517, signed 26 Jun 2026, extends the nursing-home right to an electronic monitoring device in the resident's room to more than 28,600 assisted living and shared housing residents (visible camera, sign outside the door, roommate's consent). Search autocomplete read 13 Dec: 'can you put camera in assisted living room', 'can i put a camera in my mom's assisted living room', 'are cameras allowed in assisted living facilities', 'nanny cam for assisted living'. Results page 13 Dec: statute, law-firm notes, directories; no Illinois answer for families. No guide on main or drafts mentions cameras. A new right is news a town group will read, and a question asked while choosing a community.",
     "plan": "1 TOPIC on drafts DEMAND.md Open (b8e5e03, 13 Dec) for the 6 AM routine; the effective date for assisted living stated only from an allowed host. 2 If the routine has not written it by 14 Dec 12:00Z: build it under Build (the 30-hour exception applies from 14 Dec 11:10Z). 3 Independent reader, then the next package. 4 Once live: one link post per open town group in the week the right applies (fb-<group>-<MMDD>-cam), claims re-read on the release; a reader note for the PJ16 newsletters; the page linked from the complaint and nursing-home rights guides by a review PR. 5 Read per tag at +48h of each post and Search Console monthly.",
-    "next_step": "14 Dec 2026 12:00Z: is the camera topic under DEMAND.md Done? If not, build it under Build (30-hour exception), then the review task.",
+    "next_step": "Enters the 15 Dec package (#317). Once live: link posts per open town group in the week of 1 Jan (fb-<group>-<MMDD>-cam), and the page linked from the complaint and nursing-home rights guides by a review PR; DEMAND.md line moved to Done on drafts after 13:15Z today.",
     "kill_when": "By 28 Feb 2027 fewer than 10 genuine visitors to the page from all sources and no tour-path step among them: stop posting it and leave the page as reference.",
     "id": "PJ29",
     "status": "waiting",
@@ -56572,11 +56578,17 @@
       "run": "cse_014eaiSbqLyhRzJdp1xNgPcd",
       "result": "Step 1, 13 Dec 2026: topic written to drafts DEMAND.md ## Open (commit b8e5e03) with its evidence (search autocomplete and a search-presence finding, 13 Dec) and its allowed-host sources (Department on Aging release of 7 Jul 2026 on illinois.gov; IDPH consent form on dph.illinois.gov), and the instruction to state the assisted-living effective date only from an allowed host. DEMAND Open now holds 3 topics. Today's 6 AM routine (12:00Z) can write it; from 14 Dec 11:10Z the worker may build it itself.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-14T13:09Z",
+      "run": "cse_014eaiSarrV48UZWQixsk73m",
+      "result": "14 Dec: the 6 AM routine had not written the camera topic, so it was built under Build as review PR #317 against main (Public Act 104-0494 effective 1 Jan 2027 is stated only on ilga.gov). Reviewed by an independent reader (1 scope defect: shared housing), corrections in two rounds, Corrections verified; every suite passes; quotecheck 3/3.",
+      "stage": "build"
      }
     ],
     "lens": "assets",
-    "not_before_utc": "2026-12-14T12:00Z",
-    "updated_utc": "2026-12-13T05:11Z"
+    "not_before_utc": "2026-12-15T12:00Z",
+    "updated_utc": "2026-12-14T13:09Z"
    },
    {
     "name": "Pages near page one: lift seven live guides from Google positions 8-15 into the top five",
