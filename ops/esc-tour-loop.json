@@ -956,22 +956,6 @@
    "note": "Today the six BUILD WHAT YOU FIND fix PRs are used (#309-#313, #315); build from 15 Dec from current main."
   },
   {
-   "id": "ACQ-1047",
-   "task": "PACKAGE #316, CUT AGAIN WITHOUT #307 (supervising session, 14 Dec). FIRST read ANNEX package and ANNEX build. My review of head 393a7d5e passed on everything else: 21 of 21 suites and the browser gate 381/381 on that tree, 193 of 193 quotations found by my own fetch, every figure and phone number on a cited page, no new source host, and #313 read against the tour-form rule (accepted: one paragraph under the confirmation; no field, consent or privacy text changes). #307 CANNOT BE MERGED AS IT IS: the privacy notice (privacy.html, 'How visits are counted') lists 'Starting and finishing the payment navigator' without the note of how the visitor arrived, names the steps that carry that note, and ends 'That is the whole list.' With #307 that sentence would be untrue, and a change to what the notice says is Joseph's. DO: (1) rebuild claude/package-20261214 from main d6aa5a0 with the same pull requests in the same order and the same union merges, leaving out #307 (its commits must not be in the branch, so that the merge does not close it). The new tree must equal 393a7d5e in every file except paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, which stay as on main: check it with git diff 393a7d5e HEAD --stat and write the result into the pull request. (2) Run every suite and the gate on it. (3) Update #316's text (the list it merges, OUT with this reason, Tests changed without #307, the checks of the new head) and controller/package (contains, out, head, cut_utc). (4) Replace line C of owner_review_needed by ONE lettered line: tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish; yes = the code of C and of #307 plus ONE changed sentence in the privacy notice's list, quoted in the line word for word as it would then read. (5) Leave #307 open and unmerged with one comment that says why it waits. NOT: any other change to the package, and no new pull request in it.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "recut:package-20261214-without-307",
-   "evidence": "privacy.html on main d6aa5a0, section 'How visits are counted': 'Starting and finishing the payment navigator' stands in the list with no arrival note; 'The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, submit the form, or click through to Westminster Place. That is the whole list.' paying-nav.js in #316 adds ?s=<arrival channel> to both payment-tool beacons.",
-   "expected_tour_acquisition_value": "Four new guides (two time-sensitive for 1 January), six corrections and the named next step on 25 guides reach families today instead of waiting; the site's privacy notice stays true.",
-   "executor": "worker (review pull requests only; the supervising session merges the day's package)",
-   "done_when": "#316's head is a branch without #307's commits whose tree differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js; every suite and the gate pass on it; #316's text and controller/package say so; owner_review_needed carries the one lettered line with the privacy sentence quoted; #307 is open with its comment.",
-   "status": "waiting_on_owner",
-   "found_utc": "2026-12-14T15:20Z",
-   "waiting_for": "Supervising session: the rebuilt tree is ready on branch claude/package-20261214-no307 (head 9a7168d, from main d6aa5a0, same merges in the same order, each merge's own resolved tree kept; differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, as on main; 0 of #307's commits inside; 21 of 21 suites pass, build-guides.py leaves git status clean; browser-test.mjs not run here: Edge harness, the same failure on 393a7d5e with local Chromium). Done by the worker: line C of owner_review_needed replaced by the one lettered line with the privacy sentence quoted; controller/package/no307_rebuild records the checks. NOT done, outside the worker's limits: (1) moving #316's head to 9a7168d needs a force-push of claude/package-20261214 (the worker never force-pushes); (3) #316's text and controller/package head/contains/out stay until the head moves, or they would be untrue; (5) the comment on #307 (the worker never comments). After the force-update: set controller/package head 9a7168d, contains without 307, out +307 with the privacy reason, and #316's text."
-  },
-  {
    "id": "ACQ-1050",
    "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
    "workstream": "technical",
@@ -27572,6 +27556,32 @@
    },
    "done_utc": "2026-12-14T15:55Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1047",
+   "task": "PACKAGE #316, CUT AGAIN WITHOUT #307 (supervising session, 14 Dec). FIRST read ANNEX package and ANNEX build. My review of head 393a7d5e passed on everything else: 21 of 21 suites and the browser gate 381/381 on that tree, 193 of 193 quotations found by my own fetch, every figure and phone number on a cited page, no new source host, and #313 read against the tour-form rule (accepted: one paragraph under the confirmation; no field, consent or privacy text changes). #307 CANNOT BE MERGED AS IT IS: the privacy notice (privacy.html, 'How visits are counted') lists 'Starting and finishing the payment navigator' without the note of how the visitor arrived, names the steps that carry that note, and ends 'That is the whole list.' With #307 that sentence would be untrue, and a change to what the notice says is Joseph's. DO: (1) rebuild claude/package-20261214 from main d6aa5a0 with the same pull requests in the same order and the same union merges, leaving out #307 (its commits must not be in the branch, so that the merge does not close it). The new tree must equal 393a7d5e in every file except paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, which stay as on main: check it with git diff 393a7d5e HEAD --stat and write the result into the pull request. (2) Run every suite and the gate on it. (3) Update #316's text (the list it merges, OUT with this reason, Tests changed without #307, the checks of the new head) and controller/package (contains, out, head, cut_utc). (4) Replace line C of owner_review_needed by ONE lettered line: tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish; yes = the code of C and of #307 plus ONE changed sentence in the privacy notice's list, quoted in the line word for word as it would then read. (5) Leave #307 open and unmerged with one comment that says why it waits. NOT: any other change to the package, and no new pull request in it.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "recut:package-20261214-without-307",
+   "evidence": "privacy.html on main d6aa5a0, section 'How visits are counted': 'Starting and finishing the payment navigator' stands in the list with no arrival note; 'The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, submit the form, or click through to Westminster Place. That is the whole list.' paying-nav.js in #316 adds ?s=<arrival channel> to both payment-tool beacons.",
+   "expected_tour_acquisition_value": "Four new guides (two time-sensitive for 1 January), six corrections and the named next step on 25 guides reach families today instead of waiting; the site's privacy notice stays true.",
+   "executor": "worker (review pull requests only; the supervising session merges the day's package)",
+   "done_when": "#316's head is a branch without #307's commits whose tree differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js; every suite and the gate pass on it; #316's text and controller/package say so; owner_review_needed carries the one lettered line with the privacy sentence quoted; #307 is open with its comment.",
+   "status": "done",
+   "found_utc": "2026-12-14T15:20Z",
+   "waiting_for": "Supervising session: the rebuilt tree is ready on branch claude/package-20261214-no307 (head 9a7168d, from main d6aa5a0, same merges in the same order, each merge's own resolved tree kept; differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, as on main; 0 of #307's commits inside; 21 of 21 suites pass, build-guides.py leaves git status clean; browser-test.mjs not run here: Edge harness, the same failure on 393a7d5e with local Chromium). Done by the worker: line C of owner_review_needed replaced by the one lettered line with the privacy sentence quoted; controller/package/no307_rebuild records the checks. NOT done, outside the worker's limits: (1) moving #316's head to 9a7168d needs a force-push of claude/package-20261214 (the worker never force-pushes); (3) #316's text and controller/package head/contains/out stay until the head moves, or they would be untrue; (5) the comment on #307 (the worker never comments). After the force-update: set controller/package head 9a7168d, contains without 307, out +307 with the privacy reason, and #316's text.",
+   "result": "Event checked 14 Dec 2026: the rebuilt package branch claude/package-20261214-no307 (head 9a7168d) was merged into main by pull request #321 ('Approval package 14 Dec (without #307)'); main is now c2e299d, one merge commit ahead of 9a7168d (GitHub compare). PR #316 is closed unmerged and #307 stays open and unmerged, as the task asked. The supervising session's merge completes the wait; nothing further for the worker.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #321, main c2e299d"
+   },
+   "sources": [
+    "GitHub compare 9a7168d...c2e299d",
+    "GitHub pulls list, 14 Dec 2026"
+   ],
+   "done_utc": "2026-12-14T17:25Z"
   }
  ],
  "blocked": [],
@@ -27582,7 +27592,7 @@
   "picked": "ACQ-1050 added waiting_on_data (2027-01-04)",
   "why": "Worked: freshness +1 (ACQ-1050, 2027 home equity limit), competitor-gaps 0, stock 3 classes empty (rest to 20:22Z), lab built PJ17 rate-letter reader note; stopped: context-full; resume: now, lab lens retrospective"
  },
- "last_verified_action": "ACQ-1049 done 2026-12-14T15:55Z: Independent reader (fresh-context agent in this session) checked the one sentence commit 0e8bba0 adds to noticed-changes-in-parent-holiday-visit (PR #320): quo…",
+ "last_verified_action": "ACQ-1047 done 2026-12-14T17:25Z: Event checked 14 Dec 2026: the rebuilt package branch claude/package-20261214-no307 (head 9a7168d) was merged into main by pull request #321 ('Approval package…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28619,9 +28629,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd4DAPhr1cgXkNihWE",
-   "utc": "2026-12-14T17:24Z",
+   "utc": "2026-12-14T17:25Z",
    "since_utc": "2026-12-14T17:24Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "deliverables": [
+    "verification:PR #321, main c2e299d"
+   ],
+   "time_s": {
+    "tasks": 75
+   },
+   "mark_utc": "2026-12-14T17:25:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
