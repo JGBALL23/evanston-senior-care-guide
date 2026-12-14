@@ -29057,9 +29057,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCtKnVc554pgHciQ7",
-   "utc": "2026-12-14T20:39Z",
+   "utc": "2026-12-14T20:41Z",
    "since_utc": "2026-12-14T20:39Z",
-   "stock_ready_start": 242
+   "stock_ready_start": 242,
+   "deliverables": [
+    "project:PJ30 search",
+    "lab:local-seo built step:PJ30"
+   ],
+   "time_s": {
+    "projects": 170,
+    "lab": 6
+   },
+   "mark_utc": "2026-12-14T20:41:56Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58122,7 +58132,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "15 Dec: pages 4, 5 and 6 (illinois-care-facility-complaint, illinois-nursing-home-preadmission-screening, illinois-assisted-living-involuntary-move-out), each as its own review PR within the day's live-page allowance; page 7 illinois-benefit-access-program after them; 16 Dec: first Search Console read after #297 to record per-page positions.",
+    "next_step": "15 Dec: page 6 (illinois-assisted-living-involuntary-move-out) as one review PR from the spec in ops/research/pj30-pages-4-7-readiness-2026-12-14.md, inside the day's live-page allowance; pages 4 and 7 measured from the first read after 2 Jan, page 5 after 24 Dec (28-day rule); 16 Dec: first Search Console read after #297 for per-page positions.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -58158,10 +58168,16 @@
       "run": "cse_014eaiSarrV48UZWQixsk73m",
       "result": "14 Dec: page 2 (illinois-medicaid-long-term-care) opened as review PR #315 (title, description, first sentence in the results page's words; reader-verified; all suites pass) and put into the 14 Dec package with page 1 (#297). Pages 4-6 not built today: the day's three live-page improvements went to #312 (respite), #314 (PA 104-0666, time-bound to 1 Jan) and #315.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-14T20:41Z",
+      "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+      "result": "14 Dec: readiness check for the 15 Dec PJ30 pages, ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Main's git history shows the titles and descriptions of page 4 (care-facility complaint) and page 7 (Benefit Access) changed 5 Dec (366d682, PR #198) and page 5 (preadmission screening) 26 Nov (a5f47a5): the 28-day rule forbids a second title change before 2 Jan and 24 Dec. Page 6 (assisted living move-out) is unchanged since publish and is the only page where the full recipe is allowed on 15 Dec. Results pages for three move-out queries read today: official text (IDPH termination form, 77 Ill. Adm. Code 295.2010, 210 ILCS 9/80) and legal-aid eviction pages; our site absent; titles use termination, discharge, eviction; ours has none. Proposed title, description and first-sentence change for page 6 written down, no fact changed, to be built with the reader on 15 Dec.",
+      "stage": "search"
      }
     ],
     "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T12:44Z"
+    "updated_utc": "2026-12-14T20:41Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
@@ -58323,10 +58339,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-14T18:47Z",
-     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+     "last_utc": "2026-12-14T20:41Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
      "project": null,
-     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; Search Console has no read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (one sub-agent web-search pass): 'assisted living cost Evanston IL' (8 of 8 directories: seniorliving.org, caring.com), 'adult day care Evanston IL' (caring.com, bbb.org, the library directory epl.org, provider cje.net, a low-quality directory), 'senior living Glenview IL' (8 of 8 directories) and 'nursing home or assisted living Evanston which one' (8 of 8 directories). The site appears in none of the four. Candidates: (1) Evanston cost: th…",
+     "result": "Lens local-seo, 14 Dec 2026, beyond cadence (lens evidence unchanged): built the next step of the live strategy PJ30 instead of re-reading Search Console. Found that 15 Dec's planned pages 4 and 5 (and 7) would break the 28-day rule on titles (changed 5 Dec and 26 Nov per main's git history); re-planned 15 Dec to page 6 alone with a ready spec from today's results pages for three move-out queries (official texts and legal-aid pages lead; our site absent; no title gives the answer). File: ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Today's live-page allowance was already used (#312, #…",
      "marker": null
     },
     "retrospective": {
@@ -58366,6 +58382,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:41Z",
+     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ30"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens local-seo, 14 Dec 2026, beyond cadence (lens evidence unchanged): built the next step of the live strategy PJ30 instead of re-reading Search Console. Found that 15 Dec's planned pages 4 and 5 (and 7) would break the 28-day rule on titles (changed 5 Dec and 26 Nov per main's git history); re-planned 15 Dec to page 6 alone with a ready spec from today's results pages for three move-out queries (official texts and legal-aid pages lead; our site absent; no title gives the answer). File: ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Today's live-page allowance was already used (#312, #314, #315), so no PR tonight."
+    },
     {
      "utc": "2026-12-14T20:38Z",
      "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
@@ -59110,19 +59139,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lens seekers, 14 Dec 2026 (beyond cadence). Looked outside today, two sub-agent passes with page reads, for dated triggers that would make families near Evanston decide between 15 Nov 2026 and 15 Jan 2027. Checked closures, sales, payer changes, programmes ending, Illinois rules effective 1 Jan 2027, Evanston RoundTable for Nov-Dec, the city's news page and the IDPH violator reports. No closure, sale or payer change near Evanston was found in the window. Coverage was thin: RoundTable search returned 429. The 2027 rules are covered or dropped: P.A. 104-0589 is already a source; the camera right is PJ29; P.A. 104-0778 was dropped 13 Dec as a facility duty; P.A. 104-0659 and 104-0826 are not a family decision; the HFS 2027 work rules exclude people 65 and over and AABD. RoundTable items were programming only (Levy dementia talk 10 Nov, benefit volunteers, yoga). I then read the official data behind idea 9 myself: Care Compare provider information (4pq5-n9py, 1 Nov 2026). 19 of the 72 nursing homes in the North Shore towns and north-side ZIPs near Evanston carry Medicare's abuse icon (Illinois: 185 of 663); one is an SFF candidate. No live guide explains the abuse icon. BUILT: (1) ops/research/closure_watch.py --flags, which lists near-Evanston homes with a Special Focus status or the abuse icon, with counts, so scout SC7 sees a home newly marked SFF, the trigger idea 9 waits for, in one command. Names stay in ops; naming a home on the site is the owner's yes. (2) ACQ-1024 widened: the inspection-records passage now covers the abuse icon as well as the SFF list, for about one home in four a family near here compares. Read: position and clicks of check-illinois-inspection-records at Make's reads after it is live; tour-path steps from its landings. Stop rule: PJ30's kill rule at the 4 Jan read."
-    },
-    {
-     "utc": "2026-12-14T02:08Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1024"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens markets, 14 Dec 2026 (beyond cadence). Group looked for: families whose parent lives in a nursing home near Evanston that CMS has put in its Special Focus Facility programme or on the candidate list. Such homes have a record of serious quality problems, and families there are among the most motivated to move a parent. No record here had explored it ('special focus' 0 hits in the loop and growth files; no live guide mentions it). Read outside today (sub-agent): CMS nursing-homes page (cms.gov, 200), 'SFF Posting with Candidate List - November 2026' PDF (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf; Tables A current, B graduated, C left Medicare/Medicaid, D candidates; the October text is identical). Result: none of the 13 North Shore and near-west towns appears in any table. One north-side Chicago home in ZIP 60640 has been a Table D candidate for 1 month; every other Illinois entry is far from Evanston. CMS's own words to residents: 'this home is being closely monitored and will be inspected twice as often'. No IDPH or Ombudsman page explains the list to families. Verdict: too few families within reach to build for now. Naming a home would need the owner's yes, and one candidate is not a programme member. The two alternatives, a guide sentence on check-illinois-inspection-records and a new page, would serve almost nobody near here and were not built. BUILT instead, for every family comparing places near Evanston: task ACQ-1024 (lane search, not before 15 Dec 12:00Z), a sourced Special Focus paragraph naming no facility on check-illinois-inspection-records (position 9.6, 7 impressions, 9 Dec read), which explains star ratings but not the list. Number: position and clicks at Make's reads, and tour-path steps from its landings. WATCH: reopen when a home in Evanston, Skokie, Wilmette, Niles, Lincolnwood, Morton Grove, Glenview or ZIPs 60626/60645/60659/60660 enters Table A or D in CMS's monthly posting."
     }
    ],
    "lenses": [
@@ -59247,7 +59263,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T20:38Z",
+    "last_utc": "2026-12-14T20:41Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
