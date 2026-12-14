@@ -28015,10 +28015,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T20:29Z",
-  "event": "Make controller: completion of cse_014eaiSeuYKY7okLGfg8vXRE",
-  "picked": "ACQ-1069 waiting_on_data (added, held to 15 Dec 12:00Z)",
-  "why": "Worked: built ACQ-1069, a helper proposal and Tue's 50-email block; 5 empty lab looks; stopped: handover; resume: operator stock and monitor 21:43Z"
+  "utc": "2026-12-14T20:39Z",
+  "event": "Make controller: completion of cse_014eaiSefWxuZSXTzaDCnbG5",
+  "picked": "none queued; stock batch holiday follow-up +16; PJ15 step",
+  "why": "Worked: 16 holiday follow-ups for Mon 21 Dec (PJ15 step; stock 242/250); veterans, civic, practices empty, stock rests to 23:36Z; stopped: context-full; resume: fresh session now"
  },
  "last_verified_action": "ACQ-1068 done 2026-12-14T19:24Z: A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 correctio…",
  "last_stop": {
@@ -29056,29 +29056,119 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSamfw2JTZ9JR7KKiZz",
-   "utc": "2026-12-14T20:38Z",
-   "since_utc": "2026-12-14T20:30Z",
-   "stock_ready_start": 226,
-   "stock_ready_last": 242,
-   "productive_min": 1,
-   "deliverables": [
-    "stock:holiday follow-up +16 (ready 242 of 250)",
-    "project:PJ15 measure",
-    "lab:conversion built step:PJ15, packet:ops/proposals/holiday-followups-2026-12-14.md"
-   ],
-   "time_s": {
-    "stock": 331,
-    "stock: nothing found": 84,
-    "projects": 74,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-14T20:38:09Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+    "start_utc": "2026-12-14T20:30Z",
+    "end_utc": "2026-12-14T20:39Z",
+    "launch": "completion of cse_014eaiSefWxuZSXTzaDCnbG5",
+    "time_by_kind": {
+     "stock": 6,
+     "stock: nothing found": 1,
+     "projects": 1,
+     "lab": 0,
+     "close": 1
+    },
+    "helper": {
+     "calls": 38,
+     "chars": 83175,
+     "status_calls": 4,
+     "status_chars": 64714,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "close: CONTEXT FULL AFTER 8 MINUTES Say in": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7523
+    },
+    "outcome": "Worked: 16 holiday follow-ups for Mon 21 Dec (PJ15 step; stock 242/250); veterans, civic, practices empty, stock rests to 23:36Z; stopped: context-full; resume: fresh session now",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none queued; stock batch holiday follow-up +16; PJ15 step",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T21:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.5,
+    "budget_used_hours_7d": 26.9,
+    "productive_min": 1,
+    "deliverables": [
+     "stock:holiday follow-up +16 (ready 242 of 250)",
+     "project:PJ15 measure",
+     "lab:conversion built step:PJ15, packet:ops/proposals/holiday-followups-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 37 KB first status (stock.how and lab.how printed in full), the Airtable procedure text, owner_decisions printed whole, three proposal files and NEXT.md excerpts, the 48-row candidate list, 16 organisation pages grepped, three web searches, a Gmail bounce search with full thread previews, and the 16 texts written in full. Work: ready none; event_waits ACQ-890/914/1009/1013/1019 waiting on Joseph or supervisor; verify-our-line pool: no new organisation with an address on main since 13 Dec; holiday follow-up +16 for 21 Dec; congregations closed 13 Dec; veterans, civic clubs, practices empty, stock rested to 23:36Z; lab conversion: built step PJ15, holiday page walked at phone w…",
+    "resume_when": "now, a fresh session for lab lens local-seo; stock rest ends 2026-12-14T23:36Z; monitor 21:43Z",
+    "sweep_due_left": [],
+    "sessions_24h": 43,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ15",
+      "packet:ops/proposals/holiday-followups-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens local-seo",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
     "start_utc": "2026-12-14T19:27Z",
@@ -36824,116 +36914,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-    "start_utc": "2026-12-13T04:42Z",
-    "end_utc": "2026-12-13T05:06Z",
-    "launch": "completion of cse_014eaiSezGLa5UyZXFocJKSa",
-    "time_by_kind": {
-     "stock: nothing found": 11,
-     "stock": 6,
-     "projects": 5,
-     "lab": 2,
-     "close": 0
-    },
-    "helper": {
-     "calls": 61,
-     "chars": 120586,
-     "status_calls": 5,
-     "status_chars": 96446,
-     "refused": 6
-    },
-    "outcome": "Worked: stock +1 (17 Dec), 6 classes empty, stock rested to 08:05Z; lab built 2 verify-our-line emails (18 Dec) and a January Medicare Advantage post; PJ28 go-live hand-off",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none (no ready tasks)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T06:24Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 27.3,
-    "productive_min": 6,
-    "deliverables": [
-     "stock:financial and tax +1 (ready 247 of 250)",
-     "project:PJ12 investigate",
-     "lab:experiments built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13.md",
-     "lab:calendar built packet:ops/operator/NEXT.md",
-     "project:PJ28 publish"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure read in full, nine addenda, nine research-agent reports (stock screens of 9 classes) and the lab records. Package: not due (window 12:00Z). Ready tasks: none. Stock: newsletter (PTA), funeral home, hospital social work, condo, park district, senior apartments: 0 each (pool used or no route); financial and tax: 1; rested until 08:05Z. Projects: PJ12 step (2 verify emails), PJ28 step (go-live hand-off; page already in #279); others wait on read dates (PJ08 14 Dec, PJ23 18 Dec, PJ14 24 Dec). Lab: experiments built (PJ12); calendar built P-JAN-MAOEP, registry 2027 and Alzheimer coverage need ilga.gov/ilsos.gov which refuse connections here; assets: looked …",
-    "resume_when": "now: a fresh session takes the assets lens; 06:24Z planner cooldown ends, 06:49Z search-console sweep; stock from 08:05Z; package cut from 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 246,
-     "ready_end": 249,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/operator/NEXT.md",
-      "step:PJ12",
-      "packet:ops/proposals/verify-our-line-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T20:29Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-14T20:39Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-14T21:43Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-14T23:36Z",
+     "what": "operator stock: its rest ends"
     },
     {
      "utc": "2026-12-15T00:00Z",
@@ -36950,10 +36943,6 @@
     {
      "utc": "2026-12-15T01:57Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-15T02:40Z",
-     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -37030,7 +37019,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: lens assets and lens operations (19:44Z), sweep operator-next (20:16Z), operator stock after 20:22Z. Waiting on Joseph or supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "Next: monitor 21:43Z; ACQ-998 at 00:00Z; stock rests to 23:36Z (veterans, civic clubs, practices empty near Evanston; 21 Dec short by 20); lab lens local-seo due (EPL directory 404 again 14 Dec; next Search Console read about 16 Dec for PJ06/PJ30). Waiting on Joseph or supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
