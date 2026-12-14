@@ -1080,24 +1080,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T18:47Z",
    "note": "Held by the three-new-guides-a-day cap (14 Dec's three are used, per the task's own text); ready again 15 Dec 12:00Z."
-  },
-  {
-   "id": "ACQ-1062",
-   "task": "Verify the correction to adult-day-care-medicare-illinois-va on claude/accuracy-20261214 (commit 752a722)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:adult-day-care-medicare-illinois-va:752a722",
-   "priority": 1,
-   "evidence": "commit 752a722; packet ops/reviews/live/adult-day-care-medicare-illinois-va.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T18:59Z"
   }
  ],
  "completed": [
@@ -27847,6 +27829,30 @@
    },
    "lesson": "A guide's short answer can drop an eligibility condition its body states; check the first screen against the full rule.",
    "done_utc": "2026-12-14T19:00Z"
+  },
+  {
+   "id": "ACQ-1062",
+   "task": "Verify the correction to adult-day-care-medicare-illinois-va on claude/accuracy-20261214 (commit 752a722)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:adult-day-care-medicare-illinois-va:752a722",
+   "priority": 1,
+   "evidence": "commit 752a722; packet ops/reviews/live/adult-day-care-medicare-illinois-va.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T18:59Z",
+   "result": "Independent reader agent (fresh context) checked commit 752a722 on claude/accuracy-20261214: one changed sentence (the short answer's Community Care Program rule), re-read against ilaging.illinois.gov/programs/ccp.html 'Who Is Eligible?' today: same scope, $17,500 still current; quotation checker 20/20 FOUND; links exist on main. Packet carries 'Corrections verified'. PR #325 body updated.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
+   },
+   "done_utc": "2026-12-14T19:01Z"
   }
  ],
  "blocked": [],
@@ -27857,7 +27863,7 @@
   "picked": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
   "why": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)"
  },
- "last_verified_action": "ACQ-1061 done 2026-12-14T19:00Z: Live accuracy audit of adult-day-care-medicare-illinois-va (main c2e299d) by an independent reader agent: quotation checker 20/20 FOUND, 9 cited pages all read…",
+ "last_verified_action": "ACQ-1062 done 2026-12-14T19:01Z: Independent reader agent (fresh context) checked commit 752a722 on claude/accuracy-20261214: one changed sentence (the short answer's Community Care Program ru…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28894,19 +28900,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T19:00Z",
+   "utc": "2026-12-14T19:01Z",
    "since_utc": "2026-12-14T18:48Z",
    "stock_ready_start": 226,
    "current": {
-    "what": "ACQ-1062",
-    "since_utc": "2026-12-14T18:59Z"
+    "what": "discover:markets",
+    "since_utc": "2026-12-14T19:00Z"
    },
    "time_s": {
-    "tasks": 721
+    "tasks": 782
    },
-   "mark_utc": "2026-12-14T19:00:01Z",
+   "mark_utc": "2026-12-14T19:01:02Z",
    "deliverables": [
-    "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722"
+    "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
+    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
    ]
   },
   "monitor": {
@@ -37054,9 +37061,10 @@
      304,
      307,
      319,
-     322
+     322,
+     325
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"

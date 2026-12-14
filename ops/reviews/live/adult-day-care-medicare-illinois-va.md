@@ -50,3 +50,13 @@ Verdict: corrections required
 
 Reader: agent in cse_014eaiScETXHwXFTJLfAHGLN
 Corrections applied: claude/accuracy-20261214 752a722, 14 Dec 2026, cse_014eaiScETXHwXFTJLfAHGLN
+
+## Reader check 14 Dec 2026
+
+Independent reader, read-only clone of claude/accuracy-20261214 at 752a722 in /tmp/reader-adult-day-care-medicare-illinois-va. Commit changes one sentence (Short answer; same text in build-guides.py and _dist). quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 9 cited pages, 0 unreadable. ilaging.illinois.gov/programs/ccp.html fetched by this reader today, HTTP 200. Links on the page checked against main c2e299d: all 7 internal pages and 6 home anchors present.
+
+- Changed sentence: "In Illinois, Adult Day Service is covered under the Department on Aging's Community Care Program for Illinois residents 60 or older who are U.S. citizens or eligible non-citizens, have non-exempt assets of $17,500 or less, are assessed as at risk of nursing facility placement, and apply for Medicaid (enrolling if they are eligible)." Source, IDoA CCP, "Who Is Eligible?": "60 years old or older Either U.S. citizens or eligible non-citizens within the specific categories Residents of Illinois Have non-exempt assets of $17,500 or less (Your home, car, or personal furnishings are classified as exempt assets.) Have an assessed need for long-term care (to be at risk for nursing facility placement as measured by the Determination of Need (DON) assessment) Apply for and, if eligible, enroll in Medicaid". Same scope (Illinois, CCP, the parent; all six tests now named, figure $17,500 unchanged today). Correction 1 resolved.
+
+Corrections verified
+
+Corrections verified: 14 Dec 2026, agent in cse_014eaiScETXHwXFTJLfAHGLN
