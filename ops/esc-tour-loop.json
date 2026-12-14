@@ -877,19 +877,19 @@
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used)."
   },
   {
-   "id": "ACQ-1036",
-   "task": "Verify the section commit 9ac3253d on claude/al-care-limits-section added to what-illinois-assisted-living-must-provide (ACQ-1035)",
+   "id": "ACQ-1037",
+   "task": "Verify commit d3e43364 on claude/al-care-limits-section (what-illinois-assisted-living-must-provide, ACQ-1035)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:what-illinois-assisted-living-must-provide:9ac3253d",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:d3e43364",
    "priority": 1,
-   "evidence": "commit 9ac3253d",
+   "evidence": "commit d3e43364",
    "expected_tour_acquisition_value": "quality gate before the section reaches the package",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; Reader check lines in ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+   "done_when": "Reader check lines ending Corrections verified or Reopened",
    "status": "ready",
-   "found_utc": "2026-12-14T13:43Z"
+   "found_utc": "2026-12-14T13:46Z"
   }
  ],
  "completed": [
@@ -27225,6 +27225,28 @@
    },
    "done_utc": "2026-12-14T13:18Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1036",
+   "task": "Verify the section commit 9ac3253d on claude/al-care-limits-section added to what-illinois-assisted-living-must-provide (ACQ-1035)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:9ac3253d",
+   "priority": 1,
+   "evidence": "commit 9ac3253d",
+   "expected_tour_acquisition_value": "quality gate before the section reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; Reader check lines in ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+   "status": "done",
+   "found_utc": "2026-12-14T13:43Z",
+   "result": "Independent reader checked 9ac3253d: reopened (75(g) exception for quadriplegia, paraplegia, neuromuscular and chronic conditions missing; 75(h) rule that the licensed professional may not be employed by the owner or operator missing; 3 consecutive weeks). All fixed with both recommended additions (catheter item, 75(e) notice) in one commit; one more check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-14T13:46Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -27235,7 +27257,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-928 done 2026-12-14T13:18Z: The 6 AM drafts routine had not written the topic by 14 Dec 13:15Z (drafts head c41127e of 13 Dec), so the guide was built under Build as review PR #318 agains…",
+ "last_verified_action": "ACQ-1036 done 2026-12-14T13:46Z: Independent reader checked 9ac3253d: reopened (75(g) exception for quadriplegia, paraplegia, neuromuscular and chronic conditions missing; 75(h) rule that the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28273,17 +28295,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:44Z",
+   "utc": "2026-12-14T13:46Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 3382,
+    "tasks": 3530,
     "projects": 526,
     "planning": 1524,
     "lab": 136
    },
-   "mark_utc": "2026-12-14T13:43:48Z",
-   "productive_min": 23,
+   "mark_utc": "2026-12-14T13:46:16Z",
+   "productive_min": 26,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28307,11 +28329,12 @@
     "project:PJ29 build",
     "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
     "lab:conversion built pr:317, pr:318",
-    "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md"
+    "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md",
+    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md"
    ],
    "current": {
-    "what": "ACQ-1036",
-    "since_utc": "2026-12-14T13:43Z"
+    "what": "ACQ-1037",
+    "since_utc": "2026-12-14T13:46Z"
    }
   },
   "monitor": {
