@@ -1202,9 +1202,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "items for the reopened class written and entered in ops/growth.json with tags naming these pages, each address and fact read that day, disclosure_check PASS; or a recorded verdict that the class's organisations near Evanston were already all written to",
    "score": 4.5,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-14T22:53Z"
+   "found_utc": "2026-12-14T22:53Z",
+   "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   }
  ],
  "completed": [
@@ -29145,15 +29146,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFyZ7AQLjE54hKGNe",
-   "utc": "2026-12-14T22:53Z",
+   "utc": "2026-12-14T23:06Z",
    "since_utc": "2026-12-14T22:44Z",
    "stock_ready_start": 242,
    "time_s": {
-    "tasks": 296,
-    "lab": 249
+    "tasks": 307,
+    "lab": 249,
+    "lab: nothing found": 783
    },
-   "mark_utc": "2026-12-14T22:53:05Z",
-   "productive_min": 7,
+   "mark_utc": "2026-12-14T23:06:19Z",
+   "productive_min": 18,
    "deliverables": [
     "lab:local-seo built packet:ops/research/adult-day-evanston-sources-2026-12-14.md",
     "lab:markets built task:ACQ-1073"
@@ -58569,10 +58571,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-14T20:55Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "last_utc": "2026-12-14T23:06Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
-     "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untag…",
+     "result": "Empty sprint, said plainly (lens open-field, 14 Dec evening). This record also carries the seekers look made just before it, which was not recorded on its own: the helper's 10-minute floor (proposal ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md, already filed today). SEEKERS (sub-agent, 14 Dec): the site is absent from five family-phrased queries (holiday respite, 'assisted living for my mom Evanston', after a hospital stay, memory care openings, North Shore short stays); directories and providers lead. Calendars: an Alzheimer's Association caregiver group at Evanston Public …",
      "marker": null
     },
     "assumptions": {
@@ -58591,6 +58593,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T23:06Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, said plainly (lens open-field, 14 Dec evening). This record also carries the seekers look made just before it, which was not recorded on its own: the helper's 10-minute floor (proposal ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md, already filed today). SEEKERS (sub-agent, 14 Dec): the site is absent from five family-phrased queries (holiday respite, 'assisted living for my mom Evanston', after a hospital stay, memory care openings, North Shore short stays); directories and providers lead. Calendars: an Alzheimer's Association caregiver group at Evanston Public Library on 15 Dec (a meeting for its members, so speaking there needs a person: closed); Patch's calendar needs a log-in (closed). News: first flurries, the Evanston Hospital nurses' union vote, and the planned Endeavor and Rush merger: no family decision follows this week. Every candidate maps to a live page or strategy (respite: PJ20 reopen rule not met; discharge: ACQ-1073; falls: the most sent page). OPEN FIELD (sub-agent, 14 Dec: transfers from other fields with published numbers): (1) the appointment made for the person (Rutgers 2017 flu-shot study, 16% vs 5%): we cannot book for a community or promise for one: closed; (2) prompting for a date and a time (PNAS 2011, +4.2 points): already studied as ops/strategy/L09-if-then-plans.md and held until the checklist has 30 opens (2 so far): not new; (3) a shorter lead form (one firm's 2008 test; others found the opposite): the tour form's fields are never changed: closed; (4) a simpler campus-visit sign-up with follow-up (vendor case study, bundled changes): no clean number, and there is no follow-up channel without the operator: left. One more lead: an epl.org link ranked for 'senior living after hospital stay Evanston'. Every Evanston Public Library community-directory page it points to answers 404 (checked today); this is already known (39 mentions in the loop file; assumption 11). Nothing built. No idea here is in no file of this repository and also testable within the limits."
+    },
     {
      "utc": "2026-12-14T22:53Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
@@ -59331,17 +59344,6 @@
      "beyond_cadence": true,
      "minutes": 12,
      "result": "Sprint, lens retrospective, 14 Dec 2026 (beyond cadence: this morning's retrospective, ops/research/retrospective-2026-12-14.md, read the same record, so it was not re-read). EMPTY. Checked: live projects number 20 (none above the cap, nothing to park); tour requests still 0; since this morning the record has gained package #316 with PRs #308-#318 and this session's two accuracy tasks (ACQ-1039, ACQ-1040). Every point of this morning's \"next month\" list is already queued or under a RULE CHALLENGE in owner_review_needed (saturation): cost first, ACQ-1023 and ACQ-1025; measure before lifting, the 16 Dec Search Console read. Nothing new to build until the reads of 15-18 Dec (PJ03 15 Dec, PJ06 16 Dec, PJ15 17 Dec, PJ13 18 Dec)."
-    },
-    {
-     "utc": "2026-12-14T14:16Z",
-     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": false,
-     "minutes": 11,
-     "result": "Sprint, lens open-field, 14 Dec 2026. EMPTY. Outside look today: one sub-agent pass on how booked-visit businesses (schools, clinics, venues, home-care agencies, senior-living operators) turn web readers into first visits without ads. Evidence was weak: agency case studies (a 2021/2026 assisted-living CRO page claiming +42% form submissions from a CTA after each section), a 2013 video landing-page anecdote, and a self-scheduling study I did not read. Candidates weighed: (1) a tour step after each section, already covered by the named-next-step PRs #301 and #303-#311 now in package #316; (2) 'what happens on a tour' above the form, covered by the tour checklist and PR #313's confirmation; (3) saying what happens after a request (who replies, how fast), which needs a fact only the owner and the community hold and would promise for Westminster Place. ops/research/assumption-tour-ask-2026-12-14.md already names this; no new line for Joseph. At about 60 visitors a month none of these can be read as a test. Nothing new to build."
     }
    ],
    "lenses": [
@@ -59464,9 +59466,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-14T22:53Z",
+    "empty_streak": 1,
+    "empty_minutes": 11,
+    "last_utc": "2026-12-14T23:06Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
