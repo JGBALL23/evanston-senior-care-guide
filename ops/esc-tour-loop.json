@@ -718,28 +718,6 @@
    "note": "13 Dec 22:15Z (cse_014eaiSdBsnP9nh62VzUhFqH): listed ready but its own read date is 20 Dec 20:31Z (seven days of counters); nothing to read yet. Note for the reader: pay-nav beacons carry no ?s= tag until ACQ-1007 is live; attribute starts by Referer."
   },
   {
-   "id": "ACQ-1008",
-   "task": "Open the review PR for branch claude/answer-next-most-sent-landings (head e890d7a, built and tested 13 Dec by cse_014eaiSb5BeVghLH13uHsdVh; held only by the 6-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on the eight guides the ready emails link most', body: evidence (ops/growth.json ready email stock read 13 Dec, links: home-care-or-assisted-living-illinois 26, evanston-who-to-call 21, hospital-discharge-not-safe-to-go-home 13, parent-living-alone-lonely-illinois 11, illinois-community-care-program 7, private-caregiver-in-assisted-living-illinois 7, hospice-in-assisted-living-illinois 6, parent-keeps-falling-at-home-illinois 5; live first in-article next step at words 563, 384, 338, 405, 327, 424, 338, 860, against 162-195 on guides with the line; built: 278, 183, 187, 169, 126, 150, 161, 221), tags g-homecare, g-whotocall, g-discharge, g-alone, g-ccp, g-aide, g-hospiceal, g-falls (nav.js keeps an arrival tag over them since #278), check lines, merges cleanly beside #301 and #303. Append the number to planner/lanes[id=conversion]/open_prs.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "fix:answer-next-most-sent-landings",
-   "priority": 1,
-   "evidence": "13 Dec 2026: ops/growth.json ready stock link counts; curl of the four live guides (in-article link positions); branch claude/answer-next-most-sent-landings 8ed33fb with all suites passing.",
-   "expected_tour_acquisition_value": "About 71 ready emails over the next week land on these four guides; a named six-questions step in the first screen gives each tagged arrival a tour-path step to take (assessment starts by tag g-* and em-*).",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T22:32Z",
-   "note": "Held only by the six-fix-PRs-a-day cap of 13 Dec (#300, #301, #303, #305, #306, #307); open the PR in the 14 Dec window.",
-   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
-  },
-  {
    "id": "ACQ-1009",
    "task": "DECISION for the 14 Dec package (one lettered line, tracking): tag the two tour-form-view marks with the arrival channel. In main d6aa5a0 app.js wirePlanForm() fires /t/plan-visit-form-view.txt and /t/direct-inquiry-form-view.txt with no ?s=, while assessment-started, assessment-completed, plan-visit-submitted and plan-visit-saved carry ?s=<channel>; so tour-form views (the goal's number 2) cannot be read by source. The change is two lines (append \"?s=\" + SOURCE to both calls) plus a check in tools/test_tour_reach.mjs (built and passing 49/49 on 13 Dec); it needs test.js lines 2727-2732 re-pinned from the literal beacon(FUNNEL.planView) / beacon(FUNNEL.directFormView) to the tagged calls, which are tracking assertions on the tour form, so it is Joseph's yes, not a worker PR. Line: 'X. Tag tour-form views by source (two beacons, two test lines re-pinned): yes lets us read which post or email brings families to the form; 1 minute.' On yes: review PR against main from claude/tour-form-view-tag with 'Tests changed' listing both assertions.",
    "workstream": "technical",
@@ -26980,6 +26958,35 @@
    },
    "done_utc": "2026-12-14T12:22Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1008",
+   "task": "Open the review PR for branch claude/answer-next-most-sent-landings (head e890d7a, built and tested 13 Dec by cse_014eaiSb5BeVghLH13uHsdVh; held only by the 6-fix-PRs-a-day cap of 13 Dec). From current main: git merge origin/main into the branch (no force), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on the eight guides the ready emails link most', body: evidence (ops/growth.json ready email stock read 13 Dec, links: home-care-or-assisted-living-illinois 26, evanston-who-to-call 21, hospital-discharge-not-safe-to-go-home 13, parent-living-alone-lonely-illinois 11, illinois-community-care-program 7, private-caregiver-in-assisted-living-illinois 7, hospice-in-assisted-living-illinois 6, parent-keeps-falling-at-home-illinois 5; live first in-article next step at words 563, 384, 338, 405, 327, 424, 338, 860, against 162-195 on guides with the line; built: 278, 183, 187, 169, 126, 150, 161, 221), tags g-homecare, g-whotocall, g-discharge, g-alone, g-ccp, g-aide, g-hospiceal, g-falls (nav.js keeps an arrival tag over them since #278), check lines, merges cleanly beside #301 and #303. Append the number to planner/lanes[id=conversion]/open_prs.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "fix:answer-next-most-sent-landings",
+   "priority": 1,
+   "evidence": "13 Dec 2026: ops/growth.json ready stock link counts; curl of the four live guides (in-article link positions); branch claude/answer-next-most-sent-landings 8ed33fb with all suites passing.",
+   "expected_tour_acquisition_value": "About 71 ready emails over the next week land on these four guides; a named six-questions step in the first screen gives each tagged arrival a tour-path step to take (assessment starts by tag g-* and em-*).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-13T22:32Z",
+   "note": "Held only by the six-fix-PRs-a-day cap of 13 Dec (#300, #301, #303, #305, #306, #307); open the PR in the 14 Dec window.",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready.",
+   "result": "Review PR #309 opened from claude/answer-next-most-sent-landings (contains current main; no new merge needed). Every suite passed 14 Dec: test.js 821/821, check-guides 8214/0, simple_first_check 381/381, test_paying_nav and all tools tests. Fix PR 1 of 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #309"
+   },
+   "done_utc": "2026-12-14T12:26Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -26990,7 +26997,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-972 done 2026-12-14T12:22Z: Review PR #308 opened against main from claude/guide-move-in-specials (head after merging main 14 Dec). Main had gained eleven guides: GUIDES, RELATED and CARD…",
+ "last_verified_action": "ACQ-1008 done 2026-12-14T12:26Z: Review PR #309 opened from claude/answer-next-most-sent-landings (contains current main; no new merge needed). Every suite passed 14 Dec: test.js 821/821, chec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28028,17 +28035,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:22Z",
+   "utc": "2026-12-14T12:26Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 672
+    "tasks": 952
    },
-   "mark_utc": "2026-12-14T12:22:12Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-14T12:26:52Z",
+   "productive_min": 3,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
-    "publish_pr:PR #308"
+    "publish_pr:PR #308",
+    "pr:PR #309"
    ]
   },
   "monitor": {
@@ -35645,9 +35653,10 @@
      301,
      303,
      305,
-     306
+     306,
+     309
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
