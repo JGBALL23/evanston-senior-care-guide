@@ -28578,9 +28578,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-   "utc": "2026-12-14T15:33Z",
+   "utc": "2026-12-14T15:34Z",
    "since_utc": "2026-12-14T15:33Z",
-   "stock_ready_start": 267
+   "stock_ready_start": 267,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ02 execute"
+   ],
+   "time_s": {
+    "projects": 75
+   },
+   "mark_utc": "2026-12-14T15:34:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -55775,10 +55783,10 @@
     "metric": "Mentions or links in local outlets (search and referral visitors with those referrers); replies to pitches.",
     "why": "Frontier F12 (27 Nov 2026): about 190 items in the last 12 months on senior-care terms in the two outlets' archives; recurring story types include state enforcement at a local long-term-care facility (7 stories Jan-Nov 2026) and benefit changes. The 2027 change to retroactive Medicaid found the same day is a fresh, checkable story.",
     "plan": "1 Investigate: which reporters cover these beats, how each outlet takes tips and community contributions (published routes only), what explainer readers lacked in the last stories. 2 Strategy: two or three story angles with the guide's sourced page behind each. 3 Build: the explainer pages (drafts, reader-reviewed) and short pitch drafts for the outreach operator to the outlets' published tip or newsroom addresses, with the standard disclosure. 4 Execute through the operator; follow up once; measure.",
-    "next_step": "On 14 Dec: per_tag em-1128a/em-1128b, local-paper referrers, Gmail replies; a reply or a use unparks it, otherwise record the kill rule as met",
+    "next_step": "14 Dec read: 0 replies, 0 uses, 0 em-1128a/b visitors at +7 and +11 days",
     "kill_when": "Three well-founded pitches with no reply or use within 6 weeks.",
     "stage": "execute",
-    "status": "parked",
+    "status": "failed",
     "added_utc": "2026-11-28T00:07Z",
     "added_by": "supervisor",
     "log": [
@@ -55853,10 +55861,16 @@
       "run": "cse_014eaiSesrcy91EM5Q8NYM2q",
       "result": "Parked 12 Dec 2026 by the retrospective lens: PJ25 opened this session made 21 live strategies, over the limit of 20. PJ02 ranks weakest by tour requests to expect: two outlets pitched, no reply or use, and it waits on single organisations (the 12 Dec retrospective's lesson: stop opening strategies that wait on one organisation). Its read is kept: on 14 Dec, Netlify per_tag em-1128a/em-1128b and local-paper referrers, Gmail reply check, and a search of both outlets for the 2027 retroactive-Medicaid change; a reply or a use unparks it.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-14T15:34Z",
+      "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+      "result": "Read 14 Dec 2026 (decision date set 10 Dec). Netlify observability, 24 h to 15:5xZ, this session: top-40 referrers and top-60 URLs with query show no RoundTable or Evanston Now referrer and no ?ref=em-1128a or em-1128b. Gmail, threads from either paper's domain in the last 20 days: none. Tip A (3 Dec, +11 days) and tip B (7 Dec, +7 days), after the 18 Nov essay with the defects noted in email_results_note: no reply, no use, no tagged visitor. Kill rule for the tip route in 2026 met as recorded on 10 Dec. Not done this session: the search of both outlets for the 2027 retroactive-Medicaid change (PJ04 holds that topic and reads Search Console after 1 Jan). Artifact: this reading.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-14T15:00Z",
-    "updated_utc": "2026-12-12T01:39Z",
+    "not_before_utc": null,
+    "updated_utc": "2026-12-14T15:34Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
@@ -58351,7 +58365,11 @@
    "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026), revised 12 Dec (v4.9.1). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from). An empty sprint is a real look of ten minutes or more; three hours of sprints that built nothing rest the lab 12 hours.",
    "always_on_since": "2026-12-11T23:06Z",
    "rest_after_empty_minutes": 180,
-   "empty_min_look": 10
+   "empty_min_look": 10,
+   "replace_failed": {
+    "utc": "2026-12-14T15:34Z",
+    "project": "PJ02"
+   }
   },
   "learn_hours_per_day": 16,
   "idle_wake_floor_minutes": 0,
