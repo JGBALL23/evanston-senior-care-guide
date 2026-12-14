@@ -995,6 +995,27 @@
    "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
    "score": 9.0,
    "found_utc": "2026-12-14T17:29Z"
+  },
+  {
+   "id": "ACQ-1055",
+   "task": "Holiday-week touring guide: add tour-assisted-living-holiday-week-evanston to SHARE_GUIDES in build-guides.py so its answer box carries the 'Deciding with a brother or sister? Send them this page by email or text message' line (plain mailto/sms links, ?ref=sib, nothing collected), as a review PR against main from current main with the rebuilt _dist page. One line in the tuple plus the rebuild; no other page, never the tour form's fields, consent or privacy text.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:share-holiday-week-tour-guide",
+   "evidence": "Read 14 Dec 2026 (sub-agent, pages fetched): on the live site noticed-changes-in-parent-holiday-visit offers 'Send them this page by email or text message', tour-assisted-living-holiday-week-evanston has no share, mailto or sms link (main build-guides.py SHARE_GUIDES holds five slugs, not this one; _dist page has 0 matches). Competitor pages read the same day (sunriseseniorliving.com holiday-visit page with email share; brookdale.com free visit worksheet) put visit tools in the family's hands before contact. The holiday-visit guide links to the touring guide (PR #320), and families decide with siblings (assumption 1, PJ21). Research note ops/research/holiday-first-visit-practices-2026-12-14.md.",
+   "expected_tour_acquisition_value": "the sibling who decides gets the touring guide during the holiday weeks (20 Dec to 8 Jan, winter peak), a second reader on the page that leads straight to booking a visit; read by ?ref=sib arrivals on that page, assessment starts and tour-form views",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main, before-number (sib arrivals and tour-form views, last 7 days) recorded, build-guides.py rebuild clean, test.js, check-guides.js and check-mobile-nav.py passing, the new line read by an independent reader",
+   "status": "waiting_on_data",
+   "note": "Today's six BUILD WHAT YOU FIND fix PRs are used (see ACQ-1044); build from 15 Dec 13:15Z. Can share one PR with no other change.",
+   "score": 9.0,
+   "found_utc": "2026-12-14T18:03Z"
   }
  ],
  "completed": [
@@ -28717,9 +28738,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc1xwrNH789e3gvq8V",
-   "utc": "2026-12-14T17:59Z",
+   "utc": "2026-12-14T18:03Z",
    "since_utc": "2026-12-14T17:59Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "productive_min": 3,
+   "deliverables": [
+    "lab:competitors built task:ACQ-1055"
+   ],
+   "time_s": {
+    "lab": 280
+   },
+   "mark_utc": "2026-12-14T18:03:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57766,10 +57795,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-14T15:11Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "last_utc": "2026-12-14T18:03Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
      "project": null,
-     "result": "Sprint, lens competitors, 14 Dec 2026. Outside look today (sub-agent, home pages read as a family): A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather (Caring.com 403, one Glenview page 404). Practices on two or more: location search first; quiz or cost tool then a call with an advisor or a tour form; pricing as the hook; 'free' on the call; topic guides; newsletter capture. The guide already has the quiz, the cost tool, free labels, guides and a tour request; a ZIP search does not fit a single-town guide; newsletter capture is not wanted. Candidates: (A) a five-minute 'first things t…",
+     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; earlier reads today of directories, placement advisers and regional guides not repeated). Two looks outside today by sub-agents. (1) Holiday first-visit practices near Evanston: chestnutsquare.info Dec 2026 calendar (a marketing open house, public access not stated), Patch Glenview open house (Dec 2025, by reservation), presbyterianliving.org events (none now), seniorlifestyle.com short-term stays, benchmarkseniorliving.com winter respite as a trial, sunriseseniorliving.com holiday-visit page, firstlighthomecare.com printable, Patch Skokie 1 Dec …",
      "marker": null
     },
     "markets": {
@@ -57830,6 +57859,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:03Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1055"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; earlier reads today of directories, placement advisers and regional guides not repeated). Two looks outside today by sub-agents. (1) Holiday first-visit practices near Evanston: chestnutsquare.info Dec 2026 calendar (a marketing open house, public access not stated), Patch Glenview open house (Dec 2025, by reservation), presbyterianliving.org events (none now), seniorlifestyle.com short-term stays, benchmarkseniorliving.com winter respite as a trial, sunriseseniorliving.com holiday-visit page, firstlighthomecare.com printable, Patch Skokie 1 Dec 2026 (no senior-living open houses). (2) What a family gets after the first click: Sunrise (Book a Tour, email share, reply in 24 hours), Brookdale (ungated visit checklist and decision worksheet), Belmont Village Glenview (quiz, downloads), Arbor (gated checklist), CarePatrol (10-sign self-check on screen), A Place for Mom Evanston (cost on screen, advisor). Our two holiday guides read live: noticed-changes has a sibling share line, the holiday-week touring guide has none (main SHARE_GUIDES checked). Candidates: printable holiday checklist (live, PJ15); tour-while-in-town page (live); respite as first try (linked; PJ20 parked); list of communities' holiday events (dropped: presents particular communities, events not public); 'what happens next' after a tour request (dropped: would promise for Westminster Place); cost on screen (ACQ-890 waits on a source decision); sibling share line on the touring guide (KEPT). Built: task ACQ-1055 (review PR against main, one SHARE_GUIDES line, from 15 Dec 13:15Z because today's six fix PRs are used) and research note ops/research/holiday-first-visit-practices-2026-12-14.md."
+    },
     {
      "utc": "2026-12-14T17:56Z",
      "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
@@ -58583,19 +58625,6 @@
      "beyond_cadence": true,
      "minutes": 6,
      "result": "Lens objectives, 13 Dec 2026 (beyond cadence; objectives already read by three sprints today, not re-read). Took the question proposed after the two empty assets sprints: which page a partner already links lands visitors without a clear next step. Looked outside the repository today: staterepkevinolickal.com/seniors-older-adults/ (200) prints \"Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource\" and links /guides/ (the guide's one known outside credit, Q1-5); the 2-1-1 Metro Chicago record 98001918 renders its link by script, so it was not readable here. On main's /guides/ the who-to-call page those contacts came from is card 49 of 101, below the first screen. Candidates: (1) name the who-to-call page and printable on the library's first screen: BUILT, review PR #306 (one line; all suites pass; no date, sitemap or test change); (2) ask the office to link the who-to-call page itself: not built, the office has had its email and follow-up (PJ08/PJ14 hold that route); (3) a referrer-aware banner on /guides/: no, site-wide script for one referrer; (4) the 2-1-1 landing: the home page with its tag, already has the assessment and checklist; (5) the licensed Evanston list linking the tour checklist: it links /assisted-living-evanston/, which carries it. Number it moves: who-to-call page and PDF requests with the representative's page as referrer, then assessment starts and tour-form views; today 0 tour requests. Fix PRs today: 6 of 6 with #305 and #306."
-    },
-    {
-     "utc": "2026-12-13T21:50Z",
-     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:305"
-     ],
-     "beyond_cadence": true,
-     "minutes": 8,
-     "result": "Lens competitors, 13 Dec 2026 (beyond cadence; earlier competitor reads of 10:03Z and 17:46Z not repeated: Three Crowns Park, Trulee, move-in specials). Looked outside the repository today through a sub-agent: aplaceformom.com, seniorliving.org and carescout.com Evanston pages (calls to action: advisor, quote, quiz, compare tool, calculator, a licensure PDF); belmontvillage.com/glenview (quiz and two downloads beside \"Schedule a Tour\"); arborcompany.com checklist page (\"Compare senior living communities side by side\", gated behind a form); brookdale.com ungated community-visit checklist PDFs; neutral printable checklists (ahcancal.org, lec.org, county pages). Mather Evanston 503, caring.com 403, Sunrise Wilmette 404: not read. No current holiday or January offers found. Practice most common that this guide can offer honestly: an ungated side-by-side comparison sheet. The guide already has it (senior-living-tour-checklist.pdf, three columns, linked from 11 pages), so the gap was where it is offered: six live guides tell families to compare the answers side by side and did not link it, among them the holiday-week touring guide that the 20 Dec to early Jan posts lead to. Built: review PR #305 (one sentence and link on six guides; all suites pass; no test, date or sitemap change; fix count today within six). Candidates not built: (2) a comparison sheet on the licensed Evanston list page: it already links /assisted-living-evanston/, which carries the sheet; second link not worth a PR today; (3) a quiz or calculator: already live; (4) a gated download: against the guide's no-data rule; (5) holiday open-house listing: no current events found. Number it moves: checklist PDF requests from these six pages, then tour-form views from those visitors; today 0 tour requests."
     }
    ],
    "lenses": [
@@ -58720,7 +58749,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T17:56Z",
+    "last_utc": "2026-12-14T18:03Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
