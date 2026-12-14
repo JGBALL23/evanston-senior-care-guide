@@ -27282,10 +27282,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T09:43Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
+  "utc": "2026-12-14T13:51Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-09",
+  "picked": "ACQ-972 done #308; ACQ-1008 done #309; ACQ-1012 done #310; ACQ-1014 done #311; ACQ-1011 done #312; ACQ-1022 done #313; ACQ-1000 done #314; ACQ-1016 done #315; ACQ-1026 done; ACQ-1027 done #316; ACQ-1029-1032 done (camera #317); ACQ-928 done #318; ACQ-1031,1033,1034 done; ACQ-1036-1038 done (care-limits verified); ACQ-515, ACQ-928 rescheduled then done, ACQ-1020 to 15 Dec; added ACQ-1028, ACQ-1035",
+  "why": "Worked: package #316 cut (21 PRs incl. 4 new guides: camera right from 1 Jan, move-in specials, parent wants to leave AL, dementia evenings); 11 review PRs opened (#308-#315, #317, #318); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1038 done 2026-12-14T13:50Z: Independent reader checked 4e06f41e: 75(h) scoped to the licensed professional, catheter nurse left open, both 75(i) sentences in scope; 33/33 quotations FOUND…",
  "last_stop": {
@@ -28324,52 +28324,163 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:51Z",
-   "since_utc": "2026-12-14T12:11Z",
-   "stock_ready_start": 266,
-   "time_s": {
-    "tasks": 3767,
-    "projects": 526,
-    "planning": 1524,
-    "lab": 220
-   },
-   "mark_utc": "2026-12-14T13:51:37Z",
-   "productive_min": 32,
-   "deliverables": [
-    "verification:ops/reviews/live/evanston-respite-care.md",
-    "publish_pr:PR #308",
-    "pr:PR #309",
-    "pr:PR #310",
-    "pr:PR #311",
-    "pr:PR #312",
-    "pr:PR #313",
-    "pr:PR #314",
-    "pr:PR #315",
-    "project:PJ30 search",
-    "publish_pr:PR #316",
-    "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
-    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
-    "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
-    "project:PJ29 build",
-    "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-    "guide:PR #318",
-    "project:PJ29 build",
-    "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
-    "lab:conversion built pr:317, pr:318",
-    "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md",
-    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "lab:markets built packet:ops/proposals/P-JAN-LEAVE-2026-12-14.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSarrV48UZWQixsk73m",
+    "start_utc": "2026-12-14T12:11Z",
+    "end_utc": "2026-12-14T13:51Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-09",
+    "time_by_kind": {
+     "tasks": 63,
+     "projects": 9,
+     "planning": 25,
+     "lab": 4,
+     "close": 0
+    },
+    "helper": {
+     "calls": 192,
+     "chars": 196992,
+     "status_calls": 7,
+     "status_chars": 96286,
+     "refused": 2
+    },
+    "refused_by": {
+     "help: True": 1,
+     "project-step: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "outreach",
+      "package",
+      "review"
+     ],
+     "annex_chars": 47392
+    },
+    "outcome": "Worked: package #316 cut (21 PRs incl. 4 new guides: camera right from 1 Jan, move-in specials, parent wants to leave AL, dementia evenings); 11 review PRs opened (#308-#315, #317, #318); stopped: context-full; resume: next session at once",
+    "done": 26,
+    "changed": 30,
+    "tasks": "ACQ-972 done #308; ACQ-1008 done #309; ACQ-1012 done #310; ACQ-1014 done #311; ACQ-1011 done #312; ACQ-1022 done #313; ACQ-1000 done #314; ACQ-1016 done #315; ACQ-1026 done; ACQ-1027 done #316; ACQ-1029-1032 done (camera #317); ACQ-928 done #318; ACQ-1031,1033,1034 done; ACQ-1036-1038 done (care-limits verified); ACQ-515, ACQ-928 rescheduled then done, ACQ-1020 to 15 Dec; added ACQ-1028, ACQ-1035",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T14:15Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 1.7,
+    "budget_used_hours_7d": 28.6,
+    "productive_min": 32,
+    "deliverables": [
+     "verification:ops/reviews/live/evanston-respite-care.md",
+     "publish_pr:PR #308",
+     "pr:PR #309",
+     "pr:PR #310",
+     "pr:PR #311",
+     "pr:PR #312",
+     "pr:PR #313",
+     "pr:PR #314",
+     "pr:PR #315",
+     "project:PJ30 search",
+     "publish_pr:PR #316",
+     "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
+     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
+     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
+     "project:PJ29 build",
+     "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+     "guide:PR #318",
+     "project:PJ29 build",
+     "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
+     "lab:conversion built pr:317, pr:318",
+     "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md",
+     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Package (cut, second and third cut, recut check: nothing new); every recheck_due task; projects PJ29 (camera guide #317, banked post) and PJ30 (page 2 #315; pages 4-6 held to 15 Dec by the 3 live-page improvements a day: #312, #314, #315); sweeps search-console +0 (no read newer than 9 Dec), site-health +0 clean, demand-questions +1 (ACQ-1035), asset-gaps +0, live-accuracy +0 (quotecheck --all clean but for an unreachable host read by hand), search-presence +0; lab sprints partners (P-JAN-CAMERA), conversion (named next step on #317/#318), local-seo (announce step for #316), markets (P-JAN-LEAVE); next due lens seekers not started. Filled by: eight full independent-reader briefs (about 5,70…",
+    "resume_when": "now: the next session starts at once (lab lens seekers due; ACQ-1035/1020 and PJ30 from 15 Dec 12:00Z; package #316 merge)",
+    "sweep_due_left": [],
+    "sessions_24h": 46,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "markets",
+       "project": null
+      },
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "seekers"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/P-JAN-LEAVE-2026-12-14.md",
+      "step:PJ29",
+      "packet:ops/operator/NEXT.md",
+      "pr:317",
+      "pr:318",
+      "step:PJ29",
+      "packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens seekers",
+     "planning: build, publish, demand, partnerships",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbStMatx3H1jeALAgC",
     "start_utc": "2026-12-14T09:41Z",
@@ -35543,125 +35654,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaZf8M9FAmrqXJcuTD",
-    "start_utc": "2026-12-12T10:19Z",
-    "end_utc": "2026-12-12T10:31Z",
-    "launch": "completion of cse_014eaiSb26MC6TSwLuWUkwZq",
-    "outcome": "Worked: PR #278 (post visitors keep their tag on 9 guides' 6-questions link), PJ03 group re-scan handoff, HODC question email for 16 Dec; stopped: context-full; resume: next session now (monitor 11:00Z)",
-    "done": 0,
-    "changed": 4,
-    "tasks": "no ready tasks; lab: assumptions pr:278, channels step:PJ03, partners packet senior-housing-question",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T11:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.4,
-    "budget_used_hours_7d": 20.9,
-    "productive_min": 5,
-    "deliverables": [
-     "lab:assumptions built pr:278",
-     "project:PJ03 execute",
-     "lab:channels built step:PJ03",
-     "lab:partners built packet:ops/proposals/senior-housing-question-2026-12-12.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "package: #274 merged 09:54Z, #278 for the 13 Dec cut; ready tasks none; stock resting to 11:44Z, pool near Evanston used up (stock-pool-check-2026-12-12), verify-our-line pool empty (checked every outside link on local pages); projects none due; lab: assumptions (built PR #278), channels (built PJ03 step; groups need the operator's browser), partners (built em-1216H01; affordable senior housing class has one organisation near Evanston); frontier none open; monitor due 11:00Z",
-    "resume_when": "now: a fresh session for the 11:00Z monitor, the 11:44Z stock check and the next lens",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 216,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/senior-housing-question-2026-12-12.md",
-      "step:PJ03",
-      "pr:278"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T09:43Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-14T13:51Z",
+   "eligible_now": 3,
    "next_due": [
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-972"
+     "utc": "2026-12-14T14:15Z",
+     "what": "project discovery: lens open-field"
     },
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-1000"
+     "utc": "2026-12-14T15:00Z",
+     "what": "ACQ-076"
     },
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-1008"
+     "utc": "2026-12-14T15:00Z",
+     "what": "ACQ-882"
     },
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-1011"
+     "utc": "2026-12-14T15:00Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-1012"
+     "utc": "2026-12-14T15:07Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-14T12:00Z",
-     "what": "ACQ-1014"
+     "utc": "2026-12-14T15:07Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -60919,5 +60940,5 @@
    ]
   }
  },
- "next_discovery": "Next due: sweeps draft-review and publish-ready at 03:36Z, the night watch at 05:14Z, then the 14 Dec package cut and ACQ-1011 at 12:00Z; ACQ-1023 15 Dec, ACQ-1024 31 Dec, ACQ-1025 5 Jan. Waiting on the supervising session or package: ACQ-890, 914, 1009, 1013, 1019, and the RULE CHALLENGE on night-lab saturation (14 Dec)."
+ "next_discovery": "15 Dec from 12:00Z: open ACQ-1035 (care-limits section, built and verified; apply the 75(h) last-sentence addition first), ACQ-1020, PJ30 pages 4-6 within the day's live-page allowance; refresh #302 after package #316 merges (ACQ-1028); ACQ-515 goes to the 15 Dec package as a lettered decision. Waiting on Joseph: package #316 (one merge) and decisions A and C."
 }
