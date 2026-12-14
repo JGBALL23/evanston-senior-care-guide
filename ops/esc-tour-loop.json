@@ -27234,7 +27234,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 14 Dec (one merge, 10 minutes): merge #316. It holds two new guides (dementia evenings; assisted living move-in specials, for year-end offers), six live-guide corrections (bed-hold Medicaid scope, estate recovery and Medicaid long-term care search titles, the 1 January 2027 home-services referral rule, the respite short stay, the North Shore caregiver centers), a named next step under the short answer on 25 guides, and five smaller page fixes; look at #313 (one line on the tour-request confirmation pointing to the free checklist) and #307 (payment tool beacons carry the arrival tag) before merging. After the merge nothing else is needed: the publish task deploys it and notifies you. #302 waits for a refresh (it collides with #300).",
+  "PACKAGE 14 Dec (one merge, 10 minutes): merge #316. It holds four new guides (a camera in a parent's assisted living room, legal from 1 January 2027; assisted living move-in specials, for year-end offers; a parent who wants to leave assisted living; dementia evenings), six live-guide corrections (bed-hold Medicaid scope, estate recovery and Medicaid long-term care search titles, the 1 January 2027 home-services referral rule, the respite short stay, the North Shore caregiver centers), a named next step under the short answer on 25 guides, and five smaller page fixes; look at #313 (one line on the tour-request confirmation pointing to the free checklist) and #307 (payment tool beacons carry the arrival tag) before merging. After the merge nothing else is needed: the publish task deploys it and notifies you. #302 waits for a refresh (it collides with #300).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag the two tour-form views by source: two beacon calls in app.js get the same ?s=<channel> the other tour-path beacons already carry, and two test.js tracking lines are re-pinned to the tagged calls (built and passing on 13 Dec). Yes = one review PR, and from then on tour-form views can be read by the post or email that brought the family (the goal's number 2). 1 minute. Tried: every other tour-path step is already tagged; stopped by: a tracking assertion on the tour form is yours (ACQ-1009).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -28237,7 +28237,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:20Z",
+   "utc": "2026-12-14T13:27Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
@@ -35575,8 +35575,8 @@
   "package": {
    "pr": 316,
    "branch": "claude/package-20261214",
-   "head": "3e8ab476",
-   "cut_utc": "2026-12-14T12:52Z",
+   "head": "8f20d881",
+   "cut_utc": "2026-12-14T13:24Z",
    "contains": [
     298,
     299,
@@ -35596,7 +35596,9 @@
     312,
     313,
     314,
-    315
+    315,
+    317,
+    318
    ],
    "batch": 298,
    "accuracy": 299,
