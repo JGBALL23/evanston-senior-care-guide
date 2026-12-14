@@ -26717,10 +26717,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T00:42Z",
-  "event": "Make controller: completion of cse_014eaiSeZ7F4bRBUEq8jcEtA",
-  "picked": "ACQ-1014 waiting_on_data (added)",
-  "why": "Worked: lab sprint built branch claude/answer-next-decision-pages (six decision-stage guides get a first-screen 6-questions step) and ACQ-1014 to open its PR after 12:00Z; stopped: context-full; resume: next session"
+  "utc": "2026-12-14T00:55Z",
+  "event": "Make controller: completion of cse_014eaiSdkWKgWvC5cLitsGC2",
+  "picked": "ACQ-1015 done, ACQ-1016 waiting_on_data (12:00Z)",
+  "why": "Worked: lab built PJ30 page 2 (Medicaid long-term care search title, branch da6358a, reader verified; PR held to 14 Dec 12:00Z as ACQ-1016); stopped: context-full; resume: next session continues the lab (lens experiments)"
  },
  "last_verified_action": "ACQ-1015 done 2026-12-14T00:53Z: Independent reader (agent in cse_014eaiSdNR3AmaSCkkRMChcw) checked the three sentences commit da6358a changed on illinois-medicaid-long-term-care (title, descr…",
  "last_stop": {
@@ -27759,32 +27759,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdNR3AmaSCkkRMChcw",
-   "utc": "2026-12-14T00:54Z",
-   "since_utc": "2026-12-14T00:43Z",
-   "stock_ready_start": 266,
-   "productive_min": 2,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "project:PJ30 search",
-    "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016",
-    "project:PJ30 search"
-   ],
-   "time_s": {
-    "tasks": 672,
-    "projects": 38,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-14T00:54:50Z",
-   "current": {
-    "what": "discover:experiments",
-    "since_utc": "2026-12-14T00:54Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
+    "start_utc": "2026-12-14T00:43Z",
+    "end_utc": "2026-12-14T00:55Z",
+    "launch": "completion of cse_014eaiSdkWKgWvC5cLitsGC2",
+    "time_by_kind": {
+     "tasks": 11,
+     "projects": 1,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 25,
+     "chars": 74131,
+     "status_calls": 3,
+     "status_chars": 61692,
+     "refused": 1
+    },
+    "procedure": {
+     "core": "4",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Worked: lab built PJ30 page 2 (Medicaid long-term care search title, branch da6358a, reader verified; PR held to 14 Dec 12:00Z as ACQ-1016); stopped: context-full; resume: next session continues the lab (lens experiments)",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1015 done, ACQ-1016 waiting_on_data (12:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.2,
+    "budget_used_hours_7d": 32.4,
+    "productive_min": 2,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+     "project:PJ30 search",
+     "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016",
+     "project:PJ30 search"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Lab lens retrospective (beyond cadence): outside look at idea 14 (borrow from other fields: clinics, school open days, senior-living nurture and holiday playbooks), every usable transfer already running here, the rest outside limits; then built PJ30 page 2. Lens experiments: PJ30 page 3 judged no change (title already in query words, figure refreshed 9 Dec). Outlets full tonight: six fix PRs held for 14 Dec, guide cap, stock 266 of 250. Filled by: the 85,821-character procedure read in full, two full status outputs and two sub-agent reports.",
+    "resume_when": "now: lab lens experiments; 14 Dec 12:00Z held PRs and the package window",
+    "sweep_due_left": [],
+    "sessions_24h": 58,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "experiments"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "step:PJ30",
+      "task:ACQ-1015",
+      "task:ACQ-1016"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens experiments",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
     "start_utc": "2026-12-14T00:32Z",
@@ -34756,104 +34837,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-    "start_utc": "2026-12-12T01:42Z",
-    "end_utc": "2026-12-12T03:31Z",
-    "launch": "completion of cse_014eaiSesrcy91EM5Q8NYM2q",
-    "outcome": "Worked: 3 guides built as review PRs and verified by independent readers (#271 pets, #272 night staffing, #273 medication/insulin); 16 one-question emails for the operator in 7 classes; stopped: context-full; resume: next session at once (stock, lab, package 05:00Z)",
-    "done": 14,
-    "changed": 20,
-    "tasks": "ACQ-865 done (PR #271), ACQ-866 done, ACQ-867 done, ACQ-868 done, ACQ-869 done (PR #272), ACQ-870 done, ACQ-871 done, ACQ-872 done (reopened 2, fixed), ACQ-873 done, ACQ-874 done (PR #273), ACQ-875 done, ACQ-876 done, ACQ-877 done, ACQ-878 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.6,
-    "budget_used_hours_7d": 14.9,
-    "productive_min": 71,
-    "deliverables": [
-     "review_packet:ops/reviews/pets-assisted-living-illinois.md",
-     "correction:9d40121",
-     "verification:9d40121",
-     "guide:PR #271",
-     "review_packet:ops/reviews/assisted-living-staffing-night-illinois.md",
-     "correction:450f698",
-     "verification:450f698",
-     "verification:cfc9f9c",
-     "guide:PR #272",
-     "review_packet:ops/reviews/assisted-living-medication-help-illinois.md",
-     "correction:68e1e06",
-     "verification:68e1e06",
-     "verification:f6f5ca6",
-     "guide:PR #273",
-     "stock:congregation +4 (ready 101 of 150)",
-     "stock:neighbourhood association +3 (ready 104 of 150)",
-     "stock:independent pharmacy +1 (ready 105 of 150)",
-     "stock:therapy practice +2 (ready 107 of 150)",
-     "stock:care manager +4 (ready 111 of 150)",
-     "stock:funeral home +2 (ready 113 of 150)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Backlog discovery: needs (care-home closure: already PR #266, +0; medication/insulin +1), search (pets +1; night staffing +1), channels (animal-welfare groups: drop). Built and verified PRs #271-#273. Stock: congregations +4, neighbourhood associations +3, independent pharmacy +1, therapy practices +2, care advisors +2, adult day +2, funeral homes +2; libraries/park districts (all nearby written to or form-only) and synagogues (sites return 406) gave nothing. Lab (experiments, beyond cadence) not started: session context full. Package window opens 05:00Z (not due). Frontier 0 open.",
-    "resume_when": "At once: stock still about 37 short and the lab is due; daily package cut from 05:00Z 12 Dec (include #271-#273)",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 5,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 3,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 97,
-     "ready_end": 113,
-     "target": 150,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: 113 ready of 150",
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T00:42Z",
+   "written_utc": "2026-12-14T00:55Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -34925,7 +34912,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "Next: lab lens assumptions; ACQ-1007 (pay-nav beacons carry the tag) from 14 Dec 12:00Z, when the Chicago day of 14 Dec opens new PR room; PJ32 posts 10 and 12 Jan; SC7 closure watch 27 Dec; ACQ-1005 first read of the payment tool 20 Dec. Nothing waits on Joseph from this session.",
+  "next_discovery": "At 12:00Z on 14 Dec the six held review PRs open (ACQ-1008, 1012, 1014, 972, 1000, 1011) plus ACQ-1016 (PJ30 page 2); the package window opens at 12:00Z. PJ30 page 4 is due 15 Dec; the 16 Dec Search Console read measures #297 and the title tests.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
