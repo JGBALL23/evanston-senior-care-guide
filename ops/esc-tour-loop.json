@@ -29057,21 +29057,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefWxuZSXTzaDCnbG5",
-   "utc": "2026-12-14T19:57Z",
+   "utc": "2026-12-14T20:08Z",
    "since_utc": "2026-12-14T19:27Z",
    "stock_ready_start": 226,
-   "productive_min": 24,
+   "productive_min": 34,
    "deliverables": [
     "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md",
     "lab:search-demand built task:ACQ-1069"
    ],
    "time_s": {
     "lab": 407,
-    "lab: nothing found": 1360,
+    "lab: nothing found": 1967,
     "tasks": 26,
     "planning": 64
    },
-   "mark_utc": "2026-12-14T19:57:57Z"
+   "mark_utc": "2026-12-14T20:08:04Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58333,10 +58333,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-14T18:23Z",
-     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
+     "last_utc": "2026-12-14T20:08Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
      "project": null,
-     "result": "Lens assumptions, 14 Dec 2026 (beyond cadence; PJ19's far-away read of 11 Dec not repeated). Assumption taken: 1, the decider is near Evanston, in its measurement half: would our counts drop an out-of-state son or daughter? Read today: the monitor's genuine rule in ops/cloud.json (US residential network, any state: that worry is false); live app.js, nav.js and guides.js (guide pages send no /t/ beacon by design); the 14 Dec night-watch line that called guide hits with no beacon crawlers; the Netlify request log for the last 24 hours, 14 browser hits on the living-alone guide and the one direc…",
+     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Assumptions not read before: 7, 11, 12 and 13. Each is already tested by a running project with a read date (7: PJ08 and PJ31; 11: PJ13 panel on 18 Dec; 13: PJ25, whose em-1215k01 to k04 ship 15 Dec). Taken: assumption 12 (the tour checklist is the hook), tested by asking which family problems local news covered this month, as a source of post hooks. Outside look today (sub-agent): Patch Evanston front page, Patch Skokie, Wilmette, Glenview and Winnetka, Block Club, WTTW and Sun-Times through search. evanstonroundtable.com and evanstonnow.com searc…",
      "marker": null
     },
     "operations": {
@@ -58348,6 +58348,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T20:08Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Assumptions not read before: 7, 11, 12 and 13. Each is already tested by a running project with a read date (7: PJ08 and PJ31; 11: PJ13 panel on 18 Dec; 13: PJ25, whose em-1215k01 to k04 ship 15 Dec). Taken: assumption 12 (the tour checklist is the hook), tested by asking which family problems local news covered this month, as a source of post hooks. Outside look today (sub-agent): Patch Evanston front page, Patch Skokie, Wilmette, Glenview and Winnetka, Block Club, WTTW and Sun-Times through search. evanstonroundtable.com and evanstonnow.com search pages returned 429, and the Tribune/Pioneer Press could not be reached. No aging, caregiving or senior-housing story could be dated 15 Nov to 14 Dec, so there is no evidence for a new hook and nothing to build. Next time: read the Roundtable and Evanston Now RSS feeds, not their search pages."
+    },
     {
      "utc": "2026-12-14T19:56Z",
      "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
@@ -59097,19 +59108,6 @@
      "beyond_cadence": true,
      "minutes": 6,
      "result": "Lens partners, 14 Dec 2026. Partner projects are all waiting on replies (PJ12 22 Dec, PJ14 24 Dec, PJ18 27 Dec, PJ22 17 Dec, PJ24 23 Dec, PJ26 23 Dec, PJ31 26 Dec), so the sprint built what their reads will need: whether a partner put the guide on its own page. PJ31's four warm answerers had been read on 13 Dec by domain only. Their pages were found and fetched today (sub-agent and own curl): the memory institute's care-partner support-groups page, the independent-living centre's services page (SHIP), the park district's Mallinckrodt Center page (the domain is wilmettepark.org; wilpark.org only redirects), and the home-care agency's Northbrook page (curl refused 403, the script's request read it). All four were added to ops/research/placement_watch.json. One run now covers 14 pages, all read by script today: 2 placements seen (the known two), 0 of the four answerers, 0 of PJ14's nine offices. PJ31's next step names the script for its 26 Dec read. Weighed and not built: PJ23 directories (database-driven, not page-readable, except 2-1-1 through its API, already covered); a new partner class (the 12 Dec pool check found the classes near Evanston used up). Number: placements_live (Q1-5), baseline 2. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T01:48Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/placement_watch.py"
-     ],
-     "beyond_cadence": true,
-     "minutes": 7,
-     "result": "Lens channels, 14 Dec 2026: left the lens's question, said plainly. Three sprints on 13 Dec found every class it points to already tried, waiting or dropped, and nothing has changed since. Built instead, for Q1-5, the measure a channel is judged by: a placement watch. The nine office resource pages that PJ14's follow-ups ask about (em-1214q01..q09) had been read by hand on 10 Dec and were recorded by name only, with no web address. Their URLs were found and fetched today (sub-agent): Lincolnwood village Social Service Resources, Kenilworth Social and Youth Services Resources, Lincolnwood Library community resources (4 pages), 40th, 48th and 49th Ward pages, Maine Township General Assistance, and the home page of a second State representative. Skokie Library's Older Adults page has no URL that answers now. ops/research/placement_watch.json and placement_watch.py read all of them, plus the two live placements (the 2-1-1 one by its API), in one run. First run today: all 10 answered HTTP 200 by script (the 49th Ward page, which refused curl on 10 Dec, included); 2 name or link the guide (the known two), 0 of the nine offices. PJ14's next step now names the script for its 24 Dec read. Number: Q1-5 placements_live, baseline 2 on 14 Dec. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59232,9 +59230,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:56Z",
+    "empty_streak": 1,
+    "empty_minutes": 10,
+    "last_utc": "2026-12-14T20:08Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
