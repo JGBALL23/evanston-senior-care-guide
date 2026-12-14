@@ -954,27 +954,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T15:10Z",
    "note": "Today the six BUILD WHAT YOU FIND fix PRs are used (#309-#313, #315); build from 15 Dec from current main."
-  },
-  {
-   "id": "ACQ-1046",
-   "task": "Elder-abuse reporting guide (illinois-elder-abuse-reporting, live): add the 1 January 2027 change from Public Act 104-0674 (supportive living residents can be reported to the APS hotline; licensed assisted living comes under the facility-abuse reporting law, reports to IDPH), in the same words and sources review PR #319 verified for the complaint guide, as one review PR against main from current main; one independent reader for every changed sentence.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "accuracy:elder-abuse-pa-104-0674",
-   "evidence": "Search Console read of 9 Dec 2026 (cloud.json scoreboard.search_console_pages): illinois-elder-abuse-reporting 124 impressions, position 33.1. main build-guides.py read 14 Dec: the guide says APS covers adults 'living in the community' and that a problem inside a nursing home or assisted living goes to the Ombudsman or IDPH; it does not mention supportive living or the 1 Jan 2027 change. PR #319 (14 Dec) verified PA 104-0674 (320 ILCS 20/2(d)(9) amended; 210 ILCS 30) for the complaint guide only.",
-   "expected_tour_acquisition_value": "a family with a parent in supportive living who reads the APS guide after 1 January gets the right hotline; keeps a ranking guide trustworthy before the law changes",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the dated addition, sources re-read at ftp.ilga.gov, quotecheck FOUND, check-guides and check-citations passing, independent reader's packet with no open defect",
-   "score": 8.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-14T15:13Z",
-   "not_before_utc": "2026-12-15T13:15Z",
-   "note": "Today already carries two dated law updates and six fix PRs; due well before 1 Jan, so from 15 Dec."
   }
  ],
  "completed": [
@@ -27470,17 +27449,44 @@
    "lesson": "PDF fetches are mostly link previews and our own checks; read request detail before counting any.",
    "done_utc": "2026-12-14T15:13Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1046",
+   "task": "Elder-abuse reporting guide (illinois-elder-abuse-reporting, live): add the 1 January 2027 change from Public Act 104-0674 (supportive living residents can be reported to the APS hotline; licensed assisted living comes under the facility-abuse reporting law, reports to IDPH), in the same words and sources review PR #319 verified for the complaint guide, as one review PR against main from current main; one independent reader for every changed sentence.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "accuracy:elder-abuse-pa-104-0674",
+   "evidence": "Search Console read of 9 Dec 2026 (cloud.json scoreboard.search_console_pages): illinois-elder-abuse-reporting 124 impressions, position 33.1. main build-guides.py read 14 Dec: the guide says APS covers adults 'living in the community' and that a problem inside a nursing home or assisted living goes to the Ombudsman or IDPH; it does not mention supportive living or the 1 Jan 2027 change. PR #319 (14 Dec) verified PA 104-0674 (320 ILCS 20/2(d)(9) amended; 210 ILCS 30) for the complaint guide only.",
+   "expected_tour_acquisition_value": "a family with a parent in supportive living who reads the APS guide after 1 January gets the right hotline; keeps a ranking guide trustworthy before the law changes",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the dated addition, sources re-read at ftp.ilga.gov, quotecheck FOUND, check-guides and check-citations passing, independent reader's packet with no open defect",
+   "score": 8.0,
+   "status": "dropped",
+   "found_utc": "2026-12-14T15:13Z",
+   "not_before_utc": "2026-12-15T13:15Z",
+   "note": "Today already carries two dated law updates and six fix PRs; due well before 1 Jan, so from 15 Dec.",
+   "result": "Duplicate of ACQ-1042 (same PA 104-0674 addition to the elder-abuse guide, queued by the previous session); dropped, nothing built.",
+   "deliverable": {
+    "type": "none",
+    "ref": "ACQ-1042"
+   },
+   "done_utc": "2026-12-14T15:14Z"
   }
  ],
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T15:04Z",
-  "event": "Make controller: completion of cse_014eaiSeKs1pDNpJ9EUXNXFT",
-  "picked": "ACQ-1041 done (verify-live, PR #319); ACQ-1042 waiting_on_data until 15 Dec 12:00Z",
-  "why": "Worked: review PR #319 (Public Act 104-0674: supportive-living residents covered by APS from 1 Jan, verified by 3 reader passes); PJ08 step; sweeps empty. stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T15:14Z",
+  "event": "Make controller: completion of cse_014eaiSeTPx4zBSazubGTBSJ",
+  "picked": "ACQ-1045 done; ACQ-1043 waiting_on_data (15 Dec 13:15Z); ACQ-1044 waiting_on_data (15 Dec 13:15Z); ACQ-1046 waiting_on_data (15 Dec 13:15Z)",
+  "why": "Worked: 4 lab sprints built ACQ-1043, ACQ-1044, ACQ-1046 (for 15 Dec) and did ACQ-1045 (PDF opens counted: 44 fetches, 0 genuine); DEMAND topic on drafts; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1045 done 2026-12-14T15:13Z: Counted printable opens that fire no beacon. Netlify (last 24 hours, the plan's retention): 44 PDF fetches (holiday visit 28, tour checklist 12, who-to-call 3,…",
+ "last_verified_action": "ACQ-1046 dropped 2026-12-14T15:14Z: Duplicate of ACQ-1042 (same PA 104-0674 addition to the elder-abuse guide, queued by the previous session); dropped, nothing built.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28517,28 +28523,137 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScuBSKWeK3Fd39p4DB",
-   "utc": "2026-12-14T15:14Z",
-   "since_utc": "2026-12-14T15:04Z",
-   "stock_ready_start": 266,
-   "productive_min": 9,
+   "holder": "",
+   "utc": "",
    "deliverables": [
-    "lab:assets built task:ACQ-1043",
-    "lab:competitors built task:ACQ-1044",
-    "lab:objectives built task:ACQ-1045",
-    "data:ops/cloud.json metrics/pdf_opens",
-    "lab:search-demand built task:ACQ-1046"
-   ],
-   "time_s": {
-    "lab": 405,
-    "tasks": 198
-   },
-   "mark_utc": "2026-12-14T15:14:03Z"
+    "none:ACQ-1042"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+    "start_utc": "2026-12-14T15:04Z",
+    "end_utc": "2026-12-14T15:14Z",
+    "launch": "completion of cse_014eaiSeTPx4zBSazubGTBSJ",
+    "time_by_kind": {
+     "lab": 7,
+     "tasks": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 42,
+     "chars": 88166,
+     "status_calls": 4,
+     "status_chars": 58573,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 1,
+     "close: HANDOVER is the close of a session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 17500
+    },
+    "outcome": "Worked: 4 lab sprints built ACQ-1043, ACQ-1044 (for 15 Dec) and did ACQ-1045 (PDF opens counted: 44 fetches, 0 genuine); ACQ-1046 dropped as a duplicate of ACQ-1042; DEMAND topic on drafts; stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 7,
+    "tasks": "ACQ-1045 done; ACQ-1043 waiting_on_data (15 Dec 13:15Z); ACQ-1044 waiting_on_data (15 Dec 13:15Z); ACQ-1046 waiting_on_data (15 Dec 13:15Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T17:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 26.7,
+    "productive_min": 9,
+    "deliverables": [
+     "lab:assets built task:ACQ-1043",
+     "lab:competitors built task:ACQ-1044",
+     "lab:objectives built task:ACQ-1045",
+     "data:ops/cloud.json metrics/pdf_opens",
+     "lab:search-demand built task:ACQ-1046"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: no meter shown; the 25,000-character first status and procedure, five sub-agent reports, Netlify request reads and two annexes. Lenses: assets built ACQ-1043 + DEMAND bfa626f/79269e8 (210 ILCS 9/75(h) read at ftp.ilga.gov); competitors built ACQ-1044; objectives built ACQ-1045 (worked, done); search-demand built ACQ-1046 (no Search Console read newer than 9 Dec). Today's caps used: 3 new guides (#308, #317, #318), 6 fix PRs, two law updates (#314, #319); stock 266 of 250. Event waits ACQ-890/914/1009/1013/1019 unchanged (decisions pending). Monitor not due until 21:43Z; package done today; plan, sweep and frontier not due. Note for PJ30: page 4 (complaint guide) has PR #319 open.",
+    "resume_when": "next session at once; ACQ-1043, ACQ-1044 and ACQ-1046 ready 15 Dec 13:15Z; Search Console read about 16 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 49,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1046",
+      "task:ACQ-1045",
+      "task:ACQ-1044",
+      "task:ACQ-1043"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assumptions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
     "start_utc": "2026-12-14T14:40Z",
@@ -35863,96 +35978,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb1SfVQXjavf2W16J2",
-    "start_utc": "2026-12-12T13:38Z",
-    "end_utc": "2026-12-12T14:04Z",
-    "launch": "completion of cse_014eaiSeXXk19Rv446a3Bo4u",
-    "outcome": "Worked: PR #280 (complaint guide: Evanston's own ombudsman hotline, local search, verified by two readers), ACQ-900 queued for 13 Dec; stopped: context-full; resume: next session at once (lab, stock 14:47Z, tag reads 15:00Z)",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-899 done, ACQ-900 ready (not before 13 Dec 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T14:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.2,
-    "budget_used_hours_7d": 24.0,
-    "productive_min": 12,
-    "deliverables": [
-     "verification:PR #280 at 904897a",
-     "lab:conversion built pr:280, task:ACQ-899",
-     "lab:local-seo built task:ACQ-900"
-    ],
-    "stop_reason": "context-full",
-    "considered": "conversion lens: phone walk of three post landings and home, internal-link crawl (0 broken), built PR #280 and verify ACQ-899 (reopened once for a dated reading, fixed, verified); local-seo lens: built ACQ-900 (same line on the move-out guide for 13 Dec); markets lens: LGBTQ older adults (F267 watch since 3 Dec): Illinois HB4359/SB2805 bill of rights still pending (last action 27 Mar 2026), IDoA Commission on LGBTQ Aging report 2026 found, but no query or family question yet, so no guide under DEMAND rules; still watch, not recorded (under ten minutes). Stock resting until 14:47Z; projects: no step due before 15:00Z (PJ08) and 15:30Z (PJ03, PJ09); package done today, no recut (window closed…",
-    "resume_when": "now: the lab (markets lens next), stock rest ends 14:47Z, PJ08 read 15:00Z, PJ03/PJ09 reads 15:30Z, ACQ-900 at 13 Dec 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-900",
-      "pr:280",
-      "task:ACQ-899"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens markets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T15:04Z",
+   "written_utc": "2026-12-14T15:14Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -36034,7 +36063,7 @@
    },
    "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316."
   },
-  "next_discovery": "Next: a fresh session takes lab lens assets (the hospital discharge look of 14 Dec found no route) and backlog discovery; 15 Dec 12:00Z ACQ-1042 (elder-abuse guide, PA 104-0674 line, before 1 Jan), PJ29 and PJ30 pages 4-6; PR #319 waits for the next package. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "Next: ACQ-1042 (elder-abuse guide, PA 104-0674, before 1 Jan), ACQ-1043 (assisted living doctors guide, review PR against main), ACQ-1044 (share the six-question result) from 15 Dec 13:15Z within that day's caps; PJ29 and PJ30 pages 4-6 (page 4 overlaps open PR #319); Search Console read about 16 Dec. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -57342,7 +57371,8 @@
      ],
      "beyond_cadence": true,
      "minutes": 1,
-     "result": "Sprint, lens search-demand, 14 Dec 2026. Evidence: the newest Search Console read is still Make's of 9 Dec (cloud.json scoreboard.search_console_pages; state.json has nothing newer; next read about 16 Dec), so no new cluster could be read. Pages ranking 8 to 40 checked against live projects: PJ30 (positions 8-15), PJ01 (Medicare), PJ05 (fidesnp, lookback tags), PJ06 (Evanston local), PJ17 (rate increase), PJ20 (respite) cover most; uncovered with impressions: illinois-elder-abuse-reporting (124, position 33.1), illinois-home-care-ombudsman-program (51, 29.0), illinois-medicare-savings-program (47, 40.9). Candidates: (1) elder-abuse guide: read on main today, it omits the 1 January 2027 change of Public Act 104-0674 that PR #319 verified for the complaint guide (supportive living residents to the APS hotline): a dated accuracy addition on a ranking page, KEPT as ACQ-1046 (from 15 Dec, today's live-page work is used); (2) title or description rewrites of the other two: too few impressions to read a change, and no new read before 16 Dec, rejected for now. Built: task ACQ-1046."
+     "result": "Sprint, lens search-demand, 14 Dec 2026. Evidence: the newest Search Console read is still Make's of 9 Dec (cloud.json scoreboard.search_console_pages; state.json has nothing newer; next read about 16 Dec), so no new cluster could be read. Pages ranking 8 to 40 checked against live projects: PJ30 (positions 8-15), PJ01 (Medicare), PJ05 (fidesnp, lookback tags), PJ06 (Evanston local), PJ17 (rate increase), PJ20 (respite) cover most; uncovered with impressions: illinois-elder-abuse-reporting (124, position 33.1), illinois-home-care-ombudsman-program (51, 29.0), illinois-medicare-savings-program (47, 40.9). Candidates: (1) elder-abuse guide: read on main today, it omits the 1 January 2027 change of Public Act 104-0674 that PR #319 verified for the complaint guide (supportive living residents to the APS hotline): a dated accuracy addition on a ranking page, KEPT as ACQ-1046 (from 15 Dec, today's live-page work is used); (2) title or description rewrites of the other two: too few impressions to read a change, and no new read before 16 Dec, rejected for now. Built: task ACQ-1046.",
+     "correction": "ACQ-1046 dropped the same session: duplicate of ACQ-1042 (queued by the previous session); this sprint built nothing new."
     },
     {
      "utc": "2026-12-14T15:12Z",
