@@ -1164,6 +1164,26 @@
    "priority": 2,
    "found_utc": "2026-12-14T21:03Z",
    "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main"
+  },
+  {
+   "id": "ACQ-1072",
+   "task": "Evanston who-to-call guide: does its title match the 'Evanston senior services' searches it shows for?",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:evanston-who-to-call-title",
+   "evidence": "Search Console pages read of 9 Dec 2026 (cloud.json): /guides/evanston-who-to-call/ 3 impressions, position 23.3, 0 clicks. Web search 14 Dec 2026 (worker sub-agent): 'Evanston senior services', '... phone number', 'Evanston aging services', 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results whose pages answer 404 since at least 11 Dec (re-read 14 Dec); the guide's title 'Who to Call in Evanston When a Parent Needs Help' carries none of the words 'senior services'. Title unchanged since the page was added 29 Nov.",
+   "expected_tour_acquisition_value": "Families near Evanston who start with the city's senior-services search land on the guide's one-page list of public offices, whose first screen offers the six questions and the tour checklist; a title in the searchers' words can lift clicks on a local-intent page (Q1-2, P2).",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "not_before_utc": "2026-12-16T21:00Z",
+   "done_when": "The first Search Console read with a period ending on or after 13 Dec is checked for queries containing 'senior services', 'aging' or 'who to call' that show this page. If any: one review PR against main (claude/<short-name>) puts the searchers' words into the title and description, every fact unchanged, suites passing, before-numbers in the body, within the day's fix allowance. If none: verdict watch with the next read date.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-14T21:28Z"
   }
  ],
  "completed": [
@@ -29104,9 +29124,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-   "utc": "2026-12-14T21:23Z",
+   "utc": "2026-12-14T21:28Z",
    "since_utc": "2026-12-14T21:23Z",
-   "stock_ready_start": 242
+   "stock_ready_start": 242,
+   "productive_min": 3,
+   "deliverables": [
+    "lab:assets built task:ACQ-1072"
+   ],
+   "time_s": {
+    "lab": 309
+   },
+   "mark_utc": "2026-12-14T21:28:09Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58397,10 +58425,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T19:24Z",
-     "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
+     "last_utc": "2026-12-14T21:28Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
-     "result": "Lens assets, 14 Dec 2026 (beyond cadence, so the evidence was not read again; built from what the lab knows). Existing asset, new format: the live rate-increase guide (position 2.5) is now a one-page printable, 'A rate increase letter from your parent's assisted living: an Illinois checklist'. Why now: under 295.2030 a fee change needs 30 days' written notice, so the letters for 1 January increases are already with families, and many will read them on the holiday visit. These families already pay for assisted living, live nearby, and compare at the yearly increase (PJ17). It is for intermedia…",
+     "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local ro…",
      "marker": null
     },
     "benchmarks": {
@@ -58496,6 +58524,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T21:28Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1072"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local route for the who-to-call sheet: 'Evanston senior services', '... phone number', 'Evanston aging services' and 'who to call elderly parent Evanston' are led by cityofevanston.org pages titled 'Senior Services' and by epl.org 'Senior Services' directory results; the EPL directory answers 404 today (root and senior category), as PJ23 recorded 11 Dec, so those slots are stale. Our domain in none of the five. Our page's title ('Who to Call in Evanston When a Parent Needs Help') carries none of the searchers' words. Built: task ACQ-1072 (lane search, not before 16 Dec): at the first Search Console read after 13 Dec, if the page shows for 'senior services', 'aging' or 'who to call' queries, one review PR puts those words into its title and description (the live-page rule needs a query it already shows for, so no PR today; 19 PRs were opened on 14 Dec, past the fix allowance). Weighed and dropped: an EPL directory listing (gone), a checklist PDF landing page (national query, not families near Evanston)."
+    },
     {
      "utc": "2026-12-14T21:22Z",
      "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
@@ -59242,17 +59283,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Empty sprint, lens objectives, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Objective check: Q1-6 (trust) shows \"no trust elements live\" from the 1 Dec review, but a live guide read today (illinois-care-facility-complaint) carries byline, last-reviewed date, sources line, a methodology link to /sourcing/ and Article JSON-LD with author: the objective's status line is stale, for the monthly review, not a build. Q1-4 reach: outside look today by a sub-agent for printed or PDF senior resource directories from public offices near Evanston (City of Evanston, Skokie, Wilmette, Winnetka, Glenview, Niles, New Trier, Northfield and Maine Townships, Cook and Lake County, Chicago DFSS, district legislators' booklets). Found none current with an inclusion route; the usable ones (Evanston Care Network, City Levy Center senior resources page, AgeGuide Lake County partner list) are already in ops/research, ops/proposals and the pool. Nothing new to build; stock 266 over 250, today's page-ladder lift done."
-    },
-    {
-     "utc": "2026-12-14T02:56Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 12,
-     "result": "Empty sprint, lens competitors, 14 Dec 2026 (beyond cadence). New angle, not read before: independent single-region senior care guides in other US regions and how they turn readers into contact with providers. A sub-agent read the sites' own pages today: Lane Senior Guide (laneseniorguide.org; free online guide plus a print directory of about 23,000 copies, supporter businesses, 'Advertise' and 'Manage Listing'); Sacramento Senior Guide (sacramento-senior-guide.pages.dev; 'Get free local help' form, with a disclosed share of placement fees, which is lead selling); The Beacon's Montgomery County Seniors' Resource Guide (40,000 print copies, ads, a 50+ Expo); Elderwerks (elderwerks.org; free advisory phone line, newsletter, symposium). Candidates: (1) a print edition with pickup points: dropped, because printing costs money and is the owner's decision; our free printables already go out through PJ08 and the who-to-call sheets with partners handing them out; (2) a newsletter sign-up: dropped, because it changes what the site collects (ROLE AND LIMITS); (3) free listings with providers' own contact lines: dropped, because ranking or listing communities is forbidden, and the who-to-call sheets already list public services; (4) a local event: dropped, because it needs the owner's time and fairs are a dropped class (exhibitor fees); (5) Elderwerks as a partner: already on record (the Kildeer expo was dropped as out of area and commercial; it is named on a city list). Nothing built."
     }
    ],
    "lenses": [
@@ -59377,7 +59407,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T21:22Z",
+    "last_utc": "2026-12-14T21:28Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
