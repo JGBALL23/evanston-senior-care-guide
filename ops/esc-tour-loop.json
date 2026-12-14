@@ -636,28 +636,6 @@
    "found_utc": "2026-12-13T06:06Z"
   },
   {
-   "id": "ACQ-928",
-   "task": "If the 6 AM drafts routine has not written it by 14 Dec 2026 12:15Z (30 hours after drafts 0d313ee): build under Build (the 30-hour exception) the DEMAND topic 'My parent moved into assisted living and now wants to leave or go home (or hates it)'. Answer what a family does first (find the reason; a dementia 'go home' is often not about the house), what the resident's contract and Illinois rules allow, who helps (the long-term care ombudsman), and when comparing other places makes sense, every rule from an allowed host (IDPH, Illinois Department on Aging, City of Evanston ombudsman); statute text from ilga.gov is not an allowed host on drafts, so if a needed rule rests only on the statute, build it as a review PR against main instead (methods, 13 Dec). Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:parent-wants-to-leave-assisted-living",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'parent wants to leave assisted living' -> 'mom wants to leave assisted living', 'elderly parent wants to leave assisted living', 'parent with dementia wants to leave assisted living', 'what to do when parent wants to leave assisted living', 'mom wants to go home from assisted living'; 'mom hates assisted living' -> 'my mom hates assisted living'. Four AgingCare forum questions (2019-2020) read 13 Dec. No h1 on main or drafts covers it (13 Dec). DEMAND.md Open line added in drafts 0d313ee.",
-   "expected_tour_acquisition_value": "A family whose parent is unhappy in a community is near and already paying for this care; when the reason cannot be fixed they compare other places and tour. Families still deciding ask the same question in advance ('what if she hates it'), so the page also answers a worry that stalls a decision.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
-   "not_before_utc": "2026-12-14T13:20Z",
-   "status": "waiting_on_data",
-   "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
-   "score": 3.0,
-   "found_utc": "2026-12-13T06:11Z",
-   "note_1214": "14 Dec 12:2xZ: the 6 AM drafts routine runs 10:45-13:15 UTC (no drafts push then, and it may still write the topic); rechecked after it."
-  },
-  {
    "id": "ACQ-998",
    "task": "If the 6 AM drafts routine has not written it by 15 Dec 2026 00:00Z (30 hours after drafts c41127e): build under Build (the 30-hour exception) the DEMAND topic 'younger-onset dementia (began before 65)'. Answer for Illinois families: whether assisted living and memory care communities take residents under 65 (the rule from the Illinois Department of Public Health's assisted living pages, or say plainly that the official pages set no age; statute text from ilga.gov is not an allowed host on drafts, so a rule that rests only on the statute means a review PR against main instead); who pays before Medicare (Social Security Compassionate Allowances lists young-onset Alzheimer's; Medicare after SSDI; read both on ssa.gov/medicare.gov the day of the build); state programs with an age line (HFS Supportive Living: 'Persons ages 22-64 years with a physical disability or persons aged 65 or over'; Community Care Program 60+; DHS Home Services Program under 60); and the free monthly younger-onset care-partner group at Northwestern's Mesulam Center. Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
    "workstream": "build",
@@ -876,21 +854,6 @@
    "executor": "worker (research and preparation only)",
    "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
    "found_utc": "2026-12-14T12:44Z"
-  },
-  {
-   "id": "ACQ-1034",
-   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 668ab9ca)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-wants-to-leave-assisted-living-illinois:668ab9ca",
-   "priority": 1,
-   "evidence": "correction commit 668ab9ca",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T13:12Z"
   }
  ],
  "completed": [
@@ -27175,6 +27138,57 @@
    },
    "done_utc": "2026-12-14T13:12Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1034",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 668ab9ca)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-wants-to-leave-assisted-living-illinois:668ab9ca",
+   "priority": 1,
+   "evidence": "correction commit 668ab9ca",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T13:12Z",
+   "result": "Independent reader checked 668ab9ca: IDPH complaints page restored to Sources; 16/16 quotations FOUND on 12 pages; no scope defect. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-14T13:13Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-928",
+   "task": "If the 6 AM drafts routine has not written it by 14 Dec 2026 12:15Z (30 hours after drafts 0d313ee): build under Build (the 30-hour exception) the DEMAND topic 'My parent moved into assisted living and now wants to leave or go home (or hates it)'. Answer what a family does first (find the reason; a dementia 'go home' is often not about the house), what the resident's contract and Illinois rules allow, who helps (the long-term care ombudsman), and when comparing other places makes sense, every rule from an allowed host (IDPH, Illinois Department on Aging, City of Evanston ombudsman); statute text from ilga.gov is not an allowed host on drafts, so if a needed rule rests only on the statute, build it as a review PR against main instead (methods, 13 Dec). Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-wants-to-leave-assisted-living",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'parent wants to leave assisted living' -> 'mom wants to leave assisted living', 'elderly parent wants to leave assisted living', 'parent with dementia wants to leave assisted living', 'what to do when parent wants to leave assisted living', 'mom wants to go home from assisted living'; 'mom hates assisted living' -> 'my mom hates assisted living'. Four AgingCare forum questions (2019-2020) read 13 Dec. No h1 on main or drafts covers it (13 Dec). DEMAND.md Open line added in drafts 0d313ee.",
+   "expected_tour_acquisition_value": "A family whose parent is unhappy in a community is near and already paying for this care; when the reason cannot be fixed they compare other places and tour. Families still deciding ask the same question in advance ('what if she hates it'), so the page also answers a worry that stalls a decision.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
+   "not_before_utc": "2026-12-14T13:20Z",
+   "status": "done",
+   "not_before": "the 6 AM drafts routine's turn on 13 and 14 Dec",
+   "score": 3.0,
+   "found_utc": "2026-12-13T06:11Z",
+   "note_1214": "14 Dec 12:2xZ: the 6 AM drafts routine runs 10:45-13:15 UTC (no drafts push then, and it may still write the topic); rechecked after it.",
+   "result": "The 6 AM drafts routine had not written the topic by 14 Dec 13:15Z (drafts head c41127e of 13 Dec), so the guide was built under Build as review PR #318 against main (statute and cityofevanston.org hosts allowed on main only): parent-wants-to-leave-assisted-living-illinois. Independent reader review ACQ-1031 (4 scope defects, 4 additions), corrections in two rounds, Corrections verified (ACQ-1034). Every suite passes; quotecheck 16/16. DEMAND line moved to Done on drafts b515724.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #318"
+   },
+   "done_utc": "2026-12-14T13:18Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -27185,7 +27199,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1033 done 2026-12-14T13:12Z: Independent reader checked 18947b3b: all 4 corrections and 4 additions hold (16/16 quotations FOUND); reopened one: the IDPH complaints page had been dropped f…",
+ "last_verified_action": "ACQ-928 done 2026-12-14T13:18Z: The 6 AM drafts routine had not written the topic by 14 Dec 13:15Z (drafts head c41127e of 13 Dec), so the guide was built under Build as review PR #318 agains…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28223,16 +28237,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:12Z",
+   "utc": "2026-12-14T13:18Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 2996,
+    "tasks": 3329,
     "projects": 380,
     "planning": 320
    },
-   "mark_utc": "2026-12-14T13:12:36Z",
-   "productive_min": 14,
+   "mark_utc": "2026-12-14T13:18:09Z",
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28250,12 +28264,10 @@
     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
     "project:PJ29 build",
     "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1034",
-    "since_utc": "2026-12-14T13:12Z"
-   }
+    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+    "guide:PR #318"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -35773,9 +35785,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      308,
-     317
+     317,
+     318
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-14T04:09Z",
     "last_planned_utc": "2026-12-13T16:09Z",
     "last_plan_result": "13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md Open holds the two worker topics (cameras PJ29, parent wants to leave ACQ-928) both scheduled for the 30-hour exception on 14 Dec; no furth…",

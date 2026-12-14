@@ -91,3 +91,14 @@ Quotations checked: 16. Claims scope-checked: 13. Scope defects: 0. Corrections 
 Reopened: the IDPH complaints page (https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html, "idph_ccr") was dropped from Sources, but the guide still cites its Monday-Friday 8:30 a.m.-4:30 p.m. hours; add it back to the guide's Sources. Every other correction and addition is verified.
 Reader: agent in cse_014eaiSarrV48UZWQixsk73m
 Corrections applied: claude/guide-parent-wants-to-leave-al 668ab9ca, 2026-12-14, cse_014eaiSarrV48UZWQixsk73m (idph_ccr restored to Sources)
+
+## Reader check 14 Dec 2026 (commit 668ab9ca)
+
+Clone: /tmp/reader-parent-wants-to-leave-assisted-living-illinois-3 (branch claude/guide-parent-wants-to-leave-al, no file changed). Quotecheck: 16 quotations, 16 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 12 cited pages, 0 unreadable. The commit changes no guide sentence. It adds "idph_ccr" to the guide's srcs(...) in build-guides.py, and the built page gains the matching Sources entry; the two changes agree.
+
+- Sources entry restored: "Illinois Department of Public Health — Health care facility complaints" (https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html, which loads with HTTP 200 today). It supports the unchanged sentence "IDPH's complaints web page gives the same number with the hours Monday to Friday, 8:30 a.m. to 4:30 p.m." Source, under "Ways to File a Complaint": "Phone Central Complaint Registry Hotline - 800-252-4343 Monday-Friday 8:30 a.m. to 4:30 p.m." Same scope: the guide credits only the number and the hours to this page. For assisted living it relies on the complaint form, which lists "assisted living facilities", and not on this page, whose list ("Complaints submitted to this site are limited to hospitals, ...") leaves assisted living out.
+
+Quotations checked: 16. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSarrV48UZWQixsk73m
+Corrections verified: 2026-12-14, independent automated reader (agent in cse_014eaiSarrV48UZWQixsk73m), commits 18947b3b and 668ab9ca
