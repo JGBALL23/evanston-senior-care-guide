@@ -28760,13 +28760,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWSGS8x4TEFCNJU6r",
-   "utc": "2026-12-14T18:14Z",
+   "utc": "2026-12-14T18:23Z",
    "since_utc": "2026-12-14T18:10Z",
    "stock_ready_start": 226,
-   "current": {
-    "what": "discover:assumptions",
-    "since_utc": "2026-12-14T18:10Z"
-   }
+   "productive_min": 14,
+   "deliverables": [
+    "lab:assumptions built pr:323"
+   ],
+   "time_s": {
+    "lab": 829
+   },
+   "mark_utc": "2026-12-14T18:23:49Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36865,9 +36869,10 @@
      310,
      311,
      313,
-     320
+     320,
+     323
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
@@ -57905,10 +57910,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-14T15:16Z",
-     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
+     "last_utc": "2026-12-14T18:23Z",
+     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
      "project": null,
-     "result": "Sprint, lens assumptions, 14 Dec 2026 (beyond cadence: built from records, no re-read of lens evidence). Took the untested assumption behind the stock rule: a first email to an organisation is a step toward a family. False if emails bring far fewer visitors per item than other operator outputs. Read: metrics --days 28 (60 qualified visitors; facebook 31, referral 5, search 6, other 18; 262 referral emails; 2 placements; 4 tour-form views, 0 requests), growth.json shipped (245 emails, 7 post texts), GROWTH-LOOP assumption 9. About 1 visitor per 50-100 emails against about 4 per link post. Deci…",
+     "result": "Lens assumptions, 14 Dec 2026 (beyond cadence; PJ19's far-away read of 11 Dec not repeated). Assumption taken: 1, the decider is near Evanston, in its measurement half: would our counts drop an out-of-state son or daughter? Read today: the monitor's genuine rule in ops/cloud.json (US residential network, any state: that worry is false); live app.js, nav.js and guides.js (guide pages send no /t/ beacon by design); the 14 Dec night-watch line that called guide hits with no beacon crawlers; the Netlify request log for the last 24 hours, 14 browser hits on the living-alone guide and the one direc…",
      "marker": null
     },
     "operations": {
@@ -57920,6 +57925,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:23Z",
+     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:323"
+     ],
+     "beyond_cadence": true,
+     "minutes": 13,
+     "result": "Lens assumptions, 14 Dec 2026 (beyond cadence; PJ19's far-away read of 11 Dec not repeated). Assumption taken: 1, the decider is near Evanston, in its measurement half: would our counts drop an out-of-state son or daughter? Read today: the monitor's genuine rule in ops/cloud.json (US residential network, any state: that worry is false); live app.js, nav.js and guides.js (guide pages send no /t/ beacon by design); the 14 Dec night-watch line that called guide hits with no beacon crawlers; the Netlify request log for the last 24 hours, 14 browser hits on the living-alone guide and the one direct home landing with referrer ?tour=form, each checked by request detail and RDAP: mail scanner burst, Microsoft Boydton and Azure San Antonio addresses, Hong Kong, the US centre point. All correctly excluded by network; no visitor known lost. Verdict CHANGE: keep the decision half (PJ19 stands); the stated 'no beacon' test is invalid on guides. Candidates weighed: (1) monitor rule by network plus asset fetch (proposed), (2) guide landing beacon in nav.js (a counting change: lettered decision for the supervising session, not built by the worker), (3) a far-away-family page (dropped: PJ19 found no such families), (4) new guide (dropped: three today already), (5) re-reading assumption 7 (left: PJ31 covers it). Written: ops/research/assumption-decider-near-evanston-2026-12-14.md, ops/improve/proposals/2026-12-14-guide-reader-classification.md, GROWTH-LOOP assumption 1 READ line and new assumption 18. Second look the same day: the 24-hour log by client address (browser HTML hits, status 200, and /styles.css fetches): almost all from data centres (worker checks, cloud providers, mail scanners); three likely people on broadband read guides from tagged emails 15:51-17:00Z (SHIP guide em-1210s31, Evanston who-to-call em-1208p41, VA Aid and Attendance from Outlook on the web placed at the US centre point), none able to send a beacon; added to the proposal (point C: the centre point means place unknown) for the 21:43Z monitor. BUILT: review PR #323 against main, the existing named next step (6 questions) under the short answer on the two guides those email readers landed on that lacked it: SHIP (first step was 257 words down) and VA Aid and Attendance (432); build, test.js 821/821, check-guides 8521/8521, mobile nav, simple-first 381/381 pass; 3 dead citations pre-existing on other pages."
+    },
     {
      "utc": "2026-12-14T18:09Z",
      "run": "cse_014eaiSc1xwrNH789e3gvq8V",
@@ -58675,19 +58693,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens channels, 13 Dec 2026 (beyond cadence). Left the lens's question for a better idea, said plainly: the channel map holds 68 items and every class the question points to is tried, waiting or dropped with its reason (town groups D1-D2, Reddit D5, Nextdoor D6 owner, news-site routes D7 owner, notice boards D8, employers D9, newsletters D10, fairs D11, bulletins D12, hospital social work R3, care managers R4, home care R5, move managers R6, memory clinics R7, villages R8/R12, veterans R9, AAA R10, cable D14, Q&A venues D15, service coordinators R13, offices' resource pages R14), and a new one this week would need an account, a call or the owner. The channel that already runs (about 260 operator emails) loses families at the landing. So the sprint widened the assumptions sprint's fix to the next four guides that stock lands on, read on the built pages today: community care program (7 links, first next step at word 327), private caregiver (7, 424), hospice in assisted living (6, 338), falls (5, 860). BUILT: branch claude/answer-next-most-sent-landings now e890d7a, eight guides with the short-answer six-questions line (tags g-ccp, g-aide, g-hospiceal, g-falls added; first step now at words 126, 150, 161, 221); every suite passes; merges cleanly beside #301 and #303. ACQ-1008 opens the PR in the 14 Dec window (the 13 Dec cap of six fix PRs is reached). About 85 ready emails land on the eight pages. Number: assessment starts by g-* and em-* tag on these pages, read a week after it is live."
-    },
-    {
-     "utc": "2026-12-13T22:32Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1008"
-     ],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Lens assumptions, 13 Dec 2026 (beyond cadence: built from what the lab knows). Took assumption 6, \"the home page is the right first page for every source\": if false, every email and post's landing changes. What shows it false: where the outgoing stock actually lands, and whether those landings carry a next step. Looked: ops/growth.json ready stock (301 ready; ~260 emails in ~80 proposal files): about 200 links go to guides, 3 to the home page; most linked are the holiday guide 59, home-care-or-assisted-living 26, who-to-call 21 (+ PDF 18), hospital discharge 13, living alone 11. Then the live pages today (curl): the holiday guide carries the short-answer six-questions line (word 195), but home care (563), who-to-call (384), discharge (338) and living alone (405) offer their first in-article step two to three phone screens down. Decision: CHANGE the assumption (GROWTH-LOOP.md item 6 rewritten): the first page is a guide, so each stock landing needs a tour-path step in its first screen. BUILT: branch claude/answer-next-most-sent-landings (8ed33fb): the four guides join ANSWER_NEXT with tags g-homecare, g-whotocall, g-discharge, g-alone; first step now at words 278, 183, 187, 169; every suite passes; merges cleanly beside #301 and #303. The PR waits for tomorrow only because 13 Dec already holds six fix PRs (#300, #301, #303, #305, #306, #307): task ACQ-1008, not before 14 Dec 12:00Z. Number to move: assessment starts by tag from ~71 emails landing on these pages in the next week."
     }
    ],
    "lenses": [
@@ -58812,7 +58817,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:09Z",
+    "last_utc": "2026-12-14T18:23Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
