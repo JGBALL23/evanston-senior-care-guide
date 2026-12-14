@@ -43,3 +43,15 @@ All three cover establishments licensed under the Assisted Living and Shared Hou
 Quotations checked: 0. Claims scope-checked: 14. Scope defects: 2. Corrections required: 3.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSeuYKY7okLGfg8vXRE
+
+## Reader check 14 Dec 2026
+
+Commit d649e85 on claude/rate-letter-sheet, read in a fresh clone at /tmp/reader-rate-letter-sheet; sheet text from html() via `node tools/rate_letter_sheet.mjs --html`, committed PDF restored with git checkout, nothing changed, committed, pushed or sent. quotecheck.py: "0 quotations, 0 found, 0 NEAR MATCH, 0 NOT FOUND; 0 short terms (0 not found); 6 cited pages, 0 unreadable". tools/test_rate_letter_pdf.py: 0 failures. 295.2030 and 210 ILCS 9/15 refetched and read today; guide page checked on origin/main.
+
+- Section 2 (correction 1): "The rule does not say whether a general rise or an unrelated new fee that arrives at the same time as a documented change in needs is also exempt.¹" Source, 77 Ill. Adm. Code 295.2030(b)(4), "Establishment Contracts": "The establishment's responsibility to provide at least 30 days written notice before the effective date of any change in a fee or charge. A licensee is not required to provide 30 days written notice of increase to a resident whose service needs change, as documented in the resident's service plan". The source is silent on the mixed case, the sheet now says so plainly, and the sentence matches the guide on main word for word. Same scope (IDPH-licensed AL / shared housing contracts, Illinois; the resident).
+- Section 3, first item (correction 2): "The contract with its fee schedule was to be given to your parent or their representative.¹" Source, 295.2030(c), "Establishment Contracts": "A copy of the establishment contract shall be given to the resident or the resident's representative." Citation now right; same scope. (Source 2, 210 ILCS 9/90, stays in the source list, which is labelled as the guide's sources, and no longer has a superscript on the sheet; not an error.)
+- Section 3, first item (recommended addition): "...can request a copy of the most recent assessment and the updated service plan, and can also ask for any supplemental assessment the community made.³" Source, 210 ILCS 9/15, "Assessment and service plan requirements": "The resident and the resident's representative, if any, shall, upon request, be given a copy of the most recent assessment; a supplemental assessment, if any, completed by the establishment; and a service plan." Same scope (the resident and their representative); the guide on main prints "any supplemental assessment the community made".
+- Section 3, third item (correction 3): "IDPH's rule also says that any modifications to the contract are made in writing and signed by both parties." removed; the item now reads only "If you disagree with what it says your parent needs, say so in writing and ask for it to be reviewed." Source 295.2030(e) no longer used out of scope; nothing left to check.
+
+Corrections verified
+Reader: agent in cse_014eaiSeuYKY7okLGfg8vXRE

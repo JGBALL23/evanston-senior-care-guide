@@ -1122,21 +1122,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:08Z",
    "note": "Today's live-page caps are used."
-  },
-  {
-   "id": "ACQ-1068",
-   "task": "Verify the corrections to the rate-letter printable (commit d649e85 on claude/rate-letter-sheet)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:rate-letter-sheet:d649e85",
-   "priority": 1,
-   "evidence": "ops/reviews/rate-letter-sheet.md; commit d649e85",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T19:23Z"
   }
  ],
  "completed": [
@@ -27982,6 +27967,28 @@
    },
    "done_utc": "2026-12-14T19:23Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1068",
+   "task": "Verify the corrections to the rate-letter printable (commit d649e85 on claude/rate-letter-sheet)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rate-letter-sheet:d649e85",
+   "priority": 1,
+   "evidence": "ops/reviews/rate-letter-sheet.md; commit d649e85",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T19:23Z",
+   "result": "A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 corrections and the addition hold; 'Corrections verified' is in the packet. Review PR #326 opened against main for the daily package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/rate-letter-sheet.md"
+   },
+   "done_utc": "2026-12-14T19:24Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -27992,7 +27999,7 @@
   "picked": "none ready (all queued wait on data to 15 Dec+ or on Joseph)",
   "why": "Worked: 4 lab sprints built winter-safety posts P-WINTER (Evanston) and P-WINTER-SKO (Skokie), test X14, calendar spacing with S09; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1067 done 2026-12-14T19:23Z: Independent reader (fresh agent) reviewed the rate-letter printable at 6b83066 on claude/rate-letter-sheet against 295.2030, 210 ILCS 9/90 and 9/15 read today.…",
+ "last_verified_action": "ACQ-1068 done 2026-12-14T19:24Z: A second fresh agent re-read every sentence changed in d649e85 against 295.2030 and 210 ILCS 9/15 as read today, and against the guide on main: all 3 correctio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29029,17 +29036,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeuYKY7okLGfg8vXRE",
-   "utc": "2026-12-14T19:23Z",
+   "utc": "2026-12-14T19:24Z",
    "since_utc": "2026-12-14T19:17Z",
    "stock_ready_start": 226,
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
-    "review_packet:ops/reviews/rate-letter-sheet.md"
+    "review_packet:ops/reviews/rate-letter-sheet.md",
+    "verification:ops/reviews/rate-letter-sheet.md",
+    "project:PJ17 build",
+    "lab:assets built step:PJ17, pr:326"
    ],
    "time_s": {
-    "tasks": 371
+    "tasks": 449,
+    "projects": 10,
+    "lab": 1
    },
-   "mark_utc": "2026-12-14T19:23:11Z"
+   "mark_utc": "2026-12-14T19:24:40Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -37131,9 +37143,10 @@
     "open_prs": [
      308,
      317,
-     318
+     318,
+     326
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-15T01:57Z",
     "last_planned_utc": "2026-12-14T13:57Z",
     "last_plan_result": "Today's new guides: #317 and #318, so one more is allowed, and the lab rule says a new guide is not the default. The only open DEMAND topic is younger-onset dementia, added by the worker on 13 Dec at 16:34Z. It stays the 6 AM routine's topic until 14 Dec at 22:34Z (the 30-hour rule). The same day's…",
@@ -57577,7 +57590,7 @@
     "metric": "Genuine visitors with a rate- ref tag and to /guides/illinois-assisted-living-rate-increase/; opens of the tour checklist and tour-form views that follow; tour requests. Baseline: the guide had 2 search impressions at position 2.5 and 1 click in the Search Console read of 9 Dec; 0 tagged visitors.",
     "why": "Supervising session, 11 Dec 2026. A family that already pays for assisted living has decided on this kind of care, lives within reach and can tour next week: no other group is as close to a tour, and nobody addresses them. Search Console read of 9 Dec (9 Nov to 6 Dec): the rate-increase guide stands at position 2.5, the involuntary move-out guide at 15.0, the complaint guide at 11.4, each with few impressions; the local pages stand at 51 to 74. Hypothesis to check first: yearly increases are announced around the turn of the year.",
     "plan": "1 EVIDENCE today: when communities announce yearly increases (public family threads of the last two winters, consumer and trade sources), what our guide already says about notice and what the Illinois act and rules say, whether families near here ask. 2 BUILD: on the rate-increase guide and the guides beside it (move-out, complaint, money runs out) one honest next step for a family that begins to compare: what to ask another community about its fee history and increases, the tour checklist, and the tour path with the disclosure such a page then needs. 3 HAND TO THE OPERATOR: one post per open group for the first half of January (a rate increase letter from a parent's assisted living: what the contract has to tell you), tag rate-; a reader note for newsletters. 4 MEASURE at +48 h per post and on 31 Jan.",
-    "next_step": "Step 2 after 5 Jan (28 days after the last correction of the rate-increase guide, commit 9b57c3e of 8 Dec): a review PR adding one 'If the increase makes you compare' section (the two questions, the tour checklist) with the disclosure such a page then needs; the rate-letter reader note is ready (ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md) for the operator to offer hosts; read rate-nsh-0105 at +48 h (7 Jan).",
+    "next_step": "After #326 merges: add the PDF to the PJ17 reader-note handoff; on 5 Jan, step 2 links it from the guide.",
     "kill_when": "The evidence does not show increases arriving around the new year; or by 31 Jan 2027 fewer than 15 tagged visitors and no checklist open from these pages.",
     "id": "PJ17",
     "status": "active",
@@ -57596,10 +57609,16 @@
       "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
       "result": "14 Dec 2026: built the reader note on January rate letters that PJ17's next step names (ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md): 118 words, claims only from the live rate-increase guide (30 days' written notice, the service-plan exception, the ombudsman), tag nl-rate, default disclosure line, no tour mention. For the operator to add under newsletter follow-ups or host replies; read clicks on ref=nl-rate 7 days after a host prints it.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-14T19:24Z",
+      "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
+      "result": "Built a one-page rate-letter printable from the live guide (review PR #326; reader-reviewed, corrections verified). After the merge, the operator offers it with the rate-letter reader note to hosts and ombudsman or care-manager contacts. Read sheet-rate at +7 days after the merge.",
+      "stage": "build"
      }
     ],
-    "not_before_utc": "2027-01-05T18:00Z",
-    "updated_utc": "2026-12-14T17:23Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-12-14T19:24Z"
    },
    {
     "name": "People whose own work moves when the family moves",
@@ -58196,10 +58215,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T17:56Z",
-     "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
+     "last_utc": "2026-12-14T19:24Z",
+     "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
      "project": null,
-     "result": "Lens assets, 14 Dec 2026 (beyond cadence: built from what the lab knows). Took the better question proposed on 13 Dec (partner landings): looked outside the repository today at staterepkevinolickal.com/seniors-older-adults/ (200, credit present, links /guides/ untagged), the live /guides/ index (who-to-call line and printable in the first screen, nav '6 questions'), the 2-1-1 landing (home page, assessment first) and a full live crawl (109 sitemap URLs, 169 internal links 200). Candidates: (1) six-questions line atop /guides/: not a clear fault, PJ05 reads the answer-next lines to 28 Dec; (2)…",
+     "result": "Lens assets, 14 Dec 2026 (beyond cadence, so the evidence was not read again; built from what the lab knows). Existing asset, new format: the live rate-increase guide (position 2.5) is now a one-page printable, 'A rate increase letter from your parent's assisted living: an Illinois checklist'. Why now: under 295.2030 a fee change needs 30 days' written notice, so the letters for 1 January increases are already with families, and many will read them on the holiday visit. These families already pay for assisted living, live nearby, and compare at the yearly increase (PJ17). It is for intermedia…",
      "marker": null
     },
     "benchmarks": {
@@ -58295,6 +58314,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:24Z",
+     "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ17",
+      "pr:326"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens assets, 14 Dec 2026 (beyond cadence, so the evidence was not read again; built from what the lab knows). Existing asset, new format: the live rate-increase guide (position 2.5) is now a one-page printable, 'A rate increase letter from your parent's assisted living: an Illinois checklist'. Why now: under 295.2030 a fee change needs 30 days' written notice, so the letters for 1 January increases are already with families, and many will read them on the holiday visit. These families already pay for assisted living, live nearby, and compare at the yearly increase (PJ17). It is for intermediaries to hand out: ombudsman volunteers, care managers, elder-law offices, and PJ17 reader-note hosts. Built: tools/rate_letter_sheet.mjs, the PDF, and tools/test_rate_letter_pdf.py, which checks every rule sentence word for word against the built guide. Tag sheet-rate. There is no change to the guide page itself (PJ17 step 2 is after 5 Jan). Reader review: 3 corrections and 1 addition, all applied; a second reader verified them. Review PR #326. Candidates weighed: a bundle of guides for one decision (no distributor named); title fixes for top-10 pages (PJ30 already covers them); a respite printable (PJ20 is parked on zero respite queries); a hospice-family sheet (PJ27 is waiting on replies); the rate sheet. The rate sheet was chosen as the only one that is timely now and fits an existing channel. Read: sheet-rate visitors and PDF fetches at +7 days after the merge, and on 31 Jan (the PJ17 kill rule)."
+    },
     {
      "utc": "2026-12-14T19:15Z",
      "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
@@ -59047,19 +59080,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens competitors, 14 Dec 2026 (beyond cadence; the 13 Dec reads of communities and directories not repeated). New target: senior-living placement advisors serving Evanston and the North Shore, as a family meets them before calling. Read outside today (sub-agent and own curl): seniorcareauthority.com northern-illinois about-us (free consultation; podcast, 'Is it Time for Senior Care?', FAQs, glossary; no events, no named partners); carepatrol.com/chicagoland-north and its link list (care assessment tool, cost pages for Chicago, senior housing guidebook, respite and Alzheimer's guides, a local page on talking to a parent about memory care; events page 'No event found!'); Oasis Chicago North and Assisted Living Locators North Shore (403; snippets only). Search autocomplete today: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. Candidates: (1) assessment tool, (2) guidebook download, (3) Chicago cost pages: all held by live pages and projects (six questions, printables PJ08, cost guide and calculator PJ09); (4) advisors' public events: DROP, none Dec 2026 or Jan 2027 and appearing needs the owner; (5) the conversation about memory care: our live talk-to-parent guide has no memory-care or dementia-conversation section (0 matches) while a local advisor publishes one: BUILT as task ACQ-1020 (a sourced section as a review PR against main, reader-verified). DEMAND.md Open already holds three, so no new guide."
-    },
-    {
-     "utc": "2026-12-14T01:09Z",
-     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1019"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lens assets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Question taken: a new route for existing assets through two public answer points no record had read, then the asset those routes would carry. Read outside today: Evanston 311's public knowledge base (category 411 and articles 952, 953, updated 3 May 2026: City numbers only, no outside links, no entry for assisted living or in-home care, no suggestion route but a feedback form a worker may not submit); cookcountycourtil.gov probate-division and adult-guardianship pages (resources: state hotlines, AgeOptions, one CVLS link; 'additional resources at the Help Desks of the Courthouse'); gac.illinois.gov resources for guardians (state and national bodies); the Clerk's Probate Division PDF (Feb 2025: Adult Guardianship Assistance Desk, 205 W. Randolph, Suite 1610, 312-376-1880); cdelaw.org home, legal-help and contact-us (CDEL 'helps self-represented petitioners in adult guardianship cases', Adult Guardianship Help Desk, moved to 11 East Adams, Suite 800). Candidates: (1) a 311 entry pointing to the who-to-call sheet: DROP, City contacts only, no route; (2) a line on the court's or GAC's lists: DROP, public bodies and one legal-aid nonprofit only, no route; (3) the misspelled ombudsman email on 311 article 953: no tour value, City threads already used their one follow-up (em-1207vo held); (4) the live guardianship guide says a legal assistance agency can help a family filing without a lawyer but names none, and the only official listing of the desk carries an address that changed: BUILT as ACQ-1019, the sentence and sources ready, waiting on the supervising session's host decision for cdelaw.org (own-service scope, as ACQ-914); (5) live guide's Clerk room and number re-read against the court page today: hold. Read date: the PR's merge, then Search Console for guardianship queries."
     }
    ],
    "lenses": [
@@ -59184,7 +59204,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:15Z",
+    "last_utc": "2026-12-14T19:24Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
