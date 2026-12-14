@@ -851,6 +851,26 @@
    "score": 8.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T00:42Z"
+  },
+  {
+   "id": "ACQ-1016",
+   "task": "Open the review PR for branch claude/near-page-one-medicaid-ltc (head da6358a, built, tested and reader-verified 14 Dec by cse_014eaiSdNR3AmaSCkkRMChcw; PJ30 page 2; held to the 14 Dec Chicago date as the day's one local-search improvement). From current main: git merge origin/main into the branch (no force; a conflict only in _dist or the sitemaps: run python build-guides.py), every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Search title: Illinois Medicaid long-term care guide in the results page's words', body: evidence (Search Console read 9 Dec, 9 Nov-6 Dec: 22 impressions, position 8.0, 0 clicks; results page for 'illinois medicaid long term care' read 14 Dec: HFS pages, Nolo and medicaidlongtermcare.org lead, all with 'long term care' in the title, ours said 'Nursing Home Coverage'), what changed (title, meta description, first answer sentence; no fact changed), reader check line from ops/reviews/live/illinois-medicaid-long-term-care.md, check lines. Append the number to planner/lanes[id=search]/open_prs and record it on PJ30.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "pj30:medicaid-ltc-title",
+   "priority": 2,
+   "evidence": "branch claude/near-page-one-medicaid-ltc da6358a, 14 Dec 2026: test.js 821/821, check-guides.js 8214/0, simple_first_check 381/381, test_paying_nav 1039674/0; reader check Corrections verified (22 quotations FOUND).",
+   "expected_tour_acquisition_value": "Families paying for nursing home or Supportive Living care search 'illinois medicaid long term care'; a title in their words at position 8 can lift clicks to a decision-stage page carrying the six-questions step.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the search lane's open_prs and on PJ30.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-14T00:53Z"
   }
  ],
  "completed": [
@@ -26664,6 +26684,34 @@
    },
    "done_utc": "2026-12-13T23:00Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1015",
+   "task": "Verify the changed sentences of illinois-medicaid-long-term-care at commit da6358a on branch claude/near-page-one-medicaid-ltc (title, description, first answer sentence; PJ30 page 2) by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:da6358a",
+   "priority": 1,
+   "evidence": "branch claude/near-page-one-medicaid-ltc da6358a, 14 Dec 2026; results page for 'illinois medicaid long term care' read 14 Dec",
+   "expected_tour_acquisition_value": "quality gate before the search-title change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-medicaid-long-term-care.md",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-14T00:52Z",
+   "result": "Independent reader (agent in cse_014eaiSdNR3AmaSCkkRMChcw) checked the three sentences commit da6358a changed on illinois-medicaid-long-term-care (title, description, first answer sentence): quotation checker 22/22 FOUND, 15 cited pages readable; HFS LTC clients and providers pages and HFS 591SP re-read 14 Dec; same scope for all three; no link changed. Quotations checked: 22. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   },
+   "done_utc": "2026-12-14T00:53Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -26674,7 +26722,7 @@
   "picked": "ACQ-1014 waiting_on_data (added)",
   "why": "Worked: lab sprint built branch claude/answer-next-decision-pages (six decision-stage guides get a first-screen 6-questions step) and ACQ-1014 to open its PR after 12:00Z; stopped: context-full; resume: next session"
  },
- "last_verified_action": "ACQ-1010 done 2026-12-13T23:00Z: Accuracy audit of the live guide moving-parent-to-illinois-from-another-state (main). Quotation checker: 21 of 21 FOUND, 9 cited pages all readable. Scope rule…",
+ "last_verified_action": "ACQ-1015 done 2026-12-14T00:53Z: Independent reader (agent in cse_014eaiSdNR3AmaSCkkRMChcw) checked the three sentences commit da6358a changed on illinois-medicaid-long-term-care (title, descr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27712,9 +27760,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdNR3AmaSCkkRMChcw",
-   "utc": "2026-12-14T00:43Z",
+   "utc": "2026-12-14T00:54Z",
    "since_utc": "2026-12-14T00:43Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 2,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+    "project:PJ30 search",
+    "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016"
+   ],
+   "time_s": {
+    "tasks": 651,
+    "projects": 9,
+    "lab": 0
+   },
+   "mark_utc": "2026-12-14T00:54:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -55863,7 +55923,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "One page a day in the order above (unless the 16 Dec read changes it), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "14 Dec: page 2 illinois-medicaid-long-term-care (position 8.0) as its own review PR; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
+    "next_step": "15 Dec: page 3 illinois-supportive-living-program (position 9.5) as its own review PR; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -55876,10 +55936,16 @@
       "run": "cse_014eaiSawBS65DqZZsAqBxon",
       "result": "Page 1 of 7 shipped as review PR #297 (claude/near-page-one-estate-recovery, head 9042d67) for the next package: illinois-medicaid-estate-recovery title now leads with the query words (\"Illinois Medicaid Estate Recovery: What HFS Can Claim, and From Whom\"), description 158 characters in the query's words, first answer sentence defines estate recovery in HFS's own scope (AABD recipients, what it paid for services), and two true links from does-medicare-pay-for-senior-care (1,479 impressions) and illinois-nursing-home-preadmission-screening (184). A third link was not added: no other high-impression guide had a sentence where it would be true. Results page for \"illinois medicaid estate recovery\" read 13 Dec: HFS pages and Illinois Legal Aid Online lead. Checks: test.js 821/821, check-guides.js 8214/0, citations 4 dead on untouched pages (environment), mobile-nav ok. Independent reader: first check reopened one sentence (AABD scope), fixed word for word, second check Corrections verified. Baseline: 122 impressions, position 8.0, 1 click (9 Nov-6 Dec).",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-14T00:54Z",
+      "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
+      "result": "Page 2 of 7 built: branch claude/near-page-one-medicaid-ltc da6358a. illinois-medicaid-long-term-care title now 'Illinois Medicaid Long-Term Care: Nursing Homes and Spend-Down' (was 'Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down'), description in the query's words (146 characters), first answer sentence answers the query; no fact changed. Inbound links not added: about 30 guides already link it. Results page for 'illinois medicaid long term care' read 14 Dec: HFS pages, Nolo, medicaidlongtermcare.org lead. Checks: test.js 821/821, check-guides 8214/0, simple_first 381/381, paying_nav 0 failed. Independent reader (agent): 22/22 FOUND, 3 claims same scope, Corrections verified. PR opening queued as ACQ-1016 for 14 Dec 12:00Z (day cap). Baseline: 22 impressions, position 8.0, 0 clicks.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-14T12:00Z",
-    "updated_utc": "2026-12-13T15:53Z"
+    "not_before_utc": "2026-12-15T12:00Z",
+    "updated_utc": "2026-12-14T00:54Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
@@ -56048,10 +56114,10 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-13T19:48Z",
-     "run": "cse_014eaiSaVCzNySUn2a64jspA",
+     "last_utc": "2026-12-14T00:54Z",
+     "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
      "project": null,
-     "result": "Lens retrospective, 13 Dec 2026 (beyond cadence; lens evidence not re-read beyond ops/growth.json ready stock and ops/operator/NEXT.md). Question taken: which strategy should give up the operator's slots. Live projects: 20 (PJ20 was parked at 19:44Z), so none parked here. The 13 Dec assumption-9 read gives answer rates by class: verify-our-line 24 of 35 organisations, elected offices 9 of 21, congregations 0 of 7, home health 0 of 14, home care 2 of 19. growth.json today: congregation 10 shipped, 29 more ready for 14-18 Dec; home health 2 ready. Decision, applying the procedure's standing rul…",
+     "result": "Empty sprint (lens retrospective, beyond cadence: the lens evidence was not re-read; the 13 Dec evening retrospective already ranked and parked). Left the lens for idea bank 14 (borrow from other fields), never explored. Looked outside today, 14 Dec 2026: webpt.com partnership ideas for clinics (partnering with nonprofits and public agencies); cubecreative.design private-school open-house conversion (offer the next visit immediately to attendees); smartbugmedia.com senior-living lead nurture (five-part email workflow per content piece); netpartners.marketing senior-living holiday tours (10 De…",
      "marker": null
     },
     "seekers": {
@@ -56084,6 +56150,21 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T00:54Z",
+     "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ30",
+      "task:ACQ-1015",
+      "task:ACQ-1016"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Empty sprint (lens retrospective, beyond cadence: the lens evidence was not re-read; the 13 Dec evening retrospective already ranked and parked). Left the lens for idea bank 14 (borrow from other fields), never explored. Looked outside today, 14 Dec 2026: webpt.com partnership ideas for clinics (partnering with nonprofits and public agencies); cubecreative.design private-school open-house conversion (offer the next visit immediately to attendees); smartbugmedia.com senior-living lead nurture (five-part email workflow per content piece); netpartners.marketing senior-living holiday tours (10 Dec 2026: families start searching in late December or early January; cites a Harris Poll for A Place for Mom, an old release); waypointconverts.com Q4 senior-living playbook (December family discussions, January post-holiday urgency, downloadable family discussion guides, parent-safety checklists); easyweddings.com.au January boom (fast response). Re-read the two seasonal pages myself with curl (FOUND). Every usable transfer already runs here: third-party handouts (PJ08, PJ14, PJ23), one named next step on the landing (answer-next branches ACQ-1008/1012/1014, PR #278), holiday timing and a visit checklist (PJ15, holiday printable), a family-discussion piece (PJ21). The two that are not here are outside limits: an email nurture series needs the site to collect addresses (what the site collects is not changeable), and fast response needs a person or phone (owner's). Nothing built: outlets are full tonight (six fix PRs queued for 14 Dec 12:00Z, guide cap, stock 266 of 250). Better question for this lens when beyond cadence: what did the last 7 days' tagged visitors do after landing, page by page. Also read cloud.json per_tag and the last 7 scoreboard rows (14 Dec): 15 genuine visitors 7-13 Dec; the only tour-path steps (3 assessment starts, 3 tour-form views) on 8 Dec, a referral-led day; 22 tags, 3 with one genuine visitor each, none with a tour-path step except ls-1205a (one tour-questions view). Confirms the 13 Dec retrospective; no new decision. Then built from what the lab already knows (the next asset of a live strategy): PJ30 page 2, illinois-medicaid-long-term-care search title, description and first answer sentence in the results page's words, branch claude/near-page-one-medicaid-ltc da6358a, all suites passing, independent reader Corrections verified (ACQ-1015); PR opening queued as ACQ-1016 for 14 Dec 12:00Z (six-a-day cap of 13 Dec). Number it should move: search visitors on a decision-stage page and their tour-path steps; today 0 tour requests, 1 genuine visitor on 13 Dec."
+    },
     {
      "utc": "2026-12-14T00:42Z",
      "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
@@ -56862,20 +56943,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lab sprint, lens calendar. Read today: strategy/calendar; Medicare.gov joining-a-plan (curl, 13 Dec: the Medicare Advantage Open Enrollment Period \"January 1-March 31\", \"only if you're already in a Medicare Advantage Plan\"); the live guides on main for the dated moments of the next 75 days. Candidates: (1) Medicare Advantage Open Enrollment, 1 Jan-31 Mar: covered on does-medicare-pay-for-senior-care, no outreach planned: BUILT a banked January post P-JAN-MAOEP (fb-<group>-<MMDD>-maoep; disclosure_check PASS; claims re-read on Medicare.gov; NEXT.md section 1). (2) Illinois advance directive registry by 1 Jan 2027: the live guide does not mention it, but ilga.gov, ftp.ilga.gov and ilsos.gov refuse connections from here (curl and web fetch), so no line can be sourced: noted on the calendar moment for a reader who can open them. (3) Illinois Alzheimer's treatment coverage for state-regulated plans from 1 Jan 2027 (P.A. 104-0001): same source wall; not built. (4) 1 Jan Medicare figures: already handled by earlier tasks (ACQ-213, ACQ-910). (5) Tax season: waits on IRS 2026-return editions (ACQ-887). Read date for the post: +48h after it ships in January."
-    },
-    {
-     "utc": "2026-12-13T05:02Z",
-     "run": "cse_014eaiSe4HeQhPKxt2TJ4Ry9",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ12",
-      "packet:ops/proposals/verify-our-line-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Lab sprint, lens experiments (beyond cadence: built, did not re-read the lens evidence). Read: the 13 Dec retrospective (verify-our-line answered 15 of 35; offers 6 of 105). Built: a rebuilt verify-our-line pool from main's 51 outside hosts, pool-checked by domain and by organisation name; two new routes found (Illinois Department of Insurance general-information mailbox, new since 7 Dec when only the webmaster address was known; ILHousingSearch.org's info address, never sent from the 7 Dec form list); our live sentence and the quoted source words re-read and FOUND for both; two verify-our-line emails for Fri 18 Dec (em-1218v01, em-1218v02; ops/proposals/verify-our-line-2026-12-13.md; NEXT.md section 2, first on 18 Dec). Out: Alzheimer's Association and Guardianship and Advocacy Commission (forms only), IDHR, ISP Silver Search and IDOR (no address reachable), Trulee Evanston (a community). Finding for the supervisor: the verify pool from live pages is nearly used up (2 of 51 hosts left); new verify targets now come only from new lines (new guides naming local organisations, or a line written for an organisation first, as stock rule (2) says). Read date: replies by 22 Dec."
     }
    ],
    "lenses": [
@@ -57000,7 +57067,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T00:42Z",
+    "last_utc": "2026-12-14T00:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
