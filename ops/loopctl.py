@@ -138,7 +138,7 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.12 (14 Dec 2026)"
+HELPER_VERSION = "4.12.1 (14 Dec 2026)"
 # v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
 # and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
 # first ready task longer than the room and, reading the window rule before the window was in force, left the
@@ -2076,7 +2076,11 @@ def main():
         if session_core() >= 5:
             av_ = annexes_available()
             rd_ = annexes_read()
-            st["annexes"] = {"read_first": [n_ for n_ in annexes_due(st, d, now) if n_ in av_ and n_ not in rd_],
+            due_ = annexes_due(st, d, now)
+            if isinstance(pcl_, dict) and pcl_.get("read_all"):
+                # the way back (supervisor's switch): every annex is read at the start, as the one text was
+                due_ = [n_ for n_ in ANNEX_NAMES if n_ != "owner-words"]
+            st["annexes"] = {"read_first": [n_ for n_ in due_ if n_ in av_ and n_ not in rd_],
                              "read": sorted(rd_),
                              "how": "python3 ops/loopctl.py annex NAME --run <RUN>; each before its step, once a "
                                     "session; none whose step you do not reach"}

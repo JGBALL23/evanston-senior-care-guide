@@ -34871,7 +34871,7 @@
     }
    ]
   },
-  "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
+  "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
    "pr": 295,
    "branch": "claude/package-20261213",
@@ -35048,7 +35048,15 @@
     "by": "supervisor",
     "rule": "NO EXIT WITHOUT A CLOSE (supervising session, 13 Dec 2026). At 12:22Z a session met a refused close, left its lock to expire and told the controller to wake it 133 minutes later: two hours of the window were lost while a priority-1 task waited. A session ends ONLY through close. A refused close is an instruction: do what it says (the next task, the next sprint). A sprint that finds nothing to build is recorded empty (project-discover with neither --built nor --from) and the next lens is taken. After three sprints in a row that found nothing, close with --stop-reason handover: the next session starts at once. If the context is truly full, close with --stop-reason context-full and say in --considered what filled it: that passes at any minute. Never call the controller with numbers of your own: NEXT and WAKE are the close's answer, nothing else."
    }
-  ]
+  ],
+  "procedure_core": {
+   "core": "5",
+   "since_utc": "2026-12-14T01:00Z",
+   "by": "supervising session",
+   "core_chars": 28860,
+   "core_check": "731c0b99ee83",
+   "note": "the Airtable Control row carries the v5 core since this time (checked there line by line against v4.4.1 before the old text was retired). The way back without Airtable: read_all true here makes every annex part of read_first."
+  }
  },
  "planner": {
   "version": "4.3.3",
