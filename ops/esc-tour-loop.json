@@ -531,27 +531,6 @@
    "note": "Waits for the 48 h reads of hol-lf-1213 (15 Dec 15:30Z) and fb-wil-1208 / fb-wnk-1213 (16-17 Dec) so the hooks follow measured results."
   },
   {
-   "id": "ACQ-882",
-   "task": "Accuracy audit of the live guide life-insurance-pay-for-assisted-living-illinois under the review rules (scope rule included), in a clone of main; packet to ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections into the rolling accuracy review PR",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:life-insurance-pay-for-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "quotecheck --all on main, 12 Dec 2026 (this session): 2 NOT FOUND in section 'What it can mean for Medicaid later' with 4 cited pages and 0 unreadable: 'will not affect whether you can get low- or no-cost health care' and 'Keep in mind that there are many special rules about life insurance with a cash value...', attributed to the state's ABE application; curl of abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html on 12 Dec returns a page with no 'life insurance' text. The guide has no packet in ops/reviews/live/.",
-   "expected_tour_acquisition_value": "families paying privately before Medicaid act on what the guide says a life insurance policy means for eligibility; a quotation the cited page no longer carries is a live accuracy defect",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet with counts line and verdict at ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections (if any) committed to the accuracy review PR and verified by an independent reader",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-12T06:53Z",
-   "not_before_utc": "2026-12-14T15:00Z",
-   "note": "14 Dec 2026 13:59Z: ABE help page up (200), both quotations present; running audit now"
-  },
-  {
    "id": "ACQ-887",
    "task": "Tax season 2027: when the IRS posts Publications 502 and 501 'For use in preparing 2026 Returns', update the live guide assisted-living-tax-deduction-parent from 2025 to 2026 returns (every year word, the dependency gross-income figure and any other dated figure, read on the new editions) as a small review PR against main from claude/<name>, re-pinning in the same commit any check-guides.js/test.js assertion that pins the 2025 text (dated comment, listed under 'Tests changed'); keep the library date ('listed'); independent reader verifies before the package; then one post text for the operator for late January pointing families to the updated page.",
    "workstream": "search",
@@ -27277,6 +27256,43 @@
    },
    "done_utc": "2026-12-14T13:50Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-882",
+   "task": "Accuracy audit of the live guide life-insurance-pay-for-assisted-living-illinois under the review rules (scope rule included), in a clone of main; packet to ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections into the rolling accuracy review PR",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "quotecheck --all on main, 12 Dec 2026 (this session): 2 NOT FOUND in section 'What it can mean for Medicaid later' with 4 cited pages and 0 unreadable: 'will not affect whether you can get low- or no-cost health care' and 'Keep in mind that there are many special rules about life insurance with a cash value...', attributed to the state's ABE application; curl of abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html on 12 Dec returns a page with no 'life insurance' text. The guide has no packet in ops/reviews/live/.",
+   "expected_tour_acquisition_value": "families paying privately before Medicaid act on what the guide says a life insurance policy means for eligibility; a quotation the cited page no longer carries is a live accuracy defect",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet with counts line and verdict at ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md; corrections (if any) committed to the accuracy review PR and verified by an independent reader",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-12T06:53Z",
+   "not_before_utc": "2026-12-14T15:00Z",
+   "note": "14 Dec 2026 13:59Z: ABE help page up (200), both quotations present; running audit now",
+   "result": "ABE help page up on 14 Dec 2026 (it showed the offline page on 12 Dec); both quotations that were NOT FOUND are present. quotecheck at main d6aa5a0: 18/18 FOUND, 4 cited pages, 0 unreadable. Audit packet ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md, written by an independent reader agent. All 4 sources re-read 14 Dec, 41 claims scope-checked, 0 scope defects, 0 corrections required. Verdict: holds. Three recommended additions, none of them defects: the HFS AABD asset limit, the insurers' limits on which policies allow an accelerated death benefit, and the Department of Insurance's list of licensed viatical settlement buyers. They are left for a later live-page improvement under the 28-day rule.",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "abe.illinois.gov EN-ACHelp (14 Dec 2026)",
+    "HFS AABD medical page (14 Dec 2026)",
+    "two Illinois Department of Insurance pages (14 Dec 2026)"
+   ],
+   "lesson": "A state benefits portal may show a downtime page at weekends, and the checker reads that page as readable; recheck on a weekday before calling a quotation a defect.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-14T14:02Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -27287,7 +27303,7 @@
   "picked": "ACQ-972 done #308; ACQ-1008 done #309; ACQ-1012 done #310; ACQ-1014 done #311; ACQ-1011 done #312; ACQ-1022 done #313; ACQ-1000 done #314; ACQ-1016 done #315; ACQ-1026 done; ACQ-1027 done #316; ACQ-1029-1032 done (camera #317); ACQ-928 done #318; ACQ-1031,1033,1034 done; ACQ-1036-1038 done (care-limits verified); ACQ-515, ACQ-928 rescheduled then done, ACQ-1020 to 15 Dec; added ACQ-1028, ACQ-1035",
   "why": "Worked: package #316 cut (21 PRs incl. 4 new guides: camera right from 1 Jan, move-in specials, parent wants to leave AL, dementia evenings); 11 review PRs opened (#308-#315, #317, #318); stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1038 done 2026-12-14T13:50Z: Independent reader checked 4e06f41e: 75(h) scoped to the licensed professional, catheter nurse left open, both 75(i) sentences in scope; 33/33 quotations FOUND…",
+ "last_verified_action": "ACQ-882 done 2026-12-14T14:02Z: ABE help page up on 14 Dec 2026 (it showed the offline page on 12 Dec); both quotations that were NOT FOUND are present. quotecheck at main d6aa5a0: 18/18 FOUN…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28325,18 +28341,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-   "utc": "2026-12-14T14:00Z",
+   "utc": "2026-12-14T14:02Z",
    "since_utc": "2026-12-14T13:52Z",
    "stock_ready_start": 266,
-   "current": {
-    "what": "ACQ-882",
-    "since_utc": "2026-12-14T13:58Z"
-   },
    "time_s": {
     "planning": 330,
-    "tasks": 68
+    "tasks": 280
    },
-   "mark_utc": "2026-12-14T13:58:38Z"
+   "mark_utc": "2026-12-14T14:02:10Z",
+   "productive_min": 4,
+   "deliverables": [
+    "audit:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
