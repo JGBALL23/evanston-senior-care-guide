@@ -138,7 +138,7 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.12.1 (14 Dec 2026)"
+HELPER_VERSION = "4.12.2 (14 Dec 2026)"
 # v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
 # and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
 # first ready task longer than the room and, reading the window rule before the window was in force, left the
@@ -292,6 +292,11 @@ def side_count(text, obj=None):
             s["status_chars"] = int(s.get("status_chars") or 0) + len(text)
         if isinstance(obj, dict) and (obj.get("refused") or obj.get("rejected") or obj.get("error")):
             s["refused"] = int(s.get("refused") or 0) + 1
+            rb_ = s.setdefault("refused_by", {})
+            k_ = str(CTX.get("cmd") or "?")
+            if isinstance(obj.get("annexes"), list):
+                k_ += " (annex not read)"
+            rb_[k_] = int(rb_.get(k_) or 0) + 1
         side_put()
     except Exception:
         pass
@@ -1813,6 +1818,8 @@ def efficiency_view(d, now, days, a, target):
         "procedure_chars_read": text_chars,
         "procedure_and_helper_chars_per_session": (int((text_chars + int(hp.get("chars") or 0)) / len(ss)) if ss else None),
         "handovers": stops.get("handover", 0),
+        "refusals_by_command": dict(sum((Counter({str(k_): int(v_) for k_, v_ in (s_.get("refused_by") or {}).items()})
+                                         for _, _, s_ in ss if isinstance(s_.get("refused_by"), dict)), Counter())),
         "read_it": "procedure_chars_read counts the Control row as each session's core delivers it (planner/improve/"
                    "core_chars: core 4 is the unfiltered row of v4.4.1) plus the annexes it printed. Fewer characters "
                    "read is only a gain if output per session hour and the share of sessions that reach 30 minutes "
@@ -3342,6 +3349,7 @@ def main():
                                             "status_calls": int(sd_.get("status_calls") or 0),
                                             "status_chars": int(sd_.get("status_chars") or 0),
                                             "refused": int(sd_.get("refused") or 0)},
+                                 "refused_by": dict(sd_.get("refused_by") or {}) if isinstance(sd_.get("refused_by"), dict) else {},
                                  "procedure": {"core": str(sd_.get("core") or "4"),
                                                "annexes": sorted((sd_.get("annexes") or {}).keys())
                                                if isinstance(sd_.get("annexes"), dict) else [],
