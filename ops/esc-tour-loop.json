@@ -27974,15 +27974,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSebpUCtn34ao9cNbXx",
-   "utc": "2026-12-14T03:07Z",
+   "utc": "2026-12-14T03:18Z",
    "since_utc": "2026-12-14T02:57Z",
    "stock_ready_start": 266,
-   "productive_min": 10,
+   "productive_min": 21,
    "time_s": {
-    "lab: nothing found": 600,
+    "lab: nothing found": 1239,
     "planning": 26
    },
-   "mark_utc": "2026-12-14T03:07:26Z"
+   "mark_utc": "2026-12-14T03:18:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56419,10 +56419,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-14T01:35Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "last_utc": "2026-12-14T03:18Z",
+     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
      "project": null,
-     "result": "Lens search-demand, 14 Dec 2026: left for a better idea, said plainly. Its evidence (the 9 Dec Make Search Console read) was used by the 13 Dec sprint (PR #285, PJ30); the next read is due about 16 Dec, so it was not re-read. Built instead, from this session's first sprint: PJ23's and the scoreboard's read of the 2-1-1 Metro Chicago record no longer needs a browser. The record page is script-drawn and did not render in headless Chromium; 2-1-1's own public API (found in the page's script bundle) returns the record. ops/research/read_211.py reads it and prints only the name, whether the tagged…",
+     "result": "Empty sprint, lens search-demand, 14 Dec 2026 (beyond cadence: newest Search Console read is 9 Dec, so the read was used, not re-read). Weighed every page or cluster with a reachable gain that no live project covers: the Medicare-and-assisted-living cluster (1,479 impressions, position 34.9) is PJ01, parked; \"assisted living cost evanston il\" (14, 74.2) is F723, ACQ-890 and ACQ-1023; positions 8 to 15 are PJ30. Two top-10 pages with no clicks were left. A sub-agent read today's first results pages and both live pages: illinois-medicaid-pending-nursing-home (5.4, 12 impressions) and medicare-f…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -56546,6 +56546,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T03:18Z",
+     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, lens search-demand, 14 Dec 2026 (beyond cadence: newest Search Console read is 9 Dec, so the read was used, not re-read). Weighed every page or cluster with a reachable gain that no live project covers: the Medicare-and-assisted-living cluster (1,479 impressions, position 34.9) is PJ01, parked; \"assisted living cost evanston il\" (14, 74.2) is F723, ACQ-890 and ACQ-1023; positions 8 to 15 are PJ30. Two top-10 pages with no clicks were left. A sub-agent read today's first results pages and both live pages: illinois-medicaid-pending-nursing-home (5.4, 12 impressions) and medicare-fast-appeal-hospital-rehab-discharge (5.9, 7). Results for both queries are held by official sources (HFS notices, ilga.gov, the Comptroller; Medicare.gov, a CMS QIO, Nolo), and our site is in none of the four searches' top 8 in that engine. Possible title changes: HFS's own term \"Provisional Eligibility\" and the 45-day clock for A; \"Medicare\" plus the deadline for B. At 7 to 12 impressions in four weeks, neither is worth today's single live-page slot (already used by PJ30 page 2) or a queued task. Nothing built."
+    },
     {
      "utc": "2026-12-14T03:07Z",
      "run": "cse_014eaiSebpUCtn34ao9cNbXx",
@@ -57308,20 +57319,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens channels, 13 Dec 2026, beyond cadence: left the worn channel question (said so at 06:12Z and again here) and built from what the lab knows. An outside look first (research agent, today: how seminars, venues, clinics and schools fill first visits; holiday inquiry patterns from operator blogs) found nothing the site lacks: take-home planning sheet, visit at a meal, post-holiday reminder all exist; a prep sheet after the tour request is a tour-path change that waits on 30 visitors. The best move in reach was getting the holiday-visit strategy's own new asset to families sooner: PR #290 (Home for a week: touring assisted living near Evanston) was OUT of today's package over one related-guides line. Built: its links moved on its own branch to two uncontested lists (35cf85f, 760353e), reader-verified, second package cut; the same fix for #289 (14ed58f, verified, third cut). Package #295 now holds every open worker PR but #283 (excluded). Four numbers: 0 tour requests; aims at holiday visitors (hol- tags) reaching tour-form views from 20 Dec."
-    },
-    {
-     "utc": "2026-12-13T11:11Z",
-     "run": "cse_014eaiSewc68YdrJqLkkqhj9",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/quotecheck.py",
-      "packet:ops/improve/LOG.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens assumptions, 13 Dec 2026. Taken: a new assumption no list held, \"official statute pages cannot be read from a worker session\", because its failure changes the most work: statute-based answers (assisted living act, Medicaid, the 2027 laws) are the site's best-ranking kind, and every review of them needed a hand fetch. What would show it false: a session reading 15 ILCS 305/34 today. Looked: ilga.gov answered through ops/certs (ACQ-366, done about 1 Dec); check-citations.sh already used ftp.ilga.gov; ops/quotecheck.py did not, and the calendar lens parked the POLST registry update today because ilga \"refuses connections\". Decision: drop the assumption. Built: ops/quotecheck.py now maps ilga.gov to ftp.ilga.gov and adds the verified intermediate (13/13 FOUND on the advance directive guide, 12/13 before); the new assumption 15 is in GROWTH-LOOP.md with its result; ops/improve/LOG.md records the change and the stray .ilga-bundle.pem lesson. What changes from tomorrow: readers and audits of statute guides get every ILGA quotation checked by the tool; no item may be parked as \"ilga unreachable\" again. Searched the loop file for other items parked on an ilga refusal: none open besides the registry moment (now PR #294)."
     }
    ],
    "lenses": [
@@ -57444,9 +57441,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 45,
-    "last_utc": "2026-12-14T03:07Z",
+    "empty_streak": 5,
+    "empty_minutes": 56,
+    "last_utc": "2026-12-14T03:18Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
