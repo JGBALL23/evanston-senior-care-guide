@@ -1080,6 +1080,26 @@
    "priority": 2,
    "found_utc": "2026-12-14T18:47Z",
    "note": "Held by the three-new-guides-a-day cap (14 Dec's three are used, per the task's own text); ready again 15 Dec 12:00Z."
+  },
+  {
+   "id": "ACQ-1063",
+   "task": "Build a family guide for a parent who keeps kosher, Sabbath, halal or another religious practice and is moving to assisted living or memory care in Illinois: what 77 Ill. Adm. Code 295.8000 (food service: 'accommodate residents' preferences', 'in no way limits a resident's choice regarding his/her diet') and 295.6000 (residents' rights, free exercise of religion) say, and the questions to ask on a tour (kitchen supervision, sealed meals, extra charges, Sabbath and holiday routines, prayer space), with no community named or ranked; rules read from the official JCAR text; statute-cited, so a review PR against main with an independent reader; not before 16 Dec 12:00Z (guide cap: ACQ-1060 takes 15 Dec).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:religious-diet-practice-assisted-living-illinois",
+   "not_before_utc": "2026-12-16T12:00Z",
+   "priority": 2,
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint markets, sub-agent web search): page one for 'kosher assisted living Skokie' is the JUF Guide category page and directories (seniorliving.org, caring.com, aplaceformom.com); 'assisted living keep kosher questions to ask' returns national articles that cite no Illinois rule; no family-written Illinois page; no halal page found. Population within reach: West Rogers Park about 25,000 Jewish residents, nearly all Orthodox (WBEZ, 4 Aug 2023); Skokie 67,824 (2020 census). No guide on main covers it (131 slugs, no 'kosher' in build-guides.py, 14 Dec).",
+   "expected_tour_acquisition_value": "Families in Skokie, West Rogers Park and Evanston for whom diet and practice decide which communities they will tour search this at the tour stage; a page with the tour questions leads straight to the tour checklist and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built with every source fetched and checked (Part 295 text read from JCAR, not paraphrased); five checks and the quotation checker pass; independent reader packet; review PR recorded",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-14T19:02Z"
   }
  ],
  "completed": [
@@ -28900,21 +28920,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScETXHwXFTJLfAHGLN",
-   "utc": "2026-12-14T19:01Z",
+   "utc": "2026-12-14T19:02Z",
    "since_utc": "2026-12-14T18:48Z",
    "stock_ready_start": 226,
-   "current": {
-    "what": "discover:markets",
-    "since_utc": "2026-12-14T19:00Z"
-   },
    "time_s": {
-    "tasks": 782
+    "tasks": 782,
+    "lab": 82
    },
-   "mark_utc": "2026-12-14T19:01:02Z",
+   "mark_utc": "2026-12-14T19:02:24Z",
    "deliverables": [
     "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
-    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325"
-   ]
+    "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
+    "lab:markets built task:ACQ-1063"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58086,10 +58105,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-14T16:16Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "last_utc": "2026-12-14T19:02Z",
+     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
      "project": null,
-     "result": "Sprint, lens markets, 14 Dec 2026 (the 13:51 sprint today took families with a parent already in a community). Two groups weighed against today's traffic and the records. (1) Older parents who still care for an adult child with an intellectual or developmental disability, whose own move to senior living raises what happens to the child: explored 4 Dec in F824 (Center for Independent Futures, Evanston: no aging or senior-care category on its resource list), with nothing new since. (2) Families facing Parkinson's: in Netlify's 24 h log today the Parkinson's assisted-living-or-nursing-home guide…",
+     "result": "Lens markets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Two groups looked at outside today by sub-agent web passes. (A) Older parents with a long-standing serious mental illness: HFS SLP page and notice prn190220a, Part 380 (SMHRF), NAMI Chicago, Thresholds, Metro Family Services read; a build task failed the gate (1.33: small reach, weak path to a tour; the PASRR guide already covers screening); not rephrased. (B) Families whose parent keeps kosher, Sabbath, halal or another religious practice, in Skokie, West Rogers Park and Evanston: 77 Ill. Adm. Code 295.8000 (Cornell copy:…",
      "marker": null
     },
     "experiments": {
@@ -58143,6 +58162,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:02Z",
+     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1063"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens markets, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Two groups looked at outside today by sub-agent web passes. (A) Older parents with a long-standing serious mental illness: HFS SLP page and notice prn190220a, Part 380 (SMHRF), NAMI Chicago, Thresholds, Metro Family Services read; a build task failed the gate (1.33: small reach, weak path to a tour; the PASRR guide already covers screening); not rephrased. (B) Families whose parent keeps kosher, Sabbath, halal or another religious practice, in Skokie, West Rogers Park and Evanston: 77 Ill. Adm. Code 295.8000 (Cornell copy: 'The establishment shall work with residents to accommodate residents' preferences'; 'This Section in no way limits a resident's choice regarding his/her diet') and 295.6000 (free exercise of religion); page one for 'kosher assisted living Skokie' is the JUF Guide and directories, and the 'questions to ask' results are national articles citing no Illinois rule. About 25,000 Jewish residents in West Rogers Park, nearly all Orthodox (WBEZ 2023), Skokie 67,824 (2020 census). Candidates: (1) a guide with the Illinois rules and the tour questions (KEPT, gate passed); (2) a DEMAND topic (no accepted evidence type: left); (3) an operator email to CJE or JUF (they are providers or list providers; no line of ours yet: after the page exists); (4) a post (no page yet); (5) halal-only page (no local evidence found: folded into 1). BUILT: task ACQ-1063 (lane build, review PR against main from 16 Dec 12:00Z because of the guide cap). Number: impressions for kosher/halal assisted living queries in Search Console after it is live (baseline 0); tour-checklist opens from the page. Stop rule: no impressions 45 days after it is live means no further pages on this theme. Note: a permission check refused one direct statute fetch from ilga.gov this session; not retried."
+    },
     {
      "utc": "2026-12-14T18:47Z",
      "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
@@ -58899,19 +58931,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens seekers, 13 Dec 2026 (beyond cadence; lens evidence not re-read, a fresh outside look instead). Looked outside today with web search: Evanston senior-living news this month (none dated Dec 2026; latest Trulee sale, berkadia.com 8 Sep 2026); North Shore closures and sales 2026 (sales only; Brookdale Lake View already recorded 11-12 Dec); seven things a deciding family types (rehab discharge in Evanston, 30-day assisted-living notice in Illinois, respite stay in Evanston, memory care cost in Evanston, moving a father here from another state, the site's domain, its quoted name). Candidates: (1) closure help line: no closure near Evanston; (2) move-out guide addition: the live guide already has the notice, 217-782-2448, the hearing form and the stay-while-appealing rule; (3) EPL community directory listing: removed (F384); (4) respite opening: already ACQ-1011; (5) NEW: the search tool's index holds no page of the site, not even for its own name, while every family query returns directories; Brave's crawler page (curl today) offers a re-fetch submission and no console; robots.txt allows all. BUILT: ops/research/independent-search-index-absence-2026-12-13.md and task ACQ-1013 for the supervising session (announcing to a search engine is the owner's publishing step and a form, never the worker's): check Brave for the site and request re-fetch of six key pages. Not confirmed: which index backs the tool, and Brave's own result (429 here). Number: genuine visitors from answer tools, read by the worker's search for the site's name on 27 Dec; stop on 10 Jan 2027 if still absent. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-13T23:14Z",
-     "run": "cse_014eaiSchj79sff2FTyw44M5",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1012"
-     ],
-     "beyond_cadence": true,
-     "minutes": 7,
-     "result": "Lens markets, 13 Dec 2026, beyond cadence (lens evidence not re-read). Family group: those who must find a new place on a deadline (a 30-day move-out notice from assisted living, a discharge from rehab, a memory-care bill they cannot keep paying); no local page speaks to them and they are the most active seekers. Read today: main's built guides (word position of the first tour-path link on each, ranked by the Search Console pages read of 9 Dec) and the ANSWER_NEXT lists on the three open answer-next branches (#301, #303, most-sent). Candidates weighed: (1) the same line on illinois-elder-abuse-reporting (124 impressions, not decision-stage: left); (2) Center for Independent Futures families (F824, dropped 4 Dec: not repeated); (3) the rate-increase guide (PJ17 holds that page until 5 Jan: left); (4) illinois-medicaid-long-term-care (PJ30's 14 Dec PR: left); (5) the three deadline guides, first step at words 408, 395, 424. BUILT: branch claude/answer-next-deadline-landings 3bd9b59 (tags g-moveout, g-rehab, g-paymc; every suite and simple_first_check pass); PR opened by task ACQ-1012 after 14 Dec 12:00Z (six-fix cap of 13 Dec used). Read: assessment starts by those tags, 30 days after it is live. Numbers today: 0 tour requests. Meant to move assessment starts and tour-form views from search landings on these pages."
     }
    ],
    "lenses": [
@@ -59036,7 +59055,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:47Z",
+    "last_utc": "2026-12-14T19:02Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
