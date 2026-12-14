@@ -70,3 +70,6 @@ Seen 13 Dec 2026 by cse_014eaiScieAmBKzULZvaANP1 (funeral homes with grief suppo
 | Kiwanis Club of Glenview-Northbrook | Glenview | civic and service club | https://k06062.site.kiwanis.org | 13 Dec 2026, cse_014eaiSduRMBNr9Xb8GWFbma (Cloudflare check) |
 | Sukkat Shalom (Touchpoints seniors programme) | Wilmette | congregation | https://sukkatshalom.org | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (HTTP 406 to automated reading) |
 | Kenilworth Union Church | Kenilworth | congregation | https://kenilworthunionchurch.org | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (connection failed) |
+| Skokie podiatry practice | Skokie | physician, audiology or therapy practice | https://www.skokiepodiatry.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare or 403) |
+| Dr. Robert Gerber (practice site) | North Shore | physician, audiology or therapy practice | https://www.drrobertgerber.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare or 403) |
+| Wilmette Family Dental | Wilmette | physician, audiology or therapy practice | https://wilmettefamilydental.com/ | 14 Dec 2026, cse_014eaiSda4GLCq6tLfT8XJ58 (Cloudflare) |
