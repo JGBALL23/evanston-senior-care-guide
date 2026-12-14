@@ -1122,6 +1122,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:08Z",
    "note": "Today's live-page caps are used."
+  },
+  {
+   "id": "ACQ-1069",
+   "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:lookback-exempt-transfers",
+   "evidence": "Search Console read 9 Dec 2026: /guides/illinois-medicaid-look-back-period/ 49 impressions, position 20.8, no click. Today's results page (14 Dec 2026, lens search-demand) for 'illinois medicaid look back period' and '... 5 year look back exceptions': held by ilga.gov 305 ILCS 5/12-4.59, Public Act 103-0997 (an HFS guide on look-back exceptions from 1 July 2025), illinoislegalaid.org and findlaw. The search page's AI answer could not give a full list of exceptions. The live page (main _dist, read 14 Dec) has an exceptions section citing only brochure hfs3191, and no mention of a disabled child, a caregiver child, trusts or 103-0997.",
+   "expected_tour_acquisition_value": "a fuller answer to the exceptions question that families search before moving money for nursing or Supportive Living care; aims at positions 20.8 to 10 or better, so the search visitors who reach the guide's next step (the six questions) rise",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
+   "score": 2.0,
+   "status": "ready",
+   "found_utc": "2026-12-14T19:56Z"
   }
  ],
  "completed": [
@@ -29036,21 +29056,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefWxuZSXTzaDCnbG5",
-   "utc": "2026-12-14T19:34Z",
+   "utc": "2026-12-14T19:56Z",
    "since_utc": "2026-12-14T19:27Z",
    "stock_ready_start": 226,
-   "productive_min": 0,
+   "productive_min": 23,
    "deliverables": [
-    "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md"
+    "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md",
+    "lab:search-demand built task:ACQ-1069"
    ],
    "time_s": {
-    "lab": 322
+    "lab": 407,
+    "lab: nothing found": 1360
    },
-   "mark_utc": "2026-12-14T19:32:22Z",
-   "current": {
-    "what": "discover:competitors",
-    "since_utc": "2026-12-14T19:33Z"
-   }
+   "mark_utc": "2026-12-14T19:56:27Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -58186,10 +58204,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-14T18:06Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "last_utc": "2026-12-14T19:55Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
      "project": null,
-     "result": "Lens objectives, 14 Dec 2026 (beyond cadence; earlier objectives reads today not repeated). Objective taken: Q1-2 (every decision-stage question an Evanston family searches has one page that answers it). Look outside today (sub-agent): searches for assisted living and memory care in Evanston, Skokie and Wilmette, Illinois Medicaid and cost questions, and tour-question pages (seniorliving.org Skokie and Wilmette pages, seniorly.com, miradorliving.com, thehacc.org, affordablehousingonline.com, caring.com memory-care questions, alz.org tip sheet, illinois.gov licensing page), checked against the…",
+     "result": "Empty sprint, lens objectives, 14 Dec 2026 (beyond cadence; this lens's three reads today, at 03:07Z, 15:12Z and 18:06Z, were not repeated). Outside check today with curl: staterepkevinolickal.com seniors page HTTP 200 with the guide's credit present; the home page, the Evanston respite guide and the tour checklist PDF all HTTP 200. Weighed: Q1-5 listings (the two live placements still hold, and 2-1-1 is read by PJ23 on 18 Dec); Q1-1 and Q1-7 tour path (ACQ-1045 counts PDF opens from the 15:12Z sprint; PJ05 reads its tags on 28 Dec); Q1-3 page ladder (PJ30, next pages on 15 Dec); Q1-4 reach (…",
      "marker": null
     },
     "intermediaries": {
@@ -58200,10 +58218,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-14T18:09Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "last_utc": "2026-12-14T19:56Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
      "project": null,
-     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (sub-agents): Google suggest and DuckDuckGo autocomplete for 15 local and decision seeds, checked against the live sitemap and main's h1 list; first results pages for 'memory care Evanston IL', 'assisted living Skokie IL' and 'what qualifies for assisted living Illinois'. Results: the two local queries are held by directories in all top 8 places (the City of Evanston dementia-friendly resource page at 10), the site in none; the qualifying query is held by a…",
+     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec; the clusters checked at 18:09Z were not repeated). Looked for pages ranking 8 to 40 with impressions and no live project: the FIDE SNP guide (200 impressions, position 19.5; PJ01 parked) and the look-back guide (49 impressions, 20.8). Today's results pages, read by a sub-agent: 'illinois fide snp' is held by Humana and noise, and the page's first screen already answers; nothing dated for 2027, so no build. 'illinois medicaid look back period' and '... exceptions' are held by ilga.gov 12-4.59, Public Act 103-0997 (an HFS…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -58263,10 +58281,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-14T18:03Z",
-     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "last_utc": "2026-12-14T19:44Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
      "project": null,
-     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; earlier reads today of directories, placement advisers and regional guides not repeated). Two looks outside today by sub-agents. (1) Holiday first-visit practices near Evanston: chestnutsquare.info Dec 2026 calendar (a marketing open house, public access not stated), Patch Glenview open house (Dec 2025, by reservation), presbyterianliving.org events (none now), seniorlifestyle.com short-term stays, benchmarkseniorliving.com winter respite as a trial, sunriseseniorliving.com holiday-visit page, firstlighthomecare.com printable, Patch Skokie 1 Dec …",
+     "result": "Competitor post-click steps, read 14 Dec 2026 (lens competitors, the better question proposed earlier today: which step after the first click carries a family from reading to a booked visit that our most-landed guides lack) Pages read today by a sub-agent: aplaceformom.com tips-for-community-tours article and its Evanston listing; hebrewseniorlife.org tour-questions article; sunriseseniorliving.com resources index. Seen only in search results (not opened): the caring.com tour checklist PDF, the Seniorly/CareScout checklist article and the Kisco checklist PDF. Brookdale, Benchmark, Senior Life…",
      "marker": null
     },
     "markets": {
@@ -58327,6 +58345,41 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:56Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1069"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec; the clusters checked at 18:09Z were not repeated). Looked for pages ranking 8 to 40 with impressions and no live project: the FIDE SNP guide (200 impressions, position 19.5; PJ01 parked) and the look-back guide (49 impressions, 20.8). Today's results pages, read by a sub-agent: 'illinois fide snp' is held by Humana and noise, and the page's first screen already answers; nothing dated for 2027, so no build. 'illinois medicaid look back period' and '... exceptions' are held by ilga.gov 12-4.59, Public Act 103-0997 (an HFS exceptions guide) and Illinois Legal Aid, and the search page's AI answer could not list the exceptions. The live page cites only brochure hfs3191 and names no disabled-child or caregiver-child transfer. Built: task ACQ-1069 (not before 15 Dec 12:00Z, because today's live-page PR allowance is used): add each exempt transfer that HFS's own pages list, or a verdict that the page holds. Number: the page's position and clicks in the next Search Console read."
+    },
+    {
+     "utc": "2026-12-14T19:55Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, lens objectives, 14 Dec 2026 (beyond cadence; this lens's three reads today, at 03:07Z, 15:12Z and 18:06Z, were not repeated). Outside check today with curl: staterepkevinolickal.com seniors page HTTP 200 with the guide's credit present; the home page, the Evanston respite guide and the tour checklist PDF all HTTP 200. Weighed: Q1-5 listings (the two live placements still hold, and 2-1-1 is read by PJ23 on 18 Dec); Q1-1 and Q1-7 tour path (ACQ-1045 counts PDF opens from the 15:12Z sprint; PJ05 reads its tags on 28 Dec); Q1-3 page ladder (PJ30, next pages on 15 Dec); Q1-4 reach (PJ13 Bing read 18 Dec, posts read at +48 h). Each objective's next step already sits with a project and a dated read, and no new evidence has arrived since 18:06Z, so there is nothing to build."
+    },
+    {
+     "utc": "2026-12-14T19:44Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Competitor post-click steps, read 14 Dec 2026 (lens competitors, the better question proposed earlier today: which step after the first click carries a family from reading to a booked visit that our most-landed guides lack) Pages read today by a sub-agent: aplaceformom.com tips-for-community-tours article and its Evanston listing; hebrewseniorlife.org tour-questions article; sunriseseniorliving.com resources index. Seen only in search results (not opened): the caring.com tour checklist PDF, the Seniorly/CareScout checklist article and the Kisco checklist PDF. Brookdale, Benchmark, Senior Lifestyle, Presbyterian Homes and Evanston-area community sites: not reached (403/404). Practices seen on several sites: 1. A printable tour-questions checklist, offered at the top and again mid-page of the tour article. LIVE here: /downloads/senior-living-tour-checklist.pdf is linked from /assisted-living-evanston/ and the holiday-week tour guide. 2. The article ends by handing the family to an advisor (\"Talk to a local advisor for FREE\", \"Connect Now\"). NOT FOR US: the guide is no referral service and never ranks or recommends communities. 3. A short quiz or care assessment comes before any tour step; listing pages have a compare tool (up to 4). The quiz is LIVE here: the six questions (/#assessment), linked about 4 times from each guide (checked on illinois-benefit-access-program, illinois-nursing-home-preadmission-screening, illinois-medicaid-estate-recovery and levels-of-senior-care-explained). A compare tool would present particular communities, so it is out under the Westminster Place and no-ranking rules. A blank comparison sheet is covered by the quote checklist guide. Not found anywhere: a public confirmation or next-steps page, an \"email me this checklist\" offer. Verdict: nothing to build. Every practice that fits inside the limits is already live. This is the fourth empty sprint on this lens today. Proposed: rest the lens until PJ05's g- tags and PJ15's holiday tags have been read (17 to 28 Dec), then ask from the reader's side: which landed guide sends visitors to /#assessment, and where do they stop? Second look, the same session: the communities' own sites near Evanston. Read today: belmontvillage.com (Glenview page and its tour page), threecrownspark.org (home page and its visit page), seniorlifestyle.com (North Shore Place page) and brookdale.com (Brookdale Northbrook page). Artis Wilmette and Trulee Evanston returned 503. On two or more of these sites: a short respite stay as a first try (three sites); a downloadable guide, brochure or FAQ (three); a virtual or personalised video tour (two); a dated open house (one, 26 Jan). Weighed: (a) respite as the first visit. Covered already: the Evanston respite guide is live and linked from the holiday tour guide, and PJ20 is parked on its search rule. Three communities offering short stays is supply, not demand, so it is not the reopening evidence PJ20 names. (b) A downloadable guide: live (five printables under /downloads). (c) Video tours and open houses belong to the communities. Listing them would present particular communities: dropped, as on 14 Dec. (d) A \"what happens at your first visit\" explainer: no site promises anything concrete (lunch, written pricing, meeting a nurse), and the tour checklist already covers what to ask. Verdict unchanged: nothing to build, so this is recorded as an empty sprint. Third candidate, built on the strongest evidence of the second look (short stays offered by three communities near Evanston): a holiday-travel respite post linking the live Evanston respite guide, for a group that publishes at once. Dropped. A respite post already exists (fb-evsk-1209a, ready). It is held because the Evanston/Skokie group has a post pending since 2 Dec, and the supervising session ruled on 13 Dec that it stays held. Every open group-day through 27 Dec is already booked in ops/operator/NEXT.md. The 14 Dec yield check also makes posts after 18 Dec a question for t…"
+    },
     {
      "utc": "2026-12-14T19:32Z",
      "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
@@ -59054,45 +59107,6 @@
      "beyond_cadence": true,
      "minutes": 7,
      "result": "Lens channels, 14 Dec 2026: left the lens's question, said plainly. Three sprints on 13 Dec found every class it points to already tried, waiting or dropped, and nothing has changed since. Built instead, for Q1-5, the measure a channel is judged by: a placement watch. The nine office resource pages that PJ14's follow-ups ask about (em-1214q01..q09) had been read by hand on 10 Dec and were recorded by name only, with no web address. Their URLs were found and fetched today (sub-agent): Lincolnwood village Social Service Resources, Kenilworth Social and Youth Services Resources, Lincolnwood Library community resources (4 pages), 40th, 48th and 49th Ward pages, Maine Township General Assistance, and the home page of a second State representative. Skokie Library's Older Adults page has no URL that answers now. ops/research/placement_watch.json and placement_watch.py read all of them, plus the two live placements (the 2-1-1 one by its API), in one run. First run today: all 10 answered HTTP 200 by script (the 49th Ward page, which refused curl on 10 Dec, included); 2 name or link the guide (the known two), 0 of the nine offices. PJ14's next step now names the script for its 24 Dec read. Number: Q1-5 placements_live, baseline 2 on 14 Dec. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T01:41Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/assumption-tour-ask-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 6,
-     "result": "Lens assumptions, 14 Dec 2026. Taken: assumption 3, \"a family asks an independent guide for a tour of one community\", the one whose failure changes the most (the whole tour path ends in that ask). False if published evidence shows families reaching a community only through its own form or phone, or through paid advisers. Read outside today: Senior Housing News 12 Feb 2024 (rechecked in the page text: 85% of one operator's inquiries web-based, 88% of move-ins from web traffic, 22% inquiry-to-tour in 2023 mystery shops), the Aline Q3 2025 benchmark through a vendor summary (web inquiries 57-64% to tour against 26-37% for paid aggregators), and press on paid referral sites (search summaries only). No source shows families asking a non-commercial third party for a tour. Decision: CHANGED in part. BUILT: ops/research/assumption-tour-ask-2026-12-14.md, and the note under assumption 3 in ops/GROWTH-LOOP.md. From tomorrow: no change to the owner's form is proposed. PJ05's 28 Dec read adds the question \"what does a family get here at the moment of the ask that the community's own page does not give\". Measure: tour-form views to requests. At 10 genuine views with no request, the ask itself becomes a lettered question for the owner. Today: 3 views, 0 requests. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T01:35Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/research/read_211.py"
-     ],
-     "beyond_cadence": true,
-     "minutes": 6,
-     "result": "Lens search-demand, 14 Dec 2026: left for a better idea, said plainly. Its evidence (the 9 Dec Make Search Console read) was used by the 13 Dec sprint (PR #285, PJ30); the next read is due about 16 Dec, so it was not re-read. Built instead, from this session's first sprint: PJ23's and the scoreboard's read of the 2-1-1 Metro Chicago record no longer needs a browser. The record page is script-drawn and did not render in headless Chromium; 2-1-1's own public API (found in the page's script bundle) returns the record. ops/research/read_211.py reads it and prints only the name, whether the tagged link is present and modified_at. Read today: HTTP 200, 'Evanston Senior Care Guide', ?ref=ls-1205a present, modified 11 Dec. scoreboard outside_links now shows both placements read on 14 Dec (commit 34bce8a). Use: PJ23's 18 Dec re-read and every later outside-links check run it instead of a browser; the same API can confirm any further 2-1-1 records the directory project wins. Number: placements_live 2 (Q1-5), read at each check; tagged ls-1205a visitors in metrics.per_tag. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T01:29Z",
-     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/cloud.json"
-     ],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Lens objectives, 14 Dec 2026 (beyond cadence). Question taken: which Q1 objective shows no measured movement, and is that real? Q1-5 (outside pages that list the guide) read 0 in scoreboard.totals.placements_live and outside_links, last checked 27 Nov, while two placements were on record elsewhere: the State representative office's older-adults page (credit and link since 7 Dec, state.json outreach.proofs) and the 2-1-1 Metro Chicago record 98001918 (owner-verified 11 Dec). The objective's \"no movement\" was a stale measure, not a stalled channel. Read outside today: staterepkevinolickal.com/seniors-older-adults/ by curl (HTTP 200; the credit sentence and the link to /guides/ present); the 2-1-1 record (script-drawn, did not render in headless Chromium: counted on the owner's 11 Dec verification, PJ23 re-reads it 18 Dec); City of Evanston Levy Senior Resources page and the Commission on Aging and Disabilities 10 Dec 2026 agenda (sub-agent): no resource-guide item, no suggestion route, city domain already contacted. BUILT: scoreboard outside_links rewritten with both listings and how each was read, totals.placements_live 0 -> 2 (commit 7bcda90); metrics now reads 2. Candidates weighed and not built: a line on the Levy page (repeat of a contacted domain), a Commission agenda item (an appearance), the 7 May 2027 Aging Well Expo (paid, staffed; F535 watch), a change on the landing of the 8 Dec form views (n=2, the drop is on the owner's form; ACQ-1012/1014 already queued). Number: Q1-5 placements_live, baseline now 2 (14 Dec), read at the monthly review. Tour requests today: 0."
     }
    ],
    "lenses": [
@@ -59217,7 +59231,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:32Z",
+    "last_utc": "2026-12-14T19:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
