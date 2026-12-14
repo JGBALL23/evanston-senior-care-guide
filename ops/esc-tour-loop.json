@@ -27807,10 +27807,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T18:25Z",
-  "event": "Make controller: completion of cse_014eaiSc1xwrNH789e3gvq8V",
-  "picked": "ACQ-1057 added (waiting_on_data to 15 Dec 12:00Z)",
-  "why": "Worked: built PR #323 (next step on SHIP and VA guides where email readers landed today), queued ACQ-1057, proposed judging guide visitors by network; stopped: context-full; resume: now"
+  "utc": "2026-12-14T18:48Z",
+  "event": "Make controller: completion of cse_014eaiSeWSGS8x4TEFCNJU6r",
+  "picked": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
+  "why": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)"
  },
  "last_verified_action": "ACQ-1058 done 2026-12-14T18:43Z: Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free f…",
  "last_stop": {
@@ -28848,28 +28848,134 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdZ12aRGujy7pM8NmH",
-   "utc": "2026-12-14T18:47Z",
-   "since_utc": "2026-12-14T18:26Z",
-   "stock_ready_start": 226,
-   "productive_min": 15,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
-    "pr:324",
-    "lab:partners built pr:324, task:ACQ-1058",
-    "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md",
-    "lab:local-seo built task:ACQ-1060"
-   ],
-   "time_s": {
-    "tasks": 1022,
-    "lab": 263
-   },
-   "mark_utc": "2026-12-14T18:47:25Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+    "start_utc": "2026-12-14T18:26Z",
+    "end_utc": "2026-12-14T18:48Z",
+    "launch": "completion of cse_014eaiSeWSGS8x4TEFCNJU6r",
+    "time_by_kind": {
+     "tasks": 17,
+     "lab": 4,
+     "close": 1
+    },
+    "helper": {
+     "calls": 44,
+     "chars": 103903,
+     "status_calls": 4,
+     "status_chars": 61413,
+     "refused": 6
+    },
+    "refused_by": {
+     "projects: True": 1,
+     "add: True": 1,
+     "project-discover: An empty sprint is the record of": 3,
+     "close: THE LAB IS OPEN a lens is": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27685
+    },
+    "outcome": "Worked: review PR #324 (unsafe-driving rides paragraph, reader-verified), banked post P-DRIVE, ACQ-1060 queued; stopped: context-full; resume: next session at once (lens markets)",
+    "done": 2,
+    "changed": 7,
+    "tasks": "ACQ-1058 done, ACQ-1059 done, ACQ-1060 queued",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.8,
+    "budget_used_hours_7d": 28.5,
+    "productive_min": 15,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
+     "pr:324",
+     "lab:partners built pr:324, task:ACQ-1058",
+     "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md",
+     "lab:local-seo built task:ACQ-1060"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the procedure and annexes keep/outreach/build/review (about 35,000 characters), four independent-reader reports and two research sub-agent reports, two status prints; no meter shown. Lenses: partners built PR #324; conversion built P-DRIVE (two phone walks, no fault); local-seo built ACQ-1060 (four result pages, all directories); markets started, three candidate groups already covered, nothing recorded. Stock resting until 20:22Z; no sweep or project due; event waits need Joseph or the supervisor; 14 Dec live-page and new-guide caps used",
+    "resume_when": "now: the next session takes lens markets with a fresh context; then lens operations 19:44Z",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "markets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1060",
+      "packet:ops/proposals/P-DRIVE-2026-12-14.md",
+      "pr:324",
+      "task:ACQ-1058"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-1060",
+     "project discovery: lens markets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeWSGS8x4TEFCNJU6r",
     "start_utc": "2026-12-14T18:10Z",
@@ -36535,100 +36641,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbktb1EBv6uJdVg1FT",
-    "start_utc": "2026-12-12T23:57Z",
-    "end_utc": "2026-12-12T23:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "monitor": 2,
-     "tasks": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 49814,
-     "status_calls": 2,
-     "status_chars": 38389,
-     "refused": 0
-    },
-    "outcome": "Worked: monitor (site OK, 0 tour requests, 0 genuine visitors counted, 1 bounce hashed, #274 live) and ACQ-213 set ready on new 2027 Extra Help data; stopped: usage-reserve; resume: 13 Dec 12:00Z window",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-213 ready (recheck)",
-    "next": "no",
-    "wake_minutes": 60,
-    "next_due_utc": "2026-12-13T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.3,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "monitor: done; ACQ-905: multi-hour build, not started with about 55 minutes of the 16-hour daily room left (14.3 h used); ACQ-900: not before 06:00Z; ACQ-213: data arrived, set ready, PR left for a session with room for its reader; ACQ-890: waits on the 13 Dec package decision; stock, PJ23, sweeps and lenses: left for the window opening 12:00Z; package: next cut 12:00Z; GSC read of 9 Dec already recorded",
-    "resume_when": "13 Dec 12:00Z when the work window opens and the 24-hour usage room resets",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "operator-next",
-     "publish-ready"
-    ],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "seekers",
-      "open-field"
-     ],
-     "waiting_for": "a project step is due: develop what exists before looking for more"
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 220,
-     "ready_end": 220,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-905, ACQ-213, ACQ-900",
-     "operator stock: short by 52 (first day to fill: 2026-12-16)",
-     "project steps: PJ23",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T18:25Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-14T18:48Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-14T19:44Z",
@@ -62145,5 +62162,5 @@
    ]
   }
  },
- "next_discovery": "Next due: lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z, monitor 21:43Z; ACQ-1055/1056/1057 from 15 Dec 12:00-13:15Z. PR #324 (unsafe-driving rides paragraph, reader-verified) is over 14 Dec live-page cap: count against 15 Dec. Waiting on Joseph or supervisor: ACQ-890, 914, 1009, 1013, 1019."
+ "next_discovery": "Next: lens markets (offered; this session checked LGBTQ parents, lift-assist calls, widowed parents living alone: all already in files or guides), lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z, monitor 21:43Z; ACQ-1055/1056/1057/1060 from 15 Dec 12:00-13:15Z. PR #324 (reader-verified) is over the 14 Dec live-page cap: count it against 15 Dec. P-DRIVE post is banked for once #324 is live. Waiting on Joseph or the supervisor: ACQ-890, 914, 1009, 1013, 1019."
 }
