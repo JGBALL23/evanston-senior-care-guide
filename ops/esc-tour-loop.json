@@ -27775,7 +27775,7 @@
    "status": "done",
    "priority": 2,
    "found_utc": "2026-12-14T18:29Z",
-   "result": "Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free for Benefit Access enrollees (two steps, IDOA income limits, renewal every other year) and Access Evanston taxi coupons (60201/60202, enrolled riders 65+, $5 a ride, one-person income tiers, Levy Center number). Sources were re-read on 14 Dec 2026 and three srcs added. Checks: test 821/821, check-guides 8521/0, mobile nav OK, simple_first 381/381, quotecheck 19/19, new citations 200. Independent reader verified after three rounds (ACQ-1059). Before-number: the first tour-path link is above this section and unchanged. Evidence: none of four Chicago-area driver-rehab program pages tells a family what follows a stop result.",
+   "result": "Review PR #324 against main: one rides paragraph in 'When the car keys go' on the live unsafe-driving guide, covering the NITA senior reduced fare, Ride Free for Benefit Access enrollees (two steps, IDOA income limits, renewal every other year) and Access Evanston taxi coupons (60201/60202, enrolled riders 65+, $5 a ride, one-person income tiers, Levy Center number). Sources were re-read on 14 Dec 2026 and three srcs added. Checks: test 821/821, check-guides 8521/0, mobile nav OK, simple_first 381/381, quotecheck 19/19, new citations 200. Independent reader verified after three rounds (ACQ-1059). Before-number: the first tour-path link is above this section and unchanged. Evidence: none of four Chicago-area driver-rehab program pages tells a family what follows a stop result. CAP: opened after 14 Dec's live-page improvement allowance was already used; the PR body says to count it against 15 Dec and hold it out of earlier cuts.",
    "deliverable": {
     "type": "pr",
     "ref": "324"
@@ -28829,20 +28829,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdZ12aRGujy7pM8NmH",
-   "utc": "2026-12-14T18:43Z",
+   "utc": "2026-12-14T18:46Z",
    "since_utc": "2026-12-14T18:26Z",
    "stock_ready_start": 226,
-   "productive_min": 11,
+   "productive_min": 14,
    "deliverables": [
     "verification:ops/reviews/live/illinois-parent-unsafe-driving-family-report.md",
     "pr:324",
-    "lab:partners built pr:324, task:ACQ-1058"
+    "lab:partners built pr:324, task:ACQ-1058",
+    "lab:conversion built packet:ops/proposals/P-DRIVE-2026-12-14.md"
    ],
    "time_s": {
     "tasks": 1022,
-    "lab": 7
+    "lab": 191
    },
-   "mark_utc": "2026-12-14T18:43:09Z"
+   "mark_utc": "2026-12-14T18:46:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57967,10 +57968,10 @@
      "marker": null
     },
     "conversion": {
-     "last_utc": "2026-12-14T15:55Z",
-     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "last_utc": "2026-12-14T18:46Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
      "project": null,
-     "result": "Sprint, lens conversion, 14 Dec 2026. Source that doubles: the holiday-visit landing (Netlify 24 h today: first among guide URLs, 91 requests bare plus hol-lf-1213 Facebook visits; about 95 sends and follow-ups for 14-23 Dec land on it). Walked it today on an iPhone 13 profile: the header '6 questions' is on the first screen and the in-article g-holiday step is about 1.7 screens down. But the page names no route to the live holiday-week touring guide (Home for a Week: Touring Assisted Living Near Evanston); only the family-meeting and moving-from-another-state guides link to it. A family home…",
+     "result": "Lens conversion, 14 Dec 2026 (beyond cadence; the 13 Dec walk of the email landing is not repeated). Source taken: the unsafe-driving guide, which PR #324 (this session) makes a better landing for families whose parent has been told to stop driving. Walked it today on an iPhone 13 profile against a local build of claude/unsafe-driving-rides (no live visit, so no false visitor; beacons blocked). The named step \"Which care fits? 6 questions\" is 3.8 screens down; \"Take the free assessment\" is at 18.9; the header has \"6 questions\" and \"Tour questions\" on screen one. Suspected fault: the in-body \"…",
      "marker": null
     },
     "competitors": {
@@ -58038,6 +58039,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:46Z",
+     "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
+     "lens": "conversion",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/P-DRIVE-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens conversion, 14 Dec 2026 (beyond cadence; the 13 Dec walk of the email landing is not repeated). Source taken: the unsafe-driving guide, which PR #324 (this session) makes a better landing for families whose parent has been told to stop driving. Walked it today on an iPhone 13 profile against a local build of claude/unsafe-driving-rides (no live visit, so no false visitor; beacons blocked). The named step \"Which care fits? 6 questions\" is 3.8 screens down; \"Take the free assessment\" is at 18.9; the header has \"6 questions\" and \"Tour questions\" on screen one. Suspected fault: the in-body \"six-question assessment\" link goes to \"/\" rather than \"/#assessment\" (29 guides do the same). Checked the home page on the same profile: \"Start the 6 questions\" is at 0.6 of the first screen, so \"/\" works and nothing is broken. The remaining gap (named step under the short answer) is already ACQ-1057, queued for 15 Dec 12:00Z because today's live-page caps are used. Candidates weighed: (1) a fix to the \"/\" links: rejected, not a fault; (2) pulling ACQ-1057 forward: rejected, today's caps are used and #324 is already over; (3) a second PR on the same guide: rejected, element pending in #324; (4) an operator packet for driver-rehab programs: rejected, the class has no email route (partners sprint); (5) re-reading the communities' ask pages: rejected, beyond cadence. Views needed to judge the ask: about 30 genuine tour-path arrivals per variant (procedure rule). SECOND WALK, same sprint: the most-sent email landing (noticed-changes-in-parent-holiday-visit, 47 ready emails), local build of main c2e299d, iPhone 13 profile, beacons intercepted. Named step at 2.1 screens (/?ref=g-holiday#assessment), printable at 7.4, calendar reminder at 14.4. Clicking through kept the arrival tag (landed, assessment-started and assessment-completed all carried s=em-test); the six questions answered in 7 taps; the result shows the tour asks. The several names for one tour action are already open as S07/S20 (F119), waiting on measurement: not repeated. No clear fault found. BUILT (third candidate, from the partners finding): banked post P-DRIVE (ops/proposals/P-DRIVE-2026-12-14.md; growth.json post_text; NEXT.md banked line). It reaches families home for the holidays who are worried about a parent's driving, in one Evanston or North Shore group from 21 Dec once #324 is live, and leads to the unsafe-driving guide, the 6 questions and the tour path. The claims were read today, and disclosure_check --kind fb passes. Number: tagged genuine visitors and assessment starts at +48 h. Stop rule: 0 at +48 h means no second group."
+    },
     {
      "utc": "2026-12-14T18:43Z",
      "run": "cse_014eaiSdZ12aRGujy7pM8NmH",
@@ -58794,19 +58808,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens local-seo, 13 Dec 2026, beyond cadence. I took the better question this sprint proposed: which local page do answer engines already read, and does its opening say what we want quoted? Read outside today: Netlify's ai-agent log for the last 24 hours (about 240 requests, all 200; meta-webindexer leads, then OAI-SearchBot and DuckAssistBot). The most-fetched page is the GUIDE-model page (22, audited 13 Dec: holds). Next is /guides/evanston-respite-care/ (9), the most-fetched local page. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page. The live respite page's short answer names four routes but not the short stay in an assisted living or memory care community, which its own section (11 Dec) covers and which is the only route that ends in a visit. An engine quoting the opening leaves it out. Earlier in the sprint I weighed (1) a Bing Webmaster line (too early under PJ13's rule), (2) lifting nursing-homes-evanston (it already answers its query), (3) a new local page (cap used, no DEMAND evidence), (4) link asks (PJ14 and PJ31 have them), and (5) a wider verify-our-line batch (51 outside hosts, none new since 12 Dec, so the pool is still used up). BUILT: task ACQ-1011 (lane search, not before 14 Dec 12:00Z, because today's live-page PR caps are used): one sourced sentence at the end of the respite short answer, linking to its short-stay section, as a review PR with an independent reader. The element checks are written in its evidence. The respite queries are read in Make's Search Console read after the PR is live; the agent fetch count is read in Netlify. Stop rule: PJ20's kill rule (31 Jan 2027). Numbers today: 0 tour requests. Meant to move tour-form views and assessment starts from respite landings."
-    },
-    {
-     "utc": "2026-12-13T22:53Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1009"
-     ],
-     "beyond_cadence": true,
-     "minutes": 6,
-     "result": "Lens conversion, 13 Dec 2026. The source that will double this week is the operator's email stock: about 85 ready emails land on eight guides (assumptions and channels sprints of this session). Walked it today on an iPhone 13 profile, against a local build of branch claude/answer-next-most-sent-landings, not the live site, so no false visitor: /guides/hospital-discharge-not-safe-to-go-home/?ref=em-1221x01, then the six questions, the result, \"Ask about a tour\" and the form on screen. The path works, and the email tag carries through to landed, assessment-started and assessment-completed. But plan-visit-form-view (and direct-inquiry-form-view) fire with no ?s=, so the goal's number 2, tour-form views, cannot be read by source. Built the fix on a local branch: app.js, two calls tagged; tools/test_tour_reach.mjs, two new checks, 49/49. Every other suite passed except test.js, where two assertions (lines 2727-2732) pin the untagged literal calls. Those are tracking assertions on the tour form, which the procedure reserves for Joseph. So the branch was dropped unpushed, and the change goes to him as one lettered decision in the 14 Dec package (task ACQ-1009, waiting_on_owner, with the exact line and what a yes builds). Said plainly: nothing reached families from this sprint; it made a decision ready."
     }
    ],
    "lenses": [
@@ -58931,7 +58932,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:43Z",
+    "last_utc": "2026-12-14T18:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -62123,5 +62124,5 @@
    ]
   }
  },
- "next_discovery": "Next due: sweep angles freshness 17:32Z and competitor-gaps 17:41Z, planner cooldown ends 18:18Z, lens operations 19:44Z, monitor 21:43Z; package window 15 Dec 12:00Z; PJ03/PJ09/PJ11 reads 15 Dec. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914 (Skokie sheet hosts; town queries are directory-only, evidence added 14 Dec), ACQ-1009, ACQ-1013, ACQ-1019, ACQ-1047; PR #320 for the next package."
+ "next_discovery": "Next due: lens operations 19:44Z, sweep operator-next 20:16Z, stock rest ends 20:22Z, monitor 21:43Z; ACQ-1055/1056/1057 from 15 Dec 12:00-13:15Z. PR #324 (unsafe-driving rides paragraph, reader-verified) is over 14 Dec live-page cap: count against 15 Dec. Waiting on Joseph or supervisor: ACQ-890, 914, 1009, 1013, 1019."
 }
