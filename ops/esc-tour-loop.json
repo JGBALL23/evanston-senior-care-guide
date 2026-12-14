@@ -29036,12 +29036,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefWxuZSXTzaDCnbG5",
-   "utc": "2026-12-14T19:32Z",
+   "utc": "2026-12-14T19:34Z",
    "since_utc": "2026-12-14T19:27Z",
    "stock_ready_start": 226,
+   "productive_min": 0,
+   "deliverables": [
+    "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md"
+   ],
+   "time_s": {
+    "lab": 322
+   },
+   "mark_utc": "2026-12-14T19:32:22Z",
    "current": {
     "what": "discover:competitors",
-    "since_utc": "2026-12-14T19:27Z"
+    "since_utc": "2026-12-14T19:33Z"
    }
   },
   "monitor": {
@@ -58311,14 +58319,27 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-13T19:44Z",
-     "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
+     "last_utc": "2026-12-14T19:32Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
      "project": null,
-     "result": "Lens operations, 13 Dec 2026 (first operations sprint today). Judged the 13 Dec 09:42Z change (sub-agent reports at 2,500 characters; growth document by section): keep, but it did not move its number: efficiency 12 Dec 19:41Z to 13 Dec 19:41Z shows 39 sessions, 38 closed context-full, median 18 minutes, 27 under 30 minutes. Largest waste: the fixed read. 16 of the 17 newest 'filled by' notes name the 85,822-character procedure first; this session measured the Control row at 100,150 characters unfiltered and the procedure by section: a lab-and-close session needs about 22,000 characters of it.…",
+     "result": "Lens operations, 14 Dec 2026. Yesterday's change (handover close after three empty sprints): kept. Efficiency for the last 24 hours shows 4 handovers and no misuse. Largest waste today: the empty-sprint minutes floor. It was refused 41 times in 24 hours, the commonest refusal, and refused this session's two real sub-agent looks at 3 and 4 minutes. The fix is in the helper, so it is written as a proposal: ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md (the evidence, the number to move with its baseline of 41, a 24-hour test with an undo rule). Nothing loosened: the proposal kee…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T19:32Z",
+     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens operations, 14 Dec 2026. Yesterday's change (handover close after three empty sprints): kept. Efficiency for the last 24 hours shows 4 handovers and no misuse. Largest waste today: the empty-sprint minutes floor. It was refused 41 times in 24 hours, the commonest refusal, and refused this session's two real sub-agent looks at 3 and 4 minutes. The fix is in the helper, so it is written as a proposal: ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md (the evidence, the number to move with its baseline of 41, a 24-hour test with an undo rule). Nothing loosened: the proposal keeps the rest clock and the plain empty record."
+    },
     {
      "utc": "2026-12-14T19:24Z",
      "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
@@ -59072,19 +59093,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Lens objectives, 14 Dec 2026 (beyond cadence). Question taken: which Q1 objective shows no measured movement, and is that real? Q1-5 (outside pages that list the guide) read 0 in scoreboard.totals.placements_live and outside_links, last checked 27 Nov, while two placements were on record elsewhere: the State representative office's older-adults page (credit and link since 7 Dec, state.json outreach.proofs) and the 2-1-1 Metro Chicago record 98001918 (owner-verified 11 Dec). The objective's \"no movement\" was a stale measure, not a stalled channel. Read outside today: staterepkevinolickal.com/seniors-older-adults/ by curl (HTTP 200; the credit sentence and the link to /guides/ present); the 2-1-1 record (script-drawn, did not render in headless Chromium: counted on the owner's 11 Dec verification, PJ23 re-reads it 18 Dec); City of Evanston Levy Senior Resources page and the Commission on Aging and Disabilities 10 Dec 2026 agenda (sub-agent): no resource-guide item, no suggestion route, city domain already contacted. BUILT: scoreboard outside_links rewritten with both listings and how each was read, totals.placements_live 0 -> 2 (commit 7bcda90); metrics now reads 2. Candidates weighed and not built: a line on the Levy page (repeat of a contacted domain), a Commission agenda item (an appearance), the 7 May 2027 Aging Well Expo (paid, staffed; F535 watch), a change on the landing of the 8 Dec form views (n=2, the drop is on the owner's form; ACQ-1012/1014 already queued). Number: Q1-5 placements_live, baseline now 2 (14 Dec), read at the monthly review. Tour requests today: 0."
-    },
-    {
-     "utc": "2026-12-14T01:12Z",
-     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1020"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Lens competitors, 14 Dec 2026 (beyond cadence; the 13 Dec reads of communities and directories not repeated). New target: senior-living placement advisors serving Evanston and the North Shore, as a family meets them before calling. Read outside today (sub-agent and own curl): seniorcareauthority.com northern-illinois about-us (free consultation; podcast, 'Is it Time for Senior Care?', FAQs, glossary; no events, no named partners); carepatrol.com/chicagoland-north and its link list (care assessment tool, cost pages for Chicago, senior housing guidebook, respite and Alzheimer's guides, a local page on talking to a parent about memory care; events page 'No event found!'); Oasis Chicago North and Assisted Living Locators North Shore (403; snippets only). Search autocomplete today: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. Candidates: (1) assessment tool, (2) guidebook download, (3) Chicago cost pages: all held by live pages and projects (six questions, printables PJ08, cost guide and calculator PJ09); (4) advisors' public events: DROP, none Dec 2026 or Jan 2027 and appearing needs the owner; (5) the conversation about memory care: our live talk-to-parent guide has no memory-care or dementia-conversation section (0 matches) while a local advisor publishes one: BUILT as task ACQ-1020 (a sourced section as a review PR against main, reader-verified). DEMAND.md Open already holds three, so no new guide."
     }
    ],
    "lenses": [
@@ -59209,7 +59217,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T19:24Z",
+    "last_utc": "2026-12-14T19:32Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
