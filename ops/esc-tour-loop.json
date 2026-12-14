@@ -29057,7 +29057,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSamfw2JTZ9JR7KKiZz",
-   "utc": "2026-12-14T20:35Z",
+   "utc": "2026-12-14T20:36Z",
    "since_utc": "2026-12-14T20:30Z",
    "stock_ready_start": 226,
    "stock_ready_last": 242,
@@ -29066,9 +29066,10 @@
     "stock:holiday follow-up +16 (ready 242 of 250)"
    ],
    "time_s": {
-    "stock": 331
+    "stock": 331,
+    "stock: nothing found": 84
    },
-   "mark_utc": "2026-12-14T20:35:31Z"
+   "mark_utc": "2026-12-14T20:36:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -59891,6 +59892,33 @@
      "added": 16,
      "ready": 242,
      "note": "16 in-thread holiday follow-ups (idea 16, fifth set) for Mon 21 Dec, all to the holiday-visit page; first emails of 11-14 Dec with no reply or bounce; congregations and care-selling agencies left out"
+    },
+    {
+     "utc": "2026-12-14T20:36Z",
+     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+     "class": "veterans organisation",
+     "added": 0,
+     "empty": true,
+     "ready": 242,
+     "note": "14 Dec: searched Legion and VFW posts in Wilmette, Skokie, Glenview, Park Ridge, Northbrook, Winnetka, Niles; only Post 791 Northbrook prints an address and its site shares the Northbrook Veterans Center already queued (em-1216v02); others print no role address or only a person's free mail"
+    },
+    {
+     "utc": "2026-12-14T20:36Z",
+     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+     "class": "civic and service club",
+     "added": 0,
+     "empty": true,
+     "ready": 242,
+     "note": "14 Dec: women's clubs of Evanston, Winnetka, Glencoe, Skokie: Evanston screened walled 13 Dec; the others show no current own page with an address"
+    },
+    {
+     "utc": "2026-12-14T20:36Z",
+     "run": "cse_014eaiSamfw2JTZ9JR7KKiZz",
+     "class": "physician, audiology or therapy practice",
+     "added": 0,
+     "empty": true,
+     "ready": 242,
+     "note": "14 Dec: one search for fall-prevention PT and audiology near Evanston: national chains, hospital systems or practices screened 13 Dec (no route)"
     }
    ],
    "rest_max_hours": 3,
@@ -59906,9 +59934,9 @@
     "2027-01-01"
    ],
    "target_was": "150 items in all until 2026-12-12T04:39Z; since then every one of the next five sending days is filled to 50 (helper v4.9.2)",
-   "rest_until_utc": "2026-12-14T20:22Z",
-   "rest_set_utc": "2026-12-14T17:22Z",
-   "rest_reason": "14 Dec, three classes in a row gave nothing: financial and tax (2 new domains screened, no local fit; earlier pool thin), congregations care ministries (6 new domains: no fit, out of area or walled), physician/audiology/therapy practices (about 35 domains screened: the two fits print no email and one form has reCAPTCHA; the rest chains, out of area, walled or unreachable).",
+   "rest_until_utc": "2026-12-14T23:36Z",
+   "rest_set_utc": "2026-12-14T20:36Z",
+   "rest_reason": "14 Dec: veterans organisation, civic and service club, physician/audiology/therapy practice gave nothing near Evanston (no role address, screened before, or one organisation already queued); 16 holiday follow-ups added for 21 Dec first",
    "class_recheck_days": 14,
    "screened": {
     "5c614ad549b895ad": {
@@ -60815,6 +60843,11 @@
      "v": "phone or form only",
      "c": "driver rehabilitation program",
      "utc": "2026-12-14"
+    },
+    "a714e709f6fe506f": {
+     "v": "no fit",
+     "c": "veterans organisation",
+     "utc": "2026-12-14"
     }
    },
    "classes": {
@@ -60895,6 +60928,24 @@
      "used_up_utc": "2026-12-13T19:57Z",
      "tries": 1,
      "note": "13 Dec: sub-agent searched caregiver/dementia/Parkinson's groups in Evanston, North Shore and North Side towns; 4 found on own sites (CJE care partners group, CJE Care Collective, Advocate Lutheran General dementia care partner group, City…"
+    },
+    "veterans-organisation": {
+     "class": "veterans organisation",
+     "used_up_utc": "2026-12-14T20:36Z",
+     "tries": 1,
+     "note": "14 Dec: searched Legion and VFW posts in Wilmette, Skokie, Glenview, Park Ridge, Northbrook, Winnetka, Niles; only Post 791 Northbrook prints an address and its site shares the Northbrook Veterans Center already queued (em-1216v02); others…"
+    },
+    "civic-and-service-club": {
+     "class": "civic and service club",
+     "used_up_utc": "2026-12-14T20:36Z",
+     "tries": 1,
+     "note": "14 Dec: women's clubs of Evanston, Winnetka, Glencoe, Skokie: Evanston screened walled 13 Dec; the others show no current own page with an address"
+    },
+    "physician-audiology-or-therapy-practice": {
+     "class": "physician, audiology or therapy practice",
+     "used_up_utc": "2026-12-14T20:36Z",
+     "tries": 1,
+     "note": "14 Dec: one search for fall-prevention PT and audiology near Evanston: national chains, hospital systems or practices screened 13 Dec (no route)"
     }
    }
   },
