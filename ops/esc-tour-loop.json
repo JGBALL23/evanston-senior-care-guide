@@ -590,7 +590,7 @@
    "score": 4.0,
    "status": "waiting_on_owner",
    "found_utc": "2026-12-13T03:03Z",
-   "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet.",
+   "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet. | 14 Dec 2026 (lab lens local-seo, cse_014eaiSe6Mfzs9KUnJVpdPML): web search today, top 8 for 'assisted living Skokie IL' and 'assisted living Wilmette IL' are directories only (seniorliving.org, seniorly.com, aplaceformom.com); 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page; no page-one result combines local cost, how to check IDPH records and whom to call. A sourced Skokie sheet would enter a first page with no informational competitor; this strengthens the case for the source-host decision, not a DEMAND entry (a results page is not evidence DEMAND.md accepts).",
    "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists."
   },
   {
@@ -28600,10 +28600,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-   "utc": "2026-12-14T15:56Z",
+   "utc": "2026-12-14T16:06Z",
    "since_utc": "2026-12-14T15:33Z",
    "stock_ready_start": 267,
-   "productive_min": 12,
+   "productive_min": 22,
    "deliverables": [
     "project:PJ02 execute",
     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
@@ -28611,11 +28611,11 @@
    ],
    "time_s": {
     "projects": 75,
-    "lab: nothing found": 724,
+    "lab: nothing found": 1358,
     "tasks": 572,
     "lab": 0
    },
-   "mark_utc": "2026-12-14T15:55:51Z"
+   "mark_utc": "2026-12-14T16:06:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57448,10 +57448,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-14T13:42Z",
-     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "last_utc": "2026-12-14T16:06Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
      "project": null,
-     "result": "Sprint, lens local-seo, 14 Dec 2026 (beyond cadence: Search Console evidence unchanged since 9 Dec, not re-read). Looked today (research web-search index, not Google, sub-agent): four local decision searches; the one first page weak enough to enter is \"can you put a camera in assisted living room illinois\" (only the statute and the State's release; no answer written for families; the right starts 1 January 2027), and the answer is this session's camera guide, #317, in package #316. Medicaid long-term care (Google 8.0) has its retitle in #315. Built: the announce step for when package #316 is …",
+     "result": "Sprint, lens local-seo, 14 Dec 2026. Search Console evidence is unchanged since 9 Dec and was not re-read. Today's one local-search improvement was already made (13:42 sprint, camera guide). Looked outside today (sub-agent web search, top 8 results, non-directory pages opened) at four town queries no earlier sprint had read: 'assisted living Skokie IL' and 'assisted living Wilmette IL' show only directories (seniorliving.org, seniorly.com, aplaceformom.com), so zero independent, local, sourced results; 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page…",
      "marker": null
     },
     "retrospective": {
@@ -57491,6 +57491,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T16:06Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Sprint, lens local-seo, 14 Dec 2026. Search Console evidence is unchanged since 9 Dec and was not re-read. Today's one local-search improvement was already made (13:42 sprint, camera guide). Looked outside today (sub-agent web search, top 8 results, non-directory pages opened) at four town queries no earlier sprint had read: 'assisted living Skokie IL' and 'assisted living Wilmette IL' show only directories (seniorliving.org, seniorly.com, aplaceformom.com), so zero independent, local, sourced results; 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page; 'how to choose assisted living North Shore Chicago' shows a community operator's blog and one consumer-ratings guide (FOIA route for IDPH records, nothing local). Weak first pages, but nothing built: the three new guides a day are used (PRs #308, #317, #318); DEMAND.md accepts only Search Console impressions or a family's public question, not a results page; and the Skokie who-to-call sheet waits on the source-host decision (ACQ-914). The finding was added to ACQ-914's note as evidence for that decision."
+    },
     {
      "utc": "2026-12-14T15:55Z",
      "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
@@ -58245,20 +58256,6 @@
      "beyond_cadence": true,
      "minutes": 12,
      "result": "Lens seekers, 13 Dec 2026 (beyond cadence). Looked outside the repository today for families deciding this week or next and a place to be in front of them within seven days at no cost. Read today: web results for caregiver and senior-living events in Evanston, Skokie and Wilmette for December 2026 and January 2027 (Evanston Public Library event pages, juf.org/cje.net Care Collective listing, communityresourcefinder.org support-group listings, patch.com calendar results, evanstonmade.org Levy Longevity listing); WebFetch of the EPL event \"Building a Circle of Care\" (it took place 15 Jan 2026, past); curl of epl.org/memory-care (404 today, as on its earlier check). Candidates weighed: (1) EPL / CJE Care Collective on 26 Jan 2027: CJE already contacted (growth.json, info@cje.net); the event needs a person present, which is the owner's time: not ours. (2) Levy Longevity talks on changing care needs: already in growth.json (Levy Senior Center Foundation item). (3) EPL memory-care list: still 404; DROP stands. (4) Hospital discharge planners in winter: 30+ records already (map and growth.json); nothing new. (5) Dementia support groups at Evanston communities: run by senior living operators, not written to; one is the owner's employer (never speak for it). This week's answer to the lens question remains the holiday visit (PJ15) and its posts and follow-ups already scheduled in NEXT.md to 6 Jan; so the sprint BUILT on that strategy instead: a phone walk today (iPhone 13 profile, live site) of the six pages the scheduled holiday posts of 13 Dec to 29 Dec land on measured screens to the first '6 questions' link: touring-in-a-holiday-week 2.3, holiday-visit 2.1 (already in ANSWER_NEXT), pets 2.9, family-meeting 3.1, night staff 4.4, medications 4.6 (ANSWER_NEXT guides about 1.5). BUILT: PR #303 (branch claude/answer-next-holiday-landings from main da965db), the named next step under the short answer on the four guides at 2.9-4.6, own ref tags g-family, g-pets, g-night, g-meds; every suite passes; citations as main. Moves assessment starts from post visitors; read per_tag at +48 h after hol-fm-1226, fb-lf-1227, fb-wil-1228, fb-wnk-1229 (31 Dec); stop rule 15 Jan 2027."
-    },
-    {
-     "utc": "2026-12-13T19:02Z",
-     "run": "cse_014eaiSdJYrtgECijzcxS2jg",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ12",
-      "packet:ops/proposals/verify-our-line-2026-12-13b.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Looked for a group of families near Evanston that no local page or office serves and that no project, frontier answer or guide already holds. Checked the records first (only to avoid repeats): LGBTQ parents (guide live since #295, F267), Parkinson's (guide live, PJ26 groups), younger-onset dementia (queued build for 15 Dec), solo agers (PJ28), language (PJ25), veterans (PJ24), far-away children (PJ19 failed), low income (HACC building covered, F331), Fifth Ward congregations (F511 drop), families of older adults with mental illness (F453 watch). Candidates: (1) F453 reopen, NAMI Cook County North Suburban's senior resources page: the reopen condition is that the page can be read; this session's attempt to read it was refused by the platform, so it stays watch, not retried. (2) Deaf parents who sign (ASL) moving to assisted living: no guide covers it (the hearing-loss and interpreter guides mention 711 and hospital interpreters only). Web search today: only national directory pages (seniorliving.org deaf page) and general Chicago listings; no Search Console query, no public question from a family near Evanston, no local Deaf-specific senior housing. Fails the gate (no local demand evidence); not queued. (3) Evanston Public Library community-organizations directory, senior category: already worked 1 Dec (map). (4) Hospital-discharge families: guides exist. (5) Grandparent caregivers: not a senior-living decision. BUILT instead, from what the lab knows (the next asset of PJ12, the verify frame answered by 24 of 35): the verify pool of 05:02Z predated package #295 (live 15:31Z), so outside pages added by #295 were diffed and one new organisation with an open question on our page got a verify email: em-1218v03, Illinois Department on Aging Senior HelpLine mailbox, on the private-caregiver guide's Community Care Program line (ops/proposals/verify-our-line-2026-12-13b.md, growth.json ready, NEXT.md 18 Dec). Moves: placements and sourced corrections on a page families read while comparing communities; read 22 Dec. Better question for this lens after repeated saturation: which group's need shows up in OUR OWN tour-path data (assessment answers by care type, tour-form views by landing) that the pages do not follow up, rather than which demographic group is unserved."
     }
    ],
    "lenses": [
@@ -58381,9 +58378,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 0,
-    "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:55Z",
+    "empty_streak": 1,
+    "empty_minutes": 10,
+    "last_utc": "2026-12-14T16:06Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
