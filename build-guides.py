@@ -10931,7 +10931,17 @@ GUIDES = [
                    "enrolled veterans who meet its clinical criteria, where the "
                    "service is available (for respite from a community agency, "
                    "adult day health care center or nursing home, the veteran must "
-                   "also meet VA&rsquo;s community care eligibility)."),
+                   "also meet VA&rsquo;s community care eligibility). Some "
+                   "assisted living and memory care communities also take a "
+                   "parent for a short stay, often called a respite stay; for an "
+                   "establishment licensed under Illinois&rsquo;s Assisted Living "
+                   "and Shared Housing Act, a comprehensive assessment must be "
+                   "completed no more than 120 days before admission (see the "
+                   "section on a short stay, below)."),
+        # 14 Dec 2026 (ESCG worker ACQ-1011, cse_014eaiSarrV48UZWQixsk73m): the
+        # short answer names the short stay (no in-page link: check-guides.js
+        # allows a section id on one guide only); 77 Ill. Adm. Code 295.4000(a) re-read
+        # that day on ftp.ilga.gov ("No more than 120 days prior to admission").
         "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
                         "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
