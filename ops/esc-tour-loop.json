@@ -27535,10 +27535,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T15:14Z",
-  "event": "Make controller: completion of cse_014eaiSeTPx4zBSazubGTBSJ",
-  "picked": "ACQ-1045 done; ACQ-1043 waiting_on_data (15 Dec 13:15Z); ACQ-1044 waiting_on_data (15 Dec 13:15Z); ACQ-1046 waiting_on_data (15 Dec 13:15Z)",
-  "why": "Worked: 4 lab sprints built ACQ-1043, ACQ-1044, ACQ-1046 (for 15 Dec) and did ACQ-1045 (PDF opens counted: 44 fetches, 0 genuine); DEMAND topic on drafts; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T15:32Z",
+  "event": "Make controller: completion of cse_014eaiScuBSKWeK3Fd39p4DB",
+  "picked": "ACQ-1047 waiting_on_owner (force-push needed), ACQ-1048 done",
+  "why": "Worked: package rebuilt without #307 on claude/package-20261214-no307 (21/21 suites), line C rewritten; Senior Caucus question em-1217z01; assumption 17 proposal; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1048 done 2026-12-14T15:32Z: Three new resource-page keepers read 14 Dec 2026 (sub-agent read, then my own re-read of the page I wrote from). Jane Addams Senior Caucus: ACT. Its Tools & Re…",
  "last_stop": {
@@ -28577,26 +28577,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdzmZnX9XKypJtyiGq",
-   "utc": "2026-12-14T15:32Z",
-   "since_utc": "2026-12-14T15:15Z",
-   "stock_ready_start": 266,
-   "productive_min": 3,
-   "deliverables": [
-    "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md",
-    "lab:channels built task:ACQ-1048",
-    "email_draft:ops/proposals/lakefront-resource-keepers-2026-12-14.md (em-1217z01)"
-   ],
-   "time_s": {
-    "lab": 127,
-    "tasks": 913
-   },
-   "mark_utc": "2026-12-14T15:32:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
+    "start_utc": "2026-12-14T15:15Z",
+    "end_utc": "2026-12-14T15:32Z",
+    "launch": "completion of cse_014eaiScuBSKWeK3Fd39p4DB",
+    "time_by_kind": {
+     "lab": 2,
+     "tasks": 15,
+     "close": 0
+    },
+    "helper": {
+     "calls": 76,
+     "chars": 165267,
+     "status_calls": 3,
+     "status_chars": 49476,
+     "refused": 4
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 3
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "package"
+     ],
+     "annex_chars": 30152
+    },
+    "outcome": "Worked: package rebuilt without #307 on claude/package-20261214-no307 (21/21 suites), line C rewritten; Senior Caucus question em-1217z01; assumption 17 proposal; stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 5,
+    "tasks": "ACQ-1047 waiting_on_owner (force-push needed), ACQ-1048 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T17:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.3,
+    "budget_used_hours_7d": 26.6,
+    "productive_min": 3,
+    "deliverables": [
+     "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md",
+     "lab:channels built task:ACQ-1048",
+     "email_draft:ops/proposals/lakefront-resource-keepers-2026-12-14.md (em-1217z01)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "no meter shown; filled by: the procedure and status (about 60,000 characters), the package rebuild and its suites, three sub-agent reads. Done: lab assumptions (built proposal), lab channels (built ACQ-1048), ACQ-1047 priority-1 recut (tree rebuilt and checked, head move needs a force-push the worker never does; PR comment not allowed), ACQ-1048. Not reached: lab lens partners. Sweeps none due (freshness 17:32Z); plan cooling to 18:18Z; event waits unchanged.",
+    "resume_when": "at once: lab lens partners; the supervising session moving #316 to 9a7168d",
+    "sweep_due_left": [],
+    "sessions_24h": 50,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "partners"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 267,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1048",
+      "packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens partners",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
     "start_utc": "2026-12-14T15:04Z",
@@ -35954,98 +36051,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSasRTtmDkVqNjcSVTL",
-    "start_utc": "2026-12-12T14:05Z",
-    "end_utc": "2026-12-12T14:20Z",
-    "launch": "completion of cse_014eaiSb1SfVQXjavf2W16J2",
-    "outcome": "Worked: new strategy PJ28 (older adults deciding alone), guide built on drafts and verified by two independent readers; 3 projects parked (23 to 20 live); stopped: context-full; resume: next session at once",
-    "done": 4,
-    "changed": 6,
-    "tasks": "ACQ-901 done, ACQ-902 done, ACQ-903 done, ACQ-904 done, ACQ-900 ready (13 Dec item, left)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T14:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.5,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 15,
-    "deliverables": [
-     "project:PJ28 found (lens markets)",
-     "guide:drafts cd20872",
-     "project:PJ28 build",
-     "review_packet:ops/reviews/senior-living-no-family-nearby-illinois.md",
-     "correction:drafts d7da318",
-     "verification:ops/reviews/senior-living-no-family-nearby-illinois.md",
-     "project:PJ28 publish",
-     "project:PJ11 investigate",
-     "project:PJ09 build",
-     "project:PJ27 investigate"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Package: cut done today, not due until 13 Dec 05:00Z. Ready: ACQ-900 left for 13 Dec (one local-search improvement a day; #280 was 12 Dec's). Projects: none due; PJ08/PJ03/PJ09/PJ23 reads are dated 15:00-16:00Z. Stock resting to 14:47Z. Lab markets: built PJ28 and its guide senior-living-no-family-nearby-illinois (drafts cd20872, corrections d7da318, review and verification by agents). Lab retrospective: PJ11, PJ09, PJ27 parked with read dates kept; lens record refused by the helper (under 10 minutes), so the lens stays due. Frontier not due; fallback replaced by the lab.",
-    "resume_when": "Now: next session continues the lab (retrospective lens) and the 14:47Z stock and 15:00Z project reads; 13 Dec 05:00Z package cut takes PJ28's page",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "markets",
-       "project": "PJ28"
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 5,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "project:PJ28",
-      "task:ACQ-901"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T15:14Z",
+   "written_utc": "2026-12-14T15:32Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -61368,5 +61377,5 @@
    ]
   }
  },
- "next_discovery": "15 Dec from 12:00Z: open ACQ-1035 (care-limits section, built and verified; apply the 75(h) last-sentence addition first), ACQ-1020, PJ30 pages 4-6 within the day's live-page allowance; refresh #302 after package #316 merges (ACQ-1028); ACQ-515 goes to the 15 Dec package as a lettered decision. Waiting on Joseph: package #316 (one merge) and decisions A and C."
+ "next_discovery": "Next: lens partners (lab), sweep freshness 17:32Z, planner cooldown 18:18Z. Waiting on the supervising session: ACQ-1047 (move #316 head to claude/package-20261214-no307 9a7168d by force-update, then #316 text and controller/package), two proposals in ops/improve/proposals (email yield, channels question); owner line C rewritten."
 }
