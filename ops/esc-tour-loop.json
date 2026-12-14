@@ -954,6 +954,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T15:10Z",
    "note": "Today the six BUILD WHAT YOU FIND fix PRs are used (#309-#313, #315); build from 15 Dec from current main."
+  },
+  {
+   "id": "ACQ-1045",
+   "task": "Monitoring: count printable opens that fire no beacon. Each monitor pass, read Netlify get-topk urls_with_query for /downloads/senior-living-tour-checklist.pdf, senior-living-planner.pdf, evanston-who-to-call.pdf and holiday-visit-first-steps.pdf (with and without ?ref=), drop our own curl link checks and crawlers by get-request-detail user agent, and record genuine browser opens per file and per tag in cloud.json metrics (pdf_opens, by_tag); add the tour checklist PDF opens from guide pages to the checklist_opens leading measure with a note on the source. One commit in OPSDIR; describe the convention in cloud.json's metrics note.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:count-pdf-opens",
+   "evidence": "cloud.json metrics read 14 Dec 2026: checklist_opens 0 in every window since 17 Nov (2 on 16-17 Nov per state.json) although guides link the tour checklist PDF directly; main 14 Dec: only index.html's checklist link carries data-beacon=checklist (app.js FUNNEL.checklist), guide pages fire no beacon by design (cloud.json guide_landing_read), and pdf_tag_read counts only tagged opens on request. metrics --days 14: 26 qualified visitors, 3 tour-form views, 0 checklist opens, 0 inquiries. Objective Q1-1 (the tour path is measurable).",
+   "expected_tour_acquisition_value": "a leading tour-path measure that now reads zero by construction becomes a real number, so the printables and the guides that send families to them are judged on what families do",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one monitor pass records pdf_opens per file and tag for its window with the crawler and link-check filter stated, and the checklist_opens note names both sources",
+   "score": 12.0,
+   "status": "ready",
+   "found_utc": "2026-12-14T15:12Z"
   }
  ],
  "completed": [
@@ -28470,19 +28489,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuBSKWeK3Fd39p4DB",
-   "utc": "2026-12-14T15:11Z",
+   "utc": "2026-12-14T15:12Z",
    "since_utc": "2026-12-14T15:04Z",
    "stock_ready_start": 266,
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "lab:assets built task:ACQ-1043",
-    "lab:competitors built task:ACQ-1044"
+    "lab:competitors built task:ACQ-1044",
+    "lab:objectives built task:ACQ-1045"
    ],
    "time_s": {
-    "lab": 331,
+    "lab": 405,
     "tasks": 94
    },
-   "mark_utc": "2026-12-14T15:11:05Z"
+   "mark_utc": "2026-12-14T15:12:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57139,10 +57159,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-14T03:07Z",
-     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
+     "last_utc": "2026-12-14T15:12Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
      "project": null,
-     "result": "Empty sprint, lens objectives, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Objective check: Q1-6 (trust) shows \"no trust elements live\" from the 1 Dec review, but a live guide read today (illinois-care-facility-complaint) carries byline, last-reviewed date, sources line, a methodology link to /sourcing/ and Article JSON-LD with author: the objective's status line is stale, for the monthly review, not a build. Q1-4 reach: outside look today by a sub-agent for printed or PDF senior resource directories from public offices near Evanston (City of Evanston, Skokie, Wilmette, Winnetka,…",
+     "result": "Sprint, lens objectives, 14 Dec 2026. Read: metrics --days 14 (26 qualified visitors: Facebook 9, referral 5, search 3, other 9; tour-form views 3; assessment starts 3; checklist opens 0; inquiries 0), cloud.json metrics and per_tag (checklist_opens 0 in every window and tag since 17 Nov), main's app.js, index.html and build-guides.py today. Objective with no measured movement: Q1-1 (the tour path is measurable) and through it Q1-7. Cause found: checklist_opens counts only the /t/checklist-click beacon of the home page's link; guides link the tour checklist PDF directly and fire no beacon by …",
      "marker": null
     },
     "intermediaries": {
@@ -57280,6 +57300,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:12Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1045"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Sprint, lens objectives, 14 Dec 2026. Read: metrics --days 14 (26 qualified visitors: Facebook 9, referral 5, search 3, other 9; tour-form views 3; assessment starts 3; checklist opens 0; inquiries 0), cloud.json metrics and per_tag (checklist_opens 0 in every window and tag since 17 Nov), main's app.js, index.html and build-guides.py today. Objective with no measured movement: Q1-1 (the tour path is measurable) and through it Q1-7. Cause found: checklist_opens counts only the /t/checklist-click beacon of the home page's link; guides link the tour checklist PDF directly and fire no beacon by design, and untagged PDF opens are never read (only tagged ones, on request). Candidates: (1) a beacon on guide PDF links: a tracking change that the privacy notice and owner decide, rejected for the worker; (2) count genuine PDF opens from Netlify's request log in each monitor pass: inside the worker's limits, cheapest, KEPT as ACQ-1045 (number: pdf_opens per file and tag; baseline 0 counted; first read the next monitor pass); (3) tag the PDFs' tour links: assumption 16 says that is a tracking decision, not a worker fix, rejected. Built: task ACQ-1045, worked in this session."
+    },
     {
      "utc": "2026-12-14T15:11Z",
      "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
@@ -58038,20 +58071,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Lens assumptions, 13 Dec 2026 (beyond cadence; assumptions 9 and 16 were read by the previous session and not repeated). Took assumption 10, \"Winter is a quiet time\". Read today: Further, \"The Winter Surge Is Real\" (published 8 Dec 2025, 6,500+ communities, Oct 2024-Feb 2025: calls +30-40%, website visits +20-25%, leads +30-35%), re-read in this session; a sub-agent's older operator claims were not re-read and are not relied on. Our stock (growth.json today): 227 of 265 ready items dated 14-18 Dec, 3 dated 28 Dec-8 Jan; the helper fills five days ahead and only 25 Dec and 1 Jan are no-send days. Decision CHANGE: 24 Dec-8 Jan is peak time, not slack; no added holiday rest; texts for 28 Dec-8 Jan lead with what the family saw on the visit (PJ15); January reads count tagged steps only, since the market as a whole rises. Calls rise more than visits: recorded as evidence for assumption 4, not a question to the owner. Built: research note ops/research/assumption-winter-quiet-2026-12-13.md and the GROWTH-LOOP assumption 10 rewrite; no outward asset. Number: tour-form views and assessment starts from tagged holiday and January sends; read 15 Jan 2027; stop if 28 Dec-8 Jan sends draw fewer genuine visitors per item than 14-18 Dec."
-    },
-    {
-     "utc": "2026-12-13T18:02Z",
-     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ22",
-      "task:ACQ-1000"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens search-demand (beyond cadence; the 9 Dec Search Console read was not re-read for new clusters: 'assisted living cost evanston il' is held by PJ06, the Medicare cluster by PJ01 and PJ30). Rather than repeat it, this sprint built the next asset of a live strategy (PJ22): the P.A. 104-0666 paragraph for the live private-caregiver guide, read today at ftp.ilga.gov, on branch claude/private-caregiver-pa-104-0666 at 804deee, all suites passing, corrections verified by two independent automated readers. The PR opens 14 Dec under the daily limit. Number: tagged visitors and tour-path steps from that page (today 0); read 28 days after it is live."
     }
    ],
    "lenses": [
@@ -58176,7 +58195,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:11Z",
+    "last_utc": "2026-12-14T15:12Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
