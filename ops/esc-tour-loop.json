@@ -1122,6 +1122,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:08Z",
    "note": "Today's live-page caps are used."
+  },
+  {
+   "id": "ACQ-1068",
+   "task": "Verify the corrections to the rate-letter printable (commit d649e85 on claude/rate-letter-sheet)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rate-letter-sheet:d649e85",
+   "priority": 1,
+   "evidence": "ops/reviews/rate-letter-sheet.md; commit d649e85",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-14T19:23Z"
   }
  ],
  "completed": [
@@ -27945,6 +27960,28 @@
    },
    "done_utc": "2026-12-14T19:07Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1067",
+   "task": "Review the rate-letter printable (tools/rate_letter_sheet.mjs, branch claude/rate-letter-sheet) under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:rate-letter-sheet",
+   "priority": 1,
+   "evidence": "branch claude/rate-letter-sheet, PJ17 lab sprint 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/rate-letter-sheet.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-14T19:19Z",
+   "result": "Independent reader (fresh agent) reviewed the rate-letter printable at 6b83066 on claude/rate-letter-sheet against 295.2030, 210 ILCS 9/90 and 9/15 read today. 14 claims scope-checked, 2 scope defects, 3 corrections required, 1 recommended addition; verdict publish-ready after corrections. All corrections and the addition applied in one commit d649e85 (sheet test, test.js and check-guides.js pass); the check of those sentences is ACQ verify task.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/rate-letter-sheet.md"
+   },
+   "done_utc": "2026-12-14T19:23Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -27955,7 +27992,7 @@
   "picked": "none ready (all queued wait on data to 15 Dec+ or on Joseph)",
   "why": "Worked: 4 lab sprints built winter-safety posts P-WINTER (Evanston) and P-WINTER-SKO (Skokie), test X14, calendar spacing with S09; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1065 done 2026-12-14T19:07Z: Independent reader agent checked commit 3cf8ea9 (three additions): quotecheck 22/22 FOUND; VA and HFS quotations word for word in scope; the Morton Grove entry…",
+ "last_verified_action": "ACQ-1067 done 2026-12-14T19:23Z: Independent reader (fresh agent) reviewed the rate-letter printable at 6b83066 on claude/rate-letter-sheet against 295.2030, 210 ILCS 9/90 and 9/15 read today.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28992,9 +29029,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeuYKY7okLGfg8vXRE",
-   "utc": "2026-12-14T19:17Z",
+   "utc": "2026-12-14T19:23Z",
    "since_utc": "2026-12-14T19:17Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "productive_min": 3,
+   "deliverables": [
+    "review_packet:ops/reviews/rate-letter-sheet.md"
+   ],
+   "time_s": {
+    "tasks": 371
+   },
+   "mark_utc": "2026-12-14T19:23:11Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
