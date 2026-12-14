@@ -26774,10 +26774,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T00:55Z",
-  "event": "Make controller: completion of cse_014eaiSdkWKgWvC5cLitsGC2",
-  "picked": "ACQ-1015 done, ACQ-1016 waiting_on_data (12:00Z)",
-  "why": "Worked: lab built PJ30 page 2 (Medicaid long-term care search title, branch da6358a, reader verified; PR held to 14 Dec 12:00Z as ACQ-1016); stopped: context-full; resume: next session continues the lab (lens experiments)"
+  "utc": "2026-12-14T01:04Z",
+  "event": "Make controller: completion of cse_014eaiSdNR3AmaSCkkRMChcw",
+  "picked": "ACQ-1017 done, ACQ-1018 waiting_on_data",
+  "why": "Worked: audit of the live cost calculator holds (ACQ-1017); 2027 Medicare Savings Program limits queued (ACQ-1018); stopped: context-full; resume: next session at once (lab lens assets)"
  },
  "last_verified_action": "ACQ-1017 done 2026-12-14T01:01Z: Accuracy audit of the live guide senior-care-cost-calculator (main d6aa5a0, reviewed 30 Nov). Both cited CareScout 2025 PDFs (state tables and methodology) fet…",
  "last_stop": {
@@ -27816,26 +27816,115 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc4zWoQqQuG2w1qLNa",
-   "utc": "2026-12-14T01:03Z",
-   "since_utc": "2026-12-14T00:56Z",
-   "stock_ready_start": 266,
-   "productive_min": 2,
-   "deliverables": [
-    "audit:ops/reviews/live/senior-care-cost-calculator.md",
-    "lab:experiments built task:ACQ-1017, packet:ops/reviews/live/senior-care-cost-calculator.md",
-    "lab:calendar built task:ACQ-1018"
-   ],
-   "time_s": {
-    "tasks": 353,
-    "lab": 87
-   },
-   "mark_utc": "2026-12-14T01:03:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
+    "start_utc": "2026-12-14T00:56Z",
+    "end_utc": "2026-12-14T01:04Z",
+    "launch": "completion of cse_014eaiSdNR3AmaSCkkRMChcw",
+    "time_by_kind": {
+     "tasks": 6,
+     "lab": 1,
+     "close": 1
+    },
+    "helper": {
+     "calls": 32,
+     "chars": 69418,
+     "status_calls": 3,
+     "status_chars": 42196,
+     "refused": 2
+    },
+    "procedure": {
+     "core": "4",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Worked: audit of the live cost calculator holds (ACQ-1017); 2027 Medicare Savings Program limits queued (ACQ-1018); stopped: context-full; resume: next session at once (lab lens assets)",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-1017 done, ACQ-1018 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.4,
+    "budget_used_hours_7d": 30.7,
+    "productive_min": 2,
+    "deliverables": [
+     "audit:ops/reviews/live/senior-care-cost-calculator.md",
+     "lab:experiments built task:ACQ-1017, packet:ops/reviews/live/senior-care-cost-calculator.md",
+     "lab:calendar built task:ACQ-1018"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the 85K-character v4.4.1 procedure read in full from Airtable, the addenda, status and the project, lab, queue and growth records needed to avoid repeats. Lab: experiments (beyond cadence; outside look 14 Dec: City senior-services page, Evanston caregiver groups Jan 2027, EPL directory still 404, evchicago.org no link at X08's read date; built ACQ-1017 audit, holds); calendar (built ACQ-1018, 2027 MSP limits, Medicare.gov still 2026); assets started, not recorded (under 10 minutes: medicaid-pending at 5.4 has no query data, City e-news route already covered). Outlets full tonight: guide cap and DEMAND Open 3, six fix PRs queued for 14 Dec 12:00Z, stock 266/250, post slots written…",
+    "resume_when": "at once: lab lens assets; 14 Dec 12:00Z the queued PR openings (ACQ-972, 1000, 1008, 1011, 1012, 1014, 1016) and the package cut window",
+    "sweep_due_left": [],
+    "sessions_24h": 59,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1018",
+      "task:ACQ-1017",
+      "packet:ops/reviews/live/senior-care-cost-calculator.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
     "start_utc": "2026-12-14T00:43Z",
@@ -34821,96 +34910,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeXBu9WpN66aN5eowt",
-    "start_utc": "2026-12-12T03:32Z",
-    "end_utc": "2026-12-12T05:08Z",
-    "launch": "completion of cse_014eaiSbvYWXGN8SKn6mvDAU",
-    "outcome": "Worked: daily package 12 Dec cut as PR #274 (7 verified PRs, all suites pass); 22 one-question emails for the operator in 7 classes; stopped: context-full; resume: at once (stock short, lab due)",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-879 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T06:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 8.1,
-    "budget_used_hours_7d": 16.5,
-    "productive_min": 18,
-    "deliverables": [
-     "stock:library +6 (ready 119 of 150)",
-     "stock:park district +2 (ready 121 of 150)",
-     "stock:congregation +7 (ready 128 of 150)",
-     "stock:employer benefits desk +1 (ready 129 of 150)",
-     "stock:practice serving older adults +3 (ready 132 of 150)",
-     "stock:neighbourhood association +1 (ready 133 of 150)",
-     "publish_pr:PR #274",
-     "stock:financial and tax +2 (ready 135 of 250)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Package: cut (ACQ-879, PR #274; three sources-list unions). Stock: library +6 (Wed 16), park district +2 (Wed 16), congregation +7 (Thu 17), employer benefits desk +1 and practices +3 (Fri 18), neighbourhood association +1 and financial and tax +2 (Tue 22). Nearly used up by email in these towns: neighbourhood associations, park districts (most sites refuse automated reads or are form-only). Not done: strategy lab lens experiments (due), planning build/publish and sweep angles (due), frontier (not due), monitor (not due until 11:30Z), projects (none due). Closed at 96 minutes because this session's working context had grown too large to go on well.",
-    "resume_when": "at once: stock short (fill 15 Dec first), lab lens experiments, planning and sweeps due",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "publish-ready",
-     "search-console"
-    ],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 113,
-     "ready_end": 135,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 135 (first day to fill: 2026-12-15)",
-     "project discovery: lens experiments",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, publish-ready, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T00:55Z",
+   "written_utc": "2026-12-14T01:04Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -60147,5 +60150,5 @@
    ]
   }
  },
- "next_discovery": "Next: open-field lab sprint (proposed better question: which outside page Evanston families already use could carry one line, and who keeps it); 03:36Z draft-review sweep; 12:00Z package cut with PJ29 camera build check and PJ30 page 2. Waiting on Joseph: decisions A and B and the RULE CHALLENGE in owner_review_needed."
+ "next_discovery": "Next: lab lens assets at once; from 14 Dec 12:00Z the seven queued PR openings (ACQ-972, 1000, 1008, 1011, 1012, 1014, 1016), PJ29 cameras and the package cut window (12:00-15:00Z). Waiting on Joseph or the supervising session: ACQ-890 (CareScout host), ACQ-914 (Skokie source hosts), ACQ-1009 (tour-form view tags), ACQ-1013 (search-index submission)."
 }
