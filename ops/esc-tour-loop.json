@@ -912,6 +912,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T15:02Z",
    "note": "Waits for the 15 Dec window: 14 Dec already carries eight live-page PRs (#309-#315, #319)."
+  },
+  {
+   "id": "ACQ-1043",
+   "task": "Build the guide 'Do Illinois assisted living communities have doctors, and can our parent keep their own doctor?' as a review PR against main (statute source on ilga.gov, which drafts' gate lacks; ACQ-525 route). Count it toward the day's three new guides; take the DEMAND.md line on drafts (added 14 Dec) to ## Done in the drafts commit only if the routine has not written it.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:al-doctors-own-provider",
+   "evidence": "Google autocomplete read 2026-12-14: 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities', 'can assisted living do wound care'. No guide on main or drafts answers it (own-doctor right stated only for nursing homes). Source read 2026-12-14 at ftp.ilga.gov: 210 ILCS 9/75(h) 'Nothing in this Section is meant to limit a resident's right to choose his or her health care provider.' DEMAND.md on drafts, commits bfa626f and 79269e8.",
+   "expected_tour_acquisition_value": "a decision-stage question a family asks before choosing a community; the guide's next step leads to the six questions and the tour checklist",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built by build-guides.py, all five checks passing, quotecheck FOUND for every quotation, an independent reader's packet at ops/reviews/<slug>.md",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-14T15:09Z"
   }
  ],
  "completed": [
@@ -28428,9 +28448,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuBSKWeK3Fd39p4DB",
-   "utc": "2026-12-14T15:04Z",
+   "utc": "2026-12-14T15:09Z",
    "since_utc": "2026-12-14T15:04Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 4,
+   "deliverables": [
+    "lab:assets built task:ACQ-1043"
+   ],
+   "time_s": {
+    "lab": 330
+   },
+   "mark_utc": "2026-12-14T15:09:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57129,10 +57157,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T02:44Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "last_utc": "2026-12-14T15:09Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
      "project": null,
-     "result": "Empty sprint, lens assets, 14 Dec 2026 (beyond cadence; three assets sprints since 13 Dec 17:36Z). I took the better question the 13 Dec 21:41Z sprint proposed: does a page that a partner already links send its visitors on with no clear next step? Partner links on record: the 2-1-1 Metro Chicago record links the home page with ?ref=ls-1205a; the State representative's seniors page links /guides/. I read both live pages today (curl, 14 Dec). Home page: the first screen is 'How this works', then the six-question assessment ('Which kind of care fits?'), then cost and paying. The next step is cle…",
+     "result": "Sprint, lens assets, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked first what the lab already knows: today's review PRs (#308-#319) already use the day's three new guides (#308, #317, #318) and the live-page and fix allowances, the email stock is above target (266 of 250), the discharge printable was dropped earlier (no route), PJ17 (rate-increase guide) is locked until 5 Jan by the 28-day rule, and PJ30 owns the \"top-10 pages without clicks\" half of this lens (pages 4-6 due 15 Dec). Note for PJ30: page 4 (illinois-care-facility-complaint) has review PR #319 open since toda…",
      "marker": null
     },
     "benchmarks": {
@@ -57228,6 +57256,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:09Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1043"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Sprint, lens assets, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked first what the lab already knows: today's review PRs (#308-#319) already use the day's three new guides (#308, #317, #318) and the live-page and fix allowances, the email stock is above target (266 of 250), the discharge printable was dropped earlier (no route), PJ17 (rate-increase guide) is locked until 5 Jan by the 28-day rule, and PJ30 owns the \"top-10 pages without clicks\" half of this lens (pages 4-6 due 15 Dec). Note for PJ30: page 4 (illinois-care-facility-complaint) has review PR #319 open since today; its title/description PR must be cut so it does not conflict with #319. Outside look today: a sub-agent web search for decision-stage questions not covered by the 102 slugs on main and drafts or the 49 DEMAND lines (forum pages unreadable: one 403; no dated public question confirmed), then Google autocomplete read directly for 11 stems (assisted living Illinois, memory care Illinois, can assisted living, Medicare and assisted living, assisted living vs, choosing, moving a parent, touring, contract, Evanston). Candidates: (1) capacity to sign a power of attorney with dementia: near-duplicate of the POA and guardianship guides, rejected; (2) do assisted living communities have doctors / can a parent keep their own doctor: autocomplete today shows 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities'; no guide answers it (own-doctor right stated only for nursing homes): KEPT; also weighed from autocomplete: 'can assisted living do wound care', 'can assisted living have hoyer lifts' (what care Illinois assisted living may give; close to the move-out and must-provide guides and to the doctors topic, so not added separately), tax deduction, contracts, supportive living under 65, taking the house (each already has a guide or DEMAND line); (3) adjustment period after a move: covered by the open parent-wants-to-leave guide (#318) and no official source, rejected. Result: one DEMAND.md topic under ## Open on drafts, commit bfa626f, for the 6 AM routine (cites must be allowed hosts; the Illinois rule text is on ilga.gov, which drafts' gate lacks, so the routine may need a review PR against main per ACQ-525). Source then read at ftp.ilga.gov: 210 ILCS 9/75(h) keeps the resident's right to choose a health care provider (DEMAND line updated, 79269e8). Because drafts' gate lacks ilga.gov, the routine cannot build it there: queued as build task ACQ-1043 (review PR against main, not before 15 Dec 13:15Z, within that day's three new guides)."
+    },
     {
      "utc": "2026-12-14T15:01Z",
      "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
@@ -57987,17 +58028,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens objectives (beyond cadence; lens evidence not re-read). Looked outside today, 13 Dec 2026: local senior-living news 1 Nov-13 Dec (seniorlivingnews.com 9 Dec: Three Crowns Park expansion, no date, nothing to decide; afslaw.com: camera right from 1 Jan 2027, already PJ29); then Public Act 104-0666 (HB 4612), read in full at ftp.ilga.gov: from 1 Jan 2027 an Illinois assisted living or shared housing establishment may refer residents only to home services providers licensed under the Home Health, Home Services, and Home Nursing Agency Licensing Act, and must hand the IDPH flyer to a resident referred or asking for a referral. The live guide private-caregiver-in-assisted-living-illinois (PJ22) does not say so. Candidates weighed: (1) that paragraph on the live guide (built as task ACQ-1000 with the research note; review PR from 14 Dec under the daily limit of live-page improvements); (2) a post text on the new rule for the PJ22 slot (P-PJ22-PCG banked: waits for the page); (3) one line in the operator's pc-fu follow-ups to the two licensed agencies (after the page carries it); (4) Three Crowns expansion: no family decision, dropped; (5) placements_live on the scoreboard reads 0 while em-1207q's office page names the guide: a measurement note for the monthly review, not a build. Number it moves: tagged visitors and tour-path steps from the private-caregiver page and from agency hand-outs (today 0); read 28 days after the PR is live; stop rule: no visit from an agency tag by then, no further agency asks in this form. Built: ops/research/pa-104-0666-home-services-referrals-2026-12-13.md and task ACQ-1000."
-    },
-    {
-     "utc": "2026-12-13T17:46Z",
-     "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 10,
-     "result": "Empty sprint (lens competitors, beyond cadence; nothing built). The lens's evidence was read at 10:03Z today by cse_014eaiSarXdSyiqArPLpNddC (Three Crowns Park and Trulee Evanston home pages, move-in specials autocomplete) and is not re-read, per the beyond-cadence rule; what it named was built (move-in specials guide, ACQ-968/970, PR waiting for 14 Dec under the three-a-day rule, ACQ-972). Today's outside look in this session (sub-agent web search, 13 Dec) adds: the results for respite, memory care and holiday assisted living in Evanston are held by directories and home-care franchises whose path to a first visit is a phone advisor or a provider account; the only public resource page among them (City of Evanston's Dementia Friendly Evanston resources) belongs to an office already contacted. Candidates weighed: (1) an advisor callback: needs the owner's phone and time, closed; (2) a personalised video tour: F260 watch, no allowed host; (3) per-community price or ranking pages: forbidden (no ranking, no Westminster Place prices); (4) a side-by-side comparison printable: the tour checklist and planner PDFs exist; (5) holiday-week first-visit content: live since #295. Verdict: no practice that wins first visits for others is both missing here and doable inside the limits; nothing to build."
     }
    ],
    "lenses": [
@@ -58122,7 +58152,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:01Z",
+    "last_utc": "2026-12-14T15:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
