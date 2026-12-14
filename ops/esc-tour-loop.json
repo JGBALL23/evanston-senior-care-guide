@@ -831,6 +831,26 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-13T23:20Z",
    "waiting_for": "Supervising session (submitting to a search engine is the owner publishing step, a form the worker never submits): check Brave for site:evanstonseniorcareguide.com and request re-fetch of six pages; one line under FOR THE OPERATOR in the 14 Dec package, not a lettered decision for Joseph"
+  },
+  {
+   "id": "ACQ-1014",
+   "task": "Open the review PR for branch claude/answer-next-decision-pages (built and tested 14 Dec 00:40Z by cse_014eaiSdkWKgWvC5cLitsGC2; held only by the six-fix-PRs-a-day cap of the 13 Dec Chicago date). From current main: git merge origin/main into the branch (no force; ANSWER_NEXT additions beside #301/#303, the most-sent, deadline, holiday and near-page-one branches are a SOURCES-LIST UNION; merges with all four tested clean on 14 Dec), python build-guides.py, every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Named next step under the short answer on six guides for families weighing assisted living or memory care', body: evidence (main _dist 14 Dec: first in-article tour-path link at word 514 on couple-different-care-needs-assisted-living-illinois, 606 assisted-living-come-and-go-illinois, 563 assisted-living-quote-checklist-illinois, 424 what-illinois-assisted-living-must-provide, 418 assisted-living-money-runs-out-illinois, 333 illinois-memory-care-assisted-living; on the branch 138-203; Netlify ai-agent requests 13-14 Dec: memory-care guide fetched 5 times), tags g-couple, g-comego, g-quote, g-mustprovide, g-runsout, g-memcare, check lines. Append the number to planner/lanes[id=conversion]/open_prs. Skip any guide whose short answer an open PR or package changed since 14 Dec (drop it from the dict and say so).",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "fix:answer-next-decision-pages",
+   "priority": 2,
+   "evidence": "14 Dec 2026: main _dist word positions of the first tour-path link on every guide not on an answer-next branch; Netlify observability top URLs by ai-agent category, 13 Dec 00:23Z to 14 Dec 00:35Z; branch claude/answer-next-decision-pages 17297ab with every suite run (test.js 821/821, check-guides 8214, simple_first_check 381/381).",
+   "expected_tour_acquisition_value": "Families already weighing assisted living or memory care (a couple with different needs, a quote to check, money running out, a parent with dementia) are the nearest to a tour; a named six-questions step in the first screen gives each arrival a tour-path step (assessment starts by tag g-couple, g-comego, g-quote, g-mustprovide, g-runsout, g-memcare).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the conversion lane's open_prs.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "score": 8.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T00:42Z"
   }
  ],
  "completed": [
@@ -27692,9 +27712,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkWKgWvC5cLitsGC2",
-   "utc": "2026-12-14T00:32Z",
+   "utc": "2026-12-14T00:42Z",
    "since_utc": "2026-12-14T00:32Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "time_s": {
+    "tasks": 627,
+    "lab": 8
+   },
+   "mark_utc": "2026-12-14T00:42:35Z",
+   "productive_min": 1,
+   "deliverables": [
+    "lab:open-field built task:ACQ-1014"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56146,10 +56175,10 @@
      "marker": null
     },
     "open-field": {
-     "last_utc": "2026-12-13T19:26Z",
-     "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
+     "last_utc": "2026-12-14T00:42Z",
+     "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
      "project": null,
-     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I took a transfer that is in no file here: the college Common App, which collects the same information once instead of every school asking again. Its honest equivalent is a fill-in sheet a family writes once and takes to every assisted living tour. A keyword check of the loop file found no \"parent profile\", \"common app\", \"about my parent\" or \"care profile\". Outside look today (a research sub-agent, 13 Dec 2026, through search results, because ilga.gov and caring.com refused its fetch): the only \"about me\" sheets…",
+     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read): left the lens for the next asset of a live strategy (the answer-next line), said plainly. Looked today: Netlify observability, ai-agent requests 13 Dec 00:23Z to 14 Dec 00:35Z (medicare-guide-model 21, parent-living-alone 9, respite 9, nursing-home rights 8; illinois-memory-care-assisted-living 5); main's built guides, word position of the first tour-path link on every guide on none of the five answer-next branches (#301, #303, most-sent, deadline, holiday, near-page-one). Candidates weighed: (1) a landing beacon on gui…",
      "marker": null
     },
     "assumptions": {
@@ -56168,6 +56197,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T00:42Z",
+     "run": "cse_014eaiSdkWKgWvC5cLitsGC2",
+     "lens": "open-field",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1014"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens open-field, 14 Dec 2026, beyond cadence (lens evidence not re-read): left the lens for the next asset of a live strategy (the answer-next line), said plainly. Looked today: Netlify observability, ai-agent requests 13 Dec 00:23Z to 14 Dec 00:35Z (medicare-guide-model 21, parent-living-alone 9, respite 9, nursing-home rights 8; illinois-memory-care-assisted-living 5); main's built guides, word position of the first tour-path link on every guide on none of the five answer-next branches (#301, #303, most-sent, deadline, holiday, near-page-one). Candidates weighed: (1) a landing beacon on guide pages: not a fault, guide pages fire none by the privacy notice (metrics.guide_landing_read, 1 Dec); (2) a winter calendar of free family talks: SC4 scout covers it, dropped 29 Nov, not repeated; (3) library research guides (LibGuides): F190/L10 dropped 3 Dec, not repeated; (4) PJ17's step-2 section: held to 5 Jan by the 28-day rule; (5) BUILT: decision-stage assisted-living and memory-care guides held by no project, first step 333 to 606 words down. Branch claude/answer-next-decision-pages 17297ab: six guides join ANSWER_NEXT (g-couple, g-comego, g-quote, g-mustprovide, g-runsout, g-memcare); first step now at words 138-203; every suite and simple_first_check pass; merges clean with all four sibling branches. PR opened by ACQ-1014 after 14 Dec 12:00Z (13 Dec Chicago-date cap of six fix PRs used). Excluded: PJ30 pages, PJ28's no-family-nearby page, the licensed Evanston list, rate-increase (PJ17). Number: assessment starts by those six tags, read 30 days after it is live; stop rule: remove a tag line that shows 0 starts by 31 Jan 2027 if its page had 20 or more genuine landings. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-13T23:20Z",
      "run": "cse_014eaiSeasutg2h5Qfsh51W1",
@@ -56947,20 +56989,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Lab sprint, lens experiments (beyond cadence: built, did not re-read the lens evidence). Read: the 13 Dec retrospective (verify-our-line answered 15 of 35; offers 6 of 105). Built: a rebuilt verify-our-line pool from main's 51 outside hosts, pool-checked by domain and by organisation name; two new routes found (Illinois Department of Insurance general-information mailbox, new since 7 Dec when only the webmaster address was known; ILHousingSearch.org's info address, never sent from the 7 Dec form list); our live sentence and the quoted source words re-read and FOUND for both; two verify-our-line emails for Fri 18 Dec (em-1218v01, em-1218v02; ops/proposals/verify-our-line-2026-12-13.md; NEXT.md section 2, first on 18 Dec). Out: Alzheimer's Association and Guardianship and Advocacy Commission (forms only), IDHR, ISP Silver Search and IDOR (no address reachable), Trulee Evanston (a community). Finding for the supervisor: the verify pool from live pages is nearly used up (2 of 51 hosts left); new verify targets now come only from new lines (new guides naming local organisations, or a line written for an organisation first, as stock rule (2) says). Read date: replies by 22 Dec."
-    },
-    {
-     "utc": "2026-12-13T04:39Z",
-     "run": "cse_014eaiSezGLa5UyZXFocJKSa",
-     "lens": "retrospective",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15",
-      "task:ACQ-922"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "# Retrospective lens, 13 Dec 2026 (worker cse_014eaiSezGLa5UyZXFocJKSa) Read this session: ops/cloud.json scoreboard.daily (last 14 Chicago dates), ops/state.json outreach.replies_by_version (counted 10 Dec 22:25Z), planner/projects (20 live: 2 active, 18 waiting), ops/GROWTH-LOOP.md \"What has been learned\". ## What the record says - Tour requests: 0 to date. Tour-form views 3 and assessment starts 3 in the last 14 dates, all on one day (6 genuine visitors: referral 3, other 2, facebook 1). Earlier reads agree: every tour-path step so far came from a direct, referral or in-app arrival, none from a search landing on a guide and none from the 30 link-post visitors. - Shape of what worked: one small question about the organisation's own work (verify-our-line 15 of 35; verify-for-listing 3 of 6; the 2-1-1 listing went live). Shape of what failed: offers of a page or printable (6 of 105; versions A-D 3 of 64 in all). - Link posts bring visitors (about four a post) but no tour-path step yet; search brings almost none. ## Ranking of the 20 live projects by tour requests to expect (next 30 days) 1. PJ15 holiday visit (families who see the change 20 Dec to mid-Jan; posts, follow-ups, newsletters; new guide on talking to a parent ported 13 Dec into #279 as its next page). 2. PJ12 / PJ18 / PJ26 / PJ24 question emails (the frame that is answered; answers turn into listings and hand-outs). 3. PJ14 / PJ23 / PJ16 resource pages and directories (a line where answer engines and offices send families). 4. PJ17 January rate letters (families already paying and near; reads in January). 5. PJ05 tour path, PJ08 hand-outs, PJ21, PJ22, PJ25, PJ28 (pages and assets; each waits for a visitor source). 6. PJ01, PJ06, PJ13, PJ20 search and Bing (months; keep measuring, no new slots). 7. PJ03 Facebook posts: keep the daily post (visitors), judge by tour-path steps per tag at +48h. Twenty live projects: at the limit, none parked (the rule parks only above twenty). ## What the next month should do differently - Operator slots: questions first, as NEXT.md already orders them, and fewer offers. Where a day must be filled with offers to agencies because the question pool near Evanston is used up, prefer leaving the slot empty over an offer to a home-care agency (1 reply in about 70). For the supervising session: the stock target of 250 assumes a pool that question classes no longer hold. - Judge every project by tour-path steps per tag, not replies or visitors. - Give the guides that serve a family at the moment before a first visit (holiday visit, talking to a parent, quote checklist) the operator's posts and follow-ups, since those landings are where a tour request can come from."
     }
    ],
    "lenses": [
@@ -57085,7 +57113,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-13T23:20Z",
+    "last_utc": "2026-12-14T00:42Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
