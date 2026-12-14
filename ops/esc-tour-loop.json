@@ -970,25 +970,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-14T15:20Z",
    "waiting_for": "Supervising session: the rebuilt tree is ready on branch claude/package-20261214-no307 (head 9a7168d, from main d6aa5a0, same merges in the same order, each merge's own resolved tree kept; differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, as on main; 0 of #307's commits inside; 21 of 21 suites pass, build-guides.py leaves git status clean; browser-test.mjs not run here: Edge harness, the same failure on 393a7d5e with local Chromium). Done by the worker: line C of owner_review_needed replaced by the one lettered line with the privacy sentence quoted; controller/package/no307_rebuild records the checks. NOT done, outside the worker's limits: (1) moving #316's head to 9a7168d needs a force-push of claude/package-20261214 (the worker never force-pushes); (3) #316's text and controller/package head/contains/out stay until the head moves, or they would be untrue; (5) the comment on #307 (the worker never comments). After the force-update: set controller/package head 9a7168d, contains without 307, out +307 with the privacy reason, and #316's text."
-  },
-  {
-   "id": "ACQ-1048",
-   "task": "Three resource-page keepers on Chicago's north lakefront, new to the records (pool-check 14 Dec: howardbrown.org, seniorcaucus.org, northsidecommunityresources.org): read each one's older-adult or community-resources page today, decide ACT, WATCH or DROP per keeper (ACT only where the page is a list families read that already links outside information sites), and for each ACT prepare one PJ14-shaped question (about their own list, one small ask, something useful first, the default disclosure line, checked with disclosure_check.py and addrcheck.py) as a stock item for the operator, or for a form-only site a form_message for the supervising session; pool-add every DROP.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:lakefront-resource-keepers-1214",
-   "priority": 3,
-   "evidence": "Lab sprint, lens channels, 14 Dec 2026 (sub-agent read today): Howard Brown Health aging services page links eldercare.gov, Alzheimer's Association, AARP and AgeOptions (web form, no email on the page); Jane Addams Senior Caucus (email shown; internal Tools and Resources page not yet read); Northside Community Resources, Rogers Park (email shown; Community Resources page not yet read). None names the guide. Assumption 17 (ops/improve/proposals/2026-12-14-email-yield-assumption.md): placements on pages families read are the outreach result that still sends families (2 live).",
-   "expected_tour_acquisition_value": "a listing on a resource page Rogers Park, Edgewater and Uptown families already read; placements_live is the number (2 today), read with placement_watch.py at +14 days",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each of the three keepers has a verdict backed by its own page read that day; each ACT has one checked item in ops/growth.json ready (or a form_message) with its tag; each DROP is pool-added",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T15:22Z"
   }
  ],
  "completed": [
@@ -27511,6 +27492,44 @@
     "ref": "ACQ-1042"
    },
    "done_utc": "2026-12-14T15:14Z"
+  },
+  {
+   "id": "ACQ-1048",
+   "task": "Three resource-page keepers on Chicago's north lakefront, new to the records (pool-check 14 Dec: howardbrown.org, seniorcaucus.org, northsidecommunityresources.org): read each one's older-adult or community-resources page today, decide ACT, WATCH or DROP per keeper (ACT only where the page is a list families read that already links outside information sites), and for each ACT prepare one PJ14-shaped question (about their own list, one small ask, something useful first, the default disclosure line, checked with disclosure_check.py and addrcheck.py) as a stock item for the operator, or for a form-only site a form_message for the supervising session; pool-add every DROP.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:lakefront-resource-keepers-1214",
+   "priority": 3,
+   "evidence": "Lab sprint, lens channels, 14 Dec 2026 (sub-agent read today): Howard Brown Health aging services page links eldercare.gov, Alzheimer's Association, AARP and AgeOptions (web form, no email on the page); Jane Addams Senior Caucus (email shown; internal Tools and Resources page not yet read); Northside Community Resources, Rogers Park (email shown; Community Resources page not yet read). None names the guide. Assumption 17 (ops/improve/proposals/2026-12-14-email-yield-assumption.md): placements on pages families read are the outreach result that still sends families (2 live).",
+   "expected_tour_acquisition_value": "a listing on a resource page Rogers Park, Edgewater and Uptown families already read; placements_live is the number (2 today), read with placement_watch.py at +14 days",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the three keepers has a verdict backed by its own page read that day; each ACT has one checked item in ops/growth.json ready (or a form_message) with its tag; each DROP is pool-added",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-14T15:22Z",
+   "result": "Three new resource-page keepers read 14 Dec 2026 (sub-agent read, then my own re-read of the page I wrote from). Jane Addams Senior Caucus: ACT. Its Tools & Resources page (seniorcaucus.org/assistance) is a Chicago-wide help list (Center for Elder and Disability Law, Legal Aid Chicago, CARPLS, Chicago Department on Aging, Access Living) without APS, the Nursing Home Complaint Hotline or the Senior HelpLine; general address in every footer; its form loads reCAPTCHA, so email. One PJ14-shaped question prepared: em-1217z01, not before 17 Dec, disclosure_check PASS, numbers as on the live who-to-call page today, link answers 200. Northside Community Resources: DROP (its list is its own partner network), pool-added. Howard Brown Health: WATCH (aging services page 403 to scripts today; reopen when readable), pool-added as walled.",
+   "verdicts": {
+    "seniorcaucus.org": "act",
+    "northsidecommunityresources.org": "drop",
+    "howardbrown.org": "watch"
+   },
+   "sources": [
+    "https://www.seniorcaucus.org/assistance",
+    "https://www.northsidecommunityresources.org/community-resources/",
+    "https://howardbrown.org/programs-services/aging-services/ (403)",
+    "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/"
+   ],
+   "lesson": "A partner-network page is not a resource list a keeper adds to; check the page's own wording before counting it as a placement target.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/lakefront-resource-keepers-2026-12-14.md (em-1217z01)"
+   },
+   "done_utc": "2026-12-14T15:32Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -27521,7 +27540,7 @@
   "picked": "ACQ-1045 done; ACQ-1043 waiting_on_data (15 Dec 13:15Z); ACQ-1044 waiting_on_data (15 Dec 13:15Z); ACQ-1046 waiting_on_data (15 Dec 13:15Z)",
   "why": "Worked: 4 lab sprints built ACQ-1043, ACQ-1044, ACQ-1046 (for 15 Dec) and did ACQ-1045 (PDF opens counted: 44 fetches, 0 genuine); DEMAND topic on drafts; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1046 dropped 2026-12-14T15:14Z: Duplicate of ACQ-1042 (same PA 104-0674 addition to the elder-abuse guide, queued by the previous session); dropped, nothing built.",
+ "last_verified_action": "ACQ-1048 done 2026-12-14T15:32Z: Three new resource-page keepers read 14 Dec 2026 (sub-agent read, then my own re-read of the page I wrote from). Jane Addams Senior Caucus: ACT. Its Tools & Re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28559,19 +28578,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdzmZnX9XKypJtyiGq",
-   "utc": "2026-12-14T15:30Z",
+   "utc": "2026-12-14T15:32Z",
    "since_utc": "2026-12-14T15:15Z",
    "stock_ready_start": 266,
-   "productive_min": 1,
+   "productive_min": 3,
    "deliverables": [
     "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md",
-    "lab:channels built task:ACQ-1048"
+    "lab:channels built task:ACQ-1048",
+    "email_draft:ops/proposals/lakefront-resource-keepers-2026-12-14.md (em-1217z01)"
    ],
    "time_s": {
     "lab": 127,
-    "tasks": 792
+    "tasks": 913
    },
-   "mark_utc": "2026-12-14T15:30:19Z"
+   "mark_utc": "2026-12-14T15:32:20Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -59716,6 +59736,16 @@
      "v": "ready em-1221l01",
      "c": "equipment lending closet",
      "utc": "2026-12-13"
+    },
+    "b711b10b31249aad": {
+     "v": "no fit: a list of its own network partners, not o…",
+     "c": "resource-page",
+     "utc": "2026-12-14"
+    },
+    "d624f6cbc41626b3": {
+     "v": "walled: aging services page 403 to scripts on 14 …",
+     "c": "resource-page",
+     "utc": "2026-12-14"
     }
    },
    "classes": {
