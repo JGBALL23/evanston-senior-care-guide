@@ -21995,6 +21995,13 @@ ANSWER_NEXT = {
     "illinois-care-facility-complaint": "g-complaint",
     "illinois-fide-snp-explained": "g-fidesnp",
     "illinois-medicaid-look-back-period": "g-lookback",
+    # 13 Dec 2026 (ESCG worker, markets lens, cse_014eaiSchj79sff2FTyw44M5):
+    # three guides read by families who must find a new place on a deadline
+    # (a move-out notice, a rehab discharge, paying for memory care). On
+    # main the first in-article next step sat 408, 395 and 424 words down.
+    "illinois-assisted-living-involuntary-move-out": "g-moveout",
+    "rehab-hospital-or-nursing-home-rehab-medicare": "g-rehab",
+    "pay-for-memory-care-illinois": "g-paymc",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
