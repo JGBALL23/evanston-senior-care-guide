@@ -28524,9 +28524,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdzmZnX9XKypJtyiGq",
-   "utc": "2026-12-14T15:15Z",
+   "utc": "2026-12-14T15:17Z",
    "since_utc": "2026-12-14T15:15Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 1,
+   "deliverables": [
+    "lab:assumptions built packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
+   ],
+   "time_s": {
+    "lab": 119
+   },
+   "mark_utc": "2026-12-14T15:16:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57344,10 +57352,10 @@
      "marker": null
     },
     "assumptions": {
-     "last_utc": "2026-12-14T03:29Z",
-     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
+     "last_utc": "2026-12-14T15:16Z",
+     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
      "project": null,
-     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Took assumption 4 (\"People this age ask online at all\"), the one untested assumption that bears on the tour form. A sub-agent looked outside today at Aline benchmarks (search summary), Invoca, Hyperleap and USR Engage: web inquiries are material and growing (independent-living call-ins fell from 36% to 14%, Q3 2024 to Q3 2025, per a summary of Aline); adult daughters are the inquirer 71% of the time; phone is still a large route to tours (60%+ of tours from inbound calls, an old vendor figure); answer speed is the stated lever. Verdict: holds in pa…",
+     "result": "Sprint, lens assumptions, 14 Dec 2026 (beyond cadence: built from records, no re-read of lens evidence). Took the untested assumption behind the stock rule: a first email to an organisation is a step toward a family. False if emails bring far fewer visitors per item than other operator outputs. Read: metrics --days 28 (60 qualified visitors; facebook 31, referral 5, search 6, other 18; 262 referral emails; 2 placements; 4 tour-form views, 0 requests), growth.json shipped (245 emails, 7 post texts), GROWTH-LOOP assumption 9. About 1 visitor per 50-100 emails against about 4 per link post. Deci…",
      "marker": null
     },
     "operations": {
@@ -57359,6 +57367,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:16Z",
+     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
+     "lens": "assumptions",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens assumptions, 14 Dec 2026 (beyond cadence: built from records, no re-read of lens evidence). Took the untested assumption behind the stock rule: a first email to an organisation is a step toward a family. False if emails bring far fewer visitors per item than other operator outputs. Read: metrics --days 28 (60 qualified visitors; facebook 31, referral 5, search 6, other 18; 262 referral emails; 2 placements; 4 tour-form views, 0 requests), growth.json shipped (245 emails, 7 post texts), GROWTH-LOOP assumption 9. About 1 visitor per 50-100 emails against about 4 per link post. Decision: CHANGE, judge and fill emails by placements on pages families read, not sends or replies. Built: proposal ops/improve/proposals/2026-12-14-email-yield-assumption.md (half of first emails to resource-page keepers, stop 0-reply classes, monthly read by placements; test 4-8 Jan 2027, read 11 Jan), assumption 17 added to GROWTH-LOOP.md."
+    },
     {
      "utc": "2026-12-14T15:14Z",
      "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
@@ -58118,19 +58139,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens partners, 13 Dec 2026 (beyond cadence; lens evidence not re-read in bulk). Built idea bank 10, which no project held: of 29 replies from a person, every thank-you back said \"nothing asked\"; offices (PJ14) and the two 10 Dec agencies (PJ22) already have a second question, four warm answerers near families at a decision had none. Read today: Gmail (no new message in the four threads), brain.northwestern.edu support-groups page, progresscil.org services page, wilpark.org Mallinckrodt pages, cornerstonecaregiving.com Northbrook page, and our four landing pages (200; who-to-call carries 708-209-1500; living-alone page carries the Mallinckrodt line). Built: four one-question replies in their own threads (em-1216a01..a04; disclosure_check 4 PASS; similarity_guard none held), packet ops/proposals/answered-next-step-2026-12-13.md, growth.json ready items, NEXT.md Wed 16 Dec. Candidates weighed: the four above (taken); Chicago DFSS Senior Services (Chicago, far from the decision for Evanston families: not taken); Clerk's probate division and two waste agencies (no family audience: not taken); PACE operator (not open in Illinois: watch until launch). Number: tour-path steps and visitors on em-1216a tags, 0 today; read 26 Dec; stop rule in the project."
-    },
-    {
-     "utc": "2026-12-13T18:21Z",
-     "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ15"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens channels, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Looked outside today at one class found in no file, public neighbourhood email lists (groups.io search for Evanston: 7 groups, none for neighbours or caregivers; three Google Groups: only owners or members post): 0 take an outside announcement without joining, and joining needs an account, so this class is dropped. Records showed senior buildings, OLLI, ward newsletters, retiree and service clubs, PTA and employer desks already tried. So the sprint built a wider test of the channel that brings visitors in number (town-group posts) at the time the winter-peak decision names: PJ15 step, four post texts for 30 Dec to 6 Jan leading with what the family saw on the visit, claims verified by two independent automated readers. Better question for this lens: which organisation that already answered us has a members' list it could forward one resource to (idea 10)?"
     }
    ],
    "lenses": [
@@ -58255,7 +58263,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:14Z",
+    "last_utc": "2026-12-14T15:16Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
