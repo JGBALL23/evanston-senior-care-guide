@@ -2706,14 +2706,18 @@ GUIDES = [
         "reviewed": "2026-11-25",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
+        # 14 Dec 2026 (ESCG worker, project PJ30): title, description and the first
+        # answer sentence put in the words of the results page for "illinois medicaid
+        # long term care" (position 8.0, 9 Nov-6 Dec); no fact changed.
         "listed": "2026-10-23",
-        "title": "Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down",
+        "title": "Illinois Medicaid Long-Term Care: Nursing Homes and Spend-Down",
         "h1": "How Illinois Medicaid pays for long-term care, and what spend-down means",
-        "desc": ("Illinois Medicaid can pay for nursing home and other long-term care. "
-                 "What it covers, how to apply, and what &ldquo;spend-down&rdquo; means "
-                 "if income or assets are too high."),
+        "desc": ("Illinois Medicaid long-term care: what HFS pays for, from nursing "
+                 "homes to Supportive Living, how to apply through DHS, and how "
+                 "spend-down works."),
         "intent": "paying for care",
-        "answer": ("Yes, through the state's Medical Assistance Program. Illinois HFS "
+        "answer": ("Illinois Medicaid can pay for long-term care, through the state's "
+                   "Medical Assistance Program. Illinois HFS "
                    "states plainly that &ldquo;payment for long-term nursing home "
                    "services may be available from the state of Illinois.&rdquo; To get "
                    "it, you apply for medical benefits through the <strong>Department of "
