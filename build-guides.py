@@ -10573,7 +10573,11 @@ GUIDES = [
                 "so a few phone calls first can shorten the list. "
                 '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
                 "Medicaid pays for long-term care</a> covers eligibility and "
-                "spend-down.</p>"
+                "spend-down. Once your parent lives there, a hospital trip raises "
+                "its own questions about holding the bed and coming back: "
+                '<a href="/guides/illinois-nursing-home-bed-hold-hospitalization/">If '
+                "your parent in a nursing home goes to the hospital</a> covers "
+                "them.</p>"
             ]),
             ("How to check an Evanston nursing home before you choose", [
                 "<p>A facility&rsquo;s name tells you little about the care it "
