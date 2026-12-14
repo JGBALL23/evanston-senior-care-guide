@@ -20557,8 +20557,8 @@ GUIDES = [
                  "sign, who pays, and the form."),
         "intent": "camera in assisted living room Illinois electronic monitoring nanny cam roommate consent",
         "answer": ("<strong>From 1 January 2027, Illinois law lets a resident of a "
-                   "licensed assisted living or shared housing establishment use a "
-                   "camera in their own room, at their own expense.</strong> House "
+                   "licensed assisted living establishment use a camera in their "
+                   "own room, at their own expense.</strong> House "
                    "Bill 4517, Public Act 104-0494, takes effect that day and adds "
                    "assisted living establishments to the Authorized Electronic "
                    "Monitoring in Long-Term Care Facilities Act, which already covered "
@@ -20586,7 +20586,13 @@ GUIDES = [
                 "electronic monitoring protections to more than 28,600 residents of "
                 "assisted living and shared housing communities.&rdquo; It also "
                 "says the cameras are optional and are not intended for use by "
-                "facility staff.</p>",
+                "facility staff. The release names shared housing communities too, "
+                "but the bill&rsquo;s own definition names only an assisted living "
+                "establishment, and the Assisted Living and Shared Housing Act "
+                "treats a shared housing establishment as a separate kind of "
+                "establishment; if your parent lives in shared housing, ask the "
+                "establishment and the Illinois Department of Public Health whether "
+                "the right applies there.</p>",
                 "<p>Before 1 January 2027 the Act covers the settings it already "
                 "named, among them nursing homes licensed under the Nursing Home "
                 "Care Act and a facility that provides housing to individuals with "
@@ -20629,7 +20635,13 @@ GUIDES = [
                 "the monitoring; it meets that duty by offering to move either "
                 "resident to another shared room that is available at the time. A "
                 "resident who chooses a private room so that a device can be used "
-                "pays the private room rate.</p>",
+                "pays the private room rate. If the establishment cannot accommodate "
+                "the resident for lack of space, it must look at the request again "
+                "every two weeks until it is fulfilled. When a new roommate moves "
+                "in, the resident must get the new roommate&rsquo;s consent before "
+                "the monitoring resumes; if the roommate does not consent, or a "
+                "roommate withdraws consent, and the resident does not remove or "
+                "disable the device, the establishment turns it off.</p>",
             ]),
             ("Who pays, where it goes, and the sign on the door", [
                 "<ul>"
@@ -20657,6 +20669,16 @@ GUIDES = [
                 "roommate may choose, among them no audio recording, no "
                 "broadcasting, and turning the device off or blocking the picture "
                 "during an exam or procedure by a health care professional.</p>",
+                "<p>Except as the Freedom of Information Act requires, a recording "
+                "may be shared only to address concerns about the health, safety or "
+                "welfare of a resident or residents. The resident, or the person who "
+                "consented for them, must give a copy to the parties in a civil, "
+                "criminal or administrative proceeding who ask for it, if it was made "
+                "while the conduct at issue allegedly happened. Knowingly tampering "
+                "with or destroying a device or a recording without the "
+                "resident&rsquo;s permission is a Class B misdemeanor under the Act, "
+                "and a more serious offence when it is done to commit or conceal "
+                "another crime.</p>",
                 "<p>The Illinois Department of Public Health&rsquo;s Electronic "
                 "Monitoring Notification and Consent Form says the Act "
                 "&ldquo;permits a resident of a long-term care facility to conduct "
