@@ -18975,6 +18975,31 @@ GUIDES = [
                 "href=\"/guides/home-care-or-assisted-living-illinois/\">home care "
                 "or assisted living in Illinois</a> compares the two.</p>",
             ]),
+            ("If your parent has dementia and the move is to memory care", [
+                "<p>Everything above assumes your parent can weigh the choice "
+                "with you. When memory loss is part of it, two things come first. "
+                "Ask the doctor for an evaluation, so the family is talking about a "
+                "diagnosis rather than a worry; the guide to <a "
+                "href=\"/guides/dementia-evaluation-parent-illinois/\">getting a "
+                "parent evaluated for dementia near Evanston</a> shows where to "
+                "start. Then find out whether your parent has already named someone "
+                "to decide: the guides to the <a "
+                "href=\"/guides/illinois-advance-directive-power-of-attorney/\">"
+                "power of attorney for health care</a> and the <a "
+                "href=\"/guides/illinois-power-of-attorney-for-property/\">power of "
+                "attorney for property</a> explain those documents, and the guide to "
+                "<a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
+                "a parent who refuses to move</a> explains when only a court can "
+                "decide instead.</p>",
+                "<p>Before you visit, read what the care must include: the guide to "
+                "<a href=\"/guides/illinois-memory-care-assisted-living/\">what "
+                "Illinois requires of memory care</a> in an assisted living "
+                "community, and the guide to <a "
+                "href=\"/guides/pay-for-memory-care-illinois/\">paying for memory "
+                "care in Illinois</a>. The visit itself works as described below: "
+                "something your parent would enjoy, and nothing decided that "
+                "day.</p>",
+            ]),
             ("When you look at communities: a visit, not a decision", [
                 "<p>Check together that a community is licensed. The Illinois "
                 "Department of Public Health says its Division of Assisted Living "
