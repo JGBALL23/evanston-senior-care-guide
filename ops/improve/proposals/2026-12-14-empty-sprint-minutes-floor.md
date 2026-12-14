@@ -26,3 +26,6 @@ Restore the minutes check in project-discover. No data changes.
 ## Further evidence (14 Dec 2026, evening, session cse_014eaiSdmBWKYt7NbDMfW3hp)
 - Lens assets: two sub-agent looks (6 search queries, then 5 local queries plus page reads) finished in under 3 helper minutes; the empty record was refused at 0 minutes, and the sprint was then recorded with --built task:ACQ-1072, a follow-up task that is useful but small. Option (c) of this proposal happened, in its milder form.
 - Lens competitors: one sub-agent look read 5 community sites and 3 directory pages (December tour reasons near Evanston) in about 40 seconds; the empty record was refused at 1 minute. A second look was started to complete what the first could not open, not to pass the floor; the record follows it.
+
+## One more instance (14 Dec 22:13Z, cse_014eaiSeaQdybRCpmpGcL1p4)
+Two sub-agent looks (17 and 12 tool uses, about 45 s each) plus own reads of 6 pages; record refused twice at 0 minutes; close refused (THE LAB IS OPEN). Result: ops/research/channels-look-2026-12-14b.md.
