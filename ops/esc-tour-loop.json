@@ -841,28 +841,6 @@
    "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date."
   },
   {
-   "id": "ACQ-1022",
-   "task": "Tour-request confirmation screen (app.js, the text that replaces the plan-visit form after a successful send): add one line that gives the family something for the visit, a link to the free tour checklist and the questions to ask (#evaluating), without promising a tour and leaving the form's fields, consent and privacy text and every sentence about Westminster Place unchanged. Small review PR against main from current main (claude/confirmation-tour-checklist), test.js and the other suites passing; record any test re-pinned under 'Tests changed'.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:confirmation-gives-checklist",
-   "evidence": "Lab sprint 14 Dec 2026 (ops/research/assumption-tour-ask-2026-12-14.md; lens conversion): live form read in headless Chromium 14 Dec gives nothing in return at the ask; app.js confirmation (lines ~1201-1214 on main) says only that the request was recorded and is not a booking. The community's own page read the same day offers a downloadable guide beside its contact form. Idea bank 12 (GROWTH-LOOP.md).",
-   "expected_tour_acquisition_value": "A family that has asked leaves with the checklist and the questions for the visit, so the first contact after the request meets a prepared family; a small lift in tours kept, not in requests.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open against main with the one added line, suites passing, before/after screenshot of the confirmation in the PR body; its number appended to planner/lanes[id=conversion]/open_prs",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-14T01:56Z",
-   "note": "held by the six-fix-PRs-a-day cap of the 13 Dec Chicago date, like ACQ-1012/1014",
-   "note_1214": "14 Dec: date has come; ready (fix PR 4 of 6 for 14 Dec)."
-  },
-  {
    "id": "ACQ-1023",
    "task": "/assisted-living-evanston/ (live): title in the words of its one measured local query: 'Assisted Living in Evanston, IL: Costs, Licenses and Tours' (was 'Compare Options and Tours', unchanged since 21 Nov), og:title and twitter:title to match; nothing else",
    "workstream": "search",
@@ -27008,6 +26986,35 @@
    },
    "done_utc": "2026-12-14T12:36Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1022",
+   "task": "Tour-request confirmation screen (app.js, the text that replaces the plan-visit form after a successful send): add one line that gives the family something for the visit, a link to the free tour checklist and the questions to ask (#evaluating), without promising a tour and leaving the form's fields, consent and privacy text and every sentence about Westminster Place unchanged. Small review PR against main from current main (claude/confirmation-tour-checklist), test.js and the other suites passing; record any test re-pinned under 'Tests changed'.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:confirmation-gives-checklist",
+   "evidence": "Lab sprint 14 Dec 2026 (ops/research/assumption-tour-ask-2026-12-14.md; lens conversion): live form read in headless Chromium 14 Dec gives nothing in return at the ask; app.js confirmation (lines ~1201-1214 on main) says only that the request was recorded and is not a booking. The community's own page read the same day offers a downloadable guide beside its contact form. Idea bank 12 (GROWTH-LOOP.md).",
+   "expected_tour_acquisition_value": "A family that has asked leaves with the checklist and the questions for the visit, so the first contact after the request meets a prepared family; a small lift in tours kept, not in requests.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the one added line, suites passing, before/after screenshot of the confirmation in the PR body; its number appended to planner/lanes[id=conversion]/open_prs",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-14T01:56Z",
+   "note": "held by the six-fix-PRs-a-day cap of the 13 Dec Chicago date, like ACQ-1012/1014",
+   "note_1214": "14 Dec: date has come; ready (fix PR 4 of 6 for 14 Dec).",
+   "result": "Review PR #313 opened from claude/confirmation-tour-checklist (2eba638c, from current main): one paragraph below the confirmation linking #tour (free checklist) and #evaluating; fields, consent, privacy, beacons and Westminster Place sentences unchanged; no test changed; before/after screenshots at ops/improve/screens/ (390x844, stubbed send). Every suite passed. Marked 'look at this before merging' for the package. Fix PR 4 of 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #313"
+   },
+   "done_utc": "2026-12-14T12:36Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -27018,7 +27025,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1011 done 2026-12-14T12:36Z: Review PR #312 opened from claude/respite-short-answer (c3724ada): one sentence at the end of the evanston-respite-care short answer naming the short stay and …",
+ "last_verified_action": "ACQ-1022 done 2026-12-14T12:36Z: Review PR #313 opened from claude/confirmation-tour-checklist (2eba638c, from current main): one paragraph below the confirmation linking #tour (free checklist…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28060,17 +28067,18 @@
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1551
+    "tasks": 1556
    },
-   "mark_utc": "2026-12-14T12:36:51Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-14T12:36:56Z",
+   "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
     "pr:PR #309",
     "pr:PR #310",
     "pr:PR #311",
-    "pr:PR #312"
+    "pr:PR #312",
+    "pr:PR #313"
    ]
   },
   "monitor": {
@@ -35681,9 +35689,10 @@
      306,
      309,
      310,
-     311
+     311,
+     313
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
