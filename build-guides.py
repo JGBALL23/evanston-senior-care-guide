@@ -9615,7 +9615,11 @@ GUIDES = [
                 "memory care, skilled nursing and rehabilitation &mdash; what is the "
                 "difference?</a> sets out what each kind of care provides, and "
                 '<a href="/guides/assisted-living-cost-illinois/">the Illinois '
-                "assisted living cost guide</a> covers what it costs. The Wellness "
+                "assisted living cost guide</a> covers what it costs. If you are "
+                "home only for the holidays and want to see places before you leave, "
+                '<a href="/guides/tour-assisted-living-holiday-week-evanston/">how to '
+                "tour assisted living in Evanston during a holiday week</a> sets out "
+                "a plan that fits a short visit. The Wellness "
                 "visit is also a moment to talk about advance directives, which "
                 '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
                 "guide to Illinois advance directives</a> explains. If you are still "
