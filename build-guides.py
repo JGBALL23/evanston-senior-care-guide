@@ -20559,15 +20559,17 @@ GUIDES = [
                    "not really the house.</strong> In Illinois, an assisted living "
                    "establishment&rsquo;s contract must describe how it can be "
                    "terminated and the establishment&rsquo;s policy for refunding "
-                   "fees, charges or deposits, so read those parts first. The state "
-                   "sets no notice period for a resident who chooses to leave; the "
-                   "contract does. The Long-Term Care Ombudsman Program is free: "
-                   "call the Illinois Department on Aging&rsquo;s Senior HelpLine, "
-                   "1-800-252-8966, or in Evanston the City&rsquo;s ombudsman, "
-                   "847-866-2921."),
+                   "fees, charges or deposits, so read those parts first: the "
+                   "contract-contents sections of the Act and the state rule read for "
+                   "this guide do not set a notice period for a resident who chooses "
+                   "to leave. The Long-Term Care Ombudsman Program is free: call the "
+                   "Illinois Department on Aging&rsquo;s Senior HelpLine, "
+                   "1-800-252-8966, or in Evanston the City&rsquo;s Ombudsman "
+                   "Hotline, 847-448-8696."),
         "sources": srcs("ilcs_al_90_cur", "iac_295_2030", "ilcs_al_95_cur",
-                        "ilcs_al_80_cur", "idoa_ombudsman", "evanston_ombudsman",
-                        "idph_ccr", "va_dementia_residential", "va_dementia_wandering"),
+                        "ilcs_al_80_cur", "ilcs_al_10_cur", "idoa_ombudsman",
+                        "evanston_ombudsman", "idph_ccr_form", "idph_al_div",
+                        "va_dementia_residential", "va_dementia_wandering"),
         "body": [
             ("First, find out what is behind it", [
                 "<p>Ask your parent, and ask the staff who see them every day, "
@@ -20580,7 +20582,8 @@ GUIDES = [
                 "say a person with dementia may be at risk of wandering if they "
                 "are &ldquo;looking for something or someone, or believes he or "
                 "she needs to go to a particular place (such as work or "
-                "home).&rdquo; The same page suggests trying &ldquo;to identify "
+                "home).&rdquo; If your parent has wandered, the same page suggests "
+                "trying &ldquo;to identify "
                 "what was happening prior to the wandering, as well as any other "
                 "changes in circumstances, routines, health, or medications that "
                 "might be affecting your loved one.&rdquo; A sudden change is worth "
@@ -20605,10 +20608,21 @@ GUIDES = [
                 "Department of Public Health&rsquo;s rule, Section 295.2030, adds "
                 "&ldquo;The establishment's policy for refunding fees, charges, or "
                 "deposits&rdquo; and any fee or charge for days a resident is "
-                "absent.</p>",
+                "absent. If the community fee is refundable, Section 90 says the "
+                "contract must describe the conditions under which it is refundable "
+                "and how the refund is worked out. The rule also says &ldquo;The "
+                "contract may be terminated immediately at any time upon agreement "
+                "of the parties.&rdquo;, so a move-out date can be agreed with the "
+                "establishment. Any change to the contract, the rule says, must be "
+                "made in writing and signed by both parties, so put an agreed "
+                "move-out date and refund in writing too.</p>",
+                "<p>These rules are for establishments licensed under that Act. The "
+                "Act&rsquo;s definitions say a supportive living facility is not an "
+                "assisted living establishment under it, so a parent in supportive "
+                "living has other rules: ask the facility and the ombudsman.</p>",
                 "<p>This guide did not find a notice period for a resident who "
                 "chooses to leave, or a refund amount, in the Act&rsquo;s Section 90 "
-                "or in Section 295.2030: both are set by the contract. Before your "
+                "or in Section 295.2030, so look for both in the contract. Before your "
                 "parent gives notice, find the termination clause, the notice it "
                 "asks for, how the last month is charged, and what is refunded and "
                 "when, and get any answer you rely on in writing.</p>",
@@ -20642,14 +20656,21 @@ GUIDES = [
                 "<p>In Evanston, the City&rsquo;s Long-Term Care Ombudsman page says "
                 "the ombudsman &ldquo;advocates for the rights, dignity, and quality "
                 "of life of individuals residing in long-term care facilities, "
-                "including nursing homes and similar settings&rdquo;, and lists "
-                "847-866-2921. Ask whether they cover your parent&rsquo;s "
-                "community; the page says callers about a nursing home outside "
-                "Evanston are referred to the right office.</p>",
+                "including nursing homes and similar settings&rdquo;. For more "
+                "information it gives the Ombudsman Hotline, 847-448-8696, and "
+                "ombudsman@cityofevanston.org. Ask whether they cover your "
+                "parent&rsquo;s community; the page says callers about a nursing "
+                "home outside Evanston are referred to the right office.</p>",
                 "<p>If you believe your parent is not safe or not getting the care "
-                "the contract promises, the Illinois Department of Public Health "
-                "takes complaints on its Central Complaint Registry Hotline, "
-                "800-252-4343, Monday to Friday, 8:30 a.m. to 4:30 p.m. "
+                "the contract promises, the Illinois Department of Public Health, "
+                "which licenses and surveys assisted living establishments, takes "
+                "complaints. Its Health Care Facility Complaint Form lists assisted "
+                "living facilities among the places it covers and gives the Central "
+                "Complaint Registry Hotline, 800-252-4343, as &ldquo;Available 24 "
+                "hours a day - 7 days per week&rdquo;; IDPH&rsquo;s complaints web "
+                "page gives the same number with the hours Monday to Friday, 8:30 "
+                "a.m. to 4:30 p.m. The form says that if a resident&rsquo;s "
+                "immediate health or safety is at risk, call 800-252-4343. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file a '
                 "complaint about an Illinois care facility</a> explains the "
                 "routes.</p>",
