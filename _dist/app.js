@@ -1211,7 +1211,11 @@ function wirePlanForm() {
             &middot; reference <code>${esc(data.submissionId)}</code></p>
           <p class="plan__done-fine">If someone from Westminster Place gets in
             touch, deal with them in the normal way. Keep the reference number
-            above for your records.</p>`;
+            above for your records.</p>
+          <p class="plan__done-fine plan__done-next">For any visit you make, to
+            any community: <a href="#tour">the free tour checklist</a> and
+            <a href="#evaluating">the questions to ask when evaluating
+            options</a> are on this page.</p>`;
         /* The confirmation replaces a form that is taller than it is, and
            the visitor has just pressed a button at the BOTTOM of that
            form. On a 390x844 phone the headline landed 236px above the
