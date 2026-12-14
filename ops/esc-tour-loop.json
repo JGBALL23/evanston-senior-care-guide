@@ -27557,10 +27557,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T15:32Z",
-  "event": "Make controller: completion of cse_014eaiScuBSKWeK3Fd39p4DB",
-  "picked": "ACQ-1047 waiting_on_owner (force-push needed), ACQ-1048 done",
-  "why": "Worked: package rebuilt without #307 on claude/package-20261214-no307 (21/21 suites), line C rewritten; Senior Caucus question em-1217z01; assumption 17 proposal; stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T16:27Z",
+  "event": "Make controller: completion of cse_014eaiSdzmZnX9XKypJtyiGq",
+  "picked": "ACQ-1049 done; PJ02 failed",
+  "why": "Worked: PJ02 closed (kill rule met); review PR #320 links the holiday-week touring guide from the top landing, reader-verified; 3 empty lab sprints; stopped: handover; resume: next session now"
  },
  "last_verified_action": "ACQ-1049 done 2026-12-14T15:55Z: Independent reader (fresh-context agent in this session) checked the one sentence commit 0e8bba0 adds to noticed-changes-in-parent-holiday-visit (PR #320): quo…",
  "last_stop": {
@@ -28598,28 +28598,140 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe6Mfzs9KUnJVpdPML",
-   "utc": "2026-12-14T16:16Z",
-   "since_utc": "2026-12-14T15:33Z",
-   "stock_ready_start": 267,
-   "productive_min": 33,
-   "deliverables": [
-    "project:PJ02 execute",
-    "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
-    "lab:conversion built pr:320, task:ACQ-1049"
-   ],
-   "time_s": {
-    "projects": 75,
-    "lab: nothing found": 1983,
-    "tasks": 572,
-    "lab": 0
-   },
-   "mark_utc": "2026-12-14T16:16:50Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+    "start_utc": "2026-12-14T15:33Z",
+    "end_utc": "2026-12-14T16:27Z",
+    "launch": "completion of cse_014eaiSdzmZnX9XKypJtyiGq",
+    "time_by_kind": {
+     "projects": 1,
+     "lab: nothing found": 44,
+     "tasks": 10,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 53,
+     "chars": 84161,
+     "status_calls": 2,
+     "status_chars": 39031,
+     "refused": 10
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "pool-add: True": 1,
+     "project-discover: An empty sprint is the record of": 7,
+     "project-discover (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27685
+    },
+    "outcome": "Worked: PJ02 closed (kill rule met); review PR #320 links the holiday-week touring guide from the top landing, reader-verified; 3 empty lab sprints; stopped: handover; resume: next session now",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-1049 done; PJ02 failed",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T17:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.2,
+    "budget_used_hours_7d": 27.2,
+    "productive_min": 44,
+    "deliverables": [
+     "project:PJ02 execute",
+     "verification:ops/reviews/live/noticed-changes-in-parent-holiday-visit.md",
+     "lab:conversion built pr:320, task:ACQ-1049"
+    ],
+    "stop_reason": "handover",
+    "considered": "event waits ACQ-890/914/1009/1013/1019/1047: owner or supervisor, unchanged; no ready task; plan not due (cooldown to 18:18Z); sweep.due empty; frontier not due; package done today; projects: PJ02 read done (failed). Lab: partners empty (every answerer has a next step; home-safety orgs and pharmacies already in stock; proposal ops/improve/proposals/2026-12-14-lab-partners-saturated.md); conversion BUILT PR #320 + ACQ-1049 verified; local-seo empty (Skokie/Wilmette results directory-only; 3 new guides today used; DEMAND evidence rule; ACQ-914 note); markets empty (F824 explored, Parkinson orgs worked); seekers empty (no public family thread in window; Reddit unreachable). Three empties in a …",
+    "resume_when": "now: the next session with fresh eyes (lens open-field); or 17:32Z sweep freshness",
+    "sweep_due_left": [],
+    "sessions_24h": 48,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      },
+      {
+       "lens": "markets",
+       "project": null
+      },
+      {
+       "lens": "local-seo",
+       "project": null
+      },
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "open-field"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 267,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 30,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:320",
+      "task:ACQ-1049"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 36 (first day to fill: 2026-12-21)",
+     "project discovery: lens open-field",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
     "start_utc": "2026-12-14T15:15Z",
@@ -36016,82 +36128,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScLAZmbbwos9BBWaBV",
-    "start_utc": "2026-12-12T14:21Z",
-    "end_utc": "2026-12-12T14:24Z",
-    "launch": "completion of cse_014eaiSasRTtmDkVqNjcSVTL",
-    "outcome": "Worked: PJ08 measured (em-1209g03 a genuine kept open of the who-to-call sheet; next offers to the government-office class); 0 tour requests; stopped: usage-reserve (15.5 of 16 h used, too little left for a lab sprint); resume: reserve frees from 15:43Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-900 ready (13 Dec item, left); PJ08 step recorded",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T14:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.5,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 1,
-    "deliverables": [
-     "project:PJ08 measure"
-    ],
-    "stop_reason": "usage-reserve",
-    "considered": "Package: done today, next cut 13 Dec 05:00Z. Ready: ACQ-900 left for 13 Dec (not_before 06:00Z, one local-search improvement a day). Projects: PJ08 measured (Netlify 24h + Gmail metadata); PJ03 15:30Z, PJ23 16:00Z not yet due. ACQ-012/262/263 rechecks due 15:00Z (14 days after 28 Nov 21:30Z end 12 Dec 21:30Z). Stock resting to 14:47Z. Lab retrospective lens due but beyond_cadence; a build-sprint needs 30+ min and the 24h reserve had about 30 min left at start, so not started (finish what you start). Package #274 live (ops/live.json main 5f43983, 12:30Z). Gmail: 0 tour requests in 1 day, no new sheet-offer reply.",
-    "resume_when": "Usage reserve frees as 11 Dec sessions leave the 24h window (15:43Z onward); then the lab (retrospective lens), stock after 14:47Z, ACQ-262/263 rechecks, PJ03/PJ23 reads",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-900",
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T15:32Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-14T16:27Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-14T17:32Z",
@@ -57467,10 +57508,10 @@
      "marker": null
     },
     "seekers": {
-     "last_utc": "2026-12-14T14:05Z",
-     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "last_utc": "2026-12-14T16:27Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
      "project": null,
-     "result": "Sprint, lens seekers, 14 Dec 2026. Outside look today: two sub-agent passes. The first covered decision-stage questions with no page (five candidates, all covered or without accepted evidence). The second covered local calendars for 14 Dec to 10 Jan and 14 days of local news: recurring memory cafes and caregiver groups (PJ26 covers them), no closing, no event taking handouts, and an HFS Medicaid-changes page. Following that lead, HFS's federal-changes FAQ (read 14 Dec 2026) says \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medic…",
+     "result": "Sprint, lens seekers, 14 Dec 2026 (the 14:05 sprint already read calendars, news and decision-stage questions). New angle: public threads from 14 Nov to 14 Dec 2026 where a family asks about care for a parent in Evanston or a North Shore town (sub-agent web search). Result: none in the window. Reddit (r/evanston, r/AgingParents, r/dementia, r/CaregiverSupport, r/chicago) cannot be reached from a worker session, either by search or by fetch. Searches naming the towns return only directories and operators' blogs. Quora and City-Data threads are old (City-Data's Evanston caregiver and assisted-l…",
      "marker": null
     },
     "open-field": {
@@ -57496,6 +57537,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T16:27Z",
+     "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
+     "lens": "seekers",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 10,
+     "result": "Sprint, lens seekers, 14 Dec 2026 (the 14:05 sprint already read calendars, news and decision-stage questions). New angle: public threads from 14 Nov to 14 Dec 2026 where a family asks about care for a parent in Evanston or a North Shore town (sub-agent web search). Result: none in the window. Reddit (r/evanston, r/AgingParents, r/dementia, r/CaregiverSupport, r/chicago) cannot be reached from a worker session, either by search or by fetch. Searches naming the towns return only directories and operators' blogs. Quora and City-Data threads are old (City-Data's Evanston caregiver and assisted-living threads date from about 2008). Nothing was found to build on: empty, said plainly. One line for the supervising session: a weekly look at r/evanston and r/AgingParents sorted by new (assisted living, memory care, Skokie, North Shore) can only be done from a normal browser. It is the one listening venue the worker cannot read."
+    },
     {
      "utc": "2026-12-14T16:16Z",
      "run": "cse_014eaiSe6Mfzs9KUnJVpdPML",
@@ -58245,20 +58297,6 @@
      "beyond_cadence": false,
      "minutes": 1,
      "result": "Lens operations, 13 Dec 2026 (first operations sprint today). Judged the 13 Dec 09:42Z change (sub-agent reports at 2,500 characters; growth document by section): keep, but it did not move its number: efficiency 12 Dec 19:41Z to 13 Dec 19:41Z shows 39 sessions, 38 closed context-full, median 18 minutes, 27 under 30 minutes. Largest waste: the fixed read. 16 of the 17 newest 'filled by' notes name the 85,822-character procedure first; this session measured the Control row at 100,150 characters unfiltered and the procedure by section: a lab-and-close session needs about 22,000 characters of it. The fix lies in the procedure and the routine text (supervising session): filed ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md (core about 22k plus annex fields read per step; nothing reworded or loosened; number, test, undo). Inside the worker's limits: a method line to read the Control row with fieldIds (saves 14,328 characters of ignored fields per whole-row read). Also this session: parked PJ20 under the retrospective lens (21 live > 20; respite results read today show only directories and operators). Moves no customer number directly; tour requests today 0."
-    },
-    {
-     "utc": "2026-12-13T19:26Z",
-     "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:304",
-      "task:ACQ-1004"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens open-field, 13 Dec 2026 (beyond cadence; the lens evidence was not re-read). I took a transfer that is in no file here: the college Common App, which collects the same information once instead of every school asking again. Its honest equivalent is a fill-in sheet a family writes once and takes to every assisted living tour. A keyword check of the loop file found no \"parent profile\", \"common app\", \"about my parent\" or \"care profile\". Outside look today (a research sub-agent, 13 Dec 2026, through search results, because ilga.gov and caring.com refused its fetch): the only \"about me\" sheets found are the Alzheimer's Society UK \"This is me\", the Alzheimer Society of Canada \"All About Me\" and a UW Health sheet for hospital visits. None is Illinois-specific or built for tours. Caring.com's answers page \"what information is needed to move someone into assisted living\" shows that families ask about this; no forum thread was found. An Arbor Terrace Glenview inquiry form asks for the move timeframe. Candidates weighed: (1) the about-my-parent tour sheet: built; (2) a December open-house listing: rejected before (it would name and rank communities); (3) a QR code on printables: the checklist already has one, and tagging the tour line is a tracking decision (assumption 16); (4) lunch-and-tour and open-day transfers: done by the channels sprint at 12:15Z; (5) a \"trial stay\" printable: PJ20 holds it. BUILT: review PR #304 against main. It adds a one-page PDF (tools/move_in_profile_sheet.mjs, test tools/test_move_in_profile_pdf.py) offered under \"Before you tour\" on how-long-to-move-into-assisted-living-illinois. Every rule on it is a phrase the guide prints, and its sources are the guide's citations. It carries ref=sheet-prof, the untagged tour line and the full disclosure. check-guides.js sets aside its one dl-link block as it does for the holiday sheet, plus 3 new checks; all suites pass. An independent reader check was started as ACQ-1004. Number it should move: tour-form views and assessment starts from families already touring (sheet-prof visitors and PDF fetches), today 0. Read 27 Dec 2026. Stop rule: no fetch by 27 Jan 2027 → remove the link."
     }
    ],
    "lenses": [
@@ -58381,9 +58419,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 20,
-    "last_utc": "2026-12-14T16:16Z",
+    "empty_streak": 3,
+    "empty_minutes": 30,
+    "last_utc": "2026-12-14T16:27Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -61423,5 +61461,5 @@
    ]
   }
  },
- "next_discovery": "Next: lens partners (lab), sweep freshness 17:32Z, planner cooldown 18:18Z. Waiting on the supervising session: ACQ-1047 (move #316 head to claude/package-20261214-no307 9a7168d by force-update, then #316 text and controller/package), two proposals in ops/improve/proposals (email yield, channels question); owner line C rewritten."
+ "next_discovery": "Next due: sweep angles freshness 17:32Z and competitor-gaps 17:41Z, planner cooldown ends 18:18Z, lens operations 19:44Z, monitor 21:43Z; package window 15 Dec 12:00Z; PJ03/PJ09/PJ11 reads 15 Dec. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914 (Skokie sheet hosts; town queries are directory-only, evidence added 14 Dec), ACQ-1009, ACQ-1013, ACQ-1019, ACQ-1047; PR #320 for the next package."
 }
