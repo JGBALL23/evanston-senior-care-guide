@@ -970,6 +970,26 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-14T15:20Z",
    "waiting_for": "Supervising session: the rebuilt tree is ready on branch claude/package-20261214-no307 (head 9a7168d, from main d6aa5a0, same merges in the same order, each merge's own resolved tree kept; differs from 393a7d5e only in paying-nav.js, _dist/paying-nav.js and tools/test_paying_nav.js, as on main; 0 of #307's commits inside; 21 of 21 suites pass, build-guides.py leaves git status clean; browser-test.mjs not run here: Edge harness, the same failure on 393a7d5e with local Chromium). Done by the worker: line C of owner_review_needed replaced by the one lettered line with the privacy sentence quoted; controller/package/no307_rebuild records the checks. NOT done, outside the worker's limits: (1) moving #316's head to 9a7168d needs a force-push of claude/package-20261214 (the worker never force-pushes); (3) #316's text and controller/package head/contains/out stay until the head moves, or they would be untrue; (5) the comment on #307 (the worker never comments). After the force-update: set controller/package head 9a7168d, contains without 307, out +307 with the privacy reason, and #316's text."
+  },
+  {
+   "id": "ACQ-1050",
+   "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:home-equity-limit-2027",
+   "evidence": "medicaid.gov cib11242026.pdf (dated 24 Nov 2026, fetched 14 Dec 2026): Home Equity Limits Minimum 780,000.00, Maximum 1,172,000.00, effective 1-1-27. Live guide _dist/guides/selling-parents-house-illinois-medicaid (main, read 14 Dec 2026) states $752,000 for 2026 from the IDoA 2026 standards sheet. No queued task covers this figure (ACQ-201 covers CSRA/CSMNA, ACQ-1018 MSP limits, ACQ-213 done).",
+   "expected_tour_acquisition_value": "Keeps a Medicaid planning guide that families use before a move accurate on 1 Jan 2027, protecting trust on a page that leads to the tour checklist.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A tested review pull request against main shows the 2027 home equity figure with its official source sentence, or a verdict that no Illinois or federal source supports a change yet.",
+   "status": "waiting_on_data",
+   "not_before_utc": "2027-01-04T15:00Z",
+   "score": 6.0,
+   "priority": 2,
+   "found_utc": "2026-12-14T17:13Z"
   }
  ],
  "completed": [
@@ -28599,9 +28619,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSda4GLCq6tLfT8XJ58",
-   "utc": "2026-12-14T17:11Z",
+   "utc": "2026-12-14T17:13Z",
    "since_utc": "2026-12-14T17:11Z",
-   "stock_ready_start": 226
+   "stock_ready_start": 226,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 142
+   },
+   "mark_utc": "2026-12-14T17:13:22Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -37104,9 +37129,9 @@
     "evidence": "The official source each guide cites (HFS, SSA, CMS, IDoA, IDPH and the like), fetched now. python3 ops/quotecheck.py on a clone of main shows quotations whose source wording changed.",
     "output": "A correction PR citing the official source for each changed figure, or the verdict 'current' per guide checked. Deliverable type pr or verdict.",
     "why": "A wrong figure on a published guide misleads families and costs trust.",
-    "last_checked_utc": "2026-12-07T17:32Z",
-    "next_check_utc": "2026-12-14T17:32Z",
-    "last_result": "7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-house-illinois-medicaid gives the 2026 spousal resource allowance as $162,660 (IDoA standards PDF, fetched 7 Dec) while HFS notice prn260122…",
+    "last_checked_utc": "2026-12-14T17:13Z",
+    "next_check_utc": "2026-12-21T17:13Z",
+    "last_result": "14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.pdf, fetched). Medicare Part A/B amounts already carry 2027 figures. MSP asset limits (federal 2027 QMB/SLMB/QI resource standard $10,320/$15…",
     "last_added": 1
    },
    {
@@ -37171,6 +37196,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…",
    "2026-12-14T14:40Z publish-ready +0: 14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in…",
    "2026-12-14T14:40Z draft-review +0: 14 Dec 14:40Z: drafts b515724 (DEMAND.md only since c41127e) vs main: the one guide on drafts not on main, dementia-evenings-getting-harder-illinois, already h…",
    "2026-12-14T13:42Z search-presence +0: 14 Dec, research web-search index (not Google), sub-agent: 'respite care evanston il' (care.com, visitingangels.com, seniorhousingnet.com, epl.org, rush.edu), …",
@@ -37229,8 +37255,7 @@
    "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…",
    "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…",
    "2026-12-09T17:53Z publish-ready +0: 9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this sess…",
-   "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…",
-   "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…"
+   "2026-12-09T17:36Z live-accuracy +2: 9 Dec 2026: quotecheck --all on main c38fd31: 8 guides with NOT FOUND quotations, all from cited pages the checker could not read (mostly ftp.ilga.gov, HTTP 00…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
