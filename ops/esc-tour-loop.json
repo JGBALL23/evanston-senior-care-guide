@@ -26936,6 +26936,28 @@
    ],
    "done_utc": "2026-12-14T01:17Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1026",
+   "task": "Verify the sentence commit c3724ada on claude/respite-short-answer added to the live guide evanston-respite-care (ACQ-1011)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:c3724ada",
+   "priority": 1,
+   "evidence": "branch claude/respite-short-answer c3724ada, 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the short-answer change reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; 'Reader check' lines in ops/reviews/live/evanston-respite-care.md ending Corrections verified or Reopened",
+   "status": "done",
+   "found_utc": "2026-12-14T12:18Z",
+   "result": "Independent reader agent checked the one sentence commit c3724ada (claude/respite-short-answer) adds to the evanston-respite-care short answer: 77 Ill. Adm. Code 295.4000(a) and 210 ILCS 9/15 re-read 14 Dec, same scope (limited to establishments licensed under the Act), no quotation, no link. Reader check line written; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-respite-care.md"
+   },
+   "done_utc": "2026-12-14T12:19Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -26946,7 +26968,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
+ "last_verified_action": "ACQ-1026 done 2026-12-14T12:19Z: Independent reader agent checked the one sentence commit c3724ada (claude/respite-short-answer) adds to the evanston-respite-care short answer: 77 Ill. Adm. Co…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27984,13 +28006,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:13Z",
+   "utc": "2026-12-14T12:19Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 126
+    "tasks": 525
    },
-   "mark_utc": "2026-12-14T12:13:06Z"
+   "mark_utc": "2026-12-14T12:19:45Z",
+   "productive_min": 2,
+   "deliverables": [
+    "verification:ops/reviews/live/evanston-respite-care.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"

@@ -64,3 +64,12 @@ Corrections verified
 
 Reader: agent in cse_014eaiSeyTU4zAVeETYFWM1h
 Corrections verified: 11 Dec 2026, agent in cse_014eaiSeyTU4zAVeETYFWM1h (every sentence of the section as of 3e6bee3: 99c7269 checked, two corrections, each checked)
+
+## Reader check 14 Dec 2026
+
+Independent reader, branch claude/respite-short-answer at c3724ada (build-guides.py and _dist/guides/evanston-respite-care/index.html carry the same text; one sentence added to the Short answer). Checker: 0 quotations, 11 cited pages, 0 unreadable; I also fetched the three ILGA pages myself (HTTP 200, 14 Dec 2026). The changed sentence contains no quotation and no link; its source, iac_al_4000, is in the guide's sources list.
+
+- "Some assisted living and memory care communities also take a parent for a short stay, often called a respite stay; for an establishment licensed under Illinois's Assisted Living and Shared Housing Act, a comprehensive assessment must be completed no more than 120 days before admission (see the section on a short stay, below)." Source: 77 Ill. Adm. Code 295.4000, "Physician's Assessment" (a), in Part 295 "Assisted Living and Shared Housing Establishment Code": "No more than 120 days prior to admission of a resident to any establishment, a comprehensive assessment that includes an evaluation of the prospective resident's physical, cognitive, and psychosocial condition shall be completed by a physician."; with 210 ILCS 9/15, "Assessment and service plan requirements": "Prior to admission to any establishment covered by this Act, a comprehensive assessment ... shall be completed by a physician, a physician assistant, or an advanced practice registered nurse." Same scope: the sentence limits the rule to establishments licensed under the Act (assisted living and shared housing, Illinois, any admission), the figure of 120 days holds today, and the "memory care" settings outside the Act (nursing-home units, supportive living) are left to the short-stay section, which says plainly the Act does not cover them and that the guide does not describe their rules. The first clause matches the section's own opening sentence and asserts no rule.
+
+Corrections verified
+Reader: agent in cse_014eaiSarrV48UZWQixsk73m
