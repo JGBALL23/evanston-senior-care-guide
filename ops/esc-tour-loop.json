@@ -58859,7 +58859,7 @@
      "key": "time-accounting",
      "utc": "2026-12-12T19:42Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept (2026-12-14T01:20Z): the helper sees 86% of session time as work (16.4 of 19.2 hours, 24 hours to 14 Dec 00:23Z) beside 84% on the commit timeline: inside the 5 points expected"
     },
     {
      "change": "a status prints the standing texts once per session (status --full prints all)",
@@ -58870,7 +58870,7 @@
      "key": "status-once",
      "utc": "2026-12-12T19:42Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "partly (2026-12-14T01:20Z): a later status call fell from 26,000 to about 13,100 characters (141 calls, 2,754,025 characters, first calls about 29,300 each), not under the 10,000 expected; short sessions did not fall (43 of 56 under 30 minutes) for a cause this change could not reach. Followed by status-diet-2"
     },
     {
      "change": "classes that gave nothing and organisations screened are remembered (stock-batch --empty, pool-check, pool-add)",
@@ -58892,7 +58892,7 @@
      "key": "context-cause",
      "utc": "2026-12-12T19:42Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept (2026-12-14T01:20Z): 26 closes named what filled the context: the procedure (85,822 characters, 100,150 with the row's dead fields) first in every one, then the first status, sub-agent reports and the checker's output. The next change went to the largest: procedure-v5"
     },
     {
      "change": "lens operations once a day and method lines (method-add)",
@@ -58936,7 +58936,7 @@
      "key": "context-diet",
      "utc": "2026-12-13T09:46Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "failed (2026-12-14T01:20Z): the method lines did not move it: median session 15 minutes (was 24), 43 of 56 sessions under 30 minutes. The sessions' own notes put the cause in the fixed read, not in how they read. The lines stay (they cost nothing); the cause is addressed by procedure-v5 and status-diet-2, read 15 Dec"
     },
     {
      "change": "a standing rule: a session ends only through close; a refused close is an instruction",
@@ -58947,7 +58947,7 @@
      "key": "no-silent-exit",
      "utc": "2026-12-13T14:08Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept (2026-12-14T01:20Z): 39 session starts and 38 closes since the rule, the 39th still running: no session ended without a close. The 45-minute gap at 23:27Z followed a proper close that had recorded nothing"
     },
     {
      "change": "the procedure in two parts, its text unchanged: a core of 28,860 characters in Airtable (the field was 85,822, in a row of 100,150) and eight annexes in ops/procedure, each printed with `annex NAME` only by a session that reaches its step; the helper records the reads and refuses the record of a step whose annex was not read; the two dead fields of the Control row are emptied",
