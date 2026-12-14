@@ -1068,7 +1068,7 @@
    "source": "plan",
    "key": "build:adult-day-evanston",
    "not_before_utc": "2026-12-15T12:00Z",
-   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint local-seo, sub-agent web search): page one for 'adult day care Evanston IL' is caring.com x4, bbb.org, epl.org library directory, cje.net provider pages and a low-quality directory, with no independent guide; the site appears in none of four local queries. Existing page adult-day-care-medicare-illinois-va is statewide and payer-focused, with no Evanston content (main c2e299d slugs).",
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint local-seo, sub-agent web search): page one for 'adult day care Evanston IL' is caring.com x4, bbb.org, epl.org library directory, cje.net provider pages and a low-quality directory, with no independent guide; the site appears in none of four local queries. Existing page adult-day-care-medicare-illinois-va is statewide and payer-focused, with no Evanston content (main c2e299d slugs). Source pack read 14 Dec 2026: ops/research/adult-day-evanston-sources-2026-12-14.md (main, not drafts: cites cityofevanston.org).",
    "expected_tour_acquisition_value": "Adult day families are months from a residential decision. A local page that page one lacks brings search visitors from Evanston who can be led to the 6 questions and, later, the tour path.",
    "impact": 3,
    "confidence": 2,
@@ -29125,9 +29125,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFyZ7AQLjE54hKGNe",
-   "utc": "2026-12-14T22:44Z",
+   "utc": "2026-12-14T22:49Z",
    "since_utc": "2026-12-14T22:44Z",
-   "stock_ready_start": 242
+   "stock_ready_start": 242,
+   "time_s": {
+    "tasks": 296,
+    "lab": 10
+   },
+   "mark_utc": "2026-12-14T22:49:06Z",
+   "productive_min": 5,
+   "deliverables": [
+    "lab:local-seo built packet:ops/research/adult-day-evanston-sources-2026-12-14.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58518,10 +58527,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-14T20:41Z",
-     "run": "cse_014eaiSeCtKnVc554pgHciQ7",
+     "last_utc": "2026-12-14T22:49Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
-     "result": "Lens local-seo, 14 Dec 2026, beyond cadence (lens evidence unchanged): built the next step of the live strategy PJ30 instead of re-reading Search Console. Found that 15 Dec's planned pages 4 and 5 (and 7) would break the 28-day rule on titles (changed 5 Dec and 26 Nov per main's git history); re-planned 15 Dec to page 6 alone with a ready spec from today's results pages for three move-out queries (official texts and legal-aid pages lead; our site absent; no title gives the answer). File: ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Today's live-page allowance was already used (#312, #…",
+     "result": "Lens local-seo, 14 Dec 2026 evening, beyond cadence (lens evidence unchanged; not re-read). Today's caps were already used: three new guides, the live-page PR allowance (#312, #314, #315) and the day's local-search improvement. So I built from what the lab already knows, the next step of the one local-seo candidate kept at 18:47 (ACQ-1060, adult day near Evanston; page one shows no independent guide). Candidates compared: (1) source pack for ACQ-1060: KEPT, because it saves the 15 Dec build its first reads and decides whether a new page is warranted; (2) build the guide tonight on a branch: r…",
      "marker": null
     },
     "retrospective": {
@@ -58561,6 +58570,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T22:49Z",
+     "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/adult-day-evanston-sources-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 5,
+     "result": "Lens local-seo, 14 Dec 2026 evening, beyond cadence (lens evidence unchanged; not re-read). Today's caps were already used: three new guides, the live-page PR allowance (#312, #314, #315) and the day's local-search improvement. So I built from what the lab already knows, the next step of the one local-seo candidate kept at 18:47 (ACQ-1060, adult day near Evanston; page one shows no independent guide). Candidates compared: (1) source pack for ACQ-1060: KEPT, because it saves the 15 Dec build its first reads and decides whether a new page is warranted; (2) build the guide tonight on a branch: rejected, it would get around the three-guides-a-day cap; (3) deepen the statewide guide's 'Finding a program near Evanston' section: rejected tonight because the live-page allowance is used; the pack names it as the fallback; (4) re-read Search Console: rejected, there is no read newer than 9 Dec; (5) PJ30 page 6: already specced at 20:41. Read today (sub-agent, and I re-read 3 pages myself): ilaging.illinois.gov adult-day, ccp and current-rates (ADS S5100 $16.84/hour, the rate paid to providers); IDoA ProviderProfileSearch for ZIP 60201 (the CCU is North Shore Senior Center in Northfield; 11 Cook County ADS providers, none in Evanston); the City of Evanston's senior_resources page (Senior Services 847-866-2919, CJE Senior Life Day Program, AgeOptions), its senior_services and dementia pages; the va.gov ADHC page; the hfs.illinois.gov elderly waiver page. ilga.gov did not load (TLS without ops/certs; 403): the build must use the ops/certs route. Found a discrepancy for the build to resolve: the live statewide guide names CJE at West Howard Street, Evanston (from the meal list), while the state ADS search lists no Evanston site. Built: ops/research/adult-day-evanston-sources-2026-12-14.md, an official-source pack for the build. It is not an operator send packet. ACQ-1060's evidence now points to it, and the guide goes as a review PR against main (it cites cityofevanston.org, which drafts does not allow). Number: Evanston adult-day impressions and clicks after the guide is live (baseline 0)."
+    },
     {
      "utc": "2026-12-14T22:43Z",
      "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
@@ -59300,19 +59322,6 @@
      "beyond_cadence": true,
      "minutes": 3,
      "result": "Sprint, lens seekers, 14 Dec 2026. Outside look today: two sub-agent passes. The first covered decision-stage questions with no page (five candidates, all covered or without accepted evidence). The second covered local calendars for 14 Dec to 10 Jan and 14 days of local news: recurring memory cafes and caregiver groups (PJ26 covers them), no closing, no event taking handouts, and an HFS Medicaid-changes page. Following that lead, HFS's federal-changes FAQ (read 14 Dec 2026) says \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.\" The live prepaid-funeral guide (since 12 Dec) still says HFS decides eligibility for \"the three months before the month of application\", with no 2027 change. Families timing a funeral contract before a January application would act on it. Built: ACQ-1040, a priority-1 correction for the accuracy PR in tomorrow's package window. Also from this session's audit: ACQ-1039, the three additions to the life-insurance guide. No new strategy: the lens's families are already reached by PJ15, PJ22, PJ26 and PJ29."
-    },
-    {
-     "utc": "2026-12-14T13:51Z",
-     "run": "cse_014eaiSarrV48UZWQixsk73m",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-JAN-LEAVE-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Sprint, lens markets, 14 Dec 2026. Group taken: families whose parent already lives in an assisted living community near Evanston and who, on the holiday visit, find the parent unhappy or asking to go home. Need no local page or office answers (autocomplete read 13 Dec; DEMAND topic of 13 Dec); this session's guide #318 now answers it (in package #316). Smallest thing for them this week: built P-JAN-LEAVE, a banked town-group post for 4-15 January (two Department on Aging ombudsman quotations and one 77 Ill. Adm. Code 295.2030 quotation, each checked against the page read today; disclosure_check --kind fb PASS), entered in ops/operator/NEXT.md with its conditions. How they find it: the post in a group nearest Evanston, then search (g-leaveal on the page's short-answer line). Read: tagged genuine visitors, assessment starts and tour-form views at +48 h; stop at 0 tagged visitors. Other groups weighed: a far-away decider (moving-parent-to-illinois exists; no new evidence today), a veteran (VA guides draw impressions but the reach is search, not a post), a couple with different needs (live guide, ranks 5.5), another language (PJ25 running)."
     }
    ],
    "lenses": [
@@ -59435,9 +59444,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 3,
-    "empty_minutes": 30,
-    "last_utc": "2026-12-14T22:43Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-14T22:49Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
