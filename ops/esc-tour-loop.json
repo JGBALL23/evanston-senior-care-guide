@@ -974,6 +974,27 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T02:05Z",
    "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement"
+  },
+  {
+   "id": "ACQ-1024",
+   "task": "check-illinois-inspection-records (live, position 9.6): one sourced paragraph on CMS's Special Focus Facility list (what it is, that candidate homes exist, how a family checks a home against the monthly posting, the ombudsman as the second source), as a review PR",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:inspection-records-sff",
+   "priority": 3,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "Read 14 Dec 2026 (sub-agent, re-read by the task that day): CMS nursing-homes page (cms.gov/medicare/health-safety-standards/certification-compliance/nursing-homes, 200) links 'SFF Posting with Candidate List - November 2026' (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf), Tables A current SFF, B graduated, C left Medicare/Medicaid, D candidates. CMS's words: 'a list of nursing homes that have a history of serious quality issues and are included in a special program to stimulate improvements in their quality of care'; 'this home is being closely monitored and will be inspected twice as often as other nursing homes'; 'We advise interpreting this information cautiously and supplementing it with information from the ombudsman's office'. One north-side Chicago home (ZIP 60640) is a Table D candidate; no Evanston or North Shore home is on any table. No IDPH or Ombudsman page explains the list to families. The live guide explains Care Compare's star ratings and IDPH violation reports but never the SFF list (grep of main's _dist, 14 Dec). Search Console (9 Dec read): 7 impressions at 9.6, a page near page one (P1 ladder). cms.gov is a primary host in check-guides.js. Open PR #90 also touches this guide: check for overlap first.",
+   "expected_tour_acquisition_value": "a family comparing places before tours gets the one federal warning list it would otherwise miss, on a page near Google's first page; read by position and clicks at Make's reads and by tour-path steps from its landings",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/inspection-records-sff: one paragraph after the star-rating passage quoting CMS's own description and caution, saying the list is posted monthly with a candidate table, and naming no facility; the PDF and page re-read that day and cited; no other change, if the guide's section changed in the last 28 days, wait and say so; five checks and quotecheck pass; an independent reader checks the paragraph; the PR enters the next package",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T02:08Z",
+   "waiting_for": "the Chicago day of 15 Dec: the 13 Dec live-page PR caps are used"
   }
  ],
  "completed": [
@@ -27931,18 +27952,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawot3t13FarEyLtpb",
-   "utc": "2026-12-14T02:05Z",
+   "utc": "2026-12-14T02:08Z",
    "since_utc": "2026-12-14T02:02Z",
    "stock_ready_start": 266,
-   "productive_min": 4,
+   "productive_min": 7,
    "deliverables": [
-    "lab:local-seo built task:ACQ-1023"
+    "lab:local-seo built task:ACQ-1023",
+    "lab:markets built task:ACQ-1024"
    ],
    "time_s": {
     "lab": 220,
-    "tasks": 4
+    "tasks": 161
    },
-   "mark_utc": "2026-12-14T02:05:44Z"
+   "mark_utc": "2026-12-14T02:08:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56373,10 +56395,10 @@
      "marker": null
     },
     "markets": {
-     "last_utc": "2026-12-13T23:14Z",
-     "run": "cse_014eaiSchj79sff2FTyw44M5",
+     "last_utc": "2026-12-14T02:08Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
      "project": null,
-     "result": "Lens markets, 13 Dec 2026, beyond cadence (lens evidence not re-read). Family group: those who must find a new place on a deadline (a 30-day move-out notice from assisted living, a discharge from rehab, a memory-care bill they cannot keep paying); no local page speaks to them and they are the most active seekers. Read today: main's built guides (word position of the first tour-path link on each, ranked by the Search Console pages read of 9 Dec) and the ANSWER_NEXT lists on the three open answer-next branches (#301, #303, most-sent). Candidates weighed: (1) the same line on illinois-elder-abus…",
+     "result": "Lens markets, 14 Dec 2026 (beyond cadence). Group looked for: families whose parent lives in a nursing home near Evanston that CMS has put in its Special Focus Facility programme or on the candidate list. Such homes have a record of serious quality problems, and families there are among the most motivated to move a parent. No record here had explored it ('special focus' 0 hits in the loop and growth files; no live guide mentions it). Read outside today (sub-agent): CMS nursing-homes page (cms.gov, 200), 'SFF Posting with Candidate List - November 2026' PDF (cms.gov/files/document/sff-posting-…",
      "marker": null
     },
     "experiments": {
@@ -56430,6 +56452,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:08Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "lens": "markets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1024"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens markets, 14 Dec 2026 (beyond cadence). Group looked for: families whose parent lives in a nursing home near Evanston that CMS has put in its Special Focus Facility programme or on the candidate list. Such homes have a record of serious quality problems, and families there are among the most motivated to move a parent. No record here had explored it ('special focus' 0 hits in the loop and growth files; no live guide mentions it). Read outside today (sub-agent): CMS nursing-homes page (cms.gov, 200), 'SFF Posting with Candidate List - November 2026' PDF (cms.gov/files/document/sff-posting-candidate-list-november-2026.pdf; Tables A current, B graduated, C left Medicare/Medicaid, D candidates; the October text is identical). Result: none of the 13 North Shore and near-west towns appears in any table. One north-side Chicago home in ZIP 60640 has been a Table D candidate for 1 month; every other Illinois entry is far from Evanston. CMS's own words to residents: 'this home is being closely monitored and will be inspected twice as often'. No IDPH or Ombudsman page explains the list to families. Verdict: too few families within reach to build for now. Naming a home would need the owner's yes, and one candidate is not a programme member. The two alternatives, a guide sentence on check-illinois-inspection-records and a new page, would serve almost nobody near here and were not built. BUILT instead, for every family comparing places near Evanston: task ACQ-1024 (lane search, not before 15 Dec 12:00Z), a sourced Special Focus paragraph naming no facility on check-illinois-inspection-records (position 9.6, 7 impressions, 9 Dec read), which explains star ratings but not the list. Number: position and clicks at Make's reads, and tour-path steps from its landings. WATCH: reopen when a home in Evanston, Skokie, Wilmette, Niles, Lincolnwood, Morton Grove, Glenview or ZIPs 60626/60645/60659/60660 enters Table A or D in CMS's monthly posting."
+    },
     {
      "utc": "2026-12-14T02:05Z",
      "run": "cse_014eaiSawot3t13FarEyLtpb",
@@ -57207,19 +57242,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens open-field, 13 Dec 2026, beyond cadence: did not re-read the lens's evidence; built the reopen of a watched frontier question whose condition was met today. Looked outside this repository today (13 Dec 2026): search autocomplete (en-US) for 24 decision-stage seeds on conditions and care needs (waiting lists, trial stay, Hoyer lift, two-person assist, oxygen, insulin, stroke, Parkinson's, Evanston senior living). Candidates: (1) Hoyer lift / two-person assist in assisted living: answered by the move-in steps guide's Section 75 list (how-long-to-move-into-assisted-living-illinois) and the medication guide (insulin): near-duplicate, dropped; (2) after a stroke / diabetic / oxygen: same Section 75 list, dropped; (3) waiting lists and waiver waiting lists: results are other states and the Supportive Living guide covers Illinois, dropped; (4) senior living Evanston variants: covered by independent-living-evanston and the Evanston pages, dropped; (5) NEW for the site: Parkinson's ('parkinson's assisted living or nursing home', 'parkinson's assisted living near me', 'can/should someone with parkinson's live alone', 'does medicare cover parkinson's disease', 'agent orange parkinson's payments'). Frontier F255 (3 Dec) was watch until a public family question named Parkinson's: met. BUILT: review PR #289 against main (head 6e463a7; reviewed ACQ-945, corrected ACQ-946, verified ACQ-947 by independent automated readers), guide parkinsons-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 (c)(3)-(5), (d), (e), (f), (g) and IDPH rules 295.2000 and 295.4030 (the written agreement; more than one person allowed for safety), Medicare long-term care not covered and Part B therapy to maintain function, VA Agent Orange presumptive Parkinson's disease and Parkinsonism; tour questions; no community named. Number it moves: genuine visitors who could tour (families near Evanston at the assisted-living-or-nursing-home decision), then assessment starts and tour-form views from g- landings on the page. Read date: first Make Search Console read covering 28 days after it is live. Stop rule: no impressions for its queries 28 days after it is live means no further Parkinson's work; the next step if it draws impressions is a verify-our-line question to a North Shore Parkinson's group with a published general address (F255 found none on 3-4 Dec). Today's four numbers: 0 tour requests to date."
-    },
-    {
-     "utc": "2026-12-13T07:32Z",
-     "run": "cse_014eaiSccnTBPhp2rJvpAnBp",
-     "lens": "seekers",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-943"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens seekers, 13 Dec 2026. Built task ACQ-943 (gate passed). Looked outside today: local senior-care news this month (directories only, no closing, opening or rate story); Illinois assisted living laws from 1 Jan 2027 (P.A. 104-0509, 104-0589, 104-0494, 104-0826: all already on live guides; the move-in guide states the new physician, PA or APRN assessment, reviewed 10 Dec); a sub-agent ran 13 searches in a family's words (rate increase, hospital discharge, falls on ice, respite over Christmas, Medicaid in Cook County, gifting before 31 Dec, a parent dying in a facility, filial liability, a parent's vacant house). Candidates: (1) Cook County senior exemption and freeze after the move into licensed care, home empty or spouse in it: no page answers it (the exemptions are explained only for a parent still at home); 35 ILCS 200/15-170 and the Assessor's freeze form keep them under conditions: BUILT as ACQ-943, a small review PR on the page that already explains the exemptions; (2) winter heating help (LIHEAP) and snow removal for a parent alone: not a tour decision, dropped; (3) a parent died in a facility, the resident fund and final bill: after the decision, dropped; (4) filial liability: weak source (750 ILCS 15 unverified), overlaps responsible-party guide, watch; (5) Medicare Advantage network change 1 Jan: no North Shore evidence, dropped; (6) rate increase, respite, discharge, falls, gifting, family meeting, holiday changes: all covered. Who it reaches: Cook County homeowners' families at the moving decision. Read date: the PR's page views and onward steps at +14 days after merge. Stop rule: no answer an allowed source states today = verdict."
     }
    ],
    "lenses": [
@@ -57344,7 +57366,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T02:05Z",
+    "last_utc": "2026-12-14T02:08Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
