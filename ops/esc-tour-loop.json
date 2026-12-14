@@ -736,27 +736,6 @@
    "waiting_for": "Supervising session (submitting to a search engine is the owner publishing step, a form the worker never submits): check Brave for site:evanstonseniorcareguide.com and request re-fetch of six pages; one line under FOR THE OPERATOR in the 14 Dec package, not a lettered decision for Joseph"
   },
   {
-   "id": "ACQ-1016",
-   "task": "Open the review PR for branch claude/near-page-one-medicaid-ltc (head da6358a, built, tested and reader-verified 14 Dec by cse_014eaiSdNR3AmaSCkkRMChcw; PJ30 page 2; held to the 14 Dec Chicago date as the day's one local-search improvement). From current main: git merge origin/main into the branch (no force; a conflict only in _dist or the sitemaps: run python build-guides.py), every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Search title: Illinois Medicaid long-term care guide in the results page's words', body: evidence (Search Console read 9 Dec, 9 Nov-6 Dec: 22 impressions, position 8.0, 0 clicks; results page for 'illinois medicaid long term care' read 14 Dec: HFS pages, Nolo and medicaidlongtermcare.org lead, all with 'long term care' in the title, ours said 'Nursing Home Coverage'), what changed (title, meta description, first answer sentence; no fact changed), reader check line from ops/reviews/live/illinois-medicaid-long-term-care.md, check lines. Append the number to planner/lanes[id=search]/open_prs and record it on PJ30.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "pj30:medicaid-ltc-title",
-   "priority": 2,
-   "evidence": "branch claude/near-page-one-medicaid-ltc da6358a, 14 Dec 2026: test.js 821/821, check-guides.js 8214/0, simple_first_check 381/381, test_paying_nav 1039674/0; reader check Corrections verified (22 quotations FOUND).",
-   "expected_tour_acquisition_value": "Families paying for nursing home or Supportive Living care search 'illinois medicaid long term care'; a title in their words at position 8 can lift clicks to a decision-stage page carrying the six-questions step.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open from the branch with all suites passing; number in the search lane's open_prs and on PJ30.",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T00:53Z",
-   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
-  },
-  {
    "id": "ACQ-1018",
    "task": "2027 Medicare Savings Program limits on the live guide illinois-medicare-savings-program: when the Illinois Department on Aging posts its 2027 chart (or Medicare.gov shows 'Monthly income and resource limits for 2027'), prepare one small tested review PR against main (claude/msp-2027-limits) that adds the 2027 QMB, SLMB and QI monthly income limits and the asset limits beside the 2026 ones (as PR #236 did for Medicare costs), each with its source sentence in the PR body; keep the library date (listed); then an independent reader verifies the changed sentences (verify-live).",
    "workstream": "technical",
@@ -27022,6 +27001,34 @@
    },
    "done_utc": "2026-12-14T12:37Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1016",
+   "task": "Open the review PR for branch claude/near-page-one-medicaid-ltc (head da6358a, built, tested and reader-verified 14 Dec by cse_014eaiSdNR3AmaSCkkRMChcw; PJ30 page 2; held to the 14 Dec Chicago date as the day's one local-search improvement). From current main: git merge origin/main into the branch (no force; a conflict only in _dist or the sitemaps: run python build-guides.py), every suite and node tools/simple_first_check.mjs; then open the PR against main titled 'Search title: Illinois Medicaid long-term care guide in the results page's words', body: evidence (Search Console read 9 Dec, 9 Nov-6 Dec: 22 impressions, position 8.0, 0 clicks; results page for 'illinois medicaid long term care' read 14 Dec: HFS pages, Nolo and medicaidlongtermcare.org lead, all with 'long term care' in the title, ours said 'Nursing Home Coverage'), what changed (title, meta description, first answer sentence; no fact changed), reader check line from ops/reviews/live/illinois-medicaid-long-term-care.md, check lines. Append the number to planner/lanes[id=search]/open_prs and record it on PJ30.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "pj30:medicaid-ltc-title",
+   "priority": 2,
+   "evidence": "branch claude/near-page-one-medicaid-ltc da6358a, 14 Dec 2026: test.js 821/821, check-guides.js 8214/0, simple_first_check 381/381, test_paying_nav 1039674/0; reader check Corrections verified (22 quotations FOUND).",
+   "expected_tour_acquisition_value": "Families paying for nursing home or Supportive Living care search 'illinois medicaid long term care'; a title in their words at position 8 can lift clicks to a decision-stage page carrying the six-questions step.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open from the branch with all suites passing; number in the search lane's open_prs and on PJ30.",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-14T00:53Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready.",
+   "result": "Review PR #315 opened from claude/near-page-one-medicaid-ltc (da6358a, contains current main): title, meta description and first answer sentence in the results page's words; no fact changed; reader check Corrections verified (14 Dec). Every suite passed 14 Dec. PJ30 page 2; the day's local-search improvement (live-page improvement 3 of 14 Dec).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #315"
+   },
+   "done_utc": "2026-12-14T12:41Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -27032,7 +27039,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1000 done 2026-12-14T12:37Z: Review PR #314 opened from claude/private-caregiver-pa-104-0666 (merged with current main): the Public Act 104-0666 paragraph, verified by independent readers …",
+ "last_verified_action": "ACQ-1016 done 2026-12-14T12:41Z: Review PR #315 opened from claude/near-page-one-medicaid-ltc (da6358a, contains current main): title, meta description and first answer sentence in the results…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28070,13 +28077,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:37Z",
+   "utc": "2026-12-14T12:41Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1568
+    "tasks": 1828
    },
-   "mark_utc": "2026-12-14T12:37:08Z",
+   "mark_utc": "2026-12-14T12:41:28Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28086,7 +28093,8 @@
     "pr:PR #311",
     "pr:PR #312",
     "pr:PR #313",
-    "pr:PR #314"
+    "pr:PR #314",
+    "pr:PR #315"
    ]
   },
   "monitor": {
@@ -35656,9 +35664,10 @@
      300,
      302,
      312,
-     314
+     314,
+     315
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
