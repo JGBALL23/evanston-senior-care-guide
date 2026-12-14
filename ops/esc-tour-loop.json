@@ -27889,23 +27889,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:43Z",
+   "utc": "2026-12-14T01:48Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "productive_min": 24,
+   "productive_min": 31,
    "deliverables": [
     "lab:objectives built packet:ops/cloud.json",
     "lab:search-demand built packet:ops/research/read_211.py",
-    "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md"
+    "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md",
+    "lab:channels built packet:ops/research/placement_watch.py"
    ],
    "time_s": {
-    "lab": 1416
+    "lab": 1803
    },
-   "mark_utc": "2026-12-14T01:41:36Z",
-   "current": {
-    "what": "discover:channels",
-    "since_utc": "2026-12-14T01:41Z"
-   }
+   "mark_utc": "2026-12-14T01:48:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56261,10 +56258,10 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-13T22:38Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "last_utc": "2026-12-14T01:48Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Lens channels, 13 Dec 2026 (beyond cadence). Left the lens's question for a better idea, said plainly: the channel map holds 68 items and every class the question points to is tried, waiting or dropped with its reason (town groups D1-D2, Reddit D5, Nextdoor D6 owner, news-site routes D7 owner, notice boards D8, employers D9, newsletters D10, fairs D11, bulletins D12, hospital social work R3, care managers R4, home care R5, move managers R6, memory clinics R7, villages R8/R12, veterans R9, AAA R10, cable D14, Q&A venues D15, service coordinators R13, offices' resource pages R14), and a new one…",
+     "result": "Lens channels, 14 Dec 2026: left the lens's question, said plainly. Three sprints on 13 Dec found every class it points to already tried, waiting or dropped, and nothing has changed since. Built instead, for Q1-5, the measure a channel is judged by: a placement watch. The nine office resource pages that PJ14's follow-ups ask about (em-1214q01..q09) had been read by hand on 10 Dec and were recorded by name only, with no web address. Their URLs were found and fetched today (sub-agent): Lincolnwood village Social Service Resources, Kenilworth Social and Youth Services Resources, Lincolnwood Libr…",
      "marker": null
     },
     "partners": {
@@ -56346,6 +56343,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:48Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "channels",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/placement_watch.py"
+     ],
+     "beyond_cadence": true,
+     "minutes": 7,
+     "result": "Lens channels, 14 Dec 2026: left the lens's question, said plainly. Three sprints on 13 Dec found every class it points to already tried, waiting or dropped, and nothing has changed since. Built instead, for Q1-5, the measure a channel is judged by: a placement watch. The nine office resource pages that PJ14's follow-ups ask about (em-1214q01..q09) had been read by hand on 10 Dec and were recorded by name only, with no web address. Their URLs were found and fetched today (sub-agent): Lincolnwood village Social Service Resources, Kenilworth Social and Youth Services Resources, Lincolnwood Library community resources (4 pages), 40th, 48th and 49th Ward pages, Maine Township General Assistance, and the home page of a second State representative. Skokie Library's Older Adults page has no URL that answers now. ops/research/placement_watch.json and placement_watch.py read all of them, plus the two live placements (the 2-1-1 one by its API), in one run. First run today: all 10 answered HTTP 200 by script (the 49th Ward page, which refused curl on 10 Dec, included); 2 name or link the guide (the known two), 0 of the nine offices. PJ14's next step now names the script for its 24 Dec read. Number: Q1-5 placements_live, baseline 2 on 14 Dec. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:41Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57125,19 +57135,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens conversion, 13 Dec 2026, beyond cadence. The lens's evidence has not changed since its three runs on 12 Dec (no Search Console read before about 16 Dec; no per-tag read due before this afternoon), so this sprint did not re-read it. I left the lens for a better step and built from evidence read outside this repository today. BUILT: PR #287, the guide what-illinois-assisted-living-must-provide (review PR against main; reader 1 publish-ready after corrections; one correction and five additions applied in 4cb17de; second reader: Corrections verified (ACQ-937)). Evidence: search autocomplete read 13 Dec 2026 ('what services are included in assisted living', 'what type of services does assisted living provide', 'senior living meals included', 'assisted living meal plans'); main and drafts had no page listing the six mandatory services. Candidates weighed: (1) mandatory services and extras: built; (2) move-in assessment and 'do I qualify': near-duplicate of the move-in timeline guide, dropped; (3) meal times alone: folded into (1); (4) a tour-question link to /#tour from the new come-and-go guide (PR #286): not built, because a tour link on a general page needs the employment disclosure (DISCLOSURE AND BRAND), which belongs to the supervising session; (5) the 295.4020 locked-entrances rule as a tour question: built into PR #286 by its reader's addition. Number it moves: decision-stage visitors from search who compare quotes, then the quote checklist and the six questions (assessment starts); read when Make's Search Console rows first show the page after publication; stop if it has no impressions 28 days after going live."
-    },
-    {
-     "utc": "2026-12-13T06:13Z",
-     "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
-     "lens": "partners",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-929"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens partners, 13 Dec 2026, beyond cadence: left the lens for a better idea and said so (partner classes are in the stock pool, full at 252 of 250, and PJ08/PJ14/PJ18/PJ23 wait for reads between 14 and 28 Dec). Looked today outside this repository: search autocomplete (suggestqueries, en-US) for twenty decision-stage seeds about choosing assisted living (touring, deposits and fees, move-in, couples, levels, contracts, when it is time, independence). Most are answered by live guides (quote checklist and cost guide carry community fees and refunds; couples, levels, involuntary move-out, when to move). One worry that stalls decisions has no page here: whether a parent can still come and go, drive and keep a car, and have visitors and overnight guests (autocomplete: 'can you come and go as you please in assisted living', 'can assisted living residents leave on their own', 'can you have a car in assisted living', 'can you have overnight guests in assisted living facilities'; 0 matches for come and go, sign out or curfew on main or drafts). DEMAND.md Open is full (3), so it is the worker's to build. Built: task ACQ-929 (ready, lane build), queued for the next session's fresh context: a full build with its independent reader does not fit well in this session's remaining context. Number it moves: search visitors near Evanston at the start of a decision and their tour-questions views, then tour-form views; read at the first Search Console read after it is live; stop rule: no impressions for its queries 28 days after it is live."
     }
    ],
    "lenses": [
@@ -57262,7 +57259,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:41Z",
+    "last_utc": "2026-12-14T01:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
