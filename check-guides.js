@@ -500,8 +500,13 @@ check("IL guide: a shared phone number is flagged as not the community's, on one
    Re-pinned 2026-12-07 (ESCG worker ACQ-517): the ILHousingSearch.org
    call-center number and hours were read on 7 December 2026, so the footnote
    names that exception as well. */
+/* Re-pinned 2026-12-13 (ESCG worker ACQ-943; reader check of 13 Dec 2026 in
+   ops/reviews/live/independent-living-evanston.md): the guide now states the
+   spouse's age of 65 and the end of yearly reapplication in Cook County from
+   35 ILCS 200/15-170, read on 13 December 2026, so the
+   footnote names that exception as well. Nothing else in the check changes. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, and the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026, and the spouse&rsquo;s age of 65 and the end of yearly reapplication in Cook County in the Property Tax Code, read from 35 ILCS 200\/15-170 on 13 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:
@@ -1816,10 +1821,16 @@ check("local assisted living landing page is canonical and disclosed", (() => {
    living page; no other guide does.
    3 Dec 2026 (ESCG worker F274): the Medicare guide, the site's page with the
    most search impressions, links to it too (same sentence); still exactly
-   one link on each listed guide and none on any other. */
+   one link on each listed guide and none on any other.
+   13 Dec 2026 (ESCG worker): four more guides a family reads while choosing
+   (the Evanston licensed list, Evanston respite, memory care in assisted
+   living, home care or assisted living) carry the same sentence; the check
+   is unchanged: exactly one link on each listed guide, none on any other. */
 const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explained",
   "check-illinois-inspection-records", "independent-living-evanston",
-  "does-medicare-pay-for-senior-care"];
+  "does-medicare-pay-for-senior-care",
+  "licensed-assisted-living-evanston-idph-list", "evanston-respite-care",
+  "illinois-memory-care-assisted-living", "home-care-or-assisted-living-illinois"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
   check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
