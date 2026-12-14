@@ -995,21 +995,6 @@
    "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
    "score": 9.0,
    "found_utc": "2026-12-14T17:29Z"
-  },
-  {
-   "id": "ACQ-1054",
-   "task": "Verify the corrections to the live guide dementia-evaluation-parent-illinois (commit d11f040 on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:dementia-evaluation-parent-illinois:d11f040",
-   "priority": 1,
-   "evidence": "commit d11f040 on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-14T17:49Z"
   }
  ],
  "completed": [
@@ -27663,6 +27648,28 @@
    },
    "done_utc": "2026-12-14T17:48Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1054",
+   "task": "Verify the corrections to the live guide dementia-evaluation-parent-illinois (commit d11f040 on claude/alz-treatment-coverage-2027): one paragraph on Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027 (P.A. 104-0001, 215 ILCS 5/356z.80)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:d11f040",
+   "priority": 1,
+   "evidence": "commit d11f040 on claude/alz-treatment-coverage-2027; calendar moment il-alzheimers-treatment-coverage-2027; P.A. 104-0001 read on ftp.ilga.gov 14 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T17:49Z",
+   "result": "Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.gov page; 'Corrections verified'. Review PR #322 opened against main.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #322"
+   },
+   "done_utc": "2026-12-14T17:50Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -27673,7 +27680,7 @@
   "picked": "ACQ-1047 done; ACQ-1051 added waiting_on_data to 2026-12-15T12:00Z",
   "why": "Worked: package #321 merge recorded (ACQ-1047); answer-next branch for 10 visited guides built and tested, PR via ACQ-1051 on 15 Dec; stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1053 done 2026-12-14T17:48Z: Second independent reader agent checked fe0ebc1: 47/47 FOUND; corrections 1 and 2 and the Medicare paragraph verified; Reopened on one sentence (State Employee…",
+ "last_verified_action": "ACQ-1054 done 2026-12-14T17:50Z: Third independent reader agent checked d11f040: 49/49 FOUND, the four changed sentences same scope as P.A. 104-0001 Sections 10, 15, 20, 99 and the Medicare.go…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28710,22 +28717,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuRKy5NmnYHVZVkij",
-   "utc": "2026-12-14T17:49Z",
+   "utc": "2026-12-14T17:50Z",
    "since_utc": "2026-12-14T17:36Z",
    "stock_ready_start": 226,
-   "productive_min": 8,
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "publish_pr:PR #322",
+    "lab:calendar built pr:322, task:ACQ-1054"
    ],
    "time_s": {
-    "tasks": 776
+    "tasks": 883,
+    "lab": 1
    },
-   "mark_utc": "2026-12-14T17:48:56Z",
-   "current": {
-    "what": "ACQ-1054",
-    "since_utc": "2026-12-14T17:49Z"
-   }
+   "mark_utc": "2026-12-14T17:50:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -36690,9 +36696,10 @@
      299,
      304,
      307,
-     319
+     319,
+     322
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-14T18:18Z",
     "last_planned_utc": "2026-12-11T18:18Z",
     "last_plan_result": "11 Dec 2026, clone of main@6e57994 (live per live.json, published 11 Dec 12:31Z): python build-guides.py leaves git clean; test.js 821/821; check-guides.js 6919/0; test_paying_nav 383/383; every tools/test_*.mjs and test_*.py pass; direct_inquiry_consistency 29/29; simple_first_check 371/371. Live …"
@@ -57664,10 +57671,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-14T15:01Z",
-     "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
+     "last_utc": "2026-12-14T17:50Z",
+     "run": "cse_014eaiScuRKy5NmnYHVZVkij",
      "project": null,
-     "result": "Sprint, lens calendar, 14 Dec 2026. BUILT review PR #319. Outside look today: ftp.ilga.gov (Public Act 104-0674, HB 4700 bill status, 320 ILCS 20/2, 210 ILCS 30/4), house.gov and senate.gov casework pages, NWS alerts, va.gov and irs.gov editions, local caregiver-event calendars (sub-agents). Candidates: (1) Illinois laws effective 1 Jan 2027 not yet on our pages: PA 104-0674 changes whom a family calls about abuse of a parent in supportive living (APS from 1 Jan) and brings assisted living under the facility-abuse reporting law; our complaint guide (position about 11) said APS does not cover …",
+     "result": "14 Dec 2026, calendar lens (beyond cadence: built from what the lab knows, no re-read of the lens evidence). Checked the calendar moments for one with no asset: new-year figures (ACQ-043/213/076/201/1018/1050 cover them), MA OEP (banked post), advance-directive registry (PR #294), Endeavor/Aetna (banked post), Lunar New Year (waits on PJ25 22 Dec), Care Collective (PJ26), federal offices (PJ08) all have a plan. One did not: Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027. Read today outside the repository: P.A. 104-0001 on ftp.ilga.gov and the ilga.gov PDF (Section 25, n…",
      "marker": null
     },
     "assets": {
@@ -57770,6 +57777,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T17:50Z",
+     "run": "cse_014eaiScuRKy5NmnYHVZVkij",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [
+      "pr:322",
+      "task:ACQ-1054"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "14 Dec 2026, calendar lens (beyond cadence: built from what the lab knows, no re-read of the lens evidence). Checked the calendar moments for one with no asset: new-year figures (ACQ-043/213/076/201/1018/1050 cover them), MA OEP (banked post), advance-directive registry (PR #294), Endeavor/Aetna (banked post), Lunar New Year (waits on PJ25 22 Dec), Care Collective (PJ26), federal offices (PJ08) all have a plan. One did not: Illinois coverage of treatments that slow Alzheimer's from 1 Jan 2027. Read today outside the repository: P.A. 104-0001 on ftp.ilga.gov and the ilga.gov PDF (Section 25, new 215 ILCS 5/356z.80: group or individual policies and managed care plans amended, delivered, issued or renewed on or after 1 Jan 2027 cover medically necessary diagnostic testing and FDA-approved treatments to slow Alzheimer's or a related dementia; no step therapy; not HFS-contracted managed care plans; State Employees plan from 1 July 2025, which corrects the calendar's 1 Jan 2026). No live page named it. Candidates: (1) one sourced paragraph on the dementia-evaluation guide, the page a family reads at diagnosis: BUILT; (2) the same line on illinois-memory-care-assisted-living: not built, one page first and measure; (3) a January post on the change for town groups: waits until (1) is live; (4) a line for the caregiver-group organisers of PJ26 (a new reason to pass on a page): after (1) is live; (5) a question to the Department of Insurance's consumer page on how families check renewal dates: no official page found yet, watch. Built: review branch claude/alz-treatment-coverage-2027 (78ed3ed), five checks and quotecheck 41/41; independent reader agent ACQ-1052 in this session; after three reader rounds (3 scope defects, then 1 reopened sentence, then Corrections verified), review PR #322 against main."
+    },
     {
      "utc": "2026-12-14T17:33Z",
      "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
@@ -58520,19 +58541,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint (lens assets, beyond cadence; nothing built), said plainly. Looked outside the repository today, 13 Dec 2026: (1) routes for the existing printables (who-to-call, holiday visit, tour checklist) through intermediaries near Evanston: a sub-agent read organisations' own pages today and returned 6 candidates; pool-check: nssc.org shipped (em-1207vb), mortongroveil.org on record, lincolnwoodil.org screened today (no route), glenviewpl.org skipped (em-1210p05); the two new ones rejected with pool-add (schosp.org Swedish Hospital Community CARE: no program for older adults; careforreal.org: its page does not mention older adults); mealsathome.org does not resolve from this environment. (2) cityofevanston.org Aging Well Series (2027 Expo 7 May; vendor tables are a fee and the owner's time, on record since 2 Dec); epl.org community-organisations directory still 404; seniorresource.com 403. (3) Exact-site web search: no outside page names the site (outside_links record last updated 27 Nov). (4) Faults on visited pages: the live who-to-call page's numbers match its 8 Dec review and the city's resources page; internal links on the holiday-visit and Medicare landings all 200, external links on the Medicare landing all 200. Nothing worth building. The lens's second question waits for the Search Console read after 13 Dec (about 16 Dec). PROPOSED BETTER QUESTION after two empty assets sprints today: 'Which page that a partner already links or names (the 2-1-1 record, the State representative's seniors page, offices that answered verify-our-line) lands its visitors without a clear next step, and what one-page version would that partner hand out or link instead?'"
-    },
-    {
-     "utc": "2026-12-13T21:30Z",
-     "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-JAN-AETNA-2026-12-13.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens calendar, 13 Dec 2026 (beyond cadence; lens records not re-read beyond the calendar moments and today's earlier calendar sprints). Looked outside the repository today: NWS alerts for Cook (ILZ014) and Lake (ILZ006): none, forecast only chances of light snow, so the winter-weather event post stays banked; irs.gov Publications 502 and 501 still the 2025 editions (ACQ-887 waits); web search and endeavorhealth.org Medicare resources page (curl): \"Beginning Jan. 1, 2027, Endeavor Health will no longer be in-network for Aetna Medicare Advantage plans\" (TRAIL and Aetna PPO ESA not affected); Evanston Hospital page; Medicare.gov joining-a-plan (MA OEP 1 Jan-31 Mar wording). Candidates: (1) Endeavor/Aetna network exit, local, dated, no asset or outreach of ours (no mention in main's build-guides.py or the loop file): BUILT banked post P-JAN-AETNA (ops/proposals/P-JAN-AETNA-2026-12-13.md; growth.json banked; NEXT.md banked line; disclosure_check PASS; tag fb-<group>-<MMDD>-aet, from 4 Jan, landing does-medicare-pay-for-senior-care; read at +48 h on tagged visitors, assessment starts, tour-form views). (2) A sentence about it on the live Medicare guide: not built, a hospital network fact for one insurer goes stale and the guide already covers the window. (3) Winter-weather post: no event. (4) Tax-season update: IRS editions not out. (5) Alzheimer's treatment coverage 2027: dropped on scope earlier today, not reopened. Number moved: genuine visitors who could tour (Evanston families with a parent in an Aetna MA plan) and, through the landing page, assessment starts; value today 0 tour requests. Calendar moment endeavor-aetna-ma-2027 added with its source."
     }
    ],
    "lenses": [
@@ -58657,7 +58665,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T17:33Z",
+    "last_utc": "2026-12-14T17:50Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
