@@ -22666,6 +22666,15 @@ ANSWER_NEXT = {
     # cse_014eaiSarrV48UZWQixsk73m): a new guide whose first in-article
     # next step sat 387 words down on its own branch.
     "parent-wants-to-leave-assisted-living-illinois": "g-leaveal",
+    # 14 Dec 2026 (ESCG worker, strategy lab, retrospective lens,
+    # cse_014eaiSbFmNTcdtumxVAVtsJ): four guides for families at a decision
+    # that were requested on 14 Dec and had no named next step under the
+    # short answer; on main the first in-article step sat 385, 408, 413 and
+    # 473 words below the H1.
+    "dementia-evenings-getting-harder-illinois": "g-demeve",
+    "evanston-respite-care": "g-respite",
+    "assisted-living-move-in-specials-illinois": "g-specials",
+    "lgbtq-parent-assisted-living-illinois": "g-lgbtq",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
