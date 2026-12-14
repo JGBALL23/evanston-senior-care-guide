@@ -28717,17 +28717,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdnjWzYjNzXYcWrqkP",
-   "utc": "2026-12-14T17:53Z",
+   "utc": "2026-12-14T17:56Z",
    "since_utc": "2026-12-14T17:51Z",
    "stock_ready_start": 226,
-   "current": {
-    "what": "plan:technical",
-    "since_utc": "2026-12-14T17:53Z"
-   },
    "time_s": {
-    "planning": 123
+    "planning": 123,
+    "lab": 212
    },
-   "mark_utc": "2026-12-14T17:53:03Z"
+   "mark_utc": "2026-12-14T17:56:35Z",
+   "productive_min": 2,
+   "deliverables": [
+    "lab:assets built packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57707,10 +57708,10 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T15:09Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "last_utc": "2026-12-14T17:56Z",
+     "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
      "project": null,
-     "result": "Sprint, lens assets, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked first what the lab already knows: today's review PRs (#308-#319) already use the day's three new guides (#308, #317, #318) and the live-page and fix allowances, the email stock is above target (266 of 250), the discharge printable was dropped earlier (no route), PJ17 (rate-increase guide) is locked until 5 Jan by the 28-day rule, and PJ30 owns the \"top-10 pages without clicks\" half of this lens (pages 4-6 due 15 Dec). Note for PJ30: page 4 (illinois-care-facility-complaint) has review PR #319 open since toda…",
+     "result": "Lens assets, 14 Dec 2026 (beyond cadence: built from what the lab knows). Took the better question proposed on 13 Dec (partner landings): looked outside the repository today at staterepkevinolickal.com/seniors-older-adults/ (200, credit present, links /guides/ untagged), the live /guides/ index (who-to-call line and printable in the first screen, nav '6 questions'), the 2-1-1 landing (home page, assessment first) and a full live crawl (109 sitemap URLs, 169 internal links 200). Candidates: (1) six-questions line atop /guides/: not a clear fault, PJ05 reads the answer-next lines to 28 Dec; (2)…",
      "marker": null
     },
     "benchmarks": {
@@ -57806,6 +57807,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T17:56Z",
+     "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
+     "lens": "assets",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 1,
+     "result": "Lens assets, 14 Dec 2026 (beyond cadence: built from what the lab knows). Took the better question proposed on 13 Dec (partner landings): looked outside the repository today at staterepkevinolickal.com/seniors-older-adults/ (200, credit present, links /guides/ untagged), the live /guides/ index (who-to-call line and printable in the first screen, nav '6 questions'), the 2-1-1 landing (home page, assessment first) and a full live crawl (109 sitemap URLs, 169 internal links 200). Candidates: (1) six-questions line atop /guides/: not a clear fault, PJ05 reads the answer-next lines to 28 Dec; (2) tagged link ask to the office: measurement only; (3) top-10 title fixes: PJ30 holds them (15 Dec); (4) closure page: exists, watch weekly; (5) a second hand-out: PJ08 read due 16 Dec; (6) the next asset of the 17:50Z calendar sprint, its candidate 3, an existing asset through a new route: BUILT. Built: banked post P-JAN-ALZ (ops/proposals/P-JAN-ALZ-2026-12-14.md; NEXT.md banked list; growth.json ready, not before 4 Jan, only once PR #322 is live): the Illinois coverage change for treatments that slow Alzheimer's from 1 Jan 2027 and the Medicare Part B rule, for families of a parent being checked for memory loss, landing dementia-evaluation-parent-illinois. Claims re-read today: Public Act 104-0001 Sec. 356z.80(a) on ftp.ilga.gov and the medicare.gov antibody page; disclosure_check PASS. Number it moves: tagged visitors, assessment starts and tour-form views at +48 h; stop rule 0 tagged genuine visitors: no second group."
+    },
     {
      "utc": "2026-12-14T17:50Z",
      "run": "cse_014eaiScuRKy5NmnYHVZVkij",
@@ -58559,17 +58573,6 @@
      "beyond_cadence": true,
      "minutes": 8,
      "result": "Lens competitors, 13 Dec 2026 (beyond cadence; earlier competitor reads of 10:03Z and 17:46Z not repeated: Three Crowns Park, Trulee, move-in specials). Looked outside the repository today through a sub-agent: aplaceformom.com, seniorliving.org and carescout.com Evanston pages (calls to action: advisor, quote, quiz, compare tool, calculator, a licensure PDF); belmontvillage.com/glenview (quiz and two downloads beside \"Schedule a Tour\"); arborcompany.com checklist page (\"Compare senior living communities side by side\", gated behind a form); brookdale.com ungated community-visit checklist PDFs; neutral printable checklists (ahcancal.org, lec.org, county pages). Mather Evanston 503, caring.com 403, Sunrise Wilmette 404: not read. No current holiday or January offers found. Practice most common that this guide can offer honestly: an ungated side-by-side comparison sheet. The guide already has it (senior-living-tour-checklist.pdf, three columns, linked from 11 pages), so the gap was where it is offered: six live guides tell families to compare the answers side by side and did not link it, among them the holiday-week touring guide that the 20 Dec to early Jan posts lead to. Built: review PR #305 (one sentence and link on six guides; all suites pass; no test, date or sitemap change; fix count today within six). Candidates not built: (2) a comparison sheet on the licensed Evanston list page: it already links /assisted-living-evanston/, which carries the sheet; second link not worth a PR today; (3) a quiz or calculator: already live; (4) a gated download: against the guide's no-data rule; (5) holiday open-house listing: no current events found. Number it moves: checklist PDF requests from these six pages, then tour-form views from those visitors; today 0 tour requests."
-    },
-    {
-     "utc": "2026-12-13T21:41Z",
-     "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint (lens assets, beyond cadence; nothing built), said plainly. Looked outside the repository today, 13 Dec 2026: (1) routes for the existing printables (who-to-call, holiday visit, tour checklist) through intermediaries near Evanston: a sub-agent read organisations' own pages today and returned 6 candidates; pool-check: nssc.org shipped (em-1207vb), mortongroveil.org on record, lincolnwoodil.org screened today (no route), glenviewpl.org skipped (em-1210p05); the two new ones rejected with pool-add (schosp.org Swedish Hospital Community CARE: no program for older adults; careforreal.org: its page does not mention older adults); mealsathome.org does not resolve from this environment. (2) cityofevanston.org Aging Well Series (2027 Expo 7 May; vendor tables are a fee and the owner's time, on record since 2 Dec); epl.org community-organisations directory still 404; seniorresource.com 403. (3) Exact-site web search: no outside page names the site (outside_links record last updated 27 Nov). (4) Faults on visited pages: the live who-to-call page's numbers match its 8 Dec review and the city's resources page; internal links on the holiday-visit and Medicare landings all 200, external links on the Medicare landing all 200. Nothing worth building. The lens's second question waits for the Search Console read after 13 Dec (about 16 Dec). PROPOSED BETTER QUESTION after two empty assets sprints today: 'Which page that a partner already links or names (the 2-1-1 record, the State representative's seniors page, offices that answered verify-our-line) lands its visitors without a clear next step, and what one-page version would that partner hand out or link instead?'"
     }
    ],
    "lenses": [
@@ -58694,7 +58697,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T17:50Z",
+    "last_utc": "2026-12-14T17:56Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
