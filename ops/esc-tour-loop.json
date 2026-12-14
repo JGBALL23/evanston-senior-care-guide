@@ -27974,9 +27974,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSazmyRSjX94QGKUWi9",
-   "utc": "2026-12-14T02:18Z",
+   "utc": "2026-12-14T02:21Z",
    "since_utc": "2026-12-14T02:18Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ03 execute",
+    "lab:experiments built step:PJ03"
+   ],
+   "time_s": {
+    "projects": 206,
+    "lab": 12
+   },
+   "mark_utc": "2026-12-14T02:21:38Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -54955,7 +54965,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "hol-lf-1213 +48 h read (15 Dec 15:36Z) with PJ11/PJ15: tagged genuine visitors and any onward beacon; compare with fb-nsh-1210 (cost hook) before choosing the next post hook",
+    "next_step": "hol-lf-1213 +48 h read on 15 Dec 15:36Z: run tag_read.py on the topk for the tagged URL, then request detail for the genuine rows; compare with fb-nsh-1210",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -55051,10 +55061,16 @@
       "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
       "result": "fb-nsh-1210 +48 h read, 13 Dec 2026: Netlify request log for the calculator link with ?ref=fb-nsh-1210, 12 Dec 21:17Z to 13 Dec 21:17Z: 0 requests, no beacon with the tag; with the 12 Dec reading (four to five readers, none further) the post ends at about five readers and 0 onward steps. The calculator page already offers the six questions, checklist and tour link (live page read 13 Dec), so readers who come for a cost figure stop at the figure. Group re-scan (supervising session, 12 Dec): no new eligible group; pool stays at five. Artifact: rows in ops/experiments.md Finished (fb-nsh-1210, hol-lf-1213 early look: two distinct Facebook click ids within five minutes, X07 crawler note).",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-14T02:21Z",
+      "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+      "result": "Built ops/research/tag_read.py for this project's tag reads (and PJ10, PJ11, PJ15): it sorts Netlify user agents into preview, bot, worker walk, data-centre, Facebook in-app and browser by the rules of cloud.json guide_landing_read and the 13 Dec experiments notes, and counts genuine requests and, from request detail, distinct visitors, printing only hashes. Tested 14 Dec on the last 24 hours of get-topk user_agents for the hol-lf-1213 address: 18 facebookexternalhit, 1 curl, 1 Googlebot-Image, 1 Facebook in-app iPhone, 2 desktop browsers: 3 genuine requests. Interim only; the +48 h read with tour-path beacons stays on 15 Dec.",
+      "stage": "execute"
      }
     ],
     "not_before_utc": "2026-12-15T16:00Z",
-    "updated_utc": "2026-12-13T21:18Z"
+    "updated_utc": "2026-12-14T02:21Z"
    },
    {
     "id": "PJ04",
@@ -56452,10 +56468,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-14T01:02Z",
-     "run": "cse_014eaiSc4zWoQqQuG2w1qLNa",
+     "last_utc": "2026-12-14T02:21Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
      "project": null,
-     "result": "Sprint (lens experiments, beyond cadence: the lens evidence was not re-read; the 00:54Z sprint read per_tag and the last 7 scoreboard rows, no number has moved since). Looked outside today, 14 Dec 2026: web search for Evanston senior-services news (City Senior Social Services page: Senior Congregate Meal Program closed as of August 2026; City e-news of 10 Dec, nothing for seniors; CJE Zoller/Kaplan cognitive services centre, June 2026; Aging Well Expo 7 May 2027) and for Evanston caregiver groups and workshops in January 2027 (communityresourcefinder listings; JUF/CJE Care Collective at EPL 2…",
+     "result": "Lens experiments, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked the running tests' read dates in ops/experiments.md: none due now (X01 18 Dec, X08 read at 02:20Z by the previous session, X03/X05/X04 wait on Search Console reads of about 16 Dec, X10 24 Dec). Candidates weighed from what the lab already knows: (1) question-frame first contacts, the next version of R1/X01: rejected for now, its own row says start after X01 is read on 18 Dec, and stock is 266 ready against a target of 250; (2) cost on the first screen (retrospective, WelcomeHome 3 Dec): already ACQ-1023 (15 Dec…",
      "marker": null
     },
     "local-seo": {
@@ -56502,6 +56518,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:21Z",
+     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ03"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens experiments, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked the running tests' read dates in ops/experiments.md: none due now (X01 18 Dec, X08 read at 02:20Z by the previous session, X03/X05/X04 wait on Search Console reads of about 16 Dec, X10 24 Dec). Candidates weighed from what the lab already knows: (1) question-frame first contacts, the next version of R1/X01: rejected for now, its own row says start after X01 is read on 18 Dec, and stock is 266 ready against a target of 250; (2) cost on the first screen (retrospective, WelcomeHome 3 Dec): already ACQ-1023 (15 Dec) and ACQ-1025 (5 Jan), held by the 28-day window; (3) reorder operator slots toward people who know a resident: the 14 Dec email list is already cut and ordered; (4) a tag-read tool: every tag read (fb-nsh-1210, hol-lf-1213, cal-jan of X07, em-/ls- tags) has been sorted by hand, and the 13 Dec cal-jan hits were a crawler first read as readers. Chose (4): it makes the coming reads of PJ03, PJ11, PJ15 (15-17 Dec) and PJ10 (11 Jan) one cheap call plus one consistent rule. BUILT ops/research/tag_read.py, tested on today's Netlify get-topk for the hol-lf-1213 address (3 genuine of 23 requests: 18 Meta previews, 2 bots) and on request-detail samples (data-centre and worker-walk rows excluded, distinct visitors counted). Pointer added to cloud.json metrics/guide_landing_read; recorded as a step on PJ03."
+    },
     {
      "utc": "2026-12-14T02:16Z",
      "run": "cse_014eaiSawot3t13FarEyLtpb",
@@ -57276,20 +57305,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens assets, 13 Dec 2026 (beyond cadence). The lens's second question (top-10 pages with no clicks because of title or description) was left: the evidence is the Make Search Console read of 9 Dec, unchanged, and the titles of the best-placed pages (estate recovery, pre-admission screening, elder abuse, cost, independent living) were already rewritten (ACQ-005, ACQ-102, ACQ-705/706, ACQ-845); the next read covers days after 13 Dec. Left the lens for a better step and said so: looked outside today for a decision-stage need no guide answers. Web searches 13 Dec 2026 found public family questions on a caregiver forum (an assisted living refused to readmit after a hospital stay; a parent with dementia asked to leave for aggression) and Illinois public-radio reporting on violence and sedation in dementia care. Checked coverage: the memory care guide says nothing on danger, change in condition or hospital return; the move-out guide never mentions dementia. Built: review PR #293, guide dementia-behavior-assisted-living-illinois (210 ILCS 9/10, 9/75, 9/80, 9/150 read on ftp.ilga.gov; Medicare.gov inpatient mental health; IDoA ombudsman; memory care tour questions), reviewed by an independent reader agent (publish-ready after corrections), corrected in three rounds (b85b14a, 323acea, 861593d), corrections verified. Number it should move: tour-form views and assessment starts from families who must choose memory care or a nursing home within weeks; read with the next Search Console row and per-page visitors after it is live. Stop rule: no impressions for its queries 28 days after it is live."
-    },
-    {
-     "utc": "2026-12-13T08:55Z",
-     "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-     "lens": "calendar",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:292",
-      "task:ACQ-956"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens calendar, 13 Dec 2026, beyond cadence. Looked outside today for dated moments: Illinois laws effective 1 Jan 2027 for assisted living (results page; HB 3392 bill status on ftp.ilga.gov): HB 3392 is Public Act 104-0589, already a source on the site; PA 104-0509 (closure notice) is ACQ-927; the camera law is PJ29; the 2027 Medicare figures are PR #236. Nothing uncovered there, so left the lens for a seeker question found the same hour: a family's public question on a caregiving Q&A site about a parent moving in, answered on the results page only by national directories, operators and media. Built: review PR #292, new guide parent-move-in-with-you-or-assisted-living-illinois (Original Medicare home health limits, the Illinois Community Care Program, adult day, the Family Caregiver Support Program, what to settle first), tasks ACQ-956 to ACQ-959: reviewed (2 scope defects: Medicare rules not limited to Original Medicare), corrected with four additions, verified. Moves: assessment starts and tour-form views from families at the take-in-or-assisted-living decision (0 tour requests today); read through Search Console impressions for the page after it is live and its g- tag. Stop rule: no impression for the page in the first Search Console read 30 days after it is live."
     }
    ],
    "lenses": [
@@ -57414,7 +57429,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T02:16Z",
+    "last_utc": "2026-12-14T02:21Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
