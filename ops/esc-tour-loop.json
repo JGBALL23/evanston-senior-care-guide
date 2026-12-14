@@ -932,6 +932,26 @@
    "found_utc": "2026-12-14T01:12Z",
    "not_before_utc": "2026-12-14T12:00Z",
    "note": "14 Dec 2026 01:20Z: section built and verified; PR waits for 12:00Z allowance like ACQ-1014."
+  },
+  {
+   "id": "ACQ-1022",
+   "task": "Tour-request confirmation screen (app.js, the text that replaces the plan-visit form after a successful send): add one line that gives the family something for the visit, a link to the free tour checklist and the questions to ask (#evaluating), without promising a tour and leaving the form's fields, consent and privacy text and every sentence about Westminster Place unchanged. Small review PR against main from current main (claude/confirmation-tour-checklist), test.js and the other suites passing; record any test re-pinned under 'Tests changed'.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:confirmation-gives-checklist",
+   "evidence": "Lab sprint 14 Dec 2026 (ops/research/assumption-tour-ask-2026-12-14.md; lens conversion): live form read in headless Chromium 14 Dec gives nothing in return at the ask; app.js confirmation (lines ~1201-1214 on main) says only that the request was recorded and is not a booking. The community's own page read the same day offers a downloadable guide beside its contact form. Idea bank 12 (GROWTH-LOOP.md).",
+   "expected_tour_acquisition_value": "A family that has asked leaves with the checklist and the questions for the visit, so the first contact after the request meets a prepared family; a small lift in tours kept, not in requests.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the one added line, suites passing, before/after screenshot of the confirmation in the PR body; its number appended to planner/lanes[id=conversion]/open_prs",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-14T01:56Z"
   }
  ],
  "completed": [
@@ -27889,7 +27909,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:54Z",
+   "utc": "2026-12-14T01:56Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
    "productive_min": 38,
@@ -27903,7 +27923,11 @@
    "time_s": {
     "lab": 2203
    },
-   "mark_utc": "2026-12-14T01:54:43Z"
+   "mark_utc": "2026-12-14T01:54:43Z",
+   "current": {
+    "what": "discover:conversion",
+    "since_utc": "2026-12-14T01:54Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
