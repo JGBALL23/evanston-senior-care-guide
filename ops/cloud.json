@@ -1084,12 +1084,13 @@
   "totals": {
    "referral_emails_sent": 262,
    "org_replies": 29,
-   "placements_live": 0,
+   "placements_live": 2,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
    "org_auto_replies": 12,
    "bounces": 2,
-   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17."
+   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted | 8 Dec 01:44Z worker: the three supervising-session replies (waste agency, state agency, state representative office) are now hashed in replies_alerted; the representative office wrote twice in one thread (counted once). Automatic replies 7 Dec: 3 (vacation notice, departed-staff notice at the meal provider again, a contact-form acknowledgement). | 8 Dec 21:59Z worker: home care agency reply to em-1201c (21:31Z, will share the guide) hashed; 9 total. | 2026-12-08 23:28Z worker: city 311 desk acknowledged the em-1207ve verify question (ticket routed to Health and Human Services, 3 business days) plus its automatic receipt: 2 automatic replies, not counted as replies; org_replies stays 9. | 2026-12-09 18:50Z worker: 5 replies from a person since the 15:30Z round, unrecorded until now: state representative office thanks (em-1209g01), park district yes to listing (em-1209w07), state SLP team confirms numbers (em-1207vj), state Home Care Ombudsman program confirms line (em-1207vi), 211 directory coordinator built a preliminary record (ls-1205a); 4 automatic replies; 1 bounce (domain not found). org_replies 14. | 2026-12-09T19:13Z worker: public library reply to em-1209w01 (18:31Z) declines listing, service limited to its own village's residents; not listed (the sentence was only to go on the page after a yes). org_replies 15. | 2026-12-09T22:13Z worker: 2 replies from a person not yet recorded: township supervisor declines listing its van (em-1209w02, 20:54Z; service limited to its own residents; the operator already answered at 22:11Z, clean); city 311 closed the em-1207ve verify ticket at 20:21Z with 'The information on the website is correct.' (General Assistance line on the who-to-call guide stands, still live). org_replies 17.",
+   "placements_live_note": "14 Dec 2026: 2 (State representative office page, credit and link, read 14 Dec; 2-1-1 Metro Chicago record, owner-verified 11 Dec). Was 0 from the 27 Nov check."
   },
   "search_console": [
    {
@@ -1798,13 +1799,30 @@
    ]
   },
   "outside_links": {
-   "checked_utc": "2026-11-27T20:13Z",
-   "by": "worker frontier F16 (cse_014eaiSeGWreJzfEyfVMTtWN)",
-   "placements_live": 0,
-   "linking_domains": [],
-   "unlinked_mentions": [],
-   "method": "web searches for \"evanstonseniorcareguide.com\" and \"Evanston Senior Care Guide\" (27 Nov 2026: no result names the site); direct reads of the pages organizations were asked to list it on: City of Evanston Dementia Friendly resources (200, no mention), Glenview PL older-adult resources (200, none), Open Communities resources (200, none), Wilmette PL home (200, none); scoreboard.daily by_source.referral = 0 on every row 22-27 Nov",
-   "not_seen": "Netlify keeps 24 hours, so referrers 1-21 Nov are only in earlier daily rows (none kept before 22 Nov); Search Console's links report is not in Make's read; nssc.org 403, villageofglencoe.org 403, cje.net 406, nsvn.org unreachable from here; EPL directory 404"
+   "checked_utc": "2026-12-14T01:23Z",
+   "by": "worker lab sprint, lens objectives (cse_014eaiSefyzCP6vqeRWXKhWL)",
+   "placements_live": 2,
+   "listings": [
+    {
+     "page": "https://staterepkevinolickal.com/seniors-older-adults/",
+     "kind": "credit and link on a State representative office's older-adults resources page (tag em-1207q)",
+     "links_to": "https://evanstonseniorcareguide.com/guides/",
+     "read_today": "curl 14 Dec 2026: HTTP 200, the credit sentence and the link present",
+     "since": "2026-12-07"
+    },
+    {
+     "page": "https://211metrochicago.org/search-for-resources/resource/98001918",
+     "kind": "resource record in 2-1-1 Metro Chicago (tag ls-1205a)",
+     "read_today": "not readable here on 14 Dec 2026 (the record is drawn by script and did not render in headless Chromium); counted on the owner's own verification of 11 Dec 2026 (owner_decisions) and the supervising session's read that day; PJ23 re-reads it on 18 Dec",
+     "since": "2026-12-11"
+    }
+   ],
+   "why": "Q1-5's measure (outside pages known to list the guide) still read 0 from the 27 Nov check while two placements were recorded elsewhere (state.json outreach.proofs; owner_decisions 11 Dec). Corrected so the monthly review and metrics read the real baseline.",
+   "previous": {
+    "checked_utc": "2026-11-27T20:13Z",
+    "by": "worker frontier F16 (cse_014eaiSeGWreJzfEyfVMTtWN)",
+    "placements_live": 0
+   }
   }
  }
 }
