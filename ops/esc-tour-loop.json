@@ -27385,10 +27385,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T14:39Z",
-  "event": "Make controller: completion of cse_014eaiSarrV48UZWQixsk73m",
-  "picked": "ACQ-882 done; ACQ-076 waiting_on_data; ACQ-1039 queued; ACQ-1040 queued",
-  "why": "Worked: ACQ-882 audit holds; found stale 3-month Medicaid rule on prepaid-funeral guide (ACQ-1040); 4 lane plans +0; 3 empty lab sprints; stopped: handover; resume: PJ08 step 15:00Z"
+  "utc": "2026-12-14T15:04Z",
+  "event": "Make controller: completion of cse_014eaiSeKs1pDNpJ9EUXNXFT",
+  "picked": "ACQ-1041 done (verify-live, PR #319); ACQ-1042 waiting_on_data until 15 Dec 12:00Z",
+  "why": "Worked: review PR #319 (Public Act 104-0674: supportive-living residents covered by APS from 1 Jan, verified by 3 reader passes); PJ08 step; sweeps empty. stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1041 done 2026-12-14T15:01Z: Three independent reader passes (agents in cse_014eaiSeTPx4zBSazubGTBSJ) over the PA 104-0674 addition to illinois-care-facility-complaint: 92187a2 reopened (A…",
  "last_stop": {
@@ -28427,28 +28427,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeTPx4zBSazubGTBSJ",
-   "utc": "2026-12-14T15:02Z",
-   "since_utc": "2026-12-14T14:40Z",
-   "stock_ready_start": 266,
-   "productive_min": 12,
-   "time_s": {
-    "planning": 42,
-    "projects": 156,
-    "tasks": 1120,
-    "lab": 9
-   },
-   "mark_utc": "2026-12-14T15:02:07Z",
-   "deliverables": [
-    "project:PJ08 measure",
-    "verification:PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md",
-    "lab:calendar built pr:319, task:ACQ-1041"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeTPx4zBSazubGTBSJ",
+    "start_utc": "2026-12-14T14:40Z",
+    "end_utc": "2026-12-14T15:04Z",
+    "launch": "completion of cse_014eaiSeKs1pDNpJ9EUXNXFT",
+    "time_by_kind": {
+     "planning": 1,
+     "projects": 3,
+     "tasks": 19,
+     "lab": 0,
+     "close": 2
+    },
+    "helper": {
+     "calls": 48,
+     "chars": 108437,
+     "status_calls": 4,
+     "status_chars": 54892,
+     "refused": 7
+    },
+    "refused_by": {
+     "start (annex not read)": 2,
+     "project-discover: An empty sprint is the record of": 3,
+     "close: HANDOVER is the close of a session": 1,
+     "close: THE LAB IS OPEN a lens is": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27685
+    },
+    "outcome": "Worked: review PR #319 (Public Act 104-0674: supportive-living residents covered by APS from 1 Jan, verified by 3 reader passes); PJ08 step; sweeps empty. stopped: context-full; resume: next session at once",
+    "done": 1,
+    "changed": 6,
+    "tasks": "ACQ-1041 done (verify-live, PR #319); ACQ-1042 waiting_on_data until 15 Dec 12:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T17:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 28.3,
+    "productive_min": 12,
+    "deliverables": [
+     "project:PJ08 measure",
+     "verification:PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md",
+     "lab:calendar built pr:319, task:ACQ-1041"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: the procedure core and three annexes (keep, build, review, outreach), three full independent-reader briefs (about 6,000 characters each) and six sub-agent reports; no meter shown. Checked: sweeps draft-review +0 and publish-ready +0 (only drafts-only page in PR #298); event waits ACQ-890/914/1009/1013/1019 unchanged; PJ08 step (class used up locally; federal offices change hands 2-3 Jan, calendar moment federal-office-turnover-2027); lab calendar BUILT PR #319 and queued ACQ-1042 (same line on the elder-abuse guide, 15 Dec); lab assets: outside look at hospital discharge pages (no case-management route; hospitals use a vendor search tool) not recordable (helper clock 1 minute), t…",
+    "resume_when": "now: a fresh session for the next lab sprint (lens assets or the next due), then 15 Dec 12:00Z for ACQ-1042, PJ29 and PJ30",
+    "sweep_due_left": [],
+    "sessions_24h": 48,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "pr:319",
+      "task:ACQ-1041"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
     "start_utc": "2026-12-14T13:52Z",
@@ -35749,93 +35844,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeXXk19Rv446a3Bo4u",
-    "start_utc": "2026-12-12T11:50Z",
-    "end_utc": "2026-12-12T13:38Z",
-    "launch": "completion of cse_014eaiSeqsKJDKTcep7K5JdS",
-    "outcome": "Worked: prepaid funeral guide built, reviewed, corrected twice, verified and ported to publish batch PR #279; dementia topic queued for drafts routine; RULE CHALLENGE on dhs.state.il.us host. stopped: context-full; resume: lab sprint at once",
-    "done": 7,
-    "changed": 9,
-    "tasks": "ACQ-814 done, ACQ-892 done, ACQ-893 done, ACQ-894 done, ACQ-895 done (reopened), ACQ-896 done, ACQ-897 done, ACQ-898 done (PR #279); ACQ-076 postponed to 13 Dec 15:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T14:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.8,
-    "budget_used_hours_7d": 23.7,
-    "productive_min": 25,
-    "deliverables": [
-     "guide:drafts 6e1cd62",
-     "demand_topic:drafts 2316306",
-     "review_packet:ops/reviews/illinois-medicaid-prepaid-funeral.md",
-     "correction:drafts ac6b36c",
-     "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
-     "correction:drafts e59e56b",
-     "verification:ops/reviews/illinois-medicaid-prepaid-funeral.md",
-     "publish_pr:PR #279"
-    ],
-    "stop_reason": "context-full",
-    "considered": "ready tasks: all worked; conversion lens (beyond cadence) not sprinted here: this session's context holds the full procedure, GROWTH-LOOP and three reader rounds, so the sprint goes to a fresh session; idea-bank 14 looked at briefly (J-PAL personal-invitation and reminder evidence applies to the tour step after the form, not ours); stock resting until 14:47Z; no project step due before 15:00Z; frontier not due; package cut done today, window closed (PR #279 waits for 13 Dec cut)",
-    "resume_when": "now: conversion-lens or next lab sprint in a fresh session; 14:47Z stock rest ends; 15:00Z PJ08 and ACQ-012/262/263 reads; 13 Dec 05:00Z package cut with PR #279",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 217,
-     "ready_end": 217,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T14:39Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-14T15:04Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-14T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-14T17:32Z",
      "what": "sweep angle freshness"
@@ -35855,6 +35869,10 @@
     {
      "utc": "2026-12-14T20:16Z",
      "what": "sweep angle operator-next"
+    },
+    {
+     "utc": "2026-12-14T21:43Z",
+     "what": "monitor"
     }
    ]
   },
@@ -35911,7 +35929,7 @@
    },
    "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316."
   },
-  "next_discovery": "Next: PJ08 sheet offers step (15:00Z today); tomorrow from 12:30Z ACQ-1040 (prepaid-funeral guide, 1 Jan 2027 retroactive change) and ACQ-1039 (life-insurance additions) on the accuracy PR, inside the package window; ACQ-076 VA table recheck 15 Dec 15:00Z; reads PJ03 15 Dec, PJ06 16 Dec. Waiting on Joseph/supervisor: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Next: a fresh session takes lab lens assets (the hospital discharge look of 14 Dec found no route) and backlog discovery; 15 Dec 12:00Z ACQ-1042 (elder-abuse guide, PA 104-0674 line, before 1 Jan), PJ29 and PJ30 pages 4-6; PR #319 waits for the next package. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
