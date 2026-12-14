@@ -26867,10 +26867,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T01:17Z",
-  "event": "Make controller: completion of cse_014eaiSc4zWoQqQuG2w1qLNa",
-  "picked": "ACQ-1019 waiting_on_owner (new); ACQ-1020 waiting_on_data until 12:00Z PR allowance (built, verified); ACQ-1021 done",
-  "why": "Worked: built ACQ-1019 (guardianship help-desk host decision) and ACQ-1020 (memory-care section, branch claude/talk-parent-memory-care, reader-verified); stopped: context-full; resume: next session at once"
+  "utc": "2026-12-14T02:01Z",
+  "event": "Make controller: completion of cse_014eaiSb7rdVEUmrXQiCSv6Y",
+  "picked": "ACQ-1022 added (waiting_on_data to 12:00Z)",
+  "why": "Worked: 6 lab sprints built (placements_live 0->2 re-read, read_211.py, placement watch over 14 partner pages, assumption 3 tested, ACQ-1022 queued); stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
  "last_stop": {
@@ -27909,29 +27909,143 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T02:00Z",
-   "since_utc": "2026-12-14T01:18Z",
-   "stock_ready_start": 266,
-   "productive_min": 45,
-   "deliverables": [
-    "lab:objectives built packet:ops/cloud.json",
-    "lab:search-demand built packet:ops/research/read_211.py",
-    "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md",
-    "lab:channels built packet:ops/research/placement_watch.py",
-    "lab:partners built packet:ops/research/placement_watch.json",
-    "lab:conversion built task:ACQ-1022"
-   ],
-   "time_s": {
-    "lab": 2463,
-    "tasks": 106
-   },
-   "mark_utc": "2026-12-14T02:00:49Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+    "start_utc": "2026-12-14T01:18Z",
+    "end_utc": "2026-12-14T02:01Z",
+    "launch": "completion of cse_014eaiSb7rdVEUmrXQiCSv6Y",
+    "time_by_kind": {
+     "lab": 41,
+     "tasks": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 59,
+     "chars": 78519,
+     "status_calls": 2,
+     "status_chars": 38834,
+     "refused": 3
+    },
+    "refused_by": {
+     "project-discover": 2,
+     "close": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 4767
+    },
+    "outcome": "Worked: 6 lab sprints built (placements_live 0->2 re-read, read_211.py, placement watch over 14 partner pages, assumption 3 tested, ACQ-1022 queued); stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 6,
+    "tasks": "ACQ-1022 added (waiting_on_data to 12:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T03:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 10.3,
+    "budget_used_hours_7d": 29.4,
+    "productive_min": 45,
+    "deliverables": [
+     "lab:objectives built packet:ops/cloud.json",
+     "lab:search-demand built packet:ops/research/read_211.py",
+     "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md",
+     "lab:channels built packet:ops/research/placement_watch.py",
+     "lab:partners built packet:ops/research/placement_watch.json",
+     "lab:conversion built task:ACQ-1022"
+    ],
+    "stop_reason": "context-full",
+    "considered": "lenses objectives (built: scoreboard outside_links re-read, placements 2), search-demand (left: evidence used 13 Dec, next read ~16 Dec; built read_211.py), assumptions (assumption 3 changed in part), channels (left: classes exhausted; built placement_watch over PJ14 offices), partners (PJ31 answerers added to the watch), conversion (form vs community page; ACQ-1022). Event waits ACQ-890/914/1009/1013/1019 unchanged. ACQ-1011/1012/1014/1016/1020/1022 held to 12:00Z by daily caps. Stock 266/250, DEMAND Open full. filled by: six sprints' sub-agent reports, two rendered-page reads (2-1-1, tour form and community page) and the first status and annex prints (about 140k tokens at 42 minutes)",
+    "resume_when": "now: next lens local-seo; 12:00Z the held review PRs and the package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 60,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "conversion",
+       "project": null
+      },
+      {
+       "lens": "partners",
+       "project": null
+      },
+      {
+       "lens": "channels",
+       "project": null
+      },
+      {
+       "lens": "assumptions",
+       "project": null
+      },
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 266,
+     "ready_end": 266,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1022",
+      "packet:ops/research/placement_watch.json",
+      "packet:ops/research/placement_watch.py",
+      "packet:ops/research/assumption-tour-ask-2026-12-14.md",
+      "packet:ops/research/read_211.py",
+      "packet:ops/cloud.json"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens local-seo",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
     "start_utc": "2026-12-14T01:04Z",
@@ -34965,93 +35079,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbWnWQZhrRpt1HMeYS",
-    "start_utc": "2026-12-12T05:46Z",
-    "end_utc": "2026-12-12T06:45Z",
-    "launch": "completion of cse_014eaiSapSsJchSUzUZYAgV3",
-    "outcome": "Worked: publish batch #275 (language-help guide) and package #274 re-cut; operator stock +15 for 15 Dec; PJ25 and PJ05 steps; stopped: context-full; resume: now",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-880 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-12T11:30Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 8.8,
-    "budget_used_hours_7d": 18.1,
-    "productive_min": 27,
-    "deliverables": [
-     "publish_pr:PR #275; package #274 head 93c262fc",
-     "stock:congregation +3 (ready 148 of 250)",
-     "project:PJ25 investigate",
-     "project:PJ05 measure",
-     "stock:independent pharmacy +8 (ready 156 of 250)",
-     "stock:neighbourhood association +4 (ready 160 of 250)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "package: re-cut once (#275 added; every suite passed). Ready tasks: none besides ACQ-880. Stock: four batches (congregation 3, independent pharmacy 3, home modification 5, neighbourhood association 4); 160 ready, still short. Projects: PJ25 step (pr:275); PJ05 funnel 26 Nov-11 Dec measured (40 genuine visitors, 4 assessment starts, 4 tour-form views, 0 tour requests). Sweeps: publish-ready +1, draft-review +0; plan publish +1. Left for the next session: more stock (15-18 Dec), lab lens experiments, ACQ-515 recheck, planning build and conversion, sweeps asset-gaps, live-accuracy, search-console.",
-    "resume_when": "now: stock short by about 90, lens experiments due, ACQ-515 recheck; 12 Dec 15:00Z X09/PJ08 read; 13 Dec 05:00Z package cut",
-    "sweep_due_left": [
-     "asset-gaps",
-     "live-accuracy",
-     "search-console"
-    ],
-    "sessions_24h": 16,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 145,
-     "ready_end": 160,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 110 (first day to fill: 2026-12-15)",
-     "rechecks: ACQ-515",
-     "project discovery: lens experiments",
-     "planning: build, publish, conversion",
-     "sweep angles: asset-gaps, live-accuracy, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T01:17Z",
+   "written_utc": "2026-12-14T02:01Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -35123,7 +35154,7 @@
    },
    "merged_utc": "2026-12-13T15:21Z"
   },
-  "next_discovery": "At 12:00Z on 14 Dec the six held review PRs open (ACQ-1008, 1012, 1014, 972, 1000, 1011) plus ACQ-1016 (PJ30 page 2); the package window opens at 12:00Z. PJ30 page 4 is due 15 Dec; the 16 Dec Search Console read measures #297 and the title tests.",
+  "next_discovery": "Next: lab lens local-seo now (window open to 04:00Z); sweeps draft-review and publish-ready from 03:36Z; at 12:00Z the held review PRs (ACQ-1011, 1012, 1014, 1016, 1020, 1022) and the 14 Dec package cut. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source hosts, tracking decision, Brave re-fetch).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
