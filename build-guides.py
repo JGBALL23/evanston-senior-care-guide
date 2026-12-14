@@ -889,6 +889,8 @@ SRC = {
     "hfs_bedreserve_2012": ('Illinois HFS Provider Notice, 30 August 2012 — Bed Reserve Coverage '
                             'Changes Resulting from the SMART Act',
                             'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
+    "va_dementia_sleep": ('VA \u2014 Dementia caregiver topics: Sleep, Illness and Pain',
+                          'https://www.dementia.cindrr.research.va.gov/caregiver_topics/problem_behaviors/sleep_illness_pain.asp'),
     "idoa_alz_dementia": ('Illinois Department on Aging \u2014 Alzheimer\u2019s and Dementia',
                           'https://ilaging.illinois.gov/programs/alzheimersanddementia.html'),
     "idph_alz_programs": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease Programs and Services',
@@ -20529,6 +20531,233 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "dementia-evenings-getting-harder-illinois",
+        "bridge": ("Knowing the official warning signs is a different question "
+                   "from knowing whether a specific memory care program would "
+                   "suit your parent."),
+        "reviewed": "2026-12-13",
+        "title": "Dementia Evenings Getting Harder: What Illinois Says",
+        "h1": "Our parent with dementia is harder to manage every evening. Is it time for memory care in Illinois?",
+        "desc": ("No state or federal page sets a test for 'it's time.' What a "
+                 "doctor should rule out first, the risks the state plan names, "
+                 "and the steps toward memory care."),
+        "intent": "dementia sundowning evenings worse time for memory care illinois",
+        "answer": ("<strong>No Illinois or federal page we could find sets out a "
+                   "test for when evening decline means it is time for memory "
+                   "care &mdash; that judgment is clinical, made with your "
+                   "parent&rsquo;s doctor, not a published checklist.</strong> "
+                   "What the state does publish is a first step and a set of "
+                   "risks. For a parent not yet diagnosed, the Illinois "
+                   "Department on Aging says &ldquo;Always "
+                   "seek the counsel of a healthcare provider, since some "
+                   "conditions presenting as dementia are reversible&rdquo;; "
+                   "for a parent already diagnosed, the state pages do not "
+                   "address a new worsening, so take that change to your "
+                   "parent&rsquo;s doctor. The "
+                   "state&rsquo;s 2026&ndash;2029 Alzheimer&rsquo;s Disease Plan "
+                   "cites national estimates for a risk that comes with dementia itself, not "
+                   "specifically with evenings: &ldquo;it is "
+                   "estimated that 60% of people living with Alzheimer&rsquo;s or "
+                   "dementia will wander at some point during the "
+                   "diagnosis&rdquo;, and that if an elderly person is not found within 24 "
+                   "hours, &ldquo;there is a 50% chance he/she will suffer "
+                   "serious injury or die.&rdquo;"),
+        "sources": srcs("idoa_alz_dementia", "idph_alz_plan", "idoa_caregiver",
+                        "va_dementia_sleep"),
+        "body": [
+            ("There is no official test for &ldquo;it&rsquo;s time&rdquo;", [
+                "<p>We looked for an Illinois or Medicare.gov page that defines "
+                "&ldquo;sundowning&rdquo; or gives a checklist for when evening "
+                "symptoms mean a parent needs memory care, and did not find one "
+                "on the Illinois Department on Aging, Illinois Department of "
+                "Public Health or Medicare.gov pages this library can cite. A "
+                "federal VA caregiver page does define the word: "
+                "&ldquo;This term refers to late-day confusion experienced in "
+                "persons with dementia, which disrupts the body&rsquo;s "
+                "sleep-wake cycle, and causes more behavioral problems late in "
+                "the day.&rdquo; But none of these agencies gives a checklist "
+                "for when that means a move. That "
+                "is not this guide dodging the question &mdash; a bright-line "
+                "test does not appear to be published by these agencies. What "
+                "they do publish is what to rule out first, and what the "
+                "state&rsquo;s plan says about the risks that harder "
+                "evenings carry. Those are below.</p>",
+            ]),
+            ("Rule out a reversible cause before anything else", [
+                "<p>Before any decision about a move, for a parent not yet "
+                "diagnosed, the Illinois Department on "
+                "Aging&rsquo;s page on Alzheimer&rsquo;s and dementia says: "
+                "&ldquo;Always seek the counsel of a healthcare provider, since "
+                "some conditions presenting as dementia are reversible, such as: "
+                "infections and immune disorders, diet, chemical imbalances, "
+                "mismanagement of medicines and/or drug interactions, alcohol "
+                "abuse, depression, toxins, carbon monoxide, isolation/sensory "
+                "deprivation.&rdquo; That list is about conditions mistaken for "
+                "dementia before a diagnosis; the state page does not address a "
+                "new worsening in a parent who is already diagnosed. Take that "
+                "change, and when it started, to your parent&rsquo;s doctor.</p>",
+                "<p>The VA&rsquo;s caregiver page on sleep, illness and pain in "
+                "dementia explains why a sudden change matters. Delirium, a "
+                "medical condition, &ldquo;can go unrecognized because the "
+                "symptoms are so similar to dementia and "
+                "&ldquo;sundowning&rdquo;&rdquo;. Its symptoms include "
+                "&ldquo;An ABRUPT confusion (developing over a few days or weeks) "
+                "that represents a sudden change from a person&rsquo;s previous "
+                "course of dementia&rdquo;, and the page&rsquo;s first tip for "
+                "managing it at home is &ldquo;First, you should tell your loved "
+                "one&rsquo;s healthcare provider.&rdquo;</p>",
+                "<p>The same page says what a dementia diagnosis itself rests on: "
+                "&ldquo;A diagnosis of dementia requires impairment in two (2) or "
+                "more core mental functions: memory, language skills, visual "
+                "perception, ability to focus and pay attention, ability to "
+                "reason and solve problems.&rdquo; Only a clinician makes that "
+                "call. For the Medicare visits that can start this evaluation "
+                "and what they cost, see "
+                "<a href=\"/guides/dementia-evaluation-parent-illinois/\">getting "
+                "a parent evaluated for dementia near Evanston</a>.</p>",
+            ]),
+            ("What Illinois&rsquo;s state plan says about the risk", [
+                "<p>The state&rsquo;s 2026&ndash;2029 Alzheimer&rsquo;s Disease "
+                "Plan cites national figures on wandering, not Illinois counts: &ldquo;About 3 million Americans "
+                "with ADRD go missing each year. If an elderly person is not "
+                "found within 24 hours, there is a 50% chance he/she will suffer "
+                "serious injury or die. Additionally, it is estimated that 60% of "
+                "people living with Alzheimer&rsquo;s or dementia will wander at "
+                "some point during the diagnosis.&rdquo; Illinois&rsquo; response "
+                "is a statewide program called Silver Search, run with the "
+                "Illinois State Police, which the plan describes as "
+                "&ldquo;a coordinated effort to bring awareness, education, and "
+                "resources to help find and safely return people with "
+                "Alzheimer&rsquo;s and dementia who go missing.&rdquo; If your "
+                "parent is missing right now, call the police first and ask "
+                "whether an Endangered Missing Person Advisory will go out.</p>",
+                "<p>The plan also names the behaviors that can make dementia "
+                "harder to manage: &ldquo;Common behaviors that may be associated "
+                "with ADRD can include delusions, hallucinations, paranoia, "
+                "agitation or aggression, depression, anxiety, sexual "
+                "inappropriateness, and self-harming behaviors.&rdquo; It does "
+                "not single out the evening as a trigger for these, and this "
+                "guide could not verify from the Illinois and Medicare.gov pages it can cite that "
+                "evenings specifically worsen them. The VA caregiver page quoted "
+                "above is the federal source that ties sundowning to "
+                "&ldquo;more behavioral problems late in the day.&rdquo;</p>",
+            ]),
+            ("When it becomes a safety emergency", [
+                "<p>The state plan sets out the Illinois mental health code "
+                "criteria an individual must meet before psychiatric "
+                "hospitalization can occur: &ldquo;For psychiatric "
+                "hospitalization to occur, an individual must meet the basic "
+                "mental health code criteria of being deemed harmful to "
+                "themselves or others, being unable to provide for their basic "
+                "needs or guard themselves from harm, or, due to their lack of "
+                "understanding of their illness and its treatment, requiring "
+                "treatment on an inpatient basis.&rdquo;</p>",
+                "<p>The plan also says how that admission happens in Illinois "
+                "today: &ldquo;The current system for admission to behavioral "
+                "care relies on the hospital emergency department as the access "
+                "point for evaluation and admission to the psychiatric unit for "
+                "behavioral treatment.&rdquo; It adds that &ldquo;the "
+                "availability of hospital geriatric-psychiatric beds is low, "
+                "particularly outside Cook County, resulting in many individuals "
+                "spending 2-3 days receiving inadequate or even "
+                "counterproductive care in the emergency department, waiting for "
+                "beds to become available&rdquo;, and that &ldquo;after "
+                "receiving psychiatric treatment and stabilization, facilities "
+                "are often reluctant to accept or re-admit individuals with a "
+                "behavioral history due to their dementia.&rdquo;</p>",
+                "<p>Short of that, the plan says hospitalization is not usually "
+                "the right first move: &ldquo;Admission to inpatient psychiatric "
+                "units should be limited to extreme cases and implemented only "
+                "after all behavioral interventions are explored. With optimal "
+                "management methods, many individuals can be effectively treated "
+                "and stabilized through medication management and observation "
+                "within the safe and secure environment of the home or facility "
+                "in which they reside.&rdquo; That is the state naming the choice "
+                "families actually face: behavioral support tried first, in "
+                "whatever setting your parent is in now, before a hospital stay "
+                "is the answer.</p>",
+            ]),
+            ("The person doing the caring carries real risk too", [
+                "<p>The same state plan is direct about who else is affected: "
+                "&ldquo;It is often the spouse/partner that suffers the most, "
+                "dealing with the behavioral and caregiving requirements of the "
+                "person living with dementia, who may lack awareness of their "
+                "impairment (a common symptom of dementia) and, as a result, may "
+                "challenge the family&rsquo;s attempts to provide "
+                "assistance.&rdquo; The 2021 Illinois caregiver survey cited in "
+                "the same plan found &ldquo;over 16% of Illinois residents "
+                "provide regular care for a family member or friend&rdquo;, "
+                "though only 7% of those surveyed were caring for someone with "
+                "dementia or other cognitive impairment.</p>",
+                "<p>Illinois&rsquo; Family Caregiver Support Program exists for "
+                "this. The Illinois Department on Aging describes it as set up, "
+                "among other things, &ldquo;To lead family caregivers to "
+                "individual counseling, support groups or caregiver "
+                "training&rdquo; and &ldquo;To lead family caregivers to respite "
+                "care to enable them to be temporarily relieved from their "
+                "caregiving responsibilities&rdquo;. Its advice for a caregiver "
+                "dealing with stress is to &ldquo;Talk to someone at your local "
+                "Caregiver Resource Center&rdquo;, and its advice on a specific "
+                "illness is to &ldquo;Inquire at your local Caregiver Resource "
+                "Center on dealing with specific illnesses.&rdquo;</p>",
+                "<p>For evenings in particular, the same page asks &ldquo;Where "
+                "can I find a place which takes care of seniors during evenings "
+                "or weekends?&rdquo; and answers &ldquo;Inquire at your local "
+                "Caregiver Resource Center about respite care.&rdquo; If you do "
+                "not live in Illinois, it says: &ldquo;Contact a Caregiver "
+                "Resource Center located near your relative's home and inquire "
+                "about services. You may also contact the Illinois Department on "
+                "Aging Senior HelpLine or a national information and assistance "
+                "service.&rdquo; The Department lists its Senior HelpLine as "
+                "1-800-252-8966 (711 TRS).</p>",
+                "<p>The Department&rsquo;s dementia page adds that &ldquo;AAAs "
+                "can refer caregivers to other programs after assessing the "
+                "caregiver&rsquo;s needs using a tool called TCARE&rdquo;, and "
+                "for a break from caregiving: &ldquo;If you are interested in "
+                "learning more about respite services in your area, contact your "
+                "local AAA using the map tool, or the Illinois Respite Coalition "
+                "using the search tool.&rdquo; For a specialist evaluation, the "
+                "same page says &ldquo;There are three Regional Alzheimer&rsquo;s "
+                "Disease Assistance Centers in the State&rdquo; and names the "
+                "Northwestern Mesulam Center for Cognitive Neurology and "
+                "Alzheimer&rsquo;s Disease first.</p>",
+            ]),
+            ("If memory care looks like the next step", [
+                "<p>Memory care in an Illinois assisted living community is "
+                "licensed and surveyed by the state, with its own dementia "
+                "training rules for staff and a program disclosure "
+                "requirement. See "
+                "<a href=\"/guides/illinois-memory-care-assisted-living/\">what "
+                "Illinois requires of memory care in an assisted living "
+                "community</a> for what to check and what to ask on a tour. If "
+                "private pay is not possible, the Medicaid-waiver alternative "
+                "for dementia care is one of the Supportive Living "
+                "Program&rsquo;s certified dementia care settings, for a "
+                "low-income parent who qualifies for Medicaid. The state plan "
+                "says &ldquo;There are currently 20 SLP dementia care settings "
+                "with approximately 520 apartments.&rdquo; It adds that "
+                "&ldquo;The resident is responsible for paying the cost of room "
+                "and board to the SLP provider.&rdquo; "
+                "<a href=\"/guides/illinois-supportive-living-program/\">Illinois "
+                "Supportive Living Program, explained</a> lists the Cook "
+                "County ones.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>If what prompted this is something you noticed on a recent "
+                "visit rather than an ongoing pattern, "
+                "<a href=\"/guides/noticed-changes-in-parent-holiday-visit/\">you "
+                "noticed changes in your parent during a holiday visit</a> "
+                "covers the first notes and the first call. If you are still "
+                "working out whether assisted living, memory care or something "
+                "else actually fits what your parent needs, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks "
+                "through that question and shows its reasoning. It asks for no "
+                "name, no email and no phone number to see results, and your "
+                "answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -21164,10 +21393,12 @@ RELATED = {
         "illinois-care-facility-complaint"],
     # 13 Dec 2026 (ESCG worker): the dementia behaviour guide replaces
     # medicare-guide-model-dementia-care here (it keeps three other inbound links).
+    # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
+    # noticed-changes-in-parent-holiday-visit here (it keeps three other inbound links).
     "dementia-evaluation-parent-illinois": [
         "illinois-memory-care-assisted-living",
         "dementia-behavior-assisted-living-illinois",
-        "noticed-changes-in-parent-holiday-visit"],
+        "dementia-evenings-getting-harder-illinois"],
     "life-insurance-pay-for-assisted-living-illinois": [
         "long-term-care-insurance-assisted-living-illinois",
         "assisted-living-cost-illinois",
@@ -21260,10 +21491,12 @@ RELATED = {
     # the memory care guide (replacing the dementia evaluation guide, which
     # keeps 2 inbound) and the GUIDE model guide (replacing the caregiver
     # support guide, which keeps 3).
+    # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
+    # evanston-respite-care here (it keeps two other inbound links).
     "parent-with-dementia-wandering-missing-illinois": [
         "illinois-memory-care-assisted-living",
         "medicare-guide-model-dementia-care",
-        "evanston-respite-care"],
+        "dementia-evenings-getting-harder-illinois"],
     # 2026-12-03 (ESCG worker ACQ-532): the belongings guide. Named from the
     # move-timing guide (replacing the inspection records guide, which keeps 3
     # inbound) and the who-to-call guide (replacing the elder abuse guide, which
@@ -21438,6 +21671,12 @@ RELATED = {
         "how-long-to-move-into-assisted-living-illinois",
         "hospice-in-assisted-living-illinois",
         "va-aid-and-attendance-benefit"],
+    # Dementia evenings guide, ported 13 Dec 2026 (ESCG worker ACQ-993):
+    # named from the memory care and wandering guides.
+    "dementia-evenings-getting-harder-illinois": [
+        "illinois-memory-care-assisted-living",
+        "parent-with-dementia-wandering-missing-illinois",
+        "dementia-evaluation-parent-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -22305,6 +22544,12 @@ CARDS = {
         "Parkinson's: assisted living or nursing home?",
         "What the Illinois assisted living law says about the help a parent "
         "with Parkinson's may need, what Medicare and the VA pay, and what to ask."),
+    "dementia-evenings-getting-harder-illinois": (
+        "Getting oriented",
+        "Dementia evenings getting harder: what Illinois says",
+        "There is no official test for ‘it’s time’ — what to "
+        "rule out first, the wandering risk the state plan describes, "
+        "and when it becomes a safety emergency."),
 }
 
 
