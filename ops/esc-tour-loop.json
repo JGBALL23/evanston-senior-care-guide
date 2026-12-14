@@ -27889,24 +27889,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:49Z",
+   "utc": "2026-12-14T01:54Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "productive_min": 31,
+   "productive_min": 38,
    "deliverables": [
     "lab:objectives built packet:ops/cloud.json",
     "lab:search-demand built packet:ops/research/read_211.py",
     "lab:assumptions built packet:ops/research/assumption-tour-ask-2026-12-14.md",
-    "lab:channels built packet:ops/research/placement_watch.py"
+    "lab:channels built packet:ops/research/placement_watch.py",
+    "lab:partners built packet:ops/research/placement_watch.json"
    ],
    "time_s": {
-    "lab": 1803
+    "lab": 2203
    },
-   "mark_utc": "2026-12-14T01:48:03Z",
-   "current": {
-    "what": "discover:partners",
-    "since_utc": "2026-12-14T01:48Z"
-   }
+   "mark_utc": "2026-12-14T01:54:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56269,10 +56266,10 @@
      "marker": null
     },
     "partners": {
-     "last_utc": "2026-12-13T22:47Z",
-     "run": "cse_014eaiSb5BeVghLH13uHsdVh",
+     "last_utc": "2026-12-14T01:54Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Lens partners, 13 Dec 2026. The stock is above target (265 of 250), so the sprint did not widen old classes. It looked for people who meet families at the moment of a fall or a discharge and that no record names. A first research agent read free senior legal aid, nonprofit social-service agencies and equipment suppliers: all six domains were already in the pool or had no route (pool-add allmedequipment.com). Two web searches found that Evanston equipment shops have no site with a mailbox. A second agent read Elderwerks' \"Lending Closets 2025\" list: nine closets near Evanston, seven of them ru…",
+     "result": "Lens partners, 14 Dec 2026. Partner projects are all waiting on replies (PJ12 22 Dec, PJ14 24 Dec, PJ18 27 Dec, PJ22 17 Dec, PJ24 23 Dec, PJ26 23 Dec, PJ31 26 Dec), so the sprint built what their reads will need: whether a partner put the guide on its own page. PJ31's four warm answerers had been read on 13 Dec by domain only. Their pages were found and fetched today (sub-agent and own curl): the memory institute's care-partner support-groups page, the independent-living centre's services page (SHIP), the park district's Mallinckrodt Center page (the domain is wilmettepark.org; wilpark.org on…",
      "marker": null
     },
     "conversion": {
@@ -56347,6 +56344,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:54Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "partners",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/placement_watch.json"
+     ],
+     "beyond_cadence": true,
+     "minutes": 6,
+     "result": "Lens partners, 14 Dec 2026. Partner projects are all waiting on replies (PJ12 22 Dec, PJ14 24 Dec, PJ18 27 Dec, PJ22 17 Dec, PJ24 23 Dec, PJ26 23 Dec, PJ31 26 Dec), so the sprint built what their reads will need: whether a partner put the guide on its own page. PJ31's four warm answerers had been read on 13 Dec by domain only. Their pages were found and fetched today (sub-agent and own curl): the memory institute's care-partner support-groups page, the independent-living centre's services page (SHIP), the park district's Mallinckrodt Center page (the domain is wilmettepark.org; wilpark.org only redirects), and the home-care agency's Northbrook page (curl refused 403, the script's request read it). All four were added to ops/research/placement_watch.json. One run now covers 14 pages, all read by script today: 2 placements seen (the known two), 0 of the four answerers, 0 of PJ14's nine offices. PJ31's next step names the script for its 26 Dec read. Weighed and not built: PJ23 directories (database-driven, not page-readable, except 2-1-1 through its API, already covered); a new partner class (the 12 Dec pool check found the classes near Evanston used up). Number: placements_live (Q1-5), baseline 2. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:48Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57125,20 +57135,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens local-seo, 13 Dec 2026, beyond cadence: LEFT THE LENS for other eligible work and said so; what this sprint built is task ACQ-938 (accuracy audit of the never-audited local decision page nursing-homes-evanston, packet ops/reviews/live/nursing-homes-evanston.md, verdict holds, 0 corrections), not a local-search change. Today's local-search improvement already exists (PR #285, 13 Dec: the Evanston assisted living page linked from four choosing-stage guides; #282 the day before). Looked outside this repository today (13 Dec 2026): first results pages for 'adult day care Evanston IL', 'memory care Evanston IL how to choose', 'short term rehab nursing home Evanston after hospital', 'respite care Evanston IL' and 'independent living Evanston IL options seniors'; respite and independent living pages are directories and home-care agencies; one directory marks an Evanston residence closed, and no page on main names it (checked). All three are directories and aggregators, plus CJE's own pages and the City's Dementia Friendly Evanston page. Checked each against main: adult day in Evanston is answered on adult-day-care-medicare-illinois-va (CJE SeniorLife, 1015 West Howard Street, from the Department on Aging meal-program list; it matches the provider's own listing today); short-term rehab is answered on nursing-homes-evanston; memory care in Evanston is PJ06, which waits for the Make read of about 16 Dec under its own rule, so I did not build it early. The Evanston Public Library community-organizations directory that answer engines still cite returns 404 today (as on 1 Dec, D10 DROP). The City's dementia resources page refuses curl (403). Candidates: (1) Evanston adult-day page: duplicate of a live section, dropped; (2) memory care in Evanston: PJ06 owns it, waits for 16 Dec; (3) rehab in Evanston: live; (4) library directory listing: dead route; (5) North Shore town care-type pages: they would name communities beyond the Evanston list, which only the owner can allow. Numbers: none moved; the four counts as last read (0 tour requests). Better question for this lens (second proposal): 'For each live local page, which outside page that answer engines cite for its query could list it, and is that page's keeper reachable without the owner?' Also checked after the audit: search autocomplete for eight local seeds (senior apartments/housing covered by independent-living-evanston; driving covered by illinois-parent-unsafe-driving-family-report); the 1 Jan Medicare figure change is already prepared (ACQ-043, PR #236)."
-    },
-    {
-     "utc": "2026-12-13T06:55Z",
-     "run": "cse_014eaiSdTpyMZnoVpbmpFos6",
-     "lens": "conversion",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:287",
-      "pr:286"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens conversion, 13 Dec 2026, beyond cadence. The lens's evidence has not changed since its three runs on 12 Dec (no Search Console read before about 16 Dec; no per-tag read due before this afternoon), so this sprint did not re-read it. I left the lens for a better step and built from evidence read outside this repository today. BUILT: PR #287, the guide what-illinois-assisted-living-must-provide (review PR against main; reader 1 publish-ready after corrections; one correction and five additions applied in 4cb17de; second reader: Corrections verified (ACQ-937)). Evidence: search autocomplete read 13 Dec 2026 ('what services are included in assisted living', 'what type of services does assisted living provide', 'senior living meals included', 'assisted living meal plans'); main and drafts had no page listing the six mandatory services. Candidates weighed: (1) mandatory services and extras: built; (2) move-in assessment and 'do I qualify': near-duplicate of the move-in timeline guide, dropped; (3) meal times alone: folded into (1); (4) a tour-question link to /#tour from the new come-and-go guide (PR #286): not built, because a tour link on a general page needs the employment disclosure (DISCLOSURE AND BRAND), which belongs to the supervising session; (5) the 295.4020 locked-entrances rule as a tour question: built into PR #286 by its reader's addition. Number it moves: decision-stage visitors from search who compare quotes, then the quote checklist and the six questions (assessment starts); read when Make's Search Console rows first show the page after publication; stop if it has no impressions 28 days after going live."
     }
    ],
    "lenses": [
@@ -57263,7 +57259,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:48Z",
+    "last_utc": "2026-12-14T01:54Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
