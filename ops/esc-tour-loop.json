@@ -27950,10 +27950,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T19:08Z",
-  "event": "Make controller: completion of cse_014eaiSdZ12aRGujy7pM8NmH",
-  "picked": "ACQ-1060 waiting_on_data; ACQ-1061 done; ACQ-1062 done; ACQ-1063 waiting_on_data; ACQ-1064 done; ACQ-1065 done; ACQ-1066 waiting_on_data",
-  "why": "Worked: adult-day live audit, correction and additions verified (PR #325); lab queued ACQ-1063, ACQ-1066; stopped: context-full; resume: next session at once (lens open-field)"
+  "utc": "2026-12-14T19:16Z",
+  "event": "Make controller: completion of cse_014eaiScETXHwXFTJLfAHGLN",
+  "picked": "none ready (all queued wait on data to 15 Dec+ or on Joseph)",
+  "why": "Worked: 4 lab sprints built winter-safety posts P-WINTER (Evanston) and P-WINTER-SKO (Skokie), test X14, calendar spacing with S09; stopped: context-full; resume: next session at once"
  },
  "last_verified_action": "ACQ-1065 done 2026-12-14T19:07Z: Independent reader agent checked commit 3cf8ea9 (three additions): quotecheck 22/22 FOUND; VA and HFS quotations word for word in scope; the Morton Grove entry…",
  "last_stop": {
@@ -28991,26 +28991,132 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdhidkc8pTAtRsYr6i",
-   "utc": "2026-12-14T19:15Z",
-   "since_utc": "2026-12-14T19:09Z",
-   "stock_ready_start": 226,
-   "productive_min": 6,
-   "deliverables": [
-    "lab:open-field built packet:ops/proposals/P-WINTER-2026-12-14.md",
-    "lab:retrospective built packet:ops/proposals/P-WINTER-2026-12-14.md",
-    "lab:experiments built packet:ops/experiments.md",
-    "lab:calendar built packet:ops/proposals/P-WINTER-2026-12-14.md"
-   ],
-   "time_s": {
-    "lab": 419
-   },
-   "mark_utc": "2026-12-14T19:15:59Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdhidkc8pTAtRsYr6i",
+    "start_utc": "2026-12-14T19:09Z",
+    "end_utc": "2026-12-14T19:16Z",
+    "launch": "completion of cse_014eaiScETXHwXFTJLfAHGLN",
+    "time_by_kind": {
+     "lab": 7,
+     "close": 1
+    },
+    "helper": {
+     "calls": 30,
+     "chars": 72054,
+     "status_calls": 2,
+     "status_chars": 37799,
+     "refused": 3
+    },
+    "refused_by": {
+     "close: THE LAB IS OPEN a lens is": 1,
+     "project-discover: An empty sprint is the record of": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 20256
+    },
+    "outcome": "Worked: 4 lab sprints built winter-safety posts P-WINTER (Evanston) and P-WINTER-SKO (Skokie), test X14, calendar spacing with S09; stopped: context-full; resume: next session at once",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none ready (all queued wait on data to 15 Dec+ or on Joseph)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T19:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.2,
+    "budget_used_hours_7d": 28.3,
+    "productive_min": 6,
+    "deliverables": [
+     "lab:open-field built packet:ops/proposals/P-WINTER-2026-12-14.md",
+     "lab:retrospective built packet:ops/proposals/P-WINTER-2026-12-14.md",
+     "lab:experiments built packet:ops/experiments.md",
+     "lab:calendar built packet:ops/proposals/P-WINTER-2026-12-14.md"
+    ],
+    "stop_reason": "context-full",
+    "considered": "no meter shown; filled by: the 25k-character Airtable procedure, the first status (~30k with addenda and lab how), annexes keep/outreach/build, two sub-agent reports, growth.json and NEXT.md reads. Event waits ACQ-890/914/1009/1013/1019: no answers, left. Lab: open-field built P-WINTER; retrospective left for the wider test, built P-WINTER-SKO (only Skokie had an official snow-help fact; Wilmette, Winnetka, Glenview and Lincolnwood none; townships and chicago.gov unreadable); experiments built X14; calendar linked winter-weather moment and spacing with P-JAN-S09-L1 (no NWS alert ILZ014). Assets lens started: snow-program route already used (ACQ-511/647/727), not recorded (no outside look). …",
+    "resume_when": "at once: next session takes lens assets, lens operations (19:44Z), sweep operator-next (20:16Z), stock after 20:22Z",
+    "sweep_due_left": [],
+    "sessions_24h": 44,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "calendar",
+       "project": null
+      },
+      {
+       "lens": "experiments",
+       "project": null
+      },
+      {
+       "lens": "retrospective",
+       "project": null
+      },
+      {
+       "lens": "open-field",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assets"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 226,
+     "ready_end": 226,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/proposals/P-WINTER-2026-12-14.md",
+      "packet:ops/experiments.md",
+      "packet:ops/proposals/P-WINTER-2026-12-14.md",
+      "packet:ops/proposals/P-WINTER-2026-12-14.md"
+     ]
+    },
+    "next_work": [
+     "project discovery: lens assets",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScETXHwXFTJLfAHGLN",
     "start_utc": "2026-12-14T18:48Z",
@@ -36705,117 +36811,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf7ZNZU6f38xHVDBQr",
-    "start_utc": "2026-12-13T01:51Z",
-    "end_utc": "2026-12-13T03:39Z",
-    "launch": "completion of cse_014eaiSbLZMYG1dJtje7PdiL",
-    "time_by_kind": {
-     "projects": 18,
-     "tasks": 39,
-     "stock: nothing found": 27,
-     "lab": 3,
-     "stock": 20,
-     "close": 0
-    },
-    "helper": {
-     "calls": 74,
-     "chars": 159650,
-     "status_calls": 8,
-     "status_chars": 136607,
-     "refused": 1
-    },
-    "outcome": "Worked: pay plan stages 2 and 3 done, review PR #283 for the supervising session; 10 stock emails; Skokie sheet researched, waits on a source-host decision; stopped: context-full; resume: next session, open-field lens and stock for 17 Dec",
-    "done": 6,
-    "changed": 14,
-    "tasks": "ACQ-906 done, ACQ-913 done, ACQ-907 done (PR #283), ACQ-914 waiting_on_owner (source hosts), PJ23 step (waiting to 18 Dec), stock: practices +5, financial and tax +5, employer benefits desk / library / care manager empty",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T05:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 26.2,
-    "productive_min": 8,
-    "deliverables": [
-     "project:PJ23 investigate",
-     "verification:ops/reviews/pay-plan.md round 5; claude/pay-plan b9a055b",
-     "pr:claude/pay-plan b9a055b",
-     "pr:#283",
-     "lab:seekers built task:ACQ-914",
-     "stock:physician, audiology or therapy practice +5 (ready 225 of 250)",
-     "stock:financial and tax +5 (ready 230 of 250)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Ready tasks: ACQ-906 (stage 2, three reader rounds), ACQ-907 (stage 3: family walk, reader rounds 6-8, wf5 rewrite, PR #283), ACQ-913 verify. Project step PJ23 recorded. Stock: five classes tried (employer benefits desk and library used up, pool already written to; physician/audiology/therapy +5; financial and tax +5; care manager empty). Lab: seekers sprint built ACQ-914 (Skokie who-to-call), whose build stopped on check-guides PRIMARY_HOSTS (skokie.org, nilestownshipgov.com), decision in NEXT.md section 5. Not taken: open-field lens, sweeps (asset-gaps, draft-review, live-accuracy, operator-next, publish-ready), planning for build/publish, stock for 17 Dec: all eligible for the next sessi…",
-    "resume_when": "Now: the open-field lens, the sweeps and the stock for 17 Dec are due; the package cut window opens 12:00Z; PR #283 waits for the supervising session's review",
-    "sweep_due_left": [
-     "asset-gaps",
-     "draft-review",
-     "live-accuracy",
-     "operator-next",
-     "publish-ready"
-    ],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "seekers",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 220,
-     "ready_end": 230,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-914"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 42 (first day to fill: 2026-12-17)",
-     "project discovery: lens open-field",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, draft-review, live-accuracy, operator-next, publish-ready",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T19:08Z",
+   "written_utc": "2026-12-14T19:16Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -36917,7 +36916,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Lab lenses continue (next: partners, then operations at 19:44Z); ACQ-1057 (answer-next on three email-linked guides) from 15 Dec 12:00Z; monitor 21:43Z should judge guide hits by network per ops/improve/proposals/2026-12-14-guide-reader-classification.md. Waiting on the supervising session: PR #323 (may exceed the day fix-PR cap of six), ACQ-890/914/1009/1013/1019.",
+  "next_discovery": "Next: lens assets and lens operations (19:44Z), sweep operator-next (20:16Z), operator stock after 20:22Z. Waiting on Joseph or supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
