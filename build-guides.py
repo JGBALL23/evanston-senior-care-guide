@@ -14456,15 +14456,22 @@ GUIDES = [
                 "site is a place to start.</p>",
                 "<p>Plan the rides before the last drive. Riders 65 or older can "
                 "get a reduced-fare permit for CTA, Metra and Pace from the "
-                "Northern Illinois Transit Authority. Older adults enrolled in the "
+                "Northern Illinois Transit Authority. Free rides on CTA, Metra and "
+                "Pace fixed-route services take two steps: on the "
                 'state&rsquo;s <a href="/guides/illinois-benefit-access-program/">'
-                "Benefit Access program</a> can ride CTA, Metra and Pace "
-                "fixed-route services free instead. In Evanston, the City&rsquo;s "
-                "Access Evanston program, for residents of the 60201 and 60202 zip "
-                "codes, sells riders 65 or older taxi coupons at $5 for each one-way "
-                "ride within Evanston when a one-person household&rsquo;s income is "
-                "$35,000 a year or less; the City&rsquo;s page also describes a "
-                "transportation debit card and where to apply.</p>",
+                "Benefit Access</a> application, check the box for the transit "
+                "benefit (the Department on Aging&rsquo;s income limits for it are "
+                "$33,562 for a household of one, $44,533 for two and $55,500 for "
+                "three); once found eligible, complete the authority&rsquo;s Ride "
+                "Free application. In Evanston, the City&rsquo;s Access Evanston "
+                "program, for residents of the 60201 and 60202 zip codes, sells "
+                "taxi coupons to enrolled riders 65 or older at $5 for each one-way "
+                "ride within Evanston. The City&rsquo;s page gives income limits "
+                "only for a one-person household: up to 25 coupons a month below "
+                "$17,500 a year, and up to 15 a month from $17,501 to $35,000. It "
+                "gives no figure for a couple or a larger household, so ask the "
+                "Levy Senior Center. The page also describes a transportation debit "
+                "card and where to apply.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>The Request for Driver Review form itself, where to send it and "
