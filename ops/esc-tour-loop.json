@@ -914,7 +914,7 @@
   },
   {
    "id": "ACQ-1020",
-   "task": "Live guide talk-to-parent-about-assisted-living-illinois: add one short section for the family whose parent has dementia and the move is to memory care (how the conversation differs when a parent cannot weigh the choice; who can decide in Illinois, linking the live power-of-attorney and guardianship guides; asking the doctor for the dementia evaluation first, linking dementia-evaluation-parent-illinois; what memory care must provide, linking illinois-memory-care-assisted-living), every claim from a source already cited on main or an official page read that day; small tested review PR against main from claude/talk-parent-memory-care, the changed sentences verified by an independent reader before the PR opens.",
+   "task": "Open the review PR for branch claude/talk-parent-memory-care (head 1d0017e, built and tested 14 Dec by cse_014eaiSb7rdVEUmrXQiCSv6Y: test.js, check-guides.js, check-mobile-nav.py pass; check-citations.sh reports only the four pre-existing dead citations (two truleeevanston.com 403, two legalaidchicago.org no answer), none in this change; changed sentences verified by an independent reader, ACQ-1021). Held only by the day's live-page PR allowance. Before opening, per the RECORDS addendum apply the reader's one recommended addition in one commit (a clause pointing to the health care power of attorney guide's section for a parent with no agent named, Health Care Surrogate Act order, limited to health-care decisions, not where the parent lives) and have that sentence verified once by an independent reader; PR body names the evidence (CarePatrol Chicagoland North's local memory-care conversation page, autocomplete 14 Dec) and that no test changed.",
    "workstream": "improve",
    "lane": "search",
    "source": "plan",
@@ -928,8 +928,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "branch claude/talk-parent-memory-care built from current main with the section, all suites passing, quotation checker run, the changed sentences verified by an independent reader, and the review PR opened (or queued to open when the day's PR allowance has room)",
    "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-14T01:12Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T01:12Z",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "note": "14 Dec 2026 01:20Z: section built and verified; PR waits for 12:00Z allowance like ACQ-1014."
   }
  ],
  "completed": [
@@ -26808,6 +26810,37 @@
    },
    "done_utc": "2026-12-14T01:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1021",
+   "task": "Verify the sentences that commit 1d0017e on branch claude/talk-parent-memory-care changed in the live guide talk-to-parent-about-assisted-living-illinois (new section 'If your parent has dementia and the move is to memory care'), by an independent reader",
+   "workstream": "improve",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:1d0017e",
+   "priority": "1",
+   "evidence": "ACQ-1020 built commit 1d0017e (cse_014eaiSb7rdVEUmrXQiCSv6Y); test.js and check-guides.js pass",
+   "expected_tour_acquisition_value": "No sentence ships before a second reader verified it; the verified section lets ACQ-1020's review PR enter the package",
+   "impact": "3",
+   "confidence": "4",
+   "effort": "1",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source or the linked page; packet line added in ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-14T01:15Z",
+   "result": "Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-assisted-living-illinois on claude/talk-parent-memory-care: no quotations, figures or payer rules in the new section; all six links exist on main and their wording matches the linked guides; quotation checker 27 of 27 FOUND on the page. Last line 'Corrections verified'. One recommended addition (not a defect): a clause pointing to the health care power of attorney guide's section on a parent with no agent named (Health Care Surrogate Act order), limited to health-care decisions and not to where the parent lives.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "branch claude/talk-parent-memory-care @1d0017e"
+   ],
+   "done_utc": "2026-12-14T01:17Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -26818,7 +26851,7 @@
   "picked": "ACQ-1017 done, ACQ-1018 waiting_on_data",
   "why": "Worked: audit of the live cost calculator holds (ACQ-1017); 2027 Medicare Savings Program limits queued (ACQ-1018); stopped: context-full; resume: next session at once (lab lens assets)"
  },
- "last_verified_action": "ACQ-1017 done 2026-12-14T01:01Z: Accuracy audit of the live guide senior-care-cost-calculator (main d6aa5a0, reviewed 30 Nov). Both cited CareScout 2025 PDFs (state tables and methodology) fet…",
+ "last_verified_action": "ACQ-1021 done 2026-12-14T01:17Z: Independent reader (agent with a fresh context, the procedure's brief word for word) checked the six sentences commit 1d0017e added to talk-to-parent-about-ass…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27856,18 +27889,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-   "utc": "2026-12-14T01:12Z",
+   "utc": "2026-12-14T01:17Z",
    "since_utc": "2026-12-14T01:04Z",
    "stock_ready_start": 266,
-   "productive_min": 7,
+   "productive_min": 10,
    "deliverables": [
     "lab:assets built task:ACQ-1019",
-    "lab:competitors built task:ACQ-1020"
+    "lab:competitors built task:ACQ-1020",
+    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
    ],
    "time_s": {
-    "lab": 519
+    "lab": 519,
+    "tasks": 297
    },
-   "mark_utc": "2026-12-14T01:12:39Z"
+   "mark_utc": "2026-12-14T01:17:36Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
