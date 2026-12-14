@@ -731,6 +731,8 @@ SRC = {
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf'),
     "medicare_awv": ('Medicare.gov — Yearly "Wellness" visits',
                      'https://www.medicare.gov/coverage/yearly-wellness-visits'),
+    "pa_104_0001": ('Public Act 104-0001 \u2014 adds 215 ILCS 5/356z.80 (coverage for treatments to slow Alzheimer\u2019s disease)',
+                        'https://ilga.gov/Legislation/PublicActs/View/104-0001'),
     "medicare_cog": ('Medicare.gov — Cognitive assessment & care plan services',
                      'https://www.medicare.gov/coverage/cognitive-assessment-care-plan-services'),
     "idoa_helpline": ('Illinois Department on Aging — Senior HelpLine',
@@ -11800,7 +11802,7 @@ GUIDES = [
         "bridge": ("Finding out what is behind the changes in your parent is a "
                    "different question from knowing what kind of help or setting "
                    "they need now."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-14",
         "listed": "2026-11-29",
         "title": "Getting a Parent Evaluated for Dementia in Illinois",
         "h1": "How do we get our parent evaluated for dementia near Evanston?",
@@ -11824,7 +11826,7 @@ GUIDES = [
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
                         "idph_alz_programs", "idph_alz_plan", "evanston_dementia",
-                        "mesulam_care", "mesulam_groups"),
+                        "mesulam_care", "mesulam_groups", "pa_104_0001"),
         "body": [
             ("Why a provider should look first, even if you feel sure", [
                 "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
@@ -11986,6 +11988,23 @@ GUIDES = [
                 "visit described above and the Area Agency on Aging below can "
                 "point you to other support groups. Both pages are listed in the sources "
                 "below.</p>",
+                "<p><strong>Insurance for treatments that slow Alzheimer&rsquo;s, "
+                "from 1 January 2027.</strong> Illinois Public Act 104-0001 adds a "
+                "section to the Illinois Insurance Code. It says a group or individual "
+                "health insurance policy or managed care plan &ldquo;that is amended, "
+                "delivered, issued, or renewed on or after January 1, 2027 shall "
+                "provide coverage for all medically necessary diagnostic testing and "
+                "U.S. Food and Drug Administration-approved treatments or medications "
+                "prescribed to slow the progression of Alzheimer&rsquo;s disease or "
+                "another related dementia,&rdquo; and that this coverage &ldquo;shall "
+                "not be subject to step therapy.&rdquo; The same section says it "
+                "&ldquo;shall not apply to managed care plans that are under contract "
+                "with the Department of Healthcare and Family Services.&rdquo; That "
+                "section does not mention Medicare. It matters for a parent covered by such a "
+                "policy, for example through a job or a spouse&rsquo;s job. Because "
+                "it applies when a plan is issued or renewed, ask the plan when its "
+                "next renewal date is and whether the treatment your parent&rsquo;s "
+                "doctor proposes is covered before then.</p>",
                 "<p><strong>Where your parent lives.</strong> A diagnosis does not "
                 "by itself mean a move. If daily life at home is getting harder, "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels of '
