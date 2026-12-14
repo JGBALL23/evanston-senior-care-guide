@@ -854,6 +854,26 @@
    "executor": "worker (research and preparation only)",
    "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
    "found_utc": "2026-12-14T12:44Z"
+  },
+  {
+   "id": "ACQ-1035",
+   "task": "Live-page improvement (review PR against main) to what-illinois-assisted-living-must-provide: one short section 'Care an Illinois assisted living may not take on' that names, from 210 ILCS 9/75 (re-read that day), the needs for which a person may not be accepted or kept (e.g. stage 3 or 4 pressure sores; IV or gastrostomy feedings, sterile wound care unless given by a licensed professional as the Act allows; total help with two or more daily activities; more than one paid caregiver at a time) and points to how-long-to-move-into-assisted-living-illinois, which already lists them, and to the nursing home and Supportive Living guides as the alternatives. Families search this before choosing; the answer exists on the site but under a move-in timeline heading. Then one verify-live task by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:al-care-limits-section",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "status": "waiting_on_data",
+   "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
+   "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the section, all suites and quotecheck passing, verify-live task Corrections verified; number in planner/lanes[id=search]/open_prs",
+   "score": 4.5,
+   "found_utc": "2026-12-14T13:28Z"
   }
  ],
  "completed": [
@@ -28237,17 +28257,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:27Z",
+   "utc": "2026-12-14T13:28Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
     "tasks": 3329,
     "projects": 526,
-    "planning": 320,
+    "planning": 813,
     "lab": 0
    },
-   "mark_utc": "2026-12-14T13:20:35Z",
-   "productive_min": 18,
+   "mark_utc": "2026-12-14T13:28:48Z",
+   "productive_min": 20,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -36414,10 +36434,10 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-13T12:03Z",
-    "next_check_utc": "2026-12-14T12:03Z",
-    "last_result": "13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent wants to leave assisted living), the lane's cap of three, so no topic may be added; and the day's new-guide limit (three) is already exceed…",
-    "last_added": 0,
+    "last_checked_utc": "2026-12-14T13:28Z",
+    "next_check_utc": "2026-12-15T13:28Z",
+    "last_result": "14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of decision-stage seeds 14 Dec, against the 105 slugs and DEMAND lines: four candidates. (1) what care assisted living cannot take on (wound ca…",
+    "last_added": 1,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
    {
@@ -36557,6 +36577,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T13:28Z demand-questions +1: 14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of …",
    "2026-12-14T12:59Z site-health +0: Clean, 14 Dec 2026: live sitemap 105 URLs, all HTTP 200 with a phone agent, identical to main d6aa5a0's sitemap.xml (live.json: d6aa5a0 published 13 Dec 20:31Z…",
    "2026-12-14T12:58Z search-console +0: 14 Dec: the routine-fire payload carries Make's Search Console read of 9 Dec 19:41Z (period 9 Nov-6 Dec), the same read already used on 13 Dec; no newer read. …",
    "2026-12-14T03:07Z publish-ready +0: 14 Dec: the only drafts-only page, dementia-evenings-getting-harder-illinois (packet: counts line, publish-ready after corrections, Corrections verified), is a…",
@@ -36615,8 +36636,7 @@
    "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…",
    "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…",
    "2026-12-09T05:57Z live-accuracy +0: 9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules…",
-   "2026-12-09T05:50Z publish-ready +0: 9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package.",
-   "2026-12-09T05:50Z draft-review +0: 9 Dec 2026: drafts e921e63 vs main 9018392 slugs: 0 pages on drafts not on main; nothing needs a packet."
+   "2026-12-09T05:50Z publish-ready +0: 9 Dec 2026: 0 pages on drafts not on main; no open publish batch; nothing to package."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
