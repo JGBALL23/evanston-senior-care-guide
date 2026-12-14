@@ -953,6 +953,27 @@
    "priority": 2,
    "found_utc": "2026-12-14T01:56Z",
    "note": "held by the six-fix-PRs-a-day cap of the 13 Dec Chicago date, like ACQ-1012/1014"
+  },
+  {
+   "id": "ACQ-1023",
+   "task": "/assisted-living-evanston/ (live): title in the words of its one measured local query: 'Assisted Living in Evanston, IL: Costs, Licenses and Tours' (was 'Compare Options and Tours', unchanged since 21 Nov), og:title and twitter:title to match; nothing else",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:al-evanston-title-cost",
+   "priority": 2,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "Read 14 Dec 2026. Make's Search Console read of 9 Dec (ops/cloud.json scoreboard): 'assisted living cost evanston il' is the only Evanston query with impressions (14, position 74.2); /assisted-living-evanston/ 10 impressions at 51.0. Today's first page for 'assisted living Evanston IL cost' (sub-agent web search, no snippets): seniorliving.org (five results), caring.com (four), seniorly.com, a placement-site mirror, a community site; all directories, quoting Evanston averages from $3,930 to $5,917, and Caring.com's own table says it used Chicago data. No independent sourced page ranks. The live page already answers the query (section 'What does assisted living cost in Evanston?' with the CareScout Illinois median and a link to the cost guide; licensed list linked from the first screen; tour questions), but its title says 'Compare Options and Tours' and never 'cost'. Element history (git log on main, 14 Dec): the title has not changed since 4dc2468 (21 Nov), so it is outside the 28-day window; the description (22e73ba, 1 Dec) and the cost section (a231793, 8 Dec) are inside it and are NOT touched. No test pins the title (grep of the repo, 14 Dec). Not before 15 Dec because the 13 Dec Chicago-day PR caps are used (#296-#307) and ACQ-1011 is 14 Dec's local-search improvement (one a day).",
+   "expected_tour_acquisition_value": "a family pricing assisted living in Evanston sees a title that names cost and lands on the page that carries the tour checklist and the tour path; read in Make's Search Console reads after it is live (query position and impressions; tour-path steps from search landings)",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/al-evanston-title-cost: <title>, og:title and twitter:title of assisted-living-evanston/index.html changed to the new wording (re-check the results page that day; if a directory now leads with a sourced Evanston figure, record that and keep the wording only if still true of the page); every suite passes; no other change; before-numbers (query 74.2, page 51.0, 9 Dec read) in the PR body; the PR enters the next package",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T02:05Z",
+   "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement"
   }
  ],
  "completed": [
@@ -27910,9 +27931,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSawot3t13FarEyLtpb",
-   "utc": "2026-12-14T02:02Z",
+   "utc": "2026-12-14T02:05Z",
    "since_utc": "2026-12-14T02:02Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 4,
+   "deliverables": [
+    "lab:local-seo built task:ACQ-1023"
+   ],
+   "time_s": {
+    "lab": 220,
+    "tasks": 4
+   },
+   "mark_utc": "2026-12-14T02:05:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56357,10 +56387,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-13T23:03Z",
-     "run": "cse_014eaiSdEkfgVwPwqnckEARC",
+     "last_utc": "2026-12-14T02:05Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
      "project": null,
-     "result": "Lens local-seo, 13 Dec 2026, beyond cadence. I took the better question this sprint proposed: which local page do answer engines already read, and does its opening say what we want quoted? Read outside today: Netlify's ai-agent log for the last 24 hours (about 240 requests, all 200; meta-webindexer leads, then OAI-SearchBot and DuckAssistBot). The most-fetched page is the GUIDE-model page (22, audited 13 Dec: holds). Next is /guides/evanston-respite-care/ (9), the most-fetched local page. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day d…",
+     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; lens evidence not re-read beyond the 9 Dec Search Console rows). Looked outside today (sub-agent web search, ranked lists without snippets) at five local queries the 13 Dec sprints had not read: independent living Evanston IL; senior apartments Evanston IL; assisted living Evanston IL cost; hospice Evanston IL; Evanston senior services. All five first pages are directories, rental sites, marketplaces or official listing pages; the site appears in none; no independent sourced explainer ranks. Weighed: (1) independent living and (2) senior apartments…",
      "marker": null
     },
     "retrospective": {
@@ -56400,6 +56430,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T02:05Z",
+     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1023"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; lens evidence not re-read beyond the 9 Dec Search Console rows). Looked outside today (sub-agent web search, ranked lists without snippets) at five local queries the 13 Dec sprints had not read: independent living Evanston IL; senior apartments Evanston IL; assisted living Evanston IL cost; hospice Evanston IL; Evanston senior services. All five first pages are directories, rental sites, marketplaces or official listing pages; the site appears in none; no independent sourced explainer ranks. Weighed: (1) independent living and (2) senior apartments: independent-living-evanston on main already answers both (housing, not care; the HACC income-restricted Evanston building; ILHousingSearch), so more would duplicate it. (3) cost: the only Evanston query with impressions (14, position 74.2, 9 Dec read). Directories quote $3,930 to $5,917 and Caring.com says it used Chicago data. /assisted-living-evanston/ already answers it, but its title never says cost. The title is unchanged since 21 Nov and no test pins it; the description (1 Dec) and the cost section (8 Dec) are inside the 28-day window and stay. (4) hospice: low tour value; guides exist; PJ27 parked. (5) senior services: evanston-who-to-call covers it; the city page answered 403 and the epl.org categories still 404, so there is no new listing target. BUILT: task ACQ-1023 (lane search, not before 15 Dec 12:00Z: the 13 Dec PR caps are used and ACQ-1011 is 14 Dec's one local-search improvement). It is a review PR retitling the page 'Assisted Living in Evanston, IL: Costs, Licenses and Tours', with before-numbers. Number: query position and impressions at Make's reads after it is live; tour-path steps from search landings. Stop rule: if no movement by the 4 Jan read, record it with PJ30's kill rule. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T02:00Z",
      "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
@@ -57177,20 +57220,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens seekers, 13 Dec 2026. Built task ACQ-943 (gate passed). Looked outside today: local senior-care news this month (directories only, no closing, opening or rate story); Illinois assisted living laws from 1 Jan 2027 (P.A. 104-0509, 104-0589, 104-0494, 104-0826: all already on live guides; the move-in guide states the new physician, PA or APRN assessment, reviewed 10 Dec); a sub-agent ran 13 searches in a family's words (rate increase, hospital discharge, falls on ice, respite over Christmas, Medicaid in Cook County, gifting before 31 Dec, a parent dying in a facility, filial liability, a parent's vacant house). Candidates: (1) Cook County senior exemption and freeze after the move into licensed care, home empty or spouse in it: no page answers it (the exemptions are explained only for a parent still at home); 35 ILCS 200/15-170 and the Assessor's freeze form keep them under conditions: BUILT as ACQ-943, a small review PR on the page that already explains the exemptions; (2) winter heating help (LIHEAP) and snow removal for a parent alone: not a tour decision, dropped; (3) a parent died in a facility, the resident fund and final bill: after the decision, dropped; (4) filial liability: weak source (750 ILCS 15 unverified), overlaps responsible-party guide, watch; (5) Medicare Advantage network change 1 Jan: no North Shore evidence, dropped; (6) rate increase, respite, discharge, falls, gifting, family meeting, holiday changes: all covered. Who it reaches: Cook County homeowners' families at the moving decision. Read date: the PR's page views and onward steps at +14 days after merge. Stop rule: no answer an allowed source states today = verdict."
-    },
-    {
-     "utc": "2026-12-13T07:25Z",
-     "run": "cse_014eaiSbmW345GSNVZd5MMty",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:288",
-      "task:ACQ-939"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens markets, 13 Dec 2026. Group: families whose parent is LGBTQ and who fear the parent will not be safe or welcome in care (frontier F267, watch since 3 Dec, waited for the 2026 bill of rights, which has not passed). New evidence read today: search autocomplete ('lgbtq assisted living near me', 'gay assisted living near me', 'lgbtq senior living near me', 'gay senior living chicago', 'lgbt senior housing chicago'), and the law the records had missed: 210 ILCS 9/97 (P.A. 101-325, in force since 9 Aug 2019) bars unlawful discrimination as the Human Rights Act defines it, which covers sexual orientation including gender-related identity (775 ILCS 5/1-103, all three versions read). HB4359 bill status: re-referred to Rules on 17 Apr 2026. No page on main or drafts said any of this. Other candidates weighed: senior apartments and housing (covered by independent-living-evanston), driving (covered), Evanston adult day (covered), memory care in Evanston (PJ06, waits for the 16 Dec read). BUILT: review PR #288, the guide lgbtq-parent-assisted-living-illinois, reviewed by an independent automated reader (two scope defects, two additions), corrected in one commit (280c8cf), and verified by a second reader. Path to a tour: a son or daughter near Evanston searching whether a parent will be safe goes from the law to the tour questions, and then to the six questions and the tour link. Number it moves: genuine visitors landing on the guide and the tour-path steps they take. Read 28 days after it is live (Make's Search Console rows for the page, and Netlify for g-lgbtq landings). Stop rule: no impressions for it by the second read after it goes live means no further work on this page; the next step for the group (a listing on an LGBTQ older-adult resource page, operator) is taken only if the page draws impressions."
     }
    ],
    "lenses": [
@@ -57315,7 +57344,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T02:00Z",
+    "last_utc": "2026-12-14T02:05Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
