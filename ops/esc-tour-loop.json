@@ -954,25 +954,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-14T15:10Z",
    "note": "Today the six BUILD WHAT YOU FIND fix PRs are used (#309-#313, #315); build from 15 Dec from current main."
-  },
-  {
-   "id": "ACQ-1045",
-   "task": "Monitoring: count printable opens that fire no beacon. Each monitor pass, read Netlify get-topk urls_with_query for /downloads/senior-living-tour-checklist.pdf, senior-living-planner.pdf, evanston-who-to-call.pdf and holiday-visit-first-steps.pdf (with and without ?ref=), drop our own curl link checks and crawlers by get-request-detail user agent, and record genuine browser opens per file and per tag in cloud.json metrics (pdf_opens, by_tag); add the tour checklist PDF opens from guide pages to the checklist_opens leading measure with a note on the source. One commit in OPSDIR; describe the convention in cloud.json's metrics note.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:count-pdf-opens",
-   "evidence": "cloud.json metrics read 14 Dec 2026: checklist_opens 0 in every window since 17 Nov (2 on 16-17 Nov per state.json) although guides link the tour checklist PDF directly; main 14 Dec: only index.html's checklist link carries data-beacon=checklist (app.js FUNNEL.checklist), guide pages fire no beacon by design (cloud.json guide_landing_read), and pdf_tag_read counts only tagged opens on request. metrics --days 14: 26 qualified visitors, 3 tour-form views, 0 checklist opens, 0 inquiries. Objective Q1-1 (the tour path is measurable).",
-   "expected_tour_acquisition_value": "a leading tour-path measure that now reads zero by construction becomes a real number, so the printables and the guides that send families to them are judged on what families do",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one monitor pass records pdf_opens per file and tag for its window with the crawler and link-check filter stated, and the checklist_opens note names both sources",
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T15:12Z"
   }
  ],
  "completed": [
@@ -27441,6 +27422,33 @@
    },
    "done_utc": "2026-12-14T15:01Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1045",
+   "task": "Monitoring: count printable opens that fire no beacon. Each monitor pass, read Netlify get-topk urls_with_query for /downloads/senior-living-tour-checklist.pdf, senior-living-planner.pdf, evanston-who-to-call.pdf and holiday-visit-first-steps.pdf (with and without ?ref=), drop our own curl link checks and crawlers by get-request-detail user agent, and record genuine browser opens per file and per tag in cloud.json metrics (pdf_opens, by_tag); add the tour checklist PDF opens from guide pages to the checklist_opens leading measure with a note on the source. One commit in OPSDIR; describe the convention in cloud.json's metrics note.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:count-pdf-opens",
+   "evidence": "cloud.json metrics read 14 Dec 2026: checklist_opens 0 in every window since 17 Nov (2 on 16-17 Nov per state.json) although guides link the tour checklist PDF directly; main 14 Dec: only index.html's checklist link carries data-beacon=checklist (app.js FUNNEL.checklist), guide pages fire no beacon by design (cloud.json guide_landing_read), and pdf_tag_read counts only tagged opens on request. metrics --days 14: 26 qualified visitors, 3 tour-form views, 0 checklist opens, 0 inquiries. Objective Q1-1 (the tour path is measurable).",
+   "expected_tour_acquisition_value": "a leading tour-path measure that now reads zero by construction becomes a real number, so the printables and the guides that send families to them are judged on what families do",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one monitor pass records pdf_opens per file and tag for its window with the crawler and link-check filter stated, and the checklist_opens note names both sources",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-14T15:12Z",
+   "result": "Counted printable opens that fire no beacon. Netlify (last 24 hours, the plan's retention): 44 PDF fetches (holiday visit 28, tour checklist 12, who-to-call 3, planner 1); 0 genuine: 22 Facebook previews, 16 own checks, 2 bot-like agents, and 4 browser-category tour-checklist fetches whose request detail shows data-centre or foreign origins. So checklist_opens 0 is true today, not only a blind spot; the convention (metrics/pdf_opens_read) makes every later monitor pass count untagged and tagged PDF opens from guides too, with the filter stated.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/cloud.json metrics/pdf_opens"
+   },
+   "lesson": "PDF fetches are mostly link previews and our own checks; read request detail before counting any.",
+   "done_utc": "2026-12-14T15:13Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -27451,7 +27459,7 @@
   "picked": "ACQ-1041 done (verify-live, PR #319); ACQ-1042 waiting_on_data until 15 Dec 12:00Z",
   "why": "Worked: review PR #319 (Public Act 104-0674: supportive-living residents covered by APS from 1 Jan, verified by 3 reader passes); PJ08 step; sweeps empty. stopped: context-full; resume: next session at once"
  },
- "last_verified_action": "ACQ-1041 done 2026-12-14T15:01Z: Three independent reader passes (agents in cse_014eaiSeTPx4zBSazubGTBSJ) over the PA 104-0674 addition to illinois-care-facility-complaint: 92187a2 reopened (A…",
+ "last_verified_action": "ACQ-1045 done 2026-12-14T15:13Z: Counted printable opens that fire no beacon. Netlify (last 24 hours, the plan's retention): 44 PDF fetches (holiday visit 28, tour checklist 12, who-to-call 3,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28489,20 +28497,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuBSKWeK3Fd39p4DB",
-   "utc": "2026-12-14T15:12Z",
+   "utc": "2026-12-14T15:13Z",
    "since_utc": "2026-12-14T15:04Z",
    "stock_ready_start": 266,
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "lab:assets built task:ACQ-1043",
     "lab:competitors built task:ACQ-1044",
-    "lab:objectives built task:ACQ-1045"
+    "lab:objectives built task:ACQ-1045",
+    "data:ops/cloud.json metrics/pdf_opens"
    ],
    "time_s": {
     "lab": 405,
-    "tasks": 94
+    "tasks": 148
    },
-   "mark_utc": "2026-12-14T15:12:19Z"
+   "mark_utc": "2026-12-14T15:13:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
