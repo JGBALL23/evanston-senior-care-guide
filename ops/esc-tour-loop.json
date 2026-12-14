@@ -873,7 +873,23 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR open against main with the section, all suites and quotecheck passing, verify-live task Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
-   "found_utc": "2026-12-14T13:28Z"
+   "found_utc": "2026-12-14T13:28Z",
+   "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used)."
+  },
+  {
+   "id": "ACQ-1036",
+   "task": "Verify the section commit 9ac3253d on claude/al-care-limits-section added to what-illinois-assisted-living-must-provide (ACQ-1035)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:9ac3253d",
+   "priority": 1,
+   "evidence": "commit 9ac3253d",
+   "expected_tour_acquisition_value": "quality gate before the section reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; Reader check lines in ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+   "status": "ready",
+   "found_utc": "2026-12-14T13:43Z"
   }
  ],
  "completed": [
@@ -28257,16 +28273,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:42Z",
+   "utc": "2026-12-14T13:44Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 3329,
+    "tasks": 3382,
     "projects": 526,
     "planning": 1524,
     "lab": 136
    },
-   "mark_utc": "2026-12-14T13:42:55Z",
+   "mark_utc": "2026-12-14T13:43:48Z",
    "productive_min": 23,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28292,7 +28308,11 @@
     "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
     "lab:conversion built pr:317, pr:318",
     "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1036",
+    "since_utc": "2026-12-14T13:43Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
