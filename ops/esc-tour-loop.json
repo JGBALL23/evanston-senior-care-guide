@@ -28257,16 +28257,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:30Z",
+   "utc": "2026-12-14T13:33Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
     "tasks": 3329,
     "projects": 526,
-    "planning": 824,
+    "planning": 985,
     "lab": 99
    },
-   "mark_utc": "2026-12-14T13:30:38Z",
+   "mark_utc": "2026-12-14T13:33:19Z",
    "productive_min": 22,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -36420,10 +36420,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-13T16:06Z",
-    "next_check_utc": "2026-12-14T04:06Z",
-    "last_result": "quotecheck --all on main da965db (13 Dec): every live guide's quotations FOUND except one NOT FOUND in independent-living-evanston, a false positive (the Sources note names the guide's own heading 'If the house will pay for the move'); short-term misses are page terms, not quotations. Added one ris…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-14T13:33Z",
+    "next_check_utc": "2026-12-15T01:33Z",
+    "last_result": "14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) independent-living-evanston, the known false positive (the Sources note names the guide's own heading), and (b) illinois-advance-directive-power-o…",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -36578,6 +36578,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-14T13:33Z live-accuracy +0: 14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) indepe…",
    "2026-12-14T13:28Z asset-gaps +0: 14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in packag…",
    "2026-12-14T13:28Z demand-questions +1: 14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of …",
    "2026-12-14T12:59Z site-health +0: Clean, 14 Dec 2026: live sitemap 105 URLs, all HTTP 200 with a phone agent, identical to main d6aa5a0's sitemap.xml (live.json: d6aa5a0 published 13 Dec 20:31Z…",
@@ -36636,8 +36637,7 @@
    "2026-12-09T17:32Z draft-review +1: 9 Dec 2026: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z by an earlier worker se…",
    "2026-12-09T17:32Z asset-gaps +0: 9 Dec 2026 17:4xZ: no evidence newer than the 05:57Z run. Search Console is still Make's read of 2 Dec, the same payload as this start; its queries map to exis…",
    "2026-12-09T09:43Z demand-questions +0: 9 Dec 2026: answered with the demand plan pass of this session: Google suggestions for 8 decision-stage probes (spousal impoverishment, personal needs allowanc…",
-   "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…",
-   "2026-12-09T05:57Z live-accuracy +0: 9 Dec 2026: quotecheck --all on main 9018392: 74 NOT FOUND, every one in a guide whose cited pages were unreadable in this run (ftp.ilga.gov statutes and rules…"
+   "2026-12-09T05:57Z asset-gaps +0: 9 Dec 2026: no evidence newer than the 8 Dec 17:45Z run: Search Console still Make's read of 2 Dec (same payload this start; its queries map to existing guides…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
