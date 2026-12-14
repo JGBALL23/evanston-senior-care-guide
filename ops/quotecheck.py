@@ -433,6 +433,10 @@ def main():
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--cache", default="/tmp/quotecheck-cache")
     ap.add_argument("--context", type=int, default=260)
+    ap.add_argument("--out", help="write the full report to this file and print only the summary and the rows "
+                                  "that are not plainly found (14 Dec 2026: a full report is 30,000 to 40,000 "
+                                  "characters; the scope check of every row is the independent reader's work, "
+                                  "who gets the file)")
     a = ap.parse_args()
     slugs = list(a.slug)
     if a.all:
@@ -445,8 +449,37 @@ def main():
     if a.json:
         print(json.dumps(results, indent=1, ensure_ascii=False))
     else:
-        for r in results:
-            show(r, a.context)
+        if a.out:
+            import contextlib, io
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                for r in results:
+                    show(r, a.context)
+            with open(a.out, "w", encoding="utf-8") as fh:
+                fh.write(buf.getvalue())
+            for r in results:
+                if r.get("error"):
+                    print("%s: %s" % (r["slug"], r["error"]))
+                    continue
+                print("%s: %d quotations, %d found, %d NEAR MATCH, %d NOT FOUND; %d short terms (%d not found); %d cited "
+                      "pages, %d unreadable" % (r["slug"], r["quotations"], r["found"], r["near_match"], r["not_found"],
+                                                r["terms"], r["terms_not_found"], len(r["cited_pages"]),
+                                                len(r["unreadable_pages"])))
+                for row in r.get("rows") or []:
+                    if row.get("status") != "FOUND":
+                        print("[%s%s] %s: \u201c%s\u201d | guide: %s" % (row.get("status"),
+                                                                 "" if row.get("kind") == "quotation" else ", short term: a note",
+                                                                 r["slug"],
+                                                               str(row.get("quotation"))[:220],
+                                                               str(row.get("guide_sentence"))[:320]))
+                for u in r.get("unreadable_pages") or []:
+                    print("UNREADABLE %s: %s (%s)" % (r["slug"], u.get("url"), u.get("why")))
+            print("FULL REPORT: %s (%d characters). Every row there shows the guide's sentence beside the passage found: "
+                  "the scope check is the independent reader's, who reads that file. Do not print it here."
+                  % (a.out, len(buf.getvalue())))
+        else:
+            for r in results:
+                show(r, a.context)
         print("SUMMARY: " + "; ".join("%s %s/%s found%s%s%s" % (
             r["slug"], r.get("found", "?"), r.get("quotations", "?"),
             (", %d NEAR MATCH" % r["near_match"]) if r.get("near_match") else "",

@@ -138,7 +138,7 @@ IDLE_WAKE_FLOOR = 120
 #     only a run of sprints that built nothing rests the lab;
 #   - the limit of a day is planner/budget_hours_per_day (16) and nothing else. The subscription's own limit
 #     is watched by Make (scenario ESCG Usage Limit Watch), which writes to the owner at once.
-HELPER_VERSION = "4.11.1 (13 Dec 2026)"
+HELPER_VERSION = "4.12 (14 Dec 2026)"
 # v4.11.1: THE RESERVE HAS ROOM. On 12 Dec 23:57Z the first session after the day's pause did the monitoring pass
 # and closed with usage-reserve while the helper showed 100 minutes of room (55 above the margin): it judged the
 # first ready task longer than the room and, reading the window rule before the window was in force, left the
@@ -321,6 +321,151 @@ def account(data, kind=None):
     CTX["kind"] = None
 
 
+# ---- v4.12 (14 Dec 2026, on Joseph's instruction of 13 Dec: "Reduce unnecessary context consumption and
+# subscription usage", "Preserve all existing safeguards") ----
+# On 13 Dec 54 sessions ran a median of 15 minutes and every one closed context-full; each named the same cause:
+# the 85,000-character procedure (the unfiltered Control row is 100,150), the first status (29,000) and the plan
+# texts printed after it (9,000). PROCEDURE v5 keeps the text of v4.4.1 unchanged in two parts: a CORE in Airtable
+# (28,000 characters) and ANNEXES here, ops/procedure/<name>.md, printed with `annex NAME` only by a session that
+# reaches that step. The helper records which annexes a session read and refuses the record of a step whose annex
+# it has not read (only for sessions that said --core 5 at their first status, so a session still working from
+# the old text is not disturbed). STATUS: the plan's short form (strategy.brief), the annexes to read first, no
+# list of fallback avenues while a lab lens is offered, and less repetition on later calls. CLOSE: `handover`
+# is the honest name for a session whose last three sprints found nothing (on 13 Dec such sessions could only
+# leave with context-full, which spoiled the numbers this change is judged by).
+ANNEX_NAMES = ("monitor", "keep", "fallback", "review", "build", "package", "outreach", "owner-words")
+HANDOVER_EMPTY = 3
+REVIEW_KEYS = ("review", "rereview", "verify", "verify-live", "reverify", "correct", "correct-live", "audit",
+               "additions", "fix-round")
+BUILD_KEYS = ("build", "build-pr", "improve", "publish", "publish-batch", "demand", "refresh-pr", "fix",
+              "after-merge", "reply-fix")
+BUILD_LANES = ("build", "publish", "demand", "improve")
+ANNEX_GATED = ("start", "monitor-done", "explore", "frontier-add", "plan-done", "stock-batch", "project-discover")
+
+
+def annex_text(name):
+    path = os.path.join(CTX.get("loopdir") or "ops", "procedure", name + ".md")
+    with open(path, encoding="utf-8") as fh:
+        return fh.read()
+
+
+def annexes_available():
+    found = {}
+    for n in ANNEX_NAMES:
+        try:
+            t = annex_text(n)
+        except Exception:
+            continue
+        found[n] = {"sha": hashlib.sha256(t.encode("utf-8")).hexdigest()[:12], "chars": len(t)}
+    return found
+
+
+def session_core():
+    try:
+        return int(str((side_get() or {}).get("core") or "0").split(".")[0])
+    except Exception:
+        return 0
+
+
+def annexes_read():
+    got = (side_get() or {}).get("annexes")
+    return got if isinstance(got, dict) else {}
+
+
+def annex_needed(cmd, args, d, built=""):
+    """The annexes a step belongs to: the step this command starts or records (procedure v5)."""
+    if cmd == "monitor-done":
+        return ["monitor"]
+    if cmd in ("explore", "frontier-add"):
+        return ["fallback"]
+    if cmd == "plan-done":
+        return ["keep"]
+    if cmd == "stock-batch":
+        return ["outreach"]
+    if cmd == "project-discover":
+        return ["build", "review"] if "pr:" in (built or "") else []
+    if cmd != "start" or not args:
+        return []
+    w = str(args[0])
+    if w.startswith("plan:"):
+        return ["keep"]
+    if w.startswith("explore:"):
+        return ["fallback"]
+    if w.startswith("angle:"):
+        return {"draft-review": ["review"], "publish-ready": ["build"]}.get(w[6:], [])
+    t = None
+    if isinstance(d, dict):
+        t = next((x for x in (d.get("queue") or []) if isinstance(x, dict) and str(x.get("id")) == w), None)
+    if not t:
+        return []
+    need = []
+    head = str(t.get("key") or "").split(":")[0].strip().lower()
+    text = (str(t.get("task") or "") + " " + str(t.get("done_when") or "")).lower()
+    if head in REVIEW_KEYS or "independent reader" in text:
+        need.append("review")
+    if head in BUILD_KEYS or lane_of(t) in BUILD_LANES or "pull request" in text:
+        need.append("build")
+    if head == "package":
+        need.append("package")
+    return need
+
+
+def annexes_due(st, d, now):
+    """The annexes the work due now needs, in the order of the steps."""
+    need = []
+
+    def add(n):
+        if n and n not in need:
+            need.append(n)
+
+    if (st.get("monitor") or {}).get("due"):
+        add("monitor")
+    recent = now - dt.timedelta(days=3)
+    od = d.get("owner_decisions") if isinstance(d.get("owner_decisions"), list) else []
+    unapplied = any(isinstance(e, dict) and not e.get("applied") and str(e.get("for") or "worker") == "worker"
+                    and (parse_ts(e.get("utc")) or recent) > recent for e in od[-12:])
+    live_waits = [w for w in (st.get("event_waits") or [])
+                  if isinstance(w, dict) and str(w.get("status")) != "waiting_on_owner"]
+    if (live_waits or unapplied or st.get("recheck_due") or (st.get("plan") or {}).get("due")
+            or (len(st.get("ready") or []) < 3 and st.get("open_items"))):
+        add("keep")
+    pk = st.get("package") or {}
+    if pk.get("due") or pk.get("recut_due"):
+        add("package")
+    for r in (st.get("ready") or [])[:6]:
+        if isinstance(r, dict):
+            for n in annex_needed("start", [str(r.get("id"))], d):
+                add(n)
+    for x in ((st.get("sweep") or {}).get("due") or [])[:2]:
+        if isinstance(x, dict):
+            for n in annex_needed("start", ["angle:" + str(x.get("id"))], d):
+                add(n)
+    if (st.get("stock") or {}).get("due"):
+        add("outreach")
+    pdv = st.get("project_discovery") or {}
+    if ((st.get("fallback") or {}).get("due") or (st.get("frontier") or {}).get("due")) and not pdv.get("due"):
+        add("fallback")
+    return need
+
+
+def strategy_brief(d, now):
+    """The plan in a few lines for the first status: what ranks work. The full texts stay in the loop file."""
+    s_ = d.get("strategy") if isinstance(d.get("strategy"), dict) else {}
+    today = now.strftime("%Y-%m-%d")
+    q = next((x for x in (s_.get("quarters") or [])
+              if isinstance(x, dict) and str(x.get("from")) <= today <= str(x.get("to"))), None)
+    return {"north_star": s_.get("north_star"), "time_split": s_.get("time_split"),
+            "quarter": ({"id": q.get("id"), "theme": q.get("theme"),
+                         "objectives": ["%s %s" % (o.get("id"), short(o.get("text") or "", 110))
+                                        for o in (q.get("objectives") or []) if isinstance(o, dict)]} if q else None),
+            "programs": ["%s %s (%s)" % (p_.get("id"), p_.get("name"), short(p_.get("where") or "", 60))
+                         for p_ in (s_.get("programs") or []) if isinstance(p_, dict)],
+            "full": "strategy/how_to_use, each objective's measure and each program's next step are in the loop "
+                    "file: print them (python3 -c, a few lines) when you plan, rank candidates or do the monthly "
+                    "review, not at every start"}
+
+
+
 def economy(st):
     """A long text is printed in full once per session; later status calls carry a pointer (status --full
     prints everything again). On 12 Dec a status was 26,000 characters, 17,000 of them the same standing
@@ -340,13 +485,32 @@ def economy(st):
     hint = "shown in full at an earlier status of this session; `status --full` prints it again"
     ad = st.get("addenda")
     if isinstance(ad, list) and ad and once("addenda", ad):
-        st["addenda"] = [{"utc": r.get("utc"), "rule": short(r.get("rule") or "", 64)} for r in ad]
+        st["addenda"] = [{"utc": None, "rule": "(see addenda_note)"}]
         st["addenda_note"] = "%d standing rules, %s" % (len(ad), hint)
     for sect in ("stock", "project_discovery"):
         v = st.get(sect)
         if isinstance(v, dict) and isinstance(v.get("how"), str) and v["how"] and once(sect + ".how", v["how"]):
             v["how"] = "(%s)" % hint
     fb = st.get("fallback")
+    pdv_ = st.get("project_discovery")
+    if (isinstance(fb, dict) and isinstance(fb.get("recent"), list) and fb["recent"]
+            and isinstance(pdv_, dict) and pdv_.get("due")):
+        # v4.12: a lab sprint replaces the fallback avenues for the session (rule of 7 Dec), so the list is not read
+        fb["recent_count"] = len(fb["recent"])
+        fb["recent"] = []
+        fb["recent_note"] = ("not printed while a lab lens is offered: the sprint replaces the fallback avenues; "
+                             "`status --full` prints the list")
+    if isinstance(pdv_, dict) and isinstance(pdv_.get("recent"), list) and pdv_["recent"] and once(
+            "project_discovery.recent", [r_.get("utc") for r_ in pdv_["recent"] if isinstance(r_, dict)]):
+        pdv_["recent"] = [{"utc": r_.get("utc"), "lens": r_.get("lens"), "project": r_.get("project"),
+                           "result": short(r_.get("result") or "", 120)} for r_ in pdv_["recent"] if isinstance(r_, dict)]
+    stv_ = st.get("stock")
+    if (isinstance(stv_, dict) and not stv_.get("due") and isinstance(stv_.get("used_up"), list)
+            and stv_["used_up"] and once("stock.used_up", stv_["used_up"])):
+        stv_["used_up"] = "(%d classes, %s)" % (len(stv_["used_up"]), hint)
+    sgv_ = st.get("strategy")
+    if isinstance(sgv_, dict) and isinstance(sgv_.get("brief"), dict) and once("strategy.brief", sgv_["brief"]):
+        sgv_["brief"] = "(%s)" % hint
     if (isinstance(fb, dict) and isinstance(fb.get("recent"), list) and len(fb["recent"]) > 6
             and once("fallback.recent", [r.get("key") for r in fb["recent"][6:] if isinstance(r, dict)])):
         fb["recent_older"] = len(fb["recent"]) - 6
@@ -1634,6 +1798,25 @@ def efficiency_view(d, now, days, a, target):
                     "status_chars_per_call": int(hp["status_chars"] / hp["status_calls"]) if hp.get("status_calls") else None},
         "rework": {"helper_refusals_and_errors": hp.get("refused"), "items_put_on_hold_by_the_supervisor": holds},
     }
+    procs, ann, ann_chars, text_chars = Counter(), Counter(), 0, 0
+    core_chars = im.get("core_chars") if isinstance(im.get("core_chars"), dict) else {}
+    for _, _, s_ in ss:
+        pr_ = s_.get("procedure") if isinstance(s_.get("procedure"), dict) else {}
+        cv_ = str(pr_.get("core") or "4")
+        procs[cv_] += 1
+        for n_ in pr_.get("annexes") or []:
+            ann[str(n_)] += 1
+        ann_chars += int(pr_.get("annex_chars") or 0)
+        text_chars += int(core_chars.get(cv_) or 0) + int(pr_.get("annex_chars") or 0)
+    view["procedure"] = {
+        "sessions_by_core": dict(procs), "annex_reads": dict(ann), "annex_chars": ann_chars,
+        "procedure_chars_read": text_chars,
+        "procedure_and_helper_chars_per_session": (int((text_chars + int(hp.get("chars") or 0)) / len(ss)) if ss else None),
+        "handovers": stops.get("handover", 0),
+        "read_it": "procedure_chars_read counts the Control row as each session's core delivers it (planner/improve/"
+                   "core_chars: core 4 is the unfiltered row of v4.4.1) plus the annexes it printed. Fewer characters "
+                   "read is only a gain if output per session hour and the share of sessions that reach 30 minutes "
+                   "do not fall."}
     try:
         ov = outcomes_view(load(a.cloud), now, 7)
         view["results"] = {"last_7_days": ov.get("window"), "the_7_days_before": ov.get("previous")}
@@ -1650,7 +1833,11 @@ def efficiency_view(d, now, days, a, target):
                "built_hours": view["time_hours"]["built"], "nothing_found_hours": view["time_hours"]["nothing_found"],
                "closing_hours": view["time_hours"]["closing"], "stock_added": stock_added, "tasks_completed": len(done),
                "deliverables": sum(deliv.values()), "status_chars": hp.get("status_chars"), "status_calls": hp.get("status_calls"),
-               "refusals": hp.get("refused"), "holds": holds}
+               "refusals": hp.get("refused"), "holds": holds,
+               "stop_reasons": dict(stops), "sessions_by_core": dict(procs), "annex_reads": dict(ann),
+               "procedure_chars_read": text_chars,
+               "per_session_chars": view["procedure"]["procedure_and_helper_chars_per_session"],
+               "deliverables_per_session_hour": view["per_hour"]["deliverables_per_session_hour"]}
         imw = d.setdefault("planner", {}).setdefault("improve", {})
         rows_ = [r_ for r_ in (imw.get("days") or []) if isinstance(r_, dict) and str(r_.get("day_to_utc"))[:10] != fmt(now)[:10]]
         rows_.append(row)
@@ -1758,6 +1945,7 @@ def main():
     p.add_argument("--empty", action="store_true")
     p.add_argument("--class", dest="klass", default="")
     p.add_argument("--state")
+    p.add_argument("--core", default="")
     a = p.parse_args()
 
     if a.result_file:
@@ -1795,10 +1983,89 @@ def main():
     elif cmd == "project-discover" and not a.built.strip() and not a.src:
         kind_ = "lab" + NOTHING
     CTX.update({"cmd": cmd, "now": now, "kind": kind_, "loop": target, "full": bool(a.full),
+                "loopdir": os.path.dirname(a.loop) or ".",
                 "sid": (args[0] if (cmd in ("lock", "close") and args) else (a.run or holder_)) or ""})
+
+    if cmd == "research":
+        # v4.12: what earlier sessions already wrote on a question, so that it is read and not researched again
+        words_ = [w_.lower() for w_ in args if w_.strip()]
+        if not words_:
+            fail("usage: research WORD [WORD ...] (lists the files of ops/research, ops/strategy, ops/proposals, "
+                 "ops/reviews and ops/improve/proposals that carry every word in their name or first 4,000 characters)")
+        root_ = CTX.get("loopdir") or "ops"
+        hits_ = []
+        for sub_ in ("research", "strategy", "proposals", "reviews", os.path.join("improve", "proposals")):
+            base_ = os.path.join(root_, sub_)
+            if not os.path.isdir(base_):
+                continue
+            for fn_ in sorted(os.listdir(base_)):
+                p_ = os.path.join(base_, fn_)
+                if not os.path.isfile(p_) or not fn_.lower().endswith((".md", ".txt", ".csv")):
+                    continue
+                try:
+                    with open(p_, encoding="utf-8", errors="replace") as fh:
+                        head_ = fh.read(4000)
+                    size_ = os.path.getsize(p_)
+                except Exception:
+                    continue
+                name_l = fn_.lower()
+                hay_ = name_l + " " + head_.lower()
+                if not all(w_ in hay_ for w_ in words_):
+                    continue
+                dm_ = re.search(r"(20\d\d-\d\d-\d\d)", fn_)
+                first_ = next((ln_.strip().lstrip("# ").strip() for ln_ in head_.splitlines() if ln_.strip()), "")
+                hits_.append((sum(1 for w_ in words_ if w_ in name_l), dm_.group(1) if dm_ else "", {
+                    "file": os.path.join(root_, sub_, fn_), "bytes": size_, "first_line": short(first_, 140)}))
+        hits_.sort(key=lambda h_: (h_[0], h_[1]), reverse=True)
+        out({"words": words_, "found": len(hits_), "files": [h_[2] for h_ in hits_[:15]],
+             "note": "read the file before researching the question again; a dated file older than 30 days is "
+                     "re-read at its source only where a figure, a date or a rule may have changed"})
+
+    if cmd == "annex":
+        av_ = annexes_available()
+        if not args or args[0] in ("list", "index"):
+            out({"annexes": av_, "read_this_session": sorted(annexes_read()),
+                 "how": "python3 ops/loopctl.py annex NAME --run <RUN> prints one"})
+        name_ = args[0].strip().lower()
+        name_ = name_[:-3] if name_.endswith(".md") else name_
+        if name_ not in av_:
+            fail("no annex named %s; there are: %s" % (name_, ", ".join(sorted(av_)) or "none in ops/procedure"))
+        text_ = annex_text(name_)
+        sd0_ = side_get()
+        again_ = name_ in (sd0_.get("annexes") or {})
+        if not isinstance(sd0_.get("annexes"), dict):
+            sd0_["annexes"] = {}
+        sd0_["annexes"][name_] = {"sha": av_[name_]["sha"], "chars": len(text_)}
+        side_put()
+        page_ = "ANNEX %s | check code %s | %d characters%s\n" % (
+            name_, av_[name_]["sha"], len(text_), " | already printed once in this session" if again_ else "") + text_
+        side_count(page_)
+        sys.stdout.write(page_)
+        sys.exit(0)
+
+    if cmd in ANNEX_GATED and session_core() >= 5:
+        miss_ = [n_ for n_ in annex_needed(cmd, args, d, a.built) if n_ not in annexes_read()]
+        if miss_:
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "READ THE ANNEX FIRST (procedure v5): the text for this step is ANNEX %s. Print %s with "
+                           "python3 ops/loopctl.py annex <name> --run <RUN>, read it, check what you have done or are "
+                           "about to do against it, then repeat this command."
+                           % (" and ANNEX ".join(miss_), "it" if len(miss_) == 1 else "each"),
+                 "annexes": miss_}, 7)
 
     if cmd == "status":
         st = compute(d, now, a.monitor_hours, a.run or None)
+        sdc_ = side_get()
+        pcl_ = (d.get("controller") or {}).get("procedure_core")
+        if a.core.strip():
+            sdc_["core"] = a.core.strip()
+            side_put()
+        elif (isinstance(pcl_, dict) and str(pcl_.get("core") or "4") != "4" and CTX.get("sid")
+              and not sdc_.get("core") and not sdc_.get("status_calls")):
+            # the Control row carries this core since controller/procedure_core/since_utc: a session whose FIRST status
+            # comes after the switch read that text, whether or not it passed the flag
+            sdc_["core"] = str(pcl_["core"])
+            side_put()
         if a.run:
             st["ready_next_session"] = [r for r in st["ready"] if a.run in (r.get("not_run") or [])]
             st["ready"] = [r for r in st["ready"] if a.run not in (r.get("not_run") or [])]
@@ -1806,6 +2073,15 @@ def main():
         me_ = [str(m_.get("text")) for m_ in (im_.get("methods") or []) if isinstance(m_, dict) and m_.get("text")]
         if me_:
             st["methods"] = me_[-METHODS_MAX:]
+        if session_core() >= 5:
+            av_ = annexes_available()
+            rd_ = annexes_read()
+            st["annexes"] = {"read_first": [n_ for n_ in annexes_due(st, d, now) if n_ in av_ and n_ not in rd_],
+                             "read": sorted(rd_),
+                             "how": "python3 ops/loopctl.py annex NAME --run <RUN>; each before its step, once a "
+                                    "session; none whose step you do not reach"}
+            if isinstance(st.get("strategy"), dict):
+                st["strategy"]["brief"] = strategy_brief(d, now)
         economy(st)
         out(st)
 
@@ -2759,6 +3035,21 @@ def main():
                                % ((" and about %d minutes are open" % usable) if usable is not None else "",
                                   "; ".join(eligible_work(st)[:4]) or "see status"),
                      "usable_minutes": usable}, 6)
+        if a.stop_reason == "handover":
+            pdc_h = pl.get("project_discovery") if isinstance(pl.get("project_discovery"), dict) else {}
+            n_h = 0
+            for e_h in (pdc_h.get("log") or []):
+                if not isinstance(e_h, dict) or e_h.get("run") != run or e_h.get("built") or e_h.get("project"):
+                    break
+                n_h += 1
+            if n_h < HANDOVER_EMPTY:
+                out({"refused": True, "wrote": "nothing",
+                     "reason": "HANDOVER is the close of a session whose last %d lab sprints in a row found nothing to "
+                               "build (this session: %d). It is counted on its own and the next session starts at once "
+                               "with fresh eyes. Go on with the lens offered, or name what really stops you: time, "
+                               "context-full (say what filled the context), usage-limit, store-error or "
+                               "permission-refused." % (HANDOVER_EMPTY, n_h),
+                     "empty_sprints_in_a_row_this_session": n_h}, 6)
         if (a.stop_reason == "context-full" and elapsed is not None and elapsed < CONTEXT_EARLY_MIN
                 and st["eligible"] > 0 and "filled by" not in (a.considered or "").lower()):
             out({"refused": True, "wrote": "nothing",
@@ -2842,11 +3133,14 @@ def main():
                            "Close with --stop-reason time when ELAPSED reaches SESSION_MINUTES minus 15, with "
                            "--stop-reason context-full when your working context is too large to go on well, or with "
                            "usage-limit, store-error or permission-refused when one of those stops you (a usage limit: "
-                           "put the words usage limit in OUTCOME). --fallback-skipped does not pass this check, and "
+                           "put the words usage limit in OUTCOME). After three sprints in a row in this session that "
+                           "found nothing, close with --stop-reason handover: the next session starts at once with fresh "
+                           "eyes, and context-full keeps its meaning. --fallback-skipped does not pass this check, and "
                            "empty records do not bring on the lab's rest: on 12 Dec two sessions closed here saying nothing "
                            "was worth doing, and each next session found a strategy and built its first test within the "
                            "hour." % (st["budget"].get("used_hours_24h"), st["budget"].get("limit_hours_per_day")),
-                 "lens": st["project_discovery"]["lens"], "how": st["project_discovery"]["how"],
+                 "lens": st["project_discovery"]["lens"],
+                 "how": "project_discovery.how was printed at this session's first status (`status --full` prints it again)",
                  "lab": st["project_discovery"].get("lab")}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
@@ -3044,6 +3338,12 @@ def main():
                                             "status_calls": int(sd_.get("status_calls") or 0),
                                             "status_chars": int(sd_.get("status_chars") or 0),
                                             "refused": int(sd_.get("refused") or 0)},
+                                 "procedure": {"core": str(sd_.get("core") or "4"),
+                                               "annexes": sorted((sd_.get("annexes") or {}).keys())
+                                               if isinstance(sd_.get("annexes"), dict) else [],
+                                               "annex_chars": sum(int((v_ or {}).get("chars") or 0) for v_ in
+                                                                  (sd_.get("annexes") or {}).values())
+                                               if isinstance(sd_.get("annexes"), dict) else 0},
                                  "outcome": a.outcome, "done": a.done, "changed": a.changed, "tasks": a.tasks,
                                  "next": nxt, "wake_minutes": wake, "next_due_utc": st["next_due_utc"],
                                  "plan_due": st["plan"]["due"], "saturated": st["plan"]["saturated"],

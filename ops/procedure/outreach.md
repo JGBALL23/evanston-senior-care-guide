@@ -1,0 +1,13 @@
+ANNEX outreach of ESCG WORKER PROCEDURE v5 (the text of v4.4.1, unchanged). When: before writing an email, form message, post text or other item for the operator (step 8, stock, handoffs). ROLE AND LIMITS of the core govern everything here.
+
+- Handoffs. An email to an organization's published general address, or a post, is a prepared proposal for the outreach operator, never sent by you. A contact form, phone call, new account or anything in person goes into the ONLY YOU line of the next package, saying what to do, where, and how many minutes it takes. A site fix needs evidence of a real problem on a page genuine visitors reach and is a small tested review pull request (LIVE only; open it with gh api repos/JGBALL23/evanston-senior-care-guide/pulls -f title=... -f head=claude/<name> -f base=main -F body=@file). Conversion changes wait until 30 genuine visitors have reached the step in question; tracking fixes are the exception. A new page is built on drafts (Build); an improvement to a live page is a review pull request against main (Improve).
+
+- For a new referral class prepare at most three proposals before a response is seen. A class with eight or more shipped actions and no response is closed to more of the same.
+
+a. Reply help: an organization replied (5c) and the operator has not answered: create a Gmail draft in that thread (short, accurate, no commitments, nothing about Westminster Place beyond the standard disclosure) and add {"type": "reply_draft", "for": "operator", "status": "ready"} to ready.
+
+b. Next post: state.json actions holds a pending facebook_post due within 48 hours: write its final text for that venue (the operator's template with the town in the first sentence, the hook cloud.json experiments says won, the disclosure, the link last with the post's tag) and add {"type": "post_text", "action_id": "...", "for": "operator", "status": "ready"}.
+
+c. Referral proposal, only for a target that a finished task gave the verdict ACT. First the duplicate check: Gmail in:sent to:<domain> with no date limit; state.json actions domain_sha256 = first 16 hex of sha256 of the domain; growth.json orgs marked DROP. If clear, create one Gmail draft under 150 words, specific to them, ending "Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees." then "Joseph Gonzales", with the home page link carrying ?ref=em-<MMDD><letter>; add {"type": "email_draft", "org": "...", "for": "operator", "status": "ready"}. At most 2 drafts per Chicago day.
+
+At the first session after 5:00 Chicago set growth.json brief = {date_chicago, ready, learned (at most 2 lines)}. Keep growth.json log to 40 lines.

@@ -34992,7 +34992,7 @@
    {
     "utc": "2026-12-13T14:08Z",
     "by": "supervisor",
-    "rule": "NO EXIT WITHOUT A CLOSE (supervising session, 13 Dec 2026). At 12:22Z a session met a refused close, left its lock to expire and told the controller to wake it 133 minutes later: two hours of the window were lost while a priority-1 task waited. A session ends ONLY through close. A refused close is an instruction: do what it says (the next task, the next sprint). A sprint that finds nothing to build is recorded empty (project-discover with neither --built nor --from) and the next lens is taken. If you truly cannot go on, close with --stop-reason context-full and say in --considered what filled the context: that passes at any minute. Never call the controller with numbers of your own: NEXT and WAKE are the close's answer, nothing else."
+    "rule": "NO EXIT WITHOUT A CLOSE (supervising session, 13 Dec 2026). At 12:22Z a session met a refused close, left its lock to expire and told the controller to wake it 133 minutes later: two hours of the window were lost while a priority-1 task waited. A session ends ONLY through close. A refused close is an instruction: do what it says (the next task, the next sprint). A sprint that finds nothing to build is recorded empty (project-discover with neither --built nor --from) and the next lens is taken. After three sprints in a row that found nothing, close with --stop-reason handover: the next session starts at once. If the context is truly full, close with --stop-reason context-full and say in --considered what filled it: that passes at any minute. Never call the controller with numbers of your own: NEXT and WAKE are the close's answer, nothing else."
    }
   ]
  },
@@ -58581,9 +58581,24 @@
      "text": "Web searches and page reads go to a sub-agent; ask for at most 2,500 characters back: numbered findings, each with its URL and the exact words. Raw results in your own context end the session early (15 of 31 sessions ran under 30 minutes on 13 Dec)."
     },
     {
-     "utc": "2026-12-13T19:43Z",
-     "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
-     "text": "Read the Airtable Control row with fieldIds fldYKBf85JwwR1KRX, fldvovalt6zimhJDC, fldQ3sh1cN4cL2YqQ (procedure, enabled, mode): the unfiltered row is 100,150 characters, 14,328 of them fields the procedure ignores."
+     "utc": "2026-12-14T00:54Z",
+     "run": "supervisor",
+     "text": "Your own wording check while building: quotecheck.py --site DIR --slug SLUG --out /tmp/qc-SLUG.txt prints the summary and the rows not FOUND; the full report (30,000+ characters) goes to the file. The reader's brief is unchanged: the reader reads it whole."
+    },
+    {
+     "utc": "2026-12-14T00:54Z",
+     "run": "supervisor",
+     "text": "Long output goes to a file, its summary to your context: suites (> /tmp/x.log, then tail and grep FAIL), logs (python -c picks the fields), diffs (--stat first). A print over 3,000 characters you do not need whole is paid for again at every later step."
+    },
+    {
+     "utc": "2026-12-14T00:54Z",
+     "run": "supervisor",
+     "text": "Agents you start get a fresh context (general-purpose), never a copy of this session (fork): a copy carries all you have read. Give paths and the question; ask for 2,500 characters back at most."
+    },
+    {
+     "utc": "2026-12-14T00:54Z",
+     "run": "supervisor",
+     "text": "Before researching a question: python3 ops/loopctl.py research WORD [WORD] lists what earlier sessions wrote on it, newest first. Read that file first; go to the web only for what it lacks or what may have changed."
     }
    ],
    "log": [
@@ -58685,9 +58700,96 @@
      "utc": "2026-12-13T14:08Z",
      "by": "supervisor",
      "verdict": null
+    },
+    {
+     "change": "the procedure in two parts, its text unchanged: a core of 28,860 characters in Airtable (the field was 85,822, in a row of 100,150) and eight annexes in ops/procedure, each printed with `annex NAME` only by a session that reaches its step; the helper records the reads and refuses the record of a step whose annex was not read; the two dead fields of the Control row are emptied",
+     "number": "characters a session reads at its start (row, first status, plan print) and procedure_and_helper_chars_per_session in `efficiency`; sessions under 30 minutes; median session; deliverables per session hour",
+     "before": "14 Dec 00:23Z, last 24 h: 54 sessions in 19.2 session hours, median 15 minutes, 41 under 30 minutes, all 54 closed context-full; 10.7 deliverables per session hour; helper output 3,439,052 characters, 141 status calls of 19,532 characters each; 116 refusals; fixed read at start about 138,000 characters (row 100,150, first status 29,300, plan print 9,100)",
+     "expect": "start under 65,000 characters for a session that builds nothing and under 90,000 for one that builds and reviews; median session 30 minutes or more; deliverables per session hour at 10.7 or above. If output per hour falls, or a step is recorded without its annex, the supervising session sets every annex to be read at the start (the text a session reads is then v4.4.1 again)",
+     "read_on": "2026-12-15",
+     "key": "procedure-v5",
+     "utc": "2026-12-14T00:54Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "status: the plan in short (strategy.brief) in place of a 9,100-character print after the first status; no list of fallback avenues while a lab lens is offered; on later calls recent sprints, rules and used-up classes are pointers; the lab-open refusal no longer reprints the lab's how-text",
+     "number": "status characters per call (efficiency: context.status_chars over status_calls)",
+     "before": "13 Dec: 19,532 per call over 141 calls; first call 29,300, later calls 11,300",
+     "expect": "first call under 27,500 with the plan in it, later calls under 8,500",
+     "read_on": "2026-12-15",
+     "key": "status-diet-2",
+     "utc": "2026-12-14T00:54Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "close accepts --stop-reason handover after three lab sprints in a row by the session that found nothing to build; the next session starts at once; context-full is again only for a context that is full",
+     "number": "sessions closed context-full inside 45 minutes; handovers (efficiency: procedure.handovers)",
+     "before": "13 Dec: 54 of 54 sessions closed context-full, 41 of them inside 30 minutes; an early close had no other reason the helper accepts",
+     "expect": "context-full only where the session names what filled it; handovers counted on their own; no rise in sessions that build nothing",
+     "read_on": "2026-12-15",
+     "key": "handover",
+     "utc": "2026-12-14T00:54Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "quotecheck.py --out FILE: a builder's own wording check prints the summary and the rows not found, the full report goes to the file; the independent reader's brief is unchanged (the reader reads it whole)",
+     "number": "characters of checker output in a builder's context, from the filled-by notes",
+     "before": "33,000 to 45,000 characters per guide (two closes of 13 Dec name 33,000 and 41,000)",
+     "expect": "under 1,500 per guide in the builder's context",
+     "read_on": "2026-12-16",
+     "key": "quotecheck-out",
+     "utc": "2026-12-14T00:54Z",
+     "by": "supervisor",
+     "verdict": null
+    },
+    {
+     "change": "`research WORD [WORD]` lists what earlier sessions wrote on a question (research, strategy, proposals, reviews: 300 files), newest first, with the first line of each",
+     "number": "lab sprints and explorations whose result names an earlier file it built on",
+     "before": "no lookup: a session found earlier work by listing folders or not at all",
+     "expect": "half of the sprints that research a question name the earlier file",
+     "read_on": "2026-12-17",
+     "key": "research-lookup",
+     "utc": "2026-12-14T00:54Z",
+     "by": "supervisor",
+     "verdict": null
     }
    ],
-   "days": []
+   "days": [
+    {
+     "day_to_utc": "2026-12-13T23:59Z",
+     "sessions": 56,
+     "runtime_hours": 19.5,
+     "median_minutes": 15,
+     "under_30": 43,
+     "built_hours": 16.6,
+     "nothing_found_hours": 2.03,
+     "closing_hours": 1.12,
+     "stock_added": 66,
+     "tasks_completed": 102,
+     "deliverables": 206,
+     "status_chars": 2812599,
+     "status_calls": 143,
+     "refusals": 120,
+     "holds": 0,
+     "stop_reasons": {
+      "context-full": 56
+     },
+     "sessions_by_core": {
+      "4": 56
+     },
+     "annex_reads": {},
+     "procedure_chars_read": 5608400,
+     "per_session_chars": 163021,
+     "deliverables_per_session_hour": 10.56
+    }
+   ],
+   "core_chars": {
+    "4": 100150,
+    "5": 30000
+   }
   }
  },
  "owner_decisions": [
@@ -58959,7 +59061,8 @@
    "utc": "2026-12-13T20:07Z",
    "source": "GitHub: the owner's own merge of pull request 283",
    "words": "(no words: Joseph merged pull request 283, the rebuilt payment tool, himself, four hours after the supervising session proposed it with screenshots. By his rule of 26 Nov 2026 his merge is his approval to publish that exact version.)",
-   "effect": "Live 20:31Z on main d6aa5a0, whose tree is the tree the supervising session tested (b0a552e). The question about four source hosts that went with the proposal (skokie.org, nilestownshipgov.com, www.carescout.com, dhs.state.il.us) has no answer: they stay outside PRIMARY_HOSTS, ACQ-914 and ACQ-890 wait, and nobody asks again."
+   "effect": "Live 20:31Z on main d6aa5a0, whose tree is the tree the supervising session tested (b0a552e). The question about four source hosts that went with the proposal (skokie.org, nilestownshipgov.com, www.carescout.com, dhs.state.il.us) has no answer: they stay outside PRIMARY_HOSTS, ACQ-914 and ACQ-890 wait, and nobody asks again.",
+   "applied": "recorded by the supervising session 13 Dec 22:08Z (tasks ACQ-1005 and ACQ-1006): nothing more to apply"
   }
  ],
  "strategy": {
