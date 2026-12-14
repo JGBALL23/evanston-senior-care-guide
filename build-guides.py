@@ -1409,6 +1409,23 @@ HOLIDAY_SHEET = (
     '<span class="dl-cta__note">A one-page PDF with space for your notes, the '
     'HelpLine number and the sources. No email or sign-up.</span></p>')
 
+# The one-page "about my parent" sheet for the move-in steps guide (strategy
+# lab, lens open-field, 13 Dec 2026): a family writes the facts every
+# community asks for once and takes a copy to each tour. Built by
+# tools/move_in_profile_sheet.mjs; tools/test_move_in_profile_pdf.py checks
+# that every rule on it is a phrase this guide prints. No email, no sign-up.
+PROFILE_SHEET = (
+    '<p class="dl-cta"><a class="dl-link" '
+    'href="/downloads/about-my-parent-tour-sheet.pdf" '
+    'download="About-My-Parent-Tour-Sheet.pdf">'
+    '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" '
+    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+    'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
+    '<path d="M5 20h14"/></svg>Print the page to bring to every tour</a>'
+    '<span class="dl-cta__note">One page: your parent&rsquo;s daily help, '
+    'treatments and assessment written once, and the same four questions for '
+    'each community. No email or sign-up.</span></p>')
+
 # For a reader already planning visits, one quiet sentence under the
 # checklist on the cost, inspection-record, complaint, Medicare and estate-recovery guides: the homepage's own
 # "Ask about a tour" shortcut, with the affiliation stated in the sentence.
@@ -14361,6 +14378,7 @@ GUIDES = [
     },
     {
         "slug": "how-long-to-move-into-assisted-living-illinois",
+        "after_section": {"Before you tour": PROFILE_SHEET},
         "bridge": ("Knowing the steps tells you how a move into assisted living is "
                    "scheduled. It does not tell you whether assisted living is the "
                    "level of care your parent needs now."),
