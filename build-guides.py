@@ -20639,9 +20639,11 @@ GUIDES = [
                 "the resident for lack of space, it must look at the request again "
                 "every two weeks until it is fulfilled. When a new roommate moves "
                 "in, the resident must get the new roommate&rsquo;s consent before "
-                "the monitoring resumes; if the roommate does not consent, or a "
-                "roommate withdraws consent, and the resident does not remove or "
-                "disable the device, the establishment turns it off.</p>",
+                "the monitoring resumes; if the new roommate does not consent and "
+                "the resident does not remove or disable the device, the "
+                "establishment must turn it off. If a roommate later withdraws "
+                "consent and the resident does not remove or disable the device, "
+                "the establishment may turn it off.</p>",
             ]),
             ("Who pays, where it goes, and the sign on the door", [
                 "<ul>"
@@ -20675,8 +20677,9 @@ GUIDES = [
                 "consented for them, must give a copy to the parties in a civil, "
                 "criminal or administrative proceeding who ask for it, if it was made "
                 "while the conduct at issue allegedly happened. Knowingly tampering "
-                "with or destroying a device or a recording without the "
-                "resident&rsquo;s permission is a Class B misdemeanor under the Act, "
+                "with or destroying a device or a recording without the permission "
+                "of the resident, or of the person who consented for them, is a "
+                "Class B misdemeanor under the Act, "
                 "and a more serious offence when it is done to commit or conceal "
                 "another crime.</p>",
                 "<p>The Illinois Department of Public Health&rsquo;s Electronic "
