@@ -14463,14 +14463,15 @@ GUIDES = [
                 "benefit (the Department on Aging&rsquo;s income limits for it are "
                 "$33,562 for a household of one, $44,533 for two and $55,500 for "
                 "three); once found eligible, complete the authority&rsquo;s Ride "
-                "Free application. In Evanston, the City&rsquo;s Access Evanston "
+                "Free application. The Benefit Access application is sent again "
+                "every other year. In Evanston, the City&rsquo;s Access Evanston "
                 "program, for residents of the 60201 and 60202 zip codes, sells "
                 "taxi coupons to enrolled riders 65 or older at $5 for each one-way "
-                "ride within Evanston. The City&rsquo;s page gives income limits "
-                "only for a one-person household: up to 25 coupons a month below "
+                "ride within Evanston. For the taxi coupons, the City&rsquo;s page "
+                "gives income limits only for a one-person household: up to 25 coupons a month below "
                 "$17,500 a year, and up to 15 a month from $17,501 to $35,000. It "
                 "gives no figure for a couple or a larger household, so ask the "
-                "Levy Senior Center. The page also describes a transportation debit "
+                "Levy Senior Center (847-448-8250). The page also describes a transportation debit "
                 "card and where to apply.</p>",
             ]),
             ("What this guide could not verify", [
