@@ -27889,13 +27889,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:23Z",
+   "utc": "2026-12-14T01:29Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
-   "current": {
-    "what": "discover:objectives",
-    "since_utc": "2026-12-14T01:18Z"
-   }
+   "productive_min": 11,
+   "deliverables": [
+    "lab:objectives built packet:ops/cloud.json"
+   ],
+   "time_s": {
+    "lab": 672
+   },
+   "mark_utc": "2026-12-14T01:29:12Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -56195,10 +56199,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-13T21:56Z",
-     "run": "cse_014eaiSd7DUfVWqa9F4xZqGw",
+     "last_utc": "2026-12-14T01:29Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
      "project": null,
-     "result": "Lens objectives, 13 Dec 2026 (beyond cadence; objectives already read by three sprints today, not re-read). Took the question proposed after the two empty assets sprints: which page a partner already links lands visitors without a clear next step. Looked outside the repository today: staterepkevinolickal.com/seniors-older-adults/ (200) prints \"Additional contacts adapted from the Evanston Senior Care Guide, an independently developed resource\" and links /guides/ (the guide's one known outside credit, Q1-5); the 2-1-1 Metro Chicago record 98001918 renders its link by script, so it was not read…",
+     "result": "Lens objectives, 14 Dec 2026 (beyond cadence). Question taken: which Q1 objective shows no measured movement, and is that real? Q1-5 (outside pages that list the guide) read 0 in scoreboard.totals.placements_live and outside_links, last checked 27 Nov, while two placements were on record elsewhere: the State representative office's older-adults page (credit and link since 7 Dec, state.json outreach.proofs) and the 2-1-1 Metro Chicago record 98001918 (owner-verified 11 Dec). The objective's \"no movement\" was a stale measure, not a stalled channel. Read outside today: staterepkevinolickal.com/s…",
      "marker": null
     },
     "intermediaries": {
@@ -56336,6 +56340,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T01:29Z",
+     "run": "cse_014eaiSefyzCP6vqeRWXKhWL",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/cloud.json"
+     ],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Lens objectives, 14 Dec 2026 (beyond cadence). Question taken: which Q1 objective shows no measured movement, and is that real? Q1-5 (outside pages that list the guide) read 0 in scoreboard.totals.placements_live and outside_links, last checked 27 Nov, while two placements were on record elsewhere: the State representative office's older-adults page (credit and link since 7 Dec, state.json outreach.proofs) and the 2-1-1 Metro Chicago record 98001918 (owner-verified 11 Dec). The objective's \"no movement\" was a stale measure, not a stalled channel. Read outside today: staterepkevinolickal.com/seniors-older-adults/ by curl (HTTP 200; the credit sentence and the link to /guides/ present); the 2-1-1 record (script-drawn, did not render in headless Chromium: counted on the owner's 11 Dec verification, PJ23 re-reads it 18 Dec); City of Evanston Levy Senior Resources page and the Commission on Aging and Disabilities 10 Dec 2026 agenda (sub-agent): no resource-guide item, no suggestion route, city domain already contacted. BUILT: scoreboard outside_links rewritten with both listings and how each was read, totals.placements_live 0 -> 2 (commit 7bcda90); metrics now reads 2. Candidates weighed and not built: a line on the Levy page (repeat of a contacted domain), a Commission agenda item (an appearance), the 7 May 2027 Aging Well Expo (paid, staffed; F535 watch), a change on the landing of the 8 Dec form views (n=2, the drop is on the owner's form; ACQ-1012/1014 already queued). Number: Q1-5 placements_live, baseline now 2 (14 Dec), read at the monthly review. Tour requests today: 0."
+    },
     {
      "utc": "2026-12-14T01:12Z",
      "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
@@ -57115,19 +57132,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Lens assumptions, 13 Dec 2026, beyond cadence (the assumptions list was not re-read as evidence; GROWTH-LOOP.md read for its limits and idea bank). Assumption taken: 10 'Winter is a quiet time', in a form no record had tested: that nothing changes for families on 1 January. What would show it false: Illinois laws in force from 1 January 2027 that change what a family near Evanston is told when choosing or leaving assisted living. Looked today, outside this repository: a results page for new Illinois laws of 1 January 2027 on seniors, assisted living and nursing homes; ILGA Public Act 104-0509 (read 13 Dec 2026: closure notice for assisted living also goes to the Office of the State Long Term Care Ombudsman, effective 1/1/2027); ILGA bill status of HB3392 (Public Act 104-0589: comprehensive assessment by a physician, PA or APRN; dementia assessment approval widened; director credentials). Candidates: (1) a 2027 law-changes page for families: dropped, the three acts that matter (104-0494 cameras, 104-0509, 104-0589) are already cited on live guides (PJ29 holds the camera page); (2) a guide on the new admission assessment rule: dropped, 104-0589 already cited three times; (3) the closure guide's two sentences that become a passed future on 1 January ('does not have to until 1 January 2027, so your call may be how the ombudsman learns'): passed the gate as ACQ-927 (technical, not before 2 Jan 2027). Decision: assumption 10 kept as CHANGED in part: the January law changes are already covered; the seasonal work is the holiday visit (PJ15) and rate letters (PJ17). Number it moves: tour-path steps of visitors landing on the closure guide (families with weeks to choose). Built: task:ACQ-927."
-    },
-    {
-     "utc": "2026-12-13T06:01Z",
-     "run": "cse_014eaiSciF7QfRcp4ZNyocnu",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [
-      "pr:285"
-     ],
-     "beyond_cadence": true,
-     "minutes": 5,
-     "result": "Lens search-demand, 13 Dec 2026, beyond cadence (the Search Console read of 9 Dec was not re-read as a lens; used only for the before-number). Checked what the lens could still reach: the near-page-one guides (benefit access, FIDE SNP, supportive living, care facility complaint, Medicaid long-term care, look-back) had their titles and descriptions changed in PR #198 within 28 days, so they are left alone; the local cost query waits on ACQ-890's host decision. Built instead the local-search improvement of the day from the lab's own knowledge: PR #285 (claude/local-al-links-20261213, cd0a17e) adds the existing 'Looking in Evanston itself?' sentence linking /assisted-living-evanston/ (position 51.0, 10 impressions, 0 clicks; linked from the homepage and five guides only) to four more choosing-stage guides: the Evanston licensed list, Evanston respite, memory care in assisted living, home care or assisted living. No new claim; check-guides.js LOCAL_AL list re-pinned (Tests changed); all suites pass, simple_first_check not run here (browser timed out). Moves: genuine local visitors reaching the tour path page. Read: the first Make read whose period ends on or after 10 Jan 2027, against 51.0 / 10, plus referrer paths from the four guides. No look outside the repository this sprint; lens question for next time: which Evanston or North Shore query cluster appears in the 16 Dec read that no page answers."
     }
    ],
    "lenses": [
@@ -57252,7 +57256,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T01:12Z",
+    "last_utc": "2026-12-14T01:29Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
