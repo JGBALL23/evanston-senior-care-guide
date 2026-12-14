@@ -977,7 +977,7 @@
   },
   {
    "id": "ACQ-1051",
-   "task": "Open the review pull request for branch claude/answer-next-visited-1215 (commit 362bd9b, built from main c2e299d on 14 Dec): the named next step under the short answer on seven guides with browser visits in Netlify's 14 Dec log. Today's six fix PRs were already used on 14 Dec, so it opens on 15 Dec. First: if main moved, merge main into the branch (no force), rebuild, rerun node test.js, check-guides.js, check-mobile-nav.py, tools/test_guide_ref_carry.mjs and tools/simple_first_check.mjs; then open the PR with gh api (title 'Named next step under the short answer on seven guides families visit', body with the before/after word positions from the commit message and the check lines), append its number to planner/lanes[id=conversion]/open_prs, and record the before-numbers for the read on about 28 Dec (assessment starts per g- tag in metrics.per_tag).",
+   "task": "Open the review pull request for branch claude/answer-next-visited-1215 (commits 362bd9b and 032f400, built from main c2e299d on 14 Dec): the named next step under the short answer on ten guides with browser visits in Netlify's 14 Dec log. Today's six fix PRs were already used on 14 Dec, so it opens on 15 Dec. First: if main moved, merge main into the branch (no force), rebuild, rerun node test.js, check-guides.js, check-mobile-nav.py, tools/test_guide_ref_carry.mjs and tools/simple_first_check.mjs; then open the PR with gh api (title 'Named next step under the short answer on ten guides families visit', body with the before/after word positions from the commit message and the check lines), append its number to planner/lanes[id=conversion]/open_prs, and record the before-numbers for the read on about 28 Dec (assessment starts per g- tag in metrics.per_tag).",
    "workstream": "conversion",
    "lane": "conversion",
    "source": "plan",
@@ -986,7 +986,7 @@
    "impact": 3,
    "confidence": 3,
    "effort": 1,
-   "evidence": "Netlify observability 24 h to 14 Dec 2026 17:26Z, browser text/html requests: home-modifications 7, parent-belongings 6, VA aid and attendance 4, how-long-to-move 4, illinois-who-to-call 3, nursing-home/AL closing 3, nursing-homes-evanston 3; none in ANSWER_NEXT on main c2e299d; first in-article next step 285-543 words down, 156-219 after the change (built pages, branch commit 362bd9b).",
+   "evidence": "Netlify observability 24 h to 14 Dec 2026 17:26Z, browser text/html requests: home-modifications 7, parent-belongings 6, VA aid and attendance 4, how-long-to-move 4, illinois-who-to-call 3, nursing-home/AL closing 3, nursing-homes-evanston 3; none in ANSWER_NEXT on main c2e299d; first in-article next step 285-543 words down, 156-219 after the change (built pages, branch commit 362bd9b). Same log with query strings (read 14 Dec): part of these visits came through the operator's tagged email links, not search (home-modifications 5 of 7 via em-1211K02, belongings 4 of 6 via em-1210r25); the others had no tag. The line serves both: a recipient or a family who follows a referrer's link lands on the same page. Say this in the PR body; the before-number is word position, not traffic. Follow-up commit the same day added levels-of-senior-care-explained (273->112 words), illinois-senior-health-insurance-program (257->117) and parkinsons-assisted-living-or-nursing-home-illinois (271->197); all suites and simple_first_check 381/381 pass.",
    "expected_tour_acquisition_value": "Visitors already reading these guides meet a named step toward the assessment and tour path in the first screens instead of after 300-540 words; tagged g- starts make the effect readable.",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with its checks in the body and number in the conversion lane's open_prs; or a verdict that main changed the pages so the line is no longer needed",
@@ -28650,22 +28650,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd4DAPhr1cgXkNihWE",
-   "utc": "2026-12-14T17:30Z",
+   "utc": "2026-12-14T17:33Z",
    "since_utc": "2026-12-14T17:24Z",
    "stock_ready_start": 226,
    "deliverables": [
     "verification:PR #321, main c2e299d",
     "project:PJ05 measure",
     "project:PJ29 build",
-    "lab:retrospective built step:PJ05, task:ACQ-1051"
+    "lab:retrospective built step:PJ05, task:ACQ-1051",
+    "project:PJ05 measure",
+    "lab:experiments built step:PJ05, task:ACQ-1051"
    ],
    "time_s": {
     "tasks": 75,
-    "projects": 297,
+    "projects": 508,
     "lab": 13
    },
-   "mark_utc": "2026-12-14T17:30:25Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-14T17:33:56Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -56241,7 +56243,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "ACQ-1051 opens the PR for branch claude/answer-next-visited-1215 on 15 Dec; read g-homemod, g-belongings, g-aidattend, g-movetime, g-ilwhotocall, g-closing, g-nhevanston starts in metrics.per_tag about 28 Dec with the g-slp group",
+    "next_step": "ACQ-1051 opens the PR on 15 Dec; read the ten new g- tags (g-homemod, g-belongings, g-aidattend, g-movetime, g-ilwhotocall, g-closing, g-nhevanston, g-levels, g-ship, g-parkinsons) with the g-slp group in metrics.per_tag about 28 Dec",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -56277,10 +56279,16 @@
       "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
       "result": "14 Dec 2026 (retrospective lens sprint): the visited guides that still had no named next step. Netlify's 24-hour browser log to 14 Dec 17:26Z showed seven guides with 3-7 visits each outside ANSWER_NEXT whose first in-article next step sat 285-543 words down on main c2e299d. Built: branch claude/answer-next-visited-1215 (commit 362bd9b) adding the line with its own g- tag to all seven (home-modifications g-homemod, parent-belongings g-belongings, VA aid and attendance g-aidattend, how-long-to-move g-movetime, illinois-who-to-call g-ilwhotocall, nursing-home/AL closing g-closing, nursing-homes-evanston g-nhevanston); after the build the step sits 156-219 words down. test.js 821/821, check-guides.js 8521/0, check-mobile-nav exit 0, test_guide_ref_carry 29/0, simple_first_check 381/381. The day's six fix PRs were already used, so ACQ-1051 opens the PR on 15 Dec. Three visited guides at about 270 words or less (SHIP, levels of care, Parkinson's) were left alone.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-14T17:33Z",
+      "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+      "result": "14 Dec: commit 032f400 adds the answer-next line to levels of care, SHIP and Parkinson's (where em-1214b and em-1210s31 land); branch now covers ten guides; ACQ-1051 opens one PR on 15 Dec.",
+      "stage": "measure"
      }
     ],
     "not_before_utc": "2026-12-28T15:00Z",
-    "updated_utc": "2026-12-14T17:30Z"
+    "updated_utc": "2026-12-14T17:33Z"
    },
    {
     "priority": 2,
@@ -57609,10 +57617,10 @@
      "marker": null
     },
     "experiments": {
-     "last_utc": "2026-12-14T14:39Z",
-     "run": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
+     "last_utc": "2026-12-14T17:33Z",
+     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
      "project": null,
-     "result": "Sprint, lens experiments, 14 Dec 2026 (beyond cadence). EMPTY. Read ops/experiments.md's 13 running tests against their read dates. X08, the only read due today, was already read at 02:20Z (no reply, no listing). X09 was read on 12 Dec and continues under PJ08 (next step 15:00Z today). X01 reads on 18 Dec, X03 on 31 Dec, X05 on about 16 Dec, X06 on 4 Jan, and X10 and X12 after sends on 14-16 Dec. No test's numbers moved since its last read (cloud.json 14 Dec: 0 genuine visitors so far today, 0 tour-path steps), so there is nothing to keep, change or stop, and no winner to build the next versi…",
+     "result": "14 Dec 2026, experiments lens, built from what the lab knows (no new test's read date had come: X02 24 Dec, X04 about 16 Dec, X08 28 Dec, PJ08 em-1214x01-x03 at +48 h on 16-17 Dec). Read today outside the repository: Netlify's 24-hour log with query strings. Numbers that moved: operator email tags now bring a large share of guide visits (em-1208p24 11 to the living-alone guide, em-1214b 5 and 4 to home-care and levels of care, em-1210s31 4 to SHIP, em-1211K02 5 to home-modifications, em-1210r25 4 to belongings), the who-to-call PDF via em-1214x01 7, and 6 /?tour=form with 5 tour-form-view bea…",
      "marker": null
     },
     "local-seo": {
@@ -57659,6 +57667,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T17:33Z",
+     "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
+     "lens": "experiments",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ05",
+      "task:ACQ-1051"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "14 Dec 2026, experiments lens, built from what the lab knows (no new test's read date had come: X02 24 Dec, X04 about 16 Dec, X08 28 Dec, PJ08 em-1214x01-x03 at +48 h on 16-17 Dec). Read today outside the repository: Netlify's 24-hour log with query strings. Numbers that moved: operator email tags now bring a large share of guide visits (em-1208p24 11 to the living-alone guide, em-1214b 5 and 4 to home-care and levels of care, em-1210s31 4 to SHIP, em-1211K02 5 to home-modifications, em-1210r25 4 to belongings), the who-to-call PDF via em-1214x01 7, and 6 /?tour=form with 5 tour-form-view beacons (for the monitoring pass). Lesson: the pages the operator's links land on are where a named next step pays first, whatever their search traffic. Built: commit 032f400 on claude/answer-next-visited-1215 adds the line to levels of care (273->112 words), SHIP (257->117) and Parkinson's (271->197), the three this session's first sprint had left out; suites pass, simple_first_check 381/381. ACQ-1051 now opens one PR for ten guides on 15 Dec, and its evidence says which visits were email-tagged. Weighed and not built: a next version of the who-to-call PDF (its +48 h read first), a second cost post (fb-nsh-1210 lesson), a tour-form follow-up (monitoring owns it)."
+    },
     {
      "utc": "2026-12-14T17:30Z",
      "run": "cse_014eaiSd4DAPhr1cgXkNihWE",
@@ -58408,19 +58430,6 @@
      "beyond_cadence": true,
      "minutes": 4,
      "result": "Lens calendar, 13 Dec 2026 (beyond cadence; lens records not re-read beyond the calendar moments and today's earlier calendar sprints). Looked outside the repository today: NWS alerts for Cook (ILZ014) and Lake (ILZ006): none, forecast only chances of light snow, so the winter-weather event post stays banked; irs.gov Publications 502 and 501 still the 2025 editions (ACQ-887 waits); web search and endeavorhealth.org Medicare resources page (curl): \"Beginning Jan. 1, 2027, Endeavor Health will no longer be in-network for Aetna Medicare Advantage plans\" (TRAIL and Aetna PPO ESA not affected); Evanston Hospital page; Medicare.gov joining-a-plan (MA OEP 1 Jan-31 Mar wording). Candidates: (1) Endeavor/Aetna network exit, local, dated, no asset or outreach of ours (no mention in main's build-guides.py or the loop file): BUILT banked post P-JAN-AETNA (ops/proposals/P-JAN-AETNA-2026-12-13.md; growth.json banked; NEXT.md banked line; disclosure_check PASS; tag fb-<group>-<MMDD>-aet, from 4 Jan, landing does-medicare-pay-for-senior-care; read at +48 h on tagged visitors, assessment starts, tour-form views). (2) A sentence about it on the live Medicare guide: not built, a hospital network fact for one insurer goes stale and the guide already covers the window. (3) Winter-weather post: no event. (4) Tax-season update: IRS editions not out. (5) Alzheimer's treatment coverage 2027: dropped on scope earlier today, not reopened. Number moved: genuine visitors who could tour (Evanston families with a parent in an Aetna MA plan) and, through the landing page, assessment starts; value today 0 tour requests. Calendar moment endeavor-aetna-ma-2027 added with its source."
-    },
-    {
-     "utc": "2026-12-13T21:18Z",
-     "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
-     "lens": "experiments",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ03"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens experiments, 13 Dec 2026 (beyond cadence; ops/experiments.md and the Netlify request log read, nothing else re-read). Read-due rows: none new (X02 read earlier today; X08 14 Dec; X01 18 Dec; X04/X05 wait for the ~16 Dec Search Console read). Numbers that moved since the 12:07Z monitor, read from Netlify today: fb-nsh-1210 ended at about five readers and 0 onward steps (0 tagged requests 12 Dec 21:17Z to 13 Dec 21:17Z); hol-lf-1213 drew two distinct Facebook clicks within five minutes and four later requests, left to the monitor and the +48 h read; the three ?ref=cal-jan hits are an hourly Tencent Cloud crawler (X07 must exclude it). No genuine tour-path beacon with any tag; tour requests 0. Decision: keep every running test; PJ03 moved to the hol-lf-1213 comparison (cost hook vs holiday hook). Built: the read rows and lessons in ops/experiments.md and the PJ03 step. No new page: 8 'New guide' pull requests were opened today, above the three-a-day limit, and the operator stock is above target (265 of 250)."
     }
    ],
    "lenses": [
@@ -58545,7 +58554,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T17:30Z",
+    "last_utc": "2026-12-14T17:33Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
