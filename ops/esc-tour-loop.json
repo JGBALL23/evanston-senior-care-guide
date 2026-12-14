@@ -878,19 +878,19 @@
    "found_utc": "2026-12-14T12:44Z"
   },
   {
-   "id": "ACQ-1033",
-   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 18947b3b)",
+   "id": "ACQ-1034",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 668ab9ca)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-wants-to-leave-assisted-living-illinois:18947b3b",
+   "key": "verify:parent-wants-to-leave-assisted-living-illinois:668ab9ca",
    "priority": 1,
-   "evidence": "correction commit 18947b3b",
+   "evidence": "correction commit 668ab9ca",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-14T13:10Z"
+   "found_utc": "2026-12-14T13:12Z"
   }
  ],
  "completed": [
@@ -27153,6 +27153,28 @@
     "ref": "ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-14T13:10Z"
+  },
+  {
+   "id": "ACQ-1033",
+   "task": "Verify the corrections to parent-wants-to-leave-assisted-living-illinois (commit 18947b3b)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-wants-to-leave-assisted-living-illinois:18947b3b",
+   "priority": 1,
+   "evidence": "correction commit 18947b3b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-14T13:10Z",
+   "result": "Independent reader checked 18947b3b: all 4 corrections and 4 additions hold (16/16 quotations FOUND); reopened one: the IDPH complaints page had been dropped from Sources while its weekday hours are still cited. Restored in one commit; one more check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-14T13:12Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -27163,7 +27185,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1031 done 2026-12-14T13:10Z: Independent reader reviewed parent-wants-to-leave-assisted-living-illinois at 2aaff091: 14 quotations FOUND, 26 claims, 4 scope defects (Evanston number was th…",
+ "last_verified_action": "ACQ-1033 done 2026-12-14T13:12Z: Independent reader checked 18947b3b: all 4 corrections and 4 additions hold (16/16 quotations FOUND); reopened one: the IDPH complaints page had been dropped f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28201,16 +28223,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T13:10Z",
+   "utc": "2026-12-14T13:12Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 2849,
+    "tasks": 2996,
     "projects": 380,
     "planning": 320
    },
-   "mark_utc": "2026-12-14T13:10:09Z",
-   "productive_min": 11,
+   "mark_utc": "2026-12-14T13:12:36Z",
+   "productive_min": 14,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28227,11 +28249,12 @@
     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
     "project:PJ29 build",
-    "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
+    "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
+    "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md"
    ],
    "current": {
-    "what": "ACQ-1033",
-    "since_utc": "2026-12-14T13:10Z"
+    "what": "ACQ-1034",
+    "since_utc": "2026-12-14T13:12Z"
    }
   },
   "monitor": {
