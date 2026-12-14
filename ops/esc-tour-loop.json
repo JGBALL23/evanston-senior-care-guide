@@ -27889,7 +27889,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefyzCP6vqeRWXKhWL",
-   "utc": "2026-12-14T01:41Z",
+   "utc": "2026-12-14T01:43Z",
    "since_utc": "2026-12-14T01:18Z",
    "stock_ready_start": 266,
    "productive_min": 24,
@@ -27901,7 +27901,11 @@
    "time_s": {
     "lab": 1416
    },
-   "mark_utc": "2026-12-14T01:41:36Z"
+   "mark_utc": "2026-12-14T01:41:36Z",
+   "current": {
+    "what": "discover:channels",
+    "since_utc": "2026-12-14T01:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
@@ -55528,7 +55532,7 @@
     "metric": "Replies from a person to the nine follow-ups em-1214q01 to em-1216q09 (baseline: 3 replies to the 9 first emails, all 'thanks'); outside pages that name or link the guide among these nine offices (baseline 0 at the 10 Dec reading; 1 elsewhere, em-1207q); genuine visits with these ref tags.",
     "why": "Read 10 Dec 2026: ops/state.json outreach.replies_by_version (elected and village offices 5 of 25 own-text emails answered; all other own-text emails about 1 of 80; verify frame 11 of 35; listing frame 3 of 6) and outreach.proofs (em-1207q credit and link present at the 10 Dec reading, the guide's only outside placement); growth.json: 18 replies recorded, office replies answered 'nothing asked', none ever asked a second question; nine office pages read today, none names or links the guide, two changed since 7 Dec without a credit. The answered forms ask something the recipient can answer from their own work; the resource-page emails that drew one reply in seven offered numbers and asked nothing.",
     "plan": "1 (10 Dec, done): nine follow-ups written, one per office, each a question about the office's own page or service with one tagged link, checks passed: ops/proposals/office-question-followups-2026-12.md; growth.json ready items for the supervising session (send 14-16 Dec). 2 The supervising session sends in its weekday passes. 3 Each answer: a fact about the office's service is checked on its own page and corrected on ours through both readers; a placement is read on the page and added to outreach.proofs. 4 Read 24 Dec: replies, placements, tagged visits; decide by the stop rule.",
-    "next_step": "Supervising session sends em-1214q01/q03/q05 on 14 Dec, q02/q04/q06/q07/q08 on 15 Dec, q09 on 16 Dec; read replies, the nine pages and em-121?q visits on 24 Dec",
+    "next_step": "Supervising session sends em-1214q01/q03/q05 on 14 Dec, q02/q04/q06/q07/q08 on 15 Dec, q09 on 16 Dec; read replies, the nine pages and em-121?q visits on 24 Dec Placement read (from 14 Dec): python3 -I ops/research/placement_watch.py reads all nine office pages plus the two live placements in one run (14 Dec baseline: 2 seen, 0 of the nine offices; all ten readable by script).",
     "kill_when": "24 Dec 2026: 0 replies of 9 and no placement: the question frame does not carry to this class as a follow-up; stop office follow-ups in this form. 2 or more answers or 1 placement: use the own-page question as the first contact for the remaining resource-page offices.",
     "stage": "execute",
     "priority": 2,
