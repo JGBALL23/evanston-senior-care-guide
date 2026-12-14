@@ -895,6 +895,23 @@
    "status": "waiting_on_data",
    "not_before": "next package window, so the cut that follows can carry the verified commit",
    "found_utc": "2026-12-14T14:05Z"
+  },
+  {
+   "id": "ACQ-1042",
+   "task": "Elder-abuse guide: add the dated supportive-living line from Public Act 104-0674 (APS covers supportive living residents from 1 Jan 2027), as a small review PR against main from current main, with both readers",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "pa-104-0674:illinois-elder-abuse-reporting",
+   "priority": 2,
+   "evidence": "Public Act 104-0674 and HB 4700 bill status read 14 Dec 2026 on ftp.ilga.gov; PR #319 made the same change on illinois-care-facility-complaint (Corrections verified e0b6588); the elder-abuse guide's answer says problems inside a facility go to the Ombudsman or IDPH, which stops being the whole answer for supportive living residents on 1 Jan 2027",
+   "expected_tour_acquisition_value": "a family with a parent in supportive living gets the right number from 1 Jan; keeps the guide's abuse pages accurate before the date",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T15:02Z",
+   "note": "Waits for the 15 Dec window: 14 Dec already carries eight live-page PRs (#309-#315, #319)."
   }
  ],
  "completed": [
@@ -28411,17 +28428,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeTPx4zBSazubGTBSJ",
-   "utc": "2026-12-14T15:01Z",
+   "utc": "2026-12-14T15:02Z",
    "since_utc": "2026-12-14T14:40Z",
    "stock_ready_start": 266,
    "productive_min": 12,
    "time_s": {
     "planning": 42,
     "projects": 156,
-    "tasks": 1091,
+    "tasks": 1120,
     "lab": 9
    },
-   "mark_utc": "2026-12-14T15:01:38Z",
+   "mark_utc": "2026-12-14T15:02:07Z",
    "deliverables": [
     "project:PJ08 measure",
     "verification:PR #319 (e0b6588); ops/reviews/live/illinois-care-facility-complaint.md",
