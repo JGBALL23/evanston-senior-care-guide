@@ -28329,13 +28329,13 @@
    "since_utc": "2026-12-14T13:52Z",
    "stock_ready_start": 266,
    "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-14T13:56Z"
+    "what": "plan:build",
+    "since_utc": "2026-12-14T13:57Z"
    },
    "time_s": {
-    "planning": 299
+    "planning": 330
    },
-   "mark_utc": "2026-12-14T13:56:59Z"
+   "mark_utc": "2026-12-14T13:57:30Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -35920,9 +35920,9 @@
      318
     ],
     "owner_open": 4,
-    "cooldown_until_utc": "2026-12-14T04:09Z",
-    "last_planned_utc": "2026-12-13T16:09Z",
-    "last_plan_result": "13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md Open holds the two worker topics (cameras PJ29, parent wants to leave ACQ-928) both scheduled for the 30-hour exception on 14 Dec; no furth…",
+    "cooldown_until_utc": "2026-12-15T01:57Z",
+    "last_planned_utc": "2026-12-14T13:57Z",
+    "last_plan_result": "Today's new guides: #317 and #318, so one more is allowed, and the lab rule says a new guide is not the default. The only open DEMAND topic is younger-onset dementia, added by the worker on 13 Dec at 16:34Z. It stays the 6 AM routine's topic until 14 Dec at 22:34Z (the 30-hour rule). The same day's…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -35939,9 +35939,9 @@
      316
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-14T04:09Z",
-    "last_planned_utc": "2026-12-13T16:09Z",
-    "last_plan_result": "13 Dec: the only drafts page with a verified packet (dementia-evenings-getting-harder-illinois, round 2 verified) is already in open publish batch #298; publish-ready sweep at 15:38Z found none other; move-in-specials review PR waits for ACQ-972 (14 Dec 12:00Z). Nothing added.",
+    "cooldown_until_utc": "2026-12-15T01:57Z",
+    "last_planned_utc": "2026-12-14T13:57Z",
+    "last_plan_result": "Packets with publish-ready verdicts not on main: move-in-specials, camera, dementia-evenings, parent-wants-to-leave, plus three non-guide packets (index-tour-questions, pay-plan, planner-sheet). The daily package #316 was cut at 13:52Z today and holds the publish batch #298 and PRs #317 and #318. N…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -36426,6 +36426,8 @@
    }
   ],
   "log": [
+   "2026-12-14T13:57Z build +0: Today's new guides: #317 and #318, so one more is allowed, and the lab rule says a new guide is not the default. The only open DEMAND topic is younger-onset de…",
+   "2026-12-14T13:57Z publish +0: Packets with publish-ready verdicts not on main: move-in-specials, camera, dementia-evenings, parent-wants-to-leave, plus three non-guide packets (index-tour-q…",
    "2026-12-14T13:56Z demand +0: One sub-agent web pass 14 Dec 2026 (results pages, related questions, forums, official notices) against 103 guide slugs and DEMAND.md: spousal impoverishment i…",
    "2026-12-14T13:53Z partnerships +0: Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen…",
    "2026-12-13T16:09Z publish +0: 13 Dec: the only drafts page with a verified packet (dementia-evenings-getting-harder-illinois, round 2 verified) is already in open publish batch #298; publis…",
@@ -36463,9 +36465,7 @@
    "2026-12-09T06:43Z conversion +0: 9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one …",
    "2026-12-09T06:43Z distribution +0: 9 Dec 2026: read growth.json ready (19 post_text ready, slots to Wed 16 Dec; PJ03 next text is the Thu 17 Dec slot due by 15 Dec 15:00Z, PJ11 form-B posts fb-e…",
    "2026-12-09T05:50Z publish +0: 9 Dec 2026 05:56Z: 0 pages on drafts not on main (drafts e921e63, main 9018392); no packet with a publish-ready verdict waiting for porting; package #245 cut 0…",
-   "2026-12-09T05:50Z build +0: 9 Dec 2026 05:55Z: evidence re-read: Search Console (newest read still Make's of 2 Dec, already worked 6 Dec by needs-gsc-1202-query-coverage and search-gsc-12…",
-   "2026-12-08T18:49Z technical +0: 8 Dec 2026, clone of main@e81f020 (live per live.json): build leaves git clean (86 URLs); test.js 773/773; check-guides.js 6401/0; every tools/test_* suite and…",
-   "2026-12-08T17:43Z publish +0: 8 Dec 2026: 0 pages on drafts not on main and no open publish batch; review PRs #235, #236 (reader-verified) and #237 (re-verification running) go into the 9 D…"
+   "2026-12-09T05:50Z build +0: 9 Dec 2026 05:55Z: evidence re-read: Search Console (newest read still Make's of 2 Dec, already worked 6 Dec by needs-gsc-1202-query-coverage and search-gsc-12…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
