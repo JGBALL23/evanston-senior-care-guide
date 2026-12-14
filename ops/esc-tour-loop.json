@@ -28264,10 +28264,10 @@
     "tasks": 3329,
     "projects": 526,
     "planning": 1524,
-    "lab": 99
+    "lab": 136
    },
-   "mark_utc": "2026-12-14T13:42:18Z",
-   "productive_min": 22,
+   "mark_utc": "2026-12-14T13:42:55Z",
+   "productive_min": 23,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
@@ -28290,7 +28290,8 @@
     "guide:PR #318",
     "project:PJ29 build",
     "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
-    "lab:conversion built pr:317, pr:318"
+    "lab:conversion built pr:317, pr:318",
+    "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md"
    ]
   },
   "monitor": {
@@ -56891,10 +56892,10 @@
      "marker": null
     },
     "local-seo": {
-     "last_utc": "2026-12-14T02:05Z",
-     "run": "cse_014eaiSawot3t13FarEyLtpb",
+     "last_utc": "2026-12-14T13:42Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
      "project": null,
-     "result": "Lens local-seo, 14 Dec 2026 (beyond cadence; lens evidence not re-read beyond the 9 Dec Search Console rows). Looked outside today (sub-agent web search, ranked lists without snippets) at five local queries the 13 Dec sprints had not read: independent living Evanston IL; senior apartments Evanston IL; assisted living Evanston IL cost; hospice Evanston IL; Evanston senior services. All five first pages are directories, rental sites, marketplaces or official listing pages; the site appears in none; no independent sourced explainer ranks. Weighed: (1) independent living and (2) senior apartments…",
+     "result": "Sprint, lens local-seo, 14 Dec 2026 (beyond cadence: Search Console evidence unchanged since 9 Dec, not re-read). Looked today (research web-search index, not Google, sub-agent): four local decision searches; the one first page weak enough to enter is \"can you put a camera in assisted living room illinois\" (only the statute and the State's release; no answer written for families; the right starts 1 January 2027), and the answer is this session's camera guide, #317, in package #316. Medicaid long-term care (Google 8.0) has its retitle in #315. Built: the announce step for when package #316 is …",
      "marker": null
     },
     "retrospective": {
@@ -56934,6 +56935,20 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T13:42Z",
+     "run": "cse_014eaiSarrV48UZWQixsk73m",
+     "lens": "local-seo",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ29",
+      "packet:ops/operator/NEXT.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Sprint, lens local-seo, 14 Dec 2026 (beyond cadence: Search Console evidence unchanged since 9 Dec, not re-read). Looked today (research web-search index, not Google, sub-agent): four local decision searches; the one first page weak enough to enter is \"can you put a camera in assisted living room illinois\" (only the statute and the State's release; no answer written for families; the right starts 1 January 2027), and the answer is this session's camera guide, #317, in package #316. Medicaid long-term care (Google 8.0) has its retitle in #315. Built: the announce step for when package #316 is live, in ops/operator/NEXT.md section 4 (IndexNow for four new and six corrected URLs; Search Console indexing for the camera guide and the Medicaid long-term care guide first, inside the day's quota), and the camera page's named next step (g-camera) so a search arrival sees the six questions in the first screen. Not built: outside links for the camera query (the pages that rank are the statute and a State release; there is no keeper to ask); respite and assisted living Evanston are owned by directories and the respite change is already in #312. Number it moves: Search Console impressions and clicks for camera and electronic-monitoring queries, read in the first Make read after the page is live."
+    },
     {
      "utc": "2026-12-14T13:30Z",
      "run": "cse_014eaiSarrV48UZWQixsk73m",
@@ -57686,19 +57701,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Lens seekers, 13 Dec 2026 (beyond cadence; lens evidence not re-read; 14 sprints today already built guides past the three-a-day cap, so no page). Left the lens for idea bank 12 (the ask itself) on the pages genuine visitors reached in the last week (cloud.json notes 7-13 Dec: home, estate recovery from Google, VA caregiver, cost, /assisted-living-evanston/). Looked outside today: a sub-agent walked the five live landings with curl and requested all 117 internal paths plus /?tour=form: every one 200, no placeholder, no past date shown as upcoming. Candidates: (1) one action under several names: the assessment is 'Start the 6 questions' (home hero), 'Which care fits? 6 questions' (header, guides), 'Start assessment' (menu), 'Take the free assessment' (guide page end). A fix under the 1 Dec rule, but every one of these labels is pinned by an assertion (check-guides.js 590, 1080-1081, 1465; check-mobile-nav.py 191; tools/test_paying_nav.js 285; tools/wf5_browser_walk.mjs 234), and the procedure re-pins a test only for a sourced correction or figure refresh: verdict watch, forbidding rule = TESTS THAT PIN OLD TEXT; at about one genuine visitor a day the gain is not measurable, so no RULE CHALLENGE line. (2) tour link names differ ('Ask about a tour', 'Ask about a Westminster Place tour'): how Westminster Place is presented and the disclosure policy govern them: not mine, dropped. (3) the guides' first next step is the assessment, the tour link sits late: a conversion change, PJ05 reads tour-path steps on 23 Dec, watch. (4) the tour form is built by app.js and empty without JavaScript: site-wide behaviour, a lettered decision only if a visitor is seen without it; none seen, watch. (5) weak link names ('More', 'Source'): cosmetic, dropped. Empty sprint: nothing built. Number it would move: assessment starts and tour-form views (13 Dec: 0 and 0). Second look the same sprint (the reopen step the 16:30Z local-seo sprint left: which IDHS office takes Evanston's Medicaid long-term-care applications): the IDHS office locator answered today (dhs.state.il.us module 12, Cook County list 200; ZIP 60201 search lists no office). Cook County FCRCs near Evanston: North Suburban (Rolling Meadows), Northside (6200 N Hiawatha, Chicago), Northside Satellite (3925 N Ashland), and an IDHS Long Term Care Resource Center, Medical Field Operations North (401 S Clinton); no listing says which one serves Evanston, every listing points to ABE.Illinois.gov and 1-800-843-6154, and dhs.state.il.us is not a citation host in main's check-guides.js. The live illinois-medicaid-long-term-care guide, which nursing-homes-evanston already links in its Medicaid paragraph, already says where to apply (ABE, quoted from HFS). Verdict: drop the 'where to apply on nursing-homes-evanston' candidate (no official Evanston-specific office; the answer is one link away). Stock is above target (265 ready vs 250) and the operator's 50 a day is the bottleneck, so more texts would wait unread: not built. Empty sprint, said plainly. Better question proposed for this lens after two empty looks today: 'which of this week's tagged arrivals (hol-lf-1213, fb-wil-1214, fb-wnk-1215) reached a tour-path step, and what did the ones that stopped see last?', read from Netlify per-tag beacons, not from outside searches. Third look: the next ten days' post landings as a family would follow them (growth.json ready, 13 Dec): /guides/does-medicare-pay-for-senior-care/?ref=fb-wil-1208, /guides/va-caregiver-support-program/?ref=fb-wnk-1213, /guides/noticed-changes-in-parent-holiday-visit/ and /guides/tour-assisted-living-holiday-week-evanston/ all answer 200 today; hol-nsh-1218b's form A text carries ?ref=hol-nsh-1218 and its form B first comment ?ref=hol-nsh-1218b, which keeps the two forms apart for PJ11 as intended. No fault to fix. Fourth look (lens evidence, local news 1-13 Dec, sub-agent web search and the two Evanston outlets' home pages): no senior-living opening, closing, sale, rate or inspect…"
-    },
-    {
-     "utc": "2026-12-13T16:34Z",
-     "run": "cse_014eaiSfAUzJgkbqvyoj3KTu",
-     "lens": "markets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-998"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Lens markets, 13 Dec 2026 (beyond cadence; lens evidence not re-read). Group: families of someone with YOUNGER-ONSET dementia (began before 65): a spouse in their 50s or 60s or an adult child. Looked outside today: Google autocomplete (suggestqueries, 13 Dec): 'assisted living for early onset dementia', 'early onset alzheimer care facilities', 'memory care for early onset alzheimer's', 'dementia care for under 65'; a national dementia caregivers' forum thread (Aug 2021) where a spouse asks for supervised assisted living not full of much older residents; a research sub-agent read hfs.illinois.gov SLP page ('Persons ages 22-64 years with a physical disability or persons aged 65 or over'), ilaging.illinois.gov CCP ('60 years old or older'), Northwestern Mesulam Center support groups (younger-onset under 65, monthly, no fee) and found no independent sourced Illinois explainer in the top results; ssa.gov, medicare.gov and ilga.gov refused it (403), so Compassionate Allowances and the SSDI-to-Medicare wait are left for the build to read itself. Candidates weighed: (1) younger-onset page (age rules, who pays before Medicare, state programs' age lines, the Mesulam group): chosen; (2) Holocaust survivors' families in Skokie: dropped, already served by a dedicated agency and sensitive; (3) hoarding/self-neglect families: no search or public question read today; (4) asking Mesulam's younger-onset group facilitator one question: no role address (phone or named staff only, as PJ26 found 12 Dec); (5) an under-65 line on pay-for-memory-care-illinois as a live review PR: held, a new section is a guide-sized change and today's three-guide cap is used. Built: DEMAND.md Open topic on drafts c41127e (for the 6 AM routine on 14 Dec) and ACQ-998, the 30-hour build fallback from 15 Dec 00:00Z with the facts and sources the build must read. Number: memory-care searches and landings on the new page, then assessment starts and tour-form views from it; read 14 days after it is live. 0 tour requests today."
     }
    ],
    "lenses": [
@@ -57823,7 +57825,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T13:30Z",
+    "last_utc": "2026-12-14T13:42Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
