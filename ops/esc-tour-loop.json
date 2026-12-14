@@ -344,7 +344,7 @@
    "found_utc": "2026-12-03T19:24Z",
    "not_before_utc": "2026-12-15T12:00Z",
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging. Recheck 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF), postponement 1: scoreboard.daily 26 Nov-10 Dec shows 4 assessment starts (38 genuine visitors), far from 30; this is an optimisation chosen by measurement, not a fault, so the 1 Dec 'a fix is not a test' addendum does not apply. Next read after PJ05's 12 Dec measure. Recheck 12 Dec 06:50Z (cse_014eaiSaoeFCJMdE2tuhrFBc), postponement 2: scoreboard.daily last 20 rows still show 4 assessment starts in total, far from 30; held. Third postponement goes to the package as one lettered decision.",
-   "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task)."
+   "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task). The one new decision of 14 Dec went to ACQ-1009 (named for that package); this one goes into the 15 Dec cut."
   },
   {
    "id": "ACQ-526",
@@ -874,6 +874,22 @@
    "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
    "status": "ready",
    "found_utc": "2026-12-14T12:19Z"
+  },
+  {
+   "id": "ACQ-1028",
+   "task": "Refresh PR #302 (Evanston nursing homes: where to apply for Medicaid) onto #300: both change the same sentence of /guides/nursing-homes-evanston/ ('...spend-down.'). Once #300 is merged (package of 14 Dec), git merge origin/main into claude/nh-evanston-where-to-apply, keep #300's bed-hold link and #302's new paragraph in their own words, rebuild, every suite, quotecheck, and have the merged paragraph checked by an independent reader if any sentence changed.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:302",
+   "priority": 1,
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "package cut 14 Dec: git merge of #302 onto #300 conflicts in build-guides.py and _dist/guides/nursing-homes-evanston/index.html",
+   "expected_tour_acquisition_value": "keeps the where-to-apply paragraph for Evanston nursing home families mergeable",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
+   "found_utc": "2026-12-14T12:44Z"
   }
  ],
  "completed": [
@@ -28077,13 +28093,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:41Z",
+   "utc": "2026-12-14T12:44Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1828
+    "tasks": 1828,
+    "projects": 172
    },
-   "mark_utc": "2026-12-14T12:41:28Z",
+   "mark_utc": "2026-12-14T12:44:20Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
@@ -28094,7 +28111,8 @@
     "pr:PR #312",
     "pr:PR #313",
     "pr:PR #314",
-    "pr:PR #315"
+    "pr:PR #315",
+    "project:PJ30 search"
    ]
   },
   "monitor": {
@@ -56471,7 +56489,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "14 Dec: pages 4, 5 and 6 (illinois-care-facility-complaint, illinois-nursing-home-preadmission-screening, illinois-assisted-living-involuntary-move-out), each as its own review PR; 15 Dec: page 7 illinois-benefit-access-program; 16 Dec: first Search Console read after #297 to record per-page position, impressions, clicks",
+    "next_step": "15 Dec: pages 4, 5 and 6 (illinois-care-facility-complaint, illinois-nursing-home-preadmission-screening, illinois-assisted-living-involuntary-move-out), each as its own review PR within the day's live-page allowance; page 7 illinois-benefit-access-program after them; 16 Dec: first Search Console read after #297 to record per-page positions.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -56501,10 +56519,16 @@
       "utc": "2026-12-14T09:47Z",
       "run": "supervisor",
       "result": "Pace raised from one page a day to up to three: pages 4 to 6 on 14 Dec, page 7 on 15 Dec, before the 16 Dec read. Cause: the worker's rule challenge of 14 Dec (every buildable step was dated for a later day)."
+     },
+     {
+      "utc": "2026-12-14T12:44Z",
+      "run": "cse_014eaiSarrV48UZWQixsk73m",
+      "result": "14 Dec: page 2 (illinois-medicaid-long-term-care) opened as review PR #315 (title, description, first sentence in the results page's words; reader-verified; all suites pass) and put into the 14 Dec package with page 1 (#297). Pages 4-6 not built today: the day's three live-page improvements went to #312 (respite), #314 (PA 104-0666, time-bound to 1 Jan) and #315.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-14T12:00Z",
-    "updated_utc": "2026-12-14T09:47Z"
+    "not_before_utc": "2026-12-15T12:00Z",
+    "updated_utc": "2026-12-14T12:44Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
