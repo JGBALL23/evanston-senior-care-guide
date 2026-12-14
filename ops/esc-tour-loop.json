@@ -28082,10 +28082,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-14T21:23Z",
-  "event": "Make controller: completion of cse_014eaiSbFmNTcdtumxVAVtsJ",
-  "picked": "ACQ-1071 dropped (duplicate of ACQ-943)",
-  "why": "Worked: calendar sprint built banked post P-TAX-EXEMPT; duplicate ACQ-1071 dropped; stopped: context-full; resume: next session takes lens assets"
+  "utc": "2026-12-14T22:01Z",
+  "event": "Make controller: completion of cse_014eaiScGFgMi6z7Du7HAMVm",
+  "picked": "ACQ-1072 added (waiting, not before 16 Dec)",
+  "why": "Worked: 4 lab sprints (assets built ACQ-1072; competitors, objectives, search-demand empty); stopped: handover after three empty sprints; resume: next session, fresh eyes"
  },
  "last_verified_action": "ACQ-1071 dropped 2026-12-14T21:21Z: Dropped as a duplicate, said plainly: ACQ-943 (done) already added the Senior Exemption and Senior Freeze after-a-move section to independent-living-evanston (…",
  "last_stop": {
@@ -29123,24 +29123,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdmBWKYt7NbDMfW3hp",
-   "utc": "2026-12-14T21:50Z",
-   "since_utc": "2026-12-14T21:23Z",
-   "stock_ready_start": 242,
-   "productive_min": 25,
-   "deliverables": [
-    "lab:assets built task:ACQ-1072"
-   ],
-   "time_s": {
-    "lab": 309,
-    "lab: nothing found": 1327
-   },
-   "mark_utc": "2026-12-14T21:50:16Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+    "start_utc": "2026-12-14T21:23Z",
+    "end_utc": "2026-12-14T22:01Z",
+    "launch": "completion of cse_014eaiScGFgMi6z7Du7HAMVm",
+    "time_by_kind": {
+     "lab": 5,
+     "lab: nothing found": 33,
+     "close": 0
+    },
+    "helper": {
+     "calls": 33,
+     "chars": 81086,
+     "status_calls": 2,
+     "status_chars": 39821,
+     "refused": 5
+    },
+    "refused_by": {
+     "project-discover: An empty sprint is the record of": 3,
+     "close: THE LAB IS OPEN a lens is": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep"
+     ],
+     "annex_chars": 17500
+    },
+    "outcome": "Worked: 4 lab sprints (assets built ACQ-1072; competitors, objectives, search-demand empty); stopped: handover after three empty sprints; resume: next session, fresh eyes",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1072 added (waiting, not before 16 Dec)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-14T23:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.9,
+    "budget_used_hours_7d": 26.9,
+    "productive_min": 36,
+    "deliverables": [
+     "lab:assets built task:ACQ-1072"
+    ],
+    "stop_reason": "handover",
+    "considered": "event_waits: 5, all on the supervising session, unchanged. Lab: assets (built task ACQ-1072, who-to-call title vs local 'senior services' searches; printables not in sitemap, national checklist queries, dropped); competitors (December tour reasons near Evanston: 0 of 9 communities dated beyond The Merion's year-end discount, already answered by the move-in specials guide; empty); objectives (Q1-6 trust elements live; sitemap and reviewedBy candidates dropped; empty); search-demand (no read since 9 Dec; empty). Lens assumptions next. Stock resting until 23:36Z. No ready task, sweep, plan or frontier due. PR allowance for 14 Dec used (19 PRs). Evidence added to ops/improve/proposals/2026-12-1…",
+    "resume_when": "now: next session with lens assumptions; 2026-12-14T23:36Z stock rest ends; 2026-12-15T12:00Z package window",
+    "sweep_due_left": [],
+    "sessions_24h": 41,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      },
+      {
+       "lens": "competitors",
+       "project": null
+      },
+      {
+       "lens": "assets",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "assumptions"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 242,
+     "target": 250,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 3,
+     "empty_minutes": 33,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "task:ACQ-1072"
+     ]
+    },
+    "next_work": [
+     "ready tasks: ACQ-1072",
+     "project discovery: lens assumptions",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
     "start_utc": "2026-12-14T21:16Z",
@@ -36944,112 +37047,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaxxqrgvUUisaiuoq5",
-    "start_utc": "2026-12-13T06:04Z",
-    "end_utc": "2026-12-13T06:13Z",
-    "launch": "completion of cse_014eaiSciF7QfRcp4ZNyocnu",
-    "time_by_kind": {
-     "lab": 9,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 60458,
-     "status_calls": 3,
-     "status_chars": 49285,
-     "refused": 5
-    },
-    "outcome": "Worked: 3 lab sprints built ACQ-927, ACQ-928 (+drafts DEMAND 0d313ee), ACQ-929 ready; stopped: context-full; resume: next session builds ACQ-929",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-927 waiting_on_data (added), ACQ-928 waiting_on_data (added), ACQ-929 ready (added)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T06:49Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 28.3,
-    "productive_min": 5,
-    "deliverables": [
-     "lab:assumptions built task:ACQ-927",
-     "lab:channels built task:ACQ-928",
-     "lab:partners built task:ACQ-929"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,821-character procedure, ops/GROWTH-LOOP.md, the full first status with addenda and fallback log, record searches across the loop file, and web reads (ILGA P.A. 104-0509 and HB3392, autocomplete, AgingCare, EPL directory, live guide pages). Lenses: assumptions built ACQ-927 (2027 laws: cameras in PJ29, 104-0589 cited, closure guide dated fix); channels built ACQ-928 and drafts DEMAND 0d313ee (parent wants to leave assisted living; geriatric practices dropped, EPL directory still 404, directories all decided in PJ23/ACQ-031/ACQ-034); partners built ACQ-929 (come and go, car, visitors; ready). ACQ-929 left ready for a fresh context because a full build with its reader would …",
-    "resume_when": "now: ACQ-929 ready for the next session; package window 12:00Z; PJ29 build 14 Dec 11:10Z; ACQ-928 from 14 Dec 12:15Z",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 252,
-     "ready_end": 252,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-929",
-      "task:ACQ-928",
-      "task:ACQ-927"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-929",
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-14T21:23Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-14T22:01Z",
+   "eligible_now": 3,
    "next_due": [
     {
      "utc": "2026-12-14T23:36Z",
@@ -58398,10 +58400,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-14T19:56Z",
-     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "last_utc": "2026-12-14T22:01Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
-     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec; the clusters checked at 18:09Z were not repeated). Looked for pages ranking 8 to 40 with impressions and no live project: the FIDE SNP guide (200 impressions, position 19.5; PJ01 parked) and the look-back guide (49 impressions, 20.8). Today's results pages, read by a sub-agent: 'illinois fide snp' is held by Humana and noise, and the page's first screen already answers; nothing dated for 2027, so no build. 'illinois medicaid look back period' and '... exceptions' are held by ilga.gov 12-4.59, Public Act 103-0997 (an HFS…",
+     "result": "Empty sprint, said plainly (lens search-demand). Its evidence has not changed: the newest Search Console query and page rows are Make's read of 9 Dec (40 queries); the next read is expected about 16 Dec (PJ06, PJ30, ACQ-1072 wait on it). Looked at the read's local and Illinois queries: the only town-named one, 'assisted living cost evanston il' (14 impressions, position 74.2), is already handled (page-one-local-searches-2026-12-03.md prepares the cost sentence and link on /assisted-living-evanston/ for 29 Dec; ACQ-890 waits on a source-host decision for the cost guide); 'advance directive for…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -58525,6 +58527,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T22:01Z",
+     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 11,
+     "result": "Empty sprint, said plainly (lens search-demand). Its evidence has not changed: the newest Search Console query and page rows are Make's read of 9 Dec (40 queries); the next read is expected about 16 Dec (PJ06, PJ30, ACQ-1072 wait on it). Looked at the read's local and Illinois queries: the only town-named one, 'assisted living cost evanston il' (14 impressions, position 74.2), is already handled (page-one-local-searches-2026-12-03.md prepares the cost sentence and link on /assisted-living-evanston/ for 29 Dec; ACQ-890 waits on a source-host decision for the cost guide); 'advance directive form illinois' (23, 49.3), 'medical power of attorney illinois' (14, 25.5) and 'illinois assisted living ombudsman' (15, 44.2) are statewide, not decision-stage for a tour, and each page was changed within 28 days or sits in PJ30's ladder order. Earlier today the web-search side of this lens was read for local queries in the assets sprint (five Evanston senior-services searches, our domain in none; ACQ-1072 built). Candidates weighed: a title change for the advance-directive page (dropped: statewide form-seekers, not families choosing care), a Skokie or Wilmette cost page (dropped: no query names either town; DEMAND.md already holds the Skokie/Wilmette licence topic). Nothing built; the lens should wait for the 16 Dec read."
+    },
     {
      "utc": "2026-12-14T21:50Z",
      "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
@@ -59273,17 +59286,6 @@
      "beyond_cadence": true,
      "minutes": 11,
      "result": "Empty sprint, lens channels, 14 Dec 2026 (beyond cadence; lens evidence not re-read). Candidates weighed: idea bank 9 (a home that closes), a distinct look for the channels not yet tried (discharge planners, care managers, libraries, pharmacies, estate agents, alumni offices, Nextdoor, Reddit), and the closing guide as a page to hand to ombudsman offices. Findings: idea 9 is already built. Its closure watch was made on 13 Dec, with closure_watch.py and its --flags check added earlier on 14 Dec. The live guide /guides/parent-nursing-home-assisted-living-closing-illinois/ (read 14 Dec) already states 60 days' notice for nursing homes and 90 days for assisted living, and the Public Act 104-0509 ombudsman addition. The ombudsman offices (City of Evanston, State, Legal Aid Chicago regional) already had verify-our-line emails on 7 Dec (em-1207va, vg, vh). Every other channel class is on the map as tried, waiting or dropped. Outside look today by two sub-agents, two searches and pages each (berkadia.com 8 Sep 2026; cms.gov SFF list, October 2026; dph.illinois.gov violator reports; ilga.gov refused with 403): no closing, licence revocation or termination near Evanston, Sept to Dec 2026. One Evanston sale (8 Sep 2026, a 160-unit community, operator unchanged) is a WATCH, not a trigger. It was appended to ops/research/closure-watch-2026-12-13.md, with broker and REIT releases added as a source for the news pass. Nothing was built. Better question for this lens: since every class is tried, which tried channel had a form that worked (the question post of 6 Dec) and has not been repeated in a new town group?"
-    },
-    {
-     "utc": "2026-12-14T03:29Z",
-     "run": "cse_014eaiSebpUCtn34ao9cNbXx",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint, lens assumptions, 14 Dec 2026. Took assumption 4 (\"People this age ask online at all\"), the one untested assumption that bears on the tour form. A sub-agent looked outside today at Aline benchmarks (search summary), Invoca, Hyperleap and USR Engage: web inquiries are material and growing (independent-living call-ins fell from 36% to 14%, Q3 2024 to Q3 2025, per a summary of Aline); adult daughters are the inquirer 71% of the time; phone is still a large route to tours (60%+ of tours from inbound calls, an old vendor figure); answer speed is the stated lever. Verdict: holds in part; recorded in ops/research/assumption-ask-online-2026-12-14.md and as a READ line under assumption 4 in GROWTH-LOOP.md. A phone number is the owner's decision, and answer speed belongs to Westminster Place: no rule challenge on vendor figures, nothing inside the limits to build."
     }
    ],
    "lenses": [
@@ -59406,9 +59408,9 @@
    "always_on": true,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 22,
-    "last_utc": "2026-12-14T21:50Z",
+    "empty_streak": 3,
+    "empty_minutes": 33,
+    "last_utc": "2026-12-14T22:01Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -62658,5 +62660,5 @@
    ]
   }
  },
- "next_discovery": "Next: lab lens calendar and backlog discovery; 15 Dec PRs (PJ30 pages 5-6, PJ08 move-out sheet, PJ05 claude/answer-next-visited-1214b) within the day allowance; ACQ-1070 after #319 settles. Waiting on Joseph: ACQ-890, ACQ-1009 (package decisions)."
+ "next_discovery": "Next due: operator stock rest ends 14 Dec 23:36Z; ACQ-998 from 15 Dec 00:00Z; sweeps asset-gaps, live-accuracy and draft-review from 01:28Z; 15 Dec 12:00Z package window with the PJ05, PJ08 and PJ30 review PRs; first Search Console read after 13 Dec (about 16 Dec) feeds PJ06, PJ30 and ACQ-1072. Waiting on the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019."
 }
