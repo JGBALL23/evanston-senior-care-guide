@@ -738,28 +738,6 @@
    "waiting_for": "One lettered decision in the next package cut (14 Dec): tag tour-form views by source; needs two test.js tracking assertions re-pinned."
   },
   {
-   "id": "ACQ-1011",
-   "task": "Respite guide (live): one sentence in the short answer for the short stay in an assisted living or memory care community, so answer engines that quote the opening name the route that ends in a visit",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:respite-short-answer-short-stay",
-   "priority": 2,
-   "not_before_utc": "2026-12-14T12:00Z",
-   "evidence": "Read 13 Dec 2026. Netlify ai-agent log, last 24 h: /guides/evanston-respite-care/ fetched 9 times, the most of any local page and second of all pages (meta-webindexer, OAI-SearchBot, DuckAssistBot among the agents). Search Console (Make read of 9 Dec): 6 impressions at position 13.8, the site's best local position after the rate-increase guide. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page; no independent explainer. The live short answer names the Caregiver Resource Center, adult day, hospice and VA respite, but not the short stay in a community that the page's own section (99c7269, 11 Dec) covers, so a quoted opening leaves out the only route that ends in a visit to a community. The short answer has not changed since the page went live (last edit 12fd88a, 29 Nov, before publication); the description changed only in the site-wide spelling pass of 8 Dec. No open PR touches the page (#297-#307 checked today). Holiday travel, 20 Dec to early January, is when a family needs a week of care.",
-   "expected_tour_acquisition_value": "a caregiver who books a short stay visits the community first; answer engines and searchers that read the opening now see that route",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/respite-short-answer: one sentence added at the end of the evanston-respite-care short answer, saying that some assisted living and memory care communities take a short (respite) stay and that Illinois requires an assessment no more than 120 days before admission (77 Ill. Adm. Code 295.4000, already in the page's SRC; re-read that day), with an in-page link to the short-stay section; listed date kept; no other change; five checks and quotecheck pass; an independent reader checks the sentence; the PR enters the next package",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T23:03Z",
-   "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)",
-   "note_1214": "14 Dec: date has come; ready (third live-page improvement of 14 Dec)."
-  },
-  {
    "id": "ACQ-1013",
    "task": "For the supervising session: the site is absent from an independent web index (this worker's search tool returns no page even for the site's own name); check Brave Search for the site and, if absent, request re-fetch of six key pages",
    "workstream": "search",
@@ -27001,6 +26979,35 @@
    },
    "done_utc": "2026-12-14T12:36Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1011",
+   "task": "Respite guide (live): one sentence in the short answer for the short stay in an assisted living or memory care community, so answer engines that quote the opening name the route that ends in a visit",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-short-answer-short-stay",
+   "priority": 2,
+   "not_before_utc": "2026-12-14T12:00Z",
+   "evidence": "Read 13 Dec 2026. Netlify ai-agent log, last 24 h: /guides/evanston-respite-care/ fetched 9 times, the most of any local page and second of all pages (meta-webindexer, OAI-SearchBot, DuckAssistBot among the agents). Search Console (Make read of 9 Dec): 6 impressions at position 13.8, the site's best local position after the rate-increase guide. Bing and DuckDuckGo page one for 'respite care evanston il' today: Presbyterian Living, Yelp, adult day directories, home-care franchises, one IDHS page; no independent explainer. The live short answer names the Caregiver Resource Center, adult day, hospice and VA respite, but not the short stay in a community that the page's own section (99c7269, 11 Dec) covers, so a quoted opening leaves out the only route that ends in a visit to a community. The short answer has not changed since the page went live (last edit 12fd88a, 29 Nov, before publication); the description changed only in the site-wide spelling pass of 8 Dec. No open PR touches the page (#297-#307 checked today). Holiday travel, 20 Dec to early January, is when a family needs a week of care.",
+   "expected_tour_acquisition_value": "a caregiver who books a short stay visits the community first; answer engines and searchers that read the opening now see that route",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/respite-short-answer: one sentence added at the end of the evanston-respite-care short answer, saying that some assisted living and memory care communities take a short (respite) stay and that Illinois requires an assessment no more than 120 days before admission (77 Ill. Adm. Code 295.4000, already in the page's SRC; re-read that day), with an in-page link to the short-stay section; listed date kept; no other change; five checks and quotecheck pass; an independent reader checks the sentence; the PR enters the next package",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-13T23:03Z",
+   "waiting_for": "the Chicago day of 14 Dec: the 13 Dec live-page and fix PR caps are used (#285-#307)",
+   "note_1214": "14 Dec: date has come; ready (third live-page improvement of 14 Dec).",
+   "result": "Review PR #312 opened from claude/respite-short-answer (c3724ada): one sentence at the end of the evanston-respite-care short answer naming the short stay and the 120-day assessment rule (77 Ill. Adm. Code 295.4000(a), re-read 14 Dec), scoped to establishments licensed under the Act. No in-page link: check-guides.js allows a section id on one guide only (no check changed). Listed and reviewed dates kept. Independent reader ACQ-1026: Corrections verified. Every suite passed. Live-page improvement 1 of 14 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #312"
+   },
+   "done_utc": "2026-12-14T12:36Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -27011,7 +27018,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1014 done 2026-12-14T12:36Z: Review PR #311 opened from claude/answer-next-decision-pages (contains current main; no open PR changed those six short answers). Every suite passed 14 Dec: te…",
+ "last_verified_action": "ACQ-1011 done 2026-12-14T12:36Z: Review PR #312 opened from claude/respite-short-answer (c3724ada): one sentence at the end of the evanston-respite-care short answer naming the short stay and …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28053,16 +28060,17 @@
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 1536
+    "tasks": 1551
    },
-   "mark_utc": "2026-12-14T12:36:36Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-14T12:36:51Z",
+   "productive_min": 6,
    "deliverables": [
     "verification:ops/reviews/live/evanston-respite-care.md",
     "publish_pr:PR #308",
     "pr:PR #309",
     "pr:PR #310",
-    "pr:PR #311"
+    "pr:PR #311",
+    "pr:PR #312"
    ]
   },
   "monitor": {
@@ -35630,9 +35638,10 @@
      296,
      297,
      300,
-     302
+     302,
+     312
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
