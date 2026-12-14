@@ -854,7 +854,8 @@
    "score": 4.5,
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
-   "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs."
+   "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
+   "note": "Today's six BUILD WHAT YOU FIND fix PRs are used; build from 15 Dec. Added 14 Dec 2026 (lens search-demand): search autocomplete that day (Google suggest and DuckDuckGo) offers 'what qualifies for assisted living' and 'do i qualify for assisted living' under the Skokie seed, and no live guide's h1 answers it: consider a section heading in the family's words, e.g. 'Who can an Illinois assisted living accept?', so the section answers that query on the page."
   },
   {
    "id": "ACQ-1039",
@@ -1016,6 +1017,27 @@
    "note": "Today's six BUILD WHAT YOU FIND fix PRs are used (see ACQ-1044); build from 15 Dec 13:15Z. Can share one PR with no other change.",
    "score": 9.0,
    "found_utc": "2026-12-14T18:03Z"
+  },
+  {
+   "id": "ACQ-1056",
+   "task": "Build the guide as a review pull request against main (statute sources on ilga.gov, which drafts' gate does not allow): 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' from 210 ILCS 9/75 and 77 Ill. Adm. Code 295 (re-read that day), in a family's words: the needs an establishment may not accept or keep, what a memory care unit may accept, the assessment before move-in, and where a parent who does not qualify goes next (nursing home, supportive living, home care guides already live). First screen answers the question; the six questions and the tour checklist as next steps. Not a ranking of communities; no Westminster Place mention (general page: default disclosure line).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:who-qualifies-assisted-living-illinois",
+   "evidence": "14 Dec 2026, read outside the repository by sub-agents: Google suggest and DuckDuckGo autocomplete offer 'what qualifies for assisted living' and 'do i qualify for assisted living'; the first results page for 'what qualifies for assisted living Illinois' holds an old federal state-profile PDF (aspe.hhs.gov), two trade-group PDFs (ahcancal.org 2019), the rule and statute pages (ilga.gov, justia) and a 2004 archive PDF: no page written for families, so the place is reachable. No live guide's h1 answers it (main build-guides.py read 14 Dec). Today's three new guides (#308, #317, #318) and DEMAND Open at three topics leave a task for 15 Dec as the route.",
+   "expected_tour_acquisition_value": "a family checking whether a parent can move into assisted living is at the decision; the page answers first and offers the six questions and the tour checklist; read by Search Console impressions for qualify/eligibility queries (baseline 0) and assessment starts from the page",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main, ROUTINE.md standards and the five checks passing, quotation checker FOUND on every quotation, the page reviewed by an independent reader; ACQ-1035's section then links to this guide instead of repeating the list",
+   "status": "waiting_on_data",
+   "note": "Coordinate with ACQ-1035 (section on what-illinois-assisted-living-must-provide): build this first, then 1035 points here. Counts toward 15 Dec's three new guides.",
+   "score": 3.0,
+   "found_utc": "2026-12-14T18:09Z"
   }
  ],
  "completed": [
@@ -28738,18 +28760,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc1xwrNH789e3gvq8V",
-   "utc": "2026-12-14T18:06Z",
+   "utc": "2026-12-14T18:09Z",
    "since_utc": "2026-12-14T17:59Z",
    "stock_ready_start": 226,
-   "productive_min": 6,
+   "productive_min": 9,
    "deliverables": [
     "lab:competitors built task:ACQ-1055",
-    "lab:objectives built packet:ops/research/q1-2-question-gaps-2026-12-14.md"
+    "lab:objectives built packet:ops/research/q1-2-question-gaps-2026-12-14.md",
+    "lab:search-demand built task:ACQ-1056"
    ],
    "time_s": {
-    "lab": 435
+    "lab": 530,
+    "tasks": 86
    },
-   "mark_utc": "2026-12-14T18:06:15Z"
+   "mark_utc": "2026-12-14T18:09:16Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57733,10 +57757,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-14T15:14Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "last_utc": "2026-12-14T18:09Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
      "project": null,
-     "result": "Sprint, lens search-demand, 14 Dec 2026. Evidence: the newest Search Console read is still Make's of 9 Dec (cloud.json scoreboard.search_console_pages; state.json has nothing newer; next read about 16 Dec), so no new cluster could be read. Pages ranking 8 to 40 checked against live projects: PJ30 (positions 8-15), PJ01 (Medicare), PJ05 (fidesnp, lookback tags), PJ06 (Evanston local), PJ17 (rate increase), PJ20 (respite) cover most; uncovered with impressions: illinois-elder-abuse-reporting (124, position 33.1), illinois-home-care-ombudsman-program (51, 29.0), illinois-medicare-savings-program…",
+     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (sub-agents): Google suggest and DuckDuckGo autocomplete for 15 local and decision seeds, checked against the live sitemap and main's h1 list; first results pages for 'memory care Evanston IL', 'assisted living Skokie IL' and 'what qualifies for assisted living Illinois'. Results: the two local queries are held by directories in all top 8 places (the City of Evanston dementia-friendly resource page at 10), the site in none; the qualifying query is held by a…",
      "marker": "2026-12-09T19:41Z"
     },
     "local-intent": {
@@ -57860,6 +57884,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T18:09Z",
+     "run": "cse_014eaiSc1xwrNH789e3gvq8V",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1056"
+     ],
+     "beyond_cadence": true,
+     "minutes": 3,
+     "result": "Lens search-demand, 14 Dec 2026 (no Search Console read newer than 9 Dec, so the evidence was today's search pages). Looked outside today (sub-agents): Google suggest and DuckDuckGo autocomplete for 15 local and decision seeds, checked against the live sitemap and main's h1 list; first results pages for 'memory care Evanston IL', 'assisted living Skokie IL' and 'what qualifies for assisted living Illinois'. Results: the two local queries are held by directories in all top 8 places (the City of Evanston dementia-friendly resource page at 10), the site in none; the qualifying query is held by an old federal PDF, trade-group PDFs and the statute and rule pages, with no page written for families. Candidates: (1) who an Illinois assisted living may accept: a section is queued as ACQ-1035, but a section on a page titled for what must be provided will not answer the query: KEPT as a dedicated guide; (2) memory care Evanston: PJ06 owns it, waits for its 16 Dec read; (3) Skokie and Wilmette assisted living: today's DEMAND topic (drafts c8d0b2d); (4) how to pay for assisted living in Illinois: the payment tool (PJ32) and its guides cover it; (5) when is it time / signs: guides live. Built: task ACQ-1056, a family-written guide for the qualifying question as a review PR against main from 15 Dec (today's three new guides are used: #308, #317, #318), coordinated with ACQ-1035 so the two pages do not repeat each other."
+    },
     {
      "utc": "2026-12-14T18:06Z",
      "run": "cse_014eaiSc1xwrNH789e3gvq8V",
@@ -58615,17 +58652,6 @@
      "beyond_cadence": true,
      "minutes": 10,
      "result": "Lens assumptions, 13 Dec 2026 (beyond cadence: built from what the lab knows). Took assumption 6, \"the home page is the right first page for every source\": if false, every email and post's landing changes. What shows it false: where the outgoing stock actually lands, and whether those landings carry a next step. Looked: ops/growth.json ready stock (301 ready; ~260 emails in ~80 proposal files): about 200 links go to guides, 3 to the home page; most linked are the holiday guide 59, home-care-or-assisted-living 26, who-to-call 21 (+ PDF 18), hospital discharge 13, living alone 11. Then the live pages today (curl): the holiday guide carries the short-answer six-questions line (word 195), but home care (563), who-to-call (384), discharge (338) and living alone (405) offer their first in-article step two to three phone screens down. Decision: CHANGE the assumption (GROWTH-LOOP.md item 6 rewritten): the first page is a guide, so each stock landing needs a tour-path step in its first screen. BUILT: branch claude/answer-next-most-sent-landings (8ed33fb): the four guides join ANSWER_NEXT with tags g-homecare, g-whotocall, g-discharge, g-alone; first step now at words 278, 183, 187, 169; every suite passes; merges cleanly beside #301 and #303. The PR waits for tomorrow only because 13 Dec already holds six fix PRs (#300, #301, #303, #305, #306, #307): task ACQ-1008, not before 14 Dec 12:00Z. Number to move: assessment starts by tag from ~71 emails landing on these pages in the next week."
-    },
-    {
-     "utc": "2026-12-13T22:09Z",
-     "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
-     "lens": "search-demand",
-     "added": 0,
-     "project": null,
-     "built": [],
-     "beyond_cadence": true,
-     "minutes": 11,
-     "result": "Empty sprint (lens search-demand, beyond cadence; nothing that reaches families built), said plainly. The lens's own evidence (Search Console read of 9 Dec) was not re-read as a fresh look; its clusters are all held by live projects: Medicare page PJ01 (parked to the 16 Dec read), the seven page-one-foot guides PJ30 (next page 14 Dec), Evanston local intent PJ06, and 'assisted living cost evanston il' (14 impressions, position 74.2) by decision B (CareScout host) in the package. So the sprint took the unbuilt half of idea bank 9 instead: the weekly look for a home near Evanston that is closing, whose families are the most active seekers there are. Looked outside the repository today, 13 Dec 2026: three sub-agent passes over local and Chicago news (the third on six North Shore Patch editions and the Daily Herald) (evanstonnow.com, evanstonroundtable.com, patch.com Evanston and Skokie, blockclubchicago.org, chicago.suntimes.com, crainschicago.com, journal-topics.com, cbsnews.com/chicago, chicagoyimby.com): no closing or ownership change with resident moves within about 10 miles announced Sep to Dec 2026; IDPH publishes no closure list. Then the official data myself: data.cms.gov data.json, newest Skilled Nursing Facility Change of Ownership file (SNF_CHOW_2026.09.29.csv, modified 19 Oct 2026), joined by CCN to Care Compare provider information (4pq5-n9py, 663 Illinois homes): one change near Evanston since 1 Jun 2025, a 298-bed Park Ridge nursing home, change of ownership effective 1 Oct 2025, no resident moves stated. Verdict WATCH. Recorded the method and baseline in ops/research/closure-watch-2026-12-13.md and a standing scout SC7 (14 days, next 27 Dec) so a closing is caught within two weeks; a closing found means one line for the owner (naming it is his yes) and an operator packet sending the general closing guide (live) to the ombudsman and township. Second look, today's results pages (sub-agent web search, 13 Dec 2026) for five local queries (respite care evanston il; short term stay assisted living evanston; assisted living cost evanston il; memory care evanston il; what to do when parent can't live alone evanston): the guide appears in none; the pages are national directories (aplaceformom, caring.com, seniorly, seniorliving.org, seniorhousingnet), home-care franchises and two resource pages: the City of Evanston's Dementia Friendly Evanston Resources page (already in the records and cityofevanston.org already emailed, pool-check: shipped) and the Evanston Public Library directory (404 today, known removed). Candidates weighed: (1) closure watch (watch, built as SC7); (2) respite/short-stay page lift (PJ20 parked until a respite query reaches the top 20; today none of ours ranks); (3) Evanston cost page (decision B pending); (4) Dementia Friendly Evanston listing (shipped earlier); (5) Medicare Advantage open enrollment 1 Jan to 31 Mar (four live guides already carry it). Build room today was also checked: 11 review pull requests were opened on 13 Dec (#296 to #306, GitHub read 13 Dec), nine of them live-page improvements or fixes, which fills the 3-a-day improvement and 6-a-day fix limits together, and stock stands at 265 ready against a target of 250, so a further PR or operator text today would be over the caps or stock padding. Also built: ops/research/closure_watch.py, which repeats the CMS read in one command (tested today). Not a project: 20 are live and a rare event does not justify the 21st. Proposed better question for this lens: 'Which page that already gets search visitors from families near Evanston loses them before the six questions, and what one change keeps them?' (read with PJ05's per-tag beacons after 28 Dec). Four numbers today: 0 tour requests; this aims at tour requests from families forced to move, none now."
     }
    ],
    "lenses": [
@@ -58750,7 +58776,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T18:06Z",
+    "last_utc": "2026-12-14T18:09Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
