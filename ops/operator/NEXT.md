@@ -60,6 +60,24 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 
 ## 2. EMAIL (Mon 14 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
 
+TUE 15 DEC, 50, IN THIS ORDER (consolidated 14 Dec 2026 ~20:00Z by the worker, cse_014eaiSefWxuZSXTzaDCnbG5, sweep operator-next). The day notes further down still hold; this list only puts them in one place. Each item checked in ops/growth.json at that time: status ready, not_before on or before 15 Dec 14:30Z, a domain_sha256 present, and no domain twice in the list.
+Questions and follow-ups first:
+1-8. em-1214q01, q03, q05 (held on 14 Dec), em-1215q02, q04, q06, q07, q08 (PJ14: the one follow-up to offices that answered)
+9. hsp-fu-suncrest (PJ27: hospice follow-up, in its thread; ready since 14 Dec)
+10-13. em-1215k01 to k04 (PJ25: language-community organisations, one question each, no link)
+14-16. em-1215e01 to e03 (PJ18: elder law)
+17-18. em-1215a, em-1215b (PJ08: something referrers can hand out)
+19. em-1215x04 (elected office). 20. em-1215x05 (veterans organisation)
+21-22. em-1215s01, s02 (care managers). 23. em-1215v01 (The Village Chicago)
+24-33. em-1215n01 to n04, n09 to n14 (neighbourhood associations, one question each, no link)
+34-38. em-1215r01, r02, r05, r06, r07 (retiree and older adults' clubs). 39. em-1215p01 (physical therapy)
+40-45. em-1215d01 to d06 (condominium and co-operative managers)
+46-48. em-1215x01 to x03 (independent pharmacies). 49. em-1215h01 (home modification)
+50. em-1210r18 (the one more try: if the agency's site still does not load, skip it and close the route as its note says)
+Moved to Wed 16 Dec: em-1215h02 to h05. Form, Tue 15 Dec: fm-1215p02 (section 3).
+NOT in Tuesday's list although an earlier note names them for 15 Dec (all status hold in growth.json): em-1215n05 to n08 (eight miles or more from Evanston, hold of 12 Dec); em-1215g04, g05 (the congregation class is closed, HOLD of 13 Dec); em-1214t04 (hold); em-1207vk (its address was not found on the department's pages); em-1208p21 (its domain has no mail records).
+
+
 RESULT, Mon 14 Dec (supervising session, 15:36-15:58Z): 39 sent, 0 bounces, 1 automatic receipt. Sent: items 1, 2, 4, 6 and 7 of the list below, em-1214b of item 5, all of item 8 that was not on hold except em-1208p34, em-1214t01 of item 9, and ls-fu-ageoptions (in its 7 Dec thread). NOT SENT: item 3 (em-1214q01, q03, q05: the first emails went on 8 Dec and the operator's follow-up gap is seven days; they go FIRST on Tue 15 Dec); em-1214a (hold: its address page no longer lists the group); em-1210r18 (the agency's site did not load; one more try on 15 Dec); em-1208p34 (hold: a newsroom; no press pitches in the stock); the six items already on hold. Reasons are in each item's supervisor_note in growth.json.
 
 Questions and tests of new strategies first:

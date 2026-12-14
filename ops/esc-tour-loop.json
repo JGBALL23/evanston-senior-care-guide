@@ -1140,8 +1140,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
    "score": 2.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T19:56Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T19:56Z",
+   "note": "Held until the next Chicago day: the live-page improvement PRs of 14 Dec (#319, #320, #322, #323, #324) used the day's allowance."
   }
  ],
  "completed": [
@@ -29056,19 +29057,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefWxuZSXTzaDCnbG5",
-   "utc": "2026-12-14T19:56Z",
+   "utc": "2026-12-14T19:57Z",
    "since_utc": "2026-12-14T19:27Z",
    "stock_ready_start": 226,
-   "productive_min": 23,
+   "productive_min": 24,
    "deliverables": [
     "lab:operations built packet:ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md",
     "lab:search-demand built task:ACQ-1069"
    ],
    "time_s": {
     "lab": 407,
-    "lab: nothing found": 1360
+    "lab: nothing found": 1360,
+    "tasks": 26,
+    "planning": 64
    },
-   "mark_utc": "2026-12-14T19:56:27Z"
+   "mark_utc": "2026-12-14T19:57:57Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -37940,13 +37943,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-14T00:16Z",
-    "next_check_utc": "2026-12-14T20:16Z",
+    "last_checked_utc": "2026-12-14T19:57Z",
+    "next_check_utc": "2026-12-15T15:57Z",
     "last_added": 0,
-    "last_result": "14 Dec: NEXT.md checked against state.json posts and growth.json: fb-nsh-1210 visible since 11 Dec 22:15Z (12 Dec line resolved; 18 Dec North Shore condition met); Mon 14 Dec fb-wil-1208 and Tue 15 Dec fb-wnk-1213 texts ready, links 200; Mon email block of 50 unchanged (no sends since 11 Dec); yiel…"
+    "last_result": "14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50 at the top of section 2: 23 questions and follow-ups first (PJ14 x8, PJ27 hospice follow-up, PJ25 x4, PJ18 x3, PJ08 x2, elected office, vet…"
    }
   ],
   "sweep_log": [
+   "2026-12-14T19:57Z operator-next +0: 14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50…",
    "2026-12-14T17:13Z competitor-gaps +0: 14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program…",
    "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…",
    "2026-12-14T14:40Z publish-ready +0: 14 Dec 14:40Z: the only drafts-only page, dementia-evenings-getting-harder-illinois (counts line, publish-ready after corrections, Corrections verified), is in…",
@@ -38005,8 +38009,7 @@
    "2026-12-10T05:18Z search-console +0: 10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-…",
    "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…",
    "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…",
-   "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…",
-   "2026-12-09T17:53Z publish-ready +0: 9 Dec 2026: the only qualifying page (illinois-medicaid-redetermination-renewal: publish-ready after corrections, Corrections verified) was ported in this sess…"
+   "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
