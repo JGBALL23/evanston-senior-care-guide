@@ -930,8 +930,30 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the guide built by build-guides.py, all five checks passing, quotecheck FOUND for every quotation, an independent reader's packet at ops/reviews/<slug>.md",
    "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T15:09Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T15:09Z",
+   "note": "Today already has three new-guide PRs (#308, #317, #318), the daily cap; build from 15 Dec after the drafts routine window."
+  },
+  {
+   "id": "ACQ-1044",
+   "task": "Six-question result: add a 'Send this to your brother or sister' step (the result as a link or a printable summary, made on the device; nothing stored, no email asked) as a review PR against main (app.js only; never the tour form's fields, consent or privacy text). Before writing, read the result screen on main and check the URL can carry the answers without any personal detail.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:share-assessment-result",
+   "evidence": "Competitor read 14 Dec 2026 (home pages of A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather): quiz then advisor call is their path; this guide has the quiz and no step that carries the result to the relatives who decide with the reader. app.js and assessment.js on main 14 Dec: no share, copy-link or print of the result (assessment.js line 122 already says many readers are a spouse or sibling). Assumption 1 and PJ21 (the family meeting over the holidays): decisions are made by several relatives, some out of state.",
+   "expected_tour_acquisition_value": "a result that reaches the sibling who decides brings a second reader to the tour path in the holiday weeks; read by assessment starts and tour-form views with the share tag",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main with the before-number (assessment starts and tour-form views, last 7 days) recorded, test.js and the tour-path tests passing, and the change verified by an independent reader",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-14T15:10Z",
+   "note": "Today the six BUILD WHAT YOU FIND fix PRs are used (#309-#313, #315); build from 15 Dec from current main."
   }
  ],
  "completed": [
@@ -28448,17 +28470,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuBSKWeK3Fd39p4DB",
-   "utc": "2026-12-14T15:09Z",
+   "utc": "2026-12-14T15:11Z",
    "since_utc": "2026-12-14T15:04Z",
    "stock_ready_start": 266,
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
-    "lab:assets built task:ACQ-1043"
+    "lab:assets built task:ACQ-1043",
+    "lab:competitors built task:ACQ-1044"
    ],
    "time_s": {
-    "lab": 330
+    "lab": 331,
+    "tasks": 94
    },
-   "mark_utc": "2026-12-14T15:09:30Z"
+   "mark_utc": "2026-12-14T15:11:05Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T09:43Z"
@@ -57192,10 +57216,10 @@
      "marker": null
     },
     "competitors": {
-     "last_utc": "2026-12-14T02:56Z",
-     "run": "cse_014eaiSazmyRSjX94QGKUWi9",
+     "last_utc": "2026-12-14T15:11Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
      "project": null,
-     "result": "Empty sprint, lens competitors, 14 Dec 2026 (beyond cadence). New angle, not read before: independent single-region senior care guides in other US regions and how they turn readers into contact with providers. A sub-agent read the sites' own pages today: Lane Senior Guide (laneseniorguide.org; free online guide plus a print directory of about 23,000 copies, supporter businesses, 'Advertise' and 'Manage Listing'); Sacramento Senior Guide (sacramento-senior-guide.pages.dev; 'Get free local help' form, with a disclosed share of placement fees, which is lead selling); The Beacon's Montgomery Coun…",
+     "result": "Sprint, lens competitors, 14 Dec 2026. Outside look today (sub-agent, home pages read as a family): A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather (Caring.com 403, one Glenview page 404). Practices on two or more: location search first; quiz or cost tool then a call with an advisor or a tour form; pricing as the hook; 'free' on the call; topic guides; newsletter capture. The guide already has the quiz, the cost tool, free labels, guides and a tour request; a ZIP search does not fit a single-town guide; newsletter capture is not wanted. Candidates: (A) a five-minute 'first things t…",
      "marker": null
     },
     "markets": {
@@ -57256,6 +57280,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-14T15:11Z",
+     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
+     "lens": "competitors",
+     "added": 0,
+     "project": null,
+     "built": [
+      "task:ACQ-1044"
+     ],
+     "beyond_cadence": true,
+     "minutes": 2,
+     "result": "Sprint, lens competitors, 14 Dec 2026. Outside look today (sub-agent, home pages read as a family): A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather (Caring.com 403, one Glenview page 404). Practices on two or more: location search first; quiz or cost tool then a call with an advisor or a tour form; pricing as the hook; 'free' on the call; topic guides; newsletter capture. The guide already has the quiz, the cost tool, free labels, guides and a tour request; a ZIP search does not fit a single-town guide; newsletter capture is not wanted. Candidates: (A) a five-minute 'first things to check' list for families not ready to tour: overlaps the tour checklist and the who-to-call sheet, rejected; (B) a step that carries the six-question result to the relatives who decide with the reader (copy link or printable, nothing stored): no share, copy or print of the result on main (app.js, assessment.js read today): KEPT; (C) a 'signs it is time' page: guides exist on drafts and main, rejected. Built: task ACQ-1044 (review PR against main, app.js only, from 15 Dec 13:15Z because today's six fix PRs are used). Not new research, no tour-form fields, consent or privacy text."
+    },
     {
      "utc": "2026-12-14T15:09Z",
      "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
@@ -58015,19 +58052,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Lens search-demand (beyond cadence; the 9 Dec Search Console read was not re-read for new clusters: 'assisted living cost evanston il' is held by PJ06, the Medicare cluster by PJ01 and PJ30). Rather than repeat it, this sprint built the next asset of a live strategy (PJ22): the P.A. 104-0666 paragraph for the live private-caregiver guide, read today at ftp.ilga.gov, on branch claude/private-caregiver-pa-104-0666 at 804deee, all suites passing, corrections verified by two independent automated readers. The PR opens 14 Dec under the daily limit. Number: tagged visitors and tour-path steps from that page (today 0); read 28 days after it is live."
-    },
-    {
-     "utc": "2026-12-13T17:52Z",
-     "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
-     "lens": "objectives",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1000"
-     ],
-     "beyond_cadence": true,
-     "minutes": 4,
-     "result": "Lens objectives (beyond cadence; lens evidence not re-read). Looked outside today, 13 Dec 2026: local senior-living news 1 Nov-13 Dec (seniorlivingnews.com 9 Dec: Three Crowns Park expansion, no date, nothing to decide; afslaw.com: camera right from 1 Jan 2027, already PJ29); then Public Act 104-0666 (HB 4612), read in full at ftp.ilga.gov: from 1 Jan 2027 an Illinois assisted living or shared housing establishment may refer residents only to home services providers licensed under the Home Health, Home Services, and Home Nursing Agency Licensing Act, and must hand the IDPH flyer to a resident referred or asking for a referral. The live guide private-caregiver-in-assisted-living-illinois (PJ22) does not say so. Candidates weighed: (1) that paragraph on the live guide (built as task ACQ-1000 with the research note; review PR from 14 Dec under the daily limit of live-page improvements); (2) a post text on the new rule for the PJ22 slot (P-PJ22-PCG banked: waits for the page); (3) one line in the operator's pc-fu follow-ups to the two licensed agencies (after the page carries it); (4) Three Crowns expansion: no family decision, dropped; (5) placements_live on the scoreboard reads 0 while em-1207q's office page names the guide: a measurement note for the monthly review, not a build. Number it moves: tagged visitors and tour-path steps from the private-caregiver page and from agency hand-outs (today 0); read 28 days after the PR is live; stop rule: no visit from an agency tag by then, no further agency asks in this form. Built: ops/research/pa-104-0666-home-services-referrals-2026-12-13.md and task ACQ-1000."
     }
    ],
    "lenses": [
@@ -58152,7 +58176,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-14T15:09Z",
+    "last_utc": "2026-12-14T15:11Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
