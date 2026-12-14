@@ -658,23 +658,6 @@
    "note_1214": "14 Dec 12:2xZ: the 6 AM drafts routine runs 10:45-13:15 UTC (no drafts push then, and it may still write the topic); rechecked after it."
   },
   {
-   "id": "ACQ-972",
-   "task": "Open the review pull request against main for the verified guide assisted-living-move-in-specials-illinois (branch claude/guide-move-in-specials, head a39cee5; packet ops/reviews/assisted-living-move-in-specials-illinois.md: publish-ready after corrections, Corrections verified 13 Dec) on the first day whose count of 'New guide' pull requests and drafts builds is under three (supervisor rule of 13 Dec). First git merge origin/main on the branch and rerun the build and every suite; body as PR #284 (packet, verdict, counts, checks, inbound links). Year-end move-in offers make it time-sensitive: offer it before the operator's late-December posts.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "pr:assisted-living-move-in-specials-illinois",
-   "priority": 1,
-   "status": "ready",
-   "not_before_utc": "2026-12-14T12:00Z",
-   "evidence": "ACQ-968 build d170674, ACQ-969 packet, ACQ-970 corrections a39cee5 verified 13 Dec 2026",
-   "expected_tour_acquisition_value": "puts a decision-stage page for families comparing move-in offers in front of the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
-   "found_utc": "2026-12-13T10:03Z",
-   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready."
-  },
-  {
    "id": "ACQ-998",
    "task": "If the 6 AM drafts routine has not written it by 15 Dec 2026 00:00Z (30 hours after drafts c41127e): build under Build (the 30-hour exception) the DEMAND topic 'younger-onset dementia (began before 65)'. Answer for Illinois families: whether assisted living and memory care communities take residents under 65 (the rule from the Illinois Department of Public Health's assisted living pages, or say plainly that the official pages set no age; statute text from ilga.gov is not an allowed host on drafts, so a rule that rests only on the statute means a review PR against main instead); who pays before Medicare (Social Security Compassionate Allowances lists young-onset Alzheimer's; Medicare after SSDI; read both on ssa.gov/medicare.gov the day of the build); state programs with an age line (HFS Supportive Living: 'Persons ages 22-64 years with a physical disability or persons aged 65 or over'; Community Care Program 60+; DHS Home Services Program under 60); and the free monthly younger-onset care-partner group at Northwestern's Mesulam Center. Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
    "workstream": "build",
@@ -26973,6 +26956,30 @@
    },
    "done_utc": "2026-12-14T12:19Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-972",
+   "task": "Open the review pull request against main for the verified guide assisted-living-move-in-specials-illinois (branch claude/guide-move-in-specials, head a39cee5; packet ops/reviews/assisted-living-move-in-specials-illinois.md: publish-ready after corrections, Corrections verified 13 Dec) on the first day whose count of 'New guide' pull requests and drafts builds is under three (supervisor rule of 13 Dec). First git merge origin/main on the branch and rerun the build and every suite; body as PR #284 (packet, verdict, counts, checks, inbound links). Year-end move-in offers make it time-sensitive: offer it before the operator's late-December posts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "pr:assisted-living-move-in-specials-illinois",
+   "priority": 1,
+   "status": "done",
+   "not_before_utc": "2026-12-14T12:00Z",
+   "evidence": "ACQ-968 build d170674, ACQ-969 packet, ACQ-970 corrections a39cee5 verified 13 Dec 2026",
+   "expected_tour_acquisition_value": "puts a decision-stage page for families comparing move-in offers in front of the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request open against main with its checks, its number in planner/lanes[id=build]/open_prs",
+   "found_utc": "2026-12-13T10:03Z",
+   "note_1214": "14 Dec 12:2xZ (cse_014eaiSarrV48UZWQixsk73m): the 14 Dec Chicago date has come; ready.",
+   "result": "Review PR #308 opened against main from claude/guide-move-in-specials (head after merging main 14 Dec). Main had gained eleven guides: GUIDES, RELATED and CARDS merged as a union, RELATED rebalanced (cost guide: calculator, independent living, move-in specials; rate-increase guide: move-in specials, cost, must-provide) so every guide keeps two inbound. Every suite passed (test.js 821/821, check-guides 8290/0, simple_first_check 381/381, all tools tests); quotecheck 20/20 FOUND. First new-guide PR of 14 Dec.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #308"
+   },
+   "done_utc": "2026-12-14T12:22Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -26983,7 +26990,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside the 6 AM-10 PM Chicago window); resume: window opens 2026-12-14T12:00Z"
  },
- "last_verified_action": "ACQ-1026 done 2026-12-14T12:19Z: Independent reader agent checked the one sentence commit c3724ada (claude/respite-short-answer) adds to the evanston-respite-care short answer: 77 Ill. Adm. Co…",
+ "last_verified_action": "ACQ-972 done 2026-12-14T12:22Z: Review PR #308 opened against main from claude/guide-move-in-specials (head after merging main 14 Dec). Main had gained eleven guides: GUIDES, RELATED and CARD…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28021,16 +28028,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSarrV48UZWQixsk73m",
-   "utc": "2026-12-14T12:20Z",
+   "utc": "2026-12-14T12:22Z",
    "since_utc": "2026-12-14T12:11Z",
    "stock_ready_start": 266,
    "time_s": {
-    "tasks": 525
+    "tasks": 672
    },
-   "mark_utc": "2026-12-14T12:19:45Z",
+   "mark_utc": "2026-12-14T12:22:12Z",
    "productive_min": 2,
    "deliverables": [
-    "verification:ops/reviews/live/evanston-respite-care.md"
+    "verification:ops/reviews/live/evanston-respite-care.md",
+    "publish_pr:PR #308"
    ]
   },
   "monitor": {
@@ -35540,8 +35548,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     308
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-14T04:09Z",
     "last_planned_utc": "2026-12-13T16:09Z",
     "last_plan_result": "13 Dec 16:1xZ: today's new-guide cap (3/day, Strategy Lab rule) is already passed (PRs #284-#293 new guides; drafts build 6b4f20c dementia-evenings); DEMAND.md Open holds the two worker topics (cameras PJ29, parent wants to leave ACQ-928) both scheduled for the 30-hour exception on 14 Dec; no furth…",
