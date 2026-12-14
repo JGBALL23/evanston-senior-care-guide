@@ -21852,6 +21852,21 @@ ANSWER_NEXT = {
     # phone walk found no next step in their first two screens; the tour link
     # sat 5 or more screens down, and the VA guide had none outside the menu.
     "assisted-living-cost-illinois": "g-cost",
+    # 13 Dec 2026 (ESCG worker, strategy lab, assumption 6): the guides
+    # the operator's ready emails link most (ops/growth.json ready stock read
+    # 13 Dec: 26, 21, 13 and 11 links). On the live pages the first next step
+    # in the article sat 338 to 563 words down, against 162 to 195 on guides
+    # that carry this line.
+    "home-care-or-assisted-living-illinois": "g-homecare",
+    "evanston-who-to-call": "g-whotocall",
+    "hospital-discharge-not-safe-to-go-home": "g-discharge",
+    "parent-living-alone-lonely-illinois": "g-alone",
+    # Same read, the next four (7, 7, 6 and 5 links; first step at words
+    # 327, 424, 338 and 860).
+    "illinois-community-care-program": "g-ccp",
+    "private-caregiver-in-assisted-living-illinois": "g-aide",
+    "hospice-in-assisted-living-illinois": "g-hospiceal",
+    "parent-keeps-falling-at-home-illinois": "g-falls",
     "va-caregiver-support-program": "g-va",
     "illinois-benefit-access-program": "g-bap",
     "illinois-nursing-home-preadmission-screening": "g-pas",
