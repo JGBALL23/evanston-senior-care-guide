@@ -59,7 +59,7 @@ export const RULES = [
   "If you disagree with what it says your parent needs, say so in writing and ask for it to be reviewed.",
   "Start with the community’s own complaint process named in the contract.",
   "the contract must also give notice of the Department on Aging’s Senior Helpline and the Long-Term Care Ombudsman Program for help with complaints",
-  "any modifications to the contract are made in writing and signed by both parties",
+  "The rule does not say whether a general rise or an unrelated new fee that arrives at the same time as a documented change in needs is also exempt.",
   "Ask for the fee schedule for every care level, how often residents are reassessed, and how much the base rate rose in each of the last few years.",
 ];
 
@@ -108,13 +108,13 @@ ${field("Which charge (base rate, care level, a fee)")}${field("Reason the lette
 
 <h2>2. CHECK THE NOTICE</h2>
 <p><span class="tick"></span>IDPH&rsquo;s rule for these contracts says ${r(0)}.<sup>1</sup></p>
-<p><span class="tick"></span>One exception: ${r(1)}.<sup>1</sup> If your parent&rsquo;s service needs have not changed, as documented in the service plan, ${r(2)}.</p>
+<p><span class="tick"></span>One exception: ${r(1)}.<sup>1</sup> If your parent&rsquo;s service needs have not changed, as documented in the service plan, ${r(2)}. ${r(8)}<sup>1</sup></p>
 <p><span class="tick"></span>${r(3)}</p>
 
 <h2>3. CHECK THE PRICE AND THE PAPERS</h2>
-<p><span class="tick"></span>Ask for the papers: your parent, or you if you are their representative, can request a copy of the most recent assessment and the updated service plan.<sup>3</sup> The contract with its fee schedule was to be given to your parent or their representative.<sup>2</sup></p>
+<p><span class="tick"></span>Ask for the papers: your parent, or you if you are their representative, can request a copy of the most recent assessment and the updated service plan, and can also ask for any supplemental assessment the community made.<sup>3</sup> The contract with its fee schedule was to be given to your parent or their representative.<sup>1</sup></p>
 <p><span class="tick"></span>${r(4)}</p>
-<p><span class="tick"></span>${r(5)} IDPH&rsquo;s rule also says that ${r(8)}.<sup>1</sup></p>
+<p><span class="tick"></span>${r(5)}</p>
 
 <h2>4. IF IT DOES NOT ADD UP</h2>
 <p><span class="tick"></span>${r(6)} IDPH&rsquo;s rule says ${r(7)}.<sup>1</sup></p>

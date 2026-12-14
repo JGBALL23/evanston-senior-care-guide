@@ -35,7 +35,8 @@ guide = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", guide_raw)))
 sheet_text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", sheet)))
 
 PAPERS = ["can request a copy of the most recent assessment and the updated service plan",
-          "The contract with its fee schedule was to be given to your parent or their representative."]
+          "The contract with its fee schedule was to be given to your parent or their representative.",
+          "any supplemental assessment the community made"]
 for q in m["rules"] + PAPERS:
     check("sentence is on the guide page: " + q[:50], q.lower() in guide.lower())
     check("sentence is on the sheet: " + q[:50], q in sheet_text)
