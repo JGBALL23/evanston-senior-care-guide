@@ -26712,6 +26712,43 @@
    },
    "done_utc": "2026-12-14T00:53Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1017",
+   "task": "Accuracy audit of the live guide senior-care-cost-calculator under the review rules (scope rule included), packet ops/reviews/live/senior-care-cost-calculator.md; corrections, if any, as one commit on the rolling accuracy review PR, verified by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:senior-care-cost-calculator",
+   "priority": 2,
+   "evidence": "Never audited live (ops/reviews/live has no packet; reviewed date 2026-11-30 on main 14 Dec). Highest Search Console impressions of the 32 never-audited live guides (19 impressions, scoreboard.search_console_pages, read 9 Dec); landing of the fb-nsh-1210 post (PJ09) and of cost questions families act on (dollar figures).",
+   "expected_tour_acquisition_value": "a family comparing care costs gets figures that hold as the sources read today; a wrong dollar figure on a live page is corrected first",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/senior-care-cost-calculator.md with counts and 'Verdict: holds' or each correction with its source sentence; corrections (if any) committed to the accuracy PR and reader-verified",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-14T01:00Z",
+   "result": "Accuracy audit of the live guide senior-care-cost-calculator (main d6aa5a0, reviewed 30 Nov). Both cited CareScout 2025 PDFs (state tables and methodology) fetched and read 14 Dec: all five Illinois medians match ($74,628 assisted living; $99,645 and $110,595 nursing home; $82,368 home care at $36/h, 44 h x 52; $23,725 adult day at $91, 5 d x 52), the five three-year totals recompute, and every method and payer-scope sentence matches the methodology. 14 claims scope-checked, 0 quotations, 0 scope defects, 0 corrections; all internal links resolve on main. Verdict: holds. Packet ops/reviews/live/senior-care-cost-calculator.md.",
+   "verdicts": [
+    {
+     "target": "senior-care-cost-calculator",
+     "verdict": "holds"
+    }
+   ],
+   "sources": [
+    "https://assets.carescout.com/x/5c90319b6a/298701.pdf",
+    "https://assets.carescout.com/x/e3933bfcf1/131168.pdf"
+   ],
+   "lesson": "A tool page with no quotations is audited on its figures and arithmetic; the source's own footnote can be wrong (private-room table), so the methodology decides.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/senior-care-cost-calculator.md"
+   },
+   "done_utc": "2026-12-14T01:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -26722,7 +26759,7 @@
   "picked": "ACQ-1015 done, ACQ-1016 waiting_on_data (12:00Z)",
   "why": "Worked: lab built PJ30 page 2 (Medicaid long-term care search title, branch da6358a, reader verified; PR held to 14 Dec 12:00Z as ACQ-1016); stopped: context-full; resume: next session continues the lab (lens experiments)"
  },
- "last_verified_action": "ACQ-1015 done 2026-12-14T00:53Z: Independent reader (agent in cse_014eaiSdNR3AmaSCkkRMChcw) checked the three sentences commit da6358a changed on illinois-medicaid-long-term-care (title, descr…",
+ "last_verified_action": "ACQ-1017 done 2026-12-14T01:01Z: Accuracy audit of the live guide senior-care-cost-calculator (main d6aa5a0, reviewed 30 Nov). Both cited CareScout 2025 PDFs (state tables and methodology) fet…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -27760,9 +27797,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc4zWoQqQuG2w1qLNa",
-   "utc": "2026-12-14T00:56Z",
+   "utc": "2026-12-14T01:01Z",
    "since_utc": "2026-12-14T00:56Z",
-   "stock_ready_start": 266
+   "stock_ready_start": 266,
+   "productive_min": 1,
+   "deliverables": [
+    "audit:ops/reviews/live/senior-care-cost-calculator.md"
+   ],
+   "time_s": {
+    "tasks": 353
+   },
+   "mark_utc": "2026-12-14T01:01:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-14T00:14Z"
