@@ -875,6 +875,26 @@
    "status": "waiting_on_data",
    "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
    "found_utc": "2026-12-14T14:04Z"
+  },
+  {
+   "id": "ACQ-1040",
+   "task": "Correct the live guide illinois-medicaid-prepaid-funeral, section 'Why the month you buy it matters': it says HFS decides eligibility for 'the three months before the month of application' with no mention that HFS's federal-changes FAQ states 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' Add that sentence and its scope (applications from 1 Jan 2027), as the medicaid-pending guide already does, as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, and a packet at ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:illinois-medicaid-prepaid-funeral:retro-2027",
+   "priority": 1,
+   "evidence": "main d6aa5a0 build-guides.py (14 Dec 2026): prepaid-funeral section reads 'HFS also decides eligibility for the three months before the month of application'; hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html read 14 Dec 2026: 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' (source key hfs_fed_changes_medicare already in SRC)",
+   "expected_tour_acquisition_value": "families buying a prepaid funeral contract before a Medicaid application in January 2027 time it on the right number of months; a stale rule on a decision-stage guide costs trust",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the accuracy PR, verified by an independent reader, live packet with counts and verdict, and the commit in the next package cut (before 1 Jan 2027)",
+   "not_before_utc": "2026-12-15T12:30Z",
+   "status": "waiting_on_data",
+   "not_before": "next package window, so the cut that follows can carry the verified commit",
+   "found_utc": "2026-12-14T14:05Z"
   }
  ],
  "completed": [
@@ -28361,7 +28381,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeKs1pDNpJ9EUXNXFT",
-   "utc": "2026-12-14T14:04Z",
+   "utc": "2026-12-14T14:05Z",
    "since_utc": "2026-12-14T13:52Z",
    "stock_ready_start": 266,
    "time_s": {
