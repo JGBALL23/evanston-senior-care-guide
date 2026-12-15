@@ -917,21 +917,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1125",
-   "task": "Verify and correct the Caregiver Resource Center line for Evanston and Niles Townships: the senior centre the guide names replied on 15 Dec (in a verify thread) that the guide's line about its caregiver resource center is inaccurate and offered its own copy. Re-read the Illinois Department on Aging's current Family and Caregiver Resource Centers list and the centre's own caregiving page; find every live sentence naming it as the resource center (evanston-respite-care answer, illinois-who-to-call 'Help for you, the caregiver', the who-to-call PDF, any other guide), and prepare one review PR against main that states only what the official sources say now, read by an independent reader. The reply itself and any request for the centre's copy belong to the operator (FOR THE OPERATOR line).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "correct:caregiver-resource-center-evanston-niles",
-   "priority": 1,
-   "evidence": "organization reply in a sent verify thread, 2026-12-15T20:22Z (hash in cloud.json outreach_watch); build-guides.py lines naming the centre at evanston-respite-care and illinois-who-to-call",
-   "expected_tour_acquisition_value": "the respite guide's first answer is the first call Evanston caregivers make; a wrong first call costs trust on a page that leads to the tour path",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every sentence naming the resource center matches the Department's current list and the centre's own page, in one review PR checked by an independent reader, or a verdict that the official sources still support it with the operator told what to ask the centre",
-   "status": "ready",
-   "found_utc": "2026-12-15T20:44Z"
   }
  ],
  "completed": [
@@ -29498,6 +29483,40 @@
    },
    "lesson": "The package's additive GUIDES/RELATED appends conflict with every open guide PR; the union rule resolves them in minutes.",
    "done_utc": "2026-12-15T20:51Z"
+  },
+  {
+   "id": "ACQ-1125",
+   "task": "Verify and correct the Caregiver Resource Center line for Evanston and Niles Townships: the senior centre the guide names replied on 15 Dec (in a verify thread) that the guide's line about its caregiver resource center is inaccurate and offered its own copy. Re-read the Illinois Department on Aging's current Family and Caregiver Resource Centers list and the centre's own caregiving page; find every live sentence naming it as the resource center (evanston-respite-care answer, illinois-who-to-call 'Help for you, the caregiver', the who-to-call PDF, any other guide), and prepare one review PR against main that states only what the official sources say now, read by an independent reader. The reply itself and any request for the centre's copy belong to the operator (FOR THE OPERATOR line).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:caregiver-resource-center-evanston-niles",
+   "priority": 1,
+   "evidence": "organization reply in a sent verify thread, 2026-12-15T20:22Z (hash in cloud.json outreach_watch); build-guides.py lines naming the centre at evanston-respite-care and illinois-who-to-call",
+   "expected_tour_acquisition_value": "the respite guide's first answer is the first call Evanston caregivers make; a wrong first call costs trust on a page that leads to the tour path",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every sentence naming the resource center matches the Department's current list and the centre's own page, in one review PR checked by an independent reader, or a verdict that the official sources still support it with the operator told what to ask the centre",
+   "status": "done",
+   "found_utc": "2026-12-15T20:44Z",
+   "result": "Verdict: the official source still supports the live sentence; no page changed. The Department on Aging's list (ilaging.illinois.gov/programs/caregiver/crc2.html, curl 15 Dec 2026) still reads under 'Evanston & Niles Townships': 'North Shore Senior Center - Niles 7900 N. Milwaukee Avenue, Suite 2-20B Niles, Illinois 60714 847-864-3721', matching evanston-respite-care's answer, illinois-who-to-call, illinois-family-caregiver-support-program and the who-to-call sheet. The centre's reply says the line is inaccurate but not which part. Its own site (nssc.org 403 to curl; read by a sub-agent through a fetch tool, summary not verbatim) still lists the Niles office at that number on its contact page, but its caregiver support page gives a separate caregiver line and a wider list of services: the likely gap. Nothing is changed from a summary: a correction needs the centre's words or a verbatim page and the independent reader. Prepared for the operator: reply text accepting the offered copy and asking which detail is wrong (ops/proposals/reply-senior-centre-resource-line-2026-12-15.md, disclosure_check PASS; growth.json ready reply_draft). When the centre answers, the next monitor adds the correction task (four guides plus the sheet).",
+   "verdicts": [
+    {
+     "target": "evanston-respite-care / illinois-who-to-call / illinois-family-caregiver-support-program / who-to-call sheet: NSSC Niles 847-864-3721 line",
+     "verdict": "watch",
+     "reopens": "the centre's answer in the em-1207vb thread"
+    }
+   ],
+   "sources": [
+    "https://ilaging.illinois.gov/programs/caregiver/crc2.html",
+    "https://www.nssc.org/contact/",
+    "https://www.nssc.org/programs/caregiver-support/"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/proposals/reply-senior-centre-resource-line-2026-12-15.md"
+   },
+   "lesson": "An organisation's 'inaccurate' can mean 'not how we would describe ourselves' while the state list is unchanged: ask which detail before editing four pages.",
+   "done_utc": "2026-12-15T20:53Z"
   }
  ],
  "blocked": [],
@@ -29508,7 +29527,7 @@
   "picked": "ACQ-1123 done; lab operations built ops/tools/status_digest.py",
   "why": "Worked: 56 post texts tagged by disclosure case, 8 corrected to the owner's rule; status digest tool built; stopped: no-worthwhile-work; resume: monitor at 20:57Z"
  },
- "last_verified_action": "ACQ-1124 done 2026-12-15T20:51Z: #335 refreshed: main 270e32a3 (package #328) merged into claude/guide-adult-day-evanston as 6763e7a, pushed without force; GitHub now shows it clean. Conflicts…",
+ "last_verified_action": "ACQ-1125 done 2026-12-15T20:53Z: Verdict: the official source still supports the live sentence; no page changed. The Department on Aging's list (ilaging.illinois.gov/programs/caregiver/crc2.ht…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30546,16 +30565,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsew3nn6Hh4PBtRcD",
-   "utc": "2026-12-15T20:51Z",
+   "utc": "2026-12-15T20:53Z",
    "since_utc": "2026-12-15T20:41Z",
    "stock_ready_start": 210,
    "time_s": {
     "monitor": 194,
-    "tasks": 452
+    "tasks": 572
    },
-   "mark_utc": "2026-12-15T20:51:46Z",
+   "mark_utc": "2026-12-15T20:53:46Z",
    "deliverables": [
-    "pr:#335 @ 6763e7a"
+    "pr:#335 @ 6763e7a",
+    "verdict:ops/proposals/reply-senior-centre-resource-line-2026-12-15.md"
    ]
   },
   "monitor": {
