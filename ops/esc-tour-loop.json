@@ -733,7 +733,7 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list."
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list. | 15 Dec 2026 (cse_014eaiSeP41jiixyNerZDVuL, explore search:oxygen-copd-assisted-living-illinois): no Illinois consumer page answers whether assisted living accepts a resident on oxygen; 77 Ill. Adm. Code 295.2000(c) does not list oxygen; (c)(5) and (c)(13) are the operative limits. When this section is built, use oxygen/COPD as a worked example from that rule."
   },
   {
    "id": "ACQ-1042",
@@ -937,6 +937,25 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1119",
+   "task": "Build a guide: 'My parent smokes: will Illinois assisted living or a nursing home take them?' What the Smoke Free Illinois Act says (its long-term care exemption names Nursing Home Care Act facilities; verify at the statute whether it reaches assisted living licensed under 210 ILCS 9), what IDPH assisted-living rules say, the written smoking policy to ask for on a tour, and the alternatives. Statute citations need ilga.gov, which drafts' check-guides.js does not allow: build it as a review PR against main (methods note, ACQ-525), reader-verified.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-smokes-assisted-living-illinois",
+   "evidence": "Public question on a caregiver forum (Aug 2024) and a results page of many caregiver Q&As on the same question (read 15 Dec 2026); 0 live guides mention smoking, 0 DEMAND.md lines, 0 queue keys (checked 15 Dec 2026); Smoke Free Illinois Act s.35 exemption seen via search summary only, to verify at source.",
+   "expected_tour_acquisition_value": "Families with a parent who smokes ask this before they tour; a sourced answer with the tour question to ask brings them to the site at the decision stage and on to the tour checklist.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the guide, every quotation FOUND, reviewed by an independent reader; or a verdict that the official sources do not support a useful answer",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-15T15:26Z"
   }
  ],
  "completed": [
@@ -30350,15 +30369,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:18Z",
+   "utc": "2026-12-15T15:26Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
     "tasks": 836,
-    "planning": 95
+    "planning": 95,
+    "discovery": 490,
+    "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-15T15:18:31Z",
-   "productive_min": 10,
+   "mark_utc": "2026-12-15T15:26:42Z",
+   "productive_min": 13,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
@@ -30366,11 +30387,7 @@
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "pr:#341",
     "pr:#341"
-   ],
-   "current": {
-    "what": "plan:auto",
-    "since_utc": "2026-12-15T15:17Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -39540,9 +39557,39 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-15T12:14Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-15T15:26Z",
+     "run": "cse_014eaiSeP41jiixyNerZDVuL",
+     "key": "channels-nu-neighborhood-news",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "15 Dec 2026: Northwestern Community Relations neighborhood newsletter page and its four Fall 2026 PDF parts read: no reach figures, nothing on older adults or care (Levy Senior Center named only as a farm-stand site), no submissions route, only an email sign-up. No evidence of decision-stage reach and no way in: drop.…"
+    },
+    {
+     "utc": "2026-12-15T15:26Z",
+     "run": "cse_014eaiSeP41jiixyNerZDVuL",
+     "key": "search-oxygen-copd-assisted-living-illinois",
+     "avenue": "search",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "15 Dec 2026: results page for an Illinois assisted-living oxygen/COPD acceptance query showed only statutes, aspe.hhs.gov, an AHCA summary and legal aid, no consumer answer; 77 Ill. Adm. Code 295.2000(c) (law.cornell.edu, read 15 Dec) does not list oxygen or respiratory care among residents who may not be accepted; th…"
+    },
+    {
+     "utc": "2026-12-15T15:26Z",
+     "run": "cse_014eaiSeP41jiixyNerZDVuL",
+     "key": "needs-parent-smokes-assisted-living-illinois",
+     "avenue": "needs",
+     "lane": "build",
+     "candidates": 1,
+     "added": 1,
+     "result": "15 Dec 2026 (sub-agent read, re-checked here against slugs/DEMAND/keys): caregiver-forum question Aug 2024 and a results page of many caregiver Q&As asking whether assisted living takes a parent who smokes; lung.org Illinois smokefree-housing page silent on assisted living; Smoke Free Illinois Act s.35 LTC exemption n…"
+    },
     {
      "utc": "2026-12-13T23:00Z",
      "run": "cse_014eaiSdEkfgVwPwqnckEARC",
@@ -41138,39 +41185,6 @@
      "candidates": 6,
      "added": 0,
      "result": "Read 4 Dec 2026: chicagobotanic.org /therapy, /urbanagriculture/therapy (Garden-run therapeutic horticulture, Enabling Garden, free Memory Cafe 20 Aug-3 Dec 2026, no 2027 dates), two Garden for Life fact sheets, /about/partners (land, tourism, conservation partners only), /visit/accessibility, /gardens/enabling, adult…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f814",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: endeavorhealth.org/patients-visitors/classes-events (WebFetch, 4 Dec 2026): 'We provide a wide range of in-person and virtual classes and wellness events'; no submit route for outside organizations; no Evanston or Skokie caregiver class named on the page. Verdict: Own classes only, no outside listing …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f813",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Knowledge at Wharton interview with Pink ('Why timing is almost everything') and the PBS NewsHour segment, located by web search on 4 Dec 2026 and read as quoted in the results: most people move through a peak, a trough and a recovery; analytic work in the morning peak, routine work in the afternoon t…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:02Z",
-     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-     "key": "frontier-f812",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Web search (4 Dec 2026): directory listings only (Avvo, Cornell LII, Justia, Martindale) and Evanston Public Library's estate-planning handout (epl.org PDF), which points to the Cook County Clerk's Self Help Center. No Evanston elder law firm page with an outside-resources list surfaced; the one careg…",
      "verdict": "drop"
     }
    ],
