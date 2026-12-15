@@ -4,9 +4,9 @@ Prepared by the ESCG worker, session cse_014eaiSaZf8M9FAmrqXJcuTD (strategy lab,
 
 Why: an older tenant of a 62-and-over building who can no longer manage alone is at a care decision, and the building's staff hear the family's first questions. Ask, don't offer (PJ12: questions answered about four in ten, offers 6 of 105).
 
-Research, 12 Dec 2026: the class (nonprofit operators of senior apartment buildings near Evanston) is small. Read today: HODC's own pages (hodc.org, hodc.org/properties/); a web search for 62-and-over buildings with service coordinators in Evanston, Skokie, Wilmette, Niles and Glenview returned CJE SeniorLife buildings (CJE already contacted), the Housing Authority of Cook County's Evanston buildings (no address printed; explored earlier) and directories. One new organisation qualifies; this is one email, not a test that can be read on its own, so it is read with the questions class (replies from a person).
+Research, 12 Dec 2026: the class (nonprofit operators of senior apartment buildings near Evanston) is small. Read today: HODC's own pages (hodc.org, hodc.org/properties/); a web search for 62-and-over buildings with service coordinators in Evanston, Skokie, Wilmette, Niles and Glenview returned CJE SeniorLife buildings (CJE already contacted), the Housing Authority of Cook County's Evanston buildings (no address printed; explored earlier) and directories. One new organization qualifies; this is one email, not a test that can be read on its own, so it is read with the questions class (replies from a person).
 
-Frame: one question, no link. Credibility line: yes (relevant community organisation outreach, policy section 9).
+Frame: one question, no link. Credibility line: yes (relevant community organization outreach, policy section 9).
 
 ## em-1216H01: Housing Opportunity Development Corporation (HODC), Skokie
 

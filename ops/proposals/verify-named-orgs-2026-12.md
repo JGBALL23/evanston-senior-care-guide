@@ -1,4 +1,4 @@
-# Verification emails to organisations our live pages name (ACQ-657)
+# Verification emails to organizations our live pages name (ACQ-657)
 
 Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSasnXyPbDVvesHxTFK) for the supervising session, which sends. Not sent; no Gmail draft. Compose in Gmail's own window from the guide's address; check the sent copy has no google.com/url link. Send first: Mon 7 Dec 2026 14:30 UTC, before every other first contact, in this order. Each line quoted below was copied from main's built page on 6 Dec 2026.
 
@@ -291,7 +291,7 @@ Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
-- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organisation's own page, read 9 Dec 2026; own subject. Quote now copied from the live page as it reads on 9 Dec 2026 (part of a longer sentence, so it starts lower case). Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
+- Rewritten 9 Dec 2026 by the ESCG worker (ACQ-788, session cse_014eaiSenuDNLEYpGioZdARu) from the organization's own page, read 9 Dec 2026; own subject. Quote now copied from the live page as it reads on 9 Dec 2026 (part of a longer sentence, so it starts lower case). Guard result 9 Dec 2026: similarity_guard.py (0.72) over the 17 texts rewritten or mended today (ACQ-788), every text due by 10 Dec 14:30 UTC (81 in all, 3240 pairs) and, ahead of them, the 121 texts sent 7 to 9 Dec (19756 pairs): none of the 17 held; highest ratio of any of them 0.67. disclosure_check.py: PASS.
 
 ## 12. Solid Waste Agency of Northern Cook County (SWANCC)
 

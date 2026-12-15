@@ -1,6 +1,6 @@
 # PJ16: one follow-up each, offering a reader note (11 Dec 2026)
 
-Prepared by the ESCG worker, session cse_014eaiSeyTU4zAVeETYFWM1h, for the operator. Not sent; no Gmail draft. Each goes as a REPLY in the existing thread (thread read 11 Dec 2026: our one message, no answer). This is each organisation's one follow-up. Addresses are the role addresses of the first emails, as shown in the thread. Evidence for the newsletters: ops/research/newsletters-north-shore-2026-12-11.md. The note's facts are those of the live holiday-visit guide, re-read 11 Dec on Medicare.gov and the Illinois Department on Aging's HelpLine page. Credibility line: no (a follow-up).
+Prepared by the ESCG worker, session cse_014eaiSeyTU4zAVeETYFWM1h, for the operator. Not sent; no Gmail draft. Each goes as a REPLY in the existing thread (thread read 11 Dec 2026: our one message, no answer). This is each organization's one follow-up. Addresses are the role addresses of the first emails, as shown in the thread. Evidence for the newsletters: ops/research/newsletters-north-shore-2026-12-11.md. The note's facts are those of the live holiday-visit guide, re-read 11 Dec on Medicare.gov and the Illinois Department on Aging's HelpLine page. Credibility line: no (a follow-up).
 
 ## em-1214n01: Village of Glenview Senior Services
 

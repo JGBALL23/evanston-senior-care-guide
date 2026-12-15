@@ -10,7 +10,7 @@ Research: a research agent of this session read fifteen park districts' and recr
 - Fact: https://phparks.org/active-adults/: "We are on the road taking you to local and distant attractions." (curl, 12 Dec)
 - Tag: em-1216P01; not before 2026-12-16T14:30Z; credibility line: yes (policy 9.2, item 5: a senior center / public program, first contact)
 
-Subject: A question about your Active Adults travellers
+Subject: A question about your Active Adults travelers
 
 ```
 Hello,

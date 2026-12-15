@@ -30565,9 +30565,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbvP5pb6T85P1aQS9B",
-   "utc": "2026-12-15T21:26Z",
+   "utc": "2026-12-15T21:28Z",
    "since_utc": "2026-12-15T21:26Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 2,
+   "time_s": {
+    "planning": 168
+   },
+   "mark_utc": "2026-12-15T21:28:48Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39654,13 +39659,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-15T15:48Z",
-    "next_check_utc": "2026-12-15T21:48Z",
+    "last_checked_utc": "2026-12-15T21:28Z",
+    "next_check_utc": "2026-12-16T17:28Z",
     "last_added": 0,
-    "last_result": "15 Dec 15:50Z: NEXT.md section 2 already holds the ordered TUE 15 DEC list of 50 (written 14 Dec ~20:00Z) and the WED 16 DEC follow-ups em-1216z01-z06 at the top; state.json shows no action dated 15 Dec yet (updated 15:30Z), so today's block has not shipped. Rewriting the order before it ships woul…"
+    "last_result": "15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16 DEC list of 50 from growth.json (71 ready and due): ranked-page follow-ups z01-z06, PJ14/PJ16 thread follow-ups, one verify question, 11 ho…"
    }
   ],
   "sweep_log": [
+   "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…",
    "2026-12-15T15:48Z operator-next +0: 15 Dec 15:50Z: NEXT.md section 2 already holds the ordered TUE 15 DEC list of 50 (written 14 Dec ~20:00Z) and the WED 16 DEC follow-ups em-1216z01-z06 at the t…",
    "2026-12-15T15:18Z live-accuracy +0: 15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done)…",
    "2026-12-15T15:18Z demand-questions +0: 15 Dec 15:20Z: no public-question or Search Console evidence newer than the 14 Dec autocomplete read whose candidates were already gated; DEMAND.md Open unchan…",
@@ -39719,8 +39725,7 @@
    "2026-12-11T05:23Z search-presence +0: 11 Dec 2026, research web-search index (not Google): three searches matched to pages changed or added in package #263 and the VA stipend cluster from the 9 Dec…",
    "2026-12-11T05:22Z search-console +0: 11 Dec 2026: the newest read is still Make's of 9 Dec 19:41Z (period 9 Nov-6 Dec, repeated in this session's launch payload), already in cloud.json and used by…",
    "2026-12-11T05:22Z draft-review +0: 11 Dec 2026: drafts 816121e holds one slug not on main (family-meeting-parent-care-siblings-illinois); it has its packet with counts line and verified correcti…",
-   "2026-12-11T05:22Z publish-ready +0: 11 Dec 2026: the one qualifying drafts page (family-meeting-parent-care-siblings-illinois, publish-ready after corrections, corrections verified 816121e) was p…",
-   "2026-12-11T01:29Z operator-next +0: Rewrote ops/operator/NEXT.md for the 11 Dec block from growth.json, state.json (posts, posting_cap, venues) and landing pages fetched 11 Dec. Posts 11-17 Dec: …"
+   "2026-12-11T05:22Z publish-ready +0: 11 Dec 2026: the one qualifying drafts page (family-meeting-parent-care-siblings-illinois, publish-ready after corrections, corrections verified 816121e) was p…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,

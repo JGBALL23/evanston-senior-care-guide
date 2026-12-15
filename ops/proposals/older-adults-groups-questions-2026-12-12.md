@@ -1,12 +1,12 @@
 # Older adults' own groups, North Side: one question each (12 Dec 2026)
 
-Prepared by the ESCG worker, session cse_014eaiSaoeFCJMdE2tuhrFBc, for the operator. Not sent; no Gmail draft. No link (question frame). Class: retiree and older adults' club (experiments.md waiting idea: older adults weighing a move for themselves). A research agent of this session read each organisation's own page on 12 Dec 2026; this session re-read both facts and both addresses the same day (curl). Domains screened against ops/state.json and ops/growth.json: clear. MX present (dns.google). disclosure_check PASS (2/2); similarity_guard with the 55 texts ready for 15 and 16 Dec: none held. Three other candidates of the batch were left out (one already queued under another domain, one far from Evanston, one series open to all ages), and two classes screened this session gave nothing new (ops/research/stock-pool-check-2026-12-12.md).
+Prepared by the ESCG worker, session cse_014eaiSaoeFCJMdE2tuhrFBc, for the operator. Not sent; no Gmail draft. No link (question frame). Class: retiree and older adults' club (experiments.md waiting idea: older adults weighing a move for themselves). A research agent of this session read each organization's own page on 12 Dec 2026; this session re-read both facts and both addresses the same day (curl). Domains screened against ops/state.json and ops/growth.json: clear. MX present (dns.google). disclosure_check PASS (2/2); similarity_guard with the 55 texts ready for 15 and 16 Dec: none held. Three other candidates of the batch were left out (one already queued under another domain, one far from Evanston, one series open to all ages), and two classes screened this session gave nothing new (ops/research/stock-pool-check-2026-12-12.md).
 
 ## em-1215v01: The Village Chicago (Lincoln Park Village Inc.), Chicago
 
 - Send to: info@thevillagechicago.org (printed on https://thevillagechicago.org/contact-us/, behind the site's email protection; read 12 Dec 2026; MX present)
 - Fact: https://thevillagechicago.org/calendar/list/: "Crossing the Bridge: Let's talk about Advance Directives Wednesday, December 16 @ 11:00 am - 12:00 pm"
-- Tag: em-1215v01; not before 2026-12-15T14:30Z; credibility line: yes (policy 9.2, item 4: a community organisation, first contact). If it goes after 16 Dec the sentence still reads true.
+- Tag: em-1215v01; not before 2026-12-15T14:30Z; credibility line: yes (policy 9.2, item 4: a community organization, first contact). If it goes after 16 Dec the sentence still reads true.
 
 Subject: A planning-ahead question from a nearby guide
 

@@ -40,7 +40,7 @@ Hello,
 
 North Park's Human Resources page describes itself as the "go-to resource for all things NPU" for prospective, new and current employees.
 
-When an employee has a parent who can no longer live alone, which question reaches Human Resources first: leave, the employee assistance programme, or simply where to begin?
+When an employee has a parent who can no longer live alone, which question reaches Human Resources first: leave, the employee assistance program, or simply where to begin?
 
 I write a free, independent guide for families in Evanston and on the North Shore weighing senior care, and your answer would decide what I write next. A line back would help.
 

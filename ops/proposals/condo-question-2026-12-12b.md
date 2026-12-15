@@ -6,7 +6,7 @@ Prepared by the ESCG worker, session cse_014eaiSaoeFCJMdE2tuhrFBc, for the opera
 
 - Send to: 5701asstmgt@sudlerchicago.com (printed as the office's email on the building's own page, under the association office and property manager lines: https://hollywoodtowers.com/Pages/IndexPage/Index1.html; the address is on its managing agent's domain; read 12 Dec 2026; MX present)
 - Fact: https://hollywoodtowers.com/Pages/IndexPage/Index1.html: "A-1 amenities, like our pool, party room, doorman, and state-of-the-art security systems offer you 24/7 peace of mind and protection."
-- Tag: em-1216d07; not before 2026-12-16T14:30Z; credibility line: yes (policy 9.2, item 4: a community organisation, first contact)
+- Tag: em-1216d07; not before 2026-12-16T14:30Z; credibility line: yes (policy 9.2, item 4: a community organization, first contact)
 
 Subject: A question for the Hollywood Towers office
 

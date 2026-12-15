@@ -1,6 +1,6 @@
 # The one follow-up before the holidays: congregations and care ministries (12 Dec 2026)
 
-Idea 16 of ops/GROWTH-LOOP.md (supervising session, 12 Dec 2026), written by the worker session cse_014eaiSaV1pTmuhgXENen5Kb. One follow-up per organisation, in the thread of its first email, about the holiday-visit page and its one-page printable (PJ15). Fifteen congregations and care ministries near Evanston whose first email went out 9 or 11 Dec and that have not answered, declined or bounced (ops/state.json actions by domain hash, and the Gmail inbox of the last four days read today by sender-domain hash: none of the fifteen). Two verify-our-line threads of that class (em-1209w03, em-1209w05) are left out: their own question is still open.
+Idea 16 of ops/GROWTH-LOOP.md (supervising session, 12 Dec 2026), written by the worker session cse_014eaiSaV1pTmuhgXENen5Kb. One follow-up per organization, in the thread of its first email, about the holiday-visit page and its one-page printable (PJ15). Fifteen congregations and care ministries near Evanston whose first email went out 9 or 11 Dec and that have not answered, declined or bounced (ops/state.json actions by domain hash, and the Gmail inbox of the last four days read today by sender-domain hash: none of the fifteen). Two verify-our-line threads of that class (em-1209w03, em-1209w05) are left out: their own question is still open.
 
 - Page: /guides/noticed-changes-in-parent-holiday-visit/ (live; its content read today: what to write down, the yearly Medicare Wellness visit with its cognitive assessment, the Illinois Department on Aging's Senior HelpLine). The printable /downloads/holiday-visit-first-steps.pdf comes with package #274 (PR #277).
 - SEND CONDITION: send only once https://evanstonseniorcareguide.com/downloads/holiday-visit-first-steps.pdf answers 200 and the page links it; until then hold the item.
@@ -365,7 +365,7 @@ Subject: Re: Two plain-language Illinois Medicaid explainers for your clients' f
 ```
 Hello Pestinger Law team,
 
-One follow-up to my note of 3 Dec, with something more timely. Many families first realise a parent needs planning during the Christmas visit, and the calls you get in January often start there. Our page for that visit gives the first steps before anyone calls a lawyer: write down what changed, book Medicare's yearly Wellness visit (it includes a cognitive assessment), and call the Illinois Senior HelpLine. It comes with a one-page printable.
+One follow-up to my note of 3 Dec, with something more timely. Many families first realize a parent needs planning during the Christmas visit, and the calls you get in January often start there. Our page for that visit gives the first steps before anyone calls a lawyer: write down what changed, book Medicare's yearly Wellness visit (it includes a cognitive assessment), and call the Illinois Senior HelpLine. It comes with a one-page printable.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-pestinger-ev
 

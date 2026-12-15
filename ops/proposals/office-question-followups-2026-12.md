@@ -1,6 +1,6 @@
 # Offices that keep a residents' resource page: one follow-up each, asked as a question about their own page or service (Dec 2026)
 
-Prepared by the ESCG worker on 10 Dec 2026 for project PJ14 (lens retrospective, session cse_014eaiSeWbBod1KCju8Fsy6R). For the supervising session, which re-reads each address on the organisation's own page and sends. Not sent; no Gmail draft. Each is the ONE follow-up the rules allow, sent as a reply in the thread of the first email. Compose in Gmail's own window; check the sent copy has no google.com/url link.
+Prepared by the ESCG worker on 10 Dec 2026 for project PJ14 (lens retrospective, session cse_014eaiSeWbBod1KCju8Fsy6R). For the supervising session, which re-reads each address on the organization's own page and sends. Not sent; no Gmail draft. Each is the ONE follow-up the rules allow, sent as a reply in the thread of the first email. Compose in Gmail's own window; check the sent copy has no google.com/url link.
 
 ## Why (the record, read 10 Dec 2026)
 
@@ -11,7 +11,7 @@ Prepared by the ESCG worker on 10 Dec 2026 for project PJ14 (lens retrospective,
 
 ## Rules applied
 
-- One follow-up per organisation, ever; a no closes it. Partners: not before 4 business days after the first email; replied threads: not before 7 days after the reply.
+- One follow-up per organization, ever; a no closes it. Partners: not before 4 business days after the first email; replied threads: not before 7 days after the reply.
 - Not written: Evanston 4th Ward (the City's domain already carries many emails and a held follow-up, em-1207vo); Glenview Public Library (em-1210p05 was skipped, never sent).
 - Held texts for the same offices stay held and are never sent: em-1208p32 and em-1209w04 (40th Ward), em-1208p30 (49th Ward), em-1208p31 (48th Ward).
 - Numbers quoted: only the DFSS Senior Services number 312-744-4016, as it stands on the live holiday-visit guide (read 10 Dec 2026) and as the division gave it in its reply of 8 Dec.
@@ -127,7 +127,7 @@ Subject: Re: Numbers for your Seniors page
 ```
 Hello 49th Ward office,
 
-Thank you again for your note of 8 Dec. Your Seniors page now names the Department of Family and Support Services. When a neighbour asks the office about an older parent in Rogers Park, do you give them the Senior Services line, 312-744-4016, or send them to 311?
+Thank you again for your note of 8 Dec. Your Seniors page now names the Department of Family and Support Services. When a neighbor asks the office about an older parent in Rogers Park, do you give them the Senior Services line, 312-744-4016, or send them to 311?
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1215q06
 
@@ -167,7 +167,7 @@ Subject: Re: Next to your Senior Well Being Check line
 ```
 Hello 48th Ward office,
 
-Thank you again for keeping the sheet on hand. Your Health & Safety page tells neighbours to request a Senior Well Being Check through 311 or to call 311 and ask for a crisis referral. When a son or daughter who lives out of town calls your office instead, is 311 still the step you give them?
+Thank you again for keeping the sheet on hand. Your Health & Safety page tells neighbors to request a Senior Well Being Check through 311 or to call 311 and ask for a crisis referral. When a son or daughter who lives out of town calls your office instead, is 311 still the step you give them?
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1215q08
 
@@ -211,4 +211,4 @@ P.S. If you would rather I not write again, reply no.
 
 - disclosure_check.py items: 9 items, 0 failing (each PASS).
 - similarity_guard.py (threshold 0.72) over these nine and the seven question follow-ups em-1211f01-f07 that go out in the same week: 120 pairs, none held.
-- Duplicate check: each organisation's domain hash looked up in growth.json; the only other items on these domains are the first emails named above and the held texts named under Rules applied. None is in state.json outreach.closed_for_good. Addresses are not written here: re-read each on the organisation's own page at send time.
+- Duplicate check: each organization's domain hash looked up in growth.json; the only other items on these domains are the first emails named above and the held texts named under Rules applied. None is in state.json outreach.closed_for_good. Addresses are not written here: re-read each on the organization's own page at send time.
