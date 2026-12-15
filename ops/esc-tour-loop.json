@@ -735,28 +735,6 @@
    "found_utc": "2026-12-14T01:09Z"
   },
   {
-   "id": "ACQ-1020",
-   "task": "Open the review PR for branch claude/talk-parent-memory-care (head 1d0017e, built and tested 14 Dec by cse_014eaiSb7rdVEUmrXQiCSv6Y: test.js, check-guides.js, check-mobile-nav.py pass; check-citations.sh reports only the four pre-existing dead citations (two truleeevanston.com 403, two legalaidchicago.org no answer), none in this change; changed sentences verified by an independent reader, ACQ-1021). Held only by the day's live-page PR allowance. Before opening, per the RECORDS addendum apply the reader's one recommended addition in one commit (a clause pointing to the health care power of attorney guide's section for a parent with no agent named, Health Care Surrogate Act order, limited to health-care decisions, not where the parent lives) and have that sentence verified once by an independent reader; PR body names the evidence (CarePatrol Chicagoland North's local memory-care conversation page, autocomplete 14 Dec) and that no test changed.",
-   "workstream": "improve",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:talk-parent-memory-care",
-   "priority": 3,
-   "evidence": "Competitor-gap finding, 14 Dec 2026: the CarePatrol Chicagoland North office (Park Ridge) site links a local page 'talking-to-parent-about-memory-care-chicago-il' (carepatrol.com/chicagoland-north, read 14 Dec). Search autocomplete, 14 Dec 2026: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. The live guide talk-to-parent-about-assisted-living-illinois (read 14 Dec) never mentions memory care (0 matches) and names dementia only in the Medicare wellness-visit quotation. DEMAND.md Open already holds three topics, so it could not be queued there; it is a live-page addition, not a new guide.",
-   "expected_tour_acquisition_value": "Memory care is the first local-intent priority (PJ06); a family telling a parent with dementia about a move is at the decision itself. The existing page gets the question it lacks, with links into the memory-care pages that lead to the six questions.",
-   "impact": "3",
-   "confidence": "3",
-   "effort": "2",
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch claude/talk-parent-memory-care built from current main with the section, all suites passing, quotation checker run, the changed sentences verified by an independent reader, and the review PR opened (or queued to open when the day's PR allowance has room)",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-14T01:12Z",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
-   "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date."
-  },
-  {
    "id": "ACQ-1024",
    "task": "check-illinois-inspection-records (live, position 9.6): one sourced passage on the two warnings Medicare puts on a nursing home, the abuse icon on Care Compare and CMS's Special Focus Facility list (with its candidate table): what each means in CMS's own words, how a family checks a home, the ombudsman as the second source; as a review PR",
    "workstream": "search",
@@ -1110,21 +1088,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1093",
-   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit c767e7b on claude/accuracy-20261214) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:c767e7b",
-   "priority": 1,
-   "evidence": "ACQ-1091 reader reopened 8fbec9b; fix c767e7b",
-   "expected_tour_acquisition_value": "the life insurance guide's additions reach families checked",
-   "executor": "worker (independent reader agent)",
-   "done_when": "the changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:06Z"
   }
  ],
  "completed": [
@@ -28634,6 +28597,56 @@
    },
    "lesson": "An official page can quote an outdated figure; a reader cross-checking with the current chart caught it.",
    "done_utc": "2026-12-15T13:06Z"
+  },
+  {
+   "id": "ACQ-1020",
+   "task": "Open the review PR for branch claude/talk-parent-memory-care (head 1d0017e, built and tested 14 Dec by cse_014eaiSb7rdVEUmrXQiCSv6Y: test.js, check-guides.js, check-mobile-nav.py pass; check-citations.sh reports only the four pre-existing dead citations (two truleeevanston.com 403, two legalaidchicago.org no answer), none in this change; changed sentences verified by an independent reader, ACQ-1021). Held only by the day's live-page PR allowance. Before opening, per the RECORDS addendum apply the reader's one recommended addition in one commit (a clause pointing to the health care power of attorney guide's section for a parent with no agent named, Health Care Surrogate Act order, limited to health-care decisions, not where the parent lives) and have that sentence verified once by an independent reader; PR body names the evidence (CarePatrol Chicagoland North's local memory-care conversation page, autocomplete 14 Dec) and that no test changed.",
+   "workstream": "improve",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:talk-parent-memory-care",
+   "priority": 3,
+   "evidence": "Competitor-gap finding, 14 Dec 2026: the CarePatrol Chicagoland North office (Park Ridge) site links a local page 'talking-to-parent-about-memory-care-chicago-il' (carepatrol.com/chicagoland-north, read 14 Dec). Search autocomplete, 14 Dec 2026: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. The live guide talk-to-parent-about-assisted-living-illinois (read 14 Dec) never mentions memory care (0 matches) and names dementia only in the Medicare wellness-visit quotation. DEMAND.md Open already holds three topics, so it could not be queued there; it is a live-page addition, not a new guide.",
+   "expected_tour_acquisition_value": "Memory care is the first local-intent priority (PJ06); a family telling a parent with dementia about a move is at the decision itself. The existing page gets the question it lacks, with links into the memory-care pages that lead to the six questions.",
+   "impact": "3",
+   "confidence": "3",
+   "effort": "2",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch claude/talk-parent-memory-care built from current main with the section, all suites passing, quotation checker run, the changed sentences verified by an independent reader, and the review PR opened (or queued to open when the day's PR allowance has room)",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-14T01:12Z",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date.",
+   "result": "PR #333 opened (claude/talk-parent-memory-care, head 874dc93): main c2e299d merged in, the reader's recommended addition applied (33b57a8), reopened once by an independent reader for the missing two-doctor condition, corrected (874dc93) and then verified (ACQ-1092: Corrections verified). test.js 821/821, check-guides 8521/8521, test_publish 32/32, test_guide_ref_carry 29/29, direct_inquiry 29/29, simple_first 381/381, quotecheck 27/27. No test changed. Live-page improvement 3 of 3 for 15 Dec.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #333"
+   },
+   "done_utc": "2026-12-15T13:06Z"
+  },
+  {
+   "id": "ACQ-1093",
+   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit c767e7b on claude/accuracy-20261214) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:c767e7b",
+   "priority": 1,
+   "evidence": "ACQ-1091 reader reopened 8fbec9b; fix c767e7b",
+   "expected_tour_acquisition_value": "the life insurance guide's additions reach families checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:06Z",
+   "result": "Second independent reader agent checked c767e7b: AABD Medical $17,500 and the spousal resource allowance $162,660 match the IDoA 2026 chart's scope; HFS page's older limits no longer quoted; 20/20 FOUND; 0 scope defects. Corrections verified. #325 commits 8fbec9b and c767e7b now verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-15T13:07Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28644,7 +28657,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1091 done 2026-12-15T13:06Z: Independent reader agent checked 8fbec9b: R2 and R3 hold (IDOI table, same scope); 21/21 FOUND. Reopened: R1 quoted HFS's benefits page asset limits ($2,000/$3…",
+ "last_verified_action": "ACQ-1093 done 2026-12-15T13:07Z: Second independent reader agent checked c767e7b: AABD Medical $17,500 and the spousal resource allowance $162,660 match the IDoA 2026 chart's scope; HFS page's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29682,7 +29695,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T13:06Z",
+   "utc": "2026-12-15T13:07Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29698,17 +29711,15 @@
     "correction:claude/accuracy-20261214@8fbec9b",
     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
+    "verification:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md",
+    "pr:PR #333",
     "verification:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
    ],
    "time_s": {
-    "tasks": 3305
+    "tasks": 3399
    },
-   "mark_utc": "2026-12-15T13:06:05Z",
-   "productive_min": 19,
-   "current": {
-    "what": "ACQ-1093",
-    "since_utc": "2026-12-15T13:06Z"
-   }
+   "mark_utc": "2026-12-15T13:07:39Z",
+   "productive_min": 21
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"

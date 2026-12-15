@@ -94,3 +94,16 @@ Reopened: the added AABD medical asset limit ($2,000 single / $3,000 married) is
 
 Reader: agent in cse_014eaiSewzuQHXk7kxRt2JnK
 Corrections applied: claude/accuracy-20261214 c767e7b, 2026-12-15, cse_014eaiSewzuQHXk7kxRt2JnK (asset limit from the IDoA 2026 chart, PDF read 15 Dec: AABD Medical $17,500; Spousal Impoverishment Resource Allowance $162,660)
+
+## Reader check 2026-12-15
+Reader: independent agent, clone of claude/accuracy-20261214 at c767e7b in /tmp/reader-life-insurance-pay-for-assisted-living-illinois (no file changed). quotecheck (whole output read): 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms, 0 not found; 5 cited pages, 0 unreadable. The commit adds no quotation. IDoA 2026 PDF and HFS benefitshfs page fetched 15 Dec 2026; built page text matches the build-guides.py dict.
+
+- "For the asset limit itself, the Illinois Department on Aging's chart of 2026 Medicaid limits lists $17,500 for AABD Medical, for one person and for two; HFS's benefits page still shows older, lower limits, so confirm the current figure with the caseworker." | IDoA "2026 Illinois Medicaid Income Standards & Resource Limits", heading "2026 Resources/Assets": "AABD Medical $17,500 $17,500 $17,500" (One person / 2 people / More than 2); HFS "Healthcare and Family Services Medical Benefits", heading "Asset Limits": "$2,000 or less" single, "$3,000" married (still shown 15 Dec 2026) | same scope (AABD Medical, Illinois, 2026, one person and two); figure correct; the stale-figure caveat is true; the instruction to confirm with the caseworker fits the reader.
+- "For a spouse who stays at home while the other needs long-term care, the same chart lists a Spousal Impoverishment Resource Allowance of $162,660." | IDoA 2026 chart, heading "Protection Against Spousal Impoverishment", row "Spousal Impoverishment Resource Allowance ... 2026 ... $162,660.00" | same scope (community spouse of a spouse needing long-term care, Illinois, 2026 via "the same chart"); figure correct.
+- "The HFS page does not say how a larger policy with a cash value is counted for long-term care, so ask the caseworker before cashing in, selling or borrowing against a policy." | HFS benefitshfs page read in full 15 Dec 2026: no rule for cash-value policies beyond the $1,500 face-value / term exemption under "Asset Limits" | holds.
+- Sources list: new link "Illinois Department on Aging — 2026 Illinois Medicaid Income Standards & Resource Limits (PDF)" https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicaidincomeassetlimits.pdf | fetched 200 application/pdf, title matches; source key idoa_medicaid_limits_2026 in build-guides.py line 1065; internal links in the paragraph (supportive living, Medicaid long-term care, estate recovery) present on main | resolves.
+- Dates: "Last reviewed 15 December 2026"; "Every figure on this page was read from the source listed above on 15 December 2026" | figures re-read 15 Dec 2026 | same; now true in substance.
+
+Quotations checked: 20. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSewzuQHXk7kxRt2JnK
