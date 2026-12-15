@@ -29141,10 +29141,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T14:25Z",
-  "event": "Make controller: completion of cse_014eaiSbtFqoJ2sXHk2HuPkd",
-  "picked": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
-  "why": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)"
+  "utc": "2026-12-15T15:02Z",
+  "event": "Make controller: completion of cse_014eaiSerFdM14qcbzYGKjGn",
+  "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
+  "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
  "last_verified_action": "ACQ-1112 done 2026-12-15T14:55Z: Reader check of f04b2b2 (fresh agent): card text and description now match their sources' scope; 26/26 quotations FOUND; Corrections verified. Publish batch PR…",
  "last_stop": {
@@ -30183,32 +30183,122 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T15:02Z",
-   "since_utc": "2026-12-15T14:26Z",
-   "stock_ready_start": 248,
-   "productive_min": 13,
-   "deliverables": [
-    "project:PJ30 search",
-    "project:PJ05 measure",
-    "project:PJ08 measure",
-    "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-    "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-    "publish_pr:PR #339",
-    "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-    "publish_pr:PR #340"
-   ],
-   "time_s": {
-    "projects": 675,
-    "tasks": 1094,
-    "planning": 16
-   },
-   "mark_utc": "2026-12-15T14:55:45Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
+    "start_utc": "2026-12-15T14:26Z",
+    "end_utc": "2026-12-15T15:02Z",
+    "launch": "completion of cse_014eaiSerFdM14qcbzYGKjGn",
+    "time_by_kind": {
+     "projects": 11,
+     "tasks": 18,
+     "planning": 0,
+     "close": 7
+    },
+    "helper": {
+     "calls": 55,
+     "chars": 99652,
+     "status_calls": 2,
+     "status_chars": 40517,
+     "refused": 3
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "show: not found PJ30": 1,
+     "close: work that belongs in today s package": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "package",
+      "review"
+     ],
+     "annex_chars": 30058
+    },
+    "outcome": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full",
+    "done": 5,
+    "changed": 11,
+    "tasks": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-15T15:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 26.3,
+    "productive_min": 13,
+    "deliverables": [
+     "project:PJ30 search",
+     "project:PJ05 measure",
+     "project:PJ08 measure",
+     "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
+     "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
+     "publish_pr:PR #339",
+     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
+     "publish_pr:PR #340"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: large build-guides.py diffs and merges, four reader briefs and reports, the package recut and 24 suites; no meter shown. Projects PJ30, PJ05, PJ08: waiting to 16 Dec 12:00Z (15 Dec PR allowance used by #329-#338). Sweeps draft-review and publish-ready done; asset-gaps, demand-questions, live-accuracy, search-console left for the next session. Package: seventh cut done at 15:02Z. Plan, frontier, stock, project discovery not due.",
+    "resume_when": "now: sweeps asset-gaps, demand-questions, live-accuracy and search-console are due; ACQ-1113 after #328 merges",
+    "sweep_due_left": [
+     "asset-gaps",
+     "demand-questions",
+     "live-accuracy",
+     "search-console"
+    ],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1113",
+     "rechecks: ACQ-076, ACQ-497, ACQ-500",
+     "scouts: SC6",
+     "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSerFdM14qcbzYGKjGn",
     "start_utc": "2026-12-15T13:40Z",
@@ -38166,30 +38256,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdC1hqfXoSnnTRVQn9",
-    "start_utc": "2026-12-13T12:17Z",
-    "end_utc": null,
-    "outcome": "abandoned: no close recorded; lock taken over by cse_014eaiSb52UMJaQZ9XzVPA78"
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T14:25Z",
-   "eligible_now": 13,
+   "written_utc": "2026-12-15T15:02Z",
+   "eligible_now": 9,
    "next_due": [
-    {
-     "utc": "2026-12-15T15:00Z",
-     "what": "ACQ-076"
-    },
-    {
-     "utc": "2026-12-15T15:00Z",
-     "what": "ACQ-497"
-    },
-    {
-     "utc": "2026-12-15T15:00Z",
-     "what": "ACQ-500"
-    },
     {
      "utc": "2026-12-15T15:57Z",
      "what": "sweep angle operator-next"
@@ -38201,6 +38273,18 @@
     {
      "utc": "2026-12-15T19:32Z",
      "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-15T20:57Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-16T00:16Z",
+     "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-16T02:55Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -38257,7 +38341,7 @@
    },
    "recut_note": "seventh cut: #340 (publish batch: younger-onset dementia guide, corrections verified) added; #339 out (conflict with #337); 24 of 24 suites pass on 83d554ff."
   },
-  "next_discovery": "Due next: ACQ-1056 (who qualifies for assisted living, review PR against main), the planning pass and due sweeps, project PJ08. The younger-onset dementia guide on drafts (23c5dbf) is publish-ready with corrections verified and can go into the next publish batch (add 210 ILCS 9/10's 80%-aged-55+ line at the port). Nothing waits on Joseph from this session; package #328 holds #337 and #338.",
+  "next_discovery": "Due next: sweeps asset-gaps, demand-questions, live-accuracy and search-console; 16 Dec 12:00Z PJ30 PRs (move-out title, preadmission link), then PJ05 and PJ08. After #328 merges, ACQ-1113 re-slots #339 (who-qualifies guide) for the next package; A1 (210 ILCS 9/10, 80% aged 55+) is still a recommended addition for the younger-onset guide on main. Nothing waits on Joseph from this session.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
