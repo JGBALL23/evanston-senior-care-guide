@@ -962,32 +962,14 @@
    "note": "15 Dec 2026-12-15T15:03Z: #328 not merged yet; the RELATED-slot conflict only exists once #337 lands via #328. Resume on that merge."
   },
   {
-   "id": "ACQ-1115",
-   "task": "Verify the corrections to illinois-home-delivered-meals (commit f03a170 on claude/live-additions-20261215)",
+   "id": "ACQ-1117",
+   "task": "Verify the corrections to medicare-durable-medical-equipment-coverage (commit 5a8056b on claude/live-additions-20261215)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-home-delivered-meals:f03a170",
+   "key": "verify-live:medicare-durable-medical-equipment-coverage:5a8056b",
    "priority": 1,
-   "evidence": "reader check of a09de88 reopened (read-date line); corrections in f03a170",
-   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T15:11Z"
-  },
-  {
-   "id": "ACQ-1116",
-   "task": "Verify the home oxygen addition to medicare-durable-medical-equipment-coverage (commits 06ce944 and 45d668d on claude/live-additions-20261215)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:medicare-durable-medical-equipment-coverage:45d668d",
-   "priority": 1,
-   "evidence": "ACQ-500 commits 06ce944 and 45d668d",
+   "evidence": "reader review of 06ce944/45d668d: C1, C2, A1, A2 applied in 5a8056b",
    "expected_tour_acquisition_value": "quality gate before the addition reaches families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -995,7 +977,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-15T15:11Z"
+   "found_utc": "2026-12-15T15:15Z"
   }
  ],
  "completed": [
@@ -29206,6 +29188,69 @@
    },
    "done_utc": "2026-12-15T15:11Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1115",
+   "task": "Verify the corrections to illinois-home-delivered-meals (commit f03a170 on claude/live-additions-20261215)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-delivered-meals:f03a170",
+   "priority": 1,
+   "evidence": "reader check of a09de88 reopened (read-date line); corrections in f03a170",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:11Z",
+   "result": "Independent reader agent checked f03a170: the four further City-listed meal sites and the call-first note match the source's Senior Congregate Meal Program section; the footnote now dates the City figures to 15 Dec 2026. Quotecheck 2/2 found, 3/3 pages readable; links unchanged. Corrections verified. One recommended addition for a later round: each site's phone number from the same section.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-home-delivered-meals.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-delivered-meals.md"
+   },
+   "done_utc": "2026-12-15T15:13Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1116",
+   "task": "Verify the home oxygen addition to medicare-durable-medical-equipment-coverage (commits 06ce944 and 45d668d on claude/live-additions-20261215)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-durable-medical-equipment-coverage:45d668d",
+   "priority": 1,
+   "evidence": "ACQ-500 commits 06ce944 and 45d668d",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:11Z",
+   "result": "Independent reader agent reviewed the home oxygen section (06ce944, 45d668d): 10 quotations found; verdict publish-ready after corrections. C1 scope: the three eligibility conditions are all required and the page names another route (cluster headaches). C2: six-monthly maintenance coinsurance for concentrator and home-fill users was missing. Recommended A1 (new 36-month period after 5 years) and A2 (call the supplier when refills run low). All four applied in 5a8056b; its check is the next verify task.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "https://www.medicare.gov/coverage/oxygen-equipment-accessories",
+    "ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
+   },
+   "done_utc": "2026-12-15T15:15Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29216,7 +29261,7 @@
   "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
   "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
- "last_verified_action": "ACQ-1114 done 2026-12-15T15:11Z: Independent reader agent checked a09de88 (meals guide, Evanston congregate closure). Both quotations FOUND and in scope; home-delivered advice holds. Reopened …",
+ "last_verified_action": "ACQ-1116 done 2026-12-15T15:15Z: Independent reader agent reviewed the home oxygen section (06ce944, 45d668d): 10 quotations found; verdict publish-ready after corrections. C1 scope: the three…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30254,20 +30299,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:11Z",
+   "utc": "2026-12-15T15:15Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 532
+    "tasks": 744
    },
-   "mark_utc": "2026-12-15T15:11:52Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-15T15:15:24Z",
+   "productive_min": 9,
    "deliverables": [
-    "verification:ops/reviews/live/illinois-home-delivered-meals.md"
+    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
    ],
    "current": {
-    "what": "ACQ-1115",
-    "since_utc": "2026-12-15T15:11Z"
+    "what": "ACQ-1117",
+    "since_utc": "2026-12-15T15:15Z"
    }
   },
   "monitor": {
