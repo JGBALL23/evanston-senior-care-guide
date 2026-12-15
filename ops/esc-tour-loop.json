@@ -921,27 +921,6 @@
    "note": "15 Dec 2026: waits for #331 (same ANSWER_NEXT block; no stacked PRs) to merge, then build from current main."
   },
   {
-   "id": "ACQ-1060",
-   "task": "Build a local guide for families near Evanston weighing adult day services (what adult day is, who it fits, how it is paid in Illinois, how to find licensed or funded programs near Evanston from official pages, and when it is a step before assisted living), as a review PR against main or on drafts under ROUTINE.md, with an independent reader; not before 15 Dec 12:00Z (14 Dec's three new guides are used)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:adult-day-evanston",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint local-seo, sub-agent web search): page one for 'adult day care Evanston IL' is caring.com x4, bbb.org, epl.org library directory, cje.net provider pages and a low-quality directory, with no independent guide; the site appears in none of four local queries. Existing page adult-day-care-medicare-illinois-va is statewide and payer-focused, with no Evanston content (main c2e299d slugs). Source pack read 14 Dec 2026: ops/research/adult-day-evanston-sources-2026-12-14.md (main, not drafts: cites cityofevanston.org).",
-   "expected_tour_acquisition_value": "Adult day families are months from a residential decision. A local page that page one lacks brings search visitors from Evanston who can be led to the 6 questions and, later, the tour path.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page built with every source fetched and checked; five checks and the quotation checker pass; independent reader packet; PR or drafts commit recorded; the statewide adult-day guide links to it",
-   "score": 2.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-14T18:47Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
    "id": "ACQ-1063",
    "task": "Build a family guide for a parent who keeps kosher, Sabbath, halal or another religious practice and is moving to assisted living or memory care in Illinois: what 77 Ill. Adm. Code 295.8000 (food service: 'accommodate residents' preferences', 'in no way limits a resident's choice regarding his/her diet') and 295.6000 (residents' rights, free exercise of religion) say, and the questions to ask on a tour (kitchen supervision, sealed meals, extra charges, Sabbath and holiday routines, prayer space), with no community named or ranked; rules read from the official JCAR text; statute-cited, so a review PR against main with an independent reader; not before 16 Dec 12:00Z (guide cap: ACQ-1060 takes 15 Dec).",
    "workstream": "build",
@@ -1067,21 +1046,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1096",
-   "task": "Verify the corrections to adult-day-care-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:adult-day-care-evanston:fcd1a72",
-   "priority": 1,
-   "evidence": "commit fcd1a72 on claude/guide-adult-day-evanston",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:26Z"
   }
  ],
  "completed": [
@@ -28711,6 +28675,55 @@
     "ref": "ops/reviews/adult-day-care-evanston.md"
    },
    "done_utc": "2026-12-15T13:26Z"
+  },
+  {
+   "id": "ACQ-1096",
+   "task": "Verify the corrections to adult-day-care-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:adult-day-care-evanston:fcd1a72",
+   "priority": 1,
+   "evidence": "commit fcd1a72 on claude/guide-adult-day-evanston",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:26Z",
+   "result": "Independent reader (agent in this session) checked the five sentences changed by fcd1a72 in adult-day-care-evanston against their sources (CCP eligibility now complete, 'free' removed, HelpLine hours, CJE on the State list, VA 10-10EC): Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/adult-day-care-evanston.md"
+   },
+   "done_utc": "2026-12-15T13:29Z"
+  },
+  {
+   "id": "ACQ-1060",
+   "task": "Build a local guide for families near Evanston weighing adult day services (what adult day is, who it fits, how it is paid in Illinois, how to find licensed or funded programs near Evanston from official pages, and when it is a step before assisted living), as a review PR against main or on drafts under ROUTINE.md, with an independent reader; not before 15 Dec 12:00Z (14 Dec's three new guides are used)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:adult-day-evanston",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint local-seo, sub-agent web search): page one for 'adult day care Evanston IL' is caring.com x4, bbb.org, epl.org library directory, cje.net provider pages and a low-quality directory, with no independent guide; the site appears in none of four local queries. Existing page adult-day-care-medicare-illinois-va is statewide and payer-focused, with no Evanston content (main c2e299d slugs). Source pack read 14 Dec 2026: ops/research/adult-day-evanston-sources-2026-12-14.md (main, not drafts: cites cityofevanston.org).",
+   "expected_tour_acquisition_value": "Adult day families are months from a residential decision. A local page that page one lacks brings search visitors from Evanston who can be led to the 6 questions and, later, the tour path.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built with every source fetched and checked; five checks and the quotation checker pass; independent reader packet; PR or drafts commit recorded; the statewide adult-day guide links to it",
+   "score": 2.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-14T18:47Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "New guide adult-day-care-evanston built from main as review PR #335 (claude/guide-adult-day-evanston, 25c4612 + corrections fcd1a72). Leads with the two local calls (City Senior Services; CCU for 60201 = North Shore Senior Center, Northfield, per IDoA Service Locator read 15 Dec), programs the City lists, CCP and VA payment, and when adult day is no longer enough. Named from the statewide adult day guide and the respite guide. Five checks pass (citations: 4 pre-existing dead links on other pages, all 9 of this page 200); quotecheck 4/4; reader review publish-ready after corrections, corrections verified.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#335"
+   },
+   "lesson": "The IDoA Service Locator answers a plain POST of ZipCode to /IllMAP/SearchResult with the CCU and county provider lists; usable for local who-to-call facts.",
+   "done_utc": "2026-12-15T13:29Z"
   }
  ],
  "blocked": [],
@@ -28721,7 +28734,7 @@
   "picked": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
   "why": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1094 done 2026-12-15T13:26Z: Independent reader (agent in this session) reviewed adult-day-care-evanston at 25c4612: quotations 4/4 found, 19 claims scope-checked, 1 scope defect (CCP elig…",
+ "last_verified_action": "ACQ-1060 done 2026-12-15T13:29Z: New guide adult-day-care-evanston built from main as review PR #335 (claude/guide-adult-day-evanston, 25c4612 + corrections fcd1a72). Leads with the two local …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29759,13 +29772,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:26Z",
+   "utc": "2026-12-15T13:29Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 820
+    "tasks": 991
    },
-   "mark_utc": "2026-12-15T13:26:40Z",
+   "mark_utc": "2026-12-15T13:29:31Z",
    "current": {
     "what": "ACQ-1066",
     "since_utc": "2026-12-15T13:24Z"
@@ -29773,7 +29786,9 @@
    "deliverables": [
     "verification:ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
     "pr:#334",
-    "review_packet:ops/reviews/adult-day-care-evanston.md"
+    "review_packet:ops/reviews/adult-day-care-evanston.md",
+    "verification:ops/reviews/adult-day-care-evanston.md",
+    "guide:#335"
    ]
   },
   "monitor": {
@@ -37975,9 +37990,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     326
+     326,
+     335
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
     "last_plan_result": "15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete read): no decision-stage need without an asset; this session built the discharge-questions printable (#327) from the one gap found (ACQ-1075…",
