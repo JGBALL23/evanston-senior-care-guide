@@ -6250,7 +6250,7 @@ GUIDES = [
                    "do not apply to the state directly; you contact your local "
                    "<strong>Area Agency on Aging</strong> or a nutrition "
                    "provider in your area; the department&rsquo;s map tool finds both, and its Senior HelpLine is listed on the same page."),
-        "sources": srcs("idoa_nutrition", "idoa_aaa"),
+        "sources": srcs("idoa_nutrition", "idoa_aaa", "evanston_senior_social_services"),
         "body": [
             ("What the Senior Nutrition Program actually provides", [
                 "<p>The Illinois Department on Aging funds local providers "
@@ -6303,6 +6303,7 @@ GUIDES = [
                 "this guide can read and quote text from, so it will not "
                 "name a specific agency, address or direct phone number here "
                 "that it did not itself verify on the page. The department&rsquo;s nutrition page says to contact your Area Agency on Aging or a nutrition provider in your area, and it also lists the <strong>Senior HelpLine</strong> at <strong>1-800-252-8966 (711 TRS)</strong> if you would rather ask by phone.</p>",
+                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This is a different program from the one most families "
