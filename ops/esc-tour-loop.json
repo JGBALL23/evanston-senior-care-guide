@@ -984,19 +984,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1104",
-   "task": "Review assisted-living-doctors-illinois under the review rules (PR #337, branch claude/assisted-living-doctors-guide)",
+   "id": "ACQ-1106",
+   "task": "Verify the corrections to assisted-living-doctors-illinois (claude/assisted-living-doctors-guide 9b662a8)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-doctors-illinois",
+   "key": "verify:assisted-living-doctors-illinois:9b662a8",
    "priority": 1,
-   "evidence": "claude/assisted-living-doctors-guide 3675033 (PR #337)",
+   "evidence": "PR #337 commit 9b662a8",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-doctors-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T14:05Z"
+   "found_utc": "2026-12-15T14:11Z"
   }
  ],
  "completed": [
@@ -28911,6 +28911,49 @@
     "ref": "#337"
    },
    "done_utc": "2026-12-15T14:05Z"
+  },
+  {
+   "id": "ACQ-1104",
+   "task": "Review assisted-living-doctors-illinois under the review rules (PR #337, branch claude/assisted-living-doctors-guide)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-doctors-illinois",
+   "priority": 1,
+   "evidence": "claude/assisted-living-doctors-guide 3675033 (PR #337)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-doctors-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-15T14:05Z",
+   "result": "Independent reader (agent in this session) reviewed assisted-living-doctors-illinois at 3675033 (PR #337): quotations 17 exact; claims scope-checked 27; scope defects 2 (assessment presented as physician-only, but 210 ILCS 9/15 as amended eff. 7-24-26 allows a physician, PA or APRN; catheter exception wider under 9/75(c)(9)); one framing error ('ends its rules' though (i) follows); corrections required 3; additions: 9/75(d) termination and (f) hospice, 9/15 dementia diagnosis as significant change and copy of assessment, 9/75(g). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-doctors-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:08Z"
+  },
+  {
+   "id": "ACQ-1105",
+   "task": "Correct assisted-living-doctors-illinois on PR #337 per ops/reviews/assisted-living-doctors-illinois.md: three corrections and the recommended additions in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:assisted-living-doctors-illinois:3675033",
+   "priority": 1,
+   "evidence": "packet ops/reviews/assisted-living-doctors-illinois.md (ACQ-1104)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/assisted-living-doctors-guide applying every correction and addition; checks and quotecheck pass; packet line 'Corrections applied'",
+   "status": "done",
+   "found_utc": "2026-12-15T14:08Z",
+   "result": "Applied on PR #337 (9b662a8): assessment now 'a physician, a physician assistant, or an advanced practice registered nurse' from 210 ILCS 9/15 (with 295.4000's 120-day timing kept and labelled as the older rule); catheter item's wider exception and routine urinary catheter maintenance; framing of 9/75(h) fixed; additions: 9/75(d) termination after move-in with the (f) hospice and (g) exceptions, 9/15 dementia diagnosis as significant change and copy of assessment on request. Checks: test.js 821/821; check-guides 8597/8597; simple_first 381/381; quotecheck 22/22.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#337 9b662a8"
+   },
+   "done_utc": "2026-12-15T14:11Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -28921,7 +28964,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1043 done 2026-12-15T14:05Z: Review PR #337 against main from claude/assisted-living-doctors-guide (3675033): new guide assisted-living-doctors-illinois from 210 ILCS 9/10 and 9/75 and 77 …",
+ "last_verified_action": "ACQ-1105 done 2026-12-15T14:11Z: Applied on PR #337 (9b662a8): assessment now 'a physician, a physician assistant, or an advanced practice registered nurse' from 210 ILCS 9/15 (with 295.4000's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29959,25 +30002,27 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T14:05Z",
+   "utc": "2026-12-15T14:11Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
-   "productive_min": 13,
+   "productive_min": 16,
    "deliverables": [
     "guide:drafts a9ede82",
     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
     "correction:drafts 08b3679",
     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-    "pr:#337"
+    "pr:#337",
+    "review_packet:ops/reviews/assisted-living-doctors-illinois.md",
+    "correction:#337 9b662a8"
    ],
    "time_s": {
-    "tasks": 1513
+    "tasks": 1860
    },
-   "mark_utc": "2026-12-15T14:05:13Z",
+   "mark_utc": "2026-12-15T14:11:00Z",
    "current": {
-    "what": "ACQ-1104",
-    "since_utc": "2026-12-15T14:05Z"
+    "what": "ACQ-1106",
+    "since_utc": "2026-12-15T14:11Z"
    }
   },
   "monitor": {
