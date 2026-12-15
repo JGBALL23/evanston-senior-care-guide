@@ -921,21 +921,6 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1131",
-   "task": "NSSC SECOND STEP on review PR #343 (owner, 15 Dec 23:07Z: nssc.org may be cited for North Shore Senior Center's own services, contacts, eligibility and programs). New commits on the same branch, never a force-push: add nssc.org to PRIMARY_HOSTS (named under Tests changed); where the pages now send a caregiver to the main office, lead instead with what https://www.nssc.org/programs/caregiver-support/ states, in our own words: caregiver support at 847-784-6041 and caregiversupport@nssc.org, the respite it describes and who qualifies as that page lists; keep the main office line and the state's listing as secondary; read the page the same day and change nothing it does not say. If the operator hands you the centre's own paragraph, fold in only what nssc.org also states.",
-   "workstream": "accuracy",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "key": "nssc-caregiver-line-step2-20261215",
-   "evidence": "owner_decisions 2026-12-15T23:07Z; NSSC caregiver-support page read 15 Dec 21:59Z by the supervising session",
-   "expected_tour_acquisition_value": "The fix the centre itself asked for, on the page it publishes; a partner relationship kept warm.",
-   "executor": "worker (commits on PR #343)",
-   "done_when": "PR #343 carries nssc.org as a cited host and the caregiver-support contact, all suites green, ready for the 16 Dec package",
-   "status": "ready",
-   "found_utc": "2026-12-15T23:09Z"
-  },
-  {
    "id": "ACQ-1132",
    "task": "ONE-TIME DIRECTORY AUDIT (owner, 15 Dec: 'Apply it to relevant existing guides without creating unnecessary recurring work.'). List every phone number, address, email or web address on the live site (guides and printables) that was taken from a government directory or list (Illinois Department on Aging lists such as crc2.html, Area Agency on Aging, ombudsman, SHIP and Benefit Access site lists, City or county directories) rather than from the organisation's own site. For each, read the organisation's own official page today. Where they agree, nothing changes. Where they differ, the organisation that runs the service and its current page win: give its contact, cite its page (its host joins PRIMARY_HOSTS under Tests changed, standing rule 5), and keep the directory's entry only if families still need it. Where the organisation has no page, leave the directory entry. One review pull request for all fixes; write the full list with each verdict into ops/research/directory-audit-2026-12.md. Once, not a sweep.",
    "workstream": "accuracy",
@@ -949,6 +934,21 @@
    "done_when": "the research file lists every directory-taken contact with a verdict; one review PR fixes the differences; suites green",
    "status": "ready",
    "found_utc": "2026-12-15T23:09Z"
+  },
+  {
+   "id": "ACQ-1133",
+   "task": "Verify the corrections of commit 2e0feb2 (NSSC second step) on review PR #343 under the review rules",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:nssc-caregiver-line:2e0feb2",
+   "priority": 1,
+   "evidence": "commit 2e0feb2 on claude/nssc-caregiver-line-20261215 (ACQ-1131)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T23:20Z"
   }
  ],
  "completed": [
@@ -29676,6 +29676,32 @@
    },
    "done_utc": "2026-12-15T22:47Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1131",
+   "task": "NSSC SECOND STEP on review PR #343 (owner, 15 Dec 23:07Z: nssc.org may be cited for North Shore Senior Center's own services, contacts, eligibility and programs). New commits on the same branch, never a force-push: add nssc.org to PRIMARY_HOSTS (named under Tests changed); where the pages now send a caregiver to the main office, lead instead with what https://www.nssc.org/programs/caregiver-support/ states, in our own words: caregiver support at 847-784-6041 and caregiversupport@nssc.org, the respite it describes and who qualifies as that page lists; keep the main office line and the state's listing as secondary; read the page the same day and change nothing it does not say. If the operator hands you the centre's own paragraph, fold in only what nssc.org also states.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "nssc-caregiver-line-step2-20261215",
+   "evidence": "owner_decisions 2026-12-15T23:07Z; NSSC caregiver-support page read 15 Dec 21:59Z by the supervising session",
+   "expected_tour_acquisition_value": "The fix the centre itself asked for, on the page it publishes; a partner relationship kept warm.",
+   "executor": "worker (commits on PR #343)",
+   "done_when": "PR #343 carries nssc.org as a cited host and the caregiver-support contact, all suites green, ready for the 16 Dec package",
+   "status": "done",
+   "found_utc": "2026-12-15T23:09Z",
+   "result": "Commit 2e0feb2 on PR #343 (claude/nssc-caregiver-line-20261215): nssc.org added to PRIMARY_HOSTS (own programs only, comment dated) and NAMED 'North Shore Senior Center'; sourcing page names it; new SRC nssc_caregiver cited by the four guides. evanston-respite-care (short answer + first section), evanston-who-to-call, illinois-who-to-call, illinois-family-caregiver-support-program, pay-plan-data.js and the printable now lead with the center's Caregiver Support line 847-784-6041 and caregiversupport@nssc.org, the respite it describes and the five respite requirements it lists, all read on nssc.org/programs/caregiver-support/ on 15 Dec 2026 (web fetch; curl gets a Cloudflare 403); state listings kept as secondary; 'without yet saying which part' dropped. All suites green; printable one page (numbers in notes now tap-to-call). PR body updated with Tests changed. Reader check queued as ACQ-1133 (agent in this session).",
+   "sources": [
+    "https://www.nssc.org/programs/caregiver-support/",
+    "https://ilaging.illinois.gov/programs/caregiver/crc2.html"
+   ],
+   "lesson": "nssc.org blocks curl via Cloudflare; read it with a web fetch tool, and quotecheck will list it as unreadable.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #343 commit 2e0feb2"
+   },
+   "done_utc": "2026-12-15T23:21Z"
   }
  ],
  "blocked": [],
@@ -29686,7 +29712,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1130 done 2026-12-15T22:47Z: Fresh reader E checked a6d996f: 16 quotations FOUND, all 20 cited pages read; printable lead line now agrees with its sources line; all three caregiver numbers…",
+ "last_verified_action": "ACQ-1131 done 2026-12-15T23:21Z: Commit 2e0feb2 on PR #343 (claude/nssc-caregiver-line-20261215): nssc.org added to PRIMARY_HOSTS (own programs only, comment dated) and NAMED 'North Shore Seni…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30724,9 +30750,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:11Z",
+   "utc": "2026-12-15T23:21Z",
    "since_utc": "2026-12-15T23:11Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "current": {
+    "what": "ACQ-1133",
+    "since_utc": "2026-12-15T23:20Z"
+   },
+   "deliverables": [
+    "pr:PR #343 commit 2e0feb2"
+   ],
+   "time_s": {
+    "tasks": 635
+   },
+   "mark_utc": "2026-12-15T23:21:35Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -63748,7 +63785,8 @@
   },
   {
    "utc": "2026-12-15T23:07Z",
-   "words": "Approved. You may cite nssc.org as a primary source for North Shore Senior Center's own services, contact information, eligibility requirements, and programs. Going forward, you may independently cite official websites of government agencies, nonprofit organizations, and service providers when verifying factual information about their own programs and services. Distinguish legitimate factual citations from promotional backlinks, commercial endorsements, paid placements, and reciprocal link arrangements. Those arrangements still require my explicit approval. When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information. Since this is the third correction originating from a government directory, incorporate the lesson into our existing continuous improvement system. Apply it to relevant existing guides without creating unnecessary recurring work. Continue operating autonomously."
+   "words": "Approved. You may cite nssc.org as a primary source for North Shore Senior Center's own services, contact information, eligibility requirements, and programs. Going forward, you may independently cite official websites of government agencies, nonprofit organizations, and service providers when verifying factual information about their own programs and services. Distinguish legitimate factual citations from promotional backlinks, commercial endorsements, paid placements, and reciprocal link arrangements. Those arrangements still require my explicit approval. When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information. Since this is the third correction originating from a government directory, incorporate the lesson into our existing continuous improvement system. Apply it to relevant existing guides without creating unnecessary recurring work. Continue operating autonomously.",
+   "applied": "2026-12-15 by the worker (ACQ-1131): nssc.org added to PRIMARY_HOSTS on review PR #343 (commit 2e0feb2), the centre's own caregiver-support line leads on four guides, the pay plan and the printable; reader check ACQ-1133."
   }
  ],
  "strategy": {
