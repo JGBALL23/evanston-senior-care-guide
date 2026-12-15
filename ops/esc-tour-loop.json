@@ -615,28 +615,6 @@
    "found_utc": "2026-12-13T06:06Z"
   },
   {
-   "id": "ACQ-998",
-   "task": "If the 6 AM drafts routine has not written it by 15 Dec 2026 00:00Z (30 hours after drafts c41127e): build under Build (the 30-hour exception) the DEMAND topic 'younger-onset dementia (began before 65)'. Answer for Illinois families: whether assisted living and memory care communities take residents under 65 (the rule from the Illinois Department of Public Health's assisted living pages, or say plainly that the official pages set no age; statute text from ilga.gov is not an allowed host on drafts, so a rule that rests only on the statute means a review PR against main instead); who pays before Medicare (Social Security Compassionate Allowances lists young-onset Alzheimer's; Medicare after SSDI; read both on ssa.gov/medicare.gov the day of the build); state programs with an age line (HFS Supportive Living: 'Persons ages 22-64 years with a physical disability or persons aged 65 or over'; Community Care Program 60+; DHS Home Services Program under 60); and the free monthly younger-onset care-partner group at Northwestern's Mesulam Center. Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:younger-onset-dementia-care-illinois",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'early onset dementia assisted living' -> 'assisted living for early onset dementia'; 'early onset alzheimer's memory care' -> 'early onset alzheimer care facilities', 'memory care for early onset alzheimer's'; 'memory care for someone under 65' -> 'dementia care for under 65'. Public family question on a national dementia caregivers' forum (Aug 2021, a spouse seeking supervised assisted living not full of much older residents), read 13 Dec. A research agent found no independent sourced Illinois explainer among the top results (13 Dec). Read 13 Dec by that agent: hfs.illinois.gov/medicalclients/hcbs/slf.html (ages 22-64 with a physical disability, or 65+), ilaging.illinois.gov/programs/ccp.html (60 or older), brain.northwestern.edu support groups (younger-onset, under 65). Main covers the Mesulam group only inside dementia-evaluation-parent-illinois. DEMAND.md Open line added in drafts c41127e. Read 13 Dec by this session (curl): secure.ssa.gov/poms.nsf/lnx/0423022385 answers 200, title 'DI 23022.385 - Young-Onset Alzheimer's Disease' (the Compassionate Allowances impairment summary); www.ssa.gov/compassionateallowances and the medicare.gov disability page answered 403/404 from this environment, so read the SSDI-to-Medicare wait on another official page or with a web fetch tool, and check secure.ssa.gov against drafts' allowed citation hosts before using it.",
-   "expected_tour_acquisition_value": "A spouse or adult child of someone with younger-onset dementia meets age rules and payment gaps no local page explains; the page answers whether a community will take a 58-year-old and how to pay, which is the question that stands before a memory-care tour.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
-   "not_before_utc": "2026-12-15T12:30Z",
-   "status": "ready",
-   "not_before": "the 6 AM drafts routine's turn on 14 Dec",
-   "score": 3.0,
-   "found_utc": "2026-12-13T16:34Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
    "id": "ACQ-1005",
    "task": "PAYMENT TOOL, FIRST READ. It is live since 13 Dec 2026 20:31Z (the owner merged pull request 283 himself at 20:07Z). On or after 20 Dec 20:31Z read seven days of its two counters (pay-nav-started, pay-nav-completed) for genuine visitors only (not the owner's own look, not our walks, which ran on a local copy and sent nothing): starts, completions, the completion rate beside the old tool's last 14 days, where the starts came from (the home band, the eight guides with the payment line, a tag), and any onward step by the same visitors (assessment start, tour-form view). Record it as an experiment in cloud.json with the next read at +14 days. Fewer than ten starts: say 'too little data', change nothing in the tool, and name the one entrance that would bring more families to it. A fault a visitor would meet (an error, a dead number, a figure that has moved): a priority-1 task the same day.",
    "workstream": "conversion",
@@ -1025,6 +1003,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1100",
+   "task": "Review younger-onset-dementia-care-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:younger-onset-dementia-care-illinois",
+   "priority": 1,
+   "evidence": "drafts a9ede82 (build commit, ACQ-998)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "ESCG worker (Claude), reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/younger-onset-dementia-care-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-15T13:51Z"
   }
  ],
  "completed": [
@@ -28795,6 +28788,36 @@
    "lesson": "Statute definitions name priority groups; check the Eligibility section before stating who a program serves.",
    "done_utc": "2026-12-15T13:39Z",
    "minutes": 16
+  },
+  {
+   "id": "ACQ-998",
+   "task": "If the 6 AM drafts routine has not written it by 15 Dec 2026 00:00Z (30 hours after drafts c41127e): build under Build (the 30-hour exception) the DEMAND topic 'younger-onset dementia (began before 65)'. Answer for Illinois families: whether assisted living and memory care communities take residents under 65 (the rule from the Illinois Department of Public Health's assisted living pages, or say plainly that the official pages set no age; statute text from ilga.gov is not an allowed host on drafts, so a rule that rests only on the statute means a review PR against main instead); who pays before Medicare (Social Security Compassionate Allowances lists young-onset Alzheimer's; Medicare after SSDI; read both on ssa.gov/medicare.gov the day of the build); state programs with an age line (HFS Supportive Living: 'Persons ages 22-64 years with a physical disability or persons aged 65 or over'; Community Care Program 60+; DHS Home Services Program under 60); and the free monthly younger-onset care-partner group at Northwestern's Mesulam Center. Then the independent reader task. If the routine wrote it, finish this task as done with its commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:younger-onset-dementia-care-illinois",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "evidence": "Search autocomplete read 13 Dec 2026 (suggestqueries, en-US): 'early onset dementia assisted living' -> 'assisted living for early onset dementia'; 'early onset alzheimer's memory care' -> 'early onset alzheimer care facilities', 'memory care for early onset alzheimer's'; 'memory care for someone under 65' -> 'dementia care for under 65'. Public family question on a national dementia caregivers' forum (Aug 2021, a spouse seeking supervised assisted living not full of much older residents), read 13 Dec. A research agent found no independent sourced Illinois explainer among the top results (13 Dec). Read 13 Dec by that agent: hfs.illinois.gov/medicalclients/hcbs/slf.html (ages 22-64 with a physical disability, or 65+), ilaging.illinois.gov/programs/ccp.html (60 or older), brain.northwestern.edu support groups (younger-onset, under 65). Main covers the Mesulam group only inside dementia-evaluation-parent-illinois. DEMAND.md Open line added in drafts c41127e. Read 13 Dec by this session (curl): secure.ssa.gov/poms.nsf/lnx/0423022385 answers 200, title 'DI 23022.385 - Young-Onset Alzheimer's Disease' (the Compassionate Allowances impairment summary); www.ssa.gov/compassionateallowances and the medicare.gov disability page answered 403/404 from this environment, so read the SSDI-to-Medicare wait on another official page or with a web fetch tool, and check secure.ssa.gov against drafts' allowed citation hosts before using it.",
+   "expected_tour_acquisition_value": "A spouse or adult child of someone with younger-onset dementia meets age rules and payment gaps no local page explains; the page answers whether a community will take a 58-year-old and how to pay, which is the question that stands before a memory-care tour.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
+   "not_before_utc": "2026-12-15T12:30Z",
+   "status": "done",
+   "not_before": "the 6 AM drafts routine's turn on 14 Dec",
+   "score": 3.0,
+   "found_utc": "2026-12-13T16:34Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "Built on drafts a9ede82 under Build's 30-hour exception (DEMAND line from c41127e, 13 Dec, not written by the 6 AM routine): younger-onset-dementia-care-illinois, 'Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?'. Sources read 15 Dec (11, all allowed hosts): IDPH assisted living page (no age rule stated) and Alzheimer's page; Medicare.gov long-term care and sign-up (24 months of disability benefits); HFS SLP (22-64 with physical disability, or 65+) and resident fact sheet; Department on Aging CCP (60+) and dementia page; HFS PD waiver (under 60 at application; DHS-DRS (877) 581-3690); HFS AABD medical (65+, blind or permanent disability); HBWD (16-64 working). ssa.gov and Northwestern not allowed on drafts, so not cited; Mesulam groups reached by a link to the live dementia-evaluation guide. DEMAND line moved to Done. Checks: build 81 URLs; test.js 669/669; check-guides 4832/4832; citations 233/233 resolve; mobile-nav SKIPPED (no websockets); quotecheck 15/15 found. Review task queued for the independent reader.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts a9ede82"
+   },
+   "lesson": "A link to a guide live on main but absent from drafts fails drafts' internal-link gate (evanston-respite-care); link only to guides present on both.",
+   "done_utc": "2026-12-15T13:51Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -28805,7 +28828,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1066 done 2026-12-15T13:39Z: Review PR #336 against main (claude/respite-emergency-section, 63a73db + a196b10 + 68ce06b): evanston-respite-care gains 'If the caregiver is suddenly sick or …",
+ "last_verified_action": "ACQ-998 done 2026-12-15T13:51Z: Built on drafts a9ede82 under Build's 30-hour exception (DEMAND line from c41127e, 13 Dec, not written by the 6 AM routine): younger-onset-dementia-care-illino…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29843,9 +29866,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T13:46Z",
+   "utc": "2026-12-15T13:52Z",
    "since_utc": "2026-12-15T13:40Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "productive_min": 6,
+   "deliverables": [
+    "guide:drafts a9ede82"
+   ],
+   "time_s": {
+    "tasks": 715
+   },
+   "mark_utc": "2026-12-15T13:51:55Z",
+   "current": {
+    "what": "ACQ-1100",
+    "since_utc": "2026-12-15T13:52Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
