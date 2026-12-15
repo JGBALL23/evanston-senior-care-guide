@@ -14293,7 +14293,9 @@ GUIDES = [
                    "by itself."),
         "sources": srcs("ilcs_ivc_6_911", "pa_104_0169", "iac_sos_1030_15",
                         "iac_sos_1030_16", "ilcs_ivc_6_109", "ilcs_ivc_6_115",
-                        "ilcs_ivc_6_116_5"),
+                        "ilcs_ivc_6_116_5",
+                        "nita_fares", "idoa_benefit_access_ridefree",
+                        "evanston_access"),
         "body": [
             ("Who may report, and how", [
                 "<p>Section 6-911 of the Illinois Vehicle Code lists who may submit "
@@ -14452,6 +14454,25 @@ GUIDES = [
                 "residents stay at home. If you are not sure how much help your "
                 'parent needs, the <a href="/">six-question assessment</a> on this '
                 "site is a place to start.</p>",
+                "<p>Plan the rides before the last drive. Riders 65 or older can "
+                "get a reduced-fare permit for CTA, Metra and Pace from the "
+                "Northern Illinois Transit Authority. Free rides on CTA, Metra and "
+                "Pace fixed-route services take two steps: on the "
+                'state&rsquo;s <a href="/guides/illinois-benefit-access-program/">'
+                "Benefit Access</a> application, check the box for the transit "
+                "benefit (the Department on Aging&rsquo;s income limits for it are "
+                "$33,562 for a household of one, $44,533 for two and $55,500 for "
+                "three); once found eligible, complete the authority&rsquo;s Ride "
+                "Free application. Your parent must submit a completed Benefit "
+                "Access application again every other year. In Evanston, the City&rsquo;s Access Evanston "
+                "program, for residents of the 60201 and 60202 zip codes, sells "
+                "taxi coupons to enrolled riders 65 or older at $5 for each one-way "
+                "ride within Evanston. For the taxi coupons, the City&rsquo;s page "
+                "gives income limits only for a one-person household: up to 25 coupons a month below "
+                "$17,500 a year, and up to 15 a month from $17,501 to $35,000. It "
+                "gives no figure for a couple or a larger household, so ask the "
+                "Levy Senior Center (847-448-8250). The page also describes a transportation debit "
+                "card and where to apply.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>The Request for Driver Review form itself, where to send it and "
