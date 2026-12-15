@@ -510,28 +510,6 @@
    "note": "Waits for the IRS 2026-return editions of Publications 501 and 502 (not posted on 12 Dec 2026). Recheck weekly: curl irs.gov/publications/p502 for For use in preparing 2026 Returns."
   },
   {
-   "id": "ACQ-914",
-   "task": "Build a Skokie who-to-call page on drafts ('Who to call in Skokie when an older parent needs help'), modelled on the live evanston-who-to-call guide and its printable: about fifteen services a Skokie family calls first, each with its phone or address exactly as its own official page prints it and read the same day (Village of Skokie Senior and Disability Services, Niles Township, the Care Coordination Unit that serves Niles Township, the Senior HelpLine, SHIP, the Long-Term Care Ombudsman, Skokie Public Library's services for older adults, Adult Protective Services, legal aid through the Area Agency on Aging, language help where an official page names it), under ROUTINE.md's standards and Build's checks, then an independent reader. Each named office then becomes one verify-our-line email for the operator stock (idea bank 6), so the sheet also refills the stock that was used up today.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:skokie-who-to-call",
-   "priority": 2,
-   "evidence": "Measured channel result: the Evanston who-to-call sheet is the format an office adapted and now names the guide for (ops/GROWTH-LOOP.md, What has been learned, to 11 Dec 2026); verify-our-line emails are answered by about four in ten (15 of 35 by 10 Dec, ops/state.json outreach). Only Evanston and a statewide page have a sheet (build-guides.py slugs on main and drafts, read 13 Dec 2026). Skokie is Evanston's neighbour, about half its residents speak another language at home (GROWTH-LOOP.md, PJ25 note of 12 Dec). Today (13 Dec 2026) the stock research found the near-Evanston pool of organisations for employer and older-adult-program classes already written to (stock-batch records), so new verify-our-line lines need a new page that names offices; the Village of Skokie's Senior and Disability Services page exists but prints only a free-mail address, which a verify email cannot use without the operator.",
-   "expected_tour_acquisition_value": "Skokie families at a care decision find a sheet built for their town; each of about fifteen offices named gets a verify email (about four in ten answer), and offices that keep the sheet hand it to the families who call them first. Moves genuine visitors who could tour (ref tags on the sheet's links), read 14 days after the operator's emails.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "skokie-who-to-call on drafts with every number read on its official page the same day, the five checks and the quotation checker passing, a review task queued for an independent reader, and the list of offices it names written into the task result for the stock.",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-13T03:03Z",
-   "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet. | 14 Dec 2026 (lab lens local-seo, cse_014eaiSe6Mfzs9KUnJVpdPML): web search today, top 8 for 'assisted living Skokie IL' and 'assisted living Wilmette IL' are directories only (seniorliving.org, seniorly.com, aplaceformom.com); 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page; no page-one result combines local cost, how to check IDPH records and whom to call. A sourced Skokie sheet would enter a first page with no informational competitor; this strengthens the case for the source-host decision, not a DEMAND entry (a results page is not evidence DEMAND.md accepts).",
-   "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists.",
-   "supervisor_note": " | 15 Dec 23:07Z, supervising session: the owner's rule of 15 Dec covers the hosts this task waited on (skokie.org, nilestownshipgov.com, dhs.state.il.us: official government sites for their own services; www.carescout.com: the publisher's own survey, already cited through assets.carescout.com). Add the host to PRIMARY_HOSTS in this task's pull request and name it under Tests changed."
-  },
-  {
    "id": "ACQ-927",
    "task": "On or after 1 January 2027, when Public Act 104-0509 is in force: a small review pull request against main on the live guide parent-nursing-home-assisted-living-closing-illinois that brings its time-bound sentences to the law as it then reads. Today the guide says 'From 1 January 2027, Public Act 104-0509 adds the Office of the State Long Term Care Ombudsman to that list for assisted living too' and 'an assisted living does not have to until 1 January 2027, so your call may be how the ombudsman learns of the closing'; from 1 January both read as a future that has passed, and the second gives a reason for calling that no longer holds for assisted living. Re-read 210 ILCS 9/100 as ILGA shows it that day, quote the in-force notice list for assisted living with its scope (voluntary closing; residents whose residency must be terminated), keep the advice to call the ombudsman on the first day with the reason the sources still support (the ombudsman manual's 24-hour contact and 48-hour visit; an assisted living outside Evanston has a different regional office), keep the library date under the LIBRARY DATE rule, run quotecheck, the build and every suite, and queue the verify-live reader task.",
    "workstream": "technical",
@@ -29866,6 +29844,39 @@
     "ref": "PR #345"
    },
    "done_utc": "2026-12-15T23:42Z"
+  },
+  {
+   "id": "ACQ-914",
+   "task": "Build a Skokie who-to-call page on drafts ('Who to call in Skokie when an older parent needs help'), modelled on the live evanston-who-to-call guide and its printable: about fifteen services a Skokie family calls first, each with its phone or address exactly as its own official page prints it and read the same day (Village of Skokie Senior and Disability Services, Niles Township, the Care Coordination Unit that serves Niles Township, the Senior HelpLine, SHIP, the Long-Term Care Ombudsman, Skokie Public Library's services for older adults, Adult Protective Services, legal aid through the Area Agency on Aging, language help where an official page names it), under ROUTINE.md's standards and Build's checks, then an independent reader. Each named office then becomes one verify-our-line email for the operator stock (idea bank 6), so the sheet also refills the stock that was used up today.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:skokie-who-to-call",
+   "priority": 2,
+   "evidence": "Measured channel result: the Evanston who-to-call sheet is the format an office adapted and now names the guide for (ops/GROWTH-LOOP.md, What has been learned, to 11 Dec 2026); verify-our-line emails are answered by about four in ten (15 of 35 by 10 Dec, ops/state.json outreach). Only Evanston and a statewide page have a sheet (build-guides.py slugs on main and drafts, read 13 Dec 2026). Skokie is Evanston's neighbour, about half its residents speak another language at home (GROWTH-LOOP.md, PJ25 note of 12 Dec). Today (13 Dec 2026) the stock research found the near-Evanston pool of organisations for employer and older-adult-program classes already written to (stock-batch records), so new verify-our-line lines need a new page that names offices; the Village of Skokie's Senior and Disability Services page exists but prints only a free-mail address, which a verify email cannot use without the operator.",
+   "expected_tour_acquisition_value": "Skokie families at a care decision find a sheet built for their town; each of about fifteen offices named gets a verify email (about four in ten answer), and offices that keep the sheet hand it to the families who call them first. Moves genuine visitors who could tour (ref tags on the sheet's links), read 14 days after the operator's emails.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "skokie-who-to-call on drafts with every number read on its official page the same day, the five checks and the quotation checker passing, a review task queued for an independent reader, and the list of offices it names written into the task result for the stock.",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-13T03:03Z",
+   "note": "13 Dec 2026 03:25Z: build stopped before writing (no file changed on drafts): the gate's host list blocks the Village and Township pages. Also: drafts does not yet carry evanston-who-to-call or the cityofevanston.org host (both on main only), so the build has to wait for drafts to catch up or go as a main PR like the Evanston sheet. | 14 Dec 2026 (lab lens local-seo, cse_014eaiSe6Mfzs9KUnJVpdPML): web search today, top 8 for 'assisted living Skokie IL' and 'assisted living Wilmette IL' are directories only (seniorliving.org, seniorly.com, aplaceformom.com); 'senior services Skokie who to call' shows Evanston's page first and no Skokie village page; no page-one result combines local cost, how to check IDPH records and whom to call. A sourced Skokie sheet would enter a first page with no informational competitor; this strengthens the case for the source-host decision, not a DEMAND entry (a results page is not evidence DEMAND.md accepts).",
+   "waiting_for": "Supervising session: a source-host decision. The Skokie sheet's own sources are skokie.org (Village Human Services, eight services) and nilestownshipgov.com (Township social services, legal desk, pantry); neither is in check-guides.js PRIMARY_HOSTS, which a worker may not change on drafts. On main, cityofevanston.org was added for the Evanston sheet, with an own-service-source rule for progresscil.org. Yes = add skokie.org and nilestownshipgov.com the same way (a review PR against main naming them under 'Tests changed', then drafts after the next merge), and this task builds the page from ops/research/skokie-who-to-call-sources-2026-12-13.md. Without them only the State rows (HelpLine, SHIP list, APS, ombudsman, CCU map, language help) can be cited, which is the statewide page that already exists.",
+   "supervisor_note": " | 15 Dec 23:07Z, supervising session: the owner's rule of 15 Dec covers the hosts this task waited on (skokie.org, nilestownshipgov.com, dhs.state.il.us: official government sites for their own services; www.carescout.com: the publisher's own survey, already cited through assets.carescout.com). Add the host to PRIMARY_HOSTS in this task's pull request and name it under Tests changed.",
+   "result": "Built skokie-who-to-call as review PR #346 (commit 580c531) against main, not on drafts: drafts lacks evanston-who-to-call and the gate change, and the supervisor's note of 15 Dec said to add the hosts in this task's PR. Every page was read on 15 Dec 2026 (sub-agents, then re-checked by the worker: 13/13 quotations FOUND, every printed number on its cited page). Offices named for the stock (organisations only): Village of Skokie Health and Human Services (Human Services 847-933-8208, main 847-673-0500; Senior Reassurance; SHIP; Benefit Access; Transportation; Lending Closet); Niles Township Social Services (847-673-9300), Food Pantry (847-983-0073), Senior Legal Help Desk (773-508-1000); Illinois Senior HelpLine; IDoA APS hotline; Legal Aid Chicago regional ombudsman. skokie.org and nilestownshipgov.com were added to PRIMARY_HOSTS and NAMED, named under Tests changed. Suites green. Independent review queued as ACQ-1138 (agent in this session). Caution recorded: the SHIP page's text and its link give different numbers.",
+   "sources": [
+    "https://www.skokie.org/1534/Human-Services",
+    "https://www.nilestownshipgov.com/237/FAQs"
+   ],
+   "lesson": "A town sheet needs its gate hosts and two inbound related links in the same PR; check RELATED_MIN_INBOUND before the first build.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #346 commit 580c531"
+   },
+   "done_utc": "2026-12-15T23:43Z"
   }
  ],
  "blocked": [],
@@ -29876,7 +29887,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-890 done 2026-12-15T23:42Z: Owner's rule of 15 Dec 2026 (supervisor note) covers www.carescout.com, so the yes was taken as given. The figure was re-read on 15 Dec 2026 through the tool's…",
+ "last_verified_action": "ACQ-914 done 2026-12-15T23:43Z: Built skokie-who-to-call as review PR #346 (commit 580c531) against main, not on drafts: drafts lacks evanston-who-to-call and the gate change, and the supervi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30914,7 +30925,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:42Z",
+   "utc": "2026-12-15T23:43Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -30925,16 +30936,17 @@
     "verification:ops/reviews/live/directory-audit-20261215-reader-A.md",
     "verification:ops/reviews/live/directory-audit-20261215-reader-B.md",
     "verification:ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md",
-    "pr:PR #345"
+    "pr:PR #345",
+    "guide:PR #346 commit 580c531"
    ],
    "time_s": {
-    "tasks": 1900
+    "tasks": 1923
    },
-   "mark_utc": "2026-12-15T23:42:40Z",
+   "mark_utc": "2026-12-15T23:43:03Z",
    "productive_min": 10,
    "current": {
-    "what": "ACQ-1139",
-    "since_utc": "2026-12-15T23:42Z"
+    "what": "ACQ-1138",
+    "since_utc": "2026-12-15T23:43Z"
    }
   },
   "monitor": {
@@ -39294,9 +39306,10 @@
     "open_prs": [
      335,
      339,
-     342
+     342,
+     346
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-16T03:52Z",
     "last_planned_utc": "2026-12-15T15:52Z",
     "last_plan_result": "15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 (religious practice guide) waits for 16 Dec 12:00Z.",
