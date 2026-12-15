@@ -961,21 +961,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1108",
-   "task": "Independent check of PR #338 (da4e668): the result-screen sibling share line sends, stores and counts nothing, carries no answer, works on share-sheet, clipboard and neither paths, and leaves the tour form, consent and privacy text untouched",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "verify:share-assessment-result:da4e668",
-   "priority": 1,
-   "evidence": "PR #338",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "reader's check written to ops/reviews/live/share-assessment-result.md ending 'Corrections verified' or 'Reopened'",
-   "status": "ready",
-   "found_utc": "2026-12-15T14:18Z"
   }
  ],
  "completed": [
@@ -29005,6 +28990,28 @@
    },
    "lesson": "test.js forbids 'mailto:' anywhere in app.js (form-submission gate); share features in app.js use navigator.share or the clipboard.",
    "done_utc": "2026-12-15T14:18Z"
+  },
+  {
+   "id": "ACQ-1108",
+   "task": "Independent check of PR #338 (da4e668): the result-screen sibling share line sends, stores and counts nothing, carries no answer, works on share-sheet, clipboard and neither paths, and leaves the tour form, consent and privacy text untouched",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:share-assessment-result:da4e668",
+   "priority": 1,
+   "evidence": "PR #338",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "reader's check written to ops/reviews/live/share-assessment-result.md ending 'Corrections verified' or 'Reopened'",
+   "status": "done",
+   "found_utc": "2026-12-15T14:18Z",
+   "result": "Independent check of PR #338 da4e668 (agent in this session): only app.js and _dist/app.js changed; no request, beacon or storage on click (Playwright, 0 requests); share-sheet, clipboard and neither paths behave as stated (line hidden with neither); form, consent, privacy and FUNNEL untouched; ?ref=sib existing tag; wording accurate; test.js 821/821, check-guides 8521/8521; no sideways scroll at 390px. Points 6, defects 0. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/share-assessment-result.md"
+   },
+   "done_utc": "2026-12-15T14:20Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29015,7 +29022,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1044 done 2026-12-15T14:18Z: Review PR #338 against main from claude/share-assessment-result (da4e668): care-level result screen gains 'Deciding with a brother or sister? [Send them this r…",
+ "last_verified_action": "ACQ-1108 done 2026-12-15T14:20Z: Independent check of PR #338 da4e668 (agent in this session): only app.js and _dist/app.js changed; no request, beacon or storage on click (Playwright, 0 reque…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30053,10 +30060,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T14:18Z",
+   "utc": "2026-12-15T14:20Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
-   "productive_min": 20,
+   "productive_min": 22,
    "deliverables": [
     "guide:drafts a9ede82",
     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
@@ -30068,16 +30075,13 @@
     "correction:#337 9b662a8",
     "verification:ops/reviews/assisted-living-doctors-illinois.md",
     "correction:#337 348942a",
-    "pr:#338"
+    "pr:#338",
+    "verification:ops/reviews/live/share-assessment-result.md"
    ],
    "time_s": {
-    "tasks": 2309
+    "tasks": 2403
    },
-   "mark_utc": "2026-12-15T14:18:29Z",
-   "current": {
-    "what": "ACQ-1108",
-    "since_utc": "2026-12-15T14:18Z"
-   }
+   "mark_utc": "2026-12-15T14:20:03Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
