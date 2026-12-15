@@ -23,7 +23,7 @@
 // What it is: a US Letter, one-page PDF, built from the HTML below by
 // Chromium (as tools/holiday_visit_sheet.mjs). No form, no script, no
 // tracking pixel. Its links to the guides carry the ref tag REF; the tour
-// line is the tour checklist's own sentence, untagged, as on the other sheets.
+// line is the tour checklist's own sentence, tagged with REF (15 Dec 2026, ACQ-1085).
 //
 // Usage: node tools/discharge_questions_sheet.mjs [--html out.html]
 // Writes _dist/downloads/hospital-discharge-questions.pdf.
@@ -38,7 +38,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "hospital-discharge-questions.pdf");
 export const REF = "sheet-dc";
 const SITE = "https://evanstonseniorcareguide.com";
-export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
+// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
+// this sheet's own tag, so a tour request that starts from the printed sheet is
+// counted under REF instead of "direct". Same form address otherwise.
+export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
 // The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
 export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
 
