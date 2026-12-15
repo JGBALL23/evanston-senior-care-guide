@@ -4216,7 +4216,7 @@ GUIDES = [
         # Re-read in full against its sources on 2026-11-25 (accuracy audit,
         # packet ops/reviews/live/va-veteran-directed-care-program.md on branch
         # ops/operator-state).
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-15",
         # Joined the library on this date; keeps the library-level dates where they were.
         "listed": "2026-10-27",
         "title": "Can a Veteran Get Paid In-Home Care Through the VA?",
@@ -4312,13 +4312,13 @@ GUIDES = [
             ]),
             ("How to start", [
                 "<p>VA.gov does not describe a separate application form for "
-                "Veteran Directed Care itself. What it says instead is to use "
+                "Veteran Directed Care itself. What it says instead is that "
                 "the Veteran Decision Aid for Care at Home or in the Community "
-                "&ldquo;to help you figure out what home care services or long "
-                "term care services may best meet your needs&rdquo; now or in "
-                "the future, and then: &ldquo;If Veteran-Directed Care seems "
-                "right for you, talk with your VA social worker and find out if "
-                "it is available&rdquo; in your location.</p>",
+                "&ldquo;is available to help identify what short term or long "
+                "term care services and settings may best meet your needs now "
+                "or in the future&rdquo;, and then: &ldquo;If Veteran-Directed "
+                "Care seems right for you, a VA social worker can help you "
+                "locate options in your community.&rdquo;</p>",
                 "<p>A veteran who is not yet enrolled in VA health care has to "
                 "clear that step first, since enrollment is one of the stated "
                 "gates above. VA.gov says a veteran can apply for VA health care "
@@ -4340,6 +4340,13 @@ GUIDES = [
                 "VA.gov page this guide could locate. Ask the VA social worker "
                 "handling the case what the assessed budget would actually "
                 "be.</p>",
+                "<p>A copay may also apply. VA.gov says: &ldquo;A copay for "
+                "Veteran Directed Care services may be charged based on your "
+                "VA service-connected disability status and financial "
+                "information.&rdquo; It sends families to a VA social worker "
+                "to complete the Application for Extended Care Benefits (VA "
+                "Form 10-10EC) to learn the amount; it publishes no dollar "
+                "figure.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If the money question is the pension itself rather than this "
@@ -6795,7 +6802,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-15",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -6866,13 +6873,18 @@ GUIDES = [
                 "of daily living, and also for veterans who are isolated or "
                 "whose caregiver is experiencing burden.</p>",
                 "<p>It comes in two forms. <strong>Home Respite "
-                "Care</strong> &ldquo;pays for a person to come to a "
-                "Veteran&rsquo;s home,&rdquo; or for the veteran to attend an "
+                "Care</strong> pays for a person to come to the veteran&rsquo;s "
+                "home, or for the veteran to attend an "
                 "adult day health care program while the family caregiver "
                 "takes a break or runs errands. <strong>Nursing Home Respite "
-                "Care</strong> &ldquo;pays for a Veteran to go to a nursing "
-                "home&rdquo; while the family is away for a few days, and "
-                "VA.gov notes: &ldquo;This type of respite should be scheduled "
+                "Care</strong> &ldquo;pays for a Veteran to stay in a nursing "
+                "home on a short-term basis when respite support is "
+                "needed&rdquo;: VA.gov says it can be used when a caregiver "
+                "travels, needs a temporary break, or cannot provide care "
+                "because of illness, hospitalization or another temporary "
+                "circumstance, and that it &ldquo;may take place in a VA "
+                "Community Living Center or a community nursing "
+                "home.&rdquo; VA.gov notes: &ldquo;This type of respite should be scheduled "
                 "in advance.&rdquo;</p>",
                 "<p>VA.gov&rsquo;s eligibility rule: &ldquo;All enrolled "
                 "Veterans are eligible for Respite Care IF they meet the "
@@ -8788,7 +8800,7 @@ GUIDES = [
         "bridge": ("Knowing which VA program sends help to the house is a "
                "different question from knowing whether a house, even with "
                "help, is still the safest place for your veteran parent."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-23",
         "title": "VA Home-Based Primary Care and Home Health Aide Care, Explained",
         "h1": "Can the VA send a doctor or a home health aide to your veteran&rsquo;s house?",
@@ -8800,7 +8812,7 @@ GUIDES = [
                    "and they are not the same thing.</strong> <strong>Home "
                    "Based Primary Care</strong> sends a VA team of health care professionals to the veteran's own home, including primary care visits by a physician, nurse practitioner or physician assistant. "
                    "<strong>Homemaker and Home Health Aide Care</strong> "
-                   "sends a trained aide, supervised by a registered nurse, "
+                   "sends a trained aide (in certain circumstances supervised by a registered nurse) "
                    "to help with daily activities such as bathing, dressing "
                    "and grocery shopping. For both, the veteran must be enrolled in VA health care, meet the clinical need or criteria for the service, and the service must be available. The aide program adds one more condition: the veteran must also be eligible for community care."),
         "sources": srcs("va_hbpc", "va_hhha", "va_ltc_overview", "va_phcbs_notice", "va_vdc", "va_caregiver_compare"),
@@ -8845,23 +8857,33 @@ GUIDES = [
             ]),
             ("Homemaker and Home Health Aide Care, in VA.gov's own words", [
                 "<p>VA.gov's page states the eligibility rule in one line: "
-                "&ldquo;All enrolled Veterans are eligible for Homemaker "
-                "Home Health Aide Care&rdquo; if they are also eligible for "
-                "community care, meet the clinical criteria, and the "
-                "service is available where they live. It serves veterans "
-                "&ldquo;of any age&rdquo;, including those who are isolated "
-                "or whose caregiver is under strain &mdash; the same framing "
-                "HBPC uses.</p>",
-                "<p>The aide is not a nurse. VA.gov is specific that a "
-                "registered nurse supervises the aide, who comes to help the veteran &ldquo;take care of themselves and their daily activities&rdquo;: eating, "
-                "dressing, grooming, bathing, toileting, moving between "
-                "places, and grocery shopping. &ldquo;Services are based on "
-                "your assessed needs&rdquo;, the page says, and a visit "
-                "schedule can run from several times a week to "
-                "occasionally, continuing &ldquo;for as long as you need extra help with your daily activities&rdquo;.</p>",
+                "&ldquo;All enrolled Veterans are eligible for the "
+                "Homemaker/Home Health Aide program IF they are eligible "
+                "for Community Care services, meet the clinical criteria "
+                "for the service, and it is available in their area.&rdquo; "
+                "It serves veterans &ldquo;of any age&rdquo; who need help to "
+                "safely complete their daily activities, and the page adds "
+                "that the services can be used as part of an alternative to "
+                "nursing home care and for respite care at home for the "
+                "veteran and their family caregiver.</p>",
+                "<p>The aide is not a nurse. VA.gov says homemakers and home "
+                "health aides &ldquo;are not nurses, but, in certain "
+                "circumstances, they are supervised by a registered nurse "
+                "who will help assess the Veteran&rsquo;s daily living "
+                "needs.&rdquo; The page's examples of help include eating, "
+                "getting dressed, personal grooming, bathing, using the "
+                "bathroom, moving around the home, grocery shopping, light "
+                "meal preparation, tidying the veteran's main living space "
+                "and going with the veteran to appointments. The services "
+                "&ldquo;are based on your assessed needs&rdquo;, the page "
+                "says, and &ldquo;The number of hours per week of services "
+                "provided are dependent upon your unique needs.&rdquo;</p>",
                 "<p>A copay &ldquo;may be charged based on your VA "
-                "service-connected disability status&rdquo;, again with no "
-                "dollar figure published. The page does not compare this "
+                "service-connected disability status and financial "
+                "information&rdquo;, again with no dollar figure published; "
+                "the page says to contact a VA social worker to complete the "
+                "Application for Extended Care Benefits (VA Form 10-10EC) to "
+                "learn the amount. The page does not compare this "
                 "program with hiring a caregiver privately; it only says "
                 "the aide works for an organization that holds a contract "
                 "with VA, which is the one fact this guide found distinguishing "
@@ -8876,8 +8898,8 @@ GUIDES = [
                 "website applies everywhere.</p>",
                 "<p>One wording difference is worth noticing rather than "
                 "flattening: the Homemaker and Home Health Aide page adds "
-                "that the veteran must be &ldquo;eligible for community "
-                "care&rdquo;, a phrase the Home Based Primary Care page does "
+                "that the veteran must be &ldquo;eligible for Community "
+                "Care services&rdquo;, a phrase the Home Based Primary Care page does "
                 "not use. VA&rsquo;s own policy notice on purchased home and community-based services (VHA Notice 2024-01), linked from the aide page, explains it: homemaker and home health aide care is one of the purchased home and community-based services (PHCBS) it covers, and &ldquo;To receive PHCBS care, Veterans must satisfy one of the eligibility criteria for the Veterans Community Care Program established by the VA MISSION Act of 2018&rdquo;. Home Based Primary Care visits are made by VA&rsquo;s own staff team. Ask the VA social worker handling the case whether the veteran meets the community care criteria.</p>",
             ]),
             ("Not Veteran Directed Care, and not the caregiver stipend", [
@@ -12544,7 +12566,8 @@ GUIDES = [
                    "because &ldquo;most long-term care is non-medical&rdquo;. In "
                    "Illinois, Adult Day Service is covered under the Department on "
                    "Aging&rsquo;s Community Care Program for Illinois residents 60 or "
-                   "older who have non-exempt assets of $17,500 or less, are "
+                   "older who are U.S. citizens or eligible non-citizens, have "
+                   "non-exempt assets of $17,500 or less, are "
                    "assessed as at risk of nursing facility placement, and apply "
                    "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care program is "
                    "open to any enrolled veteran who is eligible for community care "
@@ -12610,14 +12633,22 @@ GUIDES = [
                 "customers who get their waiver services through an Illinois "
                 "Medicaid Managed Care Organization &ldquo;should contact their "
                 "care coordinator about the need for in home services and for "
-                "assistance with a referral.&rdquo;</p>",
+                "assistance with a referral.&rdquo; If you ask the local Care "
+                "Coordination Unit for a referral directly instead, HFS asks you "
+                "to &ldquo;inform the intake person about your enrollment in "
+                "managed care&rdquo; and to give them the name of the plan.</p>",
             ]),
             ("What the VA pays through Adult Day Health Care", [
                 "<p>The VA&rsquo;s related benefit is Adult Day Health Care "
                 "(ADHC). Its geriatrics page says: &ldquo;All enrolled Veterans "
                 "are eligible for Adult Day Health Care IF they are eligible for "
                 "community care&rdquo;, meet the clinical criteria for the "
-                "service, and it is available where they live. Programs run "
+                "service, and it is available where they live. The page says "
+                "who it is meant for: &ldquo;The program is for Veterans who need "
+                "help with activities of daily living. Examples include help with "
+                "bathing, dressing, or fixing meals. This program is also for "
+                "Veterans who are isolated or their caregiver is experiencing "
+                "burden.&rdquo; Programs run "
                 "&ldquo;at VA medical centers, State Veterans Homes, or community "
                 "organizations&rdquo;, offering &ldquo;social activities, peer "
                 "support, companionship, and recreation&rdquo;, and the page adds "
@@ -12644,6 +12675,9 @@ GUIDES = [
                 "<p><strong>CJE SeniorLife</strong><br>"
                 "1015 West Howard Street, Evanston, IL 60202<br>"
                 "(847) 492-1400</p>",
+                "<p><strong>Center for Seniors Lincoln Center</strong><br>"
+                "5844 Lincoln Avenue, Morton Grove, Illinois 60053<br>"
+                "(847) 965-2010</p>",
                 "<p>That list names only the organizations in the meal program, not "
                 "every adult day provider. The Department on Aging&rsquo;s Adult "
                 "Day Service page says: &ldquo;To find an ADS provider that "
