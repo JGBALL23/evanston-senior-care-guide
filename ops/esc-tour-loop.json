@@ -29249,19 +29249,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:21Z",
+   "utc": "2026-12-15T01:22Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
-    "projects": 553,
+    "projects": 581,
     "tasks": 94
    },
-   "mark_utc": "2026-12-15T01:21:47Z",
+   "mark_utc": "2026-12-15T01:22:15Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
-    "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…"
+    "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
+    "project:PJ33 investigate"
    ],
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58591,14 +58592,23 @@
     "metric": "sheet-dc tagged genuine visitors on the six discharge guides and fetches of /downloads/hospital-discharge-questions.pdf (tag_read.py and the monitor's pdf_opens read); tour-path steps whose arrival note is sheet-dc.",
     "why": "15 Dec 2026 (ACQ-1075): no professional association route passes the email safeguards (ACMA Illinois: presentations and exhibitor fees; NASW Illinois: paid ads $325/month; ALCA Midwest: sponsorship; CMSA Mid-America and SSWLHC: membership, sites 403; IHA and the State: no route); the hospitals' and the State's discharge material is national and misses Illinois screening, bed hold and pending Medicaid; seven of nine best-ranked never-sent guides are this moment (ops/research/ranked-but-never-sent-2026-12-14.md). Built: PR #327.",
     "plan": "1 (15 Dec) the sheet as review PR #327, verified by two independent readers. 2 after merge: the operator's next follow-ups in the classes that already had first emails and meet these families (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) offer the sheet for a family facing a discharge, tagged sheet-dc; texts written by the worker under ANNEX outreach. 3 +14 days after the first such send: read sheet-dc. 4 if read > 0: a link to the sheet from the six guides (one review PR).",
-    "next_step": "after PR #327 is merged: write the follow-up sentences offering the sheet in the four classes (ops/proposals, ops/growth.json)",
+    "next_step": "the first reply from the Ombudsman, a SHIP site, a placement care manager or an elder-law office after PR #327 is live; then +14 days: sheet-dc read",
     "kill_when": "No sheet-dc genuine visitor and no genuine fetch of the PDF 30 days after the first follow-up offering it ships: stop offering it and say so in the log.",
     "id": "PJ33",
     "status": "active",
     "stage": "investigate",
     "added_utc": "2026-12-15T01:20Z",
     "added_by": "cse_014eaiSasr1BtKVPWKKTXPjP",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-12-15T01:22Z",
+      "run": "cse_014eaiSasr1BtKVPWKKTXPjP",
+      "result": "Step 2 built (15 Dec 2026): ops/proposals/pj33-discharge-sheet-offer.md, one paragraph offering the sheet, used only in a reply from an office that meets families at a discharge, after PR #327 is merged and the PDF answers 200. Not a new send: the same offices are due their one follow-up on 16 Dec (ACQ-1074), so a second unanswered message would be pressure. Disclosure: the message keeps the employment sentence because the sheet carries a tour line (policy of 7 Dec).",
+      "stage": "investigate"
+     }
+    ],
+    "not_before_utc": "2026-12-17T14:00Z",
+    "updated_utc": "2026-12-15T01:22Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
