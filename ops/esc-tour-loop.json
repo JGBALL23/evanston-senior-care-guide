@@ -919,19 +919,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1126",
-   "task": "CORRECTION FROM THE SOURCE ITSELF (owner, 15 Dec: 'updating the guide promptly'). North Shore Senior Center wrote on 15 Dec that our line about its Caregiver Resource Center is inaccurate. The state's list (ilaging.illinois.gov/programs/caregiver/crc2.html, read 15 Dec) still names 'North Shore Senior Center - Niles', 847-864-3721, for Evanston & Niles Townships, and the same list gives the centre's Northfield office, 161 Northfield Road, 847-784-6000. Build ONE review pull request that, everywhere the site names the centre as the place a caregiver calls (guides evanston-respite-care, evanston-who-to-call, illinois-family-caregiver-support-program, illinois-who-to-call, and any printable with 847-864-3721 for caregivers): keeps the state's listing only as what the state lists, says plainly that the centre told the guide on 15 Dec 2026 that the listing is not accurate, and tells the caregiver to call the centre's main office, 847-784-6000, the number the same state list gives; changes no other fact. Sources stay on hosts already in check-guides.js: no new source host (that is the owner's yes, asked 15 Dec). A second step follows from the operator if the owner answers or the centre's paragraph arrives. Two independent readers.",
+   "id": "ACQ-1127",
+   "task": "Verify the corrections of commit 1ed6f19 on branch claude/nssc-caregiver-line-20261215 (North Shore Senior Center caregiver line) in evanston-respite-care, evanston-who-to-call, illinois-who-to-call and illinois-family-caregiver-support-program, plus the pay-plan start line and the who-to-call printable: two independent readers.",
    "workstream": "accuracy",
    "lane": "technical",
-   "source": "supervisor",
+   "source": "followup",
    "priority": 1,
-   "key": "nssc-caregiver-line-correction-20261215",
-   "evidence": "info@nssc.org, 15 Dec 20:22Z: 'The information listed is inaccurate.' State list fetched 15 Dec 21:59Z by the supervising session.",
-   "expected_tour_acquisition_value": "Trust of a named local partner that is answering us and offering copy; a family caregiver reaches the centre on a number it stands behind.",
-   "executor": "worker (one review pull request)",
-   "done_when": "one review PR open, every page and printable fixed, all suites green, ready for the 16 Dec package",
+   "key": "verify-live:nssc-caregiver-line:1ed6f19",
+   "evidence": "commit 1ed6f19 on claude/nssc-caregiver-line-20261215 (ACQ-1126)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by two readers; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T22:00Z"
+   "found_utc": "2026-12-15T22:20Z"
   }
  ],
  "completed": [
@@ -29532,6 +29532,31 @@
    },
    "lesson": "An organisation's 'inaccurate' can mean 'not how we would describe ourselves' while the state list is unchanged: ask which detail before editing four pages.",
    "done_utc": "2026-12-15T20:53Z"
+  },
+  {
+   "id": "ACQ-1126",
+   "task": "CORRECTION FROM THE SOURCE ITSELF (owner, 15 Dec: 'updating the guide promptly'). North Shore Senior Center wrote on 15 Dec that our line about its Caregiver Resource Center is inaccurate. The state's list (ilaging.illinois.gov/programs/caregiver/crc2.html, read 15 Dec) still names 'North Shore Senior Center - Niles', 847-864-3721, for Evanston & Niles Townships, and the same list gives the centre's Northfield office, 161 Northfield Road, 847-784-6000. Build ONE review pull request that, everywhere the site names the centre as the place a caregiver calls (guides evanston-respite-care, evanston-who-to-call, illinois-family-caregiver-support-program, illinois-who-to-call, and any printable with 847-864-3721 for caregivers): keeps the state's listing only as what the state lists, says plainly that the centre told the guide on 15 Dec 2026 that the listing is not accurate, and tells the caregiver to call the centre's main office, 847-784-6000, the number the same state list gives; changes no other fact. Sources stay on hosts already in check-guides.js: no new source host (that is the owner's yes, asked 15 Dec). A second step follows from the operator if the owner answers or the centre's paragraph arrives. Two independent readers.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "nssc-caregiver-line-correction-20261215",
+   "evidence": "info@nssc.org, 15 Dec 20:22Z: 'The information listed is inaccurate.' State list fetched 15 Dec 21:59Z by the supervising session.",
+   "expected_tour_acquisition_value": "Trust of a named local partner that is answering us and offering copy; a family caregiver reaches the centre on a number it stands behind.",
+   "executor": "worker (one review pull request)",
+   "done_when": "one review PR open, every page and printable fixed, all suites green, ready for the 16 Dec package",
+   "status": "done",
+   "found_utc": "2026-12-15T22:00Z",
+   "result": "Review PR #343 (branch claude/nssc-caregiver-line-20261215, commit 1ed6f19) from current main. Every place that sent a caregiver to 847-864-3721 now keeps it only as the state's listing (no tel link), states that North Shore Senior Center told the guide on 15 Dec 2026 that the listing is not accurate, and sends the caregiver to the Northfield office, 847-784-6000, from the same state list (crc2, re-read 15 Dec). Pages: evanston-respite-care (answer + body), evanston-who-to-call, illinois-who-to-call, illinois-family-caregiver-support-program; pay-plan start line; who-to-call printable rebuilt (one page). Reviewed dates 2026-12-15, listed kept. Suites: test.js 821/821, check-guides 8673/0, pay plan 699854/0, sheet PDF pass, simple-first 381/381, citations 4 dead unrelated (truleeevanston 403, legalaidchicago 000), mobile-nav SKIP. No new host, no other fact changed. Two reader checks queued as ACQ-1127 and run as agents in this session.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #343"
+   },
+   "sources": [
+    "https://ilaging.illinois.gov/programs/caregiver/crc2.html"
+   ],
+   "lesson": "A one-page printable has no slack: a longer note pushed it to two pages; keep sheet notes as short as the line they replace.",
+   "done_utc": "2026-12-15T22:20Z"
   }
  ],
  "blocked": [],
@@ -29542,7 +29567,7 @@
   "picked": "none (sweep operator-next +0)",
   "why": "Worked: Wed 16 Dec operator list of 50 ordered, 21 moved to Thu, stored texts in American spelling; stopped: no-worthwhile-work; resume: sweep channel-yield 16 Dec 00:16Z"
  },
- "last_verified_action": "ACQ-1125 done 2026-12-15T20:53Z: Verdict: the official source still supports the live sentence; no page changed. The Department on Aging's list (ilaging.illinois.gov/programs/caregiver/crc2.ht…",
+ "last_verified_action": "ACQ-1126 done 2026-12-15T22:20Z: Review PR #343 (branch claude/nssc-caregiver-line-20261215, commit 1ed6f19) from current main. Every place that sent a caregiver to 847-864-3721 now keeps it o…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30580,9 +30605,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbznzf6X2VNtq1UvAW",
-   "utc": "2026-12-15T22:11Z",
+   "utc": "2026-12-15T22:21Z",
    "since_utc": "2026-12-15T22:11Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "current": {
+    "what": "ACQ-1127",
+    "since_utc": "2026-12-15T22:20Z"
+   },
+   "deliverables": [
+    "pr:PR #343"
+   ],
+   "time_s": {
+    "tasks": 599
+   },
+   "mark_utc": "2026-12-15T22:20:59Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39003,9 +39039,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307
+     307,
+     343
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
