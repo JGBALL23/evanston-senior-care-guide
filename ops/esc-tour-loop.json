@@ -510,28 +510,6 @@
    "note": "Waits for the IRS 2026-return editions of Publications 501 and 502 (not posted on 12 Dec 2026). Recheck weekly: curl irs.gov/publications/p502 for For use in preparing 2026 Returns."
   },
   {
-   "id": "ACQ-890",
-   "task": "Chicago-area assisted living median on the cost guide: get the yes for the www.carescout.com/cost-of-care host, then one review PR adding the CareScout 2025 Chicago-Naperville-Elgin figure ($7,350 a month, read 12 Dec 2026) to 'What the median actually measures' and correcting 'CareScout publishes no separate median ... it does not know'",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:chicago-metro-al-median",
-   "priority": 2,
-   "evidence": "Read 12 Dec 2026: CareScout Methodology PDF (assets.carescout.com/x/e3933bfcf1/131168.pdf: 434 regions based on 387 MSAs; Illinois region 'Chicago, Naperville, Elgin'); carescout.com/cost-of-care tool for Evanston, IL: Chicago Metropolitan Area 2025 assisted living $7,350/month, reproduced by POST /cost-of-care/api/cost-of-care {path:/state/IL/msas/}; IL figure $6,219 matches the guide. Live guide assisted-living-cost-illinois says CareScout publishes no regional figure covering Evanston. Query 'assisted living cost evanston il' 14 impressions, position 74.2 (Make read 9 Dec). Host gate: check-guides.js allows assets.carescout.com only. Packet ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
-   "expected_tour_acquisition_value": "Families near Evanston pricing assisted living get the local median (18% above the state's), so the cost guide can answer the one local cost query and their quotes look normal rather than high; moves genuine local visitors from search, then tour-path steps from the cost guide's tour checklist",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a yes or no recorded in owner_decisions; on yes, a review PR from current main with the gate change, the two sentences, a pinned test and an independent reader's check; on no, the map note closes it",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-12T09:57Z",
-   "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
-   "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay).",
-   "supervisor_note": " | 15 Dec 23:07Z, supervising session: the owner's rule of 15 Dec covers the hosts this task waited on (skokie.org, nilestownshipgov.com, dhs.state.il.us: official government sites for their own services; www.carescout.com: the publisher's own survey, already cited through assets.carescout.com). Add the host to PRIMARY_HOSTS in this task's pull request and name it under Tests changed."
-  },
-  {
    "id": "ACQ-914",
    "task": "Build a Skokie who-to-call page on drafts ('Who to call in Skokie when an older parent needs help'), modelled on the live evanston-who-to-call guide and its printable: about fifteen services a Skokie family calls first, each with its phone or address exactly as its own official page prints it and read the same day (Village of Skokie Senior and Disability Services, Niles Township, the Care Coordination Unit that serves Niles Township, the Senior HelpLine, SHIP, the Long-Term Care Ombudsman, Skokie Public Library's services for older adults, Adult Protective Services, legal aid through the Area Agency on Aging, language help where an official page names it), under ROUTINE.md's standards and Build's checks, then an independent reader. Each named office then becomes one verify-our-line email for the operator stock (idea bank 6), so the sheet also refills the stock that was used up today.",
    "workstream": "build",
@@ -29857,6 +29835,37 @@
     "ref": "ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md"
    },
    "done_utc": "2026-12-15T23:42Z"
+  },
+  {
+   "id": "ACQ-890",
+   "task": "Chicago-area assisted living median on the cost guide: get the yes for the www.carescout.com/cost-of-care host, then one review PR adding the CareScout 2025 Chicago-Naperville-Elgin figure ($7,350 a month, read 12 Dec 2026) to 'What the median actually measures' and correcting 'CareScout publishes no separate median ... it does not know'",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:chicago-metro-al-median",
+   "priority": 2,
+   "evidence": "Read 12 Dec 2026: CareScout Methodology PDF (assets.carescout.com/x/e3933bfcf1/131168.pdf: 434 regions based on 387 MSAs; Illinois region 'Chicago, Naperville, Elgin'); carescout.com/cost-of-care tool for Evanston, IL: Chicago Metropolitan Area 2025 assisted living $7,350/month, reproduced by POST /cost-of-care/api/cost-of-care {path:/state/IL/msas/}; IL figure $6,219 matches the guide. Live guide assisted-living-cost-illinois says CareScout publishes no regional figure covering Evanston. Query 'assisted living cost evanston il' 14 impressions, position 74.2 (Make read 9 Dec). Host gate: check-guides.js allows assets.carescout.com only. Packet ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
+   "expected_tour_acquisition_value": "Families near Evanston pricing assisted living get the local median (18% above the state's), so the cost guide can answer the one local cost query and their quotes look normal rather than high; moves genuine local visitors from search, then tour-path steps from the cost guide's tour checklist",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a yes or no recorded in owner_decisions; on yes, a review PR from current main with the gate change, the two sentences, a pinned test and an independent reader's check; on no, the map note closes it",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-12T09:57Z",
+   "waiting_for": "One lettered decision in the next package cut (13 Dec): may the cost guide cite www.carescout.com/cost-of-care, the survey's own regional tool, for the Chicago-area figures only? Tried first: both CareScout PDFs on the allowed host assets.carescout.com (state tables only, no regional figure, read 12 Dec); stopped by: ROUTINE.md and check-guides.js allow that exact host only, and a new host is the owner's yes. Packet: ops/proposals/chicago-metro-cost-figure-2026-12-12.md.",
+   "note": "12 Dec 2026, cse_014eaiSb26MC6TSwLuWUkwZq: figure read in a browser and by the API call in the packet; the cost guide's body section 'What the median actually measures' unchanged since 4 Nov (title and description changed 7 Dec, so they stay).",
+   "supervisor_note": " | 15 Dec 23:07Z, supervising session: the owner's rule of 15 Dec covers the hosts this task waited on (skokie.org, nilestownshipgov.com, dhs.state.il.us: official government sites for their own services; www.carescout.com: the publisher's own survey, already cited through assets.carescout.com). Add the host to PRIMARY_HOSTS in this task's pull request and name it under Tests changed.",
+   "result": "Owner's rule of 15 Dec 2026 (supervisor note) covers www.carescout.com, so the yes was taken as given. The figure was re-read on 15 Dec 2026 through the tool's data call: Chicago Area / Chicago-Naperville-Elgin, 2025, assisted living $7,350 a month; Illinois $6,219. Review PR #345 (commit fbb60fa) adds the figure with its date to 'What the median actually measures', corrects the 'it does not know' sentence to 'no separate median for Evanston itself', and dates the figure in the footnote. Gate: www.carescout.com was added to PRIMARY_HOSTS and NAMED, and two assertions were re-pinned with dated comments, all named under Tests changed. Suites are green. An independent reader (ACQ-1137) verified it publish-ready with 0 scope defects.",
+   "sources": [
+    "https://www.carescout.com/cost-of-care"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #345"
+   },
+   "done_utc": "2026-12-15T23:42Z"
   }
  ],
  "blocked": [],
@@ -29867,7 +29876,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1137 done 2026-12-15T23:42Z: Reader A (agent in this session) checked fbb60fa (cost guide, Chicago-area median): 0 quotations, 8 claims scope-checked, 0 scope defects; $7,350 (Chicago-Nape…",
+ "last_verified_action": "ACQ-890 done 2026-12-15T23:42Z: Owner's rule of 15 Dec 2026 (supervisor note) covers www.carescout.com, so the yes was taken as given. The figure was re-read on 15 Dec 2026 through the tool's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30915,13 +30924,18 @@
     "pr:PR #344; ops/research/directory-audit-2026-12.md",
     "verification:ops/reviews/live/directory-audit-20261215-reader-A.md",
     "verification:ops/reviews/live/directory-audit-20261215-reader-B.md",
-    "verification:ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md"
+    "verification:ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md",
+    "pr:PR #345"
    ],
    "time_s": {
-    "tasks": 1864
+    "tasks": 1900
    },
-   "mark_utc": "2026-12-15T23:42:04Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-15T23:42:40Z",
+   "productive_min": 10,
+   "current": {
+    "what": "ACQ-1139",
+    "since_utc": "2026-12-15T23:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39332,9 +39346,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     341
+     341,
+     345
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
