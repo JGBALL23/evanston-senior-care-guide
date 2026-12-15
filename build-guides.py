@@ -114,6 +114,16 @@ F["va_mapr_aa_single_month"] = "$%s" % format(
     int(F["va_mapr_aa_single"].lstrip("$").replace(",", "")) // 12, ",")
 
 SRC = {
+    "medicare_signup_disability": ('Medicare.gov \u2014 How do I sign up for Medicare? (under 65 with a disability)',
+                                   'https://www.medicare.gov/basics/get-started-with-medicare/sign-up/how-do-i-sign-up-for-medicare'),
+    "hfs_slp_hcbs": ('Illinois HFS \u2014 Supportive Living Program (Home and Community Based Services)',
+                     'https://hfs.illinois.gov/medicalclients/hcbs/slf.html'),
+    "hfs_pd_waiver": ('Illinois HFS \u2014 Persons with Disabilities waiver (Home Services Program)',
+                      'https://hfs.illinois.gov/medicalclients/hcbs/disablities.html'),
+    "hfs_hbwd": ('Illinois HFS \u2014 Health Benefits for Workers with Disabilities',
+                 'https://hfs.illinois.gov/medicalprograms/hbwd.html'),
+    "idph_alz_page": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease',
+                      'https://dph.illinois.gov/topics-services/diseases-and-conditions/alzheimers.html'),
     "hfs_ltc_rule_changes": ('Illinois HFS \u2014 Long Term Care: Changes Made to Administrative Rules',
                              'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
     "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
@@ -13091,6 +13101,141 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "younger-onset-dementia-care-illinois",
+        "reviewed": "2026-12-15",
+        "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
+        "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
+        "desc": ("Illinois' assisted living pages set no minimum age; Medicare "
+                 "pays for no long-term care at any age; and the state's help "
+                 "programs draw age lines at 60, 64 and 65. What each official "
+                 "page says, and whom to ask."),
+        "intent": "younger onset early onset dementia under 65 assisted living memory care illinois who pays",
+        "bridge": ("Knowing which programmes draw an age line is a different "
+                   "question from knowing what kind of care your husband, wife "
+                   "or parent needs now."),
+        "answer": ("<strong>The Illinois Department of Public Health&rsquo;s "
+                   "assisted living page, which covers licensing and surveys, "
+                   "states no minimum age for residents, so ask each community "
+                   "you tour whether it admits someone under 65.</strong> Paying "
+                   "is the harder part: Medicare does not pay for long-term care "
+                   "at any age, Medicare itself starts before 65 only after 24 "
+                   "months of disability benefits, and the state programmes that "
+                   "help with care each draw an age line (60, 22&ndash;64 with a "
+                   "physical disability, or 65)."),
+        "sources": srcs("idph_al_div", "idph_alz_page", "medicare_ltc_cov",
+                        "medicare_signup_disability", "hfs_slp_hcbs", "hfs_slf",
+                        "idoa_ccp", "hfs_pd_waiver", "hfs_aabd_medical",
+                        "hfs_hbwd", "idoa_alz_dementia"),
+        "body": [
+            ("Dementia before 65 is less common, which is why the rules feel built for someone else", [
+                "<p>The Illinois Department of Public Health says that "
+                "&ldquo;In more than 90 percent of people with Alzheimer&rsquo;s "
+                "disease, symptoms do not appear until after age 60 and the "
+                "incidence of the disease increases with age.&rdquo; It adds "
+                "that other dementias behave differently: &ldquo;Some of these, "
+                "such as frontotemporal, start at a much younger age when a "
+                "person is in their 50s and early 60s, and can impair language "
+                "or behavior, while leaving memory intact.&rdquo;</p>",
+                "<p>So a spouse or adult child looking for care for someone in "
+                "their 50s or early 60s has two questions: will a community "
+                "admit someone that young, and which benefit rules, many of "
+                "them written around age 60 or 65, apply. This guide takes them "
+                "in turn.</p>",
+            ]),
+            ("Will an assisted living or memory care community take someone under 65?", [
+                "<p>The Department of Public Health licenses these places. Its "
+                "assisted living page says: &ldquo;The Division of Assisted "
+                "Living is responsible for all state licensure and survey "
+                "processes for Assisted Living and Shared Housing "
+                "establishments.&rdquo; That page, which we read on 15 December "
+                "2026, states no minimum age for residents and nothing about age "
+                "in a dementia (memory care) unit. Its detailed rules are in the "
+                "Administrative Code it links to, which this guide does not "
+                "summarise.</p>",
+                "<p>In practice, that makes age a question for each community. "
+                "On a tour, ask plainly whether they admit a resident under 65 "
+                "with dementia, how many residents are near that age, and what "
+                "activities suit someone who may still be physically strong "
+                "and active. <a href=\"/guides/illinois-memory-care-assisted-living/\">What "
+                "Illinois requires of memory care in an assisted living "
+                "community</a> covers the state&rsquo;s training and disclosure "
+                "rules to check at the same visit.</p>",
+            ]),
+            ("Medicare: when it starts before 65, and what it will not pay for", [
+                "<p>Medicare.gov says that someone under 65 who gets disability "
+                "benefits from Social Security or the Railroad Retirement Board "
+                "will &ldquo;automatically get Part A (Hospital Insurance) and "
+                "Part B (Medical Insurance) after you get disability benefits "
+                "for 24 months&rdquo;.</p>",
+                "<p>Even once Medicare starts, it does not pay for the care most "
+                "families are pricing. Medicare.gov is direct: &ldquo;Medicare "
+                "and most health insurance, including Medicare Supplement "
+                "Insurance (Medigap), don&rsquo;t pay for long-term care "
+                "services, including care in a nursing home or in the "
+                "community.&rdquo; It adds: &ldquo;Although you&rsquo;re not "
+                "eligible for long-term care under Medicare, you may be eligible "
+                "for it through Medicaid&rdquo;. The same is true at 55 as at "
+                "85. <a href=\"/guides/pay-for-memory-care-illinois/\">How "
+                "families pay for memory care in Illinois</a> goes through the "
+                "other routes.</p>",
+            ]),
+            ("The Illinois programmes, and where each draws its age line", [
+                "<p><strong>Supportive Living Program</strong> (run by the "
+                "Department of Healthcare and Family Services). Its eligible population is &ldquo;Persons ages 22-64 "
+                "years with a physical disability or persons aged 65 or "
+                "over.&rdquo; Its eligibility criteria say &ldquo;Persons age "
+                "22-64 who have a physical disability (as determined by the "
+                "Social Security Administration), or persons age 65 or "
+                "over&rdquo;, and &ldquo;A Supportive Living Program (SLP) "
+                "provider must designate which of these two populations it will "
+                "serve.&rdquo; The page does not say whether dementia alone "
+                "counts as a physical disability for someone under 65; ask HFS "
+                "before counting on it. <a href=\"/guides/illinois-supportive-living-program/\">Illinois "
+                "Supportive Living Program, explained</a> covers the rest of "
+                "how it works.</p>",
+                "<p><strong>Community Care Program</strong> (run by the "
+                "Illinois Department on Aging). "
+                "Its first eligibility line is &ldquo;60 years old or "
+                "older&rdquo;.</p>",
+                "<p><strong>Persons with Disabilities waiver</strong> (the Home "
+                "Services Program, for people living at home). HFS lists among "
+                "its requirements &ldquo;Under age 60 at time of "
+                "application&rdquo;, together with being &ldquo;Medicaid "
+                "eligible or enrolled in the Health Benefits for Workers with "
+                "Disabilities (HBWD) program.&rdquo; HFS names the Department of "
+                "Human Services&rsquo; Division of Rehabilitation Services as "
+                "the agency that runs it, on (877) 581-3690.</p>",
+                "<p><strong>Medicaid itself.</strong> HFS&rsquo;s medical "
+                "benefits page says you may qualify if &ldquo;You are age 65 or "
+                "older, or blind or have a permanent disability&rdquo;, along "
+                "with income and other limits on that page. For someone still "
+                "working, HFS says: &ldquo;If you are an individual with a "
+                "disability, between the ages of 16 and 64 and working, you may "
+                "qualify for HBWD.&rdquo;</p>",
+                "<p>So the gap is real: between 60 and 65 someone can be too old "
+                "for the Home Services Program at application and too young for "
+                "the Supportive Living Program&rsquo;s 65-and-over group. Below "
+                "65, the doors that stay open are the ones each page ties to a "
+                "disability, so ask each agency how it decides that for someone "
+                "with dementia.</p>",
+            ]),
+            ("Support for the spouse or family doing the caring", [
+                "<p>The Illinois Department on Aging&rsquo;s dementia page says "
+                "&ldquo;There are three Regional Alzheimer&rsquo;s Disease "
+                "Assistance Centers in the State&rdquo;. One of them is at "
+                "Northwestern, and <a href=\"/guides/dementia-evaluation-parent-illinois/\">getting "
+                "a dementia evaluation in Illinois</a> covers it, including its "
+                "support groups.</p>",
+                "<p>If you are still working out whether assisted living, memory "
+                "care or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks "
+                "through that question. It asks for no name, no email and no "
+                "phone number to see results, and your answers never leave "
+                "your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13419,6 +13564,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "younger-onset-dementia-care-illinois": (
+        "Getting oriented",
+        "Dementia before 65: care and age limits in Illinois",
+        "No state age limit on assisted living, no Medicare for long-term "
+        "care, and the programmes that stop at 60, 64 or 65."),
     "assisted-living-cost-illinois": (
         "Costs",
         "What assisted living actually costs in Illinois",
