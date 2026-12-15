@@ -547,6 +547,8 @@ SRC = {
                      'https://www.medicare.gov/coverage/walkers'),
     "mdme_pub11045": ('Medicare.gov — Medicare Coverage of Durable Medical Equipment & Other Devices (publication 11045)',
                       'https://www.medicare.gov/publications/11045-medicare-coverage-of-dme-and-other-devices.pdf'),
+    "mdme_oxygen": ('Medicare.gov — Oxygen equipment & accessories',
+                    'https://www.medicare.gov/coverage/oxygen-equipment-accessories'),
     "mdme_wheelchairs": ('Medicare.gov — Wheelchairs & scooters',
                         'https://www.medicare.gov/coverage/wheelchairs-scooters'),
     "idph_vet_homes": ("Illinois Department of Public Health — Veterans' Homes",
@@ -6672,7 +6674,8 @@ GUIDES = [
                    "first, and certain types of power wheelchairs need Medicare's "
                    "prior approval before Medicare will cover them."),
         "sources": srcs("mdme_wheelchairs", "mdme_hospitalbeds", "mdme_walkers",
-                        "mdme_canes", "mdme_commodes", "mdme_pub11045"),
+                        "mdme_canes", "mdme_commodes", "mdme_pub11045",
+                        "mdme_oxygen"),
         "body": [
             ("The rule that applies to all of it", [
                 "<p>Medicare.gov states the same condition on its walker, cane and commode-chair pages: &ldquo;Part B covers medically "
@@ -6752,6 +6755,11 @@ GUIDES = [
                 "as a cane or a walker can be caught out by this extra step; ask "
                 "the supplier, before anything ships, whether prior authorization "
                 "applies to the specific model being ordered.</p>",
+            ]),
+            ("Home oxygen follows its own schedule", [
+                "<p>Medicare.gov&rsquo;s oxygen page states: &ldquo;Medicare Part B (Medical Insurance) covers oxygen and oxygen equipment for use in your home, if you&rsquo;re eligible.&rdquo; Its list of who is eligible includes these conditions: &ldquo;Your doctor or other health care provider says you aren&rsquo;t getting enough oxygen.&rdquo; &ldquo;Your health might improve with oxygen therapy.&rdquo; &ldquo;Your arterial blood gas level falls within a certain range.&rdquo; Read the whole list on that page with your parent&rsquo;s doctor.</p>",
+                "<p>The cost-sharing is the same as for other equipment: &ldquo;After you meet the Part B deductible, you pay 20% of the Medicare-approved amount.&rdquo; What differs is the rental. The page states: &ldquo;If you have Medicare and use oxygen, you&rsquo;ll rent oxygen equipment from a supplier for 36 months.&rdquo; and &ldquo;After Medicare makes rental payments for 36 months, payment for the oxygen equipment ends.&rdquo; It also says &ldquo;Medicare will continue to pay your supplier to give you oxygen and oxygen equipment&rdquo; after that, for up to five years from when your parent started using it.</p>",
+                "<p>The supplier has duties of its own: &ldquo;The oxygen supplier must provide you with equipment that fits your needs.&rdquo; and &ldquo;Your supplier must give you the amount of oxygen you need each month.&rdquo; These are the terms of Original Medicare. In a Medicare Advantage plan, the booklet quoted above says suppliers and costs depend on the plan, so ask the plan.</p>",
             ]),
             ("Rent or buy is not always your choice", [
                 "<p>Medicare.gov describes renting and buying as both normal, "
