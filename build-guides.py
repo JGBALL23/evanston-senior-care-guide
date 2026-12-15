@@ -22782,6 +22782,13 @@ ANSWER_NEXT = {
     "illinois-supportive-living-program": "g-slp",
     "illinois-care-facility-complaint": "g-complaint",
     "illinois-fide-snp-explained": "g-fidesnp",
+    # 14 Dec 2026 (ESCG worker, strategy lab, assumptions lens,
+    # cse_014eaiSeWSGS8x4TEFCNJU6r): the two guides that people on home or
+    # office broadband read from tagged emails that day (Netlify request log)
+    # and that had no line here. On the live pages the first next step sat
+    # 257 and 432 words down.
+    "illinois-senior-health-insurance-program": "g-ship",
+    "va-aid-and-attendance-benefit": "g-aanda",
     "illinois-medicaid-look-back-period": "g-lookback",
     # 13 Dec 2026 (ESCG worker, markets lens, cse_014eaiSchj79sff2FTyw44M5):
     # three guides read by families who must find a new place on a deadline
