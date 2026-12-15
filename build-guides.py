@@ -933,6 +933,11 @@ SRC = {
                            'https://www.cms.gov/medicare-medicaid-coordination/fraud-prevention/'
                            'medicaid-integrity-education/downloads/'
                            'key-messages-adult-daycare-ben-%5Bapril-2016%5D.pdf'),
+    # Adult day near Evanston, read 2026-12-15 (ESCG worker ACQ-1060).
+    "idoa_locator": ('Illinois Department on Aging — Service Locator (Provider Profile Search)',
+                     'https://webapps.illinois.gov/AGE/ProviderProfileSearch'),
+    "idoa_ccp_rates": ('Illinois Department on Aging — Community Care Program, Current Rates',
+                       'https://ilaging.illinois.gov/programs/ccp/current-rates.html'),
     "idoa_adult_day": ('Illinois Department on Aging — Adult Day Service',
                        'https://ilaging.illinois.gov/programs/adult-day.html'),
     "idoa_cacfp_2526": ('Illinois Department on Aging — Child and Adult Care Food Program, '
@@ -21528,6 +21533,152 @@ GUIDES = [
             ]),
         ],
     },
+    # Adult day near Evanston, 15 Dec 2026 (ESCG worker ACQ-1060,
+    # cse_014eaiSbtFqoJ2sXHk2HuPkd). Search-presence finding of 14 Dec 2026:
+    # page one for 'adult day care Evanston IL' held directories and provider
+    # pages, no independent guide. Read that day: IDoA Adult Day Service, the
+    # Community Care Program page and its Current Rates page (Persons who are
+    # Elderly Waiver fee schedule effective 1.1.2026), IDoA's Service Locator
+    # searched by ZIP 60201 (Care Coordination Unit: North Shore Senior
+    # Center, Northfield; the adult day providers listed for Cook County show
+    # none with an Evanston name), the City of Evanston's Senior Services,
+    # Senior Resources and Dementia Friendly Evanston Resources pages, and
+    # VA's Adult Day Health Care page.
+    {
+        "slug": "adult-day-care-evanston",
+        "bridge": ("Whether a day program is still enough, or your parent now "
+                   "needs care in the evening and at night too, depends on what "
+                   "they need help with today."),
+        "reviewed": "2026-12-15",
+        "title": "Adult Day Care Near Evanston: Who to Call and When It Is Enough",
+        "h1": "Adult day care near Evanston: who to call first, what is nearby, and when it is no longer enough",
+        "desc": ("Adult day for an Evanston parent: the free City and state "
+                 "calls to make first, the programs the City lists, how Illinois "
+                 "pays, and when to look further."),
+        "intent": "adult day care Evanston IL day program for a parent with dementia who cannot be home alone",
+        "answer": ("<strong>Adult day is for a parent who lives at home but "
+                   "should not be alone during the day; it does not cover "
+                   "evenings or nights.</strong> In Evanston, two free calls come "
+                   "first: the City of Evanston&rsquo;s Senior Services office, "
+                   "(847) 866-2919, which does not give care itself but knows the "
+                   "local options, and the State&rsquo;s Care Coordination Unit "
+                   "for Evanston ZIP codes, which the Illinois Department on "
+                   "Aging&rsquo;s Service Locator names as North Shore Senior "
+                   "Center in Northfield; it assesses whether your parent "
+                   "qualifies for state-paid adult day. The City&rsquo;s "
+                   "dementia resources page lists two adult day programs: CJE "
+                   "Adult Day Services and North Shore Senior Center&rsquo;s "
+                   "House of Welcome."),
+        "sources": srcs("idoa_adult_day", "idoa_locator", "idoa_ccp",
+                        "idoa_ccp_rates", "evanston_senior_services",
+                        "evanston_senior_resources", "evanston_dementia",
+                        "va_adhc", "idoa_helpline"),
+        "body": [
+            ("Is adult day the right fit?", [
+                "<p>The Illinois Department on Aging describes Adult Day Service "
+                "as &ldquo;designed especially for older adults who want to "
+                "remain in the community but who cannot be home alone during the "
+                "day due to a physical, social and/or mental impairment.&rdquo; "
+                "It lists what centers offer: health monitoring, medication "
+                "supervision, personal care, recreational/therapeutic activities "
+                "and community outings, with lunch and snacks served. It also "
+                "says adult day gives family caregivers a break, especially those "
+                "who work outside the home, and company for adults who are "
+                "isolated.</p>",
+                "<p>So adult day tends to fit a parent who still lives at home "
+                "with you or near you, sleeps safely there, and needs supervision "
+                "or company while you are at work. The Department adds: "
+                "&ldquo;Several centers may specialize in providing care to "
+                "clients diagnosed with Alzheimer's disease and related "
+                "disorders, while others target specific ethnic "
+                "populations.&rdquo; If your parent has dementia, ask each "
+                "program whether it takes people at your parent&rsquo;s "
+                "stage.</p>",
+            ]),
+            ("Who to call first in Evanston", [
+                "<p><strong>The City of Evanston&rsquo;s Senior Services.</strong> "
+                "The City&rsquo;s Senior Resources page gives City of Evanston "
+                "Senior Services at (847) 866-2919 and aging@cityofevanston.org. "
+                "The Senior Services page says the office does not provide "
+                "direct-care services, but that its staff know a wide range of "
+                "options for older residents and their families, so it is a "
+                "good first call when you are not sure what you need.</p>",
+                "<p><strong>The Care Coordination Unit for your ZIP code.</strong> "
+                "The Department on Aging says Community Care Program services "
+                "&ldquo;are coordinated on a community level by local "
+                "organizations called Care Coordination Units (CCUs)&rdquo;. "
+                "Searched for ZIP code 60201 on 15 December 2026, the "
+                "Department&rsquo;s "
+                "<a href=\"https://webapps.illinois.gov/AGE/ProviderProfileSearch\">"
+                "Service Locator</a> named North Shore Senior Center, 161 "
+                "Northfield Road, Northfield, as the Care Coordination Unit, and "
+                "said a care coordinator will schedule a home visit and do an "
+                "assessment to decide need and eligibility. Search your own ZIP "
+                "code there, or call the Senior HelpLine, 1-800-252-8966 (711 "
+                "TRS), to be connected.</p>",
+            ]),
+            ("Adult day programs the City of Evanston lists", [
+                "<p>The City&rsquo;s Dementia Friendly Evanston Resources page "
+                "lists, under Adult Day Services, CJE Adult Day Services and "
+                "North Shore Senior Center&rsquo;s House of Welcome. Its Senior "
+                "Resources page lists the CJE Senior Life Day Program, (773) "
+                "508-1000, under Memory Care Programs. These are the "
+                "City&rsquo;s own listings, not a recommendation from this "
+                "guide; call to ask about current openings, days and hours, "
+                "transport, cost and whether the program fits your "
+                "parent.</p>",
+                "<p>The State&rsquo;s own list is broader and less local. On 15 "
+                "December 2026 the Service Locator&rsquo;s adult day list for a "
+                "60201 search, shown for Cook County, held eleven provider "
+                "entries, none of them with Evanston in its name, so a "
+                "program the State pays for may mean travel to a neighboring "
+                "town or Chicago. Ask the Care Coordination Unit which programs "
+                "near you take Community Care Program participants and whether "
+                "transport is included.</p>",
+            ]),
+            ("How it is paid", [
+                "<p>Families who do not qualify for help pay the program "
+                "directly; ask each one for its daily or hourly price in "
+                "writing. Illinois pays for adult day through the Community "
+                "Care Program, which the Department on Aging says is for people "
+                "60 years old or older with non-exempt assets of $17,500 or "
+                "less (a home, car and personal furnishings do not count), an "
+                "assessed need for long-term care, and who apply for and, if "
+                "eligible, enroll in Medicaid. Its Current Rates page, for the "
+                "Persons who are Elderly Waiver with a fee schedule effective "
+                "1 January 2026, lists Adult Day Service at $16.84 an hour and "
+                "Adult Day Service Transportation at $12.44 a ride. Those are "
+                "the State&rsquo;s rates for the service, not a price a "
+                "private-pay family is quoted.</p>",
+                "<p>For a veteran, VA says &ldquo;All enrolled Veterans are "
+                "eligible for Adult Day Health Care IF they are eligible for "
+                "community care and meet the clinical criteria for the service "
+                "and it is available.&rdquo; A copay may be charged; a VA social "
+                "worker or case manager can tell you the amount. "
+                '<a href="/guides/adult-day-care-medicare-illinois-va/">What '
+                "Medicare, Illinois and the VA pay for adult day care</a> "
+                "explains each payer in more detail.</p>",
+            ]),
+            ("When adult day is no longer enough", [
+                "<p>Adult day covers part of the day on the days your parent "
+                "attends. It may be time to look at more care when your parent "
+                "is not safe alone in the evening, at night or on the days "
+                "between program days; when the person caring for them at home "
+                "can no longer keep up even with the break adult day gives; or "
+                "when the program says it can no longer meet your parent&rsquo;s "
+                "needs. Then the choice is usually between more paid help at "
+                "home and a move to assisted living or memory care: "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home '
+                "care or assisted living</a> compares the two, and "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels '
+                "of care</a> sets the options side by side.</p>",
+                "<p>If you are not yet sure which level of care your parent "
+                "needs now, the <a href=\"/\">free six-question assessment</a> "
+                "on this site asks for no name, no email and no phone number to "
+                "see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -21890,8 +22041,11 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-estate-recovery",
         "illinois-medicaid-look-back-period"],
+    # 15 Dec 2026 (ESCG worker ACQ-1060): the Evanston adult day guide
+    # replaces illinois-family-caregiver-support-program here (the build's
+    # RELATED check confirms it keeps at least two inbound links).
     "evanston-respite-care": [
-        "illinois-family-caregiver-support-program",
+        "adult-day-care-evanston",
         "evanston-who-to-call",
         "medicare-guide-model-dementia-care"],
     "evanston-who-to-call": [
@@ -22189,10 +22343,13 @@ RELATED = {
         "hospital-discharge-not-safe-to-go-home"],
     # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
     # the Community Care Program and home-care-or-assisted-living guides.
+    # 15 Dec 2026 (ESCG worker ACQ-1060): the Evanston adult day guide
+    # replaces home-care-or-assisted-living-illinois here (it keeps other
+    # inbound links).
     "adult-day-care-medicare-illinois-va": [
         "parent-living-alone-lonely-illinois",
         "va-veteran-directed-care-program",
-        "home-care-or-assisted-living-illinois"],
+        "adult-day-care-evanston"],
     "assisted-living-tax-deduction-parent": [
         "assisted-living-cost-illinois",
         "long-term-care-insurance-assisted-living-illinois",
@@ -22480,6 +22637,12 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-care-facility-complaint"],
+    # Adult day near Evanston, 15 Dec 2026 (ESCG worker ACQ-1060): named from
+    # the statewide adult day guide and the Evanston respite guide.
+    "adult-day-care-evanston": [
+        "adult-day-care-medicare-illinois-va",
+        "evanston-respite-care",
+        "home-care-or-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -23420,6 +23583,11 @@ CARDS = {
         "Can we put a camera in a parent's assisted living room?",
         "From 1 January 2027 Illinois law lets an assisted living resident use a "
         "camera in their room: consent, the roommate, the sign and who pays."),
+    "adult-day-care-evanston": (
+        "Staying at home",
+        "Adult day care near Evanston",
+        "The free City and state calls to make first, the adult day programs "
+        "the City lists, how Illinois pays, and when it is no longer enough."),
     "parent-wants-to-leave-assisted-living-illinois": (
         "Checking a community",
         "My parent wants to leave assisted living",
