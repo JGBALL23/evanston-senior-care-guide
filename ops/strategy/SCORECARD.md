@@ -1,0 +1,43 @@
+# Scorecard: what each strategy is judged by, and when it is kept, changed, scaled or stopped
+
+Written by the supervising session on 15 Dec 2026, on the owner's words of 14 Dec 2026: "Prioritize meaningful business outcomes over activity volume." "Do not prematurely abandon promising strategies simply because they have not generated immediate results. Consider sample size, conversion timelines, and long-term compounding value. However, establish evidence-based criteria for continuing, improving, scaling, or discontinuing each strategy."
+
+The goal is a tour request from a family that could tour. Everything else on this page is a step toward it or a cost. A reply, a page, a sprint, a send and an hour worked are activity: none of them is a result.
+
+## Baseline (read 14 Dec 2026)
+
+| Number | Value | Source |
+|---|---|---|
+| Tour requests, ever | 0 | scoreboard |
+| Qualified visitors, 28 days | 60: Facebook 31, referral 5, search 6, other 18 | `loopctl.py metrics --days 28` |
+| Qualified visitors, 8 to 14 Dec | 12: Facebook 2, referral 4, search 1, other 5 | `loopctl.py efficiency` |
+| Qualified visitors, 1 to 7 Dec | 14: Facebook 7, referral 1, search 2, other 4 | same |
+| Tour-form views, 28 days | 4 (3 of them 8 to 14 Dec) | same |
+| Assessment starts, 28 days | 4 (3 of them 8 to 14 Dec) | same |
+| Partner emails sent | 301 in all, 262 in the 28 days | ops/state.json |
+| Replies from a person | 31 | ops/state.json |
+| Placements live (a page of someone else's that names the guide) | 2, since 7 and 11 Dec | ops/research/placement_watch.json |
+| Search clicks, three months | 24 | Search Console overview, 14 Dec |
+| Local query with impressions | one: 14 impressions at position 74 | Search Console read of 9 Dec |
+| Live pages | 109; 41 of 106 guides never named in anything sent | sitemap; ops/research/ranked-but-never-sent-2026-12-14.md |
+
+What these numbers allow: at about two qualified visitors a day, no tour request in a month is what any conversion under about 2% produces. The form cannot be judged on 4 views. The shortage is families arriving, not pages, and not yet the form.
+
+## The strategies
+
+Each line: the leading sign (early, not a result), the measure (what counts), and the rule.
+
+1. **Placements** (keepers of pages families already read name the guide). Leading sign: a kind reply from a keeper; `placement_watch.py` finds the guide on the page. Measure: referral visitors and tour-path steps from that page. SCALE a kind of keeper when one placement of that kind sends 2 or more visitors in 30 days. KEEP while 100 keeper emails bring at least one placement. CHANGE the ask (what the keeper needs), not the volume, when they do not. STOP a class after 14 sends with no reply from a person. Reads: weekly watch; 11 Jan 2027.
+2. **Other partner emails.** Baseline: about one visitor per 50 to 100 sends; replies 0 to 18% by frame, about seven in ten for a question about one line of ours. Leading sign: a reply. Measure: tagged visitors and placements. KEEP a class with a reply in 14 sends and a route to families. STOP at 0 of 14. Up to 50 a weekday is a ceiling; a day's list is what has a purpose. Read: 11 Jan 2027.
+3. **Facebook group posts.** Baseline: about 4 genuine visitors a link post in November; 2 in all from 6 to 13 Dec. Rule already set: if the posts of 13, 14 and 15 Dec bring fewer than 3 genuine visitors by 17 Dec 15:30Z, daily posting ends. Then at most two posts a week in the groups that sent anyone, in a changed form, read again after 6 posts. STOP a group after 3 posts with no visitor. SCALE back to daily only when 5 posts in a row average 2 or more.
+4. **Search.** Baseline: 24 clicks in three months, 6 search visitors in 28 days, most pages at positions 20 to 50 on national questions, local questions near zero. Leading sign: impressions and position at each read (16, 23, 30 Dec, 4 Jan). Measure: search visitors, first of all to the tour-path pages. KEEP the lift of pages at positions 8 to 15 and the local pages. New guides: three a day at most and only for a topic with evidence of demand; a page is not judged before 90 days. STOP a second lift of the same page inside 28 days.
+5. **Tour path.** Baseline: 4 form views, 4 assessment starts, 0 requests; the payment tool has been live since 13 Dec (first read 20 Dec). Leading signs: assessment starts, payment-tool finishes, checklist opens, form views per 100 qualified visitors. No verdict on the ask before 10 genuine form views; after that it is the owner's question. Fields, consent and privacy text are the owner's.
+6. **Things to hand out** (printables, tools, sheets). Judged by the placements and tagged visitors of what carries them, never by having been built.
+7. **Research (the Strategy Lab).** Baseline, 14 Dec 15:09 to 23:54Z: 60 sprints, 59 offered beyond cadence; 40 recorded something built in 60 minutes in all, 20 were empty in 210 minutes; 38% of session time ended in nothing found. Now offered by cadence or new evidence only. A lens KEEPS its cadence while one sprint in three leads to something shipped within 14 days; two empty in a row: a better question or a longer cadence. Reads: 16 and 21 Dec.
+8. **The workforce itself.** Baseline, 24 hours to 14 Dec 23:55Z: 38 sessions, 14.0 hours, median 15 minutes, 27 closed context-full, 8.93 deliverables a session hour, 3.36 million characters of helper output. The window (6 AM to 10 PM Chicago) is capacity. Judged by results per session hour and per character read, not by hours filled.
+
+## Rules for reading
+
+- A strategy is judged on its own unit and sample: a post run of 5, a class of 14 sends, a page at 90 days, 10 form views. Below the sample the verdict is "too early", and that is said.
+- A lesson goes where the next session meets it: a verdict in the project, a method line in planner/improve, a line here when a rule changes.
+- This page changes only with a dated line and the number behind it.

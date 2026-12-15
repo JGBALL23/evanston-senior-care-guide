@@ -1207,6 +1207,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1074",
+   "task": "RANKED PAGES TO THE PEOPLE WHO MEET THOSE FAMILIES (supervising session, 15 Dec 2026; your own file ops/research/ranked-but-never-sent-2026-12-14.md). FIRST read ANNEX outreach and ANNEX build. Nine guides stand at Google positions 1 to 15 and were never named in anything sent; seven are hospital-to-nursing-home decisions, the nearest thing to a tour request this site sees. (1) From ops/state.json and ops/growth.json list every organisation of the classes your file names (hospital and rehabilitation social work, SHIP counselling sites, elder-law offices, the Long-Term Care Ombudsman, Care Coordination Units, township general assistance, memory cafes and caregiver groups) that has had its first email, has not said no, has not bounced and has had no follow-up. (2) For each, write its ONE follow-up as a reply in the first email's thread: the one ranked page that fits its work, one question only it can answer about that page, the default line, the opt-out; address and facts read on the day; disclosure_check; not before seven days after the first email. (3) An organisation of those classes that was never contacted and passes pool-check gets its first email the same way. (4) Enter them in ops/growth.json and ops/operator/NEXT.md ahead of new cold classes. NOT: a new guide, a new page, or a class that has no ranked page.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "ranked-pages-to-first-responders-20261215",
+   "evidence": "ops/research/ranked-but-never-sent-2026-12-14.md (14 Dec): 41 of 106 guides were never named in any operator item; nine of them rank at positions 1.0 to 15.0 (preadmission screening 184 impressions at 11.7; Medicaid long-term care 22 at 8.0; pending Medicaid 12 at 5.4; fast appeal 7 at 5.9). ops/strategy/SCORECARD.md: about two qualified visitors a day; the shortage is families arriving, not pages.",
+   "expected_tour_acquisition_value": "A family at a hospital discharge chooses a place within days. The pages already rank; the hand-off to the people who meet that family is the missing step. Read: tagged visitors to the nine pages and replies from a person 14 days after the sends; a listing counts as a placement.",
+   "executor": "worker (texts for the operator; the supervising session alone sends)",
+   "done_when": "every eligible organisation has its follow-up or first email ready with a day, NEXT.md shows them ahead of new cold classes, and the result names the count and the classes that had nobody left.",
+   "status": "ready",
+   "found_utc": "2026-12-15T00:08Z"
   }
  ],
  "completed": [
@@ -37322,7 +37337,8 @@
    {
     "utc": "2026-12-11T01:30Z",
     "by": "supervisor",
-    "rule": "OPEN FIELD (owner, 10 Dec 2026; read ops/GROWTH-LOOP.md). \"Our highest priority should be attracting local families actively looking for senior care and converting them into genuine tour requests.\" \"Don't limit yourself to existing tasks, outreach lists, website improvements, or strategies that have already worked.\" Research, brainstorm, invent, challenge any assumption; a supervisor rule in your way: write RULE CHALLENGE with evidence in owner_review_needed and go on. Many strategies run at once; a wait for results or for the operator is no reason to idle. Replies, impressions, pages and tasks are not customers: count tour requests, tour-form views, assessment starts, visitors who could tour. A sprint builds its first test the same session. Unchanged: every safeguard and approval; the operator alone sends; no paid advertising; nothing needing the owner's name, voice, accounts or time."
+    "rule": "OPEN FIELD (owner, 10 and 14 Dec 2026; ops/GROWTH-LOOP.md). \"Our highest priority should be attracting local families actively looking for senior care and converting them into genuine tour requests.\" \"Don't limit yourself to existing tasks, outreach lists, website improvements, or strategies that have already worked.\" Challenge any assumption; a supervisor rule in your way: write RULE CHALLENGE with evidence in owner_review_needed and go on. While one strategy waits, work another that has a due step; when none has, do not manufacture work. Replies, pages and tasks are not customers: count tour requests, tour-form views, assessment starts, qualified visitors, placements. A sprint that finds a worthwhile move builds its first test that session. Unchanged: every safeguard and approval; the operator alone sends; no paid advertising; nothing needing the owner's name, voice, accounts or time.",
+    "revised_utc": "2026-12-15T00:08Z"
    },
    {
     "utc": "2026-12-11T23:06Z",
@@ -37344,7 +37360,9 @@
     "utc": "2026-12-12T19:42Z",
     "by": "supervisor",
     "rule": "HOURS AND ORDER (owner, 11 and 12 Dec 2026: about 16 hours of real work a day, window 6 AM to 10 PM Chicago). WHILE STATUS.window.active is false the rolling 24 hours hold: work as INSIDE, at any hour, while budget.over is false; a task longer than the room is started and the next session continues it; usage-reserve only when over is true. INSIDE: a session works until ELAPSED reaches SESSION_MINUTES minus 15 (stop-reason time); NEXT yes starts the next. ORDER: package; ready tasks; STATUS.stock.due (stock.how); project steps due; then STRATEGY LAB sprints. Every sprint BUILDS; one that built nothing is recorded empty. One local-search improvement a day. OUTSIDE the window only the night watch: if STATUS.monitor.due, lock, step 5 MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\". A real limit: stop-reason usage-limit, the words usage limit in OUTCOME.",
-    "revised_utc": "2026-12-13T00:33Z"
+    "revised_utc": "2026-12-13T00:33Z",
+    "retired": true,
+    "retired_utc": "2026-12-15T00:08Z"
    },
    {
     "utc": "2026-12-12T19:42Z",
@@ -37355,6 +37373,11 @@
     "utc": "2026-12-13T14:08Z",
     "by": "supervisor",
     "rule": "NO EXIT WITHOUT A CLOSE (supervising session, 13 Dec 2026). At 12:22Z a session met a refused close, left its lock to expire and told the controller to wake it 133 minutes later: two hours of the window were lost while a priority-1 task waited. A session ends ONLY through close. A refused close is an instruction: do what it says (the next task, the next sprint). A sprint that finds nothing to build is recorded empty (project-discover with neither --built nor --from) and the next lens is taken. After three sprints in a row that found nothing, close with --stop-reason handover: the next session starts at once. If the context is truly full, close with --stop-reason context-full and say in --considered what filled it: that passes at any minute. Never call the controller with numbers of your own: NEXT and WAKE are the close's answer, nothing else."
+   },
+   {
+    "utc": "2026-12-15T00:08Z",
+    "by": "supervising session",
+    "rule": "CAPACITY, NOT A QUOTA (owner, 14 Dec 2026). \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" WINDOW 6 AM to 10 PM Chicago: when work may run; outside it only the night watch (STATUS.monitor.due: lock, MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\"). ORDER: package; ready tasks; stock while STATUS.stock.due; project steps due; a lab lens only when STATUS offers one. With eligible work a session goes on to SESSION_MINUTES minus 15. NOTHING ELIGIBLE: close no-worthwhile-work at once; the helper sets the wake. Never a filler task, a padded record or a second look at searched ground. Measures and stop rules: ops/strategy/SCORECARD.md. A real limit: stop-reason usage-limit, the words usage limit in OUTCOME."
    }
   ],
   "procedure_core": {
@@ -59356,80 +59379,94 @@
    "lenses": [
     {
      "id": "seekers",
-     "cadence_hours": 12,
+     "cadence_hours": 72,
      "name": "Families who are choosing now: where are they this week?",
      "evidence": "Read today, outside the repository: results pages for ten things such a family types (a care type or a decision with Evanston, a North Shore town, or words such as 'for my mother in Evanston'); local news and community calendars for this week and next; public threads where families near here ask; the season (holiday visits, January rate letters, falls on ice, discharge after a hospital stay). Inside: ops/cloud.json scoreboard notes of the last 14 days (who came, from where, what they did).",
-     "question": "Which families within reach are deciding this week or next, what set them off, and where could this guide be in front of them within seven days at no cost? Build the first move for the best answer. Count families who could tour, not readers."
+     "question": "Which families within reach are deciding this week or next, what set them off, and where could this guide be in front of them within seven days at no cost? Build the first move for the best answer. Count families who could tour, not readers.",
+     "cadence_was_hours": 12
     },
     {
      "id": "open-field",
-     "cadence_hours": 12,
+     "cadence_hours": 72,
      "name": "An idea nobody has written down",
      "evidence": "Anything you choose to read today. Starting points: how private schools, clinics, venues, movers, estate agents and other local businesses that live on booked visits win a first visit without paying for advertising; how a small independent guide in another field became the place people start; what an older adult or a grown child does in the week before first contacting a community.",
-     "question": "Bring one transfer or one new idea that is in no file of this repository, say why it could produce a tour request here, and build its smallest real test. Wild is welcome; untestable is not."
+     "question": "Bring one transfer or one new idea that is in no file of this repository, say why it could produce a tour request here, and build its smallest real test. Wild is welcome; untestable is not.",
+     "cadence_was_hours": 12
     },
     {
      "id": "assumptions",
-     "cadence_hours": 24,
+     "cadence_hours": 72,
      "name": "One thing we believe, tested",
      "evidence": "The list 'Assumptions to challenge' in ops/GROWTH-LOOP.md, the records that bear on the one you take, and sources opened today.",
-     "question": "Take the assumption whose failure would change the most work. State it, state what would show it false, look, and decide: keep, change or drop, and what changes in the work from tomorrow (a rule challenge, a project's plan, a lens question). Add any new assumption you notice to the list."
+     "question": "Take the assumption whose failure would change the most work. State it, state what would show it false, look, and decide: keep, change or drop, and what changes in the work from tomorrow (a rule challenge, a project's plan, a lens question). Add any new assumption you notice to the list.",
+     "cadence_was_hours": 24
     },
     {
      "id": "channels",
-     "cadence_hours": 24,
+     "cadence_hours": 72,
      "name": "New ways to reach these families",
      "evidence": "ops/cloud.json scoreboard.daily and metrics (sources, ref tags, landing pages); ops/state.json (posts, experiments, replies by version); planner/projects and opportunity_map with their verdicts; and, read by you today, the places where families near Evanston and the North Shore look or ask when a parent needs care or an older adult weighs a move.",
-     "question": "Which way of reaching families who are choosing now has not been tried, or was tried in one form only, and has a first test that can go out this week without money, a new account, a telephone call or the owner's appearance? A channel closed after eight or more actions with no response stays closed unless its form changes: say what changes."
+     "question": "Which page that families near Evanston already read when a parent needs care (an office's resource page, a page answer engines cite for a local question in the PJ13 panel, a hospital's or library's family-resource page) does not yet name the guide, and what one thing would its keeper need from us to add it? Build that thing for the first such page this sprint. Then: which way of reaching families who are choosing now has not been tried in any form and has a first test that can go out this week without money, a new account, a telephone call or the owner's appearance? A channel closed after eight or more actions with no response stays closed unless its form changes: say what changes.",
+     "cadence_was_hours": 24,
+     "question_was": "Which way of reaching families who are choosing now has not been tried, or was tried in one form only, and has a first test that can go out this week without money, a new account, a telephone call or the owner's appearance? A channel closed after eight or more actions with no response stays closed unless its form changes: say what changes."
     },
     {
      "id": "partners",
-     "cadence_hours": 24,
+     "cadence_hours": 72,
      "name": "People and places a family already trusts at the decision",
      "evidence": "ops/state.json outreach (replies by version, proofs, closed organisations) and actions; ops/growth.json; the pool files under ops/proposals; and the public pages, read today, of organisations and businesses that meet families at a care decision.",
-     "question": "Who meets these families at the decision and has a reason of their own to pass this guide on (their work moves when the family moves; their residents ask them; their page lacks what we have)? Ask, don't offer: one question only they can answer. And for every organisation that has answered: the one next step that puts the guide where its families will see it. Build the list and the first batch for the operator inside every email safeguard."
+     "question": "Which pages that families and answer engines already read for Evanston senior-care questions do not list the guide, and what would their keepers need from us to add it (a line about their own service checked, a printable, a corrected fact)? Pages that are read, not organisations that exist; judged by placements (ops/research/placement_watch.py), not by sends or replies. And for every organisation that has answered: the one next step that puts the guide where its families will see it. Build the thing the first such keeper needs and the one email that offers it, inside every email safeguard.",
+     "cadence_was_hours": 24,
+     "question_was": "Who meets these families at the decision and has a reason of their own to pass this guide on (their work moves when the family moves; their residents ask them; their page lacks what we have)? Ask, don't offer: one question only they can answer. And for every organisation that has answered: the one next step that puts the guide where its families will see it. Build the list and the first batch for the operator inside every email safeguard."
     },
     {
      "id": "conversion",
-     "cadence_hours": 24,
+     "cadence_hours": 72,
      "name": "The ask: why would a family request a tour here?",
      "evidence": "The live pages a visitor passes, opened by you today on a phone-sized and a laptop-sized screen, from the three commonest landings to the tour form; every genuine visit since this lens last ran (ops/cloud.json scoreboard notes); what the three nearest communities and the top directory show at the same step.",
-     "question": "Which of the four numbers moves if one visitor source doubles, and what would the visitors from that source need at the ask? Walk the path from that source's landing to the tour form on a phone-sized screen today. Fix what is clearly at fault now (BUILD WHAT YOU FIND). What belongs to the owner (form fields, consent, privacy text, a promise in his name, a telephone number) goes to him as one line with what it is worth. The ask itself cannot be judged on a handful of views: say what number of views would be enough."
+     "question": "Which of the four numbers moves if one visitor source doubles, and what would the visitors from that source need at the ask? Walk the path from that source's landing to the tour form on a phone-sized screen today. Fix what is clearly at fault now (BUILD WHAT YOU FIND). What belongs to the owner (form fields, consent, privacy text, a promise in his name, a telephone number) goes to him as one line with what it is worth. The ask itself cannot be judged on a handful of views: say what number of views would be enough.",
+     "cadence_was_hours": 24
     },
     {
      "id": "local-seo",
-     "cadence_hours": 24,
+     "cadence_hours": 168,
      "name": "Being found for local decisions",
      "evidence": "Search Console queries and pages (ops/cloud.json, Make's weekly read); today's first results page for the local decision queries you consider, read by you; who links to the pages that rank there; Bing and DuckDuckGo for the same queries and for the site's name.",
-     "question": "Which local decision query (a care type or a decision with Evanston or a North Shore town) has a first page weak enough for this site to enter, and what would make our page the best answer there? Build or deepen that page, link it from the guides that carry impressions, list the outside pages whose link would count most and what to ask their keepers, and put changed pages in ops/operator/NEXT.md to be announced."
+     "question": "Which local decision query (a care type or a decision with Evanston or a North Shore town) has a first page weak enough for this site to enter, and what would make our page the best answer there? Build or deepen that page, link it from the guides that carry impressions, list the outside pages whose link would count most and what to ask their keepers, and put changed pages in ops/operator/NEXT.md to be announced.",
+     "cadence_was_hours": 24,
+     "marker": "search_console_read"
     },
     {
      "id": "markets",
-     "cadence_hours": 48,
+     "cadence_hours": 168,
      "name": "Families nobody near here serves well",
      "evidence": "ops/cloud.json (where visitors are, which guides they land on); ops/state.json replies; official lists and local pages read today for the neighbouring towns; public questions from families in particular situations (far away, a couple with different needs, a veteran, a parent already in a community, a short stay, another language).",
-     "question": "Which group of families within reach of Evanston has a need no local page or office answers, and what is the smallest thing we can put in their hands this week? Say how many they are, how they would find it and how its effect on the four numbers is read."
+     "question": "Which group of families within reach of Evanston has a need no local page or office answers, and what is the smallest thing we can put in their hands this week? Say how many they are, how they would find it and how its effect on the four numbers is read.",
+     "cadence_was_hours": 48
     },
     {
      "id": "competitors",
-     "cadence_hours": 48,
+     "cadence_hours": 168,
      "name": "What wins tours for others",
      "evidence": "Read today as a family would: how referral services, directories and the communities near Evanston reach families and bring them to a first visit (their pages, their path to a tour or a call, what ranks, what they hand out). Never how they earn.",
-     "question": "Which practice visibly brings them families at the point of choosing, does this guide lack it, and can it be done here inside the limits? Build the one with the strongest evidence in the guide's own honest form."
+     "question": "Which practice visibly brings them families at the point of choosing, does this guide lack it, and can it be done here inside the limits? Build the one with the strongest evidence in the guide's own honest form.",
+     "cadence_was_hours": 48
     },
     {
      "id": "experiments",
-     "cadence_hours": 24,
+     "cadence_hours": 72,
      "name": "Read, decide, next version",
      "evidence": "ops/experiments.md and every project's metric; ops/cloud.json and ops/state.json for the numbers named there.",
-     "question": "For every test whose read date has come or whose numbers have moved: read it against its baseline, decide keep, change one thing or stop, write the lesson, and build the next version of whatever is winning so that it ships this week. There is no cap on running tests: start what the lessons point to."
+     "question": "For every test whose read date has come or whose numbers have moved: read it against its baseline, decide keep, change one thing or stop, write the lesson, and build the next version of whatever is winning so that it ships this week. There is no cap on running tests: start what the lessons point to.",
+     "cadence_was_hours": 24
     },
     {
      "id": "retrospective",
-     "cadence_hours": 72,
+     "cadence_hours": 168,
      "name": "What the whole record says",
      "evidence": "ops/experiments.md, planner/projects with their logs, opportunity_map verdicts, ops/state.json replies by version and proofs, ops/cloud.json outcomes by week.",
-     "question": "What shape do the things that worked share, and the things that failed? Which strategy has earned more of the operator's slots and which should give them up? Rank the live projects by the tour requests to expect, park the weakest when more than twenty are live, and write what the next month should do differently."
+     "question": "What shape do the things that worked share, and the things that failed? Which strategy has earned more of the operator's slots and which should give them up? Rank the live projects by the tour requests to expect, park the weakest when more than twenty are live, and write what the next month should do differently.",
+     "cadence_was_hours": 72
     },
     {
      "id": "objectives",
@@ -59469,8 +59506,8 @@
      "question": "First judge yesterday's change by today's numbers: keep it, correct it or undo it, and say so. Then: which single habit, step or missing tool cost the most time, context or rework in the last day without adding to quality or results? Fix it today inside your limits (a script under ops/tools, a cache of verified facts with their read dates, a template, a method line with method-add), or, when the fix lies in the helper, the procedure or a gate, write ops/improve/proposals/<date>-<slug>.md (the evidence, the number it should move, how to test it, how to undo it) for the supervising session. One sprint a day, 45 minutes at most; --built names what you made. Never a change that loosens a check, a reader, a disclosure or a gate, and never work whose only product is a report."
     }
    ],
-   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The lab is open whenever no ready task, stock batch or project step is due and the day's hours are not used up; a session takes sprint after sprint until ELAPSED reaches SESSION_MINUTES minus 15. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day: before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one strategy moved a real step and SOMETHING BUILT: it is measured by what exists afterwards, not by its minutes, and never is a skim of the records. When STATUS.project_discovery.beyond_cadence is true, the lens's evidence has not changed since its last read: do not read it again; BUILD from what the lab already knows: the next asset of a live strategy, a wider test (enough sends, posts or pages to be read on its number), the fix a decision named, or the best unbuilt idea in ops/GROWTH-LOOP.md's idea bank. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down at least five candidate moves, two of them found in no file here. For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) Take the one or two with the most tour requests to expect for the work and for the operator's time, and BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision. An empty sprint is a real look (step 2: outside this repository, today): one of under ten minutes is not recorded, and a step that parks or fails a project is a decision, not something built. The lab rests for 12 hours only after three hours of sprints that built nothing, by the helper's clock; records made to bring the rest on do not bring it. After two empty sprints on one lens propose a better question for it. A strategy that waits for a read date or for the operator is no reason to stop: give it its not_before_utc and take the next sprint. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
-   "always_on": true,
+   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The owner, 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" THE LAB RUNS ON CADENCE: STATUS offers a lens when its cadence has passed or its evidence has changed, and at no other time; a lens that is not offered is not worked. One offered lens gets one real sprint. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day: before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one real look and, where the look finds it, one strategy moved a real step. It is measured by what reaches families afterwards (placements, qualified visitors, tour-path steps), not by its minutes and not by a thing built. BUILD ONLY WHAT WOULD SHIP AND MOVE A NUMBER: a task, packet or page made so that the sprint has something to record is the busywork the owner ruled out, and so is anything that adds to an outlet already full for the week (STATUS.stock at its target, the day's guide, fix and live-page caps used, post slots booked). First run python3 ops/loopctl.py research WORD: what an earlier session found is read, not researched again. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down the candidate moves the look found, the new ones first (three or more is usual; fewer is said plainly, never padded). For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) If one or two are worth the work and the operator's time by the tour requests to expect, BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision, and a good result when the look was real. Its result file shows the look: the sources read today (four or more outside pages or hosts, or for a records lens the files and commands read), the candidates weighed (each with its reason) and a line that starts Verdict. No minutes are counted. A step that parks or fails a project is a decision, not something built. After two empty sprints on one lens propose a better question or a longer cadence for it (ops/improve/proposals/). A strategy that waits for a read date or for the operator gets its not_before_utc. When no lens is offered and nothing else is eligible, close with --stop-reason no-worthwhile-work: the helper sets the wake at the next due item, and that is the right close, not a fault. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
+   "always_on": false,
    "rest_hours": 12,
    "lab": {
     "empty_streak": 4,
@@ -59479,10 +59516,11 @@
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
-   "always_on_about": "Since 2026-12-11T23:06Z (helper v4.9; owner, 11 Dec 2026), revised 12 Dec (v4.9.1). A cadence orders the lenses; it no longer closes the lab. When none is due by cadence, the one examined longest ago is offered again and the sprint builds from what is known. One session takes sprint after sprint. A sprint records what it built (--built or --from). An empty sprint is a real look of ten minutes or more; three hours of sprints that built nothing rest the lab 12 hours.",
+   "always_on_about": "OFF since 2026-12-15T00:08Z (supervising session, on the owner's words of 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\"). Evidence, 14 Dec 15:09 to 23:54Z: 60 sprints, 59 of them offered beyond cadence; 40 recorded something built in 60 minutes in all (mostly a small task or a note), 20 were empty and took 210 minutes; 5.3 of the day's 14.0 session hours ended in nothing found and the helper refused 134 calls. The worker's proposals of 13 and 14 Dec said the same (ops/improve/proposals/2026-12-13-lab-when-outlets-are-full.md, 2026-12-14-empty-sprint-minutes-floor.md, 2026-12-14-lab-partners-saturated.md, 2026-12-14-lab-channels-question.md). The lenses keep their evidence and questions; a cadence again says when a lens is due. Before: ALWAYS ON from 2026-12-11T23:06Z (helper v4.9). UNDO: set always_on true (the ten-minute floor and the three-hour rest return with it) and restore cadence_hours from cadence_was_hours.",
    "always_on_since": "2026-12-11T23:06Z",
    "rest_after_empty_minutes": 180,
-   "empty_min_look": 10
+   "empty_min_look": 10,
+   "on_cadence_since": "2026-12-15T00:08Z"
   },
   "learn_hours_per_day": 16,
   "idle_wake_floor_minutes": 0,
@@ -59491,7 +59529,7 @@
    "enabled": true,
    "per_weekday": 50,
    "why": "Owner, 11 Dec 2026: \"Fix the underlying controller and discovery eligibility logic\"; \"maximum productive utilization, not artificial activity\"; \"I want to see actual productive utilization and business results.\" The operator's sends are what reaches people: up to 50 on each weekday. The stock is short while any of the next five sending days has fewer than 50 items dated on or before it (helper v4.9.2, stock_view).",
-   "how": "OPERATOR STOCK (owner, 11 Dec 2026: \"maximum productive utilization, not artificial activity\"). The operator sends up to 50 prepared emails each weekday at 15:10 UTC and one post a day; nothing else reaches people, and on 11 Dec the stock covered one of the next five days. STATUS.stock shows the next five sending days (by_day) and fill_first, the nearest day that still has fewer than 50: a new item's not_before_utc is 14:30Z on fill_first, never a later day while a nearer one is short (an item goes out on or after its day; what a day cannot take rolls to the next). Work in batches of 10 to 15, one class per batch. (1) python3 ops/loopctl.py start stock:<class>. (2) Every sending day should carry at least ten verify-our-line emails while organisations with a line of ours remain or can be given one within the gates: it is the frame people answer (15 of 35); date such an email for the weekday after its line is live. Choose the class by what gets answers and reaches families (ops/state.json outreach.replies_by_version; ops/GROWTH-LOOP.md, What has been learned): FIRST a question about one line of ours that names the organisation (verify-our-line; write the line or the page first, as a review pull request, where it does not exist yet), and the questions of live projects that need enough sends to be read (four emails prove nothing: PJ12, PJ14, PJ16, PJ18, PJ23); THEN organisations with an audience of families (newsletters, resource pages, congregations, employers' benefits desks, parent, alumni and neighbourhood groups); offers to agencies last and never most of a day. CLASSES BARELY WORKED SO FAR (12 Dec; orgs_contacted shows who is taken): congregations and their care ministries, parish nurses and bulletins, town by town; employers' benefits and human-resources desks (hospitals, universities, school districts, city and county staff); condominium and co-operative boards and their managers; neighbourhood and block associations and their newsletters; alumni and faculty-retiree associations; adult day services; geriatric care managers; hospital and rehabilitation social-work and case-management departments; physicians', audiology and therapy practices; independent pharmacies; financial planners and accountants with older clients; funeral homes' aftercare programmes; park districts' and libraries' older-adult programmes in towns not yet written to. (3) For each organisation: never written to before (ops/state.json outreach.orgs_contacted_sha256 and outreach.closed_for_good, and the items already in ops/growth.json: one organisation, one email), its own page read today, a text no other organisation could receive, one page of ours that fits, the tag, the default line, the credibility line only where ops/operator/disclosure-policy.md section 9 allows it, the P.S. opt-out last. WHO CAN BE WRITTEN TO (a missing role address does not put an organisation out): (a) a role or general address the organisation prints on its own page, on its own domain or a free-mail address that carries the organisation's name: send_to and send_to_page; (b) a named person's business mailbox that the organisation prints as its contact for the matter (owner, attorney, director, coordinator): the item carries send_to_page with the page and the words beside the address, and neither the address nor the person's name; the operator reads it at send time; (c) only a contact form: type form_message with form_url and fields_checked, out when it demands a telephone number or shows a CAPTCHA today; prefer (a) and (b). Out: a private person's own mailbox (free mail under a person's name), an address found only on another site, a guessed address. MX lookup of the domain for (a) and (b). (4) Enter each in ops/growth.json ready exactly like the items already there (status ready, type email_draft, for operator, tag, org, class, subject, page, not_before_utc, domain_sha256, credibility and credibility_rule, file, note), the text in ops/proposals; run ops/operator/disclosure_check.py and ops/operator/similarity_guard.py over the batch together with the texts already ready for the same day, and rewrite what they hold back. (5) Bring ops/operator/NEXT.md section 2 up to date, validate, then python3 ops/loopctl.py stock-batch <class> --result \"<how many, for which send day, which page they point to>\" (it counts what ops/growth.json shows), commit, and count the batch in CHANGED. Then the next batch, another class. Never pad: an organisation that does not fit is left out. THE AREA AND THE FIT (12 Dec, after the first night): an organisation is written to when its people live in Evanston, on the North Shore (Skokie, Lincolnwood, Wilmette to Highland Park, Glenview, Northbrook, Morton Grove, Niles, Park Ridge) or within about seven miles of Evanston on Chicago's North Side (Rogers Park, West Ridge, Edgewater, Andersonville, Uptown, North Park, Sauganash, Forest Glen, Lincoln Square, Ravenswood, Bowmanville); farther away only when its own page shows work with older adults or family caregivers. A neighbourhood, civic or hobby group fits only when its own page shows something for older neighbours (a seniors committee, a help-your-neighbour programme, a resources column) or a newsletter that carries community resources: a festival or a meeting date is not a fact to write from, and a question about care sent to people whose page shows no tie to it is the padding this stock excludes. THE ONE FOLLOW-UP is a class of its own until 22 Dec (ops/GROWTH-LOOP.md, idea 16): type followup_draft, counted here. THE POOL DECIDES: at one email per organisation the pool near Evanston is finite; when forty minutes of research give fewer than three items, that class is used up. Sites that refuse automated reading: list them once in ops/operator/walled-sites.md (name, town, class, address of the page); the operator may read them in the owner's browser when a sending day is not covered. A class that fails today (a wall, a dead site, a pool used up) is no reason to rest: take the next class. Only when three classes in a row gave nothing, rest the stock for at most three hours and name the three (python3 ops/loopctl.py set planner/stock/rest_until_utc '\"<UTC>\"' and set planner/stock/rest_reason '\"<the three classes and why>\"'), and go on with the projects and the lab. Posts: keep seven days ready in NEXT.md section 1 the same way. REMEMBERED (helper v4.11): before you read organisations run python3 ops/loopctl.py pool-check <domains>: it says which are written to, in the stock, on hold or screened before, and gives the hash of the new ones; read only the new ones, and record every one you reject with pool-add --class CLASS --verdict '<no route | no fit | out of area | walled | wrong domain>' <domains>. A class that gave nothing is recorded with stock-batch CLASS --empty --result '<what was read, why nothing>': STATUS.stock.used_up lists such classes with the day they may be tried again; do not screen them before that day. THE PAYMENT TOOL (supervising session task ACQ-1006, 13 Dec 2026; project PJ32): in NEW first-contact emails from 14 Dec 2026 to organisations whose own families ask about cost (SHIP sites, township and city senior services, hospital and rehab discharge planners, libraries, faith communities' care ministries, home care agencies), and only where it fits the email's one question, add this one sentence before the closing lines: \"If families ask you how care could be paid for, the guide now has a free four-question tool that lists programs and benefits that may help and the free calls that can check them, without asking about money: https://evanstonseniorcareguide.com/?ref=<the email's tag>#paying-nav\" Keep the email's own tag (no new tag); the link makes it a tour-path link, so the email carries the employment sentence with the tour clause (disclosure_check.py says so). Never a second email to anyone already written to for this, except the one follow-up the rules allow; never in a reply, a verify-our-line email, an elected office's email or a post.",
+   "how": "OPERATOR STOCK (owner, 11 Dec 2026: \"maximum productive utilization, not artificial activity\"). The operator sends up to 50 prepared emails each weekday at 15:10 UTC and one post a day; nothing else reaches people, and on 11 Dec the stock covered one of the next five days. STATUS.stock shows the next three sending days (by_day) and fill_first, the nearest day that still has fewer than 50: a new item's not_before_utc is 14:30Z on fill_first, never a later day while a nearer one is short (an item goes out on or after its day; what a day cannot take rolls to the next). Work in batches of 10 to 15, one class per batch. (1) python3 ops/loopctl.py start stock:<class>. (2) Every sending day should carry at least ten verify-our-line emails while organisations with a line of ours remain or can be given one within the gates: it is the frame people answer (15 of 35); date such an email for the weekday after its line is live. PLACEMENTS ARE THE MEASURE (the worker's test of assumption 17, 14 Dec 2026: 262 emails in 28 days brought about one visitor per 50 to 100 sends, and the two live placements are the only outreach results still sending families). At least half of each day's first emails go to keepers of a public page or bulletin that families read (villages, townships, libraries, park-district 55-plus programs, senior centres, hospital and library family-resource pages), each asking for one line or offering the one thing that keeper needs. A class with no reply from a person in 14 or more sends gets no new first emails until a new reason appears. Guides that rank on Google's first two pages and were never sent (ops/research/ranked-but-never-sent-2026-12-14.md) go to the people who meet those families as their classes reopen. Three sending days are enough: more is surplus nobody ships, and 50 a weekday is the operator's ceiling, not a number to fill. Choose the class by what gets answers and reaches families (ops/state.json outreach.replies_by_version; ops/GROWTH-LOOP.md, What has been learned): FIRST a question about one line of ours that names the organisation (verify-our-line; write the line or the page first, as a review pull request, where it does not exist yet), and the questions of live projects that need enough sends to be read (four emails prove nothing: PJ12, PJ14, PJ16, PJ18, PJ23); THEN organisations with an audience of families (newsletters, resource pages, congregations, employers' benefits desks, parent, alumni and neighbourhood groups); offers to agencies last and never most of a day. CLASSES BARELY WORKED SO FAR (12 Dec; orgs_contacted shows who is taken): congregations and their care ministries, parish nurses and bulletins, town by town; employers' benefits and human-resources desks (hospitals, universities, school districts, city and county staff); condominium and co-operative boards and their managers; neighbourhood and block associations and their newsletters; alumni and faculty-retiree associations; adult day services; geriatric care managers; hospital and rehabilitation social-work and case-management departments; physicians', audiology and therapy practices; independent pharmacies; financial planners and accountants with older clients; funeral homes' aftercare programmes; park districts' and libraries' older-adult programmes in towns not yet written to. (3) For each organisation: never written to before (ops/state.json outreach.orgs_contacted_sha256 and outreach.closed_for_good, and the items already in ops/growth.json: one organisation, one email), its own page read today, a text no other organisation could receive, one page of ours that fits, the tag, the default line, the credibility line only where ops/operator/disclosure-policy.md section 9 allows it, the P.S. opt-out last. WHO CAN BE WRITTEN TO (a missing role address does not put an organisation out): (a) a role or general address the organisation prints on its own page, on its own domain or a free-mail address that carries the organisation's name: send_to and send_to_page; (b) a named person's business mailbox that the organisation prints as its contact for the matter (owner, attorney, director, coordinator): the item carries send_to_page with the page and the words beside the address, and neither the address nor the person's name; the operator reads it at send time; (c) only a contact form: type form_message with form_url and fields_checked, out when it demands a telephone number or shows a CAPTCHA today; prefer (a) and (b). Out: a private person's own mailbox (free mail under a person's name), an address found only on another site, a guessed address. MX lookup of the domain for (a) and (b). (4) Enter each in ops/growth.json ready exactly like the items already there (status ready, type email_draft, for operator, tag, org, class, subject, page, not_before_utc, domain_sha256, credibility and credibility_rule, file, note), the text in ops/proposals; run ops/operator/disclosure_check.py and ops/operator/similarity_guard.py over the batch together with the texts already ready for the same day, and rewrite what they hold back. (5) Bring ops/operator/NEXT.md section 2 up to date, validate, then python3 ops/loopctl.py stock-batch <class> --result \"<how many, for which send day, which page they point to>\" (it counts what ops/growth.json shows), commit, and count the batch in CHANGED. Then the next batch, another class. Never pad: an organisation that does not fit is left out. THE AREA AND THE FIT (12 Dec, after the first night): an organisation is written to when its people live in Evanston, on the North Shore (Skokie, Lincolnwood, Wilmette to Highland Park, Glenview, Northbrook, Morton Grove, Niles, Park Ridge) or within about seven miles of Evanston on Chicago's North Side (Rogers Park, West Ridge, Edgewater, Andersonville, Uptown, North Park, Sauganash, Forest Glen, Lincoln Square, Ravenswood, Bowmanville); farther away only when its own page shows work with older adults or family caregivers. A neighbourhood, civic or hobby group fits only when its own page shows something for older neighbours (a seniors committee, a help-your-neighbour programme, a resources column) or a newsletter that carries community resources: a festival or a meeting date is not a fact to write from, and a question about care sent to people whose page shows no tie to it is the padding this stock excludes. THE ONE FOLLOW-UP is a class of its own until 22 Dec (ops/GROWTH-LOOP.md, idea 16): type followup_draft, counted here. THE POOL DECIDES: at one email per organisation the pool near Evanston is finite; when forty minutes of research give fewer than three items, that class is used up. Sites that refuse automated reading: list them once in ops/operator/walled-sites.md (name, town, class, address of the page); the operator may read them in the owner's browser when a sending day is not covered. A class that fails today (a wall, a dead site, a pool used up) is no reason to rest: take the next class. Only when three classes in a row gave nothing, rest the stock for at most three hours and name the three (python3 ops/loopctl.py set planner/stock/rest_until_utc '\"<UTC>\"' and set planner/stock/rest_reason '\"<the three classes and why>\"'), and go on with the projects and the lab. Posts: keep seven days ready in NEXT.md section 1 the same way. REMEMBERED (helper v4.11): before you read organisations run python3 ops/loopctl.py pool-check <domains>: it says which are written to, in the stock, on hold or screened before, and gives the hash of the new ones; read only the new ones, and record every one you reject with pool-add --class CLASS --verdict '<no route | no fit | out of area | walled | wrong domain>' <domains>. A class that gave nothing is recorded with stock-batch CLASS --empty --result '<what was read, why nothing>': STATUS.stock.used_up lists such classes with the day they may be tried again; do not screen them before that day. THE PAYMENT TOOL (supervising session task ACQ-1006, 13 Dec 2026; project PJ32): in NEW first-contact emails from 14 Dec 2026 to organisations whose own families ask about cost (SHIP sites, township and city senior services, hospital and rehab discharge planners, libraries, faith communities' care ministries, home care agencies), and only where it fits the email's one question, add this one sentence before the closing lines: \"If families ask you how care could be paid for, the guide now has a free four-question tool that lists programs and benefits that may help and the free calls that can check them, without asking about money: https://evanstonseniorcareguide.com/?ref=<the email's tag>#paying-nav\" Keep the email's own tag (no new tag); the link makes it a tour-path link, so the email carries the employment sentence with the tour clause (disclosure_check.py says so). Never a second email to anyone already written to for this, except the one follow-up the rules allow; never in a reply, a verify-our-line email, an elected office's email or a post.",
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
@@ -60161,7 +60199,7 @@
     "lifted_utc": "2026-12-12T02:52Z",
     "why": "declared for eight and a half hours after one class failed that day, with other classes untried; a rest now counts from its declaration and lasts at most three hours (helper v4.9.1)"
    },
-   "days_ahead": 5,
+   "days_ahead": 3,
    "no_send_days": [
     "2026-12-25",
     "2027-01-01"
@@ -61298,7 +61336,10 @@
      "tries": 1,
      "note": "14 Dec, about 00:00Z. One sub-agent pass found small independent planners and tax firms. One Evanston office fits: a retirement planner whose only printed contact is a named person's mailbox, too few for a batch. Three are out of area (Par…"
     }
-   }
+   },
+   "days_ahead_was": 5,
+   "by_placements_since": "2026-12-15T00:08Z",
+   "by_placements_why": "Supervising session, 2026-12-15T00:08Z, on the worker's proposal ops/improve/proposals/2026-12-14-email-yield-assumption.md and the owner's words of 14 Dec 2026 (\"Prioritize meaningful business outcomes over activity volume\"): 226 to 266 items stood ready against about 40 to 50 shipped a weekday. Read on 11 Jan 2027 by placements gained and tagged visitors. UNDO: days_ahead back to days_ahead_was."
   },
   "budget_margin_minutes": 45,
   "budget_resume_minutes": 90,
@@ -61585,6 +61626,33 @@
      "utc": "2026-12-14T09:47Z",
      "by": "supervisor",
      "verdict": null
+    },
+    {
+     "key": "lab-on-cadence",
+     "utc": "2026-12-15T00:08Z",
+     "change": "the Strategy Lab is offered by cadence or new evidence only (always_on off); cadences set to how often each lens's evidence changes (operations daily; seven lenses every 3 days; six weekly, two of them also on a new Search Console read; two every 14 days)",
+     "number": "share of session time that ended in nothing found; helper refusals a day; lab sprints a day; deliverables that shipped",
+     "before": "24 h to 14 Dec 23:55Z: 5.33 of 14.0 session hours nothing found (38%); 134 refusals; 60 sprints in the last 9 hours, 59 beyond cadence; 38 sessions, median 15 minutes, 27 closed context-full; 8.93 deliverables per session hour",
+     "expect": "nothing found under 10% of session time; refusals under 20 a day; 3 to 6 sprints a day; fewer, longer sessions; the package, the reviews, PJ30 and dated tasks unchanged. KEEP if tour-path steps and placements do not fall in the 14 days after; REVERSE or shorten cadences if ready work is starved two days running while a proposal shows a missed chance",
+     "read_on": "2026-12-16"
+    },
+    {
+     "key": "stock-by-placements",
+     "utc": "2026-12-15T00:08Z",
+     "change": "stock three sending days deep (was five); at least half of each day's first emails to keepers of pages families read; classes with no reply in 14 sends stop; ranked-but-never-sent guides go out as their classes reopen (the worker's assumption 17)",
+     "number": "placements live (placement_watch.py); referral visitors and em-/hol- tagged visitors in 28 days; tour-path steps",
+     "before": "28 days to 14 Dec: 262 emails, 2 placements live, 5 referral visitors (4 of them in the last 7 days), about 1 visitor per 50 to 100 sends; replies from a person 31 of 301 in all",
+     "expect": "placements 4 or more and referral visitors 10 or more in the 28 days to 11 Jan 2027; if placements have not moved after 100 keeper emails, change the ask (what the keeper needs), not the volume",
+     "read_on": "2027-01-11"
+    },
+    {
+     "key": "lens-questions-placements",
+     "utc": "2026-12-15T00:08Z",
+     "change": "lenses partners and channels ask which pages families already read do not name the guide and what their keepers need (the worker's two proposals of 14 Dec)",
+     "number": "sprints of the two lenses that end in a shipped keeper email or asset; placements from them",
+     "before": "14 Dec: partners 3 of 4 sprints empty, channels 2 of 4, each 'built' a task in under a minute",
+     "expect": "each sprint of the two lenses names one page and builds the one thing its keeper needs; read with the 18 Dec panel and on 26 Dec",
+     "read_on": "2026-12-26"
     }
    ],
    "days": [
@@ -61614,6 +61682,45 @@
      "procedure_chars_read": 5608400,
      "per_session_chars": 163021,
      "deliverables_per_session_hour": 10.56
+    },
+    {
+     "day_to_utc": "2026-12-14T23:59Z",
+     "sessions": 38,
+     "runtime_hours": 14.0,
+     "median_minutes": 15,
+     "under_30": 27,
+     "built_hours": 8.03,
+     "nothing_found_hours": 5.33,
+     "closing_hours": 0.83,
+     "stock_added": 16,
+     "tasks_completed": 42,
+     "deliverables": 125,
+     "status_chars": 1873127,
+     "status_calls": 104,
+     "refusals": 134,
+     "holds": 0,
+     "stop_reasons": {
+      "handover": 8,
+      "context-full": 27,
+      "no-worthwhile-work": 2,
+      "time": 1
+     },
+     "sessions_by_core": {
+      "5": 33,
+      "4": 5
+     },
+     "annex_reads": {
+      "keep": 31,
+      "outreach": 13,
+      "build": 21,
+      "monitor": 4,
+      "review": 11,
+      "package": 3,
+      "fallback": 1
+     },
+     "procedure_chars_read": 2100204,
+     "per_session_chars": 143636,
+     "deliverables_per_session_hour": 8.93
     }
    ],
    "core_chars": {
@@ -61893,6 +62000,13 @@
    "words": "(no words: Joseph merged pull request 283, the rebuilt payment tool, himself, four hours after the supervising session proposed it with screenshots. By his rule of 26 Nov 2026 his merge is his approval to publish that exact version.)",
    "effect": "Live 20:31Z on main d6aa5a0, whose tree is the tree the supervising session tested (b0a552e). The question about four source hosts that went with the proposal (skokie.org, nilestownshipgov.com, www.carescout.com, dhs.state.il.us) has no answer: they stay outside PRIMARY_HOSTS, ACQ-914 and ACQ-890 wait, and nobody asks again.",
    "applied": "recorded by the supervising session 13 Dec 22:08Z (tasks ACQ-1005 and ACQ-1006): nothing more to apply"
+  },
+  {
+   "utc": "2026-12-14T23:53Z",
+   "source": "the owner, in chat with the supervising session (Mon 14 Dec 2026, 17:53 Chicago)",
+   "words": "\"Prioritize meaningful business outcomes over activity volume. Evaluate distribution, qualified traffic, durable external placements, conversion, existing asset utilization, and customer acquisition.\" \"Investigate why substantial working time is being spent on research without actionable results. Remove artificial requirements that encourage busywork while preserving necessary research depth, quality, and verification.\" \"Where the worker has already identified effective solutions, evaluate, test, and implement them rather than duplicating its research.\" \"Do not prematurely abandon promising strategies simply because they have not generated immediate results. Consider sample size, conversion timelines, and long-term compounding value. However, establish evidence-based criteria for continuing, improving, scaling, or discontinuing each strategy.\" \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" \"Reallocate resources toward higher-value opportunities whenever possible.\" \"Preserve the 6 AM-10 PM Chicago operating schedule, autonomous capabilities, editorial independence, privacy protections, and quality standards.\" \"Do not unnecessarily restructure functioning systems.\" \"Our objective is maximum sustainable business value per hour, token, and dollar-not simply maximum activity.\"",
+   "effect": "The lab runs on cadence again (always_on off; no ten-minute floor, no three-hour rest, no close refused because a lens could be offered beyond its cadence); the partners and channels lenses ask the worker's own better question (placements); the stock is three sending days deep and at least half of each day's first emails go to keepers of pages families read; HOURS AND ORDER is replaced by CAPACITY, NOT A QUOTA; ops/strategy/SCORECARD.md holds the baselines and each strategy's keep, change, scale and stop rules. The window, every safeguard, the package and the review rules are unchanged.",
+   "applied": "2026-12-15T00:08Z supervising session (state only; helper 4.12.3 unchanged)"
   }
  ],
  "strategy": {
