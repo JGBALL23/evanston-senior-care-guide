@@ -22675,6 +22675,10 @@ SHARE_GUIDES = (
     "va-caregiver-support-program",
     "illinois-medicaid-estate-recovery",
     "medicare-home-health-care",
+    # 15 Dec 2026 (ESCG worker ACQ-1055): the holiday-week touring guide,
+    # which the holiday-visit guide links to; families tour and decide with
+    # siblings over the holidays.
+    "tour-assisted-living-holiday-week-evanston",
 )
 
 def share_card(g, head):
