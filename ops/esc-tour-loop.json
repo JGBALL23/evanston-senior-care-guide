@@ -921,19 +921,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1135",
-   "task": "Verify the corrections of commit 5abe793 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
+   "id": "ACQ-1136",
+   "task": "Verify the corrections of commit 1f1a8a8 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
    "workstream": "accuracy",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:directory-audit:5abe793",
+   "key": "verify-live:directory-audit:1f1a8a8",
    "priority": 1,
-   "evidence": "commit 5abe793 on claude/directory-audit-20261215 (ACQ-1132)",
+   "evidence": "commit 1f1a8a8 on claude/directory-audit-20261215 (ACQ-1132 round 2)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T23:29Z"
+   "found_utc": "2026-12-15T23:35Z"
   }
  ],
  "completed": [
@@ -29768,6 +29768,30 @@
     "ref": "PR #344; ops/research/directory-audit-2026-12.md"
    },
    "done_utc": "2026-12-15T23:30Z"
+  },
+  {
+   "id": "ACQ-1135",
+   "task": "Verify the corrections of commit 5abe793 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:directory-audit:5abe793",
+   "priority": 1,
+   "evidence": "commit 5abe793 on claude/directory-audit-20261215 (ACQ-1132)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:29Z",
+   "result": "Reader A (agent in this session) checked 5abe793 on PR #344: 78 quotations FOUND across the three pages, 9 claims scope-checked, 1 scope defect (the HFS hotline was presented as the line for any question; HFS scopes it to benefits and covered services and sends Medicaid applications to the DHS Customer Helpline), 2 footnote dates out of date, and a stray .ilga-bundle.pem committed by mistake. Reopened. All fixed, with the three recommended additions, in 1f1a8a8. Verify task added.",
+   "verdicts": [
+    "Reopened: 1 scope defect, 2 dates"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/directory-audit-20261215-reader-A.md"
+   },
+   "done_utc": "2026-12-15T23:35Z"
   }
  ],
  "blocked": [],
@@ -29778,7 +29802,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1132 done 2026-12-15T23:30Z: One-time directory audit done. All 67 phone numbers on main's built guides and printables (15 Dec 2026) were classified. 18 were taken from a directory or anot…",
+ "last_verified_action": "ACQ-1135 done 2026-12-15T23:35Z: Reader A (agent in this session) checked 5abe793 on PR #344: 78 quotations FOUND across the three pages, 9 claims scope-checked, 1 scope defect (the HFS hotlin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30816,22 +30840,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:30Z",
+   "utc": "2026-12-15T23:35Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
     "pr:PR #343 commit 2e0feb2",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md",
-    "pr:PR #344; ops/research/directory-audit-2026-12.md"
+    "pr:PR #344; ops/research/directory-audit-2026-12.md",
+    "verification:ops/reviews/live/directory-audit-20261215-reader-A.md"
    ],
    "time_s": {
-    "tasks": 1144
+    "tasks": 1482
    },
-   "mark_utc": "2026-12-15T23:30:04Z",
+   "mark_utc": "2026-12-15T23:35:42Z",
    "productive_min": 3,
    "current": {
-    "what": "ACQ-1135",
+    "what": "ACQ-890",
     "since_utc": "2026-12-15T23:30Z"
    }
   },
