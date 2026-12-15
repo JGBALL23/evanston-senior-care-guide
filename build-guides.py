@@ -987,6 +987,9 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K15.html'),
     "ilcs_al_90_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 contents of the service delivery contract (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    # Respite Program Act definitions, read 2026-12-15 on ftp.ilga.gov (ESCG worker ACQ-1066).
+    "ilcs_respite_2": ('Respite Program Act, 320 ILCS 10/2 \u2014 definitions (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200320/Act%200010/032000100K2.html'),
     "ilcs_al_10_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 \u2014 definitions (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
     "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
@@ -11027,7 +11030,7 @@ GUIDES = [
         "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
                         "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
-                        "iac_al_4000"),
+                        "iac_al_4000", "ilcs_respite_2"),
         "body": [
             ("Start with the Caregiver Resource Center", [
                 "<p>The Illinois Family Caregiver Support Program is run by the "
@@ -11064,6 +11067,25 @@ GUIDES = [
                 "Care Program guide</a> covers them. The Senior HelpLine, "
                 '<a href="tel:+18002528966">1-800-252-8966</a>, can connect you '
                 "with the local care coordination unit that arranges it.</p>"
+            ]),
+            # 15 Dec 2026 (ESCG worker ACQ-1066, cse_014eaiSbtFqoJ2sXHk2HuPkd):
+            # 320 ILCS 10/2 (9) read that day on ftp.ilga.gov.
+            ("If the caregiver is suddenly sick or in the hospital", [
+                "<p>Illinois&rsquo;s Respite Program Act defines emergency "
+                "respite care as &ldquo;the immediate placement of a trained, "
+                "in-home respite care worker in the home during an emergency or "
+                "unplanned event, or during a temporary placement outside the "
+                "home, to substitute for the care-giver.&rdquo; One emergency it "
+                "names is an unplanned event that keeps the caregiver away from "
+                "the home for more than 4 hours when no other qualified "
+                "caregiver is available. The Act leaves needs assessments for "
+                "respite to the case coordination unit or another agency the "
+                "Department on Aging designates, and it does not say that "
+                "emergency respite is funded for every family. So if you are "
+                "suddenly ill or in the hospital, call the Senior HelpLine, "
+                '<a href="tel:+18002528966">1-800-252-8966</a>, or the Caregiver '
+                "Resource Center above, and ask whether emergency respite is "
+                "available for your parent now.</p>"
             ]),
             ("If your parent is in hospice", [
                 "<p>Medicare.gov says that if the hospice team determines a "
