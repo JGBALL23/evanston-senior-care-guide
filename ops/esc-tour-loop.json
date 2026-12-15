@@ -936,19 +936,19 @@
    "found_utc": "2026-12-15T23:09Z"
   },
   {
-   "id": "ACQ-1133",
-   "task": "Verify the corrections of commit 2e0feb2 (NSSC second step) on review PR #343 under the review rules",
+   "id": "ACQ-1134",
+   "task": "Verify the corrections of commit 6df3a1d (NSSC round 2 after reader F) on review PR #343 under the review rules",
    "workstream": "accuracy",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:nssc-caregiver-line:2e0feb2",
+   "key": "verify-live:nssc-caregiver-line:6df3a1d",
    "priority": 1,
-   "evidence": "commit 2e0feb2 on claude/nssc-caregiver-line-20261215 (ACQ-1131)",
+   "evidence": "commit 6df3a1d on claude/nssc-caregiver-line-20261215 (ACQ-1131 round 2)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T23:20Z"
+   "found_utc": "2026-12-15T23:26Z"
   }
  ],
  "completed": [
@@ -29702,6 +29702,33 @@
     "ref": "PR #343 commit 2e0feb2"
    },
    "done_utc": "2026-12-15T23:21Z"
+  },
+  {
+   "id": "ACQ-1133",
+   "task": "Verify the corrections of commit 2e0feb2 (NSSC second step) on review PR #343 under the review rules",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:nssc-caregiver-line:2e0feb2",
+   "priority": 1,
+   "evidence": "commit 2e0feb2 on claude/nssc-caregiver-line-20261215 (ACQ-1131)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:20Z",
+   "result": "Reader F (agent in this session) checked 2e0feb2 on PR #343: 39 quotations FOUND across the four guides; 12 claims scope-checked; 2 scope defects (NSSC respite requirements lacked the page's 'primary caregiver of an older adult with physical and/or cognitive limitations' scope, and gave the care-coordinator condition to 'the family'); verdict publish-ready after corrections; Reopened. Both fixed with the three recommended additions in 6df3a1d (round 2); verify task added for 6df3a1d.",
+   "verdicts": [
+    "Reopened: 2 scope defects"
+   ],
+   "sources": [
+    "https://www.nssc.org/programs/caregiver-support/"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md"
+   },
+   "done_utc": "2026-12-15T23:26Z"
   }
  ],
  "blocked": [],
@@ -29712,7 +29739,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1131 done 2026-12-15T23:21Z: Commit 2e0feb2 on PR #343 (claude/nssc-caregiver-line-20261215): nssc.org added to PRIMARY_HOSTS (own programs only, comment dated) and NAMED 'North Shore Seni…",
+ "last_verified_action": "ACQ-1133 done 2026-12-15T23:26Z: Reader F (agent in this session) checked 2e0feb2 on PR #343: 39 quotations FOUND across the four guides; 12 claims scope-checked; 2 scope defects (NSSC respite…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30750,20 +30777,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:22Z",
+   "utc": "2026-12-15T23:26Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "current": {
-    "what": "ACQ-1132",
-    "since_utc": "2026-12-15T23:21Z"
+    "what": "ACQ-1134",
+    "since_utc": "2026-12-15T23:26Z"
    },
    "deliverables": [
-    "pr:PR #343 commit 2e0feb2"
+    "pr:PR #343 commit 2e0feb2",
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md"
    ],
    "time_s": {
-    "tasks": 635
+    "tasks": 952
    },
-   "mark_utc": "2026-12-15T23:21:35Z"
+   "mark_utc": "2026-12-15T23:26:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
