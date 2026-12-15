@@ -821,23 +821,6 @@
    "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live"
   },
   {
-   "id": "ACQ-1028",
-   "task": "Refresh PR #302 (Evanston nursing homes: where to apply for Medicaid) onto #300: both change the same sentence of /guides/nursing-homes-evanston/ ('...spend-down.'). Once #300 is merged (package of 14 Dec), git merge origin/main into claude/nh-evanston-where-to-apply, keep #300's bed-hold link and #302's new paragraph in their own words, rebuild, every suite, quotecheck, and have the merged paragraph checked by an independent reader if any sentence changed.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:302",
-   "priority": 1,
-   "status": "ready",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "evidence": "package cut 14 Dec: git merge of #302 onto #300 conflicts in build-guides.py and _dist/guides/nursing-homes-evanston/index.html",
-   "expected_tour_acquisition_value": "keeps the where-to-apply paragraph for Evanston nursing home families mergeable",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
-   "found_utc": "2026-12-14T12:44Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
    "id": "ACQ-1035",
    "task": "Live-page improvement (review PR against main) to what-illinois-assisted-living-must-provide: one short section 'Care an Illinois assisted living may not take on' that names, from 210 ILCS 9/75 (re-read that day), the needs for which a person may not be accepted or kept (e.g. stage 3 or 4 pressure sores; IV or gastrostomy feedings, sterile wound care unless given by a licensed professional as the Act allows; total help with two or more daily activities; more than one paid caregiver at a time) and points to how-long-to-move-into-assisted-living-illinois, which already lists them, and to the nursing home and Supportive Living guides as the alternatives. Families search this before choosing; the answer exists on the site but under a move-in timeline heading. Then one verify-live task by an independent reader.",
    "workstream": "search",
@@ -879,27 +862,6 @@
    "status": "ready",
    "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
    "found_utc": "2026-12-14T14:04Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
-   "id": "ACQ-1040",
-   "task": "Correct the live guide illinois-medicaid-prepaid-funeral, section 'Why the month you buy it matters': it says HFS decides eligibility for 'the three months before the month of application' with no mention that HFS's federal-changes FAQ states 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' Add that sentence and its scope (applications from 1 Jan 2027), as the medicaid-pending guide already does, as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, and a packet at ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "audit:illinois-medicaid-prepaid-funeral:retro-2027",
-   "priority": 1,
-   "evidence": "main d6aa5a0 build-guides.py (14 Dec 2026): prepaid-funeral section reads 'HFS also decides eligibility for the three months before the month of application'; hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html read 14 Dec 2026: 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' (source key hfs_fed_changes_medicare already in SRC)",
-   "expected_tour_acquisition_value": "families buying a prepaid funeral contract before a Medicaid application in January 2027 time it on the right number of months; a stale rule on a decision-stage guide costs trust",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one commit on the accuracy PR, verified by an independent reader, live packet with counts and verdict, and the commit in the next package cut (before 1 Jan 2027)",
-   "not_before_utc": "2026-12-15T12:30Z",
-   "status": "ready",
-   "not_before": "next package window, so the cut that follows can carry the verified commit",
-   "found_utc": "2026-12-14T14:05Z",
    "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
@@ -1213,6 +1175,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1088",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit 5700802 on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:5700802",
+   "priority": 1,
+   "evidence": "ACQ-1040 correction commit 5700802",
+   "expected_tour_acquisition_value": "families planning a Medicaid application in 2027 get the right number of retroactive months",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T12:45Z"
   }
  ],
  "completed": [
@@ -28469,6 +28446,56 @@
    },
    "lesson": "The tour checklist PDF cannot take a new link address without being rebuilt from source; any later tag on it needs that first.",
    "done_utc": "2026-12-15T12:36Z"
+  },
+  {
+   "id": "ACQ-1028",
+   "task": "Refresh PR #302 (Evanston nursing homes: where to apply for Medicaid) onto #300: both change the same sentence of /guides/nursing-homes-evanston/ ('...spend-down.'). Once #300 is merged (package of 14 Dec), git merge origin/main into claude/nh-evanston-where-to-apply, keep #300's bed-hold link and #302's new paragraph in their own words, rebuild, every suite, quotecheck, and have the merged paragraph checked by an independent reader if any sentence changed.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:302",
+   "priority": 1,
+   "status": "done",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "package cut 14 Dec: git merge of #302 onto #300 conflicts in build-guides.py and _dist/guides/nursing-homes-evanston/index.html",
+   "expected_tour_acquisition_value": "keeps the where-to-apply paragraph for Evanston nursing home families mergeable",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
+   "found_utc": "2026-12-14T12:44Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "#302 refreshed: main (c2e299d, with #300) merged into claude/nh-evanston-where-to-apply as 118c6bd. The one conflict was placement only: #300's bed-hold sentence ends the 'spend-down.' paragraph as on main, #302's where-to-apply paragraph follows it; no sentence reworded, so no new reader pass was needed (#302's own reader check stands). build clean; test.js 821/821, check-guides 8521/8521, test_publish 32/32, test_guide_ref_carry, direct_inquiry 29/29, simple_first 381/381; quotecheck nursing-homes-evanston 2/2 FOUND. Merged into package #328 (third cut).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #302"
+   },
+   "done_utc": "2026-12-15T12:44Z"
+  },
+  {
+   "id": "ACQ-1040",
+   "task": "Correct the live guide illinois-medicaid-prepaid-funeral, section 'Why the month you buy it matters': it says HFS decides eligibility for 'the three months before the month of application' with no mention that HFS's federal-changes FAQ states 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' Add that sentence and its scope (applications from 1 Jan 2027), as the medicaid-pending guide already does, as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, and a packet at ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:illinois-medicaid-prepaid-funeral:retro-2027",
+   "priority": 1,
+   "evidence": "main d6aa5a0 build-guides.py (14 Dec 2026): prepaid-funeral section reads 'HFS also decides eligibility for the three months before the month of application'; hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html read 14 Dec 2026: 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' (source key hfs_fed_changes_medicare already in SRC)",
+   "expected_tour_acquisition_value": "families buying a prepaid funeral contract before a Medicaid application in January 2027 time it on the right number of months; a stale rule on a decision-stage guide costs trust",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the accuracy PR, verified by an independent reader, live packet with counts and verdict, and the commit in the next package cut (before 1 Jan 2027)",
+   "not_before_utc": "2026-12-15T12:30Z",
+   "status": "done",
+   "not_before": "next package window, so the cut that follows can carry the verified commit",
+   "found_utc": "2026-12-14T14:05Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "Correction applied as one commit 5700802 on claude/accuracy-20261214 (PR #325): short answer now says three earlier months (two for an application made from 1 January 2027); section 'Why the month you buy it matters' gains HFS's sentence 'Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' (hfs.illinois.gov FAQ, re-read 15 Dec 2026) with its scope; source key added; reviewed 2026-12-15 with listed 2026-12-12 (only that guide's sitemap lastmod moves). test.js 821/821, check-guides 8521/8521, quotecheck 12/12 FOUND. Packet ops/reviews/live/illinois-medicaid-prepaid-funeral.md. Verification: ACQ-1088 (independent reader).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/accuracy-20261214@5700802"
+   },
+   "done_utc": "2026-12-15T12:45Z"
   }
  ],
  "blocked": [],
@@ -28479,7 +28506,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1085 done 2026-12-15T12:36Z: Stop check first: privacy.html ('How visits are counted') and the printed text of all 7 PDFs read; none says a sheet carries no tag or that nothing is counted …",
+ "last_verified_action": "ACQ-1040 done 2026-12-15T12:45Z: Correction applied as one commit 5700802 on claude/accuracy-20261214 (PR #325): short answer now says three earlier months (two for an application made from 1 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29517,19 +29544,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:41Z",
+   "utc": "2026-12-15T12:45Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
     "publish_pr:PR #328",
     "pr:PR #329",
-    "pr:PR #330"
+    "pr:PR #330",
+    "pr:PR #302",
+    "correction:claude/accuracy-20261214@5700802"
    ],
    "time_s": {
-    "tasks": 1831
+    "tasks": 2076
    },
-   "mark_utc": "2026-12-15T12:41:31Z",
-   "productive_min": 8
+   "mark_utc": "2026-12-15T12:45:36Z",
+   "productive_min": 8,
+   "current": {
+    "what": "ACQ-1088",
+    "since_utc": "2026-12-15T12:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
