@@ -29438,10 +29438,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T15:53Z",
-  "event": "Make controller: completion of cse_014eaiSeP41jiixyNerZDVuL",
-  "picked": "none ready; PJ03 step recorded (waiting to 17 Dec 15:30Z)",
-  "why": "Worked: 4 lane plans, operator-next sweep, PJ03 tag read and 2 avenues; nothing new passed the gate; stopped: no-worthwhile-work; resume: 19:32Z lens, 16 Dec 12:00Z package"
+  "utc": "2026-12-15T15:56Z",
+  "event": "Make controller: completion of cse_014eaiSemWNvNUkbvF89RZFF",
+  "picked": "ACQ-1122 done",
+  "why": "Worked: scout SC6 run (3 candidates, 0 passed); stopped: no-worthwhile-work; resume: project discovery lens operations 19:32Z"
  },
  "last_verified_action": "ACQ-1122 done 2026-12-15T15:56Z: ACQ-1122 (15 Dec): 3 candidates, 0 passed, 0 reopened. (1) Independent adviser's free downloadable guide plus town service-area pages (trueguidesenioradvisors.…",
  "last_stop": {
@@ -30480,23 +30480,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScedaGskTrASCSPTaC",
-   "utc": "2026-12-15T15:56Z",
-   "since_utc": "2026-12-15T15:54Z",
-   "stock_ready_start": 248,
-   "productive_min": 2,
-   "deliverables": [
-    "verdict:opportunity_map/discovery/scouts SC6"
-   ],
-   "time_s": {
-    "tasks": 152
-   },
-   "mark_utc": "2026-12-15T15:56:32Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScedaGskTrASCSPTaC",
+    "start_utc": "2026-12-15T15:54Z",
+    "end_utc": "2026-12-15T15:56Z",
+    "launch": "completion of cse_014eaiSemWNvNUkbvF89RZFF",
+    "time_by_kind": {
+     "tasks": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 16,
+     "chars": 41184,
+     "status_calls": 2,
+     "status_chars": 35278,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 4767
+    },
+    "outcome": "Worked: scout SC6 run (3 candidates, 0 passed); stopped: no-worthwhile-work; resume: project discovery lens operations 19:32Z",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-1122 done",
+    "next": "no",
+    "wake_minutes": 216,
+    "next_due_utc": "2026-12-15T19:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 25.9,
+    "productive_min": 2,
+    "deliverables": [
+     "verdict:opportunity_map/discovery/scouts SC6"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event waits: ACQ-1118 PR #341 still open, others wait on owner/supervisor; owner_decisions entries carry effect texts (supervisor-recorded), left alone; scout SC6 overdue: queued and worked as ACQ-1122; plan not due; sweep.due empty; fallback resting until 2026-12-16T03:53Z; frontier not due; package cut done today; stock not due (248 ready); project discovery next at 19:32Z",
+    "resume_when": "2026-12-15T19:32Z project discovery lens operations, or a merge of PR #341",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemWNvNUkbvF89RZFF",
     "start_utc": "2026-12-15T15:48Z",
@@ -38486,95 +38560,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSewRB7XJMtr3SvQffQ",
-    "start_utc": "2026-12-13T16:02Z",
-    "end_utc": "2026-12-13T16:13Z",
-    "launch": "completion of cse_014eaiSawBS65DqZZsAqBxon",
-    "time_by_kind": {
-     "planning": 8,
-     "tasks": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 46195,
-     "status_calls": 2,
-     "status_chars": 40680,
-     "refused": 0
-    },
-    "outcome": "Worked: live-accuracy sweep (all live quotations found), bed-hold guide audit found 6 scope defects, correction ACQ-995 queued priority 1; stopped: context-full; resume: next session applies ACQ-995",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-994 done; ACQ-995 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.8,
-    "budget_used_hours_7d": 33.4,
-    "productive_min": 4,
-    "deliverables": [
-     "audit:ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 86k-character procedure read, a 29k status, the site-wide quotecheck run and two agent reports. Checked: live-accuracy sweep +1 (quotecheck --all on main da965db, 1 false-positive NOT FOUND); ACQ-994 audit (independent reader agent: 6 scope defects); plan build +0 (3/day guide cap passed, DEMAND Open topics scheduled 14 Dec); plan publish +0 (only verified page already in #298); asset-gaps +0 (no family-question evidence for two possible gaps). Not done here: ACQ-995 correction, local-seo lab sprint (beyond cadence), fallback avenues; all for the next session. Aims at: tour-form views and assessment starts via correct pages families are sent to.",
-    "resume_when": "now: ACQ-995 ready at priority 1, then the lab sprint and fallback",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-995",
-     "scouts: SC5",
-     "project discovery: lens local-seo",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T15:53Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-15T15:56Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-15T19:32Z",
@@ -38658,7 +38648,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Next due: 19:32Z project discovery lens operations, 20:57Z monitor, 21:48Z operator-next recheck once the 15 Dec block ships, 16 Dec 12:00Z package cut (with #335, #339, #341, #342) and ACQ-1035/1042/1063/1069. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source-host and tracking decisions).",
+  "next_discovery": "Next due: project discovery lens operations 19:32Z, monitor 20:57Z, sweep operator-next 21:48Z. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019; ACQ-1118 waits on the merge of PR #341.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
