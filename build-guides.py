@@ -1355,6 +1355,31 @@ SRC = {
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40300R.html'),
     "va_agent_orange": ('VA.gov \u2014 Agent Orange exposure and disability compensation',
                         'https://www.va.gov/disability/eligibility/hazardous-materials-exposure/agent-orange/'),
+    # Smoking guide, 15 Dec 2026 (ESCG worker ACQ-1119,
+    # cse_014eaiSeP41jiixyNerZDVuL). 410 ILCS 82/10, 82/15, 82/35 and 82/65 and
+    # 77 Ill. Adm. Code 295.1020, 300.4000 and 300.4040 read on ftp.ilga.gov;
+    # IDPH's Smoke-Free Illinois pages and CMS Appendix PP (Rev. 225) read the
+    # same day.
+    "ilcs_sfia_10": ('Smoke Free Illinois Act, 410 ILCS 82/10 \u2014 definitions (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K10.html'),
+    "ilcs_sfia_15": ('Smoke Free Illinois Act, 410 ILCS 82/15 \u2014 smoking in public places and places of employment prohibited (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K15.html'),
+    "ilcs_sfia_35": ('Smoke Free Illinois Act, 410 ILCS 82/35 \u2014 exemptions (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K35.html'),
+    "ilcs_sfia_65": ('Smoke Free Illinois Act, 410 ILCS 82/65 \u2014 home rule and other local regulation (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K65.html'),
+    "iac_295_1020_ftp": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 \u2014 information to be made available to the resident by the licensee',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10200R.html'),
+    "iac_300_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 300.4000 \u2014 applicability of Subpart S',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077003000S40000R.html'),
+    "iac_300_4040": ('Illinois Administrative Code, 77 Ill. Adm. Code 300.4040 \u2014 general requirements for facilities subject to Subpart S',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077003000S40400R.html'),
+    "idph_sfi": ('Illinois Department of Public Health \u2014 Smoke-Free Illinois Act',
+                 'https://www.smoke-free.illinois.gov/'),
+    "idph_sfi_complaints": ('Illinois Department of Public Health \u2014 Smoke-Free Illinois: submit complaints',
+                            'https://www.smoke-free.illinois.gov/complaints.htm'),
+    "cms_som_pp": ('CMS \u2014 State Operations Manual, Appendix PP: Guidance to Surveyors for Long Term Care Facilities (Rev. 225)',
+                   'https://www.cms.gov/medicare/provider-enrollment-and-certification/guidanceforlawsandregulations/downloads/appendix-pp-state-operations-manual.pdf'),
 }
 
 
@@ -21528,6 +21553,172 @@ GUIDES = [
             ]),
         ],
     },
+    # Smoking guide, 15 Dec 2026 (ESCG worker ACQ-1119,
+    # cse_014eaiSeP41jiixyNerZDVuL). DEMAND topic: families asking in public,
+    # before they tour, whether a parent who smokes will be taken. Read that
+    # day: the Smoke Free Illinois Act, 410 ILCS 82/10, 15, 35 and 65; 210 ILCS
+    # 9/10; 77 Ill. Adm. Code 295 (every section, searched for smoking) and
+    # 300.4000 and 300.4040; IDPH's Smoke-Free Illinois pages; CMS Appendix PP.
+    # No community is named; no price.
+    {
+        "slug": "parent-smokes-assisted-living-nursing-home-illinois",
+        "bridge": ("Where your parent may smoke is one question; which level of "
+                   "care they need is another, and it decides which kind of place "
+                   "you are asking."),
+        "reviewed": "2026-12-15",
+        "title": "My Parent Smokes: Will Assisted Living or a Nursing Home Take Them?",
+        "h1": "My parent smokes: will an Illinois assisted living or nursing home take them?",
+        "desc": ("What the Smoke Free Illinois Act says about assisted living and "
+                 "nursing homes, why its smoking-room exemption names nursing "
+                 "homes, and what to ask on a tour."),
+        "intent": "parent smokes assisted living nursing home Illinois smoking policy smoke free act smoking room vape",
+        "answer": ("<strong>No Illinois law or IDPH rule read for this guide says an "
+                   "assisted living establishment or a nursing home must refuse, or "
+                   "must accept, a resident because they smoke. The real question is "
+                   "where your parent would be allowed to smoke, and that differs "
+                   "between the two.</strong> The Smoke Free Illinois Act says an "
+                   "assisted living facility is not a private residence, and its "
+                   "exemption for a common smoking room covers only long-term care "
+                   "facilities licensed under the Nursing Home Care Act or run by the "
+                   "Illinois Department of Veterans Affairs. The Act counts "
+                   "e-cigarettes as smoking. Each community sets its own policy "
+                   "within the law, so ask every one for its written smoking policy "
+                   "on the tour."),
+        "sources": srcs("ilcs_sfia_10", "ilcs_sfia_15", "ilcs_sfia_35", "ilcs_sfia_65",
+                        "ilcs_al_10_cur", "iac_295_1020_ftp", "iac_300_4000",
+                        "iac_300_4040", "cms_som_pp", "idph_sfi",
+                        "idph_sfi_complaints", "idoa_ombudsman"),
+        "body": [
+            ("What the Smoke Free Illinois Act says", [
+                "<p>Section 15 of the Smoke Free Illinois Act says: &ldquo;No person "
+                "shall smoke in a public place or in any place of employment or "
+                "within 15 feet of any entrance to a public place or place of "
+                "employment.&rdquo; The Act&rsquo;s definitions in Section 10 list "
+                "nursing homes among public places, and say that a &ldquo;hospital, "
+                "nursing home, or assisted living facility shall not be considered a "
+                "private residence&rdquo;. That matters because Section 35 allows "
+                "smoking in private residences, so an assisted living community "
+                "cannot treat its building as a private home under this Act.</p>",
+                "<p>The Act&rsquo;s definition of smoking &ldquo;includes the use of "
+                "an electronic cigarette&rdquo;, so a parent who has switched to "
+                "vaping is covered by the same rules. The Illinois Department of "
+                "Public Health&rsquo;s Smoke-Free Illinois page says e-cigarettes "
+                "were added to the Act beginning January 1, 2024.</p>",
+                "<p>Section 65 lets local governments regulate smoking in public "
+                "places, but that regulation &ldquo;must be no less restrictive than "
+                "this Act&rdquo;, so a local rule can be stricter, not looser. This "
+                "guide did not read any local ordinance.</p>",
+            ]),
+            ("The smoking-room exemption names nursing homes, not assisted living", [
+                "<p>Section 35 lists the places where smoking is allowed despite the "
+                "rest of the Act. Paragraph (6) covers &ldquo;Common smoking rooms "
+                "in long-term care facilities operated under the authority of the "
+                "Illinois Department of Veterans Affairs or licensed under the "
+                "Nursing Home Care Act&rdquo;. Even there, the room must be "
+                "&ldquo;accessible only to residents who are smokers and have "
+                "requested in writing to have access to the common smoking "
+                "room&rdquo;, and &ldquo;the smoke shall not infiltrate other areas "
+                "of the long-term care facility.&rdquo;</p>",
+                "<p>Assisted living in Illinois is licensed under a different law, "
+                "the Assisted Living and Shared Housing Act. Its definitions say an "
+                "assisted living establishment does not mean &ldquo;A long term care "
+                "facility licensed under the Nursing Home Care Act&rdquo;. Read as "
+                "written, paragraph (6) names only nursing homes licensed under the "
+                "Nursing Home Care Act and facilities run under the Illinois "
+                "Department of Veterans Affairs; this guide found no exemption in "
+                "Section 35 that names an assisted living establishment. The Act "
+                "does not say in so many words how it applies inside a "
+                "resident&rsquo;s own apartment in assisted living, and this guide "
+                "could not confirm that from an official source, so ask the "
+                "community, and if you need a ruling, the Department of Public "
+                "Health.</p>",
+                "<p>Outdoors, the 15-foot rule in Section 15 applies to entrances "
+                "of public places and places of employment, so an outdoor smoking "
+                "spot has to be away from the doors. A community may also make "
+                "outdoor areas smoke-free on its own.</p>",
+            ]),
+            ("What the state care rules say", [
+                "<p>The Illinois Department of Public Health&rsquo;s rules for "
+                "assisted living, 77 Ill. Adm. Code 295, were searched section by "
+                "section for this guide. The only mention of smoking found was "
+                "smoking cessation, listed among employee assistance programs for "
+                "staff. No section on resident smoking was found. What the rules do "
+                "require is that, when a resident is accepted, the establishment "
+                "gives the resident or representative &ldquo;A copy of current "
+                "resident policies or a resident handbook&rdquo; (Section 295.1020). "
+                "That is where a community&rsquo;s smoking rules are likely to be "
+                "written down.</p>",
+                "<p>In the state rules for skilled nursing and intermediate care "
+                "facilities, 77 Ill. Adm. Code 300, the one written smoking policy "
+                "requirement this guide found is in Subpart S, which applies to a "
+                "facility serving people with serious mental illness. Section "
+                "300.4040 requires such a facility to have &ldquo;written policies "
+                "and procedures related to smoking&rdquo;, including a risk "
+                "assessment for individuals who smoke and where smoking is "
+                "permitted, &ldquo;if permitted at all&rdquo;.</p>",
+            ]),
+            ("The federal rules for nursing homes in Medicare or Medicaid", [
+                "<p>Nursing homes that take part in Medicare or Medicaid also follow "
+                "federal requirements. The federal surveyor guidance, Appendix PP of "
+                "the CMS State Operations Manual, quotes the requirement to "
+                "&ldquo;Establish policies, in accordance with applicable Federal, "
+                "State, and local laws and regulations, regarding smoking, smoking "
+                "areas, and smoking safety that also take into account nonsmoking "
+                "residents.&rdquo;</p>",
+                "<ul>"
+                "<li>It says: &ldquo;Smoking by residents when oxygen is in use is "
+                "prohibited&rdquo;. If your parent uses oxygen, raise this "
+                "first.</li>"
+                "<li>Where a facility permits residents to smoke, an assessment of "
+                "the resident decides whether they need supervision, and if they do, "
+                "that goes into their care plan. Precautions may include smoking only "
+                "in designated areas and limiting access to matches and lighters for "
+                "residents who need supervision.</li>"
+                "<li>If a facility changes its policy to prohibit smoking, the "
+                "guidance says &ldquo;it should allow current residents who smoke to "
+                "continue smoking in an area that maintains the quality of life for "
+                "these residents&rdquo;, which may be outside, and &ldquo;Residents "
+                "admitted after the facility changes its policy must be informed of "
+                "this policy at admission.&rdquo;</li>"
+                "</ul>",
+                "<p>This is guidance for nursing homes. This guide found no "
+                "equivalent federal guidance for assisted living, which the state "
+                "licenses.</p>",
+            ]),
+            ("What to ask on the tour", [
+                "<ul>"
+                "<li>May I have your written smoking policy, and does it cover "
+                "e-cigarettes?</li>"
+                "<li>Where, if anywhere, may a resident smoke: indoors, in their own "
+                "apartment or room, or outside, and how far from the doors?</li>"
+                "<li>Is there a supervision assessment, and who keeps the lighter or "
+                "matches if one is needed?</li>"
+                "<li>What happens if my parent uses oxygen?</li>"
+                "<li>Has the policy changed recently, and if it changes after my "
+                "parent moves in, what then?</li>"
+                "<li>What does the contract or resident handbook say happens if a "
+                "resident breaks the smoking rules?</li>"
+                "</ul>",
+                "<p>Ask the same questions at every place you visit and keep the "
+                "answers in writing. If you believe a place is breaking the Smoke "
+                "Free Illinois Act, IDPH&rsquo;s Smoke-Free Illinois page says any "
+                "person may submit a complaint by calling 866-973-4646 or online. "
+                "For a concern about a parent&rsquo;s care or rights once they live "
+                "there, the Illinois Department on Aging&rsquo;s Long-Term Care "
+                "Ombudsman Program is free. This page explains Illinois rules in "
+                "plain words from the sources listed below; it is not legal "
+                "advice.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
+                "every Illinois assisted living must provide</a> covers the services "
+                "a resident can count on. If you are not yet sure whether your "
+                "parent needs assisted living or a nursing home, the <a "
+                "href=\"/\">free six-question assessment</a> on this site asks for no "
+                "name, no email and no phone number to see your results.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -22446,10 +22637,12 @@ RELATED = {
         "parent-with-dementia-wandering-missing-illinois"],
     # Holiday-week touring guide, 13 Dec 2026 (ESCG worker): named from the
     # holiday-visit guide and the licensed-list guide.
+    # 15 Dec 2026 (ESCG worker ACQ-1119): the smoking guide replaces the quote
+    # checklist here (the checklist keeps seven other inbound links).
     "tour-assisted-living-holiday-week-evanston": [
         "noticed-changes-in-parent-holiday-visit",
         "licensed-assisted-living-evanston-idph-list",
-        "assisted-living-quote-checklist-illinois"],
+        "parent-smokes-assisted-living-nursing-home-illinois"],
     # Parkinson's guide, 13 Dec 2026 (ESCG worker): named from the move-in
     # steps guide and the VA Aid and Attendance guide.
     "parkinsons-assisted-living-or-nursing-home-illinois": [
@@ -22470,15 +22663,23 @@ RELATED = {
         "assisted-living-cost-illinois"],
     # Camera guide, 14 Dec 2026 (ESCG worker, PJ29): named from the private
     # caregiver guide and the come-and-go guide.
+    # 15 Dec 2026 (ESCG worker ACQ-1119): the smoking guide replaces the power
+    # of attorney guide here (it keeps four other inbound links).
     "camera-in-assisted-living-room-illinois": [
         "illinois-care-facility-complaint",
-        "illinois-advance-directive-power-of-attorney",
+        "parent-smokes-assisted-living-nursing-home-illinois",
         "what-illinois-assisted-living-must-provide"],
     # Parent-wants-to-leave guide, 14 Dec 2026 (ESCG worker ACQ-928): named
     # from the dementia behaviour guide and the talking-to-a-parent guide.
     "parent-wants-to-leave-assisted-living-illinois": [
         "illinois-assisted-living-involuntary-move-out",
         "parent-with-dementia-wandering-missing-illinois",
+        "illinois-care-facility-complaint"],
+    # Smoking guide, 15 Dec 2026 (ESCG worker ACQ-1119): named from the camera
+    # guide and the holiday-week touring guide.
+    "parent-smokes-assisted-living-nursing-home-illinois": [
+        "what-illinois-assisted-living-must-provide",
+        "illinois-nursing-home-resident-rights",
         "illinois-care-facility-complaint"],
 }
 
@@ -23425,6 +23626,11 @@ CARDS = {
         "My parent wants to leave assisted living",
         "Find the reason first, read the contract's termination and refund "
         "terms, and call the free ombudsman before anyone gives notice."),
+    "parent-smokes-assisted-living-nursing-home-illinois": (
+        "Checking a community",
+        "My parent smokes: will assisted living or a nursing home take them?",
+        "What the Smoke Free Illinois Act says, why its smoking-room exemption "
+        "names nursing homes, and the written policy to ask for on a tour."),
 }
 
 
