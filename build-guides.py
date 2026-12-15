@@ -880,6 +880,11 @@ SRC = {
     # Respite care in Evanston, 2026-11-29.
     "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
                   'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
+    # 15 Dec 2026 (ESCG worker ACQ-1131): North Shore Senior Center's own
+    # caregiver support page, cited for the center's own caregiver programs,
+    # contacts and respite eligibility only (owner's yes of 15 Dec 2026).
+    "nssc_caregiver": ('North Shore Senior Center \u2014 Caregiver Support',
+                       'https://www.nssc.org/programs/caregiver-support/'),
     # Who to call in Evanston, additions of 2026-12-03 (ESCG worker, ACQ-418).
     "evanston_emergency_assistance": ('City of Evanston — Emergency Assistance',
                                       'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
@@ -4470,7 +4475,7 @@ GUIDES = [
                    "statewide office &mdash; so the way in is the Senior "
                    "HelpLine, not a form."),
         "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_crc2",
-                        "idoa_caregiver_links", "ageoptions_trualta"),
+                        "idoa_caregiver_links", "ageoptions_trualta", "nssc_caregiver"),
         "body": [
             ("What the program actually is", [
                 "<p>The Illinois Department on Aging says this program grew "
@@ -4563,7 +4568,14 @@ GUIDES = [
                 "Center or Area Agency on Aging that covers your parent's "
                 "address, since services are organized locally rather than "
                 "from one statewide office.</p>",
-                "<p>Near Evanston, the Department&rsquo;s list of Caregiver "
+                "<p>Near Evanston, North Shore Senior Center&rsquo;s own "
+                "caregiver support page gives its Caregiver Support line, "
+                "<strong>847-784-6041</strong>, and caregiversupport@nssc.org. "
+                "The center describes respite there as help at home, adult day "
+                "service for people living with memory loss, or a brief stay in "
+                "a nursing facility. For "
+                "its respite, the page lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the family is open to working with a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
+                "<p>The Department&rsquo;s list of Caregiver "
                 "Resource Centers for suburban Cook County names North Shore "
                 "Senior Center for two areas. For &ldquo;Evanston &amp; Niles "
                 "Townships&rdquo; it lists the center&rsquo;s Niles office, "
@@ -4571,11 +4583,11 @@ GUIDES = [
                 "847-864-3721. For &ldquo;Maine, New Trier "
                 "&amp; Northfield Townships&rdquo; it lists the Northfield "
                 "office, 161 Northfield Road, Northfield, "
-                "<strong>847-784-6000</strong>. North Shore Senior Center "
+                "847-784-6000. North Shore Senior Center "
                 "told this guide on 15 December 2026 that the guide&rsquo;s "
-                "line about its resource center was not accurate, without yet "
-                "saying which part; to reach the center itself, call its "
-                "Northfield office, 847-784-6000. The same list names "
+                "line about its resource center was not accurate; the "
+                "Caregiver Support line above is the one the center itself "
+                "gives. The same list names "
                 "AgeOptions in Oak Park, <strong>708-383-0258</strong>, for "
                 "&ldquo;All of Suburban Cook County&rdquo;, with its TCARE "
                 "caregiver assessment.</p>",
@@ -10864,7 +10876,7 @@ GUIDES = [
                         "evanston_premise_alert",
                         "evanston_senior_social_services",
                         "evanston_snow_shoveling",
-                        "evanston_housing_rehab", "idoa_language"),
+                        "evanston_housing_rehab", "idoa_language", "nssc_caregiver"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -11011,13 +11023,18 @@ GUIDES = [
                 "Resource Center near you, and that each center "
                 "can help you locate services such as respite for the caregiver, "
                 "individual counseling and support groups, and caregiver "
-                "training. For Evanston and Niles Townships, its list gives North "
+                "training. In Evanston, start with North Shore Senior "
+                "Center&rsquo;s own Caregiver Support line, "
+                '<a href="tel:+18477846041">847-784-6041</a>, or '
+                "caregiversupport@nssc.org; the center&rsquo;s caregiver page "
+                "offers respite, counseling, support groups and caregiver "
+                "education, and lists who qualifies for its respite. For "
+                "Evanston and Niles Townships, the Department&rsquo;s list gives North "
                 "Shore Senior Center &ndash; Niles, 7900 N. Milwaukee Avenue, "
-                "Niles, 847-864-3721. North Shore Senior Center told this guide "
+                "Niles, 847-864-3721; the center told this guide "
                 "on 15 December 2026 that the guide&rsquo;s line about its "
-                "resource center was not accurate, without yet saying which "
-                "part. To reach the center itself, call its Northfield office, "
-                "which the same list gives for &ldquo;Maine, New Trier &amp; "
+                "resource center was not accurate. The same list gives the "
+                "center&rsquo;s Northfield office for &ldquo;Maine, New Trier &amp; "
                 "Northfield Townships&rdquo; as 161 Northfield Road, "
                 'Northfield, <a href="tel:+18477846000">847-784-6000</a>; the '
                 "list also gives AgeOptions, Oak Park, "
@@ -11127,12 +11144,15 @@ GUIDES = [
                  "and the City's dementia programs."),
         "intent": "local / caregiver relief",
         "answer": ("<strong>For a family caregiver in Evanston, the first call is "
-                   "the local Caregiver Resource Center.</strong> The Illinois "
-                   "Department on Aging lists North Shore Senior Center in Niles, "
+                   "North Shore Senior Center&rsquo;s Caregiver Support line, "
+                   "847-784-6041.</strong> The center&rsquo;s own caregiver page "
+                   "describes its respite as help at home, adult day service for "
+                   "people living with memory loss, or a brief stay in a nursing "
+                   "facility, and lists who qualifies (see below). The Illinois "
+                   "Department on Aging lists the center&rsquo;s Niles office, "
                    "847-864-3721, as the resource center for Evanston and Niles "
                    "Townships; the center told this guide on 15 December 2026 that "
-                   "the guide&rsquo;s line about it was not accurate, without yet "
-                   "saying which part. The same list gives the center&rsquo;s "
+                   "the guide&rsquo;s line about it was not accurate. The same list gives the center&rsquo;s "
                    "Northfield office, 847-784-6000, for Maine, New Trier and "
                    "Northfield Townships, and AgeOptions, 708-383-0258, for all of "
                    "suburban Cook County. The Department says each center can help locate "
@@ -11170,12 +11190,20 @@ GUIDES = [
         # short answer names the short stay (no in-page link: check-guides.js
         # allows a section id on one guide only); 77 Ill. Adm. Code 295.4000(a) re-read
         # that day on ftp.ilga.gov ("No more than 120 days prior to admission").
-        "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
+        "sources": srcs("nssc_caregiver", "idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
                         "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
                         "iac_al_4000", "ilcs_respite_2", "ilcs_respite_8"),
         "body": [
             ("Start with the Caregiver Resource Center", [
+                "<p>North Shore Senior Center&rsquo;s own caregiver support "
+                "page gives its Caregiver Support line, "
+                '<a href="tel:+18477846041">847-784-6041</a>, and '
+                "caregiversupport@nssc.org. It describes respite as help at "
+                "home, adult day service for people living with memory loss, "
+                "or a brief stay in a nursing facility, alongside counseling, "
+                "support groups, caregiver education and financial assistance. "
+                "For its respite, the page lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the family is open to working with a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
                 "<p>The Illinois Family Caregiver Support Program is run by the "
                 "Department on Aging with Area Agencies on Aging and local "
                 "partners. One of its stated aims is to lead family caregivers to "
@@ -11187,9 +11215,8 @@ GUIDES = [
                 "Center &ndash; Niles, 7900 N. Milwaukee Avenue, Niles, "
                 "847-864-3721, for Evanston and Niles Townships. North Shore "
                 "Senior Center told this guide on 15 December 2026 that the "
-                "guide&rsquo;s line about its resource center was not accurate, "
-                "without yet saying which part. To reach the center itself, call "
-                "its Northfield office, which the same list gives for "
+                "guide&rsquo;s line about its resource center was not accurate. "
+                "The same list gives the center&rsquo;s Northfield office for "
                 "&ldquo;Maine, New Trier &amp; Northfield Townships&rdquo; as 161 "
                 'Northfield Road, Northfield, <a href="tel:+18477846000">'
                 "847-784-6000</a>; the list also gives AgeOptions, Oak Park, "
@@ -17426,7 +17453,7 @@ GUIDES = [
         "sources": srcs("idoa_helpline", "idoa_ship", "idoa_aps_program",
                         "idoa_aps_reporting", "idph_ccr", "hfs_slp_complaint",
                         "idoa_ombudsman", "idoa_ccp", "idoa_benefit_access",
-                        "idoa_crc", "idoa_crc2", "idph_al_div",
+                        "idoa_crc", "idoa_crc2", "nssc_caregiver", "idph_al_div",
                         "idph_nursing_homes", "idoa_hco"),
         "body": [
             ("Not sure where to start", [
@@ -17576,9 +17603,10 @@ GUIDES = [
                 'Support Services, <a href="tel:+13127444016">312-744-4016</a>. '
                 "North Shore Senior Center told this guide on 15 December 2026 "
                 "that the guide&rsquo;s line about its resource center was not "
-                "accurate, without yet saying which part. To reach the center "
-                "itself, call its Northfield office, which the same list gives "
-                "for &ldquo;Maine, New Trier &amp; Northfield Townships&rdquo; as "
+                "accurate; its own caregiver page gives its Caregiver Support "
+                'line, <a href="tel:+18477846041">847-784-6041</a>, and '
+                "caregiversupport@nssc.org. The same list gives the center&rsquo;s "
+                "Northfield office for &ldquo;Maine, New Trier &amp; Northfield Townships&rdquo; as "
                 '161 Northfield Road, Northfield, <a href="tel:+18477846000">847-784-6000</a>. '
                 "Its pages list the centers for the rest of the state. "
                 '<a href="/guides/illinois-family-caregiver-support-program/">The '
@@ -24322,7 +24350,8 @@ SOURCING_BODY = [
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston and the Housing Authority of "
-        "Cook County, plus the CareScout Cost of Care Survey for typical "
+        "Cook County, North Shore Senior Center for its own programs and "
+        "contacts, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "

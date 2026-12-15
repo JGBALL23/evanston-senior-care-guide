@@ -578,7 +578,7 @@
         helps: "Counseling, support groups, training and respite, so the family can keep giving care at home for longer.",
         worth: "No reliable figure: what is offered depends on the local center.",
         qualifies: "For family caregivers of an older person; services vary by center.",
-        start: "For Evanston and Niles Townships the state lists North Shore Senior Center's Niles office, 847-864-3721; the center told this guide on 15 December 2026 that the guide's line about it was not accurate, so you can also reach the center at its Northfield office, 847-784-6000 (which the state lists for Maine, New Trier and Northfield Townships), or AgeOptions, 708-383-0258, which the state lists for all of suburban Cook County; elsewhere, the Senior HelpLine."
+        start: "In Evanston, North Shore Senior Center's own Caregiver Support line, 847-784-6041 (caregiversupport@nssc.org). The state lists the center's Niles office, 847-864-3721, for Evanston and Niles Townships, but the center told this guide on 15 December 2026 that the guide's line about it was not accurate; the state lists its Northfield office, 847-784-6000, for Maine, New Trier and Northfield Townships, and AgeOptions, 708-383-0258, for all of suburban Cook County; elsewhere, the Senior HelpLine."
       },
       guide_figures: [],
       guide: "/guides/illinois-family-caregiver-support-program/",
@@ -589,7 +589,11 @@
          accurate (which part, not yet said); the same page, re-read 15 Dec
          2026, gives "Maine, New Trier & Northfield Townships North Shore
          Senior Center 161 Northfield Road ... 847-784-6000" and "All of
-         Suburban Cook County AgeOptions ... 708-383-0258". */
+         Suburban Cook County AgeOptions ... 708-383-0258". 15 Dec 2026 (ESCG
+         worker ACQ-1131, owner's yes to nssc.org that day): the center's own
+         caregiver support page (https://www.nssc.org/programs/caregiver-support/,
+         read 15 Dec 2026) gives "our Caregiver Support line at 847.784.6041"
+         and "caregiversupport@nssc.org". */
       official: "https://ilaging.illinois.gov/programs/caregiver/crc2.html"
     },
     {
