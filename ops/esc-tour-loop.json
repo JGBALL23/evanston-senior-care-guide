@@ -29522,10 +29522,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T19:45Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API fire with a GSC read of 9 Dec)",
-  "picked": "ACQ-1123 done; lab operations built ops/tools/status_digest.py",
-  "why": "Worked: 56 post texts tagged by disclosure case, 8 corrected to the owner's rule; status digest tool built; stopped: no-worthwhile-work; resume: monitor at 20:57Z"
+  "utc": "2026-12-15T20:54Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1124 done, ACQ-1125 done",
+  "why": "Worked: monitor (site ok, 0 tour requests, 3 org replies), #335 refreshed clean, resource-center line verified against the state list; stopped: no-worthwhile-work; resume: sweep operator-next 21:48Z"
  },
  "last_verified_action": "ACQ-1125 done 2026-12-15T20:53Z: Verdict: the official source still supports the live sentence; no page changed. The Department on Aging's list (ilaging.illinois.gov/programs/caregiver/crc2.ht…",
  "last_stop": {
@@ -30564,24 +30564,103 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdsew3nn6Hh4PBtRcD",
-   "utc": "2026-12-15T20:53Z",
-   "since_utc": "2026-12-15T20:41Z",
-   "stock_ready_start": 210,
-   "time_s": {
-    "monitor": 194,
-    "tasks": 572
-   },
-   "mark_utc": "2026-12-15T20:53:46Z",
-   "deliverables": [
-    "pr:#335 @ 6763e7a",
-    "verdict:ops/proposals/reply-senior-centre-resource-line-2026-12-15.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdsew3nn6Hh4PBtRcD",
+    "start_utc": "2026-12-15T20:41Z",
+    "end_utc": "2026-12-15T20:54Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 3,
+     "tasks": 10,
+     "close": 0
+    },
+    "helper": {
+     "calls": 22,
+     "chars": 74424,
+     "status_calls": 4,
+     "status_chars": 52394,
+     "refused": 2
+    },
+    "refused_by": {
+     "start (annex not read)": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 19996
+    },
+    "outcome": "Worked: monitor (site ok, 0 tour requests, 3 org replies), #335 refreshed clean, resource-center line verified against the state list; stopped: no-worthwhile-work; resume: sweep operator-next 21:48Z",
+    "done": 2,
+    "changed": 3,
+    "tasks": "ACQ-1124 done, ACQ-1125 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-15T21:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 25.7,
+    "productive_min": 0,
+    "deliverables": [
+     "pr:#335 @ 6763e7a",
+     "verdict:ops/proposals/reply-senior-centre-resource-line-2026-12-15.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor due: done (Netlify, Gmail, 24 PRs; #328 merged and live, lanes' merged PRs removed, #335 dirty -> ACQ-1124). Ready tasks: ACQ-1124 done, ACQ-1125 done (verdict watch, reply text for the operator). plan not due; sweep.due empty (operator-next 21:48Z, channel-yield 00:16Z); fallback resting until 2026-12-16T03:53Z; frontier not due; projects none due; stock not due (210 ready); project discovery not due; package 15 Dec done, next 16 Dec 14:00Z. Event waits ACQ-890/914/1009/1013/1019 on the supervising session, ACQ-1118 on #341 merge.",
+    "resume_when": "sweep angle operator-next at 2026-12-15T21:48Z, or the senior centre's answer in the em-1207vb thread",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
     "start_utc": "2026-12-15T19:41Z",
@@ -38569,106 +38648,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfAUzJgkbqvyoj3KTu",
-    "start_utc": "2026-12-13T16:31Z",
-    "end_utc": "2026-12-13T16:39Z",
-    "launch": "completion of cse_014eaiSfCfhphfWA3pzJfmqU",
-    "time_by_kind": {
-     "tasks": 6,
-     "lab": 1,
-     "close": 1
-    },
-    "helper": {
-     "calls": 26,
-     "chars": 58971,
-     "status_calls": 2,
-     "status_chars": 39598,
-     "refused": 2
-    },
-    "outcome": "Worked: SC5 recheck (2 map items to act); markets sprint queued younger-onset dementia guide (DEMAND drafts c41127e, ACQ-998); seekers look found nothing; stopped: context-full; resume: next session at once",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-997 done; ACQ-998 waiting_on_data (15 Dec 00:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 33.4,
-    "productive_min": 0,
-    "deliverables": [
-     "map_item:opportunity_map SC5 13 Dec",
-     "lab:markets built task:ACQ-998"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure read from Airtable, a full first status (about 26,000 characters), map-item notes for SC5 and two research sub-agent reports. Done: SC5 (ACQ-997); lab markets built ACQ-998 + DEMAND topic. Lab seekers (second today, not recorded: under 10 minutes by the clock): Evanston Now and RoundTable December items, Patch for six North Shore towns, EPL events, library senior directory 404, Google suggestions for ten local decision queries (all covered by live guides), a phone walk guide -> 6 questions -> tour links (no fault; walk-test beacons logged as not genuine). Rejected: nursing-home social services (hospital/rehab routes dropped earlier, and nursing home…",
-    "resume_when": "the next session at once: lens seekers again with a fresh context, then operations/open-field from 19:42Z; PJ03 read 22:15Z; Search Console read about 16 Dec; ACQ-998 from 15 Dec 00:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "markets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "seekers"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-998"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens seekers",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T19:45Z",
+   "written_utc": "2026-12-15T20:54Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T20:57Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-15T21:48Z",
      "what": "sweep angle operator-next"
@@ -38688,6 +38673,10 @@
     {
      "utc": "2026-12-16T03:18Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-16T03:18Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -38747,7 +38736,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Monitor due 20:57Z, sweep angle operator-next 21:48Z, channel-yield 00:16Z; the fallback rests until 03:53Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019; on the merge of PR #341: ACQ-1118.",
+  "next_discovery": "Next: sweep operator-next at 21:48Z, channel-yield 00:16Z; refresh-pr and correction work comes from the monitor. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019 decisions; ACQ-1118 waits on the merge of #341; the senior centre's answer on the caregiver-resource-center line (reply text ready for the operator).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
