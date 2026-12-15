@@ -149,7 +149,7 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Who to call in Evanston when an older parent needs help</h1>
-<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED}; offices can change them.</p>
+<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED} (the caregiver row on the state&rsquo;s list, ${CHECKED_CRC} 2026); offices can change them.</p>
 ${sections}
 <div class="foot">
   <div class="l"><div>Sources (checked ${CHECKED}; caregiver row ${CHECKED_CRC}):</div><ol>${sources}</ol></div>
