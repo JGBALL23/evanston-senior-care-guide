@@ -815,27 +815,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1056",
-   "task": "Build the guide as a review pull request against main (statute sources on ilga.gov, which drafts' gate does not allow): 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' from 210 ILCS 9/75 and 77 Ill. Adm. Code 295 (re-read that day), in a family's words: the needs an establishment may not accept or keep, what a memory care unit may accept, the assessment before move-in, and where a parent who does not qualify goes next (nursing home, supportive living, home care guides already live). First screen answers the question; the six questions and the tour checklist as next steps. Not a ranking of communities; no Westminster Place mention (general page: default disclosure line).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:who-qualifies-assisted-living-illinois",
-   "evidence": "14 Dec 2026, read outside the repository by sub-agents: Google suggest and DuckDuckGo autocomplete offer 'what qualifies for assisted living' and 'do i qualify for assisted living'; the first results page for 'what qualifies for assisted living Illinois' holds an old federal state-profile PDF (aspe.hhs.gov), two trade-group PDFs (ahcancal.org 2019), the rule and statute pages (ilga.gov, justia) and a 2004 archive PDF: no page written for families, so the place is reachable. No live guide's h1 answers it (main build-guides.py read 14 Dec). Today's three new guides (#308, #317, #318) and DEMAND Open at three topics leave a task for 15 Dec as the route.",
-   "expected_tour_acquisition_value": "a family checking whether a parent can move into assisted living is at the decision; the page answers first and offers the six questions and the tour checklist; read by Search Console impressions for qualify/eligibility queries (baseline 0) and assessment starts from the page",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "not_before_utc": "2026-12-15T13:15Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from current main, ROUTINE.md standards and the five checks passing, quotation checker FOUND on every quotation, the page reviewed by an independent reader; ACQ-1035's section then links to this guide instead of repeating the list",
-   "status": "ready",
-   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
-   "score": 3.0,
-   "found_utc": "2026-12-14T18:09Z"
-  },
-  {
    "id": "ACQ-1057",
    "task": "Named next step under the short answer on three more guides the email stock links (Medicaid-pending nursing home, talking to a parent about assisted living, unsafe driving): one review PR from current main adding them to ANSWER_NEXT",
    "workstream": "conversion",
@@ -961,24 +940,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1110",
-   "task": "Verify the corrections to who-qualifies-for-assisted-living-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:who-qualifies-for-assisted-living-illinois:0a678e7",
-   "priority": 1,
-   "evidence": "corrections commit 0a678e7 on claude/guide-who-qualifies-al per ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T14:41Z"
   }
  ],
  "completed": [
@@ -29054,6 +29015,59 @@
     "ref": "ops/reviews/who-qualifies-for-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-15T14:41Z"
+  },
+  {
+   "id": "ACQ-1110",
+   "task": "Verify the corrections to who-qualifies-for-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:who-qualifies-for-assisted-living-illinois:0a678e7",
+   "priority": 1,
+   "evidence": "corrections commit 0a678e7 on claude/guide-who-qualifies-al per ops/reviews/who-qualifies-for-assisted-living-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T14:41Z",
+   "result": "Second independent reader (fresh agent) checked the five sentences commit 0a678e7 changed on who-qualifies-for-assisted-living-illinois against 210 ILCS 9/75(d),(f),(g), 9/150(c) and 77 Ill. Adm. Code 295.4000(h), all fetched 15 Dec: same scope on each; quotecheck 5/5 FOUND. Corrections verified; packet line added.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/who-qualifies-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:43Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1056",
+   "task": "Build the guide as a review pull request against main (statute sources on ilga.gov, which drafts' gate does not allow): 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' from 210 ILCS 9/75 and 77 Ill. Adm. Code 295 (re-read that day), in a family's words: the needs an establishment may not accept or keep, what a memory care unit may accept, the assessment before move-in, and where a parent who does not qualify goes next (nursing home, supportive living, home care guides already live). First screen answers the question; the six questions and the tour checklist as next steps. Not a ranking of communities; no Westminster Place mention (general page: default disclosure line).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:who-qualifies-assisted-living-illinois",
+   "evidence": "14 Dec 2026, read outside the repository by sub-agents: Google suggest and DuckDuckGo autocomplete offer 'what qualifies for assisted living' and 'do i qualify for assisted living'; the first results page for 'what qualifies for assisted living Illinois' holds an old federal state-profile PDF (aspe.hhs.gov), two trade-group PDFs (ahcancal.org 2019), the rule and statute pages (ilga.gov, justia) and a 2004 archive PDF: no page written for families, so the place is reachable. No live guide's h1 answers it (main build-guides.py read 14 Dec). Today's three new guides (#308, #317, #318) and DEMAND Open at three topics leave a task for 15 Dec as the route.",
+   "expected_tour_acquisition_value": "a family checking whether a parent can move into assisted living is at the decision; the page answers first and offers the six questions and the tour checklist; read by Search Console impressions for qualify/eligibility queries (baseline 0) and assessment starts from the page",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main, ROUTINE.md standards and the five checks passing, quotation checker FOUND on every quotation, the page reviewed by an independent reader; ACQ-1035's section then links to this guide instead of repeating the list",
+   "status": "done",
+   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
+   "score": 3.0,
+   "found_utc": "2026-12-14T18:09Z",
+   "result": "Built 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' (who-qualifies-for-assisted-living-illinois) from 210 ILCS 9/75, 9/15, 9/150 and 77 IAC 295.4000, read 15 Dec on ftp.ilga.gov; review PR #339 against main (commits 8795470, 0a678e7). Checks: build ok, test.js 821/821, check-guides 8597/0, citations: 3 dead on other live guides only (this page's 4 sources 200), mobile-nav SKIP, simple_first 381/381, quotecheck 5/5 FOUND. Reader packet: publish-ready after corrections; all applied; Corrections verified. Tour checklist download not added: check-guides limits it to a fixed guide list. Linked from must-provide and move-in timeline RELATED lists. ACQ-1035's planned section should link here instead of repeating the list.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #339"
+   },
+   "lesson": "check-guides allows the tour checklist download only on a fixed list of guides; offer the assessment instead on new guides.",
+   "done_utc": "2026-12-15T14:43Z"
   }
  ],
  "blocked": [],
@@ -29064,7 +29078,7 @@
   "picked": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
   "why": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)"
  },
- "last_verified_action": "ACQ-1109 done 2026-12-15T14:41Z: Independent reader (fresh agent in this session) reviewed who-qualifies-for-assisted-living-illinois at 8795470: 5/5 quotations FOUND, 35 claims scope-checked,…",
+ "last_verified_action": "ACQ-1056 done 2026-12-15T14:43Z: Built 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' (who-qualifies-for-assisted-living-illinois) from 21…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30102,21 +30116,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:41Z",
+   "utc": "2026-12-15T14:43Z",
    "since_utc": "2026-12-15T14:26Z",
    "stock_ready_start": 248,
-   "productive_min": 1,
+   "productive_min": 4,
    "deliverables": [
     "project:PJ30 search",
     "project:PJ05 measure",
     "project:PJ08 measure",
-    "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md"
+    "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
+    "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
+    "publish_pr:PR #339"
    ],
    "time_s": {
     "projects": 675,
-    "tasks": 262
+    "tasks": 378
    },
-   "mark_utc": "2026-12-15T14:41:37Z"
+   "mark_utc": "2026-12-15T14:43:33Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38340,9 +38356,10 @@
     "open_prs": [
      326,
      335,
-     337
+     337,
+     339
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
     "last_plan_result": "15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete read): no decision-stage need without an asset; this session built the discharge-questions printable (#327) from the one gap found (ACQ-1075…",
