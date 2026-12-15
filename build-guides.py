@@ -22673,7 +22673,6 @@ ANSWER_NEXT = {
     # c2e299d.
     "home-modifications-stair-lift-ramp-illinois": "g-homemod",
     "parent-belongings-moving-assisted-living-evanston": "g-belongings",
-    "va-aid-and-attendance-benefit": "g-aidattend",
     "how-long-to-move-into-assisted-living-illinois": "g-movetime",
     "illinois-who-to-call": "g-ilwhotocall",
     "parent-nursing-home-assisted-living-closing-illinois": "g-closing",
@@ -22683,7 +22682,6 @@ ANSWER_NEXT = {
     # operator's em-1214b and em-1210s31 links land; Parkinson's had the
     # most in-site referrals of the new guides.
     "levels-of-senior-care-explained": "g-levels",
-    "illinois-senior-health-insurance-program": "g-ship",
     "parkinsons-assisted-living-or-nursing-home-illinois": "g-parkinsons",
 }
 # The five guides with the most arrivals (Search Console pages of the
