@@ -22178,10 +22178,14 @@ GUIDES = [
                    "p.m., links people 60 and older and their caregivers to "
                    "local services. Niles Township, which serves Skokie, runs "
                    "General Assistance, Emergency Assistance, a food pantry and "
-                   "a legal help desk for residents 60 and older. For suspected "
-                   "abuse, neglect or exploitation of an older person, the "
-                   "statewide, 24-hour Adult Protective Services Hotline is "
-                   "1-866-800-1409."),
+                   "a legal help desk for residents 60 and older who meet its "
+                   "financial eligibility. For suspected abuse, neglect or "
+                   "exploitation of an older person living at home or elsewhere "
+                   "in the community, the statewide, 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent in a nursing "
+                   "home, the state&rsquo;s line is the Illinois Department of "
+                   "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                   "1-800-252-4343."),
         "sources": srcs("skokie_human_services", "skokie_senior_disability",
                         "skokie_reassurance", "skokie_ship",
                         "skokie_benefit_access", "skokie_transportation",
@@ -22189,6 +22193,7 @@ GUIDES = [
                         "niles_twp_social", "niles_twp_programs",
                         "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
                         "idoa_helpline", "idoa_aps_program",
+                        "idoa_abuse_reporting", "idoa_benefit_access",
                         "idoa_ombudsman_regions"),
         "body": [
             ("Not sure where to start", [
@@ -22214,8 +22219,16 @@ GUIDES = [
                 "abuse, neglect, exploitation of and self-neglect of an older "
                 "person, call the statewide, 24-hour Adult Protective Services "
                 'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
-                "For deaf and speech-impaired callers it gives Illinois Relay at "
-                "711. "
+                "On the same page it says APS covers &ldquo;adults age 60 or older, "
+                "and adults age 18-59 with disabilities living in the "
+                "community&rdquo;. For a parent who lives in a nursing facility, "
+                "the Department&rsquo;s Report Abuse page says to call the "
+                "Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
+                '<a href="/guides/illinois-care-facility-complaint/">how to '
+                "report a problem at an Illinois care facility</a> covers that "
+                "line. For deaf and speech-impaired callers the APS page gives "
+                "Illinois Relay at 711. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -22241,7 +22254,12 @@ GUIDES = [
                 "<p><strong>Getting around.</strong> For transportation options "
                 "for older residents and people with disabilities, the "
                 "Village&rsquo;s Transportation Services page says to contact the "
-                "Human Services Division at 847-933-8208.</p>",
+                "Human Services Division at 847-933-8208. For a parent on Illinois "
+                "Medicaid or in a Medicare Advantage plan, the same page says "
+                "non-emergency transportation for medical appointments "
+                "&ldquo;may be covered by Illinois Medicaid or Medicare Advantage "
+                "plans&rdquo; and to contact the plan; it says nothing about "
+                "Original Medicare.</p>",
             ]),
             ("Money, benefits and Medicare questions", [
                 "<p><strong>Benefit Access applications.</strong> The Village "
@@ -22249,6 +22267,8 @@ GUIDES = [
                 "Access Program, by appointment at 847-933-8208. It says: "
                 "&ldquo;To be eligible, applicants must be at least 65 years old "
                 "or have a disability and meet low-income requirements.&rdquo; "
+                "The Department on Aging&rsquo;s own age rule also counts a "
+                "parent who becomes 65 during the current year. "
                 '<a href="/guides/illinois-benefit-access-program/">The Benefit '
                 "Access guide</a> explains the program.</p>",
                 "<p><strong>Medicare counseling (SHIP).</strong> The Village "
@@ -22266,12 +22286,24 @@ GUIDES = [
                 "to eligible Niles Township residents who currently have no "
                 "income due to lack of employment or are awaiting a decision on "
                 "their Supplemental Security Income (SSI) or Social Security "
-                "Disability Insurance (SSDI) claim.&rdquo; For Emergency "
+                "Disability Insurance (SSDI) claim.&rdquo; The township says "
+                "&ldquo;Eligible individuals can receive up to $700 a month toward "
+                "rent or utilities paid directly to the vendor on behalf of the "
+                "client&rdquo;, and that applicants must be 18 or older and "
+                "actively seeking employment or social security benefits, so a "
+                "parent already receiving Social Security is unlikely to fit it. "
+                "For Emergency "
                 "Assistance, it says &ldquo;you must have a 5 day eviction "
                 "notice from a landlord or a disconnection notice from a utility "
                 "company&rdquo;, and that the program &ldquo;is available once in "
                 "a 12-month period per household.&rdquo; The Niles Township Food "
-                'Pantry is on <a href="tel:+18479830073">847-983-0073</a>.</p>',
+                'Pantry, on <a href="tel:+18479830073">847-983-0073</a>, is '
+                "&ldquo;operated for the benefit of Township residents who are in "
+                "need&rdquo;; it lists hours Monday to Friday, 9:30 to 11:30 a.m. "
+                "and 1:00 to 3:30 p.m., with Tuesday evening hours from 4:30 to "
+                "6:30 p.m., and says &ldquo;The Food Pantry is closed on the last "
+                "two business days of the month for cleaning and "
+                "restocking.&rdquo;</p>",
             ]),
             ("A legal question", [
                 "<p>Niles Township&rsquo;s Senior Legal Help Desk &ldquo;is "
