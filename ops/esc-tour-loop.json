@@ -28402,10 +28402,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T02:12Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
+  "utc": "2026-12-15T04:13Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: draft-review and publish-ready sweeps found nothing (dementia-evenings merged via PR #298). stopped: no-worthwhile-work; resume: night watch 04:00Z or window opens 12:00Z"
+  "why": "Night watch: monitoring only; site ok, 2 genuine visitors, 0 tour requests, 1 org reply already answered; stopped: no-worthwhile-work (window closed); resume: window opens 2026-12-15T12:00Z"
  },
  "last_verified_action": "ACQ-1084 done 2026-12-15T01:35Z: Independent reader (fresh agent, exact brief) checked 1e6d663 (VDC copay paragraph): 12/12 found, 3 claims scope-checked, 0 defects: Corrections verified. A fu…",
  "last_stop": {
@@ -29443,19 +29443,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScY5RogQkrsSheXsyw",
-   "utc": "2026-12-15T04:13Z",
-   "since_utc": "2026-12-15T04:11Z",
-   "stock_ready_start": 248,
-   "time_s": {
-    "monitor": 142
-   },
-   "mark_utc": "2026-12-15T04:13:22Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T04:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScY5RogQkrsSheXsyw",
+    "start_utc": "2026-12-15T04:11Z",
+    "end_utc": "2026-12-15T04:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 8,
+     "chars": 36778,
+     "status_calls": 1,
+     "status_chars": 26213,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only; site ok, 2 genuine visitors, 0 tour requests, 1 org reply already answered; stopped: no-worthwhile-work (window closed); resume: window opens 2026-12-15T12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 270,
+    "next_due_utc": "2026-12-15T06:01Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.4,
+    "budget_used_hours_7d": 26.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Outside the 6-22 Chicago window: only the monitor was eligible (done). Package next due 12:00Z; ready tasks ACQ-515, ACQ-1020, ACQ-1023 due 12:00Z; planner cooling until 06:01Z; sweep, frontier, fallback, projects, stock not due; 5 event waits on the supervising session or package (ACQ-890, 914, 1009, 1013, 1019).",
+    "resume_when": "operating window opens 2026-12-15T12:00Z (package cut and ready tasks), or the next monitor at 09:04Z",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSdmdnzxYe3DJ2NQmQa",
     "start_utc": "2026-12-15T02:11Z",
@@ -37294,123 +37370,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSarXdSyiqArPLpNddC",
-    "start_utc": "2026-12-13T09:25Z",
-    "end_utc": "2026-12-13T10:04Z",
-    "launch": "completion of cse_014eaiSe5W5MQM4TtwnqbtVo",
-    "time_by_kind": {
-     "planning": 1,
-     "discovery: nothing found": 3,
-     "tasks": 35,
-     "lab": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 46,
-     "chars": 41893,
-     "status_calls": 1,
-     "status_chars": 26008,
-     "refused": 2
-    },
-    "outcome": "Worked: built and verified a guide on assisted living move-in specials (branch claude/guide-move-in-specials, PR held to 14 Dec by the 3-a-day rule); search plan +0. stopped: context-full; resume: 11:48Z sweep, 12:00Z package cut",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-968 done, ACQ-969 done, ACQ-970 done, ACQ-972 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T11:48Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 30.7,
-    "productive_min": 23,
-    "deliverables": [
-     "guide:claude/guide-move-in-specials d170674",
-     "review_packet:ops/reviews/assisted-living-move-in-specials-illinois.md",
-     "correction:claude/guide-move-in-specials a39cee5",
-     "lab:competitors built task:ACQ-968, task:ACQ-970"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,821-character procedure, ops/GROWTH-LOOP.md (35,298), the full first status with addenda, a live sitemap crawl, three sub-agent reports and two reader checks. Search lane planned +0 (no new gap; #285 pending). Lens competitors: built ACQ-968 from community sites and autocomplete read today; reviewed, corrected twice, verified. Lens objectives: Q1-4 visitors flat at about 1 a day; posts are limited by group rules and admin approvals (operator's Facebook), the town report exists on drafts, today's local-search improvement is #285; nothing buildable here without fresh reads. Explored needs (2027 laws), channels (aging-in-place villages; F533 equipment stores) and search (memo…",
-    "resume_when": "11:48Z demand-questions sweep, 11:58Z monitor, 12:00Z package cut and window start",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-968",
-      "task:ACQ-970"
-     ]
-    },
-    "next_work": [
-     "ready tasks: ACQ-971",
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T02:12Z",
+   "written_utc": "2026-12-15T04:13Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T04:00Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-15T06:01Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-15T09:04Z",
-     "what": "monitor"
+     "utc": "2026-12-15T09:13Z",
+     "what": "night watch: monitoring pass"
     },
     {
      "utc": "2026-12-15T09:36Z",
@@ -37423,6 +37395,10 @@
     {
      "utc": "2026-12-15T12:00Z",
      "what": "ACQ-1020"
+    },
+    {
+     "utc": "2026-12-15T12:00Z",
+     "what": "ACQ-1023"
     }
    ]
   },
