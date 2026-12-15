@@ -4573,8 +4573,9 @@ GUIDES = [
                 "<strong>847-784-6041</strong>, and caregiversupport@nssc.org. "
                 "The center describes respite there as help at home, adult day "
                 "service for people living with memory loss, or a brief stay in "
-                "a nursing facility. For "
-                "its respite, the page lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the family is open to working with a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
+                "a nursing facility. The page offers its respite to the primary "
+                "caregiver of an older adult who has physical or cognitive "
+                "limitations, and lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the person cared for is open to a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
                 "<p>The Department&rsquo;s list of Caregiver "
                 "Resource Centers for suburban Cook County names North Shore "
                 "Senior Center for two areas. For &ldquo;Evanston &amp; Niles "
@@ -11195,7 +11196,7 @@ GUIDES = [
                         "idoa_helpline", "ilcs_al_10_cur", "ilcs_al_15_cur",
                         "iac_al_4000", "ilcs_respite_2", "ilcs_respite_8"),
         "body": [
-            ("Start with the Caregiver Resource Center", [
+            ("Start with North Shore Senior Center and the state&rsquo;s resource centers", [
                 "<p>North Shore Senior Center&rsquo;s own caregiver support "
                 "page gives its Caregiver Support line, "
                 '<a href="tel:+18477846041">847-784-6041</a>, and '
@@ -11203,7 +11204,12 @@ GUIDES = [
                 "home, adult day service for people living with memory loss, "
                 "or a brief stay in a nursing facility, alongside counseling, "
                 "support groups, caregiver education and financial assistance. "
-                "For its respite, the page lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the family is open to working with a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
+                "The page offers its respite to the primary caregiver of an older "
+                "adult who has physical or cognitive limitations, and lists these requirements: the person cared for is 60 or older or has a diagnosis of dementia or another degenerative condition; lives with the family caregiver or gets significant care from a family member; lives in Evanston or in Maine, New Trier, Niles or Northfield Township; there is some sign of caregiver stress; and the person cared for is open to a center care coordinator and has had a comprehensive care coordination assessment in the past 12 months.</p>",
+                "<p>The same page says respite may also be arranged in a family "
+                "emergency when there is no back-up family support, and that its "
+                "caregiver specialists can be available after hours and on "
+                "weekends, by appointment only.</p>",
                 "<p>The Illinois Family Caregiver Support Program is run by the "
                 "Department on Aging with Area Agencies on Aging and local "
                 "partners. One of its stated aims is to lead family caregivers to "
