@@ -1209,25 +1209,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1077",
-   "key": "audit:va-home-based-primary-care-and-aide:20261215",
-   "task": "Accuracy audit of the live guide va-home-based-primary-care-and-aide under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 3 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-home-based-primary-care-and-aide.md; corrections go into the rolling accuracy PR with an independent reader's check.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "priority": 1,
-   "evidence": "quotecheck --all on main c2e299d, 15 Dec 2026: va-home-based-primary-care-and-aide 3 NOT FOUND (sweep live-accuracy, session cse_014eaiSasr1BtKVPWKKTXPjP); the 14 Dec run found these FOUND, so VA.gov changed the pages",
-   "expected_tour_acquisition_value": "keeps a VA guide that families reach from search accurate; a stale quotation on a benefits rule is a trust and accuracy risk on the tour path",
-   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
-   "done_when": "packet at ops/reviews/live/va-home-based-primary-care-and-aide.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-15T01:26Z"
-  },
-  {
    "id": "ACQ-1078",
    "key": "audit:va-nursing-home-and-respite-care:20261215",
    "task": "Accuracy audit of the live guide va-nursing-home-and-respite-care under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 1 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-nursing-home-and-respite-care.md; corrections go into the rolling accuracy PR with an independent reader's check.",
@@ -1264,6 +1245,21 @@
    "score": 6.0,
    "status": "ready",
    "found_utc": "2026-12-15T01:26Z"
+  },
+  {
+   "id": "ACQ-1080",
+   "key": "verify-live:va-home-based-primary-care-and-aide:efc7c5a",
+   "task": "Verify the corrections to va-home-based-primary-care-and-aide (commit efc7c5a on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "efc7c5a; ops/reviews/live/va-home-based-primary-care-and-aide.md audit 15 Dec",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T01:28Z"
   }
  ],
  "completed": [
@@ -28259,6 +28255,35 @@
    },
    "done_utc": "2026-12-15T01:21Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1077",
+   "key": "audit:va-home-based-primary-care-and-aide:20261215",
+   "task": "Accuracy audit of the live guide va-home-based-primary-care-and-aide under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 3 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-home-based-primary-care-and-aide.md; corrections go into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main c2e299d, 15 Dec 2026: va-home-based-primary-care-and-aide 3 NOT FOUND (sweep live-accuracy, session cse_014eaiSasr1BtKVPWKKTXPjP); the 14 Dec run found these FOUND, so VA.gov changed the pages",
+   "expected_tour_acquisition_value": "keeps a VA guide that families reach from search accurate; a stale quotation on a benefits rule is a trust and accuracy risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/va-home-based-primary-care-and-aide.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-15T01:26Z",
+   "result": "Audit done: VA.gov rewrote its Homemaker and Home Health Aide page. 3 NOT FOUND quotations and 2 scope defects (nurse supervision now 'in certain circumstances', in the body and the short answer; isolation/caregiver-strain framing no longer on the aide page), plus the community-care wording. All corrected in one commit efc7c5a on the rolling accuracy branch (PR #325): quotes the new eligibility sentence, the new examples and hours sentence; reviewed 2026-12-15. quotecheck 15/15, test.js 821/821, check-guides.js 8521/0; guides index unchanged against main. Verification queued as ACQ-1080 (independent reader, this session).",
+   "sources": [
+    "https://www.va.gov/geriatrics/pages/Homemaker_and_Home_Health_Aide_Care.asp"
+   ],
+   "deliverable": {
+    "type": "correction",
+    "ref": "efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md"
+   },
+   "done_utc": "2026-12-15T01:28Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28269,7 +28294,7 @@
   "picked": "ACQ-1074 done",
   "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
- "last_verified_action": "ACQ-1076 done 2026-12-15T01:21Z: Inventory, read, gaps, proposal and line C done (ops/research/attribution-within-the-notice-2026-12-15.md). Steps with the arrival note today: landing, assessm…",
+ "last_verified_action": "ACQ-1077 done 2026-12-15T01:28Z: Audit done: VA.gov rewrote its Homemaker and Home Health Aide page. 3 NOT FOUND quotations and 2 scope defects (nurse supervision now 'in certain circumstances…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29306,21 +29331,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:26Z",
+   "utc": "2026-12-15T01:28Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
     "projects": 581,
-    "tasks": 94,
+    "tasks": 194,
     "planning": 277
    },
-   "mark_utc": "2026-12-15T01:26:52Z",
+   "mark_utc": "2026-12-15T01:28:32Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
-    "project:PJ33 investigate"
+    "project:PJ33 investigate",
+    "correction:efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md"
    ],
-   "productive_min": 4
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"

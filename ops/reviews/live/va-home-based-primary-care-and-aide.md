@@ -28,3 +28,20 @@ Commit 56ce0b5 (branch claude/va-respite-20261201), read in /tmp/reader4-va. Cha
 Quotations checked: 2. Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSdo9a9aAZ9LgFyzQoY
+
+## Audit 15 Dec 2026 (ACQ-1077, session cse_014eaiSasr1BtKVPWKKTXPjP)
+
+quotecheck --all on main c2e299d: 3 NOT FOUND, all from https://www.va.gov/geriatrics/pages/Homemaker_and_Home_Health_Aide_Care.asp, which VA.gov has rewritten (read 15 Dec 2026 with curl, HTTP 200).
+
+| Guide's claim | Source today (heading) | Result |
+|---|---|---|
+| "All enrolled Veterans are eligible for Homemaker Home Health Aide Care" if also eligible for community care ... | "All enrolled Veterans are eligible for the Homemaker/Home Health Aide program IF they are eligible for Community Care services, meet the clinical criteria for the service, and it is available in their area." (Am I eligible ...?) | NOT FOUND: correction, quote the new sentence |
+| serves veterans "of any age", including those who are isolated or whose caregiver is under strain, the same framing HBPC uses | "can serve Veterans of any age"; "for qualifying Veterans of any age who need assistance to safely complete activities of daily living"; respite care at home for Veterans and their family caregiver; no isolation or caregiver-strain wording on this page | SCOPE DEFECT: correction |
+| "VA.gov is specific that a registered nurse supervises the aide" (body and short answer) | "Homemakers and Home Health Aides are not nurses, but, in certain circumstances, they are supervised by a registered nurse who will help assess the Veteran's daily living needs." | SCOPE DEFECT: correction (in certain circumstances), body and short answer |
+| helps the veteran "take care of themselves and their daily activities"; tasks list | words gone; examples: eating, getting dressed, personal grooming, bathing, using the bathroom, moving throughout home, grocery shopping, light meal preparation, tidying, accompanying to appointments (What services can I get?) | NOT FOUND: correction |
+| visits "several times a week to occasionally", "for as long as you need extra help with your daily activities" | gone; "The number of hours per week of services provided are dependent upon your unique needs." | NOT FOUND: correction |
+| "eligible for community care" (Similar gates) | "eligible for Community Care services" | wording: copy the source exactly |
+| copay "may be charged based on your VA service-connected disability status"; aide works for an organization with a VA contract | both still on the page | same |
+
+Corrections applied: claude/accuracy-20261214 efc7c5a (PR #325), 15 Dec 2026, cse_014eaiSasr1BtKVPWKKTXPjP; reviewed date 2026-12-15 (listed already 2026-11-23); quotecheck 15/15 found; _dist/guides/index.html unchanged against main.
+Quotations checked: 15. Claims scope-checked: 7. Scope defects: 2. Corrections required: 6.
