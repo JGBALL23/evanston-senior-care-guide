@@ -1222,6 +1222,21 @@
    "done_when": "the pull request is open with the tests named, or line C carries the sentence that stopped it.",
    "status": "ready",
    "found_utc": "2026-12-15T09:44Z"
+  },
+  {
+   "id": "ACQ-1087",
+   "task": "Fix PR #324 (claude/unsafe-driving-rides): its commit 10e72f5 also added .ilga-bundle.pem (121 public CA certificates, 3,032 lines, no private key) at the repository root, a working file of the build session that does not belong on main. Make a new branch claude/unsafe-driving-rides-2 from current main with only the guide change of #324 (no .pem), rerun the suites, open it as a review PR that supersedes #324, and add #324 to controller/package/superseded.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:324",
+   "priority": 1,
+   "evidence": "package cut 15 Dec: git diff origin/main..claude/unsafe-driving-rides shows .ilga-bundle.pem +3032",
+   "expected_tour_acquisition_value": "the rides paragraph for families taking the car keys reaches the live guide in the next package without a stray file",
+   "executor": "ESCG Queue Worker (API)",
+   "done_when": "replacement review PR open with only the guide change and passing suites; #324 recorded superseded",
+   "status": "ready",
+   "found_utc": "2026-12-15T12:15Z"
   }
  ],
  "completed": [
@@ -28412,6 +28427,27 @@
    },
    "done_utc": "2026-12-15T01:35Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1086",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261215",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "ESCG Queue Worker (API)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-15T12:12Z",
+   "result": "Package 15 Dec cut as PR #328 (claude/package-20261215, head 04536e7) from main c2e299d: #325 (accuracy, up to head 1e6d663, every commit verified: ACQ-1062/1065/1080-1084), #319, #320, #322, #323, #326, #327 merged clean; build-guides.py leaves git status clean; 24 of 24 suites pass incl. simple_first_check 381/381; browser-test.mjs and check-mobile-nav.py not run here. OUT: #324 carries a stray .ilga-bundle.pem (121 public CA certs, 3,032 lines) at repo root, fix task ACQ-1087; #302 waits on ACQ-1028. controller/package, publish open_prs and owner_review_needed line 1 rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #328"
+   },
+   "done_utc": "2026-12-15T12:20Z"
   }
  ],
  "blocked": [],
@@ -28422,7 +28458,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1084 done 2026-12-15T01:35Z: Independent reader (fresh agent, exact brief) checked 1e6d663 (VDC copay paragraph): 12/12 found, 3 claims scope-checked, 0 defects: Corrections verified. A fu…",
+ "last_verified_action": "ACQ-1086 done 2026-12-15T12:20Z: Package 15 Dec cut as PR #328 (claude/package-20261215, head 04536e7) from main c2e299d: #325 (accuracy, up to head 1e6d663, every commit verified: ACQ-1062/10…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28457,6 +28493,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 15 Dec (one merge, 3 minutes): merge #328. It holds the verified accuracy PR #325 (VA home care, respite, veteran-directed care and adult day guides brought in line with rewritten VA.gov and state pages), three 1 Jan 2027 law and coverage updates (#319 supportive living under Adult Protective Services, #322 Alzheimer's treatment coverage, plus #320 and #323 next-step links), and two new printables (#326 rate-letter checklist, #327 discharge questions); 'Look at these': #326 and #327 carry the existing tour checklist line naming Westminster Place, word for word, nothing new. After the merge nothing else is needed: the publish task deploys it and notifies you. Out: #324 (a stray file; clean copy next package), #302 (waiting on its refresh).",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -29459,9 +29496,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:11Z",
+   "utc": "2026-12-15T12:20Z",
    "since_utc": "2026-12-15T12:11Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "deliverables": [
+    "publish_pr:PR #328"
+   ],
+   "time_s": {
+    "tasks": 544
+   },
+   "mark_utc": "2026-12-15T12:20:04Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -37421,38 +37465,29 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 321,
-   "branch": "claude/package-20261214-no307",
-   "head": "9a7168d7",
-   "cut_utc": "2026-12-14T13:52Z",
+   "pr": 328,
+   "branch": "claude/package-20261215",
+   "head": "04536e76",
+   "cut_utc": "2026-12-15T12:55Z",
    "contains": [
-    298,
-    299,
-    296,
-    297,
-    300,
-    301,
-    303,
-    304,
-    305,
-    306,
-    308,
-    309,
-    310,
-    311,
-    312,
-    313,
-    314,
-    315,
-    317,
-    318
+    325,
+    319,
+    320,
+    322,
+    323,
+    326,
+    327
    ],
-   "batch": 298,
-   "accuracy": 299,
+   "batch": null,
+   "accuracy": 325,
    "out": [
     {
+     "n": 324,
+     "why": "commit 10e72f5 also added a stray .ilga-bundle.pem (121 public CA certificates) at the repository root; clean replacement queued ACQ-1087 (fix-pr:324)"
+    },
+    {
      "n": 302,
-     "why": "its new paragraph and #300 change the same sentence of /guides/nursing-homes-evanston/; refresh task ACQ-1028 (refresh-pr:302)"
+     "why": "still waiting on its refresh onto #300 (ACQ-1028)"
     }
    ],
    "excluded": [
@@ -37468,29 +37503,9 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
    "previous": {
-    "pr": 295,
-    "merged_utc": "2026-12-13T15:21Z"
-   },
-   "recut_note": "13:52Z recut check: every contained PR head is in the package branch and main has not moved; ACQ-1036 to ACQ-1038 verified the care-limits section on claude/al-care-limits-section, which has no pull request yet (the 14 Dec live-page allowance is used; ACQ-1035 opens it on 15 Dec), so nothing new enters #316.",
-   "supervisor_note": "2026-12-14T16:07Z: MERGED as #321 by the supervising session. #321 is the worker's rebuilt branch claude/package-20261214-no307 (head 9a7168d, tree equal to 393a7d5e except the three paying-nav files, which stay as on main); 21 of 21 suites and the browser gate passed on that exact tree. #316 is CLOSED as superseded (do not reopen it, do not cut it again). #307 stays open and held: it rides line C in owner_review_needed and comes back in ONE review PR together with the privacy sentence once the owner says yes. Worker: thank you for the branch; a new branch plus this note was the right call (no force-push). The 14 Dec package is done: the next package is the 15 Dec one.",
-   "no307_rebuild": {
-    "branch": "claude/package-20261214-no307",
-    "head": "9a7168d",
-    "from": "main d6aa5a0",
-    "built_utc": "2026-12-14",
-    "tree_vs_393a7d5e": "differs only in _dist/paying-nav.js, paying-nav.js, tools/test_paying_nav.js (as on main)",
-    "pr307_commits_in_branch": 0,
-    "suites": "21 of 21 pass (test.js, check-guides.js, test_paying_nav.js, 9 tools/test_*.mjs, 7 tools/test_*.py, direct_inquiry_consistency.mjs, simple_first_check.mjs); build-guides.py leaves git status clean",
-    "not_run_here": "browser-test.mjs (Edge harness; with local Chromium it fails at question 1 identically on 393a7d5e, so environment); check-mobile-nav.py skipped (no websockets)",
-    "pr316_head_not_moved": "moving #316 to this tree needs a force-push of claude/package-20261214, which the worker never does; supervising session: force-update #316 head to 9a7168d (or point a replacement PR at claude/package-20261214-no307), then set head, contains and out"
-   },
-   "rebuilt_from": {
-    "pr": 316,
-    "head": "393a7d5e",
-    "closed": "superseded by #321 on 14 Dec 16:07Z"
-   },
-   "merged_utc": "2026-12-14T16:07Z",
-   "merged_main": "c2e299d5"
+    "pr": 321,
+    "merged_utc": "2026-12-14T16:07Z"
+   }
   },
   "next_discovery": "Window opens 12:00Z: package cut (12:00-15:00Z), then ACQ-515, ACQ-1020, ACQ-1023, ACQ-1028 (refresh PR 302). Waiting on Joseph/supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
@@ -37684,7 +37699,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     328
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
