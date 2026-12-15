@@ -96,3 +96,11 @@ Reopened: the Community Care Program sentence says the Senior HelpLine, 1-800-25
 Reader: agent in cse_014eaiSerFdM14qcbzYGKjGn
 
 Corrections applied: drafts 23c5dbf, 2026-12-15, cse_014eaiSerFdM14qcbzYGKjGn (reopened CCP sentence replaced with the page's map-tool instruction; A4 Medicaid application and asset limit pointed to)
+
+## Reader check 2026-12-15
+
+- "The Department says "Community Care Program services are coordinated on a community level by local organizations called Care Coordination Units (CCUs)" and says "To find your local CCU, use our map tool."" Source: IDoA Community Care Program, https://ilaging.illinois.gov/programs/ccp.html, under "How Do I Access Services?": "Community Care Program services are coordinated on a community level by local organizations called Care Coordination Units (CCUs) that are part of our Aging Network. To find your local CCU, use our map tool." Both quotations FOUND character for character; same scope (CCP applicants, Illinois, the paragraph already states the "60 years old or older" line). The unsupported HelpLine claim is gone.
+- "The same page also asks applicants to "Apply for and, if eligible, enroll in Medicaid" and lists an asset limit; read it before you call." Source: the same page, under "Who Is Eligible?": "Have non-exempt assets of $17,500 or less (Your home, car, or personal furnishings are classified as exempt assets.) ... Apply for and, if eligible, enroll in Medicaid". Quotation FOUND; same scope (eligibility requirements for the CCP applicant); the asset limit is described without a figure, so nothing to go stale; the cited page is linked in the guide's sources (https://ilaging.illinois.gov/programs/ccp.html, read today by quotecheck). No internal links changed in this commit.
+quotecheck on drafts 23c5dbf: 26/26 found, 0 NEAR MATCH, 0 NOT FOUND, 11 cited pages, 0 unreadable.
+Corrections verified
+Reader: agent in cse_014eaiSerFdM14qcbzYGKjGn
