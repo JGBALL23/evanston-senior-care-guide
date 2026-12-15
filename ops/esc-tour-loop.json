@@ -1222,21 +1222,6 @@
    "done_when": "the pull request is open with the tests named, or line C carries the sentence that stopped it.",
    "status": "ready",
    "found_utc": "2026-12-15T09:44Z"
-  },
-  {
-   "id": "ACQ-1087",
-   "task": "Fix PR #324 (claude/unsafe-driving-rides): its commit 10e72f5 also added .ilga-bundle.pem (121 public CA certificates, 3,032 lines, no private key) at the repository root, a working file of the build session that does not belong on main. Make a new branch claude/unsafe-driving-rides-2 from current main with only the guide change of #324 (no .pem), rerun the suites, open it as a review PR that supersedes #324, and add #324 to controller/package/superseded.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix-pr:324",
-   "priority": 1,
-   "evidence": "package cut 15 Dec: git diff origin/main..claude/unsafe-driving-rides shows .ilga-bundle.pem +3032",
-   "expected_tour_acquisition_value": "the rides paragraph for families taking the car keys reaches the live guide in the next package without a stray file",
-   "executor": "ESCG Queue Worker (API)",
-   "done_when": "replacement review PR open with only the guide change and passing suites; #324 recorded superseded",
-   "status": "ready",
-   "found_utc": "2026-12-15T12:15Z"
   }
  ],
  "completed": [
@@ -28448,6 +28433,29 @@
     "ref": "PR #328"
    },
    "done_utc": "2026-12-15T12:20Z"
+  },
+  {
+   "id": "ACQ-1087",
+   "task": "Fix PR #324 (claude/unsafe-driving-rides): its commit 10e72f5 also added .ilga-bundle.pem (121 public CA certificates, 3,032 lines, no private key) at the repository root, a working file of the build session that does not belong on main. Make a new branch claude/unsafe-driving-rides-2 from current main with only the guide change of #324 (no .pem), rerun the suites, open it as a review PR that supersedes #324, and add #324 to controller/package/superseded.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:324",
+   "priority": 1,
+   "evidence": "package cut 15 Dec: git diff origin/main..claude/unsafe-driving-rides shows .ilga-bundle.pem +3032",
+   "expected_tour_acquisition_value": "the rides paragraph for families taking the car keys reaches the live guide in the next package without a stray file",
+   "executor": "ESCG Queue Worker (API)",
+   "done_when": "replacement review PR open with only the guide change and passing suites; #324 recorded superseded",
+   "status": "done",
+   "found_utc": "2026-12-15T12:15Z",
+   "result": "PR #329 (claude/unsafe-driving-rides-2, 3006e76, from main c2e299d) replaces #324: build-guides.py taken from #324's head 35343aa and rebuilt; tree differs from #324 only by the absent .ilga-bundle.pem. test.js 821/821, check-guides 8521/8521, test_guide_ref_carry, test_publish 32/32, direct_inquiry_consistency 29/29, simple_first_check 381/381 pass. #324 added to controller/package/superseded; search lane open_prs 324 -> 329. #324 itself left open for the supervising session to close.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #329"
+   },
+   "lesson": "Before committing a site branch, check git status for working files (a CA bundle written for a fetch landed in #324).",
+   "done_utc": "2026-12-15T12:28Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -28458,7 +28466,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1086 done 2026-12-15T12:20Z: Package 15 Dec cut as PR #328 (claude/package-20261215, head 04536e7) from main c2e299d: #325 (accuracy, up to head 1e6d663, every commit verified: ACQ-1062/10…",
+ "last_verified_action": "ACQ-1087 done 2026-12-15T12:28Z: PR #329 (claude/unsafe-driving-rides-2, 3006e76, from main c2e299d) replaces #324: build-guides.py taken from #324's head 35343aa and rebuilt; tree differs fro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29496,16 +29504,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:20Z",
+   "utc": "2026-12-15T12:28Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
-    "publish_pr:PR #328"
+    "publish_pr:PR #328",
+    "pr:PR #329"
    ],
    "time_s": {
-    "tasks": 544
+    "tasks": 1028
    },
-   "mark_utc": "2026-12-15T12:20:04Z"
+   "mark_utc": "2026-12-15T12:28:08Z",
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -37498,7 +37508,8 @@
     237,
     239,
     241,
-    257
+    257,
+    324
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
@@ -37736,7 +37747,7 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      302,
-     324
+     329
     ],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-15T09:25Z",
