@@ -15,7 +15,7 @@ The goal is a tour request from a family that could tour. Everything else on thi
 | Tour-form views, 28 days | 4 (3 of them 8 to 14 Dec) | same |
 | Assessment starts, 28 days | 4 (3 of them 8 to 14 Dec) | same |
 | Partner emails sent | 301 in all, 262 in the 28 days | ops/state.json |
-| Replies from a person | 31 | ops/state.json |
+| Replies from a person | 30 (counted from the actions on 15 Dec; 31 was one too many) | ops/state.json |
 | Placements live (a page of someone else's that names the guide) | 2, since 7 and 11 Dec | ops/research/placement_watch.json |
 | Search clicks, three months | 24 | Search Console overview, 14 Dec |
 | Local query with impressions | one: 14 impressions at position 74 | Search Console read of 9 Dec |
