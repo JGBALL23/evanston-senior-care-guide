@@ -30299,23 +30299,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:15Z",
+   "utc": "2026-12-15T15:16Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 744
+    "tasks": 744,
+    "planning": 27
    },
-   "mark_utc": "2026-12-15T15:15:24Z",
-   "productive_min": 9,
+   "mark_utc": "2026-12-15T15:15:51Z",
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
-   ],
-   "current": {
-    "what": "ACQ-1117",
-    "since_utc": "2026-12-15T15:15Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -39302,9 +39299,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-14T12:58Z",
-    "next_check_utc": "2026-12-15T12:58Z",
-    "last_result": "14 Dec: the routine-fire payload carries Make's Search Console read of 9 Dec 19:41Z (period 9 Nov-6 Dec), the same read already used on 13 Dec; no newer read. Nothing new; next read expected about 16 Dec.",
+    "last_checked_utc": "2026-12-15T15:15Z",
+    "next_check_utc": "2026-12-16T15:15Z",
+    "last_result": "15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 Nov; this session's fire payload carries no read. Nothing new; next read expected about 16 Dec.",
     "last_added": 0
    },
    {
@@ -39414,6 +39411,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T15:15Z search-console +0: 15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 No…",
    "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
    "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…",
    "2026-12-15T02:12Z publish-ready +0: 15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to p…",
@@ -39472,8 +39470,7 @@
    "2026-12-10T17:08Z live-accuracy +2: 10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page th…",
    "2026-12-10T17:07Z asset-gaps +0: 10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/…",
    "2026-12-10T17:07Z publish-ready +0: 10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
-   "2026-12-10T17:07Z draft-review +0: 10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review.",
-   "2026-12-10T11:28Z demand-questions +0: 10 Dec 2026: answered by this session's demand plan pass (same evidence: Google suggestions for 27 probes and the 9 Dec Search Console read); its one survivor …"
+   "2026-12-10T17:07Z draft-review +0: 10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review."
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
