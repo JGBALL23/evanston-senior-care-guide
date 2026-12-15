@@ -12068,7 +12068,8 @@ GUIDES = [
         "bridge": ("Knowing whether a policy can be turned into money for care is a "
                    "different question from knowing what kind of care your parent "
                    "needs now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-15",
+        "listed": "2026-11-29",
         "title": "Can Life Insurance Pay for Assisted Living? Illinois Options",
         "h1": "Can we use our parent&rsquo;s life insurance to pay for assisted living in Illinois?",
         "desc": ("Accelerated death benefits, viatical settlements, cash value and "
@@ -12130,7 +12131,9 @@ GUIDES = [
                 "accelerated death benefit options usually pay 50% to 80% of the face "
                 "value, sometimes as a lump sum or monthly payments, and that the "
                 "premiums must keep being paid if the beneficiary is to receive the "
-                "remaining death benefit.</p>",
+                "remaining death benefit. On what type of policy qualifies, it notes "
+                "for accelerated death benefits: &ldquo;Life insurance companies "
+                "usually limit this option to certain policies.&rdquo;</p>",
             ]),
             ("Viatical settlements: selling the policy", [
                 "<p>The Department defines it: &ldquo;A viatical settlement is a "
@@ -12176,7 +12179,10 @@ GUIDES = [
                 "insurance policy has been issued.&rdquo;</p>",
                 "<p>Check who you are dealing with. The Department says: &ldquo;Call "
                 "the Department to make sure both the provider and broker are "
-                "licensed.&rdquo; Its toll-free number is (866) 445-5364. It also "
+                "licensed.&rdquo; Its toll-free number is (866) 445-5364. To find a "
+                "buyer, its comparison table says: &ldquo;Check the list of "
+                "licensed VSPs, or go through a viatical settlement broker who will "
+                "shop for a viatical settlement provider for you.&rdquo; It also "
                 "warns that an offer of &ldquo;free&rdquo; or &ldquo;no cost&rdquo; "
                 "life insurance may be an illegal scam.</p>",
             ]),
@@ -12214,7 +12220,13 @@ GUIDES = [
                 "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
                 "(AABD medical) lists among the assets it does not count: &ldquo;Life "
                 "insurance policies with a total face value of $1,500 or less and all "
-                "term life insurance policies&rdquo;. That page does not say how a "
+                "term life insurance policies&rdquo;. The same page gives its asset "
+                "limits for AABD medical: &ldquo;If you are single, you may qualify "
+                "if your countable assets are $2,000 or less. If you are married, "
+                "your assets combined with your spouse&rsquo;s assets must be equal "
+                "to or less than $3,000.&rdquo; It does not give the rules for a "
+                "married couple when one spouse needs nursing home or supportive "
+                "living care. That page also does not say how a "
                 "larger policy with a cash value is counted for long-term care, so "
                 "ask the caseworker before cashing in, selling or borrowing against "
                 "a policy. For Medicaid help in an assisted-living-style setting, see "
