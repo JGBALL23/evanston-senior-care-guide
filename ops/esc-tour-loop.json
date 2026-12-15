@@ -879,27 +879,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1055",
-   "task": "Holiday-week touring guide: add tour-assisted-living-holiday-week-evanston to SHARE_GUIDES in build-guides.py so its answer box carries the 'Deciding with a brother or sister? Send them this page by email or text message' line (plain mailto/sms links, ?ref=sib, nothing collected), as a review PR against main from current main with the rebuilt _dist page. One line in the tuple plus the rebuild; no other page, never the tour form's fields, consent or privacy text.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:share-holiday-week-tour-guide",
-   "evidence": "Read 14 Dec 2026 (sub-agent, pages fetched): on the live site noticed-changes-in-parent-holiday-visit offers 'Send them this page by email or text message', tour-assisted-living-holiday-week-evanston has no share, mailto or sms link (main build-guides.py SHARE_GUIDES holds five slugs, not this one; _dist page has 0 matches). Competitor pages read the same day (sunriseseniorliving.com holiday-visit page with email share; brookdale.com free visit worksheet) put visit tools in the family's hands before contact. The holiday-visit guide links to the touring guide (PR #320), and families decide with siblings (assumption 1, PJ21). Research note ops/research/holiday-first-visit-practices-2026-12-14.md.",
-   "expected_tour_acquisition_value": "the sibling who decides gets the touring guide during the holiday weeks (20 Dec to 8 Jan, winter peak), a second reader on the page that leads straight to booking a visit; read by ?ref=sib arrivals on that page, assessment starts and tour-form views",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 3,
-   "not_before_utc": "2026-12-15T13:15Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from current main, before-number (sib arrivals and tour-form views, last 7 days) recorded, build-guides.py rebuild clean, test.js, check-guides.js and check-mobile-nav.py passing, the new line read by an independent reader",
-   "status": "ready",
-   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
-   "score": 9.0,
-   "found_utc": "2026-12-14T18:03Z"
-  },
-  {
    "id": "ACQ-1056",
    "task": "Build the guide as a review pull request against main (statute sources on ilga.gov, which drafts' gate does not allow): 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' from 210 ILCS 9/75 and 77 Ill. Adm. Code 295 (re-read that day), in a family's words: the needs an establishment may not accept or keep, what a memory care unit may accept, the assessment before move-in, and where a parent who does not qualify goes next (nursing home, supportive living, home care guides already live). First screen answers the question; the six questions and the tour checklist as next steps. Not a ranking of communities; no Westminster Place mention (general page: default disclosure line).",
    "workstream": "build",
@@ -1103,21 +1082,6 @@
    "done_when": "packet at ops/reviews/adult-day-care-evanston.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-15T13:20Z"
-  },
-  {
-   "id": "ACQ-1095",
-   "task": "Verify the share line added to tour-assisted-living-holiday-week-evanston (commit 84662d5, branch claude/share-holiday-week-tour-guide)",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "followup",
-   "key": "verify-live:tour-assisted-living-holiday-week-evanston:84662d5",
-   "priority": 1,
-   "evidence": "commit 84662d5 on claude/share-holiday-week-tour-guide (ACQ-1055)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read; packet line 'Corrections verified' or 'Reopened' at ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:23Z"
   }
  ],
  "completed": [
@@ -28677,6 +28641,55 @@
    },
    "done_utc": "2026-12-15T13:07Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1095",
+   "task": "Verify the share line added to tour-assisted-living-holiday-week-evanston (commit 84662d5, branch claude/share-holiday-week-tour-guide)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:tour-assisted-living-holiday-week-evanston:84662d5",
+   "priority": 1,
+   "evidence": "commit 84662d5 on claude/share-holiday-week-tour-guide (ACQ-1055)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read; packet line 'Corrections verified' or 'Reopened' at ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
+   "status": "done",
+   "found_utc": "2026-12-15T13:23Z",
+   "result": "Independent reader (agent in this session) checked commit 84662d5 on claude/share-holiday-week-tour-guide: the added share line in tour-assisted-living-holiday-week-evanston. Quotations checked 4, claims scope-checked 7, scope defects 0, corrections 0. Verdict: publish-ready. Packet ops/reviews/live/tour-assisted-living-holiday-week-evanston.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/tour-assisted-living-holiday-week-evanston.md"
+   },
+   "done_utc": "2026-12-15T13:25Z"
+  },
+  {
+   "id": "ACQ-1055",
+   "task": "Holiday-week touring guide: add tour-assisted-living-holiday-week-evanston to SHARE_GUIDES in build-guides.py so its answer box carries the 'Deciding with a brother or sister? Send them this page by email or text message' line (plain mailto/sms links, ?ref=sib, nothing collected), as a review PR against main from current main with the rebuilt _dist page. One line in the tuple plus the rebuild; no other page, never the tour form's fields, consent or privacy text.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:share-holiday-week-tour-guide",
+   "evidence": "Read 14 Dec 2026 (sub-agent, pages fetched): on the live site noticed-changes-in-parent-holiday-visit offers 'Send them this page by email or text message', tour-assisted-living-holiday-week-evanston has no share, mailto or sms link (main build-guides.py SHARE_GUIDES holds five slugs, not this one; _dist page has 0 matches). Competitor pages read the same day (sunriseseniorliving.com holiday-visit page with email share; brookdale.com free visit worksheet) put visit tools in the family's hands before contact. The holiday-visit guide links to the touring guide (PR #320), and families decide with siblings (assumption 1, PJ21). Research note ops/research/holiday-first-visit-practices-2026-12-14.md.",
+   "expected_tour_acquisition_value": "the sibling who decides gets the touring guide during the holiday weeks (20 Dec to 8 Jan, winter peak), a second reader on the page that leads straight to booking a visit; read by ?ref=sib arrivals on that page, assessment starts and tour-form views",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main, before-number (sib arrivals and tour-form views, last 7 days) recorded, build-guides.py rebuild clean, test.js, check-guides.js and check-mobile-nav.py passing, the new line read by an independent reader",
+   "status": "done",
+   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
+   "score": 9.0,
+   "found_utc": "2026-12-14T18:03Z",
+   "result": "Review PR #334 against main from claude/share-holiday-week-tour-guide (84662d5): tour-assisted-living-holiday-week-evanston added to SHARE_GUIDES; answer box now carries the sibling email/text line (?ref=sib, nothing collected). Before-number 8-14 Dec: qualified visitors 14, tour-form views 3, assessment starts 3, tour requests 0, sib arrivals 0 recorded. build, test.js 821/821, check-guides 8521/0, mobile-nav and simple_first 381/381 pass; independent reader verdict publish-ready (ACQ-1095).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#334"
+   },
+   "lesson": "A one-line SHARE_GUIDES change needs no new sources; reader check took ~1 minute.",
+   "done_utc": "2026-12-15T13:25Z"
   }
  ],
  "blocked": [],
@@ -28687,7 +28700,7 @@
   "picked": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
   "why": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1093 done 2026-12-15T13:07Z: Second independent reader agent checked c767e7b: AABD Medical $17,500 and the spousal resource allowance $162,660 match the IDoA 2026 chart's scope; HFS page's…",
+ "last_verified_action": "ACQ-1055 done 2026-12-15T13:25Z: Review PR #334 against main from claude/share-holiday-week-tour-guide (84662d5): tour-assisted-living-holiday-week-evanston added to SHARE_GUIDES; answer box n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29725,17 +29738,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:24Z",
+   "utc": "2026-12-15T13:25Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 53
+    "tasks": 769
    },
-   "mark_utc": "2026-12-15T13:13:53Z",
+   "mark_utc": "2026-12-15T13:25:49Z",
    "current": {
-    "what": "ACQ-1055",
-    "since_utc": "2026-12-15T13:21Z"
-   }
+    "what": "ACQ-1066",
+    "since_utc": "2026-12-15T13:24Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
+    "pr:#334"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38033,9 +38050,10 @@
      320,
      323,
      330,
-     331
+     331,
+     334
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
