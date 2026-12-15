@@ -1048,19 +1048,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1097",
-   "task": "Verify the emergency respite section added to evanston-respite-care",
+   "id": "ACQ-1099",
+   "task": "Verify the removal of one sentence in evanston-respite-care",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:evanston-respite-care:63a73db",
+   "key": "verify-live:evanston-respite-care:68ce06b",
    "priority": 1,
-   "evidence": "commit 63a73db on claude/respite-emergency-section",
+   "evidence": "commit 68ce06b on claude/respite-emergency-section",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/evanston-respite-care.md",
+   "done_when": "the changed paragraph re-read against its sources; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T13:29Z"
+   "found_utc": "2026-12-15T13:38Z"
   }
  ],
  "completed": [
@@ -28739,6 +28739,48 @@
    },
    "lesson": "The IDoA Service Locator answers a plain POST of ZipCode to /IllMAP/SearchResult with the CCU and county provider lists; usable for local who-to-call facts.",
    "done_utc": "2026-12-15T13:29Z"
+  },
+  {
+   "id": "ACQ-1097",
+   "task": "Verify the emergency respite section added to evanston-respite-care",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:63a73db",
+   "priority": 1,
+   "evidence": "commit 63a73db on claude/respite-emergency-section",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/evanston-respite-care.md",
+   "status": "done",
+   "found_utc": "2026-12-15T13:29Z",
+   "result": "Independent reader (agent in this session) reviewed the emergency respite section added by 63a73db to evanston-respite-care: quotation 1/1 found, 9 claims scope-checked, 2 scope defects (needs-assessment clause is about extensions and names Department and AAAs as designators; HelpLine offered for an emergency without its weekday hours), 3 recommended additions. Verdict: publish-ready after corrections. Applied in a196b10.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/live/evanston-respite-care.md"
+   },
+   "done_utc": "2026-12-15T13:34Z"
+  },
+  {
+   "id": "ACQ-1098",
+   "task": "Verify the corrections to evanston-respite-care (emergency respite section)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:a196b10",
+   "priority": 1,
+   "evidence": "commit a196b10 on claude/respite-emergency-section",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:34Z",
+   "result": "Reader check of a196b10: four changed sentences hold (emergencies list, extension clause, Sec. 8 funding, HelpLine hours); one reopened (the Act's priority group given as everyone it serves). That sentence removed in 68ce06b; a further check follows (verify-live:evanston-respite-care:68ce06b).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-respite-care.md"
+   },
+   "done_utc": "2026-12-15T13:38Z"
   }
  ],
  "blocked": [],
@@ -28749,7 +28791,7 @@
   "picked": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
   "why": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1060 done 2026-12-15T13:29Z: New guide adult-day-care-evanston built from main as review PR #335 (claude/guide-adult-day-evanston, 25c4612 + corrections fcd1a72). Leads with the two local …",
+ "last_verified_action": "ACQ-1098 done 2026-12-15T13:38Z: Reader check of a196b10: four changed sentences hold (emergencies list, extension clause, Sec. 8 funding, HelpLine hours); one reopened (the Act's priority gro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29787,13 +29829,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:30Z",
+   "utc": "2026-12-15T13:38Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 991
+    "tasks": 1516
    },
-   "mark_utc": "2026-12-15T13:29:31Z",
+   "mark_utc": "2026-12-15T13:38:16Z",
    "current": {
     "what": "ACQ-1066",
     "since_utc": "2026-12-15T13:24Z"
@@ -29803,7 +29845,9 @@
     "pr:#334",
     "review_packet:ops/reviews/adult-day-care-evanston.md",
     "verification:ops/reviews/adult-day-care-evanston.md",
-    "guide:#335"
+    "guide:#335",
+    "review_packet:ops/reviews/live/evanston-respite-care.md",
+    "verification:ops/reviews/live/evanston-respite-care.md"
    ]
   },
   "monitor": {
