@@ -757,28 +757,6 @@
    "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date."
   },
   {
-   "id": "ACQ-1023",
-   "task": "/assisted-living-evanston/ (live): title in the words of its one measured local query: 'Assisted Living in Evanston, IL: Costs, Licenses and Tours' (was 'Compare Options and Tours', unchanged since 21 Nov), og:title and twitter:title to match; nothing else",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:al-evanston-title-cost",
-   "priority": 2,
-   "not_before_utc": "2026-12-15T12:00Z",
-   "evidence": "Read 14 Dec 2026. Make's Search Console read of 9 Dec (ops/cloud.json scoreboard): 'assisted living cost evanston il' is the only Evanston query with impressions (14, position 74.2); /assisted-living-evanston/ 10 impressions at 51.0. Today's first page for 'assisted living Evanston IL cost' (sub-agent web search, no snippets): seniorliving.org (five results), caring.com (four), seniorly.com, a placement-site mirror, a community site; all directories, quoting Evanston averages from $3,930 to $5,917, and Caring.com's own table says it used Chicago data. No independent sourced page ranks. The live page already answers the query (section 'What does assisted living cost in Evanston?' with the CareScout Illinois median and a link to the cost guide; licensed list linked from the first screen; tour questions), but its title says 'Compare Options and Tours' and never 'cost'. Element history (git log on main, 14 Dec): the title has not changed since 4dc2468 (21 Nov), so it is outside the 28-day window; the description (22e73ba, 1 Dec) and the cost section (a231793, 8 Dec) are inside it and are NOT touched. No test pins the title (grep of the repo, 14 Dec). Not before 15 Dec because the 13 Dec Chicago-day PR caps are used (#296-#307) and ACQ-1011 is 14 Dec's local-search improvement (one a day).",
-   "expected_tour_acquisition_value": "a family pricing assisted living in Evanston sees a title that names cost and lands on the page that carries the tour checklist and the tour path; read in Make's Search Console reads after it is live (query position and impressions; tour-path steps from search landings)",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/al-evanston-title-cost: <title>, og:title and twitter:title of assisted-living-evanston/index.html changed to the new wording (re-check the results page that day; if a directory now leads with a sourced Evanston figure, record that and keep the wording only if still true of the page); every suite passes; no other change; before-numbers (query 74.2, page 51.0, 9 Dec read) in the PR body; the PR enters the next package",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T02:05Z",
-   "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
    "id": "ACQ-1024",
    "task": "check-illinois-inspection-records (live, position 9.6): one sourced passage on the two warnings Medicare puts on a nursing home, the abuse icon on Care Compare and CMS's Special Focus Facility list (with its candidate table): what each means in CMS's own words, how a family checks a home, the ombudsman as the second source; as a review PR",
    "workstream": "search",
@@ -1153,6 +1131,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1090",
+   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 33b57a8 on claude/talk-parent-memory-care) by an independent reader",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "followup",
+   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:33b57a8",
+   "priority": 1,
+   "evidence": "ACQ-1021 recommended addition applied in 33b57a8",
+   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T13:02Z"
   }
  ],
  "completed": [
@@ -28534,6 +28527,35 @@
    },
    "lesson": "Before opening a PR built a day earlier, test-merge it against the open package: two branches can add the same dict key without a textual conflict in the source.",
    "done_utc": "2026-12-15T12:52Z"
+  },
+  {
+   "id": "ACQ-1023",
+   "task": "/assisted-living-evanston/ (live): title in the words of its one measured local query: 'Assisted Living in Evanston, IL: Costs, Licenses and Tours' (was 'Compare Options and Tours', unchanged since 21 Nov), og:title and twitter:title to match; nothing else",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:al-evanston-title-cost",
+   "priority": 2,
+   "not_before_utc": "2026-12-15T12:00Z",
+   "evidence": "Read 14 Dec 2026. Make's Search Console read of 9 Dec (ops/cloud.json scoreboard): 'assisted living cost evanston il' is the only Evanston query with impressions (14, position 74.2); /assisted-living-evanston/ 10 impressions at 51.0. Today's first page for 'assisted living Evanston IL cost' (sub-agent web search, no snippets): seniorliving.org (five results), caring.com (four), seniorly.com, a placement-site mirror, a community site; all directories, quoting Evanston averages from $3,930 to $5,917, and Caring.com's own table says it used Chicago data. No independent sourced page ranks. The live page already answers the query (section 'What does assisted living cost in Evanston?' with the CareScout Illinois median and a link to the cost guide; licensed list linked from the first screen; tour questions), but its title says 'Compare Options and Tours' and never 'cost'. Element history (git log on main, 14 Dec): the title has not changed since 4dc2468 (21 Nov), so it is outside the 28-day window; the description (22e73ba, 1 Dec) and the cost section (a231793, 8 Dec) are inside it and are NOT touched. No test pins the title (grep of the repo, 14 Dec). Not before 15 Dec because the 13 Dec Chicago-day PR caps are used (#296-#307) and ACQ-1011 is 14 Dec's local-search improvement (one a day).",
+   "expected_tour_acquisition_value": "a family pricing assisted living in Evanston sees a title that names cost and lands on the page that carries the tour checklist and the tour path; read in Make's Search Console reads after it is live (query position and impressions; tour-path steps from search landings)",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/al-evanston-title-cost: <title>, og:title and twitter:title of assisted-living-evanston/index.html changed to the new wording (re-check the results page that day; if a directory now leads with a sourced Evanston figure, record that and keep the wording only if still true of the page); every suite passes; no other change; before-numbers (query 74.2, page 51.0, 9 Dec read) in the PR body; the PR enters the next package",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-14T02:05Z",
+   "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "PR #332 (claude/al-evanston-title-cost, 2094eae, from main c2e299d): <title> and og:title of /assisted-living-evanston/ now 'Assisted Living in Evanston, IL: Costs, Licenses and Tours' (page has no twitter:title; JSON-LD name left as is, said in the body). Before-numbers in the body: query 'assisted living cost evanston il' 14 impressions at 74.2, page 10 at 51.0 (9 Dec read). Results page not re-read this session (said in the body). test.js 821/821, check-guides 8521/8521, test_publish 32/32, direct_inquiry 29/29, simple_first 381/381. Live-page improvement 2 of 3 for 15 Dec (#329 was 1).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #332"
+   },
+   "done_utc": "2026-12-15T12:59Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -28544,7 +28566,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1051 done 2026-12-15T12:52Z: PR #331 opened (claude/answer-next-visited-1215, ded0c93; main c2e299d had not moved). Before opening, a merge test against package #328 found that #323 and th…",
+ "last_verified_action": "ACQ-1023 done 2026-12-15T12:59Z: PR #332 (claude/al-evanston-title-cost, 2094eae, from main c2e299d): <title> and og:title of /assisted-living-evanston/ now 'Assisted Living in Evanston, IL: C…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29582,7 +29604,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:52Z",
+   "utc": "2026-12-15T13:02Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29593,13 +29615,18 @@
     "correction:claude/accuracy-20261214@5700802",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
-    "pr:PR #331"
+    "pr:PR #331",
+    "pr:PR #332"
    ],
    "time_s": {
-    "tasks": 2490
+    "tasks": 2900
    },
-   "mark_utc": "2026-12-15T12:52:30Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-15T12:59:20Z",
+   "productive_min": 16,
+   "current": {
+    "what": "ACQ-1090",
+    "since_utc": "2026-12-15T13:02Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -37830,9 +37857,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      302,
-     329
+     329,
+     332
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
