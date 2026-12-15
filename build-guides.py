@@ -8872,8 +8872,11 @@ GUIDES = [
                 "says, and &ldquo;The number of hours per week of services "
                 "provided are dependent upon your unique needs.&rdquo;</p>",
                 "<p>A copay &ldquo;may be charged based on your VA "
-                "service-connected disability status&rdquo;, again with no "
-                "dollar figure published. The page does not compare this "
+                "service-connected disability status and financial "
+                "information&rdquo;, again with no dollar figure published; "
+                "the page says to contact a VA social worker to complete the "
+                "Application for Extended Care Benefits (VA Form 10-10EC) to "
+                "learn the amount. The page does not compare this "
                 "program with hiring a caregiver privately; it only says "
                 "the aide works for an organization that holds a contract "
                 "with VA, which is the one fact this guide found distinguishing "
