@@ -919,19 +919,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1129",
-   "task": "Verify round 3 of the North Shore Senior Center caregiver correction: commit d2185d8 on claude/nssc-caregiver-line-20261215 (reviewed dates of three guides, printable source line, pay-plan line), by a fresh reader.",
+   "id": "ACQ-1130",
+   "task": "Verify commit a6d996f on claude/nssc-caregiver-line-20261215 (the who-to-call printable's lead line), by a fresh reader.",
    "workstream": "accuracy",
    "lane": "technical",
    "source": "followup",
    "priority": 1,
-   "key": "verify-live:nssc-caregiver-line:d2185d8",
-   "evidence": "commit d2185d8 (PR #343), after reader packet C",
+   "key": "verify-live:nssc-caregiver-line:a6d996f",
+   "evidence": "commit a6d996f (PR #343), after reader packet D",
    "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence and date re-read against its source by a fresh reader; packet line added",
+   "done_when": "changed sentence re-read against its source by a fresh reader; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T22:41Z"
+   "found_utc": "2026-12-15T22:45Z"
   }
  ],
  "completed": [
@@ -29609,6 +29609,31 @@
    },
    "done_utc": "2026-12-15T22:41Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1129",
+   "task": "Verify round 3 of the North Shore Senior Center caregiver correction: commit d2185d8 on claude/nssc-caregiver-line-20261215 (reviewed dates of three guides, printable source line, pay-plan line), by a fresh reader.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:nssc-caregiver-line:d2185d8",
+   "evidence": "commit d2185d8 (PR #343), after reader packet C",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence and date re-read against its source by a fresh reader; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T22:41Z",
+   "result": "Fresh reader D checked d2185d8: 27 quotations FOUND, every figure on the three pages re-read 15 Dec and on its cited page, so the 15 Dec reviewed dates hold; pay-plan line and printable row same scope. One finding: the printable's lead line still dated every number 8 Dec on the office's own page. Fixed in a6d996f (PR #343): lead line now names the caregiver row's own date and source; PDF one page; suites green. Fresh reader checks a6d996f.",
+   "verdicts": [
+    "reader D: Reopened (printable lead line), fixed in a6d996f"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-D.md"
+   },
+   "done_utc": "2026-12-15T22:45Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -29619,7 +29644,7 @@
   "picked": "none (sweep operator-next +0)",
   "why": "Worked: Wed 16 Dec operator list of 50 ordered, 21 moved to Thu, stored texts in American spelling; stopped: no-worthwhile-work; resume: sweep channel-yield 16 Dec 00:16Z"
  },
- "last_verified_action": "ACQ-1128 done 2026-12-15T22:41Z: Fresh reader C checked 1ed6f19+cfb47ac: 39 quotations FOUND, 0 scope defects, 3 date corrections (pages claimed every figure read on their old reviewed date, t…",
+ "last_verified_action": "ACQ-1129 done 2026-12-15T22:45Z: Fresh reader D checked d2185d8: 27 quotations FOUND, every figure on the three pages re-read 15 Dec and on its cited page, so the 15 Dec reviewed dates hold; p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30657,22 +30682,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbznzf6X2VNtq1UvAW",
-   "utc": "2026-12-15T22:41Z",
+   "utc": "2026-12-15T22:45Z",
    "since_utc": "2026-12-15T22:11Z",
    "stock_ready_start": 210,
    "deliverables": [
     "pr:PR #343",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-A.md, -reader-B.md",
-    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md"
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md",
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-D.md"
    ],
    "time_s": {
-    "tasks": 1839
+    "tasks": 2068
    },
-   "mark_utc": "2026-12-15T22:41:39Z",
-   "productive_min": 23,
+   "mark_utc": "2026-12-15T22:45:28Z",
+   "productive_min": 27,
    "current": {
-    "what": "ACQ-1129",
-    "since_utc": "2026-12-15T22:41Z"
+    "what": "ACQ-1130",
+    "since_utc": "2026-12-15T22:45Z"
    }
   },
   "monitor": {
