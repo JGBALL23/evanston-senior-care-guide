@@ -917,20 +917,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1122",
-   "task": "Scout SC6 (New kinds of channel): how do comparable independent local guides and senior-care advisers in other places reach families at no cost, in ways not on the opportunity map? Put every candidate through the discovery gate.",
-   "workstream": "distribution",
-   "scout": "SC6",
-   "evidence": "opportunity_map/discovery/scouts SC6 (next_due 2026-12-15T09:36Z); last run ACQ-736 (7 Dec)",
-   "expected_tour_acquisition_value": "a new free, legitimate route by which Evanston and North Shore families near a senior-living decision see the guide, leading to tour-form views",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every candidate has a gate verdict with its source; passing candidates are open map items; scout last_run_utc, next_due_utc, last_result and interval_days updated; one discovery log line",
-   "lane": "distribution",
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-15T15:54Z"
   }
  ],
  "completed": [
@@ -29415,6 +29401,38 @@
    },
    "done_utc": "2026-12-15T15:46Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1122",
+   "task": "Scout SC6 (New kinds of channel): how do comparable independent local guides and senior-care advisers in other places reach families at no cost, in ways not on the opportunity map? Put every candidate through the discovery gate.",
+   "workstream": "distribution",
+   "scout": "SC6",
+   "evidence": "opportunity_map/discovery/scouts SC6 (next_due 2026-12-15T09:36Z); last run ACQ-736 (7 Dec)",
+   "expected_tour_acquisition_value": "a new free, legitimate route by which Evanston and North Shore families near a senior-living decision see the guide, leading to tour-form views",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate has a gate verdict with its source; passing candidates are open map items; scout last_run_utc, next_due_utc, last_result and interval_days updated; one discovery log line",
+   "lane": "distribution",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-15T15:54Z",
+   "result": "ACQ-1122 (15 Dec): 3 candidates, 0 passed, 0 reopened. (1) Independent adviser's free downloadable guide plus town service-area pages (trueguidesenioradvisors.com, Central Ohio): an own-site route, variation of T2 town pages and the existing checklist, not a new channel. (2) seniorsresourceguide.com state and city pages with an event form and a promotion page: operator and cost unstated, promotion likely paid, Evanston coverage not observed: fails free and observed. (3) Evanston Public Library community-organizations directory (Senior Services category): both URLs now return the library's 'page no longer exists' page: not observed. Generic searches return commercial referral sites; next run should name specific independent local guides. Interval stays 7.5 days (previous run added R14, so this is the first empty run); next due 2026-12-23T03:56Z.",
+   "verdicts": {
+    "own-site lead guide and town pages": "drop: variation of T2",
+    "seniorsresourceguide.com listing": "drop: cost unstated, likely paid promotion",
+    "EPL community-organizations directory": "drop: page no longer exists (15 Dec)"
+   },
+   "sources": [
+    "https://www.trueguidesenioradvisors.com",
+    "https://seniorsresourceguide.com/research-senior-resources/i-am-knowledgeable/",
+    "https://epl.org/community-organizations-directory/"
+   ],
+   "lesson": "Generic searches for independent local guides return commercial referral sites; a future SC6 run should start from named independent guides.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts SC6"
+   },
+   "done_utc": "2026-12-15T15:56Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29425,7 +29443,7 @@
   "picked": "none ready; PJ03 step recorded (waiting to 17 Dec 15:30Z)",
   "why": "Worked: 4 lane plans, operator-next sweep, PJ03 tag read and 2 avenues; nothing new passed the gate; stopped: no-worthwhile-work; resume: 19:32Z lens, 16 Dec 12:00Z package"
  },
- "last_verified_action": "ACQ-1113 done 2026-12-15T15:46Z: After #328 merged (15:29Z), merged main into claude/guide-who-qualifies-al (no history rewrite; a rebase would need a force-push): the who-qualifies guide is a…",
+ "last_verified_action": "ACQ-1122 done 2026-12-15T15:56Z: ACQ-1122 (15 Dec): 3 candidates, 0 passed, 0 reopened. (1) Independent adviser's free downloadable guide plus town service-area pages (trueguidesenioradvisors.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30268,9 +30286,9 @@
      "question": "How do comparable independent local guides and senior-care advisers in other places reach families at no cost, in ways not on the map?",
      "evidence": "Where three to five such sites are mentioned or linked, and what they publish that others cite. Bring back only what has a first step here.",
      "interval_days": 7.5,
-     "last_run_utc": "2026-12-07T21:36Z",
-     "next_due_utc": "2026-12-15T09:36Z",
-     "last_result": "ACQ-736 (7 Dec): 4 candidates. 1 passed the gate: R14 public offices' seniors resource pages (act, worked by ACQ-733/734). Not passed: legislators' printed senior resource guides (a Wisconsin senator's PDF seen; none of 9 readable Illinois legislator sites near Evanston has one: variation of R14); Area Agency on Aging and county resource-directory submissions (variation of R10, dropped); library printable senior sheets (folded into R14, R2 note updated). 0 reopened."
+     "last_run_utc": "2026-12-15T15:56Z",
+     "next_due_utc": "2026-12-23T03:56Z",
+     "last_result": "ACQ-1122 (15 Dec): 3 candidates, 0 passed, 0 reopened. (1) Independent adviser's free downloadable guide plus town service-area pages (trueguidesenioradvisors.com, Central Ohio): an own-site route, variation of T2 town pages and the existing checklist, not a new channel. (2) seniorsresourceguide.com state and city pages with an event form and a promotion page: operator and cost unstated, promotion likely paid, Evanston coverage not observed: fails free and observed. (3) Evanston Public Library community-organizations directory (Senior Services category): both URLs now return the library's 'page no longer exists' page: not observed. Generic searches return commercial referral sites; next run should name specific independent local guides."
     },
     {
      "id": "SC7",
@@ -30392,7 +30410,8 @@
     "2026-12-03T04:22Z SC5 (ACQ-448): 0 reopened, 2 notes updated (S2, R1); interval 3.5 unchanged (previous run reopened 2).",
     "2026-12-07T21:36Z SC6 (ACQ-736): 4 candidates, 1 passed (R14 public-office seniors resource pages, act), 0 reopened; interval 15->7.5 (cadence: a run that adds halves it), next due 2026-12-15T09:36Z.",
     "2026-12-13T16:33Z SC5 (ACQ-997): 0 reopened; 2 items -> act (worked classes); notes on S2, S3, R1, D-griefshare-hosts.",
-    "2026-12-13T22:05Z SC7 Closure watch added (idea bank 9): first read none near Evanston; method ops/research/closure-watch-2026-12-13.md; next 27 Dec."
+    "2026-12-13T22:05Z SC7 Closure watch added (idea bank 9): first read none near Evanston; method ops/research/closure-watch-2026-12-13.md; next 27 Dec.",
+    "2026-12-15T15:56Z SC6 run: 3 candidates, 0 passed (variation of T2; likely paid; EPL directory page gone). Interval stays 7.5 (first empty run after one that added R14)."
    ]
   }
  },
@@ -30462,9 +30481,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScedaGskTrASCSPTaC",
-   "utc": "2026-12-15T15:55Z",
+   "utc": "2026-12-15T15:56Z",
    "since_utc": "2026-12-15T15:54Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "productive_min": 2,
+   "deliverables": [
+    "verdict:opportunity_map/discovery/scouts SC6"
+   ],
+   "time_s": {
+    "tasks": 152
+   },
+   "mark_utc": "2026-12-15T15:56:32Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
