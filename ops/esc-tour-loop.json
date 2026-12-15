@@ -29249,20 +29249,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:22Z",
+   "utc": "2026-12-15T01:24Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
     "projects": 581,
-    "tasks": 94
+    "tasks": 94,
+    "planning": 155
    },
-   "mark_utc": "2026-12-15T01:22:15Z",
+   "mark_utc": "2026-12-15T01:24:50Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
     "project:PJ33 investigate"
    ],
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -38095,9 +38096,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-14T13:28Z",
-    "next_check_utc": "2026-12-15T01:28Z",
-    "last_result": "14 Dec: answered from this session's fresh autocomplete read (sub-agent, decision-stage seeds) against the 105 slugs on main plus the four new guides in package #316: no decision-stage need without an asset. The one strong candidate (care assisted living may not take on) is answered inside how-long…",
+    "last_checked_utc": "2026-12-15T01:24Z",
+    "next_check_utc": "2026-12-15T13:24Z",
+    "last_result": "15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every decision-stage query maps to a live guide (Medicare and assisted living/nursing homes, VA caregiver program and pay, advance directives and…",
     "last_added": 0
    },
    {
@@ -38298,6 +38299,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T01:24Z asset-gaps +0: 15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every…",
    "2026-12-14T19:57Z operator-next +0: 14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50…",
    "2026-12-14T17:13Z competitor-gaps +0: 14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program…",
    "2026-12-14T17:13Z freshness +1: 14 Dec 2026: grepped main _dist guides for 2026 dollar figures without a 2027 counterpart and checked them against CMS CMCS bulletin 24 Nov 2026 (cib11242026.p…",
@@ -38356,8 +38358,7 @@
    "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…",
    "2026-12-10T05:18Z search-console +0: 10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-…",
    "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…",
-   "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…",
-   "2026-12-10T00:44Z channel-yield +0: Read 10 Dec 2026: cloud.json scoreboard.daily 3-9 Dec and metrics.per_tag; state.json actions (3 pending, no Facebook post due within 48h); growth.json ready p…"
+   "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
