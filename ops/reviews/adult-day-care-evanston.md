@@ -43,3 +43,4 @@ Links checked against main: /, /guides/, /sourcing/, /#assessment (id="assessmen
 Quotations checked: 4. Claims scope-checked: 19. Scope defects: 1. Corrections required: 2.
 Verdict: publish-ready after corrections. All four quotations are exact and used in scope, and all links resolve. The Community Care Program eligibility rule leaves out the Illinois-residency and citizenship conditions (an open scope defect), and "free" in the short answer has no source.
 Reader: agent in cse_014eaiSbtFqoJ2sXHk2HuPkd
+Corrections applied: claude/guide-adult-day-evanston fcd1a72, 2026-12-15, cse_014eaiSbtFqoJ2sXHk2HuPkd

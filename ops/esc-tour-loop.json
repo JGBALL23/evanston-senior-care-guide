@@ -1069,19 +1069,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1094",
-   "task": "Review adult-day-care-evanston under the review rules",
+   "id": "ACQ-1096",
+   "task": "Verify the corrections to adult-day-care-evanston",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:adult-day-care-evanston",
+   "key": "verify:adult-day-care-evanston:fcd1a72",
    "priority": 1,
-   "evidence": "build commit 25c4612 on branch claude/guide-adult-day-evanston (ACQ-1060, 15 Dec 2026)",
+   "evidence": "commit fcd1a72 on claude/guide-adult-day-evanston",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/adult-day-care-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T13:20Z"
+   "found_utc": "2026-12-15T13:26Z"
   }
  ],
  "completed": [
@@ -28690,6 +28690,27 @@
    },
    "lesson": "A one-line SHARE_GUIDES change needs no new sources; reader check took ~1 minute.",
    "done_utc": "2026-12-15T13:25Z"
+  },
+  {
+   "id": "ACQ-1094",
+   "task": "Review adult-day-care-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:adult-day-care-evanston",
+   "priority": 1,
+   "evidence": "build commit 25c4612 on branch claude/guide-adult-day-evanston (ACQ-1060, 15 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/adult-day-care-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-15T13:20Z",
+   "result": "Independent reader (agent in this session) reviewed adult-day-care-evanston at 25c4612: quotations 4/4 found, 19 claims scope-checked, 1 scope defect (CCP eligibility list incomplete), 2 corrections required (that, and an unsourced 'free'), 3 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/adult-day-care-evanston.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/adult-day-care-evanston.md"
+   },
+   "done_utc": "2026-12-15T13:26Z"
   }
  ],
  "blocked": [],
@@ -28700,7 +28721,7 @@
   "picked": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
   "why": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1055 done 2026-12-15T13:25Z: Review PR #334 against main from claude/share-holiday-week-tour-guide (84662d5): tour-assisted-living-holiday-week-evanston added to SHARE_GUIDES; answer box n…",
+ "last_verified_action": "ACQ-1094 done 2026-12-15T13:26Z: Independent reader (agent in this session) reviewed adult-day-care-evanston at 25c4612: quotations 4/4 found, 19 claims scope-checked, 1 scope defect (CCP elig…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29738,20 +29759,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:25Z",
+   "utc": "2026-12-15T13:26Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 769
+    "tasks": 820
    },
-   "mark_utc": "2026-12-15T13:25:49Z",
+   "mark_utc": "2026-12-15T13:26:40Z",
    "current": {
     "what": "ACQ-1066",
     "since_utc": "2026-12-15T13:24Z"
    },
    "deliverables": [
     "verification:ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
-    "pr:#334"
+    "pr:#334",
+    "review_packet:ops/reviews/adult-day-care-evanston.md"
    ]
   },
   "monitor": {
