@@ -21528,6 +21528,209 @@ GUIDES = [
             ]),
         ],
     },
+
+    # Who-qualifies guide, 15 Dec 2026 (ESCG worker ACQ-1056,
+    # cse_014eaiScu1mPqg7NDDiYtPvs). Read that day on ftp.ilga.gov: 210 ILCS
+    # 9/75, 9/15 and 9/150 (current text) and 77 Ill. Adm. Code 295.4000.
+    # No community is named; no price.
+    {
+        "slug": "who-qualifies-for-assisted-living-illinois",
+        "bridge": ("The law says whom an assisted living may not take; it does not "
+                   "tell you which kind of care fits your parent today."),
+        "reviewed": "2026-12-15",
+        "title": "Does My Parent Qualify for Assisted Living in Illinois?",
+        "h1": "Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep",
+        "desc": ("Illinois law lists the needs an assisted living may not accept or "
+                 "keep, what memory care adds, the assessment before move-in, and "
+                 "where to look next."),
+        "intent": "qualify for assisted living Illinois eligibility who can be accepted residency requirements",
+        "answer": ("<strong>In Illinois, whether your parent can move into an "
+                   "assisted living turns on whether that establishment can meet "
+                   "their needs, and state law lists needs it may not take on.</strong> Section 75 of the Assisted Living and Shared "
+                   "Housing Act says: &ldquo;No individual shall be accepted for "
+                   "residency or remain in residence if the establishment cannot "
+                   "provide or secure appropriate services&rdquo;. It then lists "
+                   "conditions that rule a person out, among them needing total "
+                   "help with two or more activities of daily living, needing more "
+                   "than one paid caregiver at a time, and needing more than minimal "
+                   "help to reach a safe area in an emergency. Before move-in a "
+                   "physician, physician assistant or advanced practice registered "
+                   "nurse completes an assessment of your parent&rsquo;s physical, "
+                   "cognitive and psychosocial condition."),
+        "sources": srcs("ilcs_al_75_cur", "ilcs_al_15_cur", "iac_al_4000",
+                        "ilcs_al_150"),
+        "body": [
+            ("The first test: can this establishment meet the need?", [
+                "<p>Section 75 of the Act applies to licensed assisted living and "
+                "shared housing establishments. Its first rule says a person may "
+                "not be accepted, or remain, if the establishment cannot provide or "
+                "secure appropriate services, if the person needs a level or type "
+                "of service the establishment is not licensed for or does not "
+                "provide, or if it does not have enough staff with the right "
+                "skills to provide them. The same section says only adults may be "
+                "accepted.</p>",
+                "<p>So two establishments can answer the same family differently: "
+                "each has to judge whether it can meet your parent&rsquo;s needs "
+                "with the services and staff it has.</p>",
+            ]),
+            ("Needs the law says an assisted living may not accept", [
+                "<p>Section 75(c) lists the cases in which a person shall not be "
+                "accepted. In a family&rsquo;s words, a person who:</p>",
+                "<ul>"
+                "<li>poses a serious threat to themselves or to others;</li>"
+                "<li>cannot communicate their needs, unless a resident "
+                "representative who lives in the establishment and has a prior "
+                "relationship with them has been appointed to direct their "
+                "services;</li>"
+                "<li>&ldquo;requires total assistance with 2 or more activities of "
+                "daily living&rdquo;;</li>"
+                "<li>needs more than one paid caregiver at a time to help with an "
+                "activity of daily living;</li>"
+                "<li>&ldquo;requires more than minimal assistance in moving to a safe "
+                "area in an emergency&rdquo;;</li>"
+                "<li>has a severe mental illness as the section defines it; the "
+                "definition expressly does not cover Alzheimer&rsquo;s disease and "
+                "other forms of dementia based on organic or physical disorders;</li>"
+                "<li>needs treatment of stage 3 or stage 4 decubitus ulcers or "
+                "exfoliative dermatitis;</li>"
+                "<li>needs five or more skilled nursing visits a week for three "
+                "weeks in a row or longer, except when a course of rehabilitation "
+                "is expected to last longer than three weeks and a physician "
+                "certifies it as temporary;</li>"
+                "<li>or meets another reason the Department of Public Health sets "
+                "by rule.</li>"
+                "</ul>",
+            ]),
+            ("Care that is allowed only when a licensed professional gives it", [
+                "<p>Several items in the same list rule a person out only when "
+                "nobody suitable gives the care. The Act allows them when the "
+                "resident does it for themselves or a licensed health care "
+                "professional gives it:</p>",
+                "<ul>"
+                "<li>intravenous therapy or intravenous feedings;</li>"
+                "<li>gastrostomy (feeding tube) feedings;</li>"
+                "<li>sterile wound care;</li>"
+                "<li>routine insulin injections for diabetes;</li>"
+                "<li>insertion, sterile irrigation and replacement of a catheter. "
+                "Routine maintenance of a urinary catheter is not on the list, and "
+                "the Act also allows a nurse trained in catheter care or infection "
+                "control to give this care under the conditions it sets.</li>"
+                "</ul>",
+                "<p>For the intravenous, feeding-tube, catheter and sterile wound "
+                "care items, the Act says the licensed health care professional may "
+                "not be employed by the establishment&rsquo;s owner or operator, its "
+                "parent entity or an entity with common ownership, such as an "
+                "affiliate, and that nothing in the section limits a "
+                "resident&rsquo;s right to choose their own health care provider. "
+                "That rule does not apply to a resident admitted under a life care "
+                "contract where the life care facility has both an assisted living "
+                "establishment and a skilled nursing facility. "
+                "<a href=\"/guides/assisted-living-medication-help-illinois/\">Can "
+                "an Illinois assisted living give my parent&rsquo;s medications, "
+                "including insulin?</a> covers the medication rules.</p>",
+            ]),
+            ("Two exceptions families ask about", [
+                "<p><strong>Hospice.</strong> The rule that a resident with one of "
+                "the listed conditions must leave does not apply to a terminally "
+                "ill resident who receives or would qualify for hospice care "
+                "coordinated by a licensed hospice program or a licensed home "
+                "health agency&rsquo;s professional, when the establishment and all "
+                "parties agree to the continued residency. "
+                "<a href=\"/guides/hospice-in-assisted-living-illinois/\">The hospice "
+                "guide</a> explains that case.</p>",
+                "<p><strong>Paralysis and neuromuscular disease.</strong> The items "
+                "on total assistance with two or more activities, more than one "
+                "caregiver at a time, help in an emergency and catheter care do not "
+                "apply to a person who is quadriplegic or paraplegic or has a "
+                "neuromuscular disease such as muscular dystrophy or multiple "
+                "sclerosis, or another chronic condition the rules define, if the "
+                "person can communicate their needs, does not need help with "
+                "complex medical problems, and the establishment can accommodate "
+                "their needs.</p>",
+            ]),
+            ("The assessment before move-in", [
+                "<p>Section 15 of the Act says that before admission a "
+                "comprehensive assessment of the prospective resident&rsquo;s "
+                "physical, cognitive and psychosocial condition is completed by a "
+                "physician, a physician assistant or an advanced practice "
+                "registered nurse. It is repeated at least once a year and when "
+                "the resident&rsquo;s condition changes significantly. The written "
+                "service plan, agreed by the provider, the resident and the "
+                "resident&rsquo;s representative, is based on it, and the resident "
+                "and their representative can ask for a copy of the most recent "
+                "assessment and the service plan.</p>",
+                "<p>The Department of Public Health&rsquo;s rule, 77 Ill. Adm. Code "
+                "295.4000, sets the timing: &ldquo;No more than 120 days prior to "
+                "admission&rdquo;, and at admission the assessment must reflect the "
+                "resident&rsquo;s current condition. It must document whether "
+                "tuberculosis infection is present or absent. The rule makes it the "
+                "responsibility of the resident or their representative to have "
+                "the assessments completed, and says an establishment&rsquo;s own "
+                "evaluation does not replace it. Ask your parent&rsquo;s doctor "
+                "early: "
+                "<a href=\"/guides/how-long-to-move-into-assisted-living-illinois/\">how "
+                "long it takes to move a parent into assisted living</a> shows where "
+                "this step sits.</p>",
+            ]),
+            ("Memory care: the extra rules", [
+                "<p>Section 150 of the Act covers Alzheimer and dementia programs "
+                "in assisted living and shared housing establishments. Everything "
+                "above still applies: a person who meets the criteria in "
+                "subsections (b) through (g) of Section 75 may not be accepted or "
+                "remain. Section 150 adds that a person may not be accepted or "
+                "remain if their condition has &ldquo;so deteriorated to render "
+                "residency in such a program to be detrimental to the health, "
+                "welfare or safety of the person or of other residents of the "
+                "establishment&rdquo;, or if they are dangerous to themselves or "
+                "others and the establishment could not remove the danger with "
+                "appropriate treatment.</p>",
+                "<p>Before admission each person is assessed with a validated, "
+                "dementia-specific tool. The assessment must be approved by the "
+                "resident&rsquo;s physician, or by a physician assistant or advanced "
+                "practice registered nurse with experience in geriatric dementia "
+                "care. <a href=\"/guides/illinois-memory-care-assisted-living/\">What "
+                "Illinois requires of memory care in an assisted living "
+                "community</a> covers the rest of the section.</p>",
+            ]),
+            ("If your parent does not qualify, or stops qualifying", [
+                "<p>Section 75 also says a resident with one of the listed "
+                "conditions shall have their residency terminated, and that "
+                "residency ends when the services available are no longer adequate "
+                "for the resident&rsquo;s needs; the establishment must tell the "
+                "resident and their representative when a significant change in "
+                "condition affects its ability to meet those needs. "
+                "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">Can "
+                "an Illinois assisted living make your parent move out?</a> covers "
+                "the notice rules.</p>",
+                "<p>Where families look next depends on the need:</p>",
+                "<ul>"
+                "<li>Care around the clock from nurses: "
+                "<a href=\"/guides/nursing-homes-evanston/\">nursing homes and "
+                "short-term rehab in Evanston</a>, and "
+                "<a href=\"/guides/illinois-nursing-home-preadmission-screening/\">the "
+                "screening before an Illinois nursing home admission</a>.</li>"
+                "<li>Help at home instead: "
+                "<a href=\"/guides/home-care-or-assisted-living-illinois/\">home "
+                "care or assisted living</a>.</li>"
+                "<li>Limited money for assisted living: "
+                "<a href=\"/guides/illinois-supportive-living-program/\">the "
+                "Illinois Supportive Living Program</a>, which runs under its own "
+                "rules.</li>"
+                "</ul>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>This page explains Illinois law in plain words from the sources "
+                "listed below; it is not legal or medical advice, and only the "
+                "assessment and the establishment can say whether a particular "
+                "community can take your parent. If you are not yet sure which "
+                "level of care your parent needs, the <a href=\"/\">free six-question "
+                "assessment</a> on this site asks for no name, no email and no "
+                "phone number to see your results. When you visit a community, ask "
+                "how it would meet your parent&rsquo;s needs today and as they "
+                "change.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -22246,7 +22449,7 @@ RELATED = {
     # checklist here (the checklist keeps three other inbound links).
     "how-long-to-move-into-assisted-living-illinois": [
         "pets-assisted-living-illinois",
-        "what-illinois-assisted-living-must-provide",
+        "who-qualifies-for-assisted-living-illinois",
         "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
         "medicare-durable-medical-equipment-coverage",
@@ -22421,7 +22624,7 @@ RELATED = {
     # the rate-increase guide (replacing the complaint guide, which keeps three
     # inbound) and the move-in timeline (replacing Supportive Living).
     "what-illinois-assisted-living-must-provide": [
-        "assisted-living-quote-checklist-illinois",
+        "who-qualifies-for-assisted-living-illinois",
         "assisted-living-cost-illinois",
         "assisted-living-medication-help-illinois"],
     # LGBTQ parent guide, 13 Dec 2026 (ESCG worker ACQ-939): named from the
@@ -22480,6 +22683,13 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-care-facility-complaint"],
+    # Who-qualifies guide, 15 Dec 2026 (ESCG worker ACQ-1056): named from the
+    # must-provide guide (replacing the quote checklist, which keeps seven
+    # inbound) and the move-in timeline (replacing must-provide, which keeps two).
+    "who-qualifies-for-assisted-living-illinois": [
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-memory-care-assisted-living",
+        "home-care-or-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -23425,6 +23635,11 @@ CARDS = {
         "My parent wants to leave assisted living",
         "Find the reason first, read the contract's termination and refund "
         "terms, and call the free ombudsman before anyone gives notice."),
+    "who-qualifies-for-assisted-living-illinois": (
+        "Getting oriented",
+        "Does my parent qualify for assisted living?",
+        "The needs an Illinois assisted living may not accept or keep, memory "
+        "care's extra rules and the assessment before move-in."),
 }
 
 
