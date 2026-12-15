@@ -1088,6 +1088,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1094",
+   "task": "Review adult-day-care-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:adult-day-care-evanston",
+   "priority": 1,
+   "evidence": "build commit 25c4612 on branch claude/guide-adult-day-evanston (ACQ-1060, 15 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/adult-day-care-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-15T13:20Z"
   }
  ],
  "completed": [
@@ -29695,13 +29710,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:13Z",
+   "utc": "2026-12-15T13:21Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
     "tasks": 53
    },
-   "mark_utc": "2026-12-15T13:13:53Z"
+   "mark_utc": "2026-12-15T13:13:53Z",
+   "current": {
+    "what": "ACQ-1094",
+    "since_utc": "2026-12-15T13:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
