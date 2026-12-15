@@ -29406,10 +29406,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T15:47Z",
-  "event": "Make controller: completion of cse_014eaiScu1mPqg7NDDiYtPvs",
-  "picked": "ACQ-497 done, ACQ-500 done, ACQ-1114 done, ACQ-1115 done, ACQ-1116 done, ACQ-1117 done, ACQ-1119 done, ACQ-1120 done, ACQ-1121 done, ACQ-1113 done, ACQ-1118 waiting_on_owner (#341 merge), ACQ-076 postponed to 16 Dec",
-  "why": "Worked: review PRs #341 (meals Evanston group-dining closure; home oxygen) and #342 (new smoking guide), both reader-verified; #339 merged with main and clean; stopped: context-full; resume: next session at once for operator-next, project step and planning"
+  "utc": "2026-12-15T15:53Z",
+  "event": "Make controller: completion of cse_014eaiSeP41jiixyNerZDVuL",
+  "picked": "none ready; PJ03 step recorded (waiting to 17 Dec 15:30Z)",
+  "why": "Worked: 4 lane plans, operator-next sweep, PJ03 tag read and 2 avenues; nothing new passed the gate; stopped: no-worthwhile-work; resume: 19:32Z lens, 16 Dec 12:00Z package"
  },
  "last_verified_action": "ACQ-1113 done 2026-12-15T15:46Z: After #328 merged (15:29Z), merged main into claude/guide-who-qualifies-al (no history rewrite; a rebase would need a force-push): the who-qualifies guide is a…",
  "last_stop": {
@@ -30447,25 +30447,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSemWNvNUkbvF89RZFF",
-   "utc": "2026-12-15T15:53Z",
-   "since_utc": "2026-12-15T15:48Z",
-   "stock_ready_start": 248,
-   "productive_min": 3,
-   "time_s": {
-    "planning": 109,
-    "projects": 59,
-    "discovery: nothing found": 177
-   },
-   "mark_utc": "2026-12-15T15:53:45Z",
-   "deliverables": [
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSemWNvNUkbvF89RZFF",
+    "start_utc": "2026-12-15T15:48Z",
+    "end_utc": "2026-12-15T15:53Z",
+    "launch": "completion of cse_014eaiSeP41jiixyNerZDVuL",
+    "time_by_kind": {
+     "planning": 2,
+     "projects": 1,
+     "discovery: nothing found": 3,
+     "close": 0
+    },
+    "helper": {
+     "calls": 38,
+     "chars": 77717,
+     "status_calls": 2,
+     "status_chars": 35691,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: backlog discovery is due and this session": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 28061
+    },
+    "outcome": "Worked: 4 lane plans, operator-next sweep, PJ03 tag read and 2 avenues; nothing new passed the gate; stopped: no-worthwhile-work; resume: 19:32Z lens, 16 Dec 12:00Z package",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none ready; PJ03 step recorded (waiting to 17 Dec 15:30Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-15T19:32Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 26.3,
+    "productive_min": 3,
+    "deliverables": [
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep operator-next +0 (Tuesday 15 Dec block not shipped at 15:50Z; list already ordered; brief set); plan publish +0 (all publish-ready pages on main or in #335/#339/#342), conversion +0 (no step near 30 visitors; #320-#338 just merged, windows start), demand +0 and build +0 (4 candidates: 3 covered, 1 gap with undated evidence, watch); PJ03 +48 h read: hol-lf-1213 about 4 genuine requests, fb-wil-1208 0; tag_read.py now classes GoogleOther as a bot; explore needs +0 (watch), quality +0 (package #328 links clean). Skipped: search, technical, distribution, partnerships lanes cooling until 17 Dec; ACQ-1063 and other tasks waiting on data until 16 Dec 12:00Z or later; project discovery lens o…",
+    "resume_when": "19:32Z project discovery lens operations; 20:57Z monitor; 21:48Z operator-next recheck after Tuesday's block ships; 16 Dec 12:00Z package cut and ACQ-1035/1042/1063/1069 ready",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "needs",
+      "quality"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-15T15:53Z",
+      "run": "cse_014eaiSemWNvNUkbvF89RZFF",
+      "explorations": 2,
+      "avenue_classes": [
+       "needs",
+       "quality"
+      ],
+      "tasks_added": 0,
+      "skipped": "the third avenue class (search or channels) was explored at 15:26Z by the previous session (search-oxygen-copd, channels-nu-neighborhood-news) with no new evidence since; a repeat 30 minutes later wo…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "scouts: SC6"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeP41jiixyNerZDVuL",
     "start_utc": "2026-12-15T15:03Z",
@@ -38432,127 +38527,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSawBS65DqZZsAqBxon",
-    "start_utc": "2026-12-13T15:36Z",
-    "end_utc": "2026-12-13T16:01Z",
-    "launch": "completion of cse_014eaiSb52UMJaQZ9XzVPA78",
-    "time_by_kind": {
-     "planning": 1,
-     "tasks": 23,
-     "projects": 1,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 82,
-     "chars": 76250,
-     "status_calls": 4,
-     "status_chars": 64968,
-     "refused": 0
-    },
-    "outcome": "Worked: package #295 found merged and live; dementia-evenings guide reviewed, corrected twice, verified and put in publish batch #298; PJ30 opened with page 1 PR #297 verified; stopped: context-full; resume: next session",
-    "done": 11,
-    "changed": 14,
-    "tasks": "ACQ-983 done, ACQ-984 done, ACQ-985 done, ACQ-986 done, ACQ-988 done, ACQ-987 done, ACQ-989 done, ACQ-990 done (reopened, fixed), ACQ-991 done, ACQ-992 done, ACQ-993 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:32Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 1.6,
-    "budget_used_hours_7d": 33.2,
-    "productive_min": 13,
-    "deliverables": [
-     "verification:PR #295",
-     "review_packet:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-     "verification:PR #283",
-     "correction:drafts 43b0f23",
-     "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-     "correction:drafts f0e50bf",
-     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-     "project:PJ30 search",
-     "pr:PR #297",
-     "verification:ops/reviews/dementia-evenings-getting-harder-illinois.md",
-     "publish_pr:PR #298",
-     "lab:conversion built step:PJ30, pr:297, pr:298"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure read, three rounds of independent-reader briefs and reports, two full suite runs and two site ports (estate recovery PR, publish batch). Done: sweeps draft-review (+1) and publish-ready (+0, then batch built after verification); after-merge of #295; #283 refresh (already done by another session). Not reached: planning (build, publish lanes due), sweeps asset-gaps and live-accuracy, conversion lens walk, backlog fallback avenues - all left due for the next session",
-    "resume_when": "now: planning, the asset-gaps and live-accuracy sweeps, the conversion lens and backlog discovery are due; 14 Dec 12:00Z package cut takes #297 and #298; 14 Dec PJ30 page 2",
-    "sweep_due_left": [
-     "asset-gaps",
-     "live-accuracy"
-    ],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ30",
-      "pr:297",
-      "pr:298"
-     ]
-    },
-    "next_work": [
-     "scouts: SC5",
-     "project discovery: lens local-seo",
-     "planning: build, publish",
-     "sweep angles: asset-gaps, live-accuracy",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T15:47Z",
-   "eligible_now": 4,
+   "written_utc": "2026-12-15T15:53Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-15T16:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-15T19:32Z",
      "what": "project discovery: lens operations"
@@ -38560,6 +38540,10 @@
     {
      "utc": "2026-12-15T20:57Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-15T21:48Z",
+     "what": "sweep angle operator-next"
     },
     {
      "utc": "2026-12-16T00:16Z",
@@ -38631,7 +38615,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Next: sweep operator-next (due now), project step 16:00Z, planning for build, publish, demand and conversion; ACQ-1035 (care-limits section, with oxygen example), ACQ-076 (VA rates, recheck 16 Dec). Waiting on Joseph via the package: PRs #339 (now clean with main), #341 (meals and oxygen additions) and #342 (smoking guide).",
+  "next_discovery": "Next due: 19:32Z project discovery lens operations, 20:57Z monitor, 21:48Z operator-next recheck once the 15 Dec block ships, 16 Dec 12:00Z package cut (with #335, #339, #341, #342) and ACQ-1035/1042/1063/1069. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source-host and tracking decisions).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -39645,8 +39629,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-16T03:53Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-15T15:53Z",
@@ -41278,12 +41262,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-15T00:14Z",
-    "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
-    "explorations": 0,
-    "avenue_classes": [],
+    "utc": "2026-12-15T15:53Z",
+    "run": "cse_014eaiSemWNvNUkbvF89RZFF",
+    "explorations": 2,
+    "avenue_classes": [
+     "needs",
+     "quality"
+    ],
     "tasks_added": 0,
-    "skipped": "addendum of 15 Dec 00:08Z (capacity, not a quota): with nothing eligible close at once, never a filler task or a second look at searched ground; 13 fallback avenues of 12-13 Dec added 0-1 each and th…",
+    "skipped": "the third avenue class (search or channels) was explored at 15:26Z by the previous session (search-oxygen-copd, channels-nu-neighborhood-news) with no new evidence since; a repeat 30 minutes later wo…",
     "rest_hours": 12
    }
   },
@@ -64409,5 +64396,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angles draft-review and publish-ready at 02:40Z, night watch from 04:00Z, the package cut 12:00-15:00Z (PR #327 discharge sheet and #325 with three VA corrections, all verified, enter it). Open for the supervising session: line C (now noting nothing else needs the notice), the steps-by-channel proposal and the printables tour-line tag (ops/improve/proposals/2026-12-15-steps-by-channel.md). Two optional VA additions are open in their packets."
+ "next_discovery": "Next due: 19:32Z project discovery lens operations, 20:57Z monitor, 21:48Z operator-next recheck once the 15 Dec block ships, 16 Dec 12:00Z package cut (with #335, #339, #341, #342) and ACQ-1035/1042/1063/1069. Waiting on Joseph or the supervising session: ACQ-890, 914, 1009, 1013, 1019 (source-host and tracking decisions)."
 }
