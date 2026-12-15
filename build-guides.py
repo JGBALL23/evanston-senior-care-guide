@@ -21547,7 +21547,7 @@ GUIDES = [
         "reviewed": "2026-12-15",
         "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
         "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
-        "desc": ("Illinois assisted living pages set no minimum age, Medicare "
+        "desc": ("Illinois' assisted living page sets no minimum age, Medicare "
                  "pays for no long-term care at any age, and state help programs "
                  "draw age lines at 60, 64 and 65."),
         "intent": "younger onset early onset dementia under 65 assisted living memory care illinois who pays",
@@ -23620,8 +23620,9 @@ CARDS = {
     "younger-onset-dementia-care-illinois": (
         "Getting oriented",
         "Dementia before 65: care and age limits in Illinois",
-        "No state age limit on assisted living, no Medicare for long-term "
-        "care, and the programs that stop at 60, 64 or 65."),
+        "The state's assisted living page sets no minimum age, Medicare pays "
+        "for no long-term care, and state programs draw age lines at 60, 64 "
+        "and 65."),
 }
 
 
