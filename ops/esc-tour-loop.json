@@ -917,21 +917,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1123",
-   "task": "READY POST TEXTS TO THE OWNER'S DISCLOSURE RULE (supervising session, 15 Dec). FIRST read ANNEX outreach and ops/operator/disclosure-policy.md, the Facebook passage. For every post_text item in ops/growth.json with status ready or banked: open the page its link lands on (built from main) and decide by the rule: if the page links a tour request or names Westminster Place, the text keeps the employment sentence; if it does not, the text carries the default line with the tag the group's rule names (#affiliated where the rule offers it) and does NOT name the employer. Correct the stored text, keep the old one beside it (text_before_policy), and write into the item which case it is and the date. Do not change facts, hooks, links or tags of the links. The operator still reads the group's rule word for word at each post; this task removes the gap between texts prepared before 7 Dec and the rule.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "supervisor",
-   "priority": 2,
-   "key": "post-texts-to-disclosure-policy-20261215",
-   "evidence": "fb-wnk-1213, prepared 1 Dec, went out on 15 Dec with #employed and 'I work at Westminster Place in Evanston...' although /guides/va-caregiver-support-program/ has no tour request and names no community (0 mentions in the built page); hol-lf-1213 on 13 Dec was posted the right way by hand. Owner, 7 Dec 2026: 'Do not unnecessarily mention my employment at Westminster Place in general communications.'",
-   "expected_tour_acquisition_value": "No reach changes; the owner's standing rule holds on every future post without depending on a check at posting time.",
-   "executor": "worker (state files only; no pull request)",
-   "done_when": "every ready or banked post_text item says which case it is, with the date; the ones whose landing page has no tour request and names no community carry the default line and a tag the venue's rule names, without the employment sentence; text_before_policy keeps each old text.",
-   "status": "ready",
-   "found_utc": "2026-12-15T15:57Z"
   }
  ],
  "completed": [
@@ -29448,6 +29433,34 @@
    },
    "done_utc": "2026-12-15T15:56Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1123",
+   "task": "READY POST TEXTS TO THE OWNER'S DISCLOSURE RULE (supervising session, 15 Dec). FIRST read ANNEX outreach and ops/operator/disclosure-policy.md, the Facebook passage. For every post_text item in ops/growth.json with status ready or banked: open the page its link lands on (built from main) and decide by the rule: if the page links a tour request or names Westminster Place, the text keeps the employment sentence; if it does not, the text carries the default line with the tag the group's rule names (#affiliated where the rule offers it) and does NOT name the employer. Correct the stored text, keep the old one beside it (text_before_policy), and write into the item which case it is and the date. Do not change facts, hooks, links or tags of the links. The operator still reads the group's rule word for word at each post; this task removes the gap between texts prepared before 7 Dec and the rule.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "post-texts-to-disclosure-policy-20261215",
+   "evidence": "fb-wnk-1213, prepared 1 Dec, went out on 15 Dec with #employed and 'I work at Westminster Place in Evanston...' although /guides/va-caregiver-support-program/ has no tour request and names no community (0 mentions in the built page); hol-lf-1213 on 13 Dec was posted the right way by hand. Owner, 7 Dec 2026: 'Do not unnecessarily mention my employment at Westminster Place in general communications.'",
+   "expected_tour_acquisition_value": "No reach changes; the owner's standing rule holds on every future post without depending on a check at posting time.",
+   "executor": "worker (state files only; no pull request)",
+   "done_when": "every ready or banked post_text item says which case it is, with the date; the ones whose landing page has no tour request and names no community carry the default line and a tag the venue's rule names, without the employment sentence; text_before_policy keeps each old text.",
+   "status": "done",
+   "found_utc": "2026-12-15T15:57Z",
+   "result": "All 56 post_text items in growth.json with status ready or banked now carry disclosure_case and disclosure_case_utc (15 Dec). Landing pages read live by curl on 15 Dec: 13 land on the home page or tour checklist (case A, employment kept), 12 on guides that name Westminster Place at their own tour line (case B, left as prepared), 31 on general guides or with no link (case C). Eight case-C texts were corrected: P-LF-1207-B, rate-wil-0111, fb-lf-1227, fb-wil-1228, fb-wnk-1229, hol-lf-0103, hol-wil-0104 lost the employment sentence and switched #employed to #affiliated (rule 6 of the What's Happening network names it); P-JAN-AETNA got the Facebook form of the default line. Old texts kept in text_before_policy. Facts, hooks, links and ref tags unchanged. disclosure_check.py --kind fb passes every inline text except P-WNK-1206 (case B, nursing-homes guide), flagged for the operator in its case note. File-based texts (6) already carry the Facebook default line with no employer named.",
+   "verdicts": [],
+   "sources": [
+    "ops/operator/disclosure-policy.md",
+    "https://evanstonseniorcareguide.com/guides/ (21 landing pages read 15 Dec)"
+   ],
+   "lesson": "Tag each post text with its disclosure case when it is written; the landing page decides it, and the checker encodes policy 2.2 more strictly than a page's own tour line.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json ready[*].disclosure_case"
+   },
+   "done_utc": "2026-12-15T19:44Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -29458,7 +29471,7 @@
   "picked": "ACQ-1122 done",
   "why": "Worked: scout SC6 run (3 candidates, 0 passed); stopped: no-worthwhile-work; resume: project discovery lens operations 19:32Z"
  },
- "last_verified_action": "ACQ-1122 done 2026-12-15T15:56Z: ACQ-1122 (15 Dec): 3 candidates, 0 passed, 0 reopened. (1) Independent adviser's free downloadable guide plus town service-area pages (trueguidesenioradvisors.…",
+ "last_verified_action": "ACQ-1123 done 2026-12-15T19:44Z: All 56 post_text items in growth.json with status ready or banked now carry disclosure_case and disclosure_case_utc (15 Dec). Landing pages read live by curl o…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30496,9 +30509,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSddiYGzjEdqVGCPA6s",
-   "utc": "2026-12-15T19:41Z",
+   "utc": "2026-12-15T19:44Z",
    "since_utc": "2026-12-15T19:41Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 3,
+   "deliverables": [
+    "post_text:ops/growth.json ready[*].disclosure_case"
+   ],
+   "time_s": {
+    "tasks": 180
+   },
+   "mark_utc": "2026-12-15T19:44:00Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
