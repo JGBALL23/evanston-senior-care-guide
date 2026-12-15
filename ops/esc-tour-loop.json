@@ -28402,10 +28402,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T01:36Z",
+  "utc": "2026-12-15T02:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
-  "picked": "ACQ-1075 done, ACQ-1076 done, ACQ-1077 done, ACQ-1078 done, ACQ-1079 done, ACQ-1080 done, ACQ-1081 done, ACQ-1082 done, ACQ-1083 done, ACQ-1084 done; PJ33 added and stepped",
-  "why": "Worked: discharge-staff channels mapped and an Illinois discharge-questions printable built (PR #327, verified); attribution read and proposal; 3 VA guides corrected after VA.gov rewrites (#325, verified). stopped: no-worthwhile-work; resume: 02:40Z sweeps"
+  "picked": "none",
+  "why": "Worked: draft-review and publish-ready sweeps found nothing (dementia-evenings merged via PR #298). stopped: no-worthwhile-work; resume: night watch 04:00Z or window opens 12:00Z"
  },
  "last_verified_action": "ACQ-1084 done 2026-12-15T01:35Z: Independent reader (fresh agent, exact brief) checked 1e6d663 (VDC copay paragraph): 12/12 found, 3 claims scope-checked, 0 defects: Corrections verified. A fu…",
  "last_stop": {
@@ -29443,20 +29443,96 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdmdnzxYe3DJ2NQmQa",
-   "utc": "2026-12-15T02:12Z",
-   "since_utc": "2026-12-15T02:11Z",
-   "stock_ready_start": 248,
-   "productive_min": 1,
-   "time_s": {
-    "planning": 80
-   },
-   "mark_utc": "2026-12-15T02:12:20Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdmdnzxYe3DJ2NQmQa",
+    "start_utc": "2026-12-15T02:11Z",
+    "end_utc": "2026-12-15T02:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
+    "time_by_kind": {
+     "planning": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 11,
+     "chars": 55930,
+     "status_calls": 2,
+     "status_chars": 35002,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "review"
+     ],
+     "annex_chars": 20162
+    },
+    "outcome": "Worked: draft-review and publish-ready sweeps found nothing (dementia-evenings merged via PR #298). stopped: no-worthwhile-work; resume: night watch 04:00Z or window opens 12:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 108,
+    "next_due_utc": "2026-12-15T04:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.5,
+    "budget_used_hours_7d": 26.7,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep draft-review: 0 (no drafts-only guide); sweep publish-ready: 0 (PR #298 merged); plan not due (cooldown to 06:01Z); frontier, fallback (resting until 12:14Z), projects, project discovery, stock, package (window 12:00Z): none due; 5 event waits on owner/supervisor (ACQ-890, 914, 1009, 1013, 1019)",
+    "resume_when": "night watch monitor at 04:00Z; operating window opens 12:00Z (package cut, ACQ-515, ACQ-1020)",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSasr1BtKVPWKKTXPjP",
     "start_utc": "2026-12-15T01:11Z",
@@ -37312,119 +37388,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe5W5MQM4TtwnqbtVo",
-    "start_utc": "2026-12-13T08:56Z",
-    "end_utc": "2026-12-13T09:24Z",
-    "launch": "completion of cse_014eaiSdTyu3xF9ryGeZtyN2",
-    "time_by_kind": {
-     "tasks": 28,
-     "lab": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 41,
-     "chars": 42715,
-     "status_calls": 2,
-     "status_chars": 36145,
-     "refused": 1
-    },
-    "outcome": "Worked: lab sprint built guide PR #293 (dementia behaviour and Illinois assisted living/memory care), reader-reviewed, corrected and verified; stopped: context-full; resume: next session at once for the next lab sprint",
-    "done": 8,
-    "changed": 9,
-    "tasks": "ACQ-960 done, ACQ-961 done, ACQ-962 done, ACQ-963 done (reopened), ACQ-964 done, ACQ-965 done (reopened), ACQ-966 done, ACQ-967 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T11:48Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 13.0,
-    "budget_used_hours_7d": 30.1,
-    "productive_min": 16,
-    "deliverables": [
-     "guide:PR #293",
-     "review_packet:ops/reviews/dementia-behavior-assisted-living-illinois.md",
-     "correction:b85b14a",
-     "verification:ops/reviews/dementia-behavior-assisted-living-illinois.md",
-     "correction:323acea",
-     "verification:ops/reviews/dementia-behavior-assisted-living-illinois.md",
-     "correction:861593d",
-     "verification:ops/reviews/dementia-behavior-assisted-living-illinois.md",
-     "lab:assets built pr:293, task:ACQ-960"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Ready 0; recheck 0; event waits ACQ-890, ACQ-914 still waiting on the package and the supervising session (no answer recorded). Monitor not due (next 11:58Z). Package not due (window 12:00Z). Stock full (265 of 250). Projects: none due. Lab lens assets beyond cadence: title/description question left (GSC read of 9 Dec unchanged, titles already rewritten), built PR #293 from a public family question instead. Frontier not due. Planning (search) and backlog discovery left for the next session. Context-full at 35 minutes; filled by: the 85k-character procedure, a 26k status, build-guides.py diffs and four rounds of reader reports.",
-    "resume_when": "now: the next session takes the next lab sprint (lens competitors) and planning (search); 11:58Z monitor; 12:00Z package cut with PR #293 inside",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:293",
-      "task:ACQ-960"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens competitors",
-     "planning: search",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T01:36Z",
+   "written_utc": "2026-12-15T02:12Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T02:40Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-15T02:40Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-15T04:00Z",
      "what": "night watch: monitoring pass"
@@ -37440,6 +37409,14 @@
     {
      "utc": "2026-12-15T09:36Z",
      "what": "SC6"
+    },
+    {
+     "utc": "2026-12-15T12:00Z",
+     "what": "ACQ-515"
+    },
+    {
+     "utc": "2026-12-15T12:00Z",
+     "what": "ACQ-1020"
     }
    ]
   },
@@ -37516,7 +37493,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Sweep angles asset-gaps (01:28Z) and live-accuracy (01:33Z) come due next, planner cooldown ends 01:57Z; package cut 12:00Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Next: night watch monitoring at 04:00Z; at 12:00Z the window opens with the package cut, ACQ-515 and ACQ-1020. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
