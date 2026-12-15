@@ -900,26 +900,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1113",
-   "task": "Fix PR #339 so it merges with the package: #337 (doctors guide, in package #328) took the same RELATED slot in what-illinois-assisted-living-must-provide that #339 uses (replacing the quote checklist). After #328 merges, rebase claude/guide-who-qualifies-al on main and choose another inbound slot from a related guide whose replaced entry keeps at least two inbound links; rebuild, all suites, then add it to the next package.",
-   "workstream": "build",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix-pr:339",
-   "priority": 1,
-   "evidence": "seventh cut of package 15 Dec: source conflict in build-guides.py RELATED (must-provide list) between #337 and #339",
-   "expected_tour_acquisition_value": "the who-qualifies guide reaches families in the next package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#339 merges cleanly with main and passes every suite; listed in the next package",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "status": "waiting_on_owner",
-   "found_utc": "2026-12-15T14:57Z",
-   "waiting_for": "Merge of package PR #328 (supervising session). The task's first step is to rebase #339 on main after #328 merges; at 2026-12-15T15:03Z #328 is open and unmerged, #339 open and clean against current main.",
-   "note": "15 Dec 2026-12-15T15:03Z: #328 not merged yet; the RELATED-slot conflict only exists once #337 lands via #328. Resume on that merge."
-  },
-  {
    "id": "ACQ-1118",
    "task": "Recommended addition (reader check of f03a170, ops/reviews/live/illinois-home-delivered-meals.md): in illinois-home-delivered-meals, give the phone number the City of Evanston page lists for each of the four further group meal sites (and the Rand Road site's meal days), after PR #341 merges; one commit from current main, reader-verified.",
    "workstream": "search",
@@ -937,43 +917,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1119",
-   "task": "Build a guide: 'My parent smokes: will Illinois assisted living or a nursing home take them?' What the Smoke Free Illinois Act says (its long-term care exemption names Nursing Home Care Act facilities; verify at the statute whether it reaches assisted living licensed under 210 ILCS 9), what IDPH assisted-living rules say, the written smoking policy to ask for on a tour, and the alternatives. Statute citations need ilga.gov, which drafts' check-guides.js does not allow: build it as a review PR against main (methods note, ACQ-525), reader-verified.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:parent-smokes-assisted-living-illinois",
-   "evidence": "Public question on a caregiver forum (Aug 2024) and a results page of many caregiver Q&As on the same question (read 15 Dec 2026); 0 live guides mention smoking, 0 DEMAND.md lines, 0 queue keys (checked 15 Dec 2026); Smoke Free Illinois Act s.35 exemption seen via search summary only, to verify at source.",
-   "expected_tour_acquisition_value": "Families with a parent who smokes ask this before they tour; a sourced answer with the tour question to ask brings them to the site at the decision stage and on to the tour checklist.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main with the guide, every quotation FOUND, reviewed by an independent reader; or a verdict that the official sources do not support a useful answer",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-15T15:26Z"
-  },
-  {
-   "id": "ACQ-1121",
-   "task": "Verify the corrections to parent-smokes-assisted-living-nursing-home-illinois (commit be70fd43 on claude/guide-parent-smokes-al)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-smokes-assisted-living-nursing-home-illinois:be70fd43",
-   "priority": 1,
-   "evidence": "review packet correction 1 and recommended additions applied in be70fd43",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T15:41Z"
   }
  ],
  "completed": [
@@ -29370,6 +29313,94 @@
    },
    "done_utc": "2026-12-15T15:41Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1121",
+   "task": "Verify the corrections to parent-smokes-assisted-living-nursing-home-illinois (commit be70fd43 on claude/guide-parent-smokes-al)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-smokes-assisted-living-nursing-home-illinois:be70fd43",
+   "priority": 1,
+   "evidence": "review packet correction 1 and recommended additions applied in be70fd43",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:41Z",
+   "result": "Independent reader agent checked be70fd43: the 15-foot rule now follows 82/70 (entrances, exits, opening windows, ventilation intakes), the tour question matches, and the 82/30, 82/55 and IDPH complaint-page quotations are exact and in scope; quotecheck 19/19, 15 pages readable. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-15T15:46Z"
+  },
+  {
+   "id": "ACQ-1119",
+   "task": "Build a guide: 'My parent smokes: will Illinois assisted living or a nursing home take them?' What the Smoke Free Illinois Act says (its long-term care exemption names Nursing Home Care Act facilities; verify at the statute whether it reaches assisted living licensed under 210 ILCS 9), what IDPH assisted-living rules say, the written smoking policy to ask for on a tour, and the alternatives. Statute citations need ilga.gov, which drafts' check-guides.js does not allow: build it as a review PR against main (methods note, ACQ-525), reader-verified.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-smokes-assisted-living-illinois",
+   "evidence": "Public question on a caregiver forum (Aug 2024) and a results page of many caregiver Q&As on the same question (read 15 Dec 2026); 0 live guides mention smoking, 0 DEMAND.md lines, 0 queue keys (checked 15 Dec 2026); Smoke Free Illinois Act s.35 exemption seen via search summary only, to verify at source.",
+   "expected_tour_acquisition_value": "Families with a parent who smokes ask this before they tour; a sourced answer with the tour question to ask brings them to the site at the decision stage and on to the tour checklist.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the guide, every quotation FOUND, reviewed by an independent reader; or a verdict that the official sources do not support a useful answer",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-15T15:26Z",
+   "result": "Built the guide parent-smokes-assisted-living-nursing-home-illinois on claude/guide-parent-smokes-al and opened review PR #342 against main: Smoke Free Illinois Act (82/10, 15, 30, 35, 55, 65, 70), the assisted-living definition (210 ILCS 9/10), Parts 295 and 300 (300.4040 Subpart S), CMS Appendix PP, IDPH complaint routes, Ombudsman, and the written-policy tour questions; no community named, no price. Independent reader review: publish-ready after corrections (one scope defect, 15-foot rule), corrections and three additions applied in be70fd43 and verified. Merged current main after #328 (b9ad716b). Suites pass; quotecheck 19/19.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K35.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K70.html",
+    "https://www.smoke-free.illinois.gov/complaints.htm"
+   ],
+   "lesson": "The guide draft was written by a fresh-context builder agent and reviewed and verified by two further fresh readers, which kept this session's context small; ftp.ilga.gov needs the ILGA intermediate certificate from ops/certs.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#342"
+   },
+   "done_utc": "2026-12-15T15:46Z"
+  },
+  {
+   "id": "ACQ-1113",
+   "task": "Fix PR #339 so it merges with the package: #337 (doctors guide, in package #328) took the same RELATED slot in what-illinois-assisted-living-must-provide that #339 uses (replacing the quote checklist). After #328 merges, rebase claude/guide-who-qualifies-al on main and choose another inbound slot from a related guide whose replaced entry keeps at least two inbound links; rebuild, all suites, then add it to the next package.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:339",
+   "priority": 1,
+   "evidence": "seventh cut of package 15 Dec: source conflict in build-guides.py RELATED (must-provide list) between #337 and #339",
+   "expected_tour_acquisition_value": "the who-qualifies guide reaches families in the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#339 merges cleanly with main and passes every suite; listed in the next package",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T14:57Z",
+   "waiting_for": "Merge of package PR #328 (supervising session). The task's first step is to rebase #339 on main after #328 merges; at 2026-12-15T15:03Z #328 is open and unmerged, #339 open and clean against current main.",
+   "note": "15 Dec: #328 merged 15:29Z (operator-state record 0d3dc5e); ready.",
+   "result": "After #328 merged (15:29Z), merged main into claude/guide-who-qualifies-al (no history rewrite; a rebase would need a force-push): the who-qualifies guide is appended after the doctors and younger-onset guides, and must-provide's RELATED now names it in place of the cost guide (which keeps six inbound) because #337 took the quote-checklist slot; the move-in timeline slot is unchanged. Built files rebuilt, no prose change. test.js 821/821, check-guides 8749/0, tools tests pass, quotecheck 5/5. GitHub reports #339 mergeable, clean (9a3d707). Ready for the next package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#339"
+   },
+   "done_utc": "2026-12-15T15:46Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -29380,7 +29411,7 @@
   "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
   "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
- "last_verified_action": "ACQ-1120 done 2026-12-15T15:41Z: Independent reader agent reviewed parent-smokes-assisted-living-nursing-home-illinois at 486a571: 15 quotations found, 32 claims scope-checked, Part 295 and Pa…",
+ "last_verified_action": "ACQ-1113 done 2026-12-15T15:46Z: After #328 merged (15:29Z), merged main into claude/guide-who-qualifies-al (no history rewrite; a rebase would need a force-push): the who-qualifies guide is a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30417,17 +30448,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:41Z",
+   "utc": "2026-12-15T15:46Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 1746,
+    "tasks": 2046,
     "planning": 95,
     "discovery": 490,
     "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-15T15:41:52Z",
-   "productive_min": 19,
+   "mark_utc": "2026-12-15T15:46:52Z",
+   "productive_min": 24,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
@@ -30435,12 +30466,11 @@
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "pr:#341",
     "pr:#341",
-    "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-1121",
-    "since_utc": "2026-12-15T15:41Z"
-   }
+    "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
+    "verification:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
+    "guide:#342",
+    "pr:#339"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38777,9 +38807,10 @@
      326,
      335,
      337,
-     339
+     339,
+     342
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
     "last_plan_result": "15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete read): no decision-stage need without an asset; this session built the discharge-questions printable (#327) from the one gap found (ACQ-1075…",

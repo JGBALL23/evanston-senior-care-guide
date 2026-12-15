@@ -60,3 +60,18 @@ Quotations checked: 15. Claims scope-checked: 32. Scope defects: 1. Corrections 
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSeP41jiixyNerZDVuL
 Corrections applied: claude/guide-parent-smokes-al be70fd43, 2026-12-15, cse_014eaiSeP41jiixyNerZDVuL (correction 1 and the three recommended additions)
+
+## Reader check 2026-12-15
+
+Second reader, commit be70fd43 (branch claude/guide-parent-smokes-al), clone at /tmp/reader2-parent-smokes-assisted-living-nursing-home-illinois. No repository file changed. Quotecheck: 19 quotations, 19 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 15 cited pages, 0 unreadable. I fetched 410 ILCS 82/30, 55 and 70 (each 200 via the ILGA bundle) and the IDPH complaints page (200) myself today.
+
+- "Outdoors, Section 70 of the Act bars smoking within 15 feet of entrances, exits, windows that open and ventilation intakes that serve an enclosed area where smoking is prohibited, so an outdoor smoking spot has to be away from doors, opening windows and air intakes." Source: 410 ILCS 82/70, "Entrances, exits, windows, and ventilation intakes": "Smoking is prohibited within a minimum distance of 15 feet from entrances, exits, windows that open, and ventilation intakes that serve an enclosed area where smoking is prohibited under this Act" (also 82/10, "Public place" and "Place of employment"). Same scope (Illinois, any public place or workplace; AL and nursing homes included). Correction 1 resolved.
+- "A community may also make outdoor areas smoke-free on its own: Section 30 lets the person in control of a public place or place of employment designate "a non-enclosed area of a public place or place of employment, including outdoor areas, as an area where smoking is also prohibited"." Source: 410 ILCS 82/30, "Designation of other nonsmoking areas": "...any employer, owner, occupant, lessee, operator, manager, or other person in control of any public place or place of employment may designate a non-enclosed area of a public place or place of employment, including outdoor areas, as an area where smoking is also prohibited provided that ... shall conspicuously post signs". Quotation exact; same scope (person in control of an Illinois public place or workplace).
+- Tour question "...or outside, and how far from doors, windows and air intakes?" Source: 82/70 as above. Same scope.
+- "Its complaints page adds: "Providing your name and/or phone number is not required to submit a complaint." and "If you would prefer to speak with someone directly regarding a violation, you may contact your local health department."" Source: IDPH Smoke-Free Illinois, "Submit Complaints": both sentences verbatim, about "a complaint about a violation of the Smoke-Free Illinois Act" by "Any person". Same scope (anyone reporting an Act violation in Illinois).
+- "Section 55 of the Act states: "No individual may be discriminated against in any manner because of the exercise of any rights afforded by this Act."" Source: 410 ILCS 82/55, "Discrimination prohibited": verbatim; also restated on the IDPH "Submit Complaints" page. Same scope (any individual, Illinois).
+- Sources list: three added entries (82/30, 82/55, 82/70) point to the pages quoted and return 200; the commit adds no internal links, and the existing internal links were checked against main in the first review.
+
+Quotations checked: 19. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSeP41jiixyNerZDVuL
