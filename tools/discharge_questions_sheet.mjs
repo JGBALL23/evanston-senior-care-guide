@@ -76,7 +76,6 @@ export const RULES = [
   ["A", "The page does not say whether the same appeal is open to someone in a Medicare Advantage or other Medicare health plan, so if your parent is in one, ask the plan how to appeal the change."],
   ["B", "For a resident whose skilled nursing facility stay is covered by Medicare, CMS says “Medicare will not pay to hold the bed”; CMS’s guidance does not address Medicare Advantage plans, so a parent in one should ask the plan."],
   ["R", "under Original Medicare it needs a qualifying inpatient hospital stay of at least 3 days in a row"],
-  ["D", "It does not set them out for a move to a nursing home for long-term (custodial) care, to assisted living, or home without home health care."],
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -118,8 +117,8 @@ p { margin: 0 0 2.5pt; }
 
 <h2>2. IF THE NEXT STEP IS A NURSING HOME OR REHAB</h2>
 <p><span class="tick"></span>${r(2)}${g(2)}</p>
-<p><span class="tick"></span>For a move to a skilled nursing facility, an inpatient rehabilitation facility, a long-term care hospital or home health, the hospital &ldquo;${r(3)}&rdquo;.${g(3)} The guide adds that the rule on the list of places is set out only for those moves: ${r(19)}${g(19)}</p>
-<p><span class="tick"></span>For Medicare to pay for a skilled nursing facility stay, ${r(18)}.${g(18)} ${r(4)}${g(4)} ${r(5)}${g(5)}</p>
+<p><span class="tick"></span>For a move to a skilled nursing facility, an inpatient rehabilitation facility, a long-term care hospital or home health, the hospital &ldquo;${r(3)}&rdquo;.${g(3)}</p>
+<p><span class="tick"></span>Skilled nursing facility care: ${r(18)}.${g(18)} ${r(4)}${g(4)} ${r(5)}${g(5)}</p>
 
 <h2>3. IF YOU THINK THE DISCHARGE IS TOO SOON (MEDICARE)</h2>
 <p><span class="tick"></span>${r(6)}${g(6)}</p>
