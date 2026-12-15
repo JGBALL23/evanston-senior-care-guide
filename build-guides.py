@@ -12089,7 +12089,7 @@ GUIDES = [
                    "Medicaid or other governmental benefits and the benefits may be "
                    "taxable.&rdquo;"),
         "sources": srcs("idoi_viatical_adb", "idoi_ltc", "hfs_aabd_medical",
-                        "abe_help_life_ins"),
+                        "abe_help_life_ins", "idoa_medicaid_limits_2026"),
         "body": [
             ("Start with the policy itself", [
                 "<p>Before anything else, find the policy and read what kind it is "
@@ -12220,13 +12220,14 @@ GUIDES = [
                 "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
                 "(AABD medical) lists among the assets it does not count: &ldquo;Life "
                 "insurance policies with a total face value of $1,500 or less and all "
-                "term life insurance policies&rdquo;. The same page gives its asset "
-                "limits for AABD medical: &ldquo;If you are single, you may qualify "
-                "if your countable assets are $2,000 or less. If you are married, "
-                "your assets combined with your spouse&rsquo;s assets must be equal "
-                "to or less than $3,000.&rdquo; It does not give the rules for a "
-                "married couple when one spouse needs nursing home or supportive "
-                "living care. That page also does not say how a "
+                "term life insurance policies&rdquo;. For the asset limit itself, the "
+                "Illinois Department on Aging&rsquo;s chart of 2026 Medicaid limits "
+                "lists $17,500 for AABD Medical, for one person and for two; "
+                "HFS&rsquo;s benefits page still shows older, lower limits, so "
+                "confirm the current figure with the caseworker. For a spouse who "
+                "stays at home while the other needs long-term care, the same chart "
+                "lists a Spousal Impoverishment Resource Allowance of $162,660. The "
+                "HFS page does not say how a "
                 "larger policy with a cash value is counted for long-term care, so "
                 "ask the caseworker before cashing in, selling or borrowing against "
                 "a policy. For Medicaid help in an assisted-living-style setting, see "
