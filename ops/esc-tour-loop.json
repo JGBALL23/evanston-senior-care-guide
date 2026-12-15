@@ -29162,16 +29162,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYQVP1qBpmxiGJoYR",
-   "utc": "2026-12-14T23:54Z",
+   "utc": "2026-12-15T00:08Z",
    "since_utc": "2026-12-14T23:29Z",
    "stock_ready_start": 242,
    "time_s": {
     "stock: nothing found": 794,
     "tasks": 84,
-    "lab: nothing found": 630
+    "lab: nothing found": 1474
    },
-   "mark_utc": "2026-12-14T23:54:08Z",
-   "productive_min": 10
+   "mark_utc": "2026-12-15T00:08:12Z",
+   "productive_min": 24
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -58520,10 +58520,10 @@
      "marker": null
     },
     "calendar": {
-     "last_utc": "2026-12-14T21:22Z",
-     "run": "cse_014eaiScGFgMi6z7Du7HAMVm",
+     "last_utc": "2026-12-15T00:08Z",
+     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
      "project": null,
-     "result": "Lens calendar (beyond cadence), built one banked post. Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026): (1) dated moments 15 Dec 2026 to 28 Feb 2027 near Evanston beyond the 19 tracked: none confirmed on an opened page (EPL dementia workshop and Evanston Memory Cafe only as recurring patterns in snippets, epl.org/memory-care 404; EPL caregiver group page dated 2025; hfs.illinois.gov SLP resident fact sheet: no 2027 change, already handled by ACQ-213). (2) The county-senior-exemptions moment (no plan on the calendar): Cook County Senior Exemption and Sen…",
+     "result": "Empty sprint, said plainly (lens calendar, 15 Dec 2026). I read the 19 moments in strategy/calendar and checked the ones that fall in the next eight weeks against what exists today. New-year figures (1 Jan): main's build-guides.py already carries the 2027 Medicare figures beside the 2026 ones (Part A deductible $1,736, $1,776 in 2027; Part B deductible $283, $292 in 2027), through merged PRs #236 and #245, plus #247 for Supportive Living and #281 for Extra Help. The 1 Jan 2027 Illinois law moments each have a PR or a banked post: POLST registry #294, camera #317, home-services referral #314, …",
      "marker": null
     },
     "assets": {
@@ -58626,6 +58626,17 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-15T00:08Z",
+     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
+     "lens": "calendar",
+     "added": 0,
+     "project": null,
+     "built": [],
+     "beyond_cadence": true,
+     "minutes": 14,
+     "result": "Empty sprint, said plainly (lens calendar, 15 Dec 2026). I read the 19 moments in strategy/calendar and checked the ones that fall in the next eight weeks against what exists today. New-year figures (1 Jan): main's build-guides.py already carries the 2027 Medicare figures beside the 2026 ones (Part A deductible $1,736, $1,776 in 2027; Part B deductible $283, $292 in 2027), through merged PRs #236 and #245, plus #247 for Supportive Living and #281 for Extra Help. The 1 Jan 2027 Illinois law moments each have a PR or a banked post: POLST registry #294, camera #317, home-services referral #314, Alzheimer's treatment coverage #322 with P-JAN-ALZ, and APS for supportive living #319. MA open enrollment and Endeavor/Aetna are banked (P-JAN-MAOEP, P-JAN-AET), the holiday visits are PJ15, and the January rate letters are PJ17. Winter weather moment: the NWS API (api.weather.gov alerts for zones ILZ014 and ILZ006, read today) shows 0 active alerts, so the banked P-WINTER post keeps its 18 Dec slot and is not moved forward. Lunar New Year (6 Feb), tax season and the tax-deferral deadline already have notes. No calendar moment in the next eight weeks lacks an asset. Nothing built."
+    },
     {
      "utc": "2026-12-14T23:54Z",
      "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
@@ -59361,19 +59372,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Sprint, lens competitors, 14 Dec 2026. Outside look today (sub-agent, home pages read as a family): A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather (Caring.com 403, one Glenview page 404). Practices on two or more: location search first; quiz or cost tool then a call with an advisor or a tour form; pricing as the hook; 'free' on the call; topic guides; newsletter capture. The guide already has the quiz, the cost tool, free labels, guides and a tour request; a ZIP search does not fit a single-town guide; newsletter capture is not wanted. Candidates: (A) a five-minute 'first things to check' list for families not ready to tour: overlaps the tour checklist and the who-to-call sheet, rejected; (B) a step that carries the six-question result to the relatives who decide with the reader (copy link or printable, nothing stored): no share, copy or print of the result on main (app.js, assessment.js read today): KEPT; (C) a 'signs it is time' page: guides exist on drafts and main, rejected. Built: task ACQ-1044 (review PR against main, app.js only, from 15 Dec 13:15Z because today's six fix PRs are used). Not new research, no tour-form fields, consent or privacy text."
-    },
-    {
-     "utc": "2026-12-14T15:09Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1043"
-     ],
-     "beyond_cadence": true,
-     "minutes": 3,
-     "result": "Sprint, lens assets, 14 Dec 2026 (beyond cadence: lens evidence not re-read). Checked first what the lab already knows: today's review PRs (#308-#319) already use the day's three new guides (#308, #317, #318) and the live-page and fix allowances, the email stock is above target (266 of 250), the discharge printable was dropped earlier (no route), PJ17 (rate-increase guide) is locked until 5 Jan by the 28-day rule, and PJ30 owns the \"top-10 pages without clicks\" half of this lens (pages 4-6 due 15 Dec). Note for PJ30: page 4 (illinois-care-facility-complaint) has review PR #319 open since today; its title/description PR must be cut so it does not conflict with #319. Outside look today: a sub-agent web search for decision-stage questions not covered by the 102 slugs on main and drafts or the 49 DEMAND lines (forum pages unreadable: one 403; no dated public question confirmed), then Google autocomplete read directly for 11 stems (assisted living Illinois, memory care Illinois, can assisted living, Medicare and assisted living, assisted living vs, choosing, moving a parent, touring, contract, Evanston). Candidates: (1) capacity to sign a power of attorney with dementia: near-duplicate of the POA and guardianship guides, rejected; (2) do assisted living communities have doctors / can a parent keep their own doctor: autocomplete today shows 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities'; no guide answers it (own-doctor right stated only for nursing homes): KEPT; also weighed from autocomplete: 'can assisted living do wound care', 'can assisted living have hoyer lifts' (what care Illinois assisted living may give; close to the move-out and must-provide guides and to the doctors topic, so not added separately), tax deduction, contracts, supportive living under 65, taking the house (each already has a guide or DEMAND line); (3) adjustment period after a move: covered by the open parent-wants-to-leave guide (#318) and no official source, rejected. Result: one DEMAND.md topic under ## Open on drafts, commit bfa626f, for the 6 AM routine (cites must be allowed hosts; the Illinois rule text is on ilga.gov, which drafts' gate lacks, so the routine may need a review PR against main per ACQ-525). Source then read at ftp.ilga.gov: 210 ILCS 9/75(h) keeps the resident's right to choose a health care provider (DEMAND line updated, 79269e8). Because drafts' gate lacks ilga.gov, the routine cannot build it there: queued as build task ACQ-1043 (review PR against main, not before 15 Dec 13:15Z, within that day's three new guides)."
     }
    ],
    "lenses": [
@@ -59510,9 +59508,9 @@
    "always_on": false,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 4,
-    "empty_minutes": 44,
-    "last_utc": "2026-12-14T23:54Z",
+    "empty_streak": 5,
+    "empty_minutes": 58,
+    "last_utc": "2026-12-15T00:08Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
