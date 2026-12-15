@@ -30350,14 +30350,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:17Z",
+   "utc": "2026-12-15T15:18Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
     "tasks": 836,
-    "planning": 27
+    "planning": 95
    },
-   "mark_utc": "2026-12-15T15:17:23Z",
+   "mark_utc": "2026-12-15T15:18:31Z",
    "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
@@ -30366,7 +30366,11 @@
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "pr:#341",
     "pr:#341"
-   ]
+   ],
+   "current": {
+    "what": "plan:auto",
+    "since_utc": "2026-12-15T15:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38762,9 +38766,9 @@
      341
     ],
     "owner_open": 6,
-    "cooldown_until_utc": "2026-12-15T09:25Z",
-    "last_planned_utc": "2026-12-13T09:25Z",
-    "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
+    "cooldown_until_utc": "2026-12-17T15:18Z",
+    "last_planned_utc": "2026-12-15T15:18Z",
+    "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
    },
    {
     "id": "technical",
@@ -38819,9 +38823,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-15T06:01Z",
-    "last_planned_utc": "2026-12-13T06:01Z",
-    "last_plan_result": "13 Dec 2026: ops/growth.json holds 28 post_text items ready (plus 17 banked) for the open Evanston, Skokie, Edgewater, Rogers Park, Lake Forest, Highland Park, Winnetka, Wilmette and North Shore groups, with dated slots every day to 29 Dec and January rate posts (5 and 11 Jan); several ready texts …"
+    "cooldown_until_utc": "2026-12-17T15:18Z",
+    "last_planned_utc": "2026-12-15T15:18Z",
+    "last_plan_result": "15 Dec: ops/operator/NEXT.md plans a post for each open Chicago day through 26 Dec, the 27-29 Dec gap is queued (ACQ-848), four topic texts are banked to mid-Jan, and the 14 Dec yield check already redirects topics; no new channel_yield since. No candidate passes gate (3)/(4)."
    },
    {
     "id": "partnerships",
@@ -39209,6 +39213,8 @@
    }
   ],
   "log": [
+   "2026-12-15T15:18Z search +0: 15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 7…",
+   "2026-12-15T15:18Z distribution +0: 15 Dec: ops/operator/NEXT.md plans a post for each open Chicago day through 26 Dec, the 27-29 Dec gap is queued (ACQ-848), four topic texts are banked to mid-J…",
    "2026-12-15T01:35Z build +0: 15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete …",
    "2026-12-15T01:35Z publish +0: 15 Dec: drafts' build-guides.py holds no slug that main lacks, so no reviewed draft page waits for a batch; #316 stays the open publish item. Nothing to packag…",
    "2026-12-14T17:53Z technical +0: 14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 ou…",
@@ -39246,9 +39252,7 @@
    "2026-12-10T05:17Z build +0: 10 Dec 2026: Make's Search Console read of 9 Dec (180 queries, 73 pages) checked query by query against main's and drafts' slugs: every query with impressions …",
    "2026-12-09T17:32Z build +0: 9 Dec 2026 17:41Z: evidence re-read: the newest Search Console read is still Make's of 2 Dec (in this session's fire payload; already recorded, and worked on 6…",
    "2026-12-09T17:32Z publish +0: 9 Dec 2026 17:40Z: drafts 3a9865c vs main c38fd31: 1 page on drafts not on main (illinois-medicaid-redetermination-renewal, built 9 Dec 12:14Z) with no review …",
-   "2026-12-09T09:43Z search +0: 9 Dec 2026: crawl of the live sitemap (86 URLs: home, /guides/, /assisted-living-evanston/, privacy and 82 guides, matching main 9018392): every page 200, self…",
-   "2026-12-09T09:43Z demand +0: 9 Dec 2026: DEMAND.md on drafts (1 open: Medicaid renewal, added 8 Dec); slugs and h1 of 82 guides on main 9018392; Google suggestions read 9 Dec: 'illinois sp…",
-   "2026-12-09T06:43Z conversion +0: 9 Dec 2026: outcomes --days 28 (12 Nov-9 Dec): 52 genuine visitors, 4 tour-form views, 3 assessment starts, 2 checklist opens, 0 tour requests; 8 Dec row: one …"
+   "2026-12-09T09:43Z search +0: 9 Dec 2026: crawl of the live sitemap (86 URLs: home, /guides/, /assisted-living-evanston/, privacy and 82 guides, matching main 9018392): every page 200, self…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -39263,9 +39267,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-15T01:24Z",
-    "next_check_utc": "2026-12-15T13:24Z",
-    "last_result": "15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every decision-stage query maps to a live guide (Medicare and assisted living/nursing homes, VA caregiver program and pay, advance directives and…",
+    "last_checked_utc": "2026-12-15T15:18Z",
+    "next_check_utc": "2026-12-16T03:18Z",
+    "last_result": "15 Dec 15:20Z: no evidence newer than the 01:35Z pass of this angle and the build plan (same Search Console read of 9 Dec, no new DEMAND evidence, no new channel result); nothing to re-read without repeating searched ground.",
     "last_added": 0
    },
    {
@@ -39308,10 +39312,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-15T01:26Z",
-    "next_check_utc": "2026-12-15T13:26Z",
-    "last_result": "15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-care-and-aide 3, va-nursing-home-and-respite-care 1, va-veteran-directed-care-program 2 NOT FOUND, pages readable): VA.gov rewrote them; audits…",
-    "last_added": 3
+    "last_checked_utc": "2026-12-15T15:18Z",
+    "next_check_utc": "2026-12-16T03:18Z",
+    "last_result": "15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done); the remaining known stale figure (VA pension rates, ACQ-076) waits on VA.gov, re-checked 15:05Z. No new evidence.",
+    "last_added": 0
    },
    {
     "id": "demand-questions",
@@ -39323,10 +39327,10 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-14T13:28Z",
-    "next_check_utc": "2026-12-15T13:28Z",
-    "last_result": "14 Dec: DEMAND.md Open has one topic (younger-onset dementia) after the camera and leave topics moved to Done (drafts b515724). Sub-agent autocomplete read of decision-stage seeds 14 Dec, against the 105 slugs and DEMAND lines: four candidates. (1) what care assisted living cannot take on (wound ca…",
-    "last_added": 1,
+    "last_checked_utc": "2026-12-15T15:18Z",
+    "next_check_utc": "2026-12-16T15:18Z",
+    "last_result": "15 Dec 15:20Z: no public-question or Search Console evidence newer than the 14 Dec autocomplete read whose candidates were already gated; DEMAND.md Open unchanged since then; a second read inside a day would repeat searched ground.",
+    "last_added": 0,
     "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
    {
@@ -39466,6 +39470,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T15:18Z live-accuracy +0: 15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done)…",
+   "2026-12-15T15:18Z demand-questions +0: 15 Dec 15:20Z: no public-question or Search Console evidence newer than the 14 Dec autocomplete read whose candidates were already gated; DEMAND.md Open unchan…",
+   "2026-12-15T15:18Z asset-gaps +0: 15 Dec 15:20Z: no evidence newer than the 01:35Z pass of this angle and the build plan (same Search Console read of 9 Dec, no new DEMAND evidence, no new chann…",
    "2026-12-15T15:15Z search-console +0: 15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 No…",
    "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
    "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…",
@@ -39522,10 +39529,7 @@
    "2026-12-11T05:22Z draft-review +0: 11 Dec 2026: drafts 816121e holds one slug not on main (family-meeting-parent-care-siblings-illinois); it has its packet with counts line and verified correcti…",
    "2026-12-11T05:22Z publish-ready +0: 11 Dec 2026: the one qualifying drafts page (family-meeting-parent-care-siblings-illinois, publish-ready after corrections, corrections verified 816121e) was p…",
    "2026-12-11T01:29Z operator-next +0: Rewrote ops/operator/NEXT.md for the 11 Dec block from growth.json, state.json (posts, posting_cap, venues) and landing pages fetched 11 Dec. Posts 11-17 Dec: …",
-   "2026-12-10T17:08Z live-accuracy +2: 10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page th…",
-   "2026-12-10T17:07Z asset-gaps +0: 10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/…",
-   "2026-12-10T17:07Z publish-ready +0: 10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
-   "2026-12-10T17:07Z draft-review +0: 10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review."
+   "2026-12-10T17:08Z live-accuracy +2: 10 Dec 2026: quotecheck run over all 83 live guides on main dcd6d84 (82 summaries). NOT FOUND in 9 guides; in 7 of them every NOT FOUND sits on a cited page th…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
