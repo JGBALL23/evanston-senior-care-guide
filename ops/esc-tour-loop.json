@@ -921,19 +921,34 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1136",
-   "task": "Verify the corrections of commit 1f1a8a8 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
+   "id": "ACQ-1138",
+   "task": "Review skokie-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:skokie-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 580c531 on claude/skokie-who-to-call-20261215 (ACQ-914)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/skokie-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-15T23:41Z"
+  },
+  {
+   "id": "ACQ-1139",
+   "task": "Verify the corrections of commit 47af5b8 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
    "workstream": "accuracy",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:directory-audit:1f1a8a8",
+   "key": "verify-live:directory-audit:47af5b8",
    "priority": 1,
-   "evidence": "commit 1f1a8a8 on claude/directory-audit-20261215 (ACQ-1132 round 2)",
+   "evidence": "commit 47af5b8 on claude/directory-audit-20261215 (ACQ-1132 round 3)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T23:35Z"
+   "found_utc": "2026-12-15T23:42Z"
   }
  ],
  "completed": [
@@ -29792,6 +29807,56 @@
     "ref": "ops/reviews/live/directory-audit-20261215-reader-A.md"
    },
    "done_utc": "2026-12-15T23:35Z"
+  },
+  {
+   "id": "ACQ-1136",
+   "task": "Verify the corrections of commit 1f1a8a8 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:directory-audit:1f1a8a8",
+   "priority": 1,
+   "evidence": "commit 1f1a8a8 on claude/directory-audit-20261215 (ACQ-1132 round 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:35Z",
+   "result": "Reader B (agent in this session) checked 1f1a8a8 on PR #344: 79 quotations FOUND, 12 claims scope-checked, 1 scope defect ('a number IDHS's own pages do not list' claimed more than the one cited IDHS page supports). Reopened. Fixed in 47af5b8 together with recommended addition 2 (DHS helpline TTY 1-800-447-6404 from the HFS contacts page); addition 1 (HFS phone-directory label for 1-800-842-1461) not applied, because this session did not read that page. Verify task added.",
+   "verdicts": [
+    "Reopened: 1 scope defect"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/directory-audit-20261215-reader-B.md"
+   },
+   "done_utc": "2026-12-15T23:42Z",
+   "minutes": 7
+  },
+  {
+   "id": "ACQ-1137",
+   "task": "Verify the corrections of commit fbb60fa (Chicago-area assisted living median, cost guide) on branch claude/chicago-metro-al-median-20261215 under the review rules",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:assisted-living-cost-illinois:fbb60fa",
+   "priority": 1,
+   "evidence": "commit fbb60fa (ACQ-890)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:36Z",
+   "result": "Reader A (agent in this session) checked fbb60fa (cost guide, Chicago-area median): 0 quotations, 8 claims scope-checked, 0 scope defects; $7,350 (Chicago-Naperville-Elgin, 2025) and $6,219 (Illinois) confirmed through the tool's data call today; 'no separate median for Evanston itself' holds (9 Illinois regions, none Evanston). Corrections verified; verdict publish-ready. Recommended additions noted for a later session: a source for 'which includes Evanston' (Census metro file; a new host) and 'the survey' instead of 'CareScout' in the no-Evanston-median sentence.",
+   "verdicts": [
+    "Corrections verified",
+    "publish-ready"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md"
+   },
+   "done_utc": "2026-12-15T23:42Z"
   }
  ],
  "blocked": [],
@@ -29802,7 +29867,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1135 done 2026-12-15T23:35Z: Reader A (agent in this session) checked 5abe793 on PR #344: 78 quotations FOUND across the three pages, 9 claims scope-checked, 1 scope defect (the HFS hotlin…",
+ "last_verified_action": "ACQ-1137 done 2026-12-15T23:42Z: Reader A (agent in this session) checked fbb60fa (cost guide, Chicago-area median): 0 quotations, 8 claims scope-checked, 0 scope defects; $7,350 (Chicago-Nape…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30840,7 +30905,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:35Z",
+   "utc": "2026-12-15T23:42Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -30848,17 +30913,15 @@
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md",
     "pr:PR #344; ops/research/directory-audit-2026-12.md",
-    "verification:ops/reviews/live/directory-audit-20261215-reader-A.md"
+    "verification:ops/reviews/live/directory-audit-20261215-reader-A.md",
+    "verification:ops/reviews/live/directory-audit-20261215-reader-B.md",
+    "verification:ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md"
    ],
    "time_s": {
-    "tasks": 1482
+    "tasks": 1864
    },
-   "mark_utc": "2026-12-15T23:35:42Z",
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-890",
-    "since_utc": "2026-12-15T23:30Z"
-   }
+   "mark_utc": "2026-12-15T23:42:04Z",
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
