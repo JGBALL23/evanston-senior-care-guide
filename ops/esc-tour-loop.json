@@ -917,6 +917,21 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1126",
+   "task": "CORRECTION FROM THE SOURCE ITSELF (owner, 15 Dec: 'updating the guide promptly'). North Shore Senior Center wrote on 15 Dec that our line about its Caregiver Resource Center is inaccurate. The state's list (ilaging.illinois.gov/programs/caregiver/crc2.html, read 15 Dec) still names 'North Shore Senior Center - Niles', 847-864-3721, for Evanston & Niles Townships, and the same list gives the centre's Northfield office, 161 Northfield Road, 847-784-6000. Build ONE review pull request that, everywhere the site names the centre as the place a caregiver calls (guides evanston-respite-care, evanston-who-to-call, illinois-family-caregiver-support-program, illinois-who-to-call, and any printable with 847-864-3721 for caregivers): keeps the state's listing only as what the state lists, says plainly that the centre told the guide on 15 Dec 2026 that the listing is not accurate, and tells the caregiver to call the centre's main office, 847-784-6000, the number the same state list gives; changes no other fact. Sources stay on hosts already in check-guides.js: no new source host (that is the owner's yes, asked 15 Dec). A second step follows from the operator if the owner answers or the centre's paragraph arrives. Two independent readers.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "key": "nssc-caregiver-line-correction-20261215",
+   "evidence": "info@nssc.org, 15 Dec 20:22Z: 'The information listed is inaccurate.' State list fetched 15 Dec 21:59Z by the supervising session.",
+   "expected_tour_acquisition_value": "Trust of a named local partner that is answering us and offering copy; a family caregiver reaches the centre on a number it stands behind.",
+   "executor": "worker (one review pull request)",
+   "done_when": "one review PR open, every page and printable fixed, all suites green, ready for the 16 Dec package",
+   "status": "ready",
+   "found_utc": "2026-12-15T22:00Z"
   }
  ],
  "completed": [
@@ -63562,6 +63577,10 @@
    "words": "\"Continue implementing, monitoring, and refining these improvements through the existing continuous improvement system.\" \"Prioritize sustainable qualified traffic, durable external placements, and distribution of our existing assets.\" \"Investigate the hospital discharge opportunity through appropriate professional channels while preserving privacy protections, editorial independence, and quality standards.\" \"Resolve attribution limitations where possible so we can understand which acquisition channels generate meaningful engagement and qualified tour inquiries.\" \"Treat 10 tour-form views without a conversion as an investigation trigger rather than definitive evidence of conversion failure.\" \"Continue addressing session-length and context inefficiencies without compromising the worker's reasoning, autonomy, or execution quality.\" \"Do not wait for scheduled review dates if meaningful new evidence warrants an earlier improvement. Exercise independent judgment and implement evidence-based solutions without requiring unnecessary approval.\" \"Preserve the 6 AM-10 PM operating window as available capacity rather than an activity quota.\" \"Avoid unnecessary restructuring, artificial activity requirements, and premature abandonment of promising strategies.\"",
    "effect": "Two tasks: the hospital discharge opportunity through professional channels (an investigation with one first test) and attribution with what the privacy notice already allows. PJ05 and every read of the tour path: ten genuine form views with no request start an investigation (who viewed, from which channel, where each stopped, what the page offered beside the community's own page), they are not a verdict and not by themselves a question for the owner. A read date is the latest moment to act on a number, not the earliest. Priority order for spare capacity: families arriving through places that last (placements, search), then handing out what already exists, before anything new is built.",
    "applied": "2026-12-15T00:44Z supervising session (ops/strategy/SCORECARD.md, two tasks, NEXT.md)"
+  },
+  {
+   "utc": "2026-12-15T21:57Z",
+   "words": "Please review the latest response from Amy at North Shore Senior Center regarding the inaccurate information in our Evanston respite care guide. Prioritize responding professionally, obtaining the corrected information, independently verifying it, and updating the guide promptly. Additionally, review whether our current inbox monitoring process adequately prioritizes substantive responses, factual corrections, and potential professional relationships. If improvements are warranted, implement them through the existing continuous improvement system without introducing unnecessary monitoring, excessive resource consumption, or changes to functioning processes. Continue operating autonomously."
   }
  ],
  "strategy": {
