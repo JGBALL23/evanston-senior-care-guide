@@ -29466,10 +29466,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T15:56Z",
-  "event": "Make controller: completion of cse_014eaiSemWNvNUkbvF89RZFF",
-  "picked": "ACQ-1122 done",
-  "why": "Worked: scout SC6 run (3 candidates, 0 passed); stopped: no-worthwhile-work; resume: project discovery lens operations 19:32Z"
+  "utc": "2026-12-15T19:45Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API fire with a GSC read of 9 Dec)",
+  "picked": "ACQ-1123 done; lab operations built ops/tools/status_digest.py",
+  "why": "Worked: 56 post texts tagged by disclosure case, 8 corrected to the owner's rule; status digest tool built; stopped: no-worthwhile-work; resume: monitor at 20:57Z"
  },
  "last_verified_action": "ACQ-1123 done 2026-12-15T19:44Z: All 56 post_text items in growth.json with status ready or banked now carry disclosure_case and disclosure_case_utc (15 Dec). Landing pages read live by curl o…",
  "last_stop": {
@@ -30508,25 +30508,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSddiYGzjEdqVGCPA6s",
-   "utc": "2026-12-15T19:45Z",
-   "since_utc": "2026-12-15T19:41Z",
-   "stock_ready_start": 210,
-   "productive_min": 4,
-   "deliverables": [
-    "post_text:ops/growth.json ready[*].disclosure_case",
-    "lab:operations built packet:ops/tools/status_digest.py"
-   ],
-   "time_s": {
-    "tasks": 180,
-    "lab": 61
-   },
-   "mark_utc": "2026-12-15T19:45:01Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
+    "start_utc": "2026-12-15T19:41Z",
+    "end_utc": "2026-12-15T19:45Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (Make API fire with a GSC read of 9 Dec)",
+    "time_by_kind": {
+     "tasks": 3,
+     "lab": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 20,
+     "chars": 95390,
+     "status_calls": 4,
+     "status_chars": 63377,
+     "refused": 1
+    },
+    "refused_by": {
+     "method-add: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "outreach"
+     ],
+     "annex_chars": 10561
+    },
+    "outcome": "Worked: 56 post texts tagged by disclosure case, 8 corrected to the owner's rule; status digest tool built; stopped: no-worthwhile-work; resume: monitor at 20:57Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-1123 done; lab operations built ops/tools/status_digest.py",
+    "next": "no",
+    "wake_minutes": 42,
+    "next_due_utc": "2026-12-15T20:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 25.8,
+    "productive_min": 4,
+    "deliverables": [
+     "post_text:ops/growth.json ready[*].disclosure_case",
+     "lab:operations built packet:ops/tools/status_digest.py"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-1123 done; lab lens operations: built a status digest; sweep: no angle due (operator-next 21:48Z, channel-yield 00:16Z); plan not due; fallback resting until 2026-12-16T03:53Z; frontier not due; package cut done today, next 16 Dec 14:00Z; monitor next 20:57Z; event waits ACQ-890, 914, 1009, 1013, 1019, 1118 on the supervising session or a merge",
+    "resume_when": "monitor due 2026-12-15T20:57Z, then sweep angle operator-next at 21:48Z",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/tools/status_digest.py"
+     ]
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScedaGskTrASCSPTaC",
     "start_utc": "2026-12-15T15:54Z",
@@ -38508,108 +38592,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfCfhphfWA3pzJfmqU",
-    "start_utc": "2026-12-13T16:14Z",
-    "end_utc": "2026-12-13T16:30Z",
-    "launch": "completion of cse_014eaiSewRB7XJMtr3SvQffQ",
-    "time_by_kind": {
-     "tasks": 12,
-     "lab": 4,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 45209,
-     "status_calls": 2,
-     "status_chars": 39916,
-     "refused": 3
-    },
-    "outcome": "Worked: bed-hold guide corrections C1-C8+A1-A3 on accuracy PR #299, reader-verified; local-seo sprint built PR #300. stopped: context-full; resume: next session takes lens markets",
-    "done": 2,
-    "changed": 5,
-    "tasks": "ACQ-995 done, ACQ-996 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.0,
-    "budget_used_hours_7d": 33.3,
-    "productive_min": 15,
-    "deliverables": [
-     "correction:PR #299 commit f5fe221",
-     "verification:PR #299 commit f5fe221; ops/reviews/live/illinois-nursing-home-bed-hold-hospitalization.md",
-     "lab:local-seo built pr:300"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure, a 12k audit packet, two status outputs, three sub-agent reports and two guide sources. Worked: ACQ-995 (priority 1, a wrong live eligibility rule, now on PR #299), ACQ-996 (independent reader: Corrections verified). Lab local-seo: looked at 8 local result pages today. Built PR #300. Held back: new guides (7 New guide PRs today, over the cap of 3), nursing-homes-evanston title (no query evidence yet), the Evanston FCRC line (the IDHS locator could not be read), the EPL directory (still 404). Package window closed (12:00-15:00Z), so #299 and #300 go in the 14 Dec cut. Monitor not due (12:02Z). Lens markets left for the next session.",
-    "resume_when": "now: the next session takes lens markets; package cut 14 Dec 12:00Z with #299 and #300",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:300"
-     ]
-    },
-    "next_work": [
-     "scouts: SC5",
-     "project discovery: lens markets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T15:56Z",
+   "written_utc": "2026-12-15T19:45Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T19:32Z",
-     "what": "project discovery: lens operations"
-    },
     {
      "utc": "2026-12-15T20:57Z",
      "what": "monitor"
@@ -38629,6 +38617,10 @@
     {
      "utc": "2026-12-16T02:55Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-16T03:18Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -38688,7 +38680,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Next due: project discovery lens operations 19:32Z, monitor 20:57Z, sweep operator-next 21:48Z. Waiting on Joseph or the supervising session: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019; ACQ-1118 waits on the merge of PR #341.",
+  "next_discovery": "Monitor due 20:57Z, sweep angle operator-next 21:48Z, channel-yield 00:16Z; the fallback rests until 03:53Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019; on the merge of PR #341: ACQ-1118.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
