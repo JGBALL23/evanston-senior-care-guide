@@ -21558,7 +21558,7 @@ GUIDES = [
         "intent": "adult day care Evanston IL day program for a parent with dementia who cannot be home alone",
         "answer": ("<strong>Adult day is for a parent who lives at home but "
                    "should not be alone during the day; it does not cover "
-                   "evenings or nights.</strong> In Evanston, two free calls come "
+                   "evenings or nights.</strong> In Evanston, two calls come "
                    "first: the City of Evanston&rsquo;s Senior Services office, "
                    "(847) 866-2919, which does not give care itself but knows the "
                    "local options, and the State&rsquo;s Care Coordination Unit "
@@ -21615,7 +21615,8 @@ GUIDES = [
                 "said a care coordinator will schedule a home visit and do an "
                 "assessment to decide need and eligibility. Search your own ZIP "
                 "code there, or call the Senior HelpLine, 1-800-252-8966 (711 "
-                "TRS), to be connected.</p>",
+                "TRS), Monday to Friday, 8:30 a.m. to 5:00 p.m., to be "
+                "connected.</p>",
             ]),
             ("Adult day programs the City of Evanston lists", [
                 "<p>The City&rsquo;s Dementia Friendly Evanston Resources page "
@@ -21630,21 +21631,26 @@ GUIDES = [
                 "<p>The State&rsquo;s own list is broader and less local. On 15 "
                 "December 2026 the Service Locator&rsquo;s adult day list for a "
                 "60201 search, shown for Cook County, held eleven provider "
-                "entries, none of them with Evanston in its name, so a "
-                "program the State pays for may mean travel to a neighboring "
-                "town or Chicago. Ask the Care Coordination Unit which programs "
-                "near you take Community Care Program participants and whether "
-                "transport is included.</p>",
+                "entries, none of them with Evanston in its name; one of them "
+                "is the Council for Jewish Elderly (CJE), listed at a Chicago "
+                "address, so a program the State pays for may mean travel to "
+                "a neighboring town or Chicago. Ask the Care Coordination Unit, "
+                "and CJE, whether CJE&rsquo;s Evanston program takes Community "
+                "Care Program participants, which other programs near you do, "
+                "and whether transport is included.</p>",
             ]),
             ("How it is paid", [
                 "<p>Families who do not qualify for help pay the program "
                 "directly; ask each one for its daily or hourly price in "
                 "writing. Illinois pays for adult day through the Community "
-                "Care Program, which the Department on Aging says is for people "
-                "60 years old or older with non-exempt assets of $17,500 or "
-                "less (a home, car and personal furnishings do not count), an "
-                "assessed need for long-term care, and who apply for and, if "
-                "eligible, enroll in Medicaid. Its Current Rates page, for the "
+                "Care Program, which the Department on Aging says is for "
+                "Illinois residents 60 years old or older who are U.S. citizens "
+                "or eligible non-citizens, have non-exempt assets of $17,500 or "
+                "less (a home, car and personal furnishings do not count), have "
+                "an assessed need for long-term care (at risk of nursing home "
+                "placement on the State&rsquo;s Determination of Need "
+                "assessment), and apply for and, if eligible, enroll in "
+                "Medicaid. Its Current Rates page, for the "
                 "Persons who are Elderly Waiver with a fee schedule effective "
                 "1 January 2026, lists Adult Day Service at $16.84 an hour and "
                 "Adult Day Service Transportation at $12.44 a ride. Those are "
@@ -21653,8 +21659,11 @@ GUIDES = [
                 "<p>For a veteran, VA says &ldquo;All enrolled Veterans are "
                 "eligible for Adult Day Health Care IF they are eligible for "
                 "community care and meet the clinical criteria for the service "
-                "and it is available.&rdquo; A copay may be charged; a VA social "
-                "worker or case manager can tell you the amount. "
+                "and it is available.&rdquo; A copay may be charged, based on "
+                "service-connected disability status and financial information; "
+                "VA says to contact the veteran&rsquo;s VA social worker or case "
+                "manager to complete the Application for Extended Care Benefits "
+                "(VA Form 10-10EC) to learn the amount. "
                 '<a href="/guides/adult-day-care-medicare-illinois-va/">What '
                 "Medicare, Illinois and the VA pay for adult day care</a> "
                 "explains each payer in more detail.</p>",
