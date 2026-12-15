@@ -12190,7 +12190,8 @@ GUIDES = [
         "bridge": ("Knowing whether a policy can be turned into money for care is a "
                    "different question from knowing what kind of care your parent "
                    "needs now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-15",
+        "listed": "2026-11-29",
         "title": "Can Life Insurance Pay for Assisted Living? Illinois Options",
         "h1": "Can we use our parent&rsquo;s life insurance to pay for assisted living in Illinois?",
         "desc": ("Accelerated death benefits, viatical settlements, cash value and "
@@ -12210,7 +12211,7 @@ GUIDES = [
                    "Medicaid or other governmental benefits and the benefits may be "
                    "taxable.&rdquo;"),
         "sources": srcs("idoi_viatical_adb", "idoi_ltc", "hfs_aabd_medical",
-                        "abe_help_life_ins"),
+                        "abe_help_life_ins", "idoa_medicaid_limits_2026"),
         "body": [
             ("Start with the policy itself", [
                 "<p>Before anything else, find the policy and read what kind it is "
@@ -12252,7 +12253,9 @@ GUIDES = [
                 "accelerated death benefit options usually pay 50% to 80% of the face "
                 "value, sometimes as a lump sum or monthly payments, and that the "
                 "premiums must keep being paid if the beneficiary is to receive the "
-                "remaining death benefit.</p>",
+                "remaining death benefit. On what type of policy qualifies, it notes "
+                "for accelerated death benefits: &ldquo;Life insurance companies "
+                "usually limit this option to certain policies.&rdquo;</p>",
             ]),
             ("Viatical settlements: selling the policy", [
                 "<p>The Department defines it: &ldquo;A viatical settlement is a "
@@ -12298,7 +12301,10 @@ GUIDES = [
                 "insurance policy has been issued.&rdquo;</p>",
                 "<p>Check who you are dealing with. The Department says: &ldquo;Call "
                 "the Department to make sure both the provider and broker are "
-                "licensed.&rdquo; Its toll-free number is (866) 445-5364. It also "
+                "licensed.&rdquo; Its toll-free number is (866) 445-5364. To find a "
+                "buyer, its comparison table says: &ldquo;Check the list of "
+                "licensed VSPs, or go through a viatical settlement broker who will "
+                "shop for a viatical settlement provider for you.&rdquo; It also "
                 "warns that an offer of &ldquo;free&rdquo; or &ldquo;no cost&rdquo; "
                 "life insurance may be an illegal scam.</p>",
             ]),
@@ -12336,7 +12342,14 @@ GUIDES = [
                 "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
                 "(AABD medical) lists among the assets it does not count: &ldquo;Life "
                 "insurance policies with a total face value of $1,500 or less and all "
-                "term life insurance policies&rdquo;. That page does not say how a "
+                "term life insurance policies&rdquo;. For the asset limit itself, the "
+                "Illinois Department on Aging&rsquo;s chart of 2026 Medicaid limits "
+                "lists $17,500 for AABD Medical, for one person and for two; "
+                "HFS&rsquo;s benefits page still shows older, lower limits, so "
+                "confirm the current figure with the caseworker. For a spouse who "
+                "stays at home while the other needs long-term care, the same chart "
+                "lists a Spousal Impoverishment Resource Allowance of $162,660. The "
+                "HFS page does not say how a "
                 "larger policy with a cash value is counted for long-term care, so "
                 "ask the caseworker before cashing in, selling or borrowing against "
                 "a policy. For Medicaid help in an assisted-living-style setting, see "
