@@ -14174,7 +14174,8 @@ GUIDES = [
                 "Benefits Hotline as <strong>1-800-226-0768</strong> (TTY "
                 "1-877-204-1012); for questions about, or help with, a Medicaid "
                 "application, the same page gives the Department of Human "
-                "Services Customer Helpline, <strong>1-800-843-6154</strong>; and the fact "
+                "Services Customer Helpline, <strong>1-800-843-6154</strong> (TTY "
+                "1-800-447-6404); and the fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
                 "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
             ]),
@@ -22118,7 +22119,7 @@ GUIDES = [
                 "1-800-843-6154 (TTY 1-866-324-5553), staffed 8:30 a.m. to 5 "
                 "p.m., Monday through Friday, except State holidays; HFS&rsquo;s "
                 "program page still gives the DHS Help Line as 1-800-842-1461, "
-                "a number IDHS&rsquo;s own pages do not list. For someone still "
+                "a number IDHS&rsquo;s own contact page does not give. For someone still "
                 "working, HFS says: &ldquo;If you are an individual with a "
                 "disability, between the ages of 16 and 64 and working, you may "
                 "qualify for HBWD.&rdquo;</p>",
