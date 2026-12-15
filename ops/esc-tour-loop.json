@@ -1112,34 +1112,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1091",
-   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit 8fbec9b on claude/accuracy-20261214) by an independent reader",
+   "id": "ACQ-1093",
+   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit c767e7b on claude/accuracy-20261214) by an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:8fbec9b",
+   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:c767e7b",
    "priority": 1,
-   "evidence": "ACQ-1039 additions applied in 8fbec9b",
+   "evidence": "ACQ-1091 reader reopened 8fbec9b; fix c767e7b",
    "expected_tour_acquisition_value": "the life insurance guide's additions reach families checked",
    "executor": "worker (independent reader agent)",
    "done_when": "the changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T13:03Z"
-  },
-  {
-   "id": "ACQ-1092",
-   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 874dc93 on claude/talk-parent-memory-care) by an independent reader",
-   "workstream": "improve",
-   "lane": "improve",
-   "source": "followup",
-   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:874dc93",
-   "priority": 1,
-   "evidence": "ACQ-1090 reader reopened 33b57a8; fix 874dc93",
-   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
-   "executor": "worker (independent reader agent)",
-   "done_when": "the changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:04Z"
+   "found_utc": "2026-12-15T13:06Z"
   }
  ],
  "completed": [
@@ -28602,6 +28587,53 @@
     "ref": "ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
    },
    "done_utc": "2026-12-15T13:04Z"
+  },
+  {
+   "id": "ACQ-1092",
+   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 874dc93 on claude/talk-parent-memory-care) by an independent reader",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "followup",
+   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:874dc93",
+   "priority": 1,
+   "evidence": "ACQ-1090 reader reopened 33b57a8; fix 874dc93",
+   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:04Z",
+   "result": "Second independent reader agent checked 874dc93: the surrogate sentence now carries the two-doctor condition and stays with health-care decisions; same scope as the advance-directive guide and IDPH (read today); 27/27 FOUND; links exist on main. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-15T13:05Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1091",
+   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit 8fbec9b on claude/accuracy-20261214) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:8fbec9b",
+   "priority": 1,
+   "evidence": "ACQ-1039 additions applied in 8fbec9b",
+   "expected_tour_acquisition_value": "the life insurance guide's additions reach families checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:03Z",
+   "result": "Independent reader agent checked 8fbec9b: R2 and R3 hold (IDOI table, same scope); 21/21 FOUND. Reopened: R1 quoted HFS's benefits page asset limits ($2,000/$3,000), which are stale: the IDoA 2026 chart lists AABD Medical $17,500 (one and two people). Fixed in c767e7b: limit from the IDoA chart (PDF re-read 15 Dec), HFS's older limits not quoted, spousal resource allowance $162,660 from the same chart, source added. test.js, check-guides, test_publish pass; quotecheck 20/20. Second check: ACQ-1093.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
+   },
+   "lesson": "An official page can quote an outdated figure; a reader cross-checking with the current chart caught it.",
+   "done_utc": "2026-12-15T13:06Z"
   }
  ],
  "blocked": [],
@@ -28612,7 +28644,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1090 done 2026-12-15T13:04Z: Independent reader agent checked 33b57a8: 27/27 quotations FOUND, links exist on main, 'health-care decisions only' supported (IDPH: a surrogate 'can make most…",
+ "last_verified_action": "ACQ-1091 done 2026-12-15T13:06Z: Independent reader agent checked 8fbec9b: R2 and R3 hold (IDOI table, same scope); 21/21 FOUND. Reopened: R1 quoted HFS's benefits page asset limits ($2,000/$3…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29650,7 +29682,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T13:04Z",
+   "utc": "2026-12-15T13:06Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29664,16 +29696,18 @@
     "pr:PR #331",
     "pr:PR #332",
     "correction:claude/accuracy-20261214@8fbec9b",
-    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
+    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
+    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md",
+    "verification:ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md"
    ],
    "time_s": {
-    "tasks": 3185
+    "tasks": 3305
    },
-   "mark_utc": "2026-12-15T13:04:05Z",
-   "productive_min": 18,
+   "mark_utc": "2026-12-15T13:06:05Z",
+   "productive_min": 19,
    "current": {
-    "what": "ACQ-1092",
-    "since_utc": "2026-12-15T13:04Z"
+    "what": "ACQ-1093",
+    "since_utc": "2026-12-15T13:06Z"
    }
   },
   "monitor": {
@@ -37906,9 +37940,10 @@
     "open_prs": [
      302,
      329,
-     332
+     332,
+     333
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
