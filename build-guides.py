@@ -21553,7 +21553,8 @@ GUIDES = [
                    "conditions that rule a person out, among them needing total "
                    "help with two or more activities of daily living, needing more "
                    "than one paid caregiver at a time, and needing more than minimal "
-                   "help to reach a safe area in an emergency. Before move-in a "
+                   "help to reach a safe area in an emergency, with an exception for "
+                   "some people with paralysis or a neuromuscular disease. Before move-in a "
                    "physician, physician assistant or advanced practice registered "
                    "nurse completes an assessment of your parent&rsquo;s physical, "
                    "cognitive and psychosocial condition."),
@@ -21575,7 +21576,10 @@ GUIDES = [
             ]),
             ("Needs the law says an assisted living may not accept", [
                 "<p>Section 75(c) lists the cases in which a person shall not be "
-                "accepted. In a family&rsquo;s words, a person who:</p>",
+                "accepted. Some of them do not apply to a person with paralysis or a "
+                "neuromuscular disease who meets the conditions described in the "
+                "section on two exceptions below. In a "
+                "family&rsquo;s words, a person who:</p>",
                 "<ul>"
                 "<li>poses a serious threat to themselves or to others;</li>"
                 "<li>cannot communicate their needs, unless a resident "
@@ -21688,17 +21692,28 @@ GUIDES = [
                 "dementia-specific tool. The assessment must be approved by the "
                 "resident&rsquo;s physician, or by a physician assistant or advanced "
                 "practice registered nurse with experience in geriatric dementia "
-                "care. <a href=\"/guides/illinois-memory-care-assisted-living/\">What "
+                "care. The assessment is repeated every year and whenever a family "
+                "member, the establishment&rsquo;s staff or the resident&rsquo;s "
+                "physician, physician assistant or advanced practice registered "
+                "nurse notices a change in the resident&rsquo;s condition; those "
+                "later assessments must be signed by a physician. "
+                "<a href=\"/guides/illinois-memory-care-assisted-living/\">What "
                 "Illinois requires of memory care in an assisted living "
                 "community</a> covers the rest of the section.</p>",
             ]),
             ("If your parent does not qualify, or stops qualifying", [
                 "<p>Section 75 also says a resident with one of the listed "
-                "conditions shall have their residency terminated, and that "
+                "conditions shall have their residency terminated, except in the "
+                "hospice and paralysis or neuromuscular disease cases described "
+                "above, and that "
                 "residency ends when the services available are no longer adequate "
                 "for the resident&rsquo;s needs; the establishment must tell the "
                 "resident and their representative when a significant change in "
-                "condition affects its ability to meet those needs. "
+                "condition affects its ability to meet those needs. The "
+                "Department&rsquo;s rule also requires the establishment to have a "
+                "procedure for notifying a relative or other individual in an "
+                "emergency, a significant change in the resident&rsquo;s condition, "
+                "or termination of residency. "
                 "<a href=\"/guides/illinois-assisted-living-involuntary-move-out/\">Can "
                 "an Illinois assisted living make your parent move out?</a> covers "
                 "the notice rules.</p>",
