@@ -934,21 +934,6 @@
    "done_when": "the research file lists every directory-taken contact with a verdict; one review PR fixes the differences; suites green",
    "status": "ready",
    "found_utc": "2026-12-15T23:09Z"
-  },
-  {
-   "id": "ACQ-1134",
-   "task": "Verify the corrections of commit 6df3a1d (NSSC round 2 after reader F) on review PR #343 under the review rules",
-   "workstream": "accuracy",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:nssc-caregiver-line:6df3a1d",
-   "priority": 1,
-   "evidence": "commit 6df3a1d on claude/nssc-caregiver-line-20261215 (ACQ-1131 round 2)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T23:26Z"
   }
  ],
  "completed": [
@@ -29729,6 +29714,34 @@
     "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md"
    },
    "done_utc": "2026-12-15T23:26Z"
+  },
+  {
+   "id": "ACQ-1134",
+   "task": "Verify the corrections of commit 6df3a1d (NSSC round 2 after reader F) on review PR #343 under the review rules",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:nssc-caregiver-line:6df3a1d",
+   "priority": 1,
+   "evidence": "commit 6df3a1d on claude/nssc-caregiver-line-20261215 (ACQ-1131 round 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:26Z",
+   "result": "Reader G (agent in this session) checked 6df3a1d on PR #343: 15 quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; NSSC caregiver-support page read raw (HTTP 200) this time; Corrections verified; verdict publish-ready. Recommended addition noted (the page's assessment form) for a later session once its link is checked. PR #343 ready for the 16 Dec package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.nssc.org/programs/caregiver-support/"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md"
+   },
+   "done_utc": "2026-12-15T23:28Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -29739,7 +29752,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1133 done 2026-12-15T23:26Z: Reader F (agent in this session) checked 2e0feb2 on PR #343: 39 quotations FOUND across the four guides; 12 claims scope-checked; 2 scope defects (NSSC respite…",
+ "last_verified_action": "ACQ-1134 done 2026-12-15T23:28Z: Reader G (agent in this session) checked 6df3a1d on PR #343: 15 quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; NSSC caregiver-suppo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30777,21 +30790,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:26Z",
+   "utc": "2026-12-15T23:28Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
-   "current": {
-    "what": "ACQ-1134",
-    "since_utc": "2026-12-15T23:26Z"
-   },
    "deliverables": [
     "pr:PR #343 commit 2e0feb2",
-    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md"
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md",
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md"
    ],
    "time_s": {
-    "tasks": 952
+    "tasks": 1061
    },
-   "mark_utc": "2026-12-15T23:26:52Z"
+   "mark_utc": "2026-12-15T23:28:41Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
