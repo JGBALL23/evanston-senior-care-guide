@@ -44,7 +44,7 @@ PREVIEW = ("facebookexternalhit", "facebot", "meta-webindexer", "meta-externalag
            "link preview", "linkpreview", "twitterbot", "slackbot", "whatsapp",
            "discordbot", "linkedinbot", "telegrambot", "skypeuripreview", "iframely",
            "embedly", "pinterest")
-BOT = ("bot", "crawler", "spider", "crawl", "curl/", "python", "wget", "headless",
+BOT = ("bot", "googleother", "google-extended", "google-inspectiontool", "crawler", "spider", "crawl", "curl/", "python", "wget", "headless",
        "escg-publish-check", "go-http-client", "okhttp", "java/", "node-fetch", "axios",
        "lighthouse", "pagespeed", "gptbot", "claude", "anthropic", "perplexity",
        "exasearch", "bytespider", "ahrefs", "semrush", "dataforseo", "petalbot",

@@ -30448,18 +30448,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemWNvNUkbvF89RZFF",
-   "utc": "2026-12-15T15:49Z",
+   "utc": "2026-12-15T15:51Z",
    "since_utc": "2026-12-15T15:48Z",
    "stock_ready_start": 248,
-   "productive_min": 1,
+   "productive_min": 2,
    "time_s": {
-    "planning": 108
+    "planning": 108,
+    "projects": 59
    },
-   "mark_utc": "2026-12-15T15:49:48Z",
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-15T15:49Z"
-   }
+   "mark_utc": "2026-12-15T15:50:47Z",
+   "deliverables": [
+    "project:PJ03 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -58353,7 +58353,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "hol-lf-1213 +48 h read on 15 Dec 15:36Z: run tag_read.py on the topk for the tagged URL, then request detail for the genuine rows; compare with fb-nsh-1210",
+    "next_step": "17 Dec 15:30Z combined read of hol-lf-1213, fb-wil-1208 and fb-wnk-1213 (NEXT.md YIELD CHECK: fewer than 3 genuine visitors together makes posts after 18 Dec a supervising-session decision); read each tag with get-topk plus tag_read.py inside Netlify's 24-hour retention",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -58455,10 +58455,16 @@
       "run": "cse_014eaiSazmyRSjX94QGKUWi9",
       "result": "Built ops/research/tag_read.py for this project's tag reads (and PJ10, PJ11, PJ15): it sorts Netlify user agents into preview, bot, worker walk, data-centre, Facebook in-app and browser by the rules of cloud.json guide_landing_read and the 13 Dec experiments notes, and counts genuine requests and, from request detail, distinct visitors, printing only hashes. Tested 14 Dec on the last 24 hours of get-topk user_agents for the hol-lf-1213 address: 18 facebookexternalhit, 1 curl, 1 Googlebot-Image, 1 Facebook in-app iPhone, 2 desktop browsers: 3 genuine requests. Interim only; the +48 h read with tour-path beacons stays on 15 Dec.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-15T15:50Z",
+      "run": "cse_014eaiSemWNvNUkbvF89RZFF",
+      "result": "hol-lf-1213 +48 h read, 15 Dec 2026: Netlify get-topk user_agents on the tagged address for the last 24 hours (14 Dec 15:50Z to 15 Dec 15:50Z, the plan's retention limit) run through ops/research/tag_read.py: 1 genuine request (desktop Safari) and 1 GoogleOther crawler. With the interim read of 14 Dec 02:21Z (1 Facebook in-app, 2 desktop browsers) the post stands at about 4 genuine requests at +48 h; 14 Dec 02:21Z to 15:50Z is past retention and unread. No assessment start or tour-form view in the scoreboard for these days. Same size as fb-nsh-1210 (about five readers, 0 onward steps). Fixed tag_read.py: 'GoogleOther', 'Google-Extended' and 'Google-InspectionTool' now count as bots (the script had classed GoogleOther as a person). Also read now, before it leaves retention: fb-wil-1208 (Medicare guide, Wilmette, posted 14 Dec 15:25Z), 14 Dec 15:50Z to 15 Dec 15:50Z: 3 Facebook link previews and 1 Googlebot-Image, 0 genuine requests.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-15T16:00Z",
-    "updated_utc": "2026-12-14T02:21Z"
+    "not_before_utc": "2026-12-17T15:30Z",
+    "updated_utc": "2026-12-15T15:50Z"
    },
    {
     "id": "PJ04",
