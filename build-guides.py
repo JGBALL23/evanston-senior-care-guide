@@ -599,6 +599,8 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/cc/mmai/fullyintegdesnpii.html'),
     "hfs_managedcare": ('Illinois HFS — Managed Care (for clients)',
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
+    "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
+                              'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_fed_changes_medicare": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: Does this new law affect Medicare?)',
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
@@ -18730,7 +18732,7 @@ GUIDES = [
                    "before the application (two for an application made from 1 January "
                    "2027), HFS counts it as exempt only from the month it was bought."),
         "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide",
-                        "hfs_fed_changes_medicare"),
+                        "hfs_fed_changes_retro"),
         "body": [
             ("What HFS says about prepaid funeral and burial contracts", [
                 "<p>HFS keeps a page listing the changes it made to its rules "
@@ -18772,7 +18774,8 @@ GUIDES = [
             ]),
             ("Why the month you buy it matters", [
                 "<p>HFS also decides eligibility for the three months before the "
-                "month of application. Its page explains that it used "
+                "month of application (two for an application made from 1 January "
+                "2027). Its page explains that it used "
                 "to ignore money spent on legal fees or prepaid funeral and "
                 "burial contracts in all three of those months, whenever in that "
                 "period it was spent. Under the current rule: &ldquo;Exemptions "
