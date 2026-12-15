@@ -1207,21 +1207,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1076",
-   "key": "attribution-within-the-notice-20261215",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "task": "ATTRIBUTION WITH WHAT THE PRIVACY NOTICE ALREADY ALLOWS (owner, 14 Dec 2026: \"Resolve attribution limitations where possible so we can understand which acquisition channels generate meaningful engagement and qualified tour inquiries.\"). FIRST read ANNEX build and ANNEX monitor. Nothing here changes what the site collects or what privacy.html says: a need for either goes into the existing line C, which is the owner's. (1) INVENTORY: from privacy.html, 'How visits are counted', and the code on main, list every tour-path step that already carries the one-word arrival note, and for each whether metrics, the scoreboard and the daily report show it by channel and by ref tag today. (2) READ: a read-only script under ops/research/ (as tag_read.py is) that prints for any window: qualified visitors by channel and by ref tag; each tagged tour-path step by channel and tag; visitors per referring host where the store has it (the placements); and the share left unattributed, with what it is made of. Run it for the 28 days to today and write the table. (3) GAPS THAT NEED NO NEW DATA: links of ours that reach families without a tag (inside the printables, in text we wrote for a placement, in a post's first comment): list them, and tag those that are ours by a review pull request. (4) PROPOSE to the supervising session, in ops/improve/proposals/, the smallest change to `metrics` or the daily report that shows tour-path steps by channel. (5) What cannot be known without a changed sentence in the notice: one sentence added to line C, no new line.",
-   "evidence": "ops/strategy/SCORECARD.md baseline: 60 qualified visitors in 28 days, 18 of them 'other'; 4 tour-form views and 4 assessment starts shown as totals only. Line C in owner_review_needed: every tour-path step but the form view and the payment tool already carries the arrival note.",
-   "expected_tour_acquisition_value": "Knowing which channel brought each tour-path step decides where the operator's sends and the worker's hours go; no visitor is added by this task itself.",
-   "executor": "worker (a read-only script, a research file, review pull requests for own links, a proposal)",
-   "done_when": "the 28-day table exists in a research file; untagged own links are listed and tagged where ours; the proposal names the report change; line C carries anything that needs the notice.",
-   "source": "supervisor",
-   "priority": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T00:44Z"
   }
  ],
  "completed": [
@@ -28188,6 +28173,35 @@
     "ref": "PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33"
    },
    "done_utc": "2026-12-15T01:20Z"
+  },
+  {
+   "id": "ACQ-1076",
+   "key": "attribution-within-the-notice-20261215",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "task": "ATTRIBUTION WITH WHAT THE PRIVACY NOTICE ALREADY ALLOWS (owner, 14 Dec 2026: \"Resolve attribution limitations where possible so we can understand which acquisition channels generate meaningful engagement and qualified tour inquiries.\"). FIRST read ANNEX build and ANNEX monitor. Nothing here changes what the site collects or what privacy.html says: a need for either goes into the existing line C, which is the owner's. (1) INVENTORY: from privacy.html, 'How visits are counted', and the code on main, list every tour-path step that already carries the one-word arrival note, and for each whether metrics, the scoreboard and the daily report show it by channel and by ref tag today. (2) READ: a read-only script under ops/research/ (as tag_read.py is) that prints for any window: qualified visitors by channel and by ref tag; each tagged tour-path step by channel and tag; visitors per referring host where the store has it (the placements); and the share left unattributed, with what it is made of. Run it for the 28 days to today and write the table. (3) GAPS THAT NEED NO NEW DATA: links of ours that reach families without a tag (inside the printables, in text we wrote for a placement, in a post's first comment): list them, and tag those that are ours by a review pull request. (4) PROPOSE to the supervising session, in ops/improve/proposals/, the smallest change to `metrics` or the daily report that shows tour-path steps by channel. (5) What cannot be known without a changed sentence in the notice: one sentence added to line C, no new line.",
+   "evidence": "ops/strategy/SCORECARD.md baseline: 60 qualified visitors in 28 days, 18 of them 'other'; 4 tour-form views and 4 assessment starts shown as totals only. Line C in owner_review_needed: every tour-path step but the form view and the payment tool already carries the arrival note.",
+   "expected_tour_acquisition_value": "Knowing which channel brought each tour-path step decides where the operator's sends and the worker's hours go; no visitor is added by this task itself.",
+   "executor": "worker (a read-only script, a research file, review pull requests for own links, a proposal)",
+   "done_when": "the 28-day table exists in a research file; untagged own links are listed and tagged where ours; the proposal names the report change; line C carries anything that needs the notice.",
+   "source": "supervisor",
+   "priority": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T00:44Z",
+   "result": "Inventory, read, gaps, proposal and line C done (ops/research/attribution-within-the-notice-2026-12-15.md). Steps with the arrival note today: landing, assessment start and finish, tour questions, checklist click, form submit/save, Westminster click-through; without: the two tour-form views and the payment tool (line C), plus results and guide choices by the notice's design. The report and scoreboard show channel for visitors only. Read-only script ops/research/attribution_read.py; 28 days (17 Nov-14 Dec): 60 qualified visitors, facebook 31, referral 5, search 6, other 18 (30% unattributed); steps 2 checklist, 4 starts, 4 form views, 0 requests, totals only; tags with a step: ls-1205a (2-1-1) one tour-questions view. Untagged own links: the tour line on every printable and the checklist PDF's home link, untagged by design and pinned by tests: no PR, named as a lettered decision in the proposal. growth.json send texts all tagged. Proposal ops/improve/proposals/2026-12-15-steps-by-channel.md. Line C: one sentence, nothing else needs the notice.",
+   "sources": [
+    "app.js and paying-nav.js on main",
+    "_dist/privacy.html",
+    "ops/cloud.json scoreboard and metrics",
+    "Netlify urls_with_query 24 h (ops/research/data/beacons-2026-12-15.json)"
+   ],
+   "lesson": "Steps are already noted per channel at the beacon; the loss happens in storage (totals per day). Fix the record before the site.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/2026-12-15-steps-by-channel.md"
+   },
+   "done_utc": "2026-12-15T01:21Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28198,7 +28212,7 @@
   "picked": "ACQ-1074 done",
   "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
- "last_verified_action": "ACQ-1075 done 2026-12-15T01:20Z: Map, channels, asset and first test done (ops/research/hospital-discharge-channels-2026-12-15.md). Earlier looks read first, not repeated. Hospitals: Endeavor …",
+ "last_verified_action": "ACQ-1076 done 2026-12-15T01:21Z: Inventory, read, gaps, proposal and line C done (ops/research/attribution-within-the-notice-2026-12-15.md). Steps with the arrival note today: landing, assessm…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -28234,7 +28248,7 @@
  },
  "owner_review_needed": [
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
-  "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours.",
+  "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
  ],
@@ -29235,17 +29249,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:20Z",
+   "utc": "2026-12-15T01:21Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
     "projects": 553,
-    "tasks": 10
+    "tasks": 94
    },
-   "mark_utc": "2026-12-15T01:20:23Z",
+   "mark_utc": "2026-12-15T01:21:47Z",
    "deliverables": [
-    "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33"
-   ]
+    "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
+    "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…"
+   ],
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
