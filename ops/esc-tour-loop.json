@@ -982,21 +982,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1106",
-   "task": "Verify the corrections to assisted-living-doctors-illinois (claude/assisted-living-doctors-guide 9b662a8)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-doctors-illinois:9b662a8",
-   "priority": 1,
-   "evidence": "PR #337 commit 9b662a8",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T14:11Z"
   }
  ],
  "completed": [
@@ -28954,6 +28939,50 @@
    },
    "done_utc": "2026-12-15T14:11Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1106",
+   "task": "Verify the corrections to assisted-living-doctors-illinois (claude/assisted-living-doctors-guide 9b662a8)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-doctors-illinois:9b662a8",
+   "priority": 1,
+   "evidence": "PR #337 commit 9b662a8",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T14:11Z",
+   "result": "Reader check of 9b662a8 on PR #337 (agent in this session): 22/22 quotations found; 17 changed claims scope-checked; 0 defects; corrections verified. One new recommended addition: 9/75(g) also covers 'other chronic diseases and conditions as defined by rule' (queued as a follow-up).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-doctors-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:13Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1107",
+   "task": "Apply to assisted-living-doctors-illinois (PR #337) the reader's addition of 15 Dec: 9/75(g) also covers 'other chronic diseases and conditions as defined by rule'; one commit, then one verify by a reader",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:assisted-living-doctors-illinois:975g",
+   "priority": 2,
+   "evidence": "ops/reviews/assisted-living-doctors-illinois.md, Reader check 2026-12-15",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/assisted-living-doctors-guide, checks pass, reader verifies",
+   "status": "done",
+   "found_utc": "2026-12-15T14:13Z",
+   "result": "Applied on PR #337 (348942a): 9/75(g) also covers 'other chronic diseases and conditions as defined by rule'. Reader check (agent in this session): 23/23 quotations found; scope matches (g); Corrections verified. PR #337 is publish-ready after corrections with every correction verified.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#337 348942a"
+   },
+   "done_utc": "2026-12-15T14:15Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28964,7 +28993,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1105 done 2026-12-15T14:11Z: Applied on PR #337 (9b662a8): assessment now 'a physician, a physician assistant, or an advanced practice registered nurse' from 210 ILCS 9/15 (with 295.4000's…",
+ "last_verified_action": "ACQ-1107 done 2026-12-15T14:15Z: Applied on PR #337 (348942a): 9/75(g) also covers 'other chronic diseases and conditions as defined by rule'. Reader check (agent in this session): 23/23 quota…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30002,10 +30031,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T14:11Z",
+   "utc": "2026-12-15T14:15Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
-   "productive_min": 16,
+   "productive_min": 20,
    "deliverables": [
     "guide:drafts a9ede82",
     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
@@ -30014,16 +30043,14 @@
     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
     "pr:#337",
     "review_packet:ops/reviews/assisted-living-doctors-illinois.md",
-    "correction:#337 9b662a8"
+    "correction:#337 9b662a8",
+    "verification:ops/reviews/assisted-living-doctors-illinois.md",
+    "correction:#337 348942a"
    ],
    "time_s": {
-    "tasks": 1860
+    "tasks": 2101
    },
-   "mark_utc": "2026-12-15T14:11:00Z",
-   "current": {
-    "what": "ACQ-1106",
-    "since_utc": "2026-12-15T14:11Z"
-   }
+   "mark_utc": "2026-12-15T14:15:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
