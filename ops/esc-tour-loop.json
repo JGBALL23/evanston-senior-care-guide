@@ -1112,21 +1112,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1090",
-   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 33b57a8 on claude/talk-parent-memory-care) by an independent reader",
-   "workstream": "improve",
-   "lane": "improve",
-   "source": "followup",
-   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:33b57a8",
-   "priority": 1,
-   "evidence": "ACQ-1021 recommended addition applied in 33b57a8",
-   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
-   "executor": "worker (independent reader agent)",
-   "done_when": "the changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:02Z"
-  },
-  {
    "id": "ACQ-1091",
    "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit 8fbec9b on claude/accuracy-20261214) by an independent reader",
    "workstream": "technical",
@@ -1140,6 +1125,21 @@
    "done_when": "the changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-15T13:03Z"
+  },
+  {
+   "id": "ACQ-1092",
+   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 874dc93 on claude/talk-parent-memory-care) by an independent reader",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "followup",
+   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:874dc93",
+   "priority": 1,
+   "evidence": "ACQ-1090 reader reopened 33b57a8; fix 874dc93",
+   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T13:04Z"
   }
  ],
  "completed": [
@@ -28578,6 +28578,30 @@
    },
    "done_utc": "2026-12-15T13:03Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1090",
+   "task": "Verify the addition to talk-to-parent-about-assisted-living-illinois (commit 33b57a8 on claude/talk-parent-memory-care) by an independent reader",
+   "workstream": "improve",
+   "lane": "improve",
+   "source": "followup",
+   "key": "verify-live:talk-to-parent-about-assisted-living-illinois:33b57a8",
+   "priority": 1,
+   "evidence": "ACQ-1021 recommended addition applied in 33b57a8",
+   "expected_tour_acquisition_value": "the memory-care section reaches families with every sentence checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:02Z",
+   "result": "Independent reader agent checked 33b57a8: 27/27 quotations FOUND, links exist on main, 'health-care decisions only' supported (IDPH: a surrogate 'can make most health care decisions'). Reopened: the new sentence applied the surrogate order to every parent who named no one, without the condition both sources set (two doctors certify the parent cannot make health-care decisions; linked guide and IDPH advance directives page). Fixed in 874dc93 with the reader's sentence. test.js, check-guides pass; quotecheck 27/27. Second check: ACQ-1092.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-15T13:04Z"
   }
  ],
  "blocked": [],
@@ -28588,7 +28612,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1039 done 2026-12-15T13:03Z: The packet's three recommended additions applied in one commit 8fbec9b on claude/accuracy-20261214 (PR #325): R1 HFS AABD medical asset limits quoted word for …",
+ "last_verified_action": "ACQ-1090 done 2026-12-15T13:04Z: Independent reader agent checked 33b57a8: 27/27 quotations FOUND, links exist on main, 'health-care decisions only' supported (IDPH: a surrogate 'can make most…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29626,7 +29650,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T13:03Z",
+   "utc": "2026-12-15T13:04Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29639,16 +29663,17 @@
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "pr:PR #331",
     "pr:PR #332",
-    "correction:claude/accuracy-20261214@8fbec9b"
+    "correction:claude/accuracy-20261214@8fbec9b",
+    "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
    ],
    "time_s": {
-    "tasks": 3151
+    "tasks": 3185
    },
-   "mark_utc": "2026-12-15T13:03:31Z",
+   "mark_utc": "2026-12-15T13:04:05Z",
    "productive_min": 18,
    "current": {
-    "what": "ACQ-1091",
-    "since_utc": "2026-12-15T13:03Z"
+    "what": "ACQ-1092",
+    "since_utc": "2026-12-15T13:04Z"
    }
   },
   "monitor": {
