@@ -262,6 +262,13 @@ SRC = {
     # 387 metropolitan areas. Read from the PDF on 2026-11-04.
     "carescout_method": ('CareScout 2025 Cost of Care Survey \u2014 Methodology',
                          'https://assets.carescout.com/x/e3933bfcf1/131168.pdf'),
+    # 15 Dec 2026 (ESCG worker ACQ-890): the survey's own online tool, for its
+    # Chicago-Naperville-Elgin regional medians only; read that day (the tool's
+    # data call POST /cost-of-care/api/cost-of-care {"path":"/state/IL/msas/"}
+    # returns "Chicago Area", "Chicago-Naperville-Elgin", assisted_living 7350
+    # a month, and the Illinois figure the guide prints, so it is one dataset).
+    "carescout_tool": ('CareScout 2025 Cost of Care Survey \u2014 online cost tool, Chicago area',
+                       'https://www.carescout.com/cost-of-care'),
     # The cost guide's one published Evanston example (owner-approved
     # 2026-11-12). Both pages are the community's own, read 12 November 2026.
     "trulee_plans": ('Trulee Evanston \u2014 Floor plans (assisted living prices, read 12 November 2026)',
@@ -1593,7 +1600,9 @@ GUIDES = [
         # Accuracy audit 2026-11-27 (ops/reviews/live/assisted-living-cost-illinois.md
         # C1): the Trulee Evanston prices were read on 12 Nov 2026, not on the
         # review date, as the page's own example paragraph and source lines say.
-        "figures_except": "Trulee Evanston’s advertised prices, read on 12 November 2026",
+        "figures_except": ("Trulee Evanston’s advertised prices, read on 12 November 2026, "
+                           "and the Chicago-area median from CareScout’s online "
+                           "cost tool, read on 15 December 2026"),
         "after_section": {"The four costs that surprise families": TOUR_CHECKLIST + TOUR_ASK},
         "bridge": ("A price only means something once you know which kind of care "
                "you are pricing. The same parent can be quoted wildly different "
@@ -1623,7 +1632,7 @@ GUIDES = [
         # One of the original five: it joined the library on 2026-10-18. The
         # re-review moves this page's own date only (see newest_listed).
         "listed": "2026-10-18",
-        "sources": srcs("carescout", "carescout_method", "idph_al_div",
+        "sources": srcs("carescout", "carescout_method", "carescout_tool", "idph_al_div",
                         "ilcs_al_15", "pa_104_0589", "ilcs_al_85", "ilcs_al_90",
                         "hfs_slf", "trulee_plans", "trulee_care"),
         "body": [
@@ -1631,10 +1640,15 @@ GUIDES = [
                 "<p>A median is the middle of a range. Half of Illinois communities "
                 "charge more than " + F["al_median"] + " a month and half charge less. "
                 "It is a statewide figure, not an Evanston figure. CareScout publishes no "
-                "separate median for Evanston or for the north-shore suburbs, so this "
-                "guide will not tell you how local prices compare — it does not know. "
-                "Treat the statewide median as the number that tells you whether a quote "
-                "is roughly normal, not as the number you will pay.</p>",
+                "separate median for Evanston itself. Treat the statewide median as the "
+                "number that tells you whether a quote is roughly normal, not as the "
+                "number you will pay.</p>",
+                "<p>The same survey also publishes medians by metropolitan area. For "
+                "the Chicago, Naperville and Elgin area, which includes Evanston, its "
+                "online cost tool showed <strong>$7,350 a month</strong> for assisted "
+                "living in 2025 (read on 15 December 2026), against the Illinois "
+                "median of " + F["al_median"] + ". That is still a median across the "
+                "whole metropolitan area, not an Evanston price.</p>",
                 "<p>For comparison, the same survey puts the Illinois nursing home "
                 "median at <strong>" + F["nh_semi"] + " a month</strong> for a "
                 "semi-private room and <strong>" + F["nh_private"] + "</strong> for a "
