@@ -1177,19 +1177,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1088",
-   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit 5700802 on claude/accuracy-20261214, PR #325) by an independent reader",
+   "id": "ACQ-1089",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit f5dc502 on claude/accuracy-20261214, PR #325) by an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-medicaid-prepaid-funeral:5700802",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:f5dc502",
    "priority": 1,
-   "evidence": "ACQ-1040 correction commit 5700802",
+   "evidence": "ACQ-1088 reader reopened 5700802; fix f5dc502",
    "expected_tour_acquisition_value": "families planning a Medicaid application in 2027 get the right number of retroactive months",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T12:45Z"
+   "found_utc": "2026-12-15T12:47Z"
   }
  ],
  "completed": [
@@ -28496,6 +28496,30 @@
     "ref": "claude/accuracy-20261214@5700802"
    },
    "done_utc": "2026-12-15T12:45Z"
+  },
+  {
+   "id": "ACQ-1088",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit 5700802 on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:5700802",
+   "priority": 1,
+   "evidence": "ACQ-1040 correction commit 5700802",
+   "expected_tour_acquisition_value": "families planning a Medicaid application in 2027 get the right number of retroactive months",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T12:45Z",
+   "result": "Independent reader agent checked 5700802: 12/12 quotations FOUND; the short-answer change, the new quotation and the 2027 sentence have the source's scope; links exist on main. Reopened: the body sentence 'HFS also decides eligibility for the three months before the month of application' kept no 2027 limit in the same sentence; minor: source label named a different FAQ question. Both fixed together in f5dc502 (body sentence '(two for an application made from 1 January 2027)'; new source key hfs_fed_changes_retro with the heading 'When will H.R.1 changes begin impacting Medicaid members?'). test.js, check-guides pass; quotecheck 12/12. Second check: ACQ-1089.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-15T12:47Z"
   }
  ],
  "blocked": [],
@@ -28506,7 +28530,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1040 done 2026-12-15T12:45Z: Correction applied as one commit 5700802 on claude/accuracy-20261214 (PR #325): short answer now says three earlier months (two for an application made from 1 …",
+ "last_verified_action": "ACQ-1088 done 2026-12-15T12:47Z: Independent reader agent checked 5700802: 12/12 quotations FOUND; the short-answer change, the new quotation and the 2027 sentence have the source's scope; lin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29544,7 +29568,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:45Z",
+   "utc": "2026-12-15T12:47Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29552,16 +29576,17 @@
     "pr:PR #329",
     "pr:PR #330",
     "pr:PR #302",
-    "correction:claude/accuracy-20261214@5700802"
+    "correction:claude/accuracy-20261214@5700802",
+    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
    ],
    "time_s": {
-    "tasks": 2076
+    "tasks": 2213
    },
-   "mark_utc": "2026-12-15T12:45:36Z",
+   "mark_utc": "2026-12-15T12:47:53Z",
    "productive_min": 8,
    "current": {
-    "what": "ACQ-1088",
-    "since_utc": "2026-12-15T12:45Z"
+    "what": "ACQ-1089",
+    "since_utc": "2026-12-15T12:47Z"
    }
   },
   "monitor": {
