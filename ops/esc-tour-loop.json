@@ -944,28 +944,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1051",
-   "task": "Open the review pull request for branch claude/answer-next-visited-1215 (commits 362bd9b and 032f400, built from main c2e299d on 14 Dec): the named next step under the short answer on ten guides with browser visits in Netlify's 14 Dec log. Today's six fix PRs were already used on 14 Dec, so it opens on 15 Dec. First: if main moved, merge main into the branch (no force), rebuild, rerun node test.js, check-guides.js, check-mobile-nav.py, tools/test_guide_ref_carry.mjs and tools/simple_first_check.mjs; then open the PR with gh api (title 'Named next step under the short answer on ten guides families visit', body with the before/after word positions from the commit message and the check lines), append its number to planner/lanes[id=conversion]/open_prs, and record the before-numbers for the read on about 28 Dec (assessment starts per g- tag in metrics.per_tag).",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:answer-next-visited-1215",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "evidence": "Netlify observability 24 h to 14 Dec 2026 17:26Z, browser text/html requests: home-modifications 7, parent-belongings 6, VA aid and attendance 4, how-long-to-move 4, illinois-who-to-call 3, nursing-home/AL closing 3, nursing-homes-evanston 3; none in ANSWER_NEXT on main c2e299d; first in-article next step 285-543 words down, 156-219 after the change (built pages, branch commit 362bd9b). Same log with query strings (read 14 Dec): part of these visits came through the operator's tagged email links, not search (home-modifications 5 of 7 via em-1211K02, belongings 4 of 6 via em-1210r25); the others had no tag. The line serves both: a recipient or a family who follows a referrer's link lands on the same page. Say this in the PR body; the before-number is word position, not traffic. Follow-up commit the same day added levels-of-senior-care-explained (273->112 words), illinois-senior-health-insurance-program (257->117) and parkinsons-assisted-living-or-nursing-home-illinois (271->197); all suites and simple_first_check 381/381 pass.",
-   "expected_tour_acquisition_value": "Visitors already reading these guides meet a named step toward the assessment and tour path in the first screens instead of after 300-540 words; tagged g- starts make the effect readable.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with its checks in the body and number in the conversion lane's open_prs; or a verdict that main changed the pages so the line is no longer needed",
-   "status": "ready",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
-   "score": 9.0,
-   "found_utc": "2026-12-14T17:29Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
    "id": "ACQ-1055",
    "task": "Holiday-week touring guide: add tour-assisted-living-holiday-week-evanston to SHARE_GUIDES in build-guides.py so its answer box carries the 'Deciding with a brother or sister? Send them this page by email or text message' line (plain mailto/sms links, ?ref=sib, nothing collected), as a review PR against main from current main with the rebuilt _dist page. One line in the tuple plus the rebuild; no other page, never the tour form's fields, consent or privacy text.",
    "workstream": "conversion",
@@ -1175,21 +1153,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1089",
-   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit f5dc502 on claude/accuracy-20261214, PR #325) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-prepaid-funeral:f5dc502",
-   "priority": 1,
-   "evidence": "ACQ-1088 reader reopened 5700802; fix f5dc502",
-   "expected_tour_acquisition_value": "families planning a Medicaid application in 2027 get the right number of retroactive months",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T12:47Z"
   }
  ],
  "completed": [
@@ -28520,6 +28483,57 @@
     "ref": "ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
    },
    "done_utc": "2026-12-15T12:47Z"
+  },
+  {
+   "id": "ACQ-1089",
+   "task": "Verify the corrections to illinois-medicaid-prepaid-funeral (commit f5dc502 on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-prepaid-funeral:f5dc502",
+   "priority": 1,
+   "evidence": "ACQ-1088 reader reopened 5700802; fix f5dc502",
+   "expected_tour_acquisition_value": "families planning a Medicaid application in 2027 get the right number of retroactive months",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T12:47Z",
+   "result": "Second independent reader agent checked f5dc502: body sentence now carries the 2027 limit in the same sentence; both HFS FAQ sentences ('Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.' and 'Limits to retroactive coverage': two months at application from January 2027) support it; new source label names the right FAQ heading; quotecheck 12/12 FOUND. Corrections verified. #325's commits 5700802 and f5dc502 are both verified and can enter the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+   },
+   "done_utc": "2026-12-15T12:49Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1051",
+   "task": "Open the review pull request for branch claude/answer-next-visited-1215 (commits 362bd9b and 032f400, built from main c2e299d on 14 Dec): the named next step under the short answer on ten guides with browser visits in Netlify's 14 Dec log. Today's six fix PRs were already used on 14 Dec, so it opens on 15 Dec. First: if main moved, merge main into the branch (no force), rebuild, rerun node test.js, check-guides.js, check-mobile-nav.py, tools/test_guide_ref_carry.mjs and tools/simple_first_check.mjs; then open the PR with gh api (title 'Named next step under the short answer on ten guides families visit', body with the before/after word positions from the commit message and the check lines), append its number to planner/lanes[id=conversion]/open_prs, and record the before-numbers for the read on about 28 Dec (assessment starts per g- tag in metrics.per_tag).",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:answer-next-visited-1215",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "evidence": "Netlify observability 24 h to 14 Dec 2026 17:26Z, browser text/html requests: home-modifications 7, parent-belongings 6, VA aid and attendance 4, how-long-to-move 4, illinois-who-to-call 3, nursing-home/AL closing 3, nursing-homes-evanston 3; none in ANSWER_NEXT on main c2e299d; first in-article next step 285-543 words down, 156-219 after the change (built pages, branch commit 362bd9b). Same log with query strings (read 14 Dec): part of these visits came through the operator's tagged email links, not search (home-modifications 5 of 7 via em-1211K02, belongings 4 of 6 via em-1210r25); the others had no tag. The line serves both: a recipient or a family who follows a referrer's link lands on the same page. Say this in the PR body; the before-number is word position, not traffic. Follow-up commit the same day added levels-of-senior-care-explained (273->112 words), illinois-senior-health-insurance-program (257->117) and parkinsons-assisted-living-or-nursing-home-illinois (271->197); all suites and simple_first_check 381/381 pass.",
+   "expected_tour_acquisition_value": "Visitors already reading these guides meet a named step toward the assessment and tour path in the first screens instead of after 300-540 words; tagged g- starts make the effect readable.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with its checks in the body and number in the conversion lane's open_prs; or a verdict that main changed the pages so the line is no longer needed",
+   "status": "done",
+   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
+   "score": 9.0,
+   "found_utc": "2026-12-14T17:29Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "PR #331 opened (claude/answer-next-visited-1215, ded0c93; main c2e299d had not moved). Before opening, a merge test against package #328 found that #323 and this branch both add ANSWER_NEXT keys for the SHIP and VA Aid and Attendance guides (VA with different tags, g-aanda vs g-aidattend; a duplicate dict key and a built-file conflict). Those two entries were dropped here (#323 covers them), so #331 carries eight guides. test.js 821/821, check-guides pass, test_guide_ref_carry 29/29, simple_first 381/381. Before-numbers for the ~28 Dec read: metrics.per_tag in ops/cloud.json holds no entry for any of the eight g- tags (g-homemod, g-belongings, g-movetime, g-ilwhotocall, g-closing, g-nhevanston, g-levels, g-parkinsons) on 15 Dec, i.e. 0 assessment starts each. Conversion lane open_prs +331.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #331"
+   },
+   "lesson": "Before opening a PR built a day earlier, test-merge it against the open package: two branches can add the same dict key without a textual conflict in the source.",
+   "done_utc": "2026-12-15T12:52Z"
   }
  ],
  "blocked": [],
@@ -28530,7 +28544,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1088 done 2026-12-15T12:47Z: Independent reader agent checked 5700802: 12/12 quotations FOUND; the short-answer change, the new quotation and the 2027 sentence have the source's scope; lin…",
+ "last_verified_action": "ACQ-1051 done 2026-12-15T12:52Z: PR #331 opened (claude/answer-next-visited-1215, ded0c93; main c2e299d had not moved). Before opening, a merge test against package #328 found that #323 and th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29568,7 +29582,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:47Z",
+   "utc": "2026-12-15T12:52Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29577,17 +29591,15 @@
     "pr:PR #330",
     "pr:PR #302",
     "correction:claude/accuracy-20261214@5700802",
-    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md"
+    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+    "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
+    "pr:PR #331"
    ],
    "time_s": {
-    "tasks": 2213
+    "tasks": 2490
    },
-   "mark_utc": "2026-12-15T12:47:53Z",
-   "productive_min": 8,
-   "current": {
-    "what": "ACQ-1089",
-    "since_utc": "2026-12-15T12:47Z"
-   }
+   "mark_utc": "2026-12-15T12:52:30Z",
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -37857,9 +37869,10 @@
     "open_prs": [
      320,
      323,
-     330
+     330,
+     331
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."

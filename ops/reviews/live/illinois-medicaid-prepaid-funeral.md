@@ -27,3 +27,13 @@ Reopened: the body sentence "HFS also decides eligibility for the three months b
 
 Reader: agent in cse_014eaiSewzuQHXk7kxRt2JnK
 Corrections applied: claude/accuracy-20261214 f5dc502, 2026-12-15, cse_014eaiSewzuQHXk7kxRt2JnK (body sentence limited to 2027 in the same sentence; new source key hfs_fed_changes_retro labelled with its own FAQ heading)
+
+## Reader check 2026-12-15
+
+Read on claude/accuracy-20261214 at f5dc502; quotecheck 12/12 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable (short term "spend-down" not found is link text to a related guide, not a quotation, and is not in the changed sentences). FAQ page fetched again 15 Dec 2026 (HTTP 200). Links: the URL behind the new key hfs_fed_changes_retro is the same page already linked on main (origin/main build-guides.py); the changed sentences add no other links; build-guides.py and _dist carry the same text.
+
+- Body, "Why the month you buy it matters": "HFS also decides eligibility for the three months before the month of application (two for an application made from 1 January 2027)." Source: changes.html, "Issue: Three Month Retroactivity" (three retroactive months, current rule), limited by the HFS federal-changes FAQ, under "When will H.R.1 changes begin impacting Medicaid members?": "Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers." and under "Limits to retroactive coverage. What is chaning and when?": "Beginning January 2027, Medicaid will only provide two months of retroactive coverage to eligible people at application instead of three months." Same scope: Illinois Medicaid, all groups including adults 65 and older applying for long-term care, counted at application from January 2027; the 2027 limit is now in the same sentence. The next sentence's "all three of those months" describes the earlier rule and stays correct.
+- Sources list label: "Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)". The quoted sentence sits under that FAQ heading on the page as read today; the link resolves (HTTP 200). Same scope; the shared key hfs_fed_changes_medicare is left unchanged for the other guide.
+
+Corrections verified
+Reader: agent in cse_014eaiSewzuQHXk7kxRt2JnK
