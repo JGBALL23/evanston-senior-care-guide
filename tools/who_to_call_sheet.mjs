@@ -100,8 +100,11 @@ export const ROWS = [
      "A parent with a disability, any age: free services from suburban Cook County’s Center for Independent Living.", ["pc", "pcfaq"]],
   ]],
   ["Help for you, the caregiver", [
-    ["North Shore Senior Center – Niles", "847-864-3721", "+18478643721",
-     "The state’s Caregiver Resource Center for Evanston and Niles Townships: respite, counseling, support groups, training.", ["crc", "crc2"]],
+    // 15 Dec 2026 (ESCG worker ACQ-1126): the center wrote that the state's
+    // listing of its Niles office is not accurate; its Northfield office, from
+    // the same state list (crc2, re-read 15 Dec 2026), is the number to call.
+    ["North Shore Senior Center – Northfield office", "847-784-6000", "+18477846000",
+     "Caregiver help for Evanston and Niles Townships. The state lists its Niles office, 847-864-3721; the center told us on 15 Dec 2026 that is not accurate.", ["crc", "crc2"]],
   ]],
 ];
 

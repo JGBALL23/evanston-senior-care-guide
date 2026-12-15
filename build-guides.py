@@ -4448,7 +4448,7 @@ GUIDES = [
         "bridge": ("Finding help for yourself as the caregiver is a different "
                "question from knowing whether your parent's needs have moved "
                "past what any amount of help at home can cover."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-15",
         "listed": "2026-10-29",
         "title": "Illinois Family Caregiver Support Program, Explained",
         "h1": "Is there help for the caregiver, not just the parent, in Illinois?",
@@ -4568,10 +4568,14 @@ GUIDES = [
                 "Senior Center for two areas. For &ldquo;Evanston &amp; Niles "
                 "Townships&rdquo; it lists the center&rsquo;s Niles office, "
                 "7900 N. Milwaukee Avenue, Suite 2-20B, Niles, "
-                "<strong>847-864-3721</strong>. For &ldquo;Maine, New Trier "
+                "847-864-3721. For &ldquo;Maine, New Trier "
                 "&amp; Northfield Townships&rdquo; it lists the Northfield "
                 "office, 161 Northfield Road, Northfield, "
-                "<strong>847-784-6000</strong>. The same list names "
+                "<strong>847-784-6000</strong>. North Shore Senior Center "
+                "told this guide on 15 December 2026 that the listing for "
+                "Evanston and Niles Townships is not accurate, so for a parent "
+                "in Evanston call the center&rsquo;s Northfield office, "
+                "847-784-6000. The same list names "
                 "AgeOptions in Oak Park, <strong>708-383-0258</strong>, for "
                 "&ldquo;All of Suburban Cook County&rdquo;, with its TCARE "
                 "caregiver assessment.</p>",
@@ -10825,7 +10829,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-08",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -11009,7 +11013,11 @@ GUIDES = [
                 "individual counseling and support groups, and caregiver "
                 "training. For Evanston and Niles Townships, its list gives North "
                 "Shore Senior Center &ndash; Niles, 7900 N. Milwaukee Avenue, "
-                'Niles, <a href="tel:+18478643721">847-864-3721</a>. '
+                "Niles, 847-864-3721. North Shore Senior Center told this guide "
+                "on 15 December 2026 that this listing is not accurate, so call "
+                "the center&rsquo;s Northfield office instead: the same list "
+                "gives North Shore Senior Center, 161 Northfield Road, "
+                'Northfield, <a href="tel:+18477846000">847-784-6000</a>. '
                 '<a href="/guides/illinois-family-caregiver-support-program/">The '
                 "Illinois family caregiver support guide</a> explains the "
                 "program, and "
@@ -11105,7 +11113,7 @@ GUIDES = [
         "bridge": ("A break for the caregiver can help for a while, but it does "
                    "not answer whether your parent now needs more care than one "
                    "family can give."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Respite Care in Evanston: Short Breaks for a Family Caregiver",
         "h1": "Respite care in Evanston: where a family caregiver can get a break",
@@ -11117,7 +11125,10 @@ GUIDES = [
                    "the local Caregiver Resource Center.</strong> The Illinois "
                    "Department on Aging lists North Shore Senior Center in Niles, "
                    "847-864-3721, as the resource center for Evanston and Niles "
-                   "Townships; the Department says each center can help locate "
+                   "Townships, but the center told this guide on 15 December 2026 "
+                   "that this listing is not accurate: call its Northfield office, "
+                   "847-784-6000, the number the same list gives for the center "
+                   "in Northfield. The Department says each center can help locate "
                    "adult day service for the older person and respite services "
                    "for the caregiver. Other routes depend on your parent: the "
                    "state&rsquo;s Community Care Program includes adult day "
@@ -11133,6 +11144,13 @@ GUIDES = [
                    "and Shared Housing Act, a comprehensive assessment must be "
                    "completed no more than 120 days before admission (see the "
                    "section on a short stay, below)."),
+        # 15 Dec 2026 (ESCG worker ACQ-1126): North Shore Senior Center wrote
+        # that the state's listing of its Niles office for Evanston and Niles
+        # Townships is not accurate. The four guides that named it (this one,
+        # evanston-who-to-call, illinois-who-to-call and
+        # illinois-family-caregiver-support-program) keep the listing as what
+        # the state lists and send the caregiver to the Northfield office,
+        # 847-784-6000, from the same list (crc2, re-read 15 Dec 2026).
         # 14 Dec 2026 (ESCG worker ACQ-1011, cse_014eaiSarrV48UZWQixsk73m): the
         # short answer names the short stay (no in-page link: check-guides.js
         # allows a section id on one guide only); 77 Ill. Adm. Code 295.4000(a) re-read
@@ -11152,8 +11170,12 @@ GUIDES = [
                 "<p>For an Evanston address, the Department&rsquo;s list of "
                 "Family and Caregiver Resource Centers gives North Shore Senior "
                 "Center &ndash; Niles, 7900 N. Milwaukee Avenue, Niles, "
-                '<a href="tel:+18478643721">847-864-3721</a>, for Evanston and '
-                "Niles Townships. The Department says each center can help you "
+                "847-864-3721, for Evanston and Niles Townships. North Shore "
+                "Senior Center told this guide on 15 December 2026 that this "
+                "listing is not accurate, so call the center&rsquo;s Northfield "
+                "office instead: the same list gives North Shore Senior Center, "
+                '161 Northfield Road, Northfield, <a href="tel:+18477846000">'
+                "847-784-6000</a>. The Department says each center can help you "
                 "locate adult day service, respite services, counseling and "
                 "support groups, caregiver training and services that help an "
                 "older person stay at home. For care during evenings or weekends, "
@@ -17361,7 +17383,8 @@ GUIDES = [
         "slug": "illinois-who-to-call",
         "bridge": ("A phone number tells you who can help; it does not tell you "
                    "how much help your parent now needs."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-15",
+        "listed": "2026-12-07",
         "title": "Who to Call in Illinois When an Older Parent Needs Help",
         "h1": "Who to call in Illinois when an older parent needs help",
         "desc": ("The statewide public lines for an older parent in Illinois: the "
@@ -17529,9 +17552,14 @@ GUIDES = [
                 "Center for each area. For all of suburban Cook County it gives "
                 'AgeOptions, Oak Park, <a href="tel:+17083830258">708-383-0258</a>; '
                 "for Evanston and Niles Townships, North Shore Senior Center "
-                '&ndash; Niles, <a href="tel:+18478643721">847-864-3721</a>; and '
+                "&ndash; Niles, 847-864-3721; and "
                 "for the City of Chicago, the Chicago Department of Family and "
                 'Support Services, <a href="tel:+13127444016">312-744-4016</a>. '
+                "North Shore Senior Center told this guide on 15 December 2026 "
+                "that its listing for Evanston and Niles Townships is not "
+                "accurate, so for Evanston or Niles call the center&rsquo;s "
+                "Northfield office, which the same list gives as 161 Northfield "
+                'Road, Northfield, <a href="tel:+18477846000">847-784-6000</a>. '
                 "Its pages list the centers for the rest of the state. "
                 '<a href="/guides/illinois-family-caregiver-support-program/">The '
                 "Illinois family caregiver support guide</a> explains the "
