@@ -19124,9 +19124,10 @@ GUIDES = [
                 "power of attorney for health care</a> and the <a "
                 "href=\"/guides/illinois-power-of-attorney-for-property/\">power of "
                 "attorney for property</a> explain those documents. If your parent "
-                "named no one for health care, the first of those guides also "
-                "explains the order in which Illinois law picks a surrogate for "
-                "health-care decisions only. The guide to "
+                "named no one for health care and two doctors certify that your "
+                "parent can no longer make health-care decisions, Illinois law "
+                "picks a surrogate from a fixed order, for health-care decisions "
+                "only; the first of those guides explains that order. The guide to "
                 "<a href=\"/guides/illinois-parent-refuses-to-move-guardianship/\">"
                 "a parent who refuses to move</a> explains when only a court can "
                 "decide instead.</p>",
