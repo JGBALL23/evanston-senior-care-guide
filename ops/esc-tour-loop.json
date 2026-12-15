@@ -1209,19 +1209,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1083",
-   "key": "verify-live:va-home-based-primary-care-and-aide:490d53a",
-   "task": "Verify the corrections to va-home-based-primary-care-and-aide (commit 490d53a on claude/accuracy-20261214, PR #325) by an independent reader",
+   "id": "ACQ-1084",
+   "key": "verify-live:va-veteran-directed-care-program:1e6d663",
+   "task": "Verify the corrections to va-veteran-directed-care-program (commit 1e6d663 on claude/accuracy-20261214, PR #325) by an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
    "priority": 1,
-   "evidence": "490d53a; ops/reviews/live/va-home-based-primary-care-and-aide.md audit 15 Dec",
+   "evidence": "1e6d663; ops/reviews/live/va-veteran-directed-care-program.md audit 15 Dec",
    "expected_tour_acquisition_value": "quality gate before the correction enters the package",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T01:31Z"
+   "found_utc": "2026-12-15T01:32Z"
   }
  ],
  "completed": [
@@ -28368,6 +28368,28 @@
    },
    "done_utc": "2026-12-15T01:32Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1083",
+   "key": "verify-live:va-home-based-primary-care-and-aide:490d53a",
+   "task": "Verify the corrections to va-home-based-primary-care-and-aide (commit 490d53a on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "490d53a; ops/reviews/live/va-home-based-primary-care-and-aide.md audit 15 Dec",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T01:31Z",
+   "result": "Independent reader (fresh agent, exact brief) checked the sentence 490d53a changed (aide copay in full, VA Form 10-10EC): quotation exact, scope same, 0 defects: Corrections verified. One further recommended addition (How to start wording) left open in the packet for a later session.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 490d53a)"
+   },
+   "done_utc": "2026-12-15T01:33Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -28378,7 +28400,7 @@
   "picked": "ACQ-1074 done",
   "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
- "last_verified_action": "ACQ-1081 done 2026-12-15T01:32Z: Independent reader (fresh agent, exact brief) checked the sentences 5f4a457 changed: 49/49 quotations found, 4 changed claims scope-checked, 0 defects: Correct…",
+ "last_verified_action": "ACQ-1083 done 2026-12-15T01:33Z: Independent reader (fresh agent, exact brief) checked the sentence 490d53a changed (aide copay in full, VA Form 10-10EC): quotation exact, scope same, 0 defect…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29415,15 +29437,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:32Z",
+   "utc": "2026-12-15T01:33Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
     "projects": 581,
-    "tasks": 435,
+    "tasks": 467,
     "planning": 277
    },
-   "mark_utc": "2026-12-15T01:32:33Z",
+   "mark_utc": "2026-12-15T01:33:05Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
@@ -29433,7 +29455,8 @@
     "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md",
     "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)",
     "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 2026-12-15)",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md (Reader check 2026-12-15)"
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md (Reader check 2026-12-15)",
+    "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 490d53a)"
    ],
    "productive_min": 11
   },
