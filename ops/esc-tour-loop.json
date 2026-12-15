@@ -877,19 +877,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1138",
-   "task": "Review skokie-who-to-call under the review rules",
+   "id": "ACQ-1140",
+   "task": "Verify the corrections to skokie-who-to-call (d36e53a)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:skokie-who-to-call",
+   "key": "verify:skokie-who-to-call:d36e53a",
    "priority": 1,
-   "evidence": "build commit 580c531 on claude/skokie-who-to-call-20261215 (ACQ-914)",
+   "evidence": "commit d36e53a on claude/skokie-who-to-call-20261215",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/skokie-who-to-call.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T23:41Z"
+   "found_utc": "2026-12-15T23:45Z"
   }
  ],
  "completed": [
@@ -29887,6 +29887,31 @@
     "ref": "ops/reviews/live/directory-audit-20261215-reader-C.md"
    },
    "done_utc": "2026-12-15T23:43Z"
+  },
+  {
+   "id": "ACQ-1138",
+   "task": "Review skokie-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:skokie-who-to-call",
+   "priority": 1,
+   "evidence": "build commit 580c531 on claude/skokie-who-to-call-20261215 (ACQ-914)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/skokie-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-15T23:41Z",
+   "result": "Independent review (agent in this session) of skokie-who-to-call at 580c531: 13 quotations FOUND, 33 claims scope-checked, 3 scope defects (APS offered for any setting, twice; the legal desk's financial-eligibility limit missing). Verdict: publish-ready after corrections. All 3 corrections and the 4 recommended additions were applied in d36e53a (quotecheck 18/18). Verify task added.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/skokie-who-to-call.md"
+   },
+   "done_utc": "2026-12-15T23:45Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -29897,7 +29922,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1139 done 2026-12-15T23:43Z: Reader C (agent in this session) checked 47af5b8 on PR #344: 79 quotations FOUND, 4 claims scope-checked, 0 scope defects; Corrections verified; verdict publis…",
+ "last_verified_action": "ACQ-1138 done 2026-12-15T23:45Z: Independent review (agent in this session) of skokie-who-to-call at 580c531: 13 quotations FOUND, 33 claims scope-checked, 3 scope defects (APS offered for any…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30935,7 +30960,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:43Z",
+   "utc": "2026-12-15T23:45Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -30948,17 +30973,14 @@
     "verification:ops/reviews/live/assisted-living-cost-illinois-chicago-median-reader-A.md",
     "pr:PR #345",
     "guide:PR #346 commit 580c531",
-    "verification:ops/reviews/live/directory-audit-20261215-reader-C.md"
+    "verification:ops/reviews/live/directory-audit-20261215-reader-C.md",
+    "review_packet:ops/reviews/skokie-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 1970
+    "tasks": 2098
    },
-   "mark_utc": "2026-12-15T23:43:50Z",
-   "productive_min": 10,
-   "current": {
-    "what": "ACQ-1138",
-    "since_utc": "2026-12-15T23:43Z"
-   }
+   "mark_utc": "2026-12-15T23:45:58Z",
+   "productive_min": 13
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
