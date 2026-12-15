@@ -956,6 +956,24 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-15T15:26Z"
+  },
+  {
+   "id": "ACQ-1120",
+   "task": "Review parent-smokes-assisted-living-nursing-home-illinois under the review rules (commit 486a571 on claude/guide-parent-smokes-al)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-smokes-assisted-living-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 486a571 (ACQ-1119)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T15:36Z"
   }
  ],
  "completed": [
@@ -30368,7 +30386,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:26Z",
+   "utc": "2026-12-15T15:36Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
@@ -30386,7 +30404,11 @@
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "pr:#341",
     "pr:#341"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1120",
+    "since_utc": "2026-12-15T15:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
