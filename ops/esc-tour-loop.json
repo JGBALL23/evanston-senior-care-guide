@@ -961,6 +961,24 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1109",
+   "task": "Review who-qualifies-for-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:who-qualifies-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 8795470 on claude/guide-who-qualifies-al (ACQ-1056)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/who-qualifies-for-assisted-living-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T14:36Z"
   }
  ],
  "completed": [
@@ -30060,9 +30078,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:26Z",
+   "utc": "2026-12-15T14:37Z",
    "since_utc": "2026-12-15T14:26Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ30 search",
+    "project:PJ05 measure",
+    "project:PJ08 measure"
+   ],
+   "time_s": {
+    "projects": 675
+   },
+   "mark_utc": "2026-12-15T14:37:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -58015,7 +58043,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "ACQ-1051 opens its PR on 15 Dec; open claude/answer-next-visited-1214b as a review PR on 15 Dec within the allowance; read the ten g- tags plus g-demeve, g-respite, g-specials, g-lgbtq with the g-slp group about 28 Dec",
+    "next_step": "16 Dec from 12:00Z: compare 1214b's guides with #331's; open only what #331 does not cover, rebased on main with suites; read the g- tags about 28 Dec.",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -58063,10 +58091,16 @@
       "run": "cse_014eaiSbFmNTcdtumxVAVtsJ",
       "result": "Built branch claude/answer-next-visited-1214b (f4164f68) from current main: the named next step under the short answer (ANSWER_NEXT) on four decision-stage guides requested on 14 Dec that lacked it, first in-article step 385-473 words below the H1 on main: dementia-evenings-getting-harder-illinois (g-demeve), evanston-respite-care (g-respite), assisted-living-move-in-specials-illinois (g-specials), lgbtq-parent-assisted-living-illinois (g-lgbtq). No sentence of fact changed (template line only). test.js, check-guides.js, check-mobile-nav.py, simple_first_check pass; check-citations 3 dead on unrelated existing sources (truleeevanston.com 403 x2, legalaidchicago.org 000). Review PR to open on 15 Dec within that day's fix allowance, after ACQ-1051; adds only ANSWER_NEXT entries at the same place as other answer-next branches (sources-list union rule applies).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-15T14:37Z",
+      "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
+      "result": "15 Dec, 15:1xZ: claude/answer-next-visited-1214b not opened as a PR: ten review PRs already opened on 15 Dec (#329-#338), among them #331 claude/answer-next-visited-1215 (named next step on eight visited guides), so the day's improvement and fix allowance is used; check whether #331 already covers 1214b's guides before opening it.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T21:15Z"
+    "not_before_utc": "2026-12-16T12:00Z",
+    "updated_utc": "2026-12-15T14:37Z"
    },
    {
     "priority": 2,
@@ -58194,7 +58228,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Open the review PR from claude/move-out-notice-sheet (ab6472b) when a day's allowance has room after the PJ30 PRs; once the PDF is live, one offer of it in an open thread with an office that meets families holding a move-out notice (ombudsman, elder-law), prepared under ANNEX outreach; read sheet-moveout visitors at +14 days.",
+    "next_step": "16 Dec after the two PJ30 PRs, within that day's allowance: open the move-out notice sheet review PR from claude/move-out-notice-sheet (ab6472b), rebased on main with suites.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -58314,10 +58348,16 @@
       "run": "cse_014eaiSeCtKnVc554pgHciQ7",
       "result": "Open-field lens, 14 Dec 2026: outside read today (City of Evanston ombudsman page, Illinois Legal Aid Online discharge pages, IDPH termination form, Consumer Voice fact sheets) found no Illinois one-page family handout on assisted living move-out notices; only IDPH's form and the rules state the 30-day notice, the 10-day hearing request and the right to stay together. Built it: branch claude/move-out-notice-sheet (ab6472b), tools/move_out_notice_sheet.mjs, _dist/downloads/assisted-living-move-out-notice-checklist.pdf (one US Letter page, ref sheet-moveout, standard disclosure footer and untagged tour line) and tools/test_move_out_notice_pdf.py (every rule sentence and phone number word for word on the guide page; sources are the guide's citations); test.js 821/821. Independent reader: defects in the first version (Evanston hotline without the guide's 'ask whether it covers assisted living'; unpaid charges read as the only reason; form vs notice wording), all fixed, re-read: holds. Families reached: those holding a move-out notice, who will soon look for another place; handed out by ombudsman volunteers, care managers and elder-law offices. PR when the next day's allowance has room (after the PJ30 PRs); the operator offer waits until the PDF is live.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-15T14:37Z",
+      "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
+      "result": "15 Dec: claude/move-out-notice-sheet PR not opened: its step waits for room after the PJ30 PRs, which themselves wait for 16 Dec because the 15 Dec allowance is used (#329-#338).",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-14T20:55Z",
-    "not_before_utc": "2026-12-15T12:00Z",
+    "updated_utc": "2026-12-15T14:37Z",
+    "not_before_utc": "2026-12-16T12:00Z",
     "priority": 1
    },
    {
@@ -59225,7 +59265,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "15 Dec: open two review PRs within that day's allowance: claude/near-page-one-move-out (f447bca, page 6 title and description) and claude/near-page-one-preadmission-link (3958149, page 5 inbound link); rebase on main if it moved and rerun suites; evidence in ops/research/pj30-pages-4-7-readiness-2026-12-14.md. Pages 4 and 7 measured from the first read after 2 Jan, page 5's title after 24 Dec. 16 Dec: first Search Console read after #297.",
+    "next_step": "16 Dec from 12:00Z: rebase both branches on main, rerun the suites, open the move-out title PR first, then the preadmission link PR, inside that day's allowance; 16 Dec Search Console read after #297.",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -59279,10 +59319,16 @@
       "run": "cse_014eaiSeCtKnVc554pgHciQ7",
       "result": "Seekers lens: two outside looks (this week's triggers near Evanston; public family questions Oct-Dec 2026) found no new group to build for; left the lens for PJ30, the live local-search strategy, and built page 5's allowed element: branch claude/near-page-one-preadmission-link (3958149), a true inbound link to the pre-admission screening guide (184 impressions, position 11.7, only 5 inbound links) from the Medicaid long-term care guide; reader holds; suites pass; PR on 15 Dec.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-15T14:37Z",
+      "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
+      "result": "15 Dec, 15:0xZ: both branches exist unchanged (claude/near-page-one-move-out f447bca, claude/near-page-one-preadmission-link 3958149, each reader-checked 14 Dec). Not opened: the repository already shows ten review PRs opened on 15 Dec (#329-#338, 12:27-14:18Z), at least six of them live-page improvements or fixes, so the day's allowance (3 improvements, 6 fixes under BUILD WHAT YOU FIND, which PJ30's plan counts these among) is used. Artifact: this count from the pulls API.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-15T12:00Z",
-    "updated_utc": "2026-12-14T20:52Z"
+    "not_before_utc": "2026-12-16T12:00Z",
+    "updated_utc": "2026-12-15T14:37Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
