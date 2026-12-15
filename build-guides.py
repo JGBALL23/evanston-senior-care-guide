@@ -21791,6 +21791,158 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "assisted-living-doctors-illinois",
+        "reviewed": "2026-12-15",
+        "title": "Do Illinois Assisted Living Communities Have Doctors?",
+        "h1": "Do assisted living communities in Illinois have their own doctors, and can our parent keep their own?",
+        "desc": ("Illinois law does not require a doctor on staff. Your parent "
+                 "keeps their own doctor, and the family arranges the "
+                 "assessments the law requires."),
+        "intent": "do assisted living facilities have doctors keep own doctor wound care illinois",
+        "bridge": ("Knowing who provides medical care in assisted living is a "
+                   "different question from knowing whether assisted living is "
+                   "the right level of care for your parent."),
+        "answer": ("<strong>Illinois law does not list a doctor among the "
+                   "services an assisted living must provide, and your parent "
+                   "keeps the right to choose their own doctor.</strong> The "
+                   "law requires an assessment by a physician, physician "
+                   "assistant or advanced practice registered nurse before "
+                   "move-in, at least once a year and after a significant "
+                   "change, and the state&rsquo;s rules make arranging it the "
+                   "responsibility of the resident or their representative. Whether a doctor visits the "
+                   "building is up to each community, so ask on the tour."),
+        "sources": srcs("ilcs_al_10_cur", "ilcs_al_75_cur", "ilcs_al_15_cur",
+                        "iac_al_4000",
+                        "iac_295_6000"),
+        "body": [
+            ("What Illinois says an assisted living must provide", [
+                "<p>The Assisted Living and Shared Housing Act defines an "
+                "assisted living establishment as a place providing, among other "
+                "things, &ldquo;community-based residential care for persons who "
+                "need assistance with activities of daily living, including "
+                "personal, supportive, and intermittent health-related services "
+                "available 24 hours per day, if needed, to meet the scheduled "
+                "and unscheduled needs of a resident&rdquo;.</p>",
+                "<p>The Act&rsquo;s list of &ldquo;mandatory services&rdquo; is "
+                "meals, housekeeping, laundry, 24-hour security, an emergency "
+                "communication response system, and &ldquo;assistance with "
+                "activities of daily living as required by each "
+                "resident.&rdquo; A doctor is not on that list. The Act defines "
+                "a &ldquo;Licensed health care professional&rdquo; as &ldquo;a "
+                "registered professional nurse, an advanced practice registered "
+                "nurse, a physician assistant, and a licensed practical "
+                "nurse.&rdquo;</p>",
+                "<p>So the short answer to whether they have doctors is that the "
+                "law, in the sections read for this guide, does not require one "
+                "on staff or require a doctor to visit. Ask each community what "
+                "it offers.</p>",
+            ]),
+            ("Your parent keeps their own doctor", [
+                "<p>The residency section of the Act, in the subsection on outside "
+                "health care professionals, says: &ldquo;Nothing in this Section "
+                "is meant to limit a resident's right to choose his or her "
+                "health care provider.&rdquo; The resident rights in the "
+                "state&rsquo;s rules (77 Ill. Adm. Code 295.6000) include "
+                "&ldquo;The right to exercise free choice in selecting a primary "
+                "care provider, pharmacy, home health provider, or other service "
+                "provider and to assume responsibility for any additional costs "
+                "incurred as a result of such choices.&rdquo; The same item goes "
+                "on: &ldquo;However, an establishment may specify how "
+                "medications are packaged by a pharmacy if the resident receives "
+                "administration of medication&rdquo;.</p>",
+                "<p>In practice, ask how residents get to outside appointments "
+                "and whether transport is included or charged. If your parent "
+                "also has a private aide, <a "
+                "href=\"/guides/private-caregiver-in-assisted-living-illinois/\">keeping "
+                "a private caregiver in assisted living</a> covers what the "
+                "contract must say.</p>",
+            ]),
+            ("The assessment before move-in: the family arranges it", [
+                "<p>The Act (210 ILCS 9/15, as it reads now) says that before "
+                "admission &ldquo;a comprehensive assessment that includes an "
+                "evaluation of the prospective resident's physical, cognitive, "
+                "and psychosocial condition shall be completed by a physician, "
+                "a physician assistant, or an advanced practice registered "
+                "nurse.&rdquo; After that, &ldquo;At least annually, a "
+                "comprehensive assessment shall be completed&rdquo;, and a new "
+                "one follows &ldquo;upon identification of a significant change "
+                "in the resident's condition, including, but not limited to, a "
+                "diagnosis of Alzheimer's disease or a related dementia&rdquo;. "
+                "The state&rsquo;s older rule (77 Ill. Adm. Code 295.4000) still "
+                "speaks only of a physician and sets the timing: &ldquo;No more "
+                "than 120 days prior to admission&rdquo;.</p>",
+                "<p>The same rule says who arranges it: &ldquo;It is the "
+                "responsibility of the resident or his/her representative to "
+                "have physician's assessments and reassessments "
+                "completed.&rdquo; A community&rsquo;s own evaluation does not "
+                "replace it: &ldquo;Establishments may develop their own tools "
+                "for evaluating their residents; however, the establishment "
+                "evaluation does not replace the requirement for a "
+                "physician's assessment.&rdquo; Your parent&rsquo;s own doctor, "
+                "physician assistant or nurse practitioner is the obvious "
+                "person to ask, so book that visit early when a move is "
+                "planned. The Act also says the resident and their "
+                "representative &ldquo;shall, upon request, be given a copy of "
+                "the most recent assessment&rdquo;.</p>",
+            ]),
+            ("Wound care, insulin, tube feeding and other skilled care", [
+                "<p>The Act lists needs that bar a person from being accepted, "
+                "several of them with an exception. A person needing sterile "
+                "wound care may not be accepted &ldquo;unless care is "
+                "self-administered or administered by a licensed health care "
+                "professional&rdquo;; the same exception appears for "
+                "intravenous therapy, gastrostomy (tube) feedings and "
+                "&ldquo;routine insulin injections&rdquo;. Catheter care has a "
+                "wider one: the listed catheter care may also be given by "
+                "&ldquo;a nurse in compliance with education, certification, "
+                "and training in catheter care or infection control by the "
+                "Centers for Disease Control and Prevention with oversight from "
+                "an infection preventionist or infection control "
+                "committee&rdquo;, and the item excepts &ldquo;routine "
+                "maintenance of urinary catheters&rdquo;. For the intravenous, tube-feeding, catheter "
+                "and wound-care items, the Act adds that the licensed health "
+                "care professional &ldquo;may not be employed by the owner or "
+                "operator of the establishment&rdquo; or a related entity "
+                "(with an exception for some life care contracts).</p>",
+                "<p>Treatment of &ldquo;stage 3 or stage 4 decubitus ulcers or "
+                "exfoliative dermatitis&rdquo; is on the same list without that "
+                "exception. The list applies after move-in too: &ldquo;A "
+                "resident with a condition listed in items (1) through (15) of "
+                "subsection (c) shall have his or her residency "
+                "terminated.&rdquo; The Act makes an exception to that for "
+                "terminally ill residents who receive or would qualify for "
+                "hospice care, when the hospice care is coordinated as the Act "
+                "sets out and &ldquo;the establishment and all parties agree to "
+                "the continued residency&rdquo;. Four of the listed items "
+                "(including the catheter item) also do not apply to some people "
+                "with paraplegia, quadriplegia, neuro-muscular diseases or "
+                "&ldquo;other chronic diseases and conditions as defined by "
+                "rule&rdquo; "
+                "&ldquo;if the individual is able to communicate his or "
+                "her needs and does not require assistance with complex medical "
+                "problems, and the establishment is able to accommodate the "
+                "individual's needs.&rdquo; If your parent needs any of this care, ask the "
+                "community before you sign how it is handled and who provides "
+                "it. <a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
+                "Illinois assisted living must provide</a> covers the rest of "
+                "the services the law requires.</p>",
+            ]),
+            ("Questions to ask on a tour", [
+                "<p>Does a doctor or nurse practitioner visit residents here, "
+                "how often, and is that optional? Who is on site at night, and "
+                "what are their qualifications? How do residents get to their "
+                "own doctors, and what does transport cost? Who arranges the "
+                "yearly assessment? Which outside home health "
+                "agencies do residents use for wound care or injections?</p>",
+                "<p>If you are still deciding whether assisted living fits what "
+                "your parent needs, the free <a href=\"/\">six-question "
+                "assessment</a> on this site walks through that question. It "
+                "asks for no name, no email and no phone number to see results, "
+                "and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -22639,10 +22791,13 @@ RELATED = {
         "parent-belongings-moving-assisted-living-evanston"],
     # Staffing guide, 12 Dec 2026 (ESCG worker ACQ-869): named from the
     # memory care payment guide and the quote checklist.
+    # Doctors guide, 15 Dec 2026 (ESCG worker ACQ-1043): named from the
+    # staffing guide and the must-provide guide, each replacing the quote
+    # checklist (which keeps six other inbound links).
     "assisted-living-staffing-night-illinois": [
         "illinois-memory-care-assisted-living",
         "assisted-living-come-and-go-illinois",
-        "assisted-living-quote-checklist-illinois"],
+        "assisted-living-doctors-illinois"],
     # Medication guide, 12 Dec 2026 (ESCG worker ACQ-874): named from the
     # Evanston licensed list and the couples guide.
     # 13 Dec 2026 (ESCG worker ACQ-923): the private caregiver guide replaces
@@ -22667,6 +22822,10 @@ RELATED = {
     # the direct-hire caregiver guide and the medication guide.
     # 14 Dec 2026 (ESCG worker, PJ29): the camera guide replaces the quote
     # checklist here (the checklist keeps nine other inbound links).
+    "assisted-living-doctors-illinois": [
+        "what-illinois-assisted-living-must-provide",
+        "assisted-living-medication-help-illinois",
+        "private-caregiver-in-assisted-living-illinois"],
     "private-caregiver-in-assisted-living-illinois": [
         "illinois-home-caregiver-background-check",
         "camera-in-assisted-living-room-illinois",
@@ -22684,7 +22843,7 @@ RELATED = {
     # the rate-increase guide (replacing the complaint guide, which keeps three
     # inbound) and the move-in timeline (replacing Supportive Living).
     "what-illinois-assisted-living-must-provide": [
-        "assisted-living-quote-checklist-illinois",
+        "assisted-living-doctors-illinois",
         "assisted-living-cost-illinois",
         "assisted-living-medication-help-illinois"],
     # LGBTQ parent guide, 13 Dec 2026 (ESCG worker ACQ-939): named from the
@@ -23148,6 +23307,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "assisted-living-doctors-illinois": (
+        "Checking a community",
+        "Do Illinois assisted living communities have doctors?",
+        "What the law requires on staff, your parent’s right to their own "
+        "doctor, and the physician’s assessments the family arranges."),
     "evanston-respite-care": (
         "Staying at home",
         "Respite care in Evanston",
