@@ -30509,17 +30509,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSddiYGzjEdqVGCPA6s",
-   "utc": "2026-12-15T19:44Z",
+   "utc": "2026-12-15T19:45Z",
    "since_utc": "2026-12-15T19:41Z",
    "stock_ready_start": 210,
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
-    "post_text:ops/growth.json ready[*].disclosure_case"
+    "post_text:ops/growth.json ready[*].disclosure_case",
+    "lab:operations built packet:ops/tools/status_digest.py"
    ],
    "time_s": {
-    "tasks": 180
+    "tasks": 180,
+    "lab": 61
    },
-   "mark_utc": "2026-12-15T19:44:00Z"
+   "mark_utc": "2026-12-15T19:45:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -60109,14 +60111,27 @@
      "marker": null
     },
     "operations": {
-     "last_utc": "2026-12-14T19:32Z",
-     "run": "cse_014eaiSefWxuZSXTzaDCnbG5",
+     "last_utc": "2026-12-15T19:45Z",
+     "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
      "project": null,
-     "result": "Lens operations, 14 Dec 2026. Yesterday's change (handover close after three empty sprints): kept. Efficiency for the last 24 hours shows 4 handovers and no misuse. Largest waste today: the empty-sprint minutes floor. It was refused 41 times in 24 hours, the commonest refusal, and refused this session's two real sub-agent looks at 3 and 4 minutes. The fix is in the helper, so it is written as a proposal: ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md (the evidence, the number to move with its baseline of 41, a 24-hour test with an undo rule). Nothing loosened: the proposal kee…",
+     "result": "Lens operations, 15 Dec 2026. JUDGED FIRST: the changes of the last day are all too young for today's numbers. package-one-cut (15:59Z today) and steps-by-channel (09:44Z today) have no full day yet; stock-by-placements reads on 11 Jan and lens-questions-placements on 26 Dec. KEEP all four, no correction. COST FOUND: efficiency for 14 to 15 Dec shows 22 sessions, 10 closed context-full, 13 under 30 minutes; status ran 66 times at 17,416 characters each (1.15 million characters, half of all helper output, 2.26 million). This session's first status was 29,500 characters, the second 8,949, of wh…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-15T19:45Z",
+     "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/tools/status_digest.py"
+     ],
+     "beyond_cadence": false,
+     "minutes": 1,
+     "result": "Lens operations, 15 Dec 2026. JUDGED FIRST: the changes of the last day are all too young for today's numbers. package-one-cut (15:59Z today) and steps-by-channel (09:44Z today) have no full day yet; stock-by-placements reads on 11 Jan and lens-questions-placements on 26 Dec. KEEP all four, no correction. COST FOUND: efficiency for 14 to 15 Dec shows 22 sessions, 10 closed context-full, 13 under 30 minutes; status ran 66 times at 17,416 characters each (1.15 million characters, half of all helper output, 2.26 million). This session's first status was 29,500 characters, the second 8,949, of which a session acts on about 1,100. The next largest cost, 22 refusals of empty lab records, already has a proposal (2026-12-14-empty-sprint-minutes-floor.md), so it is not repeated. BUILT: ops/tools/status_digest.py. It runs the helper's status unchanged, keeps the whole output in /tmp/status.json and prints a digest of the fields the procedure decides on (lock, budget, window, ready ids, waits, every due flag, lab lens, package, annexes to read first, next due). Tested on this session: 1,122 characters for an 8,949-character status. Plus one method line. Nothing loosened: every field stays readable from the file. NUMBER: efficiency context.status_chars cannot show it (the helper counts its own output); watch sessions closed context-full (10 of 22 on 15 Dec) and the median session (25 minutes). Undo: delete the method line and the script."
+    },
     {
      "utc": "2026-12-15T00:08Z",
      "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
@@ -60850,19 +60865,6 @@
      "beyond_cadence": true,
      "minutes": 1,
      "result": "Sprint, lens objectives, 14 Dec 2026. Read: metrics --days 14 (26 qualified visitors: Facebook 9, referral 5, search 3, other 9; tour-form views 3; assessment starts 3; checklist opens 0; inquiries 0), cloud.json metrics and per_tag (checklist_opens 0 in every window and tag since 17 Nov), main's app.js, index.html and build-guides.py today. Objective with no measured movement: Q1-1 (the tour path is measurable) and through it Q1-7. Cause found: checklist_opens counts only the /t/checklist-click beacon of the home page's link; guides link the tour checklist PDF directly and fire no beacon by design, and untagged PDF opens are never read (only tagged ones, on request). Candidates: (1) a beacon on guide PDF links: a tracking change that the privacy notice and owner decide, rejected for the worker; (2) count genuine PDF opens from Netlify's request log in each monitor pass: inside the worker's limits, cheapest, KEPT as ACQ-1045 (number: pdf_opens per file and tag; baseline 0 counted; first read the next monitor pass); (3) tag the PDFs' tour links: assumption 16 says that is a tracking decision, not a worker fix, rejected. Built: task ACQ-1045, worked in this session."
-    },
-    {
-     "utc": "2026-12-14T15:11Z",
-     "run": "cse_014eaiScuBSKWeK3Fd39p4DB",
-     "lens": "competitors",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1044"
-     ],
-     "beyond_cadence": true,
-     "minutes": 2,
-     "result": "Sprint, lens competitors, 14 Dec 2026. Outside look today (sub-agent, home pages read as a family): A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather (Caring.com 403, one Glenview page 404). Practices on two or more: location search first; quiz or cost tool then a call with an advisor or a tour form; pricing as the hook; 'free' on the call; topic guides; newsletter capture. The guide already has the quiz, the cost tool, free labels, guides and a tour request; a ZIP search does not fit a single-town guide; newsletter capture is not wanted. Candidates: (A) a five-minute 'first things to check' list for families not ready to tour: overlaps the tour checklist and the who-to-call sheet, rejected; (B) a step that carries the six-question result to the relatives who decide with the reader (copy link or printable, nothing stored): no share, copy or print of the result on main (app.js, assessment.js read today): KEPT; (C) a 'signs it is time' page: guides exist on drafts and main, rejected. Built: task ACQ-1044 (review PR against main, app.js only, from 15 Dec 13:15Z because today's six fix PRs are used). Not new research, no tour-form fields, consent or privacy text."
     }
    ],
    "lenses": [
@@ -60999,9 +61001,9 @@
    "always_on": false,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 5,
-    "empty_minutes": 58,
-    "last_utc": "2026-12-15T00:08Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-15T19:45Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
@@ -62897,11 +62899,6 @@
     {
      "utc": "2026-12-12T19:42Z",
      "run": "supervisor",
-     "text": "Follow-ups in one pass: build the list with a script from ops/growth.json (first emails shipped 7 or more days ago, no reply, decline or bounce on record), then write the texts in one file per class. 19 took 8 minutes on 12 Dec."
-    },
-    {
-     "utc": "2026-12-12T19:42Z",
-     "run": "supervisor",
      "text": "An independent reader gets only the page and its sources and returns numbered findings (sentence, source, defect); it does not rewrite. One verify pass per round, as rule RECORDS says."
     },
     {
@@ -62953,6 +62950,11 @@
      "utc": "2026-12-15T09:44Z",
      "run": "supervisor",
      "text": "TOUR-PATH STEPS BY CHANNEL: python3 ops/research/attribution_read.py prints them from the beacons the monitor pass already reads. Run it at each weekly read and on a day a step occurred; put its line in the close."
+    },
+    {
+     "utc": "2026-12-15T19:45Z",
+     "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
+     "text": "Read status via python3 ops/tools/status_digest.py --run RUN [--core 5]: full JSON goes to /tmp/status.json, ~1,100 characters print (vs 8,949 later and 29,500 first on 15 Dec); read other fields from the file with python3 -c."
     }
    ],
    "log": [
