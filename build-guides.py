@@ -168,6 +168,14 @@ SRC = {
                              'https://hfs.illinois.gov/medicalproviders/ltss/ltc/changes.html'),
     "hfs_ltss_ltc": ('Illinois HFS \u2014 Long Term Services and Supports',
                      'https://hfs.illinois.gov/medicalproviders/ltss/ltc.html'),
+    # Read 13 Dec 2026 (ESCG worker, local-seo lens): for ZIP 60201 the
+    # locator lists one Family Community Resource Center, Lincolnwood.
+    "idhs_locator_60201": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60201',
+                           'https://dhs.illinois.gov/page.aspx?module=12&officetype=5&county=Cook&zip=60201'),
+    "idhs_locator_60202": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60202',
+                           'https://dhs.illinois.gov/page.aspx?module=12&officetype=5&county=Cook&zip=60202'),
+    "idhs_locator_60203": ('Illinois DHS \u2014 Office Locator: Family Community Resource Center for ZIP 60203',
+                           'https://dhs.illinois.gov/page.aspx?module=12&officetype=5&county=Cook&zip=60203'),
     "hfs_3195_form": ('Illinois HFS \u2014 HFS 3195, Irrevocable Assignment of Benefits of Life Insurance Policy (form, R-10-23, PDF)',
                       'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs3195.pdf'),
     "medicare_nh_choosing": ('Medicare.gov — Your Guide to Choosing a Nursing Home or Other '
@@ -10580,7 +10588,8 @@ GUIDES = [
         "slug": "nursing-homes-evanston",
         "bridge": ("Knowing how rehab is paid for does not tell you whether your "
                    "parent needs a nursing home at all, or something lighter."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-13",
+        "listed": "2026-11-29",
         "title": "Nursing Homes and Short-Term Rehab in Evanston, IL",
         "h1": "Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays",
         "desc": ("Choosing a nursing home or rehab in Evanston: what Medicare pays "
@@ -10603,7 +10612,9 @@ GUIDES = [
                    "families who are only considering a nursing home."),
         "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare", "idph_nh",
                         "idph_nh_selection", "evanston_ombudsman",
-                        "idoa_ombudsman_regions"),
+                        "idoa_ombudsman_regions", "hfs_ltss_ltc",
+                        "idhs_locator_60201", "idhs_locator_60202",
+                        "idhs_locator_60203"),
         "body": [
             ("Rehab or a long-term stay: two different questions", [
                 "<p>Medicare describes skilled nursing facilities as places for "
@@ -10702,7 +10713,20 @@ GUIDES = [
                 "its own questions about holding the bed and coming back: "
                 '<a href="/guides/illinois-nursing-home-bed-hold-hospitalization/">If '
                 "your parent in a nursing home goes to the hospital</a> covers "
-                "them.</p>"
+                "them.</p>",
+                "<p>Where to apply for Medicaid to pay for a nursing home: the "
+                "Illinois Department of Healthcare and Family Services&rsquo; "
+                "long-term care page says: &ldquo;Applicants apply through the "
+                "local DHS Family Community Resource Center (FCRC).&rdquo; For "
+                "the Evanston ZIP codes 60201, 60202 and 60203, the Illinois "
+                "Department of Human Services office locator lists one: the "
+                "Lincolnwood FCRC, 7301 N Lincoln Ave, Suite 220, Lincolnwood, "
+                "phone (224) 544-2601. The same listing says you may also apply "
+                "online at ABE.Illinois.gov or call the IDHS Help is Here "
+                "toll-free line, 1-800-843-6154; the locator&rsquo;s own page "
+                "points to that website and number for medical assistance. "
+                "If your parent lives outside Evanston, the locator "
+                "finds the office by county and, in Cook County, by ZIP code.</p>"
             ]),
             ("How to check an Evanston nursing home before you choose", [
                 "<p>A facility&rsquo;s name tells you little about the care it "
