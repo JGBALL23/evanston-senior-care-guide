@@ -29406,10 +29406,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T15:02Z",
-  "event": "Make controller: completion of cse_014eaiSerFdM14qcbzYGKjGn",
-  "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
-  "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
+  "utc": "2026-12-15T15:47Z",
+  "event": "Make controller: completion of cse_014eaiScu1mPqg7NDDiYtPvs",
+  "picked": "ACQ-497 done, ACQ-500 done, ACQ-1114 done, ACQ-1115 done, ACQ-1116 done, ACQ-1117 done, ACQ-1119 done, ACQ-1120 done, ACQ-1121 done, ACQ-1113 done, ACQ-1118 waiting_on_owner (#341 merge), ACQ-076 postponed to 16 Dec",
+  "why": "Worked: review PRs #341 (meals Evanston group-dining closure; home oxygen) and #342 (new smoking guide), both reader-verified; #339 merged with main and clean; stopped: context-full; resume: next session at once for operator-next, project step and planning"
  },
  "last_verified_action": "ACQ-1113 done 2026-12-15T15:46Z: After #328 merged (15:29Z), merged main into claude/guide-who-qualifies-al (no history rewrite; a rebase would need a force-push): the who-qualifies guide is a…",
  "last_stop": {
@@ -30447,35 +30447,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:46Z",
-   "since_utc": "2026-12-15T15:03Z",
-   "stock_ready_start": 248,
-   "time_s": {
-    "tasks": 2046,
-    "planning": 95,
-    "discovery": 490,
-    "discovery: nothing found": 1
-   },
-   "mark_utc": "2026-12-15T15:46:52Z",
-   "productive_min": 24,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
-    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
-    "pr:#341",
-    "pr:#341",
-    "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
-    "verification:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
-    "guide:#342",
-    "pr:#339"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeP41jiixyNerZDVuL",
+    "start_utc": "2026-12-15T15:03Z",
+    "end_utc": "2026-12-15T15:47Z",
+    "launch": "completion of cse_014eaiScu1mPqg7NDDiYtPvs",
+    "time_by_kind": {
+     "tasks": 34,
+     "planning": 2,
+     "discovery": 8,
+     "discovery: nothing found": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 316,
+     "chars": 356462,
+     "status_calls": 5,
+     "status_chars": 68401,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: review PRs #341 (meals Evanston group-dining closure; home oxygen) and #342 (new smoking guide), both reader-verified; #339 merged with main and clean; stopped: context-full; resume: next session at once for operator-next, project step and planning",
+    "done": 9,
+    "changed": 14,
+    "tasks": "ACQ-497 done, ACQ-500 done, ACQ-1114 done, ACQ-1115 done, ACQ-1116 done, ACQ-1117 done, ACQ-1119 done, ACQ-1120 done, ACQ-1121 done, ACQ-1113 done, ACQ-1118 waiting_on_owner (#341 merge), ACQ-076 postponed to 16 Dec",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-15T16:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 27.1,
+    "productive_min": 24,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
+     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
+     "pr:#341",
+     "pr:#341",
+     "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
+     "verification:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md",
+     "guide:#342",
+     "pr:#339"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Context: no meter shown; filled by: five independent-reader rounds and one builder agent (each report ~2-3k chars), two manual merge resolutions of build-guides.py against main after #328, and two guide edits with full suite runs. Checked: keep (event waits: #328 merged -> ACQ-1113 ready; rechecks ACQ-076 VA table not posted, ACQ-497/500 ready); plan distribution +0 (posts planned to 26 Dec, gap queued ACQ-848) and search +0 (crawl of 110 pages, no gap); sweeps search-console, asset-gaps, demand-questions, live-accuracy +0 (no new evidence since earlier today); fallback avenues needs:smoking +1, search:oxygen-copd +0 (folded into ACQ-1035), channels:nu-neighborhood-news +0. Not reached: swe…",
+    "resume_when": "at once: a fresh session for operator-next, the 16:00Z project step and planning; PR merges of #339/#341/#342 via the package",
+    "sweep_due_left": [
+     "operator-next"
+    ],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "scouts: SC6",
+     "planning: build, publish, demand, conversion",
+     "sweep angles: operator-next",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
     "start_utc": "2026-12-15T14:26Z",
@@ -38443,115 +38531,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb52UMJaQZ9XzVPA78",
-    "start_utc": "2026-12-13T14:42Z",
-    "end_utc": "2026-12-13T15:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "time_by_kind": {
-     "tasks": 53,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 38,
-     "chars": 88614,
-     "status_calls": 3,
-     "status_chars": 69459,
-     "refused": 2
-    },
-    "outcome": "Worked: pay plan round 2 fixed and reader-verified (#283 at 3277e49); C1/C2 measured, too little data; lab partners built #296 (North Shore caregiver centers); stopped: context-full; resume: next session",
-    "done": 5,
-    "changed": 8,
-    "tasks": "ACQ-980 done, ACQ-981 done, ACQ-262 done, ACQ-263 done, ACQ-982 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T16:07Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.2,
-    "budget_used_hours_7d": 32.8,
-    "productive_min": 24,
-    "deliverables": [
-     "verification:ops/reviews/pay-plan.md",
-     "pr:#283 at 3277e49",
-     "verdict:C1",
-     "verdict:C2",
-     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-     "lab:partners built pr:296, task:ACQ-982"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure, the payment tool's data, builder, renderer, print CSS and tests read for R1-R7, three print-layout iterations, and four independent-reader reports. Checked: package cut today (not due); ready ACQ-980 and its verify done; recheck ACQ-262/263 done; monitor not due; Make GSC read of 9 Dec already recorded; stock 265 of 250; no project step due; lab partners: library directory 404, no hospital list, NSSC follow-up used, Skokie sheet waits on ACQ-914, pay-plan handout waits on #283; built #296. Local search: today's improvement done (ACQ-900).",
-    "resume_when": "Next session at once (lab open, 0.8 of 16 hours used): next lab sprint; PJ03 read 22:15Z; PJ08, PJ02, PJ29 on 14 Dec; #283 for the supervising session; #296 into tomorrow's package",
-    "sweep_due_left": [
-     "draft-review",
-     "publish-ready"
-    ],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:296",
-      "task:ACQ-982"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens conversion",
-     "sweep angles: draft-review, publish-ready",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T15:02Z",
-   "eligible_now": 9,
+   "written_utc": "2026-12-15T15:47Z",
+   "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-15T15:57Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-15T16:00Z",
      "what": "project step"
@@ -38571,6 +38556,10 @@
     {
      "utc": "2026-12-16T02:55Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-16T02:55Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -38630,7 +38619,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Due next: sweeps asset-gaps, demand-questions, live-accuracy and search-console; 16 Dec 12:00Z PJ30 PRs (move-out title, preadmission link), then PJ05 and PJ08. After #328 merges, ACQ-1113 re-slots #339 (who-qualifies guide) for the next package; A1 (210 ILCS 9/10, 80% aged 55+) is still a recommended addition for the younger-onset guide on main. Nothing waits on Joseph from this session.",
+  "next_discovery": "Next: sweep operator-next (due now), project step 16:00Z, planning for build, publish, demand and conversion; ACQ-1035 (care-limits section, with oxygen example), ACQ-076 (VA rates, recheck 16 Dec). Waiting on Joseph via the package: PRs #339 (now clean with main), #341 (meals and oxygen additions) and #342 (smoking guide).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
