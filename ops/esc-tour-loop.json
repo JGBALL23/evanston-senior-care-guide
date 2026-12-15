@@ -958,22 +958,22 @@
    "found_utc": "2026-12-15T15:26Z"
   },
   {
-   "id": "ACQ-1120",
-   "task": "Review parent-smokes-assisted-living-nursing-home-illinois under the review rules (commit 486a571 on claude/guide-parent-smokes-al)",
+   "id": "ACQ-1121",
+   "task": "Verify the corrections to parent-smokes-assisted-living-nursing-home-illinois (commit be70fd43 on claude/guide-parent-smokes-al)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-smokes-assisted-living-nursing-home-illinois",
+   "key": "verify:parent-smokes-assisted-living-nursing-home-illinois:be70fd43",
    "priority": 1,
-   "evidence": "build commit 486a571 (ACQ-1119)",
+   "evidence": "review packet correction 1 and recommended additions applied in be70fd43",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-15T15:36Z"
+   "found_utc": "2026-12-15T15:41Z"
   }
  ],
  "completed": [
@@ -29339,6 +29339,37 @@
     "ref": "#341"
    },
    "done_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1120",
+   "task": "Review parent-smokes-assisted-living-nursing-home-illinois under the review rules (commit 486a571 on claude/guide-parent-smokes-al)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-smokes-assisted-living-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 486a571 (ACQ-1119)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:36Z",
+   "result": "Independent reader agent reviewed parent-smokes-assisted-living-nursing-home-illinois at 486a571: 15 quotations found, 32 claims scope-checked, Part 295 and Part 300 read section by section; one scope defect (the 15-foot rule covers entrances, exits, opening windows and ventilation intakes per 82/70, not only doors). Verdict: publish-ready after corrections. Correction and three recommended additions (82/30, 82/55, IDPH complaint options) applied in be70fd43; its check is the next verify task.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-15T15:41Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -29349,7 +29380,7 @@
   "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
   "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
- "last_verified_action": "ACQ-500 done 2026-12-15T15:17Z: Review PR #341 adds to medicare-durable-medical-equipment-coverage a sourced home oxygen section from Medicare.gov (Part B coverage, the three required conditi…",
+ "last_verified_action": "ACQ-1120 done 2026-12-15T15:41Z: Independent reader agent reviewed parent-smokes-assisted-living-nursing-home-illinois at 486a571: 15 quotations found, 32 claims scope-checked, Part 295 and Pa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30386,28 +30417,29 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:36Z",
+   "utc": "2026-12-15T15:41Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 836,
+    "tasks": 1746,
     "planning": 95,
     "discovery": 490,
     "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-15T15:26:42Z",
-   "productive_min": 13,
+   "mark_utc": "2026-12-15T15:41:52Z",
+   "productive_min": 19,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
     "pr:#341",
-    "pr:#341"
+    "pr:#341",
+    "review_packet:ops/reviews/parent-smokes-assisted-living-nursing-home-illinois.md"
    ],
    "current": {
-    "what": "ACQ-1120",
-    "since_utc": "2026-12-15T15:36Z"
+    "what": "ACQ-1121",
+    "since_utc": "2026-12-15T15:41Z"
    }
   },
   "monitor": {
