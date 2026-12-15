@@ -1207,6 +1207,63 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1077",
+   "key": "audit:va-home-based-primary-care-and-aide:20261215",
+   "task": "Accuracy audit of the live guide va-home-based-primary-care-and-aide under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 3 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-home-based-primary-care-and-aide.md; corrections go into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main c2e299d, 15 Dec 2026: va-home-based-primary-care-and-aide 3 NOT FOUND (sweep live-accuracy, session cse_014eaiSasr1BtKVPWKKTXPjP); the 14 Dec run found these FOUND, so VA.gov changed the pages",
+   "expected_tour_acquisition_value": "keeps a VA guide that families reach from search accurate; a stale quotation on a benefits rule is a trust and accuracy risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/va-home-based-primary-care-and-aide.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-15T01:26Z"
+  },
+  {
+   "id": "ACQ-1078",
+   "key": "audit:va-nursing-home-and-respite-care:20261215",
+   "task": "Accuracy audit of the live guide va-nursing-home-and-respite-care under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 1 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-nursing-home-and-respite-care.md; corrections go into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main c2e299d, 15 Dec 2026: va-nursing-home-and-respite-care 1 NOT FOUND (sweep live-accuracy, session cse_014eaiSasr1BtKVPWKKTXPjP); the 14 Dec run found these FOUND, so VA.gov changed the pages",
+   "expected_tour_acquisition_value": "keeps a VA guide that families reach from search accurate; a stale quotation on a benefits rule is a trust and accuracy risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/va-nursing-home-and-respite-care.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-15T01:26Z"
+  },
+  {
+   "id": "ACQ-1079",
+   "key": "audit:va-veteran-directed-care-program:20261215",
+   "task": "Accuracy audit of the live guide va-veteran-directed-care-program under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main c2e299d (15 Dec 2026) shows 2 NOT FOUND: quotations of VA.gov pages that the cited pages, readable today, no longer contain. Re-read each cited VA.gov page, apply the review rules to the guide as its sources read today, packet ops/reviews/live/va-veteran-directed-care-program.md; corrections go into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main c2e299d, 15 Dec 2026: va-veteran-directed-care-program 2 NOT FOUND (sweep live-accuracy, session cse_014eaiSasr1BtKVPWKKTXPjP); the 14 Dec run found these FOUND, so VA.gov changed the pages",
+   "expected_tour_acquisition_value": "keeps a VA guide that families reach from search accurate; a stale quotation on a benefits rule is a trust and accuracy risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/va-veteran-directed-care-program.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-15T01:26Z"
   }
  ],
  "completed": [
@@ -29249,15 +29306,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:24Z",
+   "utc": "2026-12-15T01:26Z",
    "since_utc": "2026-12-15T01:11Z",
    "stock_ready_start": 248,
    "time_s": {
     "projects": 581,
     "tasks": 94,
-    "planning": 155
+    "planning": 277
    },
-   "mark_utc": "2026-12-15T01:24:50Z",
+   "mark_utc": "2026-12-15T01:26:52Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
@@ -38141,10 +38198,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-14T13:33Z",
-    "next_check_utc": "2026-12-15T01:33Z",
-    "last_result": "14 Dec: quotecheck --all on main d6aa5a0 (every live guide; every live guide already has a packet in ops/reviews/live/): all quotations FOUND except (a) independent-living-evanston, the known false positive (the Sources note names the guide's own heading), and (b) illinois-advance-directive-power-o…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-15T01:26Z",
+    "next_check_utc": "2026-12-15T13:26Z",
+    "last_result": "15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-care-and-aide 3, va-nursing-home-and-respite-care 1, va-veteran-directed-care-program 2 NOT FOUND, pages readable): VA.gov rewrote them; audits…",
+    "last_added": 3
    },
    {
     "id": "demand-questions",
@@ -38299,6 +38356,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T01:26Z live-accuracy +3: 15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-car…",
    "2026-12-15T01:24Z asset-gaps +0: 15 Dec: checked the Search Console query rows of the latest read (period ending 6 Dec, in the fire payload) against the 131 guides on main and DEMAND.md: every…",
    "2026-12-14T19:57Z operator-next +0: 14 Dec ~20:00Z: Monday's block shipped (39 sent, 0 bounces, per the supervising session's RESULT line). Tuesday 15 Dec consolidated into one ordered list of 50…",
    "2026-12-14T17:13Z competitor-gaps +0: 14 Dec 2026: candidates from the routine payload's Search Console read (9 Nov-6 Dec): does-medicare-pay-for-senior-care 1479 impr, va-caregiver-support-program…",
@@ -38357,8 +38415,7 @@
    "2026-12-10T05:30Z publish-ready +0: 10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verifi…",
    "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…",
    "2026-12-10T05:18Z search-console +0: 10 Dec 2026: newest read is Make's of 9 Dec 19:41Z (already in cloud.json, used by the 9 Dec search-demand lens). Re-read this session for low-CTR pages: does-…",
-   "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…",
-   "2026-12-10T05:18Z draft-review +0: 10 Dec 2026: drafts 64008d9 has no guide that is not on main or in package #254 (slug sets compared); the only recent draft (illinois-medicaid-redetermination-…"
+   "2026-12-10T05:18Z asset-gaps +0: 10 Dec 2026: done as this session's build plan: the 9 Dec Search Console read (180 queries, 73 pages) maps every query with impressions to a live guide; DEMAND…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
