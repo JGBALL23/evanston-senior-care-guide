@@ -21535,7 +21535,7 @@ GUIDES = [
         "h1": "Do assisted living communities in Illinois have their own doctors, and can our parent keep their own?",
         "desc": ("Illinois law does not require a doctor on staff. Your parent "
                  "keeps their own doctor, and the family arranges the "
-                 "physician’s assessments the rules require."),
+                 "assessments the law requires."),
         "intent": "do assisted living facilities have doctors keep own doctor wound care illinois",
         "bridge": ("Knowing who provides medical care in assisted living is a "
                    "different question from knowing whether assisted living is "
@@ -21543,12 +21543,14 @@ GUIDES = [
         "answer": ("<strong>Illinois law does not list a doctor among the "
                    "services an assisted living must provide, and your parent "
                    "keeps the right to choose their own doctor.</strong> The "
-                   "state&rsquo;s rules require a physician&rsquo;s assessment "
-                   "before move-in, at least once a year and after a significant "
-                   "change, and they make arranging it the responsibility of the "
-                   "resident or their representative. Whether a doctor visits the "
+                   "law requires an assessment by a physician, physician "
+                   "assistant or advanced practice registered nurse before "
+                   "move-in, at least once a year and after a significant "
+                   "change, and the state&rsquo;s rules make arranging it the "
+                   "responsibility of the resident or their representative. Whether a doctor visits the "
                    "building is up to each community, so ask on the tour."),
-        "sources": srcs("ilcs_al_10_cur", "ilcs_al_75_cur", "iac_al_4000",
+        "sources": srcs("ilcs_al_10_cur", "ilcs_al_75_cur", "ilcs_al_15_cur",
+                        "iac_al_4000",
                         "iac_295_6000"),
         "body": [
             ("What Illinois says an assisted living must provide", [
@@ -21574,8 +21576,8 @@ GUIDES = [
                 "it offers.</p>",
             ]),
             ("Your parent keeps their own doctor", [
-                "<p>The residency section of the Act ends its rules on outside "
-                "health care professionals with: &ldquo;Nothing in this Section "
+                "<p>The residency section of the Act, in the subsection on outside "
+                "health care professionals, says: &ldquo;Nothing in this Section "
                 "is meant to limit a resident's right to choose his or her "
                 "health care provider.&rdquo; The resident rights in the "
                 "state&rsquo;s rules (77 Ill. Adm. Code 295.6000) include "
@@ -21593,27 +21595,33 @@ GUIDES = [
                 "a private caregiver in assisted living</a> covers what the "
                 "contract must say.</p>",
             ]),
-            ("The physician&rsquo;s assessment: the family arranges it", [
-                "<p>The state&rsquo;s rules (77 Ill. Adm. Code 295.4000) require "
-                "that &ldquo;No more than 120 days prior to admission of a "
-                "resident to any establishment, a comprehensive assessment that "
-                "includes an evaluation of the prospective resident's physical, "
-                "cognitive, and psychosocial condition shall be completed by a "
-                "physician.&rdquo; After that, &ldquo;At least annually, once a "
-                "resident has moved into the establishment, a comprehensive "
-                "assessment shall be completed by a physician&rdquo;, and another "
-                "is required &ldquo;upon identification of a significant change "
-                "in the resident's condition.&rdquo;</p>",
-                "<p>The same section says who arranges it: &ldquo;It is the "
+            ("The assessment before move-in: the family arranges it", [
+                "<p>The Act (210 ILCS 9/15, as it reads now) says that before "
+                "admission &ldquo;a comprehensive assessment that includes an "
+                "evaluation of the prospective resident's physical, cognitive, "
+                "and psychosocial condition shall be completed by a physician, "
+                "a physician assistant, or an advanced practice registered "
+                "nurse.&rdquo; After that, &ldquo;At least annually, a "
+                "comprehensive assessment shall be completed&rdquo;, and a new "
+                "one follows &ldquo;upon identification of a significant change "
+                "in the resident's condition, including, but not limited to, a "
+                "diagnosis of Alzheimer's disease or a related dementia&rdquo;. "
+                "The state&rsquo;s older rule (77 Ill. Adm. Code 295.4000) still "
+                "speaks only of a physician and sets the timing: &ldquo;No more "
+                "than 120 days prior to admission&rdquo;.</p>",
+                "<p>The same rule says who arranges it: &ldquo;It is the "
                 "responsibility of the resident or his/her representative to "
                 "have physician's assessments and reassessments "
                 "completed.&rdquo; A community&rsquo;s own evaluation does not "
                 "replace it: &ldquo;Establishments may develop their own tools "
                 "for evaluating their residents; however, the establishment "
                 "evaluation does not replace the requirement for a "
-                "physician's assessment.&rdquo; Your parent&rsquo;s own doctor "
-                "is the obvious person to ask, so book that visit early when a "
-                "move is planned.</p>",
+                "physician's assessment.&rdquo; Your parent&rsquo;s own doctor, "
+                "physician assistant or nurse practitioner is the obvious "
+                "person to ask, so book that visit early when a move is "
+                "planned. The Act also says the resident and their "
+                "representative &ldquo;shall, upon request, be given a copy of "
+                "the most recent assessment&rdquo;.</p>",
             ]),
             ("Wound care, insulin, tube feeding and other skilled care", [
                 "<p>The Act lists needs that bar a person from being accepted, "
@@ -21621,16 +21629,35 @@ GUIDES = [
                 "wound care may not be accepted &ldquo;unless care is "
                 "self-administered or administered by a licensed health care "
                 "professional&rdquo;; the same exception appears for "
-                "intravenous therapy, gastrostomy (tube) feedings and some "
-                "catheter care, and for &ldquo;routine insulin "
-                "injections&rdquo;. For the intravenous, tube-feeding, catheter "
+                "intravenous therapy, gastrostomy (tube) feedings and "
+                "&ldquo;routine insulin injections&rdquo;. Catheter care has a "
+                "wider one: the listed catheter care may also be given by "
+                "&ldquo;a nurse in compliance with education, certification, "
+                "and training in catheter care or infection control by the "
+                "Centers for Disease Control and Prevention with oversight from "
+                "an infection preventionist or infection control "
+                "committee&rdquo;, and the item excepts &ldquo;routine "
+                "maintenance of urinary catheters&rdquo;. For the intravenous, tube-feeding, catheter "
                 "and wound-care items, the Act adds that the licensed health "
                 "care professional &ldquo;may not be employed by the owner or "
                 "operator of the establishment&rdquo; or a related entity "
                 "(with an exception for some life care contracts).</p>",
                 "<p>Treatment of &ldquo;stage 3 or stage 4 decubitus ulcers or "
                 "exfoliative dermatitis&rdquo; is on the same list without that "
-                "exception. If your parent needs any of this care, ask the "
+                "exception. The list applies after move-in too: &ldquo;A "
+                "resident with a condition listed in items (1) through (15) of "
+                "subsection (c) shall have his or her residency "
+                "terminated.&rdquo; The Act makes an exception to that for "
+                "terminally ill residents who receive or would qualify for "
+                "hospice care, when the hospice care is coordinated as the Act "
+                "sets out and &ldquo;the establishment and all parties agree to "
+                "the continued residency&rdquo;. Four of the listed items "
+                "(including the catheter item) also do not apply to some people "
+                "with paraplegia, quadriplegia or neuro-muscular diseases "
+                "&ldquo;if the individual is able to communicate his or "
+                "her needs and does not require assistance with complex medical "
+                "problems, and the establishment is able to accommodate the "
+                "individual's needs.&rdquo; If your parent needs any of this care, ask the "
                 "community before you sign how it is handled and who provides "
                 "it. <a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
                 "Illinois assisted living must provide</a> covers the rest of "
@@ -21641,7 +21668,7 @@ GUIDES = [
                 "how often, and is that optional? Who is on site at night, and "
                 "what are their qualifications? How do residents get to their "
                 "own doctors, and what does transport cost? Who arranges the "
-                "yearly physician&rsquo;s assessment? Which outside home health "
+                "yearly assessment? Which outside home health "
                 "agencies do residents use for wound care or injections?</p>",
                 "<p>If you are still deciding whether assisted living fits what "
                 "your parent needs, the free <a href=\"/\">six-question "
