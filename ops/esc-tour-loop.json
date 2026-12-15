@@ -28402,10 +28402,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T04:13Z",
+  "utc": "2026-12-15T08:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Night watch: monitoring only; site ok, 2 genuine visitors, 0 tour requests, 1 org reply already answered; stopped: no-worthwhile-work (window closed); resume: window opens 2026-12-15T12:00Z"
+  "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
  "last_verified_action": "ACQ-1084 done 2026-12-15T01:35Z: Independent reader (fresh agent, exact brief) checked 1e6d663 (VDC copay paragraph): 12/12 found, 3 claims scope-checked, 0 defects: Corrections verified. A fu…",
  "last_stop": {
@@ -29443,19 +29443,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaqfJSpvbLjt7yzScS",
-   "utc": "2026-12-15T08:57Z",
-   "since_utc": "2026-12-15T08:56Z",
-   "stock_ready_start": 248,
-   "time_s": {
-    "monitor": 111
-   },
-   "mark_utc": "2026-12-15T08:57:51Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaqfJSpvbLjt7yzScS",
+    "start_utc": "2026-12-15T08:56Z",
+    "end_utc": "2026-12-15T08:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 7,
+     "chars": 36675,
+     "status_calls": 1,
+     "status_chars": 26272,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 183,
+    "next_due_utc": "2026-12-15T09:36Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.4,
+    "budget_used_hours_7d": 25.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Outside the 6 AM-10 PM Chicago window: only the monitoring pass is eligible (addendum CAPACITY). Monitor done: site 4/4 ok, Gmail 0 tour requests and 0 new org replies, Netlify 0 genuine visitors, PRs unchanged, GSC read already recorded. Package, ready tasks (none ready), sweeps, frontier and fallback not eligible until 12:00Z.",
+    "resume_when": "2026-12-15T12:00Z when the operating window opens (package cut and ACQ-515, ACQ-1020, ACQ-1023, ACQ-1028 come due)",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiScY5RogQkrsSheXsyw",
     "start_utc": "2026-12-15T04:11Z",
@@ -37294,102 +37370,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd9vT54Rsbjvu1yjzW",
-    "start_utc": "2026-12-13T10:05Z",
-    "end_utc": "2026-12-13T10:52Z",
-    "launch": "completion of cse_014eaiSarXdSyiqArPLpNddC",
-    "time_by_kind": {
-     "tasks": 47,
-     "close": 0
-    },
-    "helper": {
-     "calls": 13,
-     "chars": 41299,
-     "status_calls": 2,
-     "status_chars": 37669,
-     "refused": 0
-    },
-    "outcome": "Worked: pay plan round 1 fixed and verified on PR #283 (3aef8d1), all suites green; stopped: context-full; resume: next session takes the strategy lab (lens objectives)",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-971 done, ACQ-973 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T11:48Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.1,
-    "budget_used_hours_7d": 31.5,
-    "productive_min": 30,
-    "deliverables": [
-     "verification:ops/reviews/pay-plan.md; claude/pay-plan 3aef8d1",
-     "pr:PR 283 at 3aef8d1; ops/proposals/pay-plan-shots/round-2/"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the pay plan's code (data 700 lines, builder, screens, tests) read and edited, three independent-reader passes and four full suite runs with the browser walk and the new layout gate. Checked: ready tasks (ACQ-971 worked; ACQ-973 added and done); package not due until 12:00Z; no project step, stock batch, plan, sweep, monitor or frontier due; strategy lab (lens objectives, beyond cadence) due and left for a fresh session; ACQ-890 and ACQ-914 wait on the supervising session.",
-    "resume_when": "now: the strategy lab sprint (lens objectives) is due; the daily package cut at 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T04:13Z",
+   "written_utc": "2026-12-15T08:57Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T06:01Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-15T09:13Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-15T09:36Z",
      "what": "SC6"
@@ -37405,6 +37391,14 @@
     {
      "utc": "2026-12-15T12:00Z",
      "what": "ACQ-1023"
+    },
+    {
+     "utc": "2026-12-15T12:00Z",
+     "what": "ACQ-1028"
+    },
+    {
+     "utc": "2026-12-15T12:00Z",
+     "what": "ACQ-1035"
     }
    ]
   },
@@ -37481,7 +37475,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: night watch monitoring at 04:00Z; at 12:00Z the window opens with the package cut, ACQ-515 and ACQ-1020. Waiting on Joseph or the supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
+  "next_discovery": "Window opens 12:00Z: package cut (12:00-15:00Z), then ACQ-515, ACQ-1020, ACQ-1023, ACQ-1028 (refresh PR 302). Waiting on Joseph/supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
