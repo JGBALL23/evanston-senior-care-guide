@@ -28692,7 +28692,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 15 Dec (one merge, 3 minutes): merge #328. It holds the verified accuracy PR #325 (VA home care, respite, veteran-directed care and adult day guides brought in line with rewritten VA.gov and state pages), 1 Jan 2027 law and coverage updates (#319 supportive living under Adult Protective Services, #322 Alzheimer's treatment coverage), next-step links (#320, #323), the unsafe-driving rides paragraph (#329, replaces #324: close #324), and two new printables (#326 rate-letter checklist, #327 discharge questions). 'Look at these': #330 tags the tour line of six printables with the sheet's own ?ref= (tracking; no printed word or privacy text changes; agreed 15 Dec), and #326/#327 carry the existing tour line naming Westminster Place, word for word. After the merge nothing else is needed: the publish task deploys it and notifies you. Out: #302 (waiting on its refresh).",
+  "PACKAGE 15 Dec (one merge, 3 minutes): merge #328. It holds the verified accuracy PR #325 (VA, adult day, prepaid-funeral 2027 retroactive months, life-insurance asset limits), 1 Jan 2027 updates (#319, #322), next steps and links (#320, #323, #331), the unsafe-driving rides paragraph (#329; close #324), where to apply for Medicaid in Evanston (#302), a memory-care section (#333), the /assisted-living-evanston/ title in its local query's words (#332), and two new printables (#326, #327). 'Look at these': #330 tags the tour line of six printables with the sheet's own ?ref= (tracking; no printed word or privacy text changes; agreed 15 Dec); #326/#327 carry the existing tour line naming Westminster Place, word for word. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -29695,7 +29695,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T13:07Z",
+   "utc": "2026-12-15T13:12Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -37681,10 +37681,11 @@
   "package": {
    "pr": 328,
    "branch": "claude/package-20261215",
-   "head": "78ceea8d",
-   "cut_utc": "2026-12-15T12:41Z",
+   "head": "e6668f7d",
+   "cut_utc": "2026-12-15T13:12Z",
    "contains": [
     325,
+    302,
     319,
     320,
     322,
@@ -37692,16 +37693,14 @@
     326,
     327,
     329,
-    330
+    330,
+    331,
+    332,
+    333
    ],
    "batch": null,
    "accuracy": 325,
-   "out": [
-    {
-     "n": 302,
-     "why": "still waiting on its refresh onto #300 (ACQ-1028)"
-    }
-   ],
+   "out": [],
    "excluded": [
     307
    ],
@@ -37719,7 +37718,7 @@
     "pr": 321,
     "merged_utc": "2026-12-14T16:07Z"
    },
-   "recut_note": "second cut: #329 (replaces #324 without its stray .pem) and #330 (sheet tags on tour lines, with the same commit on #326 4e74b59 and #327 01e431b) added; 24 of 24 suites pass on 78ceea8."
+   "recut_note": "fourth cut: #302 refreshed, #325 up to c767e7b (5700802, f5dc502, 8fbec9b, c767e7b verified), #331, #332, #333 added; 24 of 24 suites pass on e6668f7d."
   },
   "next_discovery": "Window opens 12:00Z: package cut (12:00-15:00Z), then ACQ-515, ACQ-1020, ACQ-1023, ACQ-1028 (refresh PR 302). Waiting on Joseph/supervisor: ACQ-890, ACQ-914, ACQ-1009, ACQ-1013, ACQ-1019.",
   "addenda": [
