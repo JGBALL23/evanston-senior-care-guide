@@ -1207,21 +1207,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1085",
-   "key": "printables-tour-line-tag-20261215",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "priority": 2,
-   "task": "THE TOUR LINE OF EACH PRINTABLE GETS ITS SHEET'S OWN TAG (your proposal ops/improve/proposals/2026-12-15-steps-by-channel.md, part 2: AGREED by the supervising session, 15 Dec 2026). FIRST read ANNEX build and ANNEX review. In ONE review pull request: each printable's tour line links the tour form with that sheet's tag (the form of your proposal), the PDFs are rebuilt, and the tour-link assertions are re-pinned with a dated comment; name every changed assertion under Tests changed. The same tag goes on the two printables still in review (#326, #327) before they are packaged. BEFORE YOU BUILD, read privacy.html and each printable's own text: if either says that a sheet carries no tag or that nothing is counted from a printed sheet, STOP, build nothing, and add that one sentence to line C instead. No field, consent sentence, stored statement or privacy text changes.",
-   "evidence": "ops/research/attribution-within-the-notice-2026-12-15.md: a tour request that starts from a printed sheet is counted as direct; the sheets are what offices hand out, so the placements' effect on the tour path cannot be seen today.",
-   "expected_tour_acquisition_value": "Shows whether the sheets that placements hand out bring tour-path steps; adds no visitor by itself.",
-   "executor": "worker (one review pull request; the supervising session reviews it with the package)",
-   "done_when": "the pull request is open with the tests named, or line C carries the sentence that stopped it.",
-   "status": "ready",
-   "found_utc": "2026-12-15T09:44Z"
   }
  ],
  "completed": [
@@ -28456,6 +28441,28 @@
    "lesson": "Before committing a site branch, check git status for working files (a CA bundle written for a fetch landed in #324).",
    "done_utc": "2026-12-15T12:28Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1085",
+   "key": "printables-tour-line-tag-20261215",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "THE TOUR LINE OF EACH PRINTABLE GETS ITS SHEET'S OWN TAG (your proposal ops/improve/proposals/2026-12-15-steps-by-channel.md, part 2: AGREED by the supervising session, 15 Dec 2026). FIRST read ANNEX build and ANNEX review. In ONE review pull request: each printable's tour line links the tour form with that sheet's tag (the form of your proposal), the PDFs are rebuilt, and the tour-link assertions are re-pinned with a dated comment; name every changed assertion under Tests changed. The same tag goes on the two printables still in review (#326, #327) before they are packaged. BEFORE YOU BUILD, read privacy.html and each printable's own text: if either says that a sheet carries no tag or that nothing is counted from a printed sheet, STOP, build nothing, and add that one sentence to line C instead. No field, consent sentence, stored statement or privacy text changes.",
+   "evidence": "ops/research/attribution-within-the-notice-2026-12-15.md: a tour request that starts from a printed sheet is counted as direct; the sheets are what offices hand out, so the placements' effect on the tour path cannot be seen today.",
+   "expected_tour_acquisition_value": "Shows whether the sheets that placements hand out bring tour-path steps; adds no visitor by itself.",
+   "executor": "worker (one review pull request; the supervising session reviews it with the package)",
+   "done_when": "the pull request is open with the tests named, or line C carries the sentence that stopped it.",
+   "status": "done",
+   "found_utc": "2026-12-15T09:44Z",
+   "result": "Stop check first: privacy.html ('How visits are counted') and the printed text of all 7 PDFs read; none says a sheet carries no tag or that nothing is counted from a printed sheet, and app.js channel() already reads ?ref= as the arrival note. PR #330 (claude/printables-tour-tag, b8455ec, from main c2e299d): tour line of who-to-call, holiday, move-in profile and planner sheets now ?ref=<sheet tag>&tour=form#plan-visit; 4 PDFs rebuilt; 4 assertions re-pinned with dated comments, named under Tests changed. Same change pushed onto #326 (4e74b59, sheet-rate) and #327 (01e431b, sheet-dc). Not included: the tour checklist PDF, whose tour line is a byte-level patch of a fixed PDF (follow-up). test.js, check-guides, 7 PDF tests, publish, direct_inquiry, simple_first pass.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #330"
+   },
+   "lesson": "The tour checklist PDF cannot take a new link address without being rebuilt from source; any later tag on it needs that first.",
+   "done_utc": "2026-12-15T12:36Z"
   }
  ],
  "blocked": [],
@@ -28466,7 +28473,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1087 done 2026-12-15T12:28Z: PR #329 (claude/unsafe-driving-rides-2, 3006e76, from main c2e299d) replaces #324: build-guides.py taken from #324's head 35343aa and rebuilt; tree differs fro…",
+ "last_verified_action": "ACQ-1085 done 2026-12-15T12:36Z: Stop check first: privacy.html ('How visits are counted') and the printed text of all 7 PDFs read; none says a sheet carries no tag or that nothing is counted …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29504,17 +29511,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T12:28Z",
+   "utc": "2026-12-15T12:36Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
     "publish_pr:PR #328",
-    "pr:PR #329"
+    "pr:PR #329",
+    "pr:PR #330"
    ],
    "time_s": {
-    "tasks": 1028
+    "tasks": 1524
    },
-   "mark_utc": "2026-12-15T12:28:08Z",
+   "mark_utc": "2026-12-15T12:36:24Z",
    "productive_min": 8
   },
   "monitor": {
@@ -37785,9 +37793,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      320,
-     323
+     323,
+     330
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
