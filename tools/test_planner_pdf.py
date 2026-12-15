@@ -14,7 +14,9 @@ import html, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF = os.path.join(ROOT, "_dist", "downloads", "senior-living-planner.pdf")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from tour_line_checklist_pdf import LINE, TOUR_URI  # noqa: E402
+from tour_line_checklist_pdf import LINE  # noqa: E402
+# 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries the sheet's own tag; re-pinned from the untagged checklist address.
+TOUR_URI = "https://evanstonseniorcareguide.com/?ref=sheet-plan&tour=form#plan-visit"
 
 SITE = "https://evanstonseniorcareguide.com"
 GUIDE = re.compile(re.escape(SITE) + r"/guides/([a-z0-9-]+)/\?ref=sheet-plan$")
@@ -57,7 +59,7 @@ check("site links are only tagged guides and the tour request",
 check("links to at least five guides", len(slugs) >= 5, slugs)
 missing = [s for s in slugs if not os.path.exists(os.path.join(ROOT, "_dist", "guides", s, "index.html"))]
 check("every linked guide is built", not missing, missing)
-check("the tour request carries no tag", "ref=" not in TOUR_URI and "utm_" not in TOUR_URI)
+check("the tour request carries the sheet's own tag", "ref=sheet-plan&" in TOUR_URI and "utm_" not in TOUR_URI)
 
 pages = " ".join(page_text(s) for s in slugs if s not in missing)
 facts = sorted(set(FACT.findall(flat)))
