@@ -578,7 +578,7 @@
         helps: "Counseling, support groups, training and respite, so the family can keep giving care at home for longer.",
         worth: "No reliable figure: what is offered depends on the local center.",
         qualifies: "For family caregivers of an older person; services vary by center.",
-        start: "For Evanston and Niles Townships the state lists North Shore Senior Center's Niles office, 847-864-3721; the center told this guide on 15 December 2026 that the guide's line about it was not accurate, so you can also reach the center at its Northfield office, 847-784-6000, or AgeOptions, 708-383-0258, which the state lists for all of suburban Cook County; elsewhere, the Senior HelpLine."
+        start: "For Evanston and Niles Townships the state lists North Shore Senior Center's Niles office, 847-864-3721; the center told this guide on 15 December 2026 that the guide's line about it was not accurate, so you can also reach the center at its Northfield office, 847-784-6000 (which the state lists for Maine, New Trier and Northfield Townships), or AgeOptions, 708-383-0258, which the state lists for all of suburban Cook County; elsewhere, the Senior HelpLine."
       },
       guide_figures: [],
       guide: "/guides/illinois-family-caregiver-support-program/",

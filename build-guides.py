@@ -10829,7 +10829,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-08",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -11118,7 +11118,7 @@ GUIDES = [
         "bridge": ("A break for the caregiver can help for a while, but it does "
                    "not answer whether your parent now needs more care than one "
                    "family can give."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-29",
         "title": "Respite Care in Evanston: Short Breaks for a Family Caregiver",
         "h1": "Respite care in Evanston: where a family caregiver can get a break",
@@ -11161,7 +11161,11 @@ GUIDES = [
         # the area the list gives it for, and AgeOptions for all of suburban
         # Cook County. Round 2 after two reader checks: the center's words are
         # about the guide's line (which part is not yet known), and reviewed
-        # dates stay as they were, since only crc2 was re-read.
+        # dates stay as they were, since only crc2 was re-read. Round 3 (reader
+        # check C, ACQ-1128): the three pages that gained numbers read on 15 Dec
+        # take that reviewed date (listed kept), resting on reader A's re-read
+        # that day of every phone number and figure on them; check-guides.js
+        # allows figures_except only on six named guides.
         # 14 Dec 2026 (ESCG worker ACQ-1011, cse_014eaiSarrV48UZWQixsk73m): the
         # short answer names the short stay (no in-page link: check-guides.js
         # allows a section id on one guide only); 77 Ill. Adm. Code 295.4000(a) re-read
@@ -17398,7 +17402,8 @@ GUIDES = [
         "slug": "illinois-who-to-call",
         "bridge": ("A phone number tells you who can help; it does not tell you "
                    "how much help your parent now needs."),
-        "reviewed": "2026-12-07",
+        "reviewed": "2026-12-15",
+        "listed": "2026-12-07",
         "title": "Who to Call in Illinois When an Older Parent Needs Help",
         "h1": "Who to call in Illinois when an older parent needs help",
         "desc": ("The statewide public lines for an older parent in Illinois: the "

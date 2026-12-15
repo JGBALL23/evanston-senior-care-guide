@@ -29,6 +29,9 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
 export const CHECKED = "8 December 2026";
+// 15 Dec 2026 (ACQ-1128, reader check C): the caregiver row was read on the
+// state list on its own date.
+export const CHECKED_CRC = "15 Dec";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -105,7 +108,7 @@ export const ROWS = [
     // the same state list (crc2, re-read 15 Dec 2026), with the area the list
     // gives it for; AgeOptions from the same list (round 2 after two readers).
     ["North Shore Senior Center – Northfield office", "847-784-6000", "+18477846000",
-     "State list: this office for Maine, New Trier, Northfield; for Evanston, Niles office 847-864-3721 (center says our line was not accurate); AgeOptions 708-383-0258.", ["crc", "crc2"]],
+     "State list: this office for Maine, New Trier, Northfield; Evanston: Niles office 847-864-3721 (center says our line was not accurate); AgeOptions 708-383-0258.", ["crc", "crc2"]],
   ]],
 ];
 
@@ -149,7 +152,7 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 <p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED}; offices can change them.</p>
 ${sections}
 <div class="foot">
-  <div class="l"><div>Sources (checked ${CHECKED}):</div><ol>${sources}</ol></div>
+  <div class="l"><div>Sources (checked ${CHECKED}; caregiver row ${CHECKED_CRC}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br><br>
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
