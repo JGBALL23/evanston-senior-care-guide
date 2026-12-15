@@ -1722,7 +1722,7 @@
    "type": "post_text",
    "action_id": "P-WNK-1213",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "venue": "group:1316163449754368 What's Happening in Winnetka illinois (PJ03, slot Sun 13 Dec; posts there: checklist 22 Nov, rehab fb-wnk-1206 on 6 Dec; network rules: licensed businesses, #employed, ads at most 2-3 a week)",
    "not_before_utc": "2026-12-13T15:00Z",
    "not_after_utc": "2027-01-31T23:00Z",
@@ -1737,7 +1737,9 @@
    "text_before_sources_move": "Winnetka families caring for a parent who is a veteran: VA has two caregiver programs, and only one of them pays the caregiver. The Program of Comprehensive Assistance for Family Caregivers can pay a monthly stipend to an approved primary family caregiver, but VA.gov says all of these must be true for the veteran: a VA disability rating (individual or combined) of 70% or higher, a discharge or a date of medical discharge, a need for \"at least 6 months of continuous, in-person personal care services\", and enrollment in VA health care. VA.gov also says family caregivers of veterans who aren't eligible \"may still be able to get support and resources\" through the Program of General Caregiver Support Services. Your parent's VA medical center has a caregiver support team that can tell you which one fits. I wrote a free, plain-language guide to both programs, who can be the caregiver and what each one includes.\n\nSource: VA.gov, Program of Comprehensive Assistance for Family Caregivers: https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/\n\n#employed Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/va-caregiver-support-program/?ref=fb-wnk-1213",
    "first_comment": "Source: VA.gov, Program of Comprehensive Assistance for Family Caregivers: https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
    "sources_move": "2026-12-01T17:14Z (worker, frontier F22 / I03): Facebook builds the preview card from the first link in a post; the source links came first, so the card would have been the source's and a tap would leave the site. The Sources block moves to the operator's first comment (as in the Form B texts), so the guide link is the only link in the body and the card is the guide's. Wording otherwise unchanged; text_before_sources_move keeps the old text. If a group's rules require sources in the post body itself, post the old text and in the composer make sure the card is the site's.",
-   "chars": 1306
+   "chars": 1306,
+   "shipped_utc": "2026-12-15T15:26Z",
+   "shipped_note": "15 Dec, supervising session: posted as prepared, live at once. The operator's miss: the prepared text (1 Dec) still carried #employed and the employment sentence, and the linked guide has no tour request and names no community, so under the owner's rule of 7 Dec it should have gone with #affiliated and the default line only (as hol-lf-1213 did). Not edited; the owner was told. The sources comment was not posted. Read at +48 h: 17 Dec 15:26Z."
   },
   {
    "type": "post_text",
@@ -2844,7 +2846,7 @@
    "project": "PJ08",
    "source": "ACQ-623",
    "org": "Highland Park Public Library, Social Services coordinator (role address on its Social Services page)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1215a",
    "not_before_utc": "2026-12-15T14:00Z",
    "domain_sha256": "c8b7b2df63e2e28a",
@@ -2854,7 +2856,8 @@
    "chars": 1110,
    "words": 135,
    "credibility": true,
-   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "shipped_utc": "2026-12-15T15:42Z"
   },
   {
    "type": "email_draft",
@@ -2862,7 +2865,7 @@
    "project": "PJ08",
    "source": "ACQ-624",
    "org": "Christ Church Winnetka, pastoral care and caring ministries (parish administrator's general address on its Pastoral Care page)",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1215b",
    "not_before_utc": "2026-12-15T14:00Z",
    "domain_sha256": "4ef0b0050868921b",
@@ -2872,7 +2875,8 @@
    "chars": 1057,
    "words": 127,
    "credibility": true,
-   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center"
+   "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
+   "supervisor_note": "15 Dec, supervising session: held, not sent. A church's caring ministry belongs to the class that is closed: congregations and faith care ministries have 16 first emails and no answer from a person (the worker's own hold of 13 Dec, which this item escaped because it carries no class). Worker: give PJ08 items the class of the organisation they go to."
   },
   {
    "type": "email_draft",
@@ -5521,7 +5525,7 @@
    "class": "home care",
    "variant": "C",
    "org": "Everyday Homecare, Chicago",
-   "status": "ready",
+   "status": "closed",
    "tag": "em-1210r18",
    "not_before_utc": "2026-12-10T14:00Z",
    "weekend_ok": false,
@@ -5533,7 +5537,7 @@
    "chars": 754,
    "credibility": true,
    "credibility_rule": "first contact: business, healthcare or community organisation, library or senior center",
-   "supervisor_note": "14 Dec, supervising session: skipped today. The agency's site did not answer (eight fetches without a response, and no page in a browser), so the address could not be read on its own page. It stays ready for one more try on 15 Dec; if the site is still down the worker replaces it in the stock."
+   "supervisor_note": "14 Dec, supervising session: skipped today. The agency's site did not answer (eight fetches without a response, and no page in a browser), so the address could not be read on its own page. It stays ready for one more try on 15 Dec; if the site is still down the worker replaces it in the stock. | 15 Dec, supervising session: closed. The agency's site did not answer on 14 Dec or on 15 Dec (no response to any fetch), so its address cannot be read on its own page; no email goes to an address that cannot be read the same day."
   },
   {
    "type": "email_draft",
@@ -9474,7 +9478,7 @@
    "project": "PJ14",
    "class": "follow-up",
    "org": "Village of Lincolnwood, Police Department social services (Social Service Resources page)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1214q01",
    "route": "email",
    "subject": "Re: Three numbers for your list",
@@ -9493,7 +9497,8 @@
    "follow_up_to": "em-1210p01",
    "in_thread": true,
    "frame": "question about the office's own page or service (project PJ14, experiment X10)",
-   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email."
+   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email.",
+   "shipped_utc": "2026-12-15T15:33Z"
   },
   {
    "type": "email_draft",
@@ -9506,7 +9511,7 @@
    "tag": "em-1215q02",
    "route": "email",
    "subject": "Re: Senior Resources on the Police Department's resource page",
-   "not_before_utc": "2026-12-15T14:30Z",
+   "not_before_utc": "2026-12-16T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "e5389eda58470b31",
    "page": "/guides/evanston-who-to-call/",
@@ -9520,7 +9525,8 @@
    "follow_up": true,
    "follow_up_to": "em-1210p02",
    "in_thread": true,
-   "frame": "question about the office's own page or service (project PJ14, experiment X10)"
+   "frame": "question about the office's own page or service (project PJ14, experiment X10)",
+   "supervisor_note": "15 Dec, supervising session: held one day. Its first email went on 9 Dec and the one follow-up to an unanswered email goes seven calendar days after it; it goes on Wed 16 Dec as a reply in that thread."
   },
   {
    "type": "email_draft",
@@ -9529,7 +9535,7 @@
    "project": "PJ14",
    "class": "follow-up",
    "org": "Skokie Public Library (Community Resources: Older Adults)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1214q03",
    "route": "email",
    "subject": "Re: Older Adults resources: three lines",
@@ -9548,7 +9554,8 @@
    "follow_up_to": "em-1210p03",
    "in_thread": true,
    "frame": "question about the office's own page or service (project PJ14, experiment X10)",
-   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email."
+   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email.",
+   "shipped_utc": "2026-12-15T15:34Z"
   },
   {
    "type": "email_draft",
@@ -9561,7 +9568,7 @@
    "tag": "em-1215q04",
    "route": "email",
    "subject": "Re: Numbers for your senior listings",
-   "not_before_utc": "2026-12-15T14:30Z",
+   "not_before_utc": "2026-12-16T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "39c1c7dcc6a8fc9c",
    "page": "/guides/evanston-who-to-call/",
@@ -9575,7 +9582,8 @@
    "follow_up": true,
    "follow_up_to": "em-1210p04",
    "in_thread": true,
-   "frame": "question about the office's own page or service (project PJ14, experiment X10)"
+   "frame": "question about the office's own page or service (project PJ14, experiment X10)",
+   "supervisor_note": "15 Dec, supervising session: held one day. Its first email went on 9 Dec and the one follow-up to an unanswered email goes seven calendar days after it; it goes on Wed 16 Dec as a reply in that thread."
   },
   {
    "type": "email_draft",
@@ -9584,7 +9592,7 @@
    "project": "PJ14",
    "class": "follow-up",
    "org": "Chicago 40th Ward Office (Seniors, Veterans & Disabled People page)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1214q05",
    "route": "email",
    "subject": "Re: For your seniors page",
@@ -9603,7 +9611,8 @@
    "follow_up_to": "em-1210p06",
    "in_thread": true,
    "frame": "question about the office's own page or service (project PJ14, experiment X10)",
-   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email."
+   "supervisor_note": "14 Dec, supervising session: held one day. Its first email went on 8 Dec and the operator's rule for the one follow-up to an unanswered email is seven days, not four business days; it goes first on Tue 15 Dec as a reply in that thread. Worker: date follow-ups seven days after the first email.",
+   "shipped_utc": "2026-12-15T15:35Z"
   },
   {
    "type": "email_draft",
@@ -9612,7 +9621,7 @@
    "project": "PJ14",
    "class": "follow-up",
    "org": "Chicago 49th Ward Service Office (Seniors page)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1215q06",
    "route": "email",
    "subject": "Re: Numbers for your Seniors page",
@@ -9630,7 +9639,8 @@
    "follow_up": true,
    "follow_up_to": "em-1210p07",
    "in_thread": true,
-   "frame": "question about the office's own page or service (project PJ14, experiment X10)"
+   "frame": "question about the office's own page or service (project PJ14, experiment X10)",
+   "shipped_utc": "2026-12-15T15:36Z"
   },
   {
    "type": "email_draft",
@@ -9643,7 +9653,7 @@
    "tag": "em-1215q07",
    "route": "email",
    "subject": "Re: For your Senior Disabled Advocate's clearing house",
-   "not_before_utc": "2026-12-15T14:30Z",
+   "not_before_utc": "2026-12-16T14:30Z",
    "weekend_ok": false,
    "domain_sha256": "c420760c9568e1ea",
    "page": "/guides/evanston-who-to-call/",
@@ -9657,7 +9667,8 @@
    "follow_up": true,
    "follow_up_to": "em-1210p08",
    "in_thread": true,
-   "frame": "question about the office's own page or service (project PJ14, experiment X10)"
+   "frame": "question about the office's own page or service (project PJ14, experiment X10)",
+   "supervisor_note": "15 Dec, supervising session: held one day. Its first email went on 9 Dec and the one follow-up to an unanswered email goes seven calendar days after it; it goes on Wed 16 Dec as a reply in that thread."
   },
   {
    "type": "email_draft",
@@ -9666,7 +9677,7 @@
    "project": "PJ14",
    "class": "follow-up",
    "org": "Chicago 48th Ward Office (Edgewater; general address on its Office Info page)",
-   "status": "ready",
+   "status": "shipped",
    "tag": "em-1215q08",
    "route": "email",
    "subject": "Re: Next to your Senior Well Being Check line",
@@ -9684,7 +9695,8 @@
    "follow_up": true,
    "follow_up_to": "em-1208e",
    "in_thread": true,
-   "frame": "question about the office's own page or service (project PJ14, experiment X10)"
+   "frame": "question about the office's own page or service (project PJ14, experiment X10)",
+   "shipped_utc": "2026-12-15T15:38Z"
   },
   {
    "type": "email_draft",
@@ -10115,7 +10127,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj18-elder-law-questions-2026-12-11.md",
    "tag": "em-1215e01",
    "created_utc": "2026-12-11T23:39Z",
@@ -10134,12 +10146,13 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 9.2)",
    "domain_sha256": "342498950b2704cc",
    "note": "Address and fact re-read on the firm's own page 11 Dec 2026 (curl); MX present; domain hash and Gmail in:sent clear; disclosure_check and similarity_guard PASS.",
-   "chars": 861
+   "chars": 861,
+   "shipped_utc": "2026-12-15T15:41Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj18-elder-law-questions-2026-12-11.md",
    "tag": "em-1215e02",
    "created_utc": "2026-12-11T23:39Z",
@@ -10158,12 +10171,13 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 9.2)",
    "domain_sha256": "323ca21ced22ebfe",
    "note": "Address and fact re-read on the firm's own page 11 Dec 2026 (curl); MX present; domain hash and Gmail in:sent clear; disclosure_check and similarity_guard PASS.",
-   "chars": 811
+   "chars": 811,
+   "shipped_utc": "2026-12-15T15:41Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj18-elder-law-questions-2026-12-11.md",
    "tag": "em-1215e03",
    "created_utc": "2026-12-11T23:39Z",
@@ -10182,7 +10196,8 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 9.2)",
    "domain_sha256": "6fdef9a417787bdf",
    "note": "Address and fact re-read on the firm's own page 11 Dec 2026 (curl); MX present; domain hash and Gmail in:sent clear; disclosure_check and similarity_guard PASS.",
-   "chars": 844
+   "chars": 844,
+   "shipped_utc": "2026-12-15T15:41Z"
   },
   {
    "type": "email_draft",
@@ -10821,7 +10836,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj-language-questions-2026-12-12.md",
    "tag": "em-1215k01",
    "created_utc": "2026-12-12T01:09Z",
@@ -10840,12 +10855,13 @@
    "credibility_rule": "yes: first contact to a community organization (policy 9.2)",
    "domain_sha256": "9e0072da7575cb03",
    "note": "Address re-read on the organisation's own page 12 Dec 2026 (curl); MX not checked (no resolver tool), site resolves; domain hash and Gmail in:sent clear; disclosure_check and similarity_guard PASS.",
-   "chars": 979
+   "chars": 979,
+   "shipped_utc": "2026-12-15T15:40Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj-language-questions-2026-12-12.md",
    "tag": "em-1215k02",
    "created_utc": "2026-12-12T01:12Z",
@@ -10864,12 +10880,13 @@
    "credibility_rule": "yes: first contact to a community organization (policy 9.2)",
    "domain_sha256": "73ad39c19a60f12c",
    "note": "Address read on the organisation's own page 12 Dec 2026; Gmail in:sent clear; disclosure_check and similarity_guard PASS. Adult day page read 12 Dec 2026 (WebFetch; curl 403): \"Our staff includes bilingual team members and our programming reflects the culture of our participants.\"; it welcomes Japanese American, Filipino, Korean, Chinese, Taiwanese, Vietnamese and other Asian American seniors; seniors@ printed on the same page.",
-   "chars": 900
+   "chars": 900,
+   "shipped_utc": "2026-12-15T15:40Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj-language-questions-2026-12-12.md",
    "tag": "em-1215k03",
    "created_utc": "2026-12-12T01:12Z",
@@ -10888,12 +10905,13 @@
    "credibility_rule": "yes: first contact to a community organization (policy 9.2)",
    "domain_sha256": "44c142a37aa47ee6",
    "note": "Address read on the organisation's own page 12 Dec 2026; Gmail in:sent clear; disclosure_check and similarity_guard PASS. Golden Age Club page read 12 Dec 2026 (curl): \"Golden Age Club to promote the well-being of Asian American seniors living in Elgin and Chicagoland. We are proud to involve Chinese, Vietnamese, Filipino, Lao, Thai, Cambodian and many other communities.\" info@ printed on the contact page (curl, 12 Dec).",
-   "chars": 896
+   "chars": 896,
+   "shipped_utc": "2026-12-15T15:40Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pj-language-questions-2026-12-12.md",
    "tag": "em-1215k04",
    "created_utc": "2026-12-12T01:12Z",
@@ -10912,7 +10930,8 @@
    "credibility_rule": "yes: first contact to a community organization (policy 9.2)",
    "domain_sha256": "a9b470a96f24fa0b",
    "note": "Address read on the organisation's own page 12 Dec 2026; Gmail in:sent clear; disclosure_check and similarity_guard PASS. Seniors page read 12 Dec 2026 (WebFetch; curl 429): goal \"help South Asian immigrant seniors fully adjust to their new community\"; \"a free, vegetarian, South Asian lunch cooked on premises five days a week\". info@ printed on the contact page (curl, 12 Dec).",
-   "chars": 912
+   "chars": 912,
+   "shipped_utc": "2026-12-15T15:40Z"
   },
   {
    "type": "email_draft",
@@ -11829,7 +11848,8 @@
    "credibility_rule": "no: a management company or association office is none of the five kinds in policy section 2; in doubt, left out",
    "domain_sha256": "fb23300f1b3af024",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.schermerhorn-realestate.com/service",
-   "chars": 839
+   "chars": 839,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -11851,7 +11871,8 @@
    "credibility_rule": "no: a management company or association office is none of the five kinds in policy section 2; in doubt, left out",
    "domain_sha256": "021484d6529522be",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.advantage-management.com/",
-   "chars": 825
+   "chars": 825,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -11873,7 +11894,8 @@
    "credibility_rule": "no: a management company or association office is none of the five kinds in policy section 2; in doubt, left out",
    "domain_sha256": "fd3f9ec209acdd49",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://syncprop.com/contact",
-   "chars": 760
+   "chars": 760,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -11895,7 +11917,8 @@
    "credibility_rule": "no: a management company or association office is none of the five kinds in policy section 2; in doubt, left out",
    "domain_sha256": "d7b731ed4b17bd12",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.altuspropertypartners.com/evanston-property-management/",
-   "chars": 821
+   "chars": 821,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -11917,7 +11940,8 @@
    "credibility_rule": "no: a management company or association office is none of the five kinds in policy section 2; in doubt, left out",
    "domain_sha256": "fb4cc65954bea234",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.6121sheridan.com/",
-   "chars": 810
+   "chars": 810,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -11939,12 +11963,13 @@
    "credibility_rule": "yes: first contact to a residents' newsletter (policy section 2, kind 4)",
    "domain_sha256": "67e296587799e941",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://ptcondo.com/contact/",
-   "chars": 930
+   "chars": 930,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/member-associations-questions-2026-12-12.md",
    "tag": "em-1215r01",
    "created_utc": "2026-12-12T05:45Z",
@@ -11961,12 +11986,13 @@
    "credibility_rule": "yes: first contact to a community organisation (policy section 2, kind 4)",
    "domain_sha256": "93d3a23516bc4e2f",
    "note": "Read on the organisation's own page 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.nualumnae.org/about",
-   "chars": 956
+   "chars": 956,
+   "shipped_utc": "2026-12-15T15:45Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/member-associations-questions-2026-12-12.md",
    "tag": "em-1215r02",
    "created_utc": "2026-12-12T05:45Z",
@@ -11983,12 +12009,13 @@
    "credibility_rule": "yes: first contact to a community organisation (policy section 2, kind 4)",
    "domain_sha256": "434d16de89ceb345",
    "note": "Read on the organisation's own page 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://www.moaa.org/chapter/nshorechicagoinc/",
-   "chars": 957
+   "chars": 957,
+   "shipped_utc": "2026-12-15T15:45Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/care-management-questions-2026-12-12.md",
    "tag": "em-1215s01",
    "created_utc": "2026-12-12T06:10Z",
@@ -12005,12 +12032,13 @@
    "credibility_rule": "yes: first contact to a nonprofit aging-services organisation (policy section 2)",
    "domain_sha256": "2e2b95afa1a265fc",
    "note": "Read on the organisation's own site 12 Dec 2026 (WebFetch (curl refused with 406), 12 Dec); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://cje.net/supportiveservices/caremanagement/",
-   "chars": 946
+   "chars": 946,
+   "shipped_utc": "2026-12-15T15:44Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/care-management-questions-2026-12-12.md",
    "tag": "em-1215s02",
    "created_utc": "2026-12-12T06:10Z",
@@ -12027,7 +12055,8 @@
    "credibility_rule": "yes: first contact to a nonprofit aging-services organisation (policy section 2)",
    "domain_sha256": "773be0801db14089",
    "note": "Read on the organisation's own site 12 Dec 2026 (curl, 12 Dec; the address is printed in the site footer (email-protection encoded)); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS. Fact: https://ageguide.org/our-story/",
-   "chars": 943
+   "chars": 943,
+   "shipped_utc": "2026-12-15T15:44Z"
   },
   {
    "type": "email_draft",
@@ -12101,7 +12130,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pharmacy-questions-2026-12-12b.md",
    "tag": "em-1215x01",
    "created_utc": "2026-12-12T06:26Z",
@@ -12118,12 +12147,13 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 2, item 2)",
    "domain_sha256": "eaf3309e3050f0a4",
    "note": "Read on the business's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 975
+   "chars": 975,
+   "shipped_utc": "2026-12-15T15:47Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pharmacy-questions-2026-12-12b.md",
    "tag": "em-1215x02",
    "created_utc": "2026-12-12T06:26Z",
@@ -12140,12 +12170,13 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 2, item 2)",
    "domain_sha256": "a277a666fc6726a8",
    "note": "Read on the business's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 923
+   "chars": 923,
+   "shipped_utc": "2026-12-15T15:48Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/pharmacy-questions-2026-12-12b.md",
    "tag": "em-1215x03",
    "created_utc": "2026-12-12T06:26Z",
@@ -12162,12 +12193,13 @@
    "credibility_rule": "yes: first contact to a business that serves older adults (policy section 2, item 2)",
    "domain_sha256": "eea47c8ce39c46e9",
    "note": "Read on the business's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 988
+   "chars": 988,
+   "shipped_utc": "2026-12-15T15:49Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/home-modification-questions-2026-12-12.md",
    "tag": "em-1215h01",
    "created_utc": "2026-12-12T06:26Z",
@@ -12184,7 +12216,8 @@
    "credibility_rule": "no: a general remodeler whose site names aging in place only among other work; in doubt, left out (policy section 2)",
    "domain_sha256": "94387f1fd98dedb2",
    "note": "Read on the business's own site 12 Dec 2026 (curl); Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 801
+   "chars": 801,
+   "shipped_utc": "2026-12-15T15:49Z"
   },
   {
    "type": "email_draft",
@@ -12277,7 +12310,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12b.md",
    "tag": "em-1215n01",
    "created_utc": "2026-12-12T06:44Z",
@@ -12294,12 +12327,14 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "ea6945c1d86c6a69",
    "note": "Read on the association's own site 12 Dec 2026; Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 937
+   "chars": 937,
+   "shipped_utc": "2026-12-15T15:49Z",
+   "outcome": "delivery notice 15:49Z: the general address accepted the message; one address it forwards to (a members' group closed to outside mail) refused it; no retry"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12b.md",
    "tag": "em-1215n02",
    "created_utc": "2026-12-12T06:44Z",
@@ -12316,12 +12351,13 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "e391f4433de79255",
    "note": "Read on the association's own site 12 Dec 2026; Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 931
+   "chars": 931,
+   "shipped_utc": "2026-12-15T15:50Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12b.md",
    "tag": "em-1215n03",
    "created_utc": "2026-12-12T06:44Z",
@@ -12338,12 +12374,13 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "22afc1af65ee4e5b",
    "note": "Read on the association's own site 12 Dec 2026; Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 917
+   "chars": 917,
+   "shipped_utc": "2026-12-15T15:50Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12b.md",
    "tag": "em-1215n04",
    "created_utc": "2026-12-12T06:44Z",
@@ -12360,12 +12397,13 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "4849d898d6b3e1eb",
    "note": "Read on the association's own site 12 Dec 2026; Gmail in:sent clear; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 958
+   "chars": 958,
+   "supervisor_note": "15 Dec, supervising session: held, not sent. A home and garden club is not a body families turn to about a parent's care, and the text opens with a meeting schedule that ended in October 2026. Worker: retire it, or rewrite it only if the club's own page shows a reason to write."
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/older-adults-groups-questions-2026-12-12.md",
    "created_utc": "2026-12-12T07:20Z",
    "source": "Operator stock: retiree and older adults' club (cse_014eaiSaoeFCJMdE2tuhrFBc)",
@@ -12382,7 +12420,8 @@
    "not_before_utc": "2026-12-15T14:30Z",
    "domain_sha256": "d244ef36c2dffef7",
    "note": "Read on its own site 12 Dec 2026; hashes clear; MX present; disclosure_check and similarity_guard PASS.",
-   "chars": 904
+   "chars": 904,
+   "shipped_utc": "2026-12-15T15:45Z"
   },
   {
    "type": "email_draft",
@@ -12616,7 +12655,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12c.md",
    "tag": "em-1215n09",
    "created_utc": "2026-12-12T08:05Z",
@@ -12633,7 +12672,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "47f5848641278d2c",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 869
+   "chars": 869,
+   "shipped_utc": "2026-12-15T15:50Z"
   },
   {
    "type": "email_draft",
@@ -12660,7 +12700,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/neighbourhood-questions-2026-12-12d.md",
    "tag": "em-1215n10",
    "created_utc": "2026-12-12T08:20Z",
@@ -12677,7 +12717,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "575c0734eaad39a2",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 836
+   "chars": 836,
+   "shipped_utc": "2026-12-15T15:51Z"
   },
   {
    "type": "email_draft",
@@ -12699,7 +12740,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "72b2e47ebb05db56",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 899
+   "chars": 899,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -12743,7 +12785,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "e97abb4cc536f1de",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 866
+   "chars": 866,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -12787,7 +12830,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "899d13468c2322e6",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 922
+   "chars": 922,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -12832,7 +12876,8 @@
    "credibility_rule": "yes: first contact to a neighbourhood group (policy section 2, item 4)",
    "domain_sha256": "f4a5f89f9144bfd2",
    "note": "Read on its own site 12 Dec 2026; hashes clear; disclosure_check and similarity_guard PASS.",
-   "chars": 880
+   "chars": 880,
+   "supervisor_note": "15 Dec, supervising session: not sent on 15 Dec: the round stopped at the second delivery-failure notice. It stays ready for Wed 16 Dec. Before then the worker puts the American spelling into the stored text where it has neighbour or neighbourhood (the operator corrected its own send copy on 15 Dec for the ones that went)."
   },
   {
    "type": "email_draft",
@@ -13791,7 +13836,7 @@
    "source": "lab open-field 12 Dec 2026 (cse_014eaiSb26MC6TSwLuWUkwZq)",
    "class": "hospice follow-up",
    "org": "Suncrest Hospice Illinois, Northbrook",
-   "status": "ready",
+   "status": "shipped",
    "tag": "hsp-fu-suncrest",
    "route": "email",
    "subject": "Re: A free page for the families you see",
@@ -13814,7 +13859,8 @@
    "in_thread": true,
    "frame": "one follow-up: something useful this week, one question",
    "project": "PJ27",
-   "measure": "replies from a person and hsp-fu- tagged visitors (+ assessment starts, tour-form views), read 28 Dec 2026"
+   "measure": "replies from a person and hsp-fu- tagged visitors (+ assessment starts, tour-form views), read 28 Dec 2026",
+   "shipped_utc": "2026-12-15T15:37Z"
   },
   {
    "type": "followup_draft",
@@ -15856,7 +15902,7 @@
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/elected-offices-2026-12-13.md",
    "created_utc": "2026-12-13T20:10Z",
    "source": "Operator stock, class elected office (cse_014eaiSey9cE5Wpbe8hiC9Gy)",
@@ -15875,12 +15921,13 @@
    "domain_sha256": "a40c95200bb7dc65",
    "route_kind": "(b) named business mailbox printed as the contact for the City's social services: read the address on send_to_page at send time",
    "note": "Page read 13 Dec 2026 (sub-agent, then re-read with curl by this session); address printed on the office's own page; MX present; not in growth.json, state.json or Gmail in:sent; disclosure_check PASS; similarity_guard PASS against 14-15 Dec items. Operator: Gmail in:sent to the address first.",
-   "chars": 882
+   "chars": 882,
+   "shipped_utc": "2026-12-15T15:43Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/elected-offices-2026-12-13.md",
    "created_utc": "2026-12-13T20:35Z",
    "source": "Operator stock, class veterans organisation (cse_014eaiSey9cE5Wpbe8hiC9Gy)",
@@ -15900,12 +15947,13 @@
    "domain_sha256": "131183d3ef2f3649",
    "large_domain": "cookcountyil.gov (only item for that domain on 15 Dec)",
    "note": "Page read 13 Dec 2026 (sub-agent, then re-read with curl); general address on the agency's own page; MX present; not in growth.json, state.json or Gmail in:sent (checked by organisation name; domain shared with county offices). Our guide's How-to-apply section re-read live 13 Dec. disclosure_check PASS; similarity_guard PASS. A yes becomes a review PR adding the line to the guide.",
-   "chars": 0
+   "chars": 0,
+   "shipped_utc": "2026-12-15T15:44Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/retiree-associations-2026-12-13.md",
    "created_utc": "2026-12-13T20:55Z",
    "source": "Operator stock, class retiree and older adults' club (cse_014eaiSey9cE5Wpbe8hiC9Gy)",
@@ -15923,12 +15971,13 @@
    "page": null,
    "not_before_utc": "2026-12-15T14:30Z",
    "domain_sha256": "b7b6d17e34fc3476",
-   "note": "Pages re-read with curl 13 Dec 2026; not in growth.json or state.json by organisation (luc.edu also carries em-1216w01, Loyola HR: a different organisation, a different day); MX to be read at send; disclosure_check PASS (credibility true); similarity_guard PASS against 14-15 Dec items. Operator: Gmail in:sent to the address first."
+   "note": "Pages re-read with curl 13 Dec 2026; not in growth.json or state.json by organisation (luc.edu also carries em-1216w01, Loyola HR: a different organisation, a different day); MX to be read at send; disclosure_check PASS (credibility true); similarity_guard PASS against 14-15 Dec items. Operator: Gmail in:sent to the address first.",
+   "shipped_utc": "2026-12-15T15:46Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/older-adult-clubs-questions-2026-12-13.md",
    "created_utc": "2026-12-13T20:18Z",
    "source": "stock batch, class retiree and older adults' club (cse_014eaiSfBq6w1XY1zH3ei7LU)",
@@ -15948,12 +15997,13 @@
    "subject": "A question for SAM members from an Evanston guide",
    "page_named": "/guides/home-care-or-assisted-living-illinois/",
    "domain_sha256": "44aa8395576a6ebb",
-   "chars": 935
+   "chars": 935,
+   "shipped_utc": "2026-12-15T15:46Z"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/older-adult-clubs-questions-2026-12-13.md",
    "created_utc": "2026-12-13T20:18Z",
    "source": "stock batch, class retiree and older adults' club (cse_014eaiSfBq6w1XY1zH3ei7LU)",
@@ -15972,12 +16022,14 @@
    "subject": "What do grandparents ask about planning for care?",
    "page_named": "/guides/family-meeting-parent-care-siblings-illinois/",
    "domain_sha256": "c6a6acef759f7341",
-   "chars": 1013
+   "chars": 1013,
+   "shipped_utc": "2026-12-15T15:46Z",
+   "outcome": "bounced 15:47Z: address not found (550); the address was the one on the organisation's own contact page; closed, never retried"
   },
   {
    "type": "email_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "file": "ops/proposals/practices-older-patients-questions-2026-12-13b.md",
    "tag": "em-1215p01",
    "created_utc": "2026-12-13T20:33Z",
@@ -15996,7 +16048,8 @@
    "credibility_rule": "policy 9.2, item 3: a healthcare organization, first contact",
    "domain_sha256": "58dd544b0a65d941",
    "note": "Address and fact re-read on its own site 13 Dec 2026 (WebFetch); pool-check new; MX present; Gmail in:sent clear (control returned); disclosure_check and similarity_guard PASS (0 held of 2,080 pairs).",
-   "chars": 1010
+   "chars": 1010,
+   "shipped_utc": "2026-12-15T15:47Z"
   },
   {
    "type": "form_message",
