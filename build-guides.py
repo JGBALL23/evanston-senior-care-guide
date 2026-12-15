@@ -7578,6 +7578,8 @@ GUIDES = [
     },
     {
         "slug": "illinois-fide-snp-explained",
+        # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
+        "figures_except": "the IDHS Customer Help Line and its hours, read on 15 December 2026",
         "bridge": ("Knowing which plan now handles your parent&rsquo;s Medicare "
                    "and Medicaid coverage is a different question from knowing "
                    "whether the care it arranges is still the right amount of "
@@ -7677,10 +7679,16 @@ GUIDES = [
                 "lists its Health Benefits Hotline, 1-877-805-5312 (TTY "
                 "1-877-204-1012); for questions about case status, benefits, "
                 "services or eligibility, IDHS&rsquo;s own contact page gives its "
-                "Customer Help Line, 1-800-843-6154 (TTY 1-866-324-5553). HFS also says "
+                "Customer Help Line, 1-800-843-6154 (TTY 1-866-324-5553), staffed "
+                "8:30 a.m. to 5 p.m., Monday through Friday, except State "
+                "holidays. HFS also says "
                 "&ldquo;Emergency Medicaid will continue to be available for "
                 "qualifying emergency medical needs regardless of noncitizen "
-                "status.&rdquo;</p>",
+                "status.&rdquo; It pays for treatment of an emergency medical "
+                "condition for people who &ldquo;Meet all Medicaid eligibility "
+                "rules (including income eligibility and Illinois residency) "
+                "except immigration status&rdquo; and present with a qualifying "
+                "medical emergency.</p>",
                 "<p>HFS says a person is not eligible if they are under 21, "
                 "receive developmental disability institutional services or "
                 "take part in the HCBS waiver for Adults with Developmental "
@@ -14054,6 +14062,8 @@ GUIDES = [
     },
     {
         "slug": "assisted-living-money-runs-out-illinois",
+        # 15 Dec 2026 (ESCG worker ACQ-1132, directory audit, after reader check A).
+        "figures_except": "the HFS and IDHS contact lines, read on 15 December 2026",
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
@@ -14159,9 +14169,12 @@ GUIDES = [
                 "nursing home, SLF or home and community-based services.&rdquo; The "
                 "rules are in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
-                "Medicaid look-back period</a>. For more information, HFS&rsquo;s "
-                "own contacts page gives its Health Benefits Hotline as "
-                "<strong>1-800-226-0768</strong> (TTY 1-877-204-1012), and the fact "
+                "Medicaid look-back period</a>. For questions about benefits and "
+                "covered services, HFS&rsquo;s own contacts page gives its Health "
+                "Benefits Hotline as <strong>1-800-226-0768</strong> (TTY "
+                "1-877-204-1012); for questions about, or help with, a Medicaid "
+                "application, the same page gives the Department of Human "
+                "Services Customer Helpline, <strong>1-800-843-6154</strong>; and the fact "
                 "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
                 "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
             ]),
@@ -22102,7 +22115,10 @@ GUIDES = [
                 "every route into Illinois Medicaid. For questions about case status, "
                 "benefits, services or eligibility, the Department of Human "
                 "Services&rsquo; own contact page gives its Customer Help Line, "
-                "1-800-843-6154 (TTY 1-866-324-5553). For someone still "
+                "1-800-843-6154 (TTY 1-866-324-5553), staffed 8:30 a.m. to 5 "
+                "p.m., Monday through Friday, except State holidays; HFS&rsquo;s "
+                "program page still gives the DHS Help Line as 1-800-842-1461, "
+                "a number IDHS&rsquo;s own pages do not list. For someone still "
                 "working, HFS says: &ldquo;If you are an individual with a "
                 "disability, between the ages of 16 and 64 and working, you may "
                 "qualify for HBWD.&rdquo;</p>",
