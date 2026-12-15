@@ -775,7 +775,7 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list."
   },
   {
    "id": "ACQ-1042",
@@ -940,6 +940,24 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1112",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (card text and description, f04b2b2)",
+   "workstream": "build",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify:younger-onset-dementia-care-illinois:f04b2b2",
+   "priority": 1,
+   "evidence": "port commit 0e76058 on claude/publish-batch-20261215-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T14:53Z"
   }
  ],
  "completed": [
@@ -29068,6 +29086,31 @@
    },
    "lesson": "check-guides allows the tour checklist download only on a fixed list of guides; offer the assessment instead on new guides.",
    "done_utc": "2026-12-15T14:43Z"
+  },
+  {
+   "id": "ACQ-1111",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (port commit: description shortened, US spelling)",
+   "workstream": "build",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify:younger-onset-dementia-care-illinois:0e76058",
+   "priority": 1,
+   "evidence": "port commit 0e76058 on claude/publish-batch-20261215-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T14:48Z",
+   "result": "Reader check of port commit 0e76058 (fresh agent): 26/26 quotations FOUND, body unchanged from verified drafts text apart from US spelling; reopened two items: library card text overstated scope (age limit, 'stop at'), and the shortened description dropped the possessive. Both fixed in f04b2b2 with the reader's own wording; one verify task follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:53Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -29078,7 +29121,7 @@
   "picked": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
   "why": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)"
  },
- "last_verified_action": "ACQ-1056 done 2026-12-15T14:43Z: Built 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' (who-qualifies-for-assisted-living-illinois) from 21…",
+ "last_verified_action": "ACQ-1111 done 2026-12-15T14:53Z: Reader check of port commit 0e76058 (fresh agent): 26/26 quotations FOUND, body unchanged from verified drafts text apart from US spelling; reopened two items:…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30116,23 +30159,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:43Z",
+   "utc": "2026-12-15T14:53Z",
    "since_utc": "2026-12-15T14:26Z",
    "stock_ready_start": 248,
-   "productive_min": 4,
+   "productive_min": 9,
    "deliverables": [
     "project:PJ30 search",
     "project:PJ05 measure",
     "project:PJ08 measure",
     "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
     "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
-    "publish_pr:PR #339"
+    "publish_pr:PR #339",
+    "verification:ops/reviews/younger-onset-dementia-care-illinois.md"
    ],
    "time_s": {
     "projects": 675,
-    "tasks": 378
+    "tasks": 997
    },
-   "mark_utc": "2026-12-15T14:43:33Z"
+   "mark_utc": "2026-12-15T14:53:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
