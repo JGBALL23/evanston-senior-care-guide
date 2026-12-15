@@ -71,6 +71,12 @@ export const RULES = [
   ["M", "Illinois is meant to decide most long-term care Medicaid applications within 45 days, and when the state runs late, HFS can let the nursing home bill Medicaid before the final decision."],
   ["B", "Federal rules require every nursing home certified for Medicare or Medicaid to give your parent (and you, if you are their representative) written notice of its bed-hold policy, both before and at the time of any hospital transfer."],
   ["B", "Medicare will not pay to hold the bed"],
+  // Added after the independent reader's review (15 Dec 2026): the scope each line needs.
+  ["S", "Two separate checks are involved: a Determination of Need (DON) assessment of the functional need for nursing-facility-level care, and, at a Medicaid-certified nursing facility, a PASRR Level I screen for serious mental illness or an intellectual/developmental disability."],
+  ["A", "The page does not say whether the same appeal is open to someone in a Medicare Advantage or other Medicare health plan, so if your parent is in one, ask the plan how to appeal the change."],
+  ["B", "For a resident whose skilled nursing facility stay is covered by Medicare, CMS says “Medicare will not pay to hold the bed”; CMS’s guidance does not address Medicare Advantage plans, so a parent in one should ask the plan."],
+  ["R", "under Original Medicare it needs a qualifying inpatient hospital stay of at least 3 days in a row"],
+  ["D", "It does not set them out for a move to a nursing home for long-term (custodial) care, to assisted living, or home without home health care."],
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -85,13 +91,13 @@ export function html() {
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
 <title>Before the Discharge Day: Questions for an Illinois Family</title>
 <style>
-@page { size: Letter; margin: 0.4in 0.55in; }
+@page { size: Letter; margin: 0.35in 0.5in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.1pt; line-height: 1.25; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.5pt; line-height: 1.22; margin: 0; }
 a { color: inherit; text-decoration: none; }
-h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 16pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 14.5pt; line-height: 1.12; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 3pt; color: #3c4a55; }
-h2 { font-weight: 600; font-size: 9pt; letter-spacing: .06em; color: #8a5a12; margin: 7pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+h2 { font-weight: 600; font-size: 9pt; letter-spacing: .06em; color: #8a5a12; margin: 5pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
 p { margin: 0 0 2.5pt; }
 .g { display: inline-block; font-size: 6.8pt; font-weight: 600; color: #12324a; border: 1px solid #9fb0bd; border-radius: 2pt; padding: 0 2pt; margin-left: 3pt; vertical-align: 1pt; }
 .lines i { display: block; height: 14pt; border-bottom: 1px solid #cfc8b8; }
@@ -112,21 +118,21 @@ p { margin: 0 0 2.5pt; }
 
 <h2>2. IF THE NEXT STEP IS A NURSING HOME OR REHAB</h2>
 <p><span class="tick"></span>${r(2)}${g(2)}</p>
-<p><span class="tick"></span>For a move to a skilled nursing facility, an inpatient rehabilitation facility, a long-term care hospital or home health, the hospital &ldquo;${r(3)}&rdquo;.${g(3)}</p>
-<p><span class="tick"></span>${r(4)}${g(4)} ${r(5)}${g(5)}</p>
+<p><span class="tick"></span>For a move to a skilled nursing facility, an inpatient rehabilitation facility, a long-term care hospital or home health, the hospital &ldquo;${r(3)}&rdquo;.${g(3)} The guide adds that the rule on the list of places is set out only for those moves: ${r(19)}${g(19)}</p>
+<p><span class="tick"></span>For Medicare to pay for a skilled nursing facility stay, ${r(18)}.${g(18)} ${r(4)}${g(4)} ${r(5)}${g(5)}</p>
 
 <h2>3. IF YOU THINK THE DISCHARGE IS TOO SOON (MEDICARE)</h2>
 <p><span class="tick"></span>${r(6)}${g(6)}</p>
 <p><span class="tick"></span>The notice tells you how to ask. Medicare.gov: &ldquo;${r(7)}&rdquo;${g(7)}</p>
-<p><span class="tick"></span>Inpatient changed to observation? Medicare.gov: &ldquo;${r(8)}&rdquo;${g(8)}</p>
+<p><span class="tick"></span>Inpatient changed to observation? Medicare.gov, on its Original Medicare appeals page: &ldquo;${r(8)}&rdquo;${g(8)} ${r(16)}${g(16)}</p>
 
 <h2>4. ILLINOIS: THE SCREENING BEFORE A NURSING HOME ADMISSION</h2>
-<p><span class="tick"></span>An Illinois HFS notice: &ldquo;${r(9)}&rdquo;.${g(9)} ${r(10)}${g(10)} ${r(11)}${g(11)}</p>
+<p><span class="tick"></span>An Illinois HFS notice: &ldquo;${r(9)}&rdquo;.${g(9)} ${r(15)} ${r(10)}${g(10)} ${r(11)}${g(11)}</p>
 
 <h2>5. HOW A LONGER STAY IS PAID, AND WHAT IF THEY GO BACK TO HOSPITAL</h2>
 <p><span class="tick"></span>${r(12)}${g(12)}</p>
-<p><span class="tick"></span>${r(13)}${g(13)} For a Medicare-covered stay, CMS says &ldquo;${r(14)}&rdquo;.${g(14)}</p>
-<div style="margin-top:3pt"><b>Notes: whom you asked, when, and what they said</b>${lines(3)}</div>
+<p><span class="tick"></span>${r(13)}${g(13)} ${r(17)}${g(17)}</p>
+<div style="margin-top:3pt"><b>Notes: whom you asked, when, and what they said</b>${lines(2)}</div>
 
 <div class="foot">
   <div class="l"><div>The guides behind each line (each cites its official sources):</div><ol>${guides}</ol></div>
