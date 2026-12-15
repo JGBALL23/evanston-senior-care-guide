@@ -274,6 +274,18 @@ SRC = {
     "ilcs_sos_34": ('Secretary of State Act, 15 ILCS 305/34 \u2014 '
                     'Advance Directive Registry',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/001503050K34.htm'),
+    # P.A. 104-0674 (HB 4700), read on ftp.ilga.gov 14 Dec 2026: strikes
+    # supportive living facilities from the APS Act's list of places that are
+    # not a "domestic living situation" (320 ILCS 20/2(d)(9)) and adds assisted
+    # living to the facility-abuse reporting act's facility definition. The
+    # Act's text does not print its date; the bill status page does.
+    "pa_104_0674": ('Public Act 104-0674 \u2014 amends the Abused and Neglected Long '
+                    'Term Care Facility Residents Reporting Act and the Adult '
+                    'Protective Services Act',
+                    'https://ilga.gov/Legislation/PublicActs/View/104-0674'),
+    "hb4700_status": ('Illinois General Assembly \u2014 Bill Status of HB 4700 '
+                      '(104th General Assembly)',
+                      'https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     # P.A. 104-0666 (HB 4612), eff. 1-1-27, read 13 Dec 2026 on ftp.ilga.gov
@@ -3042,7 +3054,7 @@ GUIDES = [
                    "investigates facilities &mdash; call <strong>800-252-4343</strong>, "
                    "Monday&ndash;Friday 8:30 a.m. to 4:30 p.m. You do not have to choose "
                    "just one."),
-        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program"),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_contact", "evanston_ombudsman", "idph_ccr", "idph_ccr_form", "hfs_slf", "idoa_aps_program", "pa_104_0674", "hb4700_status"),
         "body": [
             ("Two kinds of help, and when to use each", [
                 "<p>Families searching for how to complain about a care community "
@@ -3132,14 +3144,43 @@ GUIDES = [
                 '<a href="/guides/illinois-supportive-living-program/">The Supportive '
                 "Living Program guide</a> explains how these facilities differ from "
                 "licensed assisted living.</p>",
+                "<p><strong>From 1 January 2027</strong>, a second number also applies "
+                "(the Act and the bill&rsquo;s status page were read on 14 December "
+                "2026). "
+                "Public Act 104-0674 takes supportive living facilities off the list "
+                "of places that the Adult Protective Services Act says are not a "
+                "domestic living situation, the setting its definition of an "
+                "eligible adult depends on; the General Assembly&rsquo;s bill status "
+                "page for the bill, HB 4700, gives its effective date as January 1, "
+                "2027. From that date, suspected abuse, abandonment, neglect, "
+                "self-neglect or financial exploitation of a person aged 60 or older, "
+                "or of an adult aged 18 through 59 whose disability impairs their "
+                "ability to seek or obtain protection, who lives in a supportive "
+                "living facility can also be reported to the Adult Protective "
+                "Services hotline, <strong>1-866-800-1409</strong>. From the same "
+                "date, the same Act adds "
+                "facilities licensed under the Assisted Living and Shared Housing "
+                "Act to the facilities covered by the law that requires facility "
+                "staff, and the other people it lists, to report suspected abuse or "
+                "neglect of a resident to the Illinois Department of Public "
+                "Health.</p>",
             ]),
             ("The other number on the Ombudsman page", [
                 "<p>The Ombudsman Program's own page also carries a navigation link "
                 "reading &ldquo;Report Abuse: 1-866-800-1409.&rdquo; The Department on "
                 "Aging's Adult Protective Services page identifies that number as "
                 "&ldquo;the statewide, 24-hour Adult Protective Services Hotline,&rdquo; "
-                "and Adult Protective Services covers adults living in the community, "
-                "not residents of a care facility. For a parent who lives at home, see "
+                "and Adult Protective Services covers adults living in the community. "
+                "For a resident of a care facility, the Adult Protective Services Act "
+                "covers only abuse, abandonment or neglect that happens outside the "
+                "facility and "
+                "not under its supervision by a family member, caregiver or another "
+                "person with a continuing relationship to the resident, and financial "
+                "exploitation by such a person who is not an employee of the facility "
+                "(from 1 January 2027, residents of a supportive living facility are "
+                "covered as adults living in the community are, as the section above "
+                "explains). "
+                "For a parent who lives at home, see "
                 '<a href="/guides/illinois-elder-abuse-reporting/">What to do about '
                 "suspected elder abuse or neglect at home in Illinois</a>. For a concern "
                 "inside a facility, use the two channels above.</p>",
