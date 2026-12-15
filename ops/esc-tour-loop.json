@@ -29927,10 +29927,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T23:48Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Make API trigger with GSC read of 9 Dec)",
-  "picked": "ACQ-1131 done, ACQ-1132 done, ACQ-890 done, ACQ-914 done, ACQ-1133 done, ACQ-1134 done, ACQ-1135 done, ACQ-1136 done, ACQ-1137 done, ACQ-1138 done, ACQ-1139 done, ACQ-1140 done",
-  "why": "Worked: 4 ready tasks done; PRs #343 (NSSC step 2), #344 directory audit, #345 Chicago median, #346 Skokie page, each reader-verified; stopped: context-full; resume: next session takes sweep channel-yield now"
+  "utc": "2026-12-15T23:49Z",
+  "event": "Make controller: completion of cse_014eaiScQ8CXghycCydvKkh2",
+  "picked": "angle:channel-yield swept (+0)",
+  "why": "Worked: channel-yield sweep, Facebook at cap and stocked to 29 Dec, VA-caregiver post gave 3 visits; stopped: no-worthwhile-work; resume: sweeps due 16 Dec 02:55Z"
  },
  "last_verified_action": "ACQ-1140 done 2026-12-15T23:47Z: Reader (agent in this session) checked d36e53a: 18 quotations FOUND, 10 claims scope-checked, 0 scope defects; C1 to C3 and additions A1 to A4 hold against the…",
  "last_stop": {
@@ -30969,20 +30969,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSemyQQF9tchmVmdQrt",
-   "utc": "2026-12-15T23:49Z",
-   "since_utc": "2026-12-15T23:48Z",
-   "stock_ready_start": 210,
-   "productive_min": 1,
-   "time_s": {
-    "planning": 79
-   },
-   "mark_utc": "2026-12-15T23:49:19Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSemyQQF9tchmVmdQrt",
+    "start_utc": "2026-12-15T23:48Z",
+    "end_utc": "2026-12-15T23:49Z",
+    "launch": "completion of cse_014eaiScQ8CXghycCydvKkh2",
+    "time_by_kind": {
+     "planning": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 9,
+     "chars": 39813,
+     "status_calls": 2,
+     "status_chars": 34447,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep"
+     ],
+     "annex_chars": 4767
+    },
+    "outcome": "Worked: channel-yield sweep, Facebook at cap and stocked to 29 Dec, VA-caregiver post gave 3 visits; stopped: no-worthwhile-work; resume: sweeps due 16 Dec 02:55Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "angle:channel-yield swept (+0)",
+    "next": "no",
+    "wake_minutes": 156,
+    "next_due_utc": "2026-12-16T02:55Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 26.5,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event waits ACQ-1009/1013/1019 (supervising session) and ACQ-1118 (PR #341 open) unchanged; owner decision of 15 Dec 23:07Z already applied (ACQ-1131); sweep channel-yield done +0; other angles cooling until 02:55Z-03:18Z; planner cooling until 03:49Z; fallback resting until 03:53Z; frontier, projects, stock, package not due",
+    "resume_when": "2026-12-16T02:55Z sweeps draft-review and publish-ready",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScQ8CXghycCydvKkh2",
     "start_utc": "2026-12-15T23:11Z",
@@ -38978,107 +39053,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdDcwfZmqHrMmuNiBN",
-    "start_utc": "2026-12-13T17:04Z",
-    "end_utc": "2026-12-13T17:47Z",
-    "launch": "completion of cse_014eaiSdKqWEmT4je1tow92e",
-    "time_by_kind": {
-     "lab: nothing found": 42,
-     "close": 1
-    },
-    "helper": {
-     "calls": 23,
-     "chars": 39295,
-     "status_calls": 1,
-     "status_chars": 28335,
-     "refused": 2
-    },
-    "outcome": "Worked: four lab sprints (experiments, calendar, assets, competitors), all empty, live #295 pages clean; rule challenge filed in NEXT.md; stopped: context-full; resume: next session at once",
-    "done": 0,
-    "changed": 5,
-    "tasks": "none (no ready tasks)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.2,
-    "budget_used_hours_7d": 34.5,
-    "productive_min": 40,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 86k-character procedure, the status and state reads, a sub-agent's web look and four sprint records. Package cut done today (next 14 Dec 12:00Z). Ready 0, recheck 0, event waits 2 (ACQ-890, ACQ-914 on the owner's source-host answer). Projects: none due (PJ03 read 22:15Z; PJ29/PJ30 14 Dec 12:00Z). Lab: experiments, calendar, assets, competitors empty (every candidate built, banked, waiting on a dated read or outside the limits); objectives started, not recorded; RULE CHALLENGE in NEXT.md section 5 on the 180-empty-minute rest when all lenses are beyond cadence. Tour requests 0, tour-form views 0 and assessment starts 0 today; visitors about 13 a week.",
-    "resume_when": "a fresh session at once (objectives lens), 19:42Z operations lens, 22:15Z fb-nsh-1210 read",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "assets",
-       "project": null
-      },
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 4,
-     "empty_minutes": 40,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T23:48Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-15T23:49Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-16T02:55Z",
@@ -39162,7 +39141,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Due next: sweep angle channel-yield (now), then draft-review and publish-ready at 02:55Z. Four review PRs ready for the 16 Dec package: #343 (NSSC caregiver line, step 2), #344 (directory audit), #345 (Chicago-area median), #346 (Skokie who-to-call). Open recommended additions for later rounds are listed in their packets.",
+  "next_discovery": "Next due 16 Dec 02:55Z: sweeps draft-review and publish-ready, then asset-gaps and live-accuracy (03:18Z), planner cooldown ends 03:49Z, backlog discovery 03:53Z. Waiting on Joseph or the supervising session: ACQ-1009 (form-view tagging decision), ACQ-1013 (Brave submission), ACQ-1019 (cdelaw.org host), ACQ-1118 (merge of PR #341). Read fb-wnk-1213 at +48 h on 17 Dec.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
