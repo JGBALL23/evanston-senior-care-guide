@@ -13215,8 +13215,11 @@ GUIDES = [
                 "assessed need for long-term care&rdquo;. The Department says "
                 "&ldquo;Community Care Program services are coordinated on a "
                 "community level by local organizations called Care "
-                "Coordination Units (CCUs)&rdquo;; its Senior HelpLine, "
-                "1-800-252-8966, can tell you which one serves you.</p>",
+                "Coordination Units (CCUs)&rdquo; and says &ldquo;To find your "
+                "local CCU, use our map tool.&rdquo; The same page also asks "
+                "applicants to &ldquo;Apply for and, if eligible, enroll in "
+                "Medicaid&rdquo; and lists an asset limit; read it before you "
+                "call.</p>",
                 "<p><strong>Persons with Disabilities waiver</strong> (the Home "
                 "Services Program, for people living at home). HFS lists among "
                 "its requirements &ldquo;Under age 60 at time of "
