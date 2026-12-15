@@ -1368,6 +1368,12 @@ SRC = {
                      'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K35.html'),
     "ilcs_sfia_65": ('Smoke Free Illinois Act, 410 ILCS 82/65 \u2014 home rule and other local regulation (current text, ILGA file repository)',
                      'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K65.html'),
+    "ilcs_sfia_30": ('Smoke Free Illinois Act, 410 ILCS 82/30 \u2014 designation of other nonsmoking areas (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K30.html'),
+    "ilcs_sfia_55": ('Smoke Free Illinois Act, 410 ILCS 82/55 \u2014 discrimination prohibited (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K55.html'),
+    "ilcs_sfia_70": ('Smoke Free Illinois Act, 410 ILCS 82/70 \u2014 entrances, exits, windows, and ventilation intakes (current text, ILGA file repository)',
+                     'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200082/041000820K70.html'),
     "iac_295_1020_ftp": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 \u2014 information to be made available to the resident by the licensee',
                          'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A10200R.html'),
     "iac_300_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 300.4000 \u2014 applicability of Subpart S',
@@ -21584,7 +21590,8 @@ GUIDES = [
                    "e-cigarettes as smoking. Each community sets its own policy "
                    "within the law, so ask every one for its written smoking policy "
                    "on the tour."),
-        "sources": srcs("ilcs_sfia_10", "ilcs_sfia_15", "ilcs_sfia_35", "ilcs_sfia_65",
+        "sources": srcs("ilcs_sfia_10", "ilcs_sfia_15", "ilcs_sfia_30", "ilcs_sfia_35",
+                        "ilcs_sfia_55", "ilcs_sfia_65", "ilcs_sfia_70",
                         "ilcs_al_10_cur", "iac_295_1020_ftp", "iac_300_4000",
                         "iac_300_4040", "cms_som_pp", "idph_sfi",
                         "idph_sfi_complaints", "idoa_ombudsman"),
@@ -21632,10 +21639,15 @@ GUIDES = [
                 "could not confirm that from an official source, so ask the "
                 "community, and if you need a ruling, the Department of Public "
                 "Health.</p>",
-                "<p>Outdoors, the 15-foot rule in Section 15 applies to entrances "
-                "of public places and places of employment, so an outdoor smoking "
-                "spot has to be away from the doors. A community may also make "
-                "outdoor areas smoke-free on its own.</p>",
+                "<p>Outdoors, Section 70 of the Act bars smoking within 15 feet of "
+                "entrances, exits, windows that open and ventilation intakes that "
+                "serve an enclosed area where smoking is prohibited, so an outdoor "
+                "smoking spot has to be away from doors, opening windows and air "
+                "intakes. A community may also make outdoor areas smoke-free on "
+                "its own: Section 30 lets the person in control of a public place "
+                "or place of employment designate &ldquo;a non-enclosed area of a "
+                "public place or place of employment, including outdoor areas, as "
+                "an area where smoking is also prohibited&rdquo;.</p>",
             ]),
             ("What the state care rules say", [
                 "<p>The Illinois Department of Public Health&rsquo;s rules for "
@@ -21690,7 +21702,8 @@ GUIDES = [
                 "<li>May I have your written smoking policy, and does it cover "
                 "e-cigarettes?</li>"
                 "<li>Where, if anywhere, may a resident smoke: indoors, in their own "
-                "apartment or room, or outside, and how far from the doors?</li>"
+                "apartment or room, or outside, and how far from doors, windows "
+                "and air intakes?</li>"
                 "<li>Is there a supervision assessment, and who keeps the lighter or "
                 "matches if one is needed?</li>"
                 "<li>What happens if my parent uses oxygen?</li>"
@@ -21703,6 +21716,13 @@ GUIDES = [
                 "answers in writing. If you believe a place is breaking the Smoke "
                 "Free Illinois Act, IDPH&rsquo;s Smoke-Free Illinois page says any "
                 "person may submit a complaint by calling 866-973-4646 or online. "
+                "Its complaints page adds: &ldquo;Providing your name and/or phone "
+                "number is not required to submit a complaint.&rdquo; and &ldquo;If "
+                "you would prefer to speak with someone directly regarding a "
+                "violation, you may contact your local health department.&rdquo; "
+                "Section 55 of the Act states: &ldquo;No individual may be "
+                "discriminated against in any manner because of the exercise of "
+                "any rights afforded by this Act.&rdquo; "
                 "For a concern about a parent&rsquo;s care or rights once they live "
                 "there, the Illinois Department on Aging&rsquo;s Long-Term Care "
                 "Ombudsman Program is free. This page explains Illinois rules in "
