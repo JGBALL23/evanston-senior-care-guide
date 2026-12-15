@@ -30970,9 +30970,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemyQQF9tchmVmdQrt",
-   "utc": "2026-12-15T23:48Z",
+   "utc": "2026-12-15T23:49Z",
    "since_utc": "2026-12-15T23:48Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 79
+   },
+   "mark_utc": "2026-12-15T23:49:19Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39958,9 +39963,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-14T00:16Z",
-    "next_check_utc": "2026-12-16T00:16Z",
-    "last_result": "Read 14 Dec: scoreboard.daily 6-13 Dec and per_tag; Netlify 24 h. 7-day genuine visitors about 14 to 15 (8 Dec 6, 9 Dec 3), Facebook 2 (8 Dec 1, 13 Dec hol-lf-1213 1), referral 5 (partner emails 7-9 Dec), search 2; 0 tour-form views from people, 0 tour requests. fb-nsh-1210 0 at +48 h. Next authori…",
+    "last_checked_utc": "2026-12-15T23:49Z",
+    "next_check_utc": "2026-12-17T23:49Z",
+    "last_result": "Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json ready. 7-day genuine visitors about 14 (12 Dec unread): Facebook 4 (13 Dec hol-lf-1213 1; 15 Dec 3 to the VA caregiver guide incl. fb-wnk-1…",
     "last_added": 0
    },
    {
@@ -40085,6 +40090,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T23:49Z channel-yield +0: Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json…",
    "2026-12-15T21:28Z operator-next +0: 15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16…",
    "2026-12-15T15:48Z operator-next +0: 15 Dec 15:50Z: NEXT.md section 2 already holds the ordered TUE 15 DEC list of 50 (written 14 Dec ~20:00Z) and the WED 16 DEC follow-ups em-1216z01-z06 at the t…",
    "2026-12-15T15:18Z live-accuracy +0: 15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done)…",
@@ -40143,8 +40149,7 @@
    "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…",
    "2026-12-11T05:23Z search-presence +0: 11 Dec 2026, research web-search index (not Google): three searches matched to pages changed or added in package #263 and the VA stipend cluster from the 9 Dec…",
    "2026-12-11T05:22Z search-console +0: 11 Dec 2026: the newest read is still Make's of 9 Dec 19:41Z (period 9 Nov-6 Dec, repeated in this session's launch payload), already in cloud.json and used by…",
-   "2026-12-11T05:22Z draft-review +0: 11 Dec 2026: drafts 816121e holds one slug not on main (family-meeting-parent-care-siblings-illinois); it has its packet with counts line and verified correcti…",
-   "2026-12-11T05:22Z publish-ready +0: 11 Dec 2026: the one qualifying drafts page (family-meeting-parent-care-siblings-illinois, publish-ready after corrections, corrections verified 816121e) was p…"
+   "2026-12-11T05:22Z draft-review +0: 11 Dec 2026: drafts 816121e holds one slug not on main (family-meeting-parent-care-siblings-illinois); it has its packet with counts line and verified correcti…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
