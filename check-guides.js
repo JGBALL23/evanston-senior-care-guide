@@ -1959,8 +1959,17 @@ const wtcBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" h
 const HOL_SLUG = "noticed-changes-in-parent-holiday-visit";
 const HOL_OPEN = '<a class="dl-link" href="/downloads/holiday-visit-first-steps.pdf" download="Holiday-Visit-First-Steps.pdf">';
 const holBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" href="\/downloads\/holiday-visit-first-steps\.pdf"[\s\S]*?<\/p>/) || [""])[0];
+/* 13 Dec 2026 (ESCG worker, strategy lab): the move-in steps guide offers its
+   own one-page "about my parent" tour sheet with the same markup. Its one
+   block, on that one page, is set aside here as the holiday-visit block is;
+   any other dl-link anywhere still fails, and the block itself is checked
+   below. */
+const PRF_SLUG = "how-long-to-move-into-assisted-living-illinois";
+const PRF_OPEN = '<a class="dl-link" href="/downloads/about-my-parent-tour-sheet.pdf" download="About-My-Parent-Tour-Sheet.pdf">';
+const prfBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" href="\/downloads\/about-my-parent-tour-sheet\.pdf"[\s\S]*?<\/p>/) || [""])[0];
 const clOther = (s) => (s === "evanston-who-to-call" ? page[s].split(wtcBlock(page[s])).join("")
-  : s === HOL_SLUG ? page[s].split(holBlock(page[s])).join("") : page[s]);
+  : s === HOL_SLUG ? page[s].split(holBlock(page[s])).join("")
+  : s === PRF_SLUG ? page[s].split(prfBlock(page[s])).join("") : page[s]);
 check("tour checklist: no other guide, nor the guides index, carries it",
   SLUGS.filter((s) => CL_SLUGS.indexOf(s) === -1 && clOther(s).indexOf("dl-link") !== -1).length === 0 &&
   indexPage.indexOf("dl-link") === -1);
@@ -1991,6 +2000,20 @@ if (page[HOL_SLUG]) {
   check("holiday-visit sheet: a real one-page US Letter PDF under 200 KB",
     hRaw.slice(0, 5) === "%PDF-" && (hRaw.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length === 1 &&
     /\/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]/.test(hRaw) && hBuf.length < 200 * 1024, hBuf.length + " bytes");
+}
+if (page[PRF_SLUG]) {
+  const pb = prfBlock(page[PRF_SLUG]);
+  check("about-my-parent sheet: one link, on the move-in steps guide only",
+    page[PRF_SLUG].split(PRF_OPEN).length - 1 === 1 &&
+    SLUGS.filter((s) => s !== PRF_SLUG && page[s].indexOf("about-my-parent-tour-sheet.pdf") !== -1).length === 0);
+  check("about-my-parent sheet: says what it is, asks for nothing, no beacon, never a button",
+    />Print the page to bring to every tour<\/a>/.test(pb) && pb.indexOf("No email or sign-up.") !== -1 &&
+    !/<form|<input|mailto:|onclick|data-beacon|class="btn/i.test(pb));
+  const pBuf = fs.readFileSync(path.join(DIST, "downloads", "about-my-parent-tour-sheet.pdf"));
+  const pRaw = pBuf.toString("latin1");
+  check("about-my-parent sheet: a real one-page US Letter PDF under 200 KB",
+    pRaw.slice(0, 5) === "%PDF-" && (pRaw.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length === 1 &&
+    /\/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]/.test(pRaw) && pBuf.length < 200 * 1024, pBuf.length + " bytes");
 }
 check("tour checklist: the link says what it is and asks for nothing",
   />Download Free Tour Checklist<\/a>/.test(clBlock(home)) &&
