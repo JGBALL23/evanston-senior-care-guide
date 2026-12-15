@@ -8788,7 +8788,7 @@ GUIDES = [
         "bridge": ("Knowing which VA program sends help to the house is a "
                "different question from knowing whether a house, even with "
                "help, is still the safest place for your veteran parent."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-15",
         "listed": "2026-11-23",
         "title": "VA Home-Based Primary Care and Home Health Aide Care, Explained",
         "h1": "Can the VA send a doctor or a home health aide to your veteran&rsquo;s house?",
@@ -8800,7 +8800,7 @@ GUIDES = [
                    "and they are not the same thing.</strong> <strong>Home "
                    "Based Primary Care</strong> sends a VA team of health care professionals to the veteran's own home, including primary care visits by a physician, nurse practitioner or physician assistant. "
                    "<strong>Homemaker and Home Health Aide Care</strong> "
-                   "sends a trained aide, supervised by a registered nurse, "
+                   "sends a trained aide (in certain circumstances supervised by a registered nurse) "
                    "to help with daily activities such as bathing, dressing "
                    "and grocery shopping. For both, the veteran must be enrolled in VA health care, meet the clinical need or criteria for the service, and the service must be available. The aide program adds one more condition: the veteran must also be eligible for community care."),
         "sources": srcs("va_hbpc", "va_hhha", "va_ltc_overview", "va_phcbs_notice", "va_vdc", "va_caregiver_compare"),
@@ -8845,20 +8845,27 @@ GUIDES = [
             ]),
             ("Homemaker and Home Health Aide Care, in VA.gov's own words", [
                 "<p>VA.gov's page states the eligibility rule in one line: "
-                "&ldquo;All enrolled Veterans are eligible for Homemaker "
-                "Home Health Aide Care&rdquo; if they are also eligible for "
-                "community care, meet the clinical criteria, and the "
-                "service is available where they live. It serves veterans "
-                "&ldquo;of any age&rdquo;, including those who are isolated "
-                "or whose caregiver is under strain &mdash; the same framing "
-                "HBPC uses.</p>",
-                "<p>The aide is not a nurse. VA.gov is specific that a "
-                "registered nurse supervises the aide, who comes to help the veteran &ldquo;take care of themselves and their daily activities&rdquo;: eating, "
-                "dressing, grooming, bathing, toileting, moving between "
-                "places, and grocery shopping. &ldquo;Services are based on "
-                "your assessed needs&rdquo;, the page says, and a visit "
-                "schedule can run from several times a week to "
-                "occasionally, continuing &ldquo;for as long as you need extra help with your daily activities&rdquo;.</p>",
+                "&ldquo;All enrolled Veterans are eligible for the "
+                "Homemaker/Home Health Aide program IF they are eligible "
+                "for Community Care services, meet the clinical criteria "
+                "for the service, and it is available in their area.&rdquo; "
+                "It serves veterans &ldquo;of any age&rdquo; who need help to "
+                "safely complete their daily activities, and the page adds "
+                "that the services can be used as part of an alternative to "
+                "nursing home care and for respite care at home for the "
+                "veteran and their family caregiver.</p>",
+                "<p>The aide is not a nurse. VA.gov says homemakers and home "
+                "health aides &ldquo;are not nurses, but, in certain "
+                "circumstances, they are supervised by a registered nurse "
+                "who will help assess the Veteran&rsquo;s daily living "
+                "needs.&rdquo; The page's examples of help include eating, "
+                "getting dressed, personal grooming, bathing, using the "
+                "bathroom, moving around the home, grocery shopping, light "
+                "meal preparation, tidying the veteran's main living space "
+                "and going with the veteran to appointments. The services "
+                "&ldquo;are based on your assessed needs&rdquo;, the page "
+                "says, and &ldquo;The number of hours per week of services "
+                "provided are dependent upon your unique needs.&rdquo;</p>",
                 "<p>A copay &ldquo;may be charged based on your VA "
                 "service-connected disability status&rdquo;, again with no "
                 "dollar figure published. The page does not compare this "
@@ -8876,8 +8883,8 @@ GUIDES = [
                 "website applies everywhere.</p>",
                 "<p>One wording difference is worth noticing rather than "
                 "flattening: the Homemaker and Home Health Aide page adds "
-                "that the veteran must be &ldquo;eligible for community "
-                "care&rdquo;, a phrase the Home Based Primary Care page does "
+                "that the veteran must be &ldquo;eligible for Community "
+                "Care services&rdquo;, a phrase the Home Based Primary Care page does "
                 "not use. VA&rsquo;s own policy notice on purchased home and community-based services (VHA Notice 2024-01), linked from the aide page, explains it: homemaker and home health aide care is one of the purchased home and community-based services (PHCBS) it covers, and &ldquo;To receive PHCBS care, Veterans must satisfy one of the eligibility criteria for the Veterans Community Care Program established by the VA MISSION Act of 2018&rdquo;. Home Based Primary Care visits are made by VA&rsquo;s own staff team. Ask the VA social worker handling the case whether the veteran meets the community care criteria.</p>",
             ]),
             ("Not Veteran Directed Care, and not the caregiver stipend", [
