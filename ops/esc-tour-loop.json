@@ -1209,21 +1209,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1075",
-   "key": "hospital-discharge-professional-channels-20261215",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "task": "THE HOSPITAL DISCHARGE OPPORTUNITY, THROUGH PROFESSIONAL CHANNELS (owner, 14 Dec 2026: \"Investigate the hospital discharge opportunity through appropriate professional channels while preserving privacy protections, editorial independence, and quality standards.\"). FIRST read ANNEX outreach and ANNEX build, then run python3 ops/loopctl.py research hospital discharge: many files touch this; read their verdicts, do not repeat their looks. A family at a discharge chooses a place within days; seven of our nine best-ranked unsent guides are about that moment; no first email has ever gone to the people who prepare that family. This is an investigation with one first test, not a batch. (1) MAP, from each organisation's own public pages read today: for the hospitals and rehabilitation units a family near Evanston is discharged from, who prepares the family (case management, social work, a patient and family resource centre or health library, palliative care, the rehabilitation unit) and what written material the hospital already gives or links. (2) CHANNELS, each checked on its own site and none taken from memory: the professional associations of those staff in Illinois (case management, hospital social work, continuity of care, aging life care managers) with their resource pages, newsletters and chapters; the referral directories they search (2-1-1 is done); the State's and the Area Agency's lists; continuing-education and community-resource pages. (3) For each route: who keeps it; the public way in; what it would need from us; what stops it (a fee, an account, an agreement, a telephone call, a meeting, a CAPTCHA, the owner's name or time: noted as a finding, never worked around, never asked of the owner by you). (4) THE ASSET: decide from what the hospitals already hand out whether one page for discharge staff to give a family is missing (the questions before a discharge, the fast appeal, observation status, the screening, bed hold, pending Medicaid: from live guides, every figure sourced). Missing: build it as a review pull request. Covered by the hospitals' own material: say so and build nothing. (5) FIRST TEST: for the two or three routes that pass every email safeguard, one email each for the operator, in ops/growth.json and NEXT.md. LIMITS: no patient or resident information is asked for, collected or stored, by us or through anyone; nothing implies a hospital's endorsement, a referral arrangement or a fee; no community is recommended; Westminster Place is not contacted. RESULT: ops/research/hospital-discharge-channels-2026-12-15.md (the map, each route with its verdict, what was built and why), and project-add with a metric and a kill rule if a route is worth working.",
-   "evidence": "ACQ-1074's result (15 Dec 00:14Z): hospital and rehabilitation social work had no first email ever shipped and the class is marked used up until 27 Dec. ops/research/ranked-but-never-sent-2026-12-14.md: seven of nine best-ranked unsent guides are hospital-to-nursing-home decisions (preadmission screening 184 impressions at position 11.7). ops/strategy/SCORECARD.md line 9.",
-   "expected_tour_acquisition_value": "The moment nearest to a tour decision, reached through the staff a family already trusts there, with pages that already rank. Read: tagged visitors to the discharge guides and tour-path steps from them.",
-   "executor": "worker (research, a review pull request if the asset is missing, texts for the operator; the supervising session alone sends)",
-   "done_when": "the research file holds the map and each route's verdict; the asset is built or its absence explained; the first test is ready for the operator or the file says why no route passes; what only the owner could open is listed there as a finding.",
-   "source": "supervisor",
-   "priority": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T00:44Z"
-  },
-  {
    "id": "ACQ-1076",
    "key": "attribution-within-the-notice-20261215",
    "workstream": "conversion",
@@ -28161,6 +28146,48 @@
    "lesson": "Verify-our-line emails that got no answer are the natural carriers for a ranked page: same thread, one new question; check them first before cold classes.",
    "done_utc": "2026-12-15T00:14Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1075",
+   "key": "hospital-discharge-professional-channels-20261215",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "task": "THE HOSPITAL DISCHARGE OPPORTUNITY, THROUGH PROFESSIONAL CHANNELS (owner, 14 Dec 2026: \"Investigate the hospital discharge opportunity through appropriate professional channels while preserving privacy protections, editorial independence, and quality standards.\"). FIRST read ANNEX outreach and ANNEX build, then run python3 ops/loopctl.py research hospital discharge: many files touch this; read their verdicts, do not repeat their looks. A family at a discharge chooses a place within days; seven of our nine best-ranked unsent guides are about that moment; no first email has ever gone to the people who prepare that family. This is an investigation with one first test, not a batch. (1) MAP, from each organisation's own public pages read today: for the hospitals and rehabilitation units a family near Evanston is discharged from, who prepares the family (case management, social work, a patient and family resource centre or health library, palliative care, the rehabilitation unit) and what written material the hospital already gives or links. (2) CHANNELS, each checked on its own site and none taken from memory: the professional associations of those staff in Illinois (case management, hospital social work, continuity of care, aging life care managers) with their resource pages, newsletters and chapters; the referral directories they search (2-1-1 is done); the State's and the Area Agency's lists; continuing-education and community-resource pages. (3) For each route: who keeps it; the public way in; what it would need from us; what stops it (a fee, an account, an agreement, a telephone call, a meeting, a CAPTCHA, the owner's name or time: noted as a finding, never worked around, never asked of the owner by you). (4) THE ASSET: decide from what the hospitals already hand out whether one page for discharge staff to give a family is missing (the questions before a discharge, the fast appeal, observation status, the screening, bed hold, pending Medicaid: from live guides, every figure sourced). Missing: build it as a review pull request. Covered by the hospitals' own material: say so and build nothing. (5) FIRST TEST: for the two or three routes that pass every email safeguard, one email each for the operator, in ops/growth.json and NEXT.md. LIMITS: no patient or resident information is asked for, collected or stored, by us or through anyone; nothing implies a hospital's endorsement, a referral arrangement or a fee; no community is recommended; Westminster Place is not contacted. RESULT: ops/research/hospital-discharge-channels-2026-12-15.md (the map, each route with its verdict, what was built and why), and project-add with a metric and a kill rule if a route is worth working.",
+   "evidence": "ACQ-1074's result (15 Dec 00:14Z): hospital and rehabilitation social work had no first email ever shipped and the class is marked used up until 27 Dec. ops/research/ranked-but-never-sent-2026-12-14.md: seven of nine best-ranked unsent guides are hospital-to-nursing-home decisions (preadmission screening 184 impressions at position 11.7). ops/strategy/SCORECARD.md line 9.",
+   "expected_tour_acquisition_value": "The moment nearest to a tour decision, reached through the staff a family already trusts there, with pages that already rank. Read: tagged visitors to the discharge guides and tour-path steps from them.",
+   "executor": "worker (research, a review pull request if the asset is missing, texts for the operator; the supervising session alone sends)",
+   "done_when": "the research file holds the map and each route's verdict; the asset is built or its absence explained; the first test is ready for the operator or the file says why no route passes; what only the owner could open is listed there as a finding.",
+   "source": "supervisor",
+   "priority": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T00:44Z",
+   "result": "Map, channels, asset and first test done (ops/research/hospital-discharge-channels-2026-12-15.md). Earlier looks read first, not repeated. Hospitals: Endeavor Evanston and Saint Francis publish no discharge material and no route but the telephone; the State's Hospital Discharge Planning page links only national material. Professional channels read today on their own sites: ACMA Illinois (presentations, exhibitor fee), NASW Illinois (paid ads $325/month), ALCA Midwest (sponsorship), CMSA Mid-America and SSWLHC (membership, 403), IHA and the State (no route): none passes the email safeguards, so no new email; phone routes recorded as findings, nothing asked of the owner. Asset missing, so built: one-page Illinois discharge-questions printable from six live guides, review PR #327, two independent readers, corrections verified. First test: offer the sheet in follow-ups to classes that already meet these families, once merged (project PJ33, kill rule 30 days).",
+   "verdicts": {
+    "ACMA Illinois": "watch",
+    "CMSA Mid-America": "watch",
+    "SSWLHC Illinois": "watch",
+    "NASW Illinois": "drop (money)",
+    "ALCA Midwest": "drop (money)",
+    "IHA": "drop",
+    "Illinois Dept on Aging": "drop",
+    "hospital case management": "finding: telephone only"
+   },
+   "sources": [
+    "ilaging.illinois.gov/programs/caregiver/hospital-discharge-planning.html",
+    "acmaweb.org Illinois chapter",
+    "naswil.org",
+    "aginglifecare.org Midwest chapter",
+    "cmsa.org chapter finder",
+    "team-iha.org",
+    "endeavorhealth.org community programs",
+    "saintfrancisevanston.org"
+   ],
+   "lesson": "Professional associations of discharge staff in Illinois sell access (ads, exhibits, sponsorship); the free route to those staff is through the public classes that already meet the same families, carrying a printable they can hand on.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33"
+   },
+   "done_utc": "2026-12-15T01:20Z"
   }
  ],
  "blocked": [],
@@ -28171,7 +28198,7 @@
   "picked": "ACQ-1074 done",
   "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
- "last_verified_action": "ACQ-1074 done 2026-12-15T00:14Z: 6 follow-ups ready for Wed 16 Dec 14:30Z, first in the day's order (NEXT.md), each the one in-thread follow-up naming one guide already ranking at Google posit…",
+ "last_verified_action": "ACQ-1075 done 2026-12-15T01:20Z: Map, channels, asset and first test done (ops/research/hospital-discharge-channels-2026-12-15.md). Earlier looks read first, not repeated. Hospitals: Endeavor …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29208,9 +29235,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:11Z",
+   "utc": "2026-12-15T01:20Z",
    "since_utc": "2026-12-15T01:11Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "time_s": {
+    "projects": 553,
+    "tasks": 10
+   },
+   "mark_utc": "2026-12-15T01:20:23Z",
+   "deliverables": [
+    "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
@@ -37612,8 +37647,10 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 8,
+    "open_prs": [
+     327
+    ],
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-17T13:53Z",
     "last_planned_utc": "2026-12-14T13:53Z",
     "last_plan_result": "Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen-ministry are held by growth.json ready_stock_hold because operator stock is 266 against a target of 250. No candidate passes gate (3): ever…"
@@ -58531,6 +58568,21 @@
     ],
     "not_before_utc": "2027-01-12T18:00Z",
     "updated_utc": "2026-12-13T22:22Z"
+   },
+   {
+    "name": "The discharge-questions sheet in the hands of the people who prepare families for a discharge",
+    "goal": "Families near Evanston facing a hospital discharge to a nursing home or rehab get the one-page Illinois questions sheet from someone they already trust there (an ombudsman, a SHIP counsellor, a care manager who does placement, an elder-law office), read the guides behind it and reach the tour path.",
+    "metric": "sheet-dc tagged genuine visitors on the six discharge guides and fetches of /downloads/hospital-discharge-questions.pdf (tag_read.py and the monitor's pdf_opens read); tour-path steps whose arrival note is sheet-dc.",
+    "why": "15 Dec 2026 (ACQ-1075): no professional association route passes the email safeguards (ACMA Illinois: presentations and exhibitor fees; NASW Illinois: paid ads $325/month; ALCA Midwest: sponsorship; CMSA Mid-America and SSWLHC: membership, sites 403; IHA and the State: no route); the hospitals' and the State's discharge material is national and misses Illinois screening, bed hold and pending Medicaid; seven of nine best-ranked never-sent guides are this moment (ops/research/ranked-but-never-sent-2026-12-14.md). Built: PR #327.",
+    "plan": "1 (15 Dec) the sheet as review PR #327, verified by two independent readers. 2 after merge: the operator's next follow-ups in the classes that already had first emails and meet these families (Long-Term Care Ombudsman, SHIP sites, placement care managers, elder-law offices) offer the sheet for a family facing a discharge, tagged sheet-dc; texts written by the worker under ANNEX outreach. 3 +14 days after the first such send: read sheet-dc. 4 if read > 0: a link to the sheet from the six guides (one review PR).",
+    "next_step": "after PR #327 is merged: write the follow-up sentences offering the sheet in the four classes (ops/proposals, ops/growth.json)",
+    "kill_when": "No sheet-dc genuine visitor and no genuine fetch of the PDF 30 days after the first follow-up offering it ships: stop offering it and say so in the log.",
+    "id": "PJ33",
+    "status": "active",
+    "stage": "investigate",
+    "added_utc": "2026-12-15T01:20Z",
+    "added_by": "cse_014eaiSasr1BtKVPWKKTXPjP",
+    "log": []
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
