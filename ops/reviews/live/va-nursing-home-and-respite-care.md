@@ -119,3 +119,16 @@ Corrections verified
 Reader: agent in cse_014eaiSeq2iEEjAp7H6tdS5A
 
 Corrections verified: 2026-12-11, agent in cse_014eaiSeq2iEEjAp7H6tdS5A (commit c2d46f4, PR #267).
+
+## Audit 15 Dec 2026 (ACQ-1078, session cse_014eaiSasr1BtKVPWKKTXPjP)
+
+quotecheck --all on main c2e299d: 1 NOT FOUND. https://www.va.gov/geriatrics/pages/Respite_Care.asp was rewritten (read 15 Dec 2026, curl, HTTP 200).
+
+| Guide's claim | Source today (heading "What is Respite Care?") | Result |
+|---|---|---|
+| Nursing Home Respite Care "pays for a Veteran to go to a nursing home" while the family is away for a few days | "Nursing Home Respite Care is a service that pays for a Veteran to stay in a nursing home on a short-term basis when respite support is needed. It can be used when a caregiver travels, needs a temporary break from caregiving responsibilities, or is unable to provide care due to illness, hospitalization, or another temporary circumstance ... Nursing home respite may take place in a VA Community Living Center or a community nursing home." | NOT FOUND, and the guide's "away for a few days" is narrower than the page: correction |
+| Home Respite Care "pays for a person to come to a Veteran's home," | "pays for a person to come to a Veterans home" (no apostrophe on the page) | wording: inside quotation marks the source is copied exactly; paraphrased without quotation marks instead |
+| "This type of respite should be scheduled in advance." | still on the page | same |
+
+Corrections applied: claude/accuracy-20261214 5f4a457 (PR #325), 15 Dec 2026, cse_014eaiSasr1BtKVPWKKTXPjP; reviewed 2026-12-15 (listed kept); quotecheck 49/49 found; guides index unchanged against main.
+Quotations checked: 49. Claims scope-checked: 3. Scope defects: 1. Corrections required: 2.
