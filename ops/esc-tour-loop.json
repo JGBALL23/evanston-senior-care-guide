@@ -241,27 +241,6 @@
    "note": "Guide changed 30 Nov (3da572e); 28-day rule until 28 Dec."
   },
   {
-   "id": "ACQ-497",
-   "task": "Live-page addition (from F313): in illinois-home-delivered-meals, section on group (congregate) dining or 'Finding the agency that covers Evanston', add one sourced local sentence: the City of Evanston's Levy Senior Center page says 'The Senior Congregate Meal Program has closed as of August 2026' and lists other meal programs, the nearest being 'The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.' (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026; re-read the same day). Scope: Evanston's own group-dining program; home-delivered meals are not affected by that sentence. Small review PR from current main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F313-evanston-congregate-closed",
-   "evidence": "F313 3 Dec 2026: City of Evanston Senior Social Services page (allowed host) states the closure and lists alternatives; the live meals guide (reviewed 17 Nov) speaks only of statewide group dining and names no Evanston change.",
-   "expected_tour_acquisition_value": "Gives Evanston families a correct, current local answer on the meals page they reach; local accuracy builds the trust that precedes a tour request.",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the sentence, build and suites pass, quotation checker FOUND, reader verified",
-   "score": 10.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T10:30Z",
-   "not_before_utc": "2026-12-15T15:00Z",
-   "note": "Meals guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z."
-  },
-  {
    "id": "ACQ-499",
    "task": "Live-page addition (from F318): in assisted-living-quote-checklist-illinois, in 'The checklist: is everything in writing?', add one line on medication help: which of the three levels the quote includes and what each costs, sourced to 77 Ill. Adm. Code 295.4010(g)(5): the service plan states 'Whether the resident requires medication reminders, supervision of self-administered medication, or medication administration' (and 295.4010(b)(3): a registered nurse joins the plan when the resident receives 'medication administration'). Read on ftp.ilga.gov 3 Dec 2026; re-read the same day and cite ilga.gov. Scope: licensed Illinois assisted living and shared housing establishments. Small review PR from current main, reader-verified.",
    "workstream": "conversion",
@@ -281,27 +260,6 @@
    "found_utc": "2026-12-03T10:35Z",
    "not_before_utc": "2026-12-29T15:00Z",
    "note": "Quote checklist changed 1 Dec; 28-day rule until 29 Dec."
-  },
-  {
-   "id": "ACQ-500",
-   "task": "Live-page addition (from F319): in medicare-durable-medical-equipment-coverage (reviewed 17 Nov), add a short sourced passage on home oxygen from Medicare.gov 'Oxygen equipment & accessories' (read 3 Dec 2026; re-read the same day): Part B 'covers oxygen and oxygen equipment for use in your home, if you're eligible'; the eligibility conditions as listed under 'Who's eligible'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'; 'you'll rent oxygen equipment from a supplier for 36 months'; the supplier 'must provide you with equipment that fits your needs, including your mobility needs both inside and outside your home'. Scope: Original Medicare; a Medicare Advantage plan's rules may differ (say so). If Medicare.gov's moving/travel answer can be read, add what happens when a parent moves; otherwise say nothing about it. If F311's excluded-items source has been found by then, apply it in the same commit (ONE CHECK). Small review PR from current main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F319-dme-oxygen",
-   "evidence": "F319 3 Dec 2026: Medicare.gov oxygen page read; text search of the live equipment guide (25 impressions, position 40.5): no mention of oxygen.",
-   "expected_tour_acquisition_value": "Families of a parent on oxygen who is weighing a move find the cost and supplier rules on our equipment page; widens the queries the page can answer.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the passage, build and suites pass, quotation checker FOUND, reader verified",
-   "score": 8.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T10:35Z",
-   "not_before_utc": "2026-12-15T15:00Z",
-   "note": "Equipment guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z."
   },
   {
    "id": "ACQ-503",
@@ -962,22 +920,23 @@
    "note": "15 Dec 2026-12-15T15:03Z: #328 not merged yet; the RELATED-slot conflict only exists once #337 lands via #328. Resume on that merge."
   },
   {
-   "id": "ACQ-1117",
-   "task": "Verify the corrections to medicare-durable-medical-equipment-coverage (commit 5a8056b on claude/live-additions-20261215)",
-   "workstream": "technical",
-   "lane": "technical",
+   "id": "ACQ-1118",
+   "task": "Recommended addition (reader check of f03a170, ops/reviews/live/illinois-home-delivered-meals.md): in illinois-home-delivered-meals, give the phone number the City of Evanston page lists for each of the four further group meal sites (and the Rand Road site's meal days), after PR #341 merges; one commit from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
    "source": "followup",
-   "key": "verify-live:medicare-durable-medical-equipment-coverage:5a8056b",
-   "priority": 1,
-   "evidence": "reader review of 06ce944/45d668d: C1, C2, A1, A2 applied in 5a8056b",
-   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 2,
-   "confidence": 4,
+   "key": "meals-city-sites-phones",
+   "priority": 2,
+   "evidence": "reader check 15 Dec 2026: the guide says call before you go but gives a number only for the Niles Senior Center; the City page lists one for each site",
+   "expected_tour_acquisition_value": "Evanston families can act on the call-first advice from the meals page they reach",
+   "impact": 1,
+   "confidence": 5,
    "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T15:15Z"
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the numbers, suites pass, quotecheck FOUND, reader verified",
+   "status": "waiting_on_owner",
+   "waiting_for": "merge of PR #341 (same section)",
+   "found_utc": "2026-12-15T15:17Z"
   }
  ],
  "completed": [
@@ -29251,6 +29210,98 @@
    },
    "done_utc": "2026-12-15T15:15Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1117",
+   "task": "Verify the corrections to medicare-durable-medical-equipment-coverage (commit 5a8056b on claude/live-additions-20261215)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-durable-medical-equipment-coverage:5a8056b",
+   "priority": 1,
+   "evidence": "reader review of 06ce944/45d668d: C1, C2, A1, A2 applied in 5a8056b",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:15Z",
+   "result": "Second independent reader agent checked 5a8056b on the equipment guide: C1 (all three oxygen conditions required, plus the other route), C2 (six-monthly maintenance coinsurance), A1 (new 36-month period after 5 years) and A2 (call the supplier when refills run low) all exact and in scope; quotecheck 43/43 found. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.medicare.gov/coverage/oxygen-equipment-accessories",
+    "ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
+   },
+   "done_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-497",
+   "task": "Live-page addition (from F313): in illinois-home-delivered-meals, section on group (congregate) dining or 'Finding the agency that covers Evanston', add one sourced local sentence: the City of Evanston's Levy Senior Center page says 'The Senior Congregate Meal Program has closed as of August 2026' and lists other meal programs, the nearest being 'The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.' (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026; re-read the same day). Scope: Evanston's own group-dining program; home-delivered meals are not affected by that sentence. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F313-evanston-congregate-closed",
+   "evidence": "F313 3 Dec 2026: City of Evanston Senior Social Services page (allowed host) states the closure and lists alternatives; the live meals guide (reviewed 17 Nov) speaks only of statewide group dining and names no Evanston change.",
+   "expected_tour_acquisition_value": "Gives Evanston families a correct, current local answer on the meals page they reach; local accuracy builds the trust that precedes a tour request.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sentence, build and suites pass, quotation checker FOUND, reader verified",
+   "score": 10.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:30Z",
+   "not_before_utc": "2026-12-15T15:00Z",
+   "note": "Meals guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z.",
+   "result": "Review PR #341 (claude/live-additions-20261215) adds to illinois-home-delivered-meals the City of Evanston's statement that its Senior Congregate Meal Program closed as of August 2026, the Niles Senior Center as the first listed alternative, four further City-listed sites with a call-first note, and that home delivery is not affected; footnote dates these figures to 15 Dec 2026 (one check-guides.js list re-pinned, listed under Tests changed). Reader reopened a09de88 on the read date; fixed in f03a170; corrections verified. Suites pass; quotecheck 2/2.",
+   "sources": [
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php"
+   ],
+   "lesson": "A live-page addition from a source read after the guide's review date needs figures_except in the same commit, and the footnote-exception list in check-guides.js re-pinned; two such additions must share one branch, since both edit that assertion.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#341"
+   },
+   "done_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-500",
+   "task": "Live-page addition (from F319): in medicare-durable-medical-equipment-coverage (reviewed 17 Nov), add a short sourced passage on home oxygen from Medicare.gov 'Oxygen equipment & accessories' (read 3 Dec 2026; re-read the same day): Part B 'covers oxygen and oxygen equipment for use in your home, if you're eligible'; the eligibility conditions as listed under 'Who's eligible'; 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount'; 'you'll rent oxygen equipment from a supplier for 36 months'; the supplier 'must provide you with equipment that fits your needs, including your mobility needs both inside and outside your home'. Scope: Original Medicare; a Medicare Advantage plan's rules may differ (say so). If Medicare.gov's moving/travel answer can be read, add what happens when a parent moves; otherwise say nothing about it. If F311's excluded-items source has been found by then, apply it in the same commit (ONE CHECK). Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F319-dme-oxygen",
+   "evidence": "F319 3 Dec 2026: Medicare.gov oxygen page read; text search of the live equipment guide (25 impressions, position 40.5): no mention of oxygen.",
+   "expected_tour_acquisition_value": "Families of a parent on oxygen who is weighing a move find the cost and supplier rules on our equipment page; widens the queries the page can answer.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and suites pass, quotation checker FOUND, reader verified",
+   "score": 8.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:35Z",
+   "not_before_utc": "2026-12-15T15:00Z",
+   "note": "Equipment guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z.",
+   "result": "Review PR #341 adds to medicare-durable-medical-equipment-coverage a sourced home oxygen section from Medicare.gov (Part B coverage, the three required conditions and the other route, 20% after the deductible, 36-month rental, supply up to 5 years and a new period after, six-monthly maintenance coinsurance, supplier duties, call when refills run low), scoped to Original Medicare with Medicare Advantage readers sent to their plan; footnote dates the figures to 15 Dec 2026. Review: publish-ready after corrections; C1, C2, A1, A2 applied in 5a8056b; corrections verified. Moving/travel answers not readable on the page, so not stated. Suites pass; quotecheck 43/43.",
+   "sources": [
+    "https://www.medicare.gov/coverage/oxygen-equipment-accessories"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#341"
+   },
+   "done_utc": "2026-12-15T15:17Z"
   }
  ],
  "blocked": [],
@@ -29261,7 +29312,7 @@
   "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
   "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
- "last_verified_action": "ACQ-1116 done 2026-12-15T15:15Z: Independent reader agent reviewed the home oxygen section (06ce944, 45d668d): 10 quotations found; verdict publish-ready after corrections. C1 scope: the three…",
+ "last_verified_action": "ACQ-500 done 2026-12-15T15:17Z: Review PR #341 adds to medicare-durable-medical-equipment-coverage a sourced home oxygen section from Medicare.gov (Part B coverage, the three required conditi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30299,19 +30350,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:16Z",
+   "utc": "2026-12-15T15:17Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 744,
+    "tasks": 836,
     "planning": 27
    },
-   "mark_utc": "2026-12-15T15:15:51Z",
+   "mark_utc": "2026-12-15T15:17:23Z",
    "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md"
+    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
+    "verification:ops/reviews/live/medicare-durable-medical-equipment-coverage.md",
+    "pr:#341",
+    "pr:#341"
    ]
   },
   "monitor": {
@@ -38704,9 +38758,10 @@
      329,
      332,
      333,
-     336
+     336,
+     341
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
