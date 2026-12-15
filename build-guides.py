@@ -6234,6 +6234,8 @@ GUIDES = [
                "different question from knowing whether living alone, even "
                "well-fed, is still safe."),
         "reviewed": "2026-11-17",
+        "figures_except": ("the City of Evanston group-dining details, "
+                           "read from the City of Evanston page on 15 December 2026"),
         "title": "Can My Parent Get Home-Delivered Meals in Illinois?",
         "h1": "Can my parent get home-delivered meals in Illinois?",
         "desc": ("Illinois funds home-delivered meals and group dining for adults "
@@ -6303,7 +6305,7 @@ GUIDES = [
                 "this guide can read and quote text from, so it will not "
                 "name a specific agency, address or direct phone number here "
                 "that it did not itself verify on the page. The department&rsquo;s nutrition page says to contact your Area Agency on Aging or a nutrition provider in your area, and it also lists the <strong>Senior HelpLine</strong> at <strong>1-800-252-8966 (711 TRS)</strong> if you would rather ask by phone.</p>",
-                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
+                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; It lists four more: another in Niles, one on Rand Road, one in Arlington Heights and one in Wheeling. It does not say whether these sites serve Evanston residents, so call before you go. That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This is a different program from the one most families "
