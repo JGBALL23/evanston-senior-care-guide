@@ -822,6 +822,35 @@ SRC = {
                           'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/selection.html'),
     "evanston_ombudsman": ('City of Evanston — Long-Term Care Ombudsman',
                            'https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php'),
+    # Who to call in Skokie, 2026-12-15 (ESCG worker ACQ-914): the Village of
+    # Skokie's and Niles Township's own pages for their own services, read
+    # that day (owner's rule of 15 Dec 2026 on official sites).
+    "skokie_human_services": ('Village of Skokie \u2014 Human Services',
+                              'https://www.skokie.org/1534/Human-Services'),
+    "skokie_senior_disability": ('Village of Skokie \u2014 Senior and Disability Services',
+                                 'https://www.skokie.org/1544/Senior-and-Disability-Services'),
+    "skokie_reassurance": ('Village of Skokie \u2014 Senior Reassurance Program',
+                           'https://www.skokie.org/1543/Senior-Reassurance-Program'),
+    "skokie_ship": ('Village of Skokie \u2014 Senior Health Insurance Program (SHIP)',
+                    'https://www.skokie.org/1542/Senior-Health-Insurance-Program-SHIP'),
+    "skokie_benefit_access": ('Village of Skokie \u2014 Benefit Access Assistance',
+                              'https://www.skokie.org/1536/Benefit-Access-Assistance'),
+    "skokie_transportation": ('Village of Skokie \u2014 Transportation Services',
+                              'https://www.skokie.org/212/Transportation-Services'),
+    "skokie_social_services": ('Village of Skokie \u2014 Social Services and Resource Coordination',
+                               'https://www.skokie.org/211/Social-Services-Resource-Coordination'),
+    "skokie_disability": ('Village of Skokie \u2014 Disability Services and Lending Closet',
+                          'https://www.skokie.org/199/Disability-Services'),
+    "niles_twp_social": ('Niles Township \u2014 Social Services Office',
+                         'https://www.nilestownshipgov.com/167/Social-Services-Office'),
+    "niles_twp_programs": ('Niles Township \u2014 Programs and Assistance',
+                           'https://www.nilestownshipgov.com/170/Programs-Assistance'),
+    "niles_twp_faq": ('Niles Township \u2014 FAQs',
+                      'https://www.nilestownshipgov.com/237/FAQs'),
+    "niles_twp_legal": ('Niles Township \u2014 Legal Assistance',
+                        'https://www.nilestownshipgov.com/205/Legal-Assistance'),
+    "niles_twp_pantry": ('Niles Township \u2014 Food Pantry',
+                         'https://www.nilestownshipgov.com/162/Food-Pantry'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
@@ -22127,6 +22156,147 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "skokie-who-to-call",
+        "bridge": ("A list of offices tells you whom to ring; it cannot tell you "
+                   "what kind of help your parent needs now."),
+        "reviewed": "2026-12-15",
+        "title": "Who to Call in Skokie When a Parent Needs Help",
+        "h1": "Who to call in Skokie when an older parent needs help",
+        "desc": ("Public offices that help Skokie families with an older "
+                 "parent: Village human services, Niles Township, the Senior "
+                 "HelpLine and abuse reporting."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions in Skokie, start with the "
+                   "Village&rsquo;s Human Services line, 847-933-8208.</strong> "
+                   "The Village of Skokie&rsquo;s Health and Human Services "
+                   "Department, 5127 Oakton Street, runs check-in calls, help "
+                   "with Benefit Access applications, Medicare counseling, "
+                   "transportation help and a lending closet for mobility "
+                   "equipment. The Illinois Department on Aging&rsquo;s Senior "
+                   "HelpLine, 1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 "
+                   "p.m., links people 60 and older and their caregivers to "
+                   "local services. Niles Township, which serves Skokie, runs "
+                   "General Assistance, Emergency Assistance, a food pantry and "
+                   "a legal help desk for residents 60 and older. For suspected "
+                   "abuse, neglect or exploitation of an older person, the "
+                   "statewide, 24-hour Adult Protective Services Hotline is "
+                   "1-866-800-1409."),
+        "sources": srcs("skokie_human_services", "skokie_senior_disability",
+                        "skokie_reassurance", "skokie_ship",
+                        "skokie_benefit_access", "skokie_transportation",
+                        "skokie_social_services", "skokie_disability",
+                        "niles_twp_social", "niles_twp_programs",
+                        "niles_twp_faq", "niles_twp_legal", "niles_twp_pantry",
+                        "idoa_helpline", "idoa_aps_program",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Village of Skokie Human Services.</strong> The "
+                "Village&rsquo;s Health and Human Services Department is at 5127 "
+                "Oakton Street. Its Human Services pages give "
+                '<a href="tel:+18479338208">847-933-8208</a>, Monday to Friday '
+                "8:30 a.m. to 5 p.m. The Village says it offers &ldquo;short-term "
+                "counseling, resource navigation, and support to connect "
+                "residents with essential services.&rdquo; Its Senior and "
+                "Disability Services page gives the Village&rsquo;s main number, "
+                '<a href="tel:+18476730500">847-673-0500</a>.</p>',
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 TRS), Monday '
+                "to Friday, 8:30 a.m. to 5:00 p.m. The Department on Aging "
+                "describes it as &ldquo;linking individuals aged 60 and older and "
+                "their caregivers to local resources and support services in "
+                "their communities.&rdquo;</p>",
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>The Department on Aging says: &ldquo;To report suspected "
+                "abuse, neglect, exploitation of and self-neglect of an older "
+                "person, call the statewide, 24-hour Adult Protective Services "
+                'Hotline&rdquo;: <a href="tel:+18668001409">1-866-800-1409</a>. '
+                "For deaf and speech-impaired callers it gives Illinois Relay at "
+                "711. "
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>",
+                "<p>For a parent in a nursing home or other long-term care "
+                "facility in suburban Cook County, the Department&rsquo;s list of "
+                "regional Long-Term Care Ombudsman programs gives Legal Aid "
+                'Chicago, <a href="tel:+18884018200">(888) 401-8200</a>, for '
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "The list was last updated on 17 February 2025, by its own "
+                "date.</p>",
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p><strong>Check-in calls.</strong> The Village&rsquo;s Senior "
+                "Reassurance Program, it says, &ldquo;ensures that seniors receive "
+                "regular check-in phone calls from our compassionate staff, "
+                "providing both practical assistance and emotional "
+                "support.&rdquo; To enrol, call 847-933-8208.</p>",
+                "<p><strong>Equipment to borrow.</strong> &ldquo;The Lending Closet "
+                "provides Skokie residents with a variety of mobility equipment "
+                "available for short-term loan to assist with daily needs.&rdquo; "
+                "The Village says a valid driver&rsquo;s license is required for "
+                "wheelchair loans. Call 847-933-8208.</p>",
+                "<p><strong>Getting around.</strong> For transportation options "
+                "for older residents and people with disabilities, the "
+                "Village&rsquo;s Transportation Services page says to contact the "
+                "Human Services Division at 847-933-8208.</p>",
+            ]),
+            ("Money, benefits and Medicare questions", [
+                "<p><strong>Benefit Access applications.</strong> The Village "
+                "helps Skokie residents apply for the state&rsquo;s Benefit "
+                "Access Program, by appointment at 847-933-8208. It says: "
+                "&ldquo;To be eligible, applicants must be at least 65 years old "
+                "or have a disability and meet low-income requirements.&rdquo; "
+                '<a href="/guides/illinois-benefit-access-program/">The Benefit '
+                "Access guide</a> explains the program.</p>",
+                "<p><strong>Medicare counseling (SHIP).</strong> The Village "
+                "says &ldquo;The Senior Health Insurance Program (SHIP) provides "
+                "free, year-round health insurance counseling and community "
+                "education for Medicare beneficiaries.&rdquo; Its SHIP page prints "
+                "847-933-8252 to schedule a session, while the page&rsquo;s "
+                "tap-to-call link and the Village&rsquo;s other Human Services "
+                "pages use 847-933-8208.</p>",
+                "<p><strong>Niles Township.</strong> The township&rsquo;s own "
+                "answer to which communities it covers begins &ldquo;Serving "
+                "Skokie, Lincolnwood, Golf&rdquo;. Its Social Services Office is "
+                'on <a href="tel:+18476739300">847-673-9300</a>. Its General '
+                "Assistance is &ldquo;A program that offers financial assistance "
+                "to eligible Niles Township residents who currently have no "
+                "income due to lack of employment or are awaiting a decision on "
+                "their Supplemental Security Income (SSI) or Social Security "
+                "Disability Insurance (SSDI) claim.&rdquo; For Emergency "
+                "Assistance, it says &ldquo;you must have a 5 day eviction "
+                "notice from a landlord or a disconnection notice from a utility "
+                "company&rdquo;, and that the program &ldquo;is available once in "
+                "a 12-month period per household.&rdquo; The Niles Township Food "
+                'Pantry is on <a href="tel:+18479830073">847-983-0073</a>.</p>',
+            ]),
+            ("A legal question", [
+                "<p>Niles Township&rsquo;s Senior Legal Help Desk &ldquo;is "
+                "available to Niles Township residents age 60 or older who meet "
+                "financial eligibility and need assistance with a legal "
+                "question.&rdquo; The township says appointments are required, "
+                "on Wednesdays from 1 to 5 p.m. at the Niles Township Government "
+                "Office, 5255 Lincoln Avenue, Skokie; to book one, call "
+                '<a href="tel:+17735081000">773-508-1000</a>.</p>',
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>For the City of Evanston&rsquo;s own offices next door, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in '
+                "Evanston</a>. Numbers and hours are as printed on each "
+                "office&rsquo;s own page on 15 December 2026; offices can change "
+                "them, so the sources below link to each page.</p>",
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -22493,9 +22663,13 @@ RELATED = {
         "illinois-family-caregiver-support-program",
         "evanston-who-to-call",
         "medicare-guide-model-dementia-care"],
+    "skokie-who-to-call": [
+        "evanston-who-to-call",
+        "illinois-benefit-access-program",
+        "illinois-elder-abuse-reporting"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
-        "parent-belongings-moving-assisted-living-evanston",
+        "skokie-who-to-call",
         "illinois-who-to-call"],
     "nursing-homes-evanston": [
         "does-medicare-pay-for-senior-care",
@@ -22945,7 +23119,7 @@ RELATED = {
     "illinois-who-to-call": [
         "evanston-who-to-call",
         "illinois-elder-abuse-reporting",
-        "illinois-care-facility-complaint"],
+        "skokie-who-to-call"],
     # Medicaid renewal, ported 2026-12-09 (ESCG worker ACQ-796): named from the
     # Medicaid long-term care and pending-application guides.
     "illinois-medicaid-redetermination-renewal": [
@@ -23509,6 +23683,11 @@ CARDS = {
         "Respite care in Evanston",
         "Where an Evanston family caregiver can get a break: the local "
         "Caregiver Resource Center, adult day, hospice and VA respite."),
+    "skokie-who-to-call": (
+        "Getting oriented",
+        "Who to call in Skokie when a parent needs help",
+        "Village human services, Niles Township, the state Senior HelpLine "
+        "and abuse reporting, with each office's own number."),
     "evanston-who-to-call": (
         "Getting oriented",
         "Who to call in Evanston when a parent needs help",
@@ -24273,7 +24452,8 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
-        "Illinois statutes, the City of Evanston and the Housing Authority of "
+        "Illinois statutes, the City of Evanston, the Village of Skokie, Niles "
+        "Township and the Housing Authority of "
         "Cook County, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
