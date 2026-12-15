@@ -102,9 +102,10 @@ export const ROWS = [
   ["Help for you, the caregiver", [
     // 15 Dec 2026 (ESCG worker ACQ-1126): the center wrote that the state's
     // listing of its Niles office is not accurate; its Northfield office, from
-    // the same state list (crc2, re-read 15 Dec 2026), is the number to call.
+    // the same state list (crc2, re-read 15 Dec 2026), with the area the list
+    // gives it for; AgeOptions from the same list (round 2 after two readers).
     ["North Shore Senior Center – Northfield office", "847-784-6000", "+18477846000",
-     "Caregiver help for Evanston and Niles Townships. The state lists its Niles office, 847-864-3721; the center told us on 15 Dec 2026 that is not accurate.", ["crc", "crc2"]],
+     "State list: this office for Maine, New Trier, Northfield; for Evanston, Niles office 847-864-3721 (center says our line was not accurate); AgeOptions 708-383-0258.", ["crc", "crc2"]],
   ]],
 ];
 
