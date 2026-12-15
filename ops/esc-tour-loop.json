@@ -917,6 +917,36 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1124",
+   "task": "Refresh PR #335 (new guide: adult day care near Evanston, branch claude/guide-adult-day-evanston): GitHub shows it dirty against main after package #328 merged. In a clone, check out its branch, git merge origin/main; built files only: python build-guides.py; SOURCES-LIST UNION where both sides only add entries; any sentence conflict goes under OUT in the next package. Then the build, every suite and a push without force.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:335",
+   "priority": 1,
+   "evidence": "gh api pulls/335 mergeable_state dirty, read 2026-12-15T20:50Z after #328 merged at 15:29Z",
+   "expected_tour_acquisition_value": "keeps the Evanston adult day guide (a local decision-stage page) mergeable for the 16 Dec package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#335 merges cleanly with main and suites pass, or the conflicting sentences are named for the package",
+   "status": "ready",
+   "found_utc": "2026-12-15T20:44Z"
+  },
+  {
+   "id": "ACQ-1125",
+   "task": "Verify and correct the Caregiver Resource Center line for Evanston and Niles Townships: the senior centre the guide names replied on 15 Dec (in a verify thread) that the guide's line about its caregiver resource center is inaccurate and offered its own copy. Re-read the Illinois Department on Aging's current Family and Caregiver Resource Centers list and the centre's own caregiving page; find every live sentence naming it as the resource center (evanston-respite-care answer, illinois-who-to-call 'Help for you, the caregiver', the who-to-call PDF, any other guide), and prepare one review PR against main that states only what the official sources say now, read by an independent reader. The reply itself and any request for the centre's copy belong to the operator (FOR THE OPERATOR line).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:caregiver-resource-center-evanston-niles",
+   "priority": 1,
+   "evidence": "organization reply in a sent verify thread, 2026-12-15T20:22Z (hash in cloud.json outreach_watch); build-guides.py lines naming the centre at evanston-respite-care and illinois-who-to-call",
+   "expected_tour_acquisition_value": "the respite guide's first answer is the first call Evanston caregivers make; a wrong first call costs trust on a page that leads to the tour path",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every sentence naming the resource center matches the Department's current list and the centre's own page, in one review PR checked by an independent reader, or a verdict that the official sources still support it with the operator told what to ask the centre",
+   "status": "ready",
+   "found_utc": "2026-12-15T20:44Z"
   }
  ],
  "completed": [
@@ -30509,12 +30539,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsew3nn6Hh4PBtRcD",
-   "utc": "2026-12-15T20:41Z",
+   "utc": "2026-12-15T20:44Z",
    "since_utc": "2026-12-15T20:41Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "time_s": {
+    "monitor": 194
+   },
+   "mark_utc": "2026-12-15T20:44:14Z"
   },
   "monitor": {
-   "last_utc": "2026-12-15T08:57Z"
+   "last_utc": "2026-12-15T20:44Z"
   },
   "sessions": [
    {
@@ -38856,9 +38890,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     326,
      335,
-     337,
      339,
      342
     ],
@@ -38878,10 +38910,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     328
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-16T03:49Z",
     "last_planned_utc": "2026-12-15T15:49Z",
     "last_plan_result": "15 Dec 16:00Z: package #328 merged 15:29Z. Of 88 packets in ops/reviews, every publish-ready page is on main (discharge, rate-letter and planner sheets, tour questions, pay plan) or in an open review PR (#335 adult day, #339 who qualifies, #342 smoking); no drafts text changed after porting. Nothin…",
@@ -38914,14 +38944,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     302,
-     329,
-     332,
-     333,
-     336,
      341
     ],
-    "owner_open": 6,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
@@ -38936,12 +38961,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     307,
-     319,
-     322,
-     325
+     307
     ],
-    "owner_open": 4,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
@@ -38955,15 +38977,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     320,
-     323,
-     330,
-     331,
-     334,
-     338
-    ],
-    "owner_open": 6,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-18T15:49Z",
     "last_planned_utc": "2026-12-15T15:49Z",
     "last_plan_result": "15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Conversion PRs #320 #323 #330 #331 #334 #338 are no longer open (package #328 merged 15:29Z): their 28-day measuring windows start now; #307 tracking fix still open; ACQ-515, ACQ-1005, ACQ-1025, ACQ-1057 already wait on reads. No new tracking fault …"
@@ -38992,9 +39007,7 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     327
-    ],
+    "open_prs": [],
     "owner_open": 9,
     "cooldown_until_utc": "2026-12-17T13:53Z",
     "last_planned_utc": "2026-12-14T13:53Z",
