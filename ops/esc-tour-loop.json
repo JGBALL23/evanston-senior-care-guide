@@ -342,8 +342,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T19:24Z",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging. Recheck 10 Dec 14:31Z (cse_014eaiSdv7GtkDy2WvZVcBnF), postponement 1: scoreboard.daily 26 Nov-10 Dec shows 4 assessment starts (38 genuine visitors), far from 30; this is an optimisation chosen by measurement, not a fault, so the 1 Dec 'a fix is not a test' addendum does not apply. Next read after PJ05's 12 Dec measure. Recheck 12 Dec 06:50Z (cse_014eaiSaoeFCJMdE2tuhrFBc), postponement 2: scoreboard.daily last 20 rows still show 4 assessment starts in total, far from 30; held. Third postponement goes to the package as one lettered decision.",
+   "not_before_utc": "2026-12-16T12:41Z",
+   "note": "15 Dec 2026 recheck: PJ05's 30-visitor read at the assessment step not yet there (next read about 28 Dec).",
    "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task). The one new decision of 14 Dec went to ACQ-1009 (named for that package); this one goes into the 15 Dec cut."
   },
   {
@@ -630,11 +630,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "guide built on drafts (or review PR against main) with the five checks and quotecheck FOUND, DEMAND line moved to Done, review:<slug> reader task added; or finished as done with the routine's commit if the routine wrote it",
    "not_before_utc": "2026-12-15T12:30Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before": "the 6 AM drafts routine's turn on 14 Dec",
    "score": 3.0,
    "found_utc": "2026-12-13T16:34Z",
-   "note": "14 Dec 23:50Z (cse_014eaiSbYQVP1qBpmxiGJoYR): the drafts routine has not written it (drafts head c8d0b2d, no younger-onset slug; DEMAND.md Open line still there). Not built tonight. The day's cap of three new guides is met: PRs #308, #317 and #318 are titled 'New guide' on 14 Dec, Chicago day (supervising session, 13 Dec). From 15 Dec 12:30Z, after the 6 AM routine's run: if it wrote the topic, finish this task with its commit; otherwise build it as the first new guide of 15 Dec."
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1005",
@@ -721,7 +721,7 @@
    "lane": "search",
    "source": "plan",
    "key": "improve:guardianship-self-help-desk",
-   "priority": "3",
+   "priority": 3,
    "evidence": "Read 14 Dec 2026: cdelaw.org/legal-help ('CDEL also helps self-represented petitioners in adult guardianship cases'; 'Adult Guardianship Help Desk'); cdelaw.org/contact-us ('11 East Adams, Suite 800 Chicago, IL 60603 Phone: 312.376.1880'); cdelaw.org home ('CDEL Is Moving! After so many great years at 205 West Randolph, we have moved'); the Clerk's Probate Division PDF of Feb 2025 still gives the Adult Guardianship Assistance Desk at 205 W. Randolph, Suite 1610, (312)376-1880, so the move is new; cookcountycourtil.gov adult-guardianship page: 'You may find additional resources at the Help Desks of the Courthouse' with no address. The live guide (main, read 14 Dec) says a legal assistance agency can be consulted by a family filing without a lawyer but names none.",
    "expected_tour_acquisition_value": "A family at the placement decision (a parent refusing to move) gets the one concrete free next step the page lacks, so the guide answers its question fully and earns the click from search and from offices that hand it out; small volume, high intent.",
    "impact": "2",
@@ -741,7 +741,7 @@
    "lane": "search",
    "source": "plan",
    "key": "improve:talk-parent-memory-care",
-   "priority": "3",
+   "priority": 3,
    "evidence": "Competitor-gap finding, 14 Dec 2026: the CarePatrol Chicagoland North office (Park Ridge) site links a local page 'talking-to-parent-about-memory-care-chicago-il' (carepatrol.com/chicagoland-north, read 14 Dec). Search autocomplete, 14 Dec 2026: 'how to tell mom she's moving to memory care', 'moving a parent to memory care'. The live guide talk-to-parent-about-assisted-living-illinois (read 14 Dec) never mentions memory care (0 matches) and names dementia only in the Medicare wellness-visit quotation. DEMAND.md Open already holds three topics, so it could not be queued there; it is a live-page addition, not a new guide.",
    "expected_tour_acquisition_value": "Memory care is the first local-intent priority (PJ06); a family telling a parent with dementia about a move is at the decision itself. The existing page gets the question it lacks, with links into the memory-care pages that lead to the six questions.",
    "impact": "3",
@@ -750,10 +750,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "branch claude/talk-parent-memory-care built from current main with the section, all suites passing, quotation checker run, the changed sentences verified by an independent reader, and the review PR opened (or queued to open when the day's PR allowance has room)",
    "score": 4.5,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T01:12Z",
    "not_before_utc": "2026-12-15T12:00Z",
-   "note": "14 Dec 2026 01:20Z: section built and verified; PR waits for 12:00Z allowance like ACQ-1014.",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
    "note_1214": "14 Dec 12:2xZ: today's three live-page improvements are ACQ-1016 (local search), ACQ-1000 and ACQ-1011 (higher priority); held to the 15 Dec Chicago date."
   },
   {
@@ -773,9 +773,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main from claude/al-evanston-title-cost: <title>, og:title and twitter:title of assisted-living-evanston/index.html changed to the new wording (re-check the results page that day; if a directory now leads with a sourced Evanston figure, record that and keep the wording only if still true of the page); every suite passes; no other change; before-numbers (query 74.2, page 51.0, 9 Dec read) in the PR body; the PR enters the next package",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T02:05Z",
-   "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement"
+   "waiting_for": "the Chicago day of 15 Dec: 13 Dec PR caps used; ACQ-1011 is the 14 Dec local-search improvement",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1024",
@@ -827,13 +828,14 @@
    "source": "followup",
    "key": "refresh-pr:302",
    "priority": 1,
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-15T12:00Z",
    "evidence": "package cut 14 Dec: git merge of #302 onto #300 conflicts in build-guides.py and _dist/guides/nursing-homes-evanston/index.html",
    "expected_tour_acquisition_value": "keeps the where-to-apply paragraph for Evanston nursing home families mergeable",
    "executor": "worker (research and preparation only)",
    "done_when": "#302 merges cleanly with main, suites pass, it enters the next package",
-   "found_utc": "2026-12-14T12:44Z"
+   "found_utc": "2026-12-14T12:44Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1035",
@@ -847,7 +849,7 @@
    "effort": 2,
    "priority": 2,
    "not_before_utc": "2026-12-15T12:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
    "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
    "executor": "worker (research and preparation only)",
@@ -856,7 +858,7 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "Today's six BUILD WHAT YOU FIND fix PRs are used; build from 15 Dec. Added 14 Dec 2026 (lens search-demand): search autocomplete that day (Google suggest and DuckDuckGo) offers 'what qualifies for assisted living' and 'do i qualify for assisted living' under the Skokie seed, and no live guide's h1 answers it: consider a section heading in the family's words, e.g. 'Who can an Illinois assisted living accept?', so the section answers that query on the page."
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1039",
@@ -874,9 +876,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "one commit on the accuracy PR with the three additions, verified by an independent reader (packet line 'Corrections verified'), and the commit in the next package cut",
    "not_before_utc": "2026-12-15T12:30Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
-   "found_utc": "2026-12-14T14:04Z"
+   "found_utc": "2026-12-14T14:04Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1040",
@@ -894,9 +897,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "one commit on the accuracy PR, verified by an independent reader, live packet with counts and verdict, and the commit in the next package cut (before 1 Jan 2027)",
    "not_before_utc": "2026-12-15T12:30Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before": "next package window, so the cut that follows can carry the verified commit",
-   "found_utc": "2026-12-14T14:05Z"
+   "found_utc": "2026-12-14T14:05Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1042",
@@ -911,9 +915,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
    "not_before_utc": "2026-12-15T12:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T15:02Z",
-   "note": "Waits for the 15 Dec window: 14 Dec already carries eight live-page PRs (#309-#315, #319)."
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1043",
@@ -992,11 +996,12 @@
    "expected_tour_acquisition_value": "Visitors already reading these guides meet a named step toward the assessment and tour path in the first screens instead of after 300-540 words; tagged g- starts make the effect readable.",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with its checks in the body and number in the conversion lane's open_prs; or a verdict that main changed the pages so the line is no longer needed",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-15T12:00Z",
    "not_before": "15 Dec: the daily allowance of six fix PRs resets (14 Dec used #309-#313, #315, #319, #320)",
    "score": 9.0,
-   "found_utc": "2026-12-14T17:29Z"
+   "found_utc": "2026-12-14T17:29Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1055",
@@ -1057,9 +1062,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "one review PR against main from current main adding the three slugs to ANSWER_NEXT with g- tags, build and test.js, check-guides.js, check-mobile-nav.py and simple_first_check pass; PR number in the conversion lane's open_prs; skip any slug changed by an open PR or in the last 28 days",
    "score": 9.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T18:24Z",
-   "note": "waits for the next Chicago day: the fix-PR cap of six for 14 Dec is used"
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1060",
@@ -1077,10 +1082,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "page built with every source fetched and checked; five checks and the quotation checker pass; independent reader packet; PR or drafts commit recorded; the statewide adult-day guide links to it",
    "score": 2.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-14T18:47Z",
-   "note": "Held by the three-new-guides-a-day cap (14 Dec's three are used, per the task's own text); ready again 15 Dec 12:00Z."
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1063",
@@ -1141,9 +1146,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
    "score": 2.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T19:56Z",
-   "note": "Held until the next Chicago day: the live-page improvement PRs of 14 Dec (#319, #320, #322, #323, #324) used the day's allowance."
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
   },
   {
    "id": "ACQ-1070",
@@ -1157,14 +1162,15 @@
    "impact": 2,
    "confidence": 4,
    "effort": 2,
-   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before_utc": "2026-12-16T12:41Z",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR open against main with the sentence, the two sources (PA 104-0778 and HB 4868 bill status) and an independent reader's verdict holds on the changed sentence; suites pass",
    "score": 4.0,
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-14T21:03Z",
-   "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main"
+   "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main",
+   "note": "15 Dec 2026 recheck: PR #319 not yet merged (in package #328); after its merge build from current main."
   },
   {
    "id": "ACQ-1072",
@@ -29520,9 +29526,9 @@
     "pr:PR #330"
    ],
    "time_s": {
-    "tasks": 1524
+    "tasks": 1831
    },
-   "mark_utc": "2026-12-15T12:36:24Z",
+   "mark_utc": "2026-12-15T12:41:31Z",
    "productive_min": 8
   },
   "monitor": {
