@@ -6659,6 +6659,8 @@ GUIDES = [
                "parent's needs have already moved past what a piece of equipment "
                "at home can solve."),
         "reviewed": "2026-11-17",
+        "figures_except": ("the home oxygen figures, read from "
+                           "Medicare.gov&rsquo;s oxygen page on 15 December 2026"),
         "title": "Does Medicare Pay for a Wheelchair, Walker or Hospital Bed?",
         "h1": "Does Medicare pay for a wheelchair, walker or hospital bed at home?",
         "desc": ("Medicare Part B covers a wheelchair, walker or hospital bed at home "
