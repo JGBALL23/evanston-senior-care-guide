@@ -940,24 +940,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1112",
-   "task": "Verify the corrections to younger-onset-dementia-care-illinois (card text and description, f04b2b2)",
-   "workstream": "build",
-   "lane": "publish",
-   "source": "followup",
-   "key": "verify:younger-onset-dementia-care-illinois:f04b2b2",
-   "priority": 1,
-   "evidence": "port commit 0e76058 on claude/publish-batch-20261215-1",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T14:53Z"
   }
  ],
  "completed": [
@@ -29111,6 +29093,31 @@
    },
    "done_utc": "2026-12-15T14:53Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1112",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (card text and description, f04b2b2)",
+   "workstream": "build",
+   "lane": "publish",
+   "source": "followup",
+   "key": "verify:younger-onset-dementia-care-illinois:f04b2b2",
+   "priority": 1,
+   "evidence": "port commit 0e76058 on claude/publish-batch-20261215-1",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T14:53Z",
+   "result": "Reader check of f04b2b2 (fresh agent): card text and description now match their sources' scope; 26/26 quotations FOUND; Corrections verified. Publish batch PR #340 opened against main (younger-onset-dementia-care-illinois).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #340"
+   },
+   "done_utc": "2026-12-15T14:55Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29121,7 +29128,7 @@
   "picked": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
   "why": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)"
  },
- "last_verified_action": "ACQ-1111 done 2026-12-15T14:53Z: Reader check of port commit 0e76058 (fresh agent): 26/26 quotations FOUND, body unchanged from verified drafts text apart from US spelling; reopened two items:…",
+ "last_verified_action": "ACQ-1112 done 2026-12-15T14:55Z: Reader check of f04b2b2 (fresh agent): card text and description now match their sources' scope; 26/26 quotations FOUND; Corrections verified. Publish batch PR…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30159,10 +30166,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:53Z",
+   "utc": "2026-12-15T14:55Z",
    "since_utc": "2026-12-15T14:26Z",
    "stock_ready_start": 248,
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "project:PJ30 search",
     "project:PJ05 measure",
@@ -30170,13 +30177,14 @@
     "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
     "verification:ops/reviews/who-qualifies-for-assisted-living-illinois.md",
     "publish_pr:PR #339",
-    "verification:ops/reviews/younger-onset-dementia-care-illinois.md"
+    "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
+    "publish_pr:PR #340"
    ],
    "time_s": {
     "projects": 675,
-    "tasks": 997
+    "tasks": 1094
    },
-   "mark_utc": "2026-12-15T14:53:52Z"
+   "mark_utc": "2026-12-15T14:55:29Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38202,7 +38210,7 @@
     337,
     338
    ],
-   "batch": null,
+   "batch": 340,
    "accuracy": 325,
    "out": [],
    "excluded": [
@@ -38420,9 +38428,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     328
+     328,
+     340
     ],
-    "owner_open": 0,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
     "last_plan_result": "15 Dec: drafts' build-guides.py holds no slug that main lacks, so no reviewed draft page waits for a batch; #316 stays the open publish item. Nothing to package.",
