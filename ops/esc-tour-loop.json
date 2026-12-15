@@ -942,27 +942,6 @@
    "note": "Guide cap: 14 Dec used, 15 Dec taken by ACQ-1060."
   },
   {
-   "id": "ACQ-1066",
-   "task": "Live-page improvement (review PR against main): add to evanston-respite-care a short 'If the caregiver is suddenly sick or in hospital' paragraph on Illinois emergency respite (320 ILCS 10/2 defines 'emergency respite care'; the Illinois Respite Coalition's Emergency Respite Care Program, a one-time funding for caregivers with no other respite funding), cited only from hosts check-guides.js allows (ilaging.illinois.gov, the statute) or after a source-host decision for dscc.uic.edu; with an independent reader; from 15 Dec 13:15Z (today's live-page caps are used).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:respite-emergency-section",
-   "not_before_utc": "2026-12-15T13:15Z",
-   "priority": 2,
-   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint seekers, sub-agent web search): 'emergency respite care Evanston' and 'where can mom go when caregiver is sick Illinois' are held by directories, providers and thin government pages; the site appears in neither. UIC DSCC page for the Illinois Respite Coalition (read by the sub-agent 14 Dec): 'The Emergency Respite Care Program offers funding and resources to support caregivers who are not receiving any respite services and have an urgent need for respite care in the absence of any other funding source.' main c2e299d: evanston-respite-care does not mention emergency respite (grep 14 Dec).",
-   "expected_tour_acquisition_value": "Caregivers who fall ill over the holidays need a place within days; the Evanston respite page (already ranking) answering the emergency case can turn that search into a short stay and the tour path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "paragraph built from sources read that day on allowed hosts; build and checks pass; independent reader verified; review PR recorded",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-14T19:08Z",
-   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come."
-  },
-  {
    "id": "ACQ-1069",
    "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
    "workstream": "search",
@@ -1046,21 +1025,6 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
-  },
-  {
-   "id": "ACQ-1099",
-   "task": "Verify the removal of one sentence in evanston-respite-care",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:evanston-respite-care:68ce06b",
-   "priority": 1,
-   "evidence": "commit 68ce06b on claude/respite-emergency-section",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "the changed paragraph re-read against its sources; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T13:38Z"
   }
  ],
  "completed": [
@@ -28781,6 +28745,56 @@
     "ref": "ops/reviews/live/evanston-respite-care.md"
    },
    "done_utc": "2026-12-15T13:38Z"
+  },
+  {
+   "id": "ACQ-1099",
+   "task": "Verify the removal of one sentence in evanston-respite-care",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:68ce06b",
+   "priority": 1,
+   "evidence": "commit 68ce06b on claude/respite-emergency-section",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed paragraph re-read against its sources; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:38Z",
+   "result": "Reader check of 68ce06b (one sentence removed from the emergency respite section of evanston-respite-care): Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-respite-care.md"
+   },
+   "done_utc": "2026-12-15T13:39Z"
+  },
+  {
+   "id": "ACQ-1066",
+   "task": "Live-page improvement (review PR against main): add to evanston-respite-care a short 'If the caregiver is suddenly sick or in hospital' paragraph on Illinois emergency respite (320 ILCS 10/2 defines 'emergency respite care'; the Illinois Respite Coalition's Emergency Respite Care Program, a one-time funding for caregivers with no other respite funding), cited only from hosts check-guides.js allows (ilaging.illinois.gov, the statute) or after a source-host decision for dscc.uic.edu; with an independent reader; from 15 Dec 13:15Z (today's live-page caps are used).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-emergency-section",
+   "not_before_utc": "2026-12-15T13:15Z",
+   "priority": 2,
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint seekers, sub-agent web search): 'emergency respite care Evanston' and 'where can mom go when caregiver is sick Illinois' are held by directories, providers and thin government pages; the site appears in neither. UIC DSCC page for the Illinois Respite Coalition (read by the sub-agent 14 Dec): 'The Emergency Respite Care Program offers funding and resources to support caregivers who are not receiving any respite services and have an urgent need for respite care in the absence of any other funding source.' main c2e299d: evanston-respite-care does not mention emergency respite (grep 14 Dec).",
+   "expected_tour_acquisition_value": "Caregivers who fall ill over the holidays need a place within days; the Evanston respite page (already ranking) answering the emergency case can turn that search into a short stay and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "paragraph built from sources read that day on allowed hosts; build and checks pass; independent reader verified; review PR recorded",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-14T19:08Z",
+   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
+   "result": "Review PR #336 against main (claude/respite-emergency-section, 63a73db + a196b10 + 68ce06b): evanston-respite-care gains 'If the caregiver is suddenly sick or in the hospital' from 320 ILCS 10/2 (9) and 10/8 read 15 Dec on ftp.ilga.gov (allowed host): definition quoted, three named emergencies, extension clause, funding only to available appropriations, call HelpLine (weekday hours) or the Caregiver Resource Center. dscc.uic.edu not cited. Suites pass; quotecheck 1/1; reader: publish-ready after corrections, then corrections verified after one reopen.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#336"
+   },
+   "lesson": "Statute definitions name priority groups; check the Eligibility section before stating who a program serves.",
+   "done_utc": "2026-12-15T13:39Z",
+   "minutes": 16
   }
  ],
  "blocked": [],
@@ -28791,7 +28805,7 @@
   "picked": "ACQ-1086 done, ACQ-1087 done, ACQ-1085 done, ACQ-1028 done, ACQ-1040 done, ACQ-1088 done(reopened->fixed), ACQ-1089 done, ACQ-1051 done, ACQ-1023 done, ACQ-1039 done, ACQ-1090 done(reopened->fixed), ACQ-1091 done(reopened->fixed), ACQ-1092 done, ACQ-1093 done, ACQ-1020 done; ACQ-1057/1035/1042/1069/1070/515 waiting",
   "why": "Worked: package #328 cut four times (13 PRs, 24/24 suites); #329 to #333 opened; 4 corrections verified by readers; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1098 done 2026-12-15T13:38Z: Reader check of a196b10: four changed sentences hold (emergencies list, extension clause, Sec. 8 funding, HelpLine hours); one reopened (the Act's priority gro…",
+ "last_verified_action": "ACQ-1066 done 2026-12-15T13:39Z: Review PR #336 against main (claude/respite-emergency-section, 63a73db + a196b10 + 68ce06b): evanston-respite-care gains 'If the caregiver is suddenly sick or …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29829,17 +29843,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtFqoJ2sXHk2HuPkd",
-   "utc": "2026-12-15T13:38Z",
+   "utc": "2026-12-15T13:39Z",
    "since_utc": "2026-12-15T13:13Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 1516
+    "tasks": 1601
    },
-   "mark_utc": "2026-12-15T13:38:16Z",
-   "current": {
-    "what": "ACQ-1066",
-    "since_utc": "2026-12-15T13:24Z"
-   },
+   "mark_utc": "2026-12-15T13:39:41Z",
    "deliverables": [
     "verification:ops/reviews/live/tour-assisted-living-holiday-week-evanston.md",
     "pr:#334",
@@ -29847,8 +29857,11 @@
     "verification:ops/reviews/adult-day-care-evanston.md",
     "guide:#335",
     "review_packet:ops/reviews/live/evanston-respite-care.md",
-    "verification:ops/reviews/live/evanston-respite-care.md"
-   ]
+    "verification:ops/reviews/live/evanston-respite-care.md",
+    "verification:ops/reviews/live/evanston-respite-care.md",
+    "pr:#336"
+   ],
+   "productive_min": 16
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38107,9 +38120,10 @@
      302,
      329,
      332,
-     333
+     333,
+     336
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-15T09:25Z",
     "last_planned_utc": "2026-12-13T09:25Z",
     "last_plan_result": "13 Dec 2026: crawled all live sitemap URLs (status, title, description, canonical, h1, JSON-LD, og, robots, link to /assisted-living-evanston/): all 200 with canonical, one h1, structured data; titles run long only by the site-wide ' | Evanston Senior Care Guide' suffix (title test ACQ-492 pending …"
