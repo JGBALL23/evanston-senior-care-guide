@@ -795,27 +795,6 @@
    "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
   },
   {
-   "id": "ACQ-1044",
-   "task": "Six-question result: add a 'Send this to your brother or sister' step (the result as a link or a printable summary, made on the device; nothing stored, no email asked) as a review PR against main (app.js only; never the tour form's fields, consent or privacy text). Before writing, read the result screen on main and check the URL can carry the answers without any personal detail.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:share-assessment-result",
-   "evidence": "Competitor read 14 Dec 2026 (home pages of A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather): quiz then advisor call is their path; this guide has the quiz and no step that carries the result to the relatives who decide with the reader. app.js and assessment.js on main 14 Dec: no share, copy-link or print of the result (assessment.js line 122 already says many readers are a spouse or sibling). Assumption 1 and PJ21 (the family meeting over the holidays): decisions are made by several relatives, some out of state.",
-   "expected_tour_acquisition_value": "a result that reaches the sibling who decides brings a second reader to the tour path in the holiday weeks; read by assessment starts and tour-form views with the share tag",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "priority": 3,
-   "not_before_utc": "2026-12-15T13:15Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from current main with the before-number (assessment starts and tour-form views, last 7 days) recorded, test.js and the tour-path tests passing, and the change verified by an independent reader",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T15:10Z",
-   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come."
-  },
-  {
    "id": "ACQ-1050",
    "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
    "workstream": "technical",
@@ -982,6 +961,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1108",
+   "task": "Independent check of PR #338 (da4e668): the result-screen sibling share line sends, stores and counts nothing, carries no answer, works on share-sheet, clipboard and neither paths, and leaves the tour form, consent and privacy text untouched",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:share-assessment-result:da4e668",
+   "priority": 1,
+   "evidence": "PR #338",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "reader's check written to ops/reviews/live/share-assessment-result.md ending 'Corrections verified' or 'Reopened'",
+   "status": "ready",
+   "found_utc": "2026-12-15T14:18Z"
   }
  ],
  "completed": [
@@ -28983,6 +28977,34 @@
    },
    "done_utc": "2026-12-15T14:15Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1044",
+   "task": "Six-question result: add a 'Send this to your brother or sister' step (the result as a link or a printable summary, made on the device; nothing stored, no email asked) as a review PR against main (app.js only; never the tour form's fields, consent or privacy text). Before writing, read the result screen on main and check the URL can carry the answers without any personal detail.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:share-assessment-result",
+   "evidence": "Competitor read 14 Dec 2026 (home pages of A Place for Mom, SeniorAdvisor, Brookdale, Sunrise, Mather): quiz then advisor call is their path; this guide has the quiz and no step that carries the result to the relatives who decide with the reader. app.js and assessment.js on main 14 Dec: no share, copy-link or print of the result (assessment.js line 122 already says many readers are a spouse or sibling). Assumption 1 and PJ21 (the family meeting over the holidays): decisions are made by several relatives, some out of state.",
+   "expected_tour_acquisition_value": "a result that reaches the sibling who decides brings a second reader to the tour path in the holiday weeks; read by assessment starts and tour-form views with the share tag",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from current main with the before-number (assessment starts and tour-form views, last 7 days) recorded, test.js and the tour-path tests passing, and the change verified by an independent reader",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-14T15:10Z",
+   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
+   "result": "Review PR #338 against main from claude/share-assessment-result (da4e668): care-level result screen gains 'Deciding with a brother or sister? [Send them this result]' using the device's share sheet (navigator.share) or clipboard; hidden where neither exists. Message: level name on screen plus https://evanstonseniorcareguide.com/?ref=sib#assessment; no answer, no beacon, no storage, no mailto (test.js forbids it in app.js). Before-number (metrics 9-15 Dec): qualified visitors 8, assessment starts 0, tour-form views 0, inquiries 0 (previous week 10/3/3/0). Checks: test.js 821/821; check-guides 8521/8521; paying_nav pass; 9 mjs pass; direct_inquiry 29/29; simple_first 381/381; Playwright clipboard path ok. Independent check ACQ-1108.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#338"
+   },
+   "lesson": "test.js forbids 'mailto:' anywhere in app.js (form-submission gate); share features in app.js use navigator.share or the clipboard.",
+   "done_utc": "2026-12-15T14:18Z"
   }
  ],
  "blocked": [],
@@ -28993,7 +29015,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1107 done 2026-12-15T14:15Z: Applied on PR #337 (348942a): 9/75(g) also covers 'other chronic diseases and conditions as defined by rule'. Reader check (agent in this session): 23/23 quota…",
+ "last_verified_action": "ACQ-1044 done 2026-12-15T14:18Z: Review PR #338 against main from claude/share-assessment-result (da4e668): care-level result screen gains 'Deciding with a brother or sister? [Send them this r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30031,7 +30053,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T14:15Z",
+   "utc": "2026-12-15T14:18Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
    "productive_min": 20,
@@ -30045,12 +30067,17 @@
     "review_packet:ops/reviews/assisted-living-doctors-illinois.md",
     "correction:#337 9b662a8",
     "verification:ops/reviews/assisted-living-doctors-illinois.md",
-    "correction:#337 348942a"
+    "correction:#337 348942a",
+    "pr:#338"
    ],
    "time_s": {
-    "tasks": 2101
+    "tasks": 2309
    },
-   "mark_utc": "2026-12-15T14:15:01Z"
+   "mark_utc": "2026-12-15T14:18:29Z",
+   "current": {
+    "what": "ACQ-1108",
+    "since_utc": "2026-12-15T14:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38362,9 +38389,10 @@
      323,
      330,
      331,
-     334
+     334,
+     338
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-15T06:47Z",
     "last_planned_utc": "2026-12-12T06:47Z",
     "last_plan_result": "12 Dec: cloud.json scoreboard.daily last 20 rows: 4 assessment starts, 4 tour-form views, 0 tour requests; no step near 30 genuine visitors, so no measured conversion change qualifies; no tracking fault seen in the 23:30Z monitor; ACQ-515 postponed for the same reason."
