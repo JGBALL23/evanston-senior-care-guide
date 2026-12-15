@@ -28136,10 +28136,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T00:08Z",
-  "event": "Make controller: completion of cse_014eaiScFyZ7AQLjE54hKGNe",
-  "picked": "ACQ-998 waiting_on_data",
-  "why": "Worked: 3 stock classes screened, 0 fit, stock rests to 02:42Z; ACQ-998 deferred (3-guide cap met); 2 empty lab sprints; stopped: no-worthwhile-work; resume: sweeps from 01:28Z"
+  "utc": "2026-12-15T00:14Z",
+  "event": "Make controller: completion of cse_014eaiSbYQVP1qBpmxiGJoYR",
+  "picked": "ACQ-1074 done",
+  "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
  "last_verified_action": "ACQ-1074 done 2026-12-15T00:14Z: 6 follow-ups ready for Wed 16 Dec 14:30Z, first in the day's order (NEXT.md), each the one in-thread follow-up naming one guide already ranking at Google posit…",
  "last_stop": {
@@ -29177,23 +29177,110 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScwgkDeiH8fHPeAhTT",
-   "utc": "2026-12-15T00:14Z",
-   "since_utc": "2026-12-15T00:09Z",
-   "stock_ready_start": 242,
-   "productive_min": 5,
-   "deliverables": [
-    "email_draft:ops/proposals/ranked-pages-followups-2026-12-15.md (em-1216z01 to z06)"
-   ],
-   "time_s": {
-    "tasks": 314
-   },
-   "mark_utc": "2026-12-15T00:14:14Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
+    "start_utc": "2026-12-15T00:09Z",
+    "end_utc": "2026-12-15T00:14Z",
+    "launch": "completion of cse_014eaiSbYQVP1qBpmxiGJoYR",
+    "time_by_kind": {
+     "tasks": 5,
+     "close": 0
+    },
+    "helper": {
+     "calls": 15,
+     "chars": 63603,
+     "status_calls": 2,
+     "status_chars": 34915,
+     "refused": 2
+    },
+    "refused_by": {
+     "pool-add: True": 1,
+     "close: backlog discovery is due and this session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "outreach"
+     ],
+     "annex_chars": 23294
+    },
+    "outcome": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z",
+    "done": 1,
+    "changed": 1,
+    "tasks": "ACQ-1074 done",
+    "next": "no",
+    "wake_minutes": 44,
+    "next_due_utc": "2026-12-15T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.0,
+    "budget_used_hours_7d": 27.6,
+    "productive_min": 5,
+    "deliverables": [
+     "email_draft:ops/proposals/ranked-pages-followups-2026-12-15.md (em-1216z01 to z06)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-1074 done; plan not due (cooldown to 01:57Z); sweep.due empty (asset-gaps 01:28Z, live-accuracy 01:33Z, draft-review and publish-ready 02:40Z); frontier not due; projects none due; project discovery not due (calendar lens empty 00:08Z); stock not due (242 ready); package not due (12:00Z); event waits ACQ-890, 914, 1009, 1013, 1019 wait on the supervising session; part 3 of ACQ-1074 already searched SHIP sites, CCUs and memory cafes near Evanston (none new)",
+    "resume_when": "2026-12-15T01:28Z sweep angle asset-gaps",
+    "sweep_due_left": [],
+    "sessions_24h": 40,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-15T00:14Z",
+      "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "addendum of 15 Dec 00:08Z (capacity, not a quota): with nothing eligible close at once, never a filler task or a second look at searched ground; 13 fallback avenues of 12-13 Dec added 0-1 each and th…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 242,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
     "start_utc": "2026-12-14T23:29Z",
@@ -37071,107 +37158,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSemYrHN3kS5S742pYR",
-    "start_utc": "2026-12-13T07:33Z",
-    "end_utc": "2026-12-13T07:50Z",
-    "launch": "completion of cse_014eaiSccnTBPhp2rJvpAnBp",
-    "time_by_kind": {
-     "tasks": 16,
-     "lab": 0,
-     "projects": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 29,
-     "chars": 43418,
-     "status_calls": 2,
-     "status_chars": 37930,
-     "refused": 1
-    },
-    "outcome": "Worked: Parkinson's guide PR #289 built, reviewed, corrected and verified (open-field sprint, frontier F255 reopened); PJ01 parked (21 live). stopped: context-full; resume: next session at once",
-    "done": 4,
-    "changed": 6,
-    "tasks": "ACQ-944 done, ACQ-945 done, ACQ-946 done, ACQ-947 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T07:59Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.0,
-    "budget_used_hours_7d": 29.8,
-    "productive_min": 8,
-    "deliverables": [
-     "review_packet:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
-     "correction:6e463a7",
-     "verification:ops/reviews/parkinsons-assisted-living-or-nursing-home-illinois.md",
-     "guide:PR #289",
-     "lab:open-field built pr:289, task:ACQ-944",
-     "project:PJ01 measure"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure and the 35,000-character GROWTH-LOOP.md read at start, two status outputs, source pages (ILGA 9/75, 77 IAC 295 sections, Medicare.gov, VA.gov) and two reader reports. Checked: package not due (window 12:00Z); no ready task; stock not due until 07:59Z; no project step due; lab open-field built PR #289; retrospective lens parked PJ01 (decision, nothing built; lens left for the next session's fresh context); frontier not due; fallback due but the lab sprint replaces it this session",
-    "resume_when": "now: the next session takes the retrospective or next lens, ACQ-943 at 09:30Z, the package cut from 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 252,
-     "ready_end": 252,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:289",
-      "task:ACQ-944"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T00:08Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-15T00:14Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-15T01:28Z",
@@ -37272,7 +37263,7 @@
    "merged_utc": "2026-12-14T16:07Z",
    "merged_main": "c2e299d5"
   },
-  "next_discovery": "Next: sweeps asset-gaps 01:28Z and live-accuracy 01:33Z, planner 01:57Z, stock rest ends 02:42Z (resource-page, alumni/retiree, financial and tax gave nothing on 14 Dec; 7 sites unreadable through the proxy); ACQ-998 from 15 Dec 12:30Z (the day cap of three new guides was met on 14 Dec); 12:00Z package and the PJ30 and move-out printable PRs. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
+  "next_discovery": "Sweep angles asset-gaps (01:28Z) and live-accuracy (01:33Z) come due next, planner cooldown ends 01:57Z; package cut 12:00Z. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -38291,8 +38282,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-15T12:14Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-13T23:00Z",
@@ -39928,17 +39919,13 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-08T01:46Z",
-    "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
-    "explorations": 3,
-    "avenue_classes": [
-     "needs",
-     "quality",
-     "search"
-    ],
+    "utc": "2026-12-15T00:14Z",
+    "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
+    "explorations": 0,
+    "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": null,
-    "rest_hours": 96
+    "skipped": "addendum of 15 Dec 00:08Z (capacity, not a quota): with nothing eligible close at once, never a filler task or a second look at searched ground; 13 fallback avenues of 12-13 Dec added 0-1 each and th…",
+    "rest_hours": 12
    }
   },
   "package": {
