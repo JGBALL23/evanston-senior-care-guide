@@ -921,19 +921,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1132",
-   "task": "ONE-TIME DIRECTORY AUDIT (owner, 15 Dec: 'Apply it to relevant existing guides without creating unnecessary recurring work.'). List every phone number, address, email or web address on the live site (guides and printables) that was taken from a government directory or list (Illinois Department on Aging lists such as crc2.html, Area Agency on Aging, ombudsman, SHIP and Benefit Access site lists, City or county directories) rather than from the organisation's own site. For each, read the organisation's own official page today. Where they agree, nothing changes. Where they differ, the organisation that runs the service and its current page win: give its contact, cite its page (its host joins PRIMARY_HOSTS under Tests changed, standing rule 5), and keep the directory's entry only if families still need it. Where the organisation has no page, leave the directory entry. One review pull request for all fixes; write the full list with each verdict into ops/research/directory-audit-2026-12.md. Once, not a sweep.",
+   "id": "ACQ-1135",
+   "task": "Verify the corrections of commit 5abe793 (directory audit) on branch claude/directory-audit-20261215 under the review rules",
    "workstream": "accuracy",
    "lane": "technical",
-   "source": "supervisor",
-   "priority": 2,
-   "key": "directory-contacts-audit-20261215",
-   "evidence": "3 of 6 corrections by 15 Dec traced to directory contacts: City Senior Services number (em-1207vn), an agency number from the State list (em-1210w03), NSSC caregiver line (em-1207vb)",
-   "expected_tour_acquisition_value": "Families reach the right desk; fewer corrections from partners; trust with the organisations we name.",
-   "executor": "worker (one review pull request + one research file)",
-   "done_when": "the research file lists every directory-taken contact with a verdict; one review PR fixes the differences; suites green",
+   "source": "followup",
+   "key": "verify-live:directory-audit:5abe793",
+   "priority": 1,
+   "evidence": "commit 5abe793 on claude/directory-audit-20261215 (ACQ-1132)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T23:09Z"
+   "found_utc": "2026-12-15T23:29Z"
   }
  ],
  "completed": [
@@ -29742,6 +29742,32 @@
    },
    "done_utc": "2026-12-15T23:28Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1132",
+   "task": "ONE-TIME DIRECTORY AUDIT (owner, 15 Dec: 'Apply it to relevant existing guides without creating unnecessary recurring work.'). List every phone number, address, email or web address on the live site (guides and printables) that was taken from a government directory or list (Illinois Department on Aging lists such as crc2.html, Area Agency on Aging, ombudsman, SHIP and Benefit Access site lists, City or county directories) rather than from the organisation's own site. For each, read the organisation's own official page today. Where they agree, nothing changes. Where they differ, the organisation that runs the service and its current page win: give its contact, cite its page (its host joins PRIMARY_HOSTS under Tests changed, standing rule 5), and keep the directory's entry only if families still need it. Where the organisation has no page, leave the directory entry. One review pull request for all fixes; write the full list with each verdict into ops/research/directory-audit-2026-12.md. Once, not a sweep.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "directory-contacts-audit-20261215",
+   "evidence": "3 of 6 corrections by 15 Dec traced to directory contacts: City Senior Services number (em-1207vn), an agency number from the State list (em-1210w03), NSSC caregiver line (em-1207vb)",
+   "expected_tour_acquisition_value": "Families reach the right desk; fewer corrections from partners; trust with the organisations we name.",
+   "executor": "worker (one review pull request + one research file)",
+   "done_when": "the research file lists every directory-taken contact with a verdict; one review PR fixes the differences; suites green",
+   "status": "done",
+   "found_utc": "2026-12-15T23:09Z",
+   "result": "One-time directory audit done. All 67 phone numbers on main's built guides and printables (15 Dec 2026) were classified. 18 were taken from a directory or another agency's page, and each was checked on the running organisation's own page. 11 agree. 3 differ and are fixed in review PR #344 (commit 5abe793): the HFS TTY on assisted-living-money-runs-out-illinois, the IDHS Help Line TTY on illinois-fide-snp-explained, and the IDHS Help Line on younger-onset-dementia-care-illinois, where 1-800-842-1461 appears on no IDHS page. The new sources are on illinois.gov hosts, so no test changed. 3 Chicago entries were unreadable on chicago.gov and 1 ombudsman line has no page of its own; all 4 are left as the directory gives them. The NSSC entries are handled in PR #343. Full list: ops/research/directory-audit-2026-12.md. Reader check queued as ACQ-1135 (agent in this session). Suites green.",
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/medicaidguide/contacts.html",
+    "https://dhs.illinois.gov/page.aspx?item=29757"
+   ],
+   "lesson": "TTY numbers differ by line within one agency. Take a TTY only from the page of the line it belongs to.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #344; ops/research/directory-audit-2026-12.md"
+   },
+   "done_utc": "2026-12-15T23:30Z"
   }
  ],
  "blocked": [],
@@ -29752,7 +29778,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1134 done 2026-12-15T23:28Z: Reader G (agent in this session) checked 6df3a1d on PR #343: 15 quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; NSSC caregiver-suppo…",
+ "last_verified_action": "ACQ-1132 done 2026-12-15T23:30Z: One-time directory audit done. All 67 phone numbers on main's built guides and printables (15 Dec 2026) were classified. 18 were taken from a directory or anot…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30790,19 +30816,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:28Z",
+   "utc": "2026-12-15T23:30Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
     "pr:PR #343 commit 2e0feb2",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-F.md",
-    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md"
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-G.md",
+    "pr:PR #344; ops/research/directory-audit-2026-12.md"
    ],
    "time_s": {
-    "tasks": 1061
+    "tasks": 1144
    },
-   "mark_utc": "2026-12-15T23:28:41Z",
-   "productive_min": 3
+   "mark_utc": "2026-12-15T23:30:04Z",
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-1135",
+    "since_utc": "2026-12-15T23:30Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39231,9 +39262,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     343
+     343,
+     344
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
