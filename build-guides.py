@@ -619,6 +619,8 @@ SRC = {
                       'https://hfs.illinois.gov/medicalproviders/cc/mmai/fullyintegdesnpii.html'),
     "hfs_managedcare": ('Illinois HFS — Managed Care (for clients)',
                         'https://hfs.illinois.gov/medicalclients/managedcare.html'),
+    "hfs_fed_changes_retro": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: When will H.R.1 changes begin impacting Medicaid members?)',
+                              'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_fed_changes_medicare": ('Illinois HFS — How will Federal changes impact Medicaid? (FAQ: Does this new law affect Medicare?)',
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
@@ -18849,7 +18851,8 @@ GUIDES = [
         "bridge": ("Settling the funeral money is one part of a Medicaid "
                    "application; the larger question is what kind of care your "
                    "parent needs now and where it is best given."),
-        "reviewed": "2026-12-12",
+        "reviewed": "2026-12-15",
+        "listed": "2026-12-12",
         "title": "Prepaying a Parent's Funeral Before Illinois Medicaid",
         "h1": "Can we prepay a parent&rsquo;s funeral before Illinois Medicaid pays for long-term care?",
         "desc": ("How Illinois Medicaid counts a prepaid funeral or burial "
@@ -18869,9 +18872,10 @@ GUIDES = [
                    "the caseworker at the local Department of Human Services office "
                    "handling the application for the cap and the life-insurance "
                    "conditions in use now. If the contract is bought during the three months "
-                   "before the application, HFS counts it as exempt only from the "
-                   "month it was bought."),
-        "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide"),
+                   "before the application (two for an application made from 1 January "
+                   "2027), HFS counts it as exempt only from the month it was bought."),
+        "sources": srcs("hfs_ltc_rule_changes", "hfs_ltss_ltc", "hfs_3195_form", "hfs_estate_guide",
+                        "hfs_fed_changes_retro"),
         "body": [
             ("What HFS says about prepaid funeral and burial contracts", [
                 "<p>HFS keeps a page listing the changes it made to its rules "
@@ -18913,12 +18917,19 @@ GUIDES = [
             ]),
             ("Why the month you buy it matters", [
                 "<p>HFS also decides eligibility for the three months before the "
-                "month of application. Its page explains that it used "
+                "month of application (two for an application made from 1 January "
+                "2027). Its page explains that it used "
                 "to ignore money spent on legal fees or prepaid funeral and "
                 "burial contracts in all three of those months, whenever in that "
                 "period it was spent. Under the current rule: &ldquo;Exemptions "
                 "for allowable expenditures will be recognized only for the month "
                 "in which they are made.&rdquo;</p>",
+                "<p>The number of earlier months changes in 2027. HFS&rsquo;s page on "
+                "how federal changes affect Illinois Medicaid states: "
+                "&ldquo;Effective January 1, 2027, retroactive coverage will be "
+                "decreased from 3 months to 2 months for all Illinois Medicaid "
+                "customers.&rdquo; For an application made in 2027 or later, count "
+                "on at most two earlier months, not three.</p>",
                 "<p>HFS gives an example: if the earlier months are January to "
                 "March and $5,000 is spent in March on a funeral and burial "
                 "contract, that money still counted as available to pay for "
