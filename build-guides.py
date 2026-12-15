@@ -13119,8 +13119,10 @@ GUIDES = [
                    "states no minimum age for residents, so ask each community "
                    "you tour whether it admits someone under 65.</strong> Paying "
                    "is the harder part: Medicare does not pay for long-term care "
-                   "at any age, Medicare itself starts before 65 only after 24 "
-                   "months of disability benefits, and the state programmes that "
+                   "at any age, for most people under 65 with a disability "
+                   "Medicare starts only after 24 months of disability benefits "
+                   "(Medicare.gov gives different answers for ALS and for "
+                   "End-Stage Renal Disease), and the state programmes that "
                    "help with care each draw an age line (60, 22&ndash;64 with a "
                    "physical disability, or 65)."),
         "sources": srcs("idph_al_div", "idph_alz_page", "medicare_ltc_cov",
@@ -13136,7 +13138,10 @@ GUIDES = [
                 "that other dementias behave differently: &ldquo;Some of these, "
                 "such as frontotemporal, start at a much younger age when a "
                 "person is in their 50s and early 60s, and can impair language "
-                "or behavior, while leaving memory intact.&rdquo;</p>",
+                "or behavior, while leaving memory intact.&rdquo; Of Alzheimer&rsquo;s "
+                "itself it says: &ldquo;In rare cases, known as early or "
+                "younger-onset Alzheimer&rsquo;s disease, people develop "
+                "symptoms in their 30s, 40s or 50s.&rdquo;</p>",
                 "<p>So a spouse or adult child looking for care for someone in "
                 "their 50s or early 60s has two questions: will a community "
                 "admit someone that young, and which benefit rules, many of "
@@ -13163,19 +13168,26 @@ GUIDES = [
                 "rules to check at the same visit.</p>",
             ]),
             ("Medicare: when it starts before 65, and what it will not pay for", [
-                "<p>Medicare.gov says that someone under 65 who gets disability "
-                "benefits from Social Security or the Railroad Retirement Board "
+                "<p>Medicare.gov says that someone under 65 with a disability "
+                "other than ALS or End-Stage Renal Disease, who gets disability "
+                "benefits from Social Security or the Railroad Retirement Board, "
                 "will &ldquo;automatically get Part A (Hospital Insurance) and "
                 "Part B (Medical Insurance) after you get disability benefits "
-                "for 24 months&rdquo;.</p>",
+                "for 24 months&rdquo;. For someone with ALS, Medicare.gov says "
+                "they should already have Part A and Part B &ldquo;because you "
+                "have ALS (Amyotrophic Lateral Sclerosis) and you&rsquo;re "
+                "already getting disability benefits.&rdquo; End-Stage Renal "
+                "Disease has its own answer on the same page.</p>",
                 "<p>Even once Medicare starts, it does not pay for the care most "
                 "families are pricing. Medicare.gov is direct: &ldquo;Medicare "
                 "and most health insurance, including Medicare Supplement "
                 "Insurance (Medigap), don&rsquo;t pay for long-term care "
                 "services, including care in a nursing home or in the "
-                "community.&rdquo; It adds: &ldquo;Although you&rsquo;re not "
+                "community.&rdquo; It also says &ldquo;Long-term care is different "
+                "from skilled nursing facility care&rdquo;. It adds: &ldquo;Although you&rsquo;re not "
                 "eligible for long-term care under Medicare, you may be eligible "
-                "for it through Medicaid&rdquo;. The same is true at 55 as at "
+                "for it through Medicaid (if you meet eligibility requirements "
+                "in your state)&rdquo;. The same is true at 55 as at "
                 "85. <a href=\"/guides/pay-for-memory-care-illinois/\">How "
                 "families pay for memory care in Illinois</a> goes through the "
                 "other routes.</p>",
@@ -13191,13 +13203,20 @@ GUIDES = [
                 "provider must designate which of these two populations it will "
                 "serve.&rdquo; The page does not say whether dementia alone "
                 "counts as a physical disability for someone under 65; ask HFS "
-                "before counting on it. <a href=\"/guides/illinois-supportive-living-program/\">Illinois "
+                "before counting on it. HFS also says: &ldquo;Contact a "
+                "supportive living program (SLP) directly to assist with "
+                "arranging for required assessments.&rdquo; <a href=\"/guides/illinois-supportive-living-program/\">Illinois "
                 "Supportive Living Program, explained</a> covers the rest of "
                 "how it works.</p>",
                 "<p><strong>Community Care Program</strong> (run by the "
                 "Illinois Department on Aging). "
                 "Its first eligibility line is &ldquo;60 years old or "
-                "older&rdquo;.</p>",
+                "older&rdquo;, and it also asks that the person &ldquo;Have an "
+                "assessed need for long-term care&rdquo;. The Department says "
+                "&ldquo;Community Care Program services are coordinated on a "
+                "community level by local organizations called Care "
+                "Coordination Units (CCUs)&rdquo;; its Senior HelpLine, "
+                "1-800-252-8966, can tell you which one serves you.</p>",
                 "<p><strong>Persons with Disabilities waiver</strong> (the Home "
                 "Services Program, for people living at home). HFS lists among "
                 "its requirements &ldquo;Under age 60 at time of "
@@ -13205,20 +13224,29 @@ GUIDES = [
                 "eligible or enrolled in the Health Benefits for Workers with "
                 "Disabilities (HBWD) program.&rdquo; HFS names the Department of "
                 "Human Services&rsquo; Division of Rehabilitation Services as "
-                "the agency that runs it, on (877) 581-3690.</p>",
-                "<p><strong>Medicaid itself.</strong> HFS&rsquo;s medical "
-                "benefits page says you may qualify if &ldquo;You are age 65 or "
-                "older, or blind or have a permanent disability&rdquo;, along "
-                "with income and other limits on that page. For someone still "
+                "the agency that runs it, on (877) 581-3690. HFS adds: "
+                "&ldquo;Services may still be available for those not eligible "
+                "for Medicaid.&rdquo;</p>",
+                "<p><strong>Medicaid for seniors and people with "
+                "disabilities.</strong> HFS says of its Medical Benefits "
+                "programme: &ldquo;This program is sometimes called Aid to the "
+                "Aged, Blind, or Disabled (AABD) medical benefits.&rdquo; You may "
+                "qualify for it if &ldquo;You are age 65 or older, or blind or "
+                "have a permanent disability&rdquo;, along with income and other "
+                "limits on that page. That page covers this one programme, not "
+                "every route into Illinois Medicaid; HFS gives the DHS Help Line, "
+                "1-800-842-1461, for questions about applying. For someone still "
                 "working, HFS says: &ldquo;If you are an individual with a "
                 "disability, between the ages of 16 and 64 and working, you may "
                 "qualify for HBWD.&rdquo;</p>",
                 "<p>So the gap is real: between 60 and 65 someone can be too old "
                 "for the Home Services Program at application and too young for "
-                "the Supportive Living Program&rsquo;s 65-and-over group. Below "
-                "65, the doors that stay open are the ones each page ties to a "
-                "disability, so ask each agency how it decides that for someone "
-                "with dementia.</p>",
+                "the Supportive Living Program&rsquo;s 65-and-over group. From "
+                "60, the Community Care Program is open by age, for someone with "
+                "an assessed need for long-term care. Below 60, and in the "
+                "Supportive Living Program below 65, the doors that stay open are "
+                "the ones each page ties to a disability, so ask each agency how "
+                "it decides that for someone with dementia.</p>",
             ]),
             ("Support for the spouse or family doing the caring", [
                 "<p>The Illinois Department on Aging&rsquo;s dementia page says "
@@ -13226,7 +13254,12 @@ GUIDES = [
                 "Assistance Centers in the State&rdquo;. One of them is at "
                 "Northwestern, and <a href=\"/guides/dementia-evaluation-parent-illinois/\">getting "
                 "a dementia evaluation in Illinois</a> covers it, including its "
-                "support groups.</p>",
+                "support groups. For a break from caregiving, the same "
+                "Department page says: &ldquo;If you are interested in learning "
+                "more about respite services in your area, contact your local "
+                "AAA using the map tool, or the Illinois Respite Coalition using "
+                "the search tool.&rdquo; It does not say whether an age limit "
+                "applies to the person cared for, so ask when you call.</p>",
                 "<p>If you are still working out whether assisted living, memory "
                 "care or more help at home fits best, the free <a "
                 "href=\"/\">six-question assessment</a> on this site walks "
