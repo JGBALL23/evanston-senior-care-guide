@@ -940,6 +940,24 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1113",
+   "task": "Fix PR #339 so it merges with the package: #337 (doctors guide, in package #328) took the same RELATED slot in what-illinois-assisted-living-must-provide that #339 uses (replacing the quote checklist). After #328 merges, rebase claude/guide-who-qualifies-al on main and choose another inbound slot from a related guide whose replaced entry keeps at least two inbound links; rebuild, all suites, then add it to the next package.",
+   "workstream": "build",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:339",
+   "priority": 1,
+   "evidence": "seventh cut of package 15 Dec: source conflict in build-guides.py RELATED (must-provide list) between #337 and #339",
+   "expected_tour_acquisition_value": "the who-qualifies guide reaches families in the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#339 merges cleanly with main and passes every suite; listed in the next package",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T14:57Z"
   }
  ],
  "completed": [
@@ -29163,7 +29181,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 15 Dec (one merge, 3 minutes): merge #328. It holds the verified accuracy PR #325 (VA, adult day, prepaid-funeral 2027 retroactive months, life-insurance asset limits), 1 Jan 2027 updates (#319, #322), next steps and links (#320, #323, #331), the unsafe-driving rides paragraph (#329; close #324), where to apply for Medicaid in Evanston (#302), a memory-care section (#333), an emergency-respite section on the respite guide (#336), a sibling share line on the holiday-week touring guide (#334), a new guide on whether assisted living has doctors (#337), a 'send this result' button on the six-question result (#338: phone share sheet or copy; nothing collected), the /assisted-living-evanston/ title in its local query's words (#332), and two new printables (#326, #327). 'Look at these': #330 tags the tour line of six printables with the sheet's own ?ref= (tracking; no printed word or privacy text changes; agreed 15 Dec); #326/#327 carry the existing tour line naming Westminster Place, word for word. After the merge nothing else is needed: the publish task deploys it and notifies you.",
+  "PACKAGE 15 Dec (one merge, 3 minutes): merge #328. It holds the verified accuracy PR #325 (VA, adult day, prepaid-funeral 2027 retroactive months, life-insurance asset limits), 1 Jan 2027 updates (#319, #322), next steps and links (#320, #323, #331), the unsafe-driving rides paragraph (#329; close #324), where to apply for Medicaid in Evanston (#302), a memory-care section (#333), an emergency-respite section on the respite guide (#336), a sibling share line on the holiday-week touring guide (#334), two new guides, on whether assisted living has doctors (#337) and on dementia that began before 65 (publish batch #340), a 'send this result' button on the six-question result (#338: phone share sheet or copy; nothing collected), the /assisted-living-evanston/ title in its local query's words (#332), and two new printables (#326, #327). 'Look at these': #330 tags the tour line of six printables with the sheet's own ?ref= (tracking; no printed word or privacy text changes; agreed 15 Dec); #326/#327 carry the existing tour line naming Westminster Place, word for word. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
@@ -30166,10 +30184,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:55Z",
+   "utc": "2026-12-15T15:02Z",
    "since_utc": "2026-12-15T14:26Z",
    "stock_ready_start": 248,
-   "productive_min": 11,
+   "productive_min": 13,
    "deliverables": [
     "project:PJ30 search",
     "project:PJ05 measure",
@@ -30182,9 +30200,10 @@
    ],
    "time_s": {
     "projects": 675,
-    "tasks": 1094
+    "tasks": 1094,
+    "planning": 16
    },
-   "mark_utc": "2026-12-15T14:55:29Z"
+   "mark_utc": "2026-12-15T14:55:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38189,8 +38208,8 @@
   "package": {
    "pr": 328,
    "branch": "claude/package-20261215",
-   "head": "d416bff2",
-   "cut_utc": "2026-12-15T14:25Z",
+   "head": "83d554ff",
+   "cut_utc": "2026-12-15T15:02Z",
    "contains": [
     325,
     302,
@@ -38208,11 +38227,17 @@
     334,
     336,
     337,
-    338
+    338,
+    340
    ],
    "batch": 340,
    "accuracy": 325,
-   "out": [],
+   "out": [
+    {
+     "n": 339,
+     "why": "source conflict with #337 in build-guides.py RELATED (same slot on the must-provide guide); task ACQ-1113 fixes it after #328 merges"
+    }
+   ],
    "excluded": [
     307
    ],
@@ -38230,7 +38255,7 @@
     "pr": 321,
     "merged_utc": "2026-12-14T16:07Z"
    },
-   "recut_note": "sixth cut: #337 (new guide: assisted living doctors, corrections verified) and #338 (result-screen sibling share, checked: 0 defects) added; 24 of 24 suites pass on d416bff2."
+   "recut_note": "seventh cut: #340 (publish batch: younger-onset dementia guide, corrections verified) added; #339 out (conflict with #337); 24 of 24 suites pass on 83d554ff."
   },
   "next_discovery": "Due next: ACQ-1056 (who qualifies for assisted living, review PR against main), the planning pass and due sweeps, project PJ08. The younger-onset dementia guide on drafts (23c5dbf) is publish-ready with corrections verified and can go into the next publish batch (add 210 ILCS 9/10's 80%-aged-55+ line at the port). Nothing waits on Joseph from this session; package #328 holds #337 and #338.",
   "addenda": [
@@ -38428,8 +38453,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     328,
-     340
+     328
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-15T13:35Z",
@@ -38987,9 +39011,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-15T02:12Z",
-    "next_check_utc": "2026-12-15T14:12Z",
-    "last_result": "15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to package.",
+    "last_checked_utc": "2026-12-15T14:55Z",
+    "next_check_utc": "2026-12-16T02:55Z",
+    "last_result": "15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publish batch PR #340 in this session (ACQ-1112 and its checks); nothing else on drafts qualifies.",
     "last_added": 0
    },
    {
@@ -39002,9 +39026,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-15T02:12Z",
-    "next_check_utc": "2026-12-15T14:12Z",
-    "last_result": "15 Dec: drafts c8d0b2d (DEMAND.md only since b515724) vs main c2e299d: no guide page on drafts is missing from main; dementia-evenings-getting-harder-illinois is now on main (PR #298 merged) -> nothing to review.",
+    "last_checked_utc": "2026-12-15T14:55Z",
+    "next_check_utc": "2026-12-16T02:55Z",
+    "last_result": "15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to review.",
     "last_added": 0
    },
    {
@@ -39175,6 +39199,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-15T14:55Z publish-ready +0: 15 Dec: younger-onset-dementia-care-illinois qualified (publish-ready after corrections, Corrections verified); no open batch (#90 superseded). Ported as publi…",
+   "2026-12-15T14:55Z draft-review +0: 15 Dec: one page on drafts is not on main (younger-onset-dementia-care-illinois) and it has a packet with counts line and Corrections verified; nothing to revi…",
    "2026-12-15T02:12Z publish-ready +0: 15 Dec: no drafts-only page remains (dementia-evenings-getting-harder-illinois merged to main via PR #298; drafts changed only DEMAND.md since) -> nothing to p…",
    "2026-12-15T02:12Z draft-review +0: 15 Dec: drafts c8d0b2d (DEMAND.md only since b515724) vs main c2e299d: no guide page on drafts is missing from main; dementia-evenings-getting-harder-illinois …",
    "2026-12-15T01:26Z live-accuracy +3: 15 Dec: quotecheck --all on main c2e299d. New since 14 Dec: three VA guides quote VA.gov sentences the cited pages no longer contain (va-home-based-primary-car…",
@@ -39232,9 +39258,7 @@
    "2026-12-10T17:07Z asset-gaps +0: 10 Dec 2026: evidence read: Make's Search Console read of 9 Dec (180 queries, 73 pages; every query cluster maps to a live guide: Medicare and assisted living/…",
    "2026-12-10T17:07Z publish-ready +0: 10 Dec 2026: no page on drafts outside main; no open publish batch; nothing to package.",
    "2026-12-10T17:07Z draft-review +0: 10 Dec 2026: drafts 64008d9 holds no slug that is not on main dcd6d84 (compared slugs in both build-guides.py); nothing to review.",
-   "2026-12-10T11:28Z demand-questions +0: 10 Dec 2026: answered by this session's demand plan pass (same evidence: Google suggestions for 27 probes and the 9 Dec Search Console read); its one survivor …",
-   "2026-12-10T05:30Z publish-ready +0: 10 Dec 2026: every publish-ready page and verified correction is inside package #254 (batch #248 with the Medicaid renewal guide; #247, #249, #251, #255 verifi…",
-   "2026-12-10T05:26Z live-accuracy +3: 10 Dec 2026: 26 live guides have no packet in ops/reviews/live/; chose illinois-power-of-attorney-for-property by risk (Illinois legal rules) and search presen…"
+   "2026-12-10T11:28Z demand-questions +0: 10 Dec 2026: answered by this session's demand plan pass (same evidence: Google suggestions for 27 probes and the 9 Dec Search Console read); its one survivor …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
