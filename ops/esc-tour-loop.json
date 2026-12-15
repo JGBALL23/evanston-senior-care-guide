@@ -917,21 +917,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1130",
-   "task": "Verify commit a6d996f on claude/nssc-caregiver-line-20261215 (the who-to-call printable's lead line), by a fresh reader.",
-   "workstream": "accuracy",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "key": "verify-live:nssc-caregiver-line:a6d996f",
-   "evidence": "commit a6d996f (PR #343), after reader packet D",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "changed sentence re-read against its source by a fresh reader; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T22:45Z"
   }
  ],
  "completed": [
@@ -29634,6 +29619,31 @@
    },
    "done_utc": "2026-12-15T22:45Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1130",
+   "task": "Verify commit a6d996f on claude/nssc-caregiver-line-20261215 (the who-to-call printable's lead line), by a fresh reader.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:nssc-caregiver-line:a6d996f",
+   "evidence": "commit a6d996f (PR #343), after reader packet D",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "changed sentence re-read against its source by a fresh reader; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T22:45Z",
+   "result": "Fresh reader E checked a6d996f: 16 quotations FOUND, all 20 cited pages read; printable lead line now agrees with its sources line; all three caregiver numbers re-read on crc2 today. 'Corrections verified'. Every commit on PR #343 (1ed6f19, cfb47ac, d2185d8, a6d996f) is now covered by an independent reader; PR ready for the 16 Dec package. Open, not blocking: the centre's own caregiver support line (847-784-6041, nssc.org) needs a new source host, the owner's yes asked 15 Dec.",
+   "verdicts": [
+    "reader E: Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-E.md"
+   },
+   "done_utc": "2026-12-15T22:47Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29644,7 +29654,7 @@
   "picked": "none (sweep operator-next +0)",
   "why": "Worked: Wed 16 Dec operator list of 50 ordered, 21 moved to Thu, stored texts in American spelling; stopped: no-worthwhile-work; resume: sweep channel-yield 16 Dec 00:16Z"
  },
- "last_verified_action": "ACQ-1129 done 2026-12-15T22:45Z: Fresh reader D checked d2185d8: 27 quotations FOUND, every figure on the three pages re-read 15 Dec and on its cited page, so the 15 Dec reviewed dates hold; p…",
+ "last_verified_action": "ACQ-1130 done 2026-12-15T22:47Z: Fresh reader E checked a6d996f: 16 quotations FOUND, all 20 cited pages read; printable lead line now agrees with its sources line; all three caregiver numbers…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30682,24 +30692,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbznzf6X2VNtq1UvAW",
-   "utc": "2026-12-15T22:45Z",
+   "utc": "2026-12-15T22:47Z",
    "since_utc": "2026-12-15T22:11Z",
    "stock_ready_start": 210,
    "deliverables": [
     "pr:PR #343",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-A.md, -reader-B.md",
     "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md",
-    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-D.md"
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-D.md",
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-E.md"
    ],
    "time_s": {
-    "tasks": 2068
+    "tasks": 2160
    },
-   "mark_utc": "2026-12-15T22:45:28Z",
-   "productive_min": 27,
-   "current": {
-    "what": "ACQ-1130",
-    "since_utc": "2026-12-15T22:45Z"
-   }
+   "mark_utc": "2026-12-15T22:47:00Z",
+   "productive_min": 29
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
