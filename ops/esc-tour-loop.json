@@ -795,27 +795,6 @@
    "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
   },
   {
-   "id": "ACQ-1043",
-   "task": "Build the guide 'Do Illinois assisted living communities have doctors, and can our parent keep their own doctor?' as a review PR against main (statute source on ilga.gov, which drafts' gate lacks; ACQ-525 route). Count it toward the day's three new guides; take the DEMAND.md line on drafts (added 14 Dec) to ## Done in the drafts commit only if the routine has not written it.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:al-doctors-own-provider",
-   "evidence": "Google autocomplete read 2026-12-14: 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities', 'can assisted living do wound care'. No guide on main or drafts answers it (own-doctor right stated only for nursing homes). Source read 2026-12-14 at ftp.ilga.gov: 210 ILCS 9/75(h) 'Nothing in this Section is meant to limit a resident's right to choose his or her health care provider.' DEMAND.md on drafts, commits bfa626f and 79269e8.",
-   "expected_tour_acquisition_value": "a decision-stage question a family asks before choosing a community; the guide's next step leads to the six questions and the tour checklist",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "not_before_utc": "2026-12-15T13:15Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the guide built by build-guides.py, all five checks passing, quotecheck FOUND for every quotation, an independent reader's packet at ops/reviews/<slug>.md",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-14T15:09Z",
-   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come."
-  },
-  {
    "id": "ACQ-1044",
    "task": "Six-question result: add a 'Send this to your brother or sister' step (the result as a link or a printable summary, made on the device; nothing stored, no email asked) as a review PR against main (app.js only; never the tour form's fields, consent or privacy text). Before writing, read the result screen on main and check the URL can carry the answers without any personal detail.",
    "workstream": "conversion",
@@ -1003,6 +982,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1104",
+   "task": "Review assisted-living-doctors-illinois under the review rules (PR #337, branch claude/assisted-living-doctors-guide)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-doctors-illinois",
+   "priority": 1,
+   "evidence": "claude/assisted-living-doctors-guide 3675033 (PR #337)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-doctors-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-15T14:05Z"
   }
  ],
  "completed": [
@@ -28890,6 +28884,33 @@
    },
    "done_utc": "2026-12-15T14:03Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1043",
+   "task": "Build the guide 'Do Illinois assisted living communities have doctors, and can our parent keep their own doctor?' as a review PR against main (statute source on ilga.gov, which drafts' gate lacks; ACQ-525 route). Count it toward the day's three new guides; take the DEMAND.md line on drafts (added 14 Dec) to ## Done in the drafts commit only if the routine has not written it.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:al-doctors-own-provider",
+   "evidence": "Google autocomplete read 2026-12-14: 'do assisted living facilities have doctors', 'does assisted living have doctors', 'do doctors visit assisted living facilities', 'can assisted living do wound care'. No guide on main or drafts answers it (own-doctor right stated only for nursing homes). Source read 2026-12-14 at ftp.ilga.gov: 210 ILCS 9/75(h) 'Nothing in this Section is meant to limit a resident's right to choose his or her health care provider.' DEMAND.md on drafts, commits bfa626f and 79269e8.",
+   "expected_tour_acquisition_value": "a decision-stage question a family asks before choosing a community; the guide's next step leads to the six questions and the tour checklist",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-15T13:15Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built by build-guides.py, all five checks passing, quotecheck FOUND for every quotation, an independent reader's packet at ops/reviews/<slug>.md",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-14T15:09Z",
+   "note": "15 Dec 2026: recheck: the date it waited for (15 Dec 13:15Z allowance) has come.",
+   "result": "Review PR #337 against main from claude/assisted-living-doctors-guide (3675033): new guide assisted-living-doctors-illinois from 210 ILCS 9/10 and 9/75 and 77 Ill. Adm. Code 295.4000 and 295.6000, re-read 15 Dec on ftp.ilga.gov: no doctor among mandatory services; resident's right to choose own provider; physician's assessment within 120 days before admission, yearly, on significant change, arranged by resident or representative; skilled-care exceptions and the not-employed-by-operator rule; tour questions. RELATED: named from must-provide and staffing-night guides. Checks: test.js 821/821; check-guides 8597/8597; this guide's 4 citations resolve (3 pre-existing dead elsewhere from this environment); mobile-nav SKIPPED; simple_first 381/381; quotecheck 15/15. Review task follows. DEMAND line on drafts moved to Done after review.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#337"
+   },
+   "done_utc": "2026-12-15T14:05Z"
   }
  ],
  "blocked": [],
@@ -28900,7 +28921,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1103 done 2026-12-15T14:03Z: Reader check of drafts 23c5dbf (agent in this session): 26/26 quotations found; the replaced CCP sentences (map-tool instruction, Medicaid application, asset l…",
+ "last_verified_action": "ACQ-1043 done 2026-12-15T14:05Z: Review PR #337 against main from claude/assisted-living-doctors-guide (3675033): new guide assisted-living-doctors-illinois from 210 ILCS 9/10 and 9/75 and 77 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29938,7 +29959,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T14:03Z",
+   "utc": "2026-12-15T14:05Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
    "productive_min": 13,
@@ -29947,12 +29968,17 @@
     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
     "correction:drafts 08b3679",
     "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
-    "verification:ops/reviews/younger-onset-dementia-care-illinois.md"
+    "verification:ops/reviews/younger-onset-dementia-care-illinois.md",
+    "pr:#337"
    ],
    "time_s": {
-    "tasks": 1413
+    "tasks": 1513
    },
-   "mark_utc": "2026-12-15T14:03:33Z"
+   "mark_utc": "2026-12-15T14:05:13Z",
+   "current": {
+    "what": "ACQ-1104",
+    "since_utc": "2026-12-15T14:05Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -38164,9 +38190,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      326,
-     335
+     335,
+     337
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-15T13:35Z",
     "last_planned_utc": "2026-12-15T01:35Z",
     "last_plan_result": "15 Dec: same evidence the asset-gaps sweep read this session (Search Console query rows to 6 Dec against 131 guides on main and DEMAND.md, 14 Dec autocomplete read): no decision-stage need without an asset; this session built the discharge-questions printable (#327) from the one gap found (ACQ-1075…",
