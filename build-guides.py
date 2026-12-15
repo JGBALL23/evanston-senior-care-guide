@@ -6795,7 +6795,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-15",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -6866,13 +6866,18 @@ GUIDES = [
                 "of daily living, and also for veterans who are isolated or "
                 "whose caregiver is experiencing burden.</p>",
                 "<p>It comes in two forms. <strong>Home Respite "
-                "Care</strong> &ldquo;pays for a person to come to a "
-                "Veteran&rsquo;s home,&rdquo; or for the veteran to attend an "
+                "Care</strong> pays for a person to come to the veteran&rsquo;s "
+                "home, or for the veteran to attend an "
                 "adult day health care program while the family caregiver "
                 "takes a break or runs errands. <strong>Nursing Home Respite "
-                "Care</strong> &ldquo;pays for a Veteran to go to a nursing "
-                "home&rdquo; while the family is away for a few days, and "
-                "VA.gov notes: &ldquo;This type of respite should be scheduled "
+                "Care</strong> &ldquo;pays for a Veteran to stay in a nursing "
+                "home on a short-term basis when respite support is "
+                "needed&rdquo;: VA.gov says it can be used when a caregiver "
+                "travels, needs a temporary break, or cannot provide care "
+                "because of illness, hospitalization or another temporary "
+                "circumstance, and that it &ldquo;may take place in a VA "
+                "Community Living Center or a community nursing "
+                "home.&rdquo; VA.gov notes: &ldquo;This type of respite should be scheduled "
                 "in advance.&rdquo;</p>",
                 "<p>VA.gov&rsquo;s eligibility rule: &ldquo;All enrolled "
                 "Veterans are eligible for Respite Care IF they meet the "
