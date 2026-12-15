@@ -65,12 +65,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-15T15:00Z",
+   "not_before_utc": "2026-12-16T15:00Z",
    "not_before": "VA.gov rate pages show the table effective 1 December 2026",
    "priority": 2,
    "found_utc": "2026-11-25T01:14Z",
-   "postponements": 5,
-   "note": "14 Dec 2026 13:58Z (cse_014eaiSeKs1pDNpJ9EUXNXFT): va.gov/pension/veterans-pension-rates/ still says 'From December 1, 2025, to November 30, 2026, the net worth limit ... is $163,699'; there is no table effective 1 Dec 2026 yet (last year VA posted on 18 Dec). Only VA can supply it, so there is nothing for Joseph. Recheck 15 Dec."
+   "postponements": 6,
+   "note": "15 Dec 2026 2026-12-15T15:03Z (cse_014eaiSeP41jiixyNerZDVuL): va.gov/pension/veterans-pension-rates/ still shows the net worth limit for 1 Dec 2025 to 30 Nov 2026 and the COLA dated 1 Dec 2025; no 1 Dec 2026 table yet. Only VA can supply it. Recheck 16 Dec."
   },
   {
    "id": "ACQ-201",
@@ -255,11 +255,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the sentence, build and suites pass, quotation checker FOUND, reader verified",
    "score": 10.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T10:30Z",
    "not_before_utc": "2026-12-15T15:00Z",
-   "note": "Meals guide reviewed 17 Nov; 28-day rule until 15 Dec."
+   "note": "Meals guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z."
   },
   {
    "id": "ACQ-499",
@@ -297,11 +297,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the passage, build and suites pass, quotation checker FOUND, reader verified",
    "score": 8.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T10:35Z",
    "not_before_utc": "2026-12-15T15:00Z",
-   "note": "Equipment guide reviewed 17 Nov; 28-day rule until 15 Dec."
+   "note": "Equipment guide reviewed 17 Nov; 28-day rule ended 15 Dec; ready 2026-12-15T15:03Z."
   },
   {
    "id": "ACQ-503",
@@ -956,8 +956,10 @@
    "impact": 3,
    "confidence": 3,
    "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-15T14:57Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-15T14:57Z",
+   "waiting_for": "Merge of package PR #328 (supervising session). The task's first step is to rebase #339 on main after #328 merges; at 2026-12-15T15:03Z #328 is open and unmerged, #339 open and clean against current main.",
+   "note": "15 Dec 2026-12-15T15:03Z: #328 not merged yet; the RELATED-slot conflict only exists once #337 lands via #328. Resume on that merge."
   }
  ],
  "completed": [
@@ -30186,7 +30188,11 @@
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
    "utc": "2026-12-15T15:03Z",
    "since_utc": "2026-12-15T15:03Z",
-   "stock_ready_start": 248
+   "stock_ready_start": 248,
+   "time_s": {
+    "tasks": 52
+   },
+   "mark_utc": "2026-12-15T15:03:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
