@@ -1207,6 +1207,21 @@
    "priority": 2,
    "found_utc": "2026-12-14T22:53Z",
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
+  },
+  {
+   "id": "ACQ-1085",
+   "key": "printables-tour-line-tag-20261215",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "THE TOUR LINE OF EACH PRINTABLE GETS ITS SHEET'S OWN TAG (your proposal ops/improve/proposals/2026-12-15-steps-by-channel.md, part 2: AGREED by the supervising session, 15 Dec 2026). FIRST read ANNEX build and ANNEX review. In ONE review pull request: each printable's tour line links the tour form with that sheet's tag (the form of your proposal), the PDFs are rebuilt, and the tour-link assertions are re-pinned with a dated comment; name every changed assertion under Tests changed. The same tag goes on the two printables still in review (#326, #327) before they are packaged. BEFORE YOU BUILD, read privacy.html and each printable's own text: if either says that a sheet carries no tag or that nothing is counted from a printed sheet, STOP, build nothing, and add that one sentence to line C instead. No field, consent sentence, stored statement or privacy text changes.",
+   "evidence": "ops/research/attribution-within-the-notice-2026-12-15.md: a tour request that starts from a printed sheet is counted as direct; the sheets are what offices hand out, so the placements' effect on the tour path cannot be seen today.",
+   "expected_tour_acquisition_value": "Shows whether the sheets that placements hand out bring tour-path steps; adds no visitor by itself.",
+   "executor": "worker (one review pull request; the supervising session reviews it with the package)",
+   "done_when": "the pull request is open with the tests named, or line C carries the sentence that stopped it.",
+   "status": "ready",
+   "found_utc": "2026-12-15T09:44Z"
   }
  ],
  "completed": [
@@ -61696,6 +61711,11 @@
      "utc": "2026-12-14T01:21Z",
      "run": "supervisor",
      "text": "A close for context-full gives in --considered the number your own session shows for its context (tokens used of the limit, or percent left), or the words 'no meter shown' if it shows none: that number decides where the next saving goes."
+    },
+    {
+     "utc": "2026-12-15T09:44Z",
+     "run": "supervisor",
+     "text": "TOUR-PATH STEPS BY CHANNEL: python3 ops/research/attribution_read.py prints them from the beacons the monitor pass already reads. Run it at each weekly read and on a day a step occurred; put its line in the close."
     }
    ],
    "log": [
@@ -61730,7 +61750,7 @@
      "key": "empty-searches",
      "utc": "2026-12-12T19:42Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "failed and replaced (2026-12-15): on 14 Dec 38% of session time ended in a lab sprint that found nothing (the target was under 5%). Cause: the lab was always on and a lens was offered beyond its cadence 59 times in 60. Replaced on 15 Dec 00:08Z by lab-on-cadence; read 16 Dec."
     },
     {
      "change": "a close for context-full inside 45 minutes says what filled the context",
@@ -61774,7 +61794,7 @@
      "key": "status-first-call",
      "utc": "2026-12-13T05:09Z",
      "by": "worker cse_014eaiSbqLyhRzJdp1xNgPcd",
-     "verdict": null
+     "verdict": "partly (2026-12-15): a first status measured 30,504 characters at the window's opening on 15 Dec, with neither how-text in it (they print only when the stock or a lens is due); 9,269 of it are the ten standing rules. On 14 Dec the calls averaged 18,010. The targets of 15,000 and 8,000 are not met; what is left is rules and due lists a session needs to reason. Sessions fell from 38 a day to 6 in the first nine hours on cadence, which cuts the day's total more than a shorter status would. Open: the rules."
     },
     {
      "change": "web searches and page reads go to sub-agents with short reports (method line); the lab reads the growth document by section, not whole",
@@ -61807,7 +61827,7 @@
      "key": "procedure-v5",
      "utc": "2026-12-14T00:54Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept (2026-12-15): procedure and helper characters per session fell from 163,021 (13 Dec) to about 88,400 on 14 Dec and 82,286 since; no work was recorded without its annex except one verification on 14 Dec; the package reviewed under it passed with 193 of 193 quotations found. NOT met: the median session stayed at 15 minutes and deliverables per session hour were 8.93 on 14 Dec. The cause was the always-on lab (5.33 hours of nothing found), not the split: on built hours alone, 125 deliverables in 8.03 hours. Read again with lab-on-cadence on 16 Dec."
     },
     {
      "change": "status: the plan in short (strategy.brief) in place of a 9,100-character print after the first status; no list of fallback avenues while a lab lens is offered; on later calls recent sprints, rules and used-up classes are pointers; the lab-open refusal no longer reprints the lab's how-text",
@@ -61818,7 +61838,7 @@
      "key": "status-diet-2",
      "utc": "2026-12-14T00:54Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "partly, kept (2026-12-15): later calls shrank to pointers, but the day's average stayed 18,010 on 14 Dec because sessions were short and each paid a first call of 25,000 to 37,000 with both how-texts under the always-on lab. On cadence the first call is 30,504 without them."
     },
     {
      "change": "close accepts --stop-reason handover after three lab sprints in a row by the session that found nothing to build; the next session starts at once; context-full is again only for a context that is full",
@@ -61829,7 +61849,7 @@
      "key": "handover",
      "utc": "2026-12-14T00:54Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "superseded (2026-12-15): used 8 times on 14 Dec, each after the three empty sprints the old rules required. On cadence a session with nothing eligible closes no-worthwhile-work and the handover close is not reached. The code stays for the undo."
     },
     {
      "change": "quotecheck.py --out FILE: a builder's own wording check prints the summary and the rows not found, the full report goes to the file; the independent reader's brief is unchanged (the reader reads it whole)",
@@ -61890,6 +61910,16 @@
      "before": "14 Dec: partners 3 of 4 sprints empty, channels 2 of 4, each 'built' a task in under a minute",
      "expect": "each sprint of the two lenses names one page and builds the one thing its keeper needs; read with the 18 Dec panel and on 26 Dec",
      "read_on": "2026-12-26"
+    },
+    {
+     "key": "steps-by-channel",
+     "utc": "2026-12-15T09:44Z",
+     "by": "supervising session, on the worker's proposal ops/improve/proposals/2026-12-15-steps-by-channel.md",
+     "change": "tour-path steps are read by channel and tag with ops/research/attribution_read.py at each weekly read and whenever a step occurred (a method line); the tour line of each printable gets its sheet's own tag (a review pull request); the scoreboard field steps_by_note comes with the next revision of annex monitor",
+     "number": "tour-path steps whose channel is known; a send order or a lane changed because of it",
+     "before": "28 days to 14 Dec: 4 assessment starts, 4 tour-form views and 2 checklist opens shown as totals only; one step traced by hand to the 2-1-1 listing; 30% of qualified visitors unattributed",
+     "expect": "every tagged step named with its channel in the weekly read; the worker's own kill rule: dropped if by 31 Jan 2027 it has not changed one send or one hour",
+     "read_on": "2027-01-31"
     }
    ],
    "days": [

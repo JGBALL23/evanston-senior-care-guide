@@ -63,3 +63,11 @@ Changed (state only, helper 4.12.3 unchanged): the lab on cadence; cadences by h
 Numbers to move, and reads: nothing-found under 10% of session time and refusals under 20 a day (16 and 21 Dec); placements 4 or more and referral visitors 10 or more in the 28 days to 11 Jan 2027. Kept only if tour-path steps and placements do not fall.
 
 Undo: planner/project_discovery/always_on true and cadence_hours from cadence_was_hours; planner/stock/days_ahead from days_ahead_was; retire the new standing rule and un-retire HOURS AND ORDER.
+
+## 15 Dec 2026, daily check: verdicts
+
+- procedure-v5: KEPT. Characters per session 163,021 to about 88,400 (14 Dec) and 82,286 since; reviews as deep (193 of 193 quotations on the package of 14 Dec). The median session and output per hour did not rise on 14 Dec; the cause was the always-on lab, replaced that night.
+- status-diet-2: partly, kept. status-first-call: partly; a first status is 30,504 characters with neither how-text; the ten standing rules are 9,269 of it.
+- handover: superseded by lab-on-cadence. empty-searches: failed (38% against a target under 5%) and replaced by lab-on-cadence.
+- First nine hours on cadence (15 Dec 00:08 to 09:40Z): 5 sessions, each closed no-worthwhile-work with a next due time; three priority tasks done in 5, 25 and a few minutes (six follow-ups carrying ranked guides, the discharge-channels map with a printable, the attribution inventory); no refusal for an open lab; idle between due items. Read in full on 16 Dec.
+- New: steps-by-channel (the worker's proposal): attribution_read.py as the standing read; the printables' tour line tagged per sheet.
