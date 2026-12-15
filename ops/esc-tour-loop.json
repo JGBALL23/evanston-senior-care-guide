@@ -1005,19 +1005,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1100",
-   "task": "Review younger-onset-dementia-care-illinois under the review rules",
+   "id": "ACQ-1102",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (drafts 08b3679)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:younger-onset-dementia-care-illinois",
+   "key": "verify:younger-onset-dementia-care-illinois:08b3679",
    "priority": 1,
-   "evidence": "drafts a9ede82 (build commit, ACQ-998)",
+   "evidence": "drafts 08b3679, packet ops/reviews/younger-onset-dementia-care-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "ESCG worker (Claude), reviewer agent with a fresh context",
-   "done_when": "packet at ops/reviews/younger-onset-dementia-care-illinois.md with its counts and verdict",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T13:51Z"
+   "found_utc": "2026-12-15T13:58Z"
   }
  ],
  "completed": [
@@ -28818,6 +28818,49 @@
    "lesson": "A link to a guide live on main but absent from drafts fails drafts' internal-link gate (evanston-respite-care); link only to guides present on both.",
    "done_utc": "2026-12-15T13:51Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1100",
+   "task": "Review younger-onset-dementia-care-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:younger-onset-dementia-care-illinois",
+   "priority": 1,
+   "evidence": "drafts a9ede82 (build commit, ACQ-998)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "ESCG worker (Claude), reviewer agent with a fresh context",
+   "done_when": "packet at ops/reviews/younger-onset-dementia-care-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-15T13:51Z",
+   "result": "Independent reader (agent in this session) reviewed younger-onset-dementia-care-illinois at drafts a9ede82: Quotations checked 15 (15 found), claims scope-checked 26, scope defects 5 (24-month Medicare rule given for everyone under 65, twice; Medicare's Medicaid sentence cut before its state-eligibility condition; AABD page presented as all Illinois Medicaid; 'below 65 only disability-tied doors' though CCP opens at 60), corrections required 5, seven recommended additions (A1 the Act's 80%-aged-55+ definition, ilga.gov, not citable on drafts). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-15T13:56Z"
+  },
+  {
+   "id": "ACQ-1101",
+   "task": "Correct younger-onset-dementia-care-illinois on drafts per ops/reviews/younger-onset-dementia-care-illinois.md: the five required corrections and the recommended additions citable on drafts' hosts, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:younger-onset-dementia-care-illinois:a9ede82",
+   "priority": 1,
+   "evidence": "packet ops/reviews/younger-onset-dementia-care-illinois.md (ACQ-1100)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying corrections 1-5 and additions; five checks and quotecheck pass; packet line 'Corrections applied'",
+   "status": "done",
+   "found_utc": "2026-12-15T13:56Z",
+   "result": "Applied in drafts 08b3679: the five required corrections (ALS/ESRD exception to the 24-month rule in the short answer and Medicare section; Medicaid sentence with 'if you meet eligibility requirements in your state'; AABD named as one programme with the DHS Help Line; CCP open from 60 by age with assessed need) and additions A2, A3, A4, A5 (contact line), A6, A7. A1 (Act's 80%-aged-55+ definition) not applied: ilga.gov is not an allowed drafts host; carry it to the port to main. Checks: build 81 URLs; test.js 669/669; check-guides 4832/4832; citations 233/233; mobile-nav SKIPPED; quotecheck 24/24 found. Verify task follows.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 08b3679"
+   },
+   "done_utc": "2026-12-15T13:58Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28828,7 +28871,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-998 done 2026-12-15T13:51Z: Built on drafts a9ede82 under Build's 30-hour exception (DEMAND line from c41127e, 13 Dec, not written by the 6 AM routine): younger-onset-dementia-care-illino…",
+ "last_verified_action": "ACQ-1101 done 2026-12-15T13:58Z: Applied in drafts 08b3679: the five required corrections (ALS/ESRD exception to the 24-month rule in the short answer and Medicare section; Medicaid sentence w…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29866,20 +29909,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T13:52Z",
+   "utc": "2026-12-15T13:58Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
-    "guide:drafts a9ede82"
+    "guide:drafts a9ede82",
+    "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
+    "correction:drafts 08b3679"
    ],
    "time_s": {
-    "tasks": 715
+    "tasks": 1126
    },
-   "mark_utc": "2026-12-15T13:51:55Z",
+   "mark_utc": "2026-12-15T13:58:46Z",
    "current": {
-    "what": "ACQ-1100",
-    "since_utc": "2026-12-15T13:52Z"
+    "what": "ACQ-1102",
+    "since_utc": "2026-12-15T13:58Z"
    }
   },
   "monitor": {
