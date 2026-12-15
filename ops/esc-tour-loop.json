@@ -28402,10 +28402,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T00:14Z",
-  "event": "Make controller: completion of cse_014eaiSbYQVP1qBpmxiGJoYR",
-  "picked": "ACQ-1074 done",
-  "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
+  "utc": "2026-12-15T01:36Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
+  "picked": "ACQ-1075 done, ACQ-1076 done, ACQ-1077 done, ACQ-1078 done, ACQ-1079 done, ACQ-1080 done, ACQ-1081 done, ACQ-1082 done, ACQ-1083 done, ACQ-1084 done; PJ33 added and stepped",
+  "why": "Worked: discharge-staff channels mapped and an Illinois discharge-questions printable built (PR #327, verified); attribution read and proposal; 3 VA guides corrected after VA.gov rewrites (#325, verified). stopped: no-worthwhile-work; resume: 02:40Z sweeps"
  },
  "last_verified_action": "ACQ-1084 done 2026-12-15T01:35Z: Independent reader (fresh agent, exact brief) checked 1e6d663 (VDC copay paragraph): 12/12 found, 3 claims scope-checked, 0 defects: Corrections verified. A fu…",
  "last_stop": {
@@ -29443,39 +29443,117 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSasr1BtKVPWKKTXPjP",
-   "utc": "2026-12-15T01:35Z",
-   "since_utc": "2026-12-15T01:11Z",
-   "stock_ready_start": 248,
-   "time_s": {
-    "projects": 581,
-    "tasks": 604,
-    "planning": 305
-   },
-   "mark_utc": "2026-12-15T01:35:50Z",
-   "deliverables": [
-    "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
-    "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
-    "project:PJ33 investigate",
-    "correction:efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md",
-    "correction:5f4a457 (PR #325); ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md",
-    "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)",
-    "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 2026-12-15)",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md (Reader check 2026-12-15)",
-    "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 490d53a)",
-    "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 1e6d663)"
-   ],
-   "productive_min": 13,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-15T01:35Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-14T21:04Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSasr1BtKVPWKKTXPjP",
+    "start_utc": "2026-12-15T01:11Z",
+    "end_utc": "2026-12-15T01:36Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 2026-12-09)",
+    "time_by_kind": {
+     "projects": 10,
+     "tasks": 10,
+     "planning": 5,
+     "close": 0
+    },
+    "helper": {
+     "calls": 90,
+     "chars": 122477,
+     "status_calls": 5,
+     "status_chars": 61279,
+     "refused": 5
+    },
+    "refused_by": {
+     "start (annex not read)": 1,
+     "project-step: True": 1,
+     "add: True": 3
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 37496
+    },
+    "outcome": "Worked: discharge-staff channels mapped and an Illinois discharge-questions printable built (PR #327, verified); attribution read and proposal; 3 VA guides corrected after VA.gov rewrites (#325, verified). stopped: no-worthwhile-work; resume: 02:40Z sweeps",
+    "done": 10,
+    "changed": 12,
+    "tasks": "ACQ-1075 done, ACQ-1076 done, ACQ-1077 done, ACQ-1078 done, ACQ-1079 done, ACQ-1080 done, ACQ-1081 done, ACQ-1082 done, ACQ-1083 done, ACQ-1084 done; PJ33 added and stepped",
+    "next": "no",
+    "wake_minutes": 34,
+    "next_due_utc": "2026-12-15T02:40Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.4,
+    "budget_used_hours_7d": 27.8,
+    "productive_min": 13,
+    "deliverables": [
+     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
+     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
+     "project:PJ33 investigate",
+     "correction:efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md",
+     "correction:5f4a457 (PR #325); ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md",
+     "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)",
+     "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 2026-12-15)",
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md (Reader check 2026-12-15)",
+     "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 490d53a)",
+     "verification:ops/reviews/live/va-veteran-directed-care-program.md (Reader check 1e6d663)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: all 10 done. Sweeps: asset-gaps +0 (GSC rows vs 131 guides), live-accuracy +3 (VA.gov rewrites; audits done and verified). Plan: build +0, publish +0 (no draft-only slugs). Other lanes cooling: demand until 13:56Z, search 09:25Z, technical 17 Dec, conversion 06:47Z, distribution 06:01Z, partnerships 17 Dec. Fallback resting until 12:14Z; frontier not due; stock not due; project discovery not due; PJ33 next step waits on a reply after #327 is live; package window 12:00Z. Note: the discharge sheet's two readers had briefs written before ANNEX review was read this session (not the word-for-word brief); the VA checks used the exact brief.",
+    "resume_when": "2026-12-15T02:40Z sweep angles draft-review and publish-ready",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 248,
+     "ready_end": 248,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 5,
+     "empty_minutes": 58,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScwgkDeiH8fHPeAhTT",
     "start_utc": "2026-12-15T00:09Z",
@@ -37326,148 +37404,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdTyu3xF9ryGeZtyN2",
-    "start_utc": "2026-12-13T07:51Z",
-    "end_utc": "2026-12-13T08:55Z",
-    "launch": "completion of cse_014eaiSemYrHN3kS5S742pYR",
-    "time_by_kind": {
-     "tasks": 47,
-     "projects": 2,
-     "lab": 0,
-     "stock": 15,
-     "close": 0
-    },
-    "helper": {
-     "calls": 102,
-     "chars": 128553,
-     "status_calls": 8,
-     "status_chars": 107246,
-     "refused": 2
-    },
-    "outcome": "Worked: 3 review PRs reader-verified (#290 holiday-week touring guide, #291 tax exemptions after a move, #292 move-in-or-assisted-living guide); 13 stock items + 8 re-dated, 18 Dec at 50; post hol-rp-1223; stopped: context-full; resume: next session at once",
-    "done": 9,
-    "changed": 9,
-    "tasks": "ACQ-948 done, ACQ-949 done, ACQ-950 done, ACQ-951 done, ACQ-952 done, ACQ-943 done, ACQ-953 done, ACQ-954 done, ACQ-955 done, ACQ-956 done, ACQ-957 done, ACQ-958 done, ACQ-959 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T09:28Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.0,
-    "budget_used_hours_7d": 29.7,
-    "productive_min": 49,
-    "deliverables": [
-     "review_packet:ops/reviews/tour-assisted-living-holiday-week-evanston.md",
-     "correction:d7ed1f5",
-     "verification:d7ed1f5",
-     "verification:d23bd5a",
-     "guide:PR #290",
-     "project:PJ15 measure",
-     "lab:retrospective built step:PJ15, pr:290, task:ACQ-948",
-     "stock:holiday follow-up +10 (ready 262 of 250)",
-     "stock:congregation +3 (ready 265 of 250)",
-     "project:PJ15 measure",
-     "lab:experiments built step:PJ15, packet:ops/operator/NEXT.md",
-     "verification:fa94d60",
-     "verification:fab3f68",
-     "verification:b790297",
-     "pr:PR #291",
-     "review_packet:ops/reviews/parent-move-in-with-you-or-assisted-living-illinois.md",
-     "correction:900fad4",
-     "verification:900fad4",
-     "guide:PR #292",
-     "lab:calendar built pr:292, task:ACQ-956"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,821-character procedure, GROWTH-LOOP.md sections, full status with addenda, three guide builds with five independent reader rounds (ilga statutes via the cert route, Medicare.gov, IDoA pages), two congregation research tables, the stock pool and NEXT.md. Order kept: package not due (12:00Z); no ready task at start; lab retrospective (built PR #290, step PJ15), stock due (holiday follow-up +10, congregation +3 from about 35 screened, 8 re-dated under the 12 Dec decision; next five days at 50), lab experiments (post hol-rp-1223), calendar look (1 Jan 2027 Illinois laws all covered: PA 104-0589 on site, 104-0509 ACQ-927, cameras PJ29) then seeker build PR #292; ACQ-943 made r…",
-    "resume_when": "at once: next session takes lab lens assets; package cut from 12:00Z; monitor 11:58Z",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      },
-      {
-       "lens": "experiments",
-       "project": null
-      },
-      {
-       "lens": "retrospective",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 252,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:292",
-      "task:ACQ-956",
-      "step:PJ15",
-      "packet:ops/operator/NEXT.md",
-      "step:PJ15",
-      "pr:290",
-      "task:ACQ-948"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens assets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T00:14Z",
+   "written_utc": "2026-12-15T01:36Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-15T01:28Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-15T01:33Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-15T01:57Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-15T02:40Z",
      "what": "sweep angle draft-review"
@@ -37479,6 +37421,18 @@
     {
      "utc": "2026-12-15T04:00Z",
      "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-15T06:01Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-15T09:04Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-15T09:36Z",
+     "what": "SC6"
     }
    ]
   },
@@ -63305,5 +63259,5 @@
    ]
   }
  },
- "next_discovery": "Next: a fresh session takes the next lab lens; operator stock rest ends 23:36Z (fill 21 Dec, short 20); ACQ-998 at 00:00Z; ACQ-1060 (adult day near Evanston, source pack ready, review PR against main) from 15 Dec 12:00Z; ACQ-1073 on 27 Dec; Search Console read about 16 Dec for PJ01, PJ06, X04, X05. Waiting on the supervising session: ACQ-890, 914, 1009, 1013, 1019."
+ "next_discovery": "Next: sweep angles draft-review and publish-ready at 02:40Z, night watch from 04:00Z, the package cut 12:00-15:00Z (PR #327 discharge sheet and #325 with three VA corrections, all verified, enter it). Open for the supervising session: line C (now noting nothing else needs the notice), the steps-by-channel proposal and the printables tour-line tag (ops/improve/proposals/2026-12-15-steps-by-channel.md). Two optional VA additions are open in their packets."
 }
