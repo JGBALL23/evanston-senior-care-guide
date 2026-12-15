@@ -1209,21 +1209,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1080",
-   "key": "verify-live:va-home-based-primary-care-and-aide:efc7c5a",
-   "task": "Verify the corrections to va-home-based-primary-care-and-aide (commit efc7c5a on claude/accuracy-20261214, PR #325) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "evidence": "efc7c5a; ops/reviews/live/va-home-based-primary-care-and-aide.md audit 15 Dec",
-   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T01:28Z"
-  },
-  {
    "id": "ACQ-1081",
    "key": "verify-live:va-nursing-home-and-respite-care:5f4a457",
    "task": "Verify the corrections to va-nursing-home-and-respite-care (commit 5f4a457 on claude/accuracy-20261214, PR #325) by an independent reader",
@@ -28334,6 +28319,27 @@
    },
    "done_utc": "2026-12-15T01:30Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1080",
+   "key": "verify-live:va-home-based-primary-care-and-aide:efc7c5a",
+   "task": "Verify the corrections to va-home-based-primary-care-and-aide (commit efc7c5a on claude/accuracy-20261214, PR #325) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "efc7c5a; ops/reviews/live/va-home-based-primary-care-and-aide.md audit 15 Dec",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T01:28Z",
+   "result": "Independent reader (fresh agent, exact brief) checked every sentence efc7c5a changed against VA.gov today: 15/15 quotations found, 10 claims scope-checked, 0 defects: Corrections verified. One recommended addition: the aide copay sentence continues and financial information, and names VA Form 10-10EC (to be applied and verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)"
+   },
+   "done_utc": "2026-12-15T01:30Z"
   }
  ],
  "blocked": [],
@@ -28344,7 +28350,7 @@
   "picked": "ACQ-1074 done",
   "why": "Worked: ACQ-1074, 6 in-thread follow-ups naming ranked never-sent guides to ombudsman and SHIP offices, first on 16 Dec; stopped: no-worthwhile-work; resume: sweep angles from 01:28Z"
  },
- "last_verified_action": "ACQ-1079 done 2026-12-15T01:30Z: Audit done: VA.gov rewrote the Veteran-Directed Care page's how-to-decide paragraph. 2 NOT FOUND quotations corrected in 66df043 on PR #325 to the page's new s…",
+ "last_verified_action": "ACQ-1080 done 2026-12-15T01:30Z: Independent reader (fresh agent, exact brief) checked every sentence efc7c5a changed against VA.gov today: 15/15 quotations found, 10 claims scope-checked, 0 d…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29386,17 +29392,18 @@
    "stock_ready_start": 248,
    "time_s": {
     "projects": 581,
-    "tasks": 311,
+    "tasks": 322,
     "planning": 277
    },
-   "mark_utc": "2026-12-15T01:30:29Z",
+   "mark_utc": "2026-12-15T01:30:40Z",
    "deliverables": [
     "publish_pr:PR #327; ops/research/hospital-discharge-channels-2026-12-15.md; PJ33",
     "data:ops/research/attribution_read.py; ops/research/attribution-within-the-notice-2026-12-15.md; ops/improve/proposals/…",
     "project:PJ33 investigate",
     "correction:efc7c5a (PR #325); ops/reviews/live/va-home-based-primary-care-and-aide.md",
     "correction:5f4a457 (PR #325); ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md"
+    "correction:66df043 (PR #325); ops/reviews/live/va-veteran-directed-care-program.md",
+    "verification:ops/reviews/live/va-home-based-primary-care-and-aide.md (Reader check 2026-12-15)"
    ],
    "productive_min": 8
   },
