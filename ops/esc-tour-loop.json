@@ -809,8 +809,8 @@
    "confidence": 3,
    "effort": 2,
    "priority": 2,
-   "not_before_utc": "2026-12-15T12:00Z",
-   "status": "ready",
+   "not_before_utc": "2026-12-16T12:00Z",
+   "status": "waiting_on_data",
    "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
    "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
    "executor": "worker (research and preparation only)",
@@ -819,28 +819,7 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
-  },
-  {
-   "id": "ACQ-1039",
-   "task": "Apply the three recommended additions of ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md (R1 HFS AABD asset limit with its scope and a pointer to the Medicaid long-term care guide; R2 insurers limit accelerated death benefits to certain policies; R3 the Department's list of licensed viatical settlement providers or a broker) as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, early in a session inside the package window so the second cut can carry it",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "additions:life-insurance-pay-for-assisted-living-illinois",
-   "priority": 2,
-   "evidence": "Audit ACQ-882, 14 Dec 2026, packet ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md: verdict holds, 3 recommended additions each with its source sentence (HFS Medical Benefits 'Asset Limits'; IDOI comparison table), read 14 Dec 2026",
-   "expected_tour_acquisition_value": "a family weighing a parent's whole-life policy against Medicaid eligibility sees the actual asset limit and which policies qualify, so it can plan how to pay for assisted living",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one commit on the accuracy PR with the three additions, verified by an independent reader (packet line 'Corrections verified'), and the commit in the next package cut",
-   "not_before_utc": "2026-12-15T12:30Z",
-   "status": "ready",
-   "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
-   "found_utc": "2026-12-14T14:04Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
   },
   {
    "id": "ACQ-1042",
@@ -854,10 +833,10 @@
    "expected_tour_acquisition_value": "a family with a parent in supportive living gets the right number from 1 Jan; keeps the guide's abuse pages accurate before the date",
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
-   "not_before_utc": "2026-12-15T12:00Z",
-   "status": "ready",
+   "not_before_utc": "2026-12-16T12:00Z",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-14T15:02Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
   },
   {
    "id": "ACQ-1043",
@@ -976,13 +955,13 @@
    "confidence": 3,
    "effort": 1,
    "priority": 2,
-   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before_utc": "2026-12-16T13:02Z",
    "executor": "worker (research and preparation only)",
    "done_when": "one review PR against main from current main adding the three slugs to ANSWER_NEXT with g- tags, build and test.js, check-guides.js, check-mobile-nav.py and simple_first_check pass; PR number in the conversion lane's open_prs; skip any slug changed by an open PR or in the last 28 days",
    "score": 9.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-14T18:24Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
+   "note": "15 Dec 2026: waits for #331 (same ANSWER_NEXT block; no stacked PRs) to merge, then build from current main."
   },
   {
    "id": "ACQ-1060",
@@ -1060,13 +1039,13 @@
    "confidence": 2,
    "effort": 2,
    "priority": 3,
-   "not_before_utc": "2026-12-15T12:00Z",
+   "not_before_utc": "2026-12-16T12:00Z",
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
    "score": 2.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-14T19:56Z",
-   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028)."
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
   },
   {
    "id": "ACQ-1070",
@@ -1146,6 +1125,21 @@
    "done_when": "the changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-15T13:02Z"
+  },
+  {
+   "id": "ACQ-1091",
+   "task": "Verify the additions to life-insurance-pay-for-assisted-living-illinois (commit 8fbec9b on claude/accuracy-20261214) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:life-insurance-pay-for-assisted-living-illinois:8fbec9b",
+   "priority": 1,
+   "evidence": "ACQ-1039 additions applied in 8fbec9b",
+   "expected_tour_acquisition_value": "the life insurance guide's additions reach families checked",
+   "executor": "worker (independent reader agent)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-15T13:03Z"
   }
  ],
  "completed": [
@@ -28556,6 +28550,34 @@
    },
    "done_utc": "2026-12-15T12:59Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1039",
+   "task": "Apply the three recommended additions of ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md (R1 HFS AABD asset limit with its scope and a pointer to the Medicaid long-term care guide; R2 insurers limit accelerated death benefits to certain policies; R3 the Department's list of licensed viatical settlement providers or a broker) as one commit on the open rolling accuracy PR, with a verify-live task for an independent reader, early in a session inside the package window so the second cut can carry it",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "additions:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "Audit ACQ-882, 14 Dec 2026, packet ops/reviews/live/life-insurance-pay-for-assisted-living-illinois.md: verdict holds, 3 recommended additions each with its source sentence (HFS Medical Benefits 'Asset Limits'; IDOI comparison table), read 14 Dec 2026",
+   "expected_tour_acquisition_value": "a family weighing a parent's whole-life policy against Medicaid eligibility sees the actual asset limit and which policies qualify, so it can plan how to pay for assisted living",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the accuracy PR with the three additions, verified by an independent reader (packet line 'Corrections verified'), and the commit in the next package cut",
+   "not_before_utc": "2026-12-15T12:30Z",
+   "status": "done",
+   "not_before": "next package window (12:00-15:00 UTC), so the cut that follows can carry the verified commit",
+   "found_utc": "2026-12-14T14:04Z",
+   "note": "15 Dec 2026: recheck: the date or event it waited for has come (15 Dec allowance; #300 merged in #321 for ACQ-1028).",
+   "result": "The packet's three recommended additions applied in one commit 8fbec9b on claude/accuracy-20261214 (PR #325): R1 HFS AABD medical asset limits quoted word for word with their scope (single $2,000, married $3,000) and that the page gives no rule for a married couple when one spouse needs nursing home or supportive living care; R2 IDOI 'Life insurance companies usually limit this option to certain policies.' (ADB column); R3 IDOI 'Check the list of licensed VSPs, or go through a viatical settlement broker...' (sources re-read 15 Dec). reviewed 2026-12-15, listed 2026-11-29. quotecheck 21/21, test.js, check-guides, test_publish pass. Verify: ACQ-1091.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "claude/accuracy-20261214@8fbec9b"
+   },
+   "done_utc": "2026-12-15T13:03Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -28566,7 +28588,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; site ok, 0 tour requests; stopped: no-worthwhile-work; resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1023 done 2026-12-15T12:59Z: PR #332 (claude/al-evanston-title-cost, 2094eae, from main c2e299d): <title> and og:title of /assisted-living-evanston/ now 'Assisted Living in Evanston, IL: C…",
+ "last_verified_action": "ACQ-1039 done 2026-12-15T13:03Z: The packet's three recommended additions applied in one commit 8fbec9b on claude/accuracy-20261214 (PR #325): R1 HFS AABD medical asset limits quoted word for …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29604,7 +29626,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewzuQHXk7kxRt2JnK",
-   "utc": "2026-12-15T13:02Z",
+   "utc": "2026-12-15T13:03Z",
    "since_utc": "2026-12-15T12:11Z",
    "stock_ready_start": 248,
    "deliverables": [
@@ -29616,16 +29638,17 @@
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "verification:ops/reviews/live/illinois-medicaid-prepaid-funeral.md",
     "pr:PR #331",
-    "pr:PR #332"
+    "pr:PR #332",
+    "correction:claude/accuracy-20261214@8fbec9b"
    ],
    "time_s": {
-    "tasks": 2900
+    "tasks": 3151
    },
-   "mark_utc": "2026-12-15T12:59:20Z",
-   "productive_min": 16,
+   "mark_utc": "2026-12-15T13:03:31Z",
+   "productive_min": 18,
    "current": {
-    "what": "ACQ-1090",
-    "since_utc": "2026-12-15T13:02Z"
+    "what": "ACQ-1091",
+    "since_utc": "2026-12-15T13:03Z"
    }
   },
   "monitor": {
