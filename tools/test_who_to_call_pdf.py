@@ -17,7 +17,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PDF = os.path.join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf")
 GUIDE = os.path.join(ROOT, "_dist", "guides", "evanston-who-to-call", "index.html")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from tour_line_checklist_pdf import LINE, TOUR_URI  # noqa: E402
+from tour_line_checklist_pdf import LINE  # noqa: E402
+# 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries the sheet's own tag; re-pinned from the untagged checklist address.
+TOUR_URI = "https://evanstonseniorcareguide.com/?ref=sheet-wtc&tour=form#plan-visit"
 
 GUIDE_URL = "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=sheet-wtc"
 PHONE = re.compile(r"(?:1-)?\d{3}-\d{3}-\d{4}")
@@ -67,7 +69,7 @@ check("every source link is one the guide cites",
       all(norm(u) in {norm(c) for c in cited} for u in sources), [u for u in sources if norm(u) not in {norm(c) for c in cited}])
 own = {u for u in web if "evanstonseniorcareguide.com" in u}
 check("site links are only the tagged guide and the tour request", own == {GUIDE_URL, TOUR_URI}, sorted(own))
-check("the tour request carries no tag", "ref=" not in TOUR_URI and "utm_" not in TOUR_URI)
+check("the tour request carries the sheet's own tag", "ref=sheet-wtc&" in TOUR_URI and "utm_" not in TOUR_URI)
 
 check("the tour line is the checklist's own sentence", LINE in flat)
 # 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on the
