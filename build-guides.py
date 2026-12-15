@@ -4340,6 +4340,13 @@ GUIDES = [
                 "VA.gov page this guide could locate. Ask the VA social worker "
                 "handling the case what the assessed budget would actually "
                 "be.</p>",
+                "<p>A copay may also apply. VA.gov says: &ldquo;A copay for "
+                "Veteran Directed Care services may be charged based on your "
+                "VA service-connected disability status and financial "
+                "information.&rdquo; It sends families to a VA social worker "
+                "to complete the Application for Extended Care Benefits (VA "
+                "Form 10-10EC) to learn the amount; it publishes no dollar "
+                "figure.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>If the money question is the pension itself rather than this "
