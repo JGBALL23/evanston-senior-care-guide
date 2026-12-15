@@ -919,19 +919,19 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1128",
-   "task": "Verify round 2 of the North Shore Senior Center caregiver correction: every sentence changed between main and commit cfb47ac on branch claude/nssc-caregiver-line-20261215 in evanston-respite-care, evanston-who-to-call, illinois-who-to-call and illinois-family-caregiver-support-program, plus the pay-plan start line and the who-to-call printable.",
+   "id": "ACQ-1129",
+   "task": "Verify round 3 of the North Shore Senior Center caregiver correction: commit d2185d8 on claude/nssc-caregiver-line-20261215 (reviewed dates of three guides, printable source line, pay-plan line), by a fresh reader.",
    "workstream": "accuracy",
    "lane": "technical",
    "source": "followup",
    "priority": 1,
-   "key": "verify-live:nssc-caregiver-line:cfb47ac",
-   "evidence": "commit cfb47ac (PR #343), after reader packets A and B",
+   "key": "verify-live:nssc-caregiver-line:d2185d8",
+   "evidence": "commit d2185d8 (PR #343), after reader packet C",
    "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by a fresh reader; packet line added",
+   "done_when": "each changed sentence and date re-read against its source by a fresh reader; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T22:34Z"
+   "found_utc": "2026-12-15T22:41Z"
   }
  ],
  "completed": [
@@ -29584,6 +29584,31 @@
    "lesson": "A correction relayed second-hand ('the information listed is inaccurate') must be attributed to what the source actually said; a substitute number carries the area its source gives it for.",
    "done_utc": "2026-12-15T22:34Z",
    "minutes": 15
+  },
+  {
+   "id": "ACQ-1128",
+   "task": "Verify round 2 of the North Shore Senior Center caregiver correction: every sentence changed between main and commit cfb47ac on branch claude/nssc-caregiver-line-20261215 in evanston-respite-care, evanston-who-to-call, illinois-who-to-call and illinois-family-caregiver-support-program, plus the pay-plan start line and the who-to-call printable.",
+   "workstream": "accuracy",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:nssc-caregiver-line:cfb47ac",
+   "evidence": "commit cfb47ac (PR #343), after reader packets A and B",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by a fresh reader; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T22:34Z",
+   "result": "Fresh reader C checked 1ed6f19+cfb47ac: 39 quotations FOUND, 0 scope defects, 3 date corrections (pages claimed every figure read on their old reviewed date, though the new numbers were read on 15 Dec); verdict publish-ready after corrections. Applied in d2185d8 (PR #343): reviewed 2026-12-15 on respite, evanston-who-to-call and illinois-who-to-call (listed kept), resting on reader A's same-day re-read of every number and figure; figures_except not used because check-guides.js allows it only on six named guides (no check changed); printable's source line dated; pay-plan line names the Northfield number's listed area. Recommended addition noted for later (needs a new source host, owner's call): the centre's own caregiver support line on nssc.org.",
+   "verdicts": [
+    "reader C: publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md"
+   },
+   "done_utc": "2026-12-15T22:41Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -29594,7 +29619,7 @@
   "picked": "none (sweep operator-next +0)",
   "why": "Worked: Wed 16 Dec operator list of 50 ordered, 21 moved to Thu, stored texts in American spelling; stopped: no-worthwhile-work; resume: sweep channel-yield 16 Dec 00:16Z"
  },
- "last_verified_action": "ACQ-1127 done 2026-12-15T22:34Z: Two independent reader agents checked 1ed6f19. Reader A: 5 scope defects (847-784-6000 given without the area the state list gives it for; printable label), ve…",
+ "last_verified_action": "ACQ-1128 done 2026-12-15T22:41Z: Fresh reader C checked 1ed6f19+cfb47ac: 39 quotations FOUND, 0 scope defects, 3 date corrections (pages claimed every figure read on their old reviewed date, t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30632,18 +30657,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbznzf6X2VNtq1UvAW",
-   "utc": "2026-12-15T22:34Z",
+   "utc": "2026-12-15T22:41Z",
    "since_utc": "2026-12-15T22:11Z",
    "stock_ready_start": 210,
    "deliverables": [
     "pr:PR #343",
-    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-A.md, -reader-B.md"
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-A.md, -reader-B.md",
+    "verification:ops/reviews/live/nssc-caregiver-line-20261215-reader-C.md"
    ],
    "time_s": {
-    "tasks": 1428
+    "tasks": 1839
    },
-   "mark_utc": "2026-12-15T22:34:48Z",
-   "productive_min": 15
+   "mark_utc": "2026-12-15T22:41:39Z",
+   "productive_min": 23,
+   "current": {
+    "what": "ACQ-1129",
+    "since_utc": "2026-12-15T22:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
