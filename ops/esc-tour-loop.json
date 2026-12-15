@@ -41325,7 +41325,7 @@
   "package": {
    "enabled": true,
    "window_utc": [
-    "12:00",
+    "14:00",
     "15:00"
    ],
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). status shows package.due inside this UTC window while no task keyed package:YYYYMMDD is finished for the date; close refuses (exit 6) until the cut is done or --package-skipped gives the reason. Outside the window nothing is cut, so the package Joseph's 11:44 UTC report shows is the one he merges.",
@@ -41335,7 +41335,11 @@
     "05:00",
     "10:30"
    ],
-   "window_note": "12 Dec 2026: moved from 05:00-10:30 UTC (11 PM to 4:30 AM Chicago, outside the operating window) to 12:00-15:00 UTC (6 to 9 AM Chicago; 7 to 10 AM in daylight time), so the first sessions of the window cut it; the supervising session merges it at its 15:10 UTC block."
+   "window_note": "12 Dec 2026: moved from 05:00-10:30 UTC (11 PM to 4:30 AM Chicago, outside the operating window) to 12:00-15:00 UTC (6 to 9 AM Chicago; 7 to 10 AM in daylight time), so the first sessions of the window cut it; the supervising session merges it at its 15:10 UTC block. | 15 Dec 2026 (supervising session): the window now opens at 14:00 UTC. On 15 Dec the package was cut seven times between 12:19 and 15:02 UTC, each time with all 24 suites, because the first cut was due at 12:00 and every pull request finished afterwards made a second cut due at the next close. Nothing reached families sooner for it: the merge is at the 15:10 UTC block either way. With the window at 14:00 to 15:00 the pull requests of the morning collect, one session cuts once with everything that is ready, and at most one more cut follows before 15:00. Work finished after 15:00 waits for the next day, as before. UNDO: window_utc back to ['12:00', '15:00'].",
+   "window_utc_before_1215": [
+    "12:00",
+    "15:00"
+   ]
   },
   "make_ops_per_day": null,
   "make_ops_about": "REMOVED 2026-11-27T18:55Z. Joseph upgraded Make to its Core plan (10,000 credits a month) on 27 Nov 2026 and ordered: \"Configure checks every 15 minutes, 24/7. Remove the artificial Free plan session-start restrictions.\" Make's timer now looks every 15 minutes, and neither a daily budget of Make operations (it was 13 a day from 26 Nov) nor a cap on sessions in 24 hours (it was 4) is set. NEXT is yes whenever eligible work remains, the session made progress and the usage reserve allows it; the wake time is the first moment work is really due. What still limits sessions: the usage reserve (budget_hours_per_day), Make's hourly limit (8 starts) and its monthly ceiling (record V3: ops_base 0 + ops_per_day 120 x day of its period, which only a runaway could reach), the lock, and work actually being due. The helper keeps the budget code: it applies again only if make_ops_per_day or handoff_sessions_24h is set.",
@@ -63130,6 +63134,16 @@
      "before": "28 days to 14 Dec: 4 assessment starts, 4 tour-form views and 2 checklist opens shown as totals only; one step traced by hand to the 2-1-1 listing; 30% of qualified visitors unattributed",
      "expect": "every tagged step named with its channel in the weekly read; the worker's own kill rule: dropped if by 31 Jan 2027 it has not changed one send or one hour",
      "read_on": "2027-01-31"
+    },
+    {
+     "key": "package-one-cut",
+     "utc": "2026-12-15T15:59Z",
+     "by": "supervising session (day block of 15 Dec)",
+     "change": "planner/package/window_utc from 12:00-15:00 to 14:00-15:00 UTC: one cut of the daily package near the end of the morning instead of a cut at 12:00 and a recut after every finished pull request",
+     "number": "cuts of the package per day (controller/package/recut_note); refusals 'close: work that belongs in today's package'; whether the package stands ready at 15:10 UTC",
+     "before": "15 Dec: seven cuts between 12:19 and 15:02 UTC with the full suites each time; four sessions, all closed context-full, one of them filled by four package runs; 3 close refusals for the recut",
+     "expect": "at most two cuts a day and the package ready for the 15:10 UTC block on three days of three; KEEP then. REVERSE (window back to 12:00) the first day the package is not ready at 15:10 UTC because one cut was too much for one session",
+     "read_on": "2026-12-18"
     }
    ],
    "days": [
