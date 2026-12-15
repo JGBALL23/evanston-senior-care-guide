@@ -963,22 +963,22 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1109",
-   "task": "Review who-qualifies-for-assisted-living-illinois under the review rules",
+   "id": "ACQ-1110",
+   "task": "Verify the corrections to who-qualifies-for-assisted-living-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:who-qualifies-for-assisted-living-illinois",
+   "key": "verify:who-qualifies-for-assisted-living-illinois:0a678e7",
    "priority": 1,
-   "evidence": "build commit 8795470 on claude/guide-who-qualifies-al (ACQ-1056)",
+   "evidence": "corrections commit 0a678e7 on claude/guide-who-qualifies-al per ops/reviews/who-qualifies-for-assisted-living-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/who-qualifies-for-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 3,
    "confidence": 3,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-15T14:36Z"
+   "found_utc": "2026-12-15T14:41Z"
   }
  ],
  "completed": [
@@ -29030,6 +29030,30 @@
    },
    "done_utc": "2026-12-15T14:20Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1109",
+   "task": "Review who-qualifies-for-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:who-qualifies-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 8795470 on claude/guide-who-qualifies-al (ACQ-1056)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/who-qualifies-for-assisted-living-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T14:36Z",
+   "result": "Independent reader (fresh agent in this session) reviewed who-qualifies-for-assisted-living-illinois at 8795470: 5/5 quotations FOUND, 35 claims scope-checked, 3 scope defects (Section 75(g) and 75(f) exceptions missing in the short answer, the 75(c) list intro and the termination sentence), 2 recommended additions (150(c) reassessment trigger and physician signature; 295.4000(h) relative notification). Verdict: publish-ready after corrections. All applied in one commit 0a678e7; one verify task follows.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/who-qualifies-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:41Z"
   }
  ],
  "blocked": [],
@@ -29040,7 +29064,7 @@
   "picked": "ACQ-998 done, ACQ-1100 done, ACQ-1101 done, ACQ-1102 done (reopened 1), ACQ-1103 done, ACQ-1043 done (#337), ACQ-1104 done, ACQ-1105 done, ACQ-1106 done, ACQ-1107 done, ACQ-1044 done (#338), ACQ-1108 done",
   "why": "Worked: package recut twice (#334, #336, #337, #338 into #328, 24/24 suites); younger-onset dementia guide built on drafts and verified; doctors guide PR #337 and result sibling-share PR #338 built and verified; stopped: context-full; resume: next session at once (ACQ-1056, planning, sweeps)"
  },
- "last_verified_action": "ACQ-1108 done 2026-12-15T14:20Z: Independent check of PR #338 da4e668 (agent in this session): only app.js and _dist/app.js changed; no request, beacon or storage on click (Playwright, 0 reque…",
+ "last_verified_action": "ACQ-1109 done 2026-12-15T14:41Z: Independent reader (fresh agent in this session) reviewed who-qualifies-for-assisted-living-illinois at 8795470: 5/5 quotations FOUND, 35 claims scope-checked,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30078,19 +30102,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScu1mPqg7NDDiYtPvs",
-   "utc": "2026-12-15T14:37Z",
+   "utc": "2026-12-15T14:41Z",
    "since_utc": "2026-12-15T14:26Z",
    "stock_ready_start": 248,
    "productive_min": 1,
    "deliverables": [
     "project:PJ30 search",
     "project:PJ05 measure",
-    "project:PJ08 measure"
+    "project:PJ08 measure",
+    "review_packet:ops/reviews/who-qualifies-for-assisted-living-illinois.md"
    ],
    "time_s": {
-    "projects": 675
+    "projects": 675,
+    "tasks": 262
    },
-   "mark_utc": "2026-12-15T14:37:15Z"
+   "mark_utc": "2026-12-15T14:41:37Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
