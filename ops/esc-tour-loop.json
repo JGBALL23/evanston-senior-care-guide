@@ -960,6 +960,42 @@
    "found_utc": "2026-12-15T14:57Z",
    "waiting_for": "Merge of package PR #328 (supervising session). The task's first step is to rebase #339 on main after #328 merges; at 2026-12-15T15:03Z #328 is open and unmerged, #339 open and clean against current main.",
    "note": "15 Dec 2026-12-15T15:03Z: #328 not merged yet; the RELATED-slot conflict only exists once #337 lands via #328. Resume on that merge."
+  },
+  {
+   "id": "ACQ-1115",
+   "task": "Verify the corrections to illinois-home-delivered-meals (commit f03a170 on claude/live-additions-20261215)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-delivered-meals:f03a170",
+   "priority": 1,
+   "evidence": "reader check of a09de88 reopened (read-date line); corrections in f03a170",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T15:11Z"
+  },
+  {
+   "id": "ACQ-1116",
+   "task": "Verify the home oxygen addition to medicare-durable-medical-equipment-coverage (commits 06ce944 and 45d668d on claude/live-additions-20261215)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-durable-medical-equipment-coverage:45d668d",
+   "priority": 1,
+   "evidence": "ACQ-500 commits 06ce944 and 45d668d",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-15T15:11Z"
   }
  ],
  "completed": [
@@ -29138,6 +29174,38 @@
    },
    "done_utc": "2026-12-15T14:55Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1114",
+   "task": "Verify the addition to illinois-home-delivered-meals (commit a09de88 on claude/meals-evanston-congregate-closed)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-delivered-meals:a09de88",
+   "priority": 1,
+   "evidence": "ACQ-497 commit a09de88 on branch claude/meals-evanston-congregate-closed",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-15T15:08Z",
+   "result": "Independent reader agent checked a09de88 (meals guide, Evanston congregate closure). Both quotations FOUND and in scope; home-delivered advice holds. Reopened on rule (c): the sources footnote still dated every figure to 17 Nov 2026 though the City of Evanston figures were read 15 Dec. Recommended addition: name the four further meal sites the City lists, with a call-first note. Both applied in f03a170 on claude/live-additions-20261215; its check is ACQ-1115.",
+   "verdicts": [
+    "reopened: footnote read date"
+   ],
+   "sources": [
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php",
+    "ops/reviews/live/illinois-home-delivered-meals.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-delivered-meals.md"
+   },
+   "done_utc": "2026-12-15T15:11Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -29148,7 +29216,7 @@
   "picked": "ACQ-1056 done, ACQ-1109 done, ACQ-1110 done, ACQ-1111 done, ACQ-1112 done, ACQ-1113 queued",
   "why": "Worked: new guide PR #339 (who qualifies for assisted living) and publish batch #340 (younger-onset dementia), reader-checked; #340 in package #328 (7th cut), #339 out pending fix ACQ-1113; stopped: context-full"
  },
- "last_verified_action": "ACQ-1112 done 2026-12-15T14:55Z: Reader check of f04b2b2 (fresh agent): card text and description now match their sources' scope; 26/26 quotations FOUND; Corrections verified. Publish batch PR…",
+ "last_verified_action": "ACQ-1114 done 2026-12-15T15:11Z: Independent reader agent checked a09de88 (meals guide, Evanston congregate closure). Both quotations FOUND and in scope; home-delivered advice holds. Reopened …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30186,13 +30254,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeP41jiixyNerZDVuL",
-   "utc": "2026-12-15T15:03Z",
+   "utc": "2026-12-15T15:11Z",
    "since_utc": "2026-12-15T15:03Z",
    "stock_ready_start": 248,
    "time_s": {
-    "tasks": 52
+    "tasks": 532
    },
-   "mark_utc": "2026-12-15T15:03:52Z"
+   "mark_utc": "2026-12-15T15:11:52Z",
+   "productive_min": 4,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-home-delivered-meals.md"
+   ],
+   "current": {
+    "what": "ACQ-1115",
+    "since_utc": "2026-12-15T15:11Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
