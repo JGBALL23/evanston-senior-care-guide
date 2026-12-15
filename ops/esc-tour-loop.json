@@ -1005,19 +1005,19 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1102",
-   "task": "Verify the corrections to younger-onset-dementia-care-illinois (drafts 08b3679)",
+   "id": "ACQ-1103",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (drafts 23c5dbf)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:younger-onset-dementia-care-illinois:08b3679",
+   "key": "verify:younger-onset-dementia-care-illinois:23c5dbf",
    "priority": 1,
-   "evidence": "drafts 08b3679, packet ops/reviews/younger-onset-dementia-care-illinois.md",
+   "evidence": "drafts 23c5dbf",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-15T13:58Z"
+   "found_utc": "2026-12-15T14:02Z"
   }
  ],
  "completed": [
@@ -28861,6 +28861,28 @@
    },
    "done_utc": "2026-12-15T13:58Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1102",
+   "task": "Verify the corrections to younger-onset-dementia-care-illinois (drafts 08b3679)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:younger-onset-dementia-care-illinois:08b3679",
+   "priority": 1,
+   "evidence": "drafts 08b3679, packet ops/reviews/younger-onset-dementia-care-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T13:58Z",
+   "result": "Reader check of drafts 08b3679 (agent in this session): 24/24 quotations found; 17 changed sentences checked, 16 hold; reopened one: the CCP sentence says the Senior HelpLine 'can tell you which one serves you' (which CCU), which the cited page does not say (it says 'To find your local CCU, use our map tool'). Fix and a further check follow.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-15T14:00Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -28871,7 +28893,7 @@
   "picked": "ACQ-1060 done, ACQ-1055 done, ACQ-1066 done, ACQ-1094 done, ACQ-1095 done, ACQ-1096 done, ACQ-1097 done, ACQ-1098 done, ACQ-1099 done; ACQ-1043/1044/1056 rechecked to ready; ACQ-998 ready (not started)",
   "why": "Worked: 3 review PRs (#335 adult day near Evanston guide, #334 sibling share line, #336 emergency respite section), each independently read; stopped: context-full; resume: at once (second package cut due before 15:00Z)"
  },
- "last_verified_action": "ACQ-1101 done 2026-12-15T13:58Z: Applied in drafts 08b3679: the five required corrections (ALS/ESRD exception to the 24-month rule in the short answer and Medicare section; Medicaid sentence w…",
+ "last_verified_action": "ACQ-1102 done 2026-12-15T14:00Z: Reader check of drafts 08b3679 (agent in this session): 24/24 quotations found; 17 changed sentences checked, 16 hold; reopened one: the CCP sentence says the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -29909,22 +29931,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSerFdM14qcbzYGKjGn",
-   "utc": "2026-12-15T13:58Z",
+   "utc": "2026-12-15T14:02Z",
    "since_utc": "2026-12-15T13:40Z",
    "stock_ready_start": 248,
-   "productive_min": 8,
+   "productive_min": 11,
    "deliverables": [
     "guide:drafts a9ede82",
     "review_packet:ops/reviews/younger-onset-dementia-care-illinois.md",
-    "correction:drafts 08b3679"
+    "correction:drafts 08b3679",
+    "verification:ops/reviews/younger-onset-dementia-care-illinois.md"
    ],
    "time_s": {
-    "tasks": 1126
+    "tasks": 1244
    },
-   "mark_utc": "2026-12-15T13:58:46Z",
+   "mark_utc": "2026-12-15T14:00:44Z",
    "current": {
-    "what": "ACQ-1102",
-    "since_utc": "2026-12-15T13:58Z"
+    "what": "ACQ-1103",
+    "since_utc": "2026-12-15T14:02Z"
    }
   },
   "monitor": {
