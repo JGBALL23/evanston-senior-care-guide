@@ -30448,23 +30448,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemWNvNUkbvF89RZFF",
-   "utc": "2026-12-15T15:52Z",
+   "utc": "2026-12-15T15:53Z",
    "since_utc": "2026-12-15T15:48Z",
    "stock_ready_start": 248,
-   "productive_min": 2,
+   "productive_min": 3,
    "time_s": {
     "planning": 109,
     "projects": 59,
-    "discovery: nothing found": 77
+    "discovery: nothing found": 177
    },
-   "mark_utc": "2026-12-15T15:52:05Z",
+   "mark_utc": "2026-12-15T15:53:45Z",
    "deliverables": [
     "project:PJ03 execute"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-15T15:52Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T08:57Z"
@@ -39653,6 +39649,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-15T15:53Z",
+     "run": "cse_014eaiSemWNvNUkbvF89RZFF",
+     "key": "quality-package-328-live-links",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "15 Dec ~15:55Z, after package #328 deployed (main 270e32a, 15:29Z): all 109 sitemap URLs on the live site answer 200; the 31 built pages the merge changed carry 121 distinct internal links, every one resolves to a file in _dist; of 201 outside links, every failure is environmental: ftp.ilga.gov unreachable from this s…"
+    },
+    {
      "utc": "2026-12-15T15:52Z",
      "run": "cse_014eaiSemWNvNUkbvF89RZFF",
      "key": "needs-al-charges-after-death-moveout",
@@ -41267,17 +41273,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: glenviewparks.org East Wing senior center page (WebFetch; curl 403), its Dec 2026 calendar PDF, program-guides and community-partners pages; glenview.il.us/625/Senior-Services and its three North Shore Senior Center flyers. No resource table, rack, listing process or general address; speakers chosen b…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:11Z",
-     "run": "cse_014eaiScnpCojct6EnJRuXbJ",
-     "key": "frontier-f816",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 4 Dec 2026: IHI SBAR Tool page (ihi.org; its Guidelines and Worksheet PDFs sit behind an information form, not read; Patient Safety Essentials page 403); AHRQ TeamSTEPPS 3.0 Tool: SBAR and Module 1 Section 2 (SBAR is for urgent patient communication within a care team; R is a concrete request). pj08-offer-templat…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
