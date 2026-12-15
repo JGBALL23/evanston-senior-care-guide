@@ -875,21 +875,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1140",
-   "task": "Verify the corrections to skokie-who-to-call (d36e53a)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:skokie-who-to-call:d36e53a",
-   "priority": 1,
-   "evidence": "commit d36e53a on claude/skokie-who-to-call-20261215",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-15T23:45Z"
   }
  ],
  "completed": [
@@ -29912,6 +29897,31 @@
    },
    "done_utc": "2026-12-15T23:45Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1140",
+   "task": "Verify the corrections to skokie-who-to-call (d36e53a)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:skokie-who-to-call:d36e53a",
+   "priority": 1,
+   "evidence": "commit d36e53a on claude/skokie-who-to-call-20261215",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-15T23:45Z",
+   "result": "Reader (agent in this session) checked d36e53a: 18 quotations FOUND, 10 claims scope-checked, 0 scope defects; C1 to C3 and additions A1 to A4 hold against their sources today; Corrections verified. New recommended addition A5 for a later round: the IDoA Report Abuse page's SLP Complaint Hotline (1-844-528-8444) for residents of Supportive Living Program settings. PR #346 is ready for the 16 Dec package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/skokie-who-to-call.md"
+   },
+   "done_utc": "2026-12-15T23:47Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29922,7 +29932,7 @@
   "picked": "ACQ-1126 done, ACQ-1127 done, ACQ-1128 done, ACQ-1129 done, ACQ-1130 done",
   "why": "Worked: NSSC caregiver-line correction built as review PR #343 and verified by five independent readers over four rounds; stopped: no-worthwhile-work; resume: sweep channel-yield 00:16Z"
  },
- "last_verified_action": "ACQ-1138 done 2026-12-15T23:45Z: Independent review (agent in this session) of skokie-who-to-call at 580c531: 13 quotations FOUND, 33 claims scope-checked, 3 scope defects (APS offered for any…",
+ "last_verified_action": "ACQ-1140 done 2026-12-15T23:47Z: Reader (agent in this session) checked d36e53a: 18 quotations FOUND, 10 claims scope-checked, 0 scope defects; C1 to C3 and additions A1 to A4 hold against the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30960,7 +30970,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScQ8CXghycCydvKkh2",
-   "utc": "2026-12-15T23:45Z",
+   "utc": "2026-12-15T23:47Z",
    "since_utc": "2026-12-15T23:11Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -30974,13 +30984,14 @@
     "pr:PR #345",
     "guide:PR #346 commit 580c531",
     "verification:ops/reviews/live/directory-audit-20261215-reader-C.md",
-    "review_packet:ops/reviews/skokie-who-to-call.md"
+    "review_packet:ops/reviews/skokie-who-to-call.md",
+    "verification:ops/reviews/skokie-who-to-call.md"
    ],
    "time_s": {
-    "tasks": 2098
+    "tasks": 2213
    },
-   "mark_utc": "2026-12-15T23:45:58Z",
-   "productive_min": 13
+   "mark_utc": "2026-12-15T23:47:53Z",
+   "productive_min": 15
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
