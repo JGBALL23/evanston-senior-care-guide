@@ -6923,7 +6923,13 @@ GUIDES = [
                 "possible&rdquo;: veterans are encouraged to personalize "
                 "their living spaces and spend time with family and friends, "
                 "and &ldquo;Pets may be allowed to visit and, in some "
-                "circumstances, live in the Community Living Center.&rdquo;</p>",
+                "circumstances, live in the Community Living Center.&rdquo; "
+                "Care for veterans with dementia, respite care, and palliative "
+                "and hospice care are on the page&rsquo;s list of services "
+                "that only some Community Living Centers provide, and it says: "
+                "&ldquo;Not all VA Community Living Centers provide all "
+                "services, so contact your local VA medical center to find "
+                "out.&rdquo;</p>",
                 "<p>For a Community Living Center or a community nursing "
                 "home, VA&rsquo;s long-term care overview says VA provides the "
                 "care &ldquo;IF you meet certain eligibility criteria "
