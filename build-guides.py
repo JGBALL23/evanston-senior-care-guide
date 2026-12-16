@@ -22151,7 +22151,7 @@ GUIDES = [
                    "actually does, and what it puts in writing in the "
                    "contract."),
         "sources": srcs("iac_295_6000_rights", "iac_295_8000_food", "iac_al_2030",
-                        "idoa_ombudsman"),
+                        "iac_295_200", "iac_295_4020_mand", "idoa_ombudsman"),
         "body": [
             ("What the Illinois rules say about religion", [
                 "<p>The Illinois Department of Public Health&rsquo;s rules for "
@@ -22171,17 +22171,21 @@ GUIDES = [
                 "raise for religious items such as candles.</p>",
                 "<p>These rules apply to licensed assisted living and shared "
                 "housing establishments in Illinois, including the memory care "
-                "programs inside them. A nursing home is licensed under "
-                "different rules, which this guide does not cover.</p>",
+                "programs inside them. They do not apply to a nursing home, "
+                "which is licensed under different rules, or to a Supportive "
+                "Living community, the Medicaid program many families also call "
+                "assisted living, which follows its own program rules; this "
+                "guide covers neither.</p>",
             ]),
             ("What the rules say about meals, and what they leave out", [
                 "<p>Section 295.8000, the food service rule, says: "
                 "&ldquo;Meals shall be nutritionally balanced. The establishment "
                 "shall work with residents to accommodate residents&rsquo; "
                 "preferences.&rdquo; It also says &ldquo;Menus shall be planned "
-                "and made available at least 48 hours in advance&rdquo;, which "
-                "lets a family check a week&rsquo;s meals against a "
-                "parent&rsquo;s practice, and it ends: &ldquo;This Section in no "
+                "and made available at least 48 hours in advance&rdquo;, so a "
+                "family can check the coming meals against a parent&rsquo;s "
+                "practice at least two days ahead; ask whether the community "
+                "posts a full week. The rule ends: &ldquo;This Section in no "
                 "way limits a resident&rsquo;s choice regarding his/her "
                 "diet.&rdquo;</p>",
                 "<p>The rule does not name kosher, halal, vegetarian or any "
@@ -22196,8 +22200,9 @@ GUIDES = [
                 "much.</p>",
             ]),
             ("Get it in the contract", [
-                "<p>Section 295.2030 says an Illinois assisted living contract "
-                "must include &ldquo;A description of any additional services "
+                "<p>Section 295.2030 says the contract of a licensed Illinois "
+                "assisted living or shared housing establishment must include "
+                "&ldquo;A description of any additional services "
                 "to be provided for an additional fee by the establishment "
                 "directly or by a third party provider under arrangement with "
                 "the establishment&rdquo; and &ldquo;The fee schedules outlining "
@@ -22207,7 +22212,12 @@ GUIDES = [
                 "where that appears in the contract or its fee schedule before "
                 "you sign. Section 295.6000 also gives a resident &ldquo;The "
                 "right to a minimum of 30-day notice of any change in a fee or "
-                "charge or the availability of a service&rdquo;.</p>",
+                "charge or the availability of a service&rdquo;. The rules&rsquo; "
+                "definitions (Section 295.200) list &ldquo;religious "
+                "services&rdquo; among optional nonmedical services, so if a "
+                "community offers services, rides to a house of worship or "
+                "clergy visits, ask whether they are in the base rate or on the "
+                "fee schedule.</p>",
                 "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
                 "every Illinois assisted living must provide</a> covers the "
                 "services that come with the base rate.</p>",
@@ -22226,7 +22236,14 @@ GUIDES = [
                 "services or clergy visits arranged on site?</li>"
                 "<li>On the Sabbath or a holiday, how does a resident who does "
                 "not use electric devices call for help, open doors or use the "
-                "elevator?</li>"
+                "elevator? Section 295.4020 requires every establishment to have "
+                "an emergency communication response system, &ldquo;a procedure "
+                "in place 24 hours each day by which a resident can notify "
+                "building management, an emergency response vendor, or others "
+                "able to respond to his or her need for assistance&rdquo;, but "
+                "it does not say the procedure must work without electric "
+                "devices, so ask how it works for a resident who will not use "
+                "them.</li>"
                 "<li>What is the policy on candles and other religious items "
                 "in a resident&rsquo;s room?</li>"
                 "<li>For memory care: how will staff help a resident who no "
