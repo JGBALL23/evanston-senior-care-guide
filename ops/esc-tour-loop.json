@@ -811,6 +811,25 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1164",
+   "task": "Build (review PR against main; the state helpline page is on dhs.state.il.us, not a drafts host): guide 'My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?' Medicare's alcohol misuse screening and up to 4 counseling sessions a year, the Illinois Helpline (phone only if printed on an allowed page), drinking with falls and medications only as official sources state, and what to ask an assisted living about alcohol (link to assisted-living-come-and-go-illinois, which already notes the Act does not mention alcohol).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-drinking-too-much-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'my elderly parents drink too much', 'what to do if your elderly parent is drinking too much', 'elderly mother drinks too much', 'assisted living for alcoholics', 'can you drink alcohol in assisted living'; DuckDuckGo 'do assisted living facilities allow alcohol', 'elderly drinking and falling'. Sources loaded: medicare.gov/coverage/alcohol-misuse-screenings-counseling; dhs.state.il.us/page.aspx?item=29728 (Illinois Helpline mention; number not printed). Live assisted-living-come-and-go-illinois covers only alcohol policy as a tour question; no live page or open PR covers a parent's drinking.",
+   "expected_tour_acquisition_value": "A parent's drinking is a safety trigger for the stay-home-or-move decision and a direct question about assisted living admission; an Illinois answer brings those families onto the decision path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T14:23Z"
   }
  ],
  "completed": [
@@ -30615,10 +30634,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T14:01Z",
-  "event": "Make controller: completion of cse_014eaiScy4rFiQsBs3vebcUu",
-  "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
-  "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
+  "utc": "2026-12-16T14:23Z",
+  "event": "Make controller: completion of cse_014eaiSf1z1gpkkL6sswfrSW",
+  "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
+  "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
  "last_verified_action": "ACQ-1163 done 2026-12-16T14:22Z: Independent reader (agent in this session) checked every sentence changed by 6b890ef on PR #358 against its source: quotecheck 18/18 found, both scope correcti…",
  "last_stop": {
@@ -31658,30 +31677,116 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:22Z",
-   "since_utc": "2026-12-16T14:03Z",
-   "stock_ready_start": 210,
-   "productive_min": 12,
-   "time_s": {
-    "discovery": 271,
-    "tasks": 880,
-    "discovery: nothing found": 0
-   },
-   "mark_utc": "2026-12-16T14:22:11Z",
-   "deliverables": [
-    "demand_topic:drafts 07f3938",
-    "verdict:PR #339, PR #348",
-    "guide:PR #358",
-    "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md",
-    "correction:6b890ef",
-    "verification:6b890ef"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+    "start_utc": "2026-12-16T14:03Z",
+    "end_utc": "2026-12-16T14:23Z",
+    "launch": "completion of cse_014eaiSf1z1gpkkL6sswfrSW",
+    "time_by_kind": {
+     "discovery": 6,
+     "tasks": 15,
+     "discovery: nothing found": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 88,
+     "chars": 149794,
+     "status_calls": 3,
+     "status_chars": 50991,
+     "refused": 2
+    },
+    "refused_by": {
+     "start (annex not read)": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164",
+    "done": 5,
+    "changed": 9,
+    "tasks": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 27.2,
+    "productive_min": 13,
+    "deliverables": [
+     "demand_topic:drafts 07f3938",
+     "verdict:PR #339, PR #348",
+     "guide:PR #358",
+     "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md",
+     "correction:6b890ef",
+     "verification:6b890ef"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: two independent-reader passes and a full guide build (build-guides.py, ROUTINE.md, check suites) plus five research avenues. Avenues: needs stroke (+1 DEMAND), channels Oakton/Dementia Friendly Evanston/veterans/VA (0: watch DFE), search AL-to-nursing-home (+1, dropped as near-duplicate of open PRs #339/#348), needs hoarding (+1, built PR #358), needs parent drinking (+1, ACQ-1164 ready). Event waits unchanged (#341, #357 open; ACQ-1009, ACQ-1019 owner). No plan, sweep, frontier, project or package due during the session.",
+    "resume_when": "now: ACQ-1164 is ready for a fresh session; then project step 15:00Z and sweeps from 15:15Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 5,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 4,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1164",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
     "start_utc": "2026-12-16T12:50Z",
@@ -39693,108 +39798,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdJYrtgECijzcxS2jg",
-    "start_utc": "2026-12-13T18:57Z",
-    "end_utc": "2026-12-13T19:15Z",
-    "launch": "completion of cse_014eaiSbggaF9rEHEECCt4eW",
-    "time_by_kind": {
-     "projects": 5,
-     "lab": 12,
-     "close": 1
-    },
-    "helper": {
-     "calls": 24,
-     "chars": 49492,
-     "status_calls": 2,
-     "status_chars": 37658,
-     "refused": 2
-    },
-    "outcome": "Worked: lab sprints built em-1218v03 (IDoA verify email, PJ12) and PR #303 (named next step on four holiday-post landings); stopped: context-full; resume: next lens open-field in a fresh session",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (no ready tasks)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 33.9,
-    "productive_min": 13,
-    "deliverables": [
-     "project:PJ12 investigate",
-     "lab:markets built step:PJ12, packet:ops/proposals/verify-our-line-2026-12-13b.md",
-     "lab:seekers built pr:303"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure read once, the first status (28,576 chars), record greps for duplicate checks, two sprints' web reads and a full test-suite run. Lens markets (beyond cadence): records showed every listed group held (LGBTQ, Parkinson's, younger-onset, solo, language, veterans, low income, Fifth Ward, NAMI F453); a sub-agent read of NAMI CCNS's bot-checked page was refused by the platform and not retried; Deaf ASL parents failed the gate (no local demand); built em-1218v03 from the #295 outside-URL diff. Lens seekers: events Dec-Jan read (EPL, CJE Care Collective 26 Jan, Levy Longevity: all held or need a person present); built PR #303 from a phone walk of holiday-po…",
-    "resume_when": "now: lens open-field is due for a fresh session; then lens operations (efficiency) from 19:42Z",
-    "sweep_due_left": [],
-    "sessions_24h": 39,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "seekers",
-       "project": null
-      },
-      {
-       "lens": "markets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 269,
-     "ready_end": 270,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:303",
-      "step:PJ12",
-      "packet:ops/proposals/verify-our-line-2026-12-13b.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T14:01Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-16T14:23Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-16T15:00Z",
@@ -39882,7 +39890,7 @@
     "merged_utc": "2026-12-15T15:29Z"
    }
   },
-  "next_discovery": "Next: project step and sweeps (search-console, live-accuracy, demand-questions) from 15:00Z; ACQ-1156 rebases #356 (2027 Medicaid and MSP figures) and #344-#346 once package #357 merges; ACQ-1069/1070/1144/1149 ready 17 Dec. Waiting on Joseph: merge of #357; decisions A and C.",
+  "next_discovery": "ACQ-1164 (guide: elderly parent drinking too much, review PR against main) is ready now; project step 15:00Z and sweeps search-console, live-accuracy, demand-questions, asset-gaps from 15:15Z. Waiting on Joseph: package PR #357 (ACQ-1156), PR #341 (ACQ-1118), ACQ-1009 decision; new guide PR #358 (hoarding) is reviewed, corrected and verified for the next cut.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -40900,6 +40908,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-16T14:23Z",
+     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+     "key": "needs-older-parent-drinking-alcohol-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "16 Dec 2026: Google and DuckDuckGo autocomplete show family questions on an elderly parent drinking too much and on alcohol in assisted living; medicare.gov alcohol misuse screening page and DHS helpline page loaded (helpline number not on an allowed page); ilga.gov unreachable. Live come-and-go guide covers alcohol o…"
+    },
     {
      "utc": "2026-12-16T14:08Z",
      "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
@@ -42506,16 +42524,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: WebAIM Million 2026 report (webaim.org/projects/million/): six failures cover 96% of detected errors. Planned axe-core 4.10.2 scan of every sitemap URL (Playwright, iPhone 13) was refused by the session's permission check; not retried, no other route. Static read of main 209f38e: 0 empty internal link…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:31Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "quality-audit-assisted-living-tax-deduction-parent",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Audited 4 Dec 2026 in a clone of main 209f38e: quotecheck 17/17 FOUND on IRS Pub 502 (2025), Topic 502, Pub 501 (2025); 7.5% floor, $5,200 gross income test and multiple-support rules hold with their 2025-returns scope stated on the page. Verdict holds; refresh due when the 2026 editions appear. Packet ops/reviews/liv…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
