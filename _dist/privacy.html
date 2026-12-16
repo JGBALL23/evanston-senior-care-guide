@@ -52,6 +52,18 @@
   a call. And "no health information" no longer covers the care level,
   which the form sends whenever the assessment was taken.
 
+  UPDATED 2026-12-16. Disclosure only, approved by the owner on
+  16 Dec 2026. Nothing new is collected, counted or stored. The
+  one-word arrival note can also be a short tag carried by the link
+  (utm_source or ref, read by channel() in app.js and token() in
+  nav.js). The notice now says so: where our own links carry a tag,
+  what a tag does and does not tell us, that the note travels in the
+  links clicked on this site and sits in the host's request log, and
+  that visits to guides and downloads are counted from the host's
+  totals (used as totals: no IP address, no single visit followed),
+  not from the tally. The sentence on the steps that carry the note
+  now also names the saved record (planSaved in app.js).
+
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
 -->
@@ -193,14 +205,51 @@
       returning visitor; what Netlify could work out from its log is governed
       by Netlify&rsquo;s terms, not by this notice.
     </p>
+    <p>
+      Some links to this site carry a short tag. Links we share
+      ourselves &mdash; in an email, in a social media post, in a directory
+      listing, on a printable sheet or other download, in the calendar
+      reminder this site offers &mdash; often carry a few letters such as
+      <code>?ref=sheet-plan</code> in their address. So do the links this
+      site prepares for you to send to a relative, and some links from one
+      page of this site to another. Other sites and apps sometimes add a
+      tag of their own to the links they show. A tag names the link, not
+      you: for example one email, one post, one sheet or one page. When an
+      email we send links to this site, the link usually carries a tag of
+      its own. A visit through it tells us that someone followed the link
+      in that particular email, which we know we sent to a particular
+      recipient, but not who followed it.
+    </p>
+    <p>
+      If you arrive through a tagged link, the tag becomes the one-word note
+      of how you arrived that the list below describes. While you move around
+      this site, the note travels with you in the links you click, so that
+      later steps keep the same note. Nothing is stored in your browser for
+      this. A tag is part of the address of the link, so it also appears in
+      Netlify&rsquo;s request log, like the address of any page you open.
+    </p>
+    <p>
+      Besides the tally, the counts for this site also draw on
+      Netlify&rsquo;s own totals for the last 24 hours: how many times each
+      page or file was requested, under which address &mdash; so including
+      any tag &mdash; and by what kind of browser and device. That is how
+      visits to the guides and downloads of the sheets are counted, since
+      they are not part of the tally, and how automated traffic such as
+      search crawlers and link previews is set apart. These are totals: so
+      many requests for a page, from such a kind of browser. They are used
+      as totals, with no IP address in them and without following any one
+      visit from page to page. The resulting counts are kept, to see which
+      pages and links bring readers here.
+    </p>
     <details class="more">
       <summary>What exactly is counted?</summary>
       <div class="more-body">
         <ul class="res__list">
           <li>Arriving on the home page, with a one-word note of how you
-            arrived &mdash; &ldquo;direct&rdquo;, or the name of a site that
-            linked here &mdash; and never the full address of the page you
-            came from</li>
+            arrived &mdash; &ldquo;direct&rdquo;, the name of a site that
+            linked here, or the short tag carried by the link you followed
+            (described above) &mdash; and never the full address of the page
+            you came from</li>
           <li>Whether you are answering for yourself or for someone else</li>
           <li>Starting the six questions, passing the second and the fourth,
             and starting again</li>
@@ -223,9 +272,10 @@
         <p>
           The same one-word note of how you arrived is also attached when you
           start the questions, open the tour questions, click the tour
-          checklist link, finish the questions, submit the form, or click
-          through to Westminster Place. That is the whole list. The counts are used to
-          see how often each step is used, and for nothing else.
+          checklist link, finish the questions, submit the form, when its
+          record is saved, or click through to Westminster Place. That is the
+          whole list. The counts are used to see how often each step is used
+          and which links bring readers here, and for nothing else.
         </p>
       </div>
     </details>
@@ -320,7 +370,7 @@
     </p>
 
     <p class="fine">
-      Last updated: 15 November 2026. If this notice changes, the date changes
+      Last updated: 16 December 2026. If this notice changes, the date changes
       with it.
     </p>
 

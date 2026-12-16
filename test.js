@@ -1432,8 +1432,59 @@ check("the notice says the email also carries the interest",
 /* 2026-11-15: the counted-steps list now names the checklist click and
    the steps that carry the arrival note (#18-#20), so the notice's own
    promise "if this notice changes, the date changes with it" moves the date. */
-check("the notice carries the 15 November 2026 review date",
-  priv.indexOf("Last updated: 15 November 2026") !== -1);
+/* 2026-12-16: the owner approved correcting the disclosure of the short tags in
+   links (his words of 16 Dec 2026: "Update the privacy page to accurately disclose
+   the use of short attribution tags in links distributed through emails, social
+   media posts, printed materials, and other distribution channels."). Nothing new
+   is collected, counted or stored; the notice now says what the code has done.
+   The date check below replaces "the notice carries the 15 November 2026 review
+   date": the notice changed, so by its own promise the date moved. Each new claim
+   is pinned to the code it describes. */
+check("the notice carries the 16 December 2026 review date",
+  priv.indexOf("Last updated: 16 December 2026") !== -1);
+{
+  const fsT = require("fs");
+  const flatT = priv.replace(/<!--[\s\S]*?-->/g, " ").replace(/\s+/g, " ");
+  const appT = fsT.readFileSync("app.js", "utf8");
+  const navT = fsT.readFileSync("nav.js", "utf8");
+  check("the notice says the arrival note can be the short tag carried by a link",
+    flatT.indexOf("or the short tag carried by the link you followed") !== -1 &&
+    flatT.indexOf("Some links to this site carry a short tag.") !== -1);
+  check("the code reads exactly the two tag names the notice's wording covers",
+    appT.indexOf('params.get("utm_source") || params.get("ref")') !== -1 &&
+    navT.indexOf('params.get("utm_source") || params.get("ref")') !== -1);
+  check("the notice names where our own links carry a tag",
+    ["in an email", "in a social media post", "in a directory listing",
+     "on a printable sheet or other download", "in the calendar reminder this site offers",
+     "the links this site prepares for you to send to a relative", "from one page of this site to another"]
+      .every((w) => flatT.indexOf(w) !== -1));
+  check("the notice says a tag names the link, and what an email's own tag tells us",
+    flatT.indexOf("A tag names the link, not you") !== -1 &&
+    flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
+  check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
+    flatT.indexOf("the note travels with you in the links you click") !== -1 &&
+    flatT.indexOf("Nothing is stored in your browser for this") !== -1 &&
+    flatT.indexOf("it also appears in Netlify&rsquo;s request log") !== -1);
+  check("no script of the site uses browser storage, as the notice says",
+    ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
+      .every((f) => !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(fsT.readFileSync(f, "utf8"))));
+  /* Every beacon built with "?s=" + SOURCE carries the note. The notice's
+     sentence must name each of those steps, so a step that starts carrying
+     the note without the notice saying so fails here, not in production. */
+  const noted = (appT.match(/beacon\(FUNNEL\.\w+ \+ "\?s=" \+ SOURCE\)/g) || [])
+    .map((m) => m.match(/FUNNEL\.(\w+)/)[1])
+    .filter((v, i, a) => a.indexOf(v) === i).sort();
+  check("the steps that carry the arrival note are the ones the notice names",
+    noted.join(",") === "checklist,completed,landed,planSaved,planSubmit,started,tourQuestions,wpSite",
+    noted.join(","));
+  check("the notice's sentence on those steps names the saved record",
+    flatT.indexOf("submit the form, when its record is saved, or click through to Westminster Place") !== -1);
+  check("the notice says guide visits and downloads are counted from the host's totals, not visit by visit",
+    flatT.indexOf("Netlify&rsquo;s own totals for the last 24 hours") !== -1 &&
+    flatT.indexOf("They are used as totals, with no IP address in them and without following any one visit from page to page") !== -1);
+  check("the notice says what the counts are used for, tags included",
+    flatT.indexOf("to see how often each step is used and which links bring readers here, and for nothing else") !== -1);
+}
 check("the published notice is byte-identical to the staged copy",
   require("fs").readFileSync("_dist/privacy.html", "utf8") === priv);
 const homeForCounts = require("fs").readFileSync("index.html", "utf8");
