@@ -811,21 +811,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
-  },
-  {
-   "id": "ACQ-1180",
-   "key": "privacy-notice-independent-read-20261216",
-   "workstream": "conversion",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "INDEPENDENT READ of pull request #362 (privacy notice: the short tags in links; the owner approved correcting the disclosure on 16 Dec 2026, his words in owner_decisions 2026-12-16T15:05Z). FIRST read ANNEX review. You did not write this text: read it as a stranger would. For EACH new or changed sentence of staged/privacy.html in that pull request (three new paragraphs before 'What exactly is counted?', the first list item, the sentence on the steps that carry the note, the date) say TRUE or NOT TRUE with the line of code or the file that shows it: app.js (channel(), the click handler, every beacon built with ?s=), nav.js (token(), LANDINGS), build-guides.py (the share lines, the g- tags), the tagged PDFs and the .ics under _dist/downloads, and your own monitoring AS THE RULE VISITORS' PRIVACY NOW SETS IT (totals only). Also answer: (a) is any tag kind in use, anywhere we put links, that the sentence on our own links does not cover; (b) does any get-topk list you use show something about one visitor (an address, a place); (c) does the home page or any other page say something about counting that the new text contradicts. ONE comment on pull request #362 and a copy under ops/reviews/. Change nothing in the pull request and merge nothing: the supervising session corrects and merges. Where a sentence is NOT TRUE, say what would be true.",
-   "evidence": "The notice said the arrival note is 'direct' or the name of a site that linked here; channel() and token() take utm_source, then ref, first. Pull request #362 holds the corrected text and a table of what each sentence was checked against. The author must not be its only reader.",
-   "expected_tour_acquisition_value": "None directly: it keeps the privacy notice true, which the tour form's consent rests on.",
-   "executor": "worker (reads and comments; changes nothing)",
-   "done_when": "the comment is on pull request #362 with every sentence marked and the three questions answered.",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:23Z"
   }
  ],
  "completed": [
@@ -31018,6 +31003,28 @@
    },
    "done_utc": "2026-12-16T15:27Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1180",
+   "key": "privacy-notice-independent-read-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "INDEPENDENT READ of pull request #362 (privacy notice: the short tags in links; the owner approved correcting the disclosure on 16 Dec 2026, his words in owner_decisions 2026-12-16T15:05Z). FIRST read ANNEX review. You did not write this text: read it as a stranger would. For EACH new or changed sentence of staged/privacy.html in that pull request (three new paragraphs before 'What exactly is counted?', the first list item, the sentence on the steps that carry the note, the date) say TRUE or NOT TRUE with the line of code or the file that shows it: app.js (channel(), the click handler, every beacon built with ?s=), nav.js (token(), LANDINGS), build-guides.py (the share lines, the g- tags), the tagged PDFs and the .ics under _dist/downloads, and your own monitoring AS THE RULE VISITORS' PRIVACY NOW SETS IT (totals only). Also answer: (a) is any tag kind in use, anywhere we put links, that the sentence on our own links does not cover; (b) does any get-topk list you use show something about one visitor (an address, a place); (c) does the home page or any other page say something about counting that the new text contradicts. ONE comment on pull request #362 and a copy under ops/reviews/. Change nothing in the pull request and merge nothing: the supervising session corrects and merges. Where a sentence is NOT TRUE, say what would be true.",
+   "evidence": "The notice said the arrival note is 'direct' or the name of a site that linked here; channel() and token() take utm_source, then ref, first. Pull request #362 holds the corrected text and a table of what each sentence was checked against. The author must not be its only reader.",
+   "expected_tour_acquisition_value": "None directly: it keeps the privacy notice true, which the tour form's consent rests on.",
+   "executor": "worker (reads and comments; changes nothing)",
+   "done_when": "the comment is on pull request #362 with every sentence marked and the three questions answered.",
+   "status": "done",
+   "found_utc": "2026-12-16T15:23Z",
+   "result": "Independent read of PR #362 (privacy notice) by a fresh-context agent: 21 sentences checked against app.js, nav.js, build-guides.py, the PDFs and .ics and the monitoring rule; 16 TRUE. Corrections needed: (1) 'the note travels with you in the links you click' claims too much (only home-page /? links and, on guides, links to / or guides are rewritten; a referrer-name note travels too); (2) privacy.html 'This site adds nothing to that log' now contradicts the new text; (3) 'totals only' held only after ACQ-1181 (now done this session); (4) referrer totals are used but not disclosed; (5) nl- and bu- tags missing from the list of our own links. (b) no allowed topk list shows one visitor's address or place; (c) home page incomplete but not contradicted. Written to ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md. NOT posted as a PR comment: commenting on GitHub is outside this routine's standing limits; the supervising session reads the file.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
+   },
+   "verdicts": "corrections needed (5)",
+   "done_utc": "2026-12-16T15:28Z"
   }
  ],
  "blocked": [],
@@ -31028,7 +31035,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1181 done 2026-12-16T15:27Z: Monitoring on totals only, one commit: tag_read.py reads get-topk files only (refuses request-detail input; crawler address hashes and distinct (address, agent…",
+ "last_verified_action": "ACQ-1180 done 2026-12-16T15:28Z: Independent read of PR #362 (privacy notice) by a fresh-context agent: 21 sentences checked against app.js, nav.js, build-guides.py, the PDFs and .ics and the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32067,7 +32074,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:27Z",
+   "utc": "2026-12-16T15:28Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -32080,14 +32087,15 @@
     "correction:4925da0 (PR #347)",
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
     "correction:c4f064f (PR #347)",
-    "data:ops/research/monitoring-vs-notice-2026-12-16.md"
+    "data:ops/research/monitoring-vs-notice-2026-12-16.md",
+    "review_packet:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
    ],
    "time_s": {
-    "tasks": 1450,
+    "tasks": 1545,
     "planning": 329,
     "projects": 27
    },
-   "mark_utc": "2026-12-16T15:27:06Z",
+   "mark_utc": "2026-12-16T15:28:41Z",
    "productive_min": 9
   },
   "monitor": {
