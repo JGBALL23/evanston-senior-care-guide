@@ -79,3 +79,10 @@ Undo: planner/project_discovery/always_on true and cadence_hours from cadence_wa
 - Changed (state only; sandbox 18 of 18, /home/claude/mig/day1215/sim1216.py): rests 3 h then 6 h and the rest lifted; twelve lens clocks spread; rule CAPACITY and project_discovery.how reworded. Key look-when-queue-empty, read 19 Dec; lab-on-cadence judged partly, corrected.
 - Evidence handed to the worker (NEXT.md section 5) and one proposal task: the own-line loop (18 answers to 41 questions about an organisation's own line; 3% to 7% for every other kind).
 
+## 16 Dec 2026, daily check: two verdicts, one line retired, the inbox proposal accepted
+
+- quotecheck-out: KEPT. 447 characters reach the builder for a guide with 22 quotations (35,173 go to the file); none of 29 filled-by notes since the change names checker output.
+- evening-tail: PJ30 at up to three pages a day kept; the measure (output in the last two window hours) retired, overtaken by the capacity regime and by the opportunity look.
+- Method line retired: the context number at a context-full close. 22 of 26 closes answered 'no meter shown'; a session cannot see one. The filled-by note stays.
+- The worker's proposal 2026-12-16-inbox-priority: ACCEPTED after its own test (two substantive new-thread messages in eleven days that the pass could not see). Key inbox-new-threads, read 30 Dec.
+- The window of 15 Dec in one line: 17 sessions, 5.5 hours, 14.4 deliverables per session hour, 13 refusals; no fault. The settings of 16 Dec 04:36Z (the look at an empty queue, lens clocks spread) get their first read on the evening of 16 Dec.

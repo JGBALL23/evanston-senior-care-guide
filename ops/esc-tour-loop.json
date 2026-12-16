@@ -584,9 +584,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the supervising session records whether Brave shows site:evanstonseniorcareguide.com and, if not, that six pages were submitted (home, /assisted-living-evanston/, /guides/, holiday visit, who-to-call, hospital discharge); the worker re-reads its web search for the site's name on 27 Dec",
    "score": 4.0,
-   "status": "waiting_on_owner",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-13T23:20Z",
-   "waiting_for": "Supervising session (submitting to a search engine is the owner publishing step, a form the worker never submits): check Brave for site:evanstonseniorcareguide.com and request re-fetch of six pages; one line under FOR THE OPERATOR in the 14 Dec package, not a lettered decision for Joseph"
+   "waiting_for": "27 Dec 2026: the worker's own re-read (see supervisor_note)",
+   "supervisor_note": "16 Dec 2026 09:57Z, supervising session (his Chrome): Brave Search shows the site. site:evanstonseniorcareguide.com returns five pages (home, /guides/, /assisted-living-evanston/, the home-delivered meals guide, the advance directive guide) and no second page of results. Of the six key pages three are there; the holiday-visit, who-to-call and hospital-discharge guides are not. Brave's re-fetch form (search.brave.com/submit-url) runs a captcha at Submit, so nothing was submitted: a bot check is never completed. Nothing more for the supervising session. Yours on 27 Dec: re-read your web search for the site's name and those three guides; Brave's crawler finds pages by itself, so the count should grow without a submission. If it has not grown, say so in the search lens; do not queue a submission.",
+   "not_before_utc": "2026-12-27T12:00Z"
   },
   {
    "id": "ACQ-1018",
@@ -63482,11 +63484,6 @@
      "text": "Before researching a question: python3 ops/loopctl.py research WORD [WORD] lists what earlier sessions wrote on it, newest first. Read that file first; go to the web only for what it lacks or what may have changed."
     },
     {
-     "utc": "2026-12-14T01:21Z",
-     "run": "supervisor",
-     "text": "A close for context-full gives in --considered the number your own session shows for its context (tokens used of the limit, or percent left), or the words 'no meter shown' if it shows none: that number decides where the next saving goes."
-    },
-    {
      "utc": "2026-12-15T09:44Z",
      "run": "supervisor",
      "text": "TOUR-PATH STEPS BY CHANNEL: python3 ops/research/attribution_read.py prints them from the beacons the monitor pass already reads. Run it at each weekly read and on a day a step occurred; put its line in the close."
@@ -63495,6 +63492,11 @@
      "utc": "2026-12-15T19:45Z",
      "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
      "text": "Read status via python3 ops/tools/status_digest.py --run RUN [--core 5]: full JSON goes to /tmp/status.json, ~1,100 characters print (vs 8,949 later and 29,500 first on 15 Dec); read other fields from the file with python3 -c."
+    },
+    {
+     "utc": "2026-12-16T09:54Z",
+     "run": "supervisor",
+     "text": "MONITOR check c also keeps inbox mail to the guide's address in a NEW thread: hash plus priority (correction, question, relationship, pitch, decline, thanks, auto). A correction: a priority-1 verification task at once. See the 16 Dec inbox proposal."
     }
    ],
    "log": [
@@ -63639,7 +63641,7 @@
      "key": "quotecheck-out",
      "utc": "2026-12-14T00:54Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept (2026-12-16): measured on main with ops/quotecheck.py --out: a guide with 22 quotations prints 447 characters to the builder (its full report of 35,173 goes to the file); one with a quotation not found prints 1,008 (8,399 in the file). Target under 1,500 per guide: met. Of 29 filled-by notes since the change none names checker output (two closes of 13 Dec named 33,000 and 41,000)."
     },
     {
      "change": "`research WORD [WORD]` lists what earlier sessions wrote on a question (research, strategy, proposals, reviews: 300 files), newest first, with the first line of each",
@@ -63661,7 +63663,7 @@
      "key": "evening-tail",
      "utc": "2026-12-14T09:47Z",
      "by": "supervisor",
-     "verdict": null
+     "verdict": "kept in part, measure retired (2026-12-16): PJ30 at up to three pages a day stays (two built branches left, due 16 Dec). The measure itself was overtaken on 15 Dec 00:08Z: the window is capacity, so the last two hours are no longer a quantity to fill. Read anyway: 02:00 to 04:00Z on 15 Dec, 1 session minute and nothing; on 16 Dec, 15 session minutes and one correction found by the live-accuracy sweep (pull request #347). What limits the tail is what is due and what the operator ships, as the entry expected; the opportunity look now covers an empty queue (look-when-queue-empty, read 19 Dec)."
     },
     {
      "key": "lab-on-cadence",
@@ -63730,6 +63732,16 @@
      "before": "14 Dec (lab always on): 7.5 h of discovery, 5.3 h of it found nothing, 60 lens sprints. 15 Dec (on cadence): 0.2 h of discovery in 5.5 session hours, one lens look, one opportunity look of 27 minutes that found two things; two gaps of 225 and 157 minutes with nothing allowed",
      "expect": "1 to 2.5 hours of discovery a day, under a third of it empty, at least one conclusion in two adding a task, and by 19 Dec at least one added task that is not a new page. KEEP then. TIGHTEN (rests 6 and 12) if discovery that found nothing passes a quarter of session time on two days. LOOSEN (rests 2 and 4) if the look keeps paying and gaps over two hours remain while it rests",
      "read_on": "2026-12-19"
+    },
+    {
+     "key": "inbox-new-threads",
+     "utc": "2026-12-16T09:54Z",
+     "by": "supervising session, on the worker's proposal ops/improve/proposals/2026-12-16-inbox-priority.md",
+     "change": "the monitor pass also keeps inbox mail addressed to the guide that starts a new thread (it kept only messages in threads of sent mail); every recorded message gets a fixed priority (correction, question, relationship, pitch, decline, thanks, auto); a correction becomes a priority-1 verification task at once; outreach_watch.note is rewritten from the list at each pass. A method line carries it until annex monitor is revised with core 5.1",
+     "number": "substantive messages in new threads that the pass records before the supervising session's own inbox read finds them",
+     "before": "5 to 15 Dec 2026 (the proposal's own test, run by hand on 16 Dec): 2 of that kind arrived, a City desk's answer to a web-form question and a directory's request to review our record; 0 were seen by the pass; both were handled the same day by the supervising session's reads. Also 2 pitches for a link and 3 automatic acknowledgements",
+     "expect": "each such message recorded with its priority within one monitor pass; a correction's task open before the supervising session's next block; no second search and no more than about 3,000 characters a pass added to the worker's context",
+     "read_on": "2026-12-30"
     }
    ],
    "days": [
@@ -63839,7 +63851,14 @@
    "core_chars": {
     "4": 100150,
     "5": 30000
-   }
+   },
+   "methods_retired": [
+    {
+     "utc": "2026-12-16T09:54Z",
+     "text": "A close for context-full gives in --considered the number your own session shows for its context (...)",
+     "why": "22 of 26 context-full closes since 14 Dec 01:21Z answered 'no meter shown' and none gave a number: a session cannot see one, so the line could not yield what it asked for. The filled-by note stays (it names what filled the session)."
+    }
+   ]
   }
  },
  "owner_decisions": [
