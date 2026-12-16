@@ -20004,7 +20004,7 @@ GUIDES = [
         "sources": srcs("ilcs_al_10_repo", "iac_295_4020_mand", "iac_295_8000_food",
                         "iac_295_9005_units", "iac_295_9010_al_bath",
                         "iac_295_9020_sh_bath", "iac_295_2030", "ilcs_al_70_cur",
-                        "iac_295_200"),
+                        "iac_295_200", "ilcs_al_75_cur"),
         "body": [
             ("The six services every licensed assisted living must provide", [
                 "<p>Licensed assisted living and shared housing establishments "
@@ -20124,6 +20124,81 @@ GUIDES = [
                 "mandatory services to be provided or arranged; they do not say "
                 "which of them the base rate must cover, so read the contract for "
                 "that.</p>",
+            ]),
+            # 14 Dec 2026 (ESCG worker ACQ-1035, cse_014eaiSarrV48UZWQixsk73m):
+            # families search what assisted living cannot take on (autocomplete
+            # read 14 Dec: wound care, feeding tube, Hoyer lift, bedridden).
+            # 210 ILCS 9/75(c), (d) and (f) read that day on ftp.ilga.gov.
+            ("Care an Illinois assisted living may not take on", [
+                "<p>Section 75 of the Assisted Living and Shared Housing Act lists "
+                "people an establishment may not accept as residents. Among them is "
+                "a person who:</p>"
+                '<ul class="res__list">'
+                "<li>needs total assistance with 2 or more activities of daily "
+                "living;</li>"
+                "<li>needs the help of more than one paid caregiver at a time with "
+                "an activity of daily living;</li>"
+                "<li>needs more than minimal assistance to move to a safe area in an "
+                "emergency;</li>"
+                "<li>needs intravenous therapy or feedings, gastrostomy (feeding "
+                "tube) feedings, catheter care beyond the routine upkeep of a "
+                "urinary catheter, or sterile wound care, unless they are "
+                "self-administered or given by a licensed health care professional "
+                "(for catheter care the Act also allows a nurse with the infection "
+                "control training it describes);</li>"
+                "<li>is a diabetic needing routine insulin injections, unless they "
+                "are self-administered or given by a licensed health care "
+                "professional;</li>"
+                "<li>needs treatment of stage 3 or stage 4 decubitus ulcers "
+                "(pressure sores) or exfoliative dermatitis;</li>"
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a "
+                "row or more, except for a course of rehabilitation a physician "
+                "certifies as temporary.</li>"
+                "</ul>",
+                "<p>Two limits on that list matter for many families. First, the "
+                "Act says the items on total assistance with daily activities, more "
+                "than one paid caregiver, help to reach safety in an emergency, and "
+                "catheter care do not apply to a person who is quadriplegic or "
+                "paraplegic or has a neuro-muscular disease such as muscular "
+                "dystrophy or multiple sclerosis, or another chronic condition "
+                "defined by rule, if the person can communicate their needs, does "
+                "not need help with complex medical problems, and the establishment "
+                "can accommodate their needs. Second, for intravenous therapy or "
+                "feedings, feeding-tube feedings, catheter care and sterile wound "
+                "care, the licensed health care professional may not be employed by "
+                "the establishment&rsquo;s owner or operator, its parent entity, or "
+                "any other entity with ownership in common with them, such as an "
+                "affiliate, so the community&rsquo;s own staff cannot be that "
+                "professional (for catheter care the Act does not say whether the "
+                "trained nurse it also allows may work for the community, so ask who "
+                "will give it). The Act makes an exception for a resident admitted "
+                "under a life care contract where the life care facility has both "
+                "assisted living and a skilled nursing facility; there, it says, the "
+                "licensed professional must be employed by an entity licensed under "
+                "the Nursing Home Care Act or the Home Health, Home Services, and "
+                "Home Nursing Agency Licensing Act. The Act also says that nothing "
+                "in this section is meant to limit a resident&rsquo;s right to "
+                "choose their own health care provider.</p>",
+                "<p>The list has other items, among them a person who poses a "
+                "serious threat to themselves or others and a person with a severe "
+                "mental illness as the Act defines it, which it says does not mean "
+                "Alzheimer&rsquo;s disease and other dementias. The same section "
+                "says a resident who comes to have one of the listed conditions "
+                "shall have their residency terminated, subject to the limits "
+                "above, and except a terminally ill resident whose hospice care is "
+                "coordinated as the Act describes, where the establishment and all "
+                "parties agree to the continued residency. It also says the "
+                "establishment must tell the resident, and the resident&rsquo;s "
+                "representative if there is one, when a significant change in the "
+                "resident&rsquo;s condition affects its ability to meet their needs. "
+                "If your parent&rsquo;s needs are near this line, ask the "
+                "community before you sign. "
+                '<a href="/guides/how-long-to-move-into-assisted-living-illinois/">How '
+                "long it takes to move a parent into assisted living</a> sets out the "
+                "whole list with the assessment before admission, and "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">when '
+                "an Illinois assisted living asks a resident to move out</a> explains "
+                "the notice and appeal.</p>",
             ]),
             ("Questions to ask on the tour", [
                 "<ul>"
