@@ -56,3 +56,19 @@ Independent reader; branch claude/va-pension-dec2026-rates at dd80dce, cloned to
 Quotations checked: 9. Claims scope-checked: 13. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
+
+Corrections applied: claude/va-pension-dec2026-rates 1d03613 (PR #355), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-1153): recommended addition, 3-year look-back and penalty period of up to 5 years.
+
+## Reader check 2026-12-16
+
+Independent reader (second check, of 1d03613); branch claude/va-pension-dec2026-rates at 1d03613, cloned to /tmp/reader3-va-aid-and-attendance-benefit. `quotecheck.py --slug va-aid-and-attendance-benefit`: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 7 cited pages, 0 unreadable. Changed: build-guides.py and _dist/guides/va-aid-and-attendance-benefit/index.html, one paragraph (net worth), three new sentences; built page matches build source. VA.gov Veterans Pension rates and Survivors Pension rates fetched 16 Dec 2026.
+
+- "Giving money away to get under the limit does not work: VA reviews transfers made in the 3 years before the claim, and in its words, "If you transfer assets for less than fair market value during the look-back period, and those assets would have pushed your net worth above the limit for a VA pension, you may be subject to a penalty period of up to 5 years."" / Veterans Pension rates, "What's the 3-year look-back period for asset transfers?": "When we receive a pension claim, we review the terms and conditions of any assets the Veteran may have transferred in the 3 years before filing the claim. If you transfer assets for less than fair market value during the look-back period, and those assets would have pushed your net worth above the limit for a VA pension, you may be subject to a penalty period of up to 5 years. You won't be eligible for pension benefits during this time." Quotation FOUND character for character. Same scope (veteran claiming pension, federal, current page; the paragraph it sits in is about the veteran's net worth limit). "Does not work" is backed by "You won't be eligible for pension benefits during this time", and the quoted "may" and its condition (assets that would have pushed net worth above the limit) are kept in the same sentence. The 2018 start date in the source's note ("A look-back period never includes a date before October 18, 2018") no longer narrows any claim filed now, so its omission changes no reader's case.
+- "The Survivors Pension rates page sets the same 3-year look-back for a surviving spouse." / Survivors Pension rates, "What's the 3-year look-back period for asset transfers?": "we review the terms and conditions of any assets the survivor may have transferred in the 3 years before filing the claim ... If you transfer assets for less than fair market value during the look-back period, and those assets would have pushed your net worth above the limit for a VA Survivors Pension, you may be subject to a penalty period of up to 5 years." Same scope (surviving spouse, same 3 years, same up-to-5-year penalty); the veteran-page quotation is not stretched to survivors, the survivor rule is attributed to its own page.
+- Unchanged neighbours re-read: "$169,593 for the period running 1 December 2026 through 30 November 2027" / Veterans Pension rates: "From December 1, 2026, to November 30, 2027, the net worth limit ... is $169,593." Same.
+- Links (d): no link added by 1d03613; all internal guide links, /sourcing/ and / exist on main; the 7 VA.gov links return 200 (16 Dec 2026).
+- Advice (e): right for the family of a veteran or surviving spouse weighing a claim (do not give assets away to meet the limit). No further option for these readers left out that changes what they do.
+
+Quotations checked: 10. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
