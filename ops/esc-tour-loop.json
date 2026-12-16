@@ -859,6 +859,24 @@
     "cse_014eaiSe3PpPFXfAw445H188"
    ],
    "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it."
+  },
+  {
+   "id": "ACQ-1221",
+   "task": "Check the sentences commit d77427b on branch claude/responsible-party-assisted-living changed in the live guide illinois-nursing-home-responsible-party (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-responsible-party:d77427b",
+   "priority": 1,
+   "evidence": "commit d77427b on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-16T23:32Z"
   }
  ],
  "completed": [
@@ -31976,6 +31994,34 @@
    },
    "done_utc": "2026-12-16T23:21Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1220",
+   "task": "Check the sentences commit e6cf08e on branch claude/responsible-party-assisted-living changed in the live guide illinois-nursing-home-responsible-party (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-responsible-party:e6cf08e",
+   "priority": 1,
+   "evidence": "commit e6cf08e on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:27Z",
+   "result": "Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) checked commit e6cf08e: 7 quotations, 10 claims; 2 scope defects. C1: IDoA's page says the cited brochure 'is appropriate for nursing homes and assisted living', so the guide was wrong to say it does not address assisted living. C2: advice omitted the brochure's court-appointed-guardian rule. Additions R1 (210 ILCS 9/85 'resident or resident's representative') and R2 (295.2030 a)11 Helpline and Ombudsman notice). Also flagged a stray .ilga-bundle.pem in the commit. All four applied in d77427b; certificate file removed. Verdict: publish-ready after corrections; corrections go to a second reader check.",
+   "verdicts": [
+    "reopened: 2 scope defects, corrected in d77427b"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   },
+   "done_utc": "2026-12-16T23:32Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -31986,7 +32032,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1215 done 2026-12-16T23:21Z: Review PR #370 (claude/ltc-ombudsman-guide-20261216, head 954faa2). New guide illinois-long-term-care-ombudsman: free, resident-directed program; covers assist…",
+ "last_verified_action": "ACQ-1220 done 2026-12-16T23:32Z: Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) checked commit e6cf08e: 7 quotations, 10 claims; 2 scope defects. C1: IDoA's page says the cited bro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33024,9 +33070,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:22Z",
+   "utc": "2026-12-16T23:32Z",
    "since_utc": "2026-12-16T23:22Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 5,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   ],
+   "time_s": {
+    "tasks": 607
+   },
+   "mark_utc": "2026-12-16T23:32:07Z",
+   "current": {
+    "what": "ACQ-1221",
+    "since_utc": "2026-12-16T23:32Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"

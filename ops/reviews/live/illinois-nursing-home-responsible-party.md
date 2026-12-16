@@ -82,3 +82,46 @@ Independent reader, fresh clone of claude/accuracy-20261208 at 0387b91 in /tmp/r
 Corrections verified
 Reader: agent in cse_014eaiSei4FvHkWderEiyNbG
 Corrections verified: 8 Dec 2026, agent in cse_014eaiSei4FvHkWderEiyNbG
+
+## Reader review 16 Dec 2026 (commit e6cf08e, assisted living section)
+
+Independent reader, fresh clone of claude/responsible-party-assisted-living at e6cf08e in /tmp/reader-illinois-nursing-home-responsible-party; read git show e6cf08e (build-guides.py and the _dist page agree); no repository file changed. quotecheck: 25 quotations, 25 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. The reader fetched today, 16 Dec 2026: 210 ILCS 9/90 ("(Source: P.A. 104-191, eff. 1-1-26.)"), 77 Ill. Adm. Code 295.2030, 210 ILCS 9/85, the IDoA brochure ltc-resrights.pdf ("IL-402-1444 (9/25)"), Medicare 12217, QSO-25-14-NH, and IDoA's page "Residents' Rights in Long-Term Care Facilities" (idoa_ltc_rights_page, already a source on main). The ILGA pages need the intermediate chain the commit ships as .ilga-bundle.pem; the reader read them with that bundle added to the proxy CA bundle, and they return 200.
+
+| # | Guide's claim (changed sentences) | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | "all certified long term care facilities" (CMS rule) | certified LTC facilities | QSO-25-14-NH, §483.15(a)(3) Third Party Guarantee of Payment: "applies to all residents and prospective residents in all certified long term care facilities, regardless of payment source" | same |
+| 2 | "neither it nor Medicare's guide nor the Department on Aging's brochure addresses assisted living or shared housing contracts" | IDoA brochure: not assisted living | IDoA residents' rights page, "Brochures", entry "Residents' Rights for People in Long-Term Care Facilities" (the cited ltc-resrights.pdf): "This brochure is appropriate for nursing homes and assisted living." The brochure's "Contract information" rule therefore reaches assisted living residents by its publisher's own statement | SCOPE DEFECT, C1 |
+| 3 | 210 ILCS 9/90 "as amended effective 1 January 2026" | Illinois AL/shared housing, current text | 9/90: "(Source: P.A. 104-191, eff. 1-1-26.)" | same |
+| 4 | 77 Ill. Adm. Code 295.2030 is "the Department of Public Health's rule on establishment contracts" | Illinois AL/shared housing | "TITLE 77: PUBLIC HEALTH CHAPTER I: DEPARTMENT OF PUBLIC HEALTH ... PART 295 ASSISTED LIVING AND SHARED HOUSING ESTABLISHMENT CODE SECTION 295.2030 ESTABLISHMENT CONTRACTS" | same |
+| 5 | both texts "as they read on 16 December 2026" | date | read today; text as quoted | same |
+| 6 | "A contract between an establishment and a resident" ("Both describe") | both texts | 9/90 first sentence; 295.2030 a) first sentence, identical words | same |
+| 7 | "the base rate to be paid by the resident" | contract contents | 9/90 (7) (rule a)7 has "The base rate ..."; the guide copies the Act's lower case) | same |
+| 8 | "the name of the resident's designated representative, if any" | contract contents | 9/90 (12); 295.2030 a)12 | same |
+| 9 | "the billing and payment procedures and requirements" | contract contents | 9/90 (14); 295.2030 a)14 | same |
+| 10 | "A copy of the establishment contract shall be given to the resident or the resident's representative." ("the rule adds") | IDPH rule | 295.2030 c) | same |
+| 11 | "Neither text mentions a guarantor, a responsible party or anyone other than the resident paying." | the two texts | 9/90 and 295.2030: "third party provider" means a service provider (item 8); item 16 says only that medical assistance "is not available for payment". No guarantor or responsible party in either | same (holds for those two texts) |
+| 12 | "They contain no ban on a third-party guarantee ... and no rule allowing one either: they are silent on it." | the two texts | as row 11 | same (holds for those two texts) |
+| 13 | "these Illinois texts do not settle what that signature commits you to; the contract's own words do." | family member asked to sign an AL contract as responsible party/guarantor | Act and rule are silent, but IDoA brochure, "Contract information", which IDoA says is "appropriate for nursing homes and assisted living": "Your facility must not require anyone else to sign an agreement stating they will pay for your bill unless they are your court appointed guardian." | SCOPE DEFECT, C2 (the advice leaves out the one Illinois official statement that speaks to this reader) |
+| 14 | Ask the establishment in writing; have an elder law attorney read the line | family member signing | the guide's own advice; no source claim | same |
+| 15 | "Any modifications to the contract shall be made in writing and signed by both parties." | AL contract changes | 295.2030 e) | same |
+| 16 | Byline/footer: figures read 16 December 2026 | page | reader re-read today: 800-252-4343 and "Area 13: 1-847-448-8696" in the brochure; quotations unchanged | same |
+| 17 | Links: new sources ilcs_al_90_current, iac_295_2030 | sources list | both keys and URLs exist on origin/main (8 uses); both return 200 | same |
+
+### Required corrections
+
+C1 (row 2; section "If the contract is for assisted living, not a nursing home", first paragraph). Source: IDoA, "Residents' Rights in Long-Term Care Facilities", under "Brochures": "Residents' Rights for People in Long-Term Care Facilities. This brochure is appropriate for nursing homes and assisted living." (links to ltc-resrights.pdf, the brochure this page cites). Corrected sentence: "CMS's guidance says the federal rule above, 42 CFR 483.15(a)(3), applies to "all certified long term care facilities"; neither it nor Medicare's guide addresses assisted living or shared housing contracts. The Department on Aging's brochure quoted above does not name assisted living, but the Department's residents' rights page says of it: "This brochure is appropriate for nursing homes and assisted living." For the contract itself, this guide also read Illinois's Assisted Living and Shared Housing Act ..." (rest of the sentence unchanged). Add idoa_ltc_rights_page to this guide's sources.
+
+C2 (row 13; same section, third paragraph, first sentence). Source: IDoA brochure, "Contract information": "Your facility must not require anyone else to sign an agreement stating they will pay for your bill unless they are your court appointed guardian." Scope: Illinois long-term care facility residents, which IDoA says includes assisted living; a Department on Aging brochure, not a statute or rule. Corrected sentence: "So if an assisted living contract has a line for you to sign as "responsible party" or guarantor, the Act and the rule do not settle what that signature commits you to; the contract's own words do. The Department on Aging's brochure, which it says is appropriate for assisted living, does say "Your facility must not require anyone else to sign an agreement stating they will pay for your bill unless they are your court appointed guardian"; it is a brochure, not a statute or rule, and the Act and the rule above do not repeat it." (The remaining sentences of the paragraph stand.)
+
+### Recommended additions (not defects; apply as Improve, verify in a later session)
+
+R1. Signing as representative. Source: 210 ILCS 9/85, "Contract requirements" (Illinois assisted living and shared housing establishments): "No entity may establish, operate, conduct, or maintain an establishment in this State unless a written service delivery contract is executed between the establishment and each resident or resident's representative in accordance with Section 90". Supports the guide's advice to offer to sign "only as your parent's representative": the Act itself contemplates the representative executing the contract. Source key ilcs_al_85_cur exists on main.
+
+R2. Whom to call for assisted living. Source: 77 Ill. Adm. Code 295.2030 a)11 (AL/shared housing contracts): the contract must include "notice of the availability of the Department on Aging's Senior Helpline and the Long-Term Care Ombudsman Program for assistance with complaint resolution". The assisted living section gives the family no one to call if the establishment insists on a personal guarantee; the ombudsman number already on the page (Evanston, 1-847-448-8696) serves this reader too.
+
+Note (outside the page's sentences): the commit adds .ilga-bundle.pem (3,032 lines of CA certificates) to the repository root; the owner may want it kept out of the published site.
+
+Quotations checked: 7 (in the changed sentences; quotecheck 25/25 FOUND for the page). Claims scope-checked: 10. Scope defects: 2. Corrections required: 2.
+Verdict: publish-ready after corrections (the new assisted living section says the Department on Aging's brochure does not address assisted living, but the Department says the cited brochure "is appropriate for nursing homes and assisted living", and the advice that only the contract's words decide omits the brochure's ban on requiring anyone but a court appointed guardian to sign to pay).
+Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
+Corrections applied: claude/responsible-party-assisted-living d77427b, 16 Dec 2026, cse_014eaiSbwiTLukVBwsRgmG5H (C1, C2, R1, R2)
