@@ -773,24 +773,6 @@
    "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
    "score": 2.0,
    "found_utc": "2026-12-16T19:50Z"
-  },
-  {
-   "id": "ACQ-1205",
-   "task": "Verify the corrections to home-care-or-assisted-living-illinois (commit 30f9166 on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:home-care-or-assisted-living-illinois:30f9166",
-   "priority": 1,
-   "evidence": "commit 30f9166 on claude/home-care-live-in-section (ACQ-1202)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T20:10Z"
   }
  ],
  "completed": [
@@ -31623,6 +31605,34 @@
    },
    "done_utc": "2026-12-16T20:10Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1205",
+   "task": "Verify the corrections to home-care-or-assisted-living-illinois (commit 30f9166 on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:home-care-or-assisted-living-illinois:30f9166",
+   "priority": 1,
+   "evidence": "commit 30f9166 on claude/home-care-live-in-section (ACQ-1202)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T20:10Z",
+   "result": "Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, and the footnote names the 16 Dec wage-rule read. Counts: quotations 2, claims 3, scope defects 0, corrections 0. Every sentence the PR adds has now been checked by an independent reader, so PR #368 can go into the next daily package.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/home-care-or-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-16T20:12Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -31633,7 +31643,7 @@
   "picked": "ACQ-1201 added (waiting_on_data until 2026-12-17T12:00Z)",
   "why": "Worked: backlog discovery, 3 avenues, 1 task added (ACQ-1201 guide on care options for a parent with serious mental illness, from 17 Dec); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
  },
- "last_verified_action": "ACQ-1204 done 2026-12-16T20:10Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 3d7b5bf. Closed: the live-in meal/sleep scope and the records duty. Still open: the live-in definition l…",
+ "last_verified_action": "ACQ-1205 done 2026-12-16T20:12Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32671,18 +32681,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSejngYboTWtsvbdMf1",
-   "utc": "2026-12-16T20:10Z",
+   "utc": "2026-12-16T20:12Z",
    "since_utc": "2026-12-16T19:52Z",
    "stock_ready_start": 187,
-   "productive_min": 11,
+   "productive_min": 13,
    "time_s": {
     "discovery: nothing found": 271,
     "discovery": 0,
-    "tasks": 841
+    "tasks": 930
    },
-   "mark_utc": "2026-12-16T20:10:32Z",
+   "mark_utc": "2026-12-16T20:12:01Z",
    "deliverables": [
     "pr:#368",
+    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md"
    ]
