@@ -857,33 +857,14 @@
    "found_utc": "2026-12-16T23:37Z"
   },
   {
-   "id": "ACQ-1224",
-   "task": "Improve live guide younger-onset-dementia-care-illinois (review PR against main): it says the HFS page 'does not say whether dementia alone counts as a physical disability for someone under 65; ask HFS'. HFS provider notice of 14 Dec 2026 (notice.prn261214b) says that effective 1 January 2027, pending CMS approval, Supportive Living Program Dementia Care Units may accept individuals ages 44 through 64 with an early-onset dementia diagnosis as defined by SSA (305 ILCS 5/5-5.01a). Read the notice and the statute section (ftp.ilga.gov); add a short sourced paragraph with its conditions (pending CMS approval, DCU only, age band, SSA definition) and what a family can ask; correct the 'ask HFS' sentence if the notice answers it for DCUs only. No claim beyond the texts; never name or rank a community.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "needs:slp-dcu-under-65-early-onset-2027",
-   "evidence": "HFS notice 'Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old', 14 Dec 2026, https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html (read by research agent in cse_014eaiSbwiTLukVBwsRgmG5H, 16 Dec 2026); live guide younger-onset-dementia-care-illinois leaves the question open; nothing under ops/ notes the notice.",
-   "expected_tour_acquisition_value": "Gives families of a parent under 65 with early-onset dementia a newly opening, Medicaid-funded residential option from 1 Jan 2027, at the moment they decide on a move; timely before the date.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (review pull request)",
-   "done_when": "A review PR against main with the notice's and statute's words, scope checked (pending CMS approval, DCUs, ages 44-64), suites and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:38Z"
-  },
-  {
-   "id": "ACQ-1227",
-   "task": "Check the sentences commit e63a2d7 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "id": "ACQ-1230",
+   "task": "Check the sentences commit cc5ebc6 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-home-caregiver-background-check:e63a2d7",
+   "key": "verify-live:illinois-home-caregiver-background-check:cc5ebc6",
    "priority": 1,
-   "evidence": "commit e63a2d7 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit cc5ebc6 on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -891,25 +872,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:43Z"
-  },
-  {
-   "id": "ACQ-1229",
-   "task": "Check the sentences commit 5faccae on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:younger-onset-dementia-care-illinois:5faccae",
-   "priority": 1,
-   "evidence": "commit 5faccae on claude/responsible-party-assisted-living (ACQ-1217)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:45Z"
+   "found_utc": "2026-12-16T23:47Z"
   }
  ],
  "completed": [
@@ -32229,6 +32192,92 @@
     "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
    },
    "done_utc": "2026-12-16T23:45Z"
+  },
+  {
+   "id": "ACQ-1227",
+   "task": "Check the sentences commit e63a2d7 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:e63a2d7",
+   "priority": 1,
+   "evidence": "commit e63a2d7 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:43Z",
+   "result": "Second independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on e63a2d7: the 3 earlier defects fixed; 2 new scope defects (973.150(b) reaches individuals holding themselves out as dementia-care providers; 973.130(d) materials go to the resident or representative). Corrected in cc5ebc6 after reading 973.150, 410 ILCS 406/25 and /40 myself; third check queued.",
+   "verdicts": [
+    "reopened: 2 scope defects, corrected in cc5ebc6"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
+   },
+   "done_utc": "2026-12-16T23:47Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1229",
+   "task": "Check the sentences commit 5faccae on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:younger-onset-dementia-care-illinois:5faccae",
+   "priority": 1,
+   "evidence": "commit 5faccae on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:45Z",
+   "result": "Third independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 5faccae: both changed sentences hold; quotecheck 30/30; Corrections verified.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-16T23:48Z"
+  },
+  {
+   "id": "ACQ-1224",
+   "task": "Improve live guide younger-onset-dementia-care-illinois (review PR against main): it says the HFS page 'does not say whether dementia alone counts as a physical disability for someone under 65; ask HFS'. HFS provider notice of 14 Dec 2026 (notice.prn261214b) says that effective 1 January 2027, pending CMS approval, Supportive Living Program Dementia Care Units may accept individuals ages 44 through 64 with an early-onset dementia diagnosis as defined by SSA (305 ILCS 5/5-5.01a). Read the notice and the statute section (ftp.ilga.gov); add a short sourced paragraph with its conditions (pending CMS approval, DCU only, age band, SSA definition) and what a family can ask; correct the 'ask HFS' sentence if the notice answers it for DCUs only. No claim beyond the texts; never name or rank a community.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "needs:slp-dcu-under-65-early-onset-2027",
+   "evidence": "HFS notice 'Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old', 14 Dec 2026, https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html (read by research agent in cse_014eaiSbwiTLukVBwsRgmG5H, 16 Dec 2026); live guide younger-onset-dementia-care-illinois leaves the question open; nothing under ops/ notes the notice.",
+   "expected_tour_acquisition_value": "Gives families of a parent under 65 with early-onset dementia a newly opening, Medicaid-funded residential option from 1 Jan 2027, at the moment they decide on a move; timely before the date.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with the notice's and statute's words, scope checked (pending CMS approval, DCUs, ages 44-64), suites and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-16T23:38Z",
+   "result": "Review PR #372 against main (claude/younger-onset-slp-dementia-2027, head 5faccae). Younger-onset guide now quotes 305 ILCS 5/5-5.01a(g-5) (ages 44-64 with dementia and an SSA disability determination eligible for SLP dementia care settings from 1 Jan 2027, subject to federal approval, if all other eligibility requirements are met) and HFS notice prn261214b of 14 Dec 2026 (pending CMS approval; waiver amendment submitted); route leads to dementia care units, each unit decides. Also corrected a NOT FOUND quotation: HFS benefits page now reads 'Aid to the Aged, Blind or Persons with Disabilities (AABD)'. Three reader rounds (1 defect, then 1 reopened sentence, then verified). Suites pass; quotecheck 30/30.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html",
+    "https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html",
+    "https://hfs.illinois.gov/medicalclients/health/benefitshfs.html"
+   ],
+   "lesson": "A recommended addition I paraphrase is still new text: keep it to what the source says (my 'only a site with a DCU can take them' added an exclusion).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "372"
+   },
+   "done_utc": "2026-12-16T23:48Z"
   }
  ],
  "blocked": [],
@@ -32239,7 +32288,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1228 done 2026-12-16T23:45Z: Second independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 0be9b92: sentence 1 (other eligibility rules) holds; sentence 2 reopened (overstated who t…",
+ "last_verified_action": "ACQ-1224 done 2026-12-16T23:48Z: Review PR #372 against main (claude/younger-onset-slp-dementia-2027, head 5faccae). Younger-onset guide now quotes 305 ILCS 5/5-5.01a(g-5) (ages 44-64 with dem…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33277,10 +33326,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:45Z",
+   "utc": "2026-12-16T23:48Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 16,
+   "productive_min": 20,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
@@ -33288,17 +33337,16 @@
     "pr:371",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md"
+    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+    "pr:372"
    ],
    "time_s": {
-    "tasks": 1345,
+    "tasks": 1495,
     "discovery": 66
    },
-   "mark_utc": "2026-12-16T23:45:31Z",
-   "current": {
-    "what": "ACQ-1227",
-    "since_utc": "2026-12-16T23:43Z"
-   }
+   "mark_utc": "2026-12-16T23:48:01Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -41971,9 +42019,10 @@
      364,
      365,
      368,
-     371
+     371,
+     372
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
