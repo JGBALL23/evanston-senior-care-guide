@@ -817,78 +817,6 @@
    "note": "16 Dec 2026: DEMAND.md ## Open on drafts holds three topics (cap three); ACQ-1206 takes the first slot freed by the 17 Dec drafts run, so this one is rechecked after the 18 Dec run."
   },
   {
-   "id": "ACQ-1208",
-   "task": "Refresh PR #358: merge origin/main into its branch so it is mergeable again",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:358",
-   "priority": 1,
-   "evidence": "gh api pulls/358 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
-   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (preparation only; never merge)",
-   "done_when": "In a clone, PR #358's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "id": "ACQ-1209",
-   "task": "Refresh PR #359: merge origin/main into its branch so it is mergeable again",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:359",
-   "priority": 1,
-   "evidence": "gh api pulls/359 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
-   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (preparation only; never merge)",
-   "done_when": "In a clone, PR #359's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "id": "ACQ-1210",
-   "task": "Refresh PR #360: merge origin/main into its branch so it is mergeable again",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:360",
-   "priority": 1,
-   "evidence": "gh api pulls/360 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
-   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (preparation only; never merge)",
-   "done_when": "In a clone, PR #360's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-16T21:00Z"
-  },
-  {
-   "id": "ACQ-1211",
-   "task": "Refresh PR #361: merge origin/main into its branch so it is mergeable again",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "refresh-pr:361",
-   "priority": 1,
-   "evidence": "gh api pulls/361 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
-   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (preparation only; never merge)",
-   "done_when": "In a clone, PR #361's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
-   "status": "ready",
-   "found_utc": "2026-12-16T21:00Z"
-  },
-  {
    "id": "ACQ-1212",
    "task": "Fast-appeal guide: use the Chicago SHIP office's 16 Dec answer (em-1216z06) on what its counsellors do for discharge appeals",
    "workstream": "search",
@@ -31765,6 +31693,106 @@
    },
    "done_utc": "2026-12-16T20:12Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1211",
+   "task": "Refresh PR #361: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:361",
+   "priority": 1,
+   "evidence": "gh api pulls/361 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #361's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "done",
+   "found_utc": "2026-12-16T21:00Z",
+   "result": "PR #361 (bathing guide) refreshed: origin/main merged into claude/guide-parent-refuses-bathing-illinois as 274e934, pushed without force. build-guides.py conflicts were additions only at the same places (GUIDES end, RELATED, CARDS): SOURCES-LIST UNION, branch first, file parses, no slug twice; sitemaps and _dist rebuilt. test.js 837/837, check-guides 9055/9055, check-mobile-nav pass; check-citations 4 dead, all on citations already on main (truleeevanston.com x2 and nssc.org 403 bot blocks, legalaidchicago.org proxy drop), none from this branch. The bathing page and main's religious-practice page are byte-identical to their own sides. gh mergeable_state: clean.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#361 274e934"
+   },
+   "lesson": "Several new-guide PRs replace a related slot in the same older guide; a union can then drop that guide below RELATED_MIN_INBOUND even when every hunk is a pure addition, so always run the build before calling a union clean.",
+   "done_utc": "2026-12-16T21:10Z"
+  },
+  {
+   "id": "ACQ-1208",
+   "task": "Refresh PR #358: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:358",
+   "priority": 1,
+   "evidence": "gh api pulls/358 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #358's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "done",
+   "found_utc": "2026-12-16T21:00Z",
+   "note": "source-file conflict (RELATED inbound minimum and/or check-guides.js); named under controller/package/out for the next package cut",
+   "result": "PR #358 not refreshed: merging origin/main gives a conflict that is not the worker's to resolve (see controller/package/out n=358): after the SOURCES-LIST UNION the build rejects the RELATED map because this guide and main's newer guides each took a related slot from illinois-parent-unsafe-driving-family-report (1 inbound left, minimum 2). Merge aborted, branch untouched; recorded under OUT for the next package so the slot choice is made in one place.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "controller/package/out #358"
+   },
+   "done_utc": "2026-12-16T21:10Z"
+  },
+  {
+   "id": "ACQ-1209",
+   "task": "Refresh PR #359: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:359",
+   "priority": 1,
+   "evidence": "gh api pulls/359 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #359's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "done",
+   "found_utc": "2026-12-16T21:00Z",
+   "note": "source-file conflict (RELATED inbound minimum and/or check-guides.js); named under controller/package/out for the next package cut",
+   "result": "PR #359 not refreshed: merging origin/main gives a conflict that is not the worker's to resolve (see controller/package/out n=359): after the SOURCES-LIST UNION the build rejects the RELATED map because this guide and main's newer guides each took a related slot from illinois-parent-unsafe-driving-family-report (1 inbound left, minimum 2); check-guides.js, a test file, also conflicts. Merge aborted, branch untouched; recorded under OUT for the next package so the slot choice is made in one place.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "controller/package/out #359"
+   },
+   "done_utc": "2026-12-16T21:10Z"
+  },
+  {
+   "id": "ACQ-1210",
+   "task": "Refresh PR #360: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:360",
+   "priority": 1,
+   "evidence": "gh api pulls/360 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #360's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "done",
+   "found_utc": "2026-12-16T21:00Z",
+   "note": "source-file conflict (RELATED inbound minimum and/or check-guides.js); named under controller/package/out for the next package cut",
+   "result": "PR #360 not refreshed: merging origin/main gives a conflict that is not the worker's to resolve (see controller/package/out n=360): after the SOURCES-LIST UNION the build rejects the RELATED map because this guide and main's newer guides each took a related slot from illinois-parent-unsafe-driving-family-report (1 inbound left, minimum 2); check-guides.js, a test file, also conflicts. Merge aborted, branch untouched; recorded under OUT for the next package so the slot choice is made in one place.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "controller/package/out #360"
+   },
+   "done_utc": "2026-12-16T21:10Z"
   }
  ],
  "blocked": [],
@@ -31775,7 +31803,7 @@
   "picked": "ACQ-1072 waiting_on_data (to 23 Dec)",
   "why": "Worked: ACQ-1072 postponed (16 Dec read has totals only), 3 fallback avenues explored, none passed; stopped: no-worthwhile-work; resume: ACQ-1072 next read or monitor 21:13Z"
  },
- "last_verified_action": "ACQ-1205 done 2026-12-16T20:12Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, a…",
+ "last_verified_action": "ACQ-1210 done 2026-12-16T21:10Z: PR #360 not refreshed: merging origin/main gives a conflict that is not the worker's to resolve (see controller/package/out n=360): after the SOURCES-LIST UNIO…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32813,13 +32841,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFcZNyfKjh2mYQXmG",
-   "utc": "2026-12-16T21:01Z",
+   "utc": "2026-12-16T21:10Z",
    "since_utc": "2026-12-16T20:56Z",
    "stock_ready_start": 187,
    "time_s": {
-    "monitor": 300
+    "monitor": 300,
+    "tasks": 565
    },
-   "mark_utc": "2026-12-16T21:01:00Z"
+   "mark_utc": "2026-12-16T21:10:25Z",
+   "deliverables": [
+    "pr:#361 274e934",
+    "verdict:controller/package/out #358",
+    "verdict:controller/package/out #359",
+    "verdict:controller/package/out #360"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -41182,6 +41217,18 @@
     {
      "n": 346,
      "why": "check-guides.js and build-guides.py collide with #343; ACQ-1156"
+    },
+    {
+     "n": 358,
+     "why": "16 Dec 21:30Z refresh-pr:358: build-guides.py additions union cleanly, but the build rejects RELATED: the hoarding guide and main's religious-practice guide each took a related slot from illinois-parent-unsafe-driving-family-report, leaving it 1 inbound (minimum 2); choosing a new slot changes links, not resolved by the worker"
+    },
+    {
+     "n": 359,
+     "why": "16 Dec refresh-pr:359: check-guides.js (test file) conflicts with main, and the RELATED map is rejected after the union (same unsafe-driving inbound clash); not resolved"
+    },
+    {
+     "n": 360,
+     "why": "16 Dec refresh-pr:360: check-guides.js (test file) conflicts with main, and RELATED leaves illinois-parent-unsafe-driving-family-report with 1 inbound after the union; not resolved"
     }
    ],
    "excluded": [
