@@ -693,27 +693,6 @@
    "found_utc": "2026-12-14T17:13Z"
   },
   {
-   "id": "ACQ-1057",
-   "task": "Named next step under the short answer on three more guides the email stock links (Medicaid-pending nursing home, talking to a parent about assisted living, unsafe driving): one review PR from current main adding them to ANSWER_NEXT",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:answer-next-email-guides-3",
-   "evidence": "14 Dec 2026: ops/growth.json links these guides from email items; built main pages measured that day: first tour-path link at 456, 330 and 420 words down, with no answer-next line; same fault fixed on 19 guides by #309-#311 and #323. Not done on 14 Dec because that day's fix PRs already exceeded six (addendum of 1 Dec).",
-   "expected_tour_acquisition_value": "Readers arriving from emails on these guides see the assessment step on the first screen instead of 330-456 words down; assessment starts are the step before a tour request.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 2,
-   "not_before_utc": "2026-12-16T13:02Z",
-   "executor": "worker (research and preparation only)",
-   "done_when": "one review PR against main from current main adding the three slugs to ANSWER_NEXT with g- tags, build and test.js, check-guides.js, check-mobile-nav.py and simple_first_check pass; PR number in the conversion lane's open_prs; skip any slug changed by an open PR or in the last 28 days",
-   "score": 9.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-14T18:24Z",
-   "note": "15 Dec 2026: waits for #331 (same ANSWER_NEXT block; no stacked PRs) to merge, then build from current main."
-  },
-  {
    "id": "ACQ-1069",
    "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
    "workstream": "search",
@@ -30182,6 +30161,34 @@
     "ref": "PR #352"
    },
    "done_utc": "2026-12-16T12:41Z"
+  },
+  {
+   "id": "ACQ-1057",
+   "task": "Named next step under the short answer on three more guides the email stock links (Medicaid-pending nursing home, talking to a parent about assisted living, unsafe driving): one review PR from current main adding them to ANSWER_NEXT",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:answer-next-email-guides-3",
+   "evidence": "14 Dec 2026: ops/growth.json links these guides from email items; built main pages measured that day: first tour-path link at 456, 330 and 420 words down, with no answer-next line; same fault fixed on 19 guides by #309-#311 and #323. Not done on 14 Dec because that day's fix PRs already exceeded six (addendum of 1 Dec).",
+   "expected_tour_acquisition_value": "Readers arriving from emails on these guides see the assessment step on the first screen instead of 330-456 words down; assessment starts are the step before a tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "not_before_utc": "2026-12-16T13:02Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review PR against main from current main adding the three slugs to ANSWER_NEXT with g- tags, build and test.js, check-guides.js, check-mobile-nav.py and simple_first_check pass; PR number in the conversion lane's open_prs; skip any slug changed by an open PR or in the last 28 days",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-14T18:24Z",
+   "note": "15 Dec 2026: waits for #331 (same ANSWER_NEXT block; no stacked PRs) to merge, then build from current main.",
+   "result": "Recheck: #331 merged 15 Dec. Review PR #353 from current main (85c6ba5) adds ANSWER_NEXT entries for illinois-medicaid-pending-nursing-home (g-mcpending), talk-to-parent-about-assisted-living-illinois (g-talk) and illinois-parent-unsafe-driving-family-report (g-driving), plus the three 1214b guides not in #331 (PJ05). Build clean; test.js 821/821, check-guides 8673/0, mobile-nav pass, simple_first 381/381. No open PR changes these slugs.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "353"
+   },
+   "done_utc": "2026-12-16T12:44Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -30192,7 +30199,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1063 done 2026-12-16T12:41Z: Guide religious-practice-assisted-living-illinois built (d4cc85c), reviewed by an independent agent (publish-ready after corrections: 1 scope defect, 1 figure)…",
+ "last_verified_action": "ACQ-1057 done 2026-12-16T12:44Z: Recheck: #331 merged 15 Dec. Review PR #353 from current main (85c6ba5) adds ANSWER_NEXT entries for illinois-medicaid-pending-nursing-home (g-mcpending), talk…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31230,14 +31237,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:41Z",
+   "utc": "2026-12-16T12:44Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 1219,
+    "tasks": 1405,
     "projects": 589
    },
-   "mark_utc": "2026-12-16T12:41:08Z",
+   "mark_utc": "2026-12-16T12:44:14Z",
    "productive_min": 16,
    "deliverables": [
     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
@@ -31248,7 +31255,9 @@
     "project:PJ30 search",
     "review_packet:ops/reviews/religious-practice-assisted-living-illinois.md",
     "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
-    "guide:PR #352"
+    "guide:PR #352",
+    "pr:353",
+    "project:PJ05 measure"
    ]
   },
   "monitor": {
@@ -39682,8 +39691,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     353
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-18T15:49Z",
     "last_planned_utc": "2026-12-15T15:49Z",
     "last_plan_result": "15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Conversion PRs #320 #323 #330 #331 #334 #338 are no longer open (package #328 merged 15:29Z): their 28-day measuring windows start now; #307 tracking fix still open; ACQ-515, ACQ-1005, ACQ-1025, ACQ-1057 already wait on reads. No new tracking fault …"
@@ -59323,7 +59334,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "16 Dec from 12:00Z: compare 1214b's guides with #331's; open only what #331 does not cover, rebased on main with suites; read the g- tags about 28 Dec.",
+    "next_step": "about 28 Dec: tour-path steps (assessment starts, tour-form views) on the g- tags of #331 and #353 (attribution_read.py)",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -59377,10 +59388,16 @@
       "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
       "result": "15 Dec, 15:1xZ: claude/answer-next-visited-1214b not opened as a PR: ten review PRs already opened on 15 Dec (#329-#338), among them #331 claude/answer-next-visited-1215 (named next step on eight visited guides), so the day's improvement and fix allowance is used; check whether #331 already covers 1214b's guides before opening it.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-16T12:44Z",
+      "run": "cse_014eaiScy4rFiQsBs3vebcUu",
+      "result": "16 Dec: compared branch claude/answer-next-visited-1214b (f4164f6: dementia-evenings, evanston-respite-care, move-in-specials, lgbtq-parent) with main after #331. None of the four is in ANSWER_NEXT. Three went into review PR #353 together with ACQ-1057's three; evanston-respite-care is left out while #335 and #343 change that page. 1214b is superseded.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-16T12:00Z",
-    "updated_utc": "2026-12-15T14:37Z"
+    "not_before_utc": "2026-12-28T12:00Z",
+    "updated_utc": "2026-12-16T12:44Z"
    },
    {
     "priority": 2,
