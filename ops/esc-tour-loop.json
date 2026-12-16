@@ -855,6 +855,25 @@
    "score": 4.5,
    "status": "ready",
    "found_utc": "2026-12-16T23:37Z"
+  },
+  {
+   "id": "ACQ-1224",
+   "task": "Improve live guide younger-onset-dementia-care-illinois (review PR against main): it says the HFS page 'does not say whether dementia alone counts as a physical disability for someone under 65; ask HFS'. HFS provider notice of 14 Dec 2026 (notice.prn261214b) says that effective 1 January 2027, pending CMS approval, Supportive Living Program Dementia Care Units may accept individuals ages 44 through 64 with an early-onset dementia diagnosis as defined by SSA (305 ILCS 5/5-5.01a). Read the notice and the statute section (ftp.ilga.gov); add a short sourced paragraph with its conditions (pending CMS approval, DCU only, age band, SSA definition) and what a family can ask; correct the 'ask HFS' sentence if the notice answers it for DCUs only. No claim beyond the texts; never name or rank a community.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "needs:slp-dcu-under-65-early-onset-2027",
+   "evidence": "HFS notice 'Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old', 14 Dec 2026, https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html (read by research agent in cse_014eaiSbwiTLukVBwsRgmG5H, 16 Dec 2026); live guide younger-onset-dementia-care-illinois leaves the question open; nothing under ops/ notes the notice.",
+   "expected_tour_acquisition_value": "Gives families of a parent under 65 with early-onset dementia a newly opening, Medicaid-funded residential option from 1 Jan 2027, at the moment they decide on a move; timely before the date.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with the notice's and statute's words, scope checked (pending CMS approval, DCUs, ages 44-64), suites and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T23:38Z"
   }
  ],
  "completed": [
@@ -33140,7 +33159,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:37Z",
+   "utc": "2026-12-16T23:38Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
    "productive_min": 12,
@@ -33152,9 +33171,9 @@
    ],
    "time_s": {
     "tasks": 918,
-    "discovery": 35
+    "discovery": 66
    },
-   "mark_utc": "2026-12-16T23:37:53Z"
+   "mark_utc": "2026-12-16T23:38:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42603,6 +42622,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T23:38Z",
+     "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
+     "key": "needs-state-agency-notices-nov-dec-2026",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 4,
+     "added": 1,
+     "result": "Research agent read 16 Dec 2026: IDoA press releases (none in window after 14 Oct), IDPH news (nothing on LTC/AL/home health/dementia), HFS provider notices 1 Nov-16 Dec, AgeOptions news. (1) HFS notice.prn261214b 14 Dec: SLP Dementia Care Units may accept ages 44-64 with early-onset dementia from 1 Jan 2027 pending C…"
+    },
+    {
      "utc": "2026-12-16T23:37Z",
      "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
      "key": "search-dementia-care-evanston-serp-1216",
@@ -44179,17 +44208,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: Netlify user agents for /guides/parent-living-alone-lonely-illinois/ (curl 36 with 32 errors, publish check 2, one browser 404 before deploy) and topk of 404 URLs 12:35-15:05Z (only wp-admin and traffic-advice); curl of the page (200). Clean: every 404 on the new pages came before the 12:30Z deploy. C…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:07Z",
-     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-     "key": "frontier-f853",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Netlify request logs for /evanston-who-to-call/ (3 requests, 404); growth.json ready warm-1207p; grep of ops/proposals and ops json files; pdftotext of the who-to-call, planner and tour-checklist PDFs; curl of the correct tagged address (200). Clean: nothing we hand out carries the short path; the tag…",
      "verdict": "drop"
     }
    ],
