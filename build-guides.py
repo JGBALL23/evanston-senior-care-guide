@@ -1125,7 +1125,7 @@ SRC = {
                         'https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology.html'),
     # 11 Dec 2026 (ESCG worker ACQ-830): an operator's own page for its own centers
     # (OWN_SERVICE_SOURCES), added after it answered a verify email (em-1210w04).
-    "habitat_health_locations": ('Habitat Health \u2014 Find your nearest Habitat Health Center, read 11 Dec 2026',
+    "habitat_health_locations": ('Habitat Health \u2014 Find your nearest Habitat Health Center, read 16 Dec 2026',
                                  'https://www.habitathealth.com/locations'),
     # 11 Dec 2026 (ESCG worker ACQ-830): the Clerk's own page for how to reach its
     # Probate Division (OWN_SERVICE_SOURCES), added after the division sent the
@@ -5801,13 +5801,14 @@ GUIDES = [
     },
     {
         "slug": "illinois-pace-program",
-        "figures_except": ("Habitat Health\u2019s locations, phone and email and the HFS zip-code "
-                           "listings for its two Illinois centers, read on 11 December 2026"),
+        "figures_except": ("Habitat Health\u2019s locations, phone and email, read on 16 December "
+                           "2026, and the HFS zip-code listings for its two Illinois centers, "
+                           "read on 11 December 2026"),
         "bridge": ("PACE is worth understanding even where it does not yet reach, "
                "because the question it answers &mdash; can my parent get full "
                "medical and personal care without leaving home &mdash; is the "
                "same question every setting on this site is trying to answer."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-16",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
@@ -5885,8 +5886,8 @@ GUIDES = [
                 "from being named on the list.</p>",
                 "<p>Habitat Health, which runs two of those, lists only California "
                 "centers on its own locations page and says: &ldquo;We currently serve "
-                "older adults in Sacramento, South Los Angeles, and the East Bay, with "
-                "more locations coming soon.&rdquo; It lists no Illinois center, although "
+                "older adults in Sacramento, South Los Angeles, San Gabriel Valley, and "
+                "the East Bay.&rdquo; It lists no Illinois center, although "
                 "HFS&rsquo;s zip-code search still lists South Side Chicago zip codes "
                 "under Annie&rsquo;s Place and East St. Louis-area zip codes under Stella "
                 "PACE at Home, both with the contact info@habitathealth.com. So before "
