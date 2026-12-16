@@ -854,22 +854,22 @@
    "found_utc": "2026-12-16T12:55Z"
   },
   {
-   "id": "ACQ-1152",
-   "task": "Verify the corrections to va-aid-and-attendance-benefit (commit dd80dce on claude/va-pension-dec2026-rates, PR #355): each changed sentence and figure re-read against VA.gov's pension rate pages by an independent reader.",
+   "id": "ACQ-1153",
+   "task": "Recommended addition (reader check of dd80dce, ops/reviews/live/va-aid-and-attendance-benefit.md): one sentence after the net worth paragraph of va-aid-and-attendance-benefit on VA's 3-year look-back for asset transfers and the penalty period of up to 5 years, quoting VA.gov's pension rate pages, for veterans and survivors. Commit on PR #355's branch after the day's package cut (or a new branch if #355 has merged), then one reader check.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:va-aid-and-attendance-benefit:dd80dce",
-   "priority": 1,
-   "evidence": "PR #355, commit dd80dce (16 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "addition:va-aid-and-attendance-benefit:lookback",
+   "priority": 2,
+   "evidence": "Reader check 16 Dec 2026 of dd80dce: VA.gov says giving assets away below fair market value can bring 'a penalty period of up to 5 years' (veterans and survivors pension rate pages).",
+   "expected_tour_acquisition_value": "Families who move money before a VA claim can lose months of pension; the warning keeps the guide trustworthy for veterans' families weighing assisted living costs.",
    "impact": 3,
-   "confidence": 5,
+   "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "the sentence committed with its VA.gov quotation, quotecheck FOUND, and an independent reader check 'Corrections verified'",
    "status": "ready",
-   "found_utc": "2026-12-16T13:02Z"
+   "found_utc": "2026-12-16T13:05Z"
   }
  ],
  "completed": [
@@ -30278,6 +30278,33 @@
    },
    "done_utc": "2026-12-16T13:02Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1152",
+   "task": "Verify the corrections to va-aid-and-attendance-benefit (commit dd80dce on claude/va-pension-dec2026-rates, PR #355): each changed sentence and figure re-read against VA.gov's pension rate pages by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-aid-and-attendance-benefit:dd80dce",
+   "priority": 1,
+   "evidence": "PR #355, commit dd80dce (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T13:02Z",
+   "result": "Independent reader agent (fresh context) checked commit dd80dce on claude/va-pension-dec2026-rates: 9 quotations FOUND, 13 claims scope-checked, 0 scope defects, 0 corrections required; both VA.gov rate pages read 16 Dec 2026 ('Date of cost-of-living increase: December 1, 2026'); all links 200. 'Corrections verified' written under 'Reader check 2026-12-16' in ops/reviews/live/va-aid-and-attendance-benefit.md. One recommended addition (VA's 3-year look-back and penalty period of up to 5 years) queued separately.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-aid-and-attendance-benefit.md"
+   },
+   "done_utc": "2026-12-16T13:05Z"
   }
  ],
  "blocked": [],
@@ -30288,7 +30315,7 @@
   "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
   "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
- "last_verified_action": "ACQ-076 done 2026-12-16T13:02Z: VA.gov posted the 1 Dec 2026 pension tables (veterans page last updated 15 Dec, survivors 16 Dec 2026). PR #355 (claude/va-pension-dec2026-rates, dd80dce) move…",
+ "last_verified_action": "ACQ-1152 done 2026-12-16T13:05Z: Independent reader agent (fresh context) checked commit dd80dce on claude/va-pension-dec2026-rates: 9 quotations FOUND, 13 claims scope-checked, 0 scope defect…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31326,19 +31353,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T13:02Z",
+   "utc": "2026-12-16T13:06Z",
    "since_utc": "2026-12-16T12:50Z",
    "stock_ready_start": 210,
    "productive_min": 9,
    "time_s": {
     "discovery: nothing found": 223,
     "discovery": 30,
-    "tasks": 516
+    "tasks": 702
    },
-   "mark_utc": "2026-12-16T13:02:49Z",
+   "mark_utc": "2026-12-16T13:05:55Z",
    "deliverables": [
-    "correction:PR #355"
-   ]
+    "correction:PR #355",
+    "verification:ops/reviews/live/va-aid-and-attendance-benefit.md"
+   ],
+   "current": {
+    "what": "ACQ-201",
+    "since_utc": "2026-12-16T13:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"

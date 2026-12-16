@@ -33,3 +33,26 @@ Verdict: holds
 
 
 Corrections applied: claude/va-pension-dec2026-rates dd80dce (PR #355), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-076): 12 MAPR figures, net worth limit $169,593 and its period 1 Dec 2026 to 30 Nov 2027, rate-table date 1 December 2026.
+
+## Reader check 2026-12-16
+
+Independent reader; branch claude/va-pension-dec2026-rates at dd80dce, cloned to /tmp/reader-va-aid-and-attendance-benefit. `quotecheck.py --slug va-aid-and-attendance-benefit`: 9 quotations, 9 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 7 cited pages, 0 unreadable. No quotation changed in this commit. VA.gov Veterans Pension rates and Survivors Pension rates fetched 16 Dec 2026 (both "Date of cost-of-living increase: December 1, 2026", "Last updated: December 16, 2026").
+
+- "VA.gov's rate tables (current as of the cost-of-living increase effective 1 December 2026) give the Maximum Annual Pension Rate, or MAPR ..." / Veterans Pension rates, "Find your Maximum Annual Pension Rate (MAPR) amount": "Date of cost-of-living increase: December 1, 2026". Same scope (veterans, federal, rates from 1 Dec 2026).
+- "Pension alone: $18,069 a year with no dependents, $23,662 with one" / "For Veterans with no dependents": "You don't qualify for Housebound or Aid and Attendance benefits 18,069"; "For Veterans with at least 1 dependent spouse or child ... If you have 1 dependent": 23,662. Same.
+- "Housebound: $22,081 a year with no dependents, $27,672 with one" / same tables: 22,081; 27,672. Same.
+- "Aid and Attendance: $30,141 a year with no dependents, $35,730 with one" / same tables: 30,141; 35,730 (also VA's worked example "Your MAPR amount = $35,730" for a veteran with a dependent spouse). Same.
+- "The Aid and Attendance ceiling for a veteran with no dependents — $30,141 a year ... works out to roughly $2,511 a month — against a median Illinois assisted living cost of $6,219 a month" / Veterans table, no dependents, A&A 30,141; 30,141 / 12 = 2,511.75, VA rounds monthly amounts down (its own example: $25,730 a year "or $2,144 paid each month"); $6,219 matches assisted-living-cost-illinois on main. Same.
+- "Net worth is capped separately, at $169,593 for the period running 1 December 2026 through 30 November 2027, and it includes a spouse's net worth too." / Veterans Pension rates, "What's the net worth limit to be eligible for Veterans Pension benefits?": "From December 1, 2026, to November 30, 2027, the net worth limit to be eligible for Veterans Pension benefits is $169,593." Same.
+- "... the same $169,593 net worth limit applies." (surviving spouse) / Survivors Pension rates, "What's the net worth limit to be eligible for Survivors Pension benefits?": "From December 1, 2026, to November 30, 2027, the net worth limit to be eligible for Survivors Pension benefits is $169,593." Same (surviving spouse, same period).
+- "Basic Survivors Pension: $12,121 a year with no dependents, $15,863 with one child" / Survivors rates, "If you have no dependents and…": 12,121; "If you have 1 dependent child and…": 15,863. Same.
+- "Housebound: $14,813 with no dependents, $18,547 with one child" / same tables: 14,813; 18,547. Same.
+- "Aid and Attendance: $19,371 with no dependents, $23,107 with one child" / same tables: 19,371; 23,107 (the separate Spanish-American War survivor rates 20,154 / 23,807 apply to no reader of this site). Same.
+- Meta/OG/JSON-LD description "A wartime veteran with no dependents can get at most $30,141 a year with Aid and Attendance" / Veterans table, no dependents, A&A 30,141. Same.
+- "Every figure on this page was read from the source listed above on 16 December 2026." and "Last reviewed 16 December 2026." / all 7 cited VA.gov pages read 16 Dec 2026 (rates pages above; $90 page still gives "$90 monthly payment" for a veteran or survivor with no dependents in a Medicaid-covered nursing facility; 5% medical-expense rule still on the rates page). Same.
+- Links (d): all 6 internal guide links and /sourcing/ exist on main; the 7 VA.gov links return 200. The sibling sentence changed in va-veteran-directed-care-program ("covers the $30,141 ceiling") matches the same table.
+- Recommended addition (not a defect, no bar): Veterans Pension rates, "What's the 3-year look-back period for asset transfers?": "If you transfer assets for less than fair market value during the look-back period, and those assets would have pushed your net worth above the limit for a VA pension, you may be subject to a penalty period of up to 5 years." Scope: veterans applying for pension (Survivors Pension rates page says the same for survivors). The guide gives the net worth limit to families weighing eligibility but does not mention the look-back; add one sentence after the net worth paragraph.
+
+Quotations checked: 9. Claims scope-checked: 13. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
