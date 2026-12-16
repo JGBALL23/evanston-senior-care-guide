@@ -1454,15 +1454,18 @@ check("the notice carries the 16 December 2026 review date",
     appT.indexOf('params.get("utm_source") || params.get("ref")') !== -1 &&
     navT.indexOf('params.get("utm_source") || params.get("ref")') !== -1);
   check("the notice names where our own links carry a tag",
-    ["in an email", "in a social media post", "in a directory listing",
-     "on a printable sheet or other download", "in the calendar reminder this site offers",
+    ["in an email or letter", "in a social media post", "in a directory listing",
+     "in a newsletter or bulletin item", "on a printable sheet or other download",
+     "in the calendar reminder this site offers", "or anywhere else we pass a link on",
      "the links this site prepares for you to send to a relative", "from one page of this site to another"]
       .every((w) => flatT.indexOf(w) !== -1));
   check("the notice says a tag names the link, and what an email's own tag tells us",
     flatT.indexOf("A tag names the link, not you") !== -1 &&
     flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
   check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
-    flatT.indexOf("the note travels with you in the links you click") !== -1 &&
+    flatT.indexOf("When you go from a guide to the home page or to another guide, or follow the home page&rsquo;s own links to its steps") !== -1 &&
+    flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
+    flatT.indexOf("is carried in the address of that link") !== -1 &&
     flatT.indexOf("Nothing is stored in your browser for this") !== -1 &&
     flatT.indexOf("it also appears in Netlify&rsquo;s request log") !== -1);
   check("no script of the site uses browser storage, as the notice says",
@@ -1479,6 +1482,19 @@ check("the notice carries the 16 December 2026 review date",
     noted.join(","));
   check("the notice's sentence on those steps names the saved record",
     flatT.indexOf("submit the form, when its record is saved, or click through to Westminster Place") !== -1);
+  /* The two click handlers are the only places the note is put into a link:
+     the home page's own /? links (app.js) and, on guides and the search landing
+     page, links to the home page or to a guide (nav.js). The notice names both. */
+  check("the note is carried only where the notice says: the home page's /? links and guide-to-home or guide links",
+    appT.indexOf('closest(\'a[href^="/?"]\')') !== -1 &&
+    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/"];') !== -1 &&
+    navT.indexOf('if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }') !== -1);
+  check("the notice says what the requests add to the host's log",
+    flatT.indexOf("adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note of how you arrived") !== -1);
+  check("the notice's host-log line names the linking page a browser passes on",
+    flatT.indexOf("the page that linked you to it when your browser passes that on") !== -1);
+  check("the notice says the referring site is read from the totals and kept by name only",
+    flatT.indexOf("and from which other site a request said it came. From that last total only the site&rsquo;s name is kept, never the address of the page.") !== -1);
   check("the notice says guide visits and downloads are counted from the host's totals, not visit by visit",
     flatT.indexOf("Netlify&rsquo;s own totals for the last 24 hours") !== -1 &&
     flatT.indexOf("They are used as totals, with no IP address in them and without following any one visit from page to page") !== -1);
