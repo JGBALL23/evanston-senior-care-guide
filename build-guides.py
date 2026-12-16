@@ -1155,8 +1155,8 @@ SRC = {
                      'https://www.cdelaw.org/contact-us'),
     "cdel_help_desk": ('Center for Disability and Elder Law \u2014 Pro Se Adult Guardianship Help Desk, read 16 Dec 2026',
                        'https://www.cdelaw.org/adult-guardianship-help-desk'),
-    "cdel_qualify": ('Center for Disability and Elder Law \u2014 How to Qualify & Request Help, read 16 Dec 2026',
-                     'https://www.cdelaw.org/how-to-qualify-request-help'),
+    "cdel_qualify": ('Center for Disability and Elder Law \u2014 Qualifying for Community Programs, read 16 Dec 2026',
+                     'https://www.cdelaw.org/qualifying-for-community-programs'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -8595,7 +8595,7 @@ GUIDES = [
         "slug": "illinois-parent-refuses-to-move-guardianship",
         "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
                            "hours, read on 11 December 2026, and the Center for Disability and "
-                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and general eligibility rules, read on 16 December 2026"),
+                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and income rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8757,14 +8757,16 @@ GUIDES = [
                 "noon, Monday through Friday, and CDEL says inquiries must come from "
                 "the person seeking legal services, not from family members or "
                 "friends; at the help desk that person is the petitioner, so the "
-                "call comes from the family member who will file. Separately, CDEL "
-                "says that in general applicants to its programs live in Chicago or "
-                "suburban Cook County and are at least 60 or live with a permanent "
-                "disability, that each program has its own rules (its help desk page "
-                "says the desk assists the public and does not repeat these rules), "
-                "and that in adult "
-                "guardianship matters it helps higher-earning households for fees "
-                "&ldquo;charged on a sliding scale based on income.&rdquo;</p>",
+                "call comes from the family member who will file. For the help desk, "
+                "CDEL&rsquo;s page on qualifying for its programs says applicants "
+                "&ldquo;may be provided services, regardless of household income and "
+                "dependent on available resources, for assistance with guardianship "
+                "of the person petitions&rdquo;; it does not say whether its general "
+                "rules on where applicants live and on age or disability apply at "
+                "the desk. Where CDEL represents a petitioner in an adult "
+                "guardianship case, the same page says applicants whose household "
+                "income is above its general guidelines may still qualify and are "
+                "charged fees on a sliding-scale basis.</p>",
                 "<p>Often the more useful first step is a calm conversation about "
                 "what kind of help would actually make home safe, or which kind of "
                 "setting would. If you are trying to work that out, the "
