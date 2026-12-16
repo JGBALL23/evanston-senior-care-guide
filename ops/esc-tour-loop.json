@@ -300,8 +300,8 @@
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-03T19:24Z",
-   "not_before_utc": "2026-12-16T12:41Z",
-   "note": "15 Dec 2026 recheck: PJ05's 30-visitor read at the assessment step not yet there (next read about 28 Dec).",
+   "not_before_utc": "2026-12-28T12:00Z",
+   "note": "16 Dec 2026 recheck: PJ05 30-visitor read at the assessment step not yet there; next read about 28 Dec.",
    "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task). The one new decision of 14 Dec went to ACQ-1009 (named for that package); this one goes into the 15 Dec cut."
   },
   {
@@ -684,7 +684,7 @@
    "effort": 2,
    "priority": 2,
    "not_before_utc": "2026-12-16T12:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
    "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
    "executor": "worker (research and preparation only)",
@@ -693,7 +693,7 @@
    "found_utc": "2026-12-14T13:28Z",
    "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
    "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list. | 15 Dec 2026 (cse_014eaiSeP41jiixyNerZDVuL, explore search:oxygen-copd-assisted-living-illinois): no Illinois consumer page answers whether assisted living accepts a resident on oxygen; 77 Ill. Adm. Code 295.2000(c) does not list oxygen; (c)(5) and (c)(13) are the operative limits. When this section is built, use oxygen/COPD as a worked example from that rule."
+   "note": "16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
   },
   {
    "id": "ACQ-1042",
@@ -708,9 +708,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
    "not_before_utc": "2026-12-16T12:00Z",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T15:02Z",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
+   "note": "16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
   },
   {
    "id": "ACQ-1050",
@@ -770,9 +770,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "page built with every source fetched and checked (Part 295 text read from JCAR, not paraphrased); five checks and the quotation checker pass; independent reader packet; review PR recorded",
    "score": 4.5,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T19:02Z",
-   "note": "Guide cap: 14 Dec used, 15 Dec taken by ACQ-1060."
+   "note": "16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
   },
   {
    "id": "ACQ-1069",
@@ -791,9 +791,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR adding each HFS-listed exempt transfer that the page omits, with its source sentence, and an independent reader's check of the changed sentences; or a verdict, with the HFS sentences read, that the page already holds",
    "score": 2.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-14T19:56Z",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day."
+   "note": "16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
   },
   {
    "id": "ACQ-1070",
@@ -811,11 +811,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR open against main with the sentence, the two sources (PA 104-0778 and HB 4868 bill status) and an independent reader's verdict holds on the changed sentence; suites pass",
    "score": 4.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-14T21:03Z",
    "waiting_for": "PR #319 merged or closed (it edits the same guide and its sources line); then build from current main",
-   "note": "15 Dec 2026 recheck: PR #319 not yet merged (in package #328); after its merge build from current main."
+   "note": "16 Dec 2026 recheck: PR #319 merged 15 Dec 15:29Z (gh api); build from current main."
   },
   {
    "id": "ACQ-1072",
@@ -31051,9 +31051,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:11Z",
+   "utc": "2026-12-16T12:12Z",
    "since_utc": "2026-12-16T12:11Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "time_s": {
+    "tasks": 73
+   },
+   "mark_utc": "2026-12-16T12:12:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
