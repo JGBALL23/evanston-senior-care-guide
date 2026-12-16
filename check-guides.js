@@ -84,6 +84,12 @@ const PRIMARY_HOSTS = [
   // page.
   "consumerfinance.gov", // CFPB, federal housing-loan rules only
   "hud.gov",             // HUD, federal housing-loan rules only
+  // dhs.state.il.us added 2026-12-16 by the ESCG worker (ACQ-1164) under the
+  // owner's rule of 15 Dec 2026: an official agency site may be cited for its
+  // OWN programs and contacts. The Illinois Department of Human Services is a
+  // state agency; cited for its own Illinois Helpline for Opioids and Other
+  // Substances only. Named under "Tests changed" in the pull request.
+  "dhs.state.il.us",     // Illinois DHS, its own programs and contacts only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2214,6 +2220,9 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
+    // 2026-12-16 (ESCG worker ACQ-1164): the Illinois Department of Human
+    // Services is an Illinois state agency on its own older host.
+    "dhs.state.il.us": "Illinois state agencies",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
