@@ -857,14 +857,14 @@
    "found_utc": "2026-12-16T23:52Z"
   },
   {
-   "id": "ACQ-1233",
-   "task": "Check the sentences commit 2016582 on branch claude/slp-guide-dcu-44-64 changed in the live guide illinois-supportive-living-program (independent reader)",
+   "id": "ACQ-1234",
+   "task": "Check the sentences commit cdfe343 on branch claude/slp-guide-dcu-44-64 changed in the live guide illinois-supportive-living-program (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-supportive-living-program:2016582",
+   "key": "verify-live:illinois-supportive-living-program:cdfe343",
    "priority": 1,
-   "evidence": "commit 2016582 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit cdfe343 on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -872,7 +872,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:53Z"
+   "found_utc": "2026-12-16T23:55Z"
   }
  ],
  "completed": [
@@ -32365,6 +32365,34 @@
     "ref": "373"
    },
    "done_utc": "2026-12-16T23:51Z"
+  },
+  {
+   "id": "ACQ-1233",
+   "task": "Check the sentences commit 2016582 on branch claude/slp-guide-dcu-44-64 changed in the live guide illinois-supportive-living-program (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:2016582",
+   "priority": 1,
+   "evidence": "commit 2016582 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:53Z",
+   "result": "Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 2016582: 2 quotations, 5 claims, 0 scope defects; Corrections verified. Recommended R1 (waiver sentence) applied; R2 (footer exception) reverted because check-guides.js pins the footnote. Check of R1 queued.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-16T23:55Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -32375,7 +32403,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1223 done 2026-12-16T23:51Z: Review PR #373 against main (claude/home-care-dementia-training, head 51c531f). New section on the home caregiver guide: IDPH deficiency guidance and 77 Ill. A…",
+ "last_verified_action": "ACQ-1233 done 2026-12-16T23:55Z: Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 2016582: 2 quotations, 5 claims, 0 scope defects; Corrections verified. Recommended R1 (waiver se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33413,10 +33441,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:53Z",
+   "utc": "2026-12-16T23:55Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 23,
+   "productive_min": 26,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
@@ -33430,17 +33458,18 @@
     "pr:372",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "pr:373"
+    "pr:373",
+    "verification:ops/reviews/live/illinois-supportive-living-program.md"
    ],
    "time_s": {
-    "tasks": 1640,
+    "tasks": 1873,
     "discovery": 66,
     "discovery: nothing found": 86
    },
-   "mark_utc": "2026-12-16T23:51:52Z",
+   "mark_utc": "2026-12-16T23:55:45Z",
    "current": {
-    "what": "ACQ-1233",
-    "since_utc": "2026-12-16T23:53Z"
+    "what": "ACQ-1234",
+    "since_utc": "2026-12-16T23:55Z"
    }
   },
   "monitor": {

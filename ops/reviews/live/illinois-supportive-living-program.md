@@ -184,3 +184,28 @@ Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections re
 Reader: independent agent, 2026-12-10
 Corrections verified
 Reader: agent in cse_014eaiSebKSxU92fsHNTFeKD
+
+## Reader check 2026-12-16 (2016582)
+
+Independent reader (did not write the text), fresh clone of claude/slp-guide-dcu-44-64 at 2016582 in /tmp/reader-illinois-supportive-living-program; no repository file changed. origin/main (4643afd5) is the commit's parent; the commit changes only this page: one new paragraph under "If your parent has dementia: dementia care settings" and two new Sources entries, in build-guides.py and _dist (the two agree). quotecheck: 17 quotations, 17 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 14 cited pages, 0 unreadable; whole output read. Both new sources fetched today and read in full: 305 ILCS 5/5-5.01a on ftp.ilga.gov (200, with ILGA's missing intermediate certificate from ops/certs; Source line ends "104-852, eff. 8-21-26") and HFS Provider Notice prn261214b (200). The changed sentences contain no internal links; both new external links resolve, and their titles match the documents.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| "The age line is due to change, subject to federal approval." | SLP dementia care settings, Illinois | 305 ILCS 5/5-5.01a(g-5): "Subject to federal approval, beginning January 1, 2027"; notice: "pending approval from The Centers for Medicare & Medicaid Services (CMS)" | same |
+| Quotation of (g-5), "Subject to federal approval, beginning January 1, 2027, any individual age 44 to 64 ... if the individual meets all other eligibility requirements" | person aged 44-64 with Alzheimer's or a related dementia and an SSA disability determination; SLP dementia care setting; Illinois; from 1 Jan 2027, subject to federal approval | (g-5), word for word. The source continues "to receive services in a supportive living dementia care setting under 89 Ill. Adm. Code 146 Subpart B and E." The cut drops a rule citation only, so no condition is lost. "now says" is true of the current text (amended to P.A. 104-852, eff. 8-21-26) | same |
+| HFS notice of 14 December 2026 says the change is "pending approval from The Centers for Medicare & Medicaid Services (CMS)" | Illinois SLP dementia care units, from 1 Jan 2027 | "Provider Notice issued 12/14/2026", "Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old", To: SLP Providers, Date: December 14, 2026: "effective January 1, 2027, pending approval from The Centers for Medicare & Medicaid Services (CMS), and pursuant to the Public Aid Code (305 ILCS 5/5-5.01a), SLP Dementia Care Units (DCUs) may accept individuals ages 44 through 64 years old". Date and quotation word for word | same |
+| "Until that approval comes, read the list's "age 65+" note as current, and ask HFS or the facility whether it has." | family of a parent aged 44-64 with dementia, Cook County list | Notice: "HFS submitted a waiver amendment to CMS to allow for these changes"; the approval is not yet given (statute: "The Department shall apply for any federal waiver necessary"). Cook County list still carries "Dementia care setting that serves residents age 65+" today (quotecheck FOUND). The notice directs questions to HFS.SLF@illinois.gov, which the guide gives in the paragraph after next | same |
+| Sources: "Illinois Public Aid Code, 305 ILCS 5/5-5.01a — supportive living facilities (current text, ILGA file repository)"; "Illinois Department of Healthcare and Family Services — Provider notice: Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old (14 December 2026)" | | titles and date match; both URLs 200 today | same |
+
+Required corrections: none.
+
+Recommended additions (not defects; applied as Improve, verified by a later session):
+- R1 (a family waiting on the change). The notice, same heading: "The Department of Healthcare and Family Services (HFS) submitted a waiver amendment to CMS to allow for these changes." Scope: Illinois SLP DCUs, the 44-64 change. One clause, such as "HFS says it has asked CMS to approve the change", tells the family that the approval is pending at CMS and has not been dropped.
+- R2 (footer). The footer, which this commit did not change, says every figure on the page was read on 18 October 2026 except the 2027 room and board amounts. The new paragraph's ages 44 to 64, 1 January 2027 and 14 December 2026 come from sources read on 16 December 2026 (the notice did not exist on 18 October). Add this paragraph to the footer's exceptions.
+
+Quotations checked: 2. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, 2026-12-16
+Corrections verified
+Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
+Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (2016582)
+Recommended additions applied: claude/slp-guide-dcu-44-64 cdfe343 (R1 waiver sentence; R2 footer exception), R2 reverted in 77770b3 because check-guides.js pins that footnote sentence; the new paragraph names its own dates.
