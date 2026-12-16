@@ -16,8 +16,8 @@
   ]
  },
  "metrics": {
-  "last_utc": "2026-12-15T20:55Z",
-  "window_utc": "2026-12-15T08:57Z/2026-12-15T20:55Z",
+  "last_utc": "2026-12-16T03:58Z",
+  "window_utc": "2026-12-15T20:55Z/2026-12-16T03:58Z",
   "note": "incremental since previous window; Netlify topk referrers, urls_with_query, text/plain beacons, request details of form-view beacons (cse_014eaiSdsew3nn6Hh4PBtRcD)",
   "per_tag": {
    "fb-wil-1118": {
@@ -242,8 +242,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-15T20:55Z",
-  "last_check_method": "curl (cse_014eaiSdsew3nn6Hh4PBtRcD): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF /downloads/senior-living-tour-checklist.pdf 200 (35526 bytes)"
+  "last_check_utc": "2026-12-16T03:58Z",
+  "last_check_method": "curl (cse_014eaiSeiV4K9UkwagK15xjX): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF /downloads/senior-living-tour-checklist.pdf 200 (35526 bytes)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -339,6 +339,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-16T03:58Z worker monitor (cse_014eaiSeiV4K9UkwagK15xjX, night watch): site 200 x4; about 3 genuine visitors since 20:55Z (search 2, direct 1), 0 genuine tour-form views (3 form-view beacons from Chrome/157 and /159 clients not counted); tour requests 0 (Gmail none); 0 new org replies; Search Console read 2026-12-09 already recorded; PRs 307, 335, 339, 341-347 open and clean, none merged",
   "2026-12-15T20:55Z worker monitor (cse_014eaiSdsew3nn6Hh4PBtRcD): site 200 x4; about 6 genuine visitors since 08:57Z (3 Facebook, 1 search, 2 email-tagged), 0 genuine tour-form views (harness + Chrome/159 client); tour requests 0 (Gmail none); 3 new org replies (one says the respite guide's caregiver-resource-center line is inaccurate: correction task added), 2 bounces; Search Console read 2026-12-09 already recorded; PRs: #328 package merged and live (270e32a3); lanes' merged PRs removed; open 307, 335 (dirty), 339, 341, 342",
   "2026-12-15T08:57Z worker monitor (cse_014eaiSaqfJSpvbLjt7yzScS, night watch): site 200 x4; genuine visitors 0 since 04:13Z (automated Chrome/159 client, AhrefsBot, scanners; no beacons); tour requests 0 (Gmail none); 0 new org replies since the move manager reply already recorded; Search Console read 2026-12-09 already recorded; PRs unchanged: 302 open dirty (ACQ-1028 exists), 307, 319, 320, 322-327 open clean",
   "2026-12-15T04:13Z worker monitor (cse_014eaiScY5RogQkrsSheXsyw, night watch): site 200 x4; genuine visitors 2 since 21:04Z (1 Google search, 1 direct, both Chicago area, no tour-form view); tour requests 0 (Gmail none); 1 new org reply (move manager thread, already answered by the operator); Search Console read 2026-12-09 already recorded; PRs: 21 of the lanes' listed PRs merged or closed and removed; open 302 (dirty, refresh task ACQ-1028 exists), 307, 319, 320, 322-327 (clean)",
@@ -397,8 +398,7 @@
   "2026-12-04T03:41Z worker monitor: site 200 on 4 checks; 1 probable genuine visitor (search, 3 Dec), 0 tour requests, 0 new org replies; PRs #167-#175 open and clean",
   "2026-12-04T09:12Z worker F757 (for the supervising session): 32 email drafts and 20 post texts are ready against about 5 sends a day; growth.json limits ready_stock_hold pauses new drafts until ready < 15 or 11 Dec.",
   "2026-12-04T15:00Z worker monitor: site 4/4 200; 0 genuine visitors 03:41-15:00Z (3 beacons, all automated); 0 tour requests; 0 org replies (inbox 1d: internal, auto-reply already counted, two web3forms notices addressed elsewhere); PRs #181-#186 open and clean; operator last run 03:50Z (11 h) with 13 ready items past not_before, note for FOR THE OPERATOR",
-  "2026-12-04T18:3xZ worker cse_014eaiSeRAWa1xaXeybm4JHM: FOR THE SUPERVISING SESSION (F872): drafts' check-guides.js lacks main's 60-160 character description check and drafts' build lacks main's RELATED inbound rule, so drafts-built pages pass every drafts gate and fail on port (low-vision guide, 198 characters, fixed in #187). Syncing those two gates onto drafts is a gate change the worker may not make.",
-  "2026-12-05T02:43Z worker monitor: site 4/4 200; 0 genuine visitors 15:00Z-02:43Z (2 beacons, both datacenter bots); 0 tour requests; 0 new org replies (MOW NEI departure auto-reply of 3 Dec already counted); PRs #181-#187 open and clean; #167-#180 merged 4 Dec; Search Console read of 2 Dec already recorded"
+  "2026-12-04T18:3xZ worker cse_014eaiSeRAWa1xaXeybm4JHM: FOR THE SUPERVISING SESSION (F872): drafts' check-guides.js lacks main's 60-160 character description check and drafts' build lacks main's RELATED inbound rule, so drafts-built pages pass every drafts gate and fail on port (low-vision guide, 198 characters, fixed in #187). Syncing those two gates onto drafts is a gate change the worker may not make."
  ],
  "facebook_interruptions_past": [
   {
@@ -1146,18 +1146,18 @@
    },
    {
     "date_chicago": "2026-12-15",
-    "genuine_visitors": 6,
+    "genuine_visitors": 9,
     "by_source": {
      "facebook": 3,
      "referral": 2,
-     "search": 1,
-     "other": 0
+     "search": 3,
+     "other": 1
     },
     "checklist_opens": 0,
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-02:57 Chicago (night watch 2026-12-15T08:57Z): 0 genuine visitors (one US client with an implausible Chrome/159 user agent loaded app.js 22 times with no beacons, AhrefsBot, robots.txt fetchers, scanners); no search or Facebook referrers; 0 /t/ beacons; 0 tour requests (Gmail) | 02:57-14:55 Chicago (worker 2026-12-15T20:55Z): about 6 genuine visitors, estimated from referrers (3 Facebook visits to the VA caregiver guide incl. ref fb-wnk-1213; 1 Google search; 2 email-tagged landings: em-1207vb respite guide with a tour-questions view, em-1215x05 A&A guide; em-1215x04 who-to-call PDF opens); tour-form views 0 genuine: the 4 direct-inquiry and 4 plan-visit form-view beacons were the publish task's harness (16:35-16:36Z, with its 2 inquiry-submitted beacons) and the automated Chrome/159 data-centre client (15:45Z ?tour=form, 16:52Z ?ref=sheet-wtc&tour=form); paired assessment beacons = harness; 0 tour requests (Gmail)"
+    "note": "00:00-02:57 Chicago (night watch 2026-12-15T08:57Z): 0 genuine visitors (one US client with an implausible Chrome/159 user agent loaded app.js 22 times with no beacons, AhrefsBot, robots.txt fetchers, scanners); no search or Facebook referrers; 0 /t/ beacons; 0 tour requests (Gmail) | 02:57-14:55 Chicago (worker 2026-12-15T20:55Z): about 6 genuine visitors, estimated from referrers (3 Facebook visits to the VA caregiver guide incl. ref fb-wnk-1213; 1 Google search; 2 email-tagged landings: em-1207vb respite guide with a tour-questions view, em-1215x05 A&A guide; em-1215x04 who-to-call PDF opens); tour-form views 0 genuine: the 4 direct-inquiry and 4 plan-visit form-view beacons were the publish task's harness (16:35-16:36Z, with its 2 inquiry-submitted beacons) and the automated Chrome/159 data-centre client (15:45Z ?tour=form, 16:52Z ?ref=sheet-wtc&tour=form); paired assessment beacons = harness; 0 tour requests (Gmail) | 14:55-21:5x Chicago (night watch 2026-12-16T03:58Z): about 3 genuine visitors, estimated (Google and Bing search referrers to guides; 1 direct landing, Mac Chrome/121); 3 tour-form-view beacons (plan-visit x2, direct-inquiry x1) and 1 assessment start+completion in 14 s, all from implausible Chrome/157 and Chrome/159 clients (one landed via ?ref=sheet-wtc&tour=form), not counted; 2 s=sib landings from old Chrome/79 and /117 agents unclassified, not counted; 0 checklist opens; 0 tour requests (Gmail)"
    }
   ],
   "totals": {
