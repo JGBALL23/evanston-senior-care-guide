@@ -29,6 +29,9 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
 export const CHECKED = "8 December 2026";
+// 15 Dec 2026 (ACQ-1128, reader check C): the caregiver row was read on the
+// state list on its own date.
+export const CHECKED_CRC = "15 Dec";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -60,6 +63,8 @@ const SRC = {
         "https://ilaging.illinois.gov/programs/caregiver/crc.html"],
   crc2: ["Illinois Department on Aging, Resource Centers list (suburban Cook)",
          "https://ilaging.illinois.gov/programs/caregiver/crc2.html"],
+  nssc: ["North Shore Senior Center, Caregiver Support",
+         "https://www.nssc.org/programs/caregiver-support/"],
   pc: ["Progress Center for Independent Living, home page",
        "https://progresscil.org/"],
   pcfaq: ["Progress Center for Independent Living, FAQ",
@@ -100,12 +105,23 @@ export const ROWS = [
      "A parent with a disability, any age: free services from suburban Cook County’s Center for Independent Living.", ["pc", "pcfaq"]],
   ]],
   ["Help for you, the caregiver", [
-    ["North Shore Senior Center – Niles", "847-864-3721", "+18478643721",
-     "The state’s Caregiver Resource Center for Evanston and Niles Townships: respite, counseling, support groups, training.", ["crc", "crc2"]],
+    // 15 Dec 2026 (ESCG worker ACQ-1126): the center wrote that the state's
+    // listing of its Niles office is not accurate; its Northfield office, from
+    // the same state list (crc2, re-read 15 Dec 2026), with the area the list
+    // gives it for; AgeOptions from the same list (round 2 after two readers).
+    // 15 Dec 2026 (ESCG worker ACQ-1131, owner's yes to nssc.org that day):
+    // the center's own Caregiver Support line leads; the state's listings follow.
+    ["North Shore Senior Center – Caregiver Support", "847-784-6041", "+18477846041",
+     "The center's own line: respite, counseling, groups. State list: Northfield office 847-784-6000; Niles 847-864-3721 (center says our line was not accurate); AgeOptions 708-383-0258.", ["nssc", "crc2"]],
   ]],
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+// 15 Dec 2026 (ESCG worker ACQ-1131): a number printed inside a note is a
+// tap-to-call link too, so every printed number dials (test_who_to_call_pdf).
+const telNote = (s) => esc(s).replace(/\b(\d{3})-(\d{3})-(\d{4})\b/g,
+  (m, a, b, c) => `<a href="tel:+1${a}${b}${c}">${m}</a>`);
 
 export function html() {
   const used = [];
@@ -113,7 +129,7 @@ export function html() {
   const sections = ROWS.map(([sit, rows]) => `
     <section><h2>${esc(sit)}</h2>
     ${rows.map(([office, n, tel, note, src]) => `
-      <div class="row"><div class="who"><b>${esc(office)}</b><br><span class="note">${esc(note)}</span></div>
+      <div class="row"><div class="who"><b>${esc(office)}</b><br><span class="note">${telNote(note)}</span></div>
       <div class="num"><a href="tel:${tel}">${esc(n)}</a>${src ? `<sup>${[].concat(src).map(num).join(",")}</sup>` : ""}</div></div>`).join("")}
     </section>`).join("");
   const sources = used.map((k, i) => `<li><sup>${i + 1}</sup> <a href="${SRC[k][1]}">${esc(SRC[k][0])}</a></li>`).join("");
@@ -142,10 +158,10 @@ h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; 
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
 <h1>Who to call in Evanston when an older parent needs help</h1>
-<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED}; offices can change them.</p>
+<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED} (the caregiver row on its page and the state&rsquo;s list, ${CHECKED_CRC} 2026); offices can change them.</p>
 ${sections}
 <div class="foot">
-  <div class="l"><div>Sources (checked ${CHECKED}):</div><ol>${sources}</ol></div>
+  <div class="l"><div>Sources (checked ${CHECKED}; caregiver row ${CHECKED_CRC}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br><br>
   Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
