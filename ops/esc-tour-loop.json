@@ -811,6 +811,21 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1178",
+   "task": "Verify the corrections to va-nursing-home-and-respite-care (commit 4925da0 on claude/accuracy-20261216)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:4925da0",
+   "priority": 1,
+   "evidence": "correction commit 4925da0 on PR #347 (ACQ-1177)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:15Z"
   }
  ],
  "completed": [
@@ -30909,6 +30924,32 @@
    },
    "verdicts": "Corrections verified",
    "done_utc": "2026-12-16T15:10Z"
+  },
+  {
+   "id": "ACQ-1177",
+   "task": "Correct the live guide va-nursing-home-and-respite-care in the rolling accuracy PR #347 (claude/accuracy-20261216): VA.gov's Community Living Center page was reworded after the 15 Dec audit; the quotation \"resembles 'home' as much as possible,\" and the paraphrase (family-friendly places, rooms to decorate, pets allowed to visit or live there) no longer match. Replace with the page's current words; then one independent reader check of that commit.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "correct-live:va-nursing-home-and-respite-care:20261216",
+   "priority": 1,
+   "evidence": "quotecheck --all on main 270e32a, 16 Dec 2026 15:1xZ: NOT FOUND \"resembles 'home' as much as possible,\"; page re-fetched 16 Dec: 'Community Living Centers are designed to feel as much like home as possible', 'Pets may be allowed to visit and, in some circumstances, live in the Community Living Center.'",
+   "expected_tour_acquisition_value": "a live guide families read quotes VA as it reads today (trust; the accuracy program P8)",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/accuracy-20261216 with the sentence matched to the page, the checks and quotecheck passing, packet line in ops/reviews/live/va-nursing-home-and-respite-care.md, and a reader check 'Corrections verified'",
+   "score": 15.0,
+   "status": "done",
+   "found_utc": "2026-12-16T15:15Z",
+   "result": "VA.gov's Community Living Center page was reworded after the 15 Dec audit. The live guide va-nursing-home-and-respite-care quoted \"resembles 'home' as much as possible,\" (now NOT FOUND) and paraphrased family-friendly places, decorated rooms and pets 'allowed to visit or live there'. Commit 4925da0 on the rolling accuracy PR #347 (claude/accuracy-20261216) replaces that with the page's words today ('are designed to feel as much like home as possible'; 'Pets may be allowed to visit and, in some circumstances, live in the Community Living Center.'), reviewed date 2026-12-16 (listed kept). Checks: build 111 URLs; test.js 821/821; check-guides.js 8673/0; quotecheck 50/50. Reader check queued and started as ACQ-1178.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "4925da0 (PR #347)"
+   },
+   "done_utc": "2026-12-16T15:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -30919,7 +30960,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1176 done 2026-12-16T15:10Z: Independent reader (agent in this session) checked the three sentences 230b0cd added to elderly-parent-depressed-wont-get-help-illinois (PR #360): quotecheck 2…",
+ "last_verified_action": "ACQ-1177 done 2026-12-16T15:16Z: VA.gov's Community Living Center page was reworded after the 15 Dec audit. The live guide va-nursing-home-and-respite-care quoted \"resembles 'home' as much as …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31958,7 +31999,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:10Z",
+   "utc": "2026-12-16T15:16Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -31967,15 +32008,20 @@
     "correction:230b0cd (PR #360)",
     "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
     "project:PJ17 build",
-    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
+    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+    "correction:4925da0 (PR #347)"
    ],
    "time_s": {
-    "tasks": 775,
-    "planning": 17,
+    "tasks": 822,
+    "planning": 303,
     "projects": 27
    },
-   "mark_utc": "2026-12-16T15:10:39Z",
-   "productive_min": 0
+   "mark_utc": "2026-12-16T15:16:12Z",
+   "productive_min": 5,
+   "current": {
+    "what": "ACQ-1178",
+    "since_utc": "2026-12-16T15:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40993,9 +41039,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-16T03:16Z",
-    "next_check_utc": "2026-12-16T15:16Z",
-    "last_result": "16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page now says 'Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay'; still no Illinois): audit ACQ-1141 added. Other NOT FOUND ro…",
+    "last_checked_utc": "2026-12-16T15:15Z",
+    "next_check_utc": "2026-12-17T03:15Z",
+    "last_result": "16 Dec 15:2xZ: main still 270e32a, but quotecheck --all re-run because sources move: 1 new NOT FOUND, va-nursing-home-and-respite-care (VA.gov CLC page reworded after the 15 Dec audit: 'designed to feel as much like home as possible'; pets 'may be allowed'): correction task added. Known rows unchan…",
     "last_added": 1
    },
    {
@@ -41039,9 +41085,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-15T15:15Z",
-    "next_check_utc": "2026-12-16T15:15Z",
-    "last_result": "15 Dec: no Search Console read newer than Make's read of 9 Dec 19:41Z (period 9 Nov-6 Dec) already used on 13 Dec; state.json search_console last checked 18 Nov; this session's fire payload carries no read. Nothing new; next read expected about 16 Dec.",
+    "last_checked_utc": "2026-12-16T15:11Z",
+    "next_check_utc": "2026-12-16T20:11Z",
+    "last_result": "16 Dec 15:1xZ: no Search Console read newer than Make's of 9 Dec 19:41Z (9 Nov-6 Dec), already used; state.json search_console last checked 18 Nov. Make's weekly reads came on Wednesdays about 20:00Z (25 Nov, 2 Dec, 9 Dec), so the next is expected today about 20:00Z. Nothing to gate.",
     "last_added": 0
    },
    {
@@ -41151,6 +41197,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-16T15:15Z live-accuracy +1: 16 Dec 15:2xZ: main still 270e32a, but quotecheck --all re-run because sources move: 1 new NOT FOUND, va-nursing-home-and-respite-care (VA.gov CLC page reworde…",
+   "2026-12-16T15:11Z search-console +0: 16 Dec 15:1xZ: no Search Console read newer than Make's of 9 Dec 19:41Z (9 Nov-6 Dec), already used; state.json search_console last checked 18 Nov. Make's week…",
    "2026-12-16T14:00Z publish-ready +0: 16 Dec 14:05Z: no drafts-only page exists (see draft-review), so none qualifies for packaging from drafts; every verified review PR is in package #357 or named…",
    "2026-12-16T14:00Z draft-review +0: 16 Dec 14:05Z: compared slugs in drafts' build-guides.py (head 9cf784f) with main's: no guide is on drafts and not on main (the worker builds new guides as rev…",
    "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …",
@@ -41208,9 +41256,7 @@
    "2026-12-11T17:32Z publish-ready +0: 11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (cl…",
    "2026-12-11T17:32Z draft-review +0: 11 Dec 2026: drafts 6861489 vs main 6e57994: every guide slug on drafts is on main (72 on drafts, 84 on main); the last drafts page (family-meeting-parent-care…",
    "2026-12-11T17:32Z live-accuracy +1: 11 Dec 2026: quotecheck --all on main 6e57994: 84 guides, 1248/1328 quotations FOUND, 80 NOT FOUND, all on ilga.gov or legalaidchicago.org pages unreadable her…",
-   "2026-12-11T11:52Z demand-questions +0: Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Cons…",
-   "2026-12-11T06:01Z page-ladder +2: Third ladder pass on Make's 9 Dec read (period 9 Nov-6 Dec, 70 pages). Rungs recorded in strategy/ladder/pages. Closest to the next rung by impressions x close…",
-   "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…"
+   "2026-12-11T11:52Z demand-questions +0: Answered by this session's demand plan pass on the same evidence: Google autocomplete probes 11 Dec 2026 (18 decision-stage stems) and Make's 9 Dec Search Cons…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
