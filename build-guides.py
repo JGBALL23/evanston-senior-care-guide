@@ -605,6 +605,8 @@ SRC = {
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html'),
     "iac_973_140": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.140 \u2014 Alzheimer\u2019s disease and related dementias services: staff training',
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001400R.html'),
+    "iac_973_130": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.130 \u2014 Alzheimer\u2019s disease and related dementias services: covered entities',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001300R.html'),
     "iac_973_120": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.120 \u2014 Alzheimer\u2019s disease and related dementias services: applicability',
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001200R.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
@@ -7337,7 +7339,8 @@ GUIDES = [
                    "property."),
         "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
                         "dph_home_services_faq", "idph_ccr", "dph_deficiency_guidance",
-                        "iac_973_140", "iac_973_120"),
+                        "iac_973_140", "iac_973_120",
+                        "iac_973_130"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
                 "<p>The Illinois Department on Aging&rsquo;s page on in-home "
@@ -7394,22 +7397,40 @@ GUIDES = [
                 "applies that to staff &ldquo;hired after June 2, 2019&rdquo; and "
                 "lists the topics, among them &ldquo;Effectively communicating "
                 "with individuals with dementia&rdquo; and &ldquo;Safe "
-                "environments (e.g., wandering)&rdquo;. It adds that such staff "
-                "&ldquo;shall receive 3 hours of advanced training on caring for "
-                "individuals with Alzheimer's disease and related dementias each "
-                "year&rdquo;. It does not require the six hours of someone who "
-                "already had at least six hours of comparable training in the "
-                "year before being hired.</p>",
-                "<p>The rule is written for licensed providers: its "
-                "applicability section names entities licensed under the Home "
-                "Health, Home Services, and Home Nursing Agency Licensing Act, "
-                "among others. It says nothing about a caregiver you hire "
-                "directly, so if you hire someone yourself, ask that person what "
-                "dementia training they have had. If you use an agency, IDPH&rsquo;s "
-                "guidance says its training must be documented, so you can ask "
-                "the agency whether the aide it sends has completed the dementia "
-                "training. If the care your parent needs is moving beyond what "
-                "an aide at home can give, see "
+                "environments (e.g., wandering)&rdquo;. It does not require the "
+                "six hours of someone who already had at least six hours of "
+                "comparable training, &ldquo;in compliance with licensure or "
+                "certified training requirements&rdquo;, in the year before being "
+                "hired. Because the six hours may be spread over the first 60 "
+                "days, an aide new to the agency may not have finished them yet. "
+                "Separately, the rule says: &ldquo;As of June 2, 2019, staff with "
+                "direct access to clients with dementia shall receive 3 hours of "
+                "advanced training on caring for individuals with Alzheimer's "
+                "disease and related dementias each year&rdquo;, whenever they "
+                "were hired; the initial six hours count for a new staff "
+                "member&rsquo;s first year.</p>",
+                "<p>The rule is written for licensed providers that offer "
+                "dementia services. It says &ldquo;Any and all entities providing "
+                "Alzheimer's disease and related dementias services shall "
+                "comply&rdquo;, and its applicability section names entities "
+                "licensed under the Home Health, Home Services, and Home Nursing "
+                "Agency Licensing Act, among others. It says nothing about a "
+                "caregiver you hire directly, so if you hire someone yourself, "
+                "ask that person what dementia training they have had.</p>",
+                "<p>If you use an agency, the rule says all required training is "
+                "documented and that employers &ldquo;shall maintain training "
+                "records and make them available to the Department on "
+                "request&rdquo;. It does not say a family may see those records, "
+                "but you can ask the agency whether the aide it sends has "
+                "completed the dementia training. Before enrolling, you can also "
+                "ask for the written materials the rule says an entity must give "
+                "&ldquo;upon admission or enrollment to an entity, or earlier upon "
+                "request&rdquo;: the philosophy of its services, the specific "
+                "services it offers, and the behavior management tactics and drug "
+                "therapies it uses. The rule also requires such an entity to have "
+                "a care plan for every client with an Alzheimer&rsquo;s or related "
+                "dementia diagnosis. If the care your parent needs is moving "
+                "beyond what an aide at home can give, see "
                 '<a href="/guides/illinois-memory-care-assisted-living/">what '
                 "Illinois requires of memory care in assisted living</a>.</p>",
             ]),
