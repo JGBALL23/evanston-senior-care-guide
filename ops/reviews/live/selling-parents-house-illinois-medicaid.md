@@ -83,3 +83,19 @@ Reopened: the new footnote names only the 2027 CSRA standard as an exception to 
 Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
 
 Corrections applied: claude/hfs-spousal-2027 8d3138a (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW: reader round 2 findings (footnote exceptions; MSP: ask DHS 1-800-843-6154).
+
+## Reader check 16 Dec 2026 (commit 8d3138a)
+
+Commit 8d3138a (branch claude/hfs-spousal-2027) changes one sentence on this page: the footnote under Sources, via "figures_except" in build-guides.py. The built page matches build-guides.py. The commit's other changes are to other guides. quotecheck: 32 quotations, 32 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 short terms (0 not found); 8 cited pages, 0 unreadable. I fetched both HFS notices myself today (prn260122a and prn261207b, both HTTP 200). Links: the sentence adds no link. The /sourcing/ link next to it is on main (_dist/sourcing/index.html). I compared every commit to this page since its publication on 3 Dec 2026 (13455268). Only 7569f63 and 913f3b8 (7 Dec, the 2026 CSRA, $143,172 and $135,648) and 322e99f (16 Dec, the 2027 CSRA, $152,016) add or change figures. The $162,660, $752,000 and $17,500 figures (Department on Aging 2026 sheet) and the 60-month look-back were on the page as published on 3 Dec. So the footnote now names every later read and nothing more.
+
+- Sentence: "Every figure on this page was read from the source listed above on 3 December 2026, except the 2026 CSRA standard, read from HFS’s notice of 22 January 2026 on 7 December 2026, and the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026." Sources for the two exceptions:
+  - HFS Provider Notice issued 01/22/2026, "Prevention of Spousal Impoverishment Standards for 2026" ("Date: January 22, 2026"): "The CSRA standard will change from $135,648.00 to $143,172.00." It was added on 7 Dec 2026 (7569f63).
+  - HFS Provider Notice issued 12/07/2026, "Prevention of Spousal Impoverishment Standards for 2027" ("Date: December 7, 2026"): "The CSRA standard will change from $143,172.00 to $152,016.00." It was added on 16 Dec 2026 (322e99f).
+  
+  The notice dates, the read dates and the name "CSRA standard" are right. Both figures read the same on the notices today. The sentence is word for word the corrected sentence that reader2 asked for. Same scope: Illinois, the CSRA for a resident of a long-term care facility, 2026 and 2027.
+- Note (no correction required): the "$25,000 every estate keeps" in the related-guide card at the foot of the page is the description of the estate recovery guide. It is not a figure of this guide, and it was on the page as published on 3 Dec.
+
+Reader: independent reader agent (reader3), 16 Dec 2026
+
+Corrections verified
+Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW

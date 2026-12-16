@@ -794,40 +794,23 @@
    "found_utc": "2026-12-16T12:49Z"
   },
   {
-   "id": "ACQ-1154",
-   "task": "Verify the corrections to illinois-medicaid-long-term-care and selling-parents-house-illinois-medicaid (commit 322e99f on claude/hfs-spousal-2027, PR #356) by an independent reader.",
+   "id": "ACQ-1156",
+   "task": "After the package of 16 Dec merges: merge main into the four review PRs it left OUT for test-assertion conflicts (#356, #344, #345, #346), resolve each one's check-guides.js re-pin (footnote-exception list, methodology names) on its own branch as the union of both sides, rebuild, run every suite, and offer them in the next package. #356 is time-critical (2027 figures from 1 Jan).",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-medicaid-long-term-care:322e99f",
+   "key": "fix-pr:package-20261216-out",
    "priority": 1,
-   "evidence": "PR #356, commit 322e99f (16 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "Package of 16 Dec: git merge-tree shows #344 x #341, #345 x #343, #346 x #343/#339, #356 x #341/#343 conflicting in check-guides.js (and build files).",
+   "expected_tour_acquisition_value": "gets verified corrections and a new local guide (Skokie) live instead of leaving them out of every package",
    "impact": 3,
    "confidence": 5,
-   "effort": 1,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T13:15Z"
-  },
-  {
-   "id": "ACQ-1155",
-   "task": "Verify the Medicare Savings Program addition on illinois-medicare-savings-program (commits 322e99f..a0b0fc9 on claude/hfs-spousal-2027, PR #356) by an independent reader.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicare-savings-program:a0b0fc9",
-   "priority": 1,
-   "evidence": "PR #356, commits d967d7e and a0b0fc9 (16 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T13:31Z"
+   "done_when": "each of the four branches merges cleanly with main and passes every suite, or the reason it cannot",
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-16T13:49Z",
+   "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   }
  ],
  "completed": [
@@ -30379,6 +30362,60 @@
    },
    "done_utc": "2026-12-16T13:40Z",
    "minutes": 8
+  },
+  {
+   "id": "ACQ-1154",
+   "task": "Verify the corrections to illinois-medicaid-long-term-care and selling-parents-house-illinois-medicaid (commit 322e99f on claude/hfs-spousal-2027, PR #356) by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:322e99f",
+   "priority": 1,
+   "evidence": "PR #356, commit 322e99f (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T13:15Z",
+   "result": "PR #356 checked in three rounds by fresh reader agents: round 1 (322e99f) reopened the Medicaid guide's sources footnote; round 2 (322e99f..a0b0fc9) reopened both footnotes for missing earlier exceptions and verified the MSP paragraph with a recommended DHS contact; round 3 (8d3138a, all findings applied in one commit): illinois-medicaid-long-term-care 22/22 FOUND, 0 defects, Corrections verified; selling-parents-house-illinois-medicaid 32/32 FOUND, 0 defects, Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md"
+   },
+   "done_utc": "2026-12-16T13:43Z"
+  },
+  {
+   "id": "ACQ-1155",
+   "task": "Verify the Medicare Savings Program addition on illinois-medicare-savings-program (commits 322e99f..a0b0fc9 on claude/hfs-spousal-2027, PR #356) by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:a0b0fc9",
+   "priority": 1,
+   "evidence": "PR #356, commits d967d7e and a0b0fc9 (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T13:31Z",
+   "result": "illinois-medicare-savings-program on PR #356: round 2 reader verified the 2027 CMS paragraph (CMS quotation found by hand; checker gets 403), round 3 reader verified the DHS line (HFS 3757: DHS 1-800-843-6154). 13 quotations found, 0 scope defects: Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicare-savings-program.md"
+   },
+   "done_utc": "2026-12-16T13:43Z"
   }
  ],
  "blocked": [],
@@ -30389,7 +30426,7 @@
   "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
   "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1153 done 2026-12-16T13:40Z: PR #355 commit 1d03613: after the net worth paragraph, VA's 3-year look-back and 'penalty period of up to 5 years' quoted from the Veterans Pension rates page,…",
+ "last_verified_action": "ACQ-1155 done 2026-12-16T13:43Z: illinois-medicare-savings-program on PR #356: round 2 reader verified the 2027 CMS paragraph (CMS quotation found by hand; checker gets 403), round 3 reader ve…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31427,23 +31464,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T13:40Z",
+   "utc": "2026-12-16T13:49Z",
    "since_utc": "2026-12-16T12:50Z",
    "stock_ready_start": 210,
    "productive_min": 29,
    "time_s": {
     "discovery: nothing found": 223,
     "discovery": 30,
-    "tasks": 2770
+    "tasks": 3316
    },
-   "mark_utc": "2026-12-16T13:40:23Z",
+   "mark_utc": "2026-12-16T13:49:29Z",
    "deliverables": [
     "correction:PR #355",
     "verification:ops/reviews/live/va-aid-and-attendance-benefit.md",
     "correction:PR #356",
     "demand_topic:drafts 9cf784f",
     "correction:PR #356",
-    "correction:PR #355 1d03613"
+    "correction:PR #355 1d03613",
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md"
    ]
   },
   "monitor": {

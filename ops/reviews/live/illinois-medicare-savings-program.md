@@ -193,3 +193,14 @@ Corrections verified
 Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
 
 Corrections applied: claude/hfs-spousal-2027 8d3138a (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW: reader round 2 findings (footnote exceptions; MSP: ask DHS 1-800-843-6154).
+
+## Reader check 2026-12-16 (commit 8d3138a, branch claude/hfs-spousal-2027)
+
+Independent reader (reader3), clone at /tmp/reader3-illinois-medicare-savings-program. 8d3138a changes one sentence on this page (build-guides.py and _dist agree; the two figures_except edits in the same commit are on other guides). Checker: 13 quotations, 12 FOUND, 0 NEAR MATCH, 1 NOT FOUND (the CMS bulletin quotation, cited page cib11242026.pdf refuses scripts with 403). This reader fetched that PDF itself (title "January 2027 SSI and Spousal CIB", created 24 Nov 2026) and found the sentence: "Effective January 1, 2027, the resource standards for single and married QMBs, SLMBs, and QIs will be, respectively, $10,320 and $15,470.4" (trailing 4 is a footnote marker), so all 13 quotations are FOUND. No link changed in this commit.
+
+- "When this guide was checked on 16 December 2026, the Department on Aging's chart still showed the 2026 limits, so for an application made from January, ask DHS (1-800-843-6154) which limit it uses." Source: HFS 3757, "How Do I Apply?": "To learn more about Medicare Cost Sharing or to request an application call the Department of Human Services (DHS) at 1-800-843-6154 (TTY: 1-800-447-6404). The call is free." (re-read today, HTTP 200). IDoA chart (no heading; notes): "IL DHS determines how to round various multiples of the poverty guidelines and what income is included. DHS posts the exact figures in Early April". The chart is still "2026 Illinois Medicare Savings Programs", "$9,950 Individual $14,910 Couple" today. Number matches the source. DHS is the agency that decides these applications. Scope: Illinois, applicants for QMB/SLMB/QI, which is the guide's reader. Same scope.
+
+Quotations checked: 13 (12 FOUND by the checker, 1 FOUND by this reader on the cited page the checker could not read). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
