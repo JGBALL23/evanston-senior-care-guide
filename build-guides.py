@@ -2814,7 +2814,9 @@ GUIDES = [
         # each from its source read that day. The rest of the page was not
         # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
-        "figures_except": "the two 2027 spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026",
+        "figures_except": ("the 2027 cut in retroactive coverage, read on 28 November 2026; the house, "
+                           "savings and renewal figures, read on 4 December 2026; and the two 2027 "
+                           "spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         # 14 Dec 2026 (ESCG worker, project PJ30): title, description and the first
@@ -5737,7 +5739,7 @@ GUIDES = [
                 "QIs will be, respectively, $10,320 and $15,470.&rdquo; When this guide "
                 "was checked on 16 December 2026, the Department on Aging&rsquo;s chart "
                 "still showed the 2026 limits, so for an application made from January, "
-                "ask HFS which limit it uses.</p>",
+                "ask DHS (1-800-843-6154) which limit it uses.</p>",
                 "<p>The chart adds three notes worth repeating rather than "
                 "smoothing over: the figures are &ldquo;estimates based on the "
                 "Federal Poverty Level percentages,&rdquo; with the exact figures "
@@ -15131,7 +15133,8 @@ GUIDES = [
                    "from working out whether assisted living or memory care is "
                    "actually the right level of care for your parent."),
         "reviewed": "2026-12-03",
-        "figures_except": "the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026",
+        "figures_except": ("the 2026 CSRA standard, read from HFS’s notice of 22 January 2026 on 7 December 2026, "
+                           "and the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026"),
         "listed": "2026-12-03",
         "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
         "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
