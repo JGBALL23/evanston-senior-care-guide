@@ -599,6 +599,13 @@ SRC = {
                         'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1224, cse_014eaiSbwiTLukVBwsRgmG5H): SLP dementia
+    # care units from age 44, subject to federal approval. Statute read with curl on
+    # ftp.ilga.gov; its source line ends "104-852, eff. 8-21-26.)".
+    "ilcs_pac_5_501a": ('Illinois Public Aid Code, 305 ILCS 5/5-5.01a \u2014 supportive living facilities (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html'),
+    "hfs_notice_slp_dcu_u65": ('Illinois Department of Healthcare and Family Services \u2014 Provider notice: Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old (14 December 2026)',
+        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
                               'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html'),
     "idoa_inhome": ('Illinois Department on Aging — In-Home Care for Seniors',
@@ -22351,7 +22358,8 @@ GUIDES = [
     # publish batch, cse_014eaiScu1mPqg7NDDiYtPvs), per ops/reviews/younger-onset-dementia-care-illinois.md.
     {
         "slug": "younger-onset-dementia-care-illinois",
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-16",
+        "listed": "2026-12-15",
         "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
         "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
         "desc": ("Illinois' assisted living page sets no minimum age, Medicare "
@@ -22375,7 +22383,8 @@ GUIDES = [
         "sources": srcs("idph_al_div", "idph_alz_page", "medicare_ltc_cov",
                         "medicare_signup_disability", "hfs_slp_hcbs", "hfs_slf",
                         "idoa_ccp", "hfs_pd_waiver", "hfs_aabd_medical",
-                        "hfs_hbwd", "idoa_alz_dementia"),
+                        "hfs_hbwd", "idoa_alz_dementia", "ilcs_pac_5_501a",
+                        "hfs_notice_slp_dcu_u65"),
         "body": [
             ("Dementia before 65 is less common, which is why the rules feel built for someone else", [
                 "<p>The Illinois Department of Public Health says that "
@@ -22450,7 +22459,22 @@ GUIDES = [
                 "provider must designate which of these two populations it will "
                 "serve.&rdquo; The page does not say whether dementia alone "
                 "counts as a physical disability for someone under 65; ask HFS "
-                "before counting on it. HFS also says: &ldquo;Contact a "
+                "before counting on it. A change is coming for its dementia care "
+                "units. Illinois&rsquo;s Public Aid Code now says: &ldquo;Subject "
+                "to federal approval, beginning January 1, 2027, any individual "
+                "age 44 to 64 who is diagnosed as having Alzheimer's disease or a "
+                "related dementia and is determined to be a person with a "
+                "disability by the Social Security Administration shall be "
+                "eligible for services in a supportive living dementia care "
+                "setting if the individual meets all other eligibility "
+                "requirements&rdquo;. HFS&rsquo;s notice to providers of 14 "
+                "December 2026 says the change is &ldquo;pending approval from The "
+                "Centers for Medicare &amp; Medicaid Services (CMS)&rdquo; and that "
+                "HFS &ldquo;submitted a waiver amendment to CMS&rdquo;. So if that "
+                "approval comes, a parent aged 44 to 64 with dementia whom Social "
+                "Security has found disabled may qualify for a Supportive Living "
+                "dementia care unit from 1 January 2027; ask HFS or the program "
+                "whether approval has come. HFS also says: &ldquo;Contact a "
                 "supportive living program (SLP) directly to assist with "
                 "arranging for required assessments.&rdquo; <a href=\"/guides/illinois-supportive-living-program/\">Illinois "
                 "Supportive Living Program, explained</a> covers the rest of "
@@ -22480,7 +22504,7 @@ GUIDES = [
                 "<p><strong>Medicaid for seniors and people with "
                 "disabilities.</strong> HFS says of its Medical Benefits "
                 "program: &ldquo;This program is sometimes called Aid to the "
-                "Aged, Blind, or Disabled (AABD) medical benefits.&rdquo; You may "
+                "Aged, Blind or Persons with Disabilities (AABD) medical benefits.&rdquo; You may "
                 "qualify for it if &ldquo;You are age 65 or older, or blind or "
                 "have a permanent disability&rdquo;, along with income and other "
                 "limits on that page. That page covers this one program, not "
