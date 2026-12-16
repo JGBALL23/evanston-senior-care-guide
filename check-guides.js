@@ -167,7 +167,10 @@ const OWN_SERVICE_SOURCES = {
   // changed'; drop these two entries and the sentence that cites them to
   // leave it out.
   "illinois-parent-refuses-to-move-guardianship": ["cookcountyclerkofcourt.org/divisions/probate-division",
-    "cdelaw.org/legal-help", "cdelaw.org/contact-us"],
+    "cdelaw.org/legal-help", "cdelaw.org/contact-us",
+    // Added the same day for the reader check's recommended additions:
+    // CDEL's own help desk page and its own qualifying rules.
+    "cdelaw.org/adult-guardianship-help-desk", "cdelaw.org/how-to-qualify-request-help"],
   // Solid Waste Agency of Lake County: its own Gurnee household chemical
   // waste service (how to reach it, how to book, whom and what it takes),
   // never anything else. The agency wrote on 10 Dec 2026 (em-1210w03) that

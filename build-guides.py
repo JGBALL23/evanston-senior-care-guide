@@ -1149,10 +1149,14 @@ SRC = {
     # 16 Dec 2026 (ESCG worker ACQ-1019): the Center for Disability and Elder
     # Law's own pages, for its own guardianship help for self-represented
     # petitioners and how to reach it (OWN_SERVICE_SOURCES), nothing else.
-    "cdel_legal_help": ('Center for Disability and Elder Law — Legal Help, read 16 Dec 2026',
+    "cdel_legal_help": ('Center for Disability and Elder Law \u2014 Legal Help, read 16 Dec 2026',
                         'https://www.cdelaw.org/legal-help'),
-    "cdel_contact": ('Center for Disability and Elder Law — Contact Us, read 16 Dec 2026',
+    "cdel_contact": ('Center for Disability and Elder Law \u2014 Contact Us, read 16 Dec 2026',
                      'https://www.cdelaw.org/contact-us'),
+    "cdel_help_desk": ('Center for Disability and Elder Law \u2014 Pro Se Adult Guardianship Help Desk, read 16 Dec 2026',
+                       'https://www.cdelaw.org/adult-guardianship-help-desk'),
+    "cdel_qualify": ('Center for Disability and Elder Law \u2014 How to Qualify & Request Help, read 16 Dec 2026',
+                     'https://www.cdelaw.org/how-to-qualify-request-help'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -8591,7 +8595,7 @@ GUIDES = [
         "slug": "illinois-parent-refuses-to-move-guardianship",
         "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
                            "hours, read on 11 December 2026, and the Center for Disability and "
-                           "Elder Law\u2019s address and phone, read on 16 December 2026"),
+                           "Elder Law\u2019s address, phone, help desk room and hours, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8613,7 +8617,8 @@ GUIDES = [
                    "calls guardianship a last resort and says that where possible, "
                    "alternatives should be pursued first."),
         "sources": srcs("gac_fact_sheet", "gac_faq", "idoa_aps_program",
-                        "cook_clerk_probate", "cdel_legal_help", "cdel_contact"),
+                        "cook_clerk_probate", "cdel_legal_help", "cdel_contact",
+                        "cdel_help_desk", "cdel_qualify"),
         "body": [
             ("Where Illinois law starts", [
                 "<p>The Commission&rsquo;s Office of State Guardian is plain that "
@@ -8741,7 +8746,17 @@ GUIDES = [
                 "cases&rdquo; and lists an Adult Guardianship Help Desk; its own "
                 "site gives its office as 11 East Adams, Suite 800, Chicago, and "
                 "asks that requests for legal help be made by phone, at "
-                "312-376-1880.</p>",
+                "312-376-1880. Its help desk is in Room CL-29 of the Daley Center, "
+                "50 West Washington, from 9 a.m. to 1 p.m.; CDEL says &ldquo;No "
+                "appointment is necessary,&rdquo; and phone appointments can be "
+                "requested at the same number. Its lines are open 9 a.m. to noon, "
+                "Monday through Friday, and CDEL must hear from the person seeking "
+                "legal help: it says family members or friends cannot call on that "
+                "person&rsquo;s behalf. In general, CDEL says, applicants live in "
+                "Chicago or suburban Cook County and are at least 60 or live with a "
+                "permanent disability, each of its programs has its own rules, and "
+                "in adult guardianship matters it helps higher-earning households "
+                "for fees &ldquo;charged on a sliding scale based on income.&rdquo;</p>",
                 "<p>Often the more useful first step is a calm conversation about "
                 "what kind of help would actually make home safe, or which kind of "
                 "setting would. If you are trying to work that out, the "
