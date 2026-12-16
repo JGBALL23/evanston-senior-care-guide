@@ -44,9 +44,10 @@ for title, url in m["src"]:
 check("no quotation marks around source text", "&ldquo;" not in sheet.split('class="foot"')[0])
 check("disclosure lines", "independent educational resource; it currently receives no referral fees or commissions" in sheet_text
       and "employee of Westminster Place" in sheet_text and "not a Westminster Place publication" in sheet_text)
-check("tour line is the checklist's own sentence, untagged",
+# 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries the sheet's own tag; re-pinned from the untagged checklist address.
+check("tour line is the checklist's own sentence, with the sheet's own tag",
       m["line"] == "Want a tour of Westminster Place, where the author works? Ask online."
-      and m["tour"] == "https://evanstonseniorcareguide.com/?tour=form#plan-visit" and ("href=\"" + m["tour"] + "\"") in sheet)
+      and m["tour"] == "https://evanstonseniorcareguide.com/?ref=sheet-prof&tour=form#plan-visit" and ("href=\"" + m["tour"] + "\"") in sheet)
 check("guide link carries ref=sheet-prof", m["guide"].endswith("/guides/how-long-to-move-into-assisted-living-illinois/?ref=sheet-prof"))
 check("no form, script or tracking on the sheet", not re.search(r"<form|<input|<script|<img|mailto:", sheet, re.I))
 raw = open(PDF, "rb").read() if os.path.exists(PDF) else b""

@@ -24,7 +24,7 @@
 // Chromium (as tools/holiday_visit_sheet.mjs). No form, no script, no
 // tracking pixel; what a family writes on it stays on paper. Its link to the
 // guide carries the ref tag REF; the tour line is the tour checklist's own
-// sentence, untagged, exactly as on the other printables.
+// sentence, tagged with REF (15 Dec 2026, ACQ-1085).
 //
 // Usage: node tools/move_in_profile_sheet.mjs [--html out.html]
 // Writes _dist/downloads/about-my-parent-tour-sheet.pdf.
@@ -42,7 +42,10 @@ export const REF = "sheet-prof";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_SLUG = "how-long-to-move-into-assisted-living-illinois";
 export const GUIDE_URL = `${SITE}/guides/${GUIDE_SLUG}/?ref=${REF}`;
-export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
+// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
+// this sheet's own tag, so a tour request that starts from the printed sheet is
+// counted under REF instead of "direct". Same form address otherwise.
+export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
 // The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
 export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
 

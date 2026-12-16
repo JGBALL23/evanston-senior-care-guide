@@ -181,6 +181,40 @@ function qHelp(q) {
 function them() { return audience === "self" ? "you" : "your parent or loved one"; }
 function they() { return audience === "self" ? "you" : "they"; }
 
+/* Sibling share line on the result (ESCG worker ACQ-1044, 15 Dec 2026).
+   Families decide with brothers and sisters, some out of state. The button
+   opens the device's own share sheet (navigator.share) or, where there is
+   none, copies the message to the clipboard. The message holds only the
+   name of the level shown on screen and a link to the six questions
+   (?ref=sib, the tag guide share lines already use); no answer is in it.
+   Nothing is sent, stored or counted by this site: the reader's own app
+   sends it, if the reader chooses to. */
+const SIB_URL = "https://evanstonseniorcareguide.com/?ref=sib#assessment";
+function siblingMessage(levelName) {
+  return "The six care questions on Evanston Senior Care Guide pointed to: " +
+    levelName + ". Try them yourself (about two minutes, no email asked): " + SIB_URL;
+}
+function siblingShareLine(levelName) {
+  if (!(navigator.share || (navigator.clipboard && navigator.clipboard.writeText))) return "";
+  return `<p class="narrow-p remind-line" id="sib-share" data-level="${esc(levelName)}">Deciding with a brother or sister? <button type="button" class="btn btn--quiet" id="sib-share-btn">Send them this result</button> <span id="sib-share-note">It opens your own app or copies a short message; this site sees nothing.</span></p>`;
+}
+function wireSiblingShare() {
+  const btn = document.getElementById("sib-share-btn");
+  const box = document.getElementById("sib-share");
+  if (!btn || !box) return;
+  btn.addEventListener("click", () => {
+    const text = siblingMessage(box.getAttribute("data-level") || "");
+    const note = document.getElementById("sib-share-note");
+    if (navigator.share) {
+      navigator.share({ title: "For us to talk over", text: text }).catch(() => {});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(() => {
+        if (note) note.textContent = "Copied. Paste it into a message to them.";
+      }).catch(() => {});
+    }
+  });
+}
+
 function esc(value) {
   return String(value == null ? "" : value).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -1015,6 +1049,8 @@ function renderResult() {
 
       <p class="narrow-p remind-line">Not deciding yet? Add one reminder for Monday, 11 January, to your own calendar: <a href="/downloads/remind-me-january.ics" download="Senior-Care-Reminder-January.ics">download the calendar file</a> or <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Senior+care+to-do%3A+print+the+tour+checklist+and+choose+places+to+visit&amp;dates=20270111%2F20270112&amp;details=Your+reminder+from+Evanston+Senior+Care+Guide.+To+do%3A+1.+Print+the+free+tour+checklist.+2.+Choose+the+places+you+want+to+see.+3.+Book+the+visits.+Checklist+and+guides%3A+https%3A%2F%2Fevanstonseniorcareguide.com%2F%3Fref%3Dcal-jan%23tour" rel="noopener" target="_blank">add it to Google Calendar</a>. It links back to the free tour checklist and asks for no name, email or phone number.</p>
 
+      ${siblingShareLine(level.name)}
+
       <p class="res__fine">${esc(DISCLAIMER)} This is not a diagnosis, and it
         does not guarantee placement or insurance coverage.</p>
     </div>
@@ -1029,6 +1065,7 @@ function wireResult() {
      be marked as each matched result rendered, with the card a long
      scroll below. */
   whenSeen(quizEl.querySelector(".wp"), () => beacon(FUNNEL.wpView));
+  wireSiblingShare();
   const restart = document.getElementById("restart");
   if (restart) {
     restart.addEventListener("click", () => {
