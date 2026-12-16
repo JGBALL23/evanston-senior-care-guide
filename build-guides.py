@@ -8595,7 +8595,7 @@ GUIDES = [
         "slug": "illinois-parent-refuses-to-move-guardianship",
         "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
                            "hours, read on 11 December 2026, and the Center for Disability and "
-                           "Elder Law\u2019s address, phone, help desk room and hours, read on 16 December 2026"),
+                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours and general eligibility rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8746,17 +8746,23 @@ GUIDES = [
                 "cases&rdquo; and lists an Adult Guardianship Help Desk; its own "
                 "site gives its office as 11 East Adams, Suite 800, Chicago, and "
                 "asks that requests for legal help be made by phone, at "
-                "312-376-1880. Its help desk is in Room CL-29 of the Daley Center, "
-                "50 West Washington, from 9 a.m. to 1 p.m.; CDEL says &ldquo;No "
-                "appointment is necessary,&rdquo; and phone appointments can be "
-                "requested at the same number. Its lines are open 9 a.m. to noon, "
-                "Monday through Friday, and CDEL must hear from the person seeking "
-                "legal help: it says family members or friends cannot call on that "
-                "person&rsquo;s behalf. In general, CDEL says, applicants live in "
-                "Chicago or suburban Cook County and are at least 60 or live with a "
-                "permanent disability, each of its programs has its own rules, and "
-                "in adult guardianship matters it helps higher-earning households "
-                "for fees &ldquo;charged on a sliding scale based on income.&rdquo;</p>",
+                "312-376-1880. Its help desk, where CDEL says its representatives "
+                "help petitioners complete the paperwork for adult guardianship of "
+                "the person while the petitioners represent themselves, is in Room "
+                "CL-29 of the Daley Center, 50 West Washington, from 9 a.m. to 1 "
+                "p.m.; CDEL says &ldquo;No appointment is necessary&rdquo; there, "
+                "that phone appointments can be requested at the same number and "
+                "are generally scheduled within a week, and that the only immediate "
+                "help is at the Daley Center. Its phone lines are open 9 a.m. to "
+                "noon, Monday through Friday, and CDEL says inquiries must come from "
+                "the person seeking legal services, not from family members or "
+                "friends; at the help desk that person is the petitioner, so the "
+                "call comes from the family member who will file. Separately, CDEL "
+                "says that in general applicants to its programs live in Chicago or "
+                "suburban Cook County and are at least 60 or live with a permanent "
+                "disability, that each program has its own rules, and that in adult "
+                "guardianship matters it helps higher-earning households for fees "
+                "&ldquo;charged on a sliding scale based on income.&rdquo;</p>",
                 "<p>Often the more useful first step is a calm conversation about "
                 "what kind of help would actually make home safe, or which kind of "
                 "setting would. If you are trying to work that out, the "
