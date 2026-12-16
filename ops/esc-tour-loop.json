@@ -685,13 +685,13 @@
    "confidence": 2,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "not_before_utc": "2026-12-16T21:00Z",
+   "not_before_utc": "2026-12-23T20:00Z",
    "done_when": "The first Search Console read with a period ending on or after 13 Dec is checked for queries containing 'senior services', 'aging' or 'who to call' that show this page. If any: one review PR against main (claude/<short-name>) puts the searchers' words into the title and description, every fact unchanged, suites passing, before-numbers in the body, within the day's fix allowance. If none: verdict watch with the next read date.",
    "score": 6.0,
    "status": "waiting_on_data",
    "priority": 2,
    "found_utc": "2026-12-14T21:28Z",
-   "note": "14 Dec 22:05Z: no Search Console read with a period ending on or after 13 Dec yet (newest: Make read of 9 Dec, period to 6 Dec; state.json search_console last 18 Nov). Next Make read expected about 16 Dec."
+   "note": "16 Dec 20:30Z: the Make read of 16 Dec (period 16 Nov-13 Dec) is stored only as totals on scoreboard.search_console; query and page rows stay dated 9 Dec (page showed 3 impressions at 23.3, no query split), and the 16 Dec search-demand lens named no 'senior services' query for this page. Today's fix allowance is also used (#350, #351, #363-367). Postponed to the next weekly read (first postponement)."
   },
   {
    "id": "ACQ-1073",
@@ -32723,9 +32723,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdU3ri1VPu34df5HVE",
-   "utc": "2026-12-16T20:21Z",
+   "utc": "2026-12-16T20:24Z",
    "since_utc": "2026-12-16T20:21Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "time_s": {
+    "tasks": 65,
+    "discovery: nothing found": 126
+   },
+   "mark_utc": "2026-12-16T20:24:11Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -42151,6 +42157,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T20:24Z",
+     "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+     "key": "channels-caps-remodelers-home-inspectors-north-shore",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Channel: North Shore home inspectors and CAPS aging-in-place remodelers with resource pages (sub-agent web search 16 Dec 2026). House Doctors Chicago and North Shore aging-in-place page links only to bbb.org and its booking tool; an InterNACHI inspector serving Evanston-Glenview has a profile page only; Houzz remodele…"
+    },
+    {
+     "utc": "2026-12-16T20:24Z",
+     "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+     "key": "search-bariatric-assisted-living-illinois",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Searches 'bariatric assisted living Illinois', 'assisted living weight limit' (sub-agent web search 16 Dec 2026): page one is national risk-management and trade pages (medpro.com PDF, providermagazine.com, iadvanceseniorcare.com, caring.com obesity guide) and generic Illinois directories; no Illinois page sourced to a…"
+    },
+    {
+     "utc": "2026-12-16T20:24Z",
+     "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+     "key": "needs-al-medical-devices-feeding-tube-catheter-wound",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Need: can an Illinois assisted living keep a parent with a feeding tube, catheter, sterile wound care or insulin. Read 16 Dec 2026 main's built page who-qualifies-for-assisted-living-illinois: it already lists gastrostomy feedings, IV, sterile wound care, routine insulin, catheter insertion/irrigation (with the cathet…"
+    },
+    {
      "utc": "2026-12-16T20:20Z",
      "run": "cse_014eaiSc4itUxFyneJSkH9o7",
      "key": "search-medicare-plan-change-moving-assisted-living",
@@ -43712,39 +43748,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: halab.northwestern.edu/hearing-loss-support (names HLAA North Shore and Lincoln Park chapters as active; Lincoln Park site hearinglosschicagolp.org answers 403); hlaa-cns.org home, additional-resources, contact-us, hospital-safety-1. HLAA Chicago North Shore meets monthly at North Shore Senior Center …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T12:41Z",
-     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
-     "key": "frontier-f848",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: northbrook.il.us home, site search, page 440 Senior Housing Resources (now the business directory's Senior Housing category: 4 housing sites and programs). A guide website does not fit that directory; no general senior-services address published. Applied: the optional Northbrook call removed from the …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T12:41Z",
-     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
-     "key": "frontier-f847",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: 83 links in the 23 ready proposals created 4 Dec, curl live after #168 (main 209f38e). Clean: 80 at 200; 3 outside pages redirect or refuse a bare agent, 200 when followed. Applied: the planner-PDF gate in 10 proposals is met; a dated line added to each (date and no-reply conditions unchanged). inspec…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T12:39Z",
-     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
-     "key": "frontier-f846",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: one web search (no Wilmette or Glenview congregation with a care ministry page among results); St. Francis Xavier, Glenview Community Church, Wilmette Presbyterian, St. John's sites not reachable from this environment. Watch: reopens when a session can read those sites or a source names a care team th…",
      "verdict": "watch"
     }
    ],
