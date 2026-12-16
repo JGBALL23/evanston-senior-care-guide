@@ -831,19 +831,19 @@
    "found_utc": "2026-12-16T14:56Z"
   },
   {
-   "id": "ACQ-1174",
-   "task": "Review elderly-parent-refuses-to-bathe-illinois under the review rules",
+   "id": "ACQ-1175",
+   "task": "Verify the corrections to elderly-parent-refuses-to-bathe-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:elderly-parent-refuses-to-bathe-illinois",
+   "key": "verify:elderly-parent-refuses-to-bathe-illinois:43a8280",
    "priority": 1,
-   "evidence": "build commit 62d02de on claude/guide-parent-refuses-bathing-illinois (ACQ-1170)",
+   "evidence": "correction commit 43a8280 on claude/guide-parent-refuses-bathing-illinois (PR #361)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/elderly-parent-refuses-to-bathe-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T15:04Z"
+   "found_utc": "2026-12-16T15:07Z"
   }
  ],
  "completed": [
@@ -30852,6 +30852,28 @@
    },
    "lesson": "ilga.gov did not answer from this environment on 16 Dec; build from IDoA and Medicare.gov pages already in SRC and link the AL comparison guide instead.",
    "done_utc": "2026-12-16T15:05Z"
+  },
+  {
+   "id": "ACQ-1174",
+   "task": "Review elderly-parent-refuses-to-bathe-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-refuses-to-bathe-illinois",
+   "priority": 1,
+   "evidence": "build commit 62d02de on claude/guide-parent-refuses-bathing-illinois (ACQ-1170)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/elderly-parent-refuses-to-bathe-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-16T15:04Z",
+   "result": "Independent reader (agent in this session) reviewed elderly-parent-refuses-to-bathe-illinois at 62d02de: 12 quotations checked, 25 claims scope-checked, 5 scope defects, 6 corrections required; verdict publish-ready after corrections. All six corrections and the Provider requirements addition applied in 43a8280 on PR #361; verification of that commit queued as its own task.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
+   },
+   "verdicts": "publish-ready after corrections",
+   "done_utc": "2026-12-16T15:07Z"
   }
  ],
  "blocked": [],
@@ -30862,7 +30884,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1170 done 2026-12-16T15:05Z: Built guide elderly-parent-refuses-to-bathe-illinois as review PR #361 against main (branch claude/guide-parent-refuses-bathing-illinois, commit 62d02de). Sour…",
+ "last_verified_action": "ACQ-1174 done 2026-12-16T15:07Z: Independent reader (agent in this session) reviewed elderly-parent-refuses-to-bathe-illinois at 62d02de: 12 quotations checked, 25 claims scope-checked, 5 scop…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31901,20 +31923,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:05Z",
+   "utc": "2026-12-16T15:07Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "current": {
-    "what": "ACQ-1174",
-    "since_utc": "2026-12-16T15:04Z"
+    "what": "ACQ-1173",
+    "since_utc": "2026-12-16T15:05Z"
    },
    "deliverables": [
-    "guide:PR #361"
+    "guide:PR #361",
+    "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
    ],
    "time_s": {
-    "tasks": 487
+    "tasks": 655
    },
-   "mark_utc": "2026-12-16T15:05:07Z"
+   "mark_utc": "2026-12-16T15:07:55Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
