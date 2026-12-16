@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-16T22:45Z",
-  "last_run_utc": "2026-12-16T22:45Z",
+  "updated_utc": "2026-12-16T22:54Z",
+  "last_run_utc": "2026-12-16T22:54Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -740,7 +740,6 @@
     ]
   },
   "log": [
-    "2026-12-12T15:58Z supervising session: five walled sites read in the owner's browser; one email written (New Trier Township, em-1217t01, from 17 Dec); the others have no route or no care ministry (ops/operator/walled-sites.md)",
     "2026-12-12T18:52Z supervising session: helper v4.10, the operating window (owner, 12 Dec 12:44 Chicago): 6 AM to 10 PM Chicago from 6 AM 13 Dec, night watch every 5 h outside it, package window 12:00-15:00 UTC; tonight runs on the rolling 24 hours as before",
     "2026-12-12T19:42Z supervising session: helper v4.11, measure and spare (owner, 12 Dec 13:22 Chicago, continuous improvement): complete time accounting, status texts once per session, remembered empty searches (stock-batch --empty, pool-check, pool-add), efficiency view, lens operations, ops/improve/LOG.md with the baseline of the first 16-hour day",
     "2026-12-12T21:14Z supervising session: the payment tool is to be rebuilt around affording care (owner, 12 Dec 15:02 Chicago): brief ops/proposals/pay-plan-brief-2026-12-12.md, tasks ACQ-905 (ready, first), ACQ-906 and ACQ-907 (each set ready by the one before); review and family tests by the supervising session before it is proposed to the owner",
@@ -779,7 +778,8 @@
     "2026-12-16T16:46Z supervising session: two offices answered a one-question follow-up within 45 minutes (a State representative's district office 16:19Z, a township's general assistance director 16:24Z); both thanked 16:45Z; one worker task (a general sentence on legislators' district offices and stuck Medicaid cases; a verdict on a property-tax page).",
     "2026-12-16T17:24Z supervising session: second pass over the current files after a search of the whole history: the last texts that tied a place, a device or a clock time to one visit now give counts and tags only (cloud.json, esc-tour-loop.json, one proposal, two research files); one first name masked. History untouched.",
     "2026-12-16T22:25Z supervising session, evening block 16 Dec: the worker's 20:58Z tour-request alert was a false alarm (the operator's own live check; the form function was not called; owner told; records and the reading rule corrected). Three more answers from people, all thanked: Chicago's Senior Services, Skokie Public Library (it is building a page for older adults), the State's Long-Term Care Ombudsman Program (regional program first: priority-1 worker task). Facebook: identity ok, no comments on the three visible posts of the last seven days; three posts still with their groups' admins. Tour requests 0.",
-    "2026-12-16T22:45Z supervising session: possible tour inquiry investigated on the owner's word (22:37Z): not a submission (the operator's live check fetched the three counter files; no request reached the form's address in 24 hours; a control showed the counts see that address). Delivery path: same function bundle as the 9 Dec approved test, route answers, collection on, no failure line, no notification today. Tour requests 0. One question to him: a marked test to prove today's delivery."
+    "2026-12-16T22:45Z supervising session: possible tour inquiry investigated on the owner's word (22:37Z): not a submission (the operator's live check fetched the three counter files; no request reached the form's address in 24 hours; a control showed the counts see that address). Delivery path: same function bundle as the 9 Dec approved test, route answers, collection on, no failure line, no notification today. Tour requests 0. One question to him: a marked test to prove today's delivery.",
+    "2026-12-16T22:54Z supervising session: marked test of the tour form 22:53Z on the owner's word: saved (stored and verified by the server) and the notification arrived one second later. Excluded from every count; tour requests stay 0."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -7798,6 +7798,24 @@
       "domain_sha256": "6d7fc795fa393341",
       "kind": "our answer in the thread: thanks in a few sentences, saying back what we learned; nothing promised; the default line, no P.S., no link",
       "by": "supervising session, Gmail's own window, text, one recipient and subject checked before sending"
+    },
+    {
+      "id": "T-tourpath-1216",
+      "type": "test",
+      "status": "completed",
+      "utc": "2026-12-16T22:53Z",
+      "kind": "marked end-to-end test of the live tour form, approved by the owner in chat on 16 Dec 22:50Z after a false tour-request alert; NOT a tour request and NOT a genuine visit",
+      "by": "supervising session",
+      "tag": "test-do-not-count",
+      "reference_first8": "7e15ae09",
+      "shown": "from the owner's own Chrome (desktop), by the tour link with the tag: the form with the test name TEST-DO-NOT-CONTACT E2E-TEST and the guide's own address, no phone number, interest left at 'Not sure yet', consent ticked; ONE POST at 22:53:27Z answered 200 in one second with stored true, verified true, notification sent; the page showed 'Your interest has been recorded.' with the same reference; the notification reached the mailbox at 22:53:28Z (read by its sender, time and labels only: Inbox, Important, category Updates)",
+      "exclude_from_counts": {
+        "notification": "the notification of 16 Dec 22:53:28Z (its hash is in cloud.json inquiries.excluded_tests)",
+        "post": "the one POST /api/plan-visit answered 200 at 22:53Z",
+        "beacons": "everything tagged test-do-not-count between 22:52Z and 22:54Z (landed, plan-visit-submitted, plan-visit-saved) and three untagged steps of the same visit: 1 direct-inquiry-form-view, 1 plan-visit-form-view, 1 inquiry-submitted",
+        "controls": "two requests by our harness to the form's address a few minutes earlier, sent to check the counts: a GET at 22:41Z answered 405 and an empty POST at 22:43Z answered 400; neither stored anything"
+      },
+      "record": "one test record is in the tour-inquiry store under the reference above; it was not read and not deleted (only the owner opens or deletes records)"
     }
   ],
   "measurement_notes": [
