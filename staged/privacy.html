@@ -70,6 +70,10 @@
   browser passes on; the totals paragraph names the referring site,
   kept by name only; the list of our own links adds letters,
   newsletter and bulletin items and any other place we pass a link.
+  After the reader's second read the same day: the paragraph on how
+  the note travels names the one link that differs, a guide's own
+  tagged link to the questions (nav.js: its tag gives way only to a
+  note already in the address of the page).
 
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
@@ -237,7 +241,13 @@
       guide to the home page or to another guide, or follow the home
       page&rsquo;s own links to its steps, the note &mdash; a tag, or the
       name of the site that sent you &mdash; is carried in the address of
-      that link, so that later steps keep the same note. Nothing is stored
+      that link, so that later steps keep the same note. One kind of link
+      is different: a guide&rsquo;s link to the questions already carries a
+      tag naming that guide. If the address of the guide you are reading
+      holds your note &mdash; because you arrived through a tagged link, or
+      came from another page of this site that carried the note on &mdash;
+      your note replaces the guide&rsquo;s tag; otherwise the guide&rsquo;s
+      tag becomes the note for the steps that follow. Nothing is stored
       in your browser for this. A tag is part of the address of the link, so it also appears in
       Netlify&rsquo;s request log, like the address of any page you open.
     </p>

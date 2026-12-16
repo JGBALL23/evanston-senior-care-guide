@@ -1466,8 +1466,35 @@ check("the notice carries the 16 December 2026 review date",
     flatT.indexOf("When you go from a guide to the home page or to another guide, or follow the home page&rsquo;s own links to its steps") !== -1 &&
     flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
     flatT.indexOf("is carried in the address of that link") !== -1 &&
+    flatT.indexOf("One kind of link is different: a guide&rsquo;s link to the questions already carries a tag naming that guide.") !== -1 &&
+    flatT.indexOf("If the address of the guide you are reading holds your note &mdash; because you arrived through a tagged link, or came from another page of this site that carried the note on &mdash; your note replaces the guide&rsquo;s tag; otherwise the guide&rsquo;s tag becomes the note for the steps that follow.") !== -1 &&
     flatT.indexOf("Nothing is stored in your browser for this") !== -1 &&
     flatT.indexOf("it also appears in Netlify&rsquo;s request log") !== -1);
+  /* The one link that differs (16 Dec 2026, after the reader's second
+     read): nav.js leaves a link that already has a tag alone, except a
+     guide's own g- tag, which gives way only when the note is already in
+     the address of the page (TAGGED). The notice says exactly that, so
+     the lines are pinned here, with the only own-tagged links the pages
+     carry: a different rule or a new kind of own-tagged link fails here
+     and sends the author back to the notice. */
+  check("nav.js lets a guide's own tag give way only to a note already in the page's address, as the notice says",
+    navT.indexOf("TAGGED = !!raw;") !== -1 &&
+    navT.indexOf('var pageTag = TAGGED && /^g-/.test(own) && !url.searchParams.has("utm_source");') !== -1 &&
+    navT.indexOf('if (!pageTag && (url.searchParams.has("ref") || url.searchParams.has("utm_source"))) { return; }') !== -1 &&
+    appT.indexOf('if (url.searchParams.has("ref") || url.searchParams.has("utm_source")) return;') !== -1);
+  const ownTagged = [];
+  const walkT = (d) => fsT.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+    const p = d + "/" + e.name;
+    if (e.isDirectory()) { walkT(p); return; }
+    if (!/\.html$/.test(e.name)) { return; }
+    (fsT.readFileSync(p, "utf8").match(/href="\/[^"\/][^"]*"|href="\/"|href="\/\?[^"]*"/g) || [])
+      .filter((h) => /[?&](ref|utm_source)=/.test(h))
+      .forEach((h) => ownTagged.push(h));
+  });
+  walkT("_dist");
+  check("the only links inside the site that carry a tag of their own are the guides' links to the questions",
+    ownTagged.length >= 52 &&
+    ownTagged.every((h) => /^href="\/\?ref=g-[a-z0-9-]+#assessment"$/.test(h)));
   check("no script of the site uses browser storage, as the notice says",
     ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
       .every((f) => !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(fsT.readFileSync(f, "utf8"))));
