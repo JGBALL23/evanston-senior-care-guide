@@ -714,27 +714,6 @@
    "note": "15 Dec 2026: waits for #331 (same ANSWER_NEXT block; no stacked PRs) to merge, then build from current main."
   },
   {
-   "id": "ACQ-1063",
-   "task": "Build a family guide for a parent who keeps kosher, Sabbath, halal or another religious practice and is moving to assisted living or memory care in Illinois: what 77 Ill. Adm. Code 295.8000 (food service: 'accommodate residents' preferences', 'in no way limits a resident's choice regarding his/her diet') and 295.6000 (residents' rights, free exercise of religion) say, and the questions to ask on a tour (kitchen supervision, sealed meals, extra charges, Sabbath and holiday routines, prayer space), with no community named or ranked; rules read from the official JCAR text; statute-cited, so a review PR against main with an independent reader; not before 16 Dec 12:00Z (guide cap: ACQ-1060 takes 15 Dec).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:religious-diet-practice-assisted-living-illinois",
-   "not_before_utc": "2026-12-16T12:00Z",
-   "priority": 2,
-   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint markets, sub-agent web search): page one for 'kosher assisted living Skokie' is the JUF Guide category page and directories (seniorliving.org, caring.com, aplaceformom.com); 'assisted living keep kosher questions to ask' returns national articles that cite no Illinois rule; no family-written Illinois page; no halal page found. Population within reach: West Rogers Park about 25,000 Jewish residents, nearly all Orthodox (WBEZ, 4 Aug 2023); Skokie 67,824 (2020 census). No guide on main covers it (131 slugs, no 'kosher' in build-guides.py, 14 Dec).",
-   "expected_tour_acquisition_value": "Families in Skokie, West Rogers Park and Evanston for whom diet and practice decide which communities they will tour search this at the tour stage; a page with the tour questions leads straight to the tour checklist and the tour path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page built with every source fetched and checked (Part 295 text read from JCAR, not paraphrased); five checks and the quotation checker pass; independent reader packet; review PR recorded",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-14T19:02Z",
-   "note": "Guide cap: 14 Dec used, 15 Dec taken by ACQ-1060. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1069",
    "task": "Look-back guide (live): compare the exempt transfers HFS lists in its own look-back material (brochure hfs3191 and the HFS guide that Public Act 103-0997 requires) with the page's section 'Transfers that do not trigger a penalty'. Add each exempt transfer HFS names and the page omits (for example a transfer to a spouse, to a blind or disabled child, or the home to a caregiver child), each with its HFS sentence. Changes in one review PR against main, then one independent reader check. If HFS's own pages do not list them, the verdict is that the page already holds and nothing is added.",
    "workstream": "search",
@@ -857,21 +836,6 @@
    "done_when": "the page is built on drafts with every service line from its own page, check-guides and citations pass, an independent reader has verified it, and the Skokie pattern is followed",
    "score": 3.0,
    "found_utc": "2026-12-16T12:17Z"
-  },
-  {
-   "id": "ACQ-1147",
-   "task": "Review religious-practice-assisted-living-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:religious-practice-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "claude/guide-religious-practice-al build commit (ACQ-1063)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/religious-practice-assisted-living-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-16T12:35Z"
   }
  ],
  "completed": [
@@ -30132,6 +30096,92 @@
     "ref": "349"
    },
    "done_utc": "2026-12-16T12:29Z"
+  },
+  {
+   "id": "ACQ-1147",
+   "task": "Review religious-practice-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:religious-practice-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "claude/guide-religious-practice-al build commit (ACQ-1063)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/religious-practice-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-16T12:35Z",
+   "result": "Independent reader review of d4cc85c (agent in this session): 14 quotations FOUND; 30 claims scope-checked; 1 scope defect (rules scope omitted Supportive Living), 1 figure (48-hour menus read as a week); 2 corrections required; 2 recommended additions (295.200 religious services, 295.4020(e) emergency response system). Verdict: publish-ready after corrections. All applied in one commit, faf28d8.",
+   "verdicts": [
+    {
+     "target": "d4cc85c",
+     "verdict": "publish-ready after corrections"
+    }
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/religious-practice-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-16T12:39Z"
+  },
+  {
+   "id": "ACQ-1148",
+   "task": "Verify the corrections to religious-practice-assisted-living-illinois (faf28d8)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:religious-practice-assisted-living-illinois:faf28d8",
+   "priority": 1,
+   "evidence": "claude/guide-religious-practice-al faf28d8",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T12:39Z",
+   "result": "Reader check of faf28d8 by an independent agent: every changed sentence has the same scope as its source (295.200 exclusions of nursing homes and Supportive Living; 295.8000(a)(4) 48 hours; 295.2030(a); 295.200 religious services; 295.4020(e)); quotecheck 15/15. Corrections verified.",
+   "verdicts": [
+    {
+     "target": "faf28d8",
+     "verdict": "Corrections verified"
+    }
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/religious-practice-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-16T12:41Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1063",
+   "task": "Build a family guide for a parent who keeps kosher, Sabbath, halal or another religious practice and is moving to assisted living or memory care in Illinois: what 77 Ill. Adm. Code 295.8000 (food service: 'accommodate residents' preferences', 'in no way limits a resident's choice regarding his/her diet') and 295.6000 (residents' rights, free exercise of religion) say, and the questions to ask on a tour (kitchen supervision, sealed meals, extra charges, Sabbath and holiday routines, prayer space), with no community named or ranked; rules read from the official JCAR text; statute-cited, so a review PR against main with an independent reader; not before 16 Dec 12:00Z (guide cap: ACQ-1060 takes 15 Dec).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:religious-diet-practice-assisted-living-illinois",
+   "not_before_utc": "2026-12-16T12:00Z",
+   "priority": 2,
+   "evidence": "Search-presence finding 14 Dec 2026 (lab sprint markets, sub-agent web search): page one for 'kosher assisted living Skokie' is the JUF Guide category page and directories (seniorliving.org, caring.com, aplaceformom.com); 'assisted living keep kosher questions to ask' returns national articles that cite no Illinois rule; no family-written Illinois page; no halal page found. Population within reach: West Rogers Park about 25,000 Jewish residents, nearly all Orthodox (WBEZ, 4 Aug 2023); Skokie 67,824 (2020 census). No guide on main covers it (131 slugs, no 'kosher' in build-guides.py, 14 Dec).",
+   "expected_tour_acquisition_value": "Families in Skokie, West Rogers Park and Evanston for whom diet and practice decide which communities they will tour search this at the tour stage; a page with the tour questions leads straight to the tour checklist and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built with every source fetched and checked (Part 295 text read from JCAR, not paraphrased); five checks and the quotation checker pass; independent reader packet; review PR recorded",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-14T19:02Z",
+   "note": "Guide cap: 14 Dec used, 15 Dec taken by ACQ-1060. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Guide religious-practice-assisted-living-illinois built (d4cc85c), reviewed by an independent agent (publish-ready after corrections: 1 scope defect, 1 figure), corrected (faf28d8) and Corrections verified. Review PR #352 against main (ilga.gov citations, so not drafts). test.js 821/821, check-guides 8749/0, every tools/test_* and mobile-nav pass, quotecheck 15/15. Sources: 77 IAC 295.6000, 295.8000, 295.2030, 295.200, 295.4020, read on ftp.ilga.gov 16 Dec 2026. No community named.",
+   "sources": [
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950H80000R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950F60000R.html"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #352"
+   },
+   "done_utc": "2026-12-16T12:41Z"
   }
  ],
  "blocked": [],
@@ -30142,7 +30192,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1042 done 2026-12-16T12:29Z: Review PR #349 against main from current main (claude/elder-abuse-slp-2027, d224d99): one dated paragraph on illinois-elder-abuse-reporting saying that from 1 …",
+ "last_verified_action": "ACQ-1063 done 2026-12-16T12:41Z: Guide religious-practice-assisted-living-illinois built (d4cc85c), reviewed by an independent agent (publish-ready after corrections: 1 scope defect, 1 figure)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31180,25 +31230,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:37Z",
+   "utc": "2026-12-16T12:41Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 1095
+    "tasks": 1219,
+    "projects": 589
    },
-   "mark_utc": "2026-12-16T12:29:15Z",
-   "productive_min": 13,
+   "mark_utc": "2026-12-16T12:41:08Z",
+   "productive_min": 16,
    "deliverables": [
     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
     "pr:348",
     "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
-    "pr:349"
-   ],
-   "current": {
-    "what": "ACQ-1147",
-    "since_utc": "2026-12-16T12:35Z"
-   }
+    "pr:349",
+    "project:PJ30 search",
+    "review_packet:ops/reviews/religious-practice-assisted-living-illinois.md",
+    "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
+    "guide:PR #352"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -39537,9 +39588,10 @@
      335,
      339,
      342,
-     346
+     346,
+     352
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
     "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
@@ -39591,9 +39643,11 @@
     "open_prs": [
      341,
      345,
-     348
+     348,
+     350,
+     351
     ],
-    "owner_open": 3,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
@@ -60491,7 +60545,7 @@
     "metric": "Per page at each Search Console read (16, 23, 30 Dec, 4 Jan): position, impressions, clicks; assessment starts and tour-form views among search visitors. BASELINE (read of 9 Dec, 9 Nov-6 Dec; impressions, position, clicks): illinois-medicaid-estate-recovery 122, 8.0, 1; illinois-medicaid-long-term-care 22, 8.0, 0; illinois-supportive-living-program 35, 9.5, 1; illinois-care-facility-complaint 49, 11.4, 0; illinois-nursing-home-preadmission-screening 184, 11.7, 1; illinois-assisted-living-involuntary-move-out 12, 15.0, 0; illinois-benefit-access-program 290, 15.2, 4.",
     "why": "13 Dec 2026: supervising session task ACQ-987 from Make's Search Console read of 9 Dec; last 7 days 14 qualified visitors, 2 from search, 0 inquiries. A page moving from the foot of page one into the top five gets several times the clicks; a new guide starts at nothing.",
     "plan": "Up to three pages a day in the order above (supervising session, 14 Dec 2026: it was one a day, and on 14 Dec from 02:18 to 04:00Z three sessions found nothing they were allowed to build; the pages do not confound each other, since each has its own baseline and its own 28 days; these pull requests count among the day's six fixes of BUILD WHAT YOU FIND), each as its own review pull request for the day's package: results-page comparison for the main query; title and meta description in the query's words with the answer; first two sentences of the short answer answer the query; up to three true inbound links from the highest-impression guides (Medicare guide first); every touched fact re-read at its source; an independent reader checks every changed sentence. Not: new guides, unsourced claims, changed figures, structured-data tricks, tour form, privacy page.",
-    "next_step": "16 Dec from 12:00Z: rebase both branches on main, rerun the suites, open the move-out title PR first, then the preadmission link PR, inside that day's allowance; 16 Dec Search Console read after #297.",
+    "next_step": "23 Dec Search Console read: position, impressions and clicks of illinois-assisted-living-involuntary-move-out and illinois-nursing-home-preadmission-screening against the 9 Dec baseline; from 24 Dec page 5's title element is allowed (28-day rule)",
     "kill_when": "At the 4 Jan read no shipped page has gained three positions or doubled its clicks: stop and write what the results pages rewarded instead.",
     "id": "PJ30",
     "status": "waiting",
@@ -60551,10 +60605,16 @@
       "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
       "result": "15 Dec, 15:0xZ: both branches exist unchanged (claude/near-page-one-move-out f447bca, claude/near-page-one-preadmission-link 3958149, each reader-checked 14 Dec). Not opened: the repository already shows ten review PRs opened on 15 Dec (#329-#338, 12:27-14:18Z), at least six of them live-page improvements or fixes, so the day's allowance (3 improvements, 6 fixes under BUILD WHAT YOU FIND, which PJ30's plan counts these among) is used. Artifact: this count from the pulls API.",
       "stage": "search"
+     },
+     {
+      "utc": "2026-12-16T12:39Z",
+      "run": "cse_014eaiScy4rFiQsBs3vebcUu",
+      "result": "16 Dec 2026: both branches merged with current main (claude/near-page-one-move-out b9f557b8, claude/near-page-one-preadmission-link c9423eb4), the build leaves git status clean, test.js 821/821, check-guides 8673/0. Review PRs opened: #350 (move-out title and description; before 12 impressions, 0 clicks, position 15.0) and #351 (preadmission link; target before 184 impressions, 1 click, position 11.7), from Search Console 9 Nov-6 Dec read 9 Dec. Counted among the day's fixes under BUILD WHAT YOU FIND, as the project's plan says.",
+      "stage": "search"
      }
     ],
-    "not_before_utc": "2026-12-16T12:00Z",
-    "updated_utc": "2026-12-15T14:37Z"
+    "not_before_utc": "2026-12-23T12:00Z",
+    "updated_utc": "2026-12-16T12:39Z"
    },
    {
     "name": "Every answer becomes a place where families see us: one next step to warm answerers",
