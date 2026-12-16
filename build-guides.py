@@ -22127,6 +22127,105 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "elderly-parent-refuses-to-bathe-illinois",
+        "bridge": ("Help with bathing a few times a week is one question; "
+                   "whether your parent now needs help with several things "
+                   "every day, and where, is another."),
+        "reviewed": "2026-12-16",
+        "title": "Elderly Parent Refuses to Bathe: Help in Illinois",
+        "h1": "My elderly parent refuses to shower or bathe: what help is there in Illinois?",
+        "desc": ("A parent who won't shower or bathe: Illinois' Community "
+                 "Care Program aides, when Medicare pays for an aide, and "
+                 "where to call first."),
+        "intent": "elderly parent refuses to bathe",
+        "answer": ("In Illinois, the Department on Aging&rsquo;s Community "
+                   "Care Program says its homecare aides &ldquo;assist "
+                   "participants with personal care tasks, such as dressing, "
+                   "bathing, grooming, and following special diets.&rdquo; It "
+                   "is for people <strong>60 or older</strong> with non-exempt "
+                   "assets of " + F["ccp_assets"] + " or less and an assessed "
+                   "need for long-term care. The place to start is the "
+                   "Department&rsquo;s <strong>Senior HelpLine, "
+                   + F["ccp_line"] + "</strong>. Medicare pays for an "
+                   "aide&rsquo;s help with bathing at home only alongside "
+                   "skilled care, not on its own. A parent who is able to "
+                   "decide can still say no."),
+        "sources": srcs("idoa_ccp", "idoa_helpline", "mhha", "idoa_aps_program"),
+        "body": [
+            ("Help with bathing at home: the Community Care Program", [
+                "<p>The Illinois Department on Aging&rsquo;s page on the "
+                "Community Care Program says: &ldquo;Homecare aides also "
+                "assist participants with personal care tasks, such as "
+                "dressing, bathing, grooming, and following special "
+                "diets.&rdquo; To be eligible, the page lists being "
+                "&ldquo;60 years old or older&rdquo;, having non-exempt "
+                "assets of " + F["ccp_assets"] + " or less (your parent&rsquo;s "
+                "home, car and personal furnishings are exempt), having "
+                "&ldquo;an assessed need for long-term care&rdquo;, measured "
+                "by the Determination of Need (DON) assessment, and applying "
+                "for Medicaid and enrolling if eligible.</p>",
+                "<p>The page says services &ldquo;are coordinated on a "
+                "community level by local organizations called Care "
+                "Coordination Units (CCUs)&rdquo;. To find yours, call the "
+                "Senior HelpLine at <strong>" + F["ccp_line"] + "</strong> "
+                "(711 for Illinois Relay), &ldquo;Monday through Friday, "
+                "from 8:30 a.m. to 5:00 p.m.&rdquo; "
+                '<a href="/guides/illinois-community-care-program/">Can my '
+                "parent get paid help at home in Illinois?</a> covers the "
+                "program&rsquo;s other services and how the assessment "
+                "works.</p>",
+            ]),
+            ("What Medicare pays for, and what it does not", [
+                "<p>Medicare&rsquo;s page on home health services covers "
+                "&ldquo;Part-time or intermittent home health aide care (only "
+                "if you&rsquo;re also getting skilled nursing care, physical "
+                "therapy, speech-language pathology services, or occupational "
+                "therapy at the same time)&rdquo;, and its examples include "
+                "&ldquo;Bathing or grooming&rdquo;. Your parent must also need "
+                "part-time or intermittent skilled services and be "
+                "&ldquo;homebound,&rdquo; as the page defines it. When those "
+                "conditions are met, &ldquo;You pay nothing for covered home "
+                "health services.&rdquo;</p>",
+                "<p>Among the things Medicare does not pay for, the same page "
+                "lists &ldquo;Custodial or personal care that helps you with "
+                "daily living activities (like bathing, dressing, or using the "
+                "bathroom), when this is the only care you need&rdquo;. So a "
+                "parent whose only need is help with bathing does not qualify "
+                "through Medicare. The page describes Medicare&rsquo;s own "
+                "coverage; a parent in a Medicare Advantage plan should ask the "
+                "plan. "
+                '<a href="/guides/medicare-home-health-care/">Does Medicare '
+                "pay for a home health aide or nurse at home?</a> explains the conditions in "
+                "full.</p>",
+            ]),
+            ("If your parent keeps refusing", [
+                "<p>Families often find that the hardest part is the refusal "
+                "itself. What lies behind it, and how to approach it, is for "
+                "your parent&rsquo;s doctor to judge, not this guide; you can "
+                "tell the doctor what you have noticed, and since when.</p>",
+                "<p>If you believe your parent can no longer look after "
+                "themselves and is at risk, the Department on Aging says its "
+                "Adult Protective Services Program &ldquo;investigates reports "
+                "of abuse, neglect, exploitation, and self-neglect of adults "
+                "age 60 or older, and adults age 18-59 with disabilities living "
+                "in the community.&rdquo; Its statewide, 24-hour hotline is "
+                "<strong>1-866-800-1409</strong> (711 for Illinois Relay). That "
+                "page does not say that APS can make anyone accept help.</p>",
+            ]),
+            ("When help at home is no longer enough", [
+                "<p>If bathing is one of several things your parent now needs "
+                "help with every day, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">'
+                "Home care or assisted living for a parent in Illinois</a> "
+                "compares what each costs and what pays for it. "
+                "The free <a href=\"/\">six-question assessment</a> on this "
+                "site walks through how much help your parent needs. It asks "
+                "for no name, no email and no phone number to see results, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -22636,8 +22735,10 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-supportive-living-program",
         "illinois-home-delivered-meals"],
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide replaces
+    # medicare-fast-appeal-hospital-rehab-discharge (keeps 2 inbound).
     "medicare-home-health-care": [
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "elderly-parent-refuses-to-bathe-illinois",
         "does-medicare-pay-for-palliative-care",
         "illinois-home-caregiver-background-check"],
     "medicare-extra-help-prescription-drug-costs": [
@@ -22740,8 +22841,10 @@ RELATED = {
     # guide here (still named from other guides).
     # 13 Dec 2026 (ESCG worker): the move-in-or-assisted-living guide replaces
     # senior-care-cost-calculator here.
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide replaces
+    # adult-day-care-medicare-illinois-va (keeps 2 inbound).
     "home-care-or-assisted-living-illinois": [
-        "adult-day-care-medicare-illinois-va",
+        "elderly-parent-refuses-to-bathe-illinois",
         "home-modifications-stair-lift-ramp-illinois",
         "parent-move-in-with-you-or-assisted-living-illinois"],
     "moving-parent-to-illinois-from-another-state": [
@@ -23094,6 +23197,12 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "pay-for-memory-care-illinois",
         "dementia-evaluation-parent-illinois"],
+    # 16 Dec 2026 (ESCG worker ACQ-1170): the bathing guide, named from
+    # home-care-or-assisted-living-illinois and medicare-home-health-care.
+    "elderly-parent-refuses-to-bathe-illinois": [
+        "illinois-community-care-program",
+        "medicare-home-health-care",
+        "home-care-or-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -24078,6 +24187,11 @@ CARDS = {
         "The state's assisted living page sets no minimum age, Medicare pays "
         "for no long-term care, and state programs draw age lines at 60, 64 "
         "and 65."),
+    "elderly-parent-refuses-to-bathe-illinois": (
+        "Staying at home",
+        "Elderly parent refuses to shower or bathe",
+        "Illinois' Community Care Program aides, when Medicare pays for "
+        "help with bathing, and where to call first."),
 }
 
 
