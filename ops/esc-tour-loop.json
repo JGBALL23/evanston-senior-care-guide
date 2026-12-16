@@ -29991,10 +29991,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T03:22Z",
-  "event": "Make controller: Make timer: recovery, waiting work, wake time or pickup (gsc read 9 Dec)",
-  "picked": "ACQ-1141 done, ACQ-1142 done",
-  "why": "Worked: PACE guide quotation corrected after Habitat Health changed its page (PR #347, reader-verified); stopped: no-worthwhile-work; resume: window opens 12:00Z"
+  "utc": "2026-12-16T03:58Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none",
+  "why": "Night watch: monitoring only"
  },
  "last_verified_action": "ACQ-1142 done 2026-12-16T03:21Z: Independent reader agent (fresh context, this session) checked commit 3431f5c on claude/accuracy-20261216 (PR #347): quotecheck 6/6 FOUND, 5 cited pages readab…",
  "last_stop": {
@@ -31033,19 +31033,105 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeiV4K9UkwagK15xjX",
-   "utc": "2026-12-16T03:58Z",
-   "since_utc": "2026-12-16T03:56Z",
-   "stock_ready_start": 210,
-   "time_s": {
-    "monitor": 130
-   },
-   "mark_utc": "2026-12-16T03:58:10Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T03:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeiV4K9UkwagK15xjX",
+    "start_utc": "2026-12-16T03:56Z",
+    "end_utc": "2026-12-16T03:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 8,
+     "chars": 38216,
+     "status_calls": 1,
+     "status_chars": 26282,
+     "refused": 1
+    },
+    "refused_by": {
+     "close: backlog discovery is due and this session": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 300,
+    "next_due_utc": "2026-12-16T08:58Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 25.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Window closed 04:00Z (22:00 Chicago); only the monitoring pass was eligible: done (site ok, 0 tour requests, 0 new replies, PRs unchanged). No ready tasks, sweeps, planning, frontier or package due; waiting on Joseph: ACQ-1009, 1013, 1019, 1118.",
+    "resume_when": "Window opens 2026-12-16T12:00Z (ACQ-1035, 1042, 1063, 1069 due); next monitor 08:44Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-16T03:58Z",
+      "run": "cse_014eaiSeiV4K9UkwagK15xjX",
+      "explorations": 0,
+      "avenue_classes": [],
+      "tasks_added": 0,
+      "skipped": "outside the 6 AM-10 PM Chicago operating window (closed 04:00Z): addendum CAPACITY allows only the night watch",
+      "rest_hours": 24
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
     "start_utc": "2026-12-16T03:11Z",
@@ -39027,111 +39113,15 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc2m58R243E49cB73K",
-    "start_utc": "2026-12-13T18:10Z",
-    "end_utc": "2026-12-13T18:15Z",
-    "launch": "completion of cse_014eaiSeWhdrGLWC6dWaeVrR",
-    "time_by_kind": {
-     "lab": 4,
-     "close": 2
-    },
-    "helper": {
-     "calls": 11,
-     "chars": 41260,
-     "status_calls": 2,
-     "status_chars": 39317,
-     "refused": 1
-    },
-    "outcome": "Worked: lab assumption 10 tested (winter is the inquiry surge, not quiet; 24 Dec-8 Jan treated as peak); stopped: context-full; resume: next session takes lens channels or operations",
-    "done": 1,
-    "changed": 2,
-    "tasks": "lab:assumptions built packet",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 33.2,
-    "productive_min": 1,
-    "deliverables": [
-     "lab:assumptions built packet:ops/research/assumption-winter-quiet-2026-12-13.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure, two status reads, addenda and lab rules, two research sub-agent reports. Done: lens assumptions (assumption 10, Further 8 Dec 2025 data re-read; research note and GROWTH-LOOP rewrite). Lens channels: outside look found only RoundTable/Evanston Now news pitches, already pitched 28 Nov (PJ02, read 14 Dec); not recorded (under 10 minutes by helper clock). Projects: all 20 live wait on dated reads (earliest PJ03 22:15Z). Package cut done today; no ready task; stock at 265.",
-    "resume_when": "now: next session takes lens channels (suggested question: one answering organisation's own family channel for January) or operations at 19:42Z",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "channels"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/research/assumption-winter-quiet-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens channels",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T03:22Z",
+   "written_utc": "2026-12-16T03:58Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-16T03:53Z",
-     "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-12-16T04:00Z",
+     "utc": "2026-12-16T08:58Z",
      "what": "night watch: monitoring pass"
-    },
-    {
-     "utc": "2026-12-16T08:44Z",
-     "what": "monitor"
     },
     {
      "utc": "2026-12-16T12:00Z",
@@ -39144,6 +39134,14 @@
     {
      "utc": "2026-12-16T12:00Z",
      "what": "ACQ-1063"
+    },
+    {
+     "utc": "2026-12-16T12:00Z",
+     "what": "ACQ-1069"
+    },
+    {
+     "utc": "2026-12-16T12:00Z",
+     "what": "operating window opens"
     }
    ]
   },
@@ -39203,7 +39201,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Next: night watch monitoring after 04:00Z, monitor 08:44Z, ACQ-1035/ACQ-1042 at 12:00Z when the window opens, package cut 14:00Z (include accuracy PR #347, reader-verified). Waiting on Joseph: ACQ-1009 tour-form source tags, ACQ-1013, ACQ-1019 cdelaw.org host, ACQ-1118 merge of #341.",
+  "next_discovery": "Window reopens 12:00Z 16 Dec with ACQ-1035, 1042, 1063, 1069 due and the package cut at 14:00Z; night monitor ~08:30Z. Waiting on Joseph: ACQ-1009 (tour-form source tags), 1013, 1019, 1118 (merge of PR #341).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -40202,8 +40200,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-16T03:53Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "2026-12-17T03:58Z",
+   "empty_streak": 2,
    "log": [
     {
      "utc": "2026-12-15T15:53Z",
@@ -41835,16 +41833,13 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-15T15:53Z",
-    "run": "cse_014eaiSemWNvNUkbvF89RZFF",
-    "explorations": 2,
-    "avenue_classes": [
-     "needs",
-     "quality"
-    ],
+    "utc": "2026-12-16T03:58Z",
+    "run": "cse_014eaiSeiV4K9UkwagK15xjX",
+    "explorations": 0,
+    "avenue_classes": [],
     "tasks_added": 0,
-    "skipped": "the third avenue class (search or channels) was explored at 15:26Z by the previous session (search-oxygen-copd, channels-nu-neighborhood-news) with no new evidence since; a repeat 30 minutes later wo…",
-    "rest_hours": 12
+    "skipped": "outside the 6 AM-10 PM Chicago operating window (closed 04:00Z): addendum CAPACITY allows only the night watch",
+    "rest_hours": 24
    }
   },
   "package": {
