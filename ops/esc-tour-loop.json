@@ -33353,10 +33353,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:49Z",
+   "utc": "2026-12-16T23:51Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 20,
+   "productive_min": 23,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
@@ -33372,13 +33372,10 @@
    ],
    "time_s": {
     "tasks": 1609,
-    "discovery": 66
+    "discovery": 66,
+    "discovery: nothing found": 86
    },
-   "mark_utc": "2026-12-16T23:49:55Z",
-   "current": {
-    "what": "explore:channels:younger-onset-dementia-family-programs",
-    "since_utc": "2026-12-16T23:48Z"
-   }
+   "mark_utc": "2026-12-16T23:51:21Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42828,6 +42825,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T23:51Z",
+     "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
+     "key": "channels-younger-onset-dementia-family-programs",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Research agent 16 Dec 2026, after excluding orgs already in ops (Mesulam F118/em-1209vag/em-1216a01, Lorenzo's House em-1217g03, Advocate Memory Center em-1214a, Alzheimer's Association chapter listings-2026-12-05, City of Evanston Dementia Friendly ACQ-025/PJ06). New: (1) UChicago Medicine Memory Center 'Now What?' p…"
+    },
+    {
      "utc": "2026-12-16T23:38Z",
      "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
      "key": "needs-state-agency-notices-nov-dec-2026",
@@ -44403,17 +44410,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 4 Dec 2026: Gmail sent copies of the 13 partner emails of 14:33-14:41Z (full content), curl of their 10 unique links, live who-to-call page. Clean: right sender name and address, direct links all 200 with tags kept, disclosure and signature on all 13, quoted hotline numbers match the live page. Nothing to fix; in…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:07Z",
-     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-     "key": "frontier-f854",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Netlify user agents for /guides/parent-living-alone-lonely-illinois/ (curl 36 with 32 errors, publish check 2, one browser 404 before deploy) and topk of 404 URLs 12:35-15:05Z (only wp-admin and traffic-advice); curl of the page (200). Clean: every 404 on the new pages came before the 12:30Z deploy. C…",
      "verdict": "drop"
     }
    ],
