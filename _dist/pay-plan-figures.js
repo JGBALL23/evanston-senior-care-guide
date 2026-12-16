@@ -24,10 +24,10 @@
     "pna": "$120",
     "snf_coins": "$217",
     "snf_coins_2027": "$222",
-    "va_mapr_aa_single": "$29,093",
-    "va_networth_limit": "$163,699",
+    "va_mapr_aa_single": "$30,141",
+    "va_networth_limit": "$169,593",
     "va_nh_medicaid_rate": "$90",
-    "va_survivor_aa_single": "$18,697"
+    "va_survivor_aa_single": "$19,371"
   });
   if (typeof module === "object" && module.exports) module.exports = F;
   else root.PAY_PLAN_F = F;
