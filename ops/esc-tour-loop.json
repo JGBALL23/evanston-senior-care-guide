@@ -836,6 +836,25 @@
    "found_utc": "2026-12-16T21:00Z",
    "not_before_utc": "2026-12-17T13:20Z",
    "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
+  },
+  {
+   "id": "ACQ-1215",
+   "task": "Build (review PR against main): guide 'Illinois long-term care ombudsman for a parent in assisted living or a nursing home: who to call in Evanston, Cook and Lake County'. It covers what the program does (free, resident-directed, IDoA page), who may contact it (including families considering placement), the regional program by area as IDoA's list and the City of Evanston's page print them (City HHS for Evanston; Legal Aid Chicago for suburban Cook outside Evanston and for Lake County; Chicago's own office), the HelpLine as the fallback, and when the facility complaint route (IDPH) is the other door. Office names and role mailboxes only, never a person's name. Distinct from illinois-home-care-ombudsman-program (a different program) and illinois-care-facility-complaint (the IDPH complaint process).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:illinois-long-term-care-ombudsman-regional",
+   "evidence": "Search Console read by Make on 16 Dec 2026 (period 16 Nov-13 Dec): 'illinois assisted living ombudsman' 19 impressions at position 45.9, 'nursing home abuse hotline illinois' 3 at 62.7, 'illinois nursing home abuse' 4 at 82.3; no live guide is about the long-term care ombudsman (main's slugs read 16 Dec; the only ombudsman guide is the home care program). The State program's reply of 16 Dec (ACQ-1213) confirmed that families should go to the regional program; IDoA's regional list (updated 2/17/2025) and the City's page were read on 16 Dec.",
+   "expected_tour_acquisition_value": "Ranks a page for a query families of current and prospective residents search, in Q1-2 local intent (Evanston and North Shore regional offices on the first screen); IDoA says the program serves families considering placement, the decision-stage reader the tour path is for.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's verdict; or a recorded reason no page is right.",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T23:09Z"
   }
  ],
  "completed": [
@@ -32894,13 +32913,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:08Z",
+   "utc": "2026-12-16T23:09Z",
    "since_utc": "2026-12-16T22:56Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 749
+    "tasks": 749,
+    "discovery": 57
    },
-   "mark_utc": "2026-12-16T23:08:29Z",
+   "mark_utc": "2026-12-16T23:09:26Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
@@ -42314,9 +42334,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "2026-12-16T23:24Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-16T23:09Z",
+     "run": "cse_014eaiSe3PpPFXfAw445H188",
+     "key": "search-illinois-ltc-ombudsman-query",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Make's Search Console read of 16 Dec (16 Nov-13 Dec) and main's slugs (read 16 Dec). Passed: 'illinois assisted living ombudsman' (19 impressions, position 45.9) plus the two nursing-home abuse queries; no live guide covers the long-term care ombudsman. Built as ACQ-1215 on the IDoA regional list and the City page, bo…"
+    },
     {
      "utc": "2026-12-16T20:24Z",
      "run": "cse_014eaiSdU3ri1VPu34df5HVE",
@@ -43899,17 +43929,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026 (Playwright; the site renders only with JavaScript): evchamber.com home, /membership, /resources (/membership/9 is 404); one web search (third-party profiles: 501(c)(6), dues assessed by organization size, 300+ dues-paying members). The Business Directory lists dues-paying members; the Resources page h…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:03Z",
-     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-     "key": "frontier-f849",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: halab.northwestern.edu/hearing-loss-support (names HLAA North Shore and Lincoln Park chapters as active; Lincoln Park site hearinglosschicagolp.org answers 403); hlaa-cns.org home, additional-resources, contact-us, hospital-safety-1. HLAA Chicago North Shore meets monthly at North Shore Senior Center …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
