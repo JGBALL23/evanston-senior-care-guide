@@ -539,9 +539,16 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    Re-pinned again 2026-12-15 (ESCG worker ACQ-500): the medical-equipment guide
    now prints home oxygen figures read from Medicare.gov on 15 Dec 2026, not on
    its 17 Nov review date, so its footnote names that exception. Still exact:
-   these eight guides and no other. */
-check("only the IL, cost, SLP, PACE, moving-belongings, guardianship, meals and medical-equipment guides carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston");
+   these eight guides and no other.
+   Re-pinned again 2026-12-16 (ESCG worker ACQ-1204; reader check of 16 Dec 2026
+   in ops/reviews/live/home-care-or-assisted-living-illinois.md): the home care
+   or assisted living guide now prints federal and Illinois wage rules read from
+   the Department of Labor on 16 Dec 2026, not on its 27 Nov review date, so its
+   footnote names that exception. Still exact: these nine guides and no other. */
+check("only the IL, cost, SLP, PACE, moving-belongings, guardianship, meals, medical-equipment and home-care guides carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,home-care-or-assisted-living-illinois,illinois-home-delivered-meals,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston");
+check("home care guide: the sources footnote dates the wage rules to 16 December 2026",
+  /Every figure on this page was read from the source listed above on 27 November 2026, except the federal and Illinois wage rules in the section on round-the-clock care at home, read from the Department of Labor pages on 16 December 2026\./.test(flat(page["home-care-or-assisted-living-illinois"])));
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",

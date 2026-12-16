@@ -9907,6 +9907,9 @@ GUIDES = [
     },
     {
         "slug": "home-care-or-assisted-living-illinois",
+        "figures_except": ("the federal and Illinois wage rules in the section "
+                           "on round-the-clock care at home, read from the "
+                           "Department of Labor pages on 16 December 2026"),
         "bridge": ("Comparing what each option costs is a different question from "
                    "knowing how much help your parent needs, and when."),
         "reviewed": "2026-11-27",
@@ -10094,9 +10097,12 @@ GUIDES = [
                 "24-hour shifts who do not live in the home must be paid overtime "
                 "for hours over 40 in a workweek. Under the fact sheet, a worker "
                 "lives in when they live, work and sleep in the home seven days a "
-                "week, or &ldquo;for five days a week (120 hours or more)&rdquo;; a "
-                "caregiver who stays three or four nights a week is not a live-in "
-                "worker under that definition.</p>",
+                "week, or &ldquo;for five days a week (120 hours or more)&rdquo;, "
+                "and also when they stay fewer than 120 hours but &ldquo;five "
+                "consecutive days or nights&rdquo; in the home. A caregiver who "
+                "stays fewer nights than that, or works there only for a short "
+                "period such as two weeks, is not a live-in worker under the "
+                "fact sheet.</p>",
                 "<p>Illinois law goes further. The Illinois Department of Labor "
                 "says the state&rsquo;s Minimum Wage Law now covers domestic "
                 "workers, including people employed in a caregiver role in "
@@ -10130,9 +10136,6 @@ GUIDES = [
                 "href=\"/guides/illinois-hire-family-member-caregiver/\">guide to "
                 "paying a family member as a caregiver</a> covers when "
                 "Illinois&rsquo;s Community Care Program can pay a relative.</p>",
-                "<p>The federal and Illinois wage rules in this section were read "
-                "from the Department of Labor pages listed below on 16 December "
-                "2026.</p>",
             ]),
             ("What Illinois pays for in an assisted living setting: Supportive Living", [
                 "<p>Illinois runs the Supportive Living Program, which the Department "
