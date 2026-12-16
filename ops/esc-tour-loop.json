@@ -876,14 +876,14 @@
    "found_utc": "2026-12-16T23:38Z"
   },
   {
-   "id": "ACQ-1225",
-   "task": "Check the sentences commit eea10d2 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "id": "ACQ-1227",
+   "task": "Check the sentences commit e63a2d7 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-home-caregiver-background-check:eea10d2",
+   "key": "verify-live:illinois-home-caregiver-background-check:e63a2d7",
    "priority": 1,
-   "evidence": "commit eea10d2 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit e63a2d7 on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -891,17 +891,17 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:39Z"
+   "found_utc": "2026-12-16T23:43Z"
   },
   {
-   "id": "ACQ-1226",
-   "task": "Check the sentences commit ef4ce5a on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
+   "id": "ACQ-1228",
+   "task": "Check the sentences commit 0be9b92 on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:younger-onset-dementia-care-illinois:ef4ce5a",
+   "key": "verify-live:younger-onset-dementia-care-illinois:0be9b92",
    "priority": 1,
-   "evidence": "commit ef4ce5a on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit 0be9b92 on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -909,7 +909,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:40Z"
+   "found_utc": "2026-12-16T23:43Z"
   }
  ],
  "completed": [
@@ -32147,6 +32147,61 @@
     "ref": "371"
    },
    "done_utc": "2026-12-16T23:37Z"
+  },
+  {
+   "id": "ACQ-1225",
+   "task": "Check the sentences commit eea10d2 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:eea10d2",
+   "priority": 1,
+   "evidence": "commit eea10d2 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:39Z",
+   "result": "Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H): reopened: 3 scope defects, corrected in e63a2d7. Corrections applied in one commit; second reader check queued.",
+   "verdicts": [
+    "reopened: 3 scope defects, corrected in e63a2d7"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
+   },
+   "done_utc": "2026-12-16T23:43Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1226",
+   "task": "Check the sentences commit ef4ce5a on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:younger-onset-dementia-care-illinois:ef4ce5a",
+   "priority": 1,
+   "evidence": "commit ef4ce5a on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:40Z",
+   "result": "Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H): publish-ready after corrections: 1 scope defect, corrected in 0be9b92. Corrections applied in one commit; second reader check queued.",
+   "verdicts": [
+    "publish-ready after corrections: 1 scope defect, corrected in 0be9b92"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-16T23:43Z"
   }
  ],
  "blocked": [],
@@ -32157,7 +32212,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1217 done 2026-12-16T23:37Z: Review PR #371 against main (branch claude/responsible-party-assisted-living, head 5ce2d6d). Read 16 Dec 2026 with curl from ftp.ilga.gov (full validation): 21…",
+ "last_verified_action": "ACQ-1226 done 2026-12-16T23:43Z: Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H): publish-ready after corrections: 1 scope defect, corrected in 0be9b92. Corrections applied in one c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33195,24 +33250,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:41Z",
+   "utc": "2026-12-16T23:43Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 12,
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "pr:371"
+    "pr:371",
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md"
    ],
    "time_s": {
-    "tasks": 918,
+    "tasks": 1199,
     "discovery": 66
    },
-   "mark_utc": "2026-12-16T23:38:24Z",
+   "mark_utc": "2026-12-16T23:43:05Z",
    "current": {
-    "what": "ACQ-1225",
-    "since_utc": "2026-12-16T23:39Z"
+    "what": "ACQ-1227",
+    "since_utc": "2026-12-16T23:43Z"
    }
   },
   "monitor": {
