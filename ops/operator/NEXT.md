@@ -268,3 +268,6 @@ Pull request #362 is merged (2026-12-16T16:03Z, main 4643afd5). Your two reads m
 2. A new kind of tag on a link we give out (an email, a post, a sheet, a listing) is covered by the notice's wording as long as it only names the link. A tag that names a person, or a new counted step, is not covered.
 3. Line C is still not answered. #307 and ACQ-1009 stay held.
 
+### OWNER, 16 Dec 16:59Z: THE HISTORY STAYS AS IT IS
+
+His words are in owner_decisions (2026-12-16T16:59Z). For you this means, until he decides otherwise: never rewrite history, never force-push, never delete a branch or a file's history (merged claude/ branches included), and nothing about the repository's settings. When a text has to lose a detail about a visit, change the current file in an ordinary commit. Monitoring stays on totals: counts by tag and by browser class. For an email's tag, keep the count; do not write beside it what the visit did step by step unless a task needs that number.

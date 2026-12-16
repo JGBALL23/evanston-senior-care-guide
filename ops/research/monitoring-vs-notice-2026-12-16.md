@@ -55,3 +55,5 @@ The scoreboard says so from 16 Dec (scoreboard.note): rows hold visits, the seri
 - Kept: rule texts that define the genuine-visitor test (a US residential network, any state) describe no visit; the worker's own Playwright phone walks are not visitors; bot and crawler notes keep no address.
 
 Checks after the scrub: no IPv4 address in ops/ except 127.0.0.1 in a finished task about a local test server; no suburb or "residential" beside a tag in the files above.
+
+Second pass, 16 Dec 2026 (supervising session). A wider search of the current files found texts the first pass had left: in ops/cloud.json sixteen fragments (a town, a network kind, a browser version or a clock time beside one visit, and two that spoke of one client returning), in ops/esc-tour-loop.json two (one beside an email's tag), in one proposal and two research files one each. Each now gives its count and its tag or source only. One first name in a quoted instruction is replaced by '[a staff member]'. No count changed. History is not rewritten.

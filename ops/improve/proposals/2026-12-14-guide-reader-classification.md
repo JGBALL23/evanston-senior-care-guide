@@ -9,7 +9,8 @@ A. MONITOR RULE (no site change). For a browser-category guide hit: genuine when
 No change loosens a check, a reader, a disclosure or a gate.
 
 EVIDENCE ADDED THE SAME DAY (request log, 15:51Z-17:00Z, after the 09:43Z monitor; no addresses kept here). Browser hits from home or office broadband that also fetched /styles.css, none with a beacon because all landed on guides:
-1. em-1210s31 on the SHIP guide, three loads 16:28-17:00Z, current Edge, Chicago northwest suburbs.
-2. em-1208p41 on the Evanston who-to-call guide 16:04Z, current Firefox, Evanston.
-3. The VA Aid and Attendance guide 15:51Z, current Chrome, referrer outlook.cloud.microsoft (a person clicking in Outlook on the web), on a regional cable network, but geolocated to the US centre point.
+1. em-1210s31 on the SHIP guide: three loads, a current browser.
+2. em-1208p41 on the Evanston who-to-call guide: one load, a current browser.
+3. The VA Aid and Attendance guide: one load, a current browser, from a mail client's web page; its place was unknown to the host (the US centre point).
+(16 Dec 2026: the clock times, browsers and places of these three visits were removed from this text; the argument does not need them.)
 Under 'no beacon = crawler' all three would be dropped; under the centre-point rule the third would be. C. The centre point means 'place unknown', not 'data centre': a hit at the centre point from a consumer or regional ISP with a mail-client referrer is a person. Judge the network, not the point. The monitor due 21:43Z covers this window.

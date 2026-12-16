@@ -12,7 +12,7 @@ A rule or a practice in the monitor that classes a real browser as non-genuine b
 - Netlify request log, last 24 hours, browser category: 14 hits on the living-alone guide. Checked one by one: 11 within one second from one email tag (a mail security scanner), 1 from a Microsoft data-centre address in Boydton, Virginia, 1 from Hong Kong with a 2023 Chrome agent, 1 from the US geographic-centre point. All correctly excluded, by network, not by beacon. The one direct home landing with referrer ?tour=form at 16:48Z came from a Microsoft (Azure) address in San Antonio: also correctly excluded.
 
 ## Second look, same day
-Three browser readers on broadband (Palatine area, Evanston, and one from Outlook on the web placed at the US centre point) read guides from tagged emails between 15:51Z and 17:00Z; none could send a beacon. They fall after the 09:43Z monitor. Details without addresses in the proposal.
+Three browser readers read guides from tagged emails that afternoon; none could send a beacon. They fall after the 09:43Z monitor. Details without addresses in the proposal.
 
 ## Verdict
 CHANGE. Keep assumption 1 for the decision itself (PJ19 stands: no evidence of out-of-state deciders). Change how it is measured: today's classifications were right, but one stated reason ("no /t/ beacon") is invalid for guide landings and would drop a real guide reader on a home network. The test for a guide hit is the network (residential US, not data-centre, not the centre point), the agent, and whether the same address fetched /styles.css or /nav.js in the same minute; never the absence of a beacon.
