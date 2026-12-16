@@ -113,6 +113,12 @@ function isPrimarySource(href) {
    sentence that cites one of these and holds it to that scope, and a guide
    that uses one must still carry at least two primary sources of its own. */
 const OWN_SERVICE_SOURCES = {
+  // Skokie Hoarding Task Force (City of Evanston a member): its own 2024 guide,
+  // published by CJE SeniorLife, for who the task force is, how to reach it and
+  // the steps it advises, never a medical or legal statement. Proposed by the
+  // ESCG worker (ACQ-1160) under the owner's rule of 15 Dec 2026 as a named
+  // check change in its review pull request.
+  "parent-hoarding-unsafe-home-illinois": ["cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf"],
   // Alzheimer's Association: the 24/7 Helpline and its support groups only
   // (its help-support pages), never its statistics or research pages.
   "illinois-memory-care-assisted-living": ["alz.org/help-support/"],
