@@ -857,14 +857,14 @@
    "found_utc": "2026-12-16T23:37Z"
   },
   {
-   "id": "ACQ-1230",
-   "task": "Check the sentences commit cc5ebc6 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "id": "ACQ-1231",
+   "task": "Check the sentences commit 51c531f on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-home-caregiver-background-check:cc5ebc6",
+   "key": "verify-live:illinois-home-caregiver-background-check:51c531f",
    "priority": 1,
-   "evidence": "commit cc5ebc6 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit 51c531f on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -872,7 +872,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:47Z"
+   "found_utc": "2026-12-16T23:49Z"
   }
  ],
  "completed": [
@@ -32278,6 +32278,33 @@
     "ref": "372"
    },
    "done_utc": "2026-12-16T23:48Z"
+  },
+  {
+   "id": "ACQ-1230",
+   "task": "Check the sentences commit cc5ebc6 on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:cc5ebc6",
+   "priority": 1,
+   "evidence": "commit cc5ebc6 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:47Z",
+   "result": "Third independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on cc5ebc6: 6 changed sentences hold; 1 scope defect (residential recipient of 973.130(d) applied to a home-care parent) and 1 missing plain statement (other direct hires). Corrected in 51c531f; fourth check queued.",
+   "verdicts": [
+    "reopened: corrected in 51c531f"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
+   },
+   "done_utc": "2026-12-16T23:49Z"
   }
  ],
  "blocked": [],
@@ -32288,7 +32315,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1224 done 2026-12-16T23:48Z: Review PR #372 against main (claude/younger-onset-slp-dementia-2027, head 5faccae). Younger-onset guide now quotes 305 ILCS 5/5-5.01a(g-5) (ages 44-64 with dem…",
+ "last_verified_action": "ACQ-1230 done 2026-12-16T23:49Z: Third independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on cc5ebc6: 6 changed sentences hold; 1 scope defect (residential recipient of 973.130(d) appl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33326,7 +33353,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:48Z",
+   "utc": "2026-12-16T23:49Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
    "productive_min": 20,
@@ -33340,13 +33367,18 @@
     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "pr:372"
+    "pr:372",
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md"
    ],
    "time_s": {
-    "tasks": 1495,
+    "tasks": 1609,
     "discovery": 66
    },
-   "mark_utc": "2026-12-16T23:48:01Z"
+   "mark_utc": "2026-12-16T23:49:55Z",
+   "current": {
+    "what": "explore:channels:younger-onset-dementia-family-programs",
+    "since_utc": "2026-12-16T23:48Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
