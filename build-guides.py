@@ -8761,9 +8761,7 @@ GUIDES = [
                 "CDEL&rsquo;s page on qualifying for its programs says applicants "
                 "&ldquo;may be provided services, regardless of household income and "
                 "dependent on available resources, for assistance with guardianship "
-                "of the person petitions&rdquo;; it does not say whether its general "
-                "rules on where applicants live and on age or disability apply at "
-                "the desk. Where CDEL represents a petitioner in an adult "
+                "of the person petitions.&rdquo; Where CDEL represents a petitioner in an adult "
                 "guardianship case, the same page says applicants whose household "
                 "income is above its general guidelines may still qualify and are "
                 "charged fees on a sliding-scale basis.</p>",
