@@ -811,6 +811,24 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1163",
+   "task": "Verify the corrections to parent-hoarding-unsafe-home-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-hoarding-unsafe-home-illinois:6b890ef",
+   "priority": 1,
+   "evidence": "Commit 6b890ef on claude/guide-parent-hoarding-unsafe-home (PR #358)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-16T14:20Z"
   }
  ],
  "completed": [
@@ -30557,6 +30575,31 @@
    },
    "done_utc": "2026-12-16T14:19Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1162",
+   "task": "Apply the review packet's corrections and recommended additions to parent-hoarding-unsafe-home-illinois on PR #358 (one commit)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-hoarding-unsafe-home-illinois:9658054",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-hoarding-unsafe-home-illinois.md (16 Dec 2026): 2 scope defects, 6 recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the PR branch applying every correction and addition with its source sentence; checks pass",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T14:20Z",
+   "result": "Commit 6b890ef on claude/guide-parent-hoarding-unsafe-home (PR #358): answer now limits the APS hotline to 60+ or 18-59 with a disability living at home; response times attributed to 'What Happens After a Report Is Made' with the 72-hour scope and no separate self-neglect time; additions: nursing-facility and SLP hotlines (reporting page), Metropolitan Family Services APS line and Skokie office, CJE and North Shore Senior Center care-management numbers, call-without-name and passive neglect, forced clean-out with mental health staff, landlord repair note for renters. Legal-aid numbers from the 2024 guide left out (organisation names may have changed). test.js 821/821; check-guides.js 8750/0; quotecheck 18/18.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "6b890ef"
+   },
+   "done_utc": "2026-12-16T14:20Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -30567,7 +30610,7 @@
   "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
   "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
- "last_verified_action": "ACQ-1161 done 2026-12-16T14:19Z: Independent reader (agent in this session) reviewed parent-hoarding-unsafe-home-illinois at 9658054: 16/16 quotations found, 26 claims scope-checked, 2 scope d…",
+ "last_verified_action": "ACQ-1162 done 2026-12-16T14:20Z: Commit 6b890ef on claude/guide-parent-hoarding-unsafe-home (PR #358): answer now limits the APS hotline to 60+ or 18-59 with a disability living at home; respo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31606,22 +31649,27 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:19Z",
+   "utc": "2026-12-16T14:20Z",
    "since_utc": "2026-12-16T14:03Z",
    "stock_ready_start": 210,
    "productive_min": 10,
    "time_s": {
     "discovery": 271,
-    "tasks": 731,
+    "tasks": 775,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-16T14:19:42Z",
+   "mark_utc": "2026-12-16T14:20:26Z",
    "deliverables": [
     "demand_topic:drafts 07f3938",
     "verdict:PR #339, PR #348",
     "guide:PR #358",
-    "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md"
-   ]
+    "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md",
+    "correction:6b890ef"
+   ],
+   "current": {
+    "what": "ACQ-1163",
+    "since_utc": "2026-12-16T14:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"

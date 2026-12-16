@@ -63,3 +63,5 @@ Quotations checked: 16. Claims scope-checked: 26. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections (all 16 quotations are found word for word and every link resolves on main, but the response-time sentence is attributed to the wrong page and applied to self-neglect reports the source does not name, and the short answer gives the APS hotline without its age 60+/18-59 disability and living-at-home limits).
 
 Reader: agent in cse_014eaiSfGDmSH9g4WMMfmaAd
+
+Corrections applied: claude/guide-parent-hoarding-unsafe-home 6b890ef (PR #358), 2026-12-16, cse_014eaiSfGDmSH9g4WMMfmaAd (both required corrections; recommended additions A to F, C without the 2024 guide's legal-aid numbers).
