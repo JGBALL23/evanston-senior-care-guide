@@ -811,24 +811,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
-  },
-  {
-   "id": "ACQ-1161",
-   "task": "Review parent-hoarding-unsafe-home-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-hoarding-unsafe-home-illinois",
-   "priority": 1,
-   "evidence": "Build commit 9658054 on claude/guide-parent-hoarding-unsafe-home, PR #358 (16 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-hoarding-unsafe-home-illinois.md with its counts and verdict",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T14:16Z"
   }
  ],
  "completed": [
@@ -30547,6 +30529,34 @@
    ],
    "lesson": "Organisation sources go through OWN_SERVICE_SOURCES (per guide), not PRIMARY_HOSTS, which also requires the /sourcing/ page to name the host.",
    "done_utc": "2026-12-16T14:19Z"
+  },
+  {
+   "id": "ACQ-1161",
+   "task": "Review parent-hoarding-unsafe-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-hoarding-unsafe-home-illinois",
+   "priority": 1,
+   "evidence": "Build commit 9658054 on claude/guide-parent-hoarding-unsafe-home, PR #358 (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-hoarding-unsafe-home-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T14:16Z",
+   "result": "Independent reader (agent in this session) reviewed parent-hoarding-unsafe-home-illinois at 9658054: 16/16 quotations found, 26 claims scope-checked, 2 scope defects (response times attributed to the reporting page and applied to self-neglect; short answer omits APS age and community limits), 6 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/parent-hoarding-unsafe-home-illinois.md.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-hoarding-unsafe-home-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:19Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -30557,7 +30567,7 @@
   "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
   "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
- "last_verified_action": "ACQ-1160 done 2026-12-16T14:19Z: Built guide parent-hoarding-unsafe-home-illinois as review PR #358 against main (branch claude/guide-parent-hoarding-unsafe-home, commit 9658054): the Skokie H…",
+ "last_verified_action": "ACQ-1161 done 2026-12-16T14:19Z: Independent reader (agent in this session) reviewed parent-hoarding-unsafe-home-illinois at 9658054: 16/16 quotations found, 26 claims scope-checked, 2 scope d…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31599,22 +31609,19 @@
    "utc": "2026-12-16T14:19Z",
    "since_utc": "2026-12-16T14:03Z",
    "stock_ready_start": 210,
-   "productive_min": 7,
+   "productive_min": 10,
    "time_s": {
     "discovery": 271,
-    "tasks": 717,
+    "tasks": 731,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-16T14:19:28Z",
+   "mark_utc": "2026-12-16T14:19:42Z",
    "deliverables": [
     "demand_topic:drafts 07f3938",
     "verdict:PR #339, PR #348",
-    "guide:PR #358"
-   ],
-   "current": {
-    "what": "ACQ-1161",
-    "since_utc": "2026-12-16T14:17Z"
-   }
+    "guide:PR #358",
+    "review_packet:ops/reviews/parent-hoarding-unsafe-home-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
