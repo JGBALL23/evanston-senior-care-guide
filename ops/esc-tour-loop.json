@@ -770,19 +770,34 @@
    "found_utc": "2026-12-16T16:08Z"
   },
   {
-   "id": "ACQ-1193",
-   "task": "Verify the sentences that commit 7dbd3b0 on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
+   "id": "ACQ-1194",
+   "task": "Verify the sentences that commit cc6bdd2 on branch claude/winnetka-medicine-dropbox (PR #366) changed in parent-belongings-moving-assisted-living-evanston",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:cc6bdd2",
+   "priority": 1,
+   "evidence": "commit cc6bdd2; PR #366",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+   "status": "ready",
+   "found_utc": "2026-12-16T16:12Z"
+  },
+  {
+   "id": "ACQ-1195",
+   "task": "Verify the sentences that commit ff419d0 on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
    "workstream": "improve",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:7dbd3b0",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:ff419d0",
    "priority": 1,
-   "evidence": "commit 7dbd3b0; PR #365",
+   "evidence": "commit ff419d0; PR #365",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
    "status": "ready",
-   "found_utc": "2026-12-16T16:10Z"
+   "found_utc": "2026-12-16T16:13Z"
   }
  ],
  "completed": [
@@ -31309,6 +31324,27 @@
    },
    "done_utc": "2026-12-16T16:10Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1193",
+   "task": "Verify the sentences that commit 7dbd3b0 on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
+   "workstream": "improve",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:7dbd3b0",
+   "priority": 1,
+   "evidence": "commit 7dbd3b0; PR #365",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+   "status": "done",
+   "found_utc": "2026-12-16T16:10Z",
+   "result": "Fifth independent reader (agent) checked 7dbd3b0: the sliding-scale scope defect is fixed (help desk 'regardless of household income'; fee only under Adult Guardianship Representation; 26/26 quotations found, 8/8 pages read). Reopened on one point: the sentence still referred to CDEL's general rules on residence and age/disability while their statement and source had been removed. Fixed in ff419d0 by dropping that reference, so every remaining claim has its cited source; suites pass, quotecheck 26/26. Recommended addition (250% FPL line; 'cannot guarantee representation') not applied: it concerns representation, not the help desk the paragraph is about. Next reader check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   },
+   "done_utc": "2026-12-16T16:13Z"
   }
  ],
  "blocked": [],
@@ -31319,7 +31355,7 @@
   "picked": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
   "why": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1192 done 2026-12-16T16:10Z: Fourth independent reader (agent) checked 472df72: footer finding fixed; Reopened on a scope defect: the sliding-scale fee quotation read as the help desk's co…",
+ "last_verified_action": "ACQ-1193 done 2026-12-16T16:13Z: Fifth independent reader (agent) checked 7dbd3b0: the sliding-scale scope defect is fixed (help desk 'regardless of household income'; fee only under Adult Gua…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32357,23 +32393,28 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbobJQoU7xuu2vzXEZ",
-   "utc": "2026-12-16T16:10Z",
+   "utc": "2026-12-16T16:13Z",
    "since_utc": "2026-12-16T15:54Z",
    "stock_ready_start": 198,
    "time_s": {
-    "tasks": 1015,
+    "tasks": 1162,
     "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-16T16:10:56Z",
+   "mark_utc": "2026-12-16T16:13:23Z",
    "deliverables": [
     "pr:PR #365",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "correction:commit 16275be, PR #365",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
    ],
-   "productive_min": 9
+   "productive_min": 9,
+   "current": {
+    "what": "ACQ-1195",
+    "since_utc": "2026-12-16T16:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
