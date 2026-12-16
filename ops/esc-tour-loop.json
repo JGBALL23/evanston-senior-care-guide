@@ -31034,15 +31034,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
-   "utc": "2026-12-16T03:21Z",
+   "utc": "2026-12-16T03:22Z",
    "since_utc": "2026-12-16T03:11Z",
    "stock_ready_start": 210,
    "productive_min": 11,
    "time_s": {
-    "planning": 313,
+    "planning": 352,
     "tasks": 333
    },
-   "mark_utc": "2026-12-16T03:21:46Z",
+   "mark_utc": "2026-12-16T03:22:25Z",
    "deliverables": [
     "correction:PR #347 (3431f5c)",
     "verification:ops/reviews/live/illinois-pace-program.md"
@@ -39383,9 +39383,9 @@
      346
     ],
     "owner_open": 10,
-    "cooldown_until_utc": "2026-12-16T03:52Z",
-    "last_planned_utc": "2026-12-15T15:52Z",
-    "last_plan_result": "15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 (religious practice guide) waits for 16 Dec 12:00Z.",
+    "cooldown_until_utc": "2026-12-16T15:22Z",
+    "last_planned_utc": "2026-12-16T03:22Z",
+    "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -39400,9 +39400,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-16T03:49Z",
-    "last_planned_utc": "2026-12-15T15:49Z",
-    "last_plan_result": "15 Dec 16:00Z: package #328 merged 15:29Z. Of 88 packets in ops/reviews, every publish-ready page is on main (discharge, rate-letter and planner sheets, tour questions, pay plan) or in an open review PR (#335 adult day, #339 who qualifies, #342 smoking); no drafts text changed after porting. Nothin…",
+    "cooldown_until_utc": "2026-12-16T15:22Z",
+    "last_planned_utc": "2026-12-16T03:22Z",
+    "last_plan_result": "16 Dec 03:2xZ: every guide packet with a publish-ready verdict (and corrections verified) not yet on main is already in an open review PR (#335 adult-day-care-evanston, #339 who-qualifies, #342 parent-smokes, #346 skokie-who-to-call); the sheet and pay-plan packets are not guide pages. Nothing new …",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -39874,6 +39874,8 @@
    }
   ],
   "log": [
+   "2026-12-16T03:22Z build +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec …",
+   "2026-12-16T03:22Z publish +0: 16 Dec 03:2xZ: every guide packet with a publish-ready verdict (and corrections verified) not yet on main is already in an open review PR (#335 adult-day-care-…",
    "2026-12-15T15:52Z build +0: 15 Dec: build evidence read with demand: same 4 candidates, none passes the gate; 3 guide PRs already wait in the next package (#335, #339, #342) and ACQ-1063 …",
    "2026-12-15T15:52Z demand +0: 15 Dec: DEMAND.md Open holds 1 topic (licensed places near Evanston). Fresh search for public family questions found 4 candidates: 3 covered or overlapping, 1 …",
    "2026-12-15T15:49Z conversion +0: 15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Six conversion PRs open…",
@@ -39911,9 +39913,7 @@
    "2026-12-11T05:24Z build +0: Same evidence as the asset-gaps sweep this session: no uncovered decision-stage need with qualifying evidence; one tiny APS online-reporting gap failed the gat…",
    "2026-12-10T17:07Z build +0: 10 Dec 2026: the only new evidence since this lane's 05:17Z pass is the same Make Search Console read of 9 Dec (period 9 Nov-6 Dec), repeated in this session's…",
    "2026-12-10T17:07Z publish +0: 10 Dec 2026 (17:xx): drafts 64008d9 vs main dcd6d84 (package #254 merged): every slug on drafts is on main; DEMAND.md Open empty; no review packet waiting with…",
-   "2026-12-10T11:30Z demand +0: 10 Dec 2026, second pass: 12 more Google-suggestion probes (nursing home discharge, transfer, visiting, private room, hospice and respite in Illinois; memory c…",
-   "2026-12-10T11:28Z demand +1: 10 Dec 2026: DEMAND.md on drafts (Open empty); slugs of 83 guides on main and 71 on drafts; Make Search Console read of 9 Dec (queries all answered by live gui…",
-   "2026-12-10T05:17Z publish +0: 10 Dec 2026: drafts 64008d9 vs package #254 (main 7a383d1d + 5 PRs): no page on drafts that is not in main or the batch; the batch #248 is inside package #254.…"
+   "2026-12-10T11:30Z demand +0: 10 Dec 2026, second pass: 12 more Google-suggestion probes (nursing home discharge, transfer, visiting, private room, hospice and respite in Illinois; memory c…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
@@ -39928,9 +39928,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-15T15:18Z",
-    "next_check_utc": "2026-12-16T03:18Z",
-    "last_result": "15 Dec 15:20Z: no evidence newer than the 01:35Z pass of this angle and the build plan (same Search Console read of 9 Dec, no new DEMAND evidence, no new channel result); nothing to re-read without repeating searched ground.",
+    "last_checked_utc": "2026-12-16T03:22Z",
+    "next_check_utc": "2026-12-16T15:22Z",
+    "last_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, #346) cover the last found gaps; nothing new to gate.",
     "last_added": 0
    },
    {
@@ -40131,6 +40131,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-16T03:22Z asset-gaps +0: 16 Dec 03:2xZ: no evidence newer than the 15 Dec passes: drafts unchanged since 15:50Z, Search Console still the 9 Dec read, open build PRs (#335, #339, #342, …",
    "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …",
    "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch.",
    "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…",
@@ -40189,8 +40190,7 @@
    "2026-12-11T06:01Z page-ladder +2: Third ladder pass on Make's 9 Dec read (period 9 Nov-6 Dec, 70 pages). Rungs recorded in strategy/ladder/pages. Closest to the next rung by impressions x close…",
    "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…",
    "2026-12-11T05:46Z site-health +0: Checked 11 Dec 2026: live sitemap 87 URLs, all HTTP 200 with a phone agent; tour checklist PDF, January .ics, styles/app/assessment/nav/paying-nav JS and /?tou…",
-   "2026-12-11T05:25Z live-accuracy +1: 11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotation…",
-   "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…"
+   "2026-12-11T05:25Z live-accuracy +1: 11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotation…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
