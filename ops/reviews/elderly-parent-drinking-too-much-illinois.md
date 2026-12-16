@@ -109,3 +109,19 @@ Reopened: "Subsection (f) makes one exception" presents the hospice carve-out as
 Reader: agent in cse_014eaiSf3LsyhVBNxpsLs8Sy
 
 Corrections applied: claude/guide-parent-drinking-illinois e39b915, 2026-12-16, cse_014eaiSf3LsyhVBNxpsLs8Sy (9/75(d) limited by both (f) and (g))
+
+## Reader check 16 Dec 2026 (e39b915)
+
+Checked commit e39b915 on claude/guide-parent-drinking-illinois, cloned to /tmp/reader-elderly-parent-drinking-too-much-illinois-x (page: _dist/guides/elderly-parent-drinking-too-much-illinois/index.html; build-guides.py carries the same text). The commit changes one paragraph under "Will assisted living take a parent who drinks?". No repository file changed, nothing committed or pushed, no one contacted. quotecheck: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term found; 8 cited pages, 0 unreadable (#12 differs only by Medicare.gov's space before a comma after a link). I fetched 210 ILCS 9/75 again today (HTTP 200, via the ILGA intermediate after openssl verified it) and read (a) through (i) in full. The changed paragraph has no links.
+
+- "It says "A resident with a condition listed in items (1) through (15) of subsection (c) shall have his or her residency terminated."" Source: 210 ILCS 9/75(d) (statute text, no headings), same words; licensed establishments. Same scope; now limited in the same paragraph by (f) and (g).
+- "The section limits that in two places." Source: 9/75(f) "Subsection (d) of this Section shall not apply to ..." and 9/75(g) "Items (3), (4), (5), and (9) of subsection (c) shall not apply to ..."; (h) and (i) only say who counts as a licensed health care professional for items (7) to (10) and do not exempt anyone from (d). Same scope.
+- "Subsection (f) says it "shall not apply to terminally ill residents who receive or would qualify for hospice care" when that care is coordinated by a licensed hospice program or home health agency and "the establishment and all parties agree to the continued residency."" Source: 9/75(f), "Subsection (d) of this Section shall not apply to terminally ill residents who receive or would qualify for hospice care and such care is coordinated by a hospice program licensed under the Hospice Program Licensing Act or other licensed health care professional employed by a licensed home health agency and the establishment and all parties agree to the continued residency." Words exact; same scope.
+- "Subsection (g) sets aside four items on the list (items 3, 4, 5 and 9, not the serious-threat item) for a resident with quadriplegia, paraplegia, a neuro-muscular disease such as multiple sclerosis, or another chronic condition defined by rule, if they can communicate their needs, do not need help with complex medical problems and the establishment can meet their needs." Source: 9/75(g), "Items (3), (4), (5), and (9) of subsection (c) shall not apply to a quadriplegic, paraplegic, or individual with neuro-muscular diseases, such as muscular dystrophy and multiple sclerosis, or other chronic diseases and conditions as defined by rule if the individual is able to communicate his or her needs and does not require assistance with complex medical problems, and the establishment is able to accommodate the individual's needs." Item numbers right; the serious-threat item is (c)(1), which (g) does not reach; all three conditions stated. Same scope.
+- "The section also says "The establishment shall notify the resident and the resident's representative, if any, when there is a significant change in the resident's condition that affects the establishment's ability to meet the resident's needs."" Source: 9/75(e), same words; licensed establishments. Same scope (unchanged sentence).
+
+Reader: agent in cse_014eaiSf3LsyhVBNxpsLs8Sy
+
+Corrections verified
+
+Corrections verified: 2026-12-16, agent in cse_014eaiSf3LsyhVBNxpsLs8Sy (check of e39b915)

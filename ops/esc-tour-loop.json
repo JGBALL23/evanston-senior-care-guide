@@ -811,40 +811,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
-  },
-  {
-   "id": "ACQ-1164",
-   "task": "Build (review PR against main; the state helpline page is on dhs.state.il.us, not a drafts host): guide 'My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?' Medicare's alcohol misuse screening and up to 4 counseling sessions a year, the Illinois Helpline (phone only if printed on an allowed page), drinking with falls and medications only as official sources state, and what to ask an assisted living about alcohol (link to assisted-living-come-and-go-illinois, which already notes the Act does not mention alcohol).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:elderly-parent-drinking-too-much-illinois",
-   "evidence": "16 Dec 2026: Google suggest 'my elderly parents drink too much', 'what to do if your elderly parent is drinking too much', 'elderly mother drinks too much', 'assisted living for alcoholics', 'can you drink alcohol in assisted living'; DuckDuckGo 'do assisted living facilities allow alcohol', 'elderly drinking and falling'. Sources loaded: medicare.gov/coverage/alcohol-misuse-screenings-counseling; dhs.state.il.us/page.aspx?item=29728 (Illinois Helpline mention; number not printed). Live assisted-living-come-and-go-illinois covers only alcohol policy as a tour question; no live page or open PR covers a parent's drinking.",
-   "expected_tour_acquisition_value": "A parent's drinking is a safety trigger for the stay-home-or-move decision and a direct question about assisted living admission; an Illinois answer brings those families onto the decision path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
-   "priority": 2,
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T14:23Z"
-  },
-  {
-   "id": "ACQ-1168",
-   "task": "Verify the corrections to elderly-parent-drinking-too-much-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:elderly-parent-drinking-too-much-illinois:e39b915",
-   "priority": 1,
-   "evidence": "correction commit e39b915 on claude/guide-parent-drinking-illinois",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T14:42Z"
   }
  ],
  "completed": [
@@ -30710,6 +30676,54 @@
    },
    "done_utc": "2026-12-16T14:42Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1168",
+   "task": "Verify the corrections to elderly-parent-drinking-too-much-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-drinking-too-much-illinois:e39b915",
+   "priority": 1,
+   "evidence": "correction commit e39b915 on claude/guide-parent-drinking-illinois",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T14:42Z",
+   "result": "Fourth independent reader checked e39b915: 27/27 quotations found; 9/75(d) with its limits in (f) and (g) matches the statute read in full today. Corrections verified; packet line added.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-drinking-too-much-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:44Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1164",
+   "task": "Build (review PR against main; the state helpline page is on dhs.state.il.us, not a drafts host): guide 'My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?' Medicare's alcohol misuse screening and up to 4 counseling sessions a year, the Illinois Helpline (phone only if printed on an allowed page), drinking with falls and medications only as official sources state, and what to ask an assisted living about alcohol (link to assisted-living-come-and-go-illinois, which already notes the Act does not mention alcohol).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-drinking-too-much-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'my elderly parents drink too much', 'what to do if your elderly parent is drinking too much', 'elderly mother drinks too much', 'assisted living for alcoholics', 'can you drink alcohol in assisted living'; DuckDuckGo 'do assisted living facilities allow alcohol', 'elderly drinking and falling'. Sources loaded: medicare.gov/coverage/alcohol-misuse-screenings-counseling; dhs.state.il.us/page.aspx?item=29728 (Illinois Helpline mention; number not printed). Live assisted-living-come-and-go-illinois covers only alcohol policy as a tour question; no live page or open PR covers a parent's drinking.",
+   "expected_tour_acquisition_value": "A parent's drinking is a safety trigger for the stay-home-or-move decision and a direct question about assisted living admission; an Illinois answer brings those families onto the decision path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-16T14:23Z",
+   "result": "Built guide elderly-parent-drinking-too-much-illinois ('My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?') as review PR #359 against main (branch claude/guide-parent-drinking-illinois, head e39b915). Sources fetched 16 Dec: Medicare alcohol screening and outpatient mental health pages, IDHS Resources (Illinois Helpline 833-234-6343, 988), IDoA self-neglect brochure and Report Abuse page, IDPH Older Adult Falls, 210 ILCS 9/75 and 9/10. Tests changed: dhs.state.il.us joins PRIMARY_HOSTS (named 'Illinois state agencies'). Checks: build 112 URLs; test.js 821/821; check-guides.js 8749/0; citations 4 dead, all on other pages; mobile-nav skipped (no websockets); quotecheck 27/27. Review: packet publish-ready after corrections, 3 corrections + 5 additions applied, two reopenings (9/75(f), 9/75(g)) fixed, corrections verified by a fourth reader.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #359"
+   },
+   "lesson": "When quoting a statutory consequence (e.g. 9/75(d)), read the whole section for its exceptions before writing; two reader rounds were spent on (f) and (g).",
+   "done_utc": "2026-12-16T14:44Z"
   }
  ],
  "blocked": [],
@@ -30720,7 +30734,7 @@
   "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
   "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
- "last_verified_action": "ACQ-1167 done 2026-12-16T14:42Z: Third independent reader checked e71183d: 27/27 quotations found; the hospice and Supportive Living changes hold, but 'Subsection (f) makes one exception' omit…",
+ "last_verified_action": "ACQ-1164 done 2026-12-16T14:44Z: Built guide elderly-parent-drinking-too-much-illinois ('My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?') as…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31759,23 +31773,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:42Z",
+   "utc": "2026-12-16T14:44Z",
    "since_utc": "2026-12-16T14:24Z",
    "stock_ready_start": 210,
-   "productive_min": 11,
+   "productive_min": 14,
    "deliverables": [
     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md"
+    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+    "guide:PR #359"
    ],
    "time_s": {
-    "tasks": 1129
+    "tasks": 1231
    },
-   "mark_utc": "2026-12-16T14:42:49Z",
-   "current": {
-    "what": "ACQ-1168",
-    "since_utc": "2026-12-16T14:42Z"
-   }
+   "mark_utc": "2026-12-16T14:44:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40169,9 +40181,10 @@
      342,
      346,
      352,
-     358
+     358,
+     359
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
     "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
