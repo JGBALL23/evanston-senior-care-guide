@@ -52,6 +52,29 @@
   a call. And "no health information" no longer covers the care level,
   which the form sends whenever the assessment was taken.
 
+  UPDATED 2026-12-16. Disclosure only, approved by the owner on
+  16 Dec 2026. Nothing new is collected, counted or stored. The
+  one-word arrival note can also be a short tag carried by the link
+  (utm_source or ref, read by channel() in app.js and token() in
+  nav.js). The notice now says so: where our own links carry a tag,
+  what a tag does and does not tell us, that the note travels in the
+  links clicked on this site and sits in the host's request log, and
+  that visits to guides and downloads are counted from the host's
+  totals (used as totals: no IP address, no single visit followed),
+  not from the tally. The sentence on the steps that carry the note
+  now also names the saved record (planSaved in app.js).
+  After an independent read the same day: the sentence on how the
+  note travels names where it does (guide to home or guide, and the
+  home page's own links); "adds nothing to that log" now says what
+  the requests carry; the host-log line names the linking page a
+  browser passes on; the totals paragraph names the referring site,
+  kept by name only; the list of our own links adds letters,
+  newsletter and bulletin items and any other place we pass a link.
+  After the reader's second read the same day: the paragraph on how
+  the note travels names the one link that differs, a guide's own
+  tagged link to the questions (nav.js: its tag gives way only to a
+  note already in the address of the page).
+
   If the notification ever changes again, THIS FILE CHANGES IN THE
   SAME COMMIT. test.js asserts the notice and the code agree.
 -->
@@ -160,7 +183,8 @@
         reaches Netlify's servers, which keep the standard log that any web
         host keeps: the address your connection came from (an IP address),
         the kind of browser and device you used, which page or file was
-        requested, the time, and whether it succeeded. Netlify holds that log
+        requested, the page that linked you to it when your browser passes
+        that on, the time, and whether it succeeded. Netlify holds that log
         under its own terms, and this site does not control how long. For
         the form, that log shows the submission reference and whether the
         save succeeded; it does not contain your name, email or phone
@@ -189,18 +213,68 @@
     <p>
       Like every request, these land in Netlify&rsquo;s request log, which
       records the IP address and browser details described above. This site
-      adds nothing to that log and has no way of its own to recognise a
+      adds nothing to that log beyond the requests themselves, whose
+      addresses name the step and can carry the one-word note of how you
+      arrived, and it has no way of its own to recognise a
       returning visitor; what Netlify could work out from its log is governed
       by Netlify&rsquo;s terms, not by this notice.
+    </p>
+    <p>
+      Some links to this site carry a short tag. Links we share
+      ourselves &mdash; in an email or letter, in a social media post, in a
+      directory listing, in a newsletter or bulletin item, on a printable
+      sheet or other download, in the calendar reminder this site offers, or
+      anywhere else we pass a link on &mdash; often carry a few letters such
+      as <code>?ref=sheet-plan</code> in their address. So do the links this
+      site prepares for you to send to a relative, and some links from one
+      page of this site to another. Other sites and apps sometimes add a
+      tag of their own to the links they show. A tag names the link, not
+      you: for example one email, one post, one sheet or one page. When an
+      email we send links to this site, the link usually carries a tag of
+      its own. A visit through it tells us that someone followed the link
+      in that particular email, which we know we sent to a particular
+      recipient, but not who followed it.
+    </p>
+    <p>
+      If you arrive through a tagged link, the tag becomes the one-word note
+      of how you arrived that the list below describes. When you go from a
+      guide to the home page or to another guide, or follow the home
+      page&rsquo;s own links to its steps, the note &mdash; a tag, or the
+      name of the site that sent you &mdash; is carried in the address of
+      that link, so that later steps keep the same note. One kind of link
+      is different: a guide&rsquo;s link to the questions already carries a
+      tag naming that guide. If the address of the guide you are reading
+      holds your note &mdash; because you arrived through a tagged link, or
+      came from another page of this site that carried the note on &mdash;
+      your note replaces the guide&rsquo;s tag; otherwise the guide&rsquo;s
+      tag becomes the note for the steps that follow. Nothing is stored
+      in your browser for this. A tag is part of the address of the link, so it also appears in
+      Netlify&rsquo;s request log, like the address of any page you open.
+    </p>
+    <p>
+      Besides the tally, the counts for this site also draw on
+      Netlify&rsquo;s own totals for the last 24 hours: how many times each
+      page or file was requested, under which address &mdash; so including
+      any tag &mdash; by what kind of browser and device, and from which
+      other site a request said it came. From that last total only the
+      site&rsquo;s name is kept, never the address of the page. That is how
+      visits to the guides and downloads of the sheets are counted, since
+      they are not part of the tally, and how automated traffic such as
+      search crawlers and link previews is set apart. These are totals: so
+      many requests for a page, from such a kind of browser. They are used
+      as totals, with no IP address in them and without following any one
+      visit from page to page. The resulting counts are kept, to see which
+      pages and links bring readers here.
     </p>
     <details class="more">
       <summary>What exactly is counted?</summary>
       <div class="more-body">
         <ul class="res__list">
           <li>Arriving on the home page, with a one-word note of how you
-            arrived &mdash; &ldquo;direct&rdquo;, or the name of a site that
-            linked here &mdash; and never the full address of the page you
-            came from</li>
+            arrived &mdash; &ldquo;direct&rdquo;, the name of a site that
+            linked here, or the short tag carried by the link you followed
+            (described above) &mdash; and never the full address of the page
+            you came from</li>
           <li>Whether you are answering for yourself or for someone else</li>
           <li>Starting the six questions, passing the second and the fourth,
             and starting again</li>
@@ -223,9 +297,10 @@
         <p>
           The same one-word note of how you arrived is also attached when you
           start the questions, open the tour questions, click the tour
-          checklist link, finish the questions, submit the form, or click
-          through to Westminster Place. That is the whole list. The counts are used to
-          see how often each step is used, and for nothing else.
+          checklist link, finish the questions, submit the form, when its
+          record is saved, or click through to Westminster Place. That is the
+          whole list. The counts are used to see how often each step is used
+          and which links bring readers here, and for nothing else.
         </p>
       </div>
     </details>
@@ -320,7 +395,7 @@
     </p>
 
     <p class="fine">
-      Last updated: 15 November 2026. If this notice changes, the date changes
+      Last updated: 16 December 2026. If this notice changes, the date changes
       with it.
     </p>
 
