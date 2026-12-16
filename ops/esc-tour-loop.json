@@ -32702,9 +32702,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc4itUxFyneJSkH9o7",
-   "utc": "2026-12-16T20:16Z",
+   "utc": "2026-12-16T20:19Z",
    "since_utc": "2026-12-16T20:16Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 1,
+   "time_s": {
+    "discovery: nothing found": 233
+   },
+   "mark_utc": "2026-12-16T20:19:53Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -42117,6 +42122,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T20:19Z",
+     "run": "cse_014eaiSc4itUxFyneJSkH9o7",
+     "key": "quality-live-sitemap-vs-guides-1216",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Live sitemap.xml read 16 Dec 2026: 115 URLs, 112 under /guides/ (111 guides plus the index) = every guide in main's _dist/guides; no guide missing, none extra. All 115 URLs answer 200; every page's canonical equals its sitemap URL; none carries noindex. lastmod current (latest 15 Dec). No defect, nothing to queue."
+    },
+    {
      "utc": "2026-12-16T20:15Z",
      "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
      "key": "channels-senior-building-service-coordinators",
@@ -43704,17 +43719,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: web search (directories as pointers), peckritchey.com and charouslaw.com home/contact (web reader; curl 403). Both publish only a consultation form, no general address; Peck Ritchey's resource center has no suggestion route (F36). Two DROP roster records. Note ops/strategy/F844-north-shore-elder-law-r…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T12:36Z",
-     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
-     "key": "frontier-f843",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 5,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Glenview PL /community-resources/ (non-profit-only scope: drop) and its suggestion form; Highland Park PL /online-resources (databases only) and Social Services page (coordinator who gives one-on-one referrals: new PJ08 roster record, email held by ready_stock_hold); Morton Grove PL home (defers to Vi…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
