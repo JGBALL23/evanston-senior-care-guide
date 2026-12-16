@@ -31951,24 +31951,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:09Z",
+   "utc": "2026-12-16T15:10Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
-   "current": {
-    "what": "ACQ-1176",
-    "since_utc": "2026-12-16T15:09Z"
-   },
    "deliverables": [
     "guide:PR #361",
     "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
     "correction:230b0cd (PR #360)",
-    "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
+    "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
+    "project:PJ17 build"
    ],
    "time_s": {
     "tasks": 761,
-    "planning": 17
+    "planning": 17,
+    "projects": 27
    },
-   "mark_utc": "2026-12-16T15:09:58Z"
+   "mark_utc": "2026-12-16T15:10:25Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -60871,7 +60870,7 @@
     "metric": "Genuine visitors with a rate- ref tag and to /guides/illinois-assisted-living-rate-increase/; opens of the tour checklist and tour-form views that follow; tour requests. Baseline: the guide had 2 search impressions at position 2.5 and 1 click in the Search Console read of 9 Dec; 0 tagged visitors.",
     "why": "Supervising session, 11 Dec 2026. A family that already pays for assisted living has decided on this kind of care, lives within reach and can tour next week: no other group is as close to a tour, and nobody addresses them. Search Console read of 9 Dec (9 Nov to 6 Dec): the rate-increase guide stands at position 2.5, the involuntary move-out guide at 15.0, the complaint guide at 11.4, each with few impressions; the local pages stand at 51 to 74. Hypothesis to check first: yearly increases are announced around the turn of the year.",
     "plan": "1 EVIDENCE today: when communities announce yearly increases (public family threads of the last two winters, consumer and trade sources), what our guide already says about notice and what the Illinois act and rules say, whether families near here ask. 2 BUILD: on the rate-increase guide and the guides beside it (move-out, complaint, money runs out) one honest next step for a family that begins to compare: what to ask another community about its fee history and increases, the tour checklist, and the tour path with the disclosure such a page then needs. 3 HAND TO THE OPERATOR: one post per open group for the first half of January (a rate increase letter from a parent's assisted living: what the contract has to tell you), tag rate-; a reader note for newsletters. 4 MEASURE at +48 h per post and on 31 Jan.",
-    "next_step": "After #326 merges: add the PDF to the PJ17 reader-note handoff; on 5 Jan, step 2 links it from the guide.",
+    "next_step": "On 5 Jan 2027, step 2 links the printable from the rate-increase guide (a small review PR against main); read sheet-rate at +7 days after a host prints it.",
     "kill_when": "The evidence does not show increases arriving around the new year; or by 31 Jan 2027 fewer than 15 tagged visitors and no checklist open from these pages.",
     "id": "PJ17",
     "status": "active",
@@ -60896,10 +60895,16 @@
       "run": "cse_014eaiSeuYKY7okLGfg8vXRE",
       "result": "Built a one-page rate-letter printable from the live guide (review PR #326; reader-reviewed, corrections verified). After the merge, the operator offers it with the rate-letter reader note to hosts and ombudsman or care-manager contacts. Read sheet-rate at +7 days after the merge.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-16T15:10Z",
+      "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
+      "result": "16 Dec 2026: #326 merged 15 Dec; the rate-letter checklist PDF is live (200). Added it to the PJ17 reader-note handoff (ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md): one line with the PDF link after the guide link, and a PDF-only form for ombudsman volunteers, care managers and elder-law offices. No new claim.",
+      "stage": "build"
      }
     ],
-    "not_before_utc": "2026-12-16T15:00Z",
-    "updated_utc": "2026-12-14T19:24Z"
+    "not_before_utc": "2027-01-05T15:00Z",
+    "updated_utc": "2026-12-16T15:10Z"
    },
    {
     "name": "People whose own work moves when the family moves",

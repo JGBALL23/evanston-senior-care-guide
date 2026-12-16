@@ -15,3 +15,14 @@ Did a letter arrive saying a parent's assisted living fee will go up in the new 
 https://evanstonseniorcareguide.com/guides/illinois-assisted-living-rate-increase/?ref=nl-rate
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+---
+
+## Added 16 Dec 2026: the printable checklist (PR #326 merged 15 Dec 2026)
+
+The one-page printable "A rate increase letter from your parent's assisted living: an Illinois checklist" is live (checked 16 Dec 2026: HTTP 200). Its tour line already carries the tag sheet-rate. When the operator uses the note above, add this line after the guide link, before the disclosure line:
+
+A one-page printable checklist of the same rules, to print or forward:
+https://evanstonseniorcareguide.com/downloads/assisted-living-rate-letter-checklist.pdf
+
+For an ombudsman volunteer, a care manager or an elder-law office that asks for something to hand out, the PDF link alone with the disclosure line is enough. No new claim: the sheet's rule sentences are checked word for word against the live guide by tools/test_rate_letter_pdf.py on main. Read: sheet-rate visitors and PDF fetches at +7 days after the first host prints it, and on 31 Jan 2027 (PJ17 kill rule).
