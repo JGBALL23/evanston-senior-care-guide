@@ -32547,19 +32547,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFQuzFQiMASjyrWEE",
-   "utc": "2026-12-16T19:33Z",
+   "utc": "2026-12-16T19:46Z",
    "since_utc": "2026-12-16T19:26Z",
    "stock_ready_start": 187,
    "productive_min": 2,
    "deliverables": [
     "project:PJ06 build",
-    "lab:search-demand built step:PJ06"
+    "lab:search-demand built step:PJ06",
+    "lab:operations built packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
    ],
    "time_s": {
     "projects": 338,
-    "lab": 94
+    "lab": 861,
+    "planning": 16
    },
-   "mark_utc": "2026-12-16T19:33:12Z"
+   "mark_utc": "2026-12-16T19:46:15Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41718,9 +41720,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-16T15:11Z",
-    "next_check_utc": "2026-12-16T20:11Z",
-    "last_result": "16 Dec 15:1xZ: no Search Console read newer than Make's of 9 Dec 19:41Z (9 Nov-6 Dec), already used; state.json search_console last checked 18 Nov. Make's weekly reads came on Wednesdays about 20:00Z (25 Nov, 2 Dec, 9 Dec), so the next is expected today about 20:00Z. Nothing to gate.",
+    "last_checked_utc": "2026-12-16T19:33Z",
+    "next_check_utc": "2026-12-17T19:33Z",
+    "last_result": "16 Dec: new Make read (read 19:11Z, period 16 Nov-13 Dec: 5405 impressions, 22 clicks, position 33.0) used the same session by lens search-demand (cse_014eaiSfFQuzFQiMASjyrWEE): no query cluster without a page passes (nursing-home Medicare queries are answered by the Medicare page's title; ombudsma…",
     "last_added": 0
    },
    {
@@ -41830,6 +41832,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-16T19:33Z search-console +0: 16 Dec: new Make read (read 19:11Z, period 16 Nov-13 Dec: 5405 impressions, 22 clicks, position 33.0) used the same session by lens search-demand (cse_014eaiSf…",
    "2026-12-16T17:24Z operator-next +0: Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in…",
    "2026-12-16T15:16Z asset-gaps +0: 16 Dec 15:2xZ: five guides were built today (#352, #358, #359, #360, #361); under the CAPACITY addendum a further page idea of the day goes to DEMAND.md, whose…",
    "2026-12-16T15:16Z demand-questions +0: 16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after…",
@@ -41888,8 +41891,7 @@
    "2026-12-12T06:11Z publish-ready +1: 12 Dec: drafts e2f99c0 vs main f03f0c4: one drafts page not on main (parent-limited-english-interpreter-illinois), packet with counts line, publish-ready after…",
    "2026-12-12T00:38Z channel-yield +0: Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 …",
    "2026-12-11T21:13Z operator-next +0: Rewrote ops/operator/NEXT.md for the next block from state.json (11 Dec block: 50 emails shipped 15:26-15:49Z, 1 bounce, fb-nsh-1210 pending admins), growth.js…",
-   "2026-12-11T17:33Z asset-gaps +0: 11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ i…",
-   "2026-12-11T17:32Z publish-ready +0: 11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (cl…"
+   "2026-12-11T17:33Z asset-gaps +0: 11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ i…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -62358,14 +62360,27 @@
      "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T19:00Z (last real look 2026-12-14T22:05Z)"
     },
     "operations": {
-     "last_utc": "2026-12-15T19:45Z",
-     "run": "cse_014eaiSddiYGzjEdqVGCPA6s",
+     "last_utc": "2026-12-16T19:46Z",
+     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
      "project": null,
-     "result": "Lens operations, 15 Dec 2026. JUDGED FIRST: the changes of the last day are all too young for today's numbers. package-one-cut (15:59Z today) and steps-by-channel (09:44Z today) have no full day yet; stock-by-placements reads on 11 Jan and lens-questions-placements on 26 Dec. KEEP all four, no correction. COST FOUND: efficiency for 14 to 15 Dec shows 22 sessions, 10 closed context-full, 13 under 30 minutes; status ran 66 times at 17,416 characters each (1.15 million characters, half of all helper output, 2.26 million). This session's first status was 29,500 characters, the second 8,949, of wh…",
+     "result": "Lens operations, 16 Dec 2026. RECORDS READ: python3 ops/loopctl.py efficiency (15 Dec 19:28Z-16 Dec 19:28Z: 19 sessions, 6.13 h, median 13 min, 13 under 30 min, stops 15 no-worthwhile-work and 4 context-full; 86 tasks; 60 status calls, 918,169 status characters = 52% of 1,751,993 helper characters); planner/improve changes under test; controller/sessions of the last 24 h (start, end, stop, considered); ops/tools/status_digest.py; loopctl.py side_count(). JUDGED FIRST: yesterday's operations change was the status digest and its method line (15 Dec 19:45Z). Today's numbers cannot judge it: side…",
      "marker": null
     }
    },
    "log": [
+    {
+     "utc": "2026-12-16T19:46Z",
+     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+     "lens": "operations",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
+     ],
+     "beyond_cadence": false,
+     "minutes": 0,
+     "result": "Lens operations, 16 Dec 2026. RECORDS READ: python3 ops/loopctl.py efficiency (15 Dec 19:28Z-16 Dec 19:28Z: 19 sessions, 6.13 h, median 13 min, 13 under 30 min, stops 15 no-worthwhile-work and 4 context-full; 86 tasks; 60 status calls, 918,169 status characters = 52% of 1,751,993 helper characters); planner/improve changes under test; controller/sessions of the last 24 h (start, end, stop, considered); ops/tools/status_digest.py; loopctl.py side_count(). JUDGED FIRST: yesterday's operations change was the status digest and its method line (15 Dec 19:45Z). Today's numbers cannot judge it: side_count() adds every status output to status_chars, also when the digest writes it to a file, so 15,302 characters a call is the helper's output, not what sessions read. KEEP the digest (this session read 1,100-character digests after one full first status); CORRECT the measure. Other changes under test are not due (package-one-cut reads 18 Dec, look-when-queue-empty 19 Dec): today's package was cut once and done, no recut refused. LARGEST WASTE OF THE DAY: unmeasured context; second, short sessions (13 of 19 under 30 minutes) are mostly night watch and empty looks the 16 Dec rests already address. BUILT: status_digest.py now runs the helper with ESCG_STATUS_TO_FILE=1 (no effect until the helper reads it); proposal ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md for the supervising session (counter split read/written, number: status characters read per call under 3,000 within a week, deliverables per session hour not lower; test; undo). Nothing loosened. Verdict: one measurement fix proposed, the digest kept."
+    },
     {
      "utc": "2026-12-16T19:33Z",
      "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
@@ -63094,19 +63109,6 @@
      "beyond_cadence": false,
      "minutes": 10,
      "result": "Sprint, lens partners, 14 Dec 2026, empty, said plainly. Records first: every warm answerer in state.json (29 replies from a person) was checked against growth.json; each one not refused already has its next step queued or shipped (PJ14 q-items, PJ31 a-items, em-1208r7, em-1209r3), so the answerer half of the lens question has nothing new. Outside look today (sub-agent, pages opened): organisations that see the moment a home stops working for an older adult (home repair, home modification, fall prevention, home-safety evaluation) in the ten North Shore towns. Found: Rebuilding Together North Suburban Chicago, CJE SeniorLife, Northwestern Medicine fall prevention, Northfield Township; pool-check: all four already in the stock file (shipped em-1211q09; ready em-1216s01 and em-1215s01; duplicate em-1207w). North West Housing Partnership Senior Handyman is outside the area: pool-add rejected. Evanston's senior-services page answered 403; Evanston's minor-repair program and Skokie's home-repair grant came only as search snippets, not read. Nothing built: no new organisation and no new next step passed. Better question for the lens if the next sprint is empty too: which pages that answer engines already cite for Evanston senior-care questions do not yet list the guide (PJ13 panel), rather than more organisation classes. Also checked after the first look: the live Evanston who-to-call sheet already names the City's Handyman program (when available), so the minor-repair snippet adds nothing. Second candidate weighed: independent pharmacies (they keep a customer who moves into assisted living only if the community accepts an outside pharmacy; the medication guide asks 'from which pharmacy?'). Rejected as a repeat: growth.json already holds six independent-pharmacy items (em-1208p23 shipped; em-1215x01-x03, em-1216x01, em-1217x01 ready) and the stock record of 13-14 Dec calls that pool empty. Rejected also: stairlift and medical-alert sellers (their business runs against a move). Third look, idea bank 14 (borrow from other fields; sub-agent opened school, university, dental and venue pages): booking ahead, two or three visits in the first days and a what-to-bring list are already on the live holiday-week tour guide (changed 13 Dec, so not changed again within 28 days); siblings are PJ21's. Proposal for a better lens question filed: ops/improve/proposals/2026-12-14-lab-partners-saturated.md."
-    },
-    {
-     "utc": "2026-12-14T15:30Z",
-     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
-     "lens": "channels",
-     "added": 0,
-     "project": null,
-     "built": [
-      "task:ACQ-1048"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Sprint, lens channels, 14 Dec 2026, said plainly. Question asked in the form proposed in ops/improve/proposals/2026-12-14-lab-channels-question.md: which resource page families near Evanston read does not yet name the guide, and what would its keeper need? Outside look today (sub-agent, pages opened): Glenview Public Library community-resources (links alz.org, AARP, AgeOptions; stamped 9 Dec), Village of Glenview Senior Services, North Shore Senior Center caregiver support, Skokie Public Library community-resources, Morton Grove Family and Senior Services, Northbrook Senior Services; none names the guide. pool-check: all six already worked (skokielibrary.info shipped em-1210p03, nssc.org shipped em-1207vb, glenview.il.us ready em-1214n01, mortongroveil.org and northbrook.il.us on record, glenviewpl.org skipped em-1210p05). Glenview library re-read today: still no published general address (only the reCAPTCHA form), so the route that stopped it on 8 Dec is unchanged. Unread (403/404): Glencoe older adult services, New Trier Township directory, epl.org older-adult pages. Evanston Public Library re-checked today: services-for-older-adults and community-organizations-directory return 404, site search and sitemap show no older-adult resource page, so no page there to be listed on. New Trier Township (ready em-1217t01), Glencoe (screened 13 Dec, walled) and epl.org (on record) are already worked. Second look today (sub-agent): Rogers Park, Edgewater, Uptown resource pages: 40th and 49th ward (hold em-1208p32/p30), Edgewater Village (shipped) already worked; three NEW keepers: Howard Brown Health aging services (links eldercare.gov, Alzheimer's Association, AARP, AgeOptions; web form only), Jane Addams Senior Caucus (email shown), Northside Community Resources (email shown); none names the guide. Built: task ACQ-1048 (verdict per keeper from its own page, one PJ14-shaped question each for ACT). Number: placements_live (2)."
     }
    ],
    "lenses": [
@@ -63246,7 +63248,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-16T19:33Z",
+    "last_utc": "2026-12-16T19:46Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },

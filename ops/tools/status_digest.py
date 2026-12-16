@@ -27,7 +27,9 @@ def main():
     cmd = [sys.executable, "ops/loopctl.py", "status", "--monitor-hours", a.monitor_hours, "--run", a.run]
     if a.core:
         cmd += ["--core", a.core]
-    p = subprocess.run(cmd, capture_output=True, text=True)
+    import os
+    env = dict(os.environ, ESCG_STATUS_TO_FILE="1")  # lets the helper tell file captures from printed status (proposal 2026-12-16-status-chars-measured-at-the-reader)
+    p = subprocess.run(cmd, capture_output=True, text=True, env=env)
     raw = p.stdout
     open(a.out, "w").write(raw)
     try:
