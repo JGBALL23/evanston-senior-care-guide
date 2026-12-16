@@ -31504,10 +31504,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T16:17Z",
-  "event": "Make controller: completion of cse_014eaiSdC1ieoM2xkpzReazQ",
-  "picked": "ACQ-1019 done, ACQ-1187 done, ACQ-1188 done, ACQ-1189 done, ACQ-1190 done, ACQ-1192 done, ACQ-1193 done, ACQ-1195 done, ACQ-1191 done, ACQ-1194 done, ACQ-1196 done",
-  "why": "Worked: PR #365 (guardianship guide names CDEL's free help desk, 6 reader rounds) and PR #366 (Winnetka medicine drop-box, verified); 3 fallback avenues +0; stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
+  "utc": "2026-12-16T17:24Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
+  "picked": "ACQ-1197 done; ACQ-1198 done (PR #367); ACQ-1199 done (reopened scope, corrected 79dde4b); ACQ-1200 done (corrections verified)",
+  "why": "Worked: acted on two office answers (1a no source, 1b watch, Maine Twp fact kept), PR #367 Medicaid-pending case-status step reader-verified, Thu 17 Dec operator list by purpose; stopped: no-worthwhile-work; resume: lens channels 18:30Z"
  },
  "last_verified_action": "ACQ-1198 done 2026-12-16T17:22Z: Review PR #367 against main (claude/medicaid-pending-case-status, 79dde4b): two sourced items in 'Keeping the application moving' of /guides/illinois-medicaid-…",
  "last_stop": {
@@ -32546,27 +32546,104 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScSmSgLR9gjdb4AHnL",
-   "utc": "2026-12-16T17:24Z",
-   "since_utc": "2026-12-16T17:11Z",
-   "stock_ready_start": 187,
-   "productive_min": 8,
-   "deliverables": [
-    "verdict:ops/research/office-answers-2026-12-16.md",
-    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
-    "pr:#367"
-   ],
-   "time_s": {
-    "tasks": 688,
-    "planning": 105
-   },
-   "mark_utc": "2026-12-16T17:24:13Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScSmSgLR9gjdb4AHnL",
+    "start_utc": "2026-12-16T17:11Z",
+    "end_utc": "2026-12-16T17:24Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-09)",
+    "time_by_kind": {
+     "tasks": 11,
+     "planning": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 37,
+     "chars": 80056,
+     "status_calls": 3,
+     "status_chars": 41511,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 27685
+    },
+    "outcome": "Worked: acted on two office answers (1a no source, 1b watch, Maine Twp fact kept), PR #367 Medicaid-pending case-status step reader-verified, Thu 17 Dec operator list by purpose; stopped: no-worthwhile-work; resume: lens channels 18:30Z",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-1197 done; ACQ-1198 done (PR #367); ACQ-1199 done (reopened scope, corrected 79dde4b); ACQ-1200 done (corrections verified)",
+    "next": "no",
+    "wake_minutes": 66,
+    "next_due_utc": "2026-12-16T18:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.2,
+    "budget_used_hours_7d": 28.2,
+    "productive_min": 8,
+    "deliverables": [
+     "verdict:ops/research/office-answers-2026-12-16.md",
+     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
+     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
+     "pr:#367"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: ACQ-1197 done, follow-ups ACQ-1198-1200 done; sweep operator-next done (+0, NEXT.md rewritten); plan not due (no plannable lane); fallback resting until 19:17Z after three empty looks at 16:04Z; frontier not due; projects none due; stock 187 of 150, not due; package cut done today, next 17 Dec 14:00Z; monitor done 09:13Z, not due; step 8: no new evidence-backed item beyond the 187 ready",
+    "resume_when": "project discovery lens channels due 18:30Z (Make starts the next session)",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 4,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbobJQoU7xuu2vzXEZ",
     "start_utc": "2026-12-16T15:54Z",
@@ -40692,100 +40769,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfBq6w1XY1zH3ei7LU",
-    "start_utc": "2026-12-13T20:03Z",
-    "end_utc": "2026-12-13T20:44Z",
-    "launch": "completion of cse_014eaiSey9cE5Wpbe8hiC9Gy",
-    "time_by_kind": {
-     "stock": 41,
-     "close": 0
-    },
-    "helper": {
-     "calls": 27,
-     "chars": 54058,
-     "status_calls": 2,
-     "status_chars": 47751,
-     "refused": 0
-    },
-    "outcome": "Worked: operator stock +9 (2 older-adult clubs, 2 practices, 5 financial and tax) for 15-17 Dec; stopped: context-full; resume: next session continues the stock (short 11, fill 17 Dec)",
-    "done": 0,
-    "changed": 3,
-    "tasks": "stock batches: retiree and older adults' club +2, physician/audiology/therapy +2, financial and tax +5",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T22:15Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.0,
-    "budget_used_hours_7d": 33.8,
-    "productive_min": 41,
-    "deliverables": [
-     "stock:retiree and older adults' club +2 (ready 247 of 250)",
-     "stock:physician, audiology or therapy practice +2 (ready 249 of 250)",
-     "stock:financial and tax +5 (ready 254 of 250)"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure row and three research rounds with re-reads (about 45 minutes). Package done today (next window 14 Dec 12:00Z); no ready tasks; no project step due; stock due: three batches done, pool thin in clubs (2 of 22) and practices (2 of 26, most forms need a phone or CAPTCHA); lab sprint (lens experiments) and fallback not started this session",
-    "resume_when": "now: stock still short 11 for 17-18 Dec, then the lab sprint (lens experiments); a fresh session has room",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 245,
-     "ready_end": 254,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "operator stock: short by 11 (first day to fill: 2026-12-17)",
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T16:17Z",
+   "written_utc": "2026-12-16T17:24Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-16T17:28Z",
-     "what": "sweep angle operator-next"
-    },
     {
      "utc": "2026-12-16T18:30Z",
      "what": "project discovery: lens channels"
@@ -40805,6 +40794,10 @@
     {
      "utc": "2026-12-16T20:35Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-16T21:00Z",
+     "what": "ACQ-1072"
     }
    ]
   },
@@ -40871,7 +40864,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Due next: sweep angle operator-next 17:28Z, project lenses channels 18:30Z and operations 19:45Z, sweep search-console 20:11Z, ACQ-1072 21:00Z, package cut 17 Dec 14:00Z with PR #365 (guardianship CDEL help desk, six reader rounds, last verified) and PR #366 (Winnetka drop-box, verified); #365 needs rereview:illinois-parent-refuses-to-move-guardianship before packaging. Waiting on Joseph: line C (ACQ-1009, #307).",
+  "next_discovery": "Next: project discovery lens channels at 18:30Z, backlog discovery 19:17Z, lens operations 19:45Z, sweep search-console 20:11Z. Waiting on Joseph: ACQ-1009 (line C, tour-form view tags). PR #367 (Medicaid pending case-status step, reader verified) goes into the 17 Dec package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
