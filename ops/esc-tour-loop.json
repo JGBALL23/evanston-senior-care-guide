@@ -64,13 +64,13 @@
    "effort": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-16T15:00Z",
+   "status": "ready",
+   "not_before_utc": null,
    "not_before": "VA.gov rate pages show the table effective 1 December 2026",
    "priority": 2,
    "found_utc": "2026-11-25T01:14Z",
    "postponements": 6,
-   "note": "15 Dec 2026 2026-12-15T15:03Z (cse_014eaiSeP41jiixyNerZDVuL): va.gov/pension/veterans-pension-rates/ still shows the net worth limit for 1 Dec 2025 to 30 Nov 2026 and the COLA dated 1 Dec 2025; no 1 Dec 2026 table yet. Only VA can supply it. Recheck 16 Dec."
+   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): va.gov/pension/veterans-pension-rates now 'Last updated: December 15, 2026' with 'From December 1, 2026, to November 30, 2027, the net worth limit ... is $169,593' and MAPR 18,069 / 22,081 / 30,141 (no dependents). Data is there: ready."
   },
   {
    "id": "ACQ-201",
@@ -86,12 +86,13 @@
    "effort": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the 2027 figures and their HFS sentences, or a verdict that HFS has not posted them yet (postpone)",
-   "status": "waiting_on_data",
-   "not_before_utc": "2027-01-20T15:00Z",
+   "status": "ready",
+   "not_before_utc": null,
    "not_before": "HFS provider notices list shows the 2027 spousal impoverishment standards",
    "priority": 2,
    "score": 6.0,
-   "found_utc": "2026-11-27T20:17Z"
+   "found_utc": "2026-11-27T20:17Z",
+   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): HFS provider notice prn261207b (hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html) read today: 'The CSRA standard will change from $143,172.00 to $152,016.00' and 'The CSMNA standard will change from $4,066.50 to $4,218.00' (from 1 Jan 2027). Data is there: ready."
   },
   {
    "id": "ACQ-394",
@@ -835,6 +836,44 @@
    "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-16T12:49Z"
+  },
+  {
+   "id": "ACQ-1150",
+   "task": "DEMAND.md topic on drafts: 'My parent in Evanston stopped driving: how do they get to the doctor and around town?' (Pace ADA paratransit with NITA certification and fare, Medicaid non-emergency medical transport for a parent at home, the City's Levy Center bus, taxi coupons and transportation debit card, reduced fare vs Ride Free; when rides decide the move). Links out to the live driving guide's 'When the car keys go' section instead of repeating it.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:evanston-parent-stopped-driving-getting-around",
+   "evidence": "Read 16 Dec 2026: live illinois-parent-unsafe-driving-family-report covers taxi coupons, reduced fare and Ride Free only; no live page covers Pace ADA paratransit, Medicaid NEMT for a parent at home or the Levy bus. Official sources loaded 16 Dec: cityofevanston.org Levy Center transportation_for_seniors page; pacebus.com/paratransit; nita.illinois.gov/riders/accessible-transit and /free-and-reduced-fare-programs; hfs.illinois.gov medicaltransportationnonemergency. Search 'senior transportation Evanston IL' 16 Dec: City page then care.com, findhelp, benefitscheckup directories; 'parent stopped driving' returns national pages only, no Evanston answer.",
+   "expected_tour_acquisition_value": "Families of a parent who just gave up the car are at the stay-home-or-move point; a local answer brings qualified Evanston visitors onto the decision path (home care or assisted living guides, assessment).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources, committed outside 10:45-13:15 UTC; Open holds at most three.",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-16T12:54Z"
+  },
+  {
+   "id": "ACQ-1151",
+   "task": "Medicare Savings Program guide (live): the asset limits change on 1 Jan 2027 from $9,950 single / $14,910 couple to $10,320 / $15,470 (CMS Informational Bulletin of 24 Nov 2026, medicaid.gov cib11242026.pdf: 'Effective January 1, 2027, the resource standards for single and married QMBs, SLMBs, and QIs will be, respectively, $10,320 and $15,470'). Prepare one correction on illinois-medicare-savings-program stating both years (2026 through 31 Dec, 2027 from 1 Jan) with the CMS sentence; check whether Illinois HFS states its own MSP asset limits and cite it if it does; keep the library date rule (listed).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:msp-asset-limits-2027",
+   "evidence": "Live guide illinois-medicare-savings-program read 16 Dec 2026 (sub-agent): asset limit $9,950 / $14,910. CMS bulletin cib11242026.pdf fetched 16 Dec 2026 (HTTP 200), sentence above.",
+   "expected_tour_acquisition_value": "A wrong eligibility figure from 1 Jan costs trust with families checking benefits before a move; keeps a page that brings benefit searchers onto the decision path accurate.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a correction commit (accuracy PR or its own review PR against main) with both years and the CMS sentence, checked by an independent reader",
+   "score": 15.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T12:55Z"
   }
  ],
  "completed": [
@@ -31257,9 +31296,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T12:50Z",
+   "utc": "2026-12-16T12:55Z",
    "since_utc": "2026-12-16T12:50Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 1,
+   "time_s": {
+    "discovery: nothing found": 223,
+    "discovery": 30,
+    "tasks": 65
+   },
+   "mark_utc": "2026-12-16T12:55:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40453,6 +40499,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T12:55Z",
+     "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+     "key": "quality-2027-benefit-figures-live-guides",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "Read 16 Dec 2026 (sub-agent table; the three key sources re-read by me): nine live benefit guides' dollar figures against va.gov pension rate pages (Last updated 15 Dec 2026: 1 Dec 2026 MAPR and net worth limit $169,593), HFS notice prn261207b (CSRA $152,016, CSMNA $4,218 from 1 Jan 2027), CMS bulletin cib11242026.pdf…"
+    },
+    {
+     "utc": "2026-12-16T12:54Z",
+     "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+     "key": "search-senior-transportation-after-driving",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 16 Dec 2026 (sub-agent; official hosts re-listed by me): live unsafe-driving guide ('When the car keys go': taxi coupons, reduced fare, Ride Free), evanston-who-to-call (no rides). Official: cityofevanston.org Levy Center transportation page, pacebus.com/paratransit, nita.illinois.gov accessible-transit and free-…"
+    },
+    {
+     "utc": "2026-12-16T12:53Z",
+     "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+     "key": "needs-two-person-transfer-lift-assisted-living",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 16 Dec 2026 (sub-agent, re-checked against PR #348 diff myself): live guides parkinsons-assisted-living-or-nursing-home-illinois (has 210 ILCS 9/75(c) two-person and total-assistance bars and the 77 IAC 295.4030 wheelchair sentence), illinois-assisted-living-involuntary-move-out (total assistance only), what-illi…"
+    },
+    {
      "utc": "2026-12-16T12:49Z",
      "run": "cse_014eaiScy4rFiQsBs3vebcUu",
      "key": "quality-quotecheck-top-impression-guides-1216",
@@ -42041,39 +42117,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Burt 2004 AJS 'Structural Holes and Good Ideas' (Stanford CS224W copy; brokerage, vision advantage, four levels, conclusions). Applied to PJ08: the F694 send order (ops/proposals/F694-80-20-send-order.md) already puts brokers first (aging-in-place network, move managers, family social work, pastoral c…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:26Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f824",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: independentfutures.com home, /overview/, /blog/resources/ (advocacy, technology, education, employment, planners, housing, benefits, recreation, research; no aging or senior-care group), /contact-us-2/ (general address); grep of main 209f38e _dist: no guide page for aging parents of adults with disabi…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:26Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f821",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: northbrook.info home navigation, /adults/, /resource/ (A-Z databases only), /home-delivery-service/, /contact-us/, /program-application/. No older-adult page, no community-resource list, no rack or listing route; the only route is a talk proposal (two references, no-solicitation pledge). WATCH in grow…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:14Z",
-     "run": "cse_014eaiScnpCojct6EnJRuXbJ",
-     "key": "frontier-f820",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 5,
-     "added": 1,
-     "result": "Read 4 Dec 2026: BBC Reith Lectures 2002 series page and transcripts of lectures 1, 3 and 5 (downloads.bbc.co.uk; lecture 4 PDF 404, lecture 2 not read); TED 2013 transcript (ted.com). Test: can the reader check the claim. Home page sources box gave only 'last verified October 2026' with no link to /sourcing/; two gui…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
