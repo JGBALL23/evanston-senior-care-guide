@@ -673,23 +673,6 @@
    "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live"
   },
   {
-   "id": "ACQ-1042",
-   "task": "Elder-abuse guide: add the dated supportive-living line from Public Act 104-0674 (APS covers supportive living residents from 1 Jan 2027), as a small review PR against main from current main, with both readers",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "pa-104-0674:illinois-elder-abuse-reporting",
-   "priority": 2,
-   "evidence": "Public Act 104-0674 and HB 4700 bill status read 14 Dec 2026 on ftp.ilga.gov; PR #319 made the same change on illinois-care-facility-complaint (Corrections verified e0b6588); the elder-abuse guide's answer says problems inside a facility go to the Ombudsman or IDPH, which stops being the whole answer for supportive living residents on 1 Jan 2027",
-   "expected_tour_acquisition_value": "a family with a parent in supportive living gets the right number from 1 Jan; keeps the guide's abuse pages accurate before the date",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
-   "not_before_utc": "2026-12-16T12:00Z",
-   "status": "ready",
-   "found_utc": "2026-12-14T15:02Z",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1050",
    "task": "2027 home equity limit on the live guide selling-parents-house-illinois-medicaid: it gives the Home Equity Limit as $752,000 for 2026 from the Department on Aging's 2026 standards sheet (the federal minimum). CMS's CMCS Informational Bulletin of 24 Nov 2026 (2027 SSI, Spousal Impoverishment and Medicare Savings Program Resource Standards, medicaid.gov cib11242026.pdf, fetched 14 Dec 2026) sets the 2027 home equity limits at a minimum of $780,000 and a maximum of $1,172,000, effective 1 Jan 2027. When the Department on Aging (or HFS) posts its 2027 standards, prepare one small tested review pull request against main (claude/home-equity-2027) adding the 2027 figure beside the 2026 one with its Illinois source sentence; if Illinois has not posted by the not_before date, cite the CMS bulletin for the federal minimum only, stating that Illinois uses the minimum only if an Illinois source says so.",
    "workstream": "technical",
@@ -30080,6 +30063,60 @@
     "ref": "348"
    },
    "done_utc": "2026-12-16T12:23Z"
+  },
+  {
+   "id": "ACQ-1146",
+   "task": "Verify the addition to illinois-elder-abuse-reporting on claude/elder-abuse-slp-2027 (P.A. 104-0674 supportive-living paragraph)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-elder-abuse-reporting:d224d99",
+   "priority": 1,
+   "evidence": "claude/elder-abuse-slp-2027 (ACQ-1042)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T12:24Z",
+   "result": "Reader check of d224d99 by an independent agent: the added paragraph (P.A. 104-0674; supportive living residents can be reported to APS from 1 Jan 2027) matches its sources, the HB 4700 bill status page and the Act text on ftp.ilga.gov (Section 2(d), (e), (a-6)), in scope. quotecheck 21/21. Corrections verified. Optional note from the reader: the Act also adds licensed assisted living to the facility-reporting act (IDPH); nothing a family does changes.",
+   "verdicts": [
+    {
+     "target": "d224d99",
+     "verdict": "Corrections verified"
+    }
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-elder-abuse-reporting.md"
+   },
+   "done_utc": "2026-12-16T12:29Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1042",
+   "task": "Elder-abuse guide: add the dated supportive-living line from Public Act 104-0674 (APS covers supportive living residents from 1 Jan 2027), as a small review PR against main from current main, with both readers",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "pa-104-0674:illinois-elder-abuse-reporting",
+   "priority": 2,
+   "evidence": "Public Act 104-0674 and HB 4700 bill status read 14 Dec 2026 on ftp.ilga.gov; PR #319 made the same change on illinois-care-facility-complaint (Corrections verified e0b6588); the elder-abuse guide's answer says problems inside a facility go to the Ombudsman or IDPH, which stops being the whole answer for supportive living residents on 1 Jan 2027",
+   "expected_tour_acquisition_value": "a family with a parent in supportive living gets the right number from 1 Jan; keeps the guide's abuse pages accurate before the date",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the dated line, its sources, the five checks and quotecheck; reader check Corrections verified; must be live before 1 Jan 2027",
+   "not_before_utc": "2026-12-16T12:00Z",
+   "status": "done",
+   "found_utc": "2026-12-14T15:02Z",
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Review PR #349 against main from current main (claude/elder-abuse-slp-2027, d224d99): one dated paragraph on illinois-elder-abuse-reporting saying that from 1 Jan 2027 (P.A. 104-0674; HB 4700 bill status read 16 Dec 2026) suspected abuse of an eligible adult in a supportive living facility can also be reported to APS at 1-866-800-1409; links to the SLP guide. test.js 821/821, check-guides 8673/0, mobile-nav pass, quotecheck 21/21; citations: 4 failures, all on other pages (truleeevanston.com 403, legalaidchicago.org 000). Independent reader Corrections verified (ACQ-1146). Must be merged before 1 Jan 2027.",
+   "sources": [
+    "https://ftp.ilga.gov/Legislation/104/BillStatus/HTML/10400HB4700.html"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "349"
+   },
+   "done_utc": "2026-12-16T12:29Z"
   }
  ],
  "blocked": [],
@@ -30090,7 +30127,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1035 done 2026-12-16T12:23Z: Review PR #348 opened against main from claude/al-care-limits-section (merged with current main). It adds a section on care an Illinois assisted living may not…",
+ "last_verified_action": "ACQ-1042 done 2026-12-16T12:29Z: Review PR #349 against main from current main (claude/elder-abuse-slp-2027, d224d99): one dated paragraph on illinois-elder-abuse-reporting saying that from 1 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31128,18 +31165,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:23Z",
+   "utc": "2026-12-16T12:29Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 769
+    "tasks": 1095
    },
-   "mark_utc": "2026-12-16T12:23:49Z",
-   "productive_min": 10,
+   "mark_utc": "2026-12-16T12:29:15Z",
+   "productive_min": 13,
    "deliverables": [
     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "pr:348"
+    "pr:348",
+    "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
+    "pr:349"
    ]
   },
   "monitor": {
@@ -39553,9 +39592,10 @@
      307,
      343,
      344,
-     347
+     347,
+     349
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
