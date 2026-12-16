@@ -86,3 +86,5 @@ Read at claude/guide-parent-depressed-illinois 534fc5f in /tmp/reader-elderly-pa
 Reopened: required corrections verified, no scope defect; recommended additions not applied as recommended: DHS Helpline 833-234-6343 given only as a substance-use line (the DHS page also lists it for non-crisis mental health support), yearly Part B "Wellness" visit omitted, telehealth omitted
 
 Corrections verified: 2026-12-16, agent in cse_014eaiSf3LsyhVBNxpsLs8Sy (check of 534fc5f; both required corrections hold; three recommended additions left open as follow-up ACQ task)
+
+Corrections applied: claude/guide-parent-depressed-illinois 230b0cd, 2026-12-16, cse_014eaiSbBtDquFDAZQPt5WB7 (three recommended additions: yearly Wellness visit, telehealth setting, DHS Helpline for non-crisis mental health support)

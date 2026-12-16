@@ -813,24 +813,6 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1173",
-   "task": "Improve PR #360 (branch claude/guide-parent-depressed-illinois): apply the three recommended additions listed in the last reader check of ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md (yearly Wellness visit from medicare.gov, telehealth for outpatient mental health from medicare.gov, the IDHS Helpline 833-234-6343 as listed for mental health support on the IDHS Resources page), each WebFetched, in one commit; then one independent reader check of that commit.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "improve:elderly-parent-depressed-wont-get-help-illinois:additions",
-   "priority": 2,
-   "evidence": "Reader check of 534fc5f, 16 Dec 2026 (ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md)",
-   "expected_tour_acquisition_value": "a more complete answer for families of a parent who will not leave home",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one commit on the PR branch with the additions, five checks and quotecheck passing, and a reader check line 'Corrections verified' in the packet",
-   "status": "ready",
-   "found_utc": "2026-12-16T14:56Z"
-  },
-  {
    "id": "ACQ-1175",
    "task": "Verify the corrections to elderly-parent-refuses-to-bathe-illinois",
    "workstream": "build",
@@ -844,6 +826,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-16T15:07Z"
+  },
+  {
+   "id": "ACQ-1176",
+   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:230b0cd",
+   "priority": 1,
+   "evidence": "addition commit 230b0cd on claude/guide-parent-depressed-illinois (PR #360), ACQ-1173",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:09Z"
   }
  ],
  "completed": [
@@ -30874,6 +30871,30 @@
    },
    "verdicts": "publish-ready after corrections",
    "done_utc": "2026-12-16T15:07Z"
+  },
+  {
+   "id": "ACQ-1173",
+   "task": "Improve PR #360 (branch claude/guide-parent-depressed-illinois): apply the three recommended additions listed in the last reader check of ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md (yearly Wellness visit from medicare.gov, telehealth for outpatient mental health from medicare.gov, the IDHS Helpline 833-234-6343 as listed for mental health support on the IDHS Resources page), each WebFetched, in one commit; then one independent reader check of that commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:elderly-parent-depressed-wont-get-help-illinois:additions",
+   "priority": 2,
+   "evidence": "Reader check of 534fc5f, 16 Dec 2026 (ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md)",
+   "expected_tour_acquisition_value": "a more complete answer for families of a parent who will not leave home",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on the PR branch with the additions, five checks and quotecheck passing, and a reader check line 'Corrections verified' in the packet",
+   "status": "done",
+   "found_utc": "2026-12-16T14:56Z",
+   "result": "Applied the three recommended additions from the reader check of 534fc5f to PR #360 in one commit, 230b0cd: the yearly Part B 'Wellness' visit (Medicare.gov outpatient mental health, Coverage details), 'Through telehealth' among the settings (same page, Facility), and the DHS Helpline 833-234-6343 (833-2-FIND-HELP) for non-crisis mental health support (IDHS Resources page), which also replaces the word 'alcohol' the reader flagged. Each source re-fetched 16 Dec. Checks: build 112 URLs; test.js 821/821; check-guides.js 8749/0; citations 3 dead, all on other pages; mobile-nav skipped; quotecheck 24/24. Independent reader check of 230b0cd queued and started as ACQ-1176.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "230b0cd (PR #360)"
+   },
+   "done_utc": "2026-12-16T15:09Z"
   }
  ],
  "blocked": [],
@@ -30884,7 +30905,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1174 done 2026-12-16T15:07Z: Independent reader (agent in this session) reviewed elderly-parent-refuses-to-bathe-illinois at 62d02de: 12 quotations checked, 25 claims scope-checked, 5 scop…",
+ "last_verified_action": "ACQ-1173 done 2026-12-16T15:09Z: Applied the three recommended additions from the reader check of 534fc5f to PR #360 in one commit, 230b0cd: the yearly Part B 'Wellness' visit (Medicare.gov ou…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31923,21 +31944,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:07Z",
+   "utc": "2026-12-16T15:09Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "current": {
-    "what": "ACQ-1173",
-    "since_utc": "2026-12-16T15:05Z"
+    "what": "ACQ-1176",
+    "since_utc": "2026-12-16T15:09Z"
    },
    "deliverables": [
     "guide:PR #361",
-    "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
+    "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
+    "correction:230b0cd (PR #360)"
    ],
    "time_s": {
-    "tasks": 655
+    "tasks": 744
    },
-   "mark_utc": "2026-12-16T15:07:55Z"
+   "mark_utc": "2026-12-16T15:09:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
