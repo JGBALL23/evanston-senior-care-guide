@@ -832,19 +832,19 @@
    "found_utc": "2026-12-16T14:23Z"
   },
   {
-   "id": "ACQ-1167",
+   "id": "ACQ-1168",
    "task": "Verify the corrections to elderly-parent-drinking-too-much-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:elderly-parent-drinking-too-much-illinois:e71183d",
+   "key": "verify:elderly-parent-drinking-too-much-illinois:e39b915",
    "priority": 1,
-   "evidence": "correction commit e71183d on claude/guide-parent-drinking-illinois",
+   "evidence": "correction commit e39b915 on claude/guide-parent-drinking-illinois",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T14:40Z"
+   "found_utc": "2026-12-16T14:42Z"
   }
  ],
  "completed": [
@@ -30688,6 +30688,28 @@
    },
    "done_utc": "2026-12-16T14:40Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1167",
+   "task": "Verify the corrections to elderly-parent-drinking-too-much-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-drinking-too-much-illinois:e71183d",
+   "priority": 1,
+   "evidence": "correction commit e71183d on claude/guide-parent-drinking-illinois",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T14:40Z",
+   "result": "Third independent reader checked e71183d: 27/27 quotations found; the hospice and Supportive Living changes hold, but 'Subsection (f) makes one exception' omitted 9/75(g). Reopened; fixed in e39b915 (both limits stated; (g) paraphrased with its four items and conditions, read on ilga.gov today). Quotecheck 27/27; test.js 821/821; check-guides.js 8749/0. A further check of e39b915 follows.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-drinking-too-much-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:42Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -30698,7 +30720,7 @@
   "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
   "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
- "last_verified_action": "ACQ-1166 done 2026-12-16T14:40Z: Second independent reader (agent in this session) checked b1a718d: 25/25 quotations found; every change holds except one: the 9/75(d) quotation needed the 9/75…",
+ "last_verified_action": "ACQ-1167 done 2026-12-16T14:42Z: Third independent reader checked e71183d: 27/27 quotations found; the hospice and Supportive Living changes hold, but 'Subsection (f) makes one exception' omit…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31737,21 +31759,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:40Z",
+   "utc": "2026-12-16T14:42Z",
    "since_utc": "2026-12-16T14:24Z",
    "stock_ready_start": 210,
-   "productive_min": 8,
+   "productive_min": 11,
    "deliverables": [
     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md"
    ],
    "time_s": {
-    "tasks": 983
+    "tasks": 1129
    },
-   "mark_utc": "2026-12-16T14:40:23Z",
+   "mark_utc": "2026-12-16T14:42:49Z",
    "current": {
-    "what": "ACQ-1167",
-    "since_utc": "2026-12-16T14:40Z"
+    "what": "ACQ-1168",
+    "since_utc": "2026-12-16T14:42Z"
    }
   },
   "monitor": {
