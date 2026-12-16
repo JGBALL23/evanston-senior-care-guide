@@ -23105,7 +23105,9 @@ GUIDES = [
                 "resident.&rdquo; And it keeps confidences: &ldquo;Ombudsmen may not "
                 "discuss or disclose any information without the individual&rsquo;s "
                 "permission.&rdquo; If your parent can tell the ombudsman what they "
-                "want, that is what the ombudsman works on.</p>",
+                "want, that is what the ombudsman works on. If your parent cannot, "
+                "the same page says ombudsmen visit facilities and &ldquo;provide a "
+                "voice for those unable to speak for themselves.&rdquo;</p>",
             ]),
             ("Assisted living and supportive living are included", [
                 "<p>The Department&rsquo;s page speaks of long-term care facilities. "
@@ -23160,7 +23162,9 @@ GUIDES = [
             ]),
             ("The ombudsman and a formal complaint are different doors", [
                 "<p>The ombudsman works on your parent&rsquo;s behalf and at their "
-                "direction. A complaint about a licensed facility to the Illinois "
+                "direction, and Illinois law says: &ldquo;When necessary and "
+                "appropriate, representatives of the Office shall refer complaints "
+                "to the appropriate regulatory State agency.&rdquo; A complaint about a licensed facility to the Illinois "
                 "Department of Public Health is a separate route, explained in "
                 '<a href="/guides/illinois-care-facility-complaint/">How to report a '
                 "problem at an Illinois care facility</a>. If a nursing home will "
@@ -23170,6 +23174,11 @@ GUIDES = [
                 "notice to leave, see "
                 '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
                 "an assisted living move-out notice in Illinois</a>.</p>",
+                "<p>If your parent still lives at home and gets paid care through "
+                "certain Medicaid waivers or a Medicaid managed care plan, the "
+                "Department runs a separate program for that: see "
+                '<a href="/guides/illinois-home-care-ombudsman-program/">the Illinois '
+                "Home Care Ombudsman</a>, which explains who it serves.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>The Department&rsquo;s regional list names areas, not towns: it "
