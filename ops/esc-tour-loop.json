@@ -811,6 +811,25 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1159",
+   "task": "Build (review PR against main, statute-based): 'When is assisted living no longer enough in Illinois?' A guide on which conditions in Section 75(c) of the Assisted Living and Shared Housing Act (210 ILCS 9/75) an Illinois assisted living may not serve (e.g. total assistance with 2 or more activities of daily living), who decides (the establishment's assessment, the doctor, the family; 30-day notice and appeal link to the live move-out guide), the hospice exception, and the steps to a nursing home (preadmission screening, Medicare's qualifying hospital stay, the hospital route vs a planned move, Medicaid). Links to the live move-out, hospice, preadmission-screening and Medicaid guides instead of repeating them.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:when-assisted-living-no-longer-enough-illinois",
+   "evidence": "16 Dec 2026: autocomplete (DuckDuckGo 'move from assisted living to nursing home', 'assisted living vs nursing home criteria', 'when is assisted living not appropriate'; Google 'when to go from assisted living to nursing home'). Top results for four queries are national (caring.com, aplaceformom.com, wtop.com, arborcompany.com, seniorliving.org); no Illinois page cites the Act's list of who may not be served. Live guides read: hospice-in-assisted-living-illinois quotes one Section 75(c) item only; illinois-assisted-living-involuntary-move-out covers notice and appeal but not the conditions or the move; levels-of-senior-care-explained, illinois-nursing-home-preadmission-screening, illinois-medicaid-long-term-care and what-illinois-assisted-living-must-provide have no signs, who-decides or move sequence.",
+   "expected_tour_acquisition_value": "Families whose parent is already in assisted living and declining are at a second decision point; an Illinois answer that names the rule and the steps brings them, and families still choosing, to a page that explains what assisted living can and cannot do before they tour.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T14:06Z"
   }
  ],
  "completed": [
@@ -30438,6 +30457,36 @@
    },
    "done_utc": "2026-12-16T14:00Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1158",
+   "task": "DEMAND.md topic on drafts: 'My parent had a stroke: after the hospital and rehab, can they go home, move to assisted living, or do they need a nursing home (Illinois)?' (what Illinois assisted living may not admit or retain under 77 Ill. Adm. Code 295, mobility/transfers, swallowing and feeding, aphasia and cognition; Medicare inpatient rehab vs skilled nursing after a stroke; who decides when rehab says the parent cannot live alone). Links to the live rehab, discharge and what-assisted-living-must-provide guides instead of repeating them.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-after-stroke-home-assisted-living-nursing-home",
+   "evidence": "Read 16 Dec 2026: DuckDuckGo autocomplete for 'can a stroke patient live in assisted living' gives 'assisted living for stroke patients', '... near me', 'nursing home for stroke patients', 'long term care facilities for stroke patients'; web search shows repeated agingcare.com family threads ('rehab says he cannot live alone' after a stroke). Live guides rehab-hospital-or-nursing-home-rehab-medicare, what-illinois-assisted-living-must-provide and home-care-or-assisted-living-illinois read 16 Dec: no mention of stroke, aphasia or swallowing. Sources: medicare.gov/coverage/inpatient-rehabilitation-care (loaded); 77 IAC 295 Subpart D (ilga.gov 403 from here: statute-based, so a review PR against main, not drafts); stroke.org rehab-facility page (403, to verify). New evidence vs F415 (3 Dec, channels drop, 'no demand evidence in our search data').",
+   "expected_tour_acquisition_value": "A stroke ends in a care-setting decision within weeks; a page that answers it for Illinois brings families at the move point onto the assisted living path and the assessment.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources (noting ilga.gov is not a drafts host, so the build goes as a review PR), committed outside 10:45-13:15 UTC; Open holds at most three.",
+   "priority": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-16T14:05Z",
+   "result": "DEMAND.md on drafts: one topic added under ## Open (parent after a stroke: home, assisted living or nursing home in Illinois), with autocomplete and caregiver-forum evidence of 16 Dec 2026, closest existing guide and official sources; noted that ilga.gov is not a drafts host so the page goes as a review PR against main. Open now holds three. Commits 07faf41 and 07f3938 (layout fix: kept the Open list contiguous).",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 07f3938"
+   },
+   "sources": [
+    "https://duckduckgo.com/ac/ (16 Dec 2026)",
+    "https://www.medicare.gov/coverage/inpatient-rehabilitation-care"
+   ],
+   "done_utc": "2026-12-16T14:06Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -30448,7 +30497,7 @@
   "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
   "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
- "last_verified_action": "ACQ-1157 done 2026-12-16T14:00Z: Package PR #357 (claude/package-20261216, head 7f6185a5, cut 14:01Z) holds #347 (to 3431f5c8), #335, #339, #341, #342, #343, #348-#355. OUT: #356, #344, #345, …",
+ "last_verified_action": "ACQ-1158 done 2026-12-16T14:06Z: DEMAND.md on drafts: one topic added under ## Open (parent after a stroke: home, assisted living or nursing home in Illinois), with autocomplete and caregiver-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31487,9 +31536,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:03Z",
+   "utc": "2026-12-16T14:06Z",
    "since_utc": "2026-12-16T14:03Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 5,
+   "time_s": {
+    "discovery": 197,
+    "tasks": 35,
+    "discovery: nothing found": 0
+   },
+   "mark_utc": "2026-12-16T14:06:52Z",
+   "deliverables": [
+    "demand_topic:drafts 07f3938"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40713,6 +40772,37 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T14:06Z",
+     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+     "key": "search-assisted-living-to-nursing-home-illinois",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "16 Dec 2026: web search and autocomplete for four queries on moving from assisted living to a nursing home (DuckDuckGo and Google suggestions exist); top results all national consumer sites, none Illinois-specific on the Act's Section 75(c) list. Six live guides read: only hospice-in-assisted-living-illinois quotes on…"
+    },
+    {
+     "utc": "2026-12-16T14:06Z",
+     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+     "key": "channels-dementia-friendly-oakton-veterans-routes",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "16 Dec 2026, own pages read: Oakton College Emeritus Program (enrichment audience, no presenter or partner intake: drop); City of Evanston Dementia Friendly Evanston resources page (right audience, but no suggest-a-resource route, only Dementia Friend sign-up and newsletter: watch, reopen if a suggest line or a Commis…"
+    },
+    {
+     "utc": "2026-12-16T14:06Z",
+     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+     "key": "needs-parent-after-stroke-next-step-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "16 Dec 2026: DDG autocomplete for stroke + assisted living/nursing home (6 suggestions incl. 'assisted living for stroke patients'); agingcare.com threads on rehab saying a parent cannot live alone after stroke; live guides rehab-hospital-or-nursing-home-rehab-medicare, what-illinois-assisted-living-must-provide, home…",
+     "new_evidence": "F415 (3 Dec) was a channels drop; this tests family demand"
+    },
+    {
      "utc": "2026-12-16T12:55Z",
      "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
      "key": "quality-2027-benefit-figures-live-guides",
@@ -42298,39 +42388,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Vogels, 'Working Backwards' (allthingsdistributed.com, 2006, whole post). Wrote the referrer offer's press release and 5-question FAQ against main 209f38e (who-to-call PDF text, template pj08-offer-template-spin.md). Untrue answers are already tracked: planner PDF not yet deployed (#168), no correctio…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:29Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f825",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Lewin, Field Theory in Social Science (1951), 'Psychological Ecology' (archive.org full text): channels, gate sections, gatekeeper psychology, cultural availability, generality; 1947 Human Relations article paywalled, not read. Checked main 209f38e independent-living-evanston (addresses the older adul…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:28Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f823",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Katz 1957 accepted manuscript (repository.upenn.edu/asc_papers/271, in full). Opinion leaders by domain, competence by experience ('older women ... as marketing advisers'), 'whom one knows' inside and outside. Duplicate of F358 (Rogers opinion-leader roles, each with a verdict) and F676 (desk copy wit…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:27Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f822",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Burt 2004 AJS 'Structural Holes and Good Ideas' (Stanford CS224W copy; brokerage, vision advantage, four levels, conclusions). Applied to PJ08: the F694 send order (ops/proposals/F694-80-20-send-order.md) already puts brokers first (aging-in-place network, move managers, family social work, pastoral c…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
