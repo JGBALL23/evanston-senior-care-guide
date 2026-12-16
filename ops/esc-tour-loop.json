@@ -29927,10 +29927,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-15T23:49Z",
-  "event": "Make controller: completion of cse_014eaiScQ8CXghycCydvKkh2",
-  "picked": "angle:channel-yield swept (+0)",
-  "why": "Worked: channel-yield sweep, Facebook at cap and stocked to 29 Dec, VA-caregiver post gave 3 visits; stopped: no-worthwhile-work; resume: sweeps due 16 Dec 02:55Z"
+  "utc": "2026-12-16T02:28Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none; sweeps draft-review +0, publish-ready +0; owner decision 2026-12-15T21:57Z applied",
+  "why": "Worked: draft-review and publish-ready swept (nothing on drafts off main); owner's 15 Dec inbox request applied as a proposal; stopped: no-worthwhile-work; resume: sweeps due 03:18Z"
  },
  "last_verified_action": "ACQ-1140 done 2026-12-15T23:47Z: Reader (agent in this session) checked d36e53a: 18 quotations FOUND, 10 claims scope-checked, 0 scope defects; C1 to C3 and additions A1 to A4 hold against the…",
  "last_stop": {
@@ -30969,20 +30969,98 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe5ttDu6gQ91snVoTN",
-   "utc": "2026-12-16T02:28Z",
-   "since_utc": "2026-12-16T02:26Z",
-   "stock_ready_start": 210,
-   "productive_min": 2,
-   "time_s": {
-    "planning": 104
-   },
-   "mark_utc": "2026-12-16T02:27:44Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe5ttDu6gQ91snVoTN",
+    "start_utc": "2026-12-16T02:26Z",
+    "end_utc": "2026-12-16T02:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "planning": 2,
+     "close": 1
+    },
+    "helper": {
+     "calls": 17,
+     "chars": 70744,
+     "status_calls": 2,
+     "status_chars": 34665,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "review"
+     ],
+     "annex_chars": 34740
+    },
+    "outcome": "Worked: draft-review and publish-ready swept (nothing on drafts off main); owner's 15 Dec inbox request applied as a proposal; stopped: no-worthwhile-work; resume: sweeps due 03:18Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none; sweeps draft-review +0, publish-ready +0; owner decision 2026-12-15T21:57Z applied",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-16T03:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 25.8,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event waits ACQ-1009/1013/1019 waiting on owner or supervisor, ACQ-1118 PR #341 still open; sweep draft-review +0 (78 drafts slugs all on main); sweep publish-ready +0; plan cooling until 03:49Z; fallback resting until 03:53Z; frontier not due; projects none due; stock 210 ready, not due; package next 14:00Z; monitor not due (last 20:44Z); GSC read 2026-12-09 already recorded",
+    "resume_when": "sweep angles asset-gaps and live-accuracy due 2026-12-16T03:18Z",
+    "sweep_due_left": [],
+    "sessions_24h": 16,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemyQQF9tchmVmdQrt",
     "start_utc": "2026-12-15T23:48Z",
@@ -38960,120 +39038,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfFwf5yMMzYTouRv5p",
-    "start_utc": "2026-12-13T17:47Z",
-    "end_utc": "2026-12-13T18:02Z",
-    "launch": "completion of cse_014eaiSdDcwfZmqHrMmuNiBN",
-    "time_by_kind": {
-     "lab": 6,
-     "tasks": 10,
-     "projects": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 27,
-     "chars": 51779,
-     "status_calls": 2,
-     "status_chars": 39612,
-     "refused": 2
-    },
-    "outcome": "Worked: PA 104-0666 (1 Jan 2027 home-care referral rule) added to the live private-caregiver guide on a verified branch, PR opens 14 Dec; stopped: context-full",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-1000 waiting_on_data (PR 14 Dec), ACQ-1001 done, ACQ-1002 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 34.7,
-    "productive_min": 14,
-    "deliverables": [
-     "lab:objectives built task:ACQ-1000",
-     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
-     "verification:ops/reviews/live/private-caregiver-in-assisted-living-illinois.md",
-     "project:PJ22 distribution",
-     "lab:search-demand built step:PJ22, task:ACQ-1000"
-    ],
-    "stop_reason": "context-full",
-    "considered": "lab objectives: outside look (local senior-living news 1 Nov-13 Dec; P.A. 104-0666 read at ftp.ilga.gov) built ACQ-1000 + research note; lab search-demand: 9 Dec read held by PJ06/PJ01/PJ30, built the PJ22 asset instead (branch 804deee, two readers); live-page PRs and new guides past today's caps (8 live-page PRs on 13 Dec); stock 265 ready; frontier not due; package done. filled by: the 85k-character procedure, a 28k status, the idea bank and project list, three sub-agent reports and the suite runs",
-    "resume_when": "next lens assumptions now; 2026-12-14T12:00Z ACQ-1000 PR window; 22:15Z PJ03 read",
-    "sweep_due_left": [],
-    "sessions_24h": 33,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      },
-      {
-       "lens": "objectives",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": "a project step is due: develop what exists before looking for more"
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ22",
-      "task:ACQ-1000",
-      "task:ACQ-1000"
-     ]
-    },
-    "next_work": [
-     "project steps: PJ22",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-15T23:49Z",
+   "written_utc": "2026-12-16T02:28Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-16T02:55Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-16T02:55Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-12-16T03:18Z",
      "what": "sweep angle asset-gaps"
@@ -39089,6 +39059,14 @@
     {
      "utc": "2026-12-16T03:53Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-16T04:00Z",
+     "what": "night watch: monitoring pass"
+    },
+    {
+     "utc": "2026-12-16T08:44Z",
+     "what": "monitor"
     }
    ]
   },
@@ -39148,7 +39126,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Next due 16 Dec 02:55Z: sweeps draft-review and publish-ready, then asset-gaps and live-accuracy (03:18Z), planner cooldown ends 03:49Z, backlog discovery 03:53Z. Waiting on Joseph or the supervising session: ACQ-1009 (form-view tagging decision), ACQ-1013 (Brave submission), ACQ-1019 (cdelaw.org host), ACQ-1118 (merge of PR #341). Read fb-wnk-1213 at +48 h on 17 Dec.",
+  "next_discovery": "Sweeps asset-gaps and live-accuracy come due 03:18Z, backlog discovery 03:53Z, then the night watch from 04:00Z; package cut 14:00Z. Waiting on Joseph or the supervisor: ACQ-1009 (lettered decision), ACQ-1013, ACQ-1019, ACQ-1118 (merge of #341), proposal 2026-12-16-inbox-priority.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
