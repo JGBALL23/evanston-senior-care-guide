@@ -753,36 +753,6 @@
    "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-16T12:49Z"
-  },
-  {
-   "id": "ACQ-1191",
-   "key": "add-winnetka-dropbox-line-20261216",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "priority": 2,
-   "task": "ADD THE WINNETKA LINE THE VILLAGE CONFIRMED (answer of 16 Dec 2026, 14:37Z, in the thread of em-1209w06: 'Yes, this information is accurate.'; thanked by the supervising session 16:06Z). In /guides/parent-belongings-moving-assisted-living-evanston/, section 'Medicines, sharps and electronics', add one short paragraph for a parent who lives in Winnetka, with the line as it was sent: Winnetka residents can bring expired or unused medications (not liquid or loose ones) to the drop-box in the fire station lobby at 428 Green Bay Road, and sharps in containers the Fire Department supplies, weekdays 8:30 a.m. to 5 p.m.; questions to 847-501-6029. BEFORE YOU WRITE IT: read the Village's own page on the day and check every detail there (the address, the lobby drop-box, what is not accepted, the sharps containers, the hours, the number). The page is the source the guide cites; the email is the confirmation. If the page and the confirmed line differ, the page of the body that runs the service wins and the difference goes into your result. The Village's site is an official government site cited for its own service (the owner's source rule of 15 Dec): its host joins PRIMARY_HOSTS in the pull request, named under Tests changed. Name no person. One review pull request for the next package.",
-   "evidence": "The verify frame for a new listing has now 4 answers of 6: 2 yes, 2 no. A line a public body has read and confirmed is the most reliable kind of line the guides carry.",
-   "expected_tour_acquisition_value": "Small and indirect: one more North Shore town served on a page that already ranks for clearing a parent's home.",
-   "executor": "worker (review pull request)",
-   "done_when": "the review pull request is open with the paragraph, its source and the reader's verification.",
-   "status": "ready",
-   "found_utc": "2026-12-16T16:08Z"
-  },
-  {
-   "id": "ACQ-1196",
-   "task": "Verify the sentences that commit a5e7a20 on branch claude/winnetka-medicine-dropbox (PR #366) changed in parent-belongings-moving-assisted-living-evanston",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "followup",
-   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:a5e7a20",
-   "priority": 1,
-   "evidence": "commit a5e7a20; PR #366",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-   "status": "ready",
-   "found_utc": "2026-12-16T16:15Z"
   }
  ],
  "completed": [
@@ -31373,6 +31343,55 @@
     "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
    },
    "done_utc": "2026-12-16T16:15Z"
+  },
+  {
+   "id": "ACQ-1196",
+   "task": "Verify the sentences that commit a5e7a20 on branch claude/winnetka-medicine-dropbox (PR #366) changed in parent-belongings-moving-assisted-living-evanston",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:a5e7a20",
+   "priority": 1,
+   "evidence": "commit a5e7a20; PR #366",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+   "status": "done",
+   "found_utc": "2026-12-16T16:15Z",
+   "result": "Second independent reader (agent) checked a5e7a20 on PR #366: Corrections verified; 14/14 quotations found, 14/14 pages read; 'Quotations checked: 1. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.' Both commits on PR #366 are now reader-verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-16T16:16Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1191",
+   "key": "add-winnetka-dropbox-line-20261216",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "ADD THE WINNETKA LINE THE VILLAGE CONFIRMED (answer of 16 Dec 2026, 14:37Z, in the thread of em-1209w06: 'Yes, this information is accurate.'; thanked by the supervising session 16:06Z). In /guides/parent-belongings-moving-assisted-living-evanston/, section 'Medicines, sharps and electronics', add one short paragraph for a parent who lives in Winnetka, with the line as it was sent: Winnetka residents can bring expired or unused medications (not liquid or loose ones) to the drop-box in the fire station lobby at 428 Green Bay Road, and sharps in containers the Fire Department supplies, weekdays 8:30 a.m. to 5 p.m.; questions to 847-501-6029. BEFORE YOU WRITE IT: read the Village's own page on the day and check every detail there (the address, the lobby drop-box, what is not accepted, the sharps containers, the hours, the number). The page is the source the guide cites; the email is the confirmation. If the page and the confirmed line differ, the page of the body that runs the service wins and the difference goes into your result. The Village's site is an official government site cited for its own service (the owner's source rule of 15 Dec): its host joins PRIMARY_HOSTS in the pull request, named under Tests changed. Name no person. One review pull request for the next package.",
+   "evidence": "The verify frame for a new listing has now 4 answers of 6: 2 yes, 2 no. A line a public body has read and confirmed is the most reliable kind of line the guides carry.",
+   "expected_tour_acquisition_value": "Small and indirect: one more North Shore town served on a page that already ranks for clearing a parent's home.",
+   "executor": "worker (review pull request)",
+   "done_when": "the review pull request is open with the paragraph, its source and the reader's verification.",
+   "status": "done",
+   "found_utc": "2026-12-16T16:08Z",
+   "result": "Read the Village of Winnetka's own pages 16 Dec 2026 (422 Walk-In Services, 424 Expired/Unused Medications, 425 Sharps Disposal Program; all 200). Every detail of the confirmed line holds: 428 Green Bay Road, drop-box in the front lobby vestibule, no liquid or loose medications, sharps in the Department's containers, weekdays 8:30 a.m. to 5 p.m., 847-501-6029, no charge. Differences: the page says 'Residents' without naming the town, and asks that its containers be used rather than coffee cans (the page wins; both noted in the PR). Review PR #366 from claude/winnetka-medicine-dropbox: one paragraph in 'Medicines, sharps and electronics' plus, from the reader's additions, the twice-yearly DEA take-back for liquids and household-only sharps with SWANCC 847-724-9205; villageofwinnetka.org added to PRIMARY_HOSTS and the methodology NAMED map, sourcing page names it (Tests changed). test.js 837/837, check-guides 8979/0, quotecheck 14/14. Two reader checks, both 'Corrections verified' (ACQ-1194, ACQ-1196). No person named.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #366"
+   },
+   "sources": [
+    "https://www.villageofwinnetka.org/422/Walk-In-Services",
+    "https://www.villageofwinnetka.org/424/ExpiredUnused-Medications",
+    "https://www.villageofwinnetka.org/425/Sharps-Disposal-Program"
+   ],
+   "done_utc": "2026-12-16T16:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -31383,7 +31402,7 @@
   "picked": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
   "why": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1194 done 2026-12-16T16:15Z: Independent reader (agent) checked cc6bdd2 on PR #366: Corrections verified; 13/13 quotations found, 14/14 cited pages read, the three Village pages 200; count…",
+ "last_verified_action": "ACQ-1191 done 2026-12-16T16:16Z: Read the Village of Winnetka's own pages 16 Dec 2026 (422 Walk-In Services, 424 Expired/Unused Medications, 425 Sharps Disposal Program; all 200). Every detail…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32421,14 +32440,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbobJQoU7xuu2vzXEZ",
-   "utc": "2026-12-16T16:15Z",
+   "utc": "2026-12-16T16:16Z",
    "since_utc": "2026-12-16T15:54Z",
    "stock_ready_start": 198,
    "time_s": {
-    "tasks": 1284,
+    "tasks": 1368,
     "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-16T16:15:25Z",
+   "mark_utc": "2026-12-16T16:16:49Z",
    "deliverables": [
     "pr:PR #365",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
@@ -32438,13 +32457,11 @@
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+    "pr:PR #366"
    ],
-   "productive_min": 11,
-   "current": {
-    "what": "ACQ-1196",
-    "since_utc": "2026-12-16T16:15Z"
-   }
+   "productive_min": 14
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
