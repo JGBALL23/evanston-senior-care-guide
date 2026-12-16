@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-16T16:02Z",
+  "updated_utc": "2026-12-16T16:03Z",
   "last_run_utc": "2026-12-16T15:47Z",
   "facebook": {
     "access": {
@@ -729,7 +729,6 @@
     ]
   },
   "log": [
-    "2026-12-11T23:06Z supervising session, on the owner's word of 22:36Z (\"approximately 16 hours of meaningful autonomous work per day\"): worker's day back to 16 hours (was 6 since 10 Dec, the supervising session's wrong reading); helper v4.9: operator stock under 150 prepared items is eligible work, the lab is always on and a sprint records what it built, no fixed waits between sessions; Make scenario ESCG Usage Limit Watch emails the owner at a refused start, a session that never reports or a reported usage limit; nothing is bought",
     "2026-12-11T23:56Z supervising session, on the owner's yes of 23:48Z: Gmail filter in the guide's mailbox for Make's ESCG alerts (never spam, important, Primary); a test alert through Make arrived under Primary and marked important; the 16-hour test against the real subscription limit runs, the owner decides at the limit, nothing is bought; recipient rule for the stock widened (named business contact read at send time, forms without telephone or CAPTCHA)",
     "2026-12-12T02:52Z supervising session, live check of the 16-hour day: four sessions back to back since 23:27Z (35 emails for the operator, PJ24 and PJ25 opened, PRs #270 to #273); helper v4.9.1: a stock rest lasts at most three hours from its declaration, the lab rests after 180 minutes of sprints that built nothing and instant empty records are refused, --fallback-skipped passes none of the new checks; the stock rest of 00:49Z and the lab rest of 01:40Z are lifted; Airtable counts none of the worker's reads (0 of 1,000)",
     "2026-12-12T04:39Z supervising session: the operator's stock is counted by sending day (helper v4.9.2): each of the next five weekdays is filled to 50 and new items are dated for the nearest day that is short; at 04:35Z 133 were ready but Tue-Fri held 14, 19, 17 and 13",
@@ -768,7 +767,8 @@
     "2026-12-16T09:54Z supervising session, DAILY CHECK 16 Dec: the worker's window of 15 Dec was 5.5 hours in 17 sessions, no fault; two night watches, site up; inbox empty for 12 hours; the citation is live; Brave Search has the site (five pages, its submit form runs a captcha: not used); verdicts quotecheck-out kept, evening-tail measure retired; the worker's inbox proposal accepted (a method line).",
     "2026-12-16T15:47Z supervising session, day block 16 Dec: package #357 merged 15:30Z (main 6a9b255a, tree 798f6b44 = the tested tree; all suites, the pay plan and the browser gate 381 of 381; 207 of 207 quotations by my own fetch). Eleven follow-ups sent in their threads 15:35-15:41Z (six ranked-page questions to offices asked on 7 and 8 Dec, four to offices of 9 Dec, one newsletter note), no delivery notice; em-1207vk held for good (its question is answered on the department's own page). No Facebook post was due. The privacy notice's correction is pull request #362.",
     "2026-12-16T16:01Z supervising session: eight holiday follow-ups sent in their threads 15:52-15:59Z (no bounce; day total 19, sent_total 354); three staged holiday follow-ups closed unsent (their offices had a follow-up on 7 Dec).",
-    "2026-12-16T16:02Z supervising session: the two notes of single visits in this file (a post's site_visits, metrics.visitor_notes) now give counts and tags only, as the worker's scrub (ACQ-1184) asked; no count changed."
+    "2026-12-16T16:02Z supervising session: the two notes of single visits in this file (a post's site_visits, metrics.visitor_notes) now give counts and tags only, as the worker's scrub (ACQ-1184) asked; no count changed.",
+    "2026-12-16T16:03Z supervising session: the privacy notice's correction (#362) merged 2026-12-16T16:03Z (main 4643afd5, tree 75a544ab = the tested tree; test.js 837 of 837, all suites, the pay plan, the browser gate 381 of 381). Disclosure only: no script, beacon, form or stored field changed. Line C is not answered; #307 stays held."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1485,6 +1485,19 @@
       "live_check": "published 16:32Z by the publish task (deploy 6b216b91); 242 of 242 built files equal the live site (111 pages and 131 other files), no difference; one general footer on 111 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 111",
       "announced": "IndexNow 16:38Z: 37 addresses (2 new guides, 2 new printables, 33 changed pages and sheets), the four new ones answering 200 first; HTTP 200. Search Console 16:39 to 16:45Z: each of the two new guides was unknown to Google and indexing was requested (both confirmed: added to a priority crawl queue); sitemap submitted again and read at once with 111 pages",
       "announced_utc": "2026-12-15T16:41Z"
+    },
+    "privacy_notice_1216": {
+      "pr": 362,
+      "head": "6dfb18e1",
+      "merged_main": "4643afd5",
+      "tree": "75a544ab",
+      "merged_utc": "2026-12-16T16:03Z",
+      "merged_by": "supervising session, on the owner's approval of 16 Dec 2026 15:05Z (owner_decisions): a correction of the disclosure, nothing else",
+      "what": "staged/privacy.html and its built copy: a paragraph on the short tags in links (where our own links carry one, what a tag names, what an email's own tag tells), how the note travels inside the site and the one link that differs (a guide's own tagged link to the questions), that the tag sits in the host's request log, that guide visits and sheet downloads are counted from the host's totals used as totals, the referring site kept by name only, the saved record named among the steps that carry the note, the linking page in the host-log line, the date 16 December 2026. test.js: the date check re-pinned, seventeen checks added that tie the sentences to app.js, nav.js and the built pages.",
+      "not_changed": "no script, beacon, form field, stored value, consent sentence or retention; the same eight steps carry the note; line C (the note on tour-form views and the payment tool) is not answered and #307 stays held",
+      "verified": "every sentence against app.js, nav.js, build-guides.py, plan-visit.mjs, the PDFs, the calendar file and the t/ files; two reads by a fresh-context reader of the worker (21 sentences, five corrections taken; re-read: four true, one reopened and corrected in the third commit); ten arrivals run through nav.js itself",
+      "checks": "test.js 837 of 837; all suites; the pay plan 699,854 of 699,854; the browser gate 381 of 381, on the merged tree",
+      "practice": "the monitoring reads the host's totals only from 16 Dec (standing rule VISITORS' PRIVACY); the notes of single visits are out of the current files (worker task ACQ-1184 and the operator's own file); history is not rewritten"
     }
   },
   "automation": {

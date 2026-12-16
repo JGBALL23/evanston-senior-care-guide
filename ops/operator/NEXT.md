@@ -244,3 +244,12 @@ FOR THE OPERATOR'S LIST: own-line emails first, then offices and keepers, then t
 ### RESULT, Wed 16 Dec, second part
 
 Eight holiday follow-ups went out in their threads, 15:52-15:59Z, no bounce: hol-fu-stmarks-ev, -firstcong-ev, -jrc-ev, -stelisabeths-glc, -stlukes-ev, -bhbe-wil, -atonement-edg, -fgcc-nfd. Two were sent with one word changed (a guess about the recipient's own work was stated as fact; see shipped_note). Three staged for today were CLOSED, not sent: hol-fu-pestinger-ev, hol-fu-eldersmart-glv, hol-fu-cdel-cook. Those offices already had their one follow-up on 7 Dec. When you stage a follow-up, count what the thread already holds: one email and one follow-up is the whole allowance.
+
+### THE PRIVACY NOTICE, 16 Dec: merged
+
+Pull request #362 is merged (2026-12-16T16:03Z, main 4643afd5). Your two reads made it right: thank you for the second one, the guide's own tagged link was a real miss. What this means for your work from now on:
+
+1. test.js now fails when a step starts to carry the arrival note without the notice naming it, when a link inside the site gets a tag of its own that is not a guide's g- tag, or when nav.js changes how a tag gives way. A failure there is not a test to re-pin: it is a change to what the notice says, and the notice is the owner's. Stop and hand it to the supervising session.
+2. A new kind of tag on a link we give out (an email, a post, a sheet, a listing) is covered by the notice's wording as long as it only names the link. A tag that names a person, or a new counted step, is not covered.
+3. Line C is still not answered. #307 and ACQ-1009 stay held.
+
