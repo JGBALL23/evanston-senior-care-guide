@@ -811,6 +811,25 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1160",
+   "task": "Build (review PR against main; cje.net is not a drafts host): guide 'My parent's home is so cluttered it is unsafe and they refuse help: who to call near Evanston, and when hoarding counts as self-neglect in Illinois'. Adult Protective Services' self-neglect definition (compulsive hoarding that impairs essential self-care or threatens safety) and self-determination, the APS hotline, the Skokie Hoarding Task Force (City of Evanston a member; run with CJE SeniorLife), what a family can do first, and when the home is no longer safe (links to the falls, refuses-to-move and elder-abuse reporting guides instead of repeating them).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-hoarding-unsafe-home-evanston",
+   "evidence": "16 Dec 2026: Google suggest 'elderly mother hoarding', 'how to deal with hoarding elderly parents', 'adult protective services hoarding', 'free hoarding services for seniors'; DuckDuckGo 'hoarding assistance for elderly', 'hoarding help for seniors'. Top results national (aarp.org, agingcare.com, care.com, nextavenue.org). Live guides illinois-elder-abuse-reporting and evanston-who-to-call mention self-neglect but never hoarding or clutter and do not define self-neglect. Sources to fetch: ilaging.illinois.gov mandated-reporter training slides and self-neglect brochure; cje.net Hoarding Task Force Field Guide 2024 (lists City of Evanston as member). No open PR or DEMAND entry covers hoarding (checked 16 Dec).",
+   "expected_tour_acquisition_value": "An unsafe, cluttered home is a common trigger for the stay-or-move decision; a local who-to-call answer brings Evanston families at that point onto the guide and its assisted living path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the host addition named under Tests changed, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T14:08Z"
   }
  ],
  "completed": [
@@ -31546,16 +31565,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:07Z",
+   "utc": "2026-12-16T14:08Z",
    "since_utc": "2026-12-16T14:03Z",
    "stock_ready_start": 210,
-   "productive_min": 5,
+   "productive_min": 7,
    "time_s": {
-    "discovery": 197,
+    "discovery": 271,
     "tasks": 61,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-16T14:07:18Z",
+   "mark_utc": "2026-12-16T14:08:32Z",
    "deliverables": [
     "demand_topic:drafts 07f3938",
     "verdict:PR #339, PR #348"
@@ -40783,6 +40802,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T14:08Z",
+     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
+     "key": "needs-parent-hoarding-unsafe-home-evanston",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "16 Dec 2026: Google and DuckDuckGo autocomplete show family hoarding queries (elderly mother hoarding, APS hoarding, hoarding help for seniors); none Evanston-specific. City of Evanston has no hoarding page found; Skokie Hoarding Task Force (City of Evanston member, CJE SeniorLife) field guide 2024 and Illinois Dept o…"
+    },
+    {
      "utc": "2026-12-16T14:06Z",
      "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
      "key": "search-assisted-living-to-nursing-home-illinois",
@@ -42388,17 +42417,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Audited 4 Dec 2026 in a clone of main 209f38e: quotecheck 17/17 FOUND on IRS Pub 502 (2025), Topic 502, Pub 501 (2025); 7.5% floor, $5,200 gross income test and multiple-support rules hold with their 2025-returns scope stated on the page. Verdict holds; refresh due when the 2026 editions appear. Packet ops/reviews/liv…"
-    },
-    {
-     "utc": "2026-12-04T11:30Z",
-     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-     "key": "frontier-f826",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Vogels, 'Working Backwards' (allthingsdistributed.com, 2006, whole post). Wrote the referrer offer's press release and 5-question FAQ against main 209f38e (who-to-call PDF text, template pj08-offer-template-spin.md). Untrue answers are already tracked: planner PDF not yet deployed (#168), no correctio…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
