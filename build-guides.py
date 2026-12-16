@@ -2809,6 +2809,7 @@ GUIDES = [
         # each from its source read that day. The rest of the page was not
         # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
+        "figures_except": "the two 2027 spousal standards, read from HFS’s notice of 7 December 2026 on 16 December 2026",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         # 14 Dec 2026 (ESCG worker, project PJ30): title, description and the first
@@ -15117,6 +15118,7 @@ GUIDES = [
                    "from working out whether assisted living or memory care is "
                    "actually the right level of care for your parent."),
         "reviewed": "2026-12-03",
+        "figures_except": "the 2027 CSRA standard, read from HFS’s notice of 7 December 2026 on 16 December 2026",
         "listed": "2026-12-03",
         "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
         "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
