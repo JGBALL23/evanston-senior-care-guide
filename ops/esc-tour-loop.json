@@ -773,6 +773,25 @@
    "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
    "score": 2.0,
    "found_utc": "2026-12-16T19:50Z"
+  },
+  {
+   "id": "ACQ-1202",
+   "task": "Live-page improvement (review pull request against main) on home-care-or-assisted-living-illinois: add one short sourced section, 'Round-the-clock care at home: live-in or shifts', answering what a family comparing 24-hour care at home with memory care needs and no Illinois result gives: (1) what 24-hour coverage costs in hours, computed only from the CareScout 2025 Illinois hourly figure the guide already cites (shown as arithmetic, labelled as such); (2) the US Department of Labor rule for live-in domestic workers (Fact Sheet 79B, dol.gov, re-read that day): a family that employs a live-in worker directly must pay at least minimum wage but may be exempt from overtime, sleep and meal time may be excluded only by agreement and interrupted sleep counts as work, and a home care agency may not claim the live-in overtime exemption; (3) the Illinois rule for domestic workers only if confirmed on labor.illinois.gov or the rule text itself that day, otherwise left out; (4) a link to private-caregiver-in-assisted-living-illinois and illinois-hire-family-member-caregiver where relevant. No community or agency named or ranked; no Westminster Place figure.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:home-care-guide-live-in-24-hour-section",
+   "evidence": "Fallback avenue search, 16 Dec 2026 (sub-agent web read, results lists): 'live-in caregiver vs assisted living cost', '24 hour care at home vs memory care' and '24 hour home care cost Illinois' return only national sites (careyaya.org, care.com, caring.com, aplaceformom.com, thekey.com, carescout.com, payingforseniorcare.com); 'live in caregiver Illinois overtime rules' returns rule texts and law firms, no family guide. dol.gov Fact Sheet 79B read by the sub-agent 16 Dec 2026. The live guide home-care-or-assisted-living-illinois (main, read 16 Dec 2026) covers hourly cost, nights and IDPH agency licensing but no live guide on main mentions 'live-in' (grep of _dist/guides, 16 Dec 2026).",
+   "expected_tour_acquisition_value": "Families weighing 24-hour care at home against memory care get the real hour count and the employer rules on the guide that already compares the two, and stay on the path to the care-level tools and tour checklist instead of a national lead-gen site.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, every legal and cost sentence quoted or computed from its source page re-read that day, the site's checks passing and an independent reader's verdict recorded; or a verdict that the sources do not hold up",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T19:56Z"
   }
  ],
  "completed": [
@@ -32567,9 +32586,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSejngYboTWtsvbdMf1",
-   "utc": "2026-12-16T19:52Z",
+   "utc": "2026-12-16T19:56Z",
    "since_utc": "2026-12-16T19:52Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 3,
+   "time_s": {
+    "discovery: nothing found": 271,
+    "discovery": 0
+   },
+   "mark_utc": "2026-12-16T19:56:31Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41959,6 +41984,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T19:56Z",
+     "run": "cse_014eaiSejngYboTWtsvbdMf1",
+     "key": "channels-college-gerontology-program-pages",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 16 Dec 2026 (sub-agent): hr.northwestern.edu senior-adult-care page (lists outside resources incl. a North Shore agency; staff audience; already contacted 3 Dec per ops/research/evanston-employer-routes-2026-12-04.md); researchguides.oakton.edu/aging (student library guide for the Elder Care Support certificate, …"
+    },
+    {
+     "utc": "2026-12-16T19:56Z",
+     "run": "cse_014eaiSejngYboTWtsvbdMf1",
+     "key": "search-24-hour-live-in-care-vs-memory-care",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Results read 16 Dec 2026 (sub-agent): '24 hour home care cost Illinois', 'live-in caregiver vs assisted living cost', '24 hour care at home vs memory care' give only national sites (care.com, careyaya.org, caring.com, aplaceformom.com, thekey.com, carescout.com); 'live in caregiver Illinois overtime rules' gives rule …"
+    },
+    {
+     "utc": "2026-12-16T19:56Z",
+     "run": "cse_014eaiSejngYboTWtsvbdMf1",
+     "key": "needs-time-off-work-care-parent-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 16 Dec 2026 (sub-agent): dol.gov/agencies/whd/fmla (FMLA covers care of a parent, 12 unpaid weeks); labor.illinois.gov Employee Sick Leave Act page; cookcountyil.gov Paid Leave Ordinance page (Evanston coverage not confirmed); ILGA bill status for SB2413 (no state paid family leave). Results for 'time off work to…"
+    },
+    {
      "utc": "2026-12-16T19:52Z",
      "run": "cse_014eaiSekni9A6ih8z8hSjQU",
      "key": "search-parent-broke-hip-next-steps",
@@ -43529,39 +43584,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 4 Dec 2026 on seths.blog: 'Ridiculous is the new remarkable' (Dec 2012), 'It's not a cow if I don't think it's a cow' (29 Oct 2003), 'Remarkable is where you choose to make it' (20 Jun 2003). Prospects decide what is remarkable; local and seasonal specificity already rules our post texts, and the candidate pass-o…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:57Z",
-     "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
-     "key": "frontier-f840",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Falk, Curator 49(2) 2006 'An Identity-Centered Approach to Understanding Museum Learning' (whole PDF): facilitators visit for someone else, keep a couple of things to talk about later, lose content but recall the social benefit. Our first screen already addresses 'you or someone you love'; the unmet f…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:56Z",
-     "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
-     "key": "frontier-f839",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: evanstonroundtable.com/submit-a-letter-to-the-editor/ (Evanston residents; name, email, phone; ~400 words; no attachments or presentation links; Evanston-specific; 30-day gap) and evanstonnow.com/contact/ (form, phone, post; no letters policy shown). ACT: a ~280-word holiday-visit letter with three nu…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T11:55Z",
-     "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
-     "key": "frontier-f838",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Lenny's Newsletter episode page (25 Jan 2024) holds only editor takeaways, no transcript; web search found secondary summaries only. Moore's own text unread, so WATCH (unreadable is watch). Reopens on the first human referrer reply (that class becomes the beachhead) or a readable Moore chapter. Note o…",
      "verdict": "watch"
     }
    ],
