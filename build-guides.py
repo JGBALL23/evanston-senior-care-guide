@@ -567,6 +567,8 @@ SRC = {
                      'https://www.medicare.gov/coverage/walkers'),
     "mdme_pub11045": ('Medicare.gov — Medicare Coverage of Durable Medical Equipment & Other Devices (publication 11045)',
                       'https://www.medicare.gov/publications/11045-medicare-coverage-of-dme-and-other-devices.pdf'),
+    "mdme_oxygen": ('Medicare.gov — Oxygen equipment & accessories',
+                    'https://www.medicare.gov/coverage/oxygen-equipment-accessories'),
     "mdme_wheelchairs": ('Medicare.gov — Wheelchairs & scooters',
                         'https://www.medicare.gov/coverage/wheelchairs-scooters'),
     "idph_vet_homes": ("Illinois Department of Public Health — Veterans' Homes",
@@ -6318,6 +6320,8 @@ GUIDES = [
                "different question from knowing whether living alone, even "
                "well-fed, is still safe."),
         "reviewed": "2026-11-17",
+        "figures_except": ("the City of Evanston group-dining details, "
+                           "read from the City of Evanston page on 15 December 2026"),
         "title": "Can My Parent Get Home-Delivered Meals in Illinois?",
         "h1": "Can my parent get home-delivered meals in Illinois?",
         "desc": ("Illinois funds home-delivered meals and group dining for adults "
@@ -6334,7 +6338,7 @@ GUIDES = [
                    "do not apply to the state directly; you contact your local "
                    "<strong>Area Agency on Aging</strong> or a nutrition "
                    "provider in your area; the department&rsquo;s map tool finds both, and its Senior HelpLine is listed on the same page."),
-        "sources": srcs("idoa_nutrition", "idoa_aaa"),
+        "sources": srcs("idoa_nutrition", "idoa_aaa", "evanston_senior_social_services"),
         "body": [
             ("What the Senior Nutrition Program actually provides", [
                 "<p>The Illinois Department on Aging funds local providers "
@@ -6387,6 +6391,7 @@ GUIDES = [
                 "this guide can read and quote text from, so it will not "
                 "name a specific agency, address or direct phone number here "
                 "that it did not itself verify on the page. The department&rsquo;s nutrition page says to contact your Area Agency on Aging or a nutrition provider in your area, and it also lists the <strong>Senior HelpLine</strong> at <strong>1-800-252-8966 (711 TRS)</strong> if you would rather ask by phone.</p>",
+                "<p>One local change applies to group dining only. The City of Evanston&rsquo;s Levy Senior Center Senior Social Services page states that &ldquo;The Senior Congregate Meal Program has closed as of August 2026.&rdquo; The same page lists other group meal sites outside Evanston, the first being &ldquo;The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.&rdquo; It lists four more: another in Niles, one on Rand Road, one in Arlington Heights and one in Wheeling. It does not say whether these sites serve Evanston residents, so call before you go. That page says nothing about home-delivered meals, so the closure is no reason to stop asking your Area Agency on Aging about delivery.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This is a different program from the one most families "
@@ -6738,6 +6743,8 @@ GUIDES = [
                "parent's needs have already moved past what a piece of equipment "
                "at home can solve."),
         "reviewed": "2026-11-17",
+        "figures_except": ("the home oxygen figures, read from "
+                           "Medicare.gov&rsquo;s oxygen page on 15 December 2026"),
         "title": "Does Medicare Pay for a Wheelchair, Walker or Hospital Bed?",
         "h1": "Does Medicare pay for a wheelchair, walker or hospital bed at home?",
         "desc": ("Medicare Part B covers a wheelchair, walker or hospital bed at home "
@@ -6756,7 +6763,8 @@ GUIDES = [
                    "first, and certain types of power wheelchairs need Medicare's "
                    "prior approval before Medicare will cover them."),
         "sources": srcs("mdme_wheelchairs", "mdme_hospitalbeds", "mdme_walkers",
-                        "mdme_canes", "mdme_commodes", "mdme_pub11045"),
+                        "mdme_canes", "mdme_commodes", "mdme_pub11045",
+                        "mdme_oxygen"),
         "body": [
             ("The rule that applies to all of it", [
                 "<p>Medicare.gov states the same condition on its walker, cane and commode-chair pages: &ldquo;Part B covers medically "
@@ -6836,6 +6844,12 @@ GUIDES = [
                 "as a cane or a walker can be caught out by this extra step; ask "
                 "the supplier, before anything ships, whether prior authorization "
                 "applies to the specific model being ordered.</p>",
+            ]),
+            ("Home oxygen follows its own schedule", [
+                "<p>Medicare.gov&rsquo;s oxygen page states: &ldquo;Medicare Part B (Medical Insurance) covers oxygen and oxygen equipment for use in your home, if you&rsquo;re eligible.&rdquo; Under &ldquo;Who&rsquo;s eligible&rdquo; it states: &ldquo;You must meet all these conditions:&rdquo; &ldquo;Your doctor or other health care provider says you aren&rsquo;t getting enough oxygen.&rdquo; &ldquo;Your health might improve with oxygen therapy.&rdquo; &ldquo;Your arterial blood gas level falls within a certain range.&rdquo; It adds: &ldquo;You may also be eligible if you have certain conditions (like cluster headaches) that aren&rsquo;t related to arterial blood gas levels.&rdquo; Go over these with your parent&rsquo;s doctor.</p>",
+                "<p>The basic cost-sharing matches other equipment: &ldquo;After you meet the Part B deductible, you pay 20% of the Medicare-approved amount.&rdquo; What differs is the rental, and one further cost. The page states: &ldquo;If you have Medicare and use oxygen, you&rsquo;ll rent oxygen equipment from a supplier for 36 months.&rdquo; and &ldquo;After Medicare makes rental payments for 36 months, payment for the oxygen equipment ends.&rdquo; It also says &ldquo;Medicare will continue to pay your supplier to give you oxygen and oxygen equipment&rdquo; after that, for up to five years from when your parent started using it, and &ldquo;If you still need oxygen and oxygen equipment after 5 years, you must get new equipment and Medicare will begin a new 36-month period of payment for the oxygen and oxygen equipment.&rdquo;</p>",
+                "<p>The page adds: &ldquo;If you use either an oxygen concentrator or equipment used to fill portable tanks in your home, you may have to pay coinsurance every 6 months for maintenance and servicing of the equipment.&rdquo; That starts 6 months after the 36-month period ends, and &ldquo;The supplier can&rsquo;t charge you for this service unless they come to your home to inspect and service the equipment.&rdquo;</p>",
+                "<p>The supplier has duties of its own: &ldquo;The oxygen supplier must provide you with equipment that fits your needs.&rdquo; and &ldquo;Your supplier must give you the amount of oxygen you need each month.&rdquo; And: &ldquo;If you&rsquo;re running low on oxygen tank refills, contact your supplier immediately and ask them to deliver more oxygen.&rdquo; These are the terms of Original Medicare. In a Medicare Advantage plan, the booklet quoted above says suppliers and costs depend on the plan, so ask the plan.</p>",
             ]),
             ("Rent or buy is not always your choice", [
                 "<p>Medicare.gov describes renting and buying as both normal, "
