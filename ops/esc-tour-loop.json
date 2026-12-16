@@ -815,6 +815,96 @@
    "found_utc": "2026-12-16T20:20Z",
    "not_before_utc": "2026-12-18T13:30Z",
    "note": "16 Dec 2026: DEMAND.md ## Open on drafts holds three topics (cap three); ACQ-1206 takes the first slot freed by the 17 Dec drafts run, so this one is rechecked after the 18 Dec run."
+  },
+  {
+   "id": "ACQ-1208",
+   "task": "Refresh PR #358: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:358",
+   "priority": 1,
+   "evidence": "gh api pulls/358 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #358's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-16T21:00Z"
+  },
+  {
+   "id": "ACQ-1209",
+   "task": "Refresh PR #359: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:359",
+   "priority": 1,
+   "evidence": "gh api pulls/359 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #359's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-16T21:00Z"
+  },
+  {
+   "id": "ACQ-1210",
+   "task": "Refresh PR #360: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:360",
+   "priority": 1,
+   "evidence": "gh api pulls/360 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #360's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-16T21:00Z"
+  },
+  {
+   "id": "ACQ-1211",
+   "task": "Refresh PR #361: merge origin/main into its branch so it is mergeable again",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "refresh-pr:361",
+   "priority": 1,
+   "evidence": "gh api pulls/361 mergeable_state dirty at the 16 Dec 2026 21:00Z monitor pass (package #357 merged 15:30Z)",
+   "expected_tour_acquisition_value": "keeps a prepared page change mergeable so Joseph can publish it in one click",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (preparation only; never merge)",
+   "done_when": "In a clone, PR #361's branch has origin/main merged (built-file conflicts resolved by python build-guides.py; the SOURCES-LIST UNION where it applies; any source-file conflict left and named under OUT in the next package), suites pass, pushed without force, and gh shows mergeable_state clean; or the conflict is recorded for the package.",
+   "status": "ready",
+   "found_utc": "2026-12-16T21:00Z"
+  },
+  {
+   "id": "ACQ-1212",
+   "task": "Fast-appeal guide: use the Chicago SHIP office's 16 Dec answer (em-1216z06) on what its counsellors do for discharge appeals",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "followup:em-1216z06-reply",
+   "priority": 2,
+   "evidence": "Reply from a person in the em-1207vn thread, 16 Dec 2026 20:06Z (hash in cloud.json outreach_watch): the City's Senior Services Information and Assistance has some SHIP counsellors who can explain Medicare denial notices and appeal rights and deadlines; they educate but do not act as the beneficiary's representative; not every Regional Center has a SHIP counsellor. /guides/medicare-fast-appeal-hospital-rehab-discharge/ position 5.9 (Search Console read of 16 Dec).",
+   "expected_tour_acquisition_value": "A family with a discharge notice learns in one line where free help with the appeal exists and its limit, on a page that already ranks near the top (Q1-3).",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "The City's own SHIP page is re-read; if it supports the line, one review PR against main (claude/<short-name>) adds one cited sentence to the fast-appeal guide's who-can-help part with the independent reader's check and suites passing; or verdict watch/drop with the reason. The reply text itself is never quoted or attributed to a person.",
+   "status": "ready",
+   "found_utc": "2026-12-16T21:00Z"
   }
  ],
  "completed": [
@@ -32723,12 +32813,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFcZNyfKjh2mYQXmG",
-   "utc": "2026-12-16T20:56Z",
+   "utc": "2026-12-16T21:01Z",
    "since_utc": "2026-12-16T20:56Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "time_s": {
+    "monitor": 300
+   },
+   "mark_utc": "2026-12-16T21:01:00Z"
   },
   "monitor": {
-   "last_utc": "2026-12-16T09:13Z"
+   "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
    {
@@ -41290,11 +41384,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     335,
-     339,
-     342,
      346,
-     352,
      358,
      359,
      360,
@@ -41316,9 +41406,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     357
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-17T03:09Z",
     "last_planned_utc": "2026-12-16T15:09Z",
@@ -41352,17 +41440,13 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     341,
      345,
-     348,
-     350,
-     351,
      363,
      364,
      365,
      368
     ],
-    "owner_open": 9,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
@@ -41378,15 +41462,12 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      307,
-     343,
      344,
      347,
-     349,
-     355,
      356,
      367
     ],
-    "owner_open": 8,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
@@ -41400,10 +41481,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     353
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-18T15:49Z",
     "last_planned_utc": "2026-12-15T15:49Z",
     "last_plan_result": "15 Dec: 28-day scoreboard has 4 tour-form views, 4 assessment starts, 2 checklist opens, 0 inquiries: no step near the 30-visitor rule. Conversion PRs #320 #323 #330 #331 #334 #338 are no longer open (package #328 merged 15:29Z): their 28-day measuring windows start now; #307 tracking fix still open; ACQ-515, ACQ-1005, ACQ-1025, ACQ-1057 already wait on reads. No new tracking fault …"
@@ -41433,10 +41512,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     354,
      366
     ],
-    "owner_open": 11,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-17T13:53Z",
     "last_planned_utc": "2026-12-14T13:53Z",
     "last_plan_result": "Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen-ministry are held by growth.json ready_stock_hold because operator stock is 266 against a target of 250. No candidate passes gate (3): ever…"
