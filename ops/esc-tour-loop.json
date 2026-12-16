@@ -31030,10 +31030,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T14:56Z",
-  "event": "Make controller: completion of cse_014eaiSfGDmSH9g4WMMfmaAd",
-  "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
-  "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
+  "utc": "2026-12-16T15:34Z",
+  "event": "Make controller: completion of cse_014eaiSf3LsyhVBNxpsLs8Sy",
+  "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
+  "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
  "last_verified_action": "ACQ-1180 done 2026-12-16T15:28Z: Independent read of PR #362 (privacy notice) by a fresh-context agent: 21 sentences checked against app.js, nav.js, build-guides.py, the PDFs and .ics and the …",
  "last_stop": {
@@ -32073,36 +32073,127 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:34Z",
-   "since_utc": "2026-12-16T14:57Z",
-   "stock_ready_start": 210,
-   "deliverables": [
-    "guide:PR #361",
-    "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-    "correction:230b0cd (PR #360)",
-    "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-    "project:PJ17 build",
-    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-    "correction:4925da0 (PR #347)",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "correction:c4f064f (PR #347)",
-    "data:ops/research/monitoring-vs-notice-2026-12-16.md",
-    "review_packet:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
-   ],
-   "time_s": {
-    "tasks": 1545,
-    "planning": 348,
-    "projects": 27,
-    "lab: nothing found": 334
-   },
-   "mark_utc": "2026-12-16T15:34:34Z",
-   "productive_min": 13
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
+    "start_utc": "2026-12-16T14:57Z",
+    "end_utc": "2026-12-16T15:34Z",
+    "launch": "completion of cse_014eaiSf3LsyhVBNxpsLs8Sy",
+    "time_by_kind": {
+     "tasks": 26,
+     "planning": 6,
+     "projects": 0,
+     "lab: nothing found": 6,
+     "close": 0
+    },
+    "helper": {
+     "calls": 128,
+     "chars": 263483,
+     "status_calls": 13,
+     "status_chars": 142515,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "monitor",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 45301
+    },
+    "outcome": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z",
+    "done": 10,
+    "changed": 9,
+    "tasks": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T17:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.3,
+    "budget_used_hours_7d": 27.6,
+    "productive_min": 13,
+    "deliverables": [
+     "guide:PR #361",
+     "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
+     "correction:230b0cd (PR #360)",
+     "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
+     "project:PJ17 build",
+     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+     "correction:4925da0 (PR #347)",
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "correction:c4f064f (PR #347)",
+     "data:ops/research/monitoring-vs-notice-2026-12-16.md",
+     "review_packet:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan build +0 and publish +0 (five guides today, PR route), demand +0 (DEMAND Open 3/3); sweeps search-console +0 (no read since 9 Dec; Make reads Wednesdays ~20:00Z), live-accuracy +1 (VA CLC page reworded), demand-questions +0, asset-gaps +0; project PJ17 step (rate-letter PDF into reader-note handoff); lens partners: empty sprint after a 24-page outside look, City pages added to placement watch; fallback: avenues covered by the partners look this session; channels mined (stock 210 of target 150), page outlets full today, one quality sweep already done",
+    "resume_when": "operator-next sweep at 17:28Z, the Search Console read expected about 20:00Z, lens channels at 18:30Z, or a merge of #347/#357/#360/#361",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-16T15:34Z",
+      "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "partners",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 4,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
     "start_utc": "2026-12-16T14:24Z",
@@ -40143,110 +40234,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScpSRxfZa7eBhNkXgQ",
-    "start_utc": "2026-12-13T19:40Z",
-    "end_utc": "2026-12-13T19:44Z",
-    "launch": "completion of cse_014eaiSdmCzRyJhqVpxEDrVf",
-    "time_by_kind": {
-     "projects": 2,
-     "lab": 2,
-     "close": 1
-    },
-    "helper": {
-     "calls": 19,
-     "chars": 45903,
-     "status_calls": 1,
-     "status_chars": 28457,
-     "refused": 3
-    },
-    "outcome": "Worked: parked PJ20 (21 live > 20); operations lens: procedure core/annex proposal and Control-row method line. stopped: context-full; resume: PJ03 read 22:15Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T22:15Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 33.3,
-    "productive_min": 1,
-    "deliverables": [
-     "project:PJ20 measure",
-     "lab:operations built packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,822-character Airtable procedure read whole, the first status, project/lab/session records and one sub-agent web look. Ready tasks 0; package cut done today; stock 270/250; no project step due (PJ03 22:15Z, PJ29/PJ30 14 Dec 12:00Z). Lab: retrospective lens parked PJ20 after today's respite results (directories and operators only, guide absent); operations lens filed ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md and a method line; second retrospective look: operator ready stock 215 emails/52 follow-ups/32 posts already ordered questions-first in NEXT.md; epl.org (ranks for respite) already on record. No further sprint would build anything but filler while o…",
-    "resume_when": "2026-12-13T22:15Z PJ03 +48h read, or the next lab lens with new evidence",
-    "sweep_due_left": [],
-    "sessions_24h": 41,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "operations",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 270,
-     "ready_end": 270,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/improve/proposals/2026-12-13-procedure-core-and-annexes.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T14:56Z",
-   "eligible_now": 8,
+   "written_utc": "2026-12-16T15:34Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-16T15:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-16T15:30Z",
-     "what": "project discovery: lens partners"
-    },
     {
      "utc": "2026-12-16T17:28Z",
      "what": "sweep angle operator-next"
@@ -40258,6 +40251,14 @@
     {
      "utc": "2026-12-16T19:45Z",
      "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-16T20:11Z",
+     "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-16T20:35Z",
+     "what": "project step"
     },
     {
      "utc": "2026-12-16T21:00Z",
@@ -40325,7 +40326,7 @@
     "merged_utc": "2026-12-15T15:29Z"
    }
   },
-  "next_discovery": "Ready now: ACQ-1170 (parent refuses to bathe guide) and ACQ-1173 (three additions to PR #360). Waiting on Joseph: PR #341, package PR #357, and the new guide PRs #359 and #360 in the next package.",
+  "next_discovery": "Next due: sweep operator-next 17:28Z, lens channels 18:30Z, lens operations 19:45Z, the search-console sweep 20:11Z (Make Search Console read expected about 20:00Z). Waiting on Joseph: package PR #357, PRs #341, #347 (two accuracy guides), #360 and #361 (new guides, reviewed and verified); PR #362 independent read is in ops/reviews for the supervising session.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
