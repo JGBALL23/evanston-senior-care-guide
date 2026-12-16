@@ -2868,7 +2868,10 @@ GUIDES = [
                 "Services (DHS)</strong>, and you <strong>obtain a needs screening "
                 "through the Department on Aging (DoA) or DHS</strong>. One is the "
                 "financial side of eligibility; the other confirms the person actually "
-                "needs the level of care being paid for. HFS points applicants to its "
+                "needs the level of care being paid for. "
+                '<a href="/guides/illinois-nursing-home-preadmission-screening/">The '
+                "guide to Illinois&rsquo;s nursing home pre-admission screening</a> "
+                "explains that screening. HFS points applicants to its "
                 "HFS 3191 brochure for the detailed eligibility steps.</p>",
                 "<p>Where to apply: HFS says &ldquo;The Application for Benefits "
                 "Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois&rsquo; "
