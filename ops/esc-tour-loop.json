@@ -31800,10 +31800,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T20:24Z",
-  "event": "Make controller: completion of cse_014eaiSc4itUxFyneJSkH9o7",
-  "picked": "ACQ-1072 waiting_on_data (to 23 Dec)",
-  "why": "Worked: ACQ-1072 postponed (16 Dec read has totals only), 3 fallback avenues explored, none passed; stopped: no-worthwhile-work; resume: ACQ-1072 next read or monitor 21:13Z"
+  "utc": "2026-12-16T21:11Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
+  "why": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z"
  },
  "last_verified_action": "ACQ-1210 done 2026-12-16T21:10Z: PR #360 not refreshed: merging origin/main gives a conflict that is not the worker's to resolve (see controller/package/out n=360): after the SOURCES-LIST UNIO…",
  "last_stop": {
@@ -32842,26 +32842,106 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfFcZNyfKjh2mYQXmG",
-   "utc": "2026-12-16T21:11Z",
-   "since_utc": "2026-12-16T20:56Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "monitor": 300,
-    "tasks": 603
-   },
-   "mark_utc": "2026-12-16T21:11:03Z",
-   "deliverables": [
-    "pr:#361 274e934",
-    "verdict:controller/package/out #358",
-    "verdict:controller/package/out #359",
-    "verdict:controller/package/out #360"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfFcZNyfKjh2mYQXmG",
+    "start_utc": "2026-12-16T20:56Z",
+    "end_utc": "2026-12-16T21:11Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 5,
+     "tasks": 10,
+     "close": 0
+    },
+    "helper": {
+     "calls": 35,
+     "chars": 74311,
+     "status_calls": 2,
+     "status_chars": 33677,
+     "refused": 5
+    },
+    "refused_by": {
+     "start (annex not read)": 5
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "monitor",
+      "review"
+     ],
+     "annex_chars": 34740
+    },
+    "outcome": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z",
+    "done": 5,
+    "changed": 3,
+    "tasks": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 103,
+    "next_due_utc": "2026-12-16T23:24Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 26.7,
+    "productive_min": 0,
+    "deliverables": [
+     "pr:#361 274e934",
+     "verdict:controller/package/out #358",
+     "verdict:controller/package/out #359",
+     "verdict:controller/package/out #360"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done; keep: event wait ACQ-1009 still waits on Joseph's decision C (no answer recorded); ACQ-1072 not before 23 Dec; ready tasks all worked; ACQ-1212 deferred: six live-page PRs already opened today; plan not due (cooldown until 03:09Z); sweep angles none due (draft-review, publish-ready 02:00Z, live-accuracy 03:15Z); fallback resting until 23:24Z after 3 avenues at 20:24Z; frontier, projects, lenses, stock, package all not due",
+    "resume_when": "backlog discovery at 2026-12-16T23:24Z, or Joseph's check of the stored form record",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdU3ri1VPu34df5HVE",
     "start_utc": "2026-12-16T20:21Z",
@@ -41054,109 +41134,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdEkfgVwPwqnckEARC",
-    "start_utc": "2026-12-13T22:55Z",
-    "end_utc": "2026-12-13T23:04Z",
-    "launch": "completion of cse_014eaiSb5BeVghLH13uHsdVh",
-    "time_by_kind": {
-     "tasks": 6,
-     "discovery": 0,
-     "lab": 3,
-     "close": 1
-    },
-    "helper": {
-     "calls": 23,
-     "chars": 56707,
-     "status_calls": 2,
-     "status_chars": 44363,
-     "refused": 3
-    },
-    "outcome": "Worked: audit ACQ-1010 holds (moving-parent guide); lab built ACQ-1011 (respite short answer, 14 Dec); stopped: context-full; resume: next session for 00:02Z monitor and 00:07Z sweep",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-1010 done; ACQ-1011 waiting_on_data until 2026-12-14T12:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.2,
-    "budget_used_hours_7d": 34.2,
-    "productive_min": 4,
-    "deliverables": [
-     "audit:ops/reviews/live/moving-parent-to-illinois-from-another-state.md",
-     "lab:local-seo built task:ACQ-1011"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,821-character procedure read from Airtable (the unfiltered Control row, 100,150 characters), a 33,000-character quotation-checker output read in full for the scope check, and the status, addenda and GROWTH-LOOP sections. Work: package already cut today; no ready task; stock 266/250; no project step due. Lab local-seo: Bing/DDG page one read today, site absent and 0 indexed on both, 2 days after IndexNow (site checks clean; PJ13 reads 18 Dec); the Netlify ai-agent log showed respite as the most-fetched local page; built ACQ-1011. Lab markets (just opened, not recorded, under 10 min): the segments I thought of (senior-apartment service coordinators R13, employer benefits des…",
-    "resume_when": "now: the 00:02Z monitor and 00:07Z operator-next sweep for a fresh session; ACQ-1011 at 2026-12-14T12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 52,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "quality"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1011"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens markets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T20:24Z",
+   "written_utc": "2026-12-16T21:11Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-16T21:13Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-16T23:24Z",
      "what": "backlog discovery"
@@ -41176,6 +41159,10 @@
     {
      "utc": "2026-12-17T03:09Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-17T03:15Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -41254,7 +41241,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Monitor due 21:13Z; backlog discovery rests until 23:24Z; sweeps draft-review and publish-ready and the planner from 17 Dec 02:00-03:09Z. ACQ-1072 waits for the 23 Dec Search Console read; ACQ-1206/1207 wait for room in DEMAND Open; ACQ-1009 waits on Joseph lettered decision.",
+  "next_discovery": "Backlog discovery (fallback) due 23:24Z; SC3 01:43Z; sweep angles draft-review and publish-ready 02:00Z, live-accuracy 03:15Z. ACQ-1212 (fast-appeal SHIP sentence) after 13:20Z tomorrow. Waiting on Joseph: decision C (ACQ-1009) and a check of the stored tour-form record behind the 16 Dec inquiry-submitted beacon that sent no notification.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
