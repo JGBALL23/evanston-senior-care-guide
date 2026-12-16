@@ -20074,7 +20074,9 @@ GUIDES = [
                 "assisted living and a skilled nursing facility; there, it says, the "
                 "licensed professional must be employed by an entity licensed under "
                 "the Nursing Home Care Act or the Home Health, Home Services, and "
-                "Home Nursing Agency Licensing Act.</p>",
+                "Home Nursing Agency Licensing Act. The Act also says that nothing "
+                "in this section is meant to limit a resident&rsquo;s right to "
+                "choose their own health care provider.</p>",
                 "<p>The list has other items, among them a person who poses a "
                 "serious threat to themselves or others and a person with a severe "
                 "mental illness as the Act defines it, which it says does not mean "
