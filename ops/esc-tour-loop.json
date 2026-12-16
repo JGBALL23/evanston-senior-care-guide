@@ -31638,10 +31638,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T19:52Z",
-  "event": "Make controller: completion of cse_014eaiSfFQuzFQiMASjyrWEE",
-  "picked": "ACQ-1201 added (waiting_on_data until 2026-12-17T12:00Z)",
-  "why": "Worked: backlog discovery, 3 avenues, 1 task added (ACQ-1201 guide on care options for a parent with serious mental illness, from 17 Dec); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
+  "utc": "2026-12-16T20:12Z",
+  "event": "Make controller: completion of cse_014eaiSejngYboTWtsvbdMf1",
+  "picked": "ACQ-1202 done (PR #368), ACQ-1203 done (reopened), ACQ-1204 done (reopened), ACQ-1205 done (verified)",
+  "why": "Worked: review PR #368 adds a live-in/24-hour care section to the home-care guide, checked three times by an independent reader and verified; stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
  },
  "last_verified_action": "ACQ-1205 done 2026-12-16T20:12Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, a…",
  "last_stop": {
@@ -32680,28 +32680,118 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSejngYboTWtsvbdMf1",
-   "utc": "2026-12-16T20:12Z",
-   "since_utc": "2026-12-16T19:52Z",
-   "stock_ready_start": 187,
-   "productive_min": 13,
-   "time_s": {
-    "discovery: nothing found": 271,
-    "discovery": 0,
-    "tasks": 930
-   },
-   "mark_utc": "2026-12-16T20:12:01Z",
-   "deliverables": [
-    "pr:#368",
-    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
-    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
-    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSejngYboTWtsvbdMf1",
+    "start_utc": "2026-12-16T19:52Z",
+    "end_utc": "2026-12-16T20:12Z",
+    "launch": "completion of cse_014eaiSejngYboTWtsvbdMf1",
+    "time_by_kind": {
+     "discovery: nothing found": 5,
+     "discovery": 0,
+     "tasks": 16,
+     "close": 0
+    },
+    "helper": {
+     "calls": 19,
+     "chars": 27902,
+     "status_calls": 1,
+     "status_chars": 26320,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [],
+     "annex_chars": 0
+    },
+    "outcome": "Worked: review PR #368 adds a live-in/24-hour care section to the home-care guide, checked three times by an independent reader and verified; stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-1202 done (PR #368), ACQ-1203 done (reopened), ACQ-1204 done (reopened), ACQ-1205 done (verified)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T21:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 27.7,
+    "productive_min": 13,
+    "deliverables": [
+     "pr:#368",
+     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
+     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
+     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Event wait ACQ-1009 still waits on Joseph's lettered decision. The 16 Dec owner decisions were already handled by the supervising session. Fallback: needs caregiver job leave (dropped: AARP, WorkLife Law, IDOL and Illinois Legal Aid already answer it, and it does not drive a care decision); search 24-hour/live-in care (+1, built and verified); channels college gerontology programs (dropped: Northwestern HR already contacted 3 Dec, the rest are student pages). Frontier, sweeps, planning, projects, stock, lab and package: none due. Researched first and skipped: leave law, employer EAP routes, support groups, move managers, pharmacies, therapy practices, LIHEAP and tax exemptions (all covered …",
+    "resume_when": "ACQ-1072 due 2026-12-16T21:00Z; monitor due 21:13Z; package cut 2026-12-17T14:00Z (PR #368 enters it)",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-16T20:12Z",
+      "run": "cse_014eaiSejngYboTWtsvbdMf1",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSekni9A6ih8z8hSjQU",
     "start_utc": "2026-12-16T19:47Z",
@@ -40869,103 +40959,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdjY2oCKZoq4zsW31U",
-    "start_utc": "2026-12-13T21:26Z",
-    "end_utc": "2026-12-13T21:41Z",
-    "launch": "completion of cse_014eaiSbMMVHHtUYAuCRXNw9",
-    "time_by_kind": {
-     "lab": 4,
-     "lab: nothing found": 11,
-     "close": 0
-    },
-    "helper": {
-     "calls": 21,
-     "chars": 52691,
-     "status_calls": 2,
-     "status_chars": 39490,
-     "refused": 3
-    },
-    "outcome": "Worked: lab calendar built banked post P-JAN-AETNA (Endeavor Health out of Aetna Medicare Advantage networks 1 Jan 2027); assets sprint empty; stopped: context-full; resume: next session takes lens competitors",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.9,
-    "budget_used_hours_7d": 33.7,
-    "productive_min": 15,
-    "deliverables": [
-     "lab:calendar built packet:ops/proposals/P-JAN-AETNA-2026-12-13.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,822-character procedure read whole from Airtable (100,150-character row), the status output with addenda, today's lens histories and a sub-agent report. calendar lens: built P-JAN-AETNA (Endeavor out of Aetna MA networks 1 Jan 2027, MA OEP window; disclosure_check PASS); NWS alerts none; IRS 2026 editions not out (ACQ-887). assets lens: empty after 11 minutes (routes for printables: 4 candidates already on record, 2 rejected by pool-add, 1 unreachable; EPL directory 404; seniorresource.com 403; landing links clean); proposed a better question for the lens. competitors lens started, not worked: its evidence was read at 10:03Z and swept empty at 17:46Z today. No ready task, …",
-    "resume_when": "now: lab lens competitors is open for the next session; monitor due 2026-12-14T00:02Z",
-    "sweep_due_left": [],
-    "sessions_24h": 48,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      },
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "competitors"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 11,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/P-JAN-AETNA-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens competitors",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T19:52Z",
+   "written_utc": "2026-12-16T20:12Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41057,7 +41054,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "ACQ-1072 (Evanston who-to-call title vs searches) is due at 21:00Z, the monitor at 21:13Z; ACQ-1201 (serious-mental-illness guide, review PR against main) and ACQ-1144 open at 17 Dec 12:00Z. Waiting on Joseph: ACQ-1009 tour-form-view source tags (lettered decision in the package).",
+  "next_discovery": "ACQ-1072 (Evanston who-to-call title vs searches) is due at 21:00Z, the monitor at 21:13Z; ACQ-1201 and ACQ-1144 open at 17 Dec 12:00Z; review PR #368 (live-in care section, reader-verified) enters the 17 Dec package. Waiting on Joseph: ACQ-1009 (tour-form view tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -43693,12 +43690,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T19:52Z",
-    "run": "cse_014eaiSekni9A6ih8z8hSjQU",
+    "utc": "2026-12-16T20:12Z",
+    "run": "cse_014eaiSejngYboTWtsvbdMf1",
     "explorations": 3,
     "avenue_classes": [
+     "channels",
      "needs",
-     "quality",
      "search"
     ],
     "tasks_added": 1,
