@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-16T15:47Z",
+  "updated_utc": "2026-12-16T16:02Z",
   "last_run_utc": "2026-12-16T15:47Z",
   "facebook": {
     "access": {
@@ -86,7 +86,7 @@
       "shares": 0,
       "checked_utc": "2026-11-18T21:16Z",
       "note": "published without approval; requests in the first 5 minutes are automated",
-      "site_visits": "2 genuine (Facebook app, iPhone): 15:32Z opened the checklist PDF; 15:42Z landed on the tour section and viewed tour questions and costs; no assessment or tour form; requests in the first 5 minutes excluded as automated"
+      "site_visits": "2 visits from the post, both in the Facebook app: 1 opened the checklist PDF, 1 viewed the tour questions and costs; no assessment or tour form; automated requests excluded"
     },
     {
       "tag": "fb-wil-1118",
@@ -671,7 +671,7 @@
     "netlify_checked_to_utc": "2026-11-18T00:07Z",
     "gmail_checked_to_utc": "2026-11-18T01:02Z",
     "note": "genuine = real browsers only; harness tests, crawlers, link previews and Joseph's unverified phone excluded",
-    "visitor_notes": "2 genuine visitors from the checklist post: 13:49Z 16 Nov (iPhone Safari) and 19:07Z 16 Nov (iPhone, Facebook app; same iOS version as the owner's phone, owner asked whether it was his); both opened the checklist PDF, neither started the assessment or the tour form | 17 Nov fb-evsk-1117: 2 genuine visitors (15:32Z, 15:42Z; two different iPhones in the Facebook app, not the owner's phone); 1 checklist PDF open, 1 tour-questions view; no assessment or tour form | 16:13-19:09Z: no new Facebook-origin visits; 1 direct visit read the tour questions and costs; no tour-form view | 19:00-22:47Z: no production beacons at all; the one ?ref=fb-evsk-1117 request (19:07Z) was Facebook's link-preview crawler; 0 genuine visitors, 0 checklist opens | 22:47Z-00:07Z: no production beacons; the only fb-evsk-1117 hit (23:14Z) coincided with the lead scan loading that group's feed (Facebook link preview)"
+    "visitor_notes": "16 Nov, the checklist post: 2 visits, both opened the checklist PDF, neither started the assessment or the tour form | 17 Nov, fb-evsk-1117: 2 visits; 1 checklist PDF open, 1 tour-questions view; no assessment or tour form | later that day: no further visits from Facebook; 1 direct visit read the tour questions and costs; no tour-form view; the remaining fb-evsk-1117 requests were Facebook's link preview | 16 Dec 2026: the notes of single visits (device, clock time) were removed from this text; counts and tags are unchanged"
   },
   "owner": {
     "questions": [
@@ -729,8 +729,6 @@
     ]
   },
   "log": [
-    "2026-12-11T19:05Z supervising session: owner asked to publish now; publish task fired (not a hand deploy), f03f0c40 live 18:59Z (task verified 62 pages); supervising check 92 of 92 files equal; the 19:27Z run finds main already live and does nothing",
-    "2026-12-11T22:20Z supervising session EVENING BLOCK: 1 reply from a person (Palatine library asked what we wanted: answered), DHH closing note, 2-1-1 staff confirmed the record live (thanked), final bounce of fm-1208-13 recorded; fb-nsh-1210 approved and visible; no daily feed scan (weekly keyword search on Mondays)",
     "2026-12-11T23:06Z supervising session, on the owner's word of 22:36Z (\"approximately 16 hours of meaningful autonomous work per day\"): worker's day back to 16 hours (was 6 since 10 Dec, the supervising session's wrong reading); helper v4.9: operator stock under 150 prepared items is eligible work, the lab is always on and a sprint records what it built, no fixed waits between sessions; Make scenario ESCG Usage Limit Watch emails the owner at a refused start, a session that never reports or a reported usage limit; nothing is bought",
     "2026-12-11T23:56Z supervising session, on the owner's yes of 23:48Z: Gmail filter in the guide's mailbox for Make's ESCG alerts (never spam, important, Primary); a test alert through Make arrived under Primary and marked important; the 16-hour test against the real subscription limit runs, the owner decides at the limit, nothing is bought; recipient rule for the stock widened (named business contact read at send time, forms without telephone or CAPTCHA)",
     "2026-12-12T02:52Z supervising session, live check of the 16-hour day: four sessions back to back since 23:27Z (35 emails for the operator, PJ24 and PJ25 opened, PRs #270 to #273); helper v4.9.1: a stock rest lasts at most three hours from its declaration, the lab rests after 180 minutes of sprints that built nothing and instant empty records are refused, --fallback-skipped passes none of the new checks; the stock rest of 00:49Z and the lab rest of 01:40Z are lifted; Airtable counts none of the worker's reads (0 of 1,000)",
@@ -769,7 +767,8 @@
     "2026-12-15T22:03Z supervising session, evening block 15 Dec: NSSC correction answered (record above); SAM said no (closed); CJE's address is an unmonitored mailbox; 48th Ward auto-acknowledgement; a law-firm outreach link request for the elder abuse guide: not answered, no link. Facebook: identity ok, no comments; fb-wnk-1213 back in admin review (pending). Worker woken for the NSSC correction.",
     "2026-12-16T09:54Z supervising session, DAILY CHECK 16 Dec: the worker's window of 15 Dec was 5.5 hours in 17 sessions, no fault; two night watches, site up; inbox empty for 12 hours; the citation is live; Brave Search has the site (five pages, its submit form runs a captcha: not used); verdicts quotecheck-out kept, evening-tail measure retired; the worker's inbox proposal accepted (a method line).",
     "2026-12-16T15:47Z supervising session, day block 16 Dec: package #357 merged 15:30Z (main 6a9b255a, tree 798f6b44 = the tested tree; all suites, the pay plan and the browser gate 381 of 381; 207 of 207 quotations by my own fetch). Eleven follow-ups sent in their threads 15:35-15:41Z (six ranked-page questions to offices asked on 7 and 8 Dec, four to offices of 9 Dec, one newsletter note), no delivery notice; em-1207vk held for good (its question is answered on the department's own page). No Facebook post was due. The privacy notice's correction is pull request #362.",
-    "2026-12-16T16:01Z supervising session: eight holiday follow-ups sent in their threads 15:52-15:59Z (no bounce; day total 19, sent_total 354); three staged holiday follow-ups closed unsent (their offices had a follow-up on 7 Dec)."
+    "2026-12-16T16:01Z supervising session: eight holiday follow-ups sent in their threads 15:52-15:59Z (no bounce; day total 19, sent_total 354); three staged holiday follow-ups closed unsent (their offices had a follow-up on 7 Dec).",
+    "2026-12-16T16:02Z supervising session: the two notes of single visits in this file (a post's site_visits, metrics.visitor_notes) now give counts and tags only, as the worker's scrub (ACQ-1184) asked; no count changed."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
