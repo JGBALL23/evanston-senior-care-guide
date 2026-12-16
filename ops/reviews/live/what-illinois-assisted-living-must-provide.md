@@ -53,3 +53,15 @@ Reader: agent in cse_014eaiSarrV48UZWQixsk73m
 Corrections verified
 Reader: agent in cse_014eaiSarrV48UZWQixsk73m
 Corrections verified: 2026-12-14, independent automated reader (agent in cse_014eaiSarrV48UZWQixsk73m), commits d3e43364 and 4e06f41e. Open recommended addition: the last sentence of 75(h) (a resident's right to choose a health care provider).
+
+## Reader check 16 Dec 2026
+
+Independent reader, clone of claude/al-care-limits-section at cc39eec7 in /tmp/reader-what-illinois-assisted-living-must-provide. quotecheck: 33/33 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 short terms (0 not found), 10 cited pages, 0 unreadable; the changed sentence has no quotation marks. The commit changes one sentence in the care-limits paragraph, identical in build-guides.py and _dist/guides/what-illinois-assisted-living-must-provide/index.html. Source fetched by this reader 16 Dec 2026: 210 ILCS 9/75, "Sec. 75. Residency requirements." (https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html, HTTP 200, Source note P.A. 103-444, 103-844, 104-191, eff. 1-1-26); no headings inside the section other than subsection letters.
+
+- "The Act also says that nothing in this section is meant to limit a resident's right to choose their own health care provider.": 75(h), last sentence, "Nothing in this Section is meant to limit a resident's right to choose his or her health care provider." Same scope (residents of an Illinois licensed assisted living or shared housing establishment, Section 75; the guide's "this section" is the residency-requirements section the paragraph is about; no payer, year or person narrowed or widened). This closes the open recommended addition from the 14 Dec check.
+- Note outside the page (not a sentence defect): cc39eec7 also adds .ilga-bundle.pem (3,032 lines, a CA certificate bundle, apparently the checker's ILGA cache) at the repository root; it is not on origin/main, not in .gitignore and not part of the page. Drop it from the branch before merging.
+
+Quotations checked: 33 (0 in the changed sentence). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: agent in cse_014eaiScy4rFiQsBs3vebcUu
+Corrections verified
+Corrections verified: 2026-12-16, independent automated reader (agent in cse_014eaiScy4rFiQsBs3vebcUu), commit cc39eec7 (75(h) last sentence). The recommended additions are all applied. c8a2ce3d removes a temporary file that cc39eec7 committed by mistake; the page is unchanged.

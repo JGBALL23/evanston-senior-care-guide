@@ -673,29 +673,6 @@
    "waiting_for": "28-day window on the first screen (5 Dec) and cost section (8 Dec); after ACQ-1023 is live"
   },
   {
-   "id": "ACQ-1035",
-   "task": "Live-page improvement (review PR against main) to what-illinois-assisted-living-must-provide: one short section 'Care an Illinois assisted living may not take on' that names, from 210 ILCS 9/75 (re-read that day), the needs for which a person may not be accepted or kept (e.g. stage 3 or 4 pressure sores; IV or gastrostomy feedings, sterile wound care unless given by a licensed professional as the Act allows; total help with two or more daily activities; more than one paid caregiver at a time) and points to how-long-to-move-into-assisted-living-illinois, which already lists them, and to the nursing home and Supportive Living guides as the alternatives. Families search this before choosing; the answer exists on the site but under a move-in timeline heading. Then one verify-live task by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:al-care-limits-section",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 2,
-   "not_before_utc": "2026-12-16T12:00Z",
-   "status": "ready",
-   "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
-   "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open against main with the section, all suites and quotecheck passing, verify-live task Corrections verified; number in planner/lanes[id=search]/open_prs",
-   "score": 4.5,
-   "found_utc": "2026-12-14T13:28Z",
-   "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
-   "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
-   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list. | 15 Dec 2026 (cse_014eaiSeP41jiixyNerZDVuL, explore search:oxygen-copd-assisted-living-illinois): no Illinois consumer page answers whether assisted living accepts a resident on oxygen; 77 Ill. Adm. Code 295.2000(c) does not list oxygen; (c)(5) and (c)(13) are the operative limits. When this section is built, use oxygen/COPD as a worked example from that rule. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1042",
    "task": "Elder-abuse guide: add the dated supportive-living line from Public Act 104-0674 (APS covers supportive living residents from 1 Jan 2027), as a small review PR against main from current main, with both readers",
    "workstream": "technical",
@@ -30043,6 +30020,66 @@
    },
    "done_utc": "2026-12-16T12:17Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1145",
+   "task": "Verify the addition to what-illinois-assisted-living-must-provide at cc39eec7 on claude/al-care-limits-section (75(h) last sentence)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:what-illinois-assisted-living-must-provide:cc39eec7",
+   "priority": 1,
+   "evidence": "claude/al-care-limits-section cc39eec7 (ACQ-1035)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T12:20Z",
+   "result": "Reader check of cc39eec7 (210 ILCS 9/75(h), last sentence) by an independent agent: the one changed sentence has the same scope as the source; quotecheck 33/33; counts line 'Quotations checked: 33 (0 in the changed sentence). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.'; Corrections verified. It flagged a stray .ilga-bundle.pem in cc39eec7, removed in c8a2ce3d.",
+   "verdicts": [
+    {
+     "target": "cc39eec7",
+     "verdict": "Corrections verified"
+    }
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/what-illinois-assisted-living-must-provide.md"
+   },
+   "done_utc": "2026-12-16T12:23Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1035",
+   "task": "Live-page improvement (review PR against main) to what-illinois-assisted-living-must-provide: one short section 'Care an Illinois assisted living may not take on' that names, from 210 ILCS 9/75 (re-read that day), the needs for which a person may not be accepted or kept (e.g. stage 3 or 4 pressure sores; IV or gastrostomy feedings, sterile wound care unless given by a licensed professional as the Act allows; total help with two or more daily activities; more than one paid caregiver at a time) and points to how-long-to-move-into-assisted-living-illinois, which already lists them, and to the nursing home and Supportive Living guides as the alternatives. Families search this before choosing; the answer exists on the site but under a move-in timeline heading. Then one verify-live task by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:al-care-limits-section",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "not_before_utc": "2026-12-16T12:00Z",
+   "status": "done",
+   "evidence": "Search autocomplete read 14 Dec 2026: 'can assisted living do wound care', 'does assisted living do wound care', 'assisted living feeding tube', 'assisted living peg tube', 'can assisted living have hoyer lifts', 'assisted living for bedridden patients', 'does assisted living provide nursing care'. Main 14 Dec: the 9/75 list sits only in how-long-to-move-into-assisted-living-illinois.",
+   "expected_tour_acquisition_value": "a family checking whether assisted living can take their parent finds the answer on the page that ranks for what assisted living provides, and the next step to the six questions; moves search clicks on that page",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the section, all suites and quotecheck passing, verify-live task Corrections verified; number in planner/lanes[id=search]/open_prs",
+   "score": 4.5,
+   "found_utc": "2026-12-14T13:28Z",
+   "note_1214b": "Built 14 Dec on claude/al-care-limits-section 9ac3253d (section from 210 ILCS 9/75; quotecheck 33/33; suites). Remaining: the reader check (verify-live task) and opening the PR from the 15 Dec Chicago date (14 Dec live-page allowance used).",
+   "note_1214c": "Branch claude/al-care-limits-section at 4e06f41e: section built and Corrections verified 14 Dec (ACQ-1036-1038). Before opening the PR on 15 Dec: apply the open recommended addition (last sentence of 210 ILCS 9/75(h): a resident's right to choose a health care provider) in one commit and have it verified once; merge origin/main, run every suite, then open the PR and append its number to planner/lanes[id=search]/open_prs.",
+   "note": "15 Dec 2026: the day's three live-page improvements are used (#329, #332, ACQ-1020's PR); next Chicago day. When built, the section links to who-qualifies-for-assisted-living-illinois (PR #339) instead of repeating the Section 75 list. | 15 Dec 2026 (cse_014eaiSeP41jiixyNerZDVuL, explore search:oxygen-copd-assisted-living-illinois): no Illinois consumer page answers whether assisted living accepts a resident on oxygen; 77 Ill. Adm. Code 295.2000(c) does not list oxygen; (c)(5) and (c)(13) are the operative limits. When this section is built, use oxygen/COPD as a worked example from that rule. | 16 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Review PR #348 opened against main from claude/al-care-limits-section (merged with current main). It adds a section on care an Illinois assisted living may not take on (210 ILCS 9/75(c), (d), (e), (g), (h), (i)). Today's open addition, the last sentence of 75(h) (a resident's right to choose a provider), went in at cc39eec7 and an independent reader verified it (ACQ-1145). test.js 821/821; check-guides 8673/0; mobile-nav pass; quotecheck 33/33. check-citations: 4 failures, all on other pages (truleeevanston.com 403 twice, legalaidchicago.org 000 twice from this environment). Not done: the link to who-qualifies (#339 is still open; add it after #339 merges) and the oxygen/COPD worked example from 77 IAC 295.2000(c) (exploration note, not a reader addition). Both are left for a follow-up.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "348"
+   },
+   "done_utc": "2026-12-16T12:23Z"
   }
  ],
  "blocked": [],
@@ -30053,7 +30090,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1143 done 2026-12-16T12:17Z: Verdict: does not hold as a sending strategy. Own count agrees: 42 own-line emails or forms (em-1207v/1209v/1209w/1210w), 19 with a reply (45%). The pool, howe…",
+ "last_verified_action": "ACQ-1035 done 2026-12-16T12:23Z: Review PR #348 opened against main from claude/al-care-limits-section (merged with current main). It adds a section on care an Illinois assisted living may not…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31091,16 +31128,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:17Z",
+   "utc": "2026-12-16T12:23Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 392
+    "tasks": 769
    },
-   "mark_utc": "2026-12-16T12:17:32Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-16T12:23:49Z",
+   "productive_min": 10,
    "deliverables": [
-    "research_report:ops/research/2026-12-16-own-line-pool-check.md"
+    "research_report:ops/research/2026-12-16-own-line-pool-check.md",
+    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+    "pr:348"
    ]
   },
   "monitor": {
@@ -39493,9 +39532,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      341,
-     345
+     345,
+     348
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
