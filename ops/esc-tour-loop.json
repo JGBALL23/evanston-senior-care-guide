@@ -813,21 +813,6 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1175",
-   "task": "Verify the corrections to elderly-parent-refuses-to-bathe-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:elderly-parent-refuses-to-bathe-illinois:43a8280",
-   "priority": 1,
-   "evidence": "correction commit 43a8280 on claude/guide-parent-refuses-bathing-illinois (PR #361)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:07Z"
-  },
-  {
    "id": "ACQ-1176",
    "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
    "workstream": "build",
@@ -30895,6 +30880,28 @@
     "ref": "230b0cd (PR #360)"
    },
    "done_utc": "2026-12-16T15:09Z"
+  },
+  {
+   "id": "ACQ-1175",
+   "task": "Verify the corrections to elderly-parent-refuses-to-bathe-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-refuses-to-bathe-illinois:43a8280",
+   "priority": 1,
+   "evidence": "correction commit 43a8280 on claude/guide-parent-refuses-bathing-illinois (PR #361)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T15:07Z",
+   "result": "Independent reader (agent in this session) checked every sentence 43a8280 changed in elderly-parent-refuses-to-bathe-illinois: quotecheck 12/12, all four sources 200; CCP eligibility now lists all six conditions; the three Medicare statements name Original Medicare with the plan alternative in the same sentence; Provider requirements quotation word for word; unsourced refusal line removed. Corrections verified. PR #361 is ready for the package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
+   },
+   "verdicts": "Corrections verified",
+   "done_utc": "2026-12-16T15:09Z"
   }
  ],
  "blocked": [],
@@ -30905,7 +30912,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1173 done 2026-12-16T15:09Z: Applied the three recommended additions from the reader check of 534fc5f to PR #360 in one commit, 230b0cd: the yearly Part B 'Wellness' visit (Medicare.gov ou…",
+ "last_verified_action": "ACQ-1175 done 2026-12-16T15:09Z: Independent reader (agent in this session) checked every sentence 43a8280 changed in elderly-parent-refuses-to-bathe-illinois: quotecheck 12/12, all four sourc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31954,12 +31961,13 @@
    "deliverables": [
     "guide:PR #361",
     "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-    "correction:230b0cd (PR #360)"
+    "correction:230b0cd (PR #360)",
+    "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md"
    ],
    "time_s": {
-    "tasks": 744
+    "tasks": 761
    },
-   "mark_utc": "2026-12-16T15:09:24Z"
+   "mark_utc": "2026-12-16T15:09:41Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
