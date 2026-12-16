@@ -526,6 +526,11 @@ SRC = {
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
                          'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-savings-program-chart.pdf'),
+    # Read 16 Dec 2026 (ESCG worker ACQ-1151): "Effective January 1, 2027, the
+    # resource standards for single and married QMBs, SLMBs, and QIs will be,
+    # respectively, $10,320 and $15,470."
+    "cms_cib_20261124": ('CMS Informational Bulletin, 24 November 2026 — 2027 Medicare Savings Program resource standards',
+                         'https://www.medicaid.gov/federal-policy-guidance/downloads/cib11242026.pdf'),
     "mmsp": ('Medicare.gov — Medicare Savings Programs',
              'https://www.medicare.gov/medicare-savings-programs'),
     "hfs_pace": ('Illinois HFS — Program of All-Inclusive Care for the Elderly (PACE)',
@@ -5655,6 +5660,7 @@ GUIDES = [
                "about what kind of care your parent actually needs, or "
                "whether assisted living is even the right next step."),
         "reviewed": "2026-12-13",
+        "figures_except": "the 2027 asset limits, read from CMS’s bulletin of 24 November 2026 on 16 December 2026",
         "listed": "2026-11-17",
         "title": "Illinois Medicare Savings Programs: QMB, SLMB and QI Explained",
         "h1": "Can Illinois help pay my parent's Medicare premium? QMB, SLMB and QI, explained",
@@ -5669,7 +5675,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m", "extra_help"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "cms_cib_20261124", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m", "extra_help"),
         "body": [
             ("Three programs that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -5725,6 +5731,12 @@ GUIDES = [
                 "same asset limits. <strong>QI</strong>, at 135% FPL, is "
                 "<strong>$1,796 for one person or $2,435 for a couple</strong>, same "
                 "asset limits again.</p>",
+                "<p>The asset limits rise on 1 January 2027. A CMS bulletin to state "
+                "Medicaid agencies of 24 November 2026 says: &ldquo;Effective January 1, "
+                "2027, the resource standards for single and married QMBs, SLMBs, and "
+                "QIs will be, respectively, $10,320 and $15,470.&rdquo; When this guide "
+                "was checked on 16 December 2026, the Department on Aging&rsquo;s chart "
+                "still showed the 2026 limits.</p>",
                 "<p>The chart adds three notes worth repeating rather than "
                 "smoothing over: the figures are &ldquo;estimates based on the "
                 "Federal Poverty Level percentages,&rdquo; with the exact figures "
@@ -24287,7 +24299,7 @@ SOURCING_BODY = [
         "page that was opened and read, never from a search result or from "
         "memory. The sources are the bodies that run the program or set the "
         "rule: Medicare.gov and the Centers for Medicare &amp; Medicaid "
-        "Services, Illinois state agencies, the U.S. Department of Veterans "
+        "Services (with its Medicaid.gov site), Illinois state agencies, the U.S. Department of Veterans "
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "

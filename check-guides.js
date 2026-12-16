@@ -54,6 +54,10 @@ const PRIMARY_HOSTS = [
   "cms.gov",           // CMS rules, fact sheets, manuals
   "illinois.gov",      // HFS, Dept on Aging, IDPH, report card
   "va.gov",            // VA pension, Aid & Attendance, survivors
+  // medicaid.gov added 2026-12-16 (ESCG worker ACQ-1151) under the owner's
+  // source rule of 15 Dec 2026: CMS's own bulletin on the 2027 Medicare
+  // Savings Program resource standards, cited for CMS's own program figures.
+  "medicaid.gov",
   "assets.carescout.com", // the Cost of Care Survey PDF, exact host only
   // ilga.gov added 2026-11-04 for the cost guide's Evanston section: what an
   // Illinois assisted living contract must state is written only in the
@@ -2207,6 +2211,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "cms.gov": "Centers for Medicare & Medicaid Services",
     "illinois.gov": "Illinois state agencies",
     "va.gov": "U.S. Department of Veterans Affairs",
+    "medicaid.gov": "Medicaid.gov",
     "assets.carescout.com": "CareScout Cost of Care Survey",
     "ilga.gov": "Illinois statutes",
     "cityofevanston.org": "City of Evanston",
