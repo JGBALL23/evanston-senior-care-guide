@@ -31680,10 +31680,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T20:20Z",
-  "event": "Make controller: completion of cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
-  "picked": "ACQ-1207 waiting_on_data (new)",
-  "why": "Worked: 3 discovery avenues, +1 demand topic parked (ACQ-1207); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
+  "utc": "2026-12-16T20:24Z",
+  "event": "Make controller: completion of cse_014eaiSc4itUxFyneJSkH9o7",
+  "picked": "ACQ-1072 waiting_on_data (to 23 Dec)",
+  "why": "Worked: ACQ-1072 postponed (16 Dec read has totals only), 3 fallback avenues explored, none passed; stopped: no-worthwhile-work; resume: ACQ-1072 next read or monitor 21:13Z"
  },
  "last_verified_action": "ACQ-1205 done 2026-12-16T20:12Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, a…",
  "last_stop": {
@@ -32722,21 +32722,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdU3ri1VPu34df5HVE",
-   "utc": "2026-12-16T20:24Z",
-   "since_utc": "2026-12-16T20:21Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "tasks": 65,
-    "discovery: nothing found": 126
-   },
-   "mark_utc": "2026-12-16T20:24:11Z",
-   "productive_min": 0
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+    "start_utc": "2026-12-16T20:21Z",
+    "end_utc": "2026-12-16T20:24Z",
+    "launch": "completion of cse_014eaiSc4itUxFyneJSkH9o7",
+    "time_by_kind": {
+     "tasks": 1,
+     "discovery: nothing found": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 61,
+     "chars": 100666,
+     "status_calls": 1,
+     "status_chars": 26299,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12572
+    },
+    "outcome": "Worked: ACQ-1072 postponed (16 Dec read has totals only), 3 fallback avenues explored, none passed; stopped: no-worthwhile-work; resume: ACQ-1072 next read or monitor 21:13Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "ACQ-1072 waiting_on_data (to 23 Dec)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-16T21:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 27.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event wait ACQ-1009 waiting on Joseph (package decision); owner_decisions: none for worker unapplied; ACQ-1072 due: 16 Dec Search Console read stored only as totals, fix allowance used, postponed; plan not due (cooldown to 03:09Z), sweep none due, frontier not due, package done today, stock 187>=150, projects none due; fallback: needs feeding-tube/catheter (covered live), search bariatric AL (no IL demand or rule), channels CAPS remodelers/inspectors (no resource pages)",
+    "resume_when": "monitor due 21:13Z; sweeps draft-review and publish-ready 17 Dec 02:00Z; planner cooldown ends 03:09Z",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-16T20:24Z",
+      "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 3
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc4itUxFyneJSkH9o7",
     "start_utc": "2026-12-16T20:16Z",
@@ -40922,129 +41014,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb5BeVghLH13uHsdVh",
-    "start_utc": "2026-12-13T22:15Z",
-    "end_utc": "2026-12-13T22:54Z",
-    "launch": "completion of cse_014eaiSdBsnP9nh62VzUhFqH",
-    "time_by_kind": {
-     "tasks": 20,
-     "projects": 0,
-     "lab": 19,
-     "close": 0
-    },
-    "helper": {
-     "calls": 55,
-     "chars": 114873,
-     "status_calls": 7,
-     "status_chars": 95281,
-     "refused": 6
-    },
-    "outcome": "Worked: PR #307 tags pay-nav beacons; next-step fix for 8 most-emailed guides on branch (ACQ-1008, PR 14 Dec); lending-closet question em-1221l01; tour-form-view tag decision ACQ-1009; stopped: context-full; resume: next lens local-seo now",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-1007 done (PR #307); ACQ-1008 waiting_on_data until 2026-12-14T12:00Z (branch claude/answer-next-most-sent-landings e890d7a); ACQ-1009 waiting_on_owner (decision for 14 Dec package)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.1,
-    "budget_used_hours_7d": 34.3,
-    "productive_min": 30,
-    "deliverables": [
-     "pr:PR #307",
-     "project:PJ32 investigate",
-     "lab:assumptions built task:ACQ-1008",
-     "lab:channels built task:ACQ-1008",
-     "lab:partners built packet:ops/proposals/loan-closet-question-2026-12-13.md",
-     "lab:conversion built task:ACQ-1009"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,821-character procedure read whole, two full status outputs (~26K), five full suite runs, two research-agent reports, live-page scans. Done: ACQ-1007 -> PR #307. Lab assumptions (assumption 6 changed; branch built), channels (map saturated, fix widened to 8 guides), partners (lending closet question built; legal aid, social-service agencies, DME suppliers, EPL directory checked, no route), conversion (phone walk; tour-form views untagged; test.js pins tracking -> decision ACQ-1009). Not done: lens local-seo and later lenses; PJ30 page 2 set aside (22 impressions, 16 Dec read reorders). Fix-PR cap of 6 for 13 Dec reached (#300 #301 #303 #305 #306 #307).",
-    "resume_when": "now: next session takes lens local-seo; monitor 2026-12-14T00:02Z; 14 Dec 12:00Z window: ACQ-1008 PR, package with #307 and decision ACQ-1009",
-    "sweep_due_left": [],
-    "sessions_24h": 51,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "conversion",
-       "project": null
-      },
-      {
-       "lens": "partners",
-       "project": null
-      },
-      {
-       "lens": "channels",
-       "project": null
-      },
-      {
-       "lens": "assumptions",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-seo"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1009",
-      "packet:ops/proposals/loan-closet-question-2026-12-13.md",
-      "task:ACQ-1008",
-      "task:ACQ-1008"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens local-seo",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T20:20Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-16T20:24Z",
+   "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-16T21:00Z",
-     "what": "ACQ-1072"
-    },
     {
      "utc": "2026-12-16T21:13Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-16T23:24Z",
+     "what": "backlog discovery"
     },
     {
      "utc": "2026-12-17T01:43Z",
@@ -41127,7 +41109,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "ACQ-1072 (who-to-call title) is due 21:00Z and the monitor 21:13Z; ACQ-1206 and ACQ-1207 wait for room in DEMAND Open (17-18 Dec). ACQ-1009 waits on Joseph lettered decision in the package.",
+  "next_discovery": "Monitor due 21:13Z; backlog discovery rests until 23:24Z; sweeps draft-review and publish-ready and the planner from 17 Dec 02:00-03:09Z. ACQ-1072 waits for the 23 Dec Search Console read; ACQ-1206/1207 wait for room in DEMAND Open; ACQ-1009 waits on Joseph lettered decision.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -42153,8 +42135,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-16T23:24Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-16T20:24Z",
@@ -43754,17 +43736,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T20:20Z",
-    "run": "cse_014eaiSc4itUxFyneJSkH9o7",
+    "utc": "2026-12-16T20:24Z",
+    "run": "cse_014eaiSdU3ri1VPu34df5HVE",
     "explorations": 3,
     "avenue_classes": [
+     "channels",
      "needs",
-     "quality",
      "search"
     ],
-    "tasks_added": 1,
+    "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 0
+    "rest_hours": 3
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
