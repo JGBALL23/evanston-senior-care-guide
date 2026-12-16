@@ -30006,7 +30006,7 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T03:58Z",
+  "utc": "2026-12-16T09:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
   "why": "Night watch: monitoring only"
@@ -31048,19 +31048,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbpwftNiJuVKJo2Lt8",
-   "utc": "2026-12-16T09:13Z",
-   "since_utc": "2026-12-16T09:11Z",
-   "stock_ready_start": 210,
-   "time_s": {
-    "monitor": 135
-   },
-   "mark_utc": "2026-12-16T09:13:15Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbpwftNiJuVKJo2Lt8",
+    "start_utc": "2026-12-16T09:11Z",
+    "end_utc": "2026-12-16T09:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "time_by_kind": {
+     "monitor": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 7,
+     "chars": 36589,
+     "status_calls": 1,
+     "status_chars": 26186,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "monitor"
+     ],
+     "annex_chars": 9811
+    },
+    "outcome": "Night watch: monitoring only",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 167,
+    "next_due_utc": "2026-12-16T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 25.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Outside the 6 AM-10 PM Chicago window (03:1x Chicago): only the monitoring pass is eligible (addendum CAPACITY 15 Dec). Monitor done: site 200 x4, 0 genuine visitors, 0 beacons, 0 tour requests, 0 new replies, 19 merged PRs cleared from lanes. Ready tasks, sweeps, planning, frontier and package not eligible until the window opens.",
+    "resume_when": "operating window opens 2026-12-16T12:00Z (ACQ-1035, ACQ-1042, ACQ-1063, ACQ-1069 and a project step due; package cut 14:00Z)",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSeiV4K9UkwagK15xjX",
     "start_utc": "2026-12-16T03:56Z",
@@ -39044,106 +39120,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeCTnMcvXG1zhHZPeJ",
-    "start_utc": "2026-12-13T18:16Z",
-    "end_utc": "2026-12-13T18:22Z",
-    "launch": "completion of cse_014eaiSc2m58R243E49cB73K",
-    "time_by_kind": {
-     "projects": 6,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 12,
-     "chars": 37172,
-     "status_calls": 1,
-     "status_chars": 28618,
-     "refused": 2
-    },
-    "outcome": "Worked: channels sprint built PJ15 step, four winter-peak post texts 30 Dec-6 Jan (reader-checked); neighbourhood email lists dropped; stopped: context-full; resume: next lens now",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none (lab sprint: step:PJ15)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 33.1,
-    "productive_min": 1,
-    "deliverables": [
-     "project:PJ15 measure",
-     "lab:channels built step:PJ15"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure, full first status, records greps across channel classes, three sub-agent reports. Lens channels: neighbourhood email lists 0 qualify (account needed); senior buildings, OLLI, ward newsletters, retiree/service clubs, PTA/employers already tried. Built PJ15 step. Projects: none due; PJ29/PJ30 dated 14 Dec; PJ03 read 22:15Z. Package done today; stock 265/250; frontier not due.",
-    "resume_when": "now: next lab lens (operations due 19:42Z); 22:15Z PJ03 read",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "partners"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ15"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens partners",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T03:58Z",
+   "written_utc": "2026-12-16T09:13Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-16T08:58Z",
-     "what": "night watch: monitoring pass"
-    },
     {
      "utc": "2026-12-16T12:00Z",
      "what": "ACQ-1035"
@@ -39163,6 +39145,10 @@
     {
      "utc": "2026-12-16T12:00Z",
      "what": "operating window opens"
+    },
+    {
+     "utc": "2026-12-16T12:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -39222,7 +39208,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Window reopens 12:00Z 16 Dec with ACQ-1035, 1042, 1063, 1069 due and the package cut at 14:00Z; night monitor ~08:30Z. Waiting on Joseph: ACQ-1009 (tour-form source tags), 1013, 1019, 1118 (merge of PR #341).",
+  "next_discovery": "Window opens 12:00Z: ACQ-1035, ACQ-1042, ACQ-1063, ACQ-1069 and a project step come due; package cut 14:00-15:00Z. Waiting on Joseph or the supervising session: ACQ-1009, ACQ-1013, ACQ-1019, ACQ-1118 (merge of PR #341).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
