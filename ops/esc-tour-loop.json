@@ -831,8 +831,10 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "The City's own SHIP page is re-read; if it supports the line, one review PR against main (claude/<short-name>) adds one cited sentence to the fast-appeal guide's who-can-help part with the independent reader's check and suites passing; or verdict watch/drop with the reason. The reply text itself is never quoted or attributed to a person.",
-   "status": "ready",
-   "found_utc": "2026-12-16T21:00Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-16T21:00Z",
+   "not_before_utc": "2026-12-17T13:20Z",
+   "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
   }
  ],
  "completed": [
@@ -32841,14 +32843,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFcZNyfKjh2mYQXmG",
-   "utc": "2026-12-16T21:10Z",
+   "utc": "2026-12-16T21:11Z",
    "since_utc": "2026-12-16T20:56Z",
    "stock_ready_start": 187,
    "time_s": {
     "monitor": 300,
-    "tasks": 565
+    "tasks": 603
    },
-   "mark_utc": "2026-12-16T21:10:25Z",
+   "mark_utc": "2026-12-16T21:11:03Z",
    "deliverables": [
     "pr:#361 274e934",
     "verdict:controller/package/out #358",
