@@ -813,25 +813,6 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1169",
-   "task": "Build (review PR against main): guide 'My elderly parent seems depressed and won't get help: what can we do in Illinois?' Medicare's yearly depression screening (primary care setting; pays nothing with assignment; follow-up may cost), outpatient mental health under Part B, 988 as Medicare's page and IDHS print it, the Senior HelpLine for local services; no clinical advice beyond what official pages state. Link parent-living-alone-lonely-illinois and the assessment.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:elderly-parent-depressed-wont-get-help-illinois",
-   "evidence": "16 Dec 2026: Google suggest 'elderly parent depressed won't get help', 'helping elderly parent with depression', 'how to deal with depressed elderly parent', 'older parent depression'. Sources loaded 16 Dec: medicare.gov/coverage/depression-screening (once a year; primary care setting; pays nothing with assignment; 988 line), medicare.gov/coverage/mental-health-care-outpatient. No slug, open PR or queued task covers depression (108 slugs checked; loopctl research depression finds only proposals and strategy notes).",
-   "expected_tour_acquisition_value": "Depression and withdrawal are a common reason families start asking whether a parent can keep living alone; an Illinois answer brings those families onto the decision path and the assessment.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-16T14:45Z"
-  },
-  {
    "id": "ACQ-1170",
    "task": "Build (review PR against main): guide 'My elderly parent refuses to shower or bathe: what help is there in Illinois?' The Community Care Program's homecare aides (personal care: dressing, bathing, grooming) and who qualifies as IDoA states it, Medicare home health only as medicare.gov states its homebound and skilled-need conditions, what assisted living must provide under the Act and rules, and APS self-neglect only as the brochure states. No hygiene or clinical advice beyond official pages.",
    "workstream": "build",
@@ -851,19 +832,22 @@
    "found_utc": "2026-12-16T14:45Z"
   },
   {
-   "id": "ACQ-1172",
-   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
+   "id": "ACQ-1173",
+   "task": "Improve PR #360 (branch claude/guide-parent-depressed-illinois): apply the three recommended additions listed in the last reader check of ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md (yearly Wellness visit from medicare.gov, telehealth for outpatient mental health from medicare.gov, the IDHS Helpline 833-234-6343 as listed for mental health support on the IDHS Resources page), each WebFetched, in one commit; then one independent reader check of that commit.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:534fc5f",
-   "priority": 1,
-   "evidence": "correction commit 534fc5f on claude/guide-parent-depressed-illinois",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:elderly-parent-depressed-wont-get-help-illinois:additions",
+   "priority": 2,
+   "evidence": "Reader check of 534fc5f, 16 Dec 2026 (ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md)",
+   "expected_tour_acquisition_value": "a more complete answer for families of a parent who will not leave home",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "one commit on the PR branch with the additions, five checks and quotecheck passing, and a reader check line 'Corrections verified' in the packet",
    "status": "ready",
-   "found_utc": "2026-12-16T14:54Z"
+   "found_utc": "2026-12-16T14:56Z"
   }
  ],
  "completed": [
@@ -30799,6 +30783,53 @@
    },
    "done_utc": "2026-12-16T14:54Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1172",
+   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:534fc5f",
+   "priority": 1,
+   "evidence": "correction commit 534fc5f on claude/guide-parent-depressed-illinois",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T14:54Z",
+   "result": "Second independent reader checked 534fc5f: 22/22 quotations found; both required corrections hold (APS: own home; self-determination speaks only for APS); no scope defect. Reader listed three recommended additions not yet applied (yearly Wellness visit, telehealth, IDHS line for mental health support); queued as a follow-up Improve task on PR #360.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:56Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1169",
+   "task": "Build (review PR against main): guide 'My elderly parent seems depressed and won't get help: what can we do in Illinois?' Medicare's yearly depression screening (primary care setting; pays nothing with assignment; follow-up may cost), outpatient mental health under Part B, 988 as Medicare's page and IDHS print it, the Senior HelpLine for local services; no clinical advice beyond what official pages state. Link parent-living-alone-lonely-illinois and the assessment.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-depressed-wont-get-help-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'elderly parent depressed won't get help', 'helping elderly parent with depression', 'how to deal with depressed elderly parent', 'older parent depression'. Sources loaded 16 Dec: medicare.gov/coverage/depression-screening (once a year; primary care setting; pays nothing with assignment; 988 line), medicare.gov/coverage/mental-health-care-outpatient. No slug, open PR or queued task covers depression (108 slugs checked; loopctl research depression finds only proposals and strategy notes).",
+   "expected_tour_acquisition_value": "Depression and withdrawal are a common reason families start asking whether a parent can keep living alone; an Illinois answer brings those families onto the decision path and the assessment.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-16T14:45Z",
+   "result": "Built guide elderly-parent-depressed-wont-get-help-illinois as review PR #360 against main (branch claude/guide-parent-depressed-illinois, head 534fc5f). Sources fetched 16 Dec: medicare.gov depression-screening and mental-health-care-outpatient, IDHS Resources (988, Illinois Helpline), IDoA Senior HelpLine, IDoA self-neglect brochure. Tests changed: dhs.state.il.us in PRIMARY_HOSTS (same as #359; keep one). Checks: build 112 URLs; test.js 821/821; check-guides.js 8749/0; citations 2 dead on another page; mobile-nav skipped; quotecheck 22/22. Review: publish-ready after corrections; 2 corrections applied and verified by a second reader.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #360"
+   },
+   "done_utc": "2026-12-16T14:56Z"
   }
  ],
  "blocked": [],
@@ -30809,7 +30840,7 @@
   "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
   "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
- "last_verified_action": "ACQ-1171 done 2026-12-16T14:54Z: Independent reader (agent in cse_014eaiSf3LsyhVBNxpsLs8Sy) reviewed elderly-parent-depressed-wont-get-help-illinois at baad2ff: 19 quotations found, 33 claims …",
+ "last_verified_action": "ACQ-1169 done 2026-12-16T14:56Z: Built guide elderly-parent-depressed-wont-get-help-illinois as review PR #360 against main (branch claude/guide-parent-depressed-illinois, head 534fc5f). Sourc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31848,27 +31879,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:54Z",
+   "utc": "2026-12-16T14:56Z",
    "since_utc": "2026-12-16T14:24Z",
    "stock_ready_start": 210,
-   "productive_min": 18,
+   "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "guide:PR #359",
-    "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
+    "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+    "guide:PR #360"
    ],
    "time_s": {
-    "tasks": 1757,
+    "tasks": 1907,
     "discovery": 56
    },
-   "mark_utc": "2026-12-16T14:54:13Z",
-   "current": {
-    "what": "ACQ-1172",
-    "since_utc": "2026-12-16T14:54Z"
-   }
+   "mark_utc": "2026-12-16T14:56:43Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40263,9 +40292,10 @@
      346,
      352,
      358,
-     359
+     359,
+     360
     ],
-    "owner_open": 13,
+    "owner_open": 14,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
     "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
