@@ -855,6 +855,21 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-16T23:09Z"
+  },
+  {
+   "id": "ACQ-1216",
+   "task": "Review illinois-long-term-care-ombudsman under the review rules (branch claude/ltc-ombudsman-guide-20261216).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-long-term-care-ombudsman",
+   "priority": 1,
+   "evidence": "build commit on claude/ltc-ombudsman-guide-20261216 (ACQ-1215)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "packet at ops/reviews/illinois-long-term-care-ombudsman.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-16T23:13Z"
   }
  ],
  "completed": [
@@ -32913,7 +32928,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:09Z",
+   "utc": "2026-12-16T23:14Z",
    "since_utc": "2026-12-16T22:56Z",
    "stock_ready_start": 187,
    "time_s": {
@@ -32925,7 +32940,11 @@
    "deliverables": [
     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
     "pr:369"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-1216",
+    "since_utc": "2026-12-16T23:14Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
