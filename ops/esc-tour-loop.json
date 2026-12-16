@@ -857,19 +857,42 @@
    "found_utc": "2026-12-16T23:09Z"
   },
   {
-   "id": "ACQ-1216",
-   "task": "Review illinois-long-term-care-ombudsman under the review rules (branch claude/ltc-ombudsman-guide-20261216).",
+   "id": "ACQ-1217",
+   "task": "Improve live guide illinois-nursing-home-responsible-party (review PR against main): its section 'A gap this guide could not close: assisted living' says no Illinois source on responsible-party or guarantor lines in assisted living contracts was found on an allowed host. Statutes are now citable on main (ftp.ilga.gov, read with the repo's certificate method). Read 210 ILCS 9/90 (contract requirements) and 77 Ill. Adm. Code 295.2030 for any rule on who signs, guarantees or is financially responsible; state exactly what they say or that they are silent. Add a short, sourced answer for a family asked to sign an assisted living contract; consider whether the title or description should name assisted living for the query it already shows for. No claim beyond the texts.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:responsible-party-assisted-living-gap",
+   "evidence": "Make's Search Console read of 16 Dec 2026 (16 Nov-13 Dec): 'assisted living responsible party' 13 impressions, position 31.5; the page illinois-nursing-home-responsible-party has 56 impressions at 30.7 and 0 clicks. Its own text (main, read 16 Dec) marks the assisted-living question as an open gap. 42 CFR 483.5 and 483.15(a)(3) (eCFR, read by a research agent on 16 Dec) cover SNFs and NFs only. Not done this session: ilga.gov refused the research agent's fetch, and that route was not retried.",
+   "expected_tour_acquisition_value": "Answers a contract-signing question asked at the move-in decision for assisted living, the stage just before a tour, on a page that already ranks on page 3-4.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with the Act's and Part 295's words (or a sourced statement that they are silent), checks and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-16T23:16Z",
+   "not_run": [
+    "cse_014eaiSe3PpPFXfAw445H188"
+   ],
+   "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it."
+  },
+  {
+   "id": "ACQ-1218",
+   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 4e82019 on claude/ltc-ombudsman-guide-20261216).",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-long-term-care-ombudsman",
+   "key": "verify:illinois-long-term-care-ombudsman:4e82019",
    "priority": 1,
-   "evidence": "build commit on claude/ltc-ombudsman-guide-20261216 (ACQ-1215)",
+   "evidence": "commit 4e82019",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
-   "done_when": "packet at ops/reviews/illinois-long-term-care-ombudsman.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T23:13Z"
+   "found_utc": "2026-12-16T23:17Z"
   }
  ],
  "completed": [
@@ -31880,6 +31903,30 @@
    },
    "done_utc": "2026-12-16T23:08Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-1216",
+   "task": "Review illinois-long-term-care-ombudsman under the review rules (branch claude/ltc-ombudsman-guide-20261216).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-long-term-care-ombudsman",
+   "priority": 1,
+   "evidence": "build commit on claude/ltc-ombudsman-guide-20261216 (ACQ-1215)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "packet at ops/reviews/illinois-long-term-care-ombudsman.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-16T23:13Z",
+   "result": "An independent reader reviewed illinois-long-term-care-ombudsman at f66e2d2: 17 quotations, 33 claims scope-checked, 0 scope defects, 0 corrections, Verdict: publish-ready. It recommended three additions, which commit 4e82019 applies; their check is ACQ-1218.",
+   "verdicts": [
+    "publish-ready"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-long-term-care-ombudsman.md"
+   },
+   "done_utc": "2026-12-16T23:17Z"
   }
  ],
  "blocked": [],
@@ -31890,7 +31937,7 @@
   "picked": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
   "why": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z"
  },
- "last_verified_action": "ACQ-1213 done 2026-12-16T23:08Z: Review PR #369 (branch claude/ombudsman-regional-first-20261216, commits 4db5b54 and 1ade39d). Five live guides now give the regional ombudsman program first: …",
+ "last_verified_action": "ACQ-1216 done 2026-12-16T23:17Z: An independent reader reviewed illinois-long-term-care-ombudsman at f66e2d2: 17 quotations, 33 claims scope-checked, 0 scope defects, 0 corrections, Verdict: p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32928,22 +32975,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:14Z",
+   "utc": "2026-12-16T23:17Z",
    "since_utc": "2026-12-16T22:56Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 749,
-    "discovery": 57
+    "tasks": 1196,
+    "discovery": 57,
+    "discovery: nothing found": 55
    },
-   "mark_utc": "2026-12-16T23:09:26Z",
+   "mark_utc": "2026-12-16T23:17:48Z",
    "productive_min": 4,
    "deliverables": [
     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
-    "pr:369"
+    "pr:369",
+    "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md"
    ],
    "current": {
-    "what": "ACQ-1216",
-    "since_utc": "2026-12-16T23:14Z"
+    "what": "ACQ-1218",
+    "since_utc": "2026-12-16T23:17Z"
    }
   },
   "monitor": {
@@ -42357,6 +42406,26 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T23:17Z",
+     "run": "cse_014eaiSe3PpPFXfAw445H188",
+     "key": "quality-dead-citations-1216-evening",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "check-citations.sh on main, run twice on 16 Dec evening, reported 5 failures. truleeevanston.com/floor-plans/ returned 403 to the script and 200 to curl with a browser agent, which is bot blocking. nssc.org caregiver-support was read raw (200) on 15 Dec (verify task, packet nssc-caregiver-line-20261215-reader-G), also…"
+    },
+    {
+     "utc": "2026-12-16T23:16Z",
+     "run": "cse_014eaiSe3PpPFXfAw445H188",
+     "key": "needs-assisted-living-responsible-party-signing",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Make's Search Console read of 16 Dec: 'assisted living responsible party' 13 impressions at position 31.5. On main (read 16 Dec), illinois-nursing-home-responsible-party flags assisted living contracts as an open gap. eCFR 42 CFR 483.5 and 483.15(a)(3), read 16 Dec, cover nursing facilities only. ilga.gov (210 ILCS 9/…"
+    },
+    {
      "utc": "2026-12-16T23:09Z",
      "run": "cse_014eaiSe3PpPFXfAw445H188",
      "key": "search-illinois-ltc-ombudsman-query",
@@ -43925,28 +43994,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: Ariely, Gneezy and Haruvy, Social Norms and the Price of Zero (J Consumer Psychology 2018, author-hosted PDF): abstract, introduction, Experiment 1 design; NPR/VPM excerpt unreadable (403/503). Checked against the ready referrer email texts (ops/proposals, e.g. turning-point-skokie-who-to-call.md): on…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:05Z",
-     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-     "key": "frontier-f851",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: nucasll.northwestern.edu home, about/outreach, about/community-partners, request, and the Fall 2026 Healthy Hearing Event flyer (PDF). NUCASLL serves older adults (free hearing, cognition and balance screenings) but publishes no list of outside resources for families; its community partners are univer…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T15:04Z",
-     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-     "key": "frontier-f850",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (Playwright; the site renders only with JavaScript): evchamber.com home, /membership, /resources (/membership/9 is 404); one web search (third-party profiles: 501(c)(6), dues assessed by organization size, 300+ dues-paying members). The Business Directory lists dues-paying members; the Resources page h…",
      "verdict": "drop"
     }
    ],
