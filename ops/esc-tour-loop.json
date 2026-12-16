@@ -31162,10 +31162,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T15:34Z",
-  "event": "Make controller: completion of cse_014eaiSf3LsyhVBNxpsLs8Sy",
-  "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
-  "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
+  "utc": "2026-12-16T15:54Z",
+  "event": "Make controller: completion of cse_014eaiSbBtDquFDAZQPt5WB7",
+  "picked": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
+  "why": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
  "last_verified_action": "ACQ-1183 done 2026-12-16T15:53Z: Re-read of PR #362 at cd2cb159 by a fresh reader agent (did not write the corrections), against the site's own code: (2) log sentence TRUE (app.js /t/ beacons,…",
  "last_stop": {
@@ -32204,31 +32204,126 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:53Z",
-   "since_utc": "2026-12-16T15:35Z",
-   "stock_ready_start": 210,
-   "time_s": {
-    "tasks": 586,
-    "discovery: nothing found": 544,
-    "discovery": 0
-   },
-   "mark_utc": "2026-12-16T15:53:50Z",
-   "productive_min": 11,
-   "deliverables": [
-    "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
-    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-    "pr:#363",
-    "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
-    "pr:#364",
-    "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub",
-    "verification:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+    "start_utc": "2026-12-16T15:35Z",
+    "end_utc": "2026-12-16T15:54Z",
+    "launch": "completion of cse_014eaiSbBtDquFDAZQPt5WB7",
+    "time_by_kind": {
+     "tasks": 10,
+     "discovery: nothing found": 9,
+     "discovery": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 86,
+     "chars": 157684,
+     "status_calls": 5,
+     "status_chars": 76168,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z",
+    "done": 7,
+    "changed": 12,
+    "tasks": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T17:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 27.9,
+    "productive_min": 11,
+    "deliverables": [
+     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
+     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+     "pr:#363",
+     "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
+     "pr:#364",
+     "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub",
+     "verification:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event waits: ACQ-1118 and ACQ-1156 released by merges of #341 and #357 and worked; ACQ-1009, ACQ-1019 still wait on owner decisions. Fallback: needs:hospital-delirium (drop: no allowed-host source), needs:not-eating (drop: covered by meals guide; Medicare MNT not applicable), search:respite-care-evanston (+1, PR #364), quality:package-357-live-deploy (0: new pages 404, deploy is the manual publish step). Sweeps none due (operator-next 17:28Z, search-console 20:11Z); plan not due; frontier not due; projects none due; lab lenses channels 18:30Z, operations 19:45Z; package done today, next 17 Dec 14:00Z; monitor last 09:13Z, not due. Supervisor tasks ACQ-1183, ACQ-1184 worked. Not done: ops/st…",
+    "resume_when": "2026-12-16T17:28Z sweep angle operator-next, or a merge or deploy of package #357's pages",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 4,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-16T15:54Z",
+      "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+      "explorations": 4,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 198,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 4,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbBtDquFDAZQPt5WB7",
     "start_utc": "2026-12-16T14:57Z",
@@ -40294,99 +40389,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaVCzNySUn2a64jspA",
-    "start_utc": "2026-12-13T19:45Z",
-    "end_utc": "2026-12-13T19:48Z",
-    "launch": "completion of cse_014eaiScpSRxfZa7eBhNkXgQ",
-    "time_by_kind": {
-     "lab": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 9,
-     "chars": 30587,
-     "status_calls": 1,
-     "status_chars": 28672,
-     "refused": 1
-    },
-    "outcome": "Worked: retrospective sprint held 29 congregation + 2 home-health first emails (class closed by the 8-sent-no-answer rule); stopped: context-full; resume: next session, lens experiments",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (lab sprint retrospective)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T22:15Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.1,
-    "budget_used_hours_7d": 33.1,
-    "productive_min": 3,
-    "deliverables": [
-     "lab:retrospective built packet:ops/operator/NEXT.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,822-character procedure read and the unfiltered 100,150-character Airtable row (read before the method line was seen), status, and two over-long class-analysis printouts of state.json action kinds. Checked: package done today; no ready task; monitor not due (7.7 h); frontier not due; project steps none due; lab lens retrospective done (projects at 20, none parked); lens experiments left for the next session.",
-    "resume_when": "now: lens experiments is due in the strategy lab; monitor at 2026-12-14T00:02Z",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "retrospective",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 270,
-     "ready_end": 239,
-     "target": 250,
-     "due_at_close": true
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/operator/NEXT.md"
-     ]
-    },
-    "next_work": [
-     "operator stock: short by 26 (first day to fill: 2026-12-14)",
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T15:34Z",
+   "written_utc": "2026-12-16T15:54Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -40478,7 +40484,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Next due: sweep operator-next 17:28Z, lens channels 18:30Z, lens operations 19:45Z, the search-console sweep 20:11Z (Make Search Console read expected about 20:00Z). Waiting on Joseph: package PR #357, PRs #341, #347 (two accuracy guides), #360 and #361 (new guides, reviewed and verified); PR #362 independent read is in ops/reviews for the supervising session.",
+  "next_discovery": "Due next: sweep angle operator-next 17:28Z, project lenses channels 18:30Z and operations 19:45Z, sweep search-console 20:11Z, ACQ-1072 21:00Z, package cut 17 Dec 14:00Z (offer #356 first, then re-merge main into #344 and #346; #363 and #364 after the package #357 deploy, since #364 links the adult-day page). Waiting on Joseph or the supervisor: ACQ-1009 (tour-form view tags decision), ACQ-1019 (cdelaw.org host), PR #362 sentence (1) reopened, deploy of package #357 (new pages 404 at 15:53Z).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -43119,15 +43125,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T14:01Z",
-    "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
-    "explorations": 3,
+    "utc": "2026-12-16T15:54Z",
+    "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+    "explorations": 4,
     "avenue_classes": [
      "needs",
      "quality",
      "search"
     ],
-    "tasks_added": 2,
+    "tasks_added": 1,
     "skipped": null,
     "rest_hours": 0
    },
