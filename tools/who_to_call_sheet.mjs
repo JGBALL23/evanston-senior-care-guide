@@ -15,7 +15,7 @@
 // ref tag REF so visits from the printed sheet can be counted the way
 // the site already counts ?ref= visits; the tour line is the checklist's
 // own sentence and goes to the homepage's own tour-request address with
-// no tag, exactly as in the tour checklist.
+// the sheet's own tag REF (15 Dec 2026, ACQ-1085).
 //
 // Usage: node tools/who_to_call_sheet.mjs [--html out.html]
 // Writes _dist/downloads/evanston-who-to-call.pdf.
@@ -32,7 +32,10 @@ export const CHECKED = "8 December 2026";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
-export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
+// 15 Dec 2026 (ACQ-1085, agreed by the supervising session): the tour line carries
+// this sheet's own tag, so a tour request that starts from the printed sheet is
+// counted under REF instead of "direct". Same form address otherwise.
+export const TOUR_URI = `${SITE}/?ref=${REF}&tour=form#plan-visit`;
 // The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
 export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
 
