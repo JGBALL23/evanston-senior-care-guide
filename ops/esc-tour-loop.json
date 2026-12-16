@@ -879,19 +879,24 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1143",
-   "task": "JUDGE AND, IF IT HOLDS, SCALE: THE OWN-LINE LOOP (a proposal of the supervising session, 16 Dec; read ops/operator/NEXT.md section 5 first). Evidence from ops/state.json: of 41 emails that asked an organisation about its OWN line or service 18 were answered (44%), 13 with a correction or an addition; every other kind of email brings 3% to 7%. You wrote the same ('the class that answers most'). The pool is used up (75 phone numbers on the site), and what kept it small, the source gate, is open since 15 Dec (standing rule 5, SOURCES). (1) List the public and nonprofit services a family near Evanston is sent to that the site does not yet name: town by town (Skokie is built, #346; then the towns of our Facebook groups and of Search Console's local rows) and topic by topic (respite, adult day, meals, rides, benefits counselling, caregiver groups, memory cafes, legal aid). (2) For each: the one line from its own page, read that day, and the one-question email for the operator ('is this right, may we list it?'); a yes becomes a small review PR, a correction is applied, a no is honoured. (3) Each answer gets PJ31's one next step (the sheet, a place on their own page). If your reading of the evidence agrees, make it a project or extend PJ12, PJ14 and PJ31, with a read date and a kill rule (for example under three answers in ten after 20 sends, or no listing and no tagged visitor from the answerers by 15 Jan 2027). Inside the day's caps: a town page is one of the three new guides. If it does not agree, record why and close the task.",
-   "workstream": "distribution",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "priority": 2,
-   "key": "own-line-loop-20261216",
-   "evidence": "ops/state.json actions counted 16 Dec 04:3xZ: own-line 41 sent (em-1207v, em-1209v, em-1209w, em-1210w), 18 answered; offices and keepers 57 and 4; home care and hospice 62 and 3; other referrers 75 and 2; law, money, moving 27 and 1; follow-ups 29 and 2; congregations 19 and 0; question-no-link 25 and 1. ops/cloud.json 15 Dec: em-1215x04, em-1215x05 and em-1207vb landings the same day. Owner, 15 Dec: 'proactively identify, evaluate, and pursue new opportunities ... particularly customer acquisition, organic traffic, distribution, and professional relationships.'",
-   "expected_tour_acquisition_value": "Relationships with the offices families are sent to, corrections that keep the guide right, and listings on their own pages: the two live placements both came from offices. Local pages for towns that have none.",
-   "executor": "worker (a verdict; then a project step, a list or review pull requests inside the day's caps)",
-   "done_when": "a recorded verdict with your own count; if yes: the project (new or extended) with read date and kill rule, the list of services not yet named for the first two towns or topics, and the first own-line emails in the operator's list",
-   "status": "ready",
-   "found_utc": "2026-12-16T04:36Z"
+   "id": "ACQ-1144",
+   "task": "Build 'Who to call in Morton Grove and Niles Township when an older parent needs help' (and Wilmette next) on the pattern of the Skokie page (PR #346), after #346 is merged or closed. Name only public and nonprofit services, each from its own page re-read that day: the Village's Family and Senior Services (social worker, Ride Share for residents 65+, the Health Equipment Lending Closet), the Niles Township Food Pantry and Senior Legal Help Desk, NSSC services for Niles Township residents. Leave out the Morton Grove library's homebound delivery: the library declined a listing on 9 Dec. The page links to the guide's existing pages, not to communities.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-morton-grove-niles",
+   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): seven services that families are sent to, each with its own page, are not named on main's build-guides.py. Morton Grove and Wilmette are towns of the operator's Facebook venues (state.json venues).",
+   "expected_tour_acquisition_value": "A local page for a town next to Evanston that has none: local-intent visitors who reach the guide's tour path from a 'who do I call' search.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "status": "waiting_on_data",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the page is built on drafts with every service line from its own page, check-guides and citations pass, an independent reader has verified it, and the Skokie pattern is followed",
+   "score": 3.0,
+   "found_utc": "2026-12-16T12:17Z"
   }
  ],
  "completed": [
@@ -30003,6 +30008,41 @@
    },
    "done_utc": "2026-12-16T03:21Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1143",
+   "task": "JUDGE AND, IF IT HOLDS, SCALE: THE OWN-LINE LOOP (a proposal of the supervising session, 16 Dec; read ops/operator/NEXT.md section 5 first). Evidence from ops/state.json: of 41 emails that asked an organisation about its OWN line or service 18 were answered (44%), 13 with a correction or an addition; every other kind of email brings 3% to 7%. You wrote the same ('the class that answers most'). The pool is used up (75 phone numbers on the site), and what kept it small, the source gate, is open since 15 Dec (standing rule 5, SOURCES). (1) List the public and nonprofit services a family near Evanston is sent to that the site does not yet name: town by town (Skokie is built, #346; then the towns of our Facebook groups and of Search Console's local rows) and topic by topic (respite, adult day, meals, rides, benefits counselling, caregiver groups, memory cafes, legal aid). (2) For each: the one line from its own page, read that day, and the one-question email for the operator ('is this right, may we list it?'); a yes becomes a small review PR, a correction is applied, a no is honoured. (3) Each answer gets PJ31's one next step (the sheet, a place on their own page). If your reading of the evidence agrees, make it a project or extend PJ12, PJ14 and PJ31, with a read date and a kill rule (for example under three answers in ten after 20 sends, or no listing and no tagged visitor from the answerers by 15 Jan 2027). Inside the day's caps: a town page is one of the three new guides. If it does not agree, record why and close the task.",
+   "workstream": "distribution",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "own-line-loop-20261216",
+   "evidence": "ops/state.json actions counted 16 Dec 04:3xZ: own-line 41 sent (em-1207v, em-1209v, em-1209w, em-1210w), 18 answered; offices and keepers 57 and 4; home care and hospice 62 and 3; other referrers 75 and 2; law, money, moving 27 and 1; follow-ups 29 and 2; congregations 19 and 0; question-no-link 25 and 1. ops/cloud.json 15 Dec: em-1215x04, em-1215x05 and em-1207vb landings the same day. Owner, 15 Dec: 'proactively identify, evaluate, and pursue new opportunities ... particularly customer acquisition, organic traffic, distribution, and professional relationships.'",
+   "expected_tour_acquisition_value": "Relationships with the offices families are sent to, corrections that keep the guide right, and listings on their own pages: the two live placements both came from offices. Local pages for towns that have none.",
+   "executor": "worker (a verdict; then a project step, a list or review pull requests inside the day's caps)",
+   "done_when": "a recorded verdict with your own count; if yes: the project (new or extended) with read date and kill rule, the list of services not yet named for the first two towns or topics, and the first own-line emails in the operator's list",
+   "status": "done",
+   "found_utc": "2026-12-16T04:36Z",
+   "result": "Verdict: does not hold as a sending strategy. Own count agrees: 42 own-line emails or forms (em-1207v/1209v/1209w/1210w), 19 with a reply (45%). The pool, however, is used up. Two towns (Wilmette, Morton Grove/Niles Township) and one topic sweep (adult day, respite, memory cafes, caregiver groups, rides, legal aid near Evanston) were read today. 19 of the 20 relevant service domains were already in state.json or growth.json, most with a first contact and the one follow-up used; the 20th, alz.org, is a national organisation with no local desk. A project would only re-contact the same desks, so none was opened and PJ12/PJ14/PJ31 were not extended. What remains is page work: seven services with their own pages, which families are sent to, are not named on the site (Morton Grove's Lending Closet and Ride Share, NSSC's House of Welcome and Memory Cafe, Northfield Township Dial-A-Ride, the Niles Township Senior Legal Help Desk, the Wilmette library delivery). Queued as a town-page build after Skokie #346 (ACQ added). Table in ops/research/2026-12-16-own-line-pool-check.md.",
+   "verdicts": [
+    {
+     "target": "own-line loop as a new-send strategy",
+     "verdict": "drop",
+     "reason": "no fresh desks: 19 of 20 domains already contacted"
+    }
+   ],
+   "sources": [
+    "ops/state.json actions (hashed domains)",
+    "ops/growth.json",
+    "nssc.org, mortongroveil.org, mgpl.org, wilmettelibrary.info, nilestownshipgov.com, cje.net, cityofevanston.org, cdelaw.org, northfieldtownship.com pages read 16 Dec 2026"
+   ],
+   "lesson": "Before scaling an outreach frame, hash-check the candidate pool against state.json: here the frame's high rate came from a pool already spent.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/2026-12-16-own-line-pool-check.md"
+   },
+   "done_utc": "2026-12-16T12:17Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -30013,7 +30053,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only"
  },
- "last_verified_action": "ACQ-1142 done 2026-12-16T03:21Z: Independent reader agent (fresh context, this session) checked commit 3431f5c on claude/accuracy-20261216 (PR #347): quotecheck 6/6 FOUND, 5 cited pages readab…",
+ "last_verified_action": "ACQ-1143 done 2026-12-16T12:17Z: Verdict: does not hold as a sending strategy. Own count agrees: 42 own-line emails or forms (em-1207v/1209v/1209w/1210w), 19 with a reply (45%). The pool, howe…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31051,13 +31091,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:12Z",
+   "utc": "2026-12-16T12:17Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 73
+    "tasks": 392
    },
-   "mark_utc": "2026-12-16T12:12:13Z"
+   "mark_utc": "2026-12-16T12:17:32Z",
+   "productive_min": 6,
+   "deliverables": [
+    "research_report:ops/research/2026-12-16-own-line-pool-check.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
