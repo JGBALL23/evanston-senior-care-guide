@@ -11797,7 +11797,7 @@ GUIDES = [
         "bridge": ("Getting your parent&rsquo;s bed back after a hospital stay is a "
                    "different question from knowing whether this nursing home is "
                    "still the right level of care for them going forward."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
         "listed": "2026-11-29",
         "title": "If Your Parent in a Nursing Home Goes to the Hospital",
         "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
@@ -11839,7 +11839,7 @@ GUIDES = [
                    "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
                    "outstanding Medicaid balances.&rdquo;"),
         "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "hfs_140_523",
-                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "idoa_ombudsman"),
+                        "ilcs_nh_3_401_1", "ilcs_nh_3_403", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("The facility must give you written notice of its bed-hold policy", [
                 "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
@@ -12047,9 +12047,8 @@ GUIDES = [
                 "and state law, and says ombudsmen &ldquo;work to resolve "
                 "problems of individual residents,&rdquo; and the same page says "
                 "&ldquo;The Services Provided are Free of Charge.&rdquo; "
-                "Reach it through the Senior HelpLine at 1-800-252-8966 (711 "
-                "TRS) or by email at Aging.SLTCOProgram@illinois.gov, or ask for "
-                "the regional Long-Term Care Ombudsman Program in your area. Family "
+                'Start with the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS). The Department&rsquo;s program also takes email at Aging.SLTCOProgram@illinois.gov. '
+                "Family "
                 "members can call, but the program follows your parent&rsquo;s "
                 "wishes: &ldquo;Ombudsman work is directed by the "
                 "resident.&rdquo;</p>",
@@ -14204,7 +14203,7 @@ GUIDES = [
         "bridge": ("Knowing what happens when the money runs out is a different "
                    "question from knowing which level of care your parent needs "
                    "now."),
-        "reviewed": "2026-12-11",
+        "reviewed": "2026-12-16",
         "listed": "2026-12-02",
         "title": "When a Parent's Money Runs Out in Illinois Assisted Living",
         "h1": "What happens when your parent&rsquo;s money runs out in an Illinois assisted living?",
@@ -14230,7 +14229,7 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
+                        "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman", "hfs_slp_locate", "hfs_slp_cook", "hfs_3191",
                         "hfs_slp_resident_complaint"),
         "body": [
             ("Medicare and most health insurance will not step in", [
@@ -14351,9 +14350,8 @@ GUIDES = [
                 "establishment until a decision is rendered.&rdquo; The Department on "
                 "Aging&rsquo;s Long-Term Care Ombudsman Program, which the form says "
                 "must receive the notice, lists &ldquo;Involuntary transfers or "
-                "discharges&rdquo; among the reasons to contact an ombudsman; reach "
-                "it through the <strong>Senior HelpLine at 1-800-252-8966</strong> "
-                "(711 TRS).</p>",
+                "discharges&rdquo; among the reasons to contact an ombudsman. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>This IDPH process does not cover a certified Supportive Living "
                 "setting, which HFS says is exempt from the Assisted Living and Shared "
                 "Housing Act. The HFS pages read for this guide do not say what notice "
@@ -14409,8 +14407,8 @@ GUIDES = [
                 "after one. The Department on Aging&rsquo;s Long-Term Care Ombudsman "
                 "Program lists among the people it serves &ldquo;Individuals and "
                 "families who are considering long-term care facility placement as a "
-                "long-term care option&rdquo;. Reach it through the "
-                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "long-term care option&rdquo;. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
             ]),
             ("What this guide could not verify", [
                 "<p>The HFS pages read for this guide do not say how long a parent "
@@ -14428,7 +14426,7 @@ GUIDES = [
         "bridge": ("Knowing whether your parents can stay together is a different "
                    "question from knowing what level of care each of them needs "
                    "now."),
-        "reviewed": "2026-12-10",
+        "reviewed": "2026-12-16",
         "listed": "2026-12-02",
         "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
         "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
@@ -14451,7 +14449,7 @@ GUIDES = [
                    "shall be terminated. Ask before you sign what would then happen for "
                    "the other parent."),
         "sources": srcs("ilcs_al_10_repo", "iac_295_200", "iac_295_4010", "iac_295_2030",
-                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman",
+                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
                         "ilcs_aoa_404"),
         "body": [
             ("Sharing one apartment is allowed", [
@@ -14611,8 +14609,8 @@ GUIDES = [
                 "<p>The Department on Aging&rsquo;s Long-Term Care Ombudsman Program "
                 "lists among the people it serves &ldquo;Individuals and families who "
                 "are considering long-term care facility placement as a long-term care "
-                "option&rdquo;. Reach it through the "
-                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "option&rdquo;. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>That page speaks of long-term care facilities and does not mention "
                 "assisted living. Illinois law gives the Program the job to "
                 "&ldquo;investigate and resolve complaints made by or on behalf of "
@@ -20611,7 +20609,8 @@ GUIDES = [
         "slug": "dementia-behavior-assisted-living-illinois",
         "bridge": ("Whether a parent with dementia can stay depends on what the "
                    "community has tried, not only on what happened."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
+        "listed": "2026-12-13",
         "title": "Dementia and Aggression: Must My Parent Leave Assisted Living?",
         "h1": "My parent with dementia has become aggressive: can an Illinois assisted living or memory care make them leave?",
         "desc": ("What Illinois law says when a parent with dementia becomes "
@@ -20635,7 +20634,7 @@ GUIDES = [
                    "a hospital stay the Act limits when a community may refuse to take "
                    "a resident back."),
         "sources": srcs("ilcs_al_150", "ilcs_al_75", "ilcs_al_80_cur",
-                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman"),
+                        "ilcs_al_10_repo", "mh_inpatient", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -20788,9 +20787,10 @@ GUIDES = [
                 "offices the Act says must receive a move-out notice. The Illinois "
                 "Department on Aging says: &ldquo;Ombudsmen work to resolve problems "
                 "of individual residents&rdquo;. Its page says you can reach an "
-                "ombudsman by calling the Department&rsquo;s Senior HelpLine, "
-                "1-800-252-8966, by email, or through the regional Long-Term Care "
-                "Ombudsman Program for your area. <a "
+                "ombudsman through the Senior HelpLine, by email, or through the "
+                "regional program for your area. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS). '
+                "<a "
                 "href=\"/guides/illinois-care-facility-complaint/\">The complaint "
                 "guide</a> explains how to file a complaint about a licensed care "
                 "facility with the state.</p>",
@@ -21447,7 +21447,8 @@ GUIDES = [
         "bridge": ("A good offer settles what the first months will cost; it does "
                    "not settle whether assisted living is the level of care your "
                    "parent needs."),
-        "reviewed": "2026-12-13",
+        "reviewed": "2026-12-16",
+        "listed": "2026-12-13",
         "title": "Assisted Living Move-In Specials in Illinois: What to Check",
         "h1": "Assisted living move-in specials in Illinois: what to check before you sign",
         "desc": ("A discount for the first months or a waived community fee: what "
@@ -21467,7 +21468,7 @@ GUIDES = [
                    "service plan. So ask for the special in the contract, and "
                    "ask what the monthly bill will be once it ends."),
         "sources": srcs("ilcs_al_90_cur", "ilcs_al_85_cur", "iac_295_2030",
-                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman",
+                        "ilcs_al_10_cur", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
                         "hfs_slp"),
         "body": [
             ("What Illinois law says about move-in specials", [
@@ -21682,8 +21683,8 @@ GUIDES = [
                 "and the Department on Aging lists among the people it serves "
                 "&ldquo;Individuals and families who are considering long-term "
                 "care facility placement as a long-term care option&rdquo;, so you "
-                "can ask before you sign. Call the <strong>Senior HelpLine at "
-                "1-800-252-8966 (711 TRS)</strong>.</p>",
+                "can ask before you sign. Start with "
+                'the regional Long-Term Care Ombudsman Program for the area where the facility is. For a facility in Evanston, the Department on Aging&rsquo;s <a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">list of regional ombudsman programs</a> names the City of Evanston&rsquo;s Health and Human Services Department, and the City&rsquo;s page says to call its Ombudsman Hotline at <a href="tel:+18474488696">847-448-8696</a> or email ombudsman@cityofevanston.org. For a facility elsewhere, find its region on that list (for suburban Cook County outside Evanston it names Legal Aid Chicago, (888) 401-8200). If you do not know the region, call the Senior HelpLine at 1-800-252-8966 (711 TRS).</p>',
                 "<p>IDPH&rsquo;s Assisted Living page links to a complaint form, "
                 "online and as a PDF. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file a '
