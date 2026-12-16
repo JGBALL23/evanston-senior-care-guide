@@ -48,3 +48,17 @@ Independent reader, commit f03a170 on claude/live-additions-20261215 (clone /tmp
 
 Corrections verified
 Reader: agent in cse_014eaiSeP41jiixyNerZDVuL
+
+## Reader check 2026-12-16 (bde8b53b)
+
+Independent reader, commit bde8b53b on claude/meals-site-phones-20261216 (clone /tmp/reader-illinois-home-delivered-meals, left unchanged). quotecheck: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term ("Monday, Wednesday, Friday"), found; 3 cited pages, 0 unreadable. I also fetched the City of Evanston page myself today (HTTP 200, browser user agent) and read the "Senior Congregate Meal Program" list in its HTML: five <li> items, and "Monday, Wednesday, Friday" sits inside the China Buffet item. The commit changes one paragraph in build-guides.py and the same paragraph in _dist (the built text matches the source text); it adds or changes no link, so there was nothing to check against main.
+
+- "It lists four more: "Metropolitan Asian Family Service in Niles, 9015 N. Milwaukee Avenue, 847-824-9414. (South Asian, Vegetarian)"" Source: City of Evanston, Levy Senior Center, Senior Social Services, heading "Senior Congregate Meal Program", list item 2: "Metropolitan Asian Family Service in Niles, 9015 N. Milwaukee Avenue, 847-824-9414. (South Asian, Vegetarian)". Word for word. Same scope (a group meal site listed in place of the closed Evanston congregate program; guide keeps it under group dining).
+- ""China Buffet, 230 Rand Road, 630-355-4322.", on the days the page gives as "Monday, Wednesday, Friday"" Source, same heading, list item 3: "China Buffet, 230 Rand Road, 630-355-4322.  Monday, Wednesday, Friday" (the days are inside this item, so they belong to China Buffet). Word for word; no town given in source or guide. Same scope.
+- "the Meals on Wheels for Northern Illinois Senior Café at the Arlington Heights Senior Center, 1801 W. Central Road, 847-797-5352" Source, same heading, list item 4: "Meals on Wheels for Northern Illinois Senior Café, Arlington Heights, 1801 W. Central Road (Arlington Hts. Senior Center) 847-797-5352." Paraphrase outside quotation marks; name, place, address and number agree. It is a dining site, not home delivery, and the guide presents it as a group meal site. Same scope.
+- "and "Village of Wheeling Senior Dining, 100 Community Boulevard, Wheeling. 847-650-0650."" Source, same heading, list item 5: "Village of Wheeling Senior Dining, 100 Community Boulevard, Wheeling. 847-650-0650." Word for word. Same scope.
+- "It does not say whether these sites serve Evanston residents, so call the number for a site before you go." Source: the whole "Senior Congregate Meal Program" section, read today, states no residency, eligibility, fee or sign-up rule for any site. Same scope; the guide says plainly what the source does not say, and each site now has its number, which closes the recommended addition from the 15 December check.
+- Dates (rule c): the footnote "except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026" still holds: the four numbers and the days were on the page on 15 December (quoted in the check above) and read identically today, 16 December 2026.
+
+Corrections verified
+Reader: agent in cse_014eaiSdC1ieoM2xkpzReazQ

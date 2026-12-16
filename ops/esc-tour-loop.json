@@ -735,26 +735,6 @@
    "note": "Held until the hospital and rehabilitation social work stock class reopens (27 Dec)."
   },
   {
-   "id": "ACQ-1118",
-   "task": "Recommended addition (reader check of f03a170, ops/reviews/live/illinois-home-delivered-meals.md): in illinois-home-delivered-meals, give the phone number the City of Evanston page lists for each of the four further group meal sites (and the Rand Road site's meal days), after PR #341 merges; one commit from current main, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "meals-city-sites-phones",
-   "priority": 2,
-   "evidence": "reader check 15 Dec 2026: the guide says call before you go but gives a number only for the Niles Senior Center; the City page lists one for each site",
-   "expected_tour_acquisition_value": "Evanston families can act on the call-first advice from the meals page they reach",
-   "impact": 1,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the numbers, suites pass, quotecheck FOUND, reader verified",
-   "status": "ready",
-   "waiting_for": "merge of PR #341 (same section)",
-   "found_utc": "2026-12-15T15:17Z",
-   "note": "PR #341 merged 2026-12-16T15:30Z; checked by cse_014eaiSdC1ieoM2xkpzReazQ"
-  },
-  {
    "id": "ACQ-1144",
    "task": "Build 'Who to call in Morton Grove and Niles Township when an older parent needs help' (and Wilmette next) on the pattern of the Skokie page (PR #346), after #346 is merged or closed. Name only public and nonprofit services, each from its own page re-read that day: the Village's Family and Senior Services (social worker, Ride Share for residents 65+, the Health Equipment Lending Closet), the Niles Township Food Pantry and Senior Legal Help Desk, NSSC services for Niles Township residents. Leave out the Morton Grove library's homebound delivery: the library declined a listing on 9 Dec. The page links to the guide's existing pages, not to communities.",
    "workstream": "build",
@@ -31035,6 +31015,54 @@
    "lesson": "Branches that each re-pin the same footnote-exception list conflict with each other after every package; offer them in order and re-merge between.",
    "done_utc": "2026-12-16T15:38Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1182",
+   "task": "Verify the corrections to illinois-home-delivered-meals at bde8b53b (PR #363)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-home-delivered-meals:bde8b53b",
+   "priority": 1,
+   "evidence": "commit bde8b53b on claude/meals-site-phones-20261216 (PR #363)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T15:39Z",
+   "result": "Independent reader (fresh agent) checked commit bde8b53b on PR #363: quotecheck 5/5 FOUND, three new quotations word for word under 'Senior Congregate Meal Program' on the City of Evanston Senior Social Services page (read 16 Dec, HTTP 200), Arlington Heights site paraphrase matches, scope stays group dining, no residency rule claimed, footnote date holds. Packet line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-delivered-meals.md"
+   },
+   "done_utc": "2026-12-16T15:40Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1118",
+   "task": "Recommended addition (reader check of f03a170, ops/reviews/live/illinois-home-delivered-meals.md): in illinois-home-delivered-meals, give the phone number the City of Evanston page lists for each of the four further group meal sites (and the Rand Road site's meal days), after PR #341 merges; one commit from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "meals-city-sites-phones",
+   "priority": 2,
+   "evidence": "reader check 15 Dec 2026: the guide says call before you go but gives a number only for the Niles Senior Center; the City page lists one for each site",
+   "expected_tour_acquisition_value": "Evanston families can act on the call-first advice from the meals page they reach",
+   "impact": 1,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the numbers, suites pass, quotecheck FOUND, reader verified",
+   "status": "done",
+   "waiting_for": "merge of PR #341 (same section)",
+   "found_utc": "2026-12-15T15:17Z",
+   "note": "PR #341 merged 2026-12-16T15:30Z; checked by cse_014eaiSdC1ieoM2xkpzReazQ",
+   "result": "Review PR #363 (claude/meals-site-phones-20261216, commit bde8b53b, from current main): the meals guide now gives the name, address and phone number of each of the four further group meal sites the City of Evanston lists after closing its congregate program (and the Rand Road site's days), quoted from the City page read 16 Dec. Tests changed: none. Suites: build OK, check-guides 8979/0 failed, test.js 821/821, mobile-nav exit 0, quotecheck 5/5 FOUND. Reader verified (ACQ-1182): Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#363"
+   },
+   "done_utc": "2026-12-16T15:40Z"
   }
  ],
  "blocked": [],
@@ -31045,7 +31073,7 @@
   "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
   "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1156 done 2026-12-16T15:38Z: Merged main (after the 16 Dec package, #357) into the four left-out branches and resolved each conflict as the union of both sides, then rebuilt and ran check-…",
+ "last_verified_action": "ACQ-1118 done 2026-12-16T15:40Z: Review PR #363 (claude/meals-site-phones-20261216, commit bde8b53b, from current main): the meals guide now gives the name, address and phone number of each of…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32084,16 +32112,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:38Z",
+   "utc": "2026-12-16T15:40Z",
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 212
+    "tasks": 348
    },
-   "mark_utc": "2026-12-16T15:38:32Z",
-   "productive_min": 3,
+   "mark_utc": "2026-12-16T15:40:48Z",
+   "productive_min": 5,
    "deliverables": [
-    "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)"
+    "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
+    "verification:ops/reviews/live/illinois-home-delivered-meals.md",
+    "pr:#363"
    ]
   },
   "monitor": {
@@ -40591,9 +40621,10 @@
      345,
      348,
      350,
-     351
+     351,
+     363
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
