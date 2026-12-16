@@ -773,6 +773,25 @@
    "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
    "score": 2.0,
    "found_utc": "2026-12-16T19:50Z"
+  },
+  {
+   "id": "ACQ-1206",
+   "task": "DEMAND.md topic on drafts: 'My parent refuses help at home: what can we do, and when does it become a move or an Adult Protective Services question (Illinois)?' (why older adults refuse help, how to offer it without a power struggle, trial periods and small first services, dementia and lack of insight, the person's right to refuse and where Illinois self-neglect reporting fits). Links to the live talk-to-parent-about-assisted-living, illinois-parent-refuses-to-move-guardianship, illinois-elder-abuse-reporting and home-care-or-assisted-living guides instead of repeating them.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-refuses-help-at-home-illinois",
+   "evidence": "Read 16 Dec 2026: web search for 'elderly parent refuses home care caregiver' returns many pages on this exact question (care.com, aarp.org caregiving, caring.com, homeinstead.com); demand visible but not measured (no autocomplete read). caregiver.org/resource/resistance/ opened ('Don't get into a power struggle', 'You can't make your care receiver do anything'). ilaging.illinois.gov/protectionadvocacy/abuse.html opened (APS investigates self-neglect). Live guides grep 16 Dec: only family-meeting-parent-care-siblings mentions 'refuses help' in passing; the guardianship guide covers refusing a move, not refusing in-home help. To verify before building: alz.org resistance and anosognosia pages, IDoA self-neglect policy (320 ILCS 20), statute-based parts as a review PR against main.",
+   "expected_tour_acquisition_value": "Refusing help at home is the step before most moves; a page that answers it for Illinois meets adult children early in the decision and leads to the talk-to-parent and assessment path.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources (noting which are statute-based and must go to main by review PR), and no overlap with a live guide.",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-16T20:15Z"
   }
  ],
  "completed": [
@@ -32681,9 +32700,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
-   "utc": "2026-12-16T20:12Z",
+   "utc": "2026-12-16T20:15Z",
    "since_utc": "2026-12-16T20:12Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 2,
+   "time_s": {
+    "discovery": 205,
+    "discovery: nothing found": 0
+   },
+   "mark_utc": "2026-12-16T20:15:25Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -42086,6 +42111,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T20:15Z",
+     "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+     "key": "channels-senior-building-service-coordinators",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 16 Dec 2026: HACC Victor Walchirk and Ann Rainey pages (thehacc.org) name no service coordinator or resident services; CJE SeniorLife 'Service Coordinator' job ad (expired Jan 2026) describes the role for Rogers Park and Skokie residences (arranging services, working with discharge planners) but names no Evanston…"
+    },
+    {
+     "utc": "2026-12-16T20:15Z",
+     "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+     "key": "search-affordable-senior-apartments-evanston",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 16 Dec 2026: results for 'low income senior apartments Evanston IL' and 'affordable senior housing Evanston' are mostly aggregators (rentcafe, affordablehousingonline, apartments.com, hotpads) plus epl.org directory and thehacc.org Ann Rainey and Victor Walchirk pages (both 'No Available Units', no waitlist or ap…"
+    },
+    {
+     "utc": "2026-12-16T20:15Z",
+     "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+     "key": "needs-parent-refuses-home-caregiver-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 16 Dec 2026: web search 'elderly parent refuses home care caregiver' (care.com, aarp.org, caring.com, homeinstead.com pages on the exact question); caregiver.org/resource/resistance/ opened; ilaging.illinois.gov APS page opened. Live guides cover refusing a move (guardianship) and refusing bathing, not refusing i…"
+    },
+    {
      "utc": "2026-12-16T19:56Z",
      "run": "cse_014eaiSejngYboTWtsvbdMf1",
      "key": "channels-college-gerontology-program-pages",
@@ -43654,39 +43709,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Glenview PL /community-resources/ (non-profit-only scope: drop) and its suggestion form; Highland Park PL /online-resources (databases only) and Social Services page (coordinator who gives one-on-one referrals: new PJ08 roster record, email held by ready_stock_hold); Morton Grove PL home (defers to Vi…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T12:31Z",
-     "run": "cse_014eaiSdPeSr7H47vbH1ftJW",
-     "key": "frontier-f548",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: the three 3 Dec guides live on an iPhone 13 screen (Playwright, ref=walk-1204a) and their 31 links. Clean: first screen answers the question, tag intact, no errors; 28/31 links 200; 3 ilga.gov statute links unreadable from this environment (host refuses here), not counted broken. No task. inspect-log …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T12:31Z",
-     "run": "cse_014eaiSdPeSr7H47vbH1ftJW",
-     "key": "frontier-f842",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: ops/live.json (main 209f38e, deployed 12:30Z), the 32 files #168 changed as served (curl, byte-compared with main _dist), live sitemap.xml and /guides/. Clean: all 200, PDF identical, pages differ only by Netlify's /privacy pretty-URL rewrite, sitemap identical, new guides indexed. No task: nothing br…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:57Z",
-     "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
-     "key": "frontier-f841",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026 on seths.blog: 'Ridiculous is the new remarkable' (Dec 2012), 'It's not a cow if I don't think it's a cow' (29 Oct 2003), 'Remarkable is where you choose to make it' (20 Jun 2003). Prospects decide what is remarkable; local and seasonal specificity already rules our post texts, and the candidate pass-o…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
