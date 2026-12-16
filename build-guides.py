@@ -10092,7 +10092,11 @@ GUIDES = [
                 "as home care agencies, may not claim the overtime exemption for "
                 "live-in domestic service workers&rdquo;, and that workers on "
                 "24-hour shifts who do not live in the home must be paid overtime "
-                "for hours over 40 in a workweek.</p>",
+                "for hours over 40 in a workweek. Under the fact sheet, a worker "
+                "lives in when they live, work and sleep in the home seven days a "
+                "week, or &ldquo;for five days a week (120 hours or more)&rdquo;; a "
+                "caregiver who stays three or four nights a week is not a live-in "
+                "worker under that definition.</p>",
                 "<p>Illinois law goes further. The Illinois Department of Labor "
                 "says the state&rsquo;s Minimum Wage Law now covers domestic "
                 "workers, including people employed in a caregiver role in "
@@ -10107,18 +10111,28 @@ GUIDES = [
                 "the federal live-in overtime exemption: before you agree hours "
                 "and pay with a live-in caregiver, read the Department&rsquo;s "
                 "domestic worker rules or ask the Department.</p>",
-                "<p>Under the federal fact sheet, meal, sleep and off-duty time "
-                "can be left out of paid hours only by agreement, and &ldquo;If "
+                "<p>For a live-in caregiver, the federal fact sheet says the "
+                "employer and worker may agree to leave bona fide meal, sleep and "
+                "off-duty time out of paid hours; Illinois sets its own rules for "
+                "rest and sleeping periods, so check those too. Under the federal "
+                "fact sheet, &ldquo;If "
                 "the meal periods, sleep time, or other periods of free time are "
                 "interrupted by a call to duty, the interruption must be counted "
                 "as hours worked.&rdquo; A parent who needs help several times a "
                 "night therefore needs paid night hours, whoever provides them. "
+                "The fact sheet also says the employer must keep a copy of any "
+                "such agreement and track the hours actually worked, and the "
+                "Illinois Department of Labor requires employers of domestic "
+                "workers &ldquo;to keep wage and hour records.&rdquo; "
                 "The <a href=\"/guides/illinois-home-caregiver-background-check/\">"
                 "guide to checking a home caregiver</a> covers what to check "
                 "before anyone starts, and the <a "
                 "href=\"/guides/illinois-hire-family-member-caregiver/\">guide to "
                 "paying a family member as a caregiver</a> covers when "
                 "Illinois&rsquo;s Community Care Program can pay a relative.</p>",
+                "<p>The federal and Illinois wage rules in this section were read "
+                "from the Department of Labor pages listed below on 16 December "
+                "2026.</p>",
             ]),
             ("What Illinois pays for in an assisted living setting: Supportive Living", [
                 "<p>Illinois runs the Supportive Living Program, which the Department "
