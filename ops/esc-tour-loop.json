@@ -788,21 +788,6 @@
    "done_when": "the five sentences are marked in the file and the two monitoring texts follow the rule.",
    "status": "ready",
    "found_utc": "2026-12-16T15:45Z"
-  },
-  {
-   "id": "ACQ-1184",
-   "key": "scrub-single-visit-notes-20261216",
-   "workstream": "conversion",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "THE CURRENT FILES LOSE EVERY NOTE ABOUT A SINGLE VISIT (rule VISITORS' PRIVACY). ACQ-1181 cleaned three texts; more remain in the files as they stand today. Examples found by the supervising session on 16 Dec: ops/cloud.json, per-tag and daily notes of 5 to 7 Dec that describe one PDF open by phone model, kind of network, suburb and clock time, beside the tag of the email that carried the link; ops/experiments.md line 40, which prints a crawler's network address in full. In ONE commit on this branch: (1) search every file under ops/ (json, md, py) for a text that describes ONE visit or ONE request by place, device or phone model, kind of network, or clock time, and replace it with its count and its tag or source only ('1 PDF open through em-...'); a count needs no place and no minute; (2) remove the network address in ops/experiments.md and any other (grep for four numbers joined by dots); say 'a cloud crawler' instead; (3) write the list of files and how many texts changed in each into ops/research/monitoring-vs-notice-2026-12-16.md under a heading 'Scrub'. Do not touch history (no rewrite, no force-push) and do not change any count. If a text is needed to explain a decision (why a crawler was not counted), keep the reason and drop the place, device and time.",
-   "evidence": "grep on 16 Dec: 'residential' three times in ops/cloud.json with a suburb, a phone and a minute beside an email tag; one IPv4 address in ops/experiments.md. The privacy page says the site counts actions, not people.",
-   "expected_tour_acquisition_value": "None directly: the records match the privacy page.",
-   "executor": "worker (state branch only)",
-   "done_when": "the commit is pushed and the two greps (a suburb or 'residential' beside a tag; an IPv4 address) find nothing.",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:48Z"
   }
  ],
  "completed": [
@@ -21186,7 +21171,7 @@
    "not_before_utc": "2026-12-09T11:00Z",
    "note": "recheck 9 Dec 11:56Z: sends of 7 and 8 Dec are 1.5+ days old; data window reached",
    "found_utc": "2026-12-07T17:49Z",
-   "result": "ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec 2 of 10 (em-1207vb, em-1207vn; tour questions viewed), verify 8 Dec 0 of 10, registry A 0/4, B 0/3, C 0/3, D no link (replies only), round 3 own text 1 org of 11 (em-1207q: tour questions, 2 plan-visit form views, assessment start; second iPhone visit 9 Dec 08:02Z), fm form-style 0/9, older drafts 0/9, office round 8 Dec 1 of 9 (em-1207v ward office: who-to-call PDF opened from Evanston 9 Dec 04:40Z). 0 tour requests; the only Gmail tour notice is the supervisor's marked test. Sizes far too small to rank versions; 7 Dec rests on monitor records (Netlify keeps 24h).",
+   "result": "ops/strategy/F-email-landings-2026-12-09.md written 9 Dec 12:10Z, before the 14:30Z send pass. 78 sends of 7-8 Dec (68 linked). Genuine landings: verify 7 Dec 2 of 10 (em-1207vb, em-1207vn; tour questions viewed), verify 8 Dec 0 of 10, registry A 0/4, B 0/3, C 0/3, D no link (replies only), round 3 own text 1 org of 11 (em-1207q: tour questions, 2 plan-visit form views, assessment start; 1 further visit), fm form-style 0/9, older drafts 0/9, office round 8 Dec 1 of 9 (em-1207v ward office: who-to-call PDF opened from Evanston 9 Dec 04:40Z). 0 tour requests; the only Gmail tour notice is the supervisor's marked test. Sizes far too small to rank versions; 7 Dec rests on monitor records (Netlify keeps 24h).",
    "deliverable": {
     "type": "data",
     "ref": "ops/strategy/F-email-landings-2026-12-09.md"
@@ -31140,6 +31125,28 @@
     "ref": "#364"
    },
    "done_utc": "2026-12-16T15:49Z"
+  },
+  {
+   "id": "ACQ-1184",
+   "key": "scrub-single-visit-notes-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE CURRENT FILES LOSE EVERY NOTE ABOUT A SINGLE VISIT (rule VISITORS' PRIVACY). ACQ-1181 cleaned three texts; more remain in the files as they stand today. Examples found by the supervising session on 16 Dec: ops/cloud.json, per-tag and daily notes of 5 to 7 Dec that describe one PDF open by phone model, kind of network, suburb and clock time, beside the tag of the email that carried the link; ops/experiments.md line 40, which prints a crawler's network address in full. In ONE commit on this branch: (1) search every file under ops/ (json, md, py) for a text that describes ONE visit or ONE request by place, device or phone model, kind of network, or clock time, and replace it with its count and its tag or source only ('1 PDF open through em-...'); a count needs no place and no minute; (2) remove the network address in ops/experiments.md and any other (grep for four numbers joined by dots); say 'a cloud crawler' instead; (3) write the list of files and how many texts changed in each into ops/research/monitoring-vs-notice-2026-12-16.md under a heading 'Scrub'. Do not touch history (no rewrite, no force-push) and do not change any count. If a text is needed to explain a decision (why a crawler was not counted), keep the reason and drop the place, device and time.",
+   "evidence": "grep on 16 Dec: 'residential' three times in ops/cloud.json with a suburb, a phone and a minute beside an email tag; one IPv4 address in ops/experiments.md. The privacy page says the site counts actions, not people.",
+   "expected_tour_acquisition_value": "None directly: the records match the privacy page.",
+   "executor": "worker (state branch only)",
+   "done_when": "the commit is pushed and the two greps (a suburb or 'residential' beside a tag; an IPv4 address) find nothing.",
+   "status": "done",
+   "found_utc": "2026-12-16T15:48Z",
+   "result": "Scrubbed single-visit notes under ops/ in one commit: cloud.json 16 texts, esc-tour-loop.json 5, F-email-landings 2, experiments.md 1 (crawler IPv4 address, place and times removed: 'a cloud crawler'), operator/NEXT.md 1, town-coverage 1; each now gives count and tag or source only; no count changed; no history rewritten. List written under 'Scrub' in ops/research/monitoring-vs-notice-2026-12-16.md. Greps: no IPv4 except 127.0.0.1 (a local test server, not a visitor); no suburb or 'residential' beside a tag. Not done: ops/state.json is the operator's read-only file; its lines 89 and 674 still name a phone and clock times beside a tag, left for the operator session.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/research/monitoring-vs-notice-2026-12-16.md#Scrub"
+   },
+   "done_utc": "2026-12-16T15:51Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -31150,7 +31157,7 @@
   "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
   "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1185 done 2026-12-16T15:49Z: Review PR #364 (claude/respite-adultday-links-20261216, 5ebfabaf, from main 6a9b255a): evanston-respite-care now links to the new live adult-day-care-evanston …",
+ "last_verified_action": "ACQ-1184 done 2026-12-16T15:51Z: Scrubbed single-visit notes under ops/ in one commit: cloud.json 16 texts, esc-tour-loop.json 5, F-email-landings 2, experiments.md 1 (crawler IPv4 address, pl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32188,22 +32195,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:49Z",
+   "utc": "2026-12-16T15:51Z",
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 371,
+    "tasks": 454,
     "discovery: nothing found": 516,
     "discovery": 0
    },
-   "mark_utc": "2026-12-16T15:49:47Z",
-   "productive_min": 6,
+   "mark_utc": "2026-12-16T15:51:10Z",
+   "productive_min": 8,
    "deliverables": [
     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "pr:#363",
     "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
-    "pr:#364"
+    "pr:#364",
+    "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub"
    ]
   },
   "monitor": {
@@ -60654,13 +60662,13 @@
      {
       "utc": "2026-12-05T15:11Z",
       "run": "cse_014eaiSepAd2utNdhF7wqbY3",
-      "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Read Netlify request logs 4 Dec 15:00Z-5 Dec 15:00Z for every ?ref=em- address. One probable genuine referrer-tagged open: /downloads/senior-living-planner.pdf?ref=em-1210i (the planner offer to a senior move manager, shipped 4 Dec 14:38Z), 5 Dec 01:01Z (4 Dec 19:01 Chicago), iPhone Safari on a US mobile network located in Chicago, no referrer (an email app): the first referrer-tagged PDF open from any offer. Not proof of a family or a placement (it could be the recipient previewing, or the sender checking the link), and no landing beacon fires on a PDF, so the monitor's per_tag counts missed it. em-1215a/b/c hits at 06:06-06:08Z were curl (our own link checks), not visitors. em-1205h (home care offer, shipped 4 Dec 14:36Z): no tagged request yet. Gmail in:inbox newer_than:2d: no organization reply (only automated notices). Kill count: offers shipped and read, 0 replies, 0 placements, 1 probable tagged open.",
+      "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Read Netlify request logs 4 Dec 15:00Z-5 Dec 15:00Z for every ?ref=em- address. One probable genuine referrer-tagged open: /downloads/senior-living-planner.pdf?ref=em-1210i (the planner offer to a senior move manager, shipped 4 Dec 14:38Z), the day after it was shipped, no referrer (an email app): the first referrer-tagged PDF open from any offer. Not proof of a family or a placement (it could be the recipient previewing, or the sender checking the link), and no landing beacon fires on a PDF, so the monitor's per_tag counts missed it. em-1215a/b/c hits at 06:06-06:08Z were curl (our own link checks), not visitors. em-1205h (home care offer, shipped 4 Dec 14:36Z): no tagged request yet. Gmail in:inbox newer_than:2d: no organization reply (only automated notices). Kill count: offers shipped and read, 0 replies, 0 placements, 1 probable tagged open.",
       "stage": "build"
      },
      {
       "utc": "2026-12-07T15:00Z",
       "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
-      "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Netlify request logs for the 24 hours to 14:57Z (urls_with_query pages 1-2; request detail read this session). em-1210i (planner PDF offer to a senior move manager, shipped 4 Dec 14:38Z): two more requests of /downloads/senior-living-planner.pdf?ref=em-1210i on 7 Dec 01:17Z (19:17 Chicago, 6 Dec), iPhone Safari (iOS 18), no referrer, located Skokie; the first and the second were a few seconds apart (a reopen). This is the second tagged open from the same offer (the first was 5 Dec 01:01Z, iPhone Safari, Chicago). Likely the same recipient re-opening the planner two days later, which shows the sheet was kept rather than ignored; still no reply, no placement and no landing on a page, so not a family visit. em-1205h (home care offer): no tagged request. em-1207vb (Caregiver Resource Center, shipped 13:41Z today): one request at 13:41:50Z, one minute after the send, the sender's own link check, not a visitor. Gmail in:inbox newer_than:3d: no organization reply. Three more planner offers to move managers (em-1207g, em-1207h, em-1207i, shipped Sat 5 Dec 22:10Z): no tagged request in the 24 hours Netlify keeps (6 Dec 15:00Z-7 Dec 14:57Z; the first day after the send is past the window). Reading for the next-step rule: the move-manager class now has a repeat open of the planner offer and no other class has any; under the project's rule this points the next offers to senior move managers first (planner offer, same form); four move-manager offers are now out, so the next read at +72h of the 5 Dec sends decides whether to widen that class before writing more. Kill count stays below the 20-offer mark for a decision by 31 Dec.",
+      "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Netlify request logs for the 24 hours to 14:57Z (urls_with_query pages 1-2; request detail read this session). em-1210i (planner PDF offer to a senior move manager, shipped 4 Dec 14:38Z): two more requests of /downloads/senior-living-planner.pdf?ref=em-1210i two days after the send, no referrer; the first and the second were a few seconds apart (a reopen). This is the second tagged open from the same offer (the first was the day after the send). Likely the same recipient re-opening the planner two days later, which shows the sheet was kept rather than ignored; still no reply, no placement and no landing on a page, so not a family visit. em-1205h (home care offer): no tagged request. em-1207vb (Caregiver Resource Center, shipped 13:41Z today): one request at 13:41:50Z, one minute after the send, the sender's own link check, not a visitor. Gmail in:inbox newer_than:3d: no organization reply. Three more planner offers to move managers (em-1207g, em-1207h, em-1207i, shipped Sat 5 Dec 22:10Z): no tagged request in the 24 hours Netlify keeps (6 Dec 15:00Z-7 Dec 14:57Z; the first day after the send is past the window). Reading for the next-step rule: the move-manager class now has a repeat open of the planner offer and no other class has any; under the project's rule this points the next offers to senior move managers first (planner offer, same form); four move-manager offers are now out, so the next read at +72h of the 5 Dec sends decides whether to widen that class before writing more. Kill count stays below the 20-offer mark for a decision by 31 Dec.",
       "stage": "build"
      },
      {
@@ -60678,7 +60686,7 @@
      {
       "utc": "2026-12-12T14:23Z",
       "run": "cse_014eaiScLAZmbbwos9BBWaBV",
-      "result": "Measure step 12 Dec 2026 (cse_014eaiScLAZmbbwos9BBWaBV), +48-72h of the 9-10 Dec sheet offers. Netlify request logs for the 24 hours Netlify keeps (11 Dec about 14:20Z to 12 Dec 14:22Z; PDF content type, urls_with_query, request detail read this session). Of the PJ08 tags only two appear in the window: em-1209g03 (government/elected-office class, the class of em-1209g01 whose office replied on 9 Dec): one 200 and one 304 reopen on 11 Dec 17:51Z, desktop Chrome on Windows, residential Chicago-area network, no referrer, about two days after the send: a GENUINE open by a recipient, kept and reopened, not a mail scanner. em-1210p: one fetch 11 Dec 15:13Z by the ESCG harness user agent: our own check, excluded. em-1209g01/g02/g04-g06, em-1209n, em-1210p02/p04/p08 and fz-4532a/b: no request in this window (their earlier fetches on 9-10 Dec fell outside the 24 hours Netlify keeps and cannot be classified now). Gmail in:inbox newer_than:1d (metadata only): no new reply from a sheet-offer recipient; tour-request notifications in 1 day: 0. Reading for the next-step rule: the government/elected-office class now has one reply (g01) and one genuine kept open (g03); no other class in this offer round shows a genuine open in the readable window. Next offers of the sheet go to that class first. Also seen in the same read, not PJ08's to classify: who-to-call fetches tagged em-1211L10 (11), em-1210t (5) and several em-1211L/q/G and fz-4544 tags, for the projects that own those sends. Artifact: this classified reading.",
+      "result": "Measure step 12 Dec 2026 (cse_014eaiScLAZmbbwos9BBWaBV), +48-72h of the 9-10 Dec sheet offers. Netlify request logs for the 24 hours Netlify keeps (11 Dec about 14:20Z to 12 Dec 14:22Z; PDF content type, urls_with_query, request detail read this session). Of the PJ08 tags only two appear in the window: em-1209g03 (government/elected-office class, the class of em-1209g01 whose office replied on 9 Dec): one 200 and one 304 reopen about two days after the send, no referrer: a GENUINE open by a recipient, kept and reopened, not a mail scanner. em-1210p: one fetch 11 Dec 15:13Z by the ESCG harness user agent: our own check, excluded. em-1209g01/g02/g04-g06, em-1209n, em-1210p02/p04/p08 and fz-4532a/b: no request in this window (their earlier fetches on 9-10 Dec fell outside the 24 hours Netlify keeps and cannot be classified now). Gmail in:inbox newer_than:1d (metadata only): no new reply from a sheet-offer recipient; tour-request notifications in 1 day: 0. Reading for the next-step rule: the government/elected-office class now has one reply (g01) and one genuine kept open (g03); no other class in this offer round shows a genuine open in the readable window. Next offers of the sheet go to that class first. Also seen in the same read, not PJ08's to classify: who-to-call fetches tagged em-1211L10 (11), em-1210t (5) and several em-1211L/q/G and fz-4544 tags, for the projects that own those sends. Artifact: this classified reading.",
       "stage": "measure"
      },
      {

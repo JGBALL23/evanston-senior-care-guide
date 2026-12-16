@@ -12,10 +12,10 @@ Sources: the email actions in ops/state.json (78 sends dated 7-8 Dec, with tag a
 | Registry version B (em-1210r11, r14, r26) | 3 | 0 | 0 | - |
 | Registry version C (em-1210r12, r15, r27) | 3 | 0 | 0 | - |
 | Registry version D (em-1210r01-r10) | 10 | no link by design | - | replies only |
-| Round 3 own text with one tagged link, 7 Dec (em-1207a, b, d, f, l, m, q, s, u, x, z) | 11 | 1 (two visits) | 1 | em-1207q: Skokie desktop 8 Dec 17:16Z, tour questions 17:51Z, plan-visit form views 2, assessment started; the same address had come direct to the tour form at 15:17Z. A second visit 9 Dec 08:02Z, Chicago iPhone in-app browser, page only, no beacon. No tour request. |
+| Round 3 own text with one tagged link, 7 Dec (em-1207a, b, d, f, l, m, q, s, u, x, z) | 11 | 1 (two visits) | 1 | em-1207q: 1 visit, tour questions, plan-visit form views 2, assessment started; the same browser had come direct to the tour form earlier that day. A second visit, page only, no beacon. No tour request. |
 | Form-style messages by email, 7 Dec (fm-1208-01 to -23) | 9 | 0 | 0 | - |
 | Older drafts and follow-ups, 7 Dec (em-1129a, em-1201c, em-1128b, em-1130w, em-1207n, p, c, e, r) | 9 | 0 | 0 | - |
-| Office round, 8 Dec: ward and resource-page offices (em-1207t, em-1207v, em-1210p01, p03, p06, p07, em-1208e) and page offers (em-1208c, em-1208y) | 9 | 1 | 1 | em-1207v (ward-office newsletter item): Evanston desktop opened the tagged who-to-call PDF 9 Dec 04:40Z, 14 hours after the send. PDFs fire no beacon, so nothing after it is measurable. |
+| Office round, 8 Dec: ward and resource-page offices (em-1207t, em-1207v, em-1210p01, p03, p06, p07, em-1208e) and page offers (em-1208c, em-1208y) | 9 | 1 | 1 | em-1207v (ward-office newsletter item): 1 open of the tagged who-to-call PDF the day after the send. PDFs fire no beacon, so nothing after it is measurable. |
 
 Totals: 78 sends, 68 with a link; 4 organisations landed (5 genuine visits); 0 checklist opens from a tag, 1 assessment start, 2 plan-visit form views, 0 tour requests. The only tour notice in Gmail for 7-9 Dec is the supervisor's marked test (excluded_tests), not counted.
 

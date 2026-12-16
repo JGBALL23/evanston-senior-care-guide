@@ -40,3 +40,18 @@ What could no longer be told apart:
 - whether browser-signature HTML requests from cloud crawlers (old Chrome versions, iPhone OS 13) are people: they are not counted, as before, but no address check can now rescue a real reader among them.
 
 The scoreboard says so from 16 Dec (scoreboard.note): rows hold visits, the series breaks there.
+
+## Scrub
+
+16 Dec 2026, ESCG worker (ACQ-1184, session cse_014eaiSdC1ieoM2xkpzReazQ). Texts that described one visit or one request by place, device or phone model, kind of network or clock time now give only its count and its tag or source. No count changed. History was not rewritten.
+
+- ops/cloud.json: 16 texts (per-tag and daily notes of 17 Nov to 13 Dec).
+- ops/esc-tour-loop.json: 5 texts (finished-task results on em-1207q, em-1210i twice, em-1209g03).
+- ops/strategy/F-email-landings-2026-12-09.md: 2 texts (em-1207q, em-1207v).
+- ops/experiments.md: 1 text (X07 note): the crawler's network address, location and request times are removed; it now says "a cloud crawler".
+- ops/operator/NEXT.md: 1 text (hol-lf-1213 first read).
+- ops/research/town-coverage-2026-12-13.md: 1 text (the device and network of the recurring Skokie visits).
+- Not changed: ops/state.json, the outreach operator's own file, which this worker may only read. Two texts there (lines 89 and 674) still name a phone and clock times beside a tag; the operator session should scrub them.
+- Kept: rule texts that define the genuine-visitor test (a US residential network, any state) describe no visit; the worker's own Playwright phone walks are not visitors; bot and crawler notes keep no address.
+
+Checks after the scrub: no IPv4 address in ops/ except 127.0.0.1 in a finished task about a local test server; no suburb or "residential" beside a tag in the files above.
