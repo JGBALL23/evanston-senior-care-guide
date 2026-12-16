@@ -30416,6 +30416,28 @@
     "ref": "ops/reviews/live/illinois-medicare-savings-program.md"
    },
    "done_utc": "2026-12-16T13:43Z"
+  },
+  {
+   "id": "ACQ-1157",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261216",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-16T14:00Z",
+   "result": "Package PR #357 (claude/package-20261216, head 7f6185a5, cut 14:01Z) holds #347 (to 3431f5c8), #335, #339, #341, #342, #343, #348-#355. OUT: #356, #344, #345, #346 (check-guides.js assertion collisions with #341/#343; ACQ-1156 fixes after merge). #342 and #352 merged by SOURCES-LIST UNION; built files rebuilt. All suites pass: test.js 821/821, check-guides 8979/0, paying_nav, direct_inquiry 29/29, all tools tests, simple_first 381/381. controller/package and owner_review_needed rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #357"
+   },
+   "done_utc": "2026-12-16T14:00Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -30426,7 +30448,7 @@
   "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
   "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1155 done 2026-12-16T13:43Z: illinois-medicare-savings-program on PR #356: round 2 reader verified the 2027 CMS paragraph (CMS quotation found by hand; checker gets 403), round 3 reader ve…",
+ "last_verified_action": "ACQ-1157 done 2026-12-16T14:00Z: Package PR #357 (claude/package-20261216, head 7f6185a5, cut 14:01Z) holds #347 (to 3431f5c8), #335, #339, #341, #342, #343, #348-#355. OUT: #356, #344, #345, …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30461,9 +30483,10 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 16 Dec (one merge, 3 minutes): merge #357. It holds four new guides (adult day care near Evanston, who qualifies for assisted living, a parent who smokes, kosher/halal/Sabbath in assisted living), the VA pension guide moved to the rates VA posted for 1 Dec 2026 (the live page shows last year's), five corrections and four search and next-step improvements; nothing touches the tour form, privacy, tracking or how Westminster Place appears. Out until tomorrow: #356 (2027 Medicaid spousal and Medicare Savings figures) and #344-#346, test-line collisions fixed after this merge. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
-  "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
+  "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the owner asked for the marked end-to-end test in the supervising chat on 8 Dec (Chicago). It ran on 9 Dec 02:04 to 02:06Z from his own Chrome with the arrival tag test-do-not-count: one submission named TEST-DO-NOT-CONTACT E2E-TEST (reference e8a32a23), stored and verified by the server, notification delivered at 02:06:15Z. It is a test, NOT a tour request and NOT a genuine visitor: do not count its notification, its POST (02:06:14Z), its 12 beacons (02:04:55Z to 02:06:15Z, tag test-do-not-count, including one inquiry-submitted), the page loads with the User-Agent ESCG-harness/1 (01:56Z to 02:03Z) or the curl checks (01:52Z; 02:02:32Z to 02:02:40Z, including one curl GET of inquiry-submitted) in I07, the monitor or the proof numbers. Tour requests stay 0. The next marked test runs only on the owner's word."
  ],
  "hourly_backlog_policy": {
@@ -31464,16 +31487,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T13:49Z",
+   "utc": "2026-12-16T14:00Z",
    "since_utc": "2026-12-16T12:50Z",
    "stock_ready_start": 210,
    "productive_min": 29,
    "time_s": {
     "discovery: nothing found": 223,
     "discovery": 30,
-    "tasks": 3316
+    "tasks": 3976
    },
-   "mark_utc": "2026-12-16T13:49:29Z",
+   "mark_utc": "2026-12-16T14:00:29Z",
    "deliverables": [
     "correction:PR #355",
     "verification:ops/reviews/live/va-aid-and-attendance-benefit.md",
@@ -31482,7 +31505,8 @@
     "correction:PR #356",
     "correction:PR #355 1d03613",
     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md"
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
+    "publish_pr:PR #357"
    ]
   },
   "monitor": {
@@ -39609,36 +39633,44 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 328,
-   "branch": "claude/package-20261215",
-   "head": "bcfd4f70",
-   "cut_utc": "2026-12-15T15:02Z",
+   "pr": 357,
+   "branch": "claude/package-20261216",
+   "head": "7f6185a5",
+   "cut_utc": "2026-12-16T14:01Z",
    "contains": [
-    325,
-    302,
-    319,
-    320,
-    322,
-    323,
-    326,
-    327,
-    329,
-    330,
-    331,
-    332,
-    333,
-    334,
-    336,
-    337,
-    338,
-    340
+    347,
+    335,
+    339,
+    341,
+    342,
+    343,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355
    ],
-   "batch": 340,
+   "batch": null,
    "accuracy": 347,
    "out": [
     {
-     "n": 339,
-     "why": "source conflict with #337 in build-guides.py RELATED (same slot on the must-provide guide); task ACQ-1113 fixes it after #328 merges"
+     "n": 356,
+     "why": "check-guides.js footnote-exception assertion collides with #341's re-pin; methodology line with #343 (test conflict, not resolved in a package); ACQ-1156 after merge"
+    },
+    {
+     "n": 344,
+     "why": "check-guides.js collides with #341 (same assertion); ACQ-1156"
+    },
+    {
+     "n": 345,
+     "why": "check-guides.js collides with #343; ACQ-1156"
+    },
+    {
+     "n": 346,
+     "why": "check-guides.js and build-guides.py collide with #343; ACQ-1156"
     }
    ],
    "excluded": [
@@ -39655,13 +39687,9 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": [],
    "previous": {
-    "pr": 321,
-    "merged_utc": "2026-12-14T16:07Z"
-   },
-   "recut_note": "seventh cut: #340 (publish batch: younger-onset dementia guide, corrections verified) added; #339 out (conflict with #337); 24 of 24 suites pass on 83d554ff.",
-   "merged_utc": "2026-12-15T15:29Z",
-   "merged_main": "270e32a3",
-   "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
+    "pr": 328,
+    "merged_utc": "2026-12-15T15:29Z"
+   }
   },
   "next_discovery": "Next: the daily package cut 14:00-15:00Z takes PRs #348, #349, #350, #351, #352, #353, #354 (all checks pass; #348/#349/#352 reader-verified). 17 Dec 12:00Z: ACQ-1069, ACQ-1070, ACQ-1149 (VA stipend section) on the new live-page allowance; ACQ-1144 town page after #346. Waiting on Joseph: the package merge; ACQ-1009 lettered decision; ACQ-1019 cdelaw.org host.",
   "addenda": [
@@ -39862,7 +39890,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     357
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
