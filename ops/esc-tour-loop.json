@@ -894,14 +894,14 @@
    "found_utc": "2026-12-16T23:43Z"
   },
   {
-   "id": "ACQ-1228",
-   "task": "Check the sentences commit 0be9b92 on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
+   "id": "ACQ-1229",
+   "task": "Check the sentences commit 5faccae on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:younger-onset-dementia-care-illinois:0be9b92",
+   "key": "verify-live:younger-onset-dementia-care-illinois:5faccae",
    "priority": 1,
-   "evidence": "commit 0be9b92 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "evidence": "commit 5faccae on claude/responsible-party-assisted-living (ACQ-1217)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -909,7 +909,7 @@
    "confidence": 4,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T23:43Z"
+   "found_utc": "2026-12-16T23:45Z"
   }
  ],
  "completed": [
@@ -32202,6 +32202,33 @@
     "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
    },
    "done_utc": "2026-12-16T23:43Z"
+  },
+  {
+   "id": "ACQ-1228",
+   "task": "Check the sentences commit 0be9b92 on branch claude/younger-onset-slp-dementia-2027 changed in the live guide younger-onset-dementia-care-illinois (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:younger-onset-dementia-care-illinois:0be9b92",
+   "priority": 1,
+   "evidence": "commit 0be9b92 on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:43Z",
+   "result": "Second independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 0be9b92: sentence 1 (other eligibility rules) holds; sentence 2 reopened (overstated who the notice covers and claimed an exclusion). Reader's corrected sentence applied in 5faccae; third check queued.",
+   "verdicts": [
+    "reopened: 1 scope defect, corrected in 5faccae"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/younger-onset-dementia-care-illinois.md"
+   },
+   "done_utc": "2026-12-16T23:45Z"
   }
  ],
  "blocked": [],
@@ -32212,7 +32239,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1226 done 2026-12-16T23:43Z: Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H): publish-ready after corrections: 1 scope defect, corrected in 0be9b92. Corrections applied in one c…",
+ "last_verified_action": "ACQ-1228 done 2026-12-16T23:45Z: Second independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 0be9b92: sentence 1 (other eligibility rules) holds; sentence 2 reopened (overstated who t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33250,7 +33277,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:43Z",
+   "utc": "2026-12-16T23:45Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
    "productive_min": 16,
@@ -33260,13 +33287,14 @@
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "pr:371",
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md"
    ],
    "time_s": {
-    "tasks": 1199,
+    "tasks": 1345,
     "discovery": 66
    },
-   "mark_utc": "2026-12-16T23:43:05Z",
+   "mark_utc": "2026-12-16T23:45:31Z",
    "current": {
     "what": "ACQ-1227",
     "since_utc": "2026-12-16T23:43Z"
