@@ -31504,10 +31504,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T18:45Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload carried a Search Console read of 9 Dec)",
-  "picked": "none ready; lens channels recorded empty",
-  "why": "Worked: channels lab sprint, empty (2 new hosts screened: no fit, no route); stopped: no-worthwhile-work; resume: backlog discovery 19:17Z"
+  "utc": "2026-12-16T19:46Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (with Search Console read 2026-12-16T19:11Z)",
+  "picked": "none ready; PJ06 step (waiting to 17 Dec 12:00Z); ACQ-1009 still waiting on owner",
+  "why": "Worked: 16 Dec Search Console read recorded (5405 impressions, 22 clicks); PJ06 moved (Evanston memory-care page first build 17 Dec); operations proposal; stopped: no-worthwhile-work; resume: ACQ-1072 21:00Z, monitor 21:13Z"
  },
  "last_verified_action": "ACQ-1198 done 2026-12-16T17:22Z: Review PR #367 against main (claude/medicaid-pending-case-status, 79dde4b): two sourced items in 'Keeping the application moving' of /guides/illinois-medicaid-…",
  "last_stop": {
@@ -32546,27 +32546,123 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfFQuzFQiMASjyrWEE",
-   "utc": "2026-12-16T19:46Z",
-   "since_utc": "2026-12-16T19:26Z",
-   "stock_ready_start": 187,
-   "productive_min": 2,
-   "deliverables": [
-    "project:PJ06 build",
-    "lab:search-demand built step:PJ06",
-    "lab:operations built packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
-   ],
-   "time_s": {
-    "projects": 338,
-    "lab": 861,
-    "planning": 16
-   },
-   "mark_utc": "2026-12-16T19:46:15Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+    "start_utc": "2026-12-16T19:26Z",
+    "end_utc": "2026-12-16T19:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (with Search Console read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "projects": 6,
+     "lab": 14,
+     "planning": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 31,
+     "chars": 101048,
+     "status_calls": 6,
+     "status_chars": 69513,
+     "refused": 2
+    },
+    "refused_by": {
+     "help: True": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12572
+    },
+    "outcome": "Worked: 16 Dec Search Console read recorded (5405 impressions, 22 clicks); PJ06 moved (Evanston memory-care page first build 17 Dec); operations proposal; stopped: no-worthwhile-work; resume: ACQ-1072 21:00Z, monitor 21:13Z",
+    "done": 0,
+    "changed": 5,
+    "tasks": "none ready; PJ06 step (waiting to 17 Dec 12:00Z); ACQ-1009 still waiting on owner",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T21:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 27.5,
+    "productive_min": 2,
+    "deliverables": [
+     "project:PJ06 build",
+     "lab:search-demand built step:PJ06",
+     "lab:operations built packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event wait ACQ-1009: no owner answer recorded, left; lens search-demand: Medicare, VA, nursing-home-Medicare, bed-hold, FIDE, ombudsman, CMS-10106 clusters weighed, only PJ06 moved (new-guide cap 3/day reached by #358-361, fix allowance used by #350,#351,#363-367); angle search-console swept on the same read +0; lens operations: digest kept, measurement proposal filed; monitor not due until 21:13Z; package done today; stock at target",
+    "resume_when": "ACQ-1072 due 21:00Z; monitor 21:13Z; PJ06 build 17 Dec 12:00Z; next Search Console read about 23 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-16T19:46Z",
+      "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "operations",
+       "project": null
+      },
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/improve/proposals/2026-12-16-status-chars-measured-at-the-reader.md",
+      "step:PJ06"
+     ]
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeXfvedtbjHLuddUMh",
     "start_utc": "2026-12-16T18:41Z",
@@ -40692,118 +40788,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf5XbR8bUiE6qQjvKS",
-    "start_utc": "2026-12-13T21:14Z",
-    "end_utc": "2026-12-13T21:19Z",
-    "launch": "completion of cse_014eaiSduRMBNr9Xb8GWFbma",
-    "time_by_kind": {
-     "projects": 4,
-     "lab": 0,
-     "close": 2
-    },
-    "helper": {
-     "calls": 18,
-     "chars": 74422,
-     "status_calls": 3,
-     "status_chars": 67997,
-     "refused": 2
-    },
-    "outcome": "Worked: experiments read (fb-nsh-1210 ended ~5 readers, 0 onward; hol-lf-1213 2 FB clicks early; cal-jan hits are a crawler), PJ03 stepped, Lunar New Year 6 Feb 2027 added to the calendar; stopped: context-full; resume: next session takes the calendar lens or the 00:02Z monitor",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (no ready tasks); PJ03 step waiting to 15 Dec 16:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.6,
-    "budget_used_hours_7d": 33.5,
-    "productive_min": 0,
-    "deliverables": [
-     "project:PJ03 execute",
-     "lab:experiments built step:PJ03"
-    ],
-    "stop_reason": "context-full",
-    "considered": "package done today (next cut window 14 Dec 12:00Z); no ready tasks, stock not due (265 of 250), no project step due except PJ03 (done); lab lens experiments recorded (built step:PJ03); lens calendar looked at (Lunar New Year added; sprint under the helper's 10 minutes, not recorded; its test waits on PJ25 replies 22 Dec); ACQ-890 and ACQ-914 waiting on the supervising session; no new guide (8 New guide PRs today). Filled by: the 85,822-character procedure read from Airtable unfiltered (100,150 characters), the status output, and Netlify request logs read in full JSON",
-    "resume_when": "now: the calendar lens and further lab sprints; monitor at 14 Dec 00:02Z; package cut 14 Dec 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 46,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "experiments",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "calendar"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ03"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens calendar",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T18:45Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-16T19:46Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-16T19:17Z",
-     "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-12-16T19:45Z",
-     "what": "project discovery: lens operations"
-    },
-    {
-     "utc": "2026-12-16T20:11Z",
-     "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-16T20:35Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-16T21:00Z",
      "what": "ACQ-1072"
@@ -40811,6 +40801,22 @@
     {
      "utc": "2026-12-16T21:13Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-17T01:43Z",
+     "what": "SC3"
+    },
+    {
+     "utc": "2026-12-17T02:00Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-17T02:00Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-17T03:09Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -40877,7 +40883,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Backlog discovery at 19:17Z, lens operations at 19:45Z, sweep search-console at 20:11Z, a project step at 20:35Z. Waiting on Joseph: ACQ-1009 (tour-form view tag) in the package.",
+  "next_discovery": "ACQ-1072 at 21:00Z and the monitoring pass at 21:13Z come due next; PJ06 builds the dedicated Evanston memory-care page from 17 Dec 12:00Z. Waiting on Joseph: ACQ-1009 (tag tour-form views by source).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
