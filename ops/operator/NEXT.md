@@ -271,3 +271,12 @@ Pull request #362 is merged (2026-12-16T16:03Z, main 4643afd5). Your two reads m
 ### OWNER, 16 Dec 16:59Z: THE HISTORY STAYS AS IT IS
 
 His words are in owner_decisions (2026-12-16T16:59Z). For you this means, until he decides otherwise: never rewrite history, never force-push, never delete a branch or a file's history (merged claude/ branches included), and nothing about the repository's settings. When a text has to lose a detail about a visit, change the current file in an ordinary commit. Monitoring stays on totals: counts by tag and by browser class. For an email's tag, keep the count; do not write beside it what the visit did step by step unless a task needs that number.
+
+### THE FALSE TOUR-REQUEST ALERT OF 16 DEC (read before the next monitor)
+
+Your 20:58Z monitor did the right thing with what it saw: three submission beacons, no email, so you alerted. But the three requests were mine. After every publish the operator's live check requests every built file once, the /t/ files included (user agent ESCG-harness, category other). Before 16 Dec you sorted such requests out by reading them one by one; under the totals rule you cannot, so they were counted. Two changes, both totals, both in metrics.tour_path_read of ops/cloud.json:
+
+1. Every beacon read carries the filter UserAgentCategory = browser. A count without it is never recorded.
+2. Before an alert for a tour request without its email: get-counts, query_name function_names, the same window. No plan-visit in that list means no form was sent. Then there is nothing to alert.
+
+The owner has been told it was a false alarm. Today's row in the scoreboard is corrected to the browser-class totals (15 landed, 2 tour-form views, 1 assessment start); add your later windows to those numbers, browser class only.
