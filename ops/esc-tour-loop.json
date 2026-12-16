@@ -875,6 +875,25 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1141",
+   "key": "audit:illinois-pace-program:20261216",
+   "task": "Accuracy audit of the live guide illinois-pace-program under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main 270e32a (16 Dec 2026) shows 1 NOT FOUND: the Habitat Health locations page no longer says \"We currently serve older adults in Sacramento, South Los Angeles, and the East Bay, with more locations coming soon.\" Read 16 Dec 2026 (HTTP 200) it says \"We currently serve older adults in Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay.\" and still lists no Illinois center. Re-read the cited pages (Habitat Health locations, HFS PACE pages), update the quotation and any sentence that depends on it, packet ops/reviews/live/illinois-pace-program.md; correction into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main 270e32a, 16 Dec 2026 03:1xZ: illinois-pace-program 5/6 found, 1 NOT FOUND (Habitat Health quotation); the 15 Dec run on c2e299d found it, so the page changed (sweep live-accuracy, session cse_014eaiSfEAjyF5y8zkn3dVkJ). The other NOT FOUND rows of that run are known: illinois-advance-directive-power-of-attorney's 5 are the two Legal Aid Chicago pages the checker cannot read (reader-verified 11 Dec, ACQ-846); independent-living-evanston's is a quoted section heading of the guide itself; the rest are short-term notes.",
+   "expected_tour_acquisition_value": "keeps the PACE guide, an option families compare with assisted living, quoting its source exactly; a stale quotation is a trust risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/illinois-pace-program.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "score": 15.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T03:16Z"
   }
  ],
  "completed": [
@@ -30970,9 +30989,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
-   "utc": "2026-12-16T03:11Z",
+   "utc": "2026-12-16T03:16Z",
    "since_utc": "2026-12-16T03:11Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 5,
+   "time_s": {
+    "planning": 313
+   },
+   "mark_utc": "2026-12-16T03:16:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39898,10 +39922,10 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-15T15:18Z",
-    "next_check_utc": "2026-12-16T03:18Z",
-    "last_result": "15 Dec 15:22Z: quotecheck --all already run on main c2e299d at 01:2xZ today; its three NOT FOUND guides were audited the same hour (ACQ-1077 to ACQ-1079, done); the remaining known stale figure (VA pension rates, ACQ-076) waits on VA.gov, re-checked 15:05Z. No new evidence.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-16T03:16Z",
+    "next_check_utc": "2026-12-16T15:16Z",
+    "last_result": "16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page now says 'Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay'; still no Illinois): audit ACQ-1141 added. Other NOT FOUND ro…",
+    "last_added": 1
    },
    {
     "id": "demand-questions",
@@ -40056,6 +40080,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-16T03:16Z live-accuracy +1: 16 Dec 03:1xZ: main moved to 270e32a after the 15 Dec check, so quotecheck --all re-run: 1 new NOT FOUND, illinois-pace-program (Habitat Health locations page …",
    "2026-12-16T02:27Z publish-ready +0: 16 Dec: no page on drafts is missing from main (78 drafts slugs all on main; younger-onset published via #340). Nothing qualifies for a publish batch.",
    "2026-12-16T02:27Z draft-review +0: 16 Dec: drafts build-guides.py lists 78 slugs, main 107; every drafts slug is on main (younger-onset-dementia-care-illinois now on main). No draft without a pa…",
    "2026-12-15T23:49Z channel-yield +0: Read 15 Dec (23:5xZ): cloud.json scoreboard.daily 8-15 Dec and metrics.per_tag; ops/research/attribution_read.py; state.json posting_cap and posts; growth.json…",
@@ -40114,8 +40139,7 @@
    "2026-12-11T05:57Z seasonal +0: Checked 11 Dec 2026 against strategy/calendar/moments for 11 Dec-25 Jan: holiday visits (guide live; project PJ15 and PJ21 posts in growth.json); Medicare Adva…",
    "2026-12-11T05:46Z site-health +0: Checked 11 Dec 2026: live sitemap 87 URLs, all HTTP 200 with a phone agent; tour checklist PDF, January .ics, styles/app/assessment/nav/paying-nav JS and /?tou…",
    "2026-12-11T05:25Z live-accuracy +1: 11 Dec 2026: chose the live holiday-visit guide by risk (no packet in ops/reviews/live/; six hol- posts link to it from 13 Dec). Audit ACQ-843: 17/17 quotation…",
-   "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…",
-   "2026-12-11T05:23Z search-presence +0: 11 Dec 2026, research web-search index (not Google): three searches matched to pages changed or added in package #263 and the VA stipend cluster from the 9 Dec…"
+   "2026-12-11T05:24Z asset-gaps +0: 11 Dec 2026: re-read Make's Search Console read of 9 Dec (launch payload) against main plus package #263 guide text: penalty period, OBRA, QI, license plate di…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
