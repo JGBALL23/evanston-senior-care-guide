@@ -71,3 +71,11 @@ Undo: planner/project_discovery/always_on true and cadence_hours from cadence_wa
 - handover: superseded by lab-on-cadence. empty-searches: failed (38% against a target under 5%) and replaced by lab-on-cadence.
 - First nine hours on cadence (15 Dec 00:08 to 09:40Z): 5 sessions, each closed no-worthwhile-work with a next due time; three priority tasks done in 5, 25 and a few minutes (six follow-ups carrying ranked guides, the discharge-channels map with a printable, the attribution inventory); no refusal for an open lab; idle between due items. Read in full on 16 Dec.
 - New: steps-by-channel (the worker's proposal): attribution_read.py as the standing read; the printables' tour line tagged per sheet.
+
+## 16 Dec 2026: the day after CAPACITY (supervising session, on the owner's message of 15 Dec 22:15 Chicago)
+
+- Measured, window of 15 Dec: 18 sessions, 5.52 session hours, 14.3 deliverables a session hour, 13 refusals; discovery 0.2 hours in all (14 Dec: 7.5 hours, 5.3 empty). Gaps: 225 and 157 minutes with nothing allowed, six shorter waits for dated checks.
+- Causes: (1) all sixteen lens clocks carried the stamps of 14 Dec 21:28Z to 23:54Z, so no lens was due before 17 Dec 22:05Z; (2) the opportunity look was rested 12 hours at 15:53Z by a close that skipped it, and 24 hours at 03:58Z by a night watch; (3) the standing rule said to close at once with nothing eligible, and the look was read as filler under it (the skip of 15 Dec 00:14Z quotes the rule).
+- Changed (state only; sandbox 18 of 18, /home/claude/mig/day1215/sim1216.py): rests 3 h then 6 h and the rest lifted; twelve lens clocks spread; rule CAPACITY and project_discovery.how reworded. Key look-when-queue-empty, read 19 Dec; lab-on-cadence judged partly, corrected.
+- Evidence handed to the worker (NEXT.md section 5) and one proposal task: the own-line loop (18 answers to 41 questions about an organisation's own line; 3% to 7% for every other kind).
+

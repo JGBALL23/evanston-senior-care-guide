@@ -875,6 +875,21 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
+  },
+  {
+   "id": "ACQ-1143",
+   "task": "JUDGE AND, IF IT HOLDS, SCALE: THE OWN-LINE LOOP (a proposal of the supervising session, 16 Dec; read ops/operator/NEXT.md section 5 first). Evidence from ops/state.json: of 41 emails that asked an organisation about its OWN line or service 18 were answered (44%), 13 with a correction or an addition; every other kind of email brings 3% to 7%. You wrote the same ('the class that answers most'). The pool is used up (75 phone numbers on the site), and what kept it small, the source gate, is open since 15 Dec (standing rule 5, SOURCES). (1) List the public and nonprofit services a family near Evanston is sent to that the site does not yet name: town by town (Skokie is built, #346; then the towns of our Facebook groups and of Search Console's local rows) and topic by topic (respite, adult day, meals, rides, benefits counselling, caregiver groups, memory cafes, legal aid). (2) For each: the one line from its own page, read that day, and the one-question email for the operator ('is this right, may we list it?'); a yes becomes a small review PR, a correction is applied, a no is honoured. (3) Each answer gets PJ31's one next step (the sheet, a place on their own page). If your reading of the evidence agrees, make it a project or extend PJ12, PJ14 and PJ31, with a read date and a kill rule (for example under three answers in ten after 20 sends, or no listing and no tagged visitor from the answerers by 15 Jan 2027). Inside the day's caps: a town page is one of the three new guides. If it does not agree, record why and close the task.",
+   "workstream": "distribution",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 2,
+   "key": "own-line-loop-20261216",
+   "evidence": "ops/state.json actions counted 16 Dec 04:3xZ: own-line 41 sent (em-1207v, em-1209v, em-1209w, em-1210w), 18 answered; offices and keepers 57 and 4; home care and hospice 62 and 3; other referrers 75 and 2; law, money, moving 27 and 1; follow-ups 29 and 2; congregations 19 and 0; question-no-link 25 and 1. ops/cloud.json 15 Dec: em-1215x04, em-1215x05 and em-1207vb landings the same day. Owner, 15 Dec: 'proactively identify, evaluate, and pursue new opportunities ... particularly customer acquisition, organic traffic, distribution, and professional relationships.'",
+   "expected_tour_acquisition_value": "Relationships with the offices families are sent to, corrections that keep the guide right, and listings on their own pages: the two live placements both came from offices. Local pages for towns that have none.",
+   "executor": "worker (a verdict; then a project step, a list or review pull requests inside the day's caps)",
+   "done_when": "a recorded verdict with your own count; if yes: the project (new or extended) with read date and kill rule, the list of services not yet named for the first two towns or topics, and the first own-line emails in the operator's list",
+   "status": "ready",
+   "found_utc": "2026-12-16T04:36Z"
   }
  ],
  "completed": [
@@ -39342,7 +39357,9 @@
    {
     "utc": "2026-12-15T00:08Z",
     "by": "supervising session",
-    "rule": "CAPACITY, NOT A QUOTA (owner, 14 Dec 2026). \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" WINDOW 6 AM to 10 PM Chicago: when work may run; outside it only the night watch (STATUS.monitor.due: lock, MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\"). ORDER: package; ready tasks; stock while STATUS.stock.due; project steps due; a lab lens only when STATUS offers one. With eligible work a session goes on to SESSION_MINUTES minus 15. NOTHING ELIGIBLE: close no-worthwhile-work at once; the helper sets the wake. Never a filler task, a padded record or a second look at searched ground. Measures and stop rules: ops/strategy/SCORECARD.md. A real limit: stop-reason usage-limit, the words usage limit in OUTCOME."
+    "rule": "CAPACITY, NOT A QUOTA (owner, 14 and 15 Dec 2026). The window is \"available capacity, not an activity quota\". \"Do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist.\" WINDOW 6 AM to 10 PM Chicago; outside it only the night watch (STATUS.monitor.due: lock, MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\"). ORDER: package; ready tasks; stock while due; project steps; an offered lens. QUEUE EMPTY: the opportunity look (STATUS.fallback) is work, never skipped as filler: families, placements, search and partners before another page (a fourth page idea of the day goes to DEMAND.md). Build what passes the gate, then look again; the helper rests an empty look. Close no-worthwhile-work only when STATUS offers nothing. Never a padded record. Measures: ops/strategy/SCORECARD.md. A real limit: stop-reason usage-limit.",
+    "rule_before_1216": "CAPACITY, NOT A QUOTA (owner, 14 Dec 2026). \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" WINDOW 6 AM to 10 PM Chicago: when work may run; outside it only the night watch (STATUS.monitor.due: lock, MONITOR, close no-worthwhile-work, OUTCOME \"Night watch: monitoring only\"). ORDER: package; ready tasks; stock while STATUS.stock.due; project steps due; a lab lens only when STATUS offers one. With eligible work a session goes on to SESSION_MINUTES minus 15. NOTHING ELIGIBLE: close no-worthwhile-work at once; the helper sets the wake. Never a filler task, a padded record or a second look at searched ground. Measures and stop rules: ops/strategy/SCORECARD.md. A real limit: stop-reason usage-limit, the words usage limit in OUTCOME.",
+    "revised_utc": "2026-12-16T04:36Z"
    }
   ],
   "procedure_core": {
@@ -40198,10 +40215,10 @@
    "enabled": true,
    "min_avenues": 3,
    "explore_recheck_days": 14,
-   "exhausted_base_hours": 12,
-   "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-17T03:58Z",
-   "empty_streak": 2,
+   "exhausted_base_hours": 3,
+   "exhausted_max_hours": 6,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
     {
      "utc": "2026-12-15T15:53Z",
@@ -41831,7 +41848,7 @@
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
-   "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
+   "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
     "utc": "2026-12-16T03:58Z",
     "run": "cse_014eaiSeiV4K9UkwagK15xjX",
@@ -41840,7 +41857,16 @@
     "tasks_added": 0,
     "skipped": "outside the 6 AM-10 PM Chicago operating window (closed 04:00Z): addendum CAPACITY allows only the night watch",
     "rest_hours": 24
-   }
+   },
+   "exhausted_base_hours_was": 12,
+   "exhausted_max_hours_was": 96,
+   "rest_lifted": {
+    "utc": "2026-12-16T04:36Z",
+    "was_until_utc": "2026-12-17T03:58Z",
+    "was_streak": 2,
+    "why": "the rest until 17 Dec 03:58Z came from two closes that skipped the look (15 Dec 15:53Z, minutes after the look that found the smoking guide; 16 Dec 03:58Z, a night watch with two minutes of window left), not from looks that found nothing"
+   },
+   "rest_about": "16 Dec 2026, supervising session (owner, 15 Dec: 'do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist'). The look rests 3 hours after a conclusion that added nothing and 6 after the next (was 12, doubling to 96). EVIDENCE: of the 24 looks kept since 8 Dec, 7 added a task (needs 3 of 9, search 2 of 6, quality 2 of 6, channels 0 of 4); on 15 Dec the look ran once, found two things in 27 minutes, and was then rested for the remaining twelve hours of the window by a skipped close. UNDO: exhausted_base_hours and exhausted_max_hours back from the _was values."
   },
   "package": {
    "enabled": true,
@@ -60473,11 +60499,13 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-12-14T21:50Z",
+     "last_utc": "2026-12-13T14:00Z",
      "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
      "result": "Empty sprint, said plainly (lens objectives, beyond cadence; Q1-2 was taken by an earlier sprint today, ops/research/q1-2-question-gaps-2026-12-14.md). Objective taken: Q1-6 (families and search systems can see who writes and reviews the guide and how it is sourced), whose recorded status (1 Dec: 'no trust elements recorded as live') looked stale. Looked today at the live site: /sourcing/ ('How these guides are researched, written and checked') answers 200; every guide's byline and the home page link it; each guide's Article JSON-LD names the author with url /sourcing/ (read on evanston-who-t…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T21:50Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-20T14:00Z (last real look 2026-12-14T21:50Z)"
     },
     "intermediaries": {
      "last_utc": "2026-12-05T19:01Z",
@@ -60515,11 +60543,13 @@
      "marker": null
     },
     "assets": {
-     "last_utc": "2026-12-14T21:28Z",
+     "last_utc": "2026-12-10T20:30Z",
      "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
      "result": "Lens assets (beyond cadence; lens evidence not re-read). Looked outside today with two sub-agent passes (web search and page reads, 14 Dec 2026). (1) Top-10 pages with no clicks: all seven are PJ30's (Search Console read of 9 Dec); nothing outside it. (2) The five live printables answer 200 with no X-Robots-Tag and carry document titles, but none is in sitemap.xml; 'assisted living tour checklist printable' and 'senior living tour checklist pdf' are held by national PDFs (caring.com, aplaceformom, ahcancal, mn.gov, Sonida): a sitemap PR would chase national readers, so not built. (3) Local ro…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T21:28Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-17T20:30Z (last real look 2026-12-14T21:28Z)"
     },
     "benchmarks": {
      "last_utc": "2026-11-28T18:19Z",
@@ -60529,46 +60559,58 @@
      "marker": null
     },
     "channels": {
-     "last_utc": "2026-12-14T22:21Z",
+     "last_utc": "2026-12-13T18:30Z",
      "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
      "project": null,
      "result": "Empty sprint, said plainly (lens channels, beyond cadence). Looked outside today (sub-agent web search plus own page reads, 14 Dec) for a way to reach families near Evanston not yet tried, free, with no owner account, call or appearance. Patch Evanston calendar: submissions reviewed, 'Commercial events will not be published', posting needs a log-in (an account: closed). Evanston RoundTable: event submit page answers 404; 'Submit a letter' is the owner's voice (closed). Daily Herald: tips only by email to editors (press, owner's voice; frontier press questions cover it). Evanston Public Librar…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T22:21Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-16T18:30Z (last real look 2026-12-14T22:21Z)"
     },
     "partners": {
-     "last_utc": "2026-12-14T22:33Z",
+     "last_utc": "2026-12-13T15:30Z",
      "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
      "project": null,
      "result": "Empty sprint, said plainly (lens partners, 14 Dec evening). Records first: the one new answer since the last partners sprint (em-1211f05, a downsizing consultant who will share the planner; thanked in the thread at 22:10Z) was recorded on PJ18 (no build: she asked for nothing; a second message would be an offer). Looked outside today (sub-agent, 9 tool uses) for kinds of people who meet families at the decision and are in no class we write to: Long-Term Care Ombudsman (Evanston, City HHS; suburban Cook, Legal Aid Chicago; both role addresses on the Department on Aging's regional list) - alrea…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T22:33Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-16T15:30Z (last real look 2026-12-14T22:33Z)"
     },
     "conversion": {
-     "last_utc": "2026-12-14T22:43Z",
+     "last_utc": "2026-12-14T13:30Z",
      "run": "cse_014eaiSeaQdybRCpmpGcL1p4",
      "project": null,
      "result": "Empty sprint, said plainly (lens conversion, 14 Dec evening). Source that could double: the downsizing consultant who said today she will share our pages with families (em-1211f05; landing /guides/parent-belongings-moving-assisted-living-evanston/). Walked it today on an iPhone 13 profile (Playwright, live site, 200): first screen has the header '6 questions' button, H1, byline and /sourcing/ link, then the short answer; 2,011 words, 17.4 screens; tour-path links at 2.3 screens (quote checklist), 2.7 ('Which care fits? 6 questions'), 13.1 and 16.3 (assessment); 'Tour questions' in the menu. A…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T22:43Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-17T13:30Z (last real look 2026-12-14T22:43Z)"
     },
     "competitors": {
-     "last_utc": "2026-12-14T21:39Z",
+     "last_utc": "2026-12-12T18:00Z",
      "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
      "project": null,
      "result": "Empty sprint, said plainly (lens competitors, beyond cadence; the lens was already looked at four times today, ops/research/competitor-post-click-steps-2026-12-14.md). New question this time: what dated reason to visit now do communities near Evanston and the directories publish in December 2026? Read today (sub-agent, own pages): The Merion (Evanston) 50% off the first two months, 'Must close by December 31st' (no year shown), booked by phone; Trulee Evanston, Three Crowns Park, Arbor Terrace Glenview ('We don't currently have any events scheduled'), Artis Wilmette: no dated reason. A Place …",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T21:39Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-19T18:00Z (last real look 2026-12-14T21:39Z)"
     },
     "markets": {
-     "last_utc": "2026-12-14T22:53Z",
+     "last_utc": "2026-12-12T14:00Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
      "result": "Sprint, lens markets, 14 Dec evening; the look began about 22:57Z, before start was run, so the helper's minutes undercount it). Group checked: families whose parent's home near Evanston closes, closes a unit or changes hands (idea bank 9, no project yet). Looked outside today (one sub-agent web search, June to December 2026, about 10 miles round Evanston: Evanston RoundTable, Patch, Crain's, IDPH): no announced closure, unit closure or forced move at a nursing home, assisted living or memory-care community. Albany Care, Evanston (a psychiatric rehabilitation facility, not senior living): IDP…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T22:53Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-19T14:00Z (last real look 2026-12-14T22:53Z)"
     },
     "experiments": {
-     "last_utc": "2026-12-14T23:29Z",
+     "last_utc": "2026-12-15T15:30Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
      "result": "Empty sprint, said plainly (lens experiments, 14 Dec, about 23:18Z). I read ops/experiments.md's twelve running rows against today's date. No read date has come since the 21:08Z experiments sprint. X01 reads 18 Dec, X03 31 Dec, X04 and X05 at Make's first Search Console read (about 16 Dec), X06 4 Jan, X08 was read at 02:20Z with its kill clock to 28 Dec, X10 24 Dec, X11 weekly from 18 Dec, X12 22 Dec, X13 28 days after live. X14 (winter posts) reads +48 h after each ship, and growth.json shows both winter posts as ready, not before 18 Dec 15:00Z, so none has shipped. X02 is read per round, wi…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T23:29Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T15:30Z (last real look 2026-12-14T23:29Z)"
     },
     "local-seo": {
      "last_utc": "2026-12-14T22:49Z",
@@ -60578,32 +60620,40 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-14T23:54Z",
+     "last_utc": "2026-12-13T19:00Z",
      "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
      "project": null,
      "result": "Empty sprint, said plainly (lens retrospective, 14 Dec, late evening). Outside look today by a sub-agent. A web search tool and Bing were read; DuckDuckGo showed a CAPTCHA. Queries: site:evanstonseniorcareguide.com and seven family queries (assisted living Evanston IL, memory care Evanston, respite care Evanston, who to call elderly parent Evanston, senior living tour checklist, assisted living rate increase Illinois, parent noticed changes holiday visit). The guide appeared in none. Directories lead the local queries (seniorliving.org, caring.com, aplaceformom.com, seniorly.com). Home-care f…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T23:54Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-20T19:00Z (last real look 2026-12-14T23:54Z)"
     },
     "seekers": {
-     "last_utc": "2026-12-14T23:18Z",
+     "last_utc": "2026-12-14T17:00Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
      "result": "Empty sprint, said plainly (lens seekers, 14 Dec, about 23:07Z). Inside: ops/cloud.json daily notes for 7 to 14 Dec. There were 0 to 6 genuine visitors a day and 0 today. The only funnel steps of the fortnight were on 8 Dec: 2 assessment starts and 3 tour-form views, from direct, email-tagged and listing visitors, none from search or a guide landing. Assumption 5 already records this. Outside, today (a sub-agent): public threads from 1 Nov to 14 Dec 2026 where families near Evanston ask about senior care. City-Data's Chicago and Chicago Suburbs boards had none on their first pages; the most r…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T23:18Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-17T17:00Z (last real look 2026-12-14T23:18Z)"
     },
     "open-field": {
-     "last_utc": "2026-12-14T23:06Z",
+     "last_utc": "2026-12-15T13:30Z",
      "run": "cse_014eaiScFyZ7AQLjE54hKGNe",
      "project": null,
      "result": "Empty sprint, said plainly (lens open-field, 14 Dec evening). This record also carries the seekers look made just before it, which was not recorded on its own: the helper's 10-minute floor (proposal ops/improve/proposals/2026-12-14-empty-sprint-minutes-floor.md, already filed today). SEEKERS (sub-agent, 14 Dec): the site is absent from five family-phrased queries (holiday respite, 'assisted living for my mom Evanston', after a hospital stay, memory care openings, North Shore short stays); directories and providers lead. Calendars: an Alzheimer's Association caregiver group at Evanston Public …",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T23:06Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T13:30Z (last real look 2026-12-14T23:06Z)"
     },
     "assumptions": {
-     "last_utc": "2026-12-14T22:05Z",
+     "last_utc": "2026-12-15T19:00Z",
      "run": "cse_014eaiSarXdvt3P5ZGECuvbG",
      "project": null,
      "result": "Sprint, lens assumptions (beyond cadence; built from what the lab knows plus a look outside today). New assumption 19: 'the family we serve has a parent who already lives near Evanston'. PJ19 (failed) read only the child-elsewhere direction; the holiday visit also brings a parent from another state to a child who lives here, and that family would choose near the child. Looked today (sub-agent web search): no published share of move-ins relocating near a child; a Chicago-area referral agency (CarePatrol Chicagoland South) publishes 'Moving a Parent Closer to Family in Chicago, IL'; no Evanston…",
-     "marker": null
+     "marker": null,
+     "looked_utc": "2026-12-14T22:05Z",
+     "clock_set": "16 Dec 2026, supervising session: due 2026-12-18T19:00Z (last real look 2026-12-14T22:05Z)"
     },
     "operations": {
      "last_utc": "2026-12-15T19:45Z",
@@ -61478,10 +61528,11 @@
     },
     {
      "id": "assets",
-     "cadence_hours": 336,
+     "cadence_hours": 168,
      "name": "What is already built",
      "evidence": "The live guides and those waiting in the package (build-guides.py on main and on the package branch), the checklist PDF and the research reports on drafts (research/), each with its measured search and visitor numbers.",
-     "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?"
+     "question": "Which existing asset could reach families through a new format or route without new research (a printable, a one-page summary an intermediary can hand out, a bundle of guides for one decision), and who would distribute it? Which pages inside Google's top 10 get no clicks because of their title or description?",
+     "cadence_was_hours_1216": 336
     },
     {
      "id": "operations",
@@ -61492,7 +61543,7 @@
      "question": "First judge yesterday's change by today's numbers: keep it, correct it or undo it, and say so. Then: which single habit, step or missing tool cost the most time, context or rework in the last day without adding to quality or results? Fix it today inside your limits (a script under ops/tools, a cache of verified facts with their read dates, a template, a method line with method-add), or, when the fix lies in the helper, the procedure or a gate, write ops/improve/proposals/<date>-<slug>.md (the evidence, the number it should move, how to test it, how to undo it) for the supervising session. One sprint a day, 45 minutes at most; --built names what you made. Never a change that loosens a check, a reader, a disclosure or a gate, and never work whose only product is a report."
     }
    ],
-   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The owner, 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" THE LAB RUNS ON CADENCE: STATUS offers a lens when its cadence has passed or its evidence has changed, and at no other time; a lens that is not offered is not worked. One offered lens gets one real sprint. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day: before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one real look and, where the look finds it, one strategy moved a real step. It is measured by what reaches families afterwards (placements, qualified visitors, tour-path steps), not by its minutes and not by a thing built. BUILD ONLY WHAT WOULD SHIP AND MOVE A NUMBER: a task, packet or page made so that the sprint has something to record is the busywork the owner ruled out, and so is anything that adds to an outlet already full for the week (STATUS.stock at its target, the day's guide, fix and live-page caps used, post slots booked). First run python3 ops/loopctl.py research WORD: what an earlier session found is read, not researched again. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down the candidate moves the look found, the new ones first (three or more is usual; fewer is said plainly, never padded). For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) If one or two are worth the work and the operator's time by the tour requests to expect, BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision, and a good result when the look was real. Its result file shows the look: the sources read today (four or more outside pages or hosts, or for a records lens the files and commands read), the candidates weighed (each with its reason) and a line that starts Verdict. No minutes are counted. A step that parks or fails a project is a decision, not something built. After two empty sprints on one lens propose a better question or a longer cadence for it (ops/improve/proposals/). A strategy that waits for a read date or for the operator gets its not_before_utc. When no lens is offered and nothing else is eligible, close with --stop-reason no-worthwhile-work: the helper sets the wake at the next due item, and that is the right close, not a fault. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
+   "how": "STRATEGY LAB. The owner, 10 Dec 2026: \"Give the worker more freedom to research, brainstorm, discover overlooked opportunities, challenge existing assumptions, and develop innovative strategies.\" \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle.\" 11 Dec 2026: \"I want maximum productive utilization, not artificial activity or unnecessary busywork.\" The owner, 14 Dec 2026: \"Treat the 16-hour operating window as available capacity, not an activity quota. If meaningful work is temporarily unavailable, do not manufacture tasks merely to occupy time.\" THE LAB RUNS ON A CADENCE SPREAD THROUGH THE WEEK (two to five lenses a day since 16 Dec 2026): STATUS offers a lens when its cadence has passed or its evidence has changed. The owner, 15 Dec 2026: \"Do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist.\" So a lens that is not offered is not worked as a lens, but what you see between lenses is not lost: it goes into the opportunity look (STATUS.fallback), or into a RULE CHALLENGE when a rule stands in the way. One offered lens gets one real sprint. The lens says where to look, not what to find; leave it for a better idea and say so. A NEW GUIDE IS NOT THE DEFAULT (supervising session, 13 Dec 2026: eleven guides were built in one night while ninety live guides bring about two search visitors a week). At most THREE new guides a day: before a sprint builds one, count today's pull requests titled 'New guide' and today's drafts builds. The fourth idea that wants a page goes to DEMAND.md for the weekly build plan, and the sprint builds what can reach families within seven days or lifts a page that already gets visits: a post text, an email or packet for the operator, a partner's printable, a fix on a visited page, a test of the ask. ONE SPRINT = one real look and, where the look finds it, one strategy moved a real step. It is measured by what reaches families afterwards (placements, qualified visitors, tour-path steps), not by its minutes and not by a thing built. BUILD ONLY WHAT WOULD SHIP AND MOVE A NUMBER: a task, packet or page made so that the sprint has something to record is the busywork the owner ruled out, and so is anything that adds to an outlet already full for the week (STATUS.stock at its target, the day's guide, fix and live-page caps used, post slots booked). First run python3 ops/loopctl.py research WORD: what an earlier session found is read, not researched again. (1) python3 ops/loopctl.py start discover:<lens id>. From ops/GROWTH-LOOP.md read only the sections the sprint needs (grep -n '^## ' lists them, sed -n prints one): the goal, What has been learned, Idea bank, Freedom and where it ends. Never the whole file: it is 35,000 characters. (2) Go and look, today, outside this repository: results pages, the places where families near Evanston choose senior living, what the people around that decision publish, how other local businesses that live on booked visits win them. The records tell you only what not to repeat. (3) Write down the candidate moves the look found, the new ones first (three or more is usual; fewer is said plainly, never padded). For each: the family it reaches (who, where, about how many, why now); the steps from there to a tour request; what goes out first and who ships it (you by pull request, or the operator); the number it moves and its value today; the read date; the stop rule. (4) If one or two are worth the work and the operator's time by the tour requests to expect, BUILD the first test now, large enough to be read: the page or tool as a review pull request, or a packet the operator can ship in its next block without a question (texts written one by one and passed through ops/operator/disclosure_check.py, addresses and facts read today, tags, order), entered in ops/operator/NEXT.md and ops/growth.json. (5) Record it with what it built. A new strategy: project-discover <lens id> --from FILE --result-file RESULT.txt (the project file: name, goal, metric, why with dated evidence, plan, next_step, kill_when), then work its first step: start project:<id>, project-step. A sprint that moved an existing project: project-step that project first, then project-discover <lens id> --result-file RESULT.txt --built step:PJnn (add pr:N, packet:PATH or task:ID for what else it made, separated by commas). A sprint that built nothing is recorded without --built: an empty sprint, said plainly, never dressed up as a decision, and a good result when the look was real. Its result file shows the look: the sources read today (four or more outside pages or hosts, or for a records lens the files and commands read), the candidates weighed (each with its reason) and a line that starts Verdict. No minutes are counted. A step that parks or fails a project is a decision, not something built. After two empty sprints on one lens propose a better question or a longer cadence for it (ops/improve/proposals/). A strategy that waits for a read date or for the operator gets its not_before_utc. When no lens is offered and the queue is empty, the opportunity look is the next work while STATUS.fallback is due (never skipped as filler). Close with --stop-reason no-worthwhile-work only when STATUS offers nothing: then it is the right close, and the helper sets the wake. What never moves: ROLE AND LIMITS, every safeguard in ops/GROWTH-LOOP.md, nothing paid, nothing that needs the owner's name, voice, accounts or time (that is one line for him with what it is worth, and you go on).",
    "always_on": false,
    "rest_hours": 12,
    "lab": {
@@ -61506,7 +61557,9 @@
    "always_on_since": "2026-12-11T23:06Z",
    "rest_after_empty_minutes": 180,
    "empty_min_look": 10,
-   "on_cadence_since": "2026-12-15T00:08Z"
+   "on_cadence_since": "2026-12-15T00:08Z",
+   "spread_since": "2026-12-16T04:36Z",
+   "spread_about": "16 Dec 2026, supervising session. When the lab went on cadence (15 Dec 00:08Z) every lens kept the stamp of Sunday night's treadmill, so no lens could come due before 17 Dec 22:05Z, seven would have come due inside 85 minutes, and the next six on 21 Dec: on 15 Dec one lens ran (operations, one minute). The stamps are moved so that two to five real looks come due each day, the ones nearest to families and placements first (partners and channels on 16 Dec). The true time of each last look is kept in state/<lens>/looked_utc. local-seo and search-demand reopen by their marker at Make's Search Console read; calendar and operations keep their own clocks; assets is weekly (was fortnightly: the owner's 'distribution of our existing assets'). UNDO: state/<lens>/last_utc back from looked_utc."
   },
   "learn_hours_per_day": 16,
   "idle_wake_floor_minutes": 0,
@@ -63625,7 +63678,8 @@
      "number": "share of session time that ended in nothing found; helper refusals a day; lab sprints a day; deliverables that shipped",
      "before": "24 h to 14 Dec 23:55Z: 5.33 of 14.0 session hours nothing found (38%); 134 refusals; 60 sprints in the last 9 hours, 59 beyond cadence; 38 sessions, median 15 minutes, 27 closed context-full; 8.93 deliverables per session hour",
      "expect": "nothing found under 10% of session time; refusals under 20 a day; 3 to 6 sprints a day; fewer, longer sessions; the package, the reviews, PJ30 and dated tasks unchanged. KEEP if tour-path steps and placements do not fall in the 14 days after; REVERSE or shorten cadences if ready work is starved two days running while a proposal shows a missed chance",
-     "read_on": "2026-12-16"
+     "read_on": "2026-12-16",
+     "verdict": "partly, corrected (2026-12-16): the treadmill is gone (discovery that found nothing fell from 5.3 h to 3 minutes; refusals 134 to 13; deliverables per session hour 8.9 to 14.3), but discovery itself fell to 12 minutes a day: the lens clocks kept Sunday's stamps and the opportunity look was rested by skipped closes. Corrected by look-when-queue-empty; cadence mode stays"
     },
     {
      "key": "stock-by-placements",
@@ -63674,6 +63728,16 @@
      "before": "3 of 6 corrections by 15 Dec came from contacts copied out of state or city directories",
      "expect": "no further correction of that kind by 31 Jan 2027; KEEP then. If one comes, read which check missed it",
      "read_on": "2027-01-31"
+    },
+    {
+     "key": "look-when-queue-empty",
+     "utc": "2026-12-16T04:36Z",
+     "by": "supervising session (owner, 15 Dec 22:15 Chicago)",
+     "change": "planner/fallback rests 3 h then 6 h (was 12 h doubling to 96) and its rest of 15-16 Dec is lifted; twelve lens clocks spread through the week (all sixteen carried Sunday night's stamps); standing rule CAPACITY and project_discovery.how reworded: an empty queue brings the opportunity look, not the close",
+     "number": "discovery hours a day and the share that found nothing (efficiency: time_hours.by_kind discovery, lab and their nothing-found rows); conclusions of the look that added a task; lens looks a day; what the added tasks were (page, placement, partner, search)",
+     "before": "14 Dec (lab always on): 7.5 h of discovery, 5.3 h of it found nothing, 60 lens sprints. 15 Dec (on cadence): 0.2 h of discovery in 5.5 session hours, one lens look, one opportunity look of 27 minutes that found two things; two gaps of 225 and 157 minutes with nothing allowed",
+     "expect": "1 to 2.5 hours of discovery a day, under a third of it empty, at least one conclusion in two adding a task, and by 19 Dec at least one added task that is not a new page. KEEP then. TIGHTEN (rests 6 and 12) if discovery that found nothing passes a quarter of session time on two days. LOOSEN (rests 2 and 4) if the look keeps paying and gaps over two hours remain while it rests",
+     "read_on": "2026-12-19"
     }
    ],
    "days": [
@@ -63742,6 +63806,42 @@
      "procedure_chars_read": 2100204,
      "per_session_chars": 143636,
      "deliverables_per_session_hour": 8.93
+    },
+    {
+     "day_to_utc": "2026-12-16T04:00Z",
+     "sessions": 18,
+     "runtime_hours": 5.52,
+     "median_minutes": 11,
+     "under_30": 12,
+     "built_hours": 5.28,
+     "nothing_found_hours": 0.05,
+     "closing_hours": 0.3,
+     "stock_added": 0,
+     "tasks_completed": 74,
+     "deliverables": 79,
+     "status_chars": 773709,
+     "status_calls": 45,
+     "refusals": 13,
+     "holds": 0,
+     "stop_reasons": {
+      "no-worthwhile-work": 12,
+      "context-full": 6
+     },
+     "sessions_by_core": {
+      "5": 18
+     },
+     "annex_reads": {
+      "monitor": 5,
+      "build": 10,
+      "keep": 11,
+      "review": 10,
+      "outreach": 4,
+      "fallback": 3,
+      "package": 3
+     },
+     "procedure_chars_read": 907239,
+     "per_session_chars": 138185,
+     "deliverables_per_session_hour": 14.32
     }
    ],
    "core_chars": {
@@ -64045,6 +64145,10 @@
    "utc": "2026-12-15T23:07Z",
    "words": "Approved. You may cite nssc.org as a primary source for North Shore Senior Center's own services, contact information, eligibility requirements, and programs. Going forward, you may independently cite official websites of government agencies, nonprofit organizations, and service providers when verifying factual information about their own programs and services. Distinguish legitimate factual citations from promotional backlinks, commercial endorsements, paid placements, and reciprocal link arrangements. Those arrangements still require my explicit approval. When an official government directory conflicts with the organization directly administering the service, investigate the discrepancy and prioritize the most current verified information. Since this is the third correction originating from a government directory, incorporate the lesson into our existing continuous improvement system. Apply it to relevant existing guides without creating unnecessary recurring work. Continue operating autonomously.",
    "applied": "2026-12-15 by the worker (ACQ-1131): nssc.org added to PRIMARY_HOSTS on review PR #343 (commit 2e0feb2), the centre's own caregiver-support line leads on four guides, the pay plan and the printable; reader check ACQ-1133."
+  },
+  {
+   "utc": "2026-12-16T04:15Z",
+   "words": "Today's worker operated for approximately 5.5 hours out of its available 16-hour window. While I appreciate the improved efficiency, I want to ensure we haven't overcorrected from excessive activity to excessive inactivity. When existing tasks are exhausted, the worker should proactively identify, evaluate, and pursue new opportunities that advance our business objectives, particularly customer acquisition, organic traffic, distribution, and professional relationships. Do not manufacture meaningless tasks to fill time. However, do not treat an exhausted queue or existing research cadence as evidence that no valuable opportunities exist. Review today's idle periods, determine whether any meaningful opportunities were missed because of overly restrictive operating rules, and independently implement evidence-based improvements where appropriate. The objective is to maximize meaningful business outcomes within our available resources, not minimize runtime or maximize task counts. Preserve our existing safeguards and continue operating autonomously."
   }
  ],
  "strategy": {
