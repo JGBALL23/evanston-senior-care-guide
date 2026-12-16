@@ -829,6 +829,36 @@
    "done_when": "one commit with the addition, checks and quotecheck passing, and a reader check 'Corrections verified' in the packet",
    "status": "ready",
    "found_utc": "2026-12-16T15:19Z"
+  },
+  {
+   "id": "ACQ-1180",
+   "key": "privacy-notice-independent-read-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "INDEPENDENT READ of pull request #362 (privacy notice: the short tags in links; the owner approved correcting the disclosure on 16 Dec 2026, his words in owner_decisions 2026-12-16T15:05Z). FIRST read ANNEX review. You did not write this text: read it as a stranger would. For EACH new or changed sentence of staged/privacy.html in that pull request (three new paragraphs before 'What exactly is counted?', the first list item, the sentence on the steps that carry the note, the date) say TRUE or NOT TRUE with the line of code or the file that shows it: app.js (channel(), the click handler, every beacon built with ?s=), nav.js (token(), LANDINGS), build-guides.py (the share lines, the g- tags), the tagged PDFs and the .ics under _dist/downloads, and your own monitoring AS THE RULE VISITORS' PRIVACY NOW SETS IT (totals only). Also answer: (a) is any tag kind in use, anywhere we put links, that the sentence on our own links does not cover; (b) does any get-topk list you use show something about one visitor (an address, a place); (c) does the home page or any other page say something about counting that the new text contradicts. ONE comment on pull request #362 and a copy under ops/reviews/. Change nothing in the pull request and merge nothing: the supervising session corrects and merges. Where a sentence is NOT TRUE, say what would be true.",
+   "evidence": "The notice said the arrival note is 'direct' or the name of a site that linked here; channel() and token() take utm_source, then ref, first. Pull request #362 holds the corrected text and a table of what each sentence was checked against. The author must not be its only reader.",
+   "expected_tour_acquisition_value": "None directly: it keeps the privacy notice true, which the tour form's consent rests on.",
+   "executor": "worker (reads and comments; changes nothing)",
+   "done_when": "the comment is on pull request #362 with every sentence marked and the three questions answered.",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:23Z"
+  },
+  {
+   "id": "ACQ-1181",
+   "key": "monitoring-totals-only-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "MONITORING ON TOTALS ONLY (rule VISITORS' PRIVACY, 16 Dec 2026; the reason is in ops/operator/NEXT.md section 5). FIRST read ANNEX monitor. In ONE commit on the state branch: (1) ops/research/tag_read.py: the request-detail path goes (the script takes topk files only; the stored crawler address hash goes with it) and its text says visits, not visitors; (2) cloud.json: metrics.guide_landing_read and the PDF read notes no longer tell anyone to fetch get-request-detail; metrics.genuine_detail becomes one line of counts with no place, device or clock time of a single visit; scoreboard.note says that from 16 Dec 2026 the rows hold visits read from totals; (3) ops/research/monitoring-vs-notice-2026-12-16.md: every Netlify query the monitor pass uses (name, filter, what one row of its answer holds) and for each whether it is a total or shows one visitor; and anything else you read about visitors that the privacy page does not describe: say it plainly and propose nothing that adds tracking. Then run one monitor pass under the rule and note in the file what could no longer be told apart. The annex text is the supervising session's (core 5.1). Nothing on the site changes.",
+   "evidence": "tag_read.py counts distinct (address, agent) pairs from get-request-detail; metrics.genuine_detail of 16 Dec named an area and a minute for single visits. The privacy page and the home page say the site counts actions, not people.",
+   "expected_tour_acquisition_value": "None directly: the counts by tag and source go on, as visits; the page and the practice agree.",
+   "executor": "worker (state branch only)",
+   "done_when": "the commit is pushed, the file lists every query, and one monitor pass ran under the rule.",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:23Z"
   }
  ],
  "completed": [
