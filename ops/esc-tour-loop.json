@@ -826,21 +826,6 @@
    "done_when": "the comment is on pull request #362 with every sentence marked and the three questions answered.",
    "status": "ready",
    "found_utc": "2026-12-16T15:23Z"
-  },
-  {
-   "id": "ACQ-1181",
-   "key": "monitoring-totals-only-20261216",
-   "workstream": "conversion",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "MONITORING ON TOTALS ONLY (rule VISITORS' PRIVACY, 16 Dec 2026; the reason is in ops/operator/NEXT.md section 5). FIRST read ANNEX monitor. In ONE commit on the state branch: (1) ops/research/tag_read.py: the request-detail path goes (the script takes topk files only; the stored crawler address hash goes with it) and its text says visits, not visitors; (2) cloud.json: metrics.guide_landing_read and the PDF read notes no longer tell anyone to fetch get-request-detail; metrics.genuine_detail becomes one line of counts with no place, device or clock time of a single visit; scoreboard.note says that from 16 Dec 2026 the rows hold visits read from totals; (3) ops/research/monitoring-vs-notice-2026-12-16.md: every Netlify query the monitor pass uses (name, filter, what one row of its answer holds) and for each whether it is a total or shows one visitor; and anything else you read about visitors that the privacy page does not describe: say it plainly and propose nothing that adds tracking. Then run one monitor pass under the rule and note in the file what could no longer be told apart. The annex text is the supervising session's (core 5.1). Nothing on the site changes.",
-   "evidence": "tag_read.py counts distinct (address, agent) pairs from get-request-detail; metrics.genuine_detail of 16 Dec named an area and a minute for single visits. The privacy page and the home page say the site counts actions, not people.",
-   "expected_tour_acquisition_value": "None directly: the counts by tag and source go on, as visits; the page and the practice agree.",
-   "executor": "worker (state branch only)",
-   "done_when": "the commit is pushed, the file lists every query, and one monitor pass ran under the rule.",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:23Z"
   }
  ],
  "completed": [
@@ -31011,6 +30996,28 @@
     "ref": "c4f064f (PR #347)"
    },
    "done_utc": "2026-12-16T15:24Z"
+  },
+  {
+   "id": "ACQ-1181",
+   "key": "monitoring-totals-only-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "MONITORING ON TOTALS ONLY (rule VISITORS' PRIVACY, 16 Dec 2026; the reason is in ops/operator/NEXT.md section 5). FIRST read ANNEX monitor. In ONE commit on the state branch: (1) ops/research/tag_read.py: the request-detail path goes (the script takes topk files only; the stored crawler address hash goes with it) and its text says visits, not visitors; (2) cloud.json: metrics.guide_landing_read and the PDF read notes no longer tell anyone to fetch get-request-detail; metrics.genuine_detail becomes one line of counts with no place, device or clock time of a single visit; scoreboard.note says that from 16 Dec 2026 the rows hold visits read from totals; (3) ops/research/monitoring-vs-notice-2026-12-16.md: every Netlify query the monitor pass uses (name, filter, what one row of its answer holds) and for each whether it is a total or shows one visitor; and anything else you read about visitors that the privacy page does not describe: say it plainly and propose nothing that adds tracking. Then run one monitor pass under the rule and note in the file what could no longer be told apart. The annex text is the supervising session's (core 5.1). Nothing on the site changes.",
+   "evidence": "tag_read.py counts distinct (address, agent) pairs from get-request-detail; metrics.genuine_detail of 16 Dec named an area and a minute for single visits. The privacy page and the home page say the site counts actions, not people.",
+   "expected_tour_acquisition_value": "None directly: the counts by tag and source go on, as visits; the page and the practice agree.",
+   "executor": "worker (state branch only)",
+   "done_when": "the commit is pushed, the file lists every query, and one monitor pass ran under the rule.",
+   "status": "done",
+   "found_utc": "2026-12-16T15:23Z",
+   "result": "Monitoring on totals only, one commit: tag_read.py reads get-topk files only (refuses request-detail input; crawler address hashes and distinct (address, agent) counting removed; output says visits); cloud.json guide_landing_read, pdf_tag_read and pdf_opens_read no longer tell anyone to fetch get-request-detail or get-request-logs; genuine_detail is one counts line; scoreboard.note marks the series break (visits from 16 Dec); place words removed from two older texts. ops/research/monitoring-vs-notice-2026-12-16.md lists every query (13 rows: total or one visitor; client_address, connection_address, request logs and detail marked ONE VISITOR, not used) and what else had been read about visitors. One monitor pass under the rule, 09:15Z-15:25Z: 2 visits (landed, direct), 0 tour-path steps, 0 tour requests; four things that can no longer be told apart are listed.",
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/research/monitoring-vs-notice-2026-12-16.md"
+   },
+   "done_utc": "2026-12-16T15:27Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -31021,7 +31028,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1179 done 2026-12-16T15:24Z: Applied the reader's recommended addition to the live VA guide on #347: services only some Community Living Centers provide, and 'Not all VA Community Living C…",
+ "last_verified_action": "ACQ-1181 done 2026-12-16T15:27Z: Monitoring on totals only, one commit: tag_read.py reads get-topk files only (refuses request-detail input; crawler address hashes and distinct (address, agent…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32060,7 +32067,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:24Z",
+   "utc": "2026-12-16T15:27Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -32072,15 +32079,16 @@
     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
     "correction:4925da0 (PR #347)",
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "correction:c4f064f (PR #347)"
+    "correction:c4f064f (PR #347)",
+    "data:ops/research/monitoring-vs-notice-2026-12-16.md"
    ],
    "time_s": {
-    "tasks": 1293,
+    "tasks": 1450,
     "planning": 329,
     "projects": 27
    },
-   "mark_utc": "2026-12-16T15:24:29Z",
-   "productive_min": 7
+   "mark_utc": "2026-12-16T15:27:06Z",
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
