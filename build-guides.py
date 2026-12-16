@@ -113,20 +113,22 @@ F = {
     "hospice_zero": "$0",
     "hospice_rx_copay": "$5",
     "hospice_respite_coins": "5%",
-    "va_mapr_basic_single": "$17,441",
-    "va_mapr_hb_single": "$21,313",
-    "va_mapr_aa_single": "$29,093",
-    "va_mapr_basic_1dep": "$22,839",
-    "va_mapr_hb_1dep": "$26,710",
-    "va_mapr_aa_1dep": "$34,488",
-    "va_networth_limit": "$163,699",
+    # VA.gov Veterans and Survivors Pension rate tables, "Date of cost-of-living
+    # increase: December 1, 2026", read 16 Dec 2026 (ESCG worker ACQ-076).
+    "va_mapr_basic_single": "$18,069",
+    "va_mapr_hb_single": "$22,081",
+    "va_mapr_aa_single": "$30,141",
+    "va_mapr_basic_1dep": "$23,662",
+    "va_mapr_hb_1dep": "$27,672",
+    "va_mapr_aa_1dep": "$35,730",
+    "va_networth_limit": "$169,593",
     "va_nh_medicaid_rate": "$90",
-    "va_survivor_basic_single": "$11,699",
-    "va_survivor_hb_single": "$14,298",
-    "va_survivor_aa_single": "$18,697",
-    "va_survivor_basic_1dep": "$15,311",
-    "va_survivor_hb_1dep": "$17,902",
-    "va_survivor_aa_1dep": "$22,304",
+    "va_survivor_basic_single": "$12,121",
+    "va_survivor_hb_single": "$14,813",
+    "va_survivor_aa_single": "$19,371",
+    "va_survivor_basic_1dep": "$15,863",
+    "va_survivor_hb_1dep": "$18,547",
+    "va_survivor_aa_1dep": "$23,107",
     # 2026 Part B deductible, Medicare.gov costs page, read 17 Nov 2026.
     "partB_deductible": "$283",
     # 2027 amounts, printed in brackets beside the 2026 ones on Medicare.gov's
@@ -4078,7 +4080,8 @@ GUIDES = [
         "bridge": ("Qualifying for a VA pension tells you that your parent can get help "
                "paying for care. It does not tell you which level of care their health "
                "actually calls for."),
-        "reviewed": "2026-10-29",
+        "reviewed": "2026-12-16",
+        "listed": "2026-10-29",
         "title": "Does the VA Pay for Senior Care? Aid and Attendance, Explained",
         "h1": "Does the VA pay for senior care? Aid and Attendance, explained",
         "desc": ("A wartime veteran with no dependents can get at most "
@@ -4164,7 +4167,7 @@ GUIDES = [
             ]),
             ("The published rate is a ceiling, not a check", [
                 "<p>VA.gov&rsquo;s rate tables (current as of the cost-of-living increase "
-                "effective 1 December 2025) give the <strong>Maximum Annual Pension "
+                "effective 1 December 2026) give the <strong>Maximum Annual Pension "
                 "Rate</strong>, or MAPR &mdash; the most a veteran with no dependents can "
                 "be paid, before their own income is subtracted:</p>",
                 "<ul class=\"res__list\">"
@@ -4197,8 +4200,8 @@ GUIDES = [
                 "not the bill. Aid and Attendance is a contribution toward care costs, "
                 "and it is not a program that pays for assisted living.</p>",
                 "<p>Net worth is capped separately, at <strong>" + F["va_networth_limit"] +
-                "</strong> for the period running 1 December 2025 through 30 November "
-                "2026, and it includes a spouse&rsquo;s net worth too. A house, a car and "
+                "</strong> for the period running 1 December 2026 through 30 November "
+                "2027, and it includes a spouse&rsquo;s net worth too. A house, a car and "
                 "most home furnishings are excluded.</p>",
                 "<p>One figure worth knowing even though it is not the MAPR: a veteran "
                 "with no dependents who is already a patient in a Medicaid-covered nursing "
