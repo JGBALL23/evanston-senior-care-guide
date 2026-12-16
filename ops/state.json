@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-16T09:54Z",
-  "last_run_utc": "2026-12-16T09:54Z",
+  "updated_utc": "2026-12-16T15:47Z",
+  "last_run_utc": "2026-12-16T15:47Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -729,7 +729,6 @@
     ]
   },
   "log": [
-    "2026-12-11T18:40Z supervising session: PR #269 (one navigation on every page, phone wrap fix) merged as f03f0c40 after the full test set; live check 19:45Z",
     "2026-12-11T19:05Z supervising session: owner asked to publish now; publish task fired (not a hand deploy), f03f0c40 live 18:59Z (task verified 62 pages); supervising check 92 of 92 files equal; the 19:27Z run finds main already live and does nothing",
     "2026-12-11T22:20Z supervising session EVENING BLOCK: 1 reply from a person (Palatine library asked what we wanted: answered), DHH closing note, 2-1-1 staff confirmed the record live (thanked), final bounce of fm-1208-13 recorded; fb-nsh-1210 approved and visible; no daily feed scan (weekly keyword search on Mondays)",
     "2026-12-11T23:06Z supervising session, on the owner's word of 22:36Z (\"approximately 16 hours of meaningful autonomous work per day\"): worker's day back to 16 hours (was 6 since 10 Dec, the supervising session's wrong reading); helper v4.9: operator stock under 150 prepared items is eligible work, the lab is always on and a sprint records what it built, no fixed waits between sessions; Make scenario ESCG Usage Limit Watch emails the owner at a refused start, a session that never reports or a reported usage limit; nothing is bought",
@@ -768,7 +767,8 @@
     "2026-12-15T16:41Z supervising session: package #328 live 16:32Z and checked (242 of 242 files equal the build, sitemap 111); IndexNow accepted 37 addresses; Search Console: indexing requested for the 2 new guides, sitemap submitted and read with 111 pages. The day's one efficiency change: the package window now opens at 14:00 UTC (one cut instead of seven). Form fm-1215p02 not submitted (a patient intake form).",
     "2026-12-15T22:00Z supervising session: North Shore Senior Center said (20:22Z) that our Caregiver Resource Center line is inaccurate and offered copy; answered 22:03Z; correction task for the worker (priority 1, existing source hosts only). The state's list still reads as we quote it.",
     "2026-12-15T22:03Z supervising session, evening block 15 Dec: NSSC correction answered (record above); SAM said no (closed); CJE's address is an unmonitored mailbox; 48th Ward auto-acknowledgement; a law-firm outreach link request for the elder abuse guide: not answered, no link. Facebook: identity ok, no comments; fb-wnk-1213 back in admin review (pending). Worker woken for the NSSC correction.",
-    "2026-12-16T09:54Z supervising session, DAILY CHECK 16 Dec: the worker's window of 15 Dec was 5.5 hours in 17 sessions, no fault; two night watches, site up; inbox empty for 12 hours; the citation is live; Brave Search has the site (five pages, its submit form runs a captcha: not used); verdicts quotecheck-out kept, evening-tail measure retired; the worker's inbox proposal accepted (a method line)."
+    "2026-12-16T09:54Z supervising session, DAILY CHECK 16 Dec: the worker's window of 15 Dec was 5.5 hours in 17 sessions, no fault; two night watches, site up; inbox empty for 12 hours; the citation is live; Brave Search has the site (five pages, its submit form runs a captcha: not used); verdicts quotecheck-out kept, evening-tail measure retired; the worker's inbox proposal accepted (a method line).",
+    "2026-12-16T15:47Z supervising session, day block 16 Dec: package #357 merged 15:30Z (main 6a9b255a, tree 798f6b44 = the tested tree; all suites, the pay plan and the browser gate 381 of 381; 207 of 207 quotations by my own fetch). Eleven follow-ups sent in their threads 15:35-15:41Z (six ranked-page questions to offices asked on 7 and 8 Dec, four to offices of 9 Dec, one newsletter note), no delivery notice; em-1207vk held for good (its question is answered on the department's own page). No Facebook post was due. The privacy notice's correction is pull request #362."
   ],
   "next_actions": [
     "Fri 11 Dec 15:10Z day run: read the citation page, then the send round in the order of outreach.next (elected offices without the line first; at most 50; three a day to one large domain; stop for the day at the second bounce); contact forms only where a phone number is not demanded; the reply rate per version goes to the owner that day. No Facebook post: the question posts are stopped; one lead scan a day in the evening run.",
@@ -1036,81 +1036,74 @@
       "live_check": "ten pages fetched: the five that name Westminster Place carry the full footer and state the employment; the general pages carry the default line alone and do not mention Westminster Place; the three printables are byte-identical to main"
     },
     "last_package": {
-      "pr": 328,
-      "merged_utc": "2026-12-15T15:29Z",
-      "main": "270e32a3",
-      "tree": "f18246cc",
-      "head": "bcfd4f70 = the worker's seventh cut 83d554ff plus ONE commit of the supervising session",
-      "correction_on_top": "adult-day-care-medicare-illinois-va: the sentence added by #325 quoted the VA's Adult Day Health Care page in its wording before the page's update of 14 Dec 2026 ('Examples include help with bathing, dressing, or fixing meals.'); the page, 'Last updated December 14, 2026', reads '... activities of daily living, such as bathing, dressing, eating, and using the bathroom.' Corrected in build-guides.py and the rebuilt page; nothing else changed",
-      "suites": "all pass on the exact tree: build reproduces _dist with 111 URLs, 22 suites (test.js 821; check-guides.js 8673; the payment tool's 14,336 answer combinations; the seven sheet tests) and tools/test_pay_plan.js",
-      "browser_gate": "381 of 381 (run by the supervising session, outside the suites)",
+      "pr": 357,
+      "merged_utc": "2026-12-16T15:30Z",
+      "main": "6a9b255a",
+      "tree": "798f6b44",
+      "head": "7f6185a5, the worker's cut, merged as it stood",
+      "suites": "all pass on the exact tree: build reproduces _dist with 115 URLs, the suites (test.js 821; check-guides.js 8979; the sheet tests with the new move-out sheet) and tools/test_pay_plan.js (699,854 checks)",
+      "browser_gate": "381 of 381 (run by the supervising session)",
       "new_guides": [
-        "assisted-living-doctors-illinois",
-        "younger-onset-dementia-care-illinois"
+        "adult-day-care-evanston",
+        "parent-smokes-assisted-living-nursing-home-illinois",
+        "religious-practice-assisted-living-illinois",
+        "who-qualifies-for-assisted-living-illinois"
       ],
       "new_downloads": [
-        "/downloads/assisted-living-rate-letter-checklist.pdf",
-        "/downloads/hospital-discharge-questions.pdf"
+        "/downloads/assisted-living-move-out-notice-checklist.pdf"
       ],
       "changed_urls": [
-        "/downloads/assisted-living-rate-letter-checklist.pdf",
-        "/downloads/hospital-discharge-questions.pdf",
-        "/guides/assisted-living-doctors-illinois/",
-        "/guides/younger-onset-dementia-care-illinois/",
-        "/assisted-living-evanston/",
-        "/downloads/about-my-parent-tour-sheet.pdf",
+        "/downloads/assisted-living-move-out-notice-checklist.pdf",
+        "/guides/adult-day-care-evanston/",
+        "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
+        "/guides/religious-practice-assisted-living-illinois/",
+        "/guides/who-qualifies-for-assisted-living-illinois/",
         "/downloads/evanston-who-to-call.pdf",
-        "/downloads/holiday-visit-first-steps.pdf",
-        "/downloads/senior-living-planner.pdf",
         "/guides/adult-day-care-medicare-illinois-va/",
-        "/guides/assisted-living-staffing-night-illinois/",
-        "/guides/dementia-evaluation-parent-illinois/",
+        "/guides/assisted-living-come-and-go-illinois/",
+        "/guides/assisted-living-doctors-illinois/",
+        "/guides/assisted-living-move-in-specials-illinois/",
+        "/guides/camera-in-assisted-living-room-illinois/",
+        "/guides/dementia-evenings-getting-harder-illinois/",
         "/guides/evanston-respite-care/",
-        "/guides/home-modifications-stair-lift-ramp-illinois/",
+        "/guides/evanston-who-to-call/",
         "/guides/how-long-to-move-into-assisted-living-illinois/",
-        "/guides/illinois-care-facility-complaint/",
-        "/guides/illinois-medicaid-prepaid-funeral/",
+        "/guides/illinois-assisted-living-involuntary-move-out/",
+        "/guides/illinois-elder-abuse-reporting/",
+        "/guides/illinois-family-caregiver-support-program/",
+        "/guides/illinois-home-delivered-meals/",
+        "/guides/illinois-medicaid-long-term-care/",
+        "/guides/illinois-medicaid-pending-nursing-home/",
+        "/guides/illinois-pace-program/",
         "/guides/illinois-parent-unsafe-driving-family-report/",
-        "/guides/illinois-senior-health-insurance-program/",
         "/guides/illinois-who-to-call/",
         "/guides/",
-        "/guides/levels-of-senior-care-explained/",
-        "/guides/life-insurance-pay-for-assisted-living-illinois/",
-        "/guides/medicare-guide-model-dementia-care/",
-        "/guides/noticed-changes-in-parent-holiday-visit/",
-        "/guides/nursing-homes-evanston/",
-        "/guides/parent-belongings-moving-assisted-living-evanston/",
-        "/guides/parent-nursing-home-assisted-living-closing-illinois/",
-        "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
-        "/guides/pay-for-memory-care-illinois/",
+        "/guides/lgbtq-parent-assisted-living-illinois/",
+        "/guides/medicare-durable-medical-equipment-coverage/",
         "/guides/talk-to-parent-about-assisted-living-illinois/",
         "/guides/tour-assisted-living-holiday-week-evanston/",
         "/guides/va-aid-and-attendance-benefit/",
-        "/guides/va-home-based-primary-care-and-aide/",
-        "/guides/va-nursing-home-and-respite-care/",
         "/guides/va-veteran-directed-care-program/",
-        "/guides/what-illinois-assisted-living-must-provide/"
+        "/guides/what-illinois-assisted-living-must-provide/",
+        "/sourcing/"
       ],
       "indexnow_first": [
-        "/downloads/assisted-living-rate-letter-checklist.pdf",
-        "/downloads/hospital-discharge-questions.pdf",
-        "/guides/assisted-living-doctors-illinois/",
-        "/guides/younger-onset-dementia-care-illinois/"
+        "/downloads/assisted-living-move-out-notice-checklist.pdf",
+        "/guides/adult-day-care-evanston/",
+        "/guides/parent-smokes-assisted-living-nursing-home-illinois/",
+        "/guides/religious-practice-assisted-living-illinois/",
+        "/guides/who-qualifies-for-assisted-living-illinois/"
       ],
-      "content": "two new guides (do Illinois assisted living communities have doctors; dementia that began before 65); two new one-page printables (rate increase letter checklist; questions before the discharge day); corrections to six live guides after VA.gov's and HFS's changes (VA adult day, home aide, respite and Veteran Directed Care wording; Medicaid's retroactive months from 1 January 2027; the 2026 AABD asset limit); 2027 law updates (supportive living residents under Adult Protective Services; coverage of Alzheimer's treatments); new sections (emergency respite; rides after the car keys go; a parent with dementia moving to memory care; where Evanston families apply for Medicaid long-term care); a named next step under the short answer on ten more guides; the sibling share line on the holiday-week touring guide and a share button on the six-question result; the Evanston assisted living page's title; the six printables' tour line now carries each sheet's own tag",
+      "content": "four new guides (adult day care near Evanston; who an Illinois assisted living may accept and keep; a parent who smokes; kosher, halal or the Sabbath in assisted living); the VA pension guide on the rates VA posted for 1 December 2026 (and the payment tool's three VA figures); corrections: North Shore Senior Center's own caregiver line on five pages and the who-to-call sheet, the PACE guide's quotation, supportive living residents under Adult Protective Services from 1 January 2027, the Evanston group-dining closure, home oxygen under Medicare; a section on care an assisted living may not take on; the move-out guide's title; a named next step on six more guides; a one-page move-out notice checklist",
       "check_changes_accepted": [
-        "test.js and check-guides.js unchanged (PRIMARY_HOSTS untouched)",
-        "tools/test_who_to_call_pdf.py, test_planner_pdf.py, test_holiday_visit_pdf.py, test_move_in_profile_pdf.py: the tour line's address re-pinned from untagged to the sheet's own tag (ACQ-1085), each with a dated comment",
-        "tools/test_rate_letter_pdf.py and tools/test_discharge_questions_pdf.py: new tests for the two new printables"
+        "check-guides.js: PRIMARY_HOSTS gains nssc.org (the owner's yes of 15 Dec 2026, for the center's own services only) with its name on the methodology page; the footnote-exception list re-pinned for the meals and medical-equipment guides (both named in #341 and #343)",
+        "tools/test_move_out_notice_pdf.py: a new test for the new sheet",
+        "test.js untouched"
       ],
-      "quotations": "258 on the 13 guide pages with new or changed text, all found by the supervising session's own fetch of 15 Dec after the one correction (the statute, rule and Public Act pages through ftp.ilga.gov); the figures and phone numbers of the changed passages stand on a cited page",
-      "privacy_read": "#330 and #338 read against staged/privacy.html, 'How visits are counted': no sentence is made untrue. The printables' tour links use the ?ref= arrival note that tagged links already carry and 'submit the form' is on the notice's list; the share button sends nothing to the site. The tour checklist's own untagged tour line (the owner's) is unchanged",
-      "held_out": "#339 (conflict with #337; the worker's ACQ-1113) goes into the next package; #307 stays open and held (line C)",
-      "note": "#328 merged as it stood plus the one commit; no new pull request was needed (a fast-forward push onto the package branch, no force-push)",
-      "live_checked_utc": "2026-12-15T16:37Z",
-      "live_check": "published 16:32Z by the publish task (deploy 6b216b91); 242 of 242 built files equal the live site (111 pages and 131 other files), no difference; one general footer on 111 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 111",
-      "announced": "IndexNow 16:38Z: 37 addresses (2 new guides, 2 new printables, 33 changed pages and sheets), the four new ones answering 200 first; HTTP 200. Search Console 16:39 to 16:45Z: each of the two new guides was unknown to Google and indexing was requested (both confirmed: added to a priority crawl queue); sitemap submitted again and read at once with 111 pages",
-      "announced_utc": "2026-12-15T16:41Z"
+      "quotations": "207 on the fifteen guide pages with new or changed text, all found by the supervising session's own fetch of 16 Dec (statute and rule pages through ftp.ilga.gov); Public Act 104-0674 read in full text (supportive living struck from the list) and its effective date on the bill's status page; every VA rate and the net worth limit found on VA.gov's pages; the State's adult day rates and the City's numbers found on their pages",
+      "privacy_read": "no script, beacon, form field or stored value changes; the new sheet's guide link carries sheet-moveout, a tag of a kind the notice names from 16 Dec (pull request #362); six more guides carry the g- page tag",
+      "held_out": "#356, #344, #345, #346 (test-line collisions, the worker rebases them); #307 stays open and held (line C)",
+      "note": "merged as it stood; no correcting commit was needed"
     },
     "corrections_1208": {
       "pr": 240,
@@ -1415,6 +1408,83 @@
       "live_check": "published 16:32Z by the publish task (deploy 6b2019e9); 238 of 238 built files equal the live site (109 pages and 129 other files), no difference; one general footer on 109 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 109",
       "announced": "IndexNow 16:34Z: 49 addresses (4 new guides, the new printable, 44 changed pages), each answering 200 first; HTTP 200. Search Console 16:36 to 16:44Z: each of the four new guides was unknown to Google and indexing was requested (all four confirmed: added to a priority crawl queue); sitemap submitted again and read at once with 109 pages",
       "announced_utc": "2026-12-14T16:42Z"
+    },
+    "last_package_328": {
+      "pr": 328,
+      "merged_utc": "2026-12-15T15:29Z",
+      "main": "270e32a3",
+      "tree": "f18246cc",
+      "head": "bcfd4f70 = the worker's seventh cut 83d554ff plus ONE commit of the supervising session",
+      "correction_on_top": "adult-day-care-medicare-illinois-va: the sentence added by #325 quoted the VA's Adult Day Health Care page in its wording before the page's update of 14 Dec 2026 ('Examples include help with bathing, dressing, or fixing meals.'); the page, 'Last updated December 14, 2026', reads '... activities of daily living, such as bathing, dressing, eating, and using the bathroom.' Corrected in build-guides.py and the rebuilt page; nothing else changed",
+      "suites": "all pass on the exact tree: build reproduces _dist with 111 URLs, 22 suites (test.js 821; check-guides.js 8673; the payment tool's 14,336 answer combinations; the seven sheet tests) and tools/test_pay_plan.js",
+      "browser_gate": "381 of 381 (run by the supervising session, outside the suites)",
+      "new_guides": [
+        "assisted-living-doctors-illinois",
+        "younger-onset-dementia-care-illinois"
+      ],
+      "new_downloads": [
+        "/downloads/assisted-living-rate-letter-checklist.pdf",
+        "/downloads/hospital-discharge-questions.pdf"
+      ],
+      "changed_urls": [
+        "/downloads/assisted-living-rate-letter-checklist.pdf",
+        "/downloads/hospital-discharge-questions.pdf",
+        "/guides/assisted-living-doctors-illinois/",
+        "/guides/younger-onset-dementia-care-illinois/",
+        "/assisted-living-evanston/",
+        "/downloads/about-my-parent-tour-sheet.pdf",
+        "/downloads/evanston-who-to-call.pdf",
+        "/downloads/holiday-visit-first-steps.pdf",
+        "/downloads/senior-living-planner.pdf",
+        "/guides/adult-day-care-medicare-illinois-va/",
+        "/guides/assisted-living-staffing-night-illinois/",
+        "/guides/dementia-evaluation-parent-illinois/",
+        "/guides/evanston-respite-care/",
+        "/guides/home-modifications-stair-lift-ramp-illinois/",
+        "/guides/how-long-to-move-into-assisted-living-illinois/",
+        "/guides/illinois-care-facility-complaint/",
+        "/guides/illinois-medicaid-prepaid-funeral/",
+        "/guides/illinois-parent-unsafe-driving-family-report/",
+        "/guides/illinois-senior-health-insurance-program/",
+        "/guides/illinois-who-to-call/",
+        "/guides/",
+        "/guides/levels-of-senior-care-explained/",
+        "/guides/life-insurance-pay-for-assisted-living-illinois/",
+        "/guides/medicare-guide-model-dementia-care/",
+        "/guides/noticed-changes-in-parent-holiday-visit/",
+        "/guides/nursing-homes-evanston/",
+        "/guides/parent-belongings-moving-assisted-living-evanston/",
+        "/guides/parent-nursing-home-assisted-living-closing-illinois/",
+        "/guides/parkinsons-assisted-living-or-nursing-home-illinois/",
+        "/guides/pay-for-memory-care-illinois/",
+        "/guides/talk-to-parent-about-assisted-living-illinois/",
+        "/guides/tour-assisted-living-holiday-week-evanston/",
+        "/guides/va-aid-and-attendance-benefit/",
+        "/guides/va-home-based-primary-care-and-aide/",
+        "/guides/va-nursing-home-and-respite-care/",
+        "/guides/va-veteran-directed-care-program/",
+        "/guides/what-illinois-assisted-living-must-provide/"
+      ],
+      "indexnow_first": [
+        "/downloads/assisted-living-rate-letter-checklist.pdf",
+        "/downloads/hospital-discharge-questions.pdf",
+        "/guides/assisted-living-doctors-illinois/",
+        "/guides/younger-onset-dementia-care-illinois/"
+      ],
+      "content": "two new guides (do Illinois assisted living communities have doctors; dementia that began before 65); two new one-page printables (rate increase letter checklist; questions before the discharge day); corrections to six live guides after VA.gov's and HFS's changes (VA adult day, home aide, respite and Veteran Directed Care wording; Medicaid's retroactive months from 1 January 2027; the 2026 AABD asset limit); 2027 law updates (supportive living residents under Adult Protective Services; coverage of Alzheimer's treatments); new sections (emergency respite; rides after the car keys go; a parent with dementia moving to memory care; where Evanston families apply for Medicaid long-term care); a named next step under the short answer on ten more guides; the sibling share line on the holiday-week touring guide and a share button on the six-question result; the Evanston assisted living page's title; the six printables' tour line now carries each sheet's own tag",
+      "check_changes_accepted": [
+        "test.js and check-guides.js unchanged (PRIMARY_HOSTS untouched)",
+        "tools/test_who_to_call_pdf.py, test_planner_pdf.py, test_holiday_visit_pdf.py, test_move_in_profile_pdf.py: the tour line's address re-pinned from untagged to the sheet's own tag (ACQ-1085), each with a dated comment",
+        "tools/test_rate_letter_pdf.py and tools/test_discharge_questions_pdf.py: new tests for the two new printables"
+      ],
+      "quotations": "258 on the 13 guide pages with new or changed text, all found by the supervising session's own fetch of 15 Dec after the one correction (the statute, rule and Public Act pages through ftp.ilga.gov); the figures and phone numbers of the changed passages stand on a cited page",
+      "privacy_read": "#330 and #338 read against staged/privacy.html, 'How visits are counted': no sentence is made untrue. The printables' tour links use the ?ref= arrival note that tagged links already carry and 'submit the form' is on the notice's list; the share button sends nothing to the site. The tour checklist's own untagged tour line (the owner's) is unchanged",
+      "held_out": "#339 (conflict with #337; the worker's ACQ-1113) goes into the next package; #307 stays open and held (line C)",
+      "note": "#328 merged as it stood plus the one commit; no new pull request was needed (a fast-forward push onto the package branch, no force-push)",
+      "live_checked_utc": "2026-12-15T16:37Z",
+      "live_check": "published 16:32Z by the publish task (deploy 6b216b91); 242 of 242 built files equal the live site (111 pages and 131 other files), no difference; one general footer on 111 pages, the tools paragraph only on /sourcing/, the office named only on the home page, sitemap 111",
+      "announced": "IndexNow 16:38Z: 37 addresses (2 new guides, 2 new printables, 33 changed pages and sheets), the four new ones answering 200 first; HTTP 200. Search Console 16:39 to 16:45Z: each of the two new guides was unknown to Google and indexing was requested (both confirmed: added to a priority crawl queue); sitemap submitted again and read at once with 111 pages",
+      "announced_utc": "2026-12-15T16:41Z"
     }
   },
   "automation": {
@@ -1648,7 +1718,7 @@
   ],
   "outreach": {
     "note": "counts only; per-action records in actions; correspondence stays in Gmail",
-    "sent_total": 335,
+    "sent_total": 346,
     "sent_by_session_operator": 5,
     "replies": 30,
     "auto_replies": 15,
@@ -1864,10 +1934,10 @@
       "47f5848641278d2c",
       "575c0734eaad39a2"
     ],
-    "last_utc": "2026-12-15T15:51Z",
+    "last_utc": "2026-12-16T15:41Z",
     "tags": "emails sent by the session operator link the home page with ?ref=em-<org>-<MMDD>; the four sent 17:12Z link the bare home page",
     "rule": "before any outreach send, search Gmail sent for the domain; no repeat contact after a decline; follow up at most once, after 7+ days, only if useful",
-    "next": "Wed 16 Dec, 15:10Z day run, in the order of ops/operator/NEXT.md: FIRST em-1216z01 to z06 (ACQ-1074) and em-1215q02, q04, q07 (their first emails went on 9 Dec: the seven-day gap ends 16 Dec), then the ten of Tuesday's list that did not go (em-1215n11 to n14, em-1215d01 to d06) once the worker has put their spelling right; never an item on hold; up to 50 is a ceiling; a bounce check after every batch of four; stop for the day at the second notice.",
+    "next": "Thu 17 Dec, 15:10Z day run. The list is made by purpose (operator rule of 16 Dec): own-line and verify emails first, then offices and keepers, then in-thread follow-ups (the hol-fu- items are open until 22 Dec); of the 'what do families ask you' kind at most ten a day until its read on 22 Dec; never an item on hold; a bounce check after every batch; stop for the day at the second notice. Not sent on 16 Dec and still ready: hol-fu- (11), em-1215c, the tests of new classes.",
     "phone_only": [
       "village senior services (Glenview)",
       "village social worker (Lincolnwood)",
@@ -7363,6 +7433,127 @@
       "domain_sha256": "dee393a7d43f8883",
       "kind": "automatic acknowledgement of the follow-up (logged for the alderwoman's review)",
       "by": "automatic"
+    },
+    {
+      "id": "E-em-1216z01",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:35Z",
+      "tag": "em-1216z01",
+      "domain_sha256": "412e2fc2c04346ee",
+      "msg_sha256": "e01e9108037834e8",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1207va (7 Dec): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216z02",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:36Z",
+      "tag": "em-1216z02",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "bb24e501d49a7c18",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1207vf (7 Dec): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216z03",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:36Z",
+      "tag": "em-1216z03",
+      "domain_sha256": "6d7fc795fa393341",
+      "msg_sha256": "36ebb2b81e9f8e0d",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1207vg (7 Dec): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216z04",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:37Z",
+      "tag": "em-1216z04",
+      "domain_sha256": "720e760170995e29",
+      "msg_sha256": "20d918304fa3beaa",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1207vh (7 Dec): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216z05",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:37Z",
+      "tag": "em-1216z05",
+      "domain_sha256": "d0afa90fa47b7f83",
+      "msg_sha256": "3f1b9579ea3b6e9c",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1209vai (8 Dec): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1215q02",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:38Z",
+      "tag": "em-1215q02",
+      "domain_sha256": "e5389eda58470b31",
+      "msg_sha256": "8829f166485791bf",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1210p02 (9 Dec): one question about what its own page says, with the who-to-call guide (PJ14); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1215q04",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:38Z",
+      "tag": "em-1215q04",
+      "domain_sha256": "39c1c7dcc6a8fc9c",
+      "msg_sha256": "2b535a796dbe4ec9",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1210p04 (9 Dec): one question about what its own page says, with the who-to-call guide (PJ14); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1215q07",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:39Z",
+      "tag": "em-1215q07",
+      "domain_sha256": "c420760c9568e1ea",
+      "msg_sha256": "5ddfa18a6c286d5b",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1210p08 (9 Dec): one question about what its own page says, with the who-to-call guide (PJ14); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216n03",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:40Z",
+      "tag": "em-1216n03",
+      "domain_sha256": "9b733171f05a54c4",
+      "msg_sha256": "c3f64c5ed4f8ca20",
+      "kind": "the organisation's one follow-up in its thread: two ready lines for its weekly newsletter and one question (PJ16); the link in those lines carries the tag nl-skp; without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216z06",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:40Z",
+      "tag": "em-1216z06",
+      "domain_sha256": "b6d5108f7bb31a13",
+      "msg_sha256": "ae9faba1bbd0a3e8",
+      "kind": "the organisation's one follow-up, a reply in the thread of em-1207vn (the office answered on 8 Dec and was thanked): one question only that office can answer, naming a guide that already ranks (ACQ-1074); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
+    },
+    {
+      "id": "E-em-1216q09",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-16T15:41Z",
+      "tag": "em-1216q09",
+      "domain_sha256": "2c0c4e74a1fdfa69",
+      "msg_sha256": "78c0965b1ba47762",
+      "kind": "the one follow-up in the thread of em-1209g01 (an elected office; it answered on 9 Dec): one question about what residents ask, with the who-to-call guide (PJ14); without the credibility line; round of Wed 16 Dec",
+      "by": "supervising session, Gmail's own window, guard and checksum passed, sent copy in Sent"
     }
   ],
   "measurement_notes": [
