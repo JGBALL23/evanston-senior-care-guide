@@ -607,6 +607,10 @@ SRC = {
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001400R.html'),
     "iac_973_130": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.130 \u2014 Alzheimer\u2019s disease and related dementias services: covered entities',
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001300R.html'),
+    "iac_973_150": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.150 \u2014 Alzheimer\u2019s disease and related dementias services: penalties',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001500R.html'),
+    "ilcs_adrd_25": ('Alzheimer\u2019s Disease and Related Dementias Services Act, 410 ILCS 406/25 \u2014 covered services, disclosures (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200406/041004060K25.html'),
     "iac_973_120": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.120 \u2014 Alzheimer\u2019s disease and related dementias services: applicability',
         'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001200R.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
@@ -7340,7 +7344,7 @@ GUIDES = [
         "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
                         "dph_home_services_faq", "idph_ccr", "dph_deficiency_guidance",
                         "iac_973_140", "iac_973_120",
-                        "iac_973_130"),
+                        "iac_973_130", "iac_973_150", "ilcs_adrd_25"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
                 "<p>The Illinois Department on Aging&rsquo;s page on in-home "
@@ -7409,25 +7413,32 @@ GUIDES = [
                 "disease and related dementias each year&rdquo;, whenever they "
                 "were hired; the initial six hours count for a new staff "
                 "member&rsquo;s first year.</p>",
-                "<p>The rule is written for licensed providers that offer "
-                "dementia services. It says &ldquo;Any and all entities providing "
-                "Alzheimer's disease and related dementias services shall "
-                "comply&rdquo;, and its applicability section names entities "
-                "licensed under the Home Health, Home Services, and Home Nursing "
-                "Agency Licensing Act, among others. It says nothing about a "
-                "caregiver you hire directly, so if you hire someone yourself, "
-                "ask that person what dementia training they have had.</p>",
-                "<p>If you use an agency, the rule says all required training is "
-                "documented and that employers &ldquo;shall maintain training "
+                "<p>The rule covers providers that offer dementia care. It says "
+                "&ldquo;Any and all entities providing Alzheimer's disease and "
+                "related dementias services shall comply&rdquo;, and its "
+                "applicability section names entities licensed under the Home "
+                "Health, Home Services, and Home Nursing Agency Licensing Act, "
+                "among others. Its penalties section also reaches an "
+                "&ldquo;individual not covered by subsection (a), that knowingly "
+                "holds himself, herself, or itself out as a provider of "
+                "Alzheimer's disease and related dementias services&rdquo; and "
+                "does not comply. So if you hire someone directly who offers "
+                "dementia care, ask what dementia training they have had and "
+                "whether they meet the rule.</p>",
+                "<p>If you use an agency, the rule says all required training must "
+                "be documented and that employers &ldquo;shall maintain training "
                 "records and make them available to the Department on "
                 "request&rdquo;. It does not say a family may see those records, "
                 "but you can ask the agency whether the aide it sends has "
-                "completed the dementia training. Before enrolling, you can also "
-                "ask for the written materials the rule says an entity must give "
-                "&ldquo;upon admission or enrollment to an entity, or earlier upon "
-                "request&rdquo;: the philosophy of its services, the specific "
-                "services it offers, and the behavior management tactics and drug "
-                "therapies it uses. The rule also requires such an entity to have "
+                "completed the dementia training. Before enrolling, ask for the "
+                "written materials the law says &ldquo;shall be provided upon "
+                "admission or enrollment, or earlier upon request&rdquo;: the "
+                "philosophy of the services, the specific services offered, and "
+                "the behavior management tactics and drug therapies used. The "
+                "rule says they go &ldquo;to a resident or the resident's "
+                "representative&rdquo;, so the request is surest coming from your "
+                "parent or their representative. The rule also requires such an "
+                "entity to have "
                 "a care plan for every client with an Alzheimer&rsquo;s or related "
                 "dementia diagnosis. If the care your parent needs is moving "
                 "beyond what an aide at home can give, see "
