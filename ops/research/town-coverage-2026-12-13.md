@@ -22,3 +22,7 @@ Prepared by the ESCG worker, session cse_014eaiSeyXw1psfaWiXYjuAx, Strategy Lab 
 - The Skokie sheet live and one Skokie office answering a verify-our-line email: repeat the sheet for Glenview, then Wilmette.
 
 Read date for the decision: the first Make Search Console read after 16 Dec 2026, and the monthly strategy review (strategy-review:202612).
+
+## Town facts confirmed by offices
+
+- Maine Township (Park Ridge, Des Plaines, Niles area), General Assistance, Senior and Disabled Services. Confirmed by the office's General Assistance director in an email answer of 16 Dec 2026 (inbox thread of em-1215q07; no name kept here): either the resident or an adult child who lives elsewhere can call for services in regard to the parent. Source a guide cites: the township's own page, https://www.mainetown.com/departments/general_assistance/index.php (opened 16 Dec 2026, HTTP 200), which lists Senior and Disabled Services, a Senior Disabled Advocate, and Public Aid Advocacy for Medicaid and food stamps (SNAP). The email is the confirmation, not the citation. Use: any page that covers Maine Township (no such page is asked for now; the triggers above still decide).

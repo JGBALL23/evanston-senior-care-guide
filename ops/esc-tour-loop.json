@@ -755,19 +755,22 @@
    "found_utc": "2026-12-16T12:49Z"
   },
   {
-   "id": "ACQ-1197",
-   "key": "act-on-answers-20261216",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
+   "id": "ACQ-1198",
+   "task": "Add the 'case status' step to /guides/illinois-medicaid-pending-nursing-home/: in 'Keeping the application moving', one list item from HFS's 'After applying' page (do not apply again, it causes confusion and delays; call the DHS helpline 1-800-843-6154, say the program and 'case status', have the T number). Small review PR against main from a claude/ branch, quotation-checked, independent reader, Tests changed only if an assertion pins that list.",
+   "workstream": "improve",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:medicaid-pending-case-status",
    "priority": 2,
-   "task": "ACT ON THE ANSWERS OF WED 16 DEC. Two offices answered a one-question follow-up within 45 minutes; both were thanked by the supervising session at 16:45Z and each has had its one follow-up, so write to neither. Name no person. (1) A STATE REPRESENTATIVE'S DISTRICT OFFICE (16:19Z, thread of em-1209g01), asked what residents ask most about an older parent. Its answer: the most frequent requests for help are Medicaid/SNAP and property taxes; the office has liaisons at DHS and takes constituents' Medicaid problems to them; it gets few questions about resources, because residents know what the City provides; mostly it hears comments on affordable senior housing, healthcare costs and property taxes. USE IT: (a) check whether /guides/evanston-who-to-call/ and the Medicaid guides (a pending or stuck application) tell a family that a State legislator's district office can take a stuck Medicaid or SNAP case to the agency. If they do not, add one sentence in general words (your State representative's or State senator's district office; no office-holder named, so the guide takes no side), with a public page as its source (the State's or the General Assembly's page for finding one's legislators; an office's own page describing its constituent services is an official source for its own service). The email is the reason to look, never the source. (b) Weigh with your usual evidence (search demand, what already exists, whether it serves a family deciding about care) a page on property-tax relief for older homeowners in Cook County (the senior exemption, the senior freeze, the deferral program) as part of affording care or staying home. This is a demand signal from an office that hears residents every day, not an order to build: write the verdict into your lens notes either way. (c) Nothing is written from the comments on policy; opinions are not the guide's subject. (2) A TOWNSHIP'S GENERAL ASSISTANCE DIRECTOR (16:24Z, in a NEW thread, answering em-1215q07), asked whether a son or daughter who lives elsewhere may call for a parent who lives in the township: yes, either the resident or the adult child living elsewhere can call for services in regard to the parent. USE IT: keep the fact with its date for any page that covers that township (town coverage notes); the township's own page is the source a guide cites, the email is the confirmation. No page is asked for now.",
-   "evidence": "Eleven one-question follow-ups went out in their threads 15:35-15:41Z on 16 Dec; two were answered by a person within 45 minutes, each with a fact the guide did not have. A third office (a village) confirmed a proposed line the same morning.",
-   "expected_tour_acquisition_value": "Indirect: Medicaid and property taxes are what residents bring to that office most; pages that answer them reach families at the moment they are deciding how to pay.",
-   "executor": "worker (review pull request for 1a; lens notes for 1b and 2)",
-   "done_when": "1a is a review pull request or a note that the guides already say it; 1b has a written verdict; 2 is in the town coverage notes.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "evidence": "HFS https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html opened 16 Dec 2026 (HTTP 200); the guide on main 4643afd lacks the step; a State representative's district office said on 16 Dec that Medicaid problems are what residents bring most (ACQ-1197). Guide had 12 Search Console impressions in the 9 Dec read.",
+   "expected_tour_acquisition_value": "A family whose parent's nursing-home Medicaid is stuck gets the one official step that moves it, on a page that already shows in search; trust in the guide at the payment decision.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the one sourced list item, suites and quotation check passing, reader verification recorded",
    "status": "ready",
-   "found_utc": "2026-12-16T16:46Z"
+   "found_utc": "2026-12-16T17:13Z"
   }
  ],
  "completed": [
@@ -31407,6 +31410,34 @@
    ],
    "done_utc": "2026-12-16T16:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1197",
+   "key": "act-on-answers-20261216",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "priority": 2,
+   "task": "ACT ON THE ANSWERS OF WED 16 DEC. Two offices answered a one-question follow-up within 45 minutes; both were thanked by the supervising session at 16:45Z and each has had its one follow-up, so write to neither. Name no person. (1) A STATE REPRESENTATIVE'S DISTRICT OFFICE (16:19Z, thread of em-1209g01), asked what residents ask most about an older parent. Its answer: the most frequent requests for help are Medicaid/SNAP and property taxes; the office has liaisons at DHS and takes constituents' Medicaid problems to them; it gets few questions about resources, because residents know what the City provides; mostly it hears comments on affordable senior housing, healthcare costs and property taxes. USE IT: (a) check whether /guides/evanston-who-to-call/ and the Medicaid guides (a pending or stuck application) tell a family that a State legislator's district office can take a stuck Medicaid or SNAP case to the agency. If they do not, add one sentence in general words (your State representative's or State senator's district office; no office-holder named, so the guide takes no side), with a public page as its source (the State's or the General Assembly's page for finding one's legislators; an office's own page describing its constituent services is an official source for its own service). The email is the reason to look, never the source. (b) Weigh with your usual evidence (search demand, what already exists, whether it serves a family deciding about care) a page on property-tax relief for older homeowners in Cook County (the senior exemption, the senior freeze, the deferral program) as part of affording care or staying home. This is a demand signal from an office that hears residents every day, not an order to build: write the verdict into your lens notes either way. (c) Nothing is written from the comments on policy; opinions are not the guide's subject. (2) A TOWNSHIP'S GENERAL ASSISTANCE DIRECTOR (16:24Z, in a NEW thread, answering em-1215q07), asked whether a son or daughter who lives elsewhere may call for a parent who lives in the township: yes, either the resident or the adult child living elsewhere can call for services in regard to the parent. USE IT: keep the fact with its date for any page that covers that township (town coverage notes); the township's own page is the source a guide cites, the email is the confirmation. No page is asked for now.",
+   "evidence": "Eleven one-question follow-ups went out in their threads 15:35-15:41Z on 16 Dec; two were answered by a person within 45 minutes, each with a fact the guide did not have. A third office (a village) confirmed a proposed line the same morning.",
+   "expected_tour_acquisition_value": "Indirect: Medicaid and property taxes are what residents bring to that office most; pages that answer them reach families at the moment they are deciding how to pay.",
+   "executor": "worker (review pull request for 1a; lens notes for 1b and 2)",
+   "done_when": "1a is a review pull request or a note that the guides already say it; 1b has a written verdict; 2 is in the town coverage notes.",
+   "status": "done",
+   "found_utc": "2026-12-16T16:46Z",
+   "result": "1a: no guide on main says a legislator's district office can take a stuck Medicaid/SNAP case to the agency, and no allowed-host source states it (ilga.gov 403/no connection; HFS and ICDD pages opened do not say it), so the sentence is left out with a reopen condition; no PR. Found instead: HFS 'After applying' page gives the DHS helpline 'case status' step and says not to reapply, missing from the pending-application guide (follow-up queued through the gate). 1b: property-tax relief page verdict WATCH: zero property-tax queries in the 9 Dec Search Console read; independent-living-evanston already covers both exemptions and the after-move rule; deferral mapped to the sell-the-house topic (F276); reopen triggers written. 1c: policy comments unused. 2: Maine Township fact (adult child elsewhere may call) recorded in town coverage notes with the township's own page (opened, 200) as the citable source.",
+   "sources": [
+    "https://hfs.illinois.gov/medicalclients/medicaidguide/afterapplying.html",
+    "https://www.mainetown.com/departments/general_assistance/index.php",
+    "https://icdd.illinois.gov/advocacy/communicating-with-legislators.html"
+   ],
+   "lesson": "A legislator-casework claim has no readable allowed-host source while ilga.gov refuses this environment; an office's email is confirmation only.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/research/office-answers-2026-12-16.md"
+   },
+   "done_utc": "2026-12-16T17:13Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -31417,7 +31448,7 @@
   "picked": "ACQ-1019 done, ACQ-1187 done, ACQ-1188 done, ACQ-1189 done, ACQ-1190 done, ACQ-1192 done, ACQ-1193 done, ACQ-1195 done, ACQ-1191 done, ACQ-1194 done, ACQ-1196 done",
   "why": "Worked: PR #365 (guardianship guide names CDEL's free help desk, 6 reader rounds) and PR #366 (Winnetka medicine drop-box, verified); 3 fallback avenues +0; stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1191 done 2026-12-16T16:16Z: Read the Village of Winnetka's own pages 16 Dec 2026 (422 Walk-In Services, 424 Expired/Unused Medications, 425 Sharps Disposal Program; all 200). Every detail…",
+ "last_verified_action": "ACQ-1197 done 2026-12-16T17:13Z: 1a: no guide on main says a legislator's district office can take a stuck Medicaid/SNAP case to the agency, and no allowed-host source states it (ilga.gov 403/…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32455,9 +32486,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScSmSgLR9gjdb4AHnL",
-   "utc": "2026-12-16T17:11Z",
+   "utc": "2026-12-16T17:13Z",
    "since_utc": "2026-12-16T17:11Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 2,
+   "deliverables": [
+    "verdict:ops/research/office-answers-2026-12-16.md"
+   ],
+   "time_s": {
+    "tasks": 171
+   },
+   "mark_utc": "2026-12-16T17:13:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
