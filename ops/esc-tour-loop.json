@@ -775,14 +775,14 @@
    "found_utc": "2026-12-16T19:50Z"
   },
   {
-   "id": "ACQ-1204",
-   "task": "Verify the corrections to home-care-or-assisted-living-illinois (commit 3d7b5bf on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
+   "id": "ACQ-1205",
+   "task": "Verify the corrections to home-care-or-assisted-living-illinois (commit 30f9166 on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:home-care-or-assisted-living-illinois:3d7b5bf",
+   "key": "verify-live:home-care-or-assisted-living-illinois:30f9166",
    "priority": 1,
-   "evidence": "commit 3d7b5bf on claude/home-care-live-in-section (ACQ-1202)",
+   "evidence": "commit 30f9166 on claude/home-care-live-in-section (ACQ-1202)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
@@ -790,7 +790,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T20:07Z"
+   "found_utc": "2026-12-16T20:10Z"
   }
  ],
  "completed": [
@@ -31595,6 +31595,34 @@
    },
    "done_utc": "2026-12-16T20:07Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-1204",
+   "task": "Verify the corrections to home-care-or-assisted-living-illinois (commit 3d7b5bf on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:home-care-or-assisted-living-illinois:3d7b5bf",
+   "priority": 1,
+   "evidence": "commit 3d7b5bf on claude/home-care-live-in-section (ACQ-1202)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T20:07Z",
+   "result": "Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 3d7b5bf. Closed: the live-in meal/sleep scope and the records duty. Still open: the live-in definition left out 79B's 'five consecutive days or nights' case, and the footer contradicted the new read date. Both were fixed in 30f9166: the full 79B definition, and the footnote exception (figures_except) with the check-guides footnote list re-pinned under Tests changed. Checks: test.js 837/837, check-guides 8980/0. The seven dol.gov quotations were confirmed in the directly fetched text. Verifying 30f9166 is the follow-up task.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/home-care-or-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-16T20:10Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -31605,7 +31633,7 @@
   "picked": "ACQ-1201 added (waiting_on_data until 2026-12-17T12:00Z)",
   "why": "Worked: backlog discovery, 3 avenues, 1 task added (ACQ-1201 guide on care options for a parent with serious mental illness, from 17 Dec); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
  },
- "last_verified_action": "ACQ-1203 done 2026-12-16T20:07Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked commit 0dc2c38 and reopened it: 1 scope defect (the meal/sleep sentence left out 'live-in' and did not s…",
+ "last_verified_action": "ACQ-1204 done 2026-12-16T20:10Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 3d7b5bf. Closed: the live-in meal/sleep scope and the records duty. Still open: the live-in definition l…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32643,18 +32671,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSejngYboTWtsvbdMf1",
-   "utc": "2026-12-16T20:07Z",
+   "utc": "2026-12-16T20:10Z",
    "since_utc": "2026-12-16T19:52Z",
    "stock_ready_start": 187,
-   "productive_min": 8,
+   "productive_min": 11,
    "time_s": {
     "discovery: nothing found": 271,
     "discovery": 0,
-    "tasks": 682
+    "tasks": 841
    },
-   "mark_utc": "2026-12-16T20:07:53Z",
+   "mark_utc": "2026-12-16T20:10:32Z",
    "deliverables": [
     "pr:#368",
+    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md"
    ]
   },
