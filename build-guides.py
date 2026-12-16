@@ -22150,22 +22150,26 @@ GUIDES = [
                  "self-neglect, and assisted living."),
         "intent": "elderly parent drinking too much",
         "answer": ("Start with your parent&rsquo;s doctor. Medicare Part B "
-                   "covers an alcohol misuse screening once a year, and if the "
-                   "provider finds your parent is misusing alcohol, &ldquo;up "
-                   "to 4 brief, face-to-face counseling sessions each "
-                   "year&rdquo;; your parent pays nothing if the provider "
-                   "accepts assignment. For help finding treatment, the "
+                   "covers an alcohol misuse screening once a year for an "
+                   "adult who uses alcohol but does not meet the medical "
+                   "conditions for alcohol dependency, and if the provider "
+                   "finds your parent is misusing alcohol, &ldquo;up to 4 "
+                   "brief, face-to-face counseling sessions each "
+                   "year&rdquo;; under Part B your parent pays nothing if the "
+                   "provider accepts assignment (in a Medicare Advantage plan, "
+                   "ask the plan). For help finding treatment, the "
                    "Illinois Department of Human Services lists the "
                    "<strong>Illinois Helpline for Opioids and Other Substances, "
                    "833-234-6343</strong>, 24/7. Drinking alone does not let "
                    "Adult Protective Services step in, and the residency "
-                   "rules of Illinois&rsquo;s assisted living Act do not mention "
-                   "alcohol; they bar a person who &ldquo;poses a serious threat to himself or "
+                   "rules of Illinois&rsquo;s assisted living Act, which covers "
+                   "licensed assisted living but not Medicaid Supportive Living "
+                   "communities, do not mention alcohol; they bar a person who &ldquo;poses a serious threat to himself or "
                    "herself or to others&rdquo;."),
         "sources": srcs("medicare_alcohol_screening", "medicare_mh_outpatient",
                         "idhs_resources_helpline", "idoa_self_neglect_alc",
                         "idoa_abuse_reporting", "idph_older_adult_falls",
-                        "ilcs_al_75_cur"),
+                        "ilcs_al_75_cur", "ilcs_al_10_cur"),
         "body": [
             ("What Medicare covers: a yearly screening and up to four counseling sessions", [
                 "<p>Medicare&rsquo;s page on alcohol misuse screenings and "
@@ -22194,10 +22198,14 @@ GUIDES = [
                 "&ldquo;Mental health services you get as part of substance "
                 "use disorder treatment&rdquo; and &ldquo;Medications used for "
                 "substance use disorder&rdquo;. There, unlike the screening, "
-                "your parent pays a share: &ldquo;After you meet the Part B "
-                "deductible, you pay 20% of the Medicare-approved amount for "
-                "visits to your health care provider to diagnose or treat your "
-                "condition.&rdquo; Whether your parent&rsquo;s drinking is a "
+                "a parent covered by Part B pays a share: &ldquo;After you meet "
+                "the Part B deductible, you pay 20% of the Medicare-approved "
+                "amount for visits to your health care provider to diagnose or "
+                "treat your condition.&rdquo; In a hospital outpatient clinic or "
+                "department, the page says, &ldquo;you may have to pay an "
+                "additional copayment or coinsurance to the hospital&rdquo;. It "
+                "does not say what a Medicare Advantage plan charges, so a "
+                "parent in one should ask the plan. Whether your parent&rsquo;s drinking is a "
                 "disorder, and what treatment fits, is for their doctor to "
                 "judge, not this guide.</p>",
             ]),
@@ -22213,7 +22221,13 @@ GUIDES = [
                 "parent.</p>",
                 "<p>If you are worried your parent is in danger right now (a "
                 "bad fall, confusion, not waking), that is a call to 911, not "
-                "a helpline.</p>",
+                "a helpline. For a crisis that is not a medical emergency, the "
+                "same Department of Human Services page says: &ldquo;Call or "
+                "Text 9-8-8 if you or someone you know is struggling with "
+                "thoughts of suicide or facing a mental health or substance use "
+                "crisis.&rdquo; It adds that &ldquo;988 is a confidential "
+                "lifeline and services are available 24/7, 365 days a "
+                "year.&rdquo;</p>",
             ]),
             ("Falls, medicines and why the doctor should know", [
                 "<p>The Illinois Department of Public Health&rsquo;s page on "
@@ -22221,7 +22235,9 @@ GUIDES = [
                 "fall more likely, &ldquo;Use of medicines, such as "
                 "tranquilizers, sedatives, or antidepressants, and even some "
                 "over-the-counter medicines&rdquo;. The page does not mention "
-                "alcohol. None of the official pages this guide read sets out "
+                "alcohol. It does say: &ldquo;An older person who falls and "
+                "hits their head should see their doctor right away to make "
+                "sure they don&rsquo;t have a brain injury.&rdquo; None of the official pages this guide read sets out "
                 "how alcohol combines with a particular medicine, so take the "
                 "list of everything your parent takes, and an honest account "
                 "of how much they drink, to their doctor or pharmacist. "
@@ -22243,18 +22259,30 @@ GUIDES = [
                 "determination.&rdquo; So the drinking alone is not the test; "
                 "the danger to your parent is. On whether you need to be sure "
                 "first, the brochure says &ldquo;you should call if you "
-                "suspect.&rdquo;</p>",
+                "suspect.&rdquo; It also says &ldquo;Anyone who is suspected of "
+                "self-neglect has the right to decline services&rdquo;, so a "
+                "call can lead to an offer of help that your parent may "
+                "refuse.</p>",
                 "<p>The statewide, 24-hour Adult Protective Services Hotline is "
                 "<strong>1-866-800-1409</strong>, and the Department&rsquo;s "
                 "reporting page says &ldquo;Anonymous reports are "
-                "accepted.&rdquo; "
+                "accepted.&rdquo; That hotline is for adults living in the "
+                "community. If your parent already lives in a nursing "
+                "facility, the same page sends you to the Illinois Department "
+                "of Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                "1-800-252-4343; in a Supportive Living Program setting, to the "
+                "Department of Healthcare and Family Services&rsquo; SLP "
+                "Complaint Hotline, 1-844-528-8444. "
                 '<a href="/guides/illinois-elder-abuse-reporting/">What to do '
                 "about suspected elder abuse or neglect at home</a> explains "
                 "what happens after a call.</p>",
             ]),
             ("Will assisted living take a parent who drinks?", [
-                "<p>Illinois&rsquo;s Assisted Living and Shared Housing Act does "
-                "not use the words alcohol, substance or drug in its residency "
+                "<p>Illinois&rsquo;s Assisted Living and Shared Housing Act, "
+                "which governs licensed assisted living and shared housing "
+                "establishments but not Supportive Living communities (a "
+                "Medicaid program with its own admission rules, which this "
+                "guide does not cover), does not use the words alcohol, substance or drug in its residency "
                 "rules (Section 75). It says &ldquo;No individual shall be "
                 "accepted for residency or remain in residence&rdquo; where the "
                 "establishment cannot meet their needs, and its list of people "
@@ -22263,6 +22291,15 @@ GUIDES = [
                 "So whether a parent who drinks is accepted depends on how the "
                 "drinking affects their safety and their care needs, as the "
                 "community assesses them, not on a rule about alcohol.</p>",
+                "<p>The same section covers what happens after move-in. It "
+                "says &ldquo;A resident with a condition listed in items (1) "
+                "through (15) of subsection (c) shall have his or her residency "
+                "terminated.&rdquo; and that &ldquo;The establishment shall "
+                "notify the resident and the resident&rsquo;s representative, "
+                "if any, when there is a significant change in the "
+                "resident&rsquo;s condition that affects the "
+                "establishment&rsquo;s ability to meet the resident&rsquo;s "
+                "needs.&rdquo;</p>",
                 "<p>Whether residents may keep or drink alcohol is set by each "
                 "community, not by the Act. "
                 '<a href="/guides/assisted-living-come-and-go-illinois/">Can my '
