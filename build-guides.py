@@ -23174,9 +23174,11 @@ GUIDES = [
                 "notice to leave, see "
                 '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
                 "an assisted living move-out notice in Illinois</a>.</p>",
-                "<p>If your parent still lives at home and gets paid care through "
-                "certain Medicaid waivers or a Medicaid managed care plan, the "
-                "Department runs a separate program for that: see "
+                "<p>If your parent still lives at home and gets services from a "
+                "managed care organization through a Dual Eligible Special Needs "
+                "Plan (D-SNP, a Medicare plan for people who also have Medicaid), or "
+                "through one of four Illinois Home and Community Based Services "
+                "waivers, the Department runs a separate program for that: see "
                 '<a href="/guides/illinois-home-care-ombudsman-program/">the Illinois '
                 "Home Care Ombudsman</a>, which explains who it serves.</p>",
             ]),
