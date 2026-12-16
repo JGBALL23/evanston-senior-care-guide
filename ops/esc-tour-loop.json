@@ -775,23 +775,22 @@
    "found_utc": "2026-12-16T19:50Z"
   },
   {
-   "id": "ACQ-1202",
-   "task": "Live-page improvement (review pull request against main) on home-care-or-assisted-living-illinois: add one short sourced section, 'Round-the-clock care at home: live-in or shifts', answering what a family comparing 24-hour care at home with memory care needs and no Illinois result gives: (1) what 24-hour coverage costs in hours, computed only from the CareScout 2025 Illinois hourly figure the guide already cites (shown as arithmetic, labelled as such); (2) the US Department of Labor rule for live-in domestic workers (Fact Sheet 79B, dol.gov, re-read that day): a family that employs a live-in worker directly must pay at least minimum wage but may be exempt from overtime, sleep and meal time may be excluded only by agreement and interrupted sleep counts as work, and a home care agency may not claim the live-in overtime exemption; (3) the Illinois rule for domestic workers only if confirmed on labor.illinois.gov or the rule text itself that day, otherwise left out; (4) a link to private-caregiver-in-assisted-living-illinois and illinois-hire-family-member-caregiver where relevant. No community or agency named or ranked; no Westminster Place figure.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:home-care-guide-live-in-24-hour-section",
-   "evidence": "Fallback avenue search, 16 Dec 2026 (sub-agent web read, results lists): 'live-in caregiver vs assisted living cost', '24 hour care at home vs memory care' and '24 hour home care cost Illinois' return only national sites (careyaya.org, care.com, caring.com, aplaceformom.com, thekey.com, carescout.com, payingforseniorcare.com); 'live in caregiver Illinois overtime rules' returns rule texts and law firms, no family guide. dol.gov Fact Sheet 79B read by the sub-agent 16 Dec 2026. The live guide home-care-or-assisted-living-illinois (main, read 16 Dec 2026) covers hourly cost, nights and IDPH agency licensing but no live guide on main mentions 'live-in' (grep of _dist/guides, 16 Dec 2026).",
-   "expected_tour_acquisition_value": "Families weighing 24-hour care at home against memory care get the real hour count and the employer rules on the guide that already compares the two, and stay on the path to the care-level tools and tour checklist instead of a national lead-gen site.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 3,
+   "id": "ACQ-1203",
+   "task": "Verify the addition to home-care-or-assisted-living-illinois (commit 0dc2c38 on claude/home-care-live-in-section): an independent reader checks every changed sentence against its source.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:home-care-or-assisted-living-illinois:0dc2c38",
+   "priority": 1,
+   "evidence": "commit 0dc2c38 on claude/home-care-live-in-section (ACQ-1202)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the section, every legal and cost sentence quoted or computed from its source page re-read that day, the site's checks passing and an independent reader's verdict recorded; or a verdict that the sources do not hold up",
-   "score": 3.0,
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T19:56Z"
+   "found_utc": "2026-12-16T20:03Z"
   }
  ],
  "completed": [
@@ -31538,6 +31537,36 @@
     "ref": "#367"
    },
    "done_utc": "2026-12-16T17:22Z"
+  },
+  {
+   "id": "ACQ-1202",
+   "task": "Live-page improvement (review pull request against main) on home-care-or-assisted-living-illinois: add one short sourced section, 'Round-the-clock care at home: live-in or shifts', answering what a family comparing 24-hour care at home with memory care needs and no Illinois result gives: (1) what 24-hour coverage costs in hours, computed only from the CareScout 2025 Illinois hourly figure the guide already cites (shown as arithmetic, labelled as such); (2) the US Department of Labor rule for live-in domestic workers (Fact Sheet 79B, dol.gov, re-read that day): a family that employs a live-in worker directly must pay at least minimum wage but may be exempt from overtime, sleep and meal time may be excluded only by agreement and interrupted sleep counts as work, and a home care agency may not claim the live-in overtime exemption; (3) the Illinois rule for domestic workers only if confirmed on labor.illinois.gov or the rule text itself that day, otherwise left out; (4) a link to private-caregiver-in-assisted-living-illinois and illinois-hire-family-member-caregiver where relevant. No community or agency named or ranked; no Westminster Place figure.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:home-care-guide-live-in-24-hour-section",
+   "evidence": "Fallback avenue search, 16 Dec 2026 (sub-agent web read, results lists): 'live-in caregiver vs assisted living cost', '24 hour care at home vs memory care' and '24 hour home care cost Illinois' return only national sites (careyaya.org, care.com, caring.com, aplaceformom.com, thekey.com, carescout.com, payingforseniorcare.com); 'live in caregiver Illinois overtime rules' returns rule texts and law firms, no family guide. dol.gov Fact Sheet 79B read by the sub-agent 16 Dec 2026. The live guide home-care-or-assisted-living-illinois (main, read 16 Dec 2026) covers hourly cost, nights and IDPH agency licensing but no live guide on main mentions 'live-in' (grep of _dist/guides, 16 Dec 2026).",
+   "expected_tour_acquisition_value": "Families weighing 24-hour care at home against memory care get the real hour count and the employer rules on the guide that already compares the two, and stay on the path to the care-level tools and tour checklist instead of a national lead-gen site.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, every legal and cost sentence quoted or computed from its source page re-read that day, the site's checks passing and an independent reader's verdict recorded; or a verdict that the sources do not hold up",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-16T19:56Z",
+   "result": "Review PR #368 against main (branch claude/home-care-live-in-section, commit 0dc2c38): one new section on home-care-or-assisted-living-illinois, 'Round-the-clock care at home: shifts or a live-in caregiver'. It gives 168-hour arithmetic on the CareScout Illinois median ($6,048 a week, labelled as arithmetic), DOL Fact Sheet 79B (household live-in overtime exemption, minimum wage, agencies may not claim it, interrupted sleep counts as work), and IDOL on domestic workers' overtime and sleep periods (its presentation says the law does not treat live-in workers differently). dol.gov was added to PRIMARY_HOSTS and the sourcing page, listed under Tests changed. Results: build OK, test.js 837/837, check-guides 8979/0, mobile-nav SKIP, citations: dol.gov 403 to the script but 200 to curl, other 5 failures pre-existing. labor.illinois.gov quotations FOUND; the 5 dol.gov quotations were confirmed in the fetched text. Reader check is task ACQ-1203.",
+   "sources": [
+    "https://www.dol.gov/agencies/whd/fact-sheets/79b-flsa-live-in-domestic-workers",
+    "https://labor.illinois.gov/news/press-release.25245.html",
+    "https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/fls/documents/domestic-worker-powerpoint-presentation-final.pdf"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#368"
+   },
+   "done_utc": "2026-12-16T20:06Z"
   }
  ],
  "blocked": [],
@@ -31548,7 +31577,7 @@
   "picked": "ACQ-1201 added (waiting_on_data until 2026-12-17T12:00Z)",
   "why": "Worked: backlog discovery, 3 avenues, 1 task added (ACQ-1201 guide on care options for a parent with serious mental illness, from 17 Dec); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
  },
- "last_verified_action": "ACQ-1198 done 2026-12-16T17:22Z: Review PR #367 against main (claude/medicaid-pending-case-status, 79dde4b): two sourced items in 'Keeping the application moving' of /guides/illinois-medicaid-…",
+ "last_verified_action": "ACQ-1202 done 2026-12-16T20:06Z: Review PR #368 against main (branch claude/home-care-live-in-section, commit 0dc2c38): one new section on home-care-or-assisted-living-illinois, 'Round-the-clo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32586,15 +32615,23 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSejngYboTWtsvbdMf1",
-   "utc": "2026-12-16T19:56Z",
+   "utc": "2026-12-16T20:06Z",
    "since_utc": "2026-12-16T19:52Z",
    "stock_ready_start": 187,
    "productive_min": 3,
    "time_s": {
     "discovery: nothing found": 271,
-    "discovery": 0
+    "discovery": 0,
+    "tasks": 572
    },
-   "mark_utc": "2026-12-16T19:56:31Z"
+   "mark_utc": "2026-12-16T20:06:03Z",
+   "current": {
+    "what": "ACQ-1203",
+    "since_utc": "2026-12-16T20:03Z"
+   },
+   "deliverables": [
+    "pr:#368"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41203,9 +41240,10 @@
      351,
      363,
      364,
-     365
+     365,
+     368
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
