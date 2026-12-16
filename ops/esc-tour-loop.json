@@ -813,19 +813,22 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1178",
-   "task": "Verify the corrections to va-nursing-home-and-respite-care (commit 4925da0 on claude/accuracy-20261216)",
+   "id": "ACQ-1179",
+   "task": "Improve the live guide va-nursing-home-and-respite-care on the rolling accuracy PR (claude/accuracy-20261216 while open): apply the reader's recommended addition that VA's 'What services?' list offers dementia care, respite and hospice only at some Community Living Centers ('Not all VA Community Living Centers provide all services, so contact your local VA medical center to find out.'); WebFetch it, one commit, then one independent reader check.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:va-nursing-home-and-respite-care:4925da0",
-   "priority": 1,
-   "evidence": "correction commit 4925da0 on PR #347 (ACQ-1177)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve-live:va-nursing-home-and-respite-care:clc-services",
+   "priority": 2,
+   "evidence": "Reader check of 283b2dc, 16 Dec 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md)",
+   "expected_tour_acquisition_value": "a veteran's family with a parent with dementia learns to ask the local VA medical center before counting on a CLC",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "one commit with the addition, checks and quotecheck passing, and a reader check 'Corrections verified' in the packet",
    "status": "ready",
-   "found_utc": "2026-12-16T15:15Z"
+   "found_utc": "2026-12-16T15:19Z"
   }
  ],
  "completed": [
@@ -30950,6 +30953,28 @@
    },
    "done_utc": "2026-12-16T15:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1178",
+   "task": "Verify the corrections to va-nursing-home-and-respite-care (commit 4925da0 on claude/accuracy-20261216)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:4925da0",
+   "priority": 1,
+   "evidence": "correction commit 4925da0 on PR #347 (ACQ-1177)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T15:15Z",
+   "result": "Reader check of 4925da0 (agent): reopened one sentence ('24-hour skilled nursing care' in the shortened CLC sentence). Fixed in 283b2dc with the CLC page's own words ('includes help with activities of daily living and skilled nursing and medical care.'); a second reader check of 283b2dc: quotecheck 51/51, same scope, Corrections verified (it noted the first reopening was mistaken, as '24-hour skilled nursing care' is under 'What services?', but the new sentence is right either way). Recommended addition queued: not every CLC offers dementia care, respite or hospice.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-nursing-home-and-respite-care.md"
+   },
+   "verdicts": "Corrections verified",
+   "done_utc": "2026-12-16T15:19Z"
   }
  ],
  "blocked": [],
@@ -30960,7 +30985,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1177 done 2026-12-16T15:16Z: VA.gov's Community Living Center page was reworded after the 15 Dec audit. The live guide va-nursing-home-and-respite-care quoted \"resembles 'home' as much as …",
+ "last_verified_action": "ACQ-1178 done 2026-12-16T15:19Z: Reader check of 4925da0 (agent): reopened one sentence ('24-hour skilled nursing care' in the shortened CLC sentence). Fixed in 283b2dc with the CLC page's own…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31999,7 +32024,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T15:16Z",
+   "utc": "2026-12-16T15:19Z",
    "since_utc": "2026-12-16T14:57Z",
    "stock_ready_start": 210,
    "deliverables": [
@@ -32009,14 +32034,15 @@
     "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
     "project:PJ17 build",
     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-    "correction:4925da0 (PR #347)"
+    "correction:4925da0 (PR #347)",
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md"
    ],
    "time_s": {
-    "tasks": 822,
+    "tasks": 1019,
     "planning": 329,
     "projects": 27
    },
-   "mark_utc": "2026-12-16T15:16:38Z",
+   "mark_utc": "2026-12-16T15:19:55Z",
    "productive_min": 7
   },
   "monitor": {
