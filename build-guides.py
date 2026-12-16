@@ -8281,7 +8281,8 @@ GUIDES = [
                    "services.&rdquo;"),
         "sources": srcs("oag_ltc_2025", "hfs_pe_notice_2023", "hfs_pe_faq",
                         "hfs_3191", "hfs_fed_medicaid_faq", "hfs_abe_ltc_faq", "hfs_ltc_clients",
-                        "idoa_resident_rights_brochure", "hfs_mcg_after"),
+                        "idoa_resident_rights_brochure", "hfs_mcg_after",
+                        "abe_apply_form"),
         "body": [
             ("How long Illinois has to decide, and how long it really takes", [
                 "<p>A parent who moves into a nursing home before Medicaid has "
@@ -8437,15 +8438,28 @@ GUIDES = [
                 "45 days and been picked up for Provisional Eligibility.</li>"
                 # 16 Dec 2026, ESCG worker ACQ-1198: HFS Medicaid Customer
                 # Guide, After Applying, read 16 Dec 2026.
-                "<li>To check where the application stands, call the Department "
-                "of Human Services helpline at 1-800-843-6154, say which "
-                "program you are calling about and then &ldquo;case status&rdquo;, "
-                "and have the application tracking number (the &ldquo;T&rdquo; "
-                "number) ready if you can. HFS&rsquo;s Medicaid guide says this "
-                "reaches a caseworker who can tell you whether the application is "
-                "pending and whether it has been processed. Do not file a second "
-                "application because the first is slow: HFS says, &ldquo;This "
-                "will cause confusion and additional delays.&rdquo;</li>"
+                "<li>To check where the application stands: HFS&rsquo;s Medicaid "
+                "guide tells the applicant to call the Department of Human "
+                "Services helpline at 1-800-843-6154, say which program the call "
+                "is about and then &ldquo;case status&rdquo;, and have the "
+                "application tracking number (the &ldquo;T&rdquo; number) to hand "
+                "if possible; it says this reaches a caseworker who can tell you "
+                "whether the application is pending and whether it has been "
+                "processed. The page does not say whether the caseworker will "
+                "discuss the case with a family member. The state&rsquo;s ABE "
+                "application says an approved representative is someone the "
+                "applicant gives permission &ldquo;to receive official information "
+                "about this application&rdquo;, so the call is surest coming from "
+                "your parent or from an approved representative on the case. Do "
+                "not file a second application because the first is slow: HFS "
+                "says, &ldquo;This will cause confusion and additional "
+                "delays.&rdquo;</li>"
+                "<li>If the application is denied because information the State "
+                "asked for was not sent, HFS says: &ldquo;You have 60 days from "
+                "the date of the denial letter to send in the missing "
+                "information. Your application will be re-opened and "
+                "processed.&rdquo; After that, HFS says, &ldquo;If you miss this "
+                "60-day window, you will have to reapply.&rdquo;</li>"
                 "</ul>",
             ]),
             ("Before your parent moves in", [
