@@ -66,3 +66,19 @@ Corrections verified
 
 Reader: agent in cse_014eaiSe4VJgkSdNbamtjWxD
 Corrections verified: 2026-12-11, agent in cse_014eaiSe4VJgkSdNbamtjWxD (claude/partner-replies-20261211 06c6a301)
+
+## Audit 2026-12-16 (ACQ-1141, sweep live-accuracy, cse_014eaiSfEAjyF5y8zkn3dVkJ)
+
+quotecheck --all on main 270e32a: illinois-pace-program 5/6 FOUND, 1 NOT FOUND. Habitat Health "Find your nearest Habitat Health Center" (https://www.habitathealth.com/locations) read 16 Dec 2026, HTTP 200.
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| "We currently serve older adults in Sacramento, South Los Angeles, and the East Bay, with more locations coming soon." | Habitat Health's own centers | "Find your nearest Habitat Health Center": "We currently serve older adults in Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay." | NOT FOUND: corrected to the page's sentence |
+| Lists only California centers, no Illinois center | Habitat Health's locations page | Four centers listed: Sacramento, Compton, San Leandro, West Covina (all CA); no Illinois | same |
+| 1-844-664-2248, info@habitathealth.com | company-wide contact | Footer "Contact 1-844-664-2248, TTY: 711 info@habitathealth.com" | same |
+| Footer date for Habitat figures | Habitat locations, phone, email | read 16 Dec 2026; HFS zip-code listings not re-read (stay 11 Dec) | footer split accordingly |
+
+Required corrections: 1. The quotation replaced with the page's current sentence (source sentence above). Source label and footer dated 16 Dec 2026; reviewed date 2026-12-16 (listed 2026-11-17 kept).
+
+Quotations checked: 6. Claims scope-checked: 4. Scope defects: 0. Corrections required: 1.
+Corrections applied: claude/accuracy-20261216 3431f5c, 2026-12-16, cse_014eaiSfEAjyF5y8zkn3dVkJ. quotecheck 6/6 FOUND; test.js 821/821, check-guides 8673/0, check-mobile-nav pass; check-citations 4 dead, all on other pages and bot-blocked or unreachable from here (truleeevanston.com 403 x2, legalaidchicago.org 000), not changed by this commit.

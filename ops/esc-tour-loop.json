@@ -877,23 +877,22 @@
    "found_utc": "2026-12-15T15:17Z"
   },
   {
-   "id": "ACQ-1141",
-   "key": "audit:illinois-pace-program:20261216",
-   "task": "Accuracy audit of the live guide illinois-pace-program under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main 270e32a (16 Dec 2026) shows 1 NOT FOUND: the Habitat Health locations page no longer says \"We currently serve older adults in Sacramento, South Los Angeles, and the East Bay, with more locations coming soon.\" Read 16 Dec 2026 (HTTP 200) it says \"We currently serve older adults in Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay.\" and still lists no Illinois center. Re-read the cited pages (Habitat Health locations, HFS PACE pages), update the quotation and any sentence that depends on it, packet ops/reviews/live/illinois-pace-program.md; correction into the rolling accuracy PR with an independent reader's check.",
+   "id": "ACQ-1142",
+   "key": "verify-live:illinois-pace-program:3431f5c",
+   "task": "Verify the corrections to illinois-pace-program (commit 3431f5c, branch claude/accuracy-20261216, PR #347) by an independent reader agent.",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
+   "source": "followup",
    "priority": 1,
-   "evidence": "quotecheck --all on main 270e32a, 16 Dec 2026 03:1xZ: illinois-pace-program 5/6 found, 1 NOT FOUND (Habitat Health quotation); the 15 Dec run on c2e299d found it, so the page changed (sweep live-accuracy, session cse_014eaiSfEAjyF5y8zkn3dVkJ). The other NOT FOUND rows of that run are known: illinois-advance-directive-power-of-attorney's 5 are the two Legal Aid Chicago pages the checker cannot read (reader-verified 11 Dec, ACQ-846); independent-living-evanston's is a quoted section heading of the guide itself; the rest are short-term notes.",
-   "expected_tour_acquisition_value": "keeps the PACE guide, an option families compare with assisted living, quoting its source exactly; a stale quotation is a trust risk on the tour path",
-   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
-   "done_when": "packet at ops/reviews/live/illinois-pace-program.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "evidence": "ACQ-1141 audit correction 3431f5c",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 3,
    "confidence": 5,
    "effort": 1,
-   "score": 15.0,
    "status": "ready",
-   "found_utc": "2026-12-16T03:16Z"
+   "found_utc": "2026-12-16T03:19Z"
   }
  ],
  "completed": [
@@ -29941,6 +29940,39 @@
    },
    "done_utc": "2026-12-15T23:47Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1141",
+   "key": "audit:illinois-pace-program:20261216",
+   "task": "Accuracy audit of the live guide illinois-pace-program under ANNEX review and ANNEX build (Improve, ACCURACY AUDIT): quotecheck on main 270e32a (16 Dec 2026) shows 1 NOT FOUND: the Habitat Health locations page no longer says \"We currently serve older adults in Sacramento, South Los Angeles, and the East Bay, with more locations coming soon.\" Read 16 Dec 2026 (HTTP 200) it says \"We currently serve older adults in Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay.\" and still lists no Illinois center. Re-read the cited pages (Habitat Health locations, HFS PACE pages), update the quotation and any sentence that depends on it, packet ops/reviews/live/illinois-pace-program.md; correction into the rolling accuracy PR with an independent reader's check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "priority": 1,
+   "evidence": "quotecheck --all on main 270e32a, 16 Dec 2026 03:1xZ: illinois-pace-program 5/6 found, 1 NOT FOUND (Habitat Health quotation); the 15 Dec run on c2e299d found it, so the page changed (sweep live-accuracy, session cse_014eaiSfEAjyF5y8zkn3dVkJ). The other NOT FOUND rows of that run are known: illinois-advance-directive-power-of-attorney's 5 are the two Legal Aid Chicago pages the checker cannot read (reader-verified 11 Dec, ACQ-846); independent-living-evanston's is a quoted section heading of the guide itself; the rest are short-term notes.",
+   "expected_tour_acquisition_value": "keeps the PACE guide, an option families compare with assisted living, quoting its source exactly; a stale quotation is a trust risk on the tour path",
+   "executor": "worker (audit packet, correction commit on the rolling accuracy branch, independent reader)",
+   "done_when": "packet at ops/reviews/live/illinois-pace-program.md ends 'Verdict: holds' or lists each correction with the source sentence; corrections committed and verified",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "score": 15.0,
+   "status": "done",
+   "found_utc": "2026-12-16T03:16Z",
+   "result": "Audit of live illinois-pace-program on main 270e32a: quotecheck 5/6, 1 NOT FOUND. Habitat Health's locations page (read 16 Dec, 200) now says 'We currently serve older adults in Sacramento, South Los Angeles, San Gabriel Valley, and the East Bay.' and still lists no Illinois center; phone and email unchanged. 4 claims scope-checked, 0 scope defects, 1 correction: quotation replaced, source label and footer dated 16 Dec, reviewed 2026-12-16 (listed kept). Commit 3431f5c on claude/accuracy-20261216, review PR #347. quotecheck 6/6; test.js 821/821, check-guides 8673/0, mobile nav pass; check-citations 4 dead on other pages (pre-existing). Reader check queued as ACQ-1142.",
+   "verdicts": [
+    "correction: Habitat Health quotation"
+   ],
+   "sources": [
+    "https://www.habitathealth.com/locations"
+   ],
+   "lesson": "Operator location pages change wording without notice; the --all quotecheck after each main merge catches it.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #347 (3431f5c)"
+   },
+   "done_utc": "2026-12-16T03:20Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -29951,7 +29983,7 @@
   "picked": "none; sweeps draft-review +0, publish-ready +0; owner decision 2026-12-15T21:57Z applied",
   "why": "Worked: draft-review and publish-ready swept (nothing on drafts off main); owner's 15 Dec inbox request applied as a proposal; stopped: no-worthwhile-work; resume: sweeps due 03:18Z"
  },
- "last_verified_action": "ACQ-1140 done 2026-12-15T23:47Z: Reader (agent in this session) checked d36e53a: 18 quotations FOUND, 10 claims scope-checked, 0 scope defects; C1 to C3 and additions A1 to A4 hold against the…",
+ "last_verified_action": "ACQ-1141 done 2026-12-16T03:20Z: Audit of live illinois-pace-program on main 270e32a: quotecheck 5/6, 1 NOT FOUND. Habitat Health's locations page (read 16 Dec, 200) now says 'We currently ser…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -30989,14 +31021,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
-   "utc": "2026-12-16T03:16Z",
+   "utc": "2026-12-16T03:20Z",
    "since_utc": "2026-12-16T03:11Z",
    "stock_ready_start": 210,
-   "productive_min": 5,
+   "productive_min": 9,
    "time_s": {
-    "planning": 313
+    "planning": 313,
+    "tasks": 229
    },
-   "mark_utc": "2026-12-16T03:16:13Z"
+   "mark_utc": "2026-12-16T03:20:02Z",
+   "deliverables": [
+    "correction:PR #347 (3431f5c)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-15T20:44Z"
@@ -39123,7 +39159,7 @@
     340
    ],
    "batch": 340,
-   "accuracy": 325,
+   "accuracy": 347,
    "out": [
     {
      "n": 339,
@@ -39402,9 +39438,10 @@
     "open_prs": [
      307,
      343,
-     344
+     344,
+     347
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
