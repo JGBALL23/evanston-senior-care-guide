@@ -811,21 +811,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
-  },
-  {
-   "id": "ACQ-1176",
-   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:230b0cd",
-   "priority": 1,
-   "evidence": "addition commit 230b0cd on claude/guide-parent-depressed-illinois (PR #360), ACQ-1173",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:09Z"
   }
  ],
  "completed": [
@@ -30902,6 +30887,28 @@
    },
    "verdicts": "Corrections verified",
    "done_utc": "2026-12-16T15:09Z"
+  },
+  {
+   "id": "ACQ-1176",
+   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:230b0cd",
+   "priority": 1,
+   "evidence": "addition commit 230b0cd on claude/guide-parent-depressed-illinois (PR #360), ACQ-1173",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T15:09Z",
+   "result": "Independent reader (agent in this session) checked the three sentences 230b0cd added to elderly-parent-depressed-wont-get-help-illinois (PR #360): quotecheck 24/24, all cited pages read; yearly Wellness visit (Part B), telehealth setting (Part B outpatient mental health only) and the DHS Helpline for non-crisis mental health support (Illinois) each hold in scope. Corrections verified. Optional note from the reader: 'had Part B for longer' could say 'more than 12 months' with Medicare's wellness-visits page; not a defect.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
+   },
+   "verdicts": "Corrections verified",
+   "done_utc": "2026-12-16T15:10Z"
   }
  ],
  "blocked": [],
@@ -30912,7 +30919,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1175 done 2026-12-16T15:09Z: Independent reader (agent in this session) checked every sentence 43a8280 changed in elderly-parent-refuses-to-bathe-illinois: quotecheck 12/12, all four sourc…",
+ "last_verified_action": "ACQ-1176 done 2026-12-16T15:10Z: Independent reader (agent in this session) checked the three sentences 230b0cd added to elderly-parent-depressed-wont-get-help-illinois (PR #360): quotecheck 2…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31959,14 +31966,15 @@
     "review_packet:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
     "correction:230b0cd (PR #360)",
     "verification:ops/reviews/elderly-parent-refuses-to-bathe-illinois.md",
-    "project:PJ17 build"
+    "project:PJ17 build",
+    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
    ],
    "time_s": {
-    "tasks": 761,
+    "tasks": 775,
     "planning": 17,
     "projects": 27
    },
-   "mark_utc": "2026-12-16T15:10:25Z",
+   "mark_utc": "2026-12-16T15:10:39Z",
    "productive_min": 0
   },
   "monitor": {
