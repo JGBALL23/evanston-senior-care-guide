@@ -631,6 +631,12 @@ SRC = {
                      'https://hfs.illinois.gov/medicalproviders/cc/mmai.html'),
     "hfs_slp_locate": ('Illinois HFS — Supportive Living Program locations by county',
                        'https://hfs.illinois.gov/medicalprograms/slf/locate.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1232, cse_014eaiSbwiTLukVBwsRgmG5H): SLP dementia
+    # care settings from age 44, subject to federal approval.
+    "slp_pac_5_501a": ('Illinois Public Aid Code, 305 ILCS 5/5-5.01a \u2014 supportive living facilities (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html'),
+    "slp_hfs_notice_dcu_u65": ('Illinois Department of Healthcare and Family Services \u2014 Provider notice: Supportive Living Program Dementia Care Admissions for Residents Under 65 Years Old (14 December 2026)',
+        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html'),
     "hfs_slp_cook": ('Illinois HFS — Cook County Supportive Living Program sites',
                      'https://hfs.illinois.gov/medicalprograms/slf/cook.html'),
     "hfs_slp_resident": ('Illinois HFS — Supportive Living Program resident fact sheet',
@@ -2244,7 +2250,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
+        "sources": srcs("hfs_slf", "hfs_slp", "hfs_rb", "hfs_rb_2027", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma", "slp_pac_5_501a", "slp_hfs_notice_dcu_u65"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -2343,6 +2349,19 @@ GUIDES = [
                 "daily scheduled activities,&rdquo; and that twenty Supportive "
                 "Living sites are certified dementia care settings, with more "
                 "than 520 apartments.</p>",
+                "<p>The age line is due to change, subject to federal approval. "
+                "Illinois&rsquo;s Public Aid Code now says: &ldquo;Subject to "
+                "federal approval, beginning January 1, 2027, any individual age 44 "
+                "to 64 who is diagnosed as having Alzheimer's disease or a related "
+                "dementia and is determined to be a person with a disability by the "
+                "Social Security Administration shall be eligible for services in a "
+                "supportive living dementia care setting if the individual meets all "
+                "other eligibility requirements&rdquo;. HFS&rsquo;s notice to "
+                "providers of 14 December 2026 says the change is &ldquo;pending "
+                "approval from The Centers for Medicare &amp; Medicaid Services "
+                "(CMS)&rdquo;. Until that approval comes, read the list&rsquo;s "
+                "&ldquo;age 65+&rdquo; note as current, and ask HFS or the facility "
+                "whether it has.</p>",
                 "<p>Near Evanston the choice is narrow. HFS&rsquo;s Cook County "
                 "list, read on 17 November 2026, shows no Supportive Living site "
                 "in Evanston, Skokie, Wilmette, Niles, Morton Grove, "
