@@ -32547,17 +32547,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFQuzFQiMASjyrWEE",
-   "utc": "2026-12-16T19:31Z",
+   "utc": "2026-12-16T19:33Z",
    "since_utc": "2026-12-16T19:26Z",
    "stock_ready_start": 187,
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
-    "project:PJ06 build"
+    "project:PJ06 build",
+    "lab:search-demand built step:PJ06"
    ],
    "time_s": {
-    "projects": 338
+    "projects": 338,
+    "lab": 94
    },
-   "mark_utc": "2026-12-16T19:31:38Z"
+   "mark_utc": "2026-12-16T19:33:12Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -62219,11 +62221,11 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-14T22:01Z",
-     "run": "cse_014eaiSdmBWKYt7NbDMfW3hp",
+     "last_utc": "2026-12-16T19:33Z",
+     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
      "project": null,
-     "result": "Empty sprint, said plainly (lens search-demand). Its evidence has not changed: the newest Search Console query and page rows are Make's read of 9 Dec (40 queries); the next read is expected about 16 Dec (PJ06, PJ30, ACQ-1072 wait on it). Looked at the read's local and Illinois queries: the only town-named one, 'assisted living cost evanston il' (14 impressions, position 74.2), is already handled (page-one-local-searches-2026-12-03.md prepares the cost sentence and link on /assisted-living-evanston/ for 29 Dec; ACQ-890 waits on a source-host decision for the cost guide); 'advance directive for…",
-     "marker": "2026-12-09T19:41Z"
+     "result": "Lens search-demand, 16 Dec 2026, on Make's Search Console read of 16 Dec (16 Nov-13 Dec: 5,405 impressions, 22 clicks, position 33.0; weekly impressions 1242, 1219, 1346, 1598). SOURCES READ TODAY: the read itself (queries and pages in the routine payload, row now on scoreboard.search_console); main's build-guides.py titles of 8 pages; results page 'memory care Evanston IL' (aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, cityofevanston.org Dementia Friendly Evanston Resources, memorycarefind.com, seniorhousingnet.com: directories that disagree on counts 8/48/86 and still li…",
+     "marker": "2026-12-16T19:11Z"
     },
     "local-intent": {
      "last_utc": "2026-11-28T18:07Z",
@@ -62364,6 +62366,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-16T19:33Z",
+     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "step:PJ06"
+     ],
+     "beyond_cadence": false,
+     "minutes": 1,
+     "result": "Lens search-demand, 16 Dec 2026, on Make's Search Console read of 16 Dec (16 Nov-13 Dec: 5,405 impressions, 22 clicks, position 33.0; weekly impressions 1242, 1219, 1346, 1598). SOURCES READ TODAY: the read itself (queries and pages in the routine payload, row now on scoreboard.search_console); main's build-guides.py titles of 8 pages; results page 'memory care Evanston IL' (aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, cityofevanston.org Dementia Friendly Evanston Resources, memorycarefind.com, seniorhousingnet.com: directories that disagree on counts 8/48/86 and still list a closed community; the City's page is the one official result); results page 'bed hold policy for nursing homes Illinois' (hfs.illinois.gov provider notices, ilga.gov 89 IAC 140, illinoislegalaid.org, dph.illinois.gov). CANDIDATES WEIGHED: (1) Evanston memory care: 8 queries, 80 impressions, positions 60-90, 0 clicks, the first time they appear; PJ06 was waiting on exactly this read: MOVED (step recorded; dedicated page is the first build of 17 Dec; four new guides already opened today, #358-361, over the cap of three). (2) Medicare and assisted living/nursing home cluster (does-medicare-pay-for-senior-care 1,631 impressions, 37.9, 0 clicks): the title already names both; elements changed in PR #198 (5 Dec) and #236 pending: inside the 28-day rule, nothing to plan. (3) VA caregiver page 593 impressions, 51.0: ACQ-492 waits on the 28 Dec window. (4) Nursing-home-Medicare queries (~200 impressions): answered by the same Medicare page's title; a second page would split it: dropped. (5) Bed-hold page 27 impressions, 6.6, 0 clicks; title lacks 'bed hold' ('bed hold policy for nursing homes' 3 impressions, position 3.0): real but about one click a month and today's fix allowance is used (#350, #351, #363-367): not queued. (6) FIDE SNP 283 at 20.6 is PJ01's; preadmission and estate recovery are PJ30's; ombudsman and CMS-10106 queries are already answered by titles of live pages. Verdict: one existing project moved (PJ06); no new strategy; nothing else passes."
+    },
     {
      "utc": "2026-12-16T18:45Z",
      "run": "cse_014eaiSeXfvedtbjHLuddUMh",
@@ -63092,19 +63107,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "Sprint, lens channels, 14 Dec 2026, said plainly. Question asked in the form proposed in ops/improve/proposals/2026-12-14-lab-channels-question.md: which resource page families near Evanston read does not yet name the guide, and what would its keeper need? Outside look today (sub-agent, pages opened): Glenview Public Library community-resources (links alz.org, AARP, AgeOptions; stamped 9 Dec), Village of Glenview Senior Services, North Shore Senior Center caregiver support, Skokie Public Library community-resources, Morton Grove Family and Senior Services, Northbrook Senior Services; none names the guide. pool-check: all six already worked (skokielibrary.info shipped em-1210p03, nssc.org shipped em-1207vb, glenview.il.us ready em-1214n01, mortongroveil.org and northbrook.il.us on record, glenviewpl.org skipped em-1210p05). Glenview library re-read today: still no published general address (only the reCAPTCHA form), so the route that stopped it on 8 Dec is unchanged. Unread (403/404): Glencoe older adult services, New Trier Township directory, epl.org older-adult pages. Evanston Public Library re-checked today: services-for-older-adults and community-organizations-directory return 404, site search and sitemap show no older-adult resource page, so no page there to be listed on. New Trier Township (ready em-1217t01), Glencoe (screened 13 Dec, walled) and epl.org (on record) are already worked. Second look today (sub-agent): Rogers Park, Edgewater, Uptown resource pages: 40th and 49th ward (hold em-1208p32/p30), Edgewater Village (shipped) already worked; three NEW keepers: Howard Brown Health aging services (links eldercare.gov, Alzheimer's Association, AARP, AgeOptions; web form only), Jane Addams Senior Caucus (email shown), Northside Community Resources (email shown); none names the guide. Built: task ACQ-1048 (verdict per keeper from its own page, one PJ14-shaped question each for ACT). Number: placements_live (2)."
-    },
-    {
-     "utc": "2026-12-14T15:16Z",
-     "run": "cse_014eaiSdzmZnX9XKypJtyiGq",
-     "lens": "assumptions",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/improve/proposals/2026-12-14-email-yield-assumption.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "Sprint, lens assumptions, 14 Dec 2026 (beyond cadence: built from records, no re-read of lens evidence). Took the untested assumption behind the stock rule: a first email to an organisation is a step toward a family. False if emails bring far fewer visitors per item than other operator outputs. Read: metrics --days 28 (60 qualified visitors; facebook 31, referral 5, search 6, other 18; 262 referral emails; 2 placements; 4 tour-form views, 0 requests), growth.json shipped (245 emails, 7 post texts), GROWTH-LOOP assumption 9. About 1 visitor per 50-100 emails against about 4 per link post. Decision: CHANGE, judge and fill emails by placements on pages families read, not sends or replies. Built: proposal ops/improve/proposals/2026-12-14-email-yield-assumption.md (half of first emails to resource-page keepers, stop 0-reply classes, monthly read by placements; test 4-8 Jan 2027, read 11 Jan), assumption 17 added to GROWTH-LOOP.md."
     }
    ],
    "lenses": [
@@ -63242,9 +63244,9 @@
    "always_on": false,
    "rest_hours": 12,
    "lab": {
-    "empty_streak": 2,
-    "empty_minutes": 7,
-    "last_utc": "2026-12-16T18:45Z",
+    "empty_streak": 0,
+    "empty_minutes": 0,
+    "last_utc": "2026-12-16T19:33Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
