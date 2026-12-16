@@ -2233,7 +2233,10 @@ GUIDES = [
         # The 2027 amounts were added on 9 Dec 2026 without a full re-read of the
         # page, so the review date stays and this names the exception (ACQ-213).
         "figures_except": ("the 2027 room and board amounts, read from the HFS "
-                           "notice of 7 December 2026 on 9 December 2026"),
+                           "notice of 7 December 2026 on 9 December 2026, and the "
+                           "ages 44 to 64 for dementia care settings, read from 305 "
+                           "ILCS 5/5-5.01a and the HFS notice of 14 December 2026 on "
+                           "16 December 2026"),
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The program cannot tell "
                "you whether it is."),

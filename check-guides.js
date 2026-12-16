@@ -540,8 +540,11 @@ check("medical-equipment guide: the sources footnote dates the home oxygen figur
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026\./.test(flat(page["illinois-home-delivered-meals"])));
-check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
-  /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
+// 16 Dec 2026 (ESCG worker ACQ-1232): the footnote also names the ages 44 to 64
+// for dementia care settings, read from 305 ILCS 5/5-5.01a and the HFS notice of
+// 14 December 2026 on 16 December 2026 (independent reader's correction).
+check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026 and the dementia ages to 16 December 2026",
+  /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026, and the ages 44 to 64 for dementia care settings, read from 305 ILCS 5\/5-5\.01a and the HFS notice of 14 December 2026 on 16 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
 check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
   /Every figure on this page was read from the source listed above on 4 November 2026, except Trulee Evanston’s advertised prices, read on 12 November 2026\./.test(flat(page["assisted-living-cost-illinois"])));
 /* The only dollar figures allowed in the section are the City's own:
