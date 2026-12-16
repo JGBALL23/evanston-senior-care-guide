@@ -30443,10 +30443,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T12:50Z",
-  "event": "Make controller: Make API fire (timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-09)",
-  "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
-  "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
+  "utc": "2026-12-16T14:01Z",
+  "event": "Make controller: completion of cse_014eaiScy4rFiQsBs3vebcUu",
+  "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
+  "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
  "last_verified_action": "ACQ-1157 done 2026-12-16T14:00Z: Package PR #357 (claude/package-20261216, head 7f6185a5, cut 14:01Z) holds #347 (to 3431f5c8), #335, #339, #341, #342, #343, #348-#355. OUT: #356, #344, #345, …",
  "last_stop": {
@@ -31486,34 +31486,135 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T14:00Z",
-   "since_utc": "2026-12-16T12:50Z",
-   "stock_ready_start": 210,
-   "productive_min": 31,
-   "time_s": {
-    "discovery: nothing found": 223,
-    "discovery": 30,
-    "tasks": 3976,
-    "planning": 19
-   },
-   "mark_utc": "2026-12-16T14:00:48Z",
-   "deliverables": [
-    "correction:PR #355",
-    "verification:ops/reviews/live/va-aid-and-attendance-benefit.md",
-    "correction:PR #356",
-    "demand_topic:drafts 9cf784f",
-    "correction:PR #356",
-    "correction:PR #355 1d03613",
-    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
-    "publish_pr:PR #357"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+    "start_utc": "2026-12-16T12:50Z",
+    "end_utc": "2026-12-16T14:01Z",
+    "launch": "completion of cse_014eaiScy4rFiQsBs3vebcUu",
+    "time_by_kind": {
+     "discovery: nothing found": 4,
+     "discovery": 0,
+     "tasks": 66,
+     "planning": 0,
+     "projects": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 83,
+     "chars": 128348,
+     "status_calls": 3,
+     "status_chars": 48027,
+     "refused": 2
+    },
+    "refused_by": {
+     "close: growth projects have a due next step": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "monitor",
+      "package",
+      "review"
+     ],
+     "annex_chars": 52441
+    },
+    "outcome": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps",
+    "done": 10,
+    "changed": 15,
+    "tasks": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 1.8,
+    "budget_used_hours_7d": 27.2,
+    "productive_min": 31,
+    "deliverables": [
+     "correction:PR #355",
+     "verification:ops/reviews/live/va-aid-and-attendance-benefit.md",
+     "correction:PR #356",
+     "demand_topic:drafts 9cf784f",
+     "correction:PR #356",
+     "correction:PR #355 1d03613",
+     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
+     "publish_pr:PR #357",
+     "project:PJ08 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Fallback: search (senior transportation after driving: +1 DEMAND topic), needs (two-person transfer/lift: covered by open #348, 0), quality (2027 benefit figures on 9 live guides: VA wrong now -> ACQ-076 done, HFS 2027 -> ACQ-201 done, MSP +1 done). Channels not re-run: veterans (R9 drop), congregations (D12 drop), directories (PJ23 map), libraries (R2 drop) exhausted. Sweeps draft-review and publish-ready: 0 (no drafts-only page). PJ08: waiting, #354 not live (PDF 404). Frontier not due; stock not due (210 ready); plan not due. Event waits ACQ-1009, ACQ-1019 (owner), ACQ-1118 (#341 in package).",
+    "resume_when": "2026-12-16T15:15Z sweeps search-console, live-accuracy, demand-questions; or the merge of package #357 (ACQ-1156)",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-12-16T14:01Z",
+      "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 2,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScy4rFiQsBs3vebcUu",
     "start_utc": "2026-12-16T12:11Z",
@@ -39500,128 +39601,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbggaF9rEHEECCt4eW",
-    "start_utc": "2026-12-13T18:31Z",
-    "end_utc": "2026-12-13T18:56Z",
-    "launch": "completion of cse_014eaiSdMB7sXcQYVYDk3aeN",
-    "time_by_kind": {
-     "projects": 8,
-     "lab": 0,
-     "tasks": 18,
-     "close": 0
-    },
-    "helper": {
-     "calls": 22,
-     "chars": 57864,
-     "status_calls": 3,
-     "status_chars": 48805,
-     "refused": 1
-    },
-    "outcome": "Worked: built PR #301 (named next step on four near-page-one guides) and PR #302 (where Evanston families apply for nursing-home Medicaid, reader-verified); stopped: context-full; resume: next lens markets",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1003 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 33.6,
-    "productive_min": 19,
-    "deliverables": [
-     "project:PJ05 measure",
-     "lab:conversion built step:PJ05, pr:301",
-     "verification:PR #302, ops/reviews/live/nursing-homes-evanston.md",
-     "lab:local-seo built pr:302, task:ACQ-1003"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85k-character procedure read from Airtable, two full status outputs, phone walks and three independent-reader rounds. Conversion lens: phone walk, PR #301 (PJ05 step, read 28 Dec). Local-seo lens: FCRC reopen step answered, PR #302. Not started: lens markets (next due), lens operations at 19:42Z.",
-    "resume_when": "now: next session takes lens markets, then operations",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-seo",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "markets"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 269,
-     "ready_end": 269,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:302",
-      "task:ACQ-1003",
-      "step:PJ05",
-      "pr:301"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens markets",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T12:50Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-16T14:01Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-16T14:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-16T14:27Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-16T14:27Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-16T15:00Z",
-     "what": "ACQ-076"
-    },
     {
      "utc": "2026-12-16T15:00Z",
      "what": "project step"
@@ -39629,6 +39614,22 @@
     {
      "utc": "2026-12-16T15:15Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-16T15:16Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-16T15:18Z",
+     "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-16T15:22Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-16T15:22Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -39692,7 +39693,7 @@
     "merged_utc": "2026-12-15T15:29Z"
    }
   },
-  "next_discovery": "Next: the daily package cut 14:00-15:00Z takes PRs #348, #349, #350, #351, #352, #353, #354 (all checks pass; #348/#349/#352 reader-verified). 17 Dec 12:00Z: ACQ-1069, ACQ-1070, ACQ-1149 (VA stipend section) on the new live-page allowance; ACQ-1144 town page after #346. Waiting on Joseph: the package merge; ACQ-1009 lettered decision; ACQ-1019 cdelaw.org host.",
+  "next_discovery": "Next: project step and sweeps (search-console, live-accuracy, demand-questions) from 15:00Z; ACQ-1156 rebases #356 (2027 Medicaid and MSP figures) and #344-#346 once package #357 merges; ACQ-1069/1070/1144/1149 ready 17 Dec. Waiting on Joseph: merge of #357; decisions A and C.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -42333,13 +42334,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T03:58Z",
-    "run": "cse_014eaiSeiV4K9UkwagK15xjX",
-    "explorations": 0,
-    "avenue_classes": [],
-    "tasks_added": 0,
-    "skipped": "outside the 6 AM-10 PM Chicago operating window (closed 04:00Z): addendum CAPACITY allows only the night watch",
-    "rest_hours": 24
+    "utc": "2026-12-16T14:01Z",
+    "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+    "explorations": 3,
+    "avenue_classes": [
+     "needs",
+     "quality",
+     "search"
+    ],
+    "tasks_added": 2,
+    "skipped": null,
+    "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
@@ -59800,7 +59805,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "once #354 is live: the operator offers the sheet to ombudsman programs, care managers and elder-law offices (stock texts with ref sheet-moveout); then Netlify request logs for the PDF",
+    "next_step": "merge of package #357 and the publish task's live notice for the PDF",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -59932,10 +59937,16 @@
       "run": "cse_014eaiScy4rFiQsBs3vebcUu",
       "result": "16 Dec: claude/move-out-notice-sheet merged with current main; test_move_out_notice_pdf PASS, test.js 821/821, check-guides 8673/0, mobile-nav and simple_first 381/381 pass, build clean. Review PR #354 opened (one-page move-out notice checklist PDF).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-16T14:01Z",
+      "run": "cse_014eaiSf1z1gpkkL6sswfrSW",
+      "result": "16 Dec 14:0xZ: the move-out notice checklist (#354) is not live yet: /downloads/assisted-living-move-out-notice-checklist.pdf returns 404 on the site; #354 is inside package #357 (cut 14:01Z), which waits for Joseph's merge. The operator offer and the Netlify request-log read wait for it to be live; nothing to hand out before then.",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-16T12:46Z",
-    "not_before_utc": null,
+    "updated_utc": "2026-12-16T14:01Z",
+    "not_before_utc": "2026-12-17T14:00Z",
     "priority": 1
    },
    {
