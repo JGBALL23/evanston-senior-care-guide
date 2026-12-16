@@ -31981,10 +31981,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T21:11Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
-  "why": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z"
+  "utc": "2026-12-16T23:21Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+  "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
+  "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
  "last_verified_action": "ACQ-1215 done 2026-12-16T23:21Z: Review PR #370 (claude/ltc-ombudsman-guide-20261216, head 954faa2). New guide illinois-long-term-care-ombudsman: free, resident-directed program; covers assist…",
  "last_stop": {
@@ -33023,30 +33023,135 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:21Z",
-   "since_utc": "2026-12-16T22:56Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "tasks": 1408,
-    "discovery": 57,
-    "discovery: nothing found": 55
-   },
-   "mark_utc": "2026-12-16T23:21:20Z",
-   "productive_min": 9,
-   "deliverables": [
-    "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
-    "pr:369",
-    "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md",
-    "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
-    "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
-    "guide:370"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe3PpPFXfAw445H188",
+    "start_utc": "2026-12-16T22:56Z",
+    "end_utc": "2026-12-16T23:21Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
+    "time_by_kind": {
+     "tasks": 23,
+     "discovery": 1,
+     "discovery: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 62,
+     "chars": 92404,
+     "status_calls": 3,
+     "status_chars": 46194,
+     "refused": 1
+    },
+    "refused_by": {
+     "start (annex not read)": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.9,
+    "budget_used_hours_7d": 27.0,
+    "productive_min": 9,
+    "deliverables": [
+     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
+     "pr:369",
+     "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md",
+     "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
+     "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
+     "guide:370"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: ACQ-1213 done; fallback: search ltc-ombudsman query +1 (built, PR #370); needs AL responsible party +1 (ACQ-1217, left for the next session after a permission check refused an ilga.gov read; not retried); quality dead citations 0 (bot blocks and 000s already known); channels: City ombudsman coalition already on watch (F171a, 3 Dec), and legislators, ward newsletters, townships, Endeavor, discharge planners and parish nurses all explored before, so nothing new; frontier not due; sweeps cooling until 02:00Z; planner cooling until 03:09Z; ACQ-1009 waiting on Joseph",
+    "resume_when": "SC3 at 2026-12-17T01:43Z, sweeps at 02:00Z, or a session for ACQ-1217",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": {
+     "tasks_for_next_session": [
+      "ACQ-1217"
+     ],
+     "waits_for_next_due_session": false,
+     "why": null,
+     "make_ops_today_estimate": 55
+    },
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-12-16T23:21Z",
+      "run": "cse_014eaiSe3PpPFXfAw445H188",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 2,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1217",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfFcZNyfKjh2mYQXmG",
     "start_utc": "2026-12-16T20:56Z",
@@ -41244,104 +41349,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSchj79sff2FTyw44M5",
-    "start_utc": "2026-12-13T23:04Z",
-    "end_utc": "2026-12-13T23:15Z",
-    "launch": "completion of cse_014eaiSdEkfgVwPwqnckEARC",
-    "time_by_kind": {
-     "lab": 10,
-     "close": 1
-    },
-    "helper": {
-     "calls": 10,
-     "chars": 33117,
-     "status_calls": 1,
-     "status_chars": 29063,
-     "refused": 1
-    },
-    "outcome": "Worked: markets sprint built branch claude/answer-next-deadline-landings (named next step on 3 deadline guides), PR via ACQ-1012 on 14 Dec; stopped: context-full; resume: now (lab open, seekers lens)",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-1012 waiting_on_data (opens PR 14 Dec 12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.4,
-    "budget_used_hours_7d": 34.3,
-    "productive_min": 7,
-    "deliverables": [
-     "lab:markets built task:ACQ-1012"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the unfiltered Airtable Control row (100,150 characters) plus the 86,000-character procedure, the first status (26,000 characters), suite output and one research agent. Lab markets: built 3bd9b59 (all suites and simple_first pass). Lab seekers: one outside look today by a research agent (caregiver events 14 Dec-10 Jan in seven towns, local news on closures/sales/prices, public family questions): only a caregiver group at Westminster Place (not ours to use), a Trulee Evanston group dated 2027, the Trulee sale (management unchanged), North Shore Senior Center programs (PJ26 class); nothing passed; not recorded because its clock was started after the look (helper refused, 0 minutes)…",
-    "resume_when": "now: the next session takes the seekers lens (window open until 04:00Z); ACQ-1012 at 14 Dec 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 53,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "markets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "seekers"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1012"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens seekers",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T21:11Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-16T23:21Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-16T23:24Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-12-17T01:43Z",
      "what": "SC3"
@@ -41361,6 +41374,10 @@
     {
      "utc": "2026-12-17T03:15Z",
      "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-12-17T03:16Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -41439,7 +41456,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Backlog discovery (fallback) due 23:24Z; SC3 01:43Z; sweep angles draft-review and publish-ready 02:00Z, live-accuracy 03:15Z. ACQ-1212 (fast-appeal SHIP sentence) after 13:20Z tomorrow. Waiting on Joseph: decision C (ACQ-1009) and a check of the stored tour-form record behind the 16 Dec inquiry-submitted beacon that sent no notification.",
+  "next_discovery": "Next due: SC3 at 01:43Z, then the draft-review and publish-ready sweeps at 02:00Z and the planner at 03:09Z. ACQ-1217 (assisted living responsible party: read 210 ILCS 9/90 and Part 295) is ready for the next session. Waiting on Joseph: ACQ-1009 (package decision on tour-form source tags); PRs #369 and #370 go into the 17 Dec package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -44049,17 +44066,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T20:24Z",
-    "run": "cse_014eaiSdU3ri1VPu34df5HVE",
+    "utc": "2026-12-16T23:21Z",
+    "run": "cse_014eaiSe3PpPFXfAw445H188",
     "explorations": 3,
     "avenue_classes": [
-     "channels",
      "needs",
+     "quality",
      "search"
     ],
-    "tasks_added": 0,
+    "tasks_added": 2,
     "skipped": null,
-    "rest_hours": 3
+    "rest_hours": 0
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
