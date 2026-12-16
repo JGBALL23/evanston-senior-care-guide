@@ -813,23 +813,22 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1160",
-   "task": "Build (review PR against main; cje.net is not a drafts host): guide 'My parent's home is so cluttered it is unsafe and they refuse help: who to call near Evanston, and when hoarding counts as self-neglect in Illinois'. Adult Protective Services' self-neglect definition (compulsive hoarding that impairs essential self-care or threatens safety) and self-determination, the APS hotline, the Skokie Hoarding Task Force (City of Evanston a member; run with CJE SeniorLife), what a family can do first, and when the home is no longer safe (links to the falls, refuses-to-move and elder-abuse reporting guides instead of repeating them).",
+   "id": "ACQ-1161",
+   "task": "Review parent-hoarding-unsafe-home-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:parent-hoarding-unsafe-home-evanston",
-   "evidence": "16 Dec 2026: Google suggest 'elderly mother hoarding', 'how to deal with hoarding elderly parents', 'adult protective services hoarding', 'free hoarding services for seniors'; DuckDuckGo 'hoarding assistance for elderly', 'hoarding help for seniors'. Top results national (aarp.org, agingcare.com, care.com, nextavenue.org). Live guides illinois-elder-abuse-reporting and evanston-who-to-call mention self-neglect but never hoarding or clutter and do not define self-neglect. Sources to fetch: ilaging.illinois.gov mandated-reporter training slides and self-neglect brochure; cje.net Hoarding Task Force Field Guide 2024 (lists City of Evanston as member). No open PR or DEMAND entry covers hoarding (checked 16 Dec).",
-   "expected_tour_acquisition_value": "An unsafe, cluttered home is a common trigger for the stay-or-move decision; a local who-to-call answer brings Evanston families at that point onto the guide and its assisted living path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:parent-hoarding-unsafe-home-illinois",
+   "priority": 1,
+   "evidence": "Build commit 9658054 on claude/guide-parent-hoarding-unsafe-home, PR #358 (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the host addition named under Tests changed, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
-   "priority": 2,
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/parent-hoarding-unsafe-home-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-16T14:08Z"
+   "found_utc": "2026-12-16T14:16Z"
   }
  ],
  "completed": [
@@ -30516,6 +30515,38 @@
     "ref": "PR #339, PR #348"
    },
    "done_utc": "2026-12-16T14:07Z"
+  },
+  {
+   "id": "ACQ-1160",
+   "task": "Build (review PR against main; cje.net is not a drafts host): guide 'My parent's home is so cluttered it is unsafe and they refuse help: who to call near Evanston, and when hoarding counts as self-neglect in Illinois'. Adult Protective Services' self-neglect definition (compulsive hoarding that impairs essential self-care or threatens safety) and self-determination, the APS hotline, the Skokie Hoarding Task Force (City of Evanston a member; run with CJE SeniorLife), what a family can do first, and when the home is no longer safe (links to the falls, refuses-to-move and elder-abuse reporting guides instead of repeating them).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-hoarding-unsafe-home-evanston",
+   "evidence": "16 Dec 2026: Google suggest 'elderly mother hoarding', 'how to deal with hoarding elderly parents', 'adult protective services hoarding', 'free hoarding services for seniors'; DuckDuckGo 'hoarding assistance for elderly', 'hoarding help for seniors'. Top results national (aarp.org, agingcare.com, care.com, nextavenue.org). Live guides illinois-elder-abuse-reporting and evanston-who-to-call mention self-neglect but never hoarding or clutter and do not define self-neglect. Sources to fetch: ilaging.illinois.gov mandated-reporter training slides and self-neglect brochure; cje.net Hoarding Task Force Field Guide 2024 (lists City of Evanston as member). No open PR or DEMAND entry covers hoarding (checked 16 Dec).",
+   "expected_tour_acquisition_value": "An unsafe, cluttered home is a common trigger for the stay-or-move decision; a local who-to-call answer brings Evanston families at that point onto the guide and its assisted living path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the host addition named under Tests changed, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-16T14:08Z",
+   "result": "Built guide parent-hoarding-unsafe-home-illinois as review PR #358 against main (branch claude/guide-parent-hoarding-unsafe-home, commit 9658054): the Skokie Hoarding Task Force (City of Evanston a member; CJE SeniorLife contact), its risks list and clean-out advice, when Illinois APS treats hoarding as self-neglect, the 24-hour hotline, the right to refuse and guardianship as last resort. Linked from the elder-abuse and Evanston who-to-call related lists. Tests changed: one OWN_SERVICE_SOURCES entry (cje.net task force guide, this guide only). test.js 821/821; check-guides.js 8750/0; citations: 3 dead on other pages; mobile-nav errors identically on main; quotecheck 16/16. Reader review queued as ACQ-1161 and started in-session.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #358"
+   },
+   "sources": [
+    "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/engage/documents/engage2change-self-neglect-brochure.pdf",
+    "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html",
+    "https://ilaging.illinois.gov/protectionadvocacy/abuse-after-report.html",
+    "https://cje.net/wp-content/uploads/2024/08/Hoarding-Task-Force-Field-Guide-2024.pdf"
+   ],
+   "lesson": "Organisation sources go through OWN_SERVICE_SOURCES (per guide), not PRIMARY_HOSTS, which also requires the /sourcing/ page to name the host.",
+   "done_utc": "2026-12-16T14:19Z"
   }
  ],
  "blocked": [],
@@ -30526,7 +30557,7 @@
   "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
   "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
- "last_verified_action": "ACQ-1159 dropped 2026-12-16T14:07Z: Verdict: not built (near-duplicate of pending work). Build duplicate check against open pull requests (16 Dec 2026): PR #339 'Does my parent qualify for assist…",
+ "last_verified_action": "ACQ-1160 done 2026-12-16T14:19Z: Built guide parent-hoarding-unsafe-home-illinois as review PR #358 against main (branch claude/guide-parent-hoarding-unsafe-home, commit 9658054): the Skokie H…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31565,20 +31596,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:08Z",
+   "utc": "2026-12-16T14:19Z",
    "since_utc": "2026-12-16T14:03Z",
    "stock_ready_start": 210,
    "productive_min": 7,
    "time_s": {
     "discovery": 271,
-    "tasks": 61,
+    "tasks": 717,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-16T14:08:32Z",
+   "mark_utc": "2026-12-16T14:19:28Z",
    "deliverables": [
     "demand_topic:drafts 07f3938",
-    "verdict:PR #339, PR #348"
-   ]
+    "verdict:PR #339, PR #348",
+    "guide:PR #358"
+   ],
+   "current": {
+    "what": "ACQ-1161",
+    "since_utc": "2026-12-16T14:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -39965,9 +40001,10 @@
      339,
      342,
      346,
-     352
+     352,
+     358
     ],
-    "owner_open": 11,
+    "owner_open": 12,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
     "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
