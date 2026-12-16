@@ -753,6 +753,26 @@
    "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-16T12:49Z"
+  },
+  {
+   "id": "ACQ-1201",
+   "task": "Build, as a review pull request against main (statute-based: 210 ILCS 9/75 and 89 Ill. Adm. Code 146 are on ilga.gov, which drafts' check-guides.js does not allow), a guide in a family's words: 'My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?' Answer from each source's own page re-read that day: the Assisted Living and Shared Housing Act's 'severe mental illness' exclusion (75(c)) and its dementia carve-out; the Supportive Living Program's rule that no one is excluded based solely on a mental-illness diagnosis when screeners find them eligible (HFS SLP page / 89 IAC 146), with the DHS-DMH PASRR referral for people leaving a nursing facility; Specialized Mental Health Rehabilitation Facilities (210 ILCS 49, IDPH, 77 IAC 380) and who they serve; PASRR Level II for nursing homes (link the live preadmission-screening guide); who to call first (the parent's psychiatric provider, the local mental-health authority, NAMI's family programs). Link who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide; no community is ranked or named.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-serious-mental-illness-where-to-live-illinois",
+   "evidence": "Fallback avenue needs, 16 Dec 2026 (sub-agent web read): public family questions on AgingCare ('how do you care for an elderly person with mental illness', a family reporting that assisted livings 'do not take people with a primary diagnosis of mental illness'), Caring.com ('How do you move a schizophrenic into assisted living') and the AARP caregiving community ('Mental Illness v Dementia Elderly'). Results for 'assisted living for someone with schizophrenia Illinois' (chicago.gov, caring.com, aplaceformom.com, seniorly.com, recovery.com) give no Illinois answer. Live guides who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide name the 75(c) exclusion but not where such a parent can go; no guide on main or drafts covers SLP's non-exclusion rule or SMHRFs; DEMAND.md Open is full (3).",
+   "expected_tour_acquisition_value": "Families told 'assisted living will not take her' get the Illinois options that can (SLP, SMHRF, nursing home with PASRR) and reach the guide's care-level tools; a decision-stage question no Illinois result answers.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "status": "waiting_on_data",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built by build-guides.py, every legal sentence quoted from its fetched official page, the five checks and the quotation checker passing, and an independent reader's packet verdict recorded; or a verdict that the sources do not hold up",
+   "score": 2.0,
+   "found_utc": "2026-12-16T19:50Z"
   }
  ],
  "completed": [
@@ -32547,9 +32567,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSekni9A6ih8z8hSjQU",
-   "utc": "2026-12-16T19:47Z",
+   "utc": "2026-12-16T19:50Z",
    "since_utc": "2026-12-16T19:47Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "productive_min": 2,
+   "time_s": {
+    "discovery": 204
+   },
+   "mark_utc": "2026-12-16T19:50:24Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41910,9 +41935,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "2026-12-16T19:17Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-16T19:50Z",
+     "run": "cse_014eaiSekni9A6ih8z8hSjQU",
+     "key": "needs-parent-on-dialysis-assisted-living-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 16 Dec 2026 (sub-agent web search; ilga.gov, hfs.illinois.gov and agingcare.com refused it, so statute text came from FindLaw's 210 ILCS 9/75 copy and is to be re-read on ilga.gov before use). DIALYSIS: dropped. 210 ILCS 9/75(c) names no dialysis bar (the limits are total assistance with 2+ ADLs, more than one pa…"
+    },
     {
      "utc": "2026-12-16T16:04Z",
      "run": "cse_014eaiSbobJQoU7xuu2vzXEZ",
@@ -43510,17 +43545,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Impactive blog of 20 May 2021 on the Community Change Action/Analyst Institute randomized test (3,661 contacts; own-contact text 6.5x petition, 8x event opt-in vs stranger) and Han, APSR 110(2) 2016 abstract (three field experiments, relational context raises petitions, recruiting, meetings). ACT: the…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T11:47Z",
-     "run": "cse_014eaiScoimJbJCcLene6TNS",
-     "key": "frontier-f834",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: challengerinc.com 'What is the Challenger Sales Methodology?' (Teach and Reframe quoted); HBR 'The End of Solution Sales' (2012) readable only to its introduction (paywall). The lesson for referrer emails is to open with one sourced Illinois fact the referrer lacks. Not applied today: the F774 subject…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
