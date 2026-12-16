@@ -84,6 +84,11 @@ const PRIMARY_HOSTS = [
   // page.
   "consumerfinance.gov", // CFPB, federal housing-loan rules only
   "hud.gov",             // HUD, federal housing-loan rules only
+  // nssc.org added 2026-12-15 by the ESCG worker (ACQ-1131) on the owner's
+  // yes of 15 Dec 2026: North Shore Senior Center's own website may be cited
+  // for the center's own services, contacts, eligibility and programs, and
+  // for nothing else. Named under 'Tests changed' in its review pull request.
+  "nssc.org",            // North Shore Senior Center, its own programs only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -520,12 +525,25 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    and illinois-parent-refuses-to-move-guardianship.md): those three guides now print
    contact details read on 11 Dec 2026, not on their review dates, so each footnote
    names that exception. Still exact: these six guides and no other. */
-/* 15 Dec 2026 (ESCG worker ACQ-1132, directory audit): two guides gain a
-   figures_except for contact lines read that day from the running agency's
-   own page (assisted-living-money-runs-out-illinois, illinois-fide-snp-explained).
-   Named under Tests changed. */
-check("only the IL, cost, SLP, PACE, moving-belongings and guardianship guides carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,illinois-fide-snp-explained,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,parent-belongings-moving-assisted-living-evanston");
+/* Re-pinned 2026-12-15 (ESCG worker ACQ-497; reader check of 15 Dec 2026 in
+   ops/reviews/live/illinois-home-delivered-meals.md): the meals guide now prints
+   the City of Evanston group-dining closure and meal site read on 15 Dec 2026,
+   not on its 17 Nov review date, so its footnote names that exception. Still
+   exact: these seven guides and no other.
+   Re-pinned again 2026-12-15 (ESCG worker ACQ-500): the medical-equipment guide
+   now prints home oxygen figures read from Medicare.gov on 15 Dec 2026, not on
+   its 17 Nov review date, so its footnote names that exception. Still exact:
+   these eight guides and no other.
+   Merged 2026-12-16 (ESCG worker ACQ-1156) with ACQ-1132 of 15 Dec (directory audit):
+   assisted-living-money-runs-out-illinois and illinois-fide-snp-explained also carry
+   contact lines read that day from the running agency's own page. Still exact:
+   these ten guides and no other. */
+check("only the IL, cost, SLP, PACE, moving-belongings, guardianship, meals, medical-equipment, money-runs-out and FIDE-SNP guides carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,assisted-living-money-runs-out-illinois,illinois-fide-snp-explained,illinois-home-delivered-meals,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston");
+check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
+  /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
+check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
+  /Every figure on this page was read from the source listed above on 17 November 2026, except the City of Evanston group-dining details, read from the City of Evanston page on 15 December 2026\./.test(flat(page["illinois-home-delivered-meals"])));
 check("SLP guide: the sources footnote dates the 2027 room and board amounts to 9 December 2026",
   /Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026\./.test(flat(page["illinois-supportive-living-program"])));
 check("cost guide: the sources footnote dates the Trulee Evanston prices to 12 November 2026",
@@ -2218,6 +2236,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
+    "nssc.org": "North Shore Senior Center",
   };
   const unnamed = PRIMARY_HOSTS.filter((d) => !NAMED[d] || mt.indexOf(NAMED[d]) === -1);
   check("methodology page names every kind of source the gate lets through", unnamed.length === 0, unnamed.join(" "));
