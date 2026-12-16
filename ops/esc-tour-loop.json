@@ -30835,10 +30835,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T14:23Z",
-  "event": "Make controller: completion of cse_014eaiSf1z1gpkkL6sswfrSW",
-  "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
-  "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
+  "utc": "2026-12-16T14:56Z",
+  "event": "Make controller: completion of cse_014eaiSfGDmSH9g4WMMfmaAd",
+  "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
+  "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
  "last_verified_action": "ACQ-1169 done 2026-12-16T14:56Z: Built guide elderly-parent-depressed-wont-get-help-illinois as review PR #360 against main (branch claude/guide-parent-depressed-illinois, head 534fc5f). Sourc…",
  "last_stop": {
@@ -31878,31 +31878,120 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:56Z",
-   "since_utc": "2026-12-16T14:24Z",
-   "stock_ready_start": 210,
-   "productive_min": 21,
-   "deliverables": [
-    "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "guide:PR #359",
-    "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-    "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
-    "guide:PR #360"
-   ],
-   "time_s": {
-    "tasks": 1907,
-    "discovery": 56
-   },
-   "mark_utc": "2026-12-16T14:56:43Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
+    "start_utc": "2026-12-16T14:24Z",
+    "end_utc": "2026-12-16T14:56Z",
+    "launch": "completion of cse_014eaiSfGDmSH9g4WMMfmaAd",
+    "time_by_kind": {
+     "tasks": 32,
+     "discovery": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 58,
+     "chars": 76653,
+     "status_calls": 2,
+     "status_chars": 34695,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173",
+    "done": 7,
+    "changed": 9,
+    "tasks": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T15:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 27.4,
+    "productive_min": 21,
+    "deliverables": [
+     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
+     "guide:PR #359",
+     "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+     "verification:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md",
+     "guide:PR #360"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: four independent reader rounds on the drinking guide (two reopenings on 210 ILCS 9/75(f) and (g)) plus two on the depression guide, each with long statute and source reads. Fallback avenue needs explored (+2); channels and search not explored this session because context was full. Event waits ACQ-1009, ACQ-1019, ACQ-1118 (PR #341 open), ACQ-1156 (package PR #357 open) unchanged. No sweep, plan, package or monitor due.",
+    "resume_when": "now: ACQ-1170 (refuses-to-bathe guide) and ACQ-1173 (additions to PR #360) are ready",
+    "sweep_due_left": [
+     "asset-gaps",
+     "demand-questions",
+     "live-accuracy",
+     "search-console"
+    ],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "needs"
+     ],
+     "tasks_added": 2,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "ready tasks: ACQ-1170, ACQ-1173",
+     "planning: build, publish",
+     "sweep angles: asset-gaps, demand-questions, live-accuracy, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
     "start_utc": "2026-12-16T14:03Z",
@@ -39926,126 +40015,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdmCzRyJhqVpxEDrVf",
-    "start_utc": "2026-12-13T19:16Z",
-    "end_utc": "2026-12-13T19:39Z",
-    "launch": "completion of cse_014eaiSdJYrtgECijzcxS2jg",
-    "time_by_kind": {
-     "lab": 11,
-     "tasks": 12,
-     "close": 0
-    },
-    "helper": {
-     "calls": 5,
-     "chars": 3906,
-     "status_calls": 0,
-     "status_chars": 0,
-     "refused": 0
-    },
-    "outcome": "Worked: open-field sprint built PR #304 (about-my-parent tour sheet); reader check passed after 3 rounds; stopped: context-full; resume: next lens",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-1004 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 33.9,
-    "productive_min": 0,
-    "deliverables": [
-     "lab:open-field built pr:304, task:ACQ-1004",
-     "verification:PR #304 @66a534f; ops/reviews/live/how-long-to-move-into-assisted-living-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Open-field lens: built PR #304 (open-house listing rejected as before; QR on printables exists; lunch-and-tour transfer done 12:15Z; trial stay held by PJ20). Retrospective lens: last run 17:03Z, nothing material changed, not repeated. Operations: efficiency shows 37/38 sessions context-full; the 13 Dec status-trim proposal already covers it, no duplicate. Filled by: the 85k-character Airtable procedure, the first status (~25k), the sheet build and three reader rounds.",
-    "resume_when": "now: next session takes lens retrospective or operations (due 19:42Z)",
-    "sweep_due_left": [],
-    "sessions_24h": 40,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "open-field",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "retrospective"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 270,
-     "ready_end": 270,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "pr:304",
-      "task:ACQ-1004"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens retrospective",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T14:23Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-16T14:56Z",
+   "eligible_now": 8,
    "next_due": [
     {
      "utc": "2026-12-16T15:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-16T15:15Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-12-16T15:30Z",
+     "what": "project discovery: lens partners"
     },
     {
-     "utc": "2026-12-16T15:16Z",
-     "what": "sweep angle live-accuracy"
+     "utc": "2026-12-16T17:28Z",
+     "what": "sweep angle operator-next"
     },
     {
-     "utc": "2026-12-16T15:18Z",
-     "what": "sweep angle demand-questions"
+     "utc": "2026-12-16T18:30Z",
+     "what": "project discovery: lens channels"
     },
     {
-     "utc": "2026-12-16T15:22Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-16T19:45Z",
+     "what": "project discovery: lens operations"
     },
     {
-     "utc": "2026-12-16T15:22Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-16T21:00Z",
+     "what": "ACQ-1072"
     }
    ]
   },
@@ -40109,7 +40107,7 @@
     "merged_utc": "2026-12-15T15:29Z"
    }
   },
-  "next_discovery": "ACQ-1164 (guide: elderly parent drinking too much, review PR against main) is ready now; project step 15:00Z and sweeps search-console, live-accuracy, demand-questions, asset-gaps from 15:15Z. Waiting on Joseph: package PR #357 (ACQ-1156), PR #341 (ACQ-1118), ACQ-1009 decision; new guide PR #358 (hoarding) is reviewed, corrected and verified for the next cut.",
+  "next_discovery": "Ready now: ACQ-1170 (parent refuses to bathe guide) and ACQ-1173 (three additions to PR #360). Waiting on Joseph: PR #341, package PR #357, and the new guide PRs #359 and #360 in the next package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
