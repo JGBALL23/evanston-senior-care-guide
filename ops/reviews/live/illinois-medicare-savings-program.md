@@ -169,3 +169,6 @@ Corrections verified
 
 Reader: agent in cse_014eaiSbLZMYG1dJtje7PdiL
 Corrections verified: 2026-12-13, agent in cse_014eaiSbLZMYG1dJtje7PdiL (round 2, claude/jan-2027-extra-help 93dfee2)
+
+
+Corrections applied: claude/hfs-spousal-2027 d967d7e and a0b0fc9 (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-1151): 2027 federal resource standards from CMS bulletin of 24 Nov 2026; footnote exception; methodology page names Medicaid.gov.

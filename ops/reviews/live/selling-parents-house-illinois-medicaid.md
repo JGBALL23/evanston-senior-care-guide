@@ -54,3 +54,19 @@ Corrections verified: 2026-12-07, agent in cse_014eaiSeArnAeCVEWeXJdTm8
 
 
 Corrections applied: claude/hfs-spousal-2027 322e99f (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-201): 2027 CSRA and CSMNA standards from HFS notice prn261207b beside the 2026 ones.
+
+## Reader check 16 Dec 2026 (commit 322e99f)
+
+Commit 322e99f (branch claude/hfs-spousal-2027) changes this page in two places. It adds one sentence under "Once the home actually sells" and one entry under Sources. Nothing else on the page changed; the new "listed" field in build-guides.py does not change the built page. quotecheck: 32 quotations, 32 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 8 cited pages, 0 unreadable. I fetched HFS Provider Notice 12/07/2026 (notice.prn261207b.html, HTTP 200) myself and read all of it. Links: the new Sources link resolves and its title matches the notice ("Prevention of Spousal Impoverishment Standards for 2027", dated December 7, 2026). The 22 January 2026 notice link still resolves (HTTP 200). The internal link /guides/illinois-medicaid-long-term-care/ is on main, and main's guide still gives $143,172, so "as the site's Illinois Medicaid long-term care guide does" is still true.
+
+- "Its notice of 7 December 2026 raises it from 1 January 2027: "The CSRA standard will change from $143,172.00 to $152,016.00."" Source: Provider Notice issued 12/07/2026, "Prevention of Spousal Impoverishment Standards for 2027", "To: Long Term Care (LTC) Facilities - Nursing Facilities (NF), ... Supportive Living Program (SLP), ...": "This notice informs long term care (LTC) providers that effective January 1, 2027, ... The CSRA standard will change from $143,172.00 to $152,016.00." The quotation is exact and the figure is correct. The date ("from 1 January 2027") matches "effective January 1, 2027". The notice has the same addressees and the same reader ("residents and potential residents") as the 2026 notice. The sentence sits right after the paragraph's statement of facility scope ("For a parent who lives in, or is moving into, a nursing home or a supportive living facility ..."), and "it" refers to that same standard. Same scope.
+- The unchanged sentences that now follow the new one, checked against the 2027 notice as well: "The notice does not say what standard applies to a parent getting in-home services" is true of both notices; neither one mentions in-home or community services. "It also says "The CSRA determination only occurs once." If the allowance was already set when your parent applied, the new figure does not change it." The 2027 notice has the same words under "Reminder:": "The CSRA determination only occurs once. If the CSRA was already determined at application or long term care determination, then the previously determined amount will not be updated." So the sentence holds whichever notice "It" refers to, and "the new figure" now correctly covers the 2027 figure. Same scope. "The Department on Aging's 2026 standards sheet prints a higher figure, $162,660" is still true: it is higher than both HFS figures, and the sentence names the year 2026.
+- Sources entry: "Illinois HFS Provider Notice, 7 December 2026 — Prevention of Spousal Impoverishment Standards for 2027", linked to notice.prn261207b.html. The link resolves, and the title and date match the page. Same scope.
+- Note (no correction required): the footer still says every figure was "read from the source listed above on 3 December 2026". The $152,016 figure was read on 16 Dec 2026 and is correct today.
+
+Corrections verified
+
+Reader: independent reader agent, 16 Dec 2026
+Reader: agent in cse_014eaiSf1z1gpkkL6sswfrSW
+
+Corrections applied: claude/hfs-spousal-2027 e5b300c (PR #356), 16 Dec 2026: sources footnote names the 2027 figures read 16 Dec 2026 as its exception.
