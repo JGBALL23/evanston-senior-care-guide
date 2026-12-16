@@ -30214,10 +30214,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T09:13Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Night watch: monitoring only"
+  "utc": "2026-12-16T12:50Z",
+  "event": "Make controller: Make API fire (timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-09)",
+  "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
+  "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
  "last_verified_action": "ACQ-1057 done 2026-12-16T12:44Z: Recheck: #331 merged 15 Dec. Review PR #353 from current main (85c6ba5) adds ANSWER_NEXT entries for illinois-medicaid-pending-nursing-home (g-mcpending), talk…",
  "last_stop": {
@@ -31256,37 +31256,125 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:49Z",
-   "since_utc": "2026-12-16T12:11Z",
-   "stock_ready_start": 210,
-   "time_s": {
-    "tasks": 1405,
-    "projects": 748,
-    "discovery": 164,
-    "discovery: nothing found": 0
-   },
-   "mark_utc": "2026-12-16T12:49:37Z",
-   "productive_min": 20,
-   "deliverables": [
-    "research_report:ops/research/2026-12-16-own-line-pool-check.md",
-    "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-    "pr:348",
-    "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
-    "pr:349",
-    "project:PJ30 search",
-    "review_packet:ops/reviews/religious-practice-assisted-living-illinois.md",
-    "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
-    "guide:PR #352",
-    "pr:353",
-    "project:PJ05 measure",
-    "project:PJ08 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScy4rFiQsBs3vebcUu",
+    "start_utc": "2026-12-16T12:11Z",
+    "end_utc": "2026-12-16T12:50Z",
+    "launch": "Make API fire (timer: recovery, waiting work, wake time or pickup; gsc read 2026-12-09)",
+    "time_by_kind": {
+     "tasks": 23,
+     "projects": 12,
+     "discovery": 3,
+     "discovery: nothing found": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 85,
+     "chars": 121647,
+     "status_calls": 4,
+     "status_chars": 59023,
+     "refused": 3
+    },
+    "refused_by": {
+     "help: True": 1,
+     "project-step: True": 2
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "outreach",
+      "review"
+     ],
+     "annex_chars": 35490
+    },
+    "outcome": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut",
+    "done": 10,
+    "changed": 9,
+    "tasks": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T14:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 0.7,
+    "budget_used_hours_7d": 26.2,
+    "productive_min": 20,
+    "deliverables": [
+     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
+     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
+     "pr:348",
+     "verification:ops/reviews/live/illinois-elder-abuse-reporting.md",
+     "pr:349",
+     "project:PJ30 search",
+     "review_packet:ops/reviews/religious-practice-assisted-living-illinois.md",
+     "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
+     "guide:PR #352",
+     "pr:353",
+     "project:PJ05 measure",
+     "project:PJ08 measure"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: five annexes (keep, outreach, build 12.7k, review 7.4k, fallback 7.8k), the 29k first status, four independent-reader briefs with their reports, two research sub-agent reports, suite and citation logs, at about 40 minutes. Done: every ready task; projects PJ30, PJ05, PJ08; three avenues: search (VA stipend +1), needs (APS online reporting, none exists: 0), quality (quotecheck on 7 top-impression guides: 0 defects; legalaidchicago.org unreachable from this environment). Left: package cut (window opens 14:00Z), a further opportunity look (fallback still due: channels/partners avenues first), ACQ-1069/1070/1149 (live-page allowance used until 17 Dec 12:00Z).",
+    "resume_when": "at once: a fresh session for the 14:00Z package cut and the next opportunity look",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "stock": {
+     "ready_start": 210,
+     "ready_end": 210,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "project steps: PJ08",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbpwftNiJuVKJo2Lt8",
     "start_utc": "2026-12-16T09:11Z",
@@ -39261,126 +39349,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdMB7sXcQYVYDk3aeN",
-    "start_utc": "2026-12-13T18:23Z",
-    "end_utc": "2026-12-13T18:31Z",
-    "launch": "completion of cse_014eaiSeCTnMcvXG1zhHZPeJ",
-    "time_by_kind": {
-     "lab": 3,
-     "projects": 0,
-     "close": 5
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 53520,
-     "status_calls": 3,
-     "status_chars": 51035,
-     "refused": 1
-    },
-    "outcome": "Worked: lab partners built PJ31 (4 in-thread questions to warm answerers for 16 Dec); conversion sprint empty; stopped: context-full; resume: next session takes the lab",
-    "done": 0,
-    "changed": 3,
-    "tasks": "-",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-13T19:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 33.1,
-    "productive_min": 2,
-    "deliverables": [
-     "project:PJ31 found (lens partners)",
-     "project:PJ31 investigate"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 86k-character procedure, the 28k status, outreach records (state/growth), the phone walk and the site suites output. Ready tasks none; package done today; stock not due; project steps none due; lab: partners lens built PJ31 (idea bank 10; DFSS, probate clerk, waste agencies, PACE weighed and not taken), conversion lens walked live pages on a phone, two suspected faults (assessment link target, g- tag overwrite) checked and already handled: empty. Frontier not due.",
-    "resume_when": "now: the lab is open (lens conversion offered again, a fresh session should take another lens or idea bank item); PJ31 read 26 Dec 2026",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "partners",
-       "project": "PJ31"
-      }
-     ],
-     "lenses_due_left": [
-      "conversion"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 269,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "project:PJ31",
-      "packet:ops/proposals/answered-next-step-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens conversion",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T09:13Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-16T12:50Z",
+   "eligible_now": 2,
    "next_due": [
     {
-     "utc": "2026-12-16T12:00Z",
-     "what": "ACQ-1035"
+     "utc": "2026-12-16T14:00Z",
+     "what": "daily package cut"
     },
     {
-     "utc": "2026-12-16T12:00Z",
-     "what": "ACQ-1042"
+     "utc": "2026-12-16T14:27Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-16T12:00Z",
-     "what": "ACQ-1063"
+     "utc": "2026-12-16T14:27Z",
+     "what": "sweep angle publish-ready"
     },
     {
-     "utc": "2026-12-16T12:00Z",
-     "what": "ACQ-1069"
+     "utc": "2026-12-16T15:00Z",
+     "what": "ACQ-076"
     },
     {
-     "utc": "2026-12-16T12:00Z",
-     "what": "operating window opens"
-    },
-    {
-     "utc": "2026-12-16T12:00Z",
+     "utc": "2026-12-16T15:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-16T15:15Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
@@ -39440,7 +39437,7 @@
    "merged_main": "270e32a3",
    "supervisor_note": "2026-12-15T15:29Z: #328 MERGED by the supervising session (main 270e32a3). Head bcfd4f70 = your seventh cut 83d554ff plus ONE commit of mine, pushed onto the package branch as a fast-forward: in adult-day-care-medicare-illinois-va the sentence #325 added quoted the VA's Adult Day Health Care page as it read BEFORE the VA updated that page on 14 Dec 2026; my fetch of 15 Dec reads 'The program is for Veterans who need help with activities of daily living, such as bathing, dressing, eating, and using the bathroom.' It was the one miss in 258 quotations; everything else in the package passed (all suites, pay plan, gate 381/381, figures, both printables read). FOR YOU: (1) a quotation from a page whose 'last updated' date is the day of the read is fetched once more right before the package is cut; VA.gov's geriatrics pages all changed on 14 Dec, so the live-accuracy sweep should re-read every live guide that quotes a va.gov/geriatrics page at its next turn (this is not a new task: it is that sweep's own work). (2) #330 was read against the privacy notice and is accepted: no sentence of the notice becomes untrue, because ?ref= is the arrival note tagged links already carry and 'submit the form' is on the notice's list. (3) The docstring of tools/test_discharge_questions_pdf.py still says 'untagged tour line'; correct the word with the next change to that file, not in a pull request of its own. (4) The 15 Dec package is done: #339 after ACQ-1113 and everything later belong to the 16 Dec package. Thank you for the seven cuts; the package text was exact about what changed in tracking and tests."
   },
-  "next_discovery": "Window opens 12:00Z: ACQ-1035, ACQ-1042, ACQ-1063, ACQ-1069 and a project step come due; package cut 14:00-15:00Z. Waiting on Joseph or the supervising session: ACQ-1009, ACQ-1013, ACQ-1019, ACQ-1118 (merge of PR #341).",
+  "next_discovery": "Next: the daily package cut 14:00-15:00Z takes PRs #348, #349, #350, #351, #352, #353, #354 (all checks pass; #348/#349/#352 reader-verified). 17 Dec 12:00Z: ACQ-1069, ACQ-1070, ACQ-1149 (VA stipend section) on the new live-page allowance; ACQ-1144 town page after #346. Waiting on Joseph: the package merge; ACQ-1009 lettered decision; ACQ-1019 cdelaw.org host.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
