@@ -788,6 +788,21 @@
    "done_when": "the five sentences are marked in the file and the two monitoring texts follow the rule.",
    "status": "ready",
    "found_utc": "2026-12-16T15:45Z"
+  },
+  {
+   "id": "ACQ-1184",
+   "key": "scrub-single-visit-notes-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "THE CURRENT FILES LOSE EVERY NOTE ABOUT A SINGLE VISIT (rule VISITORS' PRIVACY). ACQ-1181 cleaned three texts; more remain in the files as they stand today. Examples found by the supervising session on 16 Dec: ops/cloud.json, per-tag and daily notes of 5 to 7 Dec that describe one PDF open by phone model, kind of network, suburb and clock time, beside the tag of the email that carried the link; ops/experiments.md line 40, which prints a crawler's network address in full. In ONE commit on this branch: (1) search every file under ops/ (json, md, py) for a text that describes ONE visit or ONE request by place, device or phone model, kind of network, or clock time, and replace it with its count and its tag or source only ('1 PDF open through em-...'); a count needs no place and no minute; (2) remove the network address in ops/experiments.md and any other (grep for four numbers joined by dots); say 'a cloud crawler' instead; (3) write the list of files and how many texts changed in each into ops/research/monitoring-vs-notice-2026-12-16.md under a heading 'Scrub'. Do not touch history (no rewrite, no force-push) and do not change any count. If a text is needed to explain a decision (why a crawler was not counted), keep the reason and drop the place, device and time.",
+   "evidence": "grep on 16 Dec: 'residential' three times in ops/cloud.json with a suburb, a phone and a minute beside an email tag; one IPv4 address in ops/experiments.md. The privacy page says the site counts actions, not people.",
+   "expected_tour_acquisition_value": "None directly: the records match the privacy page.",
+   "executor": "worker (state branch only)",
+   "done_when": "the commit is pushed and the two greps (a suburb or 'residential' beside a tag; an IPv4 address) find nothing.",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:48Z"
   }
  ],
  "completed": [
