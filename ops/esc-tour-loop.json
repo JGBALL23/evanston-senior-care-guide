@@ -31237,15 +31237,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScy4rFiQsBs3vebcUu",
-   "utc": "2026-12-16T12:44Z",
+   "utc": "2026-12-16T12:46Z",
    "since_utc": "2026-12-16T12:11Z",
    "stock_ready_start": 210,
    "time_s": {
     "tasks": 1405,
-    "projects": 589
+    "projects": 748
    },
-   "mark_utc": "2026-12-16T12:44:14Z",
-   "productive_min": 16,
+   "mark_utc": "2026-12-16T12:46:53Z",
+   "productive_min": 17,
    "deliverables": [
     "research_report:ops/research/2026-12-16-own-line-pool-check.md",
     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
@@ -31257,7 +31257,8 @@
     "verification:ops/reviews/religious-practice-assisted-living-illinois.md",
     "guide:PR #352",
     "pr:353",
-    "project:PJ05 measure"
+    "project:PJ05 measure",
+    "project:PJ08 measure"
    ]
   },
   "monitor": {
@@ -39723,8 +39724,10 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 9,
+    "open_prs": [
+     354
+    ],
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-17T13:53Z",
     "last_planned_utc": "2026-12-14T13:53Z",
     "last_plan_result": "Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen-ministry are held by growth.json ready_stock_hold because operator stock is 266 against a target of 250. No candidate passes gate (3): ever…"
@@ -59525,7 +59528,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "16 Dec after the two PJ30 PRs, within that day's allowance: open the move-out notice sheet review PR from claude/move-out-notice-sheet (ab6472b), rebased on main with suites.",
+    "next_step": "once #354 is live: the operator offers the sheet to ombudsman programs, care managers and elder-law offices (stock texts with ref sheet-moveout); then Netlify request logs for the PDF",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -59651,10 +59654,16 @@
       "run": "cse_014eaiScu1mPqg7NDDiYtPvs",
       "result": "15 Dec: claude/move-out-notice-sheet PR not opened: its step waits for room after the PJ30 PRs, which themselves wait for 16 Dec because the 15 Dec allowance is used (#329-#338).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-16T12:46Z",
+      "run": "cse_014eaiScy4rFiQsBs3vebcUu",
+      "result": "16 Dec: claude/move-out-notice-sheet merged with current main; test_move_out_notice_pdf PASS, test.js 821/821, check-guides 8673/0, mobile-nav and simple_first 381/381 pass, build clean. Review PR #354 opened (one-page move-out notice checklist PDF).",
+      "stage": "measure"
      }
     ],
-    "updated_utc": "2026-12-15T14:37Z",
-    "not_before_utc": "2026-12-16T12:00Z",
+    "updated_utc": "2026-12-16T12:46Z",
+    "not_before_utc": null,
     "priority": 1
    },
    {
