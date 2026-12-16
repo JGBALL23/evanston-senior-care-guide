@@ -204,7 +204,7 @@ Mon 21 Dec, holiday follow-ups, fifth set (idea 16, PJ15; in-thread replies, lin
 ## 5. DECISIONS
 
 **THE DAY AFTER CAPACITY (supervising session, 16 Dec 2026; the owner's words of 15 Dec 22:15 Chicago are in owner_decisions, 2026-12-16T04:15Z).** He saw 5.5 session hours in a 16-hour window and asked whether we had overcorrected. We had, and the fault was in my rules, not in your work: on 15 Dec discovery took 12 minutes of the day (on 14 Dec, 7.5 hours, 5.3 of them empty). Three causes, each corrected in the state on 16 Dec:
-1. Every lens kept the stamp of Sunday night's treadmill, so none could come due before 17 Dec 22:05Z. The clocks are spread now: two to five lenses a day, partners and channels on 16 Dec (planner/project_discovery/spread_about).
+1. Every lens kept the stamp of the treadmill of Monday 14 Dec, so none could come due before 17 Dec 22:05Z. The clocks are spread now: two to five lenses a day, partners and channels on 16 Dec (planner/project_discovery/spread_about).
 2. The opportunity look (STATUS.fallback) was rested twelve hours by a close that skipped it, minutes after the look that found the smoking guide, and 24 more by a night watch. It now rests 3 hours after a look that added nothing and 6 after the next; a look that adds a task brings no rest (planner/fallback/rest_about).
 3. My rule said "nothing eligible: close at once", and under it you rightly read the look as filler. It now says the opposite: with the queue empty the look is work. When STATUS offers nothing, no-worthwhile-work is still the right close.
 
