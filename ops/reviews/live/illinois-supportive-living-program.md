@@ -222,3 +222,15 @@ Reader: independent agent, 2026-12-16
 Reopened: the Sources fine print at HEAD (77770b3 reverted cdfe343's change) still says every figure was read on 18 October 2026, except the 2027 room and board amounts. That is false for the ages 44 to 64 and 1 January 2027 taken from the HFS notice of 14 December 2026. Restore cdfe343's figures_except wording and re-pin check-guides.js line 544.
 Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections applied: claude/slp-guide-dcu-44-64 4947e8c, 16 Dec 2026, cse_014eaiSbwiTLukVBwsRgmG5H (footnote restored; check-guides.js assertion re-pinned)
+
+## Reader check 2026-12-16 (4947e8c)
+
+Independent reader (did not write the text), fresh clone of claude/slp-guide-dcu-44-64 at 4947e8c in /tmp/reader3-illinois-supportive-living-program; no repository file changed. 4947e8c changes one sentence of this page, the Sources fine print (figures_except in build-guides.py; _dist agrees), and re-pins its check-guides.js assertion (check-guides.js: 8979 passed, 0 failed). quotecheck: 18 quotations, 18 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 14 cited pages, 0 unreadable; whole output read. Fetched today: HFS Provider Notice prn261214b (200) and 305 ILCS 5/5-5.01a on ftp.ilga.gov (200, with the Sectigo intermediate from ops/certs; Source line ends "104-852, eff. 8-21-26"). Links: the changed sentence has no link; the two sources it names are listed in Sources on this branch (origin/main 4643afd is the branch base, so they arrive with this branch).
+
+- "Every figure on this page was read from the source listed above on 18 October 2026, except the 2027 room and board amounts, read from the HFS notice of 7 December 2026 on 9 December 2026, and the ages 44 to 64 for dementia care settings, read from 305 ILCS 5/5-5.01a and the HFS notice of 14 December 2026 on 16 December 2026." Sources: 305 ILCS 5/5-5.01a (g-5): "Subject to federal approval, beginning January 1, 2027, any individual age 44 to 64 ... shall be eligible for services in a supportive living dementia care setting"; HFS notice, heading "Provider Notice issued 12/14/2026", "Date: December 14, 2026": "effective January 1, 2027, pending approval from The Centers for Medicare & Medicaid Services (CMS) ... SLP Dementia Care Units (DCUs) may accept individuals ages 44 through 64 years old". Same scope: Illinois SLP dementia care settings; the ages, the statute and the notice date match the sources as they read today, and the notice did not exist before 14 December 2026, so 16 December 2026 is the true reading date. This is the wording the previous check required (restore cdfe343's figures_except and re-pin), applied exactly. The 1 January 2027 date in the same paragraph is the effective date of the same age rule from the same two sources and is reasonably covered by "the ages 44 to 64 for dementia care settings".
+
+Quotations checked: 0. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: independent agent (reader3), 2026-12-16
+Corrections verified
+Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
+Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (4947e8c)

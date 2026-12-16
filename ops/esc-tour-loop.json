@@ -836,43 +836,6 @@
    "found_utc": "2026-12-16T21:00Z",
    "not_before_utc": "2026-12-17T13:20Z",
    "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
-  },
-  {
-   "id": "ACQ-1232",
-   "task": "Improve live guide illinois-supportive-living-program (review PR against main): its section 'If your parent has dementia: dementia care settings' quotes HFS's list note 'Dementia care setting that serves residents age 65+' and does not mention that, under 305 ILCS 5/5-5.01a(g-5) and HFS's provider notice of 14 Dec 2026, dementia care units may accept people aged 44-64 with dementia and an SSA disability determination from 1 Jan 2027, subject to federal (CMS) approval. Add one short sourced paragraph with the same scope wording a reader verified on PR #372.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:slp-guide-dcu-44-64-2027",
-   "evidence": "Statute 305 ILCS 5/5-5.01a(g-5) and HFS notice prn261214b, both read 16 Dec 2026 in cse_014eaiSbwiTLukVBwsRgmG5H; wording verified by an independent reader on PR #372 (younger-onset guide); the SLP guide on main (read 16 Dec) says only 'serves residents age 65+'.",
-   "expected_tour_acquisition_value": "Keeps the main Supportive Living page accurate for families of a parent under 65 with dementia before the 1 Jan 2027 change, on a page families use to choose a care setting.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (review pull request)",
-   "done_when": "A review PR against main with the statute's and notice's words, scope checked, suites and quotation checker passing and an independent reader's verdict; or a recorded reason no change is right.",
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:52Z"
-  },
-  {
-   "id": "ACQ-1235",
-   "task": "Check the sentences commit 4947e8c on branch claude/slp-guide-dcu-44-64 changed in the live guide illinois-supportive-living-program (independent reader)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-supportive-living-program:4947e8c",
-   "priority": 1,
-   "evidence": "commit 4947e8c on claude/responsible-party-assisted-living (ACQ-1217)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:57Z"
   }
  ],
  "completed": [
@@ -32421,6 +32384,64 @@
    },
    "done_utc": "2026-12-16T23:57Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1235",
+   "task": "Check the sentences commit 4947e8c on branch claude/slp-guide-dcu-44-64 changed in the live guide illinois-supportive-living-program (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:4947e8c",
+   "priority": 1,
+   "evidence": "commit 4947e8c on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:57Z",
+   "result": "Third reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 4947e8c: footnote same scope; Corrections verified.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-16T23:59Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-1232",
+   "task": "Improve live guide illinois-supportive-living-program (review PR against main): its section 'If your parent has dementia: dementia care settings' quotes HFS's list note 'Dementia care setting that serves residents age 65+' and does not mention that, under 305 ILCS 5/5-5.01a(g-5) and HFS's provider notice of 14 Dec 2026, dementia care units may accept people aged 44-64 with dementia and an SSA disability determination from 1 Jan 2027, subject to federal (CMS) approval. Add one short sourced paragraph with the same scope wording a reader verified on PR #372.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:slp-guide-dcu-44-64-2027",
+   "evidence": "Statute 305 ILCS 5/5-5.01a(g-5) and HFS notice prn261214b, both read 16 Dec 2026 in cse_014eaiSbwiTLukVBwsRgmG5H; wording verified by an independent reader on PR #372 (younger-onset guide); the SLP guide on main (read 16 Dec) says only 'serves residents age 65+'.",
+   "expected_tour_acquisition_value": "Keeps the main Supportive Living page accurate for families of a parent under 65 with dementia before the 1 Jan 2027 change, on a page families use to choose a care setting.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with the statute's and notice's words, scope checked, suites and quotation checker passing and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-16T23:52Z",
+   "result": "Review PR #374 against main (claude/slp-guide-dcu-44-64, head 4947e8c): SLP guide dementia section gains a paragraph quoting 305 ILCS 5/5-5.01a(g-5) and HFS notice prn261214b (ages 44-64 from 1 Jan 2027, pending CMS approval; waiver amendment submitted); footnote names the 16 Dec reading; check-guides.js footnote assertion re-pinned (Tests changed). Three reader rounds (0 defects; footnote reopened after my revert; verified). Suites pass; quotecheck 18/18.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200305/Act%200005/030500050K5-5.01a.html",
+    "https://hfs.illinois.gov/medicalproviders/notices/notice.prn261214b.html"
+   ],
+   "lesson": "A pinned test is not a reason to leave a false date: re-pin it in the same commit with a dated comment, as the Improve rule says.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "374"
+   },
+   "done_utc": "2026-12-16T23:59Z"
   }
  ],
  "blocked": [],
@@ -32431,7 +32452,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1234 done 2026-12-16T23:57Z: Second reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on cdfe343: waiver sentence same scope; reopened the footnote (my revert left it false). Corrected in 494…",
+ "last_verified_action": "ACQ-1232 done 2026-12-16T23:59Z: Review PR #374 against main (claude/slp-guide-dcu-44-64, head 4947e8c): SLP guide dementia section gains a paragraph quoting 305 ILCS 5/5-5.01a(g-5) and HFS no…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33469,10 +33490,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:57Z",
+   "utc": "2026-12-16T23:59Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 29,
+   "productive_min": 32,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
@@ -33488,18 +33509,16 @@
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "pr:373",
     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md"
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "pr:374"
    ],
    "time_s": {
-    "tasks": 1990,
+    "tasks": 2109,
     "discovery": 66,
     "discovery: nothing found": 86
    },
-   "mark_utc": "2026-12-16T23:57:42Z",
-   "current": {
-    "what": "ACQ-1235",
-    "since_utc": "2026-12-16T23:57Z"
-   }
+   "mark_utc": "2026-12-16T23:59:41Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42174,9 +42193,10 @@
      368,
      371,
      372,
-     373
+     373,
+     374
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
