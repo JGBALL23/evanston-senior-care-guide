@@ -110,6 +110,12 @@ F = {
     "ccp_line": "1-800-252-8966",
     "csra_2026": "$143,172",
     "csmna_2026": "$4,066.50",
+    # 2027 standards, HFS provider notice of 7 December 2026 (prn261207b), read
+    # 16 Dec 2026: "The CSRA standard will change from $143,172.00 to
+    # $152,016.00" and "The CSMNA standard will change from $4,066.50 to
+    # $4,218.00", effective January 1, 2027 (ESCG worker ACQ-201).
+    "csra_2027": "$152,016",
+    "csmna_2027": "$4,218",
     "hospice_zero": "$0",
     "hospice_rx_copay": "$5",
     "hospice_respite_coins": "5%",
@@ -410,6 +416,8 @@ SRC = {
                       'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591sp.html'),
     "hfs_spousal2026": ('Illinois HFS Provider Notice, 22 January 2026 — 2026 spousal impoverishment standards',
                         'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260122a.html'),
+    "hfs_spousal2027": ('Illinois HFS Provider Notice, 7 December 2026 — Prevention of Spousal Impoverishment Standards for 2027',
+                        'https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html'),
     "hfs_pna2024": ('Illinois HFS Provider Notice, 25 January 2024 — Personal Needs Allowance increase in nursing facilities',
                     'https://hfs.illinois.gov/medicalproviders/notices/notice.prn240125a.html'),
     "idoa_ombudsman": ('Illinois Department on Aging — Long-Term Care Ombudsman Program',
@@ -2825,7 +2833,7 @@ GUIDES = [
                    "&ldquo;a little like an insurance deductible,&rdquo; where medical "
                    "bills above a set monthly amount count toward eligibility."),
         "sources": srcs("hfs_ltc_clients", "hfs_ltc_providers", "hfs_spenddown",
-                        "hfs_spousal2026", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
+                        "hfs_spousal2026", "hfs_spousal2027", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
                         "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
                         "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
                         "il_89iac_120_384",
@@ -2979,28 +2987,32 @@ GUIDES = [
                 "<p>Federal and state rules exist specifically so that one spouse "
                 "entering a nursing home does not force the other into poverty. Illinois "
                 "HFS publishes updated dollar figures for this every year, and for 2026, "
-                "effective 1 January 2026, it sets two of them.</p>",
+                "effective 1 January 2026, it sets two of them. Its notice of 7 December "
+                "2026 raises both from 1 January 2027, and the 2027 figure is given "
+                "beside each one below.</p>",
                 "<p><strong>Neither figure is an amount anyone is promised.</strong> "
                 "Both are ceilings. HFS calls each one a <em>standard</em> and a "
                 "<em>maximum</em>, and in both cases the amount that actually applies to "
                 "a particular couple is worked out by subtracting what the at-home "
                 "spouse already has.</p>",
                 "<p>The <strong>Community Spouse Resource Allowance</strong> standard is "
-                "<strong>" + F["csra_2026"] + "</strong>. HFS describes it as the "
+                "<strong>" + F["csra_2026"] + "</strong> for 2026 and <strong>" + F["csra_2027"] +
+                "</strong> from 1 January 2027. HFS describes it as the "
                 "maximum amount of resources a resident may transfer to a community "
                 "spouse, or to another for that spouse's sole benefit, and states that "
                 "<q>the actual amount a resident may transfer is determined by deducting "
                 "nonexempt resources of the community spouse from the standard</q>. So a "
                 "spouse who already holds countable resources of their own can transfer "
-                "less than " + F["csra_2026"] + " &mdash; possibly much less.</p>",
+                "less than the standard &mdash; possibly much less.</p>",
                 "<p>The <strong>Community Spouse Maintenance Needs Allowance</strong> "
-                "standard is <strong>" + F["csmna_2026"] + " a month</strong>. HFS "
+                "standard is <strong>" + F["csmna_2026"] + " a month</strong> for 2026 and "
+                "<strong>" + F["csmna_2027"] + " a month</strong> from 1 January 2027. HFS "
                 "describes it as the maximum monthly income a resident may give to a "
                 "community spouse, and states that <q>the actual amount a resident may "
                 "give is determined by deducting any gross income of the community "
                 "spouse from the standard</q>. A spouse with their own pension or Social "
                 "Security therefore receives the difference, not the full "
-                + F["csmna_2026"] + ".</p>",
+                "standard.</p>",
                 "<p>This guide deliberately does not do that subtraction for you. It "
                 "depends on which of a household's resources and income the state counts "
                 "and which it exempts, and that determination belongs to the DHS "
@@ -15105,6 +15117,7 @@ GUIDES = [
                    "from working out whether assisted living or memory care is "
                    "actually the right level of care for your parent."),
         "reviewed": "2026-12-03",
+        "listed": "2026-12-03",
         "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
         "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
         "desc": ("How Illinois HFS rules treat a parent&rsquo;s home while it is "
@@ -15132,7 +15145,7 @@ GUIDES = [
         "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
                         "hfs_ltc_factors_rule", "idoa_medicaid_limits_2026",
                         "hfs_ltc_brochure", "hfs_estate_liens",
-                        "hfs_spousal2026"),
+                        "hfs_spousal2026", "hfs_spousal2027"),
         "body": [
             ("While your parent lives there, the home is exempt", [
                 "<p>Illinois HFS's administrative rule on exempt resources (89 Ill. "
@@ -15271,6 +15284,9 @@ GUIDES = [
                 "&ldquo;The CSRA standard will change from $135,648.00 to "
                 "$143,172.00.&rdquo; HFS calls it &ldquo;the maximum amount of "
                 "resources a resident may transfer to a community spouse&rdquo;. "
+                "Its notice of 7 December 2026 raises it from 1 January 2027: "
+                "&ldquo;The CSRA standard will change from $143,172.00 to "
+                "$152,016.00.&rdquo; "
                 "The notice does not say what standard applies to a parent getting "
                 "in-home services; the caseworker can say. It also says &ldquo;The "
                 "CSRA determination only occurs once.&rdquo; If the allowance was "
