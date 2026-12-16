@@ -11454,7 +11454,11 @@ GUIDES = [
                 "email and no phone number, and your answers never leave your "
                 "device. For the other public offices in Evanston, see "
                 '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
-                "when an older parent needs help</a>.</p>",
+                "when an older parent needs help</a>. For the adult day "
+                "programs the City of Evanston lists and how adult day is "
+                "paid, see "
+                '<a href="/guides/adult-day-care-evanston/">adult day care '
+                "near Evanston</a>.</p>",
                 "<p>Numbers and details are as printed on each program&rsquo;s "
                 "own page on 29 November 2026, and the short-stay section as the "
                 "Illinois law and rule read on 11 December 2026. This page does "
@@ -22187,6 +22191,11 @@ GUIDES = [
                 "care or assisted living</a> compares the two, and "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels '
                 "of care</a> sets the options side by side.</p>",
+                "<p>If the person caring at home needs a different kind of "
+                "break, "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers the others, including hospice and VA "
+                "respite and a short stay in assisted living.</p>",
                 "<p>If you are not yet sure which level of care your parent "
                 "needs now, the <a href=\"/\">free six-question assessment</a> "
                 "on this site asks for no name, no email and no phone number to "
