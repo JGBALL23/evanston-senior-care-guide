@@ -5731,12 +5731,13 @@ GUIDES = [
                 "same asset limits. <strong>QI</strong>, at 135% FPL, is "
                 "<strong>$1,796 for one person or $2,435 for a couple</strong>, same "
                 "asset limits again.</p>",
-                "<p>The asset limits rise on 1 January 2027. A CMS bulletin to state "
-                "Medicaid agencies of 24 November 2026 says: &ldquo;Effective January 1, "
+                "<p>For 2027 the federal standards change. A CMS informational bulletin "
+                "of 24 November 2026 says: &ldquo;Effective January 1, "
                 "2027, the resource standards for single and married QMBs, SLMBs, and "
                 "QIs will be, respectively, $10,320 and $15,470.&rdquo; When this guide "
                 "was checked on 16 December 2026, the Department on Aging&rsquo;s chart "
-                "still showed the 2026 limits.</p>",
+                "still showed the 2026 limits, so for an application made from January, "
+                "ask HFS which limit it uses.</p>",
                 "<p>The chart adds three notes worth repeating rather than "
                 "smoothing over: the figures are &ldquo;estimates based on the "
                 "Federal Poverty Level percentages,&rdquo; with the exact figures "
