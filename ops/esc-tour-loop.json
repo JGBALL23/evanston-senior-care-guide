@@ -875,24 +875,6 @@
    "status": "waiting_on_owner",
    "waiting_for": "merge of PR #341 (same section)",
    "found_utc": "2026-12-15T15:17Z"
-  },
-  {
-   "id": "ACQ-1142",
-   "key": "verify-live:illinois-pace-program:3431f5c",
-   "task": "Verify the corrections to illinois-pace-program (commit 3431f5c, branch claude/accuracy-20261216, PR #347) by an independent reader agent.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "priority": 1,
-   "evidence": "ACQ-1141 audit correction 3431f5c",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T03:19Z"
   }
  ],
  "completed": [
@@ -29973,6 +29955,37 @@
    },
    "done_utc": "2026-12-16T03:20Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1142",
+   "key": "verify-live:illinois-pace-program:3431f5c",
+   "task": "Verify the corrections to illinois-pace-program (commit 3431f5c, branch claude/accuracy-20261216, PR #347) by an independent reader agent.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "ACQ-1141 audit correction 3431f5c",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T03:19Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit 3431f5c on claude/accuracy-20261216 (PR #347): quotecheck 6/6 FOUND, 5 cited pages readable; re-read Habitat Health locations, Medicare.gov PACE, HFS designated list, HFS zip search and both HFS center pages (all 200). Changed quotation matches word for word, same scope; HFS still lists both Habitat centers with the same contact; no Evanston zip in HFS search; footer and reviewed date hold. Note (not a defect): footer's Habitat exception now repeats the main date. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.habitathealth.com/locations"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-pace-program.md"
+   },
+   "done_utc": "2026-12-16T03:21Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -29983,7 +29996,7 @@
   "picked": "none; sweeps draft-review +0, publish-ready +0; owner decision 2026-12-15T21:57Z applied",
   "why": "Worked: draft-review and publish-ready swept (nothing on drafts off main); owner's 15 Dec inbox request applied as a proposal; stopped: no-worthwhile-work; resume: sweeps due 03:18Z"
  },
- "last_verified_action": "ACQ-1141 done 2026-12-16T03:20Z: Audit of live illinois-pace-program on main 270e32a: quotecheck 5/6, 1 NOT FOUND. Habitat Health's locations page (read 16 Dec, 200) now says 'We currently ser…",
+ "last_verified_action": "ACQ-1142 done 2026-12-16T03:21Z: Independent reader agent (fresh context, this session) checked commit 3431f5c on claude/accuracy-20261216 (PR #347): quotecheck 6/6 FOUND, 5 cited pages readab…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31021,17 +31034,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEAjyF5y8zkn3dVkJ",
-   "utc": "2026-12-16T03:20Z",
+   "utc": "2026-12-16T03:21Z",
    "since_utc": "2026-12-16T03:11Z",
    "stock_ready_start": 210,
-   "productive_min": 9,
+   "productive_min": 11,
    "time_s": {
     "planning": 313,
-    "tasks": 229
+    "tasks": 333
    },
-   "mark_utc": "2026-12-16T03:20:02Z",
+   "mark_utc": "2026-12-16T03:21:46Z",
    "deliverables": [
-    "correction:PR #347 (3431f5c)"
+    "correction:PR #347 (3431f5c)",
+    "verification:ops/reviews/live/illinois-pace-program.md"
    ]
   },
   "monitor": {
