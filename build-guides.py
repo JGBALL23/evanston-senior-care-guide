@@ -2233,7 +2233,10 @@ GUIDES = [
         # The 2027 amounts were added on 9 Dec 2026 without a full re-read of the
         # page, so the review date stays and this names the exception (ACQ-213).
         "figures_except": ("the 2027 room and board amounts, read from the HFS "
-                           "notice of 7 December 2026 on 9 December 2026"),
+                           "notice of 7 December 2026 on 9 December 2026, and the "
+                           "ages 44 to 64 for dementia care settings, read from 305 "
+                           "ILCS 5/5-5.01a and the HFS notice of 14 December 2026 on "
+                           "16 December 2026"),
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The program cannot tell "
                "you whether it is."),
@@ -2359,7 +2362,9 @@ GUIDES = [
                 "other eligibility requirements&rdquo;. HFS&rsquo;s notice to "
                 "providers of 14 December 2026 says the change is &ldquo;pending "
                 "approval from The Centers for Medicare &amp; Medicaid Services "
-                "(CMS)&rdquo;. Until that approval comes, read the list&rsquo;s "
+                "(CMS)&rdquo;, and adds: &ldquo;The Department of Healthcare and "
+                "Family Services (HFS) submitted a waiver amendment to CMS to allow "
+                "for these changes.&rdquo; Until that approval comes, read the list&rsquo;s "
                 "&ldquo;age 65+&rdquo; note as current, and ask HFS or the facility "
                 "whether it has.</p>",
                 "<p>Near Evanston the choice is narrow. HFS&rsquo;s Cook County "
