@@ -1146,6 +1146,15 @@ SRC = {
     # physician's report form on request (em-1209val).
     "cook_clerk_probate": ('Clerk of the Circuit Court of Cook County \u2014 Probate Division, read 11 Dec 2026',
                            'https://www.cookcountyclerkofcourt.org/divisions/probate-division'),
+    # 16 Dec 2026 (ESCG worker ACQ-1191): the Village of Winnetka's own Fire
+    # Department pages for its own medication drop-box and sharps service; the
+    # Village confirmed the line by email the same day (em-1209w06).
+    "winnetka_walkin": ('Village of Winnetka \u2014 Fire Department Walk-In Services, read 16 Dec 2026',
+                        'https://www.villageofwinnetka.org/422/Walk-In-Services'),
+    "winnetka_meds": ('Village of Winnetka \u2014 Expired/Unused Medications, read 16 Dec 2026',
+                      'https://www.villageofwinnetka.org/424/ExpiredUnused-Medications'),
+    "winnetka_sharps": ('Village of Winnetka \u2014 Sharps Disposal Program, read 16 Dec 2026',
+                        'https://www.villageofwinnetka.org/425/Sharps-Disposal-Program'),
     "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
     "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
@@ -15804,7 +15813,8 @@ GUIDES = [
     {
         "slug": "parent-belongings-moving-assisted-living-evanston",
         "figures_except": ("the IDPH Environmental Toxicology Program\u2019s TTY line and email "
-                           "address, read on 11 December 2026"),
+                           "address, read on 11 December 2026, and the Winnetka Fire Department\u2019s "
+                           "medication and sharps details, read on 16 December 2026"),
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
@@ -15832,7 +15842,8 @@ GUIDES = [
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
                         "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections",
                         "idph_toxicology",
-                        "swalco_hcw", "swalco_accepted", "swalco_contact"),
+                        "swalco_hcw", "swalco_accepted", "swalco_contact",
+                        "winnetka_walkin", "winnetka_meds", "winnetka_sharps"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -15905,6 +15916,19 @@ GUIDES = [
                 "and creams. Needles and other sharps go instead to the Evanston Fire "
                 "Department, 909 Lake St., Monday to Friday from 8 a.m. to 4 p.m., in "
                 "a sealed sharps container.</p>",
+                "<p>If your parent lives in Winnetka, the Village&rsquo;s own pages say "
+                "residents may bring expired or unused medications to the Winnetka "
+                "Fire Station, 428 Green Bay Road, where the collection drop-box is in "
+                "the front lobby vestibule, weekdays from 8:30 a.m. to 5 p.m. The box "
+                "&ldquo;cannot accept liquid or loose medications&rdquo;; for liquid "
+                "medication, the page says to check with the prescribing pharmacy. "
+                "For sharps, the Fire Department accepts containers of needles, "
+                "syringes, Epi Pens and diabetic finger prick cartridges, Monday "
+                "through Friday from 8:30 a.m. to 5 p.m.; it offers biohazard sharps "
+                "containers for use at home, and asks that you bring a filled one in "
+                "and exchange it for a new one rather than use a coffee can. The "
+                "Village says there is no charge for these walk-in services; questions "
+                "go to 847-501-6029.</p>",
                 "<p>The same page lists the Levy Senior Center, 300 Dodge Ave., and "
                 "the Evanston Ecology Center, 2024 McCormick Blvd., as places to drop "
                 "off cable receivers, mobile phones, computer monitors, laptops and "
@@ -25281,7 +25305,7 @@ SOURCING_BODY = [
         "Financial Protection Bureau for federal housing-loan rules, the "
         "Illinois statutes, the City of Evanston and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
-        "contacts, plus the CareScout Cost of Care Survey for typical "
+        "contacts, the Village of Winnetka for its own services, plus the CareScout Cost of Care Survey for typical "
         "prices. A check in the site&rsquo;s build refuses any other website "
         "in a guide&rsquo;s list of sources, with two exceptions.</p>",
         "<p>The first, and only in the cost guide: a community&rsquo;s own "
