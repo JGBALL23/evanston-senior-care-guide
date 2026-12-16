@@ -793,26 +793,6 @@
    "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-16T12:49Z"
-  },
-  {
-   "id": "ACQ-1156",
-   "task": "After the package of 16 Dec merges: merge main into the four review PRs it left OUT for test-assertion conflicts (#356, #344, #345, #346), resolve each one's check-guides.js re-pin (footnote-exception list, methodology names) on its own branch as the union of both sides, rebuild, run every suite, and offer them in the next package. #356 is time-critical (2027 figures from 1 Jan).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "fix-pr:package-20261216-out",
-   "priority": 1,
-   "evidence": "Package of 16 Dec: git merge-tree shows #344 x #341, #345 x #343, #346 x #343/#339, #356 x #341/#343 conflicting in check-guides.js (and build files).",
-   "expected_tour_acquisition_value": "gets verified corrections and a new local guide (Skokie) live instead of leaving them out of every package",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each of the four branches merges cleanly with main and passes every suite, or the reason it cannot",
-   "status": "ready",
-   "found_utc": "2026-12-16T13:49Z",
-   "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)",
-   "note": "PR #357 merged 2026-12-16T15:30Z; checked by cse_014eaiSdC1ieoM2xkpzReazQ"
   }
  ],
  "completed": [
@@ -31027,6 +31007,34 @@
    },
    "verdicts": "corrections needed (5)",
    "done_utc": "2026-12-16T15:28Z"
+  },
+  {
+   "id": "ACQ-1156",
+   "task": "After the package of 16 Dec merges: merge main into the four review PRs it left OUT for test-assertion conflicts (#356, #344, #345, #346), resolve each one's check-guides.js re-pin (footnote-exception list, methodology names) on its own branch as the union of both sides, rebuild, run every suite, and offer them in the next package. #356 is time-critical (2027 figures from 1 Jan).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:package-20261216-out",
+   "priority": 1,
+   "evidence": "Package of 16 Dec: git merge-tree shows #344 x #341, #345 x #343, #346 x #343/#339, #356 x #341/#343 conflicting in check-guides.js (and build files).",
+   "expected_tour_acquisition_value": "gets verified corrections and a new local guide (Skokie) live instead of leaving them out of every package",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the four branches merges cleanly with main and passes every suite, or the reason it cannot",
+   "status": "done",
+   "found_utc": "2026-12-16T13:49Z",
+   "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)",
+   "note": "PR #357 merged 2026-12-16T15:30Z; checked by cse_014eaiSdC1ieoM2xkpzReazQ",
+   "result": "Merged main (after the 16 Dec package, #357) into the four left-out branches and resolved each conflict as the union of both sides, then rebuilt and ran check-guides.js, test.js and check-mobile-nav.py on each (all exit 0, 0 failed). #344 directory-audit 7638dea8: footnote-exception list = 10 guides. #345 chicago-median 146d97a0: PRIMARY_HOSTS keeps nssc.org and www.carescout.com. #356 hfs-spousal-2027 1477472f: footnote-exception list = 11 guides (time-critical, 2027 figures). #346 skokie c523c2b2: GUIDES keeps the new main guides and Skokie; PRIMARY_HOSTS keeps nssc.org, skokie.org, nilestownshipgov.com; sourcing sentence names all hosts; 9056 checks pass. Each now merges cleanly with main. Pairwise, #344 x #356 (check-guides.js list) and #356 x #346 (_dist/sourcing) still conflict: in the next package merge #356 first, then re-merge main into #344 and #346 (union again) before offering them.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)"
+   },
+   "lesson": "Branches that each re-pin the same footnote-exception list conflict with each other after every package; offer them in order and re-merge between.",
+   "done_utc": "2026-12-16T15:38Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -31037,7 +31045,7 @@
   "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
   "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1180 done 2026-12-16T15:28Z: Independent read of PR #362 (privacy notice) by a fresh-context agent: 21 sentences checked against app.js, nav.js, build-guides.py, the PDFs and .ics and the …",
+ "last_verified_action": "ACQ-1156 done 2026-12-16T15:38Z: Merged main (after the 16 Dec package, #357) into the four left-out branches and resolved each conflict as the union of both sides, then rebuilt and ran check-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32076,13 +32084,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:36Z",
+   "utc": "2026-12-16T15:38Z",
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 62
+    "tasks": 212
    },
-   "mark_utc": "2026-12-16T15:36:02Z"
+   "mark_utc": "2026-12-16T15:38:32Z",
+   "productive_min": 3,
+   "deliverables": [
+    "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
