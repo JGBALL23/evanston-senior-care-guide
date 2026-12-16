@@ -30,3 +30,6 @@ Quotations checked: 9. Claims scope-checked: 11. Scope defects: 0. Corrections r
 Dated note: every rate on the page is labelled with its period, so the page stays accurate after 30 Nov 2026 but becomes out of date when VA posts the rates effective 1 Dec 2026. Follow-up queued (key technical:va-pension-dec2026-rates).
 
 Verdict: holds
+
+
+Corrections applied: claude/va-pension-dec2026-rates dd80dce (PR #355), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-076): 12 MAPR figures, net worth limit $169,593 and its period 1 Dec 2026 to 30 Nov 2027, rate-table date 1 December 2026.

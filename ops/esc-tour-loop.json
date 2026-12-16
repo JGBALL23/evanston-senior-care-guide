@@ -51,28 +51,6 @@
    "note_2026_12_12": "Rechecked 12 Dec: newest Search Console read (Make, 9 Dec) covers only to 6 Dec, 8 days after the 28 Nov deploy; 14 days need a read whose period reaches 12 Dec (Make reads weekly). Postponed to 17 Dec."
   },
   {
-   "id": "ACQ-076",
-   "task": "When VA.gov posts the Veterans and Survivors Pension rates effective 1 December 2026: prepare a review pull request against main (claude/va-pension-dec2026-rates) moving the 12 MAPR figures, the net worth limit and its period, and the derived monthly comparison in va-aid-and-attendance-benefit (and any other live page holding those generator figures) to the new table, each with its VA.gov source sentence; check-guides.js requires twelve VA rate figures in the generator.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "technical:va-pension-dec2026-rates",
-   "evidence": "Audit ACQ-075 (ops/reviews/live/va-aid-and-attendance-benefit.md, 2026-11-25): VA.gov rate pages state the net worth limit for 1 Dec 2025 to 30 Nov 2026; current table effective 1 Dec 2025; VA resets rates each 1 December with the COLA.",
-   "expected_tour_acquisition_value": "Keeps the VA benefit figures on a decision-stage guide correct for families weighing how to pay for assisted living; stale rates cost trust.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
-   "status": "ready",
-   "not_before_utc": null,
-   "not_before": "VA.gov rate pages show the table effective 1 December 2026",
-   "priority": 2,
-   "found_utc": "2026-11-25T01:14Z",
-   "postponements": 6,
-   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): va.gov/pension/veterans-pension-rates now 'Last updated: December 15, 2026' with 'From December 1, 2026, to November 30, 2027, the net worth limit ... is $169,593' and MAPR 18,069 / 22,081 / 30,141 (no dependents). Data is there: ready."
-  },
-  {
    "id": "ACQ-201",
    "task": "When HFS posts its 2027 spousal impoverishment standards (provider notice; the 2026 one is prn260122a, dated 22 January 2026): prepare a review pull request against main (claude/hfs-spousal-2027) moving csra_2026 ($143,172) and csmna_2026 ($4,066.50) in illinois-medicaid-long-term-care (and any other live page using those generator figures) to the 2027 standards, each with the HFS notice sentence, and the guide's 'for 2026, effective 1 January 2026' wording to the new year; keep the library date rule (listed).",
    "workstream": "technical",
@@ -874,6 +852,24 @@
    "score": 15.0,
    "status": "ready",
    "found_utc": "2026-12-16T12:55Z"
+  },
+  {
+   "id": "ACQ-1152",
+   "task": "Verify the corrections to va-aid-and-attendance-benefit (commit dd80dce on claude/va-pension-dec2026-rates, PR #355): each changed sentence and figure re-read against VA.gov's pension rate pages by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-aid-and-attendance-benefit:dd80dce",
+   "priority": 1,
+   "evidence": "PR #355, commit dd80dce (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T13:02Z"
   }
  ],
  "completed": [
@@ -30248,6 +30244,40 @@
    },
    "done_utc": "2026-12-16T12:44Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-076",
+   "task": "When VA.gov posts the Veterans and Survivors Pension rates effective 1 December 2026: prepare a review pull request against main (claude/va-pension-dec2026-rates) moving the 12 MAPR figures, the net worth limit and its period, and the derived monthly comparison in va-aid-and-attendance-benefit (and any other live page holding those generator figures) to the new table, each with its VA.gov source sentence; check-guides.js requires twelve VA rate figures in the generator.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "technical:va-pension-dec2026-rates",
+   "evidence": "Audit ACQ-075 (ops/reviews/live/va-aid-and-attendance-benefit.md, 2026-11-25): VA.gov rate pages state the net worth limit for 1 Dec 2025 to 30 Nov 2026; current table effective 1 Dec 2025; VA resets rates each 1 December with the COLA.",
+   "expected_tour_acquisition_value": "Keeps the VA benefit figures on a decision-stage guide correct for families weighing how to pay for assisted living; stale rates cost trust.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
+   "status": "done",
+   "not_before_utc": null,
+   "not_before": "VA.gov rate pages show the table effective 1 December 2026",
+   "priority": 2,
+   "found_utc": "2026-11-25T01:14Z",
+   "postponements": 6,
+   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): va.gov/pension/veterans-pension-rates now 'Last updated: December 15, 2026' with 'From December 1, 2026, to November 30, 2027, the net worth limit ... is $169,593' and MAPR 18,069 / 22,081 / 30,141 (no dependents). Data is there: ready.",
+   "result": "VA.gov posted the 1 Dec 2026 pension tables (veterans page last updated 15 Dec, survivors 16 Dec 2026). PR #355 (claude/va-pension-dec2026-rates, dd80dce) moves the 12 MAPR figures (veteran A&A no dependents $30,141; survivor A&A $19,371), the net worth limit $169,593 and its period (1 Dec 2026 to 30 Nov 2027) and the table date in va-aid-and-attendance-benefit; derived monthly figure, meta description, pay-plan-figures.js and the va-veteran-directed-care-program cross-link follow from the generator. reviewed 2026-12-16, listed 2026-10-29. All suites pass (test.js 821/821, check-guides 8673, paying_nav, direct_inquiry 29/29, all tools tests, simple_first 381/381); quotecheck 9/9. Independent reader verify queued as ACQ-1152.",
+   "sources": [
+    "https://www.va.gov/pension/veterans-pension-rates/",
+    "https://www.va.gov/pension/survivors-pension-rates/"
+   ],
+   "lesson": "The VA posts the 1 Dec tables about two weeks late (15-16 Dec in 2026): recheck from 10 Dec next year.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #355"
+   },
+   "done_utc": "2026-12-16T13:02Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -30258,7 +30288,7 @@
   "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
   "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1057 done 2026-12-16T12:44Z: Recheck: #331 merged 15 Dec. Review PR #353 from current main (85c6ba5) adds ANSWER_NEXT entries for illinois-medicaid-pending-nursing-home (g-mcpending), talk…",
+ "last_verified_action": "ACQ-076 done 2026-12-16T13:02Z: VA.gov posted the 1 Dec 2026 pension tables (veterans page last updated 15 Dec, survivors 16 Dec 2026). PR #355 (claude/va-pension-dec2026-rates, dd80dce) move…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31296,16 +31326,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T12:55Z",
+   "utc": "2026-12-16T13:02Z",
    "since_utc": "2026-12-16T12:50Z",
    "stock_ready_start": 210,
-   "productive_min": 1,
+   "productive_min": 9,
    "time_s": {
     "discovery: nothing found": 223,
     "discovery": 30,
-    "tasks": 65
+    "tasks": 516
    },
-   "mark_utc": "2026-12-16T12:55:18Z"
+   "mark_utc": "2026-12-16T13:02:49Z",
+   "deliverables": [
+    "correction:PR #355"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -39743,9 +39776,10 @@
      343,
      344,
      347,
-     349
+     349,
+     355
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"
