@@ -773,21 +773,6 @@
    "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
    "score": 4.5,
    "found_utc": "2026-12-16T12:49Z"
-  },
-  {
-   "id": "ACQ-1183",
-   "key": "privacy-notice-reread-20261216",
-   "workstream": "conversion",
-   "lane": "technical",
-   "source": "supervisor",
-   "priority": 1,
-   "task": "RE-READ of pull request #362 after its corrections (commit cd2cb159; your read found five, all taken). FIRST read ANNEX review. A reader that did not write them reads ONLY the changed sentences of staged/privacy.html: (1) how the note travels ('When you go from a guide to the home page or to another guide, or follow the home page's own links to its steps ...'); (2) 'adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note'; (3) the host-log line that now names the page that linked to a request; (4) the totals sentence that names the referring site, 'only the site's name is kept, never the address of the page' (the rule VISITORS' PRIVACY now says the same: from the referrers list a site's name only; no client or country list); (5) the list of our own links (letters, newsletter and bulletin items, anywhere else we pass a link on). TRUE or NOT TRUE with the line, appended to your file ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md under the heading 'Re-read'. In the same session bring cloud.json metrics.note and ops/research/monitoring-vs-notice-2026-12-16.md in line with the rule on the referrers list. Change nothing in the pull request and merge nothing.",
-   "evidence": "ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md, rows 10, 13, 17 and sections (a) and (c).",
-   "expected_tour_acquisition_value": "None directly: it keeps the privacy notice true.",
-   "executor": "worker (reads and writes its review file; changes nothing in the pull request)",
-   "done_when": "the five sentences are marked in the file and the two monitoring texts follow the rule.",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:45Z"
   }
  ],
  "completed": [
@@ -31147,6 +31132,31 @@
    },
    "done_utc": "2026-12-16T15:51Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1183",
+   "key": "privacy-notice-reread-20261216",
+   "workstream": "conversion",
+   "lane": "technical",
+   "source": "supervisor",
+   "priority": 1,
+   "task": "RE-READ of pull request #362 after its corrections (commit cd2cb159; your read found five, all taken). FIRST read ANNEX review. A reader that did not write them reads ONLY the changed sentences of staged/privacy.html: (1) how the note travels ('When you go from a guide to the home page or to another guide, or follow the home page's own links to its steps ...'); (2) 'adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note'; (3) the host-log line that now names the page that linked to a request; (4) the totals sentence that names the referring site, 'only the site's name is kept, never the address of the page' (the rule VISITORS' PRIVACY now says the same: from the referrers list a site's name only; no client or country list); (5) the list of our own links (letters, newsletter and bulletin items, anywhere else we pass a link on). TRUE or NOT TRUE with the line, appended to your file ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md under the heading 'Re-read'. In the same session bring cloud.json metrics.note and ops/research/monitoring-vs-notice-2026-12-16.md in line with the rule on the referrers list. Change nothing in the pull request and merge nothing.",
+   "evidence": "ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md, rows 10, 13, 17 and sections (a) and (c).",
+   "expected_tour_acquisition_value": "None directly: it keeps the privacy notice true.",
+   "executor": "worker (reads and writes its review file; changes nothing in the pull request)",
+   "done_when": "the five sentences are marked in the file and the two monitoring texts follow the rule.",
+   "status": "done",
+   "found_utc": "2026-12-16T15:45Z",
+   "result": "Re-read of PR #362 at cd2cb159 by a fresh reader agent (did not write the corrections), against the site's own code: (2) log sentence TRUE (app.js /t/ beacons, no cookie or storage); (3) host-log line TRUE (Referrer-Policy strict-origin-when-cross-origin, _headers:7); (4) referring-site sentence TRUE under the revised rule (tag_read.py reads topk only; app.js/nav.js keep the host's first part); (5) list of own links TRUE. (1) how the note travels: NOT TRUE in one case: nav.js:127-131 keeps a guide's own ?ref=g-<guide> on its 52 links to the questions when the visitor's note is a site's name, so that note does not travel there; suggested wording 'unless the link carries a tag of its own'. Appended under 'Re-read 16 Dec 2026 (cd2cb159)'. PR unchanged. Also: cloud.json metrics.note and ops/research/monitoring-vs-notice-2026-12-16.md now say referrers keep a site's name only and no client or country list is read.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
+   },
+   "verdicts": [
+    "reopened: sentence (1)"
+   ],
+   "done_utc": "2026-12-16T15:53Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -31157,7 +31167,7 @@
   "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
   "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1184 done 2026-12-16T15:51Z: Scrubbed single-visit notes under ops/ in one commit: cloud.json 16 texts, esc-tour-loop.json 5, F-email-landings 2, experiments.md 1 (crawler IPv4 address, pl…",
+ "last_verified_action": "ACQ-1183 done 2026-12-16T15:53Z: Re-read of PR #362 at cd2cb159 by a fresh reader agent (did not write the corrections), against the site's own code: (2) log sentence TRUE (app.js /t/ beacons,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32195,23 +32205,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:51Z",
+   "utc": "2026-12-16T15:53Z",
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 454,
+    "tasks": 586,
     "discovery: nothing found": 516,
     "discovery": 0
    },
-   "mark_utc": "2026-12-16T15:51:10Z",
-   "productive_min": 8,
+   "mark_utc": "2026-12-16T15:53:22Z",
+   "productive_min": 10,
    "deliverables": [
     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
     "pr:#363",
     "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
     "pr:#364",
-    "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub"
+    "data:ops/research/monitoring-vs-notice-2026-12-16.md#Scrub",
+    "verification:ops/reviews/privacy-notice-pr362-independent-read-2026-12-16.md"
    ]
   },
   "monitor": {

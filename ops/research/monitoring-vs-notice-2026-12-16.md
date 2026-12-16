@@ -10,12 +10,12 @@ Rule VISITORS' PRIVACY (supervising session, 16 Dec 2026; ops/operator/NEXT.md s
 | get-topk urls_with_query | ContentType = application/pdf (pdf_opens_read) | a PDF address with its query (?ref= tag), and a count | total | used |
 | get-topk urls / urls_with_query | URL = a tagged guide address (guide_landing_read) | an address with its query, and a count | total | used |
 | get-topk user_agents | URL = a tagged address, or ContentType text/html or application/pdf, often with UserAgentCategory = browser | one browser signature (user-agent string), and a count | total per signature; see note A | used, for bot sorting only |
-| get-topk referrers | none | a referring address, and a count | total | used |
+| get-topk referrers | none | a referring address, and a count | total | used; only the referring site's NAME is kept in any file, never the address of the page (rule, 16 Dec) |
 | get-topk user_agent_categories, status_codes, content_types | none | a category, and a count | total | may be used |
 | get-counts (any) | none | a category, and a count | total | may be used |
 | get-timeseries edge_requests_count | none | requests per time bucket | total | may be used |
-| get-topk client_address, connection_address | none | one network address, and a count | ONE VISITOR | not used; never used for counting by the pass |
-| get-topk client_countries | none | a country, and a count | total, but with very few visits a country row can stand for one person | not needed; not used |
+| get-topk client_address, connection_address | none | one network address, and a count | ONE VISITOR | never read (rule, 16 Dec: no client list) |
+| get-topk client_countries | none | a country, and a count | total, but with very few visits a country row can stand for one person | never read (rule, 16 Dec: no country list) |
 | get-request-logs | e.g. ContentType = application/pdf, UserAgentCategory = browser (old pdf_opens_read) | one request: time, address, path, agent | ONE VISITOR | removed from the notes on 16 Dec; not used |
 | get-request-detail | a request id from the logs (old pdf_tag_read, pdf_opens_read, tag_read.py detail input) | one request: client address, region and city, agent, time | ONE VISITOR | removed from the notes on 16 Dec; tag_read.py now refuses it |
 | get-request-logs, LogText filter | FunctionName = the inquiry function (a fault on the site) | one function log line | one request | only status and path of a failing function, nothing about the client (rule, point 5) |
