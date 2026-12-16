@@ -851,19 +851,19 @@
    "found_utc": "2026-12-16T14:45Z"
   },
   {
-   "id": "ACQ-1171",
-   "task": "Review elderly-parent-depressed-wont-get-help-illinois under the review rules",
+   "id": "ACQ-1172",
+   "task": "Verify the corrections to elderly-parent-depressed-wont-get-help-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:elderly-parent-depressed-wont-get-help-illinois",
+   "key": "verify:elderly-parent-depressed-wont-get-help-illinois:534fc5f",
    "priority": 1,
-   "evidence": "build commit on claude/guide-parent-depressed-illinois (ACQ-1169)",
+   "evidence": "correction commit 534fc5f on claude/guide-parent-depressed-illinois",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T14:50Z"
+   "found_utc": "2026-12-16T14:54Z"
   }
  ],
  "completed": [
@@ -30777,6 +30777,28 @@
    },
    "lesson": "When quoting a statutory consequence (e.g. 9/75(d)), read the whole section for its exceptions before writing; two reader rounds were spent on (f) and (g).",
    "done_utc": "2026-12-16T14:44Z"
+  },
+  {
+   "id": "ACQ-1171",
+   "task": "Review elderly-parent-depressed-wont-get-help-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-depressed-wont-get-help-illinois",
+   "priority": 1,
+   "evidence": "build commit on claude/guide-parent-depressed-illinois (ACQ-1169)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-16T14:50Z",
+   "result": "Independent reader (agent in cse_014eaiSf3LsyhVBNxpsLs8Sy) reviewed elderly-parent-depressed-wont-get-help-illinois at baad2ff: 19 quotations found, 33 claims scope-checked, 2 scope defects (APS covers adults in their own home; the brochure's refusal rule speaks only for APS), 5 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:54Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -30787,7 +30809,7 @@
   "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
   "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
- "last_verified_action": "ACQ-1164 done 2026-12-16T14:44Z: Built guide elderly-parent-drinking-too-much-illinois ('My elderly parent drinks too much: what can we do in Illinois, and will assisted living take them?') as…",
+ "last_verified_action": "ACQ-1171 done 2026-12-16T14:54Z: Independent reader (agent in cse_014eaiSf3LsyhVBNxpsLs8Sy) reviewed elderly-parent-depressed-wont-get-help-illinois at baad2ff: 19 quotations found, 33 claims …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31826,25 +31848,26 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:50Z",
+   "utc": "2026-12-16T14:54Z",
    "since_utc": "2026-12-16T14:24Z",
    "stock_ready_start": 210,
-   "productive_min": 14,
+   "productive_min": 18,
    "deliverables": [
     "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
     "verification:ops/reviews/elderly-parent-drinking-too-much-illinois.md",
-    "guide:PR #359"
+    "guide:PR #359",
+    "review_packet:ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md"
    ],
    "time_s": {
-    "tasks": 1231,
+    "tasks": 1757,
     "discovery": 56
    },
-   "mark_utc": "2026-12-16T14:45:27Z",
+   "mark_utc": "2026-12-16T14:54:13Z",
    "current": {
-    "what": "ACQ-1171",
-    "since_utc": "2026-12-16T14:50Z"
+    "what": "ACQ-1172",
+    "since_utc": "2026-12-16T14:54Z"
    }
   },
   "monitor": {
