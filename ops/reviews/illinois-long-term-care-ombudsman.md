@@ -70,3 +70,14 @@ Reopened: sentence 3 says "a Medicaid managed care plan" where the Department's 
 
 Reader: agent in cse_014eaiSe3PpPFXfAw445H188
 Corrections applied: claude/ltc-ombudsman-guide-20261216 954faa2, 2026-12-16, cse_014eaiSe3PpPFXfAw445H188 (sentence 3 per the reopened check)
+
+## Reader check 2026-12-16
+
+Commit 954faa2, branch claude/ltc-ombudsman-guide-20261216, read in /tmp/reader-illinois-long-term-care-ombudsman-3. quotecheck.py: "16 quotations, 16 found, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms (0 not found); 4 cited pages, 0 unreadable". The commit changes one sentence (build-guides.py and _dist agree). I fetched the IDoA Home Care Ombudsman Program page (https://ilaging.illinois.gov/programs/home-care-ombudsman-program.html, HTTP 200) myself today; the link /guides/illinois-home-care-ombudsman-program/ exists on origin/main.
+
+1. "If your parent still lives at home and gets services from a managed care organization through a Dual Eligible Special Needs Plan (D-SNP, a Medicare plan for people who also have Medicaid), or through one of four Illinois Home and Community Based Services waivers, the Department runs a separate program for that: see the Illinois Home Care Ombudsman, which explains who it serves." Source: IDoA Home Care Ombudsman Program page, heading "How the Home Care Ombudsman Program Works": "Home Care Ombudsmen are located throughout the state of Illinois and work to protect the rights of older persons and adults with disabilities living in the community who: Are enrolled in the Dual Eligible Special Needs Plans (D-SNPs) and receive services from a managed care organization (MCO) / Receive services from one of the following Home and Community Based Services (HCBS) Waiver Programs: Persons who are Elderly, Persons with Disabilities, Persons with Brain Injury, Person with HIV or AIDS". Same scope: place (Illinois), setting (living in the community / at home), payer (D-SNP with MCO services, or one of the four listed HCBS waivers; four matches the source's list). The sentence is word for word the correction the previous check asked for; no quotation marks, so no wording check applies. The gloss "a Medicare plan for people who also have Medicaid" is not on the page but is a correct description of a D-SNP and does not widen the scope.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSe3PpPFXfAw445H188
+Corrections verified: 2026-12-16, agent in cse_014eaiSe3PpPFXfAw445H188. Pull request #370.

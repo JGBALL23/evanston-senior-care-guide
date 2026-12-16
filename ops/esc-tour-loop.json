@@ -838,25 +838,6 @@
    "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
   },
   {
-   "id": "ACQ-1215",
-   "task": "Build (review PR against main): guide 'Illinois long-term care ombudsman for a parent in assisted living or a nursing home: who to call in Evanston, Cook and Lake County'. It covers what the program does (free, resident-directed, IDoA page), who may contact it (including families considering placement), the regional program by area as IDoA's list and the City of Evanston's page print them (City HHS for Evanston; Legal Aid Chicago for suburban Cook outside Evanston and for Lake County; Chicago's own office), the HelpLine as the fallback, and when the facility complaint route (IDPH) is the other door. Office names and role mailboxes only, never a person's name. Distinct from illinois-home-care-ombudsman-program (a different program) and illinois-care-facility-complaint (the IDPH complaint process).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:illinois-long-term-care-ombudsman-regional",
-   "evidence": "Search Console read by Make on 16 Dec 2026 (period 16 Nov-13 Dec): 'illinois assisted living ombudsman' 19 impressions at position 45.9, 'nursing home abuse hotline illinois' 3 at 62.7, 'illinois nursing home abuse' 4 at 82.3; no live guide is about the long-term care ombudsman (main's slugs read 16 Dec; the only ombudsman guide is the home care program). The State program's reply of 16 Dec (ACQ-1213) confirmed that families should go to the regional program; IDoA's regional list (updated 2/17/2025) and the City's page were read on 16 Dec.",
-   "expected_tour_acquisition_value": "Ranks a page for a query families of current and prospective residents search, in Q1-2 local intent (Evanston and North Shore regional offices on the first screen); IDoA says the program serves families considering placement, the decision-stage reader the tour path is for.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's verdict; or a recorded reason no page is right.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:09Z"
-  },
-  {
    "id": "ACQ-1217",
    "task": "Improve live guide illinois-nursing-home-responsible-party (review PR against main): its section 'A gap this guide could not close: assisted living' says no Illinois source on responsible-party or guarantor lines in assisted living contracts was found on an allowed host. Statutes are now citable on main (ftp.ilga.gov, read with the repo's certificate method). Read 210 ILCS 9/90 (contract requirements) and 77 Ill. Adm. Code 295.2030 for any rule on who signs, guarantees or is financially responsible; state exactly what they say or that they are silent. Add a short, sourced answer for a family asked to sign an assisted living contract; consider whether the title or description should name assisted living for the query it already shows for. No claim beyond the texts.",
    "workstream": "search",
@@ -878,21 +859,6 @@
     "cse_014eaiSe3PpPFXfAw445H188"
    ],
    "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it."
-  },
-  {
-   "id": "ACQ-1219",
-   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 954faa2 on claude/ltc-ombudsman-guide-20261216).",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-long-term-care-ombudsman:954faa2",
-   "priority": 1,
-   "evidence": "commit 954faa2",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (independent reader agent)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T23:19Z"
   }
  ],
  "completed": [
@@ -31952,6 +31918,64 @@
    },
    "done_utc": "2026-12-16T23:19Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-1219",
+   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 954faa2 on claude/ltc-ombudsman-guide-20261216).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-long-term-care-ombudsman:954faa2",
+   "priority": 1,
+   "evidence": "commit 954faa2",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T23:19Z",
+   "result": "A third independent reader checked 954faa2: the Home Care Ombudsman sentence now matches IDoA's page (D-SNP with MCO services, or one of four HCBS waivers). Corrections verified. 16/16 quotations found.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-long-term-care-ombudsman.md"
+   },
+   "done_utc": "2026-12-16T23:21Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1215",
+   "task": "Build (review PR against main): guide 'Illinois long-term care ombudsman for a parent in assisted living or a nursing home: who to call in Evanston, Cook and Lake County'. It covers what the program does (free, resident-directed, IDoA page), who may contact it (including families considering placement), the regional program by area as IDoA's list and the City of Evanston's page print them (City HHS for Evanston; Legal Aid Chicago for suburban Cook outside Evanston and for Lake County; Chicago's own office), the HelpLine as the fallback, and when the facility complaint route (IDPH) is the other door. Office names and role mailboxes only, never a person's name. Distinct from illinois-home-care-ombudsman-program (a different program) and illinois-care-facility-complaint (the IDPH complaint process).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:illinois-long-term-care-ombudsman-regional",
+   "evidence": "Search Console read by Make on 16 Dec 2026 (period 16 Nov-13 Dec): 'illinois assisted living ombudsman' 19 impressions at position 45.9, 'nursing home abuse hotline illinois' 3 at 62.7, 'illinois nursing home abuse' 4 at 82.3; no live guide is about the long-term care ombudsman (main's slugs read 16 Dec; the only ombudsman guide is the home care program). The State program's reply of 16 Dec (ACQ-1213) confirmed that families should go to the regional program; IDoA's regional list (updated 2/17/2025) and the City's page were read on 16 Dec.",
+   "expected_tour_acquisition_value": "Ranks a page for a query families of current and prospective residents search, in Q1-2 local intent (Evanston and North Shore regional offices on the first screen); IDoA says the program serves families considering placement, the decision-stage reader the tour path is for.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's verdict; or a recorded reason no page is right.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-16T23:09Z",
+   "result": "Review PR #370 (claude/ltc-ombudsman-guide-20261216, head 954faa2). New guide illinois-long-term-care-ombudsman: free, resident-directed program; covers assisted living and supportive living (20 ILCS 105/4.04); who may call; regional offices from the IDoA list (updated 2/17/2025): City of Evanston HHS for Evanston, Legal Aid Chicago for suburban Cook outside Evanston and for Lake County, Chicago DFSS for Chicago; HelpLine fallback; how it differs from an IDPH complaint; the separate Home Care Ombudsman. Offices only, no person named. Bed-hold and move-out guides now link to it. Checks: test 837/837, check-guides 9055/9055, citations 5 dead (none this guide's), quotecheck 16/16. Reader: review publish-ready; additions applied; one sentence reopened and fixed; verified.",
+   "sources": [
+    "https://ilaging.illinois.gov/programs/ltcombudsman.html",
+    "https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html",
+    "https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php",
+    "https://ftp.ilga.gov/ILCS/Ch%200020/Act%200105/002001050K4.04.html"
+   ],
+   "lesson": "Describing a program's eligibility in my own words (Medicaid managed care) drifted from the source (D-SNP). Copy the eligibility category names from the program's own page.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "370"
+   },
+   "done_utc": "2026-12-16T23:21Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -31962,7 +31986,7 @@
   "picked": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
   "why": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z"
  },
- "last_verified_action": "ACQ-1218 done 2026-12-16T23:19Z: An independent reader checked 4e82019. Two added sentences hold. The third was reopened: it said \"a Medicaid managed care plan\" where IDoA's Home Care Ombudsma…",
+ "last_verified_action": "ACQ-1215 done 2026-12-16T23:21Z: Review PR #370 (claude/ltc-ombudsman-guide-20261216, head 954faa2). New guide illinois-long-term-care-ombudsman: free, resident-directed program; covers assist…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33000,26 +33024,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:20Z",
+   "utc": "2026-12-16T23:21Z",
    "since_utc": "2026-12-16T22:56Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1320,
+    "tasks": 1408,
     "discovery": 57,
     "discovery: nothing found": 55
    },
-   "mark_utc": "2026-12-16T23:19:52Z",
-   "productive_min": 7,
+   "mark_utc": "2026-12-16T23:21:20Z",
+   "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
     "pr:369",
     "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md",
-    "verification:ops/reviews/illinois-long-term-care-ombudsman.md"
-   ],
-   "current": {
-    "what": "ACQ-1219",
-    "since_utc": "2026-12-16T23:19Z"
-   }
+    "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
+    "verification:ops/reviews/illinois-long-term-care-ombudsman.md",
+    "guide:370"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -41600,9 +41622,10 @@
      358,
      359,
      360,
-     361
+     361,
+     370
     ],
-    "owner_open": 15,
+    "owner_open": 16,
     "cooldown_until_utc": "2026-12-17T03:09Z",
     "last_planned_utc": "2026-12-16T15:09Z",
     "last_plan_result": "16 Dec 15:3xZ: five guides built today (PRs #352, #358, #359, #360, #361); under the CAPACITY rule a further page idea today goes to DEMAND.md, not a build task, and families, placements, search and partners come before another page. No new evidence beyond the two built this session. Nothing added.",
