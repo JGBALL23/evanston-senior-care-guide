@@ -830,6 +830,21 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-16T14:23Z"
+  },
+  {
+   "id": "ACQ-1166",
+   "task": "Verify the corrections to elderly-parent-drinking-too-much-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-drinking-too-much-illinois:b1a718d",
+   "priority": 1,
+   "evidence": "correction commit b1a718d on claude/guide-parent-drinking-illinois",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T14:37Z"
   }
  ],
  "completed": [
@@ -30629,6 +30644,28 @@
    },
    "done_utc": "2026-12-16T14:22Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1165",
+   "task": "Review elderly-parent-drinking-too-much-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-drinking-too-much-illinois",
+   "priority": 1,
+   "evidence": "build commit on claude/guide-parent-drinking-illinois (ACQ-1164)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/elderly-parent-drinking-too-much-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-16T14:32Z",
+   "result": "Independent reader (agent in cse_014eaiSf3LsyhVBNxpsLs8Sy) reviewed elderly-parent-drinking-too-much-illinois at 11f4d4b: 19 quotations found, 34 claims scope-checked, 3 scope defects (Part B scope of the screening in the short answer; Part B scope of the 20% share; Section 75 covers licensed assisted living, not Supportive Living), 5 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/elderly-parent-drinking-too-much-illinois.md"
+   },
+   "done_utc": "2026-12-16T14:36Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -30639,7 +30676,7 @@
   "picked": "ACQ-1158 done, ACQ-1159 dropped, ACQ-1160 done, ACQ-1161 done, ACQ-1162 done, ACQ-1163 done, ACQ-1164 ready",
   "why": "Worked: hoarding guide built as PR #358, reviewed, corrected, verified; stroke DEMAND topic; 5 avenues explored, ACQ-1164 ready; stopped: context-full; resume: now for ACQ-1164"
  },
- "last_verified_action": "ACQ-1163 done 2026-12-16T14:22Z: Independent reader (agent in this session) checked every sentence changed by 6b890ef on PR #358 against its source: quotecheck 18/18 found, both scope correcti…",
+ "last_verified_action": "ACQ-1165 done 2026-12-16T14:36Z: Independent reader (agent in cse_014eaiSf3LsyhVBNxpsLs8Sy) reviewed elderly-parent-drinking-too-much-illinois at 11f4d4b: 19 quotations found, 34 claims scope-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31678,9 +31715,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:24Z",
+   "utc": "2026-12-16T14:37Z",
    "since_utc": "2026-12-16T14:24Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "productive_min": 5,
+   "deliverables": [
+    "review_packet:ops/reviews/elderly-parent-drinking-too-much-illinois.md"
+   ],
+   "time_s": {
+    "tasks": 773
+   },
+   "mark_utc": "2026-12-16T14:36:53Z",
+   "current": {
+    "what": "ACQ-1166",
+    "since_utc": "2026-12-16T14:37Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
