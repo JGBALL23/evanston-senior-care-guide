@@ -151,3 +151,13 @@ Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections verified
 Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (d77427b)
+
+## Reader check 16 Dec 2026 (commit 5ce2d6d, Senior HelpLine number)
+
+Independent reader, fresh clone of claude/responsible-party-assisted-living at 5ce2d6d in /tmp/reader-illinois-nursing-home-responsible-party; read git show 5ce2d6d (build-guides.py and _dist/guides/illinois-nursing-home-responsible-party/index.html carry the same sentence); no repository file changed. quotecheck: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 short terms, 0 not found; 7 cited pages, 0 unreadable. The changed sentence holds no quotation and adds no link; the brochure source it relies on is unchanged and returned 200 today.
+
+- P4 (section "If the contract is for assisted living, not a nursing home"): "The brochure lists the Senior HelpLine at 1-800-252-8966 (711 TRS), and the ombudsman number it lists for Evanston is given above." Source: IDoA brochure "Residents' Rights for People in Long-Term Care Facilities" (ltc-resrights.pdf, IL-402-1444 (9/25), fetched 16 Dec 2026), back cover under "Illinois Department on Aging": "Senior HelpLine: 1-800-252-8966; 711 (TRS)" (repeated in the footer: "Senior HelpLine: 1-800-252-8966; 711 (TRS) • ilaging.illinois.gov"); and "Area 13: 1-847-448-8696 (City of Evanston)". Scope: a statewide Illinois Department on Aging line in a brochure IDoA says "is appropriate for nursing homes and assisted living"; the guide attributes the number to the brochure and places it after the rule's (77 Ill. Adm. Code 295.2030 a)11) required contract notice of "the Department on Aging's Senior Helpline", so it serves the assisted living family the section addresses. Same scope; figure matches the source today. The page's "read on 16 December 2026" footer holds for it. Recommended addition from the previous check applied.
+
+Corrections verified
+Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
+Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (5ce2d6d)

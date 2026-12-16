@@ -836,47 +836,6 @@
    "found_utc": "2026-12-16T21:00Z",
    "not_before_utc": "2026-12-17T13:20Z",
    "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
-  },
-  {
-   "id": "ACQ-1217",
-   "task": "Improve live guide illinois-nursing-home-responsible-party (review PR against main): its section 'A gap this guide could not close: assisted living' says no Illinois source on responsible-party or guarantor lines in assisted living contracts was found on an allowed host. Statutes are now citable on main (ftp.ilga.gov, read with the repo's certificate method). Read 210 ILCS 9/90 (contract requirements) and 77 Ill. Adm. Code 295.2030 for any rule on who signs, guarantees or is financially responsible; state exactly what they say or that they are silent. Add a short, sourced answer for a family asked to sign an assisted living contract; consider whether the title or description should name assisted living for the query it already shows for. No claim beyond the texts.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:responsible-party-assisted-living-gap",
-   "evidence": "Make's Search Console read of 16 Dec 2026 (16 Nov-13 Dec): 'assisted living responsible party' 13 impressions, position 31.5; the page illinois-nursing-home-responsible-party has 56 impressions at 30.7 and 0 clicks. Its own text (main, read 16 Dec) marks the assisted-living question as an open gap. 42 CFR 483.5 and 483.15(a)(3) (eCFR, read by a research agent on 16 Dec) cover SNFs and NFs only. Not done this session: ilga.gov refused the research agent's fetch, and that route was not retried.",
-   "expected_tour_acquisition_value": "Answers a contract-signing question asked at the move-in decision for assisted living, the stage just before a tour, on a page that already ranks on page 3-4.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (review pull request)",
-   "done_when": "A review PR against main with the Act's and Part 295's words (or a sourced statement that they are silent), checks and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:16Z",
-   "not_run": [
-    "cse_014eaiSe3PpPFXfAw445H188"
-   ],
-   "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it."
-  },
-  {
-   "id": "ACQ-1222",
-   "task": "Check the sentences commit 5ce2d6d on branch claude/responsible-party-assisted-living changed in the live guide illinois-nursing-home-responsible-party (independent reader)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-responsible-party:5ce2d6d",
-   "priority": 1,
-   "evidence": "commit 5ce2d6d on claude/responsible-party-assisted-living (ACQ-1217)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:35Z"
   }
  ],
  "completed": [
@@ -32050,6 +32009,70 @@
    },
    "done_utc": "2026-12-16T23:35Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1222",
+   "task": "Check the sentences commit 5ce2d6d on branch claude/responsible-party-assisted-living changed in the live guide illinois-nursing-home-responsible-party (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-responsible-party:5ce2d6d",
+   "priority": 1,
+   "evidence": "commit 5ce2d6d on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:35Z",
+   "result": "Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) checked 5ce2d6d (Senior HelpLine 1-800-252-8966, 711 TRS, from IDoA brochure IL-402-1444 (9/25) back cover): same scope; quotecheck 27/27; Corrections verified.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   },
+   "done_utc": "2026-12-16T23:37Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1217",
+   "task": "Improve live guide illinois-nursing-home-responsible-party (review PR against main): its section 'A gap this guide could not close: assisted living' says no Illinois source on responsible-party or guarantor lines in assisted living contracts was found on an allowed host. Statutes are now citable on main (ftp.ilga.gov, read with the repo's certificate method). Read 210 ILCS 9/90 (contract requirements) and 77 Ill. Adm. Code 295.2030 for any rule on who signs, guarantees or is financially responsible; state exactly what they say or that they are silent. Add a short, sourced answer for a family asked to sign an assisted living contract; consider whether the title or description should name assisted living for the query it already shows for. No claim beyond the texts.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:responsible-party-assisted-living-gap",
+   "evidence": "Make's Search Console read of 16 Dec 2026 (16 Nov-13 Dec): 'assisted living responsible party' 13 impressions, position 31.5; the page illinois-nursing-home-responsible-party has 56 impressions at 30.7 and 0 clicks. Its own text (main, read 16 Dec) marks the assisted-living question as an open gap. 42 CFR 483.5 and 483.15(a)(3) (eCFR, read by a research agent on 16 Dec) cover SNFs and NFs only. Not done this session: ilga.gov refused the research agent's fetch, and that route was not retried.",
+   "expected_tour_acquisition_value": "Answers a contract-signing question asked at the move-in decision for assisted living, the stage just before a tour, on a page that already ranks on page 3-4.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with the Act's and Part 295's words (or a sourced statement that they are silent), checks and quotation checker passing, and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-16T23:16Z",
+   "not_run": [
+    "cse_014eaiSe3PpPFXfAw445H188"
+   ],
+   "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it.",
+   "result": "Review PR #371 against main (branch claude/responsible-party-assisted-living, head 5ce2d6d). Read 16 Dec 2026 with curl from ftp.ilga.gov (full validation): 210 ILCS 9/90 (P.A. 104-191, eff. 1-1-26), 9/85 (P.A. 91-656) and 77 Ill. Adm. Code 295.2030. They describe a contract between establishment and resident (or resident's representative) and are silent on guarantors/third-party payment: no ban, no permission. Gap section replaced by a sourced assisted-living answer: IDoA says its residents' rights brochure 'is appropriate for nursing homes and assisted living' and the brochure bars requiring anyone but a court appointed guardian to sign to pay; what to ask in writing; 295.2030 a)11 Helpline/Ombudsman notice with HelpLine number. Title/description kept (main answer is the nursing-home rule). Three independent reader rounds: 2 scope defects found and fixed, then corrections verified twice. test.js 837/837, check-guides 8979/0, quotecheck 27/27, page citations 200 (4 dead citations elsewhere on site, pre-existing), mobile-nav skipped (no websockets).",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K85.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html",
+    "https://ilaging.illinois.gov/programs/ltcombudsman/residents-rights-in-long-term-care-facilities1.html"
+   ],
+   "lesson": "check-citations.sh writes .ilga-bundle.pem into the clone while it runs; never git add -A in a clone while it is running.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "371"
+   },
+   "done_utc": "2026-12-16T23:37Z"
   }
  ],
  "blocked": [],
@@ -32060,7 +32083,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1221 done 2026-12-16T23:35Z: Independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) checked d77427b: C1, C2, R1, R2 all hold; quotecheck 27/27 FOUND; all 7 source URLs 200; 'Correction…",
+ "last_verified_action": "ACQ-1217 done 2026-12-16T23:37Z: Review PR #371 against main (branch claude/responsible-party-assisted-living, head 5ce2d6d). Read 16 Dec 2026 with curl from ftp.ilga.gov (full validation): 21…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33098,18 +33121,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:35Z",
+   "utc": "2026-12-16T23:37Z",
    "since_utc": "2026-12-16T23:22Z",
    "stock_ready_start": 187,
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md"
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+    "pr:371"
    ],
    "time_s": {
-    "tasks": 822
+    "tasks": 918
    },
-   "mark_utc": "2026-12-16T23:35:42Z"
+   "mark_utc": "2026-12-16T23:37:18Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -41781,9 +41806,10 @@
      363,
      364,
      365,
-     368
+     368,
+     371
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
