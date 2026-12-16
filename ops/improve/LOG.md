@@ -86,3 +86,9 @@ Undo: planner/project_discovery/always_on true and cadence_hours from cadence_wa
 - Method line retired: the context number at a context-full close. 22 of 26 closes answered 'no meter shown'; a session cannot see one. The filled-by note stays.
 - The worker's proposal 2026-12-16-inbox-priority: ACCEPTED. Its test, run by hand: the two substantive new-thread messages of the last eleven days were recorded by the pass, beyond the letter of check c; two link pitches were not. The text now says what the sessions did, and every message gets a priority. Key inbox-new-threads, read 30 Dec.
 - The window of 15 Dec in one line: 17 sessions, 5.5 hours, 14.4 deliverables per session hour, 13 refusals; no fault. The settings of 16 Dec 04:36Z (the look at an empty queue, lens clocks spread) get their first read on the evening of 16 Dec.
+
+## 16 Dec 2026: the privacy page and the monitoring
+
+- The owner approved correcting the privacy page's disclosure of short tags in links (his words: owner_decisions 2026-12-16T15:05Z).
+- Verifying the wording against the code and against our own practice showed a gap that is not about tags: the monitoring read single request details to count distinct visitors and noted single visits by area and minute, while the page says actions are counted, not people. Corrected in the practice, not in the page: totals only, from 16 Dec (standing rule; the scorecard marks the series break).
+- Lesson for every later change: before a new tag kind, a new counted step or a new way of reading traffic is built, read the privacy page and the home page's sentences on counting first; the page is the owner's and the practice follows it.

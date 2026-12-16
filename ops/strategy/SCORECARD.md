@@ -48,3 +48,5 @@ Each line: the leading sign (early, not a result), the measure (what counts), an
 - Spare capacity goes first to families arriving through places that last (placements, search), then to handing out what already exists; something new is built last.
 - An empty queue or a research cadence is not evidence that nothing is worth doing (owner, 15 Dec 2026). The look for new opportunities runs while it pays and rests briefly when it does not; it is judged by what its finds become, never by its minutes.
 - This page changes only with a dated line and the number behind it.
+
+**SERIES BREAK, 16 Dec 2026.** Until 15 Dec the rows above counted distinct visitors, told apart with single request details. From 16 Dec they count VISITS read from the host's totals (the privacy page says the site counts actions, not people; rule VISITORS' PRIVACY). A reader who loads twice counts twice, so a week from 16 Dec on is compared with later weeks, and with earlier ones only as a rough guide.
