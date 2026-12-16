@@ -803,40 +803,6 @@
    "done_when": "the commit is pushed and the two greps (a suburb or 'residential' beside a tag; an IPv4 address) find nothing.",
    "status": "ready",
    "found_utc": "2026-12-16T15:48Z"
-  },
-  {
-   "id": "ACQ-1185",
-   "task": "Live-page links (review PR against main): link evanston-respite-care to the new live guide adult-day-care-evanston (merged 16 Dec in package #357) and back, so a caregiver searching for a break reaches the adult day programs the City lists, and an adult-day reader reaches the other kinds of respite.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:respite-adultday-crosslink",
-   "priority": 2,
-   "evidence": "Web search 16 Dec 2026 for 'respite care Evanston', 'respite care Evanston IL caregiver', 'adult day respite Evanston': site absent from all three; results are agencies, CJE adult day, the City's dementia-friendly page and the state's adult day page (which says adult day 'also provides respite for family caregivers'). main 6a9b255a: neither guide links the other.",
-   "expected_tour_acquisition_value": "caregivers who land on either page reach the right local option and the assessment; internal links help the new adult-day page get found",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the two links, suites pass, reader verified",
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T15:49Z"
-  },
-  {
-   "id": "ACQ-1186",
-   "task": "Verify the corrections to evanston-respite-care and adult-day-care-evanston at 5ebfabaf",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:evanston-respite-care:5ebfabaf",
-   "priority": 1,
-   "evidence": "commit 5ebfabaf on claude/respite-adultday-links-20261216",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-16T15:49Z"
   }
  ],
  "completed": [
@@ -31127,6 +31093,53 @@
     "ref": "#363"
    },
    "done_utc": "2026-12-16T15:40Z"
+  },
+  {
+   "id": "ACQ-1186",
+   "task": "Verify the corrections to evanston-respite-care and adult-day-care-evanston at 5ebfabaf",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:5ebfabaf",
+   "priority": 1,
+   "evidence": "commit 5ebfabaf on claude/respite-adultday-links-20261216",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T15:49Z",
+   "result": "Two independent readers (fresh agents), one per page, checked commit 5ebfabaf (PR #364): both added sentences point to sections that exist (adult-day: City-listed programs and payment; respite: hospice, VA, short stay), no quotation or figure changed, links resolve on main; quotecheck 3/3 and 4/4 FOUND. Both packets end 'Corrections verified'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md"
+   },
+   "done_utc": "2026-12-16T15:49Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-1185",
+   "task": "Live-page links (review PR against main): link evanston-respite-care to the new live guide adult-day-care-evanston (merged 16 Dec in package #357) and back, so a caregiver searching for a break reaches the adult day programs the City lists, and an adult-day reader reaches the other kinds of respite.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-adultday-crosslink",
+   "priority": 2,
+   "evidence": "Web search 16 Dec 2026 for 'respite care Evanston', 'respite care Evanston IL caregiver', 'adult day respite Evanston': site absent from all three; results are agencies, CJE adult day, the City's dementia-friendly page and the state's adult day page (which says adult day 'also provides respite for family caregivers'). main 6a9b255a: neither guide links the other.",
+   "expected_tour_acquisition_value": "caregivers who land on either page reach the right local option and the assessment; internal links help the new adult-day page get found",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the two links, suites pass, reader verified",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-16T15:49Z",
+   "result": "Review PR #364 (claude/respite-adultday-links-20261216, 5ebfabaf, from main 6a9b255a): evanston-respite-care now links to the new live adult-day-care-evanston guide and back. Evidence: site absent from web results for three respite queries on 16 Dec. Tests changed: none. Suites: build OK, check-guides 8979/0, test.js 821/821, mobile-nav 0, simple_first 381/381. Reader verified (ACQ-1186).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#364"
+   },
+   "done_utc": "2026-12-16T15:49Z"
   }
  ],
  "blocked": [],
@@ -31137,7 +31150,7 @@
   "picked": "ACQ-1170 done, ACQ-1174 done, ACQ-1175 done, ACQ-1173 done, ACQ-1176 done, ACQ-1177 done, ACQ-1178 done, ACQ-1179 done, ACQ-1180 done (not posted as a PR comment: outside limits), ACQ-1181 done; PJ17 step",
   "why": "Worked: bathing-refusal guide PR #361 (reviewed, corrections verified), PR #360 additions verified, VA CLC page correction on #347 verified, monitoring moved to totals only, PR #362 read; stopped: no-worthwhile-work; resume: Search Console read tonight or operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1118 done 2026-12-16T15:40Z: Review PR #363 (claude/meals-site-phones-20261216, commit bde8b53b, from current main): the meals guide now gives the name, address and phone number of each of…",
+ "last_verified_action": "ACQ-1185 done 2026-12-16T15:49Z: Review PR #364 (claude/respite-adultday-links-20261216, 5ebfabaf, from main 6a9b255a): evanston-respite-care now links to the new live adult-day-care-evanston …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32179,16 +32192,18 @@
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 348,
+    "tasks": 371,
     "discovery: nothing found": 516,
     "discovery": 0
    },
-   "mark_utc": "2026-12-16T15:49:24Z",
-   "productive_min": 5,
+   "mark_utc": "2026-12-16T15:49:47Z",
+   "productive_min": 6,
    "deliverables": [
     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
-    "pr:#363"
+    "pr:#363",
+    "verification:ops/reviews/live/evanston-respite-care.md, ops/reviews/live/adult-day-care-evanston.md",
+    "pr:#364"
    ]
   },
   "monitor": {
@@ -40690,9 +40705,10 @@
      348,
      350,
      351,
-     363
+     363,
+     364
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"

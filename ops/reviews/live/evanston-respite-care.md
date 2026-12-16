@@ -145,3 +145,4 @@ Independent reader, branch claude/respite-adultday-links-20261216 at 5ebfabaf (b
 - (on adult-day-care-evanston, describing this guide) "If the person caring at home needs a different kind of break, respite care in Evanston covers the others, including hospice and VA respite and a short stay in assisted living." Source behind it: this guide's own headings "If your parent is in hospice", "If your parent is a veteran" and "A short stay in an assisted living or memory care community". Same scope: each named option is a section of this guide.
 
 Corrections verified
+Reader: agent in cse_014eaiSdC1ieoM2xkpzReazQ
