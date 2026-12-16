@@ -136,3 +136,5 @@ Independent reader (fourth), branch claude/home-care-dementia-training at 51c531
 Quotations checked: 0 new (26 on the page, all FOUND). Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
 Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
 Corrections verified
+Reader: agent in cse_014eaiSbwiTLukVBwsRgmG5H
+Corrections verified: 16 Dec 2026, agent in cse_014eaiSbwiTLukVBwsRgmG5H (51c531f)

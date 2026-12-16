@@ -836,43 +836,6 @@
    "found_utc": "2026-12-16T21:00Z",
    "not_before_utc": "2026-12-17T13:20Z",
    "note": "16 Dec 21:15Z (cse_014eaiSfFcZNyfKjh2mYQXmG): waits only for the daily allowance: six live-page PRs already opened 16 Dec (#363-368). Source re-read today by curl: chicago.gov .../senior/svcs/senior_health_insuranceprogram.html lists among SHIP services 'Providing information about Medicare appeals and beneficiary rights' and says 'Counselor schedules vary by location. Call the Regional Senior Center nearest you before visiting to confirm counselor availability and schedule an appointment.' That supports one sentence: Chicago SHIP counsellors give information on Medicare appeals and rights (not representation is only in the private reply: do not state it unless an official page says so), and the family should call a Regional Senior Center first to confirm a counsellor is there. Build on a fresh clone of main after 13:15Z, under the build annex and an independent reader."
-  },
-  {
-   "id": "ACQ-1223",
-   "task": "Improve live guide illinois-home-caregiver-background-check (review PR against main): add what Illinois requires of dementia training for agency staff who care for a person with Alzheimer's or a related dementia at home. Read IDPH's own page (https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html) and the rule or Act it rests on (Alzheimer's Disease and Related Dementias Services Act / 77 Ill. Adm. Code 245 on ftp.ilga.gov); state exactly which licensees (home services, home nursing, home health) it binds, the hours and the deadline, and what a family can ask the agency. No claim beyond the texts. Not home-care-or-assisted-living-illinois (open PR #368 changes it).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:home-care-dementia-training-rule",
-   "evidence": "Web search of 16 Dec 2026 (research agent in cse_014eaiSbwiTLukVBwsRgmG5H): for 'dementia care evanston il' (Search Console 16 Nov-13 Dec: 11 impressions, position 90.2) four of the top eight results are home-care agencies leading with in-home dementia care; IDPH's guidance page states 'Staff with direct access to clients with Alzheimer's disease or related dementia must complete minimally six hours' within 'the first 60 days of employment'. The site's home-care guides (background-check, home-care-or-assisted-living) do not mention dementia (grep of main, 16 Dec).",
-   "expected_tour_acquisition_value": "Answers a question families weighing in-home dementia care against memory care ask before choosing, on a local query where the site is absent; the page links onward to the memory care guide and assessment.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (review pull request)",
-   "done_when": "A review PR against main with IDPH's and the rule's words on dementia training, scope (which agencies) checked, suites and quotation checker passing and an independent reader's verdict; or a recorded reason no change is right.",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:37Z"
-  },
-  {
-   "id": "ACQ-1231",
-   "task": "Check the sentences commit 51c531f on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-home-caregiver-background-check:51c531f",
-   "priority": 1,
-   "evidence": "commit 51c531f on claude/responsible-party-assisted-living (ACQ-1217)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-16T23:49Z"
   }
  ],
  "completed": [
@@ -32305,6 +32268,66 @@
     "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
    },
    "done_utc": "2026-12-16T23:49Z"
+  },
+  {
+   "id": "ACQ-1231",
+   "task": "Check the sentences commit 51c531f on branch claude/home-care-dementia-training changed in the live guide illinois-home-caregiver-background-check (independent reader)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-home-caregiver-background-check:51c531f",
+   "priority": 1,
+   "evidence": "commit 51c531f on claude/responsible-party-assisted-living (ACQ-1217)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-16T23:49Z",
+   "result": "Fourth independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on 51c531f: both changed sentences same scope; quotecheck 26/26; Corrections verified.",
+   "verdicts": [
+    "corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-home-caregiver-background-check.md"
+   },
+   "done_utc": "2026-12-16T23:51Z"
+  },
+  {
+   "id": "ACQ-1223",
+   "task": "Improve live guide illinois-home-caregiver-background-check (review PR against main): add what Illinois requires of dementia training for agency staff who care for a person with Alzheimer's or a related dementia at home. Read IDPH's own page (https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html) and the rule or Act it rests on (Alzheimer's Disease and Related Dementias Services Act / 77 Ill. Adm. Code 245 on ftp.ilga.gov); state exactly which licensees (home services, home nursing, home health) it binds, the hours and the deadline, and what a family can ask the agency. No claim beyond the texts. Not home-care-or-assisted-living-illinois (open PR #368 changes it).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:home-care-dementia-training-rule",
+   "evidence": "Web search of 16 Dec 2026 (research agent in cse_014eaiSbwiTLukVBwsRgmG5H): for 'dementia care evanston il' (Search Console 16 Nov-13 Dec: 11 impressions, position 90.2) four of the top eight results are home-care agencies leading with in-home dementia care; IDPH's guidance page states 'Staff with direct access to clients with Alzheimer's disease or related dementia must complete minimally six hours' within 'the first 60 days of employment'. The site's home-care guides (background-check, home-care-or-assisted-living) do not mention dementia (grep of main, 16 Dec).",
+   "expected_tour_acquisition_value": "Answers a question families weighing in-home dementia care against memory care ask before choosing, on a local query where the site is absent; the page links onward to the memory care guide and assessment.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (review pull request)",
+   "done_when": "A review PR against main with IDPH's and the rule's words on dementia training, scope (which agencies) checked, suites and quotation checker passing and an independent reader's verdict; or a recorded reason no change is right.",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-16T23:37Z",
+   "result": "Review PR #373 against main (claude/home-care-dementia-training, head 51c531f). New section on the home caregiver guide: IDPH deficiency guidance and 77 Ill. Adm. Code 973.140 (six hours initial dementia training within 60 days for staff hired after 2 June 2019, exemption with licensure condition, 3 hours yearly), 973.120/973.130 (who is covered), 973.150(b) (individuals holding out as dementia providers), 973.140(g) records, 410 ILCS 406/25(2) materials on request; plain statement for other direct hires; link to memory care guide. Four reader rounds (3, 2, 2 findings, then verified). Suites pass; quotecheck 26/26.",
+   "sources": [
+    "https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001400R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001300R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001500R.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200410/Act%200406/041004060K25.html"
+   ],
+   "lesson": "Read the whole Part (definitions, covered entities, penalties) before writing who a rule binds; three of four reader rounds turned on scope words defined elsewhere in Part 973.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "373"
+   },
+   "done_utc": "2026-12-16T23:51Z"
   }
  ],
  "blocked": [],
@@ -32315,7 +32338,7 @@
   "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
   "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
  },
- "last_verified_action": "ACQ-1230 done 2026-12-16T23:49Z: Third independent reader (agent in cse_014eaiSbwiTLukVBwsRgmG5H) on cc5ebc6: 6 changed sentences hold; 1 scope defect (residential recipient of 973.130(d) appl…",
+ "last_verified_action": "ACQ-1223 done 2026-12-16T23:51Z: Review PR #373 against main (claude/home-care-dementia-training, head 51c531f). New section on the home caregiver guide: IDPH deficiency guidance and 77 Ill. A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33368,14 +33391,16 @@
     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
     "pr:372",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md"
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+    "pr:373"
    ],
    "time_s": {
-    "tasks": 1609,
+    "tasks": 1640,
     "discovery": 66,
     "discovery: nothing found": 86
    },
-   "mark_utc": "2026-12-16T23:51:21Z"
+   "mark_utc": "2026-12-16T23:51:52Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -42049,9 +42074,10 @@
      365,
      368,
      371,
-     372
+     372,
+     373
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
