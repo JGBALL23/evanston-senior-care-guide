@@ -1432,8 +1432,102 @@ check("the notice says the email also carries the interest",
 /* 2026-11-15: the counted-steps list now names the checklist click and
    the steps that carry the arrival note (#18-#20), so the notice's own
    promise "if this notice changes, the date changes with it" moves the date. */
-check("the notice carries the 15 November 2026 review date",
-  priv.indexOf("Last updated: 15 November 2026") !== -1);
+/* 2026-12-16: the owner approved correcting the disclosure of the short tags in
+   links (his words of 16 Dec 2026: "Update the privacy page to accurately disclose
+   the use of short attribution tags in links distributed through emails, social
+   media posts, printed materials, and other distribution channels."). Nothing new
+   is collected, counted or stored; the notice now says what the code has done.
+   The date check below replaces "the notice carries the 15 November 2026 review
+   date": the notice changed, so by its own promise the date moved. Each new claim
+   is pinned to the code it describes. */
+check("the notice carries the 16 December 2026 review date",
+  priv.indexOf("Last updated: 16 December 2026") !== -1);
+{
+  const fsT = require("fs");
+  const flatT = priv.replace(/<!--[\s\S]*?-->/g, " ").replace(/\s+/g, " ");
+  const appT = fsT.readFileSync("app.js", "utf8");
+  const navT = fsT.readFileSync("nav.js", "utf8");
+  check("the notice says the arrival note can be the short tag carried by a link",
+    flatT.indexOf("or the short tag carried by the link you followed") !== -1 &&
+    flatT.indexOf("Some links to this site carry a short tag.") !== -1);
+  check("the code reads exactly the two tag names the notice's wording covers",
+    appT.indexOf('params.get("utm_source") || params.get("ref")') !== -1 &&
+    navT.indexOf('params.get("utm_source") || params.get("ref")') !== -1);
+  check("the notice names where our own links carry a tag",
+    ["in an email or letter", "in a social media post", "in a directory listing",
+     "in a newsletter or bulletin item", "on a printable sheet or other download",
+     "in the calendar reminder this site offers", "or anywhere else we pass a link on",
+     "the links this site prepares for you to send to a relative", "from one page of this site to another"]
+      .every((w) => flatT.indexOf(w) !== -1));
+  check("the notice says a tag names the link, and what an email's own tag tells us",
+    flatT.indexOf("A tag names the link, not you") !== -1 &&
+    flatT.indexOf("tells us that someone followed the link in that particular email, which we know we sent to a particular recipient, but not who followed it") !== -1);
+  check("the notice says the note travels in the links, sits in the host's log, and nothing is stored in the browser",
+    flatT.indexOf("When you go from a guide to the home page or to another guide, or follow the home page&rsquo;s own links to its steps") !== -1 &&
+    flatT.indexOf("a tag, or the name of the site that sent you") !== -1 &&
+    flatT.indexOf("is carried in the address of that link") !== -1 &&
+    flatT.indexOf("One kind of link is different: a guide&rsquo;s link to the questions already carries a tag naming that guide.") !== -1 &&
+    flatT.indexOf("If the address of the guide you are reading holds your note &mdash; because you arrived through a tagged link, or came from another page of this site that carried the note on &mdash; your note replaces the guide&rsquo;s tag; otherwise the guide&rsquo;s tag becomes the note for the steps that follow.") !== -1 &&
+    flatT.indexOf("Nothing is stored in your browser for this") !== -1 &&
+    flatT.indexOf("it also appears in Netlify&rsquo;s request log") !== -1);
+  /* The one link that differs (16 Dec 2026, after the reader's second
+     read): nav.js leaves a link that already has a tag alone, except a
+     guide's own g- tag, which gives way only when the note is already in
+     the address of the page (TAGGED). The notice says exactly that, so
+     the lines are pinned here, with the only own-tagged links the pages
+     carry: a different rule or a new kind of own-tagged link fails here
+     and sends the author back to the notice. */
+  check("nav.js lets a guide's own tag give way only to a note already in the page's address, as the notice says",
+    navT.indexOf("TAGGED = !!raw;") !== -1 &&
+    navT.indexOf('var pageTag = TAGGED && /^g-/.test(own) && !url.searchParams.has("utm_source");') !== -1 &&
+    navT.indexOf('if (!pageTag && (url.searchParams.has("ref") || url.searchParams.has("utm_source"))) { return; }') !== -1 &&
+    appT.indexOf('if (url.searchParams.has("ref") || url.searchParams.has("utm_source")) return;') !== -1);
+  const ownTagged = [];
+  const walkT = (d) => fsT.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+    const p = d + "/" + e.name;
+    if (e.isDirectory()) { walkT(p); return; }
+    if (!/\.html$/.test(e.name)) { return; }
+    (fsT.readFileSync(p, "utf8").match(/href="\/[^"\/][^"]*"|href="\/"|href="\/\?[^"]*"/g) || [])
+      .filter((h) => /[?&](ref|utm_source)=/.test(h))
+      .forEach((h) => ownTagged.push(h));
+  });
+  walkT("_dist");
+  check("the only links inside the site that carry a tag of their own are the guides' links to the questions",
+    ownTagged.length >= 52 &&
+    ownTagged.every((h) => /^href="\/\?ref=g-[a-z0-9-]+#assessment"$/.test(h)));
+  check("no script of the site uses browser storage, as the notice says",
+    ["app.js", "nav.js", "paying-nav.js", "pay-plan.js", "guides.js", "assessment.js", "calc.js"]
+      .every((f) => !/localStorage|sessionStorage|document\.cookie|indexedDB/.test(fsT.readFileSync(f, "utf8"))));
+  /* Every beacon built with "?s=" + SOURCE carries the note. The notice's
+     sentence must name each of those steps, so a step that starts carrying
+     the note without the notice saying so fails here, not in production. */
+  const noted = (appT.match(/beacon\(FUNNEL\.\w+ \+ "\?s=" \+ SOURCE\)/g) || [])
+    .map((m) => m.match(/FUNNEL\.(\w+)/)[1])
+    .filter((v, i, a) => a.indexOf(v) === i).sort();
+  check("the steps that carry the arrival note are the ones the notice names",
+    noted.join(",") === "checklist,completed,landed,planSaved,planSubmit,started,tourQuestions,wpSite",
+    noted.join(","));
+  check("the notice's sentence on those steps names the saved record",
+    flatT.indexOf("submit the form, when its record is saved, or click through to Westminster Place") !== -1);
+  /* The two click handlers are the only places the note is put into a link:
+     the home page's own /? links (app.js) and, on guides and the search landing
+     page, links to the home page or to a guide (nav.js). The notice names both. */
+  check("the note is carried only where the notice says: the home page's /? links and guide-to-home or guide links",
+    appT.indexOf('closest(\'a[href^="/?"]\')') !== -1 &&
+    navT.indexOf('var LANDINGS = ["/guides/", "/assisted-living-evanston/"];') !== -1 &&
+    navT.indexOf('if (url.pathname !== "/" && !isLanding(url.pathname)) { return; }') !== -1);
+  check("the notice says what the requests add to the host's log",
+    flatT.indexOf("adds nothing to that log beyond the requests themselves, whose addresses name the step and can carry the one-word note of how you arrived") !== -1);
+  check("the notice's host-log line names the linking page a browser passes on",
+    flatT.indexOf("the page that linked you to it when your browser passes that on") !== -1);
+  check("the notice says the referring site is read from the totals and kept by name only",
+    flatT.indexOf("and from which other site a request said it came. From that last total only the site&rsquo;s name is kept, never the address of the page.") !== -1);
+  check("the notice says guide visits and downloads are counted from the host's totals, not visit by visit",
+    flatT.indexOf("Netlify&rsquo;s own totals for the last 24 hours") !== -1 &&
+    flatT.indexOf("They are used as totals, with no IP address in them and without following any one visit from page to page") !== -1);
+  check("the notice says what the counts are used for, tags included",
+    flatT.indexOf("to see how often each step is used and which links bring readers here, and for nothing else") !== -1);
+}
 check("the published notice is byte-identical to the staged copy",
   require("fs").readFileSync("_dist/privacy.html", "utf8") === priv);
 const homeForCounts = require("fs").readFileSync("index.html", "utf8");
