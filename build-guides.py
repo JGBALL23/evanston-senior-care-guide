@@ -8069,7 +8069,8 @@ GUIDES = [
         "bridge": ("Signing paperwork at admission is a different moment from "
                "knowing whether a nursing home is even the right level of care "
                "for your parent in the first place."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-16",
+        "listed": "2026-11-23",
         "title": "Should You Sign a Nursing Home Contract as Responsible Party?",
         "h1": "Should I sign my parent's nursing home admission contract as the responsible party?",
         "desc": ("Federal law bars a certified nursing home from making you "
@@ -8092,7 +8093,8 @@ GUIDES = [
                    "that money to pay, and the Illinois Department on Aging&rsquo;s "
                    "residents&rsquo; rights brochure states a similar limit in "
                    "its own words."),
-        "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure"),
+        "sources": srcs("cms_qso2514_nh", "medicare_nh_guide", "idoa_resident_rights_brochure",
+                        "ilcs_al_90_current", "iac_295_2030"),
         "body": [
             ("The federal rule, in the regulation's own words", [
                 "<p>The requirement sits in the Medicare and Medicaid "
@@ -8211,20 +8213,41 @@ GUIDES = [
                 "for nursing homes in Medicare and Medicaid adds: &ldquo;File a "
                 "complaint with the State Survey Agency&rdquo;.</p>",
             ]),
-            ("A gap this guide could not close: assisted living", [
+            ("If the contract is for assisted living, not a nursing home", [
                 "<p>CMS&rsquo;s guidance says the federal rule above, 42 CFR "
                 "483.15(a)(3), applies to &ldquo;all certified long term care "
-                "facilities&rdquo;; none of the three sources this guide read "
-                "addresses assisted living or shared housing contracts. This guide "
-                "searched for an equivalent Illinois government page "
-                "addressing responsible-party or guarantor language "
-                "specifically in assisted living contracts and did not find "
-                "one on an allowed host. If your parent is moving into "
-                "assisted living rather than a nursing home, do not assume "
-                "the same federal protection applies &mdash; read carefully any "
-                "signature line that would make you a responsible party or "
-                "guarantor, and ask the establishment "
-                "in writing what liability it creates before signing.</p>",
+                "facilities&rdquo;; neither it nor Medicare&rsquo;s guide nor the "
+                "Department on Aging&rsquo;s brochure addresses assisted living "
+                "or shared housing contracts. For those, this guide read "
+                "Illinois&rsquo;s Assisted Living and Shared Housing Act on what "
+                "a contract must contain (210 ILCS 9/90, as amended effective "
+                "1 January 2026) and the Department of Public Health&rsquo;s rule "
+                "on establishment contracts (77 Ill. Adm. Code 295.2030), both "
+                "as they read on 16 December 2026.</p>",
+                "<p>Both describe &ldquo;A contract between an establishment and "
+                "a resident&rdquo;. The items it must include name &ldquo;the "
+                "base rate to be paid by the resident&rdquo;, &ldquo;the name of "
+                "the resident&rsquo;s designated representative, if any&rdquo; "
+                "and &ldquo;the billing and payment procedures and "
+                "requirements&rdquo;, and the rule adds that &ldquo;A copy of "
+                "the establishment contract shall be given to the resident or "
+                "the resident&rsquo;s representative.&rdquo; Neither text "
+                "mentions a guarantor, a responsible party or anyone other than "
+                "the resident paying. They contain no ban on a third-party "
+                "guarantee like the federal nursing home rule above, and no "
+                "rule allowing one either: they are silent on it.</p>",
+                "<p>So if an assisted living contract has a line for you to sign "
+                "as &ldquo;responsible party&rdquo; or guarantor, these Illinois "
+                "texts do not settle what that signature commits you to; the "
+                "contract&rsquo;s own words do. Before signing, ask the "
+                "establishment in writing whether that signature makes you "
+                "personally liable for your parent&rsquo;s charges, and whether "
+                "it would accept your signature only as your parent&rsquo;s "
+                "representative. If the answer is unclear, have an elder law "
+                "attorney read that line before you sign it. Later changes need "
+                "both sides&rsquo; agreement: the rule says &ldquo;Any "
+                "modifications to the contract shall be made in writing and "
+                "signed by both parties.&rdquo;</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page is about one clause in an admission agreement, "
