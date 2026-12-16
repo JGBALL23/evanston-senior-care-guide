@@ -811,6 +811,44 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
+  },
+  {
+   "id": "ACQ-1169",
+   "task": "Build (review PR against main): guide 'My elderly parent seems depressed and won't get help: what can we do in Illinois?' Medicare's yearly depression screening (primary care setting; pays nothing with assignment; follow-up may cost), outpatient mental health under Part B, 988 as Medicare's page and IDHS print it, the Senior HelpLine for local services; no clinical advice beyond what official pages state. Link parent-living-alone-lonely-illinois and the assessment.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-depressed-wont-get-help-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'elderly parent depressed won't get help', 'helping elderly parent with depression', 'how to deal with depressed elderly parent', 'older parent depression'. Sources loaded 16 Dec: medicare.gov/coverage/depression-screening (once a year; primary care setting; pays nothing with assignment; 988 line), medicare.gov/coverage/mental-health-care-outpatient. No slug, open PR or queued task covers depression (108 slugs checked; loopctl research depression finds only proposals and strategy notes).",
+   "expected_tour_acquisition_value": "Depression and withdrawal are a common reason families start asking whether a parent can keep living alone; an Illinois answer brings those families onto the decision path and the assessment.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-16T14:45Z"
+  },
+  {
+   "id": "ACQ-1170",
+   "task": "Build (review PR against main): guide 'My elderly parent refuses to shower or bathe: what help is there in Illinois?' The Community Care Program's homecare aides (personal care: dressing, bathing, grooming) and who qualifies as IDoA states it, Medicare home health only as medicare.gov states its homebound and skilled-need conditions, what assisted living must provide under the Act and rules, and APS self-neglect only as the brochure states. No hygiene or clinical advice beyond official pages.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-refuses-to-bathe-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'elderly parent refuses to shower', 'elderly mother refuses to bathe', 'what to do when elderly parent refuses to bathe', 'how to get your elderly parent to shower'. Source loaded 16 Dec: ilaging.illinois.gov/programs/ccp.html ('Homecare aides also assist participants with personal care tasks, such as dressing, bathing, grooming, and following special diets.'). No slug, open PR or queued task covers bathing refusal (108 slugs checked).",
+   "expected_tour_acquisition_value": "Help with bathing is one of the activities of daily living that decide the level of care; families asking this are at the stay-home-or-move point the assessment answers.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-16T14:45Z"
   }
  ],
  "completed": [
@@ -31773,7 +31811,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
-   "utc": "2026-12-16T14:44Z",
+   "utc": "2026-12-16T14:45Z",
    "since_utc": "2026-12-16T14:24Z",
    "stock_ready_start": 210,
    "productive_min": 14,
@@ -31785,9 +31823,10 @@
     "guide:PR #359"
    ],
    "time_s": {
-    "tasks": 1231
+    "tasks": 1231,
+    "discovery": 56
    },
-   "mark_utc": "2026-12-16T14:44:31Z"
+   "mark_utc": "2026-12-16T14:45:27Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41019,6 +41058,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T14:45Z",
+     "run": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
+     "key": "needs-parent-depressed-or-refuses-bathing-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 5,
+     "added": 2,
+     "result": "Google suggest read 16 Dec 2026 for ten seed phrases (won't eat, sleeping all day, refuses to shower, depression, lonely, AL vs memory care, money, trial stay, respite, incontinence). Checked against 108 slugs, open PRs and the queue. Passed: depressed parent who won't get help (medicare.gov depression-screening and o…"
+    },
+    {
      "utc": "2026-12-16T14:23Z",
      "run": "cse_014eaiSfGDmSH9g4WMMfmaAd",
      "key": "needs-older-parent-drinking-alcohol-illinois",
@@ -42623,17 +42672,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Google Search Central 'Link best practices for Google' (anchor text sections). Static read of main 209f38e _dist (78 HTML files): 0 empty and 0 generic internal anchors; Medicare hub 27 inbound (18 with its question as anchor); /assisted-living-evanston/ 7 inbound with descriptive text. One candidate …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:37Z",
-     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
-     "key": "frontier-f827",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: WebAIM Million 2026 report (webaim.org/projects/million/): six failures cover 96% of detected errors. Planned axe-core 4.10.2 scan of every sitemap URL (Playwright, iPhone 13) was refused by the session's permission check; not retried, no other route. Static read of main 209f38e: 0 empty internal link…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
