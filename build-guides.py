@@ -4202,7 +4202,14 @@ GUIDES = [
                 "<p>Net worth is capped separately, at <strong>" + F["va_networth_limit"] +
                 "</strong> for the period running 1 December 2026 through 30 November "
                 "2027, and it includes a spouse&rsquo;s net worth too. A house, a car and "
-                "most home furnishings are excluded.</p>",
+                "most home furnishings are excluded. Giving money away to get under the "
+                "limit does not work: VA reviews transfers made in the 3 years before "
+                "the claim, and in its words, &ldquo;If you transfer assets for less "
+                "than fair market value during the look-back period, and those assets "
+                "would have pushed your net worth above the limit for a VA pension, you "
+                "may be subject to a penalty period of up to 5 years.&rdquo; The "
+                "Survivors Pension rates page sets the same 3-year look-back for a "
+                "surviving spouse.</p>",
                 "<p>One figure worth knowing even though it is not the MAPR: a veteran "
                 "with no dependents who is already a patient in a Medicaid-covered nursing "
                 "facility has their pension reduced to <strong>" +
