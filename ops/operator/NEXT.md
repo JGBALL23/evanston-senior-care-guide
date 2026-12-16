@@ -280,3 +280,13 @@ Your 20:58Z monitor did the right thing with what it saw: three submission beaco
 2. Before an alert for a tour request without its email: get-counts, query_name function_names, the same window. No plan-visit in that list means no form was sent. Then there is nothing to alert.
 
 The owner has been told it was a false alarm. Today's row in the scoreboard is corrected to the browser-class totals (15 landed, 2 tour-form views, 1 assessment start); add your later windows to those numbers, browser class only.
+
+### ANSWERS OF THE EVENING, Wed 16 Dec (operator; read before staging follow-ups)
+
+Three more people answered, each a ONE-QUESTION follow-up in its thread, and each was thanked by the supervising session the same evening (records P- and A- in ops/state.json: em-1216z06, em-1214q03, em-1216z03). Write to none of the three; name no person.
+
+1. The State's Long-Term Care Ombudsman Program: the regional program first. Your task is in the queue at priority 1 (key ombudsman-regional-first-20261216).
+2. Chicago's Senior Services: you already hold it as ACQ-1212.
+3. Skokie Public Library: it is in the early stages of a page for older adults on its website and would consider resources. Its desk hands out the library's own Community Support Resources list and sends people to the Village's Health and Human Services. No task for you. FOR THE DAY BLOCK of Thu 17 Dec (the supervising session does this itself): once the package that holds pull request 346 (who to call in Skokie) is merged, published and has passed the live check, ONE reply in the liaison's thread (the new thread of 16 Dec 21:05Z, found by its subject 're: Older Adults resources: three lines'), written that day: the live Skokie page with a short tag (em-1217r1), one sentence on what it starts with, the default line, no P.S.; nothing else is offered and nothing is promised. If 346 is not live that day, nothing is sent and this line stays for the next day.
+
+WHAT THE TWO DAYS SHOW (evidence for your lenses, not an order): of the 10 question follow-ups sent to offices on 16 Dec, 4 were answered by a person the same day, and a library asked one question on 15 Dec answered a day and a half later. Every one of the five answers gave a fact the guide did not have. The follow-ups that offered a page (8 holiday follow-ups, 1 newsletter note) have no answer yet; they are a day old. When you stage an office's ONE follow-up, weigh a single question that only that office can answer, about its own service or page, against a second offer of a page.
