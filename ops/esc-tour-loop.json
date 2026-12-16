@@ -813,25 +813,6 @@
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
   },
   {
-   "id": "ACQ-1170",
-   "task": "Build (review PR against main): guide 'My elderly parent refuses to shower or bathe: what help is there in Illinois?' The Community Care Program's homecare aides (personal care: dressing, bathing, grooming) and who qualifies as IDoA states it, Medicare home health only as medicare.gov states its homebound and skilled-need conditions, what assisted living must provide under the Act and rules, and APS self-neglect only as the brochure states. No hygiene or clinical advice beyond official pages.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:elderly-parent-refuses-to-bathe-illinois",
-   "evidence": "16 Dec 2026: Google suggest 'elderly parent refuses to shower', 'elderly mother refuses to bathe', 'what to do when elderly parent refuses to bathe', 'how to get your elderly parent to shower'. Source loaded 16 Dec: ilaging.illinois.gov/programs/ccp.html ('Homecare aides also assist participants with personal care tasks, such as dressing, bathing, grooming, and following special diets.'). No slug, open PR or queued task covers bathing refusal (108 slugs checked).",
-   "expected_tour_acquisition_value": "Help with bathing is one of the activities of daily living that decide the level of care; families asking this are at the stay-home-or-move point the assessment answers.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-16T14:45Z"
-  },
-  {
    "id": "ACQ-1173",
    "task": "Improve PR #360 (branch claude/guide-parent-depressed-illinois): apply the three recommended additions listed in the last reader check of ops/reviews/elderly-parent-depressed-wont-get-help-illinois.md (yearly Wellness visit from medicare.gov, telehealth for outpatient mental health from medicare.gov, the IDHS Helpline 833-234-6343 as listed for mental health support on the IDHS Resources page), each WebFetched, in one commit; then one independent reader check of that commit.",
    "workstream": "build",
@@ -848,6 +829,21 @@
    "done_when": "one commit on the PR branch with the additions, five checks and quotecheck passing, and a reader check line 'Corrections verified' in the packet",
    "status": "ready",
    "found_utc": "2026-12-16T14:56Z"
+  },
+  {
+   "id": "ACQ-1174",
+   "task": "Review elderly-parent-refuses-to-bathe-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-refuses-to-bathe-illinois",
+   "priority": 1,
+   "evidence": "build commit 62d02de on claude/guide-parent-refuses-bathing-illinois (ACQ-1170)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/elderly-parent-refuses-to-bathe-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:04Z"
   }
  ],
  "completed": [
@@ -30830,6 +30826,32 @@
     "ref": "PR #360"
    },
    "done_utc": "2026-12-16T14:56Z"
+  },
+  {
+   "id": "ACQ-1170",
+   "task": "Build (review PR against main): guide 'My elderly parent refuses to shower or bathe: what help is there in Illinois?' The Community Care Program's homecare aides (personal care: dressing, bathing, grooming) and who qualifies as IDoA states it, Medicare home health only as medicare.gov states its homebound and skilled-need conditions, what assisted living must provide under the Act and rules, and APS self-neglect only as the brochure states. No hygiene or clinical advice beyond official pages.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:elderly-parent-refuses-to-bathe-illinois",
+   "evidence": "16 Dec 2026: Google suggest 'elderly parent refuses to shower', 'elderly mother refuses to bathe', 'what to do when elderly parent refuses to bathe', 'how to get your elderly parent to shower'. Source loaded 16 Dec: ilaging.illinois.gov/programs/ccp.html ('Homecare aides also assist participants with personal care tasks, such as dressing, bathing, grooming, and following special diets.'). No slug, open PR or queued task covers bathing refusal (108 slugs checked).",
+   "expected_tour_acquisition_value": "Help with bathing is one of the activities of daily living that decide the level of care; families asking this are at the stay-home-or-move point the assessment answers.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review done or queued; or a recorded verdict that the sources do not support it.",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-16T14:45Z",
+   "result": "Built guide elderly-parent-refuses-to-bathe-illinois as review PR #361 against main (branch claude/guide-parent-refuses-bathing-illinois, commit 62d02de). Sources WebFetched 16 Dec: IDoA CCP (homecare aides: dressing, bathing, grooming; eligibility 60+, $17,500 non-exempt assets, DON), IDoA Senior HelpLine, Medicare.gov home health services (aide care only with skilled care; custodial-only not covered), IDoA APS (self-neglect, 1-866-800-1409). The Assisted Living rule 295.4020 was left out: ftp.ilga.gov returned no response from this environment, so it could not be WebFetched. Checks: build 112 URLs; test.js 821/821; check-guides.js 8749/0; citations 4 dead all on other pages; mobile-nav skipped; quotecheck 10/10. Independent reader review queued and started as ACQ-1174.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #361"
+   },
+   "lesson": "ilga.gov did not answer from this environment on 16 Dec; build from IDoA and Medicare.gov pages already in SRC and link the AL comparison guide instead.",
+   "done_utc": "2026-12-16T15:05Z"
   }
  ],
  "blocked": [],
@@ -30840,7 +30862,7 @@
   "picked": "ACQ-1164 done, ACQ-1165 done, ACQ-1166 done, ACQ-1167 done, ACQ-1168 done, ACQ-1169 done, ACQ-1171 done, ACQ-1172 done; added ACQ-1170 ready, ACQ-1173 ready",
   "why": "Worked: two new guides as review PRs #359 (parent drinking) and #360 (parent depressed), both reader-reviewed with corrections verified; stopped: context-full; resume: next session takes ACQ-1170 and ACQ-1173"
  },
- "last_verified_action": "ACQ-1169 done 2026-12-16T14:56Z: Built guide elderly-parent-depressed-wont-get-help-illinois as review PR #360 against main (branch claude/guide-parent-depressed-illinois, head 534fc5f). Sourc…",
+ "last_verified_action": "ACQ-1170 done 2026-12-16T15:05Z: Built guide elderly-parent-refuses-to-bathe-illinois as review PR #361 against main (branch claude/guide-parent-refuses-bathing-illinois, commit 62d02de). Sour…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31879,9 +31901,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbBtDquFDAZQPt5WB7",
-   "utc": "2026-12-16T14:57Z",
+   "utc": "2026-12-16T15:05Z",
    "since_utc": "2026-12-16T14:57Z",
-   "stock_ready_start": 210
+   "stock_ready_start": 210,
+   "current": {
+    "what": "ACQ-1174",
+    "since_utc": "2026-12-16T15:04Z"
+   },
+   "deliverables": [
+    "guide:PR #361"
+   ],
+   "time_s": {
+    "tasks": 487
+   },
+   "mark_utc": "2026-12-16T15:05:07Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -40293,9 +40326,10 @@
      352,
      358,
      359,
-     360
+     360,
+     361
     ],
-    "owner_open": 14,
+    "owner_open": 15,
     "cooldown_until_utc": "2026-12-16T15:22Z",
     "last_planned_utc": "2026-12-16T03:22Z",
     "last_plan_result": "16 Dec 03:2xZ: no evidence newer than the 15 Dec 15:52Z pass: drafts has no commit since then (no new DEMAND entry), the only Search Console data is the 9 Dec read the fire payload repeats, already mined by search-gsc-1202 and asset-gaps passes; nothing to re-read without repeating searched ground.",
