@@ -880,19 +880,19 @@
    "note": "Left for the next session: in this session a permission check refused a research agent's read of ilga.gov; per the procedure this session does not retry it or try another route to it."
   },
   {
-   "id": "ACQ-1218",
-   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 4e82019 on claude/ltc-ombudsman-guide-20261216).",
+   "id": "ACQ-1219",
+   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 954faa2 on claude/ltc-ombudsman-guide-20261216).",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:illinois-long-term-care-ombudsman:4e82019",
+   "key": "verify:illinois-long-term-care-ombudsman:954faa2",
    "priority": 1,
-   "evidence": "commit 4e82019",
+   "evidence": "commit 954faa2",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (independent reader agent)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-16T23:17Z"
+   "found_utc": "2026-12-16T23:19Z"
   }
  ],
  "completed": [
@@ -31927,6 +31927,31 @@
     "ref": "ops/reviews/illinois-long-term-care-ombudsman.md"
    },
    "done_utc": "2026-12-16T23:17Z"
+  },
+  {
+   "id": "ACQ-1218",
+   "task": "Verify the corrections to illinois-long-term-care-ombudsman (commit 4e82019 on claude/ltc-ombudsman-guide-20261216).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-long-term-care-ombudsman:4e82019",
+   "priority": 1,
+   "evidence": "commit 4e82019",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (independent reader agent)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T23:17Z",
+   "result": "An independent reader checked 4e82019. Two added sentences hold. The third was reopened: it said \"a Medicaid managed care plan\" where IDoA's Home Care Ombudsman page says D-SNP enrollees who get services from an MCO. Fixed in 954faa2 with the reader's corrected sentence; that check is ACQ-1219.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-long-term-care-ombudsman.md"
+   },
+   "done_utc": "2026-12-16T23:19Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -31937,7 +31962,7 @@
   "picked": "ACQ-1208 done(blocked conflict), ACQ-1209 done(blocked conflict), ACQ-1210 done(blocked conflict), ACQ-1211 done, ACQ-1212 waiting_on_data",
   "why": "Worked: monitor (inquiry-submitted beacon with no notification email, alerted; 4 org replies; GSC 16 Dec queries stored); #361 refreshed clean, #358-360 conflicts to package OUT; stopped: no-worthwhile-work; resume: backlog discovery 23:24Z"
  },
- "last_verified_action": "ACQ-1216 done 2026-12-16T23:17Z: An independent reader reviewed illinois-long-term-care-ombudsman at f66e2d2: 17 quotations, 33 claims scope-checked, 0 scope defects, 0 corrections, Verdict: p…",
+ "last_verified_action": "ACQ-1218 done 2026-12-16T23:19Z: An independent reader checked 4e82019. Two added sentences hold. The third was reopened: it said \"a Medicaid managed care plan\" where IDoA's Home Care Ombudsma…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32975,24 +33000,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
-   "utc": "2026-12-16T23:17Z",
+   "utc": "2026-12-16T23:20Z",
    "since_utc": "2026-12-16T22:56Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 1196,
+    "tasks": 1320,
     "discovery": 57,
     "discovery: nothing found": 55
    },
-   "mark_utc": "2026-12-16T23:17:48Z",
-   "productive_min": 4,
+   "mark_utc": "2026-12-16T23:19:52Z",
+   "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/ombudsman-regional-first-20261216.md",
     "pr:369",
-    "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md"
+    "review_packet:ops/reviews/illinois-long-term-care-ombudsman.md",
+    "verification:ops/reviews/illinois-long-term-care-ombudsman.md"
    ],
    "current": {
-    "what": "ACQ-1218",
-    "since_utc": "2026-12-16T23:17Z"
+    "what": "ACQ-1219",
+    "since_utc": "2026-12-16T23:19Z"
    }
   },
   "monitor": {
