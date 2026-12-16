@@ -803,6 +803,40 @@
    "done_when": "the commit is pushed and the two greps (a suburb or 'residential' beside a tag; an IPv4 address) find nothing.",
    "status": "ready",
    "found_utc": "2026-12-16T15:48Z"
+  },
+  {
+   "id": "ACQ-1185",
+   "task": "Live-page links (review PR against main): link evanston-respite-care to the new live guide adult-day-care-evanston (merged 16 Dec in package #357) and back, so a caregiver searching for a break reaches the adult day programs the City lists, and an adult-day reader reaches the other kinds of respite.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:respite-adultday-crosslink",
+   "priority": 2,
+   "evidence": "Web search 16 Dec 2026 for 'respite care Evanston', 'respite care Evanston IL caregiver', 'adult day respite Evanston': site absent from all three; results are agencies, CJE adult day, the City's dementia-friendly page and the state's adult day page (which says adult day 'also provides respite for family caregivers'). main 6a9b255a: neither guide links the other.",
+   "expected_tour_acquisition_value": "caregivers who land on either page reach the right local option and the assessment; internal links help the new adult-day page get found",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the two links, suites pass, reader verified",
+   "score": 8.0,
+   "status": "ready",
+   "found_utc": "2026-12-16T15:49Z"
+  },
+  {
+   "id": "ACQ-1186",
+   "task": "Verify the corrections to evanston-respite-care and adult-day-care-evanston at 5ebfabaf",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:evanston-respite-care:5ebfabaf",
+   "priority": 1,
+   "evidence": "commit 5ebfabaf on claude/respite-adultday-links-20261216",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T15:49Z"
   }
  ],
  "completed": [
@@ -32141,13 +32175,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdC1ieoM2xkpzReazQ",
-   "utc": "2026-12-16T15:40Z",
+   "utc": "2026-12-16T15:49Z",
    "since_utc": "2026-12-16T15:35Z",
    "stock_ready_start": 210,
    "time_s": {
-    "tasks": 348
+    "tasks": 348,
+    "discovery: nothing found": 516,
+    "discovery": 0
    },
-   "mark_utc": "2026-12-16T15:40:48Z",
+   "mark_utc": "2026-12-16T15:49:24Z",
    "productive_min": 5,
    "deliverables": [
     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
@@ -41433,6 +41469,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T15:49Z",
+     "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+     "key": "search-respite-care-evanston-results",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Web search 16 Dec 2026 for 'respite care Evanston', '... IL caregiver', 'adult day respite Evanston': site absent from all three (agencies, care.com, CJE adult day, City dementia-friendly page, IDoA adult day page). Candidate 1 (link the live respite guide and the adult-day guide that went live today; neither links th…"
+    },
+    {
+     "utc": "2026-12-16T15:49Z",
+     "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+     "key": "needs-older-parent-not-eating-weight-loss",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Web search and medicare.gov medical-nutrition-therapy page read 16 Dec 2026: Medicare MNT needs diabetes, kidney disease or a kidney transplant in the last 36 months and a doctor's referral, so it does not cover a general not-eating case; IDoA home-delivered meals (age 60+, homebound) is already covered by the live gu…"
+    },
+    {
+     "utc": "2026-12-16T15:49Z",
+     "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+     "key": "needs-hospital-delirium-older-parent",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Web search 16 Dec 2026: families ask in caregiver forums what to do when a parent is confused after a hospital stay (forum pages refused fetch, dates unverified). No page on the allowed hosts (medicare.gov, cms.gov, illinois.gov) says anything citable on delirium; one cms.gov 2012 PDF unreadable. A guide would rest on…"
+    },
+    {
      "utc": "2026-12-16T14:45Z",
      "run": "cse_014eaiSf3LsyhVBNxpsLs8Sy",
      "key": "needs-parent-depressed-or-refuses-bathing-illinois",
@@ -43014,39 +43080,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: lbda.org/local-support-groups (Illinois, rendered with Playwright): 4 groups; Advocate Memory Center LBD Care Partner group (Northbrook, virtual, monthly, social-worker contact with work address) ACT: proposal em-1214a for the operator (ops/proposals/advocate-memory-center-lbd-group.md), Gmail sent an…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T11:43Z",
-     "run": "cse_014eaiScoimJbJCcLene6TNS",
-     "key": "frontier-f830",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: state.json actions F-1130-01, F-1202-01, F-1203-01 and cloud.json per_tag. fb-rp-1130 pending admin approval since 30 Nov, fb-evsk-1202 no approval state, fb-nsh-1203 pending; 0 genuine visitors on all three, against 4 and 7 for the two visibly published posts. Applied: inspect-log line and a FOR THE …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T11:37Z",
-     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
-     "key": "frontier-f829",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Not studied 4 Dec 2026: the first-screen check needs rendered pages in the session's browser, the same kind of run the permission check refused for F827 this session; not attempted by another route. WATCH: reopens when a rendered check of live pages can run.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T11:37Z",
-     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
-     "key": "frontier-f828",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Google Search Central 'Link best practices for Google' (anchor text sections). Static read of main 209f38e _dist (78 HTML files): 0 empty and 0 generic internal anchors; Medicare hub 27 inbound (18 with its question as anchor); /assisted-living-evanston/ 7 inbound with descriptive text. One candidate …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",

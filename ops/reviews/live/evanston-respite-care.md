@@ -136,3 +136,12 @@ Independent reader, branch claude/respite-emergency-section at 68ce06b (build-gu
 
 Corrections verified
 Reader: agent in cse_014eaiSbtFqoJ2sXHk2HuPkd
+
+## Reader check 16 Dec 2026
+
+Independent reader, branch claude/respite-adultday-links-20261216 at 5ebfabaf (build-guides.py and _dist/guides/evanston-respite-care/index.html carry the same text). The commit adds one sentence to this guide and one sentence about this guide to adult-day-care-evanston; it touches no quotation, figure, deadline or eligibility rule. Checker: 3 quotations, 3 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 14 cited pages, 0 unreadable. Links: /guides/adult-day-care-evanston/ and /guides/evanston-respite-care/ both exist on origin/main (_dist/guides/.../index.html and GUIDES slugs present).
+
+- "For the adult day programs the City of Evanston lists and how adult day is paid, see adult day care near Evanston." Source behind it: the linked guide adult-day-care-evanston (on main), which says "The City's Dementia Friendly Evanston Resources page lists, under Adult Day Services, CJE Adult Day Services and North Shore Senior Center's House of Welcome" and covers payment under its Community Care Program, private-pay and VA Adult Day Health Care passages ("Families who do not qualify for help pay the program directly"; "Illinois pays for adult day through the Community Care Program ..."). Same scope: a pointer only, it promises the City's list and the payers (state, private pay, VA), which the linked page gives; no payer or eligibility is asserted here.
+- (on adult-day-care-evanston, describing this guide) "If the person caring at home needs a different kind of break, respite care in Evanston covers the others, including hospice and VA respite and a short stay in assisted living." Source behind it: this guide's own headings "If your parent is in hospice", "If your parent is a veteran" and "A short stay in an assisted living or memory care community". Same scope: each named option is a section of this guide.
+
+Corrections verified
