@@ -6915,9 +6915,10 @@ GUIDES = [
                 "managed by the state.</p>",
                 "<p>VA&rsquo;s Community Living Center page is direct: "
                 "&ldquo;A Community Living Center (CLC) is a VA Nursing "
-                "Home.&rdquo; It offers nursing-home-level care, including "
-                "help with activities of daily living and 24-hour skilled "
-                "nursing care. The page says Community Living Centers "
+                "Home.&rdquo; It offers nursing home level of care, which the "
+                "page says &ldquo;includes help with activities of daily "
+                "living and skilled nursing and medical care.&rdquo; The page "
+                "says Community Living Centers "
                 "&ldquo;are designed to feel as much like home as "
                 "possible&rdquo;: veterans are encouraged to personalize "
                 "their living spaces and spend time with family and friends, "
