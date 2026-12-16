@@ -8595,7 +8595,7 @@ GUIDES = [
         "slug": "illinois-parent-refuses-to-move-guardianship",
         "figures_except": ("the Cook County Clerk\u2019s Probate Division email, phone, room and "
                            "hours, read on 11 December 2026, and the Center for Disability and "
-                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours and general eligibility rules, read on 16 December 2026"),
+                           "Elder Law\u2019s address, phone, phone-line hours, help desk room and hours, phone-appointment wait and general eligibility rules, read on 16 December 2026"),
         "bridge": ("Whether the law lets you decide for your parent is a separate "
                    "question from what level of care your parent actually needs."),
         "reviewed": "2026-11-24",
@@ -8760,7 +8760,9 @@ GUIDES = [
                 "call comes from the family member who will file. Separately, CDEL "
                 "says that in general applicants to its programs live in Chicago or "
                 "suburban Cook County and are at least 60 or live with a permanent "
-                "disability, that each program has its own rules, and that in adult "
+                "disability, that each program has its own rules (its help desk page "
+                "says the desk assists the public and does not repeat these rules), "
+                "and that in adult "
                 "guardianship matters it helps higher-earning households for fees "
                 "&ldquo;charged on a sliding scale based on income.&rdquo;</p>",
                 "<p>Often the more useful first step is a calm conversation about "
