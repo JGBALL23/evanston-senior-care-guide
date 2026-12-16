@@ -51,3 +51,6 @@ Corrections verified
 
 Reader: agent in cse_014eaiSeArnAeCVEWeXJdTm8
 Corrections verified: 2026-12-07, agent in cse_014eaiSeArnAeCVEWeXJdTm8
+
+
+Corrections applied: claude/hfs-spousal-2027 322e99f (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-201): 2027 CSRA and CSMNA standards from HFS notice prn261207b beside the 2026 ones.

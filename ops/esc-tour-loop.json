@@ -51,28 +51,6 @@
    "note_2026_12_12": "Rechecked 12 Dec: newest Search Console read (Make, 9 Dec) covers only to 6 Dec, 8 days after the 28 Nov deploy; 14 days need a read whose period reaches 12 Dec (Make reads weekly). Postponed to 17 Dec."
   },
   {
-   "id": "ACQ-201",
-   "task": "When HFS posts its 2027 spousal impoverishment standards (provider notice; the 2026 one is prn260122a, dated 22 January 2026): prepare a review pull request against main (claude/hfs-spousal-2027) moving csra_2026 ($143,172) and csmna_2026 ($4,066.50) in illinois-medicaid-long-term-care (and any other live page using those generator figures) to the 2027 standards, each with the HFS notice sentence, and the guide's 'for 2026, effective 1 January 2026' wording to the new year; keep the library date rule (listed).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "technical:hfs-spousal-2027",
-   "evidence": "build-guides.py on main read 27 Nov 2026: F['csra_2026'] $143,172 and F['csmna_2026'] $4,066.50, cited to HFS Provider Notice 22 Jan 2026 (prn260122a), labelled 'for 2026, effective 1 January 2026' in illinois-medicaid-long-term-care; HFS resets the standards each January (the 2026 notice came 22 Jan). HFS provider notices list read 27 Nov 2026: no 2027 standards notice yet. Found by the 27 Nov check of figures that change on 1 Jan 2027 (retroactive-coverage correction ACQ-198).",
-   "expected_tour_acquisition_value": "spouses weighing how a nursing-home or Medicaid move affects the one at home read the current allowance; a 2026 figure shown in February 2027 costs trust on the page families use to plan payment",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main with the 2027 figures and their HFS sentences, or a verdict that HFS has not posted them yet (postpone)",
-   "status": "ready",
-   "not_before_utc": null,
-   "not_before": "HFS provider notices list shows the 2027 spousal impoverishment standards",
-   "priority": 2,
-   "score": 6.0,
-   "found_utc": "2026-11-27T20:17Z",
-   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): HFS provider notice prn261207b (hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html) read today: 'The CSRA standard will change from $143,172.00 to $152,016.00' and 'The CSMNA standard will change from $4,066.50 to $4,218.00' (from 1 Jan 2027). Data is there: ready."
-  },
-  {
    "id": "ACQ-394",
    "task": "Before the January reminder date passes, prepare a review PR against main that replaces the one reminder line (homepage tour section, assessment result in app.js, holiday-visit guide in build-guides.py) and /downloads/remind-me-january.ics with the next dated moment on strategy/calendar (or removes the line if none fits), keeping its promise: one reminder, nothing collected, link back with a ref tag; update tools/test_reminder_link.py in the same PR with a dated comment. Read cal-jan arrivals in the request log first and record them in the PR body.",
    "workstream": "conversion",
@@ -816,25 +794,6 @@
    "found_utc": "2026-12-16T12:49Z"
   },
   {
-   "id": "ACQ-1150",
-   "task": "DEMAND.md topic on drafts: 'My parent in Evanston stopped driving: how do they get to the doctor and around town?' (Pace ADA paratransit with NITA certification and fare, Medicaid non-emergency medical transport for a parent at home, the City's Levy Center bus, taxi coupons and transportation debit card, reduced fare vs Ride Free; when rides decide the move). Links out to the live driving guide's 'When the car keys go' section instead of repeating it.",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:evanston-parent-stopped-driving-getting-around",
-   "evidence": "Read 16 Dec 2026: live illinois-parent-unsafe-driving-family-report covers taxi coupons, reduced fare and Ride Free only; no live page covers Pace ADA paratransit, Medicaid NEMT for a parent at home or the Levy bus. Official sources loaded 16 Dec: cityofevanston.org Levy Center transportation_for_seniors page; pacebus.com/paratransit; nita.illinois.gov/riders/accessible-transit and /free-and-reduced-fare-programs; hfs.illinois.gov medicaltransportationnonemergency. Search 'senior transportation Evanston IL' 16 Dec: City page then care.com, findhelp, benefitscheckup directories; 'parent stopped driving' returns national pages only, no Evanston answer.",
-   "expected_tour_acquisition_value": "Families of a parent who just gave up the car are at the stay-home-or-move point; a local answer brings qualified Evanston visitors onto the decision path (home care or assisted living guides, assessment).",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources, committed outside 10:45-13:15 UTC; Open holds at most three.",
-   "score": 9.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-16T12:54Z"
-  },
-  {
    "id": "ACQ-1151",
    "task": "Medicare Savings Program guide (live): the asset limits change on 1 Jan 2027 from $9,950 single / $14,910 couple to $10,320 / $15,470 (CMS Informational Bulletin of 24 Nov 2026, medicaid.gov cib11242026.pdf: 'Effective January 1, 2027, the resource standards for single and married QMBs, SLMBs, and QIs will be, respectively, $10,320 and $15,470'). Prepare one correction on illinois-medicare-savings-program stating both years (2026 through 31 Dec, 2027 from 1 Jan) with the CMS sentence; check whether Illinois HFS states its own MSP asset limits and cite it if it does; keep the library date rule (listed).",
    "workstream": "technical",
@@ -870,6 +829,24 @@
    "done_when": "the sentence committed with its VA.gov quotation, quotecheck FOUND, and an independent reader check 'Corrections verified'",
    "status": "ready",
    "found_utc": "2026-12-16T13:05Z"
+  },
+  {
+   "id": "ACQ-1154",
+   "task": "Verify the corrections to illinois-medicaid-long-term-care and selling-parents-house-illinois-medicaid (commit 322e99f on claude/hfs-spousal-2027, PR #356) by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:322e99f",
+   "priority": 1,
+   "evidence": "PR #356, commit 322e99f (16 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T13:15Z"
   }
  ],
  "completed": [
@@ -30305,6 +30282,65 @@
     "ref": "ops/reviews/live/va-aid-and-attendance-benefit.md"
    },
    "done_utc": "2026-12-16T13:05Z"
+  },
+  {
+   "id": "ACQ-201",
+   "task": "When HFS posts its 2027 spousal impoverishment standards (provider notice; the 2026 one is prn260122a, dated 22 January 2026): prepare a review pull request against main (claude/hfs-spousal-2027) moving csra_2026 ($143,172) and csmna_2026 ($4,066.50) in illinois-medicaid-long-term-care (and any other live page using those generator figures) to the 2027 standards, each with the HFS notice sentence, and the guide's 'for 2026, effective 1 January 2026' wording to the new year; keep the library date rule (listed).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "technical:hfs-spousal-2027",
+   "evidence": "build-guides.py on main read 27 Nov 2026: F['csra_2026'] $143,172 and F['csmna_2026'] $4,066.50, cited to HFS Provider Notice 22 Jan 2026 (prn260122a), labelled 'for 2026, effective 1 January 2026' in illinois-medicaid-long-term-care; HFS resets the standards each January (the 2026 notice came 22 Jan). HFS provider notices list read 27 Nov 2026: no 2027 standards notice yet. Found by the 27 Nov check of figures that change on 1 Jan 2027 (retroactive-coverage correction ACQ-198).",
+   "expected_tour_acquisition_value": "spouses weighing how a nursing-home or Medicaid move affects the one at home read the current allowance; a 2026 figure shown in February 2027 costs trust on the page families use to plan payment",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the 2027 figures and their HFS sentences, or a verdict that HFS has not posted them yet (postpone)",
+   "status": "done",
+   "not_before_utc": null,
+   "not_before": "HFS provider notices list shows the 2027 spousal impoverishment standards",
+   "priority": 2,
+   "score": 6.0,
+   "found_utc": "2026-11-27T20:17Z",
+   "note": "16 Dec 2026 (cse_014eaiSf1z1gpkkL6sswfrSW): HFS provider notice prn261207b (hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html) read today: 'The CSRA standard will change from $143,172.00 to $152,016.00' and 'The CSMNA standard will change from $4,066.50 to $4,218.00' (from 1 Jan 2027). Data is there: ready.",
+   "result": "HFS provider notice prn261207b (Date: December 7, 2026) read 16 Dec 2026: CSRA $143,172 -> $152,016, CSMNA $4,066.50 -> $4,218 from 1 Jan 2027. PR #356 (claude/hfs-spousal-2027, 322e99f): illinois-medicaid-long-term-care shows 2026 and 2027 side by side with the new notice as a source; selling-parents-house-illinois-medicaid quotes the new notice after the 2026 one; payment tool line adds 2027. Review dates unchanged (listed rule kept). All suites pass; quotecheck 22/22 and 32/32. Reader verify queued.",
+   "sources": [
+    "https://hfs.illinois.gov/medicalproviders/notices/notice.prn261207b.html"
+   ],
+   "lesson": "HFS posted the 2027 standards on 7 Dec, six weeks earlier than the January date assumed for 2026: recheck from 1 Dec next year.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #356"
+   },
+   "done_utc": "2026-12-16T13:15Z",
+   "minutes": 12
+  },
+  {
+   "id": "ACQ-1150",
+   "task": "DEMAND.md topic on drafts: 'My parent in Evanston stopped driving: how do they get to the doctor and around town?' (Pace ADA paratransit with NITA certification and fare, Medicaid non-emergency medical transport for a parent at home, the City's Levy Center bus, taxi coupons and transportation debit card, reduced fare vs Ride Free; when rides decide the move). Links out to the live driving guide's 'When the car keys go' section instead of repeating it.",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:evanston-parent-stopped-driving-getting-around",
+   "evidence": "Read 16 Dec 2026: live illinois-parent-unsafe-driving-family-report covers taxi coupons, reduced fare and Ride Free only; no live page covers Pace ADA paratransit, Medicaid NEMT for a parent at home or the Levy bus. Official sources loaded 16 Dec: cityofevanston.org Levy Center transportation_for_seniors page; pacebus.com/paratransit; nita.illinois.gov/riders/accessible-transit and /free-and-reduced-fare-programs; hfs.illinois.gov medicaltransportationnonemergency. Search 'senior transportation Evanston IL' 16 Dec: City page then care.com, findhelp, benefitscheckup directories; 'parent stopped driving' returns national pages only, no Evanston answer.",
+   "expected_tour_acquisition_value": "Families of a parent who just gave up the car are at the stay-home-or-move point; a local answer brings qualified Evanston visitors onto the decision path (home care or assisted living guides, assessment).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "One entry under DEMAND.md ## Open on drafts with the question, the evidence and the official sources, committed outside 10:45-13:15 UTC; Open holds at most three.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-16T12:54Z",
+   "result": "DEMAND.md on drafts, commit 9cf784f (pushed at about 13:15 UTC, after the routine's window): one Open topic 'My parent in Evanston can't drive anymore: how do they get to the doctor and around town...' with evidence: Google autocomplete 16 Dec 2026 ('evanston senior transportation', 'does medicare pay for senior transportation', 'elderly parent can t drive anymore'); search results for 'senior transportation Evanston IL' (City page then directories); official sources read 16 Dec (City Levy Center transportation page, pacebus.com/paratransit, NITA accessible-transit and fare pages, HFS NEMT page). Not covered by illinois-parent-unsafe-driving-family-report. Open now holds 2 topics. The 6 AM routine writes it; if it is still open after 30 hours a worker may build it (Build (1)).",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 9cf784f"
+   },
+   "done_utc": "2026-12-16T13:16Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -30315,7 +30351,7 @@
   "picked": "ACQ-1143 done, ACQ-1035 done (#348), ACQ-1145 done, ACQ-1042 done (#349), ACQ-1146 done, ACQ-1063 done (#352), ACQ-1147 done, ACQ-1148 done, ACQ-1057 done (#353), ACQ-1144 added (waiting to 17 Dec), ACQ-1149 added (waiting to 17 Dec), ACQ-1069/1070 to 17 Dec (live-page allowance used), ACQ-515 to 28 Dec; PJ30 step (#350 #351), PJ05 step (#353), PJ08 step (#354)",
   "why": "Worked: 10 tasks and 3 project steps; 7 review PRs opened (#348-#354), among them a new religious-practice guide and the P.A. 104-0674 line, all reader-verified; own-line loop judged (pool spent); stopped: context-full; resume: at once for the 14:00Z package cut"
  },
- "last_verified_action": "ACQ-1152 done 2026-12-16T13:05Z: Independent reader agent (fresh context) checked commit dd80dce on claude/va-pension-dec2026-rates: 9 quotations FOUND, 13 claims scope-checked, 0 scope defect…",
+ "last_verified_action": "ACQ-1150 done 2026-12-16T13:16Z: DEMAND.md on drafts, commit 9cf784f (pushed at about 13:15 UTC, after the routine's window): one Open topic 'My parent in Evanston can't drive anymore: how do …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31353,24 +31389,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf1z1gpkkL6sswfrSW",
-   "utc": "2026-12-16T13:06Z",
+   "utc": "2026-12-16T13:16Z",
    "since_utc": "2026-12-16T12:50Z",
    "stock_ready_start": 210,
-   "productive_min": 9,
+   "productive_min": 21,
    "time_s": {
     "discovery: nothing found": 223,
     "discovery": 30,
-    "tasks": 702
+    "tasks": 1313
    },
-   "mark_utc": "2026-12-16T13:05:55Z",
+   "mark_utc": "2026-12-16T13:16:06Z",
    "deliverables": [
     "correction:PR #355",
-    "verification:ops/reviews/live/va-aid-and-attendance-benefit.md"
-   ],
-   "current": {
-    "what": "ACQ-201",
-    "since_utc": "2026-12-16T13:04Z"
-   }
+    "verification:ops/reviews/live/va-aid-and-attendance-benefit.md",
+    "correction:PR #356",
+    "demand_topic:drafts 9cf784f"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -39809,9 +39843,10 @@
      344,
      347,
      349,
-     355
+     355,
+     356
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-17T17:53Z",
     "last_planned_utc": "2026-12-14T17:53Z",
     "last_plan_result": "14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 outbound: consumerfinance.gov and legalaidchicago.org 200 with a browser agent (403/reset only to a script agent), ilga.gov hosts unreachable …"

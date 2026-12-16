@@ -149,3 +149,6 @@ Independent reader (did not write the text). Read commit da6358a on claude/near-
 Corrections verified
 
 Reader: agent in cse_014eaiSdNR3AmaSCkkRMChcw
+
+
+Corrections applied: claude/hfs-spousal-2027 322e99f (PR #356), 16 Dec 2026, cse_014eaiSf1z1gpkkL6sswfrSW (ACQ-201): 2027 CSRA and CSMNA standards from HFS notice prn261207b beside the 2026 ones.
