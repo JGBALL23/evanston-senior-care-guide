@@ -6430,7 +6430,8 @@ GUIDES = [
                    "caregiver or another person with a relationship to them, "
                    "&ldquo;the APS Program may respond.&rdquo;"),
         "sources": srcs("idoa_aps_program", "idoa_aps_definitions", "idoa_engage",
-                        "idoa_e2c_ombudsman", "idoa_abuse_reporting"),
+                        "idoa_e2c_ombudsman", "idoa_abuse_reporting",
+                        "pa_104_0674", "hb4700_status"),
         "body": [
             ("Two different hotlines, and this guide is about one of them", [
                 "<p>Illinois splits elder-safety reporting the same way it "
@@ -6463,6 +6464,22 @@ GUIDES = [
                 "reaches. Having now read the Department on Aging's own APS "
                 "page, that number is the Adult Protective Services hotline "
                 "described here, not a facility line.</p>",
+                "<p><strong>From 1 January 2027</strong>, that line moves for one "
+                "kind of facility (the Act and the bill&rsquo;s status page were "
+                "read on 16 December 2026). Public Act 104-0674 takes supportive "
+                "living facilities off the list of places that the Adult "
+                "Protective Services Act says are not a domestic living situation, "
+                "the setting its definition of an eligible adult depends on; the "
+                "General Assembly&rsquo;s bill status page for the bill, HB 4700, "
+                "gives its effective date as January 1, 2027. From that date, "
+                "suspected abuse, abandonment, neglect, self-neglect or financial "
+                "exploitation of a person aged 60 or older, or of an adult aged 18 "
+                "through 59 whose disability impairs their ability to seek or "
+                "obtain protection, who lives in a supportive living facility can "
+                "also be reported to this hotline, <strong>1-866-800-1409</strong>. "
+                '<a href="/guides/illinois-supportive-living-program/">The '
+                "Supportive Living Program guide</a> explains how these facilities "
+                "differ from licensed assisted living.</p>",
             ]),
             ("What counts as abuse, neglect, exploitation and self-neglect", [
                 "<p>The Department on Aging's APS Definitions page gives "
