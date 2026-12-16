@@ -8261,7 +8261,8 @@ GUIDES = [
                 "itself: the rule requires every assisted living contract to give "
                 "notice of the Department on Aging&rsquo;s Senior Helpline and the "
                 "Long-Term Care Ombudsman Program for help resolving complaints. "
-                "The ombudsman number the brochure lists for Evanston is given "
+                "The brochure lists the Senior HelpLine at 1-800-252-8966 (711 "
+                "TRS), and the ombudsman number it lists for Evanston is given "
                 "above.</p>",
             ]),
             ("Where this fits with the rest of this site", [
