@@ -257,7 +257,22 @@
    "excluded": "22 Facebook link previews (facebookexternalhit), 16 own checks (curl, ESCG-harness, ESCG-monitor, ESCG-check), 1 bare 'Mozilla/5.0', 1 Facebot, 4 browser-category tour-checklist fetches judged not genuine by request detail (no referrer from abroad, a US geographic-centre data-centre address with a generic agent twice, one from abroad referred from the home page)",
    "by_tag": {}
   },
-  "pdf_opens_read": "PDF OPENS (worker ACQ-1045, 14 Dec 2026; revised 16 Dec 2026, rule VISITORS' PRIVACY: totals only). The four printables fire no beacon, so checklist_opens (the home page's /t/checklist-click beacon) missed every open from a guide or a tagged link. Each monitor pass: get-topk urls_with_query with filter ContentType=application/pdf (Netlify keeps about 24 hours on this plan), then get-topk user_agents with the same filter; drop facebookexternalhit/Facebot previews, bots, curl and ESCG-* agents and iPhone OS 13 agents; count the remaining browser-agent fetches as genuine PDF opens (VISITS: a crawler with a browser agent may slip in; nothing about one request's address or place is read). No get-request-logs and no get-request-detail. Record metrics/pdf_opens {fetches, by_file, genuine, excluded, by_tag}; add genuine tour-checklist opens to checklist_opens with the source named."
+  "pdf_opens_read": "PDF OPENS (worker ACQ-1045, 14 Dec 2026; revised 16 Dec 2026, rule VISITORS' PRIVACY: totals only). The four printables fire no beacon, so checklist_opens (the home page's /t/checklist-click beacon) missed every open from a guide or a tagged link. Each monitor pass: get-topk urls_with_query with filter ContentType=application/pdf (Netlify keeps about 24 hours on this plan), then get-topk user_agents with the same filter; drop facebookexternalhit/Facebot previews, bots, curl and ESCG-* agents and iPhone OS 13 agents; count the remaining browser-agent fetches as genuine PDF opens (VISITS: a crawler with a browser agent may slip in; nothing about one request's address or place is read). No get-request-logs and no get-request-detail. Record metrics/pdf_opens {fetches, by_file, genuine, excluded, by_tag}; add genuine tour-checklist opens to checklist_opens with the source named.",
+  "conversion_reviews": {
+   "owner_utc": "2026-12-16T22:50Z",
+   "rule": "No redesign of the tour form or the assessment from conversion numbers. Reviews at 25, 50 and 100 genuine tour-form views; evidence-based changes only after a review.",
+   "what_counts": "plan-visit-form-view requests of browser class; marked tests (tag test-do-not-count and the untagged steps listed in metrics.tour_path_read) and our own checks are left out",
+   "how_counted": "the sum of scoreboard.daily tour_form_views from Chicago date 2026-12-09 on; nothing else is stored",
+   "marks": [
+    25,
+    50,
+    100
+   ],
+   "views_on_record": 2,
+   "as_of_utc": "2026-12-16T22:57Z",
+   "reviews": [],
+   "who": "the supervising session reads the sum at its daily check and calls each review; a review is a written reading of the numbers, not a change"
+  }
  },
  "summary": {
   "last_utc": "2026-11-19T01:24Z",

@@ -241,7 +241,7 @@
   },
   {
    "id": "ACQ-515",
-   "task": "Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
+   "task": "HELD BY THE OWNER'S WORD OF 16 DEC 2026 (owner_decisions 2026-12-16T22:50Z): the assessment and the tour form are not changed for conversion before the review at 25 genuine tour-form views. At each recheck read metrics.conversion_reviews in ops/cloud.json; while no review is on record there, postpone again and build nothing. | Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
    "workstream": "conversion",
    "lane": "conversion",
    "source": "plan",
@@ -259,7 +259,8 @@
    "found_utc": "2026-12-03T19:24Z",
    "not_before_utc": "2026-12-28T12:00Z",
    "note": "15 Dec 2026 recheck: PJ05's 30-visitor read at the assessment step not yet there (next read about 28 Dec). | 16 Dec 2026 recheck: PJ05 30-visitor read at the assessment step not yet there; next read about 28 Dec.",
-   "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task). The one new decision of 14 Dec went to ACQ-1009 (named for that package); this one goes into the 15 Dec cut."
+   "note_1214": "Recheck 14 Dec (cse_014eaiSarrV48UZWQixsk73m), postponement 3: scoreboard.daily last 14 rows still show 3 assessment starts in total, far from the 30-visitor rule. Third postponement: goes to the 14 Dec package as one lettered decision (ship the honest progress cue without the 30-visitor wait, or close the task). The one new decision of 14 Dec went to ACQ-1009 (named for that package); this one goes into the 15 Dec cut.",
+   "waiting_for": "the first conversion review (25 genuine tour-form views), called by the supervising session"
   },
   {
    "id": "ACQ-526",
@@ -32860,7 +32861,11 @@
    "holder": "cse_014eaiSe3PpPFXfAw445H188",
    "utc": "2026-12-16T22:56Z",
    "since_utc": "2026-12-16T22:56Z",
-   "stock_ready_start": 187
+   "stock_ready_start": 187,
+   "time_s": {
+    "tasks": 105
+   },
+   "mark_utc": "2026-12-16T22:57:45Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
@@ -66263,6 +66268,13 @@
    "means": "An investigation by the supervising session from the host's totals only: no single request opened, no stored record read, the export token never used. Reported to him before routine work goes on. Nothing is counted as a lead unless he confirms it.",
    "by": "supervising session",
    "acted": "22:39-22:45Z. NOT A SUBMISSION. The three counter files were requested once each by the operator's own live check after the 16:31Z publish: 247 requests by our harness in the five minutes from 16:30Z, the three among them, and no browser-class request for any of the three in 24 hours. No request of any method reached /api/plan-visit in the 24 hours before a control; the control (our harness: a GET answered 405 at 22:41Z, an empty POST answered 400 at 22:43Z, nothing stored) showed in the counts within 90 seconds, so the empty count is a real zero. DELIVERY PATH: the live deploy carries the same plan-visit bundle (same digest) as the deploy that stored the approved test of 9 Dec and delivered its notification one second later; the route answers; the collection switch is on (the empty POST was answered 400, not 503); no failure line in the function's log; the mailbox holds 14 notifications, all tests, the newest of 9 Dec, none today. NOT PROVABLE WITHOUT A SUBMISSION: that the mail provider accepts the key and the sender today. Asked him once whether to run one marked test. Tour requests stay 0."
+  },
+  {
+   "utc": "2026-12-16T22:50Z",
+   "words": "Approved. Perform one marked end-to-end test to verify that the live tour form saves successfully and delivers the notification email. Exclude the test from all performance metrics. Once verified, resume routine growth work. Do not redesign the form or assessment based on the current conversion data. We have insufficient traffic to determine whether there is a conversion problem. Review performance at 25, 50, and 100 genuine tour-form views before making evidence-based changes.",
+   "means": "ONE marked test, kept out of every count; routine work goes on after it. The tour form and the assessment are not redesigned from conversion numbers. The supervising session counts genuine tour-form views (plan-visit-form-view requests of browser class, marked tests and our own checks left out, from Chicago date 9 Dec 2026, when a form view began to mean a form on screen) and calls a written review at 25, at 50 and at 100; evidence-based changes come only after a review. Until then the form and the assessment change only to repair a defect, to stay accurate, or on his word. This replaces 'ten tour-form views without a conversion' as a trigger (his words of 14 Dec). Unchanged: the form's fields, its consent sentence and the privacy text are his.",
+   "by": "supervising session",
+   "acted": "22:53Z: ONE test from his Chrome by the tour link with the tag test-do-not-count (test name, the guide's own address, no phone number): the POST was answered 200 in one second with stored true, verified true, notification sent; the page showed the confirmation with the reference 7e15ae09; the notification reached the mailbox at 22:53:28Z (Inbox, Important, category Updates). Kept out of every count: inquiries.excluded_tests and metrics.tour_path_read in ops/cloud.json, action T-tourpath-1216 in ops/state.json. Tour requests stay 0. Genuine tour-form views on record since 9 Dec: 2. ACQ-515 (a progress cue in the assessment) waits for the first review."
   }
  ],
  "strategy": {
