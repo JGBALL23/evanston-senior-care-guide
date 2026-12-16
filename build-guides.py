@@ -22916,6 +22916,152 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "religious-practice-assisted-living-illinois",
+        "reviewed": "2026-12-16",
+        "title": "Kosher, Halal or Sabbath: Faith in Illinois Assisted Living",
+        "h1": "Our parent keeps kosher, halal or the Sabbath: what Illinois assisted living rules say, and what to ask on a tour",
+        "desc": ("Illinois assisted living rules protect religion and choice of "
+                 "diet but name no religious diet or price. What to ask and get "
+                 "in writing."),
+        "intent": "kosher halal sabbath religious diet practice assisted living memory care illinois questions",
+        "bridge": ("Knowing what the rules protect is a different question from "
+                   "knowing whether one community&rsquo;s kitchen and calendar "
+                   "can keep your parent&rsquo;s practice every day."),
+        "answer": ("<strong>Illinois&rsquo; rules for licensed assisted living "
+                   "protect a resident&rsquo;s religion and diet in general "
+                   "terms, but they do not name kosher, halal or any religious "
+                   "diet, and they do not say who pays if keeping one costs "
+                   "more.</strong> The resident rights rule lists &ldquo;The "
+                   "right to the free exercise of religion&rdquo;, and the food "
+                   "service rule says &ldquo;This Section in no way limits a "
+                   "resident&rsquo;s choice regarding his/her diet.&rdquo; So the "
+                   "answer for your parent depends on what each community "
+                   "actually does, and what it puts in writing in the "
+                   "contract."),
+        "sources": srcs("iac_295_6000_rights", "iac_295_8000_food", "iac_al_2030",
+                        "iac_295_200", "iac_295_4020_mand", "idoa_ombudsman"),
+        "body": [
+            ("What the Illinois rules say about religion", [
+                "<p>The Illinois Department of Public Health&rsquo;s rules for "
+                "licensed assisted living and shared housing establishments "
+                "(77 Ill. Adm. Code Part 295) list the rights a resident keeps. "
+                "Section 295.6000 includes &ldquo;The right to the free exercise "
+                "of religion and to participate or refuse to participate in "
+                "religious, social, recreational, rehabilitative, political or "
+                "community activities&rdquo;, and &ldquo;The right to exercise "
+                "free choice in selected activities, schedules, and daily "
+                "routine&rdquo;. The same list includes &ldquo;The right to "
+                "privacy with regard to mail, phone calls, and visitors&rdquo;, "
+                "which covers a rabbi, imam, priest or other clergy member who "
+                "visits, and &ldquo;The right to retain and use personal "
+                "property, unless such use infringes on the health, safety, or "
+                "welfare of other individuals&rdquo;, which is the question to "
+                "raise for religious items such as candles.</p>",
+                "<p>These rules apply to licensed assisted living and shared "
+                "housing establishments in Illinois, including the memory care "
+                "programs inside them. They do not apply to a nursing home, "
+                "which is licensed under different rules, or to a Supportive "
+                "Living community, the Medicaid program many families also call "
+                "assisted living, which follows its own program rules; this "
+                "guide covers neither.</p>",
+            ]),
+            ("What the rules say about meals, and what they leave out", [
+                "<p>Section 295.8000, the food service rule, says: "
+                "&ldquo;Meals shall be nutritionally balanced. The establishment "
+                "shall work with residents to accommodate residents&rsquo; "
+                "preferences.&rdquo; It also says &ldquo;Menus shall be planned "
+                "and made available at least 48 hours in advance&rdquo;, so a "
+                "family can check the coming meals against a parent&rsquo;s "
+                "practice at least two days ahead; ask whether the community "
+                "posts a full week. The rule ends: &ldquo;This Section in no "
+                "way limits a resident&rsquo;s choice regarding his/her "
+                "diet.&rdquo;</p>",
+                "<p>The rule does not name kosher, halal, vegetarian or any "
+                "other religious diet, and it does not say how a community must "
+                "prepare one or who pays if it costs more. Its one sentence on "
+                "fees, &ldquo;Special dietary services may be considered an "
+                "additional service requiring an additional fee&rdquo;, sits in "
+                "the paragraph about therapeutic diets, which it defines as "
+                "diets ordered by a physician as part of a treatment. It does "
+                "not say whether a religious diet counts as such a service, so "
+                "ask each community whether it charges for one and how "
+                "much.</p>",
+            ]),
+            ("Get it in the contract", [
+                "<p>Section 295.2030 says the contract of a licensed Illinois "
+                "assisted living or shared housing establishment must include "
+                "&ldquo;A description of any additional services "
+                "to be provided for an additional fee by the establishment "
+                "directly or by a third party provider under arrangement with "
+                "the establishment&rdquo; and &ldquo;The fee schedules outlining "
+                "the cost of any additional services&rdquo;. If a community "
+                "tells you on a tour that it will provide kosher or halal meals, "
+                "a separate set of dishes or Sabbath meals prepared ahead, ask "
+                "where that appears in the contract or its fee schedule before "
+                "you sign. Section 295.6000 also gives a resident &ldquo;The "
+                "right to a minimum of 30-day notice of any change in a fee or "
+                "charge or the availability of a service&rdquo;. The rules&rsquo; "
+                "definitions (Section 295.200) list &ldquo;religious "
+                "services&rdquo; among optional nonmedical services, so if a "
+                "community offers services, rides to a house of worship or "
+                "clergy visits, ask whether they are in the base rate or on the "
+                "fee schedule.</p>",
+                "<p><a href=\"/guides/what-illinois-assisted-living-must-provide/\">What "
+                "every Illinois assisted living must provide</a> covers the "
+                "services that come with the base rate.</p>",
+            ]),
+            ("Questions to ask on a tour", [
+                "<ul>"
+                "<li>Who prepares meals for a resident who keeps kosher or "
+                "halal: your own kitchen under a supervising authority, sealed "
+                "meals from an outside supplier, or something else? Which "
+                "supervising authority, if any?</li>"
+                "<li>Is there an extra charge for those meals, and is it written "
+                "in the contract or the fee schedule?</li>"
+                "<li>Can we see the posted menus for a week, and how are "
+                "Sabbath, Friday and holiday meals and fast days handled?</li>"
+                "<li>Is there a quiet place to pray, and are prayer times, "
+                "services or clergy visits arranged on site?</li>"
+                "<li>On the Sabbath or a holiday, how does a resident who does "
+                "not use electric devices call for help, open doors or use the "
+                "elevator? Section 295.4020 requires every establishment to have "
+                "an emergency communication response system, &ldquo;a procedure "
+                "in place 24 hours each day by which a resident can notify "
+                "building management, an emergency response vendor, or others "
+                "able to respond to his or her need for assistance&rdquo;, but "
+                "it does not say the procedure must work without electric "
+                "devices, so ask how it works for a resident who will not use "
+                "them.</li>"
+                "<li>What is the policy on candles and other religious items "
+                "in a resident&rsquo;s room?</li>"
+                "<li>For memory care: how will staff help a resident who no "
+                "longer remembers the practice keep it, if the family asks "
+                "them to?</li>"
+                "</ul>",
+            ]),
+            ("If a promise is not kept", [
+                "<p>Start with the community&rsquo;s own complaint process; "
+                "Section 295.2030 says the contract must describe it and give "
+                "&ldquo;notice of the availability of the Department on "
+                "Aging&rsquo;s Senior Helpline and the Long-Term Care Ombudsman "
+                "Program for assistance with complaint resolution&rdquo;. The "
+                "resident rights rule protects &ldquo;The right to be free of "
+                "retaliation for or constraint from criticizing the "
+                "establishment or making complaints to appropriate agencies or "
+                "any agency or individual&rdquo;. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to '
+                "report a problem at an Illinois care facility</a> gives the "
+                "Ombudsman and IDPH numbers.</p>",
+                "<p>If you are still working out whether assisted living, memory "
+                "care or more help at home fits best, the free <a "
+                "href=\"/\">six-question assessment</a> on this site walks "
+                "through that question. It asks for no name, no email and no "
+                "phone number to see results, and your answers never leave "
+                "your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -23803,7 +23949,7 @@ RELATED = {
     # checklist here (the checklist keeps nine other inbound links).
     "assisted-living-doctors-illinois": [
         "what-illinois-assisted-living-must-provide",
-        "assisted-living-medication-help-illinois",
+        "religious-practice-assisted-living-illinois",
         "private-caregiver-in-assisted-living-illinois"],
     "private-caregiver-in-assisted-living-illinois": [
         "illinois-home-caregiver-background-check",
@@ -23815,7 +23961,7 @@ RELATED = {
     # 14 Dec 2026 (ESCG worker, PJ29): the camera guide replaces the quote
     # checklist here (the checklist keeps eight other inbound links).
     "assisted-living-come-and-go-illinois": [
-        "illinois-parent-unsafe-driving-family-report",
+        "religious-practice-assisted-living-illinois",
         "illinois-memory-care-assisted-living",
         "camera-in-assisted-living-room-illinois"],
     # Mandatory services guide, 13 Dec 2026 (ESCG worker ACQ-931): named from
@@ -23912,6 +24058,14 @@ RELATED = {
     "parent-smokes-assisted-living-nursing-home-illinois": [
         "what-illinois-assisted-living-must-provide",
         "illinois-nursing-home-resident-rights",
+        "illinois-care-facility-complaint"],
+    # Religious-practice guide, 16 Dec 2026 (ESCG worker ACQ-1063): named from
+    # the come-and-go guide (replacing the unsafe-driving guide, which keeps
+    # two inbound) and the doctors guide (replacing the medication-help guide,
+    # which keeps three).
+    "religious-practice-assisted-living-illinois": [
+        "what-illinois-assisted-living-must-provide",
+        "assisted-living-come-and-go-illinois",
         "illinois-care-facility-complaint"],
 }
 
@@ -24925,6 +25079,11 @@ CARDS = {
         "My parent smokes: will assisted living or a nursing home take them?",
         "What the Smoke Free Illinois Act says, why its smoking-room exemption "
         "names nursing homes, and the written policy to ask for on a tour."),
+    "religious-practice-assisted-living-illinois": (
+        "Checking a community",
+        "Kosher, halal or the Sabbath in assisted living",
+        "Illinois rules protect a resident's religion and diet but name no "
+        "religious diet and set no price: what to ask and get in writing."),
 }
 
 
