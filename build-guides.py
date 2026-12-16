@@ -6874,7 +6874,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-16",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -6917,11 +6917,12 @@ GUIDES = [
                 "&ldquo;A Community Living Center (CLC) is a VA Nursing "
                 "Home.&rdquo; It offers nursing-home-level care, including "
                 "help with activities of daily living and 24-hour skilled "
-                "nursing care, and the page says a CLC &ldquo;resembles "
-                "&lsquo;home&rsquo; as much as possible,&rdquo; with "
-                "family-friendly places for visiting, rooms veterans are "
-                "invited to decorate, and pets allowed to visit or live "
-                "there.</p>",
+                "nursing care. The page says Community Living Centers "
+                "&ldquo;are designed to feel as much like home as "
+                "possible&rdquo;: veterans are encouraged to personalize "
+                "their living spaces and spend time with family and friends, "
+                "and &ldquo;Pets may be allowed to visit and, in some "
+                "circumstances, live in the Community Living Center.&rdquo;</p>",
                 "<p>For a Community Living Center or a community nursing "
                 "home, VA&rsquo;s long-term care overview says VA provides the "
                 "care &ldquo;IF you meet certain eligibility criteria "
