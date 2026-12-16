@@ -31680,10 +31680,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T20:16Z",
-  "event": "Make controller: completion of cse_014eaiSejngYboTWtsvbdMf1",
-  "picked": "ACQ-1206 waiting_on_data",
-  "why": "Worked: fallback 3 avenues (needs +1 ACQ-1206, search 0, channels drop); ACQ-1206 waits for room in DEMAND Open; stopped: no-worthwhile-work; resume: ACQ-1072 due 21:00Z, monitor 21:13Z"
+  "utc": "2026-12-16T20:20Z",
+  "event": "Make controller: completion of cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+  "picked": "ACQ-1207 waiting_on_data (new)",
+  "why": "Worked: 3 discovery avenues, +1 demand topic parked (ACQ-1207); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z"
  },
  "last_verified_action": "ACQ-1205 done 2026-12-16T20:12Z: Reader (agent in cse_014eaiSejngYboTWtsvbdMf1) checked 30f9166 on PR #368 and verified the corrections. The live-in definition now gives all three 79B cases, a…",
  "last_stop": {
@@ -32722,22 +32722,116 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc4itUxFyneJSkH9o7",
-   "utc": "2026-12-16T20:20Z",
-   "since_utc": "2026-12-16T20:16Z",
-   "stock_ready_start": 187,
-   "productive_min": 1,
-   "time_s": {
-    "discovery: nothing found": 233,
-    "tasks": 31,
-    "discovery": 0
-   },
-   "mark_utc": "2026-12-16T20:20:24Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc4itUxFyneJSkH9o7",
+    "start_utc": "2026-12-16T20:16Z",
+    "end_utc": "2026-12-16T20:20Z",
+    "launch": "completion of cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+    "time_by_kind": {
+     "discovery: nothing found": 4,
+     "tasks": 1,
+     "discovery": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 66,
+     "chars": 152977,
+     "status_calls": 4,
+     "status_chars": 57314,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12572
+    },
+    "outcome": "Worked: 3 discovery avenues, +1 demand topic parked (ACQ-1207); stopped: no-worthwhile-work; resume: ACQ-1072 at 21:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-1207 waiting_on_data (new)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-16T21:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 27.3,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "quality: live sitemap vs main guides, statuses, canonicals, noindex: clean, +0; needs: caregiver burnout near Evanston: +1 ACQ-1207 (waits for DEMAND Open room, 18 Dec); search: Medicare plan change on moving to assisted living/nursing home: live guide already answers, +0. Channels not explored: four channels avenues today all +0 and the research index shows employers, schools, congregations, Stephen Ministry, Rotary, hospital discharge already covered. ACQ-1072 not ready until 20:30Z (note for it: the 16 Dec Search Console read's per-query rows were not stored; the lens that read them named no who-to-call or senior-services query; today's fix PR allowance is used, so verdict likely watch t…",
+    "resume_when": "ACQ-1072 due 21:00Z; monitor 21:13Z",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-16T20:20Z",
+      "run": "cse_014eaiSc4itUxFyneJSkH9o7",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
     "start_utc": "2026-12-16T20:12Z",
@@ -40930,100 +41024,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdBsnP9nh62VzUhFqH",
-    "start_utc": "2026-12-13T21:57Z",
-    "end_utc": "2026-12-13T22:14Z",
-    "launch": "completion of cse_014eaiSd7DUfVWqa9F4xZqGw",
-    "time_by_kind": {
-     "lab: nothing found": 12,
-     "projects": 4,
-     "tasks": 1,
-     "close": 0
-    },
-    "helper": {
-     "calls": 37,
-     "chars": 66748,
-     "status_calls": 3,
-     "status_chars": 50922,
-     "refused": 4
-    },
-    "outcome": "Worked: payment tool to families (PJ32: posts 10 and 12 Jan, stock sentence, beacon-tag fix ACQ-1007 queued); closure watch SC7; stopped: context-full; resume: next session now",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-1006 done, ACQ-1005 waiting_on_data, ACQ-1007 added (ready from 14 Dec 12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.4,
-    "budget_used_hours_7d": 33.6,
-    "productive_min": 17,
-    "deliverables": [
-     "post_text:ops/growth.json P-LF-0110-PAY, P-NSH-0112-PAY; PJ32; ACQ-1007",
-     "project:PJ32 investigate"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,822-character procedure, the unfiltered Control row (100,150 characters, saved to file), status 28,749 characters, GROWTH-LOOP sections, four sub-agent research reports and the payment tool's code and data. Lab lens search-demand: empty sprint (11 min; clusters held by PJ01, PJ30, PJ06, decision B; closure watch built as scout SC7 with ops/research/closure_watch.py; three news passes and CMS change-of-ownership data: no closing near Evanston). ACQ-1006 done (PJ32 opened). ACQ-1005 not due until 20 Dec. ACQ-1007 held to 14 Dec 12:00Z: 9 live-page improvement and fix PRs were opened in the Chicago day of 13 Dec (#296-#306), filling the 3 + 6 daily caps. Next lens offered: as…",
-    "resume_when": "now: the next session takes the assumptions lens; ACQ-1007 from 14 Dec 12:00Z; monitor 14 Dec 00:02Z",
-    "sweep_due_left": [],
-    "sessions_24h": 50,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assumptions"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "stock": {
-     "ready_start": 265,
-     "ready_end": 265,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 1,
-     "empty_minutes": 11,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": []
-    },
-    "next_work": [
-     "ready tasks: ACQ-1007",
-     "project discovery: lens assumptions",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T20:16Z",
+   "written_utc": "2026-12-16T20:20Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41115,7 +41119,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "ACQ-1072 (who-to-call title check) is due 21:00Z and the monitor pass 21:13Z; ACQ-1206 (parent refuses help at home) waits for room in DEMAND Open after the 17 Dec drafts run. ACQ-1009 waits on Joseph in the package.",
+  "next_discovery": "ACQ-1072 (who-to-call title) is due 21:00Z and the monitor 21:13Z; ACQ-1206 and ACQ-1207 wait for room in DEMAND Open (17-18 Dec). ACQ-1009 waits on Joseph lettered decision in the package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -43745,12 +43749,12 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-16T20:16Z",
-    "run": "cse_014eaiSaTqt2R9Jyz7Sfy8YJ",
+    "utc": "2026-12-16T20:20Z",
+    "run": "cse_014eaiSc4itUxFyneJSkH9o7",
     "explorations": 3,
     "avenue_classes": [
-     "channels",
      "needs",
+     "quality",
      "search"
     ],
     "tasks_added": 1,
