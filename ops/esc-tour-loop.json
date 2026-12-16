@@ -771,6 +771,21 @@
    "done_when": "review PR open with the one sourced list item, suites and quotation check passing, reader verification recorded",
    "status": "ready",
    "found_utc": "2026-12-16T17:13Z"
+  },
+  {
+   "id": "ACQ-1200",
+   "task": "Verify the corrections to illinois-medicaid-pending-nursing-home at 79dde4b on claude/medicaid-pending-case-status",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-pending-nursing-home:79dde4b",
+   "priority": 1,
+   "evidence": "commit 79dde4b on claude/medicaid-pending-case-status (ACQ-1198)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-16T17:20Z"
   }
  ],
  "completed": [
@@ -31438,6 +31453,31 @@
    },
    "done_utc": "2026-12-16T17:13Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-1199",
+   "task": "Verify the addition to illinois-medicaid-pending-nursing-home at 4faa3d0 on claude/medicaid-pending-case-status",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-pending-nursing-home:4faa3d0",
+   "priority": 1,
+   "evidence": "commit 4faa3d0 on claude/medicaid-pending-case-status (ACQ-1198)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-16T17:18Z",
+   "result": "Independent reader (agent in this session) checked 4faa3d0: 22/22 quotations FOUND, figures re-read and holding, one SCOPE DEFECT (person): the case-status call was written for the applicant, not a family member. Reopened. Correction and the reader's recommended addition (60 days after a missing-information denial) applied together in 79dde4b; second check queued as verify-live:...:79dde4b.",
+   "verdicts": [
+    "reopened: scope (person)"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
+   },
+   "done_utc": "2026-12-16T17:20Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -31448,7 +31488,7 @@
   "picked": "ACQ-1019 done, ACQ-1187 done, ACQ-1188 done, ACQ-1189 done, ACQ-1190 done, ACQ-1192 done, ACQ-1193 done, ACQ-1195 done, ACQ-1191 done, ACQ-1194 done, ACQ-1196 done",
   "why": "Worked: PR #365 (guardianship guide names CDEL's free help desk, 6 reader rounds) and PR #366 (Winnetka medicine drop-box, verified); 3 fallback avenues +0; stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1197 done 2026-12-16T17:13Z: 1a: no guide on main says a legislator's district office can take a stuck Medicaid/SNAP case to the agency, and no allowed-host source states it (ilga.gov 403/…",
+ "last_verified_action": "ACQ-1199 done 2026-12-16T17:20Z: Independent reader (agent in this session) checked 4faa3d0: 22/22 quotations FOUND, figures re-read and holding, one SCOPE DEFECT (person): the case-status cal…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32486,17 +32526,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScSmSgLR9gjdb4AHnL",
-   "utc": "2026-12-16T17:13Z",
+   "utc": "2026-12-16T17:20Z",
    "since_utc": "2026-12-16T17:11Z",
    "stock_ready_start": 187,
-   "productive_min": 2,
+   "productive_min": 5,
    "deliverables": [
-    "verdict:ops/research/office-answers-2026-12-16.md"
+    "verdict:ops/research/office-answers-2026-12-16.md",
+    "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
    ],
    "time_s": {
-    "tasks": 171
+    "tasks": 594
    },
-   "mark_utc": "2026-12-16T17:13:51Z"
+   "mark_utc": "2026-12-16T17:20:54Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
