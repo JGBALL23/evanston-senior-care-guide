@@ -811,25 +811,6 @@
    "status": "waiting_on_owner",
    "found_utc": "2026-12-16T13:49Z",
    "waiting_for": "merge of the package PR of 16 Dec (claude/package-20261216)"
-  },
-  {
-   "id": "ACQ-1159",
-   "task": "Build (review PR against main, statute-based): 'When is assisted living no longer enough in Illinois?' A guide on which conditions in Section 75(c) of the Assisted Living and Shared Housing Act (210 ILCS 9/75) an Illinois assisted living may not serve (e.g. total assistance with 2 or more activities of daily living), who decides (the establishment's assessment, the doctor, the family; 30-day notice and appeal link to the live move-out guide), the hospice exception, and the steps to a nursing home (preadmission screening, Medicare's qualifying hospital stay, the hospital route vs a planned move, Medicaid). Links to the live move-out, hospice, preadmission-screening and Medicaid guides instead of repeating them.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:when-assisted-living-no-longer-enough-illinois",
-   "evidence": "16 Dec 2026: autocomplete (DuckDuckGo 'move from assisted living to nursing home', 'assisted living vs nursing home criteria', 'when is assisted living not appropriate'; Google 'when to go from assisted living to nursing home'). Top results for four queries are national (caring.com, aplaceformom.com, wtop.com, arborcompany.com, seniorliving.org); no Illinois page cites the Act's list of who may not be served. Live guides read: hospice-in-assisted-living-illinois quotes one Section 75(c) item only; illinois-assisted-living-involuntary-move-out covers notice and appeal but not the conditions or the move; levels-of-senior-care-explained, illinois-nursing-home-preadmission-screening, illinois-medicaid-long-term-care and what-illinois-assisted-living-must-provide have no signs, who-decides or move sequence.",
-   "expected_tour_acquisition_value": "Families whose parent is already in assisted living and declining are at a second decision point; an Illinois answer that names the rule and the steps brings them, and families still choosing, to a page that explains what assisted living can and cannot do before they tour.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
-   "priority": 2,
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-16T14:06Z"
   }
  ],
  "completed": [
@@ -30487,6 +30468,35 @@
    ],
    "done_utc": "2026-12-16T14:06Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1159",
+   "task": "Build (review PR against main, statute-based): 'When is assisted living no longer enough in Illinois?' A guide on which conditions in Section 75(c) of the Assisted Living and Shared Housing Act (210 ILCS 9/75) an Illinois assisted living may not serve (e.g. total assistance with 2 or more activities of daily living), who decides (the establishment's assessment, the doctor, the family; 30-day notice and appeal link to the live move-out guide), the hospice exception, and the steps to a nursing home (preadmission screening, Medicare's qualifying hospital stay, the hospital route vs a planned move, Medicaid). Links to the live move-out, hospice, preadmission-screening and Medicaid guides instead of repeating them.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:when-assisted-living-no-longer-enough-illinois",
+   "evidence": "16 Dec 2026: autocomplete (DuckDuckGo 'move from assisted living to nursing home', 'assisted living vs nursing home criteria', 'when is assisted living not appropriate'; Google 'when to go from assisted living to nursing home'). Top results for four queries are national (caring.com, aplaceformom.com, wtop.com, arborcompany.com, seniorliving.org); no Illinois page cites the Act's list of who may not be served. Live guides read: hospice-in-assisted-living-illinois quotes one Section 75(c) item only; illinois-assisted-living-involuntary-move-out covers notice and appeal but not the conditions or the move; levels-of-senior-care-explained, illinois-nursing-home-preadmission-screening, illinois-medicaid-long-term-care and what-illinois-assisted-living-must-provide have no signs, who-decides or move sequence.",
+   "expected_tour_acquisition_value": "Families whose parent is already in assisted living and declining are at a second decision point; an Illinois answer that names the rule and the steps brings them, and families still choosing, to a page that explains what assisted living can and cannot do before they tour.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "A review pull request against main from claude/<short-name> adding the guide via build-guides.py with every source WebFetched, the five checks and the quotation checker passing, and an independent reader's review task queued; or a recorded verdict that the sources do not support it.",
+   "priority": 2,
+   "score": 4.0,
+   "status": "dropped",
+   "found_utc": "2026-12-16T14:06Z",
+   "result": "Verdict: not built (near-duplicate of pending work). Build duplicate check against open pull requests (16 Dec 2026): PR #339 'Does my parent qualify for assisted living in Illinois? Who an assisted living may accept and keep' (210 ILCS 9/75, 9/15, 77 IAC 295.4000) and PR #348 (Section 75(c) list of care an Illinois assisted living may not take on, 75(g) exception, 75(d)/(e) termination and notice, on what-illinois-assisted-living-must-provide) already answer which conditions force a move and who decides; the move-out guide and PR #354 cover notice. The only uncovered part, the steps from assisted living to a nursing home (preadmission screening, Medicare qualifying stay, hospital route), is an addition to those pages once #339 and #348 are merged, not a new page; the procedure forbids a second change to an element pending in the package.",
+   "verdicts": [
+    "drop: near-duplicate of open PRs #339 and #348; reopen as a live-page addition after they merge"
+   ],
+   "lesson": "Run the open-PR duplicate check (titles and bodies) before queueing a build from a search gap: the 14-16 Dec builds already target Section 75.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "PR #339, PR #348"
+   },
+   "done_utc": "2026-12-16T14:07Z"
   }
  ],
  "blocked": [],
@@ -30497,7 +30507,7 @@
   "picked": "ACQ-076 done, ACQ-201 done, ACQ-1150 done, ACQ-1151 done, ACQ-1152 done, ACQ-1153 done, ACQ-1154 done, ACQ-1155 done, ACQ-1157 done (package #357), ACQ-1156 waiting_on_owner (merge of #357); PJ08 step waiting (#354 not live)",
   "why": "Worked: VA pension rates of 1 Dec 2026 fixed (#355), 2027 Medicaid and MSP figures (#356, out until rebase), transport demand topic, package #357 cut; stopped: no-worthwhile-work; resume: 15:00Z sweeps"
  },
- "last_verified_action": "ACQ-1158 done 2026-12-16T14:06Z: DEMAND.md on drafts: one topic added under ## Open (parent after a stroke: home, assisted living or nursing home in Illinois), with autocomplete and caregiver-…",
+ "last_verified_action": "ACQ-1159 dropped 2026-12-16T14:07Z: Verdict: not built (near-duplicate of pending work). Build duplicate check against open pull requests (16 Dec 2026): PR #339 'Does my parent qualify for assist…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -31536,18 +31546,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfGDmSH9g4WMMfmaAd",
-   "utc": "2026-12-16T14:06Z",
+   "utc": "2026-12-16T14:07Z",
    "since_utc": "2026-12-16T14:03Z",
    "stock_ready_start": 210,
    "productive_min": 5,
    "time_s": {
     "discovery": 197,
-    "tasks": 35,
+    "tasks": 61,
     "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-16T14:06:52Z",
+   "mark_utc": "2026-12-16T14:07:18Z",
    "deliverables": [
-    "demand_topic:drafts 07f3938"
+    "demand_topic:drafts 07f3938",
+    "verdict:PR #339, PR #348"
    ]
   },
   "monitor": {
