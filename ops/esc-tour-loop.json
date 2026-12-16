@@ -755,19 +755,19 @@
    "found_utc": "2026-12-16T12:49Z"
   },
   {
-   "id": "ACQ-1189",
-   "task": "Verify the sentences that commit 16275be on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
+   "id": "ACQ-1190",
+   "task": "Verify the sentences that commit db3e170 on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
    "workstream": "improve",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:16275be",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:db3e170",
    "priority": 1,
-   "evidence": "commit 16275be; PR #365",
+   "evidence": "commit db3e170; PR #365",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
    "status": "ready",
-   "found_utc": "2026-12-16T16:03Z"
+   "found_utc": "2026-12-16T16:06Z"
   }
  ],
  "completed": [
@@ -31228,6 +31228,28 @@
     "ref": "commit 16275be, PR #365"
    },
    "done_utc": "2026-12-16T16:04Z"
+  },
+  {
+   "id": "ACQ-1189",
+   "task": "Verify the sentences that commit 16275be on branch claude/guardianship-self-help-desk (PR #365) changed in illinois-parent-refuses-to-move-guardianship",
+   "workstream": "improve",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-parent-refuses-to-move-guardianship:16275be",
+   "priority": 1,
+   "evidence": "commit 16275be; PR #365",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines added to ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
+   "status": "done",
+   "found_utc": "2026-12-16T16:03Z",
+   "result": "Second independent reader (agent, fresh context) checked commit 16275be: 26/26 quotations found, 8/8 pages read; Reopened on three points: a comma inside the quotation 'No appointment is necessary'; the who-calls sentence did not say the caller is the petitioner (the family member who files); the footer exception omitted the phone-line hours and eligibility rules. Two recommended additions (desk serves petitioners for guardianship of the person; phone appointments within a week, immediate help only at the Daley Center). All fixed together in commit db3e170 (suites pass, quotecheck 26/26); one more reader check queued as ACQ-1190.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   },
+   "done_utc": "2026-12-16T16:06Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -31238,7 +31260,7 @@
   "picked": "ACQ-1156 done, ACQ-1118 done, ACQ-1182 done, ACQ-1185 done, ACQ-1186 done, ACQ-1184 done, ACQ-1183 done",
   "why": "Worked: four left-out PRs re-merged with main; PRs #363 meal-site phones and #364 respite/adult-day links, both reader-verified; privacy scrub of single-visit notes; PR #362 re-read (1 sentence reopened). stopped: no-worthwhile-work; resume: sweep operator-next 17:28Z"
  },
- "last_verified_action": "ACQ-1188 done 2026-12-16T16:04Z: Applied the reader check's three recommended additions in one commit 16275be on claude/guardianship-self-help-desk (PR #365): help desk in Room CL-29 of the Da…",
+ "last_verified_action": "ACQ-1189 done 2026-12-16T16:06Z: Second independent reader (agent, fresh context) checked commit 16275be: 26/26 quotations found, 8/8 pages read; Reopened on three points: a comma inside the q…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -32276,23 +32298,25 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbobJQoU7xuu2vzXEZ",
-   "utc": "2026-12-16T16:04Z",
+   "utc": "2026-12-16T16:06Z",
    "since_utc": "2026-12-16T15:54Z",
    "stock_ready_start": 198,
    "time_s": {
-    "tasks": 604,
+    "tasks": 727,
     "discovery: nothing found": 1
    },
-   "mark_utc": "2026-12-16T16:04:05Z",
-   "current": {
-    "what": "ACQ-1189",
-    "since_utc": "2026-12-16T16:03Z"
-   },
+   "mark_utc": "2026-12-16T16:06:08Z",
    "deliverables": [
     "pr:PR #365",
     "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md",
-    "correction:commit 16275be, PR #365"
-   ]
+    "correction:commit 16275be, PR #365",
+    "verification:ops/reviews/live/illinois-parent-refuses-to-move-guardianship.md"
+   ],
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-1190",
+    "since_utc": "2026-12-16T16:06Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
