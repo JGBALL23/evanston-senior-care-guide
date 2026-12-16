@@ -23304,6 +23304,19 @@ ANSWER_NEXT = {
     # most in-site referrals of the new guides.
     "levels-of-senior-care-explained": "g-levels",
     "parkinsons-assisted-living-or-nursing-home-illinois": "g-parkinsons",
+    # 16 Dec 2026 (ESCG worker ACQ-1057 and project PJ05, cse_014eaiScy4rFiQsBs3vebcUu):
+    # what #331 did not cover. Three guides of 14 Dec's branch
+    # claude/answer-next-visited-1214b (decision-stage guides requested on 14
+    # Dec; on main the first in-article step sat 385 to 473 words below the
+    # H1); its fourth, evanston-respite-care, is left out while #335 and #343
+    # change that page. And the three guides the operator's email stock links
+    # that had no named next step (ACQ-1057).
+    "dementia-evenings-getting-harder-illinois": "g-demeve",
+    "assisted-living-move-in-specials-illinois": "g-specials",
+    "lgbtq-parent-assisted-living-illinois": "g-lgbtq",
+    "illinois-medicaid-pending-nursing-home": "g-mcpending",
+    "talk-to-parent-about-assisted-living-illinois": "g-talk",
+    "illinois-parent-unsafe-driving-family-report": "g-driving",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
