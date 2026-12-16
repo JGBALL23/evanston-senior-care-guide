@@ -32547,10 +32547,10 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScSmSgLR9gjdb4AHnL",
-   "utc": "2026-12-16T17:22Z",
+   "utc": "2026-12-16T17:24Z",
    "since_utc": "2026-12-16T17:11Z",
    "stock_ready_start": 187,
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "verdict:ops/research/office-answers-2026-12-16.md",
     "verification:ops/reviews/live/illinois-medicaid-pending-nursing-home.md",
@@ -32558,9 +32558,10 @@
     "pr:#367"
    ],
    "time_s": {
-    "tasks": 688
+    "tasks": 688,
+    "planning": 105
    },
-   "mark_utc": "2026-12-16T17:22:28Z"
+   "mark_utc": "2026-12-16T17:24:13Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T09:13Z"
@@ -41818,13 +41819,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-15T21:28Z",
-    "next_check_utc": "2026-12-16T17:28Z",
+    "last_checked_utc": "2026-12-16T17:24Z",
+    "next_check_utc": "2026-12-17T13:24Z",
     "last_added": 0,
-    "last_result": "15 Dec 21:5xZ: the Tue 15 block shipped (state.json: post fb-wnk-1213, 34 emails, stopped at the second bounce). NEXT.md section 2 now holds one ordered WED 16 DEC list of 50 from growth.json (71 ready and due): ranked-page follow-ups z01-z06, PJ14/PJ16 thread follow-ups, one verify question, 11 ho…"
+    "last_result": "Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in state.json: first email only, or PJ31 answered threads), 10 'what families ask' across ten classes; Wed 16 list archived; stale reply_draft…"
    }
   ],
   "sweep_log": [
+   "2026-12-16T17:24Z operator-next +0: Thu 17 Dec email list rewritten in ops/operator/NEXT.md by purpose (section 5 rule): own-line 5, offices and keepers 15, follow-ups 20 (every thread checked in…",
    "2026-12-16T15:16Z asset-gaps +0: 16 Dec 15:2xZ: five guides were built today (#352, #358, #359, #360, #361); under the CAPACITY addendum a further page idea of the day goes to DEMAND.md, whose…",
    "2026-12-16T15:16Z demand-questions +0: 16 Dec 15:2xZ: DEMAND.md ## Open on drafts already holds three worker topics (neighbouring-town license list 14 Dec; transportation after driving 16 Dec; after…",
    "2026-12-16T15:15Z live-accuracy +1: 16 Dec 15:2xZ: main still 270e32a, but quotecheck --all re-run because sources move: 1 new NOT FOUND, va-nursing-home-and-respite-care (VA.gov CLC page reworde…",
@@ -41883,8 +41885,7 @@
    "2026-12-12T00:38Z channel-yield +0: Read 12 Dec 2026: cloud.json scoreboard.daily 5-11 Dec and metrics.per_tag (window to 11 Dec 23:30Z); NEXT.md; growth.json ready. 7-day genuine visitors 14 (7 …",
    "2026-12-11T21:13Z operator-next +0: Rewrote ops/operator/NEXT.md for the next block from state.json (11 Dec block: 50 emails shipped 15:26-15:49Z, 1 bounce, fb-nsh-1210 pending admins), growth.js…",
    "2026-12-11T17:33Z asset-gaps +0: 11 Dec 2026: same Search Console read (Make, 9 Dec) already matched to pages this day; re-checked against main 6e57994's 84 slugs: every query family with 3+ i…",
-   "2026-12-11T17:32Z publish-ready +0: 11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (cl…",
-   "2026-12-11T17:32Z draft-review +0: 11 Dec 2026: drafts 6861489 vs main 6e57994: every guide slug on drafts is on main (72 on drafts, 84 on main); the last drafts page (family-meeting-parent-care…"
+   "2026-12-11T17:32Z publish-ready +0: 11 Dec 2026: no drafts page outside main (drafts 6861489, main 6e57994), so no page qualifies for a batch; package #263 merged 09:57Z; open worker PRs #266 (cl…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,

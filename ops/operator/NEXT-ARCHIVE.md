@@ -60,3 +60,32 @@ Offers last:
 9. em-1214t01, em-1214t02, em-1214t03 (sixth pass; 48th to 50th). em-1214t04 goes first among the offers on Tue 15 Dec.
 
 Strategies represented: questions to people whose work moves with the family (1), newsletters (2, 5), offices that answered (3), public offices (4), agencies (6 to 9). Checked 11 Dec 21:20Z: every item is status ready with not_before on or before 14 Dec 14:30Z, and no domain_sha256 appears twice in the list; none is the domain that bounced on 11 Dec.
+
+
+## Archived 16 Dec 2026 by the worker (cse_014eaiScSmSgLR9gjdb4AHnL, sweep operator-next): the WED 16 DEC list (11 sent, see RESULT in NEXT.md)
+
+WED 16 DEC, FIRST, BEFORE EVERY COLD FIRST CONTACT (ACQ-1074, added 15 Dec 2026 00:4xZ by the worker cse_014eaiScwgkDeiH8fHPeAhTT): em-1216z01 to em-1216z06, each the ONE follow-up in the thread of its 7 or 8 Dec first email, naming one guide that already ranks on Google page one or two and was never sent before: City of Evanston LTC Ombudsman (assisted living move-out, 15.0), IDoA SHIP (fast Medicare discharge appeal, 5.9), State LTC Ombudsman (nursing home bed hold, 10.7), Legal Aid Chicago regional ombudsman (Medicaid pending in a nursing home, 5.4), Oak Park Township Senior & Disability Services (Medicaid long-term care, 8.0); then em-1216z06, Chicago DFSS Senior Services SHIP (fast discharge appeal, 5.9; it answered on 8 Dec). One question each; link tagged; no credibility line; z02 and z03 both go to illinois.gov: count them toward the three-a-day limit for one large domain. Skip any that has answered or said no by send time. They take the first six of the day's 50; the last six cold items of 16 Dec move to the next weekday. ops/proposals/ranked-pages-followups-2026-12-15.md.
+
+WED 16 DEC, 50, IN THIS ORDER (consolidated 15 Dec 2026 21:5xZ by the worker, cse_014eaiSbvP5pb6T85P1aQS9B, sweep operator-next; replaces the shipped Tue 15 list, now in NEXT-ARCHIVE.md). Each item checked in ops/growth.json at that time: status ready, not_before on or before 16 Dec 14:30Z, a domain_sha256 present, no domain twice except the three illinois.gov items (z02, z03, em-1207vk: exactly the three-a-day limit for that domain). Stored texts of every item below brought to American spelling (neighbor, organization, realize, program, travelers) in their proposal files. Skip any item whose organization has answered or said no by send time.
+Questions and follow-ups first (in their threads where marked):
+1-6. em-1216z01 to z06 (ACQ-1074: the one follow-up naming a guide that already ranks; see the note above)
+7-10. em-1215q02, q04, q07, em-1216q09 (PJ14: the one follow-up to offices that answered)
+11. em-1216n03 (PJ16: newsletter follow-up, in its thread)
+12. em-1207vk (verify-our-line question to a state office; the class that answers most, about seven in ten)
+13-23. hol-fu-stmarks-ev, hol-fu-firstcong-ev, hol-fu-jrc-ev, hol-fu-stelisabeths-glc, hol-fu-stlukes-ev, hol-fu-bhbe-wil, hol-fu-atonement-edg, hol-fu-pestinger-ev, hol-fu-eldersmart-glv, hol-fu-cdel-cook, hol-fu-fgcc-nfd (PJ15 holiday follow-ups, each in its thread; their condition is met: /downloads/holiday-visit-first-steps.pdf answered 200 on 15 Dec 21:4xZ)
+24. em-1215c (PJ08: something referrers can hand out)
+Tests of new strategies (classes with no shipped first contact yet; at most three per class before a response, as the outreach rule says):
+25-27. em-1216w01 to w03 (employer benefits desks)
+28-29. em-1216s01, s02 (caregiver support groups, PJ26)
+30. em-1216H01 (affordable senior housing)
+31-32. em-1216P01, P02 (park districts, 55+ programs)
+33-35. em-1215d01 to d03 (condominium and co-operative managers; carried from 15 Dec)
+36. em-1216m05 (senior move / estate agent; atproperties.com is a shared brokerage domain: three a day at most)
+37-38. em-1216t01, t02 (therapy practices)
+Classes already under way:
+39-42. em-1216v01 to v04 (veterans organizations, PJ24)
+43-46. em-1215n11 to n14 (neighborhood associations; carried from 15 Dec)
+47-50. em-1216L01 to L04 (library home-delivery and outreach desks)
+Moved to Thu 17 Dec, first among its cold items (21, all ready): em-1216w04, em-1215d04 to d06, em-1216d07 (the fourth and later of a new class wait for a first answer from that class), em-1216L05, L06, em-1216y01, em-1216x01, em-1216t03, em-1216k01 to k04, em-1216f11, f12, em-1215h02 to h05, em-1208p21.
+Strategies represented: offices that answered (7-10), ranked-page follow-ups (1-6), newsletters (11), verify-our-line (12), holiday follow-ups (13-23), referrer hand-outs (24), employer benefits, caregiver groups, senior housing, park districts, condo managers, senior move, therapy practices (25-38), veterans, neighborhood groups, libraries (39-50): more than four.
+Post, Wed 16 Dec: none. fb-evsk-1202 was still pending at the supervising session's look of 13 Dec and stays (its answer above); fb-evsk-1209a waits with it. Wilmette's fb-wil-1208 +48 h read falls at 16 Dec 15:25Z.

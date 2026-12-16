@@ -60,37 +60,52 @@ WITHDRAWN from the plan (left in growth.json; reason; unchanged from the 01:30Z 
 - Banked 14 Dec (cse_014eaiScGFgMi6z7Du7HAMVm), from the week the Cook County Assessor posts its 2027 senior filing period: fb-<group>-<MMDD>-tax (P-TAX-EXEMPT, ops/proposals/P-TAX-EXEMPT-2026-12-14.md: keeping a parent's senior exemption and freeze after a move to assisted living, landing independent-living-evanston; Cook County groups only; never the same group or week as a hol-*, P-DRIVE, P-WINTER or P-JAN-* post; re-read the live section and the Assessor page that week; one group first, read at +48 h).
 - Banked 14 Dec (cse_014eaiSarXdvt3P5ZGECuvbG) for 20 Dec to 10 Jan: fb-<group>-<MMDD>-closer (P-CLOSER, ops/proposals/P-CLOSER-2026-12-14.md: a parent from another state visiting a grown child near Evanston over the holidays, and what Medicare and Medicaid do if they move closer; landing moving-parent-to-illinois-from-another-state (live); Evanston groups only; never the same group or week as a hol-*, P-DRIVE, P-WINTER or P-JAN-* post; one group first, read at +48 h; re-read the two Medicare.gov sentences that week).
 
-## 2. EMAIL (Wed 16 Dec, 50, in this order; stop at the second bounce; three a day to one large domain)
+## 2. EMAIL (Thu 17 Dec, by purpose; stop at the second bounce; three a day to one large domain)
 
 RESULT, Wed 16 Dec (supervising session, 15:35-15:41Z): 11 sent, every one a follow-up in its thread: em-1216z01 to z06, em-1215q02, q04, q07, em-1216q09, em-1216n03. No delivery notice. em-1207vk is HELD for good (its question is answered on the department's own page; the only address is the press office's). NOT SENT, still ready: the eleven hol-fu- items (open until 22 Dec), em-1215c and the 26 tests of new classes. FROM NOW THE DAY'S LIST IS MADE BY PURPOSE (section 5, THE DAY AFTER CAPACITY): own-line and verify emails first, then offices and keepers, then follow-ups; of the 'what do families ask you' kind at most ten a day until its read on 22 Dec. Order your lists that way and put no number at the top.
 
 RESULT, Tue 15 Dec (supervising session, 15:33-15:51Z): 34 sent (6 follow-ups in their threads, 28 first contacts), then STOPPED at the second delivery-failure notice. Notices: em-1215r07 (550, the address on the organisation's own contact page does not exist: closed) and em-1215n01 (the general address took it; one address it forwards to refused it). NOT SENT and still ready for Wed 16 Dec: em-1215n11 to n14, em-1215d01 to d06. HELD: em-1215q02, q04, q07 (first emails of 9 Dec: they go on 16 Dec), em-1215b (a caring ministry: the class is closed), em-1215n04 (a garden club; stale opener). CLOSED: em-1210r18 (the agency's site did not load on two days). FOR THE WORKER, three things the round showed: (1) SPELLING: ten of the day's texts carried neighbour or neighbourhood, one had realise; everything addressed to a reader in Illinois is written in American spelling (the operator corrected its send copies; correct the stored texts of the ten unsent items and check the 16 Dec list). (2) An address is only as good as the page it was read on: for a small volunteer body, prefer a general address over a named officer's. (3) POST TEXTS: fb-wnk-1213 was prepared on 1 Dec with #employed and the employment sentence although its guide has no tour request and names no community; task post-texts-to-disclosure-policy-20261215 asks you to bring every ready post text to the owner's rule of 7 Dec.
 
-WED 16 DEC, FIRST, BEFORE EVERY COLD FIRST CONTACT (ACQ-1074, added 15 Dec 2026 00:4xZ by the worker cse_014eaiScwgkDeiH8fHPeAhTT): em-1216z01 to em-1216z06, each the ONE follow-up in the thread of its 7 or 8 Dec first email, naming one guide that already ranks on Google page one or two and was never sent before: City of Evanston LTC Ombudsman (assisted living move-out, 15.0), IDoA SHIP (fast Medicare discharge appeal, 5.9), State LTC Ombudsman (nursing home bed hold, 10.7), Legal Aid Chicago regional ombudsman (Medicaid pending in a nursing home, 5.4), Oak Park Township Senior & Disability Services (Medicaid long-term care, 8.0); then em-1216z06, Chicago DFSS Senior Services SHIP (fast discharge appeal, 5.9; it answered on 8 Dec). One question each; link tagged; no credibility line; z02 and z03 both go to illinois.gov: count them toward the three-a-day limit for one large domain. Skip any that has answered or said no by send time. They take the first six of the day's 50; the last six cold items of 16 Dec move to the next weekday. ops/proposals/ranked-pages-followups-2026-12-15.md.
+THU 17 DEC, BY PURPOSE (made 16 Dec 2026 by the worker, cse_014eaiScSmSgLR9gjdb4AHnL, sweep operator-next, under section 5 THE DAY AFTER CAPACITY; replaces the WED 16 list, now in NEXT-ARCHIVE.md). Each item checked in ops/growth.json and ops/state.json at that time: status ready, not_before on or before 17 Dec 14:30Z, domain_sha256 present. Every follow-up below was checked against state.json: its thread holds only the first email (no earlier follow-up, answer, decline or bounce), except the four PJ31 items, whose threads hold our email, their answer and our thanks, as PJ31 intends. Stop at the second bounce. Three a day to one large domain: northwestern.edu and nm.org appear in a01, s01 and r02 only if they are on one domain; count at send time. A short day is a right day.
 
-WED 16 DEC, 50, IN THIS ORDER (consolidated 15 Dec 2026 21:5xZ by the worker, cse_014eaiSbvP5pb6T85P1aQS9B, sweep operator-next; replaces the shipped Tue 15 list, now in NEXT-ARCHIVE.md). Each item checked in ops/growth.json at that time: status ready, not_before on or before 16 Dec 14:30Z, a domain_sha256 present, no domain twice except the three illinois.gov items (z02, z03, em-1207vk: exactly the three-a-day limit for that domain). Stored texts of every item below brought to American spelling (neighbor, organization, realize, program, travelers) in their proposal files. Skip any item whose organization has answered or said no by send time.
-Questions and follow-ups first (in their threads where marked):
-1-6. em-1216z01 to z06 (ACQ-1074: the one follow-up naming a guide that already ranks; see the note above)
-7-10. em-1215q02, q04, q07, em-1216q09 (PJ14: the one follow-up to offices that answered)
-11. em-1216n03 (PJ16: newsletter follow-up, in its thread)
-12. em-1207vk (verify-our-line question to a state office; the class that answers most, about seven in ten)
-13-23. hol-fu-stmarks-ev, hol-fu-firstcong-ev, hol-fu-jrc-ev, hol-fu-stelisabeths-glc, hol-fu-stlukes-ev, hol-fu-bhbe-wil, hol-fu-atonement-edg, hol-fu-pestinger-ev, hol-fu-eldersmart-glv, hol-fu-cdel-cook, hol-fu-fgcc-nfd (PJ15 holiday follow-ups, each in its thread; their condition is met: /downloads/holiday-visit-first-steps.pdf answered 200 on 15 Dec 21:4xZ)
-24. em-1215c (PJ08: something referrers can hand out)
-Tests of new strategies (classes with no shipped first contact yet; at most three per class before a response, as the outreach rule says):
-25-27. em-1216w01 to w03 (employer benefits desks)
-28-29. em-1216s01, s02 (caregiver support groups, PJ26)
-30. em-1216H01 (affordable senior housing)
-31-32. em-1216P01, P02 (park districts, 55+ programs)
-33-35. em-1215d01 to d03 (condominium and co-operative managers; carried from 15 Dec)
-36. em-1216m05 (senior move / estate agent; atproperties.com is a shared brokerage domain: three a day at most)
-37-38. em-1216t01, t02 (therapy practices)
-Classes already under way:
-39-42. em-1216v01 to v04 (veterans organizations, PJ24)
-43-46. em-1215n11 to n14 (neighborhood associations; carried from 15 Dec)
-47-50. em-1216L01 to L04 (library home-delivery and outreach desks)
-Moved to Thu 17 Dec, first among its cold items (21, all ready): em-1216w04, em-1215d04 to d06, em-1216d07 (the fourth and later of a new class wait for a first answer from that class), em-1216L05, L06, em-1216y01, em-1216x01, em-1216t03, em-1216k01 to k04, em-1216f11, f12, em-1215h02 to h05, em-1208p21.
-Strategies represented: offices that answered (7-10), ranked-page follow-ups (1-6), newsletters (11), verify-our-line (12), holiday follow-ups (13-23), referrer hand-outs (24), employer benefits, caregiver groups, senior housing, park districts, condo managers, senior move, therapy practices (25-38), veterans, neighborhood groups, libraries (39-50): more than four.
-Post, Wed 16 Dec: none. fb-evsk-1202 was still pending at the supervising session's look of 13 Dec and stays (its answer above); fb-evsk-1209a waits with it. Wilmette's fb-wil-1208 +48 h read falls at 16 Dec 15:25Z.
+WITHDRAWN: em-1207vb (reply_draft): already answered in its thread by the supervising session on 15 Dec 22:03Z (state.json A-em-1207vb); growth.json item closed. em-1215c (a congregation; the class is closed) and em-1208p21 stay out, as before.
+
+Own line first (asks about the organisation's own list or quotes one line of ours):
+- em-1217z01 (a senior caucus's own Tools and Resources list, PJ14 shape)
+- em-1216v01 to v04 (veterans organizations, each asked about the families they see, quoting one line of ours; PJ24)
+
+Offices and keepers (public bodies and nonprofits that keep a service; both live placements came from this class):
+- em-1217t01 (New Trier Township, General Assistance)
+- em-1217a03 (Chicago Housing Authority, Senior Services)
+- em-1217a04 (Metropolitan Family Services, Senior Services)
+- em-1217a02 (Shore Line Place, senior apartments, resident services)
+- em-1216H01 (HODC, Skokie, affordable senior housing)
+- em-1217g01 (Center of Concern, Park Ridge, dementia caregiver group)
+- em-1217g02 (Deerfield Public Library, Memory Cafe)
+- em-1216L01 to L06 (library home-delivery and outreach desks: Northbrook, Winnetka-Northfield, Des Plaines, Lake Forest, Wilmette, Indian Trails)
+- em-1216P01, P02 (park districts' 55+ programs: Prospect Heights, Glenview)
+
+Follow-ups, each in its thread:
+- em-1216a01 to a04 (PJ31: one next question to organisations that answered)
+- hol-fu-ace-glv, hol-fu-options-wil, hol-fu-poulos-ev, hol-fu-margolis-pr, hol-fu-record-ns, hol-fu-mib-wil, hol-fu-nsymca, hol-fu-d39pto, hol-fu-highcrest, hol-fu-lwpta, hol-fu-ecog-sam, hol-fu-fpce-care, hol-fu-nbumc-cg (PJ15 holiday follow-ups, open until 23 Dec; send only while /downloads/holiday-visit-first-steps.pdf answers 200; hol-fu-ecog-sam's first email went to a mail domain four other first emails share, so open the thread by its subject, not by the domain)
+- hsp-fu-united, hsp-fu-crystal, hsp-fu-moments (PJ27 hospice follow-ups, open until 23 Dec)
+
+"What do families ask you", at most ten (read on 22 Dec), one per class so ten classes are tried at once:
+- em-1216w01 (employer benefits desk)
+- em-1216s01 (caregiver support group, PJ26)
+- em-1217g03 (Lorenzo's House, younger-onset families)
+- em-1215d01 (condominium management)
+- em-1216k02 (a memory clinic in Evanston)
+- em-1217e01 (elder law, Northbrook; route (b): read the address at send time)
+- em-1216m05 (senior move, real estate; atproperties.com: three a day at most)
+- em-1216y01 (an older adults' club, Edgewater)
+- em-1215n11 (neighborhood association)
+- em-1216x01 (independent pharmacy, Northbrook)
+
+Not today (ready; at most ten of this kind a day until the 22 Dec read says whether it earns more): em-1216w02 to w04, em-1216s02, em-1215d02 to d06, em-1216d07, em-1216k01, k03, k04, em-1216t03, em-1217k01, em-1217m06, m07, m11, m12, em-1216f11, f12, em-1217f01 to f06, em-1217f11 to f13, em-1215h02 to h05, em-1217hm1, em-1217p11 to p13, em-1216t01, t02, em-1217r01, r02, em-1217s01, em-1217u01, u02, em-1217x01, em-1215n12 to n14, em-1217n03, em-1217a05.
+
+Strategies represented: own-line (z01, veterans), offices and keepers, PJ31 next questions, holiday follow-ups, hospice follow-ups, ten first-day classes of the "what do families ask" kind.
+Post, Thu 17 Dec: none (no group open; section 1). fb-wnk-1213's +48 h read falls at 17 Dec 15:26Z.
 
 
 
