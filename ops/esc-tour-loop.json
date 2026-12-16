@@ -32210,11 +32210,11 @@
    "stock_ready_start": 210,
    "time_s": {
     "tasks": 586,
-    "discovery: nothing found": 516,
+    "discovery: nothing found": 544,
     "discovery": 0
    },
-   "mark_utc": "2026-12-16T15:53:22Z",
-   "productive_min": 10,
+   "mark_utc": "2026-12-16T15:53:50Z",
+   "productive_min": 11,
    "deliverables": [
     "pr:#356, #344, #345, #346 (merge commits 1477472f, 7638dea8, 146d97a0, c523c2b2)",
     "verification:ops/reviews/live/illinois-home-delivered-meals.md",
@@ -41504,6 +41504,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-16T15:53Z",
+     "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
+     "key": "quality-package-357-live-deploy",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Live check 16 Dec 2026 15:47-15:53Z of what package #357 (merged 15:30Z, main 6a9b255a) added: /guides/adult-day-care-evanston/, /guides/religious-practice-assisted-living-illinois/ and /downloads/assisted-living-move-out-notice-checklist.pdf return 404 on the live domain though they are in main's _dist; the home page…"
+    },
+    {
      "utc": "2026-12-16T15:49Z",
      "run": "cse_014eaiSdC1ieoM2xkpzReazQ",
      "key": "search-respite-care-evanston-results",
@@ -43104,17 +43114,6 @@
      "added": 0,
      "result": "Gmail read only 4 Dec 2026: in:sent after 2026/12/04 holds 1 thread, an internal message to the guide's own address; no outreach send since the 3 Dec batch, so nothing new to inspect. inspect-log line added.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T11:45Z",
-     "run": "cse_014eaiScoimJbJCcLene6TNS",
-     "key": "frontier-f831",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 4 Dec 2026: lbda.org/local-support-groups (Illinois, rendered with Playwright): 4 groups; Advocate Memory Center LBD Care Partner group (Northbrook, virtual, monthly, social-worker contact with work address) ACT: proposal em-1214a for the operator (ops/proposals/advocate-memory-center-lbd-group.md), Gmail sent an…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
