@@ -599,6 +599,12 @@ SRC = {
                         'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
+    "dol_79b": ('U.S. Department of Labor — Fact Sheet #79B: Live-in Domestic Service Workers Under the FLSA',
+                'https://www.dol.gov/agencies/whd/fact-sheets/79b-flsa-live-in-domestic-workers'),
+    "idol_domestic_rules": ('Illinois Department of Labor — Illinois Department of Labor Finalizes Domestic Worker Rules',
+                            'https://labor.illinois.gov/news/press-release.25245.html'),
+    "idol_domestic_wages": ('Illinois Department of Labor — Domestic Workers Wage Claims & Enforcement',
+                            'https://labor.illinois.gov/content/dam/soi/en/web/idol/laws-rules/fls/documents/domestic-worker-powerpoint-presentation-final.pdf'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
                               'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html'),
     "idoa_inhome": ('Illinois Department on Aging — In-Home Care for Seniors',
@@ -9931,7 +9937,8 @@ GUIDES = [
                    "facility care, the Supportive Living Program is the state&rsquo;s "
                    "assisted-living-style alternative to a nursing home."),
         "sources": srcs("carescout", "mhha", "medicare_ltc_cov", "idoa_ccp",
-                        "idoa_inhome", "dph_home_services_faq", "hfs_slp", "hfs_slf"),
+                        "idoa_inhome", "dph_home_services_faq", "dol_79b",
+                        "idol_domestic_rules", "idol_domestic_wages", "hfs_slp", "hfs_slf"),
         "body": [
             ("What the Illinois figures say", [
                 "<p>CareScout&rsquo;s Cost of Care Survey 2025 collected prices from "
@@ -10062,6 +10069,56 @@ GUIDES = [
                 "is eligible to work in home care; the <a "
                 "href=\"/guides/illinois-home-caregiver-background-check/\">guide to "
                 "checking a home caregiver</a> explains how.</p>",
+            ]),
+            ("Round-the-clock care at home: shifts or a live-in caregiver", [
+                "<p>Care around the clock is 168 hours a week. At the "
+                "CareScout survey&rsquo;s Illinois median of $36 an hour for a "
+                "non-medical caregiver, 168 hours would come to $6,048 a week. "
+                "That is our arithmetic on the survey&rsquo;s hourly median, not "
+                "a price any agency quoted; ask each agency for its written rate "
+                "for the hours your parent needs, and set it beside an assisted "
+                "living or memory care community&rsquo;s written fee schedule.</p>",
+                "<p>If you hire a live-in caregiver yourself, your family is the "
+                "employer, and federal and Illinois wage rules apply. The U.S. "
+                "Department of Labor&rsquo;s fact sheet on live-in domestic "
+                "service workers counts &ldquo;home health aides, personal care "
+                "aides&rdquo; among domestic service workers, and says live-in "
+                "workers employed by an individual, family, or household "
+                "&ldquo;are exempt from the overtime pay requirement, although "
+                "they must be paid at least the federal minimum wage for all "
+                "hours worked.&rdquo; It adds: &ldquo;The worker may be entitled "
+                "to a higher hourly wage under state law requirements.&rdquo; "
+                "The same fact sheet says that &ldquo;third party employers, such "
+                "as home care agencies, may not claim the overtime exemption for "
+                "live-in domestic service workers&rdquo;, and that workers on "
+                "24-hour shifts who do not live in the home must be paid overtime "
+                "for hours over 40 in a workweek.</p>",
+                "<p>Illinois law goes further. The Illinois Department of Labor "
+                "says the state&rsquo;s Minimum Wage Law now covers domestic "
+                "workers, including people employed in a caregiver role in "
+                "someone&rsquo;s home, and that its rules &ldquo;Clarify that "
+                "domestic workers must be paid for all compensable hours worked, "
+                "including time and one-half pay for overtime hours&rdquo; and "
+                "&ldquo;Specify how employers should account for rest and "
+                "sleeping periods.&rdquo; Its own presentation on domestic "
+                "workers&rsquo; wage claims says the law was not amended to "
+                "exclude domestic workers from overtime compensation and does not "
+                "treat live-in domestic workers differently. So in Illinois, do not plan on "
+                "the federal live-in overtime exemption: before you agree hours "
+                "and pay with a live-in caregiver, read the Department&rsquo;s "
+                "domestic worker rules or ask the Department.</p>",
+                "<p>Under the federal fact sheet, meal, sleep and off-duty time "
+                "can be left out of paid hours only by agreement, and &ldquo;If "
+                "the meal periods, sleep time, or other periods of free time are "
+                "interrupted by a call to duty, the interruption must be counted "
+                "as hours worked.&rdquo; A parent who needs help several times a "
+                "night therefore needs paid night hours, whoever provides them. "
+                "The <a href=\"/guides/illinois-home-caregiver-background-check/\">"
+                "guide to checking a home caregiver</a> covers what to check "
+                "before anyone starts, and the <a "
+                "href=\"/guides/illinois-hire-family-member-caregiver/\">guide to "
+                "paying a family member as a caregiver</a> covers when "
+                "Illinois&rsquo;s Community Care Program can pay a relative.</p>",
             ]),
             ("What Illinois pays for in an assisted living setting: Supportive Living", [
                 "<p>Illinois runs the Supportive Living Program, which the Department "
@@ -25279,6 +25336,7 @@ SOURCING_BODY = [
         "Affairs, the Internal Revenue Service for federal tax rules, the "
         "U.S. Department of Housing and Urban Development and the Consumer "
         "Financial Protection Bureau for federal housing-loan rules, the "
+        "U.S. Department of Labor for federal wage rules, the "
         "Illinois statutes, the City of Evanston and the Housing Authority of "
         "Cook County, North Shore Senior Center for its own programs and "
         "contacts, plus the CareScout Cost of Care Survey for typical "
