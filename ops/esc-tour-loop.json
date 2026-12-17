@@ -32447,10 +32447,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-16T23:21Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1213 done, ACQ-1214 done, ACQ-1215 done, ACQ-1216 done, ACQ-1218 done (reopened, fixed), ACQ-1219 done, ACQ-1217 ready (next session)",
-  "why": "Worked: PR #369 regional ombudsman first on 5 live guides; PR #370 new long-term care ombudsman guide, both reader-verified; stopped: no-worthwhile-work; resume: SC3 01:43Z or ACQ-1217"
+  "utc": "2026-12-16T23:59Z",
+  "event": "Make controller: completion of cse_014eaiSe3PpPFXfAw445H188",
+  "picked": "ACQ-1217 done (PR #371); ACQ-1223 done (PR #373); ACQ-1224 done (PR #372); ACQ-1232 done (PR #374); reader tasks ACQ-1220, 1221, 1222, 1225 to 1231, 1233 to 1235 done",
+  "why": "Worked: 4 review PRs (#371 AL contract signing, #372 and #374 SLP dementia units from 44, #373 home-care dementia training), each reader-verified; stopped: context-full; resume: next session continues the backlog look"
  },
  "last_verified_action": "ACQ-1232 done 2026-12-16T23:59Z: Review PR #374 against main (claude/slp-guide-dcu-44-64, head 4947e8c): SLP guide dementia section gains a paragraph quoting 305 ILCS 5/5-5.01a(g-5) and HFS no…",
  "last_stop": {
@@ -33489,41 +33489,124 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbwiTLukVBwsRgmG5H",
-   "utc": "2026-12-16T23:59Z",
-   "since_utc": "2026-12-16T23:22Z",
-   "stock_ready_start": 187,
-   "productive_min": 32,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
-    "pr:371",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "pr:372",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
-    "pr:373",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "pr:374"
-   ],
-   "time_s": {
-    "tasks": 2109,
-    "discovery": 66,
-    "discovery: nothing found": 86
-   },
-   "mark_utc": "2026-12-16T23:59:41Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbwiTLukVBwsRgmG5H",
+    "start_utc": "2026-12-16T23:22Z",
+    "end_utc": "2026-12-16T23:59Z",
+    "launch": "completion of cse_014eaiSe3PpPFXfAw445H188",
+    "time_by_kind": {
+     "tasks": 35,
+     "discovery": 1,
+     "discovery: nothing found": 1,
+     "close": 0
+    },
+    "helper": {
+     "calls": 120,
+     "chars": 131882,
+     "status_calls": 3,
+     "status_chars": 45936,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "fallback",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 32734
+    },
+    "outcome": "Worked: 4 review PRs (#371 AL contract signing, #372 and #374 SLP dementia units from 44, #373 home-care dementia training), each reader-verified; stopped: context-full; resume: next session continues the backlog look",
+    "done": 4,
+    "changed": 16,
+    "tasks": "ACQ-1217 done (PR #371); ACQ-1223 done (PR #373); ACQ-1224 done (PR #372); ACQ-1232 done (PR #374); reader tasks ACQ-1220, 1221, 1222, 1225 to 1231, 1233 to 1235 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.5,
+    "budget_used_hours_7d": 27.4,
+    "productive_min": 32,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
+     "pr:371",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+     "pr:372",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "verification:ops/reviews/live/illinois-home-caregiver-background-check.md",
+     "pr:373",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "pr:374"
+    ],
+    "stop_reason": "context-full",
+    "considered": "filled by: 13 independent-reader rounds across 4 pages (each reopened at least once except #371's last two), plus the sources read for them. Fallback avenues recorded: search dementia-care-evanston-serp-1216 (+1), needs state-agency-notices-nov-dec-2026 (+1), channels younger-onset-dementia-family-programs (+0: UChicago phone only, Rush Without Warning watch). Follow-up from today's finding: SLP guide (+1, PR #374). Not explored: quality avenue (one ran 23:17Z today); frontier not due; plan cooling until 03:09Z; sweeps due 02:00Z; no projects or lens due; package done today.",
+    "resume_when": "now: a fresh session can continue the backlog look (fallback still due) until the window closes at 04:00Z; then SC3 at 01:43Z and the sweeps at 02:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe3PpPFXfAw445H188",
     "start_utc": "2026-12-16T22:56Z",
@@ -41753,101 +41836,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeasutg2h5Qfsh51W1",
-    "start_utc": "2026-12-13T23:16Z",
-    "end_utc": "2026-12-13T23:21Z",
-    "launch": "completion of cse_014eaiSchj79sff2FTyw44M5",
-    "time_by_kind": {
-     "tasks": 5,
-     "lab": 0,
-     "close": 1
-    },
-    "helper": {
-     "calls": 15,
-     "chars": 52492,
-     "status_calls": 2,
-     "status_chars": 40649,
-     "refused": 3
-    },
-    "outcome": "Worked: seekers sprint found the site absent from an independent web index; built research note + ACQ-1013 for the supervising session; stopped: context-full; resume: next session takes lens open-field",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-1013 waiting_on_owner (added)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T00:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.5,
-    "budget_used_hours_7d": 33.9,
-    "productive_min": 5,
-    "deliverables": [
-     "lab:seekers built task:ACQ-1013, packet:ops/research/independent-search-index-absence-2026-12-13.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the 85,000-character procedure field and 29 KB status read at start, addenda, project list PJ01-PJ32, the six sprint records of this evening, GROWTH-LOOP sections, NEXT.md and growth.json class counts, read to avoid repeats. Checked this session: seekers lens with seven outside searches (closures: none near Evanston; move-out appeal rights already live; respite already ACQ-1011; EPL directory removed F384; hospital social work class used up 13 Dec; holiday follow-up pool used up by the 13 Dec fourth set; snow help done in #196). Built ACQ-1013. Open-field lens started, meals programs already covered (records); handed to the next session with a fresh context.",
-    "resume_when": "now: the next session takes lens open-field; 14 Dec 12:00Z PR window (ACQ-1008, ACQ-1011, ACQ-1012) and package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 54,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "seekers",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1013",
-      "packet:ops/research/independent-search-index-absence-2026-12-13.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-16T23:21Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-16T23:59Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-17T01:43Z",
@@ -67922,5 +67915,5 @@
    ]
   }
  },
- "next_discovery": "ACQ-1072 (Evanston who-to-call title vs searches) is due at 21:00Z, the monitor at 21:13Z; ACQ-1201 (serious-mental-illness guide, review PR against main) and ACQ-1144 open at 17 Dec 12:00Z. Waiting on Joseph: ACQ-1009 tour-form-view source tags (lettered decision in the package)."
+ "next_discovery": "Next due: SC3 at 01:43Z, the draft-review and publish-ready sweeps at 02:00Z, the planner at 03:09Z; the window closes 04:00Z, and backlog discovery is still due before then. Waiting on Joseph: review PRs #371, #372, #373 and #374 (opened 16 Dec by cse_014eaiSbwiTLukVBwsRgmG5H), and ACQ-1009 in the next package."
 }
