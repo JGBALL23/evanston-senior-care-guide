@@ -131,3 +131,12 @@ Corrections verified
 Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
 
 Corrections applied: claude/guide-heart-failure-assisted-living 5263443, 2026-12-17, cse_014eaiScXLHQECSs7PFWYwZi (round-3 recommended addition: notice instructions and BFCC-QIO if the notice cannot be found)
+
+## Reader check 2026-12-17 (round 4, commit 5263443)
+
+Reader: independent agent; clone of claude/guide-heart-failure-assisted-living at 5263443. quotecheck: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable. The commit changes one sentence (build-guides.py and the built page match) and adds no link.
+
+1. "Medicare.gov says to follow the instructions on the notice, and: 'If you can't find the notice, contact your local BFCC-QIO to file an appeal.'" (paragraph opens "If your parent has Original Medicare, was hospitalized on or after February 14, 2025, was admitted as an inpatient and the hospital changed the status to 'outpatient getting observation services'..."; the notice is the CMS-10868 named in that paragraph) Source: Medicare.gov, https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change, filed under "Appeals in Original Medicare", heading "Appeal when a hospital changes your status from 'inpatient' to 'outpatient getting observation services'": "However, you still have appeal rights and can ask for an appeal after you leave the hospital. Follow the instructions on your 'Medicare Change of Status Notice (CMS-10868).' If you can't find the notice, contact your local BFCC-QIO to file an appeal." Wording FOUND; the paraphrase of "Follow the instructions" sits outside quotation marks and keeps its sense. Same scope: payer Original Medicare, a hospital stay on or after February 14, 2025 changed from inpatient to observation, the parent after discharge; the paragraph states each limit, and the next sentence sends Medicare Advantage members to their plan. The round-3 recommended addition is applied.
+
+Corrections verified
+Reader: agent in cse_014eaiScXLHQECSs7PFWYwZi
