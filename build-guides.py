@@ -23481,6 +23481,138 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # Long-term care ombudsman by region, 16 Dec 2026 (ESCG worker ACQ-1215).
+    # Sources read that day: the Illinois Department on Aging's Long-Term Care
+    # Ombudsman Program page and its regional contact list (updated 2/17/2025),
+    # the City of Evanston's Ombudsman Unit page and 20 ILCS 105/4.04. Offices
+    # and role mailboxes only; no person is named.
+    {
+        "slug": "illinois-long-term-care-ombudsman",
+        "bridge": ("Knowing who can stand up for your parent in a care home is a "
+                   "different question from knowing what level of care your parent "
+                   "needs now."),
+        "reviewed": "2026-12-16",
+        "title": "Illinois Long-Term Care Ombudsman: Who to Call in Evanston and Cook",
+        "h1": "Who is the ombudsman for my parent's nursing home or assisted living in Illinois?",
+        "desc": ("A free Illinois advocate for nursing home and assisted living "
+                 "residents. The regional office for Evanston, suburban Cook, "
+                 "Chicago and Lake County."),
+        "intent": "illinois assisted living ombudsman nursing home ombudsman Evanston Cook County who to call",
+        "answer": ("Illinois&rsquo;s Long-Term Care Ombudsman Program is free and "
+                   "works for residents. Call the regional program for the area "
+                   "where the facility is: for Evanston, the City of Evanston&rsquo;s "
+                   "Health and Human Services Department, "
+                   '<strong><a href="tel:+18474488696">847-448-8696</a></strong>; for '
+                   "suburban Cook County outside Evanston and for Lake County, Legal "
+                   "Aid Chicago, <strong>(888) 401-8200</strong>; for Chicago, the "
+                   "Chicago Department of Family &amp; Support Services, "
+                   "<strong>(312) 746-7490</strong>. If you do not know the region, "
+                   "call the Senior HelpLine at <strong>1-800-252-8966</strong> "
+                   "(711 TRS)."),
+        "sources": srcs("idoa_ombudsman", "idoa_ombudsman_regions", "evanston_ombudsman",
+                        "ilcs_aoa_404"),
+        "body": [
+            ("What the ombudsman does", [
+                "<p>The Illinois Department on Aging describes the Long-Term Care "
+                "Ombudsman Program as a &ldquo;resident-directed advocacy "
+                "program&rdquo; and says: &ldquo;Ombudsmen work to resolve problems "
+                "of individual residents&rdquo;. Its page says &ldquo;The Services "
+                "Provided are Free of Charge&rdquo; and that ombudsmen help by "
+                "&ldquo;Investigating complaints and concerns.&rdquo;</p>",
+                "<p>Two rules shape what a family can expect. The program follows "
+                "your parent, not you: &ldquo;Ombudsman work is directed by the "
+                "resident.&rdquo; And it keeps confidences: &ldquo;Ombudsmen may not "
+                "discuss or disclose any information without the individual&rsquo;s "
+                "permission.&rdquo; If your parent can tell the ombudsman what they "
+                "want, that is what the ombudsman works on. If your parent cannot, "
+                "the same page says ombudsmen visit facilities and &ldquo;provide a "
+                "voice for those unable to speak for themselves.&rdquo;</p>",
+            ]),
+            ("Assisted living and supportive living are included", [
+                "<p>The Department&rsquo;s page speaks of long-term care facilities. "
+                "Illinois law gives the program the job to &ldquo;investigate and "
+                "resolve complaints made by or on behalf of residents of long term "
+                "care facilities, supportive living facilities, and assisted living "
+                "and shared housing establishments&rdquo;, so a parent in assisted "
+                "living can call it as well as a parent in a nursing home.</p>",
+            ]),
+            ("Who can call", [
+                "<p>The Department&rsquo;s list of whom the program serves includes "
+                "&ldquo;Friends and relatives of persons who live in long-term care "
+                "facilities&rdquo; and &ldquo;Individuals and families who are "
+                "considering long-term care facility placement as a long-term care "
+                "option&rdquo;. So you can call before a move, to ask about "
+                "residents&rsquo; rights or what to look for, as well as after "
+                "one.</p>",
+                "<p>Among the reasons to contact an ombudsman, the page lists "
+                "&ldquo;facility regulations&rdquo;, &ldquo;residents&rsquo; "
+                "rights&rdquo; and &ldquo;Involuntary transfers or "
+                "discharges&rdquo;.</p>",
+            ]),
+            ("Which office covers your parent&rsquo;s facility", [
+                "<p>The Department says ombudsmen are &ldquo;assigned to designated "
+                "regions throughout the state of Illinois&rdquo;, and its "
+                '<a href="https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html">regional contact list</a> '
+                "(updated 2/17/2025) gives the office for each area. For the "
+                "places nearest Evanston it lists:</p>",
+                "<ul>"
+                "<li><strong>City of Evanston:</strong> the City of Evanston&rsquo;s "
+                "Health and Human Services Department, 909 Davis Street, "
+                '<a href="tel:+18474488696">(847) 448-8696</a>, '
+                "ombudsman@cityofevanston.org.</li>"
+                "<li><strong>Suburban Cook County, except the City of Evanston:</strong> "
+                "Legal Aid Chicago, (888) 401-8200, ombudsman@legalaidchicago.org.</li>"
+                "<li><strong>City of Chicago:</strong> the Chicago Department of Family "
+                "&amp; Support Services, (312) 746-7490.</li>"
+                "<li><strong>Lake County:</strong> Legal Aid Chicago, (888) 401-8200, "
+                "ombudsman@legalaidchicago.org.</li>"
+                "</ul>",
+                "<p>The City of Evanston&rsquo;s own page gives the same number "
+                "and mailbox: &ldquo;For more information, please call the Ombudsman "
+                "Hotline at 847-448-8696 or email ombudsman@cityofevanston.org.&rdquo; "
+                "For a nursing home that is not in Evanston, it says to call that "
+                "number &ldquo;and you will be referred to the Ombudsman office in "
+                "the correct jurisdiction.&rdquo;</p>",
+                "<p>For a facility anywhere else in Illinois, find its region on the "
+                "Department&rsquo;s list. If you are not sure which region applies, "
+                "the Department&rsquo;s page also offers the Senior HelpLine, "
+                "1-800-252-8966 (711 TRS), and email: &ldquo;Email us at "
+                "Aging.SLTCOProgram@illinois.gov&rdquo;.</p>",
+            ]),
+            ("The ombudsman and a formal complaint are different doors", [
+                "<p>The ombudsman works on your parent&rsquo;s behalf and at their "
+                "direction, and Illinois law says: &ldquo;When necessary and "
+                "appropriate, representatives of the Office shall refer complaints "
+                "to the appropriate regulatory State agency.&rdquo; A complaint about a licensed facility to the Illinois "
+                "Department of Public Health is a separate route, explained in "
+                '<a href="/guides/illinois-care-facility-complaint/">How to report a '
+                "problem at an Illinois care facility</a>. If a nursing home will "
+                "not take your parent back after a hospital stay, see "
+                '<a href="/guides/illinois-nursing-home-bed-hold-hospitalization/">'
+                "bed-hold rules in Illinois</a>; if an assisted living has given "
+                "notice to leave, see "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
+                "an assisted living move-out notice in Illinois</a>.</p>",
+                "<p>If your parent still lives at home and gets services from a "
+                "managed care organization through a Dual Eligible Special Needs "
+                "Plan (D-SNP, a Medicare plan for people who also have Medicaid), or "
+                "through one of four Illinois Home and Community Based Services "
+                "waivers, the Department runs a separate program for that: see "
+                '<a href="/guides/illinois-home-care-ombudsman-program/">the Illinois '
+                "Home Care Ombudsman</a>, which explains who it serves.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The Department&rsquo;s regional list names areas, not towns: it "
+                "does not list which suburbs fall under each office beyond "
+                "&ldquo;Suburban Cook County (Except the City of Evanston)&rdquo;. "
+                "Neither the Department&rsquo;s page nor the City&rsquo;s says how "
+                "quickly an ombudsman responds. Ask when you call.</p>",
+                "<p>If you are also weighing whether your parent&rsquo;s current "
+                'setting still fits, the <a href="/">six-question assessment</a> '
+                "on this site is a place to start.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -23981,6 +24113,10 @@ RELATED = {
         "illinois-medicaid-prepaid-funeral",
         "illinois-medicaid-estate-recovery",
         "selling-parents-house-illinois-medicaid"],
+    "illinois-long-term-care-ombudsman": [
+        "illinois-care-facility-complaint",
+        "illinois-nursing-home-resident-rights",
+        "illinois-assisted-living-involuntary-move-out"],
     "illinois-home-care-ombudsman-program": [
         "illinois-elder-abuse-reporting",
         "evanston-who-to-call",
@@ -24048,7 +24184,9 @@ RELATED = {
     "illinois-assisted-living-involuntary-move-out": [
         "parent-nursing-home-assisted-living-closing-illinois",
         "dementia-behavior-assisted-living-illinois",
-        "illinois-assisted-living-rate-increase"],
+        # 16 Dec 2026 (ESCG worker ACQ-1215): the ombudsman guide replaces the
+        # rate-increase guide here (it keeps two other inbound links).
+        "illinois-long-term-care-ombudsman"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
         "illinois-nursing-home-bed-hold-hospitalization",
@@ -24130,7 +24268,9 @@ RELATED = {
     "illinois-nursing-home-bed-hold-hospitalization": [
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
-        "illinois-care-facility-complaint"],
+        # 16 Dec 2026 (ESCG worker ACQ-1215): the ombudsman guide replaces the
+        # complaint guide here (it keeps six other inbound links).
+        "illinois-long-term-care-ombudsman"],
     # 13 Dec 2026 (ESCG worker): the dementia behaviour guide replaces
     # medicare-guide-model-dementia-care here (it keeps three other inbound links).
     # 13 Dec 2026 (ESCG worker ACQ-993): the dementia evenings guide replaces
@@ -25044,6 +25184,11 @@ CARDS = {
         "Illinois reviews the five years before a long-term-care application "
         "for gifts and underpriced transfers — what triggers a penalty, what "
         "does not, and when it actually starts, read off HFS's own brochure."),
+    "illinois-long-term-care-ombudsman": (
+        "Checking a community",
+        "Who is the ombudsman for my parent's nursing home or assisted living?",
+        "The free state advocate for residents, and which regional office "
+        "covers Evanston, suburban Cook, Chicago and Lake County."),
     "illinois-home-care-ombudsman-program": (
         "Staying at home",
         "What to do when in-home care isn't working in Illinois",
