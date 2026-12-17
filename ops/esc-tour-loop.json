@@ -34043,10 +34043,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T15:43Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (with Search Console read of 16 Dec)",
-  "picked": "ACQ-848 waiting_on_owner; PJ03 step waiting; PJ15 step waiting",
-  "why": "Worked: PJ03 yield check (3 test posts below 3 genuine visitors; posts after 18 Dec to supervising session); stopped: no-worthwhile-work; resume: 17:00Z lens seekers"
+  "utc": "2026-12-17T17:23Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16",
+  "picked": "stock:holiday follow-up +10; stock:neighbourhood association empty; stock:retiree and older adults' club empty; stock:home modification empty; discover:seekers empty",
+  "why": "Worked: 10 holiday follow-ups for Tue 22 Dec; 3 stock classes and seekers lens empty; stopped: no-worthwhile-work; resume: planner cooldown 17:53Z"
  },
  "last_verified_action": "ACQ-1206 done 2026-12-17T15:10Z: 17 Dec 2026: DEMAND.md ## Open on drafts had 2 topics; added the third: parent needs help at home but refuses it (offering help without a power struggle, small…",
  "last_stop": {
@@ -35104,26 +35104,108 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScuRZYPDZrmaSgH1G9",
-   "utc": "2026-12-17T17:22Z",
-   "since_utc": "2026-12-17T17:12Z",
-   "stock_ready_start": 136,
-   "stock_ready_last": 146,
-   "productive_min": 2,
-   "deliverables": [
-    "stock:holiday follow-up +10 (ready 146 of 150)"
-   ],
-   "time_s": {
-    "stock": 141,
-    "lab: nothing found": 127,
-    "stock: nothing found": 388
-   },
-   "mark_utc": "2026-12-17T17:22:56Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScuRZYPDZrmaSgH1G9",
+    "start_utc": "2026-12-17T17:12Z",
+    "end_utc": "2026-12-17T17:23Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-16",
+    "time_by_kind": {
+     "stock": 2,
+     "lab: nothing found": 2,
+     "stock: nothing found": 6,
+     "close": 0
+    },
+    "helper": {
+     "calls": 37,
+     "chars": 99060,
+     "status_calls": 4,
+     "status_chars": 86161,
+     "status_file_calls": 2,
+     "status_file_chars": 22878,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "outreach"
+     ],
+     "annex_chars": 2756
+    },
+    "outcome": "Worked: 10 holiday follow-ups for Tue 22 Dec; 3 stock classes and seekers lens empty; stopped: no-worthwhile-work; resume: planner cooldown 17:53Z",
+    "done": 0,
+    "changed": 5,
+    "tasks": "stock:holiday follow-up +10; stock:neighbourhood association empty; stock:retiree and older adults' club empty; stock:home modification empty; discover:seekers empty",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-17T18:08Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 28.2,
+    "productive_min": 2,
+    "deliverables": [
+     "stock:holiday follow-up +10 (ready 146 of 150)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "stock (holiday follow-up +10 for 22 Dec; neighbourhood association, retiree club, home modification empty: all fitting orgs already written to; stock rests until 20:22Z); lab lens seekers (empty, recorded); ready tasks none; plan cooling until 17:53Z; backlog discovery resting until 18:08Z; sweeps operator-next 19:26Z and search-console 19:33Z not yet due; ACQ-848 and ACQ-1009 waiting on Joseph; package cut done today",
+    "resume_when": "planner cooldown ends 17:53Z, backlog discovery 18:08Z",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "seekers",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 136,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 1,
+     "empty_minutes": 2,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [
+     "planning: technical"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSepmq8QyKzJopeWyH7",
     "start_utc": "2026-12-17T15:41Z",
@@ -43360,170 +43442,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSarrV48UZWQixsk73m",
-    "start_utc": "2026-12-14T12:11Z",
-    "end_utc": "2026-12-14T13:51Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup||gsc read 2026-12-09",
-    "time_by_kind": {
-     "tasks": 63,
-     "projects": 9,
-     "planning": 25,
-     "lab": 4,
-     "close": 0
-    },
-    "helper": {
-     "calls": 192,
-     "chars": 196992,
-     "status_calls": 7,
-     "status_chars": 96286,
-     "refused": 2
-    },
-    "refused_by": {
-     "help: True": 1,
-     "project-step: True": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "monitor",
-      "outreach",
-      "package",
-      "review"
-     ],
-     "annex_chars": 47392
-    },
-    "outcome": "Worked: package #316 cut (21 PRs incl. 4 new guides: camera right from 1 Jan, move-in specials, parent wants to leave AL, dementia evenings); 11 review PRs opened (#308-#315, #317, #318); stopped: context-full; resume: next session at once",
-    "done": 26,
-    "changed": 30,
-    "tasks": "ACQ-972 done #308; ACQ-1008 done #309; ACQ-1012 done #310; ACQ-1014 done #311; ACQ-1011 done #312; ACQ-1022 done #313; ACQ-1000 done #314; ACQ-1016 done #315; ACQ-1026 done; ACQ-1027 done #316; ACQ-1029-1032 done (camera #317); ACQ-928 done #318; ACQ-1031,1033,1034 done; ACQ-1036-1038 done (care-limits verified); ACQ-515, ACQ-928 rescheduled then done, ACQ-1020 to 15 Dec; added ACQ-1028, ACQ-1035",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T14:15Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 1.7,
-    "budget_used_hours_7d": 28.6,
-    "productive_min": 32,
-    "deliverables": [
-     "verification:ops/reviews/live/evanston-respite-care.md",
-     "publish_pr:PR #308",
-     "pr:PR #309",
-     "pr:PR #310",
-     "pr:PR #311",
-     "pr:PR #312",
-     "pr:PR #313",
-     "pr:PR #314",
-     "pr:PR #315",
-     "project:PJ30 search",
-     "publish_pr:PR #316",
-     "review_packet:ops/reviews/camera-in-assisted-living-room-illinois.md",
-     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
-     "verification:ops/reviews/camera-in-assisted-living-room-illinois.md",
-     "project:PJ29 build",
-     "review_packet:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-     "verification:ops/reviews/parent-wants-to-leave-assisted-living-illinois.md",
-     "guide:PR #318",
-     "project:PJ29 build",
-     "lab:partners built step:PJ29, packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md",
-     "lab:conversion built pr:317, pr:318",
-     "lab:local-seo built step:PJ29, packet:ops/operator/NEXT.md",
-     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md",
-     "verification:ops/reviews/live/what-illinois-assisted-living-must-provide.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Package (cut, second and third cut, recut check: nothing new); every recheck_due task; projects PJ29 (camera guide #317, banked post) and PJ30 (page 2 #315; pages 4-6 held to 15 Dec by the 3 live-page improvements a day: #312, #314, #315); sweeps search-console +0 (no read newer than 9 Dec), site-health +0 clean, demand-questions +1 (ACQ-1035), asset-gaps +0, live-accuracy +0 (quotecheck --all clean but for an unreachable host read by hand), search-presence +0; lab sprints partners (P-JAN-CAMERA), conversion (named next step on #317/#318), local-seo (announce step for #316), markets (P-JAN-LEAVE); next due lens seekers not started. Filled by: eight full independent-reader briefs (about 5,70…",
-    "resume_when": "now: the next session starts at once (lab lens seekers due; ACQ-1035/1020 and PJ30 from 15 Dec 12:00Z; package #316 merge)",
-    "sweep_due_left": [],
-    "sessions_24h": 46,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "markets",
-       "project": null
-      },
-      {
-       "lens": "local-seo",
-       "project": null
-      },
-      {
-       "lens": "conversion",
-       "project": null
-      },
-      {
-       "lens": "partners",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "seekers"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "packet:ops/proposals/P-JAN-LEAVE-2026-12-14.md",
-      "step:PJ29",
-      "packet:ops/operator/NEXT.md",
-      "pr:317",
-      "pr:318",
-      "step:PJ29",
-      "packet:ops/proposals/P-JAN-CAMERA-2026-12-14.md"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens seekers",
-     "planning: build, publish, demand, partnerships",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T15:43Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-17T17:23Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-17T17:00Z",
-     "what": "project discovery: lens seekers"
-    },
-    {
-     "utc": "2026-12-17T17:53Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-17T18:08Z",
      "what": "backlog discovery"
@@ -43539,6 +43463,14 @@
     {
      "utc": "2026-12-17T19:46Z",
      "what": "project discovery: lens operations"
+    },
+    {
+     "utc": "2026-12-17T20:22Z",
+     "what": "operator stock: its rest ends"
+    },
+    {
+     "utc": "2026-12-17T20:30Z",
+     "what": "project discovery: lens assets"
     }
    ]
   },
@@ -43641,7 +43573,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next: project discovery lens seekers 17:00Z, planner 17:53Z, backlog discovery 18:08Z, sweeps operator-next and search-console ~19:30Z. Waiting on the supervising session: whether town-group posts continue after 18 Dec (PJ03 yield check below 3; ACQ-848 parked). Waiting on Joseph: ACQ-1009 (tour-form view source tag).",
+  "next_discovery": "Planner cooldown ends 17:53Z and backlog discovery at 18:08Z; sweeps operator-next and search-console from about 19:30Z; the stock rests until 20:22Z after three empty classes (Tue 22 Dec holds 43 of 50). Waiting on Joseph: ACQ-848 (PJ03 test posts yield) and ACQ-1009 (tour-form view tagging decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
