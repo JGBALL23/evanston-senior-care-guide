@@ -32979,10 +32979,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T00:57Z",
-  "event": "Make controller: completion of cse_014eaiScXLHQECSs7PFWYwZi",
-  "picked": "ACQ-1257 waiting_on_data",
-  "why": "Worked: backlog look on 3 avenues added 1 demand topic (ACQ-1257, held until DEMAND Open has room); stopped: no-worthwhile-work; resume: SC3 at 01:43Z and sweeps from 02:00Z"
+  "utc": "2026-12-17T01:03Z",
+  "event": "Make controller: completion of cse_014eaiSeSe4HLZvYpwEcrkWQ",
+  "picked": "ACQ-1201 waiting_on_data (note updated)",
+  "why": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z"
  },
  "last_verified_action": "ACQ-1256 done 2026-12-17T00:52Z: Third independent reader checked the one sentence commit ec43811 added ('If this happens, Medicare will pay you later...'): quotecheck 19/19 FOUND, 6 pages rea…",
  "last_stop": {
@@ -34021,21 +34021,113 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbrBaKpdxAfXjrMF6B",
-   "utc": "2026-12-17T01:03Z",
-   "since_utc": "2026-12-17T00:58Z",
-   "stock_ready_start": 187,
-   "productive_min": 2,
-   "time_s": {
-    "discovery: nothing found": 161,
-    "tasks": 144
-   },
-   "mark_utc": "2026-12-17T01:03:05Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
+    "start_utc": "2026-12-17T00:58Z",
+    "end_utc": "2026-12-17T01:03Z",
+    "launch": "completion of cse_014eaiSeSe4HLZvYpwEcrkWQ",
+    "time_by_kind": {
+     "discovery: nothing found": 3,
+     "tasks": 2,
+     "close": 0
+    },
+    "helper": {
+     "calls": 36,
+     "chars": 88519,
+     "status_calls": 2,
+     "status_chars": 38526,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "fallback",
+      "keep"
+     ],
+     "annex_chars": 12572
+    },
+    "outcome": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "ACQ-1201 waiting_on_data (note updated)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-17T01:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.5,
+    "budget_used_hours_7d": 27.8,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Plan: not due (cooldown ends 03:09Z). Sweep angles: none due (draft-review, publish-ready 02:00Z; live-accuracy, asset-gaps 03:15Z). Frontier: not due (0 open). Projects and lab: none due. Stock: full (187 of 150). Package: cut window 14:00Z. Event wait ACQ-1009: waits on the package decision. Owner decisions: none for the worker unapplied. Fallback: quality (JSON-LD/meta on all 115 live pages: clean, 0), search (serious mental illness and where to live: already queued as ACQ-1201, sources added), needs (caregiver suddenly hospitalized: weak demand, mostly covered by evanston-respite-care, watch). Channels skipped: lab lens of 14 Dec found organisation classes near Evanst…",
+    "resume_when": "SC3 due 01:43Z; sweep angles draft-review and publish-ready due 02:00Z; ACQ-1201 and other builds ready 17 Dec 12:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T01:03Z",
+      "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 3
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeSe4HLZvYpwEcrkWQ",
     "start_utc": "2026-12-17T00:53Z",
@@ -42376,111 +42468,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdNR3AmaSCkkRMChcw",
-    "start_utc": "2026-12-14T00:43Z",
-    "end_utc": "2026-12-14T00:55Z",
-    "launch": "completion of cse_014eaiSdkWKgWvC5cLitsGC2",
-    "time_by_kind": {
-     "tasks": 11,
-     "projects": 1,
-     "lab": 0,
-     "close": 0
-    },
-    "helper": {
-     "calls": 25,
-     "chars": 74131,
-     "status_calls": 3,
-     "status_chars": 61692,
-     "refused": 1
-    },
-    "procedure": {
-     "core": "4",
-     "annexes": [],
-     "annex_chars": 0
-    },
-    "outcome": "Worked: lab built PJ30 page 2 (Medicaid long-term care search title, branch da6358a, reader verified; PR held to 14 Dec 12:00Z as ACQ-1016); stopped: context-full; resume: next session continues the lab (lens experiments)",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1015 done, ACQ-1016 waiting_on_data (12:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.2,
-    "budget_used_hours_7d": 32.4,
-    "productive_min": 2,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-     "project:PJ30 search",
-     "lab:retrospective built step:PJ30, task:ACQ-1015, task:ACQ-1016",
-     "project:PJ30 search"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Lab lens retrospective (beyond cadence): outside look at idea 14 (borrow from other fields: clinics, school open days, senior-living nurture and holiday playbooks), every usable transfer already running here, the rest outside limits; then built PJ30 page 2. Lens experiments: PJ30 page 3 judged no change (title already in query words, figure refreshed 9 Dec). Outlets full tonight: six fix PRs held for 14 Dec, guide cap, stock 266 of 250. Filled by: the 85,821-character procedure read in full, two full status outputs and two sub-agent reports.",
-    "resume_when": "now: lab lens experiments; 14 Dec 12:00Z held PRs and the package window",
-    "sweep_due_left": [],
-    "sessions_24h": 58,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "retrospective",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "experiments"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "step:PJ30",
-      "task:ACQ-1015",
-      "task:ACQ-1016"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens experiments",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T00:57Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-17T01:03Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-17T01:43Z",
@@ -42583,7 +42575,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "SC3 scout due 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, planner cooldown ends 03:09Z; ACQ-1257 and ACQ-1237 demand topics wait for room under DEMAND.md Open. Waiting on Joseph: ACQ-1009 (lettered decision in the 17 Dec package).",
+  "next_discovery": "Next due: SC3 at 01:43Z, sweep angles draft-review and publish-ready at 02:00Z, planner cooldown ends 03:09Z; ACQ-1201 (serious-mental-illness guide, sources added 17 Dec) and other builds ready 12:00Z. Waiting on Joseph: ACQ-1009 tour-form source tagging, one decision in the 17 Dec package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -43602,8 +43594,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-17T04:03Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-17T01:03Z",
@@ -45179,17 +45171,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after a conclusion that added nothing the look rests 3 hours, then 6 (since 16 Dec 2026; the annex still prints 12 and 96).",
    "last_conclusion": {
-    "utc": "2026-12-17T00:57Z",
-    "run": "cse_014eaiSeSe4HLZvYpwEcrkWQ",
+    "utc": "2026-12-17T01:03Z",
+    "run": "cse_014eaiSbrBaKpdxAfXjrMF6B",
     "explorations": 3,
     "avenue_classes": [
-     "channels",
      "needs",
+     "quality",
      "search"
     ],
-    "tasks_added": 1,
+    "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 0
+    "rest_hours": 3
    },
    "exhausted_base_hours_was": 12,
    "exhausted_max_hours_was": 96,
