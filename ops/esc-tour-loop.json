@@ -34286,10 +34286,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T23:03Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (GSC read 2026-12-16T19:11Z, unchanged)",
-  "picked": "ACQ-1308 added (waiting_on_data until 2026-12-18T12:00Z)",
-  "why": "Worked: queued ACQ-1308 (Rogers Park/West Ridge who-to-call page) and recorded a lab look; north-side stock class screened, nothing usable; stopped: no-worthwhile-work; resume: channel-yield sweep 23:49Z"
+  "utc": "2026-12-17T23:31Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (gsc payload read 16 Dec 19:11Z)",
+  "picked": "none",
+  "why": "Worked: channel-yield sweep, stock (elder law used up), retrospective lab look (PJ21 parked), search and distribution planned +0"
  },
  "last_verified_action": "ACQ-1304 done 2026-12-17T21:57Z: Review PR #388 against main (claude/fide-snp-2027-mdsp, f56f5a1 + 96ed366). The FIDE SNP guide now says Illinois's Client Enrollment Services calls the dual-el…",
  "last_stop": {
@@ -35347,31 +35347,125 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf8G3Qdkbp6vabeNmB",
-   "utc": "2026-12-17T23:31Z",
-   "since_utc": "2026-12-17T23:26Z",
-   "stock_ready_start": 146,
-   "productive_min": 1,
-   "time_s": {
-    "planning": 154,
-    "stock: nothing found": 66,
-    "projects": 75,
-    "lab": 26
-   },
-   "mark_utc": "2026-12-17T23:31:21Z",
-   "deliverables": [
-    "project:PJ21 investigate",
-    "lab:retrospective built packet:ops/research/retrospective-2026-12-17.md"
-   ],
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-17T23:31Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
+    "start_utc": "2026-12-17T23:26Z",
+    "end_utc": "2026-12-17T23:31Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup (gsc payload read 16 Dec 19:11Z)",
+    "time_by_kind": {
+     "planning": 3,
+     "stock: nothing found": 1,
+     "projects": 1,
+     "lab": 0,
+     "close": 0
+    },
+    "helper": {
+     "calls": 32,
+     "chars": 107382,
+     "status_calls": 4,
+     "status_chars": 88020,
+     "status_file_calls": 2,
+     "status_file_chars": 20708,
+     "refused": 1
+    },
+    "refused_by": {
+     "project-discover: True": 1
+    },
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "keep",
+      "outreach"
+     ],
+     "annex_chars": 7818
+    },
+    "outcome": "Worked: channel-yield sweep, stock (elder law used up), retrospective lab look (PJ21 parked), search and distribution planned +0",
+    "done": 0,
+    "changed": 5,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 15,
+    "next_due_utc": "2026-12-18T01:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 24.3,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ21 investigate",
+     "lab:retrospective built packet:ops/research/retrospective-2026-12-17.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweep channel-yield (+0: every operator post slot to 4 Jan has text; hol-rp-1223 condition now met; Facebook yield with supervisor, ACQ-848). Stock: class elder law and estate planning empty (pool used up; 27 classes on used_up, more than three in a row empty today, so on to the lab). Lab: retrospective lens, ranking of 21 projects, PJ21 parked (ops/research/retrospective-2026-12-17.md). Planning: search +0 (same 16 Dec read; ombudsman page changed after the read period; zero-click pages in ACQ-492 window), distribution +0 (sweep evidence). Event waits ACQ-848, ACQ-1009 left (supervisor / package decision); owner_decisions all applied by the supervising session. Not taken: lab lens local-seo (Google Business Profile and local listings are owner hands or covered by PJ06/PJ23), planning build/publish/demand/technical (planned today 14:34Z-22:59Z with no new evidence since).",
+    "resume_when": "18 Dec 01:00Z (ACQ-1237 and a project step due); 18 Dec 14:00Z package cut; next Search Console read from Make; PJ13 Bing read on 18 Dec.",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-17T23:31Z",
+      "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "retrospective",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [
+      "local-seo"
+     ],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "stock": {
+     "ready_start": 146,
+     "ready_end": 146,
+     "target": 150,
+     "due_at_close": true
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": [
+      "packet:ops/research/retrospective-2026-12-17.md"
+     ]
+    },
+    "next_work": [
+     "operator stock: short by 7 (first day to fill: 2026-12-22)",
+     "project discovery: lens local-seo",
+     "planning: build, publish, demand, technical",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
     "start_utc": "2026-12-17T22:56Z",
@@ -43555,130 +43649,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScETXHwXFTJLfAHGLN",
-    "start_utc": "2026-12-14T18:48Z",
-    "end_utc": "2026-12-14T19:08Z",
-    "launch": "completion of cse_014eaiSdZ12aRGujy7pM8NmH",
-    "time_by_kind": {
-     "tasks": 18,
-     "lab": 3,
-     "close": 0
-    },
-    "helper": {
-     "calls": 61,
-     "chars": 96190,
-     "status_calls": 3,
-     "status_chars": 50985,
-     "refused": 5
-    },
-    "refused_by": {
-     "add: score 1 33 is below 2 00": 1,
-     "project-discover: An empty sprint is the record of": 2,
-     "close: THE LAB IS OPEN a lens is": 1,
-     "close: HANDOVER is the close of a session": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: adult-day live audit, correction and additions verified (PR #325); lab queued ACQ-1063, ACQ-1066; stopped: context-full; resume: next session at once (lens open-field)",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-1060 waiting_on_data; ACQ-1061 done; ACQ-1062 done; ACQ-1063 waiting_on_data; ACQ-1064 done; ACQ-1065 done; ACQ-1066 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T19:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.1,
-    "budget_used_hours_7d": 28.8,
-    "productive_min": 2,
-    "deliverables": [
-     "audit:ops/reviews/live/adult-day-care-medicare-illinois-va.md; claude/accuracy-20261214 752a722",
-     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
-     "lab:markets built task:ACQ-1063",
-     "correction:claude/accuracy-20261214 3cf8ea9",
-     "verification:ops/reviews/live/adult-day-care-medicare-illinois-va.md; PR #325",
-     "lab:seekers built task:ACQ-1066"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the procedure row and first status (about 45,000 characters), three annexes (25,000), nine sub-agent reports, the adult-day audit and two reader checks; no meter shown. Lanes: build (ACQ-1060, ACQ-1063 held by the three-guides-a-day cap), technical (audit ACQ-1061 with PR #325), search (ACQ-1066 held by the live-page cap); lens markets: SMI group failed the gate (1.33), religious-diet group built ACQ-1063; lens seekers: triggers this week found none, urgent-placement queries built ACQ-1066; stock resting to 20:22Z; no project step due; package cut done; one ilga.gov fetch refused by a permission check, not retried",
-    "resume_when": "now: lens open-field; 19:44Z lens operations; 20:16Z sweep operator-next; 20:22Z stock rest ends; 21:43Z monitor",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "seekers",
-       "project": null
-      },
-      {
-       "lens": "markets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "open-field"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 226,
-     "ready_end": 226,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1066",
-      "task:ACQ-1063"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens open-field",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T23:03Z",
+   "written_utc": "2026-12-17T23:31Z",
    "eligible_now": 4,
    "next_due": [
-    {
-     "utc": "2026-12-17T23:49Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-18T01:00Z",
      "what": "ACQ-1237"
@@ -43698,6 +43674,10 @@
     {
      "utc": "2026-12-18T02:34Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-18T02:34Z",
+     "what": "sweep angle live-accuracy"
     }
    ]
   },
@@ -43800,7 +43780,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Next: channel-yield sweep at 23:49Z, ACQ-1237 and a project step at 01:00Z; from 18 Dec 12:00Z the three town pages (Wilmette ACQ-1303, Glenview ACQ-1307, Rogers Park/West Ridge ACQ-1308). Waiting on the supervising session: ACQ-848 post slots; on the package: ACQ-1009.",
+  "next_discovery": "Next: ACQ-1237 and a project step at 18 Dec 01:00Z, sweeps draft-review and publish-ready at 01:25Z, the package cut at 14:00Z. Waiting on Joseph or the supervising session: ACQ-848 (Facebook test-post yield) and ACQ-1009 (tour-form view tagging, lettered decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
