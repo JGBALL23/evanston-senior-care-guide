@@ -880,19 +880,19 @@
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   },
   {
-   "id": "ACQ-1244",
-   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (d361245)",
+   "id": "ACQ-1246",
+   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (165ab3a)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:d361245",
+   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:165ab3a",
    "priority": 1,
-   "evidence": "correction commit d361245 on claude/guide-heart-failure-assisted-living (PR #376)",
+   "evidence": "correction commit 165ab3a on claude/guide-heart-failure-assisted-living (PR #376)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T00:36Z"
+   "found_utc": "2026-12-17T00:40Z"
   }
  ],
  "completed": [
@@ -32670,6 +32670,50 @@
    },
    "done_utc": "2026-12-17T00:36Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1244",
+   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (d361245)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:d361245",
+   "priority": 1,
+   "evidence": "correction commit d361245 on claude/guide-heart-failure-assisted-living (PR #376)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T00:36Z",
+   "result": "Second independent reader (agent with a fresh context) checked the 19 sentences commit d361245 changed: quotecheck 31/31 FOUND, 8 pages readable, figures and links hold; 16 same scope, 3 still wrong: observation-status appeal sentence presents the past-stays appeal (filing period ended 2 Jan 2026; stays 1 Jan 2009-13 Feb 2025) as open and omits the fast appeal (CMS-10868, BFCC-QIO) for stays from 14 Feb 2025; 75(h) 'such as a home health agency' lacks the parent/common-ownership/affiliate limit; summary clause omits parent entities, affiliates and the 75(i) life-care exception. Two optional additions (35 hours a week short term; home health not a substitute for base-contract services). Reopened.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:39Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1245",
+   "task": "Apply the reader check's 3 findings and 2 additions to heart-failure-assisted-living-or-nursing-home-illinois on PR #376 in one commit (round 2)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:heart-failure-assisted-living-or-nursing-home-illinois:d361245",
+   "priority": 1,
+   "evidence": "reader check of 17 Dec 2026 (ACQ-1244): Reopened, 3 findings",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit fixing all three findings with their sources read; suites and quotecheck pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-17T00:39Z",
+   "result": "Commit 165ab3a on PR #376 fixes all three reopened findings: the observation sentence now gives only the Original Medicare fast appeal for stays from 14 Feb 2025 (CMS-10868, BFCC-QIO, best while still in hospital; Medicare Advantage: ask the plan), source mstatusfast read 17 Dec 2026; 75(h) now names parent entity, common ownership and affiliates; the summary clause names them and the life-care exception. Additions: 35 hours a week short term (medicare.gov home health) and CMS BPM 'not an optional substitute' sentence. Suites pass; quotecheck 35/35 FOUND. Verification queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "165ab3a"
+   },
+   "done_utc": "2026-12-17T00:40Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -32680,7 +32724,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1243 done 2026-12-17T00:36Z: Commit d361245 on claude/guide-heart-failure-assisted-living (PR #376) applies the 3 required corrections (75(g) chronic-condition exception with IDPH 295.2000…",
+ "last_verified_action": "ACQ-1245 done 2026-12-17T00:40Z: Commit 165ab3a on PR #376 fixes all three reopened findings: the observation sentence now gives only the Original Medicare fast appeal for stays from 14 Feb 20…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33718,20 +33762,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:36Z",
+   "utc": "2026-12-17T00:40Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 18,
+   "productive_min": 23,
    "time_s": {
     "discovery: nothing found": 179,
     "discovery": 52,
-    "tasks": 811
+    "tasks": 1053
    },
-   "mark_utc": "2026-12-17T00:36:22Z",
+   "mark_utc": "2026-12-17T00:40:24Z",
    "deliverables": [
     "guide:PR #376",
     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:d361245"
+    "correction:d361245",
+    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+    "correction:165ab3a"
    ]
   },
   "monitor": {
