@@ -21971,7 +21971,8 @@ GUIDES = [
     # publish batch, cse_014eaiScu1mPqg7NDDiYtPvs), per ops/reviews/younger-onset-dementia-care-illinois.md.
     {
         "slug": "younger-onset-dementia-care-illinois",
-        "reviewed": "2026-12-15",
+        "reviewed": "2026-12-17",
+        "listed": "2026-12-15",
         "title": "Younger-Onset Dementia: Care and Age Limits in Illinois",
         "h1": "Dementia that began before 65: will Illinois assisted living or memory care take someone that young, and who pays?",
         "desc": ("Illinois' assisted living page sets no minimum age, Medicare "
@@ -22100,7 +22101,8 @@ GUIDES = [
                 "<p><strong>Medicaid for seniors and people with "
                 "disabilities.</strong> HFS says of its Medical Benefits "
                 "program: &ldquo;This program is sometimes called Aid to the "
-                "Aged, Blind, or Disabled (AABD) medical benefits.&rdquo; You may "
+                "Aged, Blind or Persons with Disabilities (AABD) medical "
+                "benefits.&rdquo; You may "
                 "qualify for it if &ldquo;You are age 65 or older, or blind or "
                 "have a permanent disability&rdquo;, along with income and other "
                 "limits on that page. That page covers this one program, not "
