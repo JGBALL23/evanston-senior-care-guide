@@ -23090,12 +23090,14 @@ GUIDES = [
                    "rule who can communicate their needs and do not need help with "
                    "complex medical problems, when the community can accommodate them; "
                    "and the professional who gives intravenous therapy may not be "
-                   "employed by the community&rsquo;s owner or operator. Medicare does not pay for "
+                   "employed by the community&rsquo;s owner or operator, its parent "
+                   "entity or a related company, except under some life care "
+                   "contracts. Medicare does not pay for "
                    "long-term care, but it can pay for skilled care after a hospital "
                    "stay, home health and cardiac rehabilitation when your parent "
                    "qualifies."),
         "sources": srcs("ilcs_al_75_cur", "iac_295_2000", "mltc", "msnf",
-                        "mhha", "cms_bp7_hh", "mcardiac", "mdme_oxygen"),
+                        "mstatusfast", "mhha", "cms_bp7_hh", "mcardiac", "mdme_oxygen"),
         "body": [
             ("Who this page covers", [
                 "<p>This page is about assisted living and shared housing "
@@ -23155,9 +23157,12 @@ GUIDES = [
                 "&ldquo;a licensed health care professional may not be employed by "
                 "the owner or operator of the establishment, its parent entity, or "
                 "any other entity with ownership common to either the owner or "
-                "operator of the establishment or parent entity&rdquo;. So a nurse on "
-                "the community&rsquo;s own staff does not meet that item; the "
-                "professional comes from outside, such as a home health agency. "
+                "operator of the establishment or parent entity&rdquo;, including an "
+                "affiliate. So neither a nurse on the community&rsquo;s own staff nor "
+                "a professional employed by its parent entity or a company under "
+                "common ownership, such as a home health agency the same owner runs, "
+                "meets that item; the professional must come from an organization "
+                "outside that ownership. "
                 "Subsection (i) makes an exception for residents admitted under a "
                 "life care contract to a life care facility that has both an "
                 "assisted living establishment and a skilled nursing facility.</p>",
@@ -23209,11 +23214,17 @@ GUIDES = [
                 "Without a qualifying stay, Medicare.gov says to ask about care in "
                 "other settings &ldquo;(like home health care)&rdquo; or whether "
                 "&ldquo;other programs (like Medicaid or Veterans&rsquo; "
-                "benefits)&rdquo; can cover the care. If your parent was admitted as "
-                "an inpatient and the hospital changed the status to "
-                "&ldquo;outpatient getting observation services,&rdquo; Medicare.gov "
-                "says your parent may be able to appeal the denial of Part A "
-                "inpatient coverage that came from the change. <a "
+                "benefits)&rdquo; can cover the care.</p>",
+                "<p>If your parent has Original Medicare, was hospitalized on or after "
+                "February 14, 2025, was admitted as an inpatient and the hospital "
+                "changed the status to &ldquo;outpatient getting observation "
+                "services&rdquo;, Medicare.gov says your parent should get a "
+                "&ldquo;Medicare Change of Status Notice (CMS-10868)&rdquo; before "
+                "leaving the hospital and has the right to ask the Beneficiary and "
+                "Family Centered Care Quality Improvement Organization (BFCC-QIO) "
+                "for a fast appeal. It says: &ldquo;If possible, it&rsquo;s best to "
+                "file an appeal while you&rsquo;re still in the hospital.&rdquo; In a "
+                "Medicare Advantage plan, ask the plan how to appeal. <a "
                 "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">The "
                 "rehab guide</a> explains the choices at discharge.</p>",
                 "<p><strong>Home health.</strong> Medicare.gov lists "
@@ -23226,7 +23237,10 @@ GUIDES = [
                 "intermittent skilled care.&rdquo; It says that in most cases "
                 "&ldquo;part-time or intermittent&rdquo; means skilled nursing and "
                 "home health aide services &ldquo;up to 8 hours a day (combined), for "
-                "a maximum of 28 hours a week.&rdquo;</p>",
+                "a maximum of 28 hours a week.&rdquo; It adds that your parent may be "
+                "able to get more for a short time, &ldquo;less than 8 hours a day "
+                "and up to 35 hours a week&rdquo;, if the provider decides it is "
+                "necessary.</p>",
                 "<p>Living in assisted living does not by itself rule out home "
                 "health. CMS&rsquo;s Medicare Benefit Policy Manual says that if the "
                 "assisted living facility is not primarily engaged in providing the "
@@ -23234,7 +23248,10 @@ GUIDES = [
                 "cover reasonable and necessary home health care furnished to these "
                 "individuals.&rdquo; It also says claims are denied for home health "
                 "services that duplicate care the facility must give under State "
-                "licensure requirements. <a "
+                "licensure requirements, and that &ldquo;Medicare coverage would not "
+                "be an optional substitute for the services that a facility is "
+                "required to provide by law to its patients or where the services "
+                "are included in the base contract of the facility.&rdquo; <a "
                 "href=\"/guides/medicare-home-health-care/\">The Medicare home health "
                 "guide</a> has the rest of the conditions.</p>",
                 "<p><strong>Cardiac rehabilitation.</strong> Medicare.gov says: "
