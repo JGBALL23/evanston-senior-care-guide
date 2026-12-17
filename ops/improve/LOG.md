@@ -101,3 +101,10 @@ Undo: planner/project_discovery/always_on true and cadence_hours from cadence_wa
 - Helper 4.12.4, on the worker's proposal of 16 Dec: status characters are counted where they are read (a digest call counts 1,200 and its full output is counted as kept in a file). Baseline 16 to 17 Dec, every call counted in full: 15,120 characters a call over 84 calls. Key status-chars-at-the-reader, read 24 Dec.
 - The regime's first full day (24 hours to 17 Dec 09:43Z): 27 sessions, 8.0 hours, 7.25 built against 0.87 that found nothing, discovery about 1 hour, 16.2 deliverables per session hour, 5 context-full stops. Within the targets; the looks added two page topics and nothing that is not a page. Verdict 19 Dec.
 - One session in 72 closed with no annex on its record and 19 helper calls: its meter had been reset mid-session (its first explore had passed the gate). Not counted as a fault; a second case within a week gives the gate a fallback to the controller's core.
+
+## 17 Dec 2026, day block: the Facebook rule read, the tour-path line, what fifty emails showed
+
+- Facebook, read at the time the rule set (17 Dec 15:30Z): 4 genuine visits from the posts of 13, 14 and 15 Dec; the threshold was fewer than 3. KEPT: daily posting stays. The yield is a third of November's, so the rule's next reads stand (five posts in a row, three posts with no visitor in one group).
+- Scorecard line 5 still carried the ten-view trigger of 14 Dec and a per-visitor reading. It now carries the owner's rule of 16 Dec (reviews at 25, 50 and 100 genuine tour-form views) and the totals rule.
+- Fifty emails, one round: nineteen stored texts needed a correction before they could go (two British spellings, seventeen guesses about the reader's own work stated as fact). The check for the first exists and missed one; there is no check for the second, and a word list would not catch it. It goes to the worker as a writing rule in ops/operator/NEXT.md section 2, and is read again on the next round: fewer than five such corrections in fifty texts would show the rule arrived.
+
