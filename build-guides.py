@@ -619,6 +619,20 @@ SRC = {
                         'https://hcwrpub.dph.illinois.gov/search.aspx'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
         'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services.html'),
+    # 16 Dec 2026 (ESCG worker ACQ-1223, cse_014eaiSbwiTLukVBwsRgmG5H): dementia
+    # training of home care agency staff; Part 973 read with curl on ftp.ilga.gov.
+    "dph_deficiency_guidance": ('Illinois Department of Public Health \u2014 Guidance for Common Deficiency Findings (home health, home services, home nursing)',
+        'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/guidance-for-common-deficiency-findings.html'),
+    "iac_973_140": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.140 \u2014 Alzheimer\u2019s disease and related dementias services: staff training',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001400R.html'),
+    "iac_973_130": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.130 \u2014 Alzheimer\u2019s disease and related dementias services: covered entities',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001300R.html'),
+    "iac_973_150": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.150 \u2014 Alzheimer\u2019s disease and related dementias services: penalties',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001500R.html'),
+    "ilcs_adrd_25": ('Alzheimer\u2019s Disease and Related Dementias Services Act, 410 ILCS 406/25 \u2014 covered services, disclosures (current text, ILGA file repository)',
+        'https://ftp.ilga.gov/ILCS/Ch%200410/Act%200406/041004060K25.html'),
+    "iac_973_120": ('Illinois Administrative Code, 77 Ill. Adm. Code 973.120 \u2014 Alzheimer\u2019s disease and related dementias services: applicability',
+        'https://ftp.ilga.gov/JCAR/AdminCode/077/077009730001200R.html'),
     "dph_home_services_faq": ('Illinois Department of Public Health — Home Services Agency licensing FAQ',
                               'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-facilities/home-services/faq.html'),
     "idoa_inhome": ('Illinois Department on Aging — In-Home Care for Seniors',
@@ -7397,7 +7411,7 @@ GUIDES = [
         "bridge": ("Checking that a worker is eligible for this work is a "
                    "different question from knowing whether paid help at home "
                    "is the right level of care for your parent at all."),
-        "reviewed": "2026-12-10",
+        "reviewed": "2026-12-16",
         "listed": "2026-11-17",
         "title": "Is It Safe to Hire a Caregiver Directly for Your Parent in Illinois?",
         "h1": "Is it safe to hire a caregiver directly for your parent in Illinois?",
@@ -7419,7 +7433,9 @@ GUIDES = [
                    "findings of abuse, neglect or misappropriation of "
                    "property."),
         "sources": srcs("idoa_inhome", "dph_hcwr", "dph_hcwr_search", "dph_home_services",
-                        "dph_home_services_faq", "idph_ccr"),
+                        "dph_home_services_faq", "idph_ccr", "dph_deficiency_guidance",
+                        "iac_973_140", "iac_973_120",
+                        "iac_973_130", "iac_973_150", "ilcs_adrd_25"),
         "body": [
             ("Two ways to bring a caregiver into the house", [
                 "<p>The Illinois Department on Aging&rsquo;s page on in-home "
@@ -7464,6 +7480,65 @@ GUIDES = [
                 "qualifications, pass a background check, complete 24 hours "
                 "of pre-service training, and are hired and supervised by an "
                 "in-home services agency.</p>",
+            ]),
+            ("If your parent has dementia: the training Illinois requires of agency staff", [
+                "<p>IDPH&rsquo;s guidance on common deficiency findings, under "
+                "the education requirements for home services and home nursing "
+                "agencies, says: &ldquo;Staff with direct access to clients with "
+                "Alzheimer&rsquo;s disease or related dementia must complete "
+                "minimally six hours of initial training in the first 60 days of "
+                "employment with the dementia related topics listed "
+                "below.&rdquo; The rule behind it, 77 Ill. Adm. Code 973.140, "
+                "applies that to staff &ldquo;hired after June 2, 2019&rdquo; and "
+                "lists the topics, among them &ldquo;Effectively communicating "
+                "with individuals with dementia&rdquo; and &ldquo;Safe "
+                "environments (e.g., wandering)&rdquo;. It does not require the "
+                "six hours of someone who already had at least six hours of "
+                "comparable training, &ldquo;in compliance with licensure or "
+                "certified training requirements&rdquo;, in the year before being "
+                "hired. Because the six hours may be spread over the first 60 "
+                "days, an aide new to the agency may not have finished them yet. "
+                "Separately, the rule says: &ldquo;As of June 2, 2019, staff with "
+                "direct access to clients with dementia shall receive 3 hours of "
+                "advanced training on caring for individuals with Alzheimer's "
+                "disease and related dementias each year&rdquo;, whenever they "
+                "were hired; the initial six hours count for a new staff "
+                "member&rsquo;s first year.</p>",
+                "<p>The rule covers providers that offer dementia care. It says "
+                "&ldquo;Any and all entities providing Alzheimer's disease and "
+                "related dementias services shall comply&rdquo;, and its "
+                "applicability section names entities licensed under the Home "
+                "Health, Home Services, and Home Nursing Agency Licensing Act, "
+                "among others. Its penalties section also reaches an "
+                "&ldquo;individual not covered by subsection (a), that knowingly "
+                "holds himself, herself, or itself out as a provider of "
+                "Alzheimer's disease and related dementias services&rdquo; and "
+                "does not comply. So if you hire someone directly who offers "
+                "dementia care, ask what dementia training they have had and "
+                "whether they meet the rule. Neither the law nor the rule says "
+                "what training applies to a caregiver you hire directly who does "
+                "not present as a dementia-care provider, so ask any caregiver you "
+                "hire for a parent with dementia what dementia training they have "
+                "had.</p>",
+                "<p>If you use an agency, the rule says all required training must "
+                "be documented and that employers &ldquo;shall maintain training "
+                "records and make them available to the Department on "
+                "request&rdquo;. It does not say a family may see those records, "
+                "but you can ask the agency whether the aide it sends has "
+                "completed the dementia training. Before enrolling, ask for the "
+                "written materials the law says &ldquo;shall be provided upon "
+                "admission or enrollment, or earlier upon request&rdquo;: the "
+                "philosophy of the services, the specific services offered, and "
+                "the behavior management tactics and drug therapies used. For a "
+                "parent served at home, neither the law nor the rule says who "
+                "receives them, so ask for them yourself and, if the agency "
+                "declines, have your parent ask. The rule also requires such an "
+                "entity to have "
+                "a care plan for every client with an Alzheimer&rsquo;s or related "
+                "dementia diagnosis. If the care your parent needs is moving "
+                "beyond what an aide at home can give, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">what '
+                "Illinois requires of memory care in assisted living</a>.</p>",
             ]),
             ("If you hire directly, the check is yours to make", [
                 "<p>IDPH says the Health Care Worker Registry &ldquo;lists "
