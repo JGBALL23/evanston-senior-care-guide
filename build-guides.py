@@ -8963,7 +8963,9 @@ GUIDES = [
                 "counselors&rsquo; services &ldquo;Providing information about "
                 "Medicare appeals and beneficiary rights&rdquo; and says "
                 "&ldquo;Counselor schedules vary by location&rdquo;: call the "
-                "Regional Senior Center nearest you before visiting. A fast "
+                "Regional Senior Center nearest you before visiting. For help "
+                "finding a counselor, the same page says to contact DFSS Senior "
+                "Services at 312-744-4016. A fast "
                 "appeal&rsquo;s own deadline does not wait for an appointment, so "
                 "call the BFCC-QIO on the notice first.</p>",
                 "<p>If you are deciding what comes after the discharge, the "
