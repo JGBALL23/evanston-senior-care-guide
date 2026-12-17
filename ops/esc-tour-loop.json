@@ -880,19 +880,19 @@
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   },
   {
-   "id": "ACQ-1246",
-   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (165ab3a)",
+   "id": "ACQ-1248",
+   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (645f9e7)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:165ab3a",
+   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:645f9e7",
    "priority": 1,
-   "evidence": "correction commit 165ab3a on claude/guide-heart-failure-assisted-living (PR #376)",
+   "evidence": "correction commit 645f9e7 on claude/guide-heart-failure-assisted-living (PR #376)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T00:40Z"
+   "found_utc": "2026-12-17T00:42Z"
   }
  ],
  "completed": [
@@ -32714,6 +32714,50 @@
    },
    "done_utc": "2026-12-17T00:40Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-1246",
+   "task": "Verify the corrections to heart-failure-assisted-living-or-nursing-home-illinois (165ab3a)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:heart-failure-assisted-living-or-nursing-home-illinois:165ab3a",
+   "priority": 1,
+   "evidence": "correction commit 165ab3a on claude/guide-heart-failure-assisted-living (PR #376)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T00:40Z",
+   "result": "Third independent reader (agent with a fresh context) checked every sentence commit 165ab3a changed: quotecheck 35/35 FOUND, 9 cited pages readable, the 3 reopened findings fixed (IV summary with parent/related company and life-care exception; 75(h) affiliate limit; observation appeal limited to Original Medicare, stays from 14 Feb 2025, CMS-10868, BFCC-QIO, MA ask the plan), both additions word for word and in scope, links exist on main. One recommended addition: 'you still have appeal rights and can ask for an appeal after you leave the hospital.' Packet line: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:41Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-1247",
+   "task": "Apply the round-2 reader's one recommended addition (appeal rights after leaving the hospital, medicare.gov status-change page) to heart-failure-assisted-living-or-nursing-home-illinois on PR #376",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:heart-failure-assisted-living-or-nursing-home-illinois:165ab3a",
+   "priority": 1,
+   "evidence": "reader check round 2, 17 Dec 2026 (ACQ-1246)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit adding the sentence; suites and quotecheck pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-17T00:41Z",
+   "result": "Commit 645f9e7 on PR #376 adds Medicare.gov's sentence that 'you still have appeal rights and can ask for an appeal after you leave the hospital' after the best-while-in-hospital quotation (source mstatusfast, read 17 Dec 2026). Suites pass; quotecheck 36/36 FOUND. Verification queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "645f9e7"
+   },
+   "done_utc": "2026-12-17T00:42Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -32724,7 +32768,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1245 done 2026-12-17T00:40Z: Commit 165ab3a on PR #376 fixes all three reopened findings: the observation sentence now gives only the Original Medicare fast appeal for stays from 14 Feb 20…",
+ "last_verified_action": "ACQ-1247 done 2026-12-17T00:42Z: Commit 645f9e7 on PR #376 adds Medicare.gov's sentence that 'you still have appeal rights and can ask for an appeal after you leave the hospital' after the bes…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33762,22 +33806,24 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:40Z",
+   "utc": "2026-12-17T00:42Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 23,
+   "productive_min": 26,
    "time_s": {
     "discovery: nothing found": 179,
     "discovery": 52,
-    "tasks": 1053
+    "tasks": 1157
    },
-   "mark_utc": "2026-12-17T00:40:24Z",
+   "mark_utc": "2026-12-17T00:42:08Z",
    "deliverables": [
     "guide:PR #376",
     "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
     "correction:d361245",
     "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
-    "correction:165ab3a"
+    "correction:165ab3a",
+    "verification:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md",
+    "correction:645f9e7"
    ]
   },
   "monitor": {
