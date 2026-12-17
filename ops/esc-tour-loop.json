@@ -33194,10 +33194,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-17T01:54Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (Search Console read 2026-12-16T19:11Z)",
-  "picked": "ACQ-1258 done, ACQ-1259 done, ACQ-1260 done (reopened), ACQ-1261 done, ACQ-1262 done",
-  "why": "Worked: SC3 reopened S3 on Evanston memory-care queries (80 impressions); PR #378 names the licensed list's memory care programs, reader-checked and corrected; stopped: no-worthwhile-work; resume: 03:09Z planner and sweeps"
+  "utc": "2026-12-17T02:54Z",
+  "event": "Make controller: Make API timer start (recovery, waiting work, wake time or pickup) with Search Console read of 16 Dec",
+  "picked": "ACQ-1263 done, ACQ-1264 done, ACQ-1265 done",
+  "why": "Worked: HFS renamed AABD; two live guides' quotations corrected on PR #347 and verified by independent readers; stopped: no-worthwhile-work; resume: 12:00Z window"
  },
  "last_verified_action": "ACQ-1263 done 2026-12-17T02:53Z: HFS renamed its AABD group to 'Aid to the Aged, Blind or Persons with Disabilities' (pages re-read 17 Dec 2026). Two live guides quoted the old wording (quotec…",
  "last_stop": {
@@ -34237,26 +34237,102 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSabMKoPM3UXBJw2uiz",
-   "utc": "2026-12-17T02:53Z",
-   "since_utc": "2026-12-17T02:41Z",
-   "stock_ready_start": 187,
-   "time_s": {
-    "planning": 566,
-    "tasks": 210
-   },
-   "mark_utc": "2026-12-17T02:53:56Z",
-   "productive_min": 9,
-   "deliverables": [
-    "verification:ops/reviews/live/moving-parent-to-illinois-from-another-state.md",
-    "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
-    "correction:PR #347 commits 1b39a677, 7d72ad29"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSabMKoPM3UXBJw2uiz",
+    "start_utc": "2026-12-17T02:41Z",
+    "end_utc": "2026-12-17T02:54Z",
+    "launch": "Make API timer start (recovery, waiting work, wake time or pickup) with Search Console read of 16 Dec",
+    "time_by_kind": {
+     "planning": 9,
+     "tasks": 4,
+     "close": 0
+    },
+    "helper": {
+     "calls": 40,
+     "chars": 96043,
+     "status_calls": 5,
+     "status_chars": 56077,
+     "refused": 0
+    },
+    "refused_by": {},
+    "procedure": {
+     "core": "5",
+     "annexes": [
+      "build",
+      "keep",
+      "review"
+     ],
+     "annex_chars": 24929
+    },
+    "outcome": "Worked: HFS renamed AABD; two live guides' quotations corrected on PR #347 and verified by independent readers; stopped: no-worthwhile-work; resume: 12:00Z window",
+    "done": 3,
+    "changed": 4,
+    "tasks": "ACQ-1263 done, ACQ-1264 done, ACQ-1265 done",
+    "next": "no",
+    "wake_minutes": 39,
+    "next_due_utc": "2026-12-17T04:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.0,
+    "budget_used_hours_7d": 27.9,
+    "productive_min": 9,
+    "deliverables": [
+     "verification:ops/reviews/live/moving-parent-to-illinois-from-another-state.md",
+     "verification:ops/reviews/live/younger-onset-dementia-care-illinois.md",
+     "correction:PR #347 commits 1b39a677, 7d72ad29"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan build +0 and publish +0 (no new evidence; all publish-ready pages on main or in open PRs); sweep live-accuracy +1 (ACQ-1263); sweep asset-gaps +0; fallback resting until 04:03Z (after window close); frontier, projects, stock, package not due; other lanes cooling until 13:53Z-15:49Z; ACQ-1009 waiting on Joseph",
+    "resume_when": "2026-12-17T12:00Z window opens with ACQ-1069/1070/1144/1149/1201 due; night watch at 04:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "stock": {
+     "ready_start": 187,
+     "ready_end": 187,
+     "target": 150,
+     "due_at_close": false
+    },
+    "lab": {
+     "empty_streak": 0,
+     "empty_minutes": 0,
+     "rest_after_empty_minutes": 180,
+     "resting_until": null,
+     "built_this_session": []
+    },
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe8aN3dU7mteGueGs3",
     "start_utc": "2026-12-17T01:41Z",
@@ -42576,134 +42652,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb7rdVEUmrXQiCSv6Y",
-    "start_utc": "2026-12-14T01:04Z",
-    "end_utc": "2026-12-14T01:17Z",
-    "launch": "completion of cse_014eaiSc4zWoQqQuG2w1qLNa",
-    "time_by_kind": {
-     "lab": 9,
-     "tasks": 5,
-     "close": 0
-    },
-    "helper": {
-     "calls": 33,
-     "chars": 75582,
-     "status_calls": 1,
-     "status_chars": 27767,
-     "refused": 6
-    },
-    "refused_by": {
-     "project-discover": 2,
-     "close": 3,
-     "start (annex not read)": 1
-    },
-    "procedure": {
-     "core": "5",
-     "annexes": [
-      "build",
-      "keep",
-      "review"
-     ],
-     "annex_chars": 24929
-    },
-    "outcome": "Worked: built ACQ-1019 (guardianship help-desk host decision) and ACQ-1020 (memory-care section, branch claude/talk-parent-memory-care, reader-verified); stopped: context-full; resume: next session at once",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-1019 waiting_on_owner (new); ACQ-1020 waiting_on_data until 12:00Z PR allowance (built, verified); ACQ-1021 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-14T03:36Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.6,
-    "budget_used_hours_7d": 29.3,
-    "productive_min": 10,
-    "deliverables": [
-     "lab:assets built task:ACQ-1019",
-     "lab:competitors built task:ACQ-1020",
-     "verification:ops/reviews/live/talk-to-parent-about-assisted-living-illinois.md"
-    ],
-    "stop_reason": "context-full",
-    "considered": "filled by: the full procedure and first status with addenda (about 50,000 characters), annexes keep, build and review, three sub-agent reports, Airtable row and suite logs. Ready tasks: none at start (ACQ-1008/1011/1012/1014/1016 wait for the 12:00Z PR allowance; ACQ-1009/1013/890/914 on the supervising session); package not due until 12:00Z; stock 266 of 250; no project step due; lab: assets sprint built ACQ-1019 (311 knowledge base and court guardianship lists dropped: no route), competitors sprint built ACQ-1020 (placement advisors' practices read; only the memory-care conversation was missing); next lens objectives left for a fresh session",
-    "resume_when": "next session at once with a fresh context (lens objectives due); package cut window 12:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 60,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "competitors",
-       "project": null
-      },
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "objectives"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "stock": {
-     "ready_start": 266,
-     "ready_end": 266,
-     "target": 250,
-     "due_at_close": false
-    },
-    "lab": {
-     "empty_streak": 0,
-     "empty_minutes": 0,
-     "rest_after_empty_minutes": 180,
-     "resting_until": null,
-     "built_this_session": [
-      "task:ACQ-1020",
-      "task:ACQ-1019"
-     ]
-    },
-    "next_work": [
-     "project discovery: lens objectives",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-17T01:54Z",
+   "written_utc": "2026-12-17T02:54Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-17T03:09Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-17T03:15Z",
-     "what": "sweep angle live-accuracy"
-    },
-    {
-     "utc": "2026-12-17T03:16Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-12-17T04:00Z",
      "what": "night watch: monitoring pass"
@@ -42715,6 +42669,18 @@
     {
      "utc": "2026-12-17T09:01Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-17T12:00Z",
+     "what": "ACQ-1069"
+    },
+    {
+     "utc": "2026-12-17T12:00Z",
+     "what": "ACQ-1070"
+    },
+    {
+     "utc": "2026-12-17T12:00Z",
+     "what": "ACQ-1144"
     }
    ]
   },
@@ -42793,7 +42759,7 @@
    "merged_main": "6a9b255a",
    "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
   },
-  "next_discovery": "Next: planner cooldown ends 03:09Z, sweeps live-accuracy and asset-gaps 03:15Z, night watch from 04:00Z, package cut 14:00Z. PR #378 (licensed list names its memory care programs) is verified and waits for the package; ACQ-1009 (tag tour-form views) waits on Joseph.",
+  "next_discovery": "Night watch from 04:00Z; window reopens 12:00Z with ACQ-1069, ACQ-1070, ACQ-1144, ACQ-1149, ACQ-1201 due and the package cut at 14:00Z (PR #347 now also carries the HFS AABD corrections, verified). ACQ-1009 still waits on Joseph (tour-form view tagging decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
