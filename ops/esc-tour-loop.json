@@ -738,6 +738,26 @@
    "found_utc": "2026-12-17T00:57Z",
    "not_before_utc": "2026-12-18T14:00Z",
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
+  },
+  {
+   "id": "ACQ-1303",
+   "task": "Build 'Who to call in Wilmette when an older parent needs help' as a review PR against main on the pattern of skokie-who-to-call and morton-grove-who-to-call (PR #387): the Village of Wilmette's own senior and human-services pages, New Trier Township's own pages for Wilmette residents, NSSC's own programs (the Wilmette centre, Memory Cafe, House of Welcome adult day, respite), the Wilmette library's delivery service only if its own page offers it, plus the state lines. Each service from its own page read that day; a new government host joins PRIMARY_HOSTS under the owner's rule of 15 Dec 2026 and is named under Tests changed. Count today's new guides first (cap three a day).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:town-page-wilmette",
+   "evidence": "ACQ-1143 pool check of 16 Dec 2026 (ops/research/2026-12-16-own-line-pool-check.md): Wilmette's library delivery and NSSC's House of Welcome and Memory Cafe are not named on main; ACQ-1144 (17 Dec) names Wilmette as the next town page; Wilmette is a town of the operator's Facebook venues. No wilmette who-to-call slug on main (build-guides.py read 17 Dec).",
+   "expected_tour_acquisition_value": "A local first-call page for a North Shore town that has none, on the route families search ('who to call' / senior services) and leading to the six questions and the tour path; it also names local services whose keepers can be asked about their own line (the verify frame, about four in ten answered).",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "not_before_utc": "2026-12-18T12:00Z",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with every service line from its own page, check-guides, test.js and quotecheck passing, reviewed by an independent reader with corrections verified",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-17T19:23Z"
   }
  ],
  "completed": [
@@ -35197,15 +35217,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdevy2YC743MpYgVNr",
-   "utc": "2026-12-17T19:23Z",
+   "utc": "2026-12-17T19:24Z",
    "since_utc": "2026-12-17T19:03Z",
    "stock_ready_start": 146,
    "productive_min": 9,
    "time_s": {
     "planning": 39,
-    "tasks": 1184
+    "tasks": 1184,
+    "discovery": 41,
+    "discovery: nothing found": 0
    },
-   "mark_utc": "2026-12-17T19:23:23Z",
+   "mark_utc": "2026-12-17T19:24:04Z",
    "deliverables": [
     "review_packet:ops/reviews/morton-grove-who-to-call.md",
     "verification:ops/reviews/morton-grove-who-to-call.md",
@@ -44663,8 +44685,38 @@
    "exhausted_base_hours": 3,
    "exhausted_max_hours": 6,
    "exhausted_until_utc": "",
-   "empty_streak": 2,
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-17T19:24Z",
+     "run": "cse_014eaiSdevy2YC743MpYgVNr",
+     "key": "search-x04-x05-reads",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "17 Dec 2026: experiments X04 (Medicare guide 1,631 impressions, 37.9, 0 clicks over 16 Nov-13 Dec, against 1,549 at 39.0: overlapping windows, nothing readable, KEEP) and X05 (/assisted-living-evanston/ 167 impressions at 71.1; 8 Evanston memory-care queries, about 20 a week, 0 clicks: KEEP; next version is PR #378, o…"
+    },
+    {
+     "utc": "2026-12-17T19:24Z",
+     "run": "cse_014eaiSdevy2YC743MpYgVNr",
+     "key": "channels-north-shore-office-library-pool",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "17 Dec 2026: pool-check of 29 village, park-district and library domains from Evanston to Lake Forest and Des Plaines, for stock short 7 on 22 Dec. 26 are written to, in the stock or screened (walled or no route) on 13-14 Dec. 3 are new: glencoeil.gov (Glencoe's village site is villageofglencoe.org, already screened),…"
+    },
+    {
+     "utc": "2026-12-17T19:24Z",
+     "run": "cse_014eaiSdevy2YC743MpYgVNr",
+     "key": "needs-morton-grove-first-call",
+     "avenue": "needs",
+     "lane": "build",
+     "candidates": 2,
+     "added": 1,
+     "result": "17 Dec 2026: mortongroveil.org Family and Senior Services, nilestownshipgov.com FAQs/Social Services/Legal/Food Pantry and nssc.org Caregiver Support read today. Morton Grove families have no first-call page on the site; built it as PR #387 (ACQ-1144). Next town, Wilmette, queued as ACQ-1303 for 18 Dec (today's three …"
+    },
     {
      "utc": "2026-12-17T18:00Z",
      "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
@@ -46190,39 +46242,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: grep of ops/strategy, ops/research, ops/reviews finds cdc.gov as a blocker only in F880 (today); owner_review_needed carries no host decision for it; ROUTINE.md (drafts) allows medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov. The same session found allowed-host sources f…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:33Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f884",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 on main 209f38e: the falls guide is named in RELATED by hospital-discharge-not-safe-to-go-home and noticed-changes-in-parent-holiday-visit plus the /guides/ index (meets RELATED_MIN_INBOUND 2); parent-living-alone-lonely-illinois and home-care-or-assisted-living-illinois do not mention falls and keep t…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T18:32Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f883",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: medicare.gov/coverage/foot-care (curl 200; /coverage/foot-exams-treatment answers 404): 'Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)'; routine foot care such…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T18:31Z",
-     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-     "key": "frontier-f882",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: PC(USA) Care Partner Toolkit (pcusa.org, June 2026 file, 44 pages, pdftotext). Its congregation quicksheet asks care teams to 'Place regular articles in your church newsletter about services/resources that can benefit persons who are caregiving' and to link families to the Area Agency on Aging; its su…",
      "verdict": "drop"
     }
    ],
