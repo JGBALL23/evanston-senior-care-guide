@@ -902,19 +902,19 @@
    "note": "17 Dec 2026: topic qualifies, but DEMAND.md ## Open already lists three topics (read on drafts 17 Dec), so no entry is written now; reopens after the daily drafts routine of 18 Dec may have moved one to Done."
   },
   {
-   "id": "ACQ-1260",
-   "task": "Verify the sentences commit e98f2b3 on branch claude/licensed-list-memory-care (PR #378) changed in the page licensed-assisted-living-evanston-idph-list (title and description)",
+   "id": "ACQ-1262",
+   "task": "Verify the sentences commit 66c7ba2 on branch claude/licensed-list-memory-care (PR #378) changed in the page licensed-assisted-living-evanston-idph-list",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
    "priority": 1,
-   "key": "verify-live:licensed-assisted-living-evanston-idph-list:e98f2b3",
-   "evidence": "commit e98f2b3 on claude/licensed-list-memory-care, PR #378 (ACQ-1259)",
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:66c7ba2",
+   "evidence": "commit 66c7ba2 (ACQ-1261)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-17T01:49Z"
+   "found_utc": "2026-12-17T01:52Z"
   }
  ],
  "completed": [
@@ -33038,6 +33038,54 @@
    "lesson": "When a local query cluster appears, look first for the live page that already answers it and fix its title; a new page is the last resort.",
    "done_utc": "2026-12-17T01:49Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1260",
+   "task": "Verify the sentences commit e98f2b3 on branch claude/licensed-list-memory-care (PR #378) changed in the page licensed-assisted-living-evanston-idph-list (title and description)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "verify-live:licensed-assisted-living-evanston-idph-list:e98f2b3",
+   "evidence": "commit e98f2b3 on claude/licensed-list-memory-care, PR #378 (ACQ-1259)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T01:49Z",
+   "result": "Independent reader (agent in this session) checked commit e98f2b3 (PR #378): quotations 1/1 FOUND; 6 claims scope-checked; 2 scope defects: the title presented the list as Evanston's licensed memory care although it covers only the Assisted Living/Shared Housing type and memory care is not a separate license; the description dropped 'and shared housing'. One recommended addition (nursing-home special care units and SLP dementia settings are not on this lookup). Reopened; all three applied in one commit 66c7ba2 (ACQ-1261), its check queued.",
+   "verdicts": [
+    "reopened: 2 scope defects"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "lesson": "A title that widens a page to a new query must stay inside the page's scope: a list of one license type cannot be titled as the list of a care service.",
+   "done_utc": "2026-12-17T01:52Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-1261",
+   "task": "Apply the reader's corrections and recommended addition to licensed-assisted-living-evanston-idph-list on PR #378 (per ops/reviews/live/licensed-assisted-living-evanston-idph-list.md)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "priority": 1,
+   "key": "correct-live:licensed-assisted-living-evanston-idph-list:e98f2b3",
+   "evidence": "reader check of e98f2b3 (ACQ-1260)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "both corrections and the addition in one commit; suites pass; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-17T01:52Z",
+   "result": "Commit 66c7ba2 on claude/licensed-list-memory-care (PR #378): title 'Licensed Assisted Living in Evanston and Its Memory Care Programs' (65 chars; the reader's longer wording exceeded the 70-character check), description restores 'assisted living and shared housing' (156 chars), and one sentence in 'What the record shows' says, from IDPH's Alzheimer's plan, that nursing-home special care units and Supportive Living dementia care settings are not on this list. test.js 837/837, check-guides.js 8979/0, mobile nav pass, quotecheck 1/1. Check queued as ACQ-1262.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "66c7ba2"
+   },
+   "done_utc": "2026-12-17T01:52Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -33048,7 +33096,7 @@
   "picked": "ACQ-1201 waiting_on_data (note updated)",
   "why": "Worked: 3 fallback avenues, no new tasks, ACQ-1201 sources added; stopped: no-worthwhile-work; resume: SC3 at 01:43Z, sweeps at 02:00Z"
  },
- "last_verified_action": "ACQ-1259 done 2026-12-17T01:49Z: Review PR #378 against main (claude/licensed-list-memory-care, e98f2b3): licensed-assisted-living-evanston-idph-list title becomes 'Licensed Assisted Living an…",
+ "last_verified_action": "ACQ-1261 done 2026-12-17T01:52Z: Commit 66c7ba2 on claude/licensed-list-memory-care (PR #378): title 'Licensed Assisted Living in Evanston and Its Memory Care Programs' (65 chars; the reader's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34087,18 +34135,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe8aN3dU7mteGueGs3",
-   "utc": "2026-12-17T01:49Z",
+   "utc": "2026-12-17T01:52Z",
    "since_utc": "2026-12-17T01:41Z",
    "stock_ready_start": 187,
-   "productive_min": 8,
+   "productive_min": 13,
    "deliverables": [
     "map_item:S3",
-    "pr:#378"
+    "pr:#378",
+    "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
+    "correction:66c7ba2"
    ],
    "time_s": {
-    "tasks": 530
+    "tasks": 711
    },
-   "mark_utc": "2026-12-17T01:49:50Z"
+   "mark_utc": "2026-12-17T01:52:51Z"
   },
   "monitor": {
    "last_utc": "2026-12-16T21:01Z"
