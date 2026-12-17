@@ -830,6 +830,36 @@
    "done_when": "packet at ops/reviews/licensed-assisted-living-near-evanston-idph-list.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-17T13:54Z"
+  },
+  {
+   "id": "ACQ-1285",
+   "task": "Fix PR #367: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-medicaid-pending-nursing-home'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:367",
+   "priority": 1,
+   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
+   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "status": "ready",
+   "found_utc": "2026-12-17T14:02Z"
+  },
+  {
+   "id": "ACQ-1286",
+   "task": "Fix PR #369: tools/test_discharge_questions_pdf.py fails ('reviewed date matches the guide: illinois-nursing-home-bed-hold-hospitalization'), because the PR moves that guide's reviewed date without regenerating the hospital-discharge-questions PDF (or adding 'listed'). Make the PR pass every suite without loosening the test.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-pr:369",
+   "priority": 1,
+   "evidence": "package cut 17 Dec 2026: suite run on the package branch; main passes the same test",
+   "expected_tour_acquisition_value": "a verified correction reaches families in the next package instead of waiting",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the PR passes test_discharge_questions_pdf.py and every other suite; line in the PR body",
+   "status": "ready",
+   "found_utc": "2026-12-17T14:02Z"
   }
  ],
  "completed": [
@@ -33640,6 +33670,28 @@
    },
    "done_utc": "2026-12-17T13:54Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-1284",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261217",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-17T14:02Z",
+   "result": "Package PR #383 (claude/package-20261217, head aa253d9a). It contains 16 PRs: #347 (accuracy), #345, #346, #356, #361, #363, #364, #365, #370, #371, #373, #375, #376, #378, #379, #381. Sources-list unions (additions only) were needed for #356, #361, #370, #376 and #381. Every suite passes, none skipped: test.js 837/837, check-guides 9360/0, paying_nav, pay_plan, every tools/test_*.mjs and *.py, direct_inquiry 29/29, Simple First 381/381. OUT: #367 and #369 break test_discharge_questions_pdf.py (fix tasks ACQ-1285 and ACQ-1286). #344, #358, #372 and #377 collide in build-guides.py, and #359, #360, #366, #368, #374, #380 and #382 collide in check-guides.js, each with another PR in this package; each merges cleanly with main alone. controller/package and owner_review_needed rewritten; the publish lane's open_prs is [383].",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "383"
+   },
+   "done_utc": "2026-12-17T14:07Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -33650,7 +33702,7 @@
   "picked": "ACQ-1070 done, ACQ-1069 done, ACQ-1149 done, ACQ-1201 done, ACQ-1266..1268 done, ACQ-1270..1273 done, ACQ-1144 waiting_on_data (#346 open), ACQ-1269 ready",
   "why": "Worked: 3 review PRs (#379 complaint guide P.A. 104-0778, #380 VA stipend locality, #381 new serious-mental-illness guide), all reader-verified; look-back verdict holds; site-health clean; stopped: context-full; resume: now"
  },
- "last_verified_action": "ACQ-1280 done 2026-12-17T13:54Z: Built on drafts eaf412e: licensed-assisted-living-near-evanston-idph-list, 'Licensed Assisted Living Near Evanston: Glenview to Wilmette'. It lists the nine As…",
+ "last_verified_action": "ACQ-1284 done 2026-12-17T14:07Z: Package PR #383 (claude/package-20261217, head aa253d9a). It contains 16 PRs: #347 (accuracy), #345, #346, #356, #361, #363, #364, #365, #370, #371, #373, #375…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33685,6 +33737,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 17 Dec (one merge, 3 minutes): merge #383. It holds 5 new guides (Skokie who-to-call, refusing to bathe, the long-term care ombudsman, heart failure, serious mental illness) and 11 corrections and additions to live guides, among them the 2027 Medicaid spousal and Medicare Savings figures, the 1 Jan 2027 nursing-home incident-report duty and the Evanston licensed list's memory-care answer. Nothing in it changes how Westminster Place appears, the tour form, consent, privacy or tracking. #345, #346 and #356 have waited since 15-16 Dec. After the merge nothing else is needed: the publish task deploys it and notifies you.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "C. Tag by arrival channel (a) the two tour-form views and (b) the payment tool's start and finish: the tour-form beacons and the payment tool beacons get the same ?s=<channel> the other tour-path beacons already carry, so each can be read by the post or email that brought the family (the goal's number 2). Yes = the code of C (ACQ-1009: two app.js beacon calls, two test.js tracking lines re-pinned; built and passing 13 Dec) and of #307 (paying-nav.js; left out of today's package because the privacy notice would otherwise be untrue), plus ONE changed sentence in the privacy notice's list ('How visits are counted'), which would then read word for word: “The same one-word note of how you arrived is also attached when you start the questions, open the tour questions, click the tour checklist link, finish the questions, open the tour-inquiry form, submit the form, start or finish the payment navigator, or click through to Westminster Place.” Nothing else in the notice changes; no new data, no cookie, no field or consent change. 1 minute. Tried: every other tour-path step is already tagged; stopped by: what the privacy notice says is yours. Checked 15 Dec (ACQ-1076): with C, every tour-path step carries the note; nothing else needs a change to the notice.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form).",
@@ -34705,17 +34758,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEBdSLwMaLHKhbv9o",
-   "utc": "2026-12-17T13:54Z",
+   "utc": "2026-12-17T14:07Z",
    "since_utc": "2026-12-17T12:55Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 3208,
+    "tasks": 3976,
     "projects": 29,
     "planning": 79,
     "discovery": 105,
     "lab": 155
    },
-   "mark_utc": "2026-12-17T13:54:36Z",
+   "mark_utc": "2026-12-17T14:07:24Z",
    "deliverables": [
     "pr:382",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
@@ -34728,13 +34781,10 @@
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
     "lab:conversion built pr:378, task:ACQ-1281, step:PJ06",
     "verification:ops/reviews/live/licensed-assisted-living-evanston-idph-list.md",
-    "resource:drafts eaf412e"
+    "resource:drafts eaf412e",
+    "publish_pr:383"
    ],
-   "productive_min": 13,
-   "current": {
-    "what": "ACQ-1283",
-    "since_utc": "2026-12-17T13:54Z"
-   }
+   "productive_min": 18
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43091,56 +43141,82 @@
   },
   "procedure": "v5 (14 Dec 2026): the text of v4.4.1 in a core (the Airtable field, 28,860 characters) and annexes (ops/procedure, printed per step with `annex NAME`); helper 4.12.1. Before it: v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no l",
   "package": {
-   "pr": 357,
-   "branch": "claude/package-20261216",
-   "head": "7f6185a5",
-   "cut_utc": "2026-12-16T14:01Z",
+   "pr": 383,
+   "branch": "claude/package-20261217",
+   "head": "aa253d9a",
+   "cut_utc": "2026-12-17T14:07Z",
    "contains": [
     347,
-    335,
-    339,
-    341,
-    342,
-    343,
-    348,
-    349,
-    350,
-    351,
-    352,
-    353,
-    354,
-    355
+    345,
+    346,
+    356,
+    361,
+    363,
+    364,
+    365,
+    370,
+    371,
+    373,
+    375,
+    376,
+    378,
+    379,
+    381
    ],
    "batch": null,
    "accuracy": 347,
    "out": [
     {
-     "n": 356,
-     "why": "check-guides.js footnote-exception assertion collides with #341's re-pin; methodology line with #343 (test conflict, not resolved in a package); ACQ-1156 after merge"
+     "n": 367,
+     "why": "breaks tools/test_discharge_questions_pdf.py: moves a review date the hospital-discharge-questions PDF prints (main passes); fix-pr:367"
+    },
+    {
+     "n": 369,
+     "why": "breaks tools/test_discharge_questions_pdf.py: moves a review date the hospital-discharge-questions PDF prints (main passes); fix-pr:369"
     },
     {
      "n": 344,
-     "why": "check-guides.js collides with #341 (same assertion); ACQ-1156"
-    },
-    {
-     "n": 345,
-     "why": "check-guides.js collides with #343; ACQ-1156"
-    },
-    {
-     "n": 346,
-     "why": "check-guides.js and build-guides.py collide with #343; ACQ-1156"
+     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
     },
     {
      "n": 358,
-     "why": "16 Dec 21:30Z refresh-pr:358: build-guides.py additions union cleanly, but the build rejects RELATED: the hoarding guide and main's religious-practice guide each took a related slot from illinois-parent-unsafe-driving-family-report, leaving it 1 inbound (minimum 2); choosing a new slot changes links, not resolved by the worker"
+     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
+    },
+    {
+     "n": 372,
+     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
+    },
+    {
+     "n": 377,
+     "why": "build-guides.py collides with another PR in this package (changes lines, not only additions); clean with main alone"
     },
     {
      "n": 359,
-     "why": "16 Dec refresh-pr:359: check-guides.js (test file) conflicts with main, and the RELATED map is rejected after the union (same unsafe-driving inbound clash); not resolved"
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
     },
     {
      "n": 360,
-     "why": "16 Dec refresh-pr:360: check-guides.js (test file) conflicts with main, and RELATED leaves illinois-parent-unsafe-driving-family-report with 1 inbound after the union; not resolved"
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+    },
+    {
+     "n": 366,
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+    },
+    {
+     "n": 368,
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+    },
+    {
+     "n": 374,
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+    },
+    {
+     "n": 380,
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
+    },
+    {
+     "n": 382,
+     "why": "check-guides.js (test file) collides with another PR in this package; clean with main alone"
     }
    ],
    "excluded": [
@@ -43154,15 +43230,12 @@
     257,
     324
    ],
-   "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "owner_actions": [],
    "previous": {
-    "pr": 328,
-    "merged_utc": "2026-12-15T15:29Z"
+    "pr": 357,
+    "merged_utc": "2026-12-16T15:30Z"
    },
-   "merged_utc": "2026-12-16T15:30Z",
-   "merged_main": "6a9b255a",
-   "supervisor_note": "2026-12-16T15:30Z: #357 MERGED by the supervising session as you cut it (main 6a9b255a). Everything passed: the suites, the pay plan, the gate 381 of 381, and 207 of 207 quotations by my own fetch; I read Public Act 104-0674 in full text and found every VA rate on VA.gov. Nothing to correct. Two notes for later, neither a task: (1) the sentence 'the center told this guide on 15 December 2026 that the guide's line about it was not accurate' is right for now and goes when the center's own wording arrives; (2) the package text named what it left out and why, which made the review quick."
+   "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
+   "owner_actions": []
   },
   "next_discovery": "Window opens 12:00Z: ACQ-1069, 1070, 1144, 1149, 1201 come due; package cut 14:00-15:00Z. Waiting on Joseph: decision A (phone number) and C (ACQ-1009 source tags).",
   "addenda": [
@@ -43370,7 +43443,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     383
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-17T14:42Z",
     "last_planned_utc": "2026-12-17T02:42Z",
