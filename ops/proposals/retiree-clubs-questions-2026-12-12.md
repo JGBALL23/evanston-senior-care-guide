@@ -96,7 +96,7 @@ Subject: A question for District 219 retirees
 ```
 Hello,
 
-The NTRA keeps District 219's retirees in touch, and your site says the next committee meeting is on February 12. Former teachers and staff from Niles Township often end up helping a husband, a wife or a parent through a change in care. When that happens to your members, what do they wish someone had explained to them first?
+The NTRA keeps District 219's retirees in touch, and your site says the next committee meeting is on February 12. Some former teachers and staff from Niles Township may be helping a husband, a wife or a parent through a change in care. When that happens to your members, what do they wish someone had explained to them first?
 
 My free, independent guide for families near Evanston includes a page on what couples can do when one of them needs more care than the other. If you tell me the question your members actually have, I will write the answer properly.
 
@@ -122,7 +122,7 @@ Subject: After the holidays: a question for your members
 ```
 Hello,
 
-Your club meets on the first Tuesday of the month in the clubhouse at 1991 Sheridan Road, and over the holidays many members will have children and grandchildren home. Those visits are often when a family first notices that someone needs more help. What do members say they wished they had known at that moment?
+Your club meets on the first Tuesday of the month in the clubhouse at 1991 Sheridan Road, and over the holidays many members will have children and grandchildren home. Those visits can be when a family first notices that someone needs more help. What do members say they wished they had known at that moment?
 
 I write a free, independent guide for North Shore families, with a short page on what to do when you notice changes during a holiday visit. I would like the next page to answer what your members actually ask. Just a line, if you have a moment.
 

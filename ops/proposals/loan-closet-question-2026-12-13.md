@@ -4,7 +4,7 @@ Prepared by the ESCG worker, session cse_014eaiSb5BeVghLH13uHsdVh (strategy lab,
 
 ## em-1221l01: Senior Resource Foundation (medical equipment lending closet), Evanston
 
-- Send to: the mailbox behind the "Email Us!" button on https://seniorresourcefoundation.weebly.com/lending-closet.html (an organisation-named general mailbox; the page hides it behind Cloudflare email protection, so open the page in the browser and read it at send time). NOT the .org address on the contact page (no MX).
+- Send to: the mailbox behind the "Email Us!" button on https://seniorresourcefoundation.weebly.com/lending-closet.html (an organization-named general mailbox; the page hides it behind Cloudflare email protection, so open the page in the browser and read it at send time). NOT the .org address on the contact page (no MX).
 - Fact: https://seniorresourcefoundation.weebly.com/lending-closet.html: "Supplies Available to Borrow (No Cost)" (bath benches, canes, crutches, raised toilet seats, transfer benches, walkers, wheelchairs) and "The equipment can be borrowed for up to three months." Its resources page lists three links (curl, 13 Dec).
 - Tag: em-1221l01 (no link in the text; the tag names the thread); not before 2026-12-21T14:30Z; credibility line: yes
 

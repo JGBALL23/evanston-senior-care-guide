@@ -56,7 +56,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-1222a03: White Crane Wellness Center, Adult Day Wellness Program, West Ridge, Chicago
 
-- Send to: the address printed after "Email:" in the footer of https://www.whitecranewellness.org/contact-us.html, under the Adult Day program's address, phone and fax block (a named person's business mailbox on the centre's own domain: the operator reads it on that page at send time; neither the address nor the name is written here)
+- Send to: the address printed after "Email:" in the footer of https://www.whitecranewellness.org/contact-us.html, under the Adult Day program's address, phone and fax block (a named person's business mailbox on the center's own domain: the operator reads it on that page at send time; neither the address nor the name is written here)
 - Fact: https://www.whitecranewellness.org/: "White Crane's Adult Day Wellness Program provides a supervised, safe, intimate, and nurturing environment where seniors are able to develop friendships, stay active, and live at home for as long as possible." (curl, 12 Dec)
 - Tag: em-1222a03; not before 2026-12-22T14:30Z; credibility line: yes (policy 9.2: a healthcare or community organization)
 
@@ -81,16 +81,16 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-1222a04: South-East Asia Center, adult day care ("Day Care for Grandma and Grandpa"), Uptown, Chicago
 
-- Send to: seacads@yahoo.com (printed on https://se-asiacenter.org/index.php/contact/ beside "Senior Services"; read 12 Dec 2026 by a web fetch tool; a yahoo.com mailbox the centre prints for its senior services)
+- Send to: seacads@yahoo.com (printed on https://se-asiacenter.org/index.php/contact/ beside "Senior Services"; read 12 Dec 2026 by a web fetch tool; a yahoo.com mailbox the center prints for its senior services)
 - Fact: https://se-asiacenter.org/index.php/home/day-care-for-grandma-and-grandpa/: "Our program provides daily activities, nutritious meals, nursing assistance, and free transportation." (curl, 12 Dec)
-- Tag: em-1222a04; not before 2026-12-22T14:30Z; credibility line: yes (policy 9.2: a community organization). Related to PJ25 (language help in senior care): this centre serves families from South-East Asia.
+- Tag: em-1222a04; not before 2026-12-22T14:30Z; credibility line: yes (policy 9.2: a community organization). Related to PJ25 (language help in senior care): this center serves families from South-East Asia.
 
 Subject: A question about your seniors' families
 
 ```
 Hello,
 
-Your Day Care for Grandma and Grandpa offers daily activities, meals, nursing assistance and free transportation. When one of the elders in your programme needs more care than home and day care can give, what do their sons and daughters ask your staff about assisted living or nursing homes, especially when English is not their parent's first language?
+Your Day Care for Grandma and Grandpa offers daily activities, meals, nursing assistance and free transportation. When one of the elders in your program needs more care than home and day care can give, what do their sons and daughters ask your staff about assisted living or nursing homes, especially when English is not their parent's first language?
 
 I keep a free, independent guide for families on the North Side and around Evanston weighing senior care, and your answer would tell me what is missing for the families you serve. One line back is plenty.
 

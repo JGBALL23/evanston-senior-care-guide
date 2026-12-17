@@ -8,7 +8,7 @@ Research: a research agent of this session looked for residents' associations wi
 
 - Send to: info@evanstondera.org (printed on https://evanstondera.org/; read 12 Dec 2026; MX present)
 - Fact: https://evanstondera.org/: "DERA is a friendly, active community of residents who want downtown Evanston to thrive." (curl, 12 Dec)
-- Tag: em-1222d01; not before 2026-12-22T14:30Z; credibility line: yes (policy 9.2, item 4: a neighbourhood group, first contact)
+- Tag: em-1222d01; not before 2026-12-22T14:30Z; credibility line: yes (policy 9.2, item 4: a neighborhood group, first contact)
 
 Subject: A question for downtown Evanston residents
 

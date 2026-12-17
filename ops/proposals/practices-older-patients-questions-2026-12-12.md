@@ -15,7 +15,7 @@ Subject: A question from a guide for Evanston families
 ```
 Hello,
 
-Your hearing loss page names aging first among its causes, so many of the people in your chairs on Benson Avenue must be older Evanston residents, often with a son or daughter beside them. When hearing is part of a bigger change and a family starts to ask about more help at home or a move, what do they ask you that falls outside audiology?
+Your hearing loss page names aging first among its causes, so some of the people in your chairs on Benson Avenue may be older Evanston residents, sometimes with a son or daughter beside them. When hearing is part of a bigger change and a family starts to ask about more help at home or a move, what do they ask you that falls outside audiology?
 
 I write a free, independent guide for Evanston families weighing senior care, and your answer would decide what I write next. A line back would help.
 
@@ -40,7 +40,7 @@ Subject: One question about your patients' families
 ```
 Hello,
 
-Your neuro-optometry page covers the visual effects of conditions such as Parkinson's disease and stroke. For an older patient, failing sight after a stroke or with Parkinson's is often the change that makes a family ask whether living alone is still safe. When families raise that with your practice, what do they most want to know?
+Your neuro-optometry page covers the visual effects of conditions such as Parkinson's disease and stroke. For an older patient, failing sight after a stroke or with Parkinson's can be the change that makes a family ask whether living alone is still safe. When families raise that with your practice, what do they most want to know?
 
 I keep a free, independent guide for families in Northbrook and around Evanston who are weighing senior care, and I would like it to answer what they actually ask. One sentence back is plenty.
 
@@ -65,7 +65,7 @@ Subject: A question for a practice with geriatrics on staff
 ```
 Hello,
 
-Your services page lists geriatrics among the specialties on staff in Winnetka. A practice that knows its older patients well is often where a family first says out loud that a parent may need assisted living or memory care. When that conversation happens, which question do families bring that is hardest to answer in a visit?
+Your services page lists geriatrics among the specialties on staff in Winnetka. A practice that knows its older patients well can be where a family first says out loud that a parent may need assisted living or memory care. When that conversation happens, which question do families bring that is hardest to answer in a visit?
 
 I write a free, independent guide for families in Winnetka and around Evanston weighing senior care. Your answer would tell me which question to write up next.
 

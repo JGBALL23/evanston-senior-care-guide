@@ -8,7 +8,7 @@ Research: two research agents of this session read retiree associations (univers
 
 - Send to: emeritus-org@northwestern.edu (printed in the footer of https://emeriti.northwestern.edu/ under "Email", with the Evanston office address; read 13 Dec 2026; MX present)
 - Facts: https://emeriti.northwestern.edu/: "The Emeriti News is published quarterly." https://emeriti.northwestern.edu/1730-2: "Get valuable information for retirees concerning financial and health care planning, changes in benefits available to retirees, and other valuable information." (curl, 13 Dec)
-- Tag: em-1217r01; not before 2026-12-17T14:30Z; credibility line: yes (first contact: community organisation)
+- Tag: em-1217r01; not before 2026-12-17T14:30Z; credibility line: yes (first contact: community organization)
 
 Subject: A question for the Emeriti News
 

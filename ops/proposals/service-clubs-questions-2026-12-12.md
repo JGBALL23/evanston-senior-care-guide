@@ -18,7 +18,7 @@ Subject: A question for Evanston Rotarians
 ```
 Hello,
 
-Your club meets on the second and fourth Thursday of each month at noon. Rotarians in Evanston are often the people neighbours ask when an older parent suddenly needs help. When that question comes to one of your members, which office or service do they wish they had known to call first?
+Your club meets on the second and fourth Thursday of each month at noon. Rotarians in Evanston are often the people neighbors ask when an older parent suddenly needs help. When that question comes to one of your members, which office or service do they wish they had known to call first?
 
 I keep a free, independent guide for Evanston families, including a who-to-call page with the City's Senior Services, the state HelpLine and the abuse hotlines. If your members know of a number that belongs on it, I would like to add it. A line back is plenty.
 
@@ -44,7 +44,7 @@ Subject: After the holidays: a question for Lighthouse Rotary
 ```
 Hello,
 
-Lighthouse Rotary meets on Tuesday mornings at 7:15, in person and on Zoom. Many members will spend the holidays with parents and brothers and sisters, and that is often when a family first disagrees about a parent's care. In your members' experience, what is the hardest part of that conversation to get started?
+Lighthouse Rotary meets on Tuesday mornings at 7:15, in person and on Zoom. Some members may spend the holidays with parents and brothers and sisters, and that can be when a family first disagrees about a parent's care. In your members' experience, what is the hardest part of that conversation to get started?
 
 My free, independent guide for families near Evanston has a page on holding a family meeting about a parent's care. Knowing what trips families up would make it better. One sentence would help.
 
@@ -122,7 +122,7 @@ Subject: When a parent leaves hospital: a question for Northbrook Rotary
 ```
 Hello,
 
-Your club lunches on the first and third Tuesdays at Max & Benny's on Waukegan Road. Families often discover how little time they have when a parent is discharged from hospital and is not safe to go home. Have members been through that, and what would they tell another family on the first day?
+Your club lunches on the first and third Tuesdays at Max & Benny's on Waukegan Road. Families can discover how little time they have when a parent is discharged from hospital and is not safe to go home. Have members been through that, and what would they tell another family on the first day?
 
 My free, independent guide for North Shore families has a page on exactly that moment in Illinois. Your answer would help me make it practical. One line back is plenty.
 
@@ -148,7 +148,7 @@ Subject: A question about January rate letters
 ```
 Hello,
 
-Your club, which distributed nearly 1,000 winter coats to children in need, meets over Wednesday breakfast. Some members will have a parent already in assisted living, and January is when many families receive a letter raising the monthly rate. When that letter arrives, what do families most want to know?
+Your club, which distributed nearly 1,000 winter coats to children in need, meets over Wednesday breakfast. Some members may have a parent already in assisted living, where a letter raising the monthly rate can arrive with the new year. When that letter arrives, what do families most want to know?
 
 I write a free, independent guide for families near Evanston, with a page on what Illinois requires when an assisted living community raises a resident's rate after a reassessment. Hearing your members' questions would help me answer them. One sentence is enough.
 

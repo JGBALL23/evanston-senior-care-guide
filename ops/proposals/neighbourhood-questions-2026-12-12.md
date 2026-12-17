@@ -8,16 +8,16 @@ Research: a research agent of this session looked for neighbourhood associations
 
 - Send to: info@centralstreetneighbors.com (contact page https://centralstreetneighbors.com/contact, beside "To reach the Central Street Neighbors Association, email"; read 12 Dec 2026)
 - Fact: https://centralstreetneighbors.com/: tagline "Together we have a stronger voice."; posts dated April to August 2026 on Central Street matters (web fetch, 12 Dec)
-- Tag: em-1218n01; not before 2026-12-18T14:30Z; credibility line: yes (policy 9.2, item 4: a neighbourhood group)
+- Tag: em-1218n01; not before 2026-12-18T14:30Z; credibility line: yes (policy 9.2, item 4: a neighborhood group)
 
-Subject: A question about Central Street's older neighbours
+Subject: A question about Central Street's older neighbors
 
 ```
 Hello,
 
-Your site follows what happens on and around Central Street, from the Fourth of July to the projects before the City this summer. Some households in the neighbourhood will face a decision about staying at home or moving to senior living in the next few years. When that comes up among your members, what do they ask that they cannot find a straight answer to?
+Your site follows what happens on and around Central Street, from the Fourth of July to the projects before the City this summer. Some households in the neighborhood may face a decision about staying at home or moving to senior living in the next few years. When that comes up among your members, what do they ask that they cannot find a straight answer to?
 
-I write a free, independent guide for Evanston families weighing senior care, and I would like it to answer what Central Street neighbours actually ask. A line back would help.
+I write a free, independent guide for Evanston families weighing senior care, and I would like it to answer what Central Street neighbors actually ask. A line back would help.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
@@ -40,7 +40,7 @@ Subject: A question for the Edgewater Glen newsletter
 ```
 Hello,
 
-Edgewater Glen keeps its neighbours informed through its newsletter and e-blasts, from the garden walk to the public meetings. For older residents of the Glen, or their grown children, a move to assisted living or memory care eventually comes up. Is there a question about that decision your members raise that a newsletter has never had a good answer for?
+Edgewater Glen keeps its neighbors informed through its newsletter and e-blasts, from the garden walk to the public meetings. For older residents of the Glen, or their grown children, a move to assisted living or memory care eventually comes up. Is there a question about that decision your members raise that a newsletter has never had a good answer for?
 
 I keep a free, independent guide for families on the North Side and the North Shore who are weighing senior care, and your answer would tell me what is worth writing. One sentence back would be plenty.
 
@@ -65,9 +65,9 @@ Subject: A question from a guide for Chicago's North Side families
 ```
 Hello,
 
-Your site describes WANT as a block club built on community engagement, outdoor spaces and social activities. On a block like yours there are usually a few longtime neighbours, and their families, starting to wonder whether staying at home still works. What do they ask each other about senior living that nobody seems to answer clearly?
+Your site describes WANT as a block club built on community engagement, outdoor spaces and social activities. On a block like yours there are usually a few longtime neighbors, and their families, starting to wonder whether staying at home still works. What do they ask each other about senior living that nobody seems to answer clearly?
 
-I write a free, independent guide for families around Evanston and the North Side who are weighing senior care, and I would rather write what your neighbours need than guess. A short reply would help a lot.
+I write a free, independent guide for families around Evanston and the North Side who are weighing senior care, and I would rather write what your neighbors need than guess. A short reply would help a lot.
 
 Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 

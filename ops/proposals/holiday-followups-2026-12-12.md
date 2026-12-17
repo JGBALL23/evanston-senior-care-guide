@@ -199,7 +199,7 @@ Subject: Re: For the Caring Community Committee
 ```
 Hello,
 
-A short follow-up to my note of 11 Dec. For many families the first sign that a parent needs more help shows up over winter break, at the parent's own table. For that moment we wrote a page that starts with notes on what changed, moves to booking Medicare's yearly Wellness visit (it includes a memory check) and ends with one call to the Illinois Department on Aging's HelpLine. It prints on a single sheet too.
+A short follow-up to my note of 11 Dec. For some families the first sign that a parent needs more help shows up over winter break, at the parent's own table. For that moment we wrote a page that starts with notes on what changed, moves to booking Medicare's yearly Wellness visit (it includes a memory check) and ends with one call to the Illinois Department on Aging's HelpLine. It prints on a single sheet too.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-templejeremiah-nfd
 
@@ -268,7 +268,7 @@ Subject: Re: For the GriefShare group on Chestnut Avenue
 ```
 Hello,
 
-A short follow-up to my note of 11 Dec. The first Christmas after a loss is often when children stay longer with the parent who is now alone, and see what has changed. Our page for that visit says what to write down, how to book the yearly Medicare Wellness visit with its memory check, and which Illinois number to call, with a one-page printable.
+A short follow-up to my note of 11 Dec. The first Christmas after a loss can be when children stay longer with the parent who is now alone, and see what has changed. Our page for that visit says what to write down, how to book the yearly Medicare Wellness visit with its memory check, and which Illinois number to call, with a one-page printable.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-immanuel-glv
 
@@ -291,7 +291,7 @@ Subject: Re: When a member faces an end-of-life decision
 ```
 Hello,
 
-A short follow-up to my note of 11 Dec. Your pastors meet families at the hard end of the road; there is an earlier turn, usually at Christmas, when grown children notice a parent falling behind on bills or missing appointments. For those families we keep a page with a printable sheet: keep a dated list of what you saw, request Medicare's yearly Wellness visit, which includes a cognitive assessment, and call the Illinois Senior HelpLine.
+A short follow-up to my note of 11 Dec. Your pastors meet families at the hard end of the road; there can be an earlier turn, sometimes at Christmas, when grown children notice a parent falling behind on bills or missing appointments. For those families we keep a page with a printable sheet: keep a dated list of what you saw, request Medicare's yearly Wellness visit, which includes a cognitive assessment, and call the Illinois Senior HelpLine.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-fumc-ev
 

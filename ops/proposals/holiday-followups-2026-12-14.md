@@ -190,7 +190,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## hol-fu-seea: Southeast Evanston Association, Evanston
 
-- Class: holiday follow-up (idea 16; first class neighbourhood association). Route: reply in the thread of em-1208p41 (sent 14 Dec 2026). Not before 2026-12-21T14:30Z. Credibility line: no.
+- Class: holiday follow-up (idea 16; first class neighborhood association). Route: reply in the thread of em-1208p41 (sent 14 Dec 2026). Not before 2026-12-21T14:30Z. Credibility line: no.
 
 Subject: Re: A local list for members caring for a parent
 

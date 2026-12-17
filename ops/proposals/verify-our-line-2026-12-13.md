@@ -35,7 +35,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## em-1218v02: ILHousingSearch.org (Illinois housing locator; call center run by MyHousingSearch.com)
 
-- Send to: info@myhousingsearch.com (printed on https://www.ilhousingsearch.org/About.html: "For additional information, call the toll-free, bilingual call center ... or email info@myhousingsearch.com"; read 13 Dec 2026; MX present). This organisation was on the 7 Dec form list (verify-named-orgs-batch2) and was never sent; this is an email route on its own page.
+- Send to: info@myhousingsearch.com (printed on https://www.ilhousingsearch.org/About.html: "For additional information, call the toll-free, bilingual call center ... or email info@myhousingsearch.com"; read 13 Dec 2026; MX present). This organization was on the 7 Dec form list (verify-named-orgs-batch2) and was never sent; this is an email route on its own page.
 - Page: /guides/independent-living-evanston/
 - Our sentence (live, 13 Dec): "ILHousingSearch.org describes itself as “a free, online resource for renters and property providers in Illinois”, for “affordable, accessible, and market-rate housing”."
 - Source (13 Dec): https://www.ilhousingsearch.org/: "This is a free, online resource for renters and property providers in Illinois. Search for affordable, accessible, and market-rate housing that will fit your needs and budget." (FOUND)

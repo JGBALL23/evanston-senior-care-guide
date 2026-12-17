@@ -195,16 +195,16 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: forestglencommunityclub@gmail.com (a gmail.com mailbox carrying the association's name, printed on its own site: https://forestglenchicago.org/contact-1; read 12 Dec 2026)
 - Fact: https://forestglenchicago.org/events: "Forest Glen Ave Mural Ribbon Cutting Ceremony Saturday, October 3, 2026 ... Please join us in celebrating the completion of the Forest Glen Avenue murals. ... FGCC Annual Meeting Tuesday, October 13, 2026 7:00 PM"
-- Tag: em-1217n03; not before 2026-12-17T14:30Z; credibility line: yes (policy 9.2, item 4: a neighbourhood group, first contact); one of the day's three gmail.com sends
+- Tag: em-1217n03; not before 2026-12-17T14:30Z; credibility line: yes (policy 9.2, item 4: a neighborhood group, first contact); one of the day's three gmail.com sends
 
-Subject: Forest Glen neighbours and help at home
+Subject: Forest Glen neighbors and help at home
 
 ```
 Hello,
 
 The Forest Glen Community Club celebrated the completed Forest Glen Avenue murals with a ribbon cutting on October 3, 2026, ten days before its annual meeting.
 
-When a Forest Glen neighbour first needs help at home, or a family starts talking about senior living, what do they usually want to know first?
+When a Forest Glen neighbor first needs help at home, or a family starts talking about senior living, what do they usually want to know first?
 
 I write a free, independent guide for families in Evanston, on the North Shore and on Chicago's North Side weighing senior care, and your answer would decide what I write next. A line back would help.
 

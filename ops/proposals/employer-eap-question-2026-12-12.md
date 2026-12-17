@@ -15,7 +15,7 @@ Subject: A question about elder-care questions at NEIU
 ```
 Hello,
 
-Your Employee Assistance Program page lists elder-care issues among the things the EAP can help with. Many university staff are the adult children who end up arranging a parent's care, often while working full time. When employees come to Human Resources about an aging parent, what do they ask first, and is there anything you wish you had to give them?
+Your Employee Assistance Program page lists elder-care issues among the things the EAP can help with. Some university staff may be the adult children arranging a parent's care while working full time. When employees come to Human Resources about an aging parent, what do they ask first, and is there anything you wish you had to give them?
 
 I write a free, independent guide for families on Chicago's North Side and around Evanston weighing senior care, and your answer would decide what I write next. A line back would help.
 

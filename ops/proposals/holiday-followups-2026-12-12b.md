@@ -153,7 +153,7 @@ Subject: Re: A booklet on aging, and one page to go with it
 ```
 Hello,
 
-One more note after my message of 11 Dec. The N.O.R.M.A.L. booklet asks the hard questions of aging; a December visit home is often when a family first asks them for real. For the son or daughter who leaves worried, our page lists the first steps in order (notes on what was seen, a yearly Medicare Wellness visit that includes a memory check, one call to the Illinois Senior HelpLine), and there is a printable one-page version.
+One more note after my message of 11 Dec. The N.O.R.M.A.L. booklet asks the hard questions of aging; a December visit home can be when a family first asks them for real. For the son or daughter who leaves worried, our page lists the first steps in order (notes on what was seen, a yearly Medicare Wellness visit that includes a memory check, one call to the Illinois Senior HelpLine), and there is a printable one-page version.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-bethshalom-nb
 
@@ -176,7 +176,7 @@ Subject: Re: Small repairs, and the falls behind them
 ```
 Hello,
 
-Following my note of 11 Dec. Over the holidays the families of the seniors you serve will often visit and see changes all at once: a fall nobody mentioned, bills piling up. Our page for that visit says what to write down, how to book the yearly Medicare Wellness visit with its memory check, and which Illinois line to call first, with a one-page printable.
+Following my note of 11 Dec. Over the holidays some families of the seniors you serve may visit and see changes all at once: a fall nobody mentioned, bills piling up. Our page for that visit says what to write down, how to book the yearly Medicare Wellness visit with its memory check, and which Illinois line to call first, with a one-page printable.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-northside-rp
 

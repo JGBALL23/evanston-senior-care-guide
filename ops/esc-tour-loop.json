@@ -35131,9 +35131,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdANz324LFLzszs3Bi",
-   "utc": "2026-12-17T18:56Z",
+   "utc": "2026-12-17T18:59Z",
    "since_utc": "2026-12-17T18:56Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "time_s": {
+    "stock: nothing found": 129,
+    "planning": 92
+   },
+   "mark_utc": "2026-12-17T18:59:41Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -44520,13 +44526,14 @@
     "evidence": "ops/growth.json ready items (emails, forms, posts, reader notes); ops/state.json (posting cap, each group's last post and rules, closed organisations, replies); the projects whose next step waits for a send or a post; the operator's capacity in ops/GROWTH-LOOP.md.",
     "output": "ops/operator/NEXT.md rewritten for the next block in the format ops/GROWTH-LOOP.md gives: the post for today and each of the next six days; up to 50 emails in sending order, questions and verify emails before offers, tests of new strategies first, at least four strategies represented when the pool allows; forms; other actions; decisions for the supervising session. Stale items withdrawn with the reason. Each waiting project's not_before_utc set to the block that ships its step.",
     "why": "The operator is the only way out of this repository and has one sending block a day. On 10 Dec 2026 three projects waited for posts that had been ready since 4 to 7 Dec and the operator did not know (owner, 10 Dec 2026: \"When one strategy is awaiting results, actively pursue other opportunities rather than remaining idle\").",
-    "last_checked_utc": "2026-12-17T13:26Z",
-    "next_check_utc": "2026-12-17T19:26Z",
+    "last_checked_utc": "2026-12-17T18:59Z",
+    "next_check_utc": "2026-12-18T14:59Z",
     "last_added": 0,
-    "last_result": "17 Dec 13:3xZ (07:3x Chicago): ops/operator/NEXT.md already holds the Thu 17 Dec block (post plus email list by purpose, written earlier today), and the operator has not shipped it yet. The Fri 18 Dec list depends on today's bounces, replies and post, so it is rewritten after today's block ships (r…"
+    "last_result": "17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in sending order (3 verify-our-line, 23 questions, 21 follow-ups; posts unchanged, after-18-Dec posts wait on ACQ-848). Applied the operator's two …"
    }
   ],
   "sweep_log": [
+   "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…",
    "2026-12-17T15:06Z demand-questions +0: 17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/A…",
    "2026-12-17T14:34Z live-accuracy +0: 17 Dec 14:3xZ: main is unchanged (4643afd) since this angle's quotecheck --all earlier today, whose findings are queued (ACQ-1263). This session also checked t…",
    "2026-12-17T14:34Z asset-gaps +0: 17 Dec 14:3xZ: no new evidence since this angle's run earlier today. The latest Search Console read is still Make's of 16 Dec. Today's new-guide count (4) is a…",
@@ -44585,8 +44592,7 @@
    "2026-12-13T15:36Z draft-review +1: 13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker ses…",
    "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…",
    "2026-12-13T06:57Z search-console +0: 13 Dec: newest Search Console read is still Make's of 9 Dec (period to 6 Dec), already used; no gsc payload this session (payload is a completion label). Nothi…",
-   "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…",
-   "2026-12-13T04:07Z operator-next +0: 13 Dec: NEXT.md section 2 checked against growth.json: Mon 14 Dec holds 52 ready items dated on or before it, all inside the listed tag ranges (one domain per …"
+   "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -65958,14 +65964,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T03:18Z",
-     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-     "class": "therapy practice",
-     "added": 2,
-     "ready": 107,
-     "note": "2 one-question emails to outpatient therapy practices treating older adults (Skillz PT Evanston, Center for Physical Therapy Glenview) for Wed 16 Dec, no link; chains, hospital systems, a form demanding a phone number and a page without email left out"
-    },
-    {
      "utc": "2026-12-12T03:23Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
      "class": "care manager",
@@ -66621,6 +66619,15 @@
      "empty": true,
      "ready": 146,
      "note": "17 Dec 18:5xZ: script over ops/growth.json shipped first emails (classes of idea 16, sent by 15 Dec) minus follow-ups queued, replies, email_replies, bounces, auto-replies and closed_for_good: 16 left, all already screened by the 18:00Z sixth set (ops/proposals/holiday-followups-2026-12-17.md: agen…"
+    },
+    {
+     "utc": "2026-12-17T18:58Z",
+     "run": "cse_014eaiSdANz324LFLzszs3Bi",
+     "class": "verify-our-line",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "17 Dec 19:2xZ: every outbound non-government domain on the 120+ live guides on main (19 domains) run through pool-check; the 5 'new' ones are already handled under other names (Mesulam: reply thread 8 Dec; ILHousingSearch: verify batch 2; Mallinckrodt: listing of 9 Dec) or are fonts/CDN/a listed co…"
     }
    ],
    "rest_max_hours": 3,
@@ -67947,6 +67954,12 @@
      "used_up_utc": "2026-12-17T18:39Z",
      "tries": 1,
      "note": "17 Dec 18:5xZ: script over ops/growth.json shipped first emails (classes of idea 16, sent by 15 Dec) minus follow-ups queued, replies, email_replies, bounces, auto-replies and closed_for_good: 16 left, all already screened by the 18:00Z si…"
+    },
+    "verify-our-line": {
+     "class": "verify-our-line",
+     "used_up_utc": "2026-12-17T18:58Z",
+     "tries": 1,
+     "note": "17 Dec 19:2xZ: every outbound non-government domain on the 120+ live guides on main (19 domains) run through pool-check; the 5 'new' ones are already handled under other names (Mesulam: reply thread 8 Dec; ILHousingSearch: verify batch 2; …"
     }
    },
    "days_ahead_was": 5,

@@ -129,7 +129,7 @@ Subject: Re: Statewide senior lines for MPPL Social Services
 ```
 Hello Homebound Delivery team,
 
-On 11 Dec I sent the statewide senior lines for your Social Services page. One seasonal addition: the family of a homebound patron often visits at the holidays and sees for the first time how much has changed. Our page for that visit lists what to note, the Medicare Wellness visit with its memory check, and whom to call, and it prints on a single sheet that could travel with a December or January delivery.
+On 11 Dec I sent the statewide senior lines for your Social Services page. One seasonal addition: the family of a homebound patron may visit at the holidays and see for the first time how much has changed. Our page for that visit lists what to note, the Medicare Wellness visit with its memory check, and whom to call, and it prints on a single sheet that could travel with a December or January delivery.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-mppl
 
@@ -198,7 +198,7 @@ Subject: Re: Statewide lines for Aging and Disability resources
 ```
 Hello Rolling Meadows Human Services,
 
-I wrote on 11 Dec with statewide lines for your Aging and Disability resources. Case-management referrals often follow a family holiday, when an adult child sees a parent up close for the first time in months. Our page for that week tells them what to record, how to book the Medicare Wellness visit and its memory check, and which free state line answers, and it prints on one page your case managers could leave behind.
+I wrote on 11 Dec with statewide lines for your Aging and Disability resources. A family holiday can be when an adult child sees a parent up close for the first time in months. Our page for that week tells them what to record, how to book the Medicare Wellness visit and its memory check, and which free state line answers, and it prints on one page your case managers could leave behind.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=hol-fu-rm-hs
 

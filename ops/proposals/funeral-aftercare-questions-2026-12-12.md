@@ -15,7 +15,7 @@ Subject: A question about the families you stay in touch with
 ```
 Hello,
 
-Your grief resources page offers families a year of weekly messages after a loss. Often the person left behind is an older husband or wife who now lives alone, and within that year their children begin to wonder whether that can last. When families raise that with your staff, what do they ask that they cannot find a clear answer to?
+Your grief resources page offers families a year of weekly messages after a loss. Sometimes the person left behind is an older husband or wife who now lives alone, and within that year their children may begin to wonder whether that can last. When families raise that with your staff, what do they ask that they cannot find a clear answer to?
 
 I write a free, independent guide for families around Evanston and Niles weighing senior care, and I would like it to answer what those families actually ask. A line back would help.
 
