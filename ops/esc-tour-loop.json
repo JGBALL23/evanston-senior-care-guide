@@ -694,27 +694,6 @@
    "note": "17 Dec 2026 recheck: PR #346 still open (gh api); postponed 24 h (1st)."
   },
   {
-   "id": "ACQ-1149",
-   "task": "Live-page improvement (review PR against main) to va-caregiver-support-program: one short section 'How VA figures the monthly stipend' from VA's own PCAFC stipend page (caregiver.va.gov/CAREGIVER/support/PCAFC-Stipend.asp, last updated 14 Sep 2026; re-read that day): the monthly stipend rate is the OPM GS grade 4 step 1 annual rate for the locality where the Veteran lives, divided by 12; Level One x 0.625, Level Two x 1.00 (Veteran 'unable to self-sustain in the community'). For an Evanston Veteran, name the OPM locality table (Chicago-Naperville, IL-IN-WI) with its link and year, and give a worked figure only if read from OPM's table that day and labelled with its year. Say that VA publishes no pay chart on that page. Then one verify-live task by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:va-caregiver-stipend-section",
-   "evidence": "Search Console (Make read 9 Dec 2026, 9 Nov-6 Dec): /guides/va-caregiver-support-program/ 548 impressions, 0 clicks, position 52.1; queries 'va caregiver pay chart' 7 (77.4), 'va caregiver pay chart 2022' 6, 'va caregiver pay' 5 (86.0), 'va caregiver pay calculator' 4, 'va caregivers pay chart' 4, 'va caregiver stipend pay chart 2022' 3, 'va caregiver pay chart 2025' 3, 'family caregiver stipend va' 3, 'va family caregiver stipend' 4. Main 16 Dec: the guide never mentions the stipend (no 'stipend', 'GS-4' or 'pay chart' in its text). Official source read 16 Dec 2026 by a research agent: VA PCAFC stipend page with the formula; OPM 2026 CHI table published.",
-   "expected_tour_acquisition_value": "Answers the stipend question the page's searchers ask, which should move its 548 impressions toward clicks; Evanston Veteran families reach the guide's local next steps",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 3,
-   "not_before_utc": "2026-12-17T12:00Z",
-   "status": "ready",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
-   "score": 4.5,
-   "found_utc": "2026-12-16T12:49Z",
-   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready."
-  },
-  {
    "id": "ACQ-1201",
    "task": "Build, as a review pull request against main (statute-based: 210 ILCS 9/75 and 89 Ill. Adm. Code 146 are on ilga.gov, which drafts' check-guides.js does not allow), a guide in a family's words: 'My older parent has schizophrenia or bipolar disorder and needs more care: where can they live in Illinois?' Answer from each source's own page re-read that day: the Assisted Living and Shared Housing Act's 'severe mental illness' exclusion (75(c)) and its dementia carve-out; the Supportive Living Program's rule that no one is excluded based solely on a mental-illness diagnosis when screeners find them eligible (HFS SLP page / 89 IAC 146), with the DHS-DMH PASRR referral for people leaving a nursing facility; Specialized Mental Health Rehabilitation Facilities (210 ILCS 49, IDPH, 77 IAC 380) and who they serve; PASRR Level II for nursing homes (link the live preadmission-screening guide); who to call first (the parent's psychiatric provider, the local mental-health authority, NAMI's family programs). Link who-qualifies-for-assisted-living-illinois and what-illinois-assisted-living-must-provide; no community is ranked or named.",
    "workstream": "build",
@@ -33245,6 +33224,56 @@
     "ref": "#379"
    },
    "done_utc": "2026-12-17T12:23Z"
+  },
+  {
+   "id": "ACQ-1267",
+   "task": "Verify the addition to va-caregiver-support-program (commit 42cb733 on claude/va-stipend-locality-table)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-caregiver-support-program:42cb733",
+   "priority": 1,
+   "evidence": "commit 42cb733 on claude/va-stipend-locality-table (ACQ-1149)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-17T12:27Z",
+   "result": "Reader 1 (agent, this session) reopened 42cb733: OPM sentence lacked place/year limits and an OPM source; Stipend Team sentence narrowed VA's 'questions specific to CSP stipends'; stale review date. All fixed together in 94088dd. Reader 2 (fresh agent) checked 94088dd against VA's stipend page, OPM Salary Table 2026-CHI and OPM 2026 locality definitions: every changed sentence same scope; 37/37 quotations found; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-17T12:38Z",
+   "minutes": 10
+  },
+  {
+   "id": "ACQ-1149",
+   "task": "Live-page improvement (review PR against main) to va-caregiver-support-program: one short section 'How VA figures the monthly stipend' from VA's own PCAFC stipend page (caregiver.va.gov/CAREGIVER/support/PCAFC-Stipend.asp, last updated 14 Sep 2026; re-read that day): the monthly stipend rate is the OPM GS grade 4 step 1 annual rate for the locality where the Veteran lives, divided by 12; Level One x 0.625, Level Two x 1.00 (Veteran 'unable to self-sustain in the community'). For an Evanston Veteran, name the OPM locality table (Chicago-Naperville, IL-IN-WI) with its link and year, and give a worked figure only if read from OPM's table that day and labelled with its year. Say that VA publishes no pay chart on that page. Then one verify-live task by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:va-caregiver-stipend-section",
+   "evidence": "Search Console (Make read 9 Dec 2026, 9 Nov-6 Dec): /guides/va-caregiver-support-program/ 548 impressions, 0 clicks, position 52.1; queries 'va caregiver pay chart' 7 (77.4), 'va caregiver pay chart 2022' 6, 'va caregiver pay' 5 (86.0), 'va caregiver pay calculator' 4, 'va caregivers pay chart' 4, 'va caregiver stipend pay chart 2022' 3, 'va caregiver pay chart 2025' 3, 'family caregiver stipend va' 3, 'va family caregiver stipend' 4. Main 16 Dec: the guide never mentions the stipend (no 'stipend', 'GS-4' or 'pay chart' in its text). Official source read 16 Dec 2026 by a research agent: VA PCAFC stipend page with the formula; OPM 2026 CHI table published.",
+   "expected_tour_acquisition_value": "Answers the stipend question the page's searchers ask, which should move its 548 impressions toward clicks; Evanston Veteran families reach the guide's local next steps",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "not_before_utc": "2026-12-17T12:00Z",
+   "status": "done",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, suites and quotecheck passing, verify-live Corrections verified; number in planner/lanes[id=search]/open_prs",
+   "score": 4.5,
+   "found_utc": "2026-12-16T12:49Z",
+   "note": "17 Dec 2026 recheck: new Chicago day, the daily allowance it waited for has room; ready.",
+   "result": "Review PR #380 against main (claude/va-stipend-locality-table, 42cb733 + 94088dd): one paragraph on va-caregiver-support-program: VA's PCAFC stipend page (updated 14 Sep 2026) has no pay chart; rate from OPM GS-4 step 1 for the veteran's locality; for Evanston (Cook County, Chicago-Naperville per OPM 2026 definitions) Salary Table 2026-CHI 'Effective January 2026'; Stipend Team 1-833-930-0816. No dollar figure. Tests changed: opm.gov added to PRIMARY_HOSTS (owner rule 15 Dec, own pay tables only), sourcing page names OPM. Suites: 837/837, 8979/8979, citations 5 dead (same as main), mobile-nav SKIP, quotecheck 37/37. Reader: reopened once, Corrections verified on second check (ACQ-1267). Evidence: 593 impressions, position 51, pay-chart queries.",
+   "lesson": "opm.gov answers curl's default user agent with 403 but a browser user agent with 200; check-citations reaches it.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#380"
+   },
+   "done_utc": "2026-12-17T12:38Z"
   }
  ],
  "blocked": [],
@@ -33255,7 +33284,7 @@
   "picked": "none",
   "why": "Night watch: monitoring only; stopped: no-worthwhile-work (outside 6-22 Chicago window); resume: window opens 12:00Z"
  },
- "last_verified_action": "ACQ-1070 done 2026-12-17T12:23Z: Review PR #379 against main (branch claude/complaint-incident-report-2027, commit 73bf8e3): one paragraph in the IDPH Central Complaint Registry section of ill…",
+ "last_verified_action": "ACQ-1149 done 2026-12-17T12:38Z: Review PR #380 against main (claude/va-stipend-locality-table, 42cb733 + 94088dd): one paragraph on va-caregiver-support-program: VA's PCAFC stipend page (upda…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -34294,18 +34323,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSHx3sWUe2zRDcw1N",
-   "utc": "2026-12-17T12:23Z",
+   "utc": "2026-12-17T12:38Z",
    "since_utc": "2026-12-17T12:11Z",
    "stock_ready_start": 187,
    "time_s": {
-    "tasks": 731
+    "tasks": 1634
    },
-   "mark_utc": "2026-12-17T12:23:11Z",
-   "productive_min": 2,
+   "mark_utc": "2026-12-17T12:38:14Z",
+   "productive_min": 12,
    "deliverables": [
     "verdict:illinois-medicaid-look-back-period",
     "verification:ops/reviews/live/illinois-care-facility-complaint.md",
-    "pr:#379"
+    "pr:#379",
+    "verification:ops/reviews/live/va-caregiver-support-program.md",
+    "pr:#380"
    ]
   },
   "monitor": {
@@ -42989,9 +43020,10 @@
      372,
      373,
      374,
-     378
+     378,
+     380
     ],
-    "owner_open": 10,
+    "owner_open": 11,
     "cooldown_until_utc": "2026-12-17T15:18Z",
     "last_planned_utc": "2026-12-15T15:18Z",
     "last_plan_result": "15 Dec: crawl of main's 110 built pages (c2e299d): every page has one h1, a canonical matching its path, a description and a sitemap entry; title length over 70 is the site-wide ' | Evanston Senior Care Guide' suffix by design; the only duplicate title/description is index.html and its _dist copy (…"
