@@ -52,7 +52,7 @@ export const GUIDES = {
   A: ["medicare-fast-appeal-hospital-rehab-discharge", "Appealing a discharge from the hospital or rehab", "29 November 2026"],
   R: ["rehab-hospital-or-nursing-home-rehab-medicare", "Rehab hospital or nursing home rehab under Medicare", "30 November 2026"],
   S: ["illinois-nursing-home-preadmission-screening", "Screening before an Illinois nursing home admission", "4 December 2026"],
-  B: ["illinois-nursing-home-bed-hold-hospitalization", "Bed holds when a nursing home resident goes to the hospital", "13 December 2026"],
+  B: ["illinois-nursing-home-bed-hold-hospitalization", "Bed holds when a nursing home resident goes to the hospital", "16 December 2026"],
   M: ["illinois-medicaid-pending-nursing-home", "When Medicaid is still pending at an Illinois nursing home", "27 November 2026"],
 };
 export const guideUrl = (k) => `${SITE}/guides/${GUIDES[k][0]}/?ref=${REF}`;
