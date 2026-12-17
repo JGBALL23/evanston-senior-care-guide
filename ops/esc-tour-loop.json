@@ -35105,15 +35105,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScp6MBvKWBw2nfuHAF",
-   "utc": "2026-12-17T18:00Z",
+   "utc": "2026-12-17T18:02Z",
    "since_utc": "2026-12-17T17:56Z",
    "stock_ready_start": 146,
    "productive_min": 1,
    "time_s": {
     "discovery: nothing found": 270,
-    "planning": 0
+    "planning": 0,
+    "stock: nothing found": 74
    },
-   "mark_utc": "2026-12-17T18:00:30Z"
+   "mark_utc": "2026-12-17T18:01:44Z"
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -43542,7 +43543,7 @@
    "merged_utc": "2026-12-17T15:30Z",
    "supervisor_note": "2026-12-17T15:30Z supervising session: #383 was merged as #385 without #384 (a list naming establishments in five neighbouring towns: the owner's yes is needed, as its own text says) and without #378 (what the State's record says about the four named Evanston establishments, in the title, the first lines and each row: the owner decides). #385 = #383's branch at ff8eefbf plus one ordinary revert of the merge of #378 (d1a41016); main bded404f, tree 6199c8ee = the tree my suites and browser gate ran on. #383 is closed. Both held pull requests stay open and are in excluded until the owner answers line D; do not open their changes as other pull requests."
   },
-  "next_discovery": "Backlog discovery due 18:08Z; sweeps operator-next 19:26Z and search-console 19:33Z; lens operations 19:46Z. Waiting on Joseph/supervisor: ACQ-848 (test-post yield), ACQ-1009 (tour-form source tags).",
+  "next_discovery": "Sweeps operator-next 19:26Z and search-console 19:33Z; lens operations 19:46Z; monitor 20:58Z. Verify-our-line pool on live pages exhausted until PR #384 or a new guide reaches main. Waiting on Joseph/supervisor: ACQ-848 (test-post yield), ACQ-1009 (tour-form source tags).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -65940,22 +65941,6 @@
    "since_utc": "2026-12-11T23:06Z",
    "log": [
     {
-     "utc": "2026-12-12T03:05Z",
-     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-     "class": "congregation",
-     "added": 4,
-     "ready": 101,
-     "note": "4 one-question emails to congregations' care ministries (St. John XXIII Evanston, St. Augustine's Wilmette, Glencoe Union, Winnetka Bible) for Thu 17 Dec, no link; ~40 congregations read, 18 already written to, others lack a ministry page or block automated reads"
-    },
-    {
-     "utc": "2026-12-12T03:10Z",
-     "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
-     "class": "neighbourhood association",
-     "added": 3,
-     "ready": 104,
-     "note": "3 one-question emails to neighbourhood associations (Central Street Neighbors, Evanston, Fri 18 Dec; Edgewater Glen Association and West Andersonville block club, Wed 23 Dec), no link; Southeast Evanston already prepared; six others had no own site or address"
-    },
-    {
      "utc": "2026-12-12T03:14Z",
      "run": "cse_014eaiSbvYWXGN8SKn6mvDAU",
      "class": "independent pharmacy",
@@ -66600,6 +66585,24 @@
      "empty": true,
      "ready": 146,
      "note": "17 Dec: one sub-agent pass over about 17 aging-in-place remodelers, handyman franchises and home-repair nonprofits near Evanston (6 already in stock excluded); the one that passed (Northside Community Resources, Small Home Repairs for Seniors) is already written to; H.O.M.E. and Rebuilding Together…"
+    },
+    {
+     "utc": "2026-12-17T18:01Z",
+     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+     "class": "elected office",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "17 Dec 18:3xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40/41stward/repkifowit no connection, repgong-gershowitz/repmo…"
+    },
+    {
+     "utc": "2026-12-17T18:01Z",
+     "run": "cse_014eaiScp6MBvKWBw2nfuHAF",
+     "class": "language-community organisation",
+     "added": 0,
+     "empty": true,
+     "ready": 146,
+     "note": "17 Dec 18:4xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); Hanul runs its own home care and adult day (4 Dec record). Asian Human Services, HIAS Chicago, Arab American Family Services and the other new domains were NOT read this session (pool-check only, no verdict recorded): screen them again in a later session. 0 items."
     }
    ],
    "rest_max_hours": 3,
@@ -67724,6 +67727,56 @@
      "v": "no fit",
      "c": "home modification",
      "utc": "2026-12-17"
+    },
+    "2db1f943df6efbc6": {
+     "v": "out of area",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "2a269d80a5fe15b5": {
+     "v": "no route",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "a133b99e104a3c4b": {
+     "v": "no route",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "50526a5c9e2c1c98": {
+     "v": "no route",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "2e25e03ecbb4175c": {
+     "v": "no route",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "f529c0ce40e0414f": {
+     "v": "wrong domain",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "b533170f1e2d192f": {
+     "v": "wrong domain",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "24e8b952ffb676bf": {
+     "v": "wrong domain",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "1923a6d3a35775e4": {
+     "v": "wrong domain",
+     "c": "elected office",
+     "utc": "2026-12-17"
+    },
+    "58c450be5d9d693d": {
+     "v": "wrong domain",
+     "c": "elected office",
+     "utc": "2026-12-17"
     }
    },
    "classes": {
@@ -67858,6 +67911,18 @@
      "used_up_utc": "2026-12-17T17:22Z",
      "tries": 1,
      "note": "17 Dec: one sub-agent pass over about 17 aging-in-place remodelers, handyman franchises and home-repair nonprofits near Evanston (6 already in stock excluded); the one that passed (Northside Community Resources, Small Home Repairs for Seni…"
+    },
+    "elected-office": {
+     "class": "elected office",
+     "used_up_utc": "2026-12-17T18:01Z",
+     "tries": 1,
+     "note": "17 Dec 18:3xZ: pool-check of 24 ward, legislator and township domains near Evanston; 15 'new' read: 48th ward site inactive, 46th 'coming soon', 50thward.org (office already written via 50thwardchicago.com), 45th redirects off-site, ward40…"
+    },
+    "language-community-organisation": {
+     "class": "language-community organisation",
+     "used_up_utc": "2026-12-17T18:01Z",
+     "tries": 1,
+     "note": "17 Dec 18:4xZ: the 12 Dec PJ25 read of 27 language-community organisations near Evanston left 7 usable, all written (HANA, JASC, CMAA, Indo-American and others); remaining candidates (Hanul: own home care and adult day; Asian Human Service…"
     }
    },
    "days_ahead_was": 5,
