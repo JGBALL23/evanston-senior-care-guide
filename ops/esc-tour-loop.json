@@ -35131,9 +35131,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdevy2YC743MpYgVNr",
-   "utc": "2026-12-17T19:03Z",
+   "utc": "2026-12-17T19:06Z",
    "since_utc": "2026-12-17T19:03Z",
-   "stock_ready_start": 146
+   "stock_ready_start": 146,
+   "productive_min": 1,
+   "time_s": {
+    "planning": 39
+   },
+   "mark_utc": "2026-12-17T19:03:39Z",
+   "current": {
+    "what": "discover:experiments",
+    "since_utc": "2026-12-17T19:05Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T08:58Z"
@@ -44402,9 +44411,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-16T19:33Z",
-    "next_check_utc": "2026-12-17T19:33Z",
-    "last_result": "16 Dec: new Make read (read 19:11Z, period 16 Nov-13 Dec: 5405 impressions, 22 clicks, position 33.0) used the same session by lens search-demand (cse_014eaiSfFQuzFQiMASjyrWEE): no query cluster without a page passes (nursing-home Medicare queries are answered by the Medicare page's title; ombudsma…",
+    "last_checked_utc": "2026-12-17T19:03Z",
+    "next_check_utc": "2026-12-18T19:03Z",
+    "last_result": "17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused at 18:38Z today; scoreboard and state.json hold nothing newer. No new read: nothing to add.",
     "last_added": 0
    },
    {
@@ -44514,6 +44523,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-17T19:03Z search-console +0: 17 Dec 19:1xZ: no Search Console read newer than Make's of 16 Dec 19:11Z (period 16 Nov-13 Dec), which lens search-demand used on 16 Dec and lens assets reused…",
    "2026-12-17T18:59Z operator-next +0: 17 Dec 19:3xZ: Thu 17 Dec block shipped in full (51 in growth.json, supervising session's RESULT). NEXT.md section 2 now opens with the Fri 18 Dec list in send…",
    "2026-12-17T15:06Z demand-questions +0: 17 Dec: DEMAND.md Open has 2 worker topics (room for 1). Read Search Console queries of 16 Dec (40 rows): all map to existing guides or pending PRs (Medicare/A…",
    "2026-12-17T14:34Z live-accuracy +0: 17 Dec 14:3xZ: main is unchanged (4643afd) since this angle's quotecheck --all earlier today, whose findings are queued (ACQ-1263). This session also checked t…",
@@ -44572,8 +44582,7 @@
    "2026-12-13T15:37Z publish-ready +0: 13 Dec: package #295 (with batch #279) merged 15:21Z and live 15:31Z (live.json). Only drafts page not on main is dementia-evenings-getting-harder-illinois, wh…",
    "2026-12-13T15:36Z draft-review +1: 13 Dec: drafts 6b4f20c vs main: one guide on drafts not on main without a packet: dementia-evenings-getting-harder-illinois (built 13 Dec by another worker ses…",
    "2026-12-13T12:03Z demand-questions +0: 13 Dec 2026: DEMAND.md on drafts (read today) already lists three Open topics (memory care when evenings get harder; cameras in an assisted living room; parent…",
-   "2026-12-13T06:57Z search-console +0: 13 Dec: newest Search Console read is still Make's of 9 Dec (period to 6 Dec), already used; no gsc payload this session (payload is a completion label). Nothi…",
-   "2026-12-13T04:13Z live-accuracy +0: 13 Dec: quotecheck --all over the 90 live guides in a main clone: 76 guides all quotations FOUND, 0 NEAR MATCH anywhere. 14 guides show NOT FOUND, each traced:…"
+   "2026-12-13T06:57Z search-console +0: 13 Dec: newest Search Console read is still Make's of 9 Dec (period to 6 Dec), already used; no gsc payload this session (payload is a completion label). Nothi…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
