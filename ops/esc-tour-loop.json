@@ -880,19 +880,19 @@
    "note": "17 Dec 2026: topic qualifies under DEMAND.md evidence (questions families asked in public on a family-caregiver forum and a legal Q&A site, read 17 Dec 2026: parent must move to assisted living or a nursing home mid-lease) but DEMAND.md ## Open already lists three topics, so the annex allows none; building it here is not possible honestly: ilga.gov (735 ILCS 5/9-213.1) did not connect and the Evanston RLTO text (cityofevanston.org, municode) returned 403 from this environment, and a legal page needs both read. Recheck when DEMAND Open has room or the sources can be read; then add the line or build as a review PR against main."
   },
   {
-   "id": "ACQ-1242",
-   "task": "Review heart-failure-assisted-living-or-nursing-home-illinois under the review rules",
+   "id": "ACQ-1243",
+   "task": "Apply every correction and recommended addition of ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md to the guide on PR #376 in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:heart-failure-assisted-living-or-nursing-home-illinois",
+   "key": "correct:heart-failure-assisted-living-or-nursing-home-illinois:4395edf",
    "priority": 1,
-   "evidence": "build commit 4395edf on claude/guide-heart-failure-assisted-living (PR #376)",
+   "evidence": "review packet of 17 Dec 2026 (ACQ-1242): 3 scope defects, 6 recommended additions",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "done_when": "one commit on claude/guide-heart-failure-assisted-living applying the 3 corrections and each addition the cited sources support, suites and quotecheck passing; packet line 'Corrections applied'; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-17T00:28Z"
+   "found_utc": "2026-12-17T00:32Z"
   }
  ],
  "completed": [
@@ -32626,6 +32626,28 @@
    },
    "done_utc": "2026-12-17T00:29Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-1242",
+   "task": "Review heart-failure-assisted-living-or-nursing-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:heart-failure-assisted-living-or-nursing-home-illinois",
+   "priority": 1,
+   "evidence": "build commit 4395edf on claude/guide-heart-failure-assisted-living (PR #376)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-17T00:28Z",
+   "result": "Independent reader (agent with a fresh context) reviewed heart-failure-assisted-living-or-nursing-home-illinois at 4395edf: quotecheck 21/21 FOUND, all 7 cited pages re-fetched, all links exist on main. Three scope defects: 75(g) chronic-condition exception to the ADL and emergency-move bars left out; 75(h) limit on who may give IV therapy (not employed by the owner or operator) left out; SNF deductible shown as always owed although not charged again when paid for the hospital stay in the same benefit period. Six recommended additions (ACO 3-day waiver and no-qualifying-stay options; observation appeal; 2027 figures; assisted living as 'home' for home health per CMS manual; meaning of part-time or intermittent; private LTC insurance). Quotations checked: 21. Claims scope-checked: 33. Scope defects: 3. Corrections required: 3. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md"
+   },
+   "done_utc": "2026-12-17T00:32Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -32636,7 +32658,7 @@
   "picked": "ACQ-1237 waiting_on_data, ACQ-1238 done, ACQ-1239 done (reopened), ACQ-1240 done (verified)",
   "why": "Worked: review PR #375 (Spanish HFS brochures in the live language guide, reader-reopened then verified); 5 fallback avenues, +2 tasks; stopped: no-worthwhile-work; resume: SC3 01:43Z and sweeps from 02:00Z"
  },
- "last_verified_action": "ACQ-1241 done 2026-12-17T00:29Z: Review PR #376 (claude/guide-heart-failure-assisted-living, head 4395edf) adds the guide heart-failure-assisted-living-or-nursing-home-illinois: 210 ILCS 9/75 …",
+ "last_verified_action": "ACQ-1242 done 2026-12-17T00:32Z: Independent reader (agent with a fresh context) reviewed heart-failure-assisted-living-or-nursing-home-illinois at 4395edf: quotecheck 21/21 FOUND, all 7 cited…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -33674,18 +33696,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScXLHQECSs7PFWYwZi",
-   "utc": "2026-12-17T00:29Z",
+   "utc": "2026-12-17T00:32Z",
    "since_utc": "2026-12-17T00:19Z",
    "stock_ready_start": 187,
-   "productive_min": 10,
+   "productive_min": 14,
    "time_s": {
     "discovery: nothing found": 179,
     "discovery": 52,
-    "tasks": 378
+    "tasks": 587
    },
-   "mark_utc": "2026-12-17T00:29:09Z",
+   "mark_utc": "2026-12-17T00:32:38Z",
    "deliverables": [
-    "guide:PR #376"
+    "guide:PR #376",
+    "review_packet:ops/reviews/heart-failure-assisted-living-or-nursing-home-illinois.md"
    ]
   },
   "monitor": {
