@@ -23716,9 +23716,10 @@ GUIDES = [
         "answer": ("<strong>For most first questions in Morton Grove, start with "
                    "the Village&rsquo;s Family and Senior Services, "
                    "847-663-3070.</strong> The Village of Morton Grove&rsquo;s "
-                   "department, at the Civic Center, 6140 Dempster Street, runs "
-                   "a lending closet for health care equipment, free Lyft rides "
-                   "for residents 65 and older, a snow shoveling and lawncare "
+                   "department runs a lending closet for health care equipment, "
+                   "free Lyft rides within the Village to medical appointments, "
+                   "grocery stores and pharmacies for residents 65 and older who "
+                   "can get in and out of a car without help, a snow shoveling and lawncare "
                    "referral list, and a social worker on 847-663-3072. The "
                    "Illinois Department on Aging&rsquo;s Senior HelpLine, "
                    "1-800-252-8966, Monday to Friday 8:30 a.m. to 5:00 p.m., "
@@ -23745,9 +23746,8 @@ GUIDES = [
                 "and support services.&rdquo; Its page gives "
                 '<a href="tel:+18476633070">847-663-3070</a> for senior '
                 "activities and programs and for the lending closet, and "
-                "seniorservices@mortongroveil.org. Its services are at the "
-                "American Legion Memorial Civic Center, 6140 Dempster "
-                "Street.</p>",
+                "seniorservices@mortongroveil.org, and gives the Village Hall "
+                "address as 6101 Capulina Avenue.</p>",
                 "<p><strong>The Village&rsquo;s social worker.</strong> The "
                 "Village says: &ldquo;The Village&rsquo;s Social Worker can "
                 "provide social service assistance to those in need. The "
@@ -23774,7 +23774,10 @@ GUIDES = [
                 'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>; '
                 '<a href="/guides/illinois-care-facility-complaint/">how to '
                 "report a problem at an Illinois care facility</a> covers that "
-                "line. "
+                "line. For a parent in a Supportive Living Program setting, the "
+                "same page gives the Illinois Department of Healthcare and Family "
+                "Services&rsquo; SLP Complaint Hotline, "
+                '<a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>",
@@ -23827,7 +23830,9 @@ GUIDES = [
                 "<p><strong>Tax returns.</strong> The Village says AARP "
                 "Foundation volunteers help senior residents with their income "
                 "tax returns, free and by appointment only; appointments begin "
-                "in early 2027, booked on 847-663-3070.</p>",
+                "in early 2027, booked on 847-663-3070. The senior must pick up "
+                "the paperwork at the Morton Grove Civic Center, 6140 Dempster "
+                "Street, at least four days before the appointment.</p>",
                 "<p><strong>Niles Township.</strong> Asked which communities it "
                 "covers, the township answers that it serves &ldquo;Morton Grove "
                 "(East of Harlem Ave)&rdquo;, among others; an address west of "
