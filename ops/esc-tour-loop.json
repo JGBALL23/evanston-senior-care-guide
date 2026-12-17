@@ -35311,18 +35311,22 @@
    "since_utc": "2026-12-17T21:41Z",
    "stock_ready_start": 146,
    "time_s": {
-    "planning": 99,
+    "planning": 134,
     "tasks": 908,
     "lab": 11
    },
-   "mark_utc": "2026-12-17T21:57:58Z",
+   "mark_utc": "2026-12-17T21:58:33Z",
    "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
     "verification:ops/reviews/live/illinois-fide-snp-explained.md",
     "pr:#388",
     "lab:search-demand built pr:388, task:ACQ-1304"
-   ]
+   ],
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-17T21:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -43956,10 +43960,10 @@
     ],
     "owner_open": 21,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T19:24Z",
-    "last_plan_result": "17 Dec 19:2xZ: the build lane's evidence is the 16 Dec pool check (pages, not sends). ACQ-1144 was made ready (#346 merged), built as PR #387 and reviewed. Wilmette town page passed the gate (ACQ-1303, 18 Dec, after today's cap of three new guides). Maine Township for Morton Grove west of Harlem wa…",
+    "last_planned_utc": "2026-12-17T21:58Z",
+    "last_plan_result": "17 Dec 22:0xZ: next by order. Build evidence new since the 19:24Z pass is this session's lab finding (HFS 2027 map, enrollhfs news), already built as PR #388 (ACQ-1304). Payload Search Console read is the 16 Dec read used all day; no new public-question evidence read; no qualifying new asset.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count.",
-    "last_plan_run": "cse_014eaiSdevy2YC743MpYgVNr"
+    "last_plan_run": "cse_014eaiSccnCrW2ZjCUDnndFF"
    },
    {
     "id": "publish",
@@ -44085,9 +44089,9 @@
     ],
     "owner_open": 1,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-17T20:49Z",
-    "last_plan_result": "Ranked third by 28-day lane visitors (distribution 34, search 13, partnerships 10). Read opportunity_map partnerships items: D-weak-ties (CAI Illinois email shipped, kill 8 Jan), D-medicare-home-health and D-stephen-ministry (classes worked through the operator, 13 Dec: read replies, no new proposa…",
-    "last_plan_run": "cse_014eaiSavxY6ifUeVrEf2Bfh"
+    "last_planned_utc": "2026-12-17T21:58Z",
+    "last_plan_result": "17 Dec 22:0xZ: third by outcomes (10 visitors). opportunity_map partnership items unchanged since the 20:49Z pass (act: D-weak-ties, D-medicare-home-health, D-stephen-ministry already worked; watches have no reopening event). New today: the CountyCare/Blue Cross MDSP exit (choose by 31 Dec 2026) co…",
+    "last_plan_run": "cse_014eaiSccnCrW2ZjCUDnndFF"
    }
   ],
   "outcomes": [
@@ -44476,6 +44480,8 @@
    }
   ],
   "log": [
+   "2026-12-17T21:58Z build +0: 17 Dec 22:0xZ: next by order. Build evidence new since the 19:24Z pass is this session's lab finding (HFS 2027 map, enrollhfs news), already built as PR #388 (…",
+   "2026-12-17T21:58Z partnerships +0: 17 Dec 22:0xZ: third by outcomes (10 visitors). opportunity_map partnership items unchanged since the 20:49Z pass (act: D-weak-ties, D-medicare-home-health, D-…",
    "2026-12-17T21:42Z search +0: 17 Dec 21:5xZ: second by outcomes (13 search visitors). The fire payload's Search Console read is the same 16 Dec 19:11Z read (16 Nov-13 Dec) the 19:43Z and 20…",
    "2026-12-17T21:42Z distribution +0: 17 Dec 21:5xZ: ranked first by 28-day outcomes (34 Facebook visitors). Evidence unchanged since the 19:00Z pass: metrics last_utc 20:43Z; per_tag hol-lf-1213 1…",
    "2026-12-17T21:18Z technical +0: 17 Dec 21:2xZ fresh run on main: test.js and check-guides.js pass; check-mobile-nav ok; 27 Search Console pages and their 127 internal links all 200; 79 outbou…",
@@ -44513,9 +44519,7 @@
    "2026-12-15T01:35Z publish +0: 15 Dec: drafts' build-guides.py holds no slug that main lacks, so no reviewed draft page waits for a batch; #316 stays the open publish item. Nothing to packag…",
    "2026-12-14T17:53Z technical +0: 14 Dec crawl after package #321 merged (main c2e299d): 109 sitemap URLs all 200, no redirects, no noindex, canonicals match; 169 internal links all 200; 449 ou…",
    "2026-12-14T13:57Z build +0: Today's new guides: #317 and #318, so one more is allowed, and the lab rule says a new guide is not the default. The only open DEMAND topic is younger-onset de…",
-   "2026-12-14T13:57Z publish +0: Packets with publish-ready verdicts not on main: move-in-specials, camera, dementia-evenings, parent-wants-to-leave, plus three non-guide packets (index-tour-q…",
-   "2026-12-14T13:56Z demand +0: One sub-agent web pass 14 Dec 2026 (results pages, related questions, forums, official notices) against 103 guide slugs and DEMAND.md: spousal impoverishment i…",
-   "2026-12-14T13:53Z partnerships +0: Looked at the 6 ACT map items and stock: W1 and L1 have prepared operator items; D-weak-ties and R14 have prepared emails; D-medicare-home-health and D-stephen…"
+   "2026-12-14T13:57Z publish +0: Packets with publish-ready verdicts not on main: move-in-specials, camera, dementia-evenings, parent-wants-to-leave, plus three non-guide packets (index-tour-q…"
   ],
   "budget_hours_per_day": 16,
   "budget_hours_per_week": 0,
