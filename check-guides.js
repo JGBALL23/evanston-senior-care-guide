@@ -54,6 +54,10 @@ const PRIMARY_HOSTS = [
   "cms.gov",           // CMS rules, fact sheets, manuals
   "illinois.gov",      // HFS, Dept on Aging, IDPH, report card
   "va.gov",            // VA pension, Aid & Attendance, survivors
+  // medicaid.gov added 2026-12-16 (ESCG worker ACQ-1151) under the owner's
+  // source rule of 15 Dec 2026: CMS's own bulletin on the 2027 Medicare
+  // Savings Program resource standards, cited for CMS's own program figures.
+  "medicaid.gov",
   "assets.carescout.com", // the Cost of Care Survey PDF, exact host only
   // ilga.gov added 2026-11-04 for the cost guide's Evanston section: what an
   // Illinois assisted living contract must state is written only in the
@@ -553,8 +557,15 @@ check("IL guide: the sources footnote says the listing-website figures did not c
    now prints home oxygen figures read from Medicare.gov on 15 Dec 2026, not on
    its 17 Nov review date, so its footnote names that exception. Still exact:
    these eight guides and no other. */
-check("only the IL, cost, SLP, PACE, moving-belongings, guardianship, meals and medical-equipment guides carry a footnote exception",
-  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston");
+/* Re-pinned 2026-12-16 (ESCG worker ACQ-201 and ACQ-1151; reader check in
+   ops/reviews/live/illinois-medicaid-long-term-care.md): the Medicaid long-term care,
+   selling-the-house and Medicare Savings Program guides now print 2027 figures read
+   on 16 Dec 2026, not on their review dates, so each footnote names that exception.
+   Still exact: these nine guides and no other.
+   Merged 2026-12-16 (ESCG worker ACQ-1156): union of both sides. Still exact:
+   these 11 guides and no other. */
+check("only the guides listed here carry a footnote exception",
+  SLUGS.filter((s) => /read from the source listed above on [^.<]*, except /.test(flat(page[s]))).sort().join(",") === "assisted-living-cost-illinois,illinois-home-delivered-meals,illinois-medicaid-long-term-care,illinois-medicare-savings-program,illinois-pace-program,illinois-parent-refuses-to-move-guardianship,illinois-supportive-living-program,independent-living-evanston,medicare-durable-medical-equipment-coverage,parent-belongings-moving-assisted-living-evanston,selling-parents-house-illinois-medicaid");
 check("medical-equipment guide: the sources footnote dates the home oxygen figures to 15 December 2026",
   /Every figure on this page was read from the source listed above on 17 November 2026, except the home oxygen figures, read from Medicare\.gov&rsquo;s oxygen page on 15 December 2026\./.test(flat(page["medicare-durable-medical-equipment-coverage"])));
 check("meals guide: the sources footnote dates the City of Evanston group-dining details to 15 December 2026",
@@ -2246,6 +2257,7 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "cms.gov": "Centers for Medicare & Medicaid Services",
     "illinois.gov": "Illinois state agencies",
     "va.gov": "U.S. Department of Veterans Affairs",
+    "medicaid.gov": "Medicaid.gov",
     "assets.carescout.com": "CareScout Cost of Care Survey",
     "www.carescout.com": "CareScout Cost of Care Survey",
     "ilga.gov": "Illinois statutes",
