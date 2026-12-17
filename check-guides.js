@@ -94,6 +94,13 @@ const PRIMARY_HOSTS = [
   // for the center's own services, contacts, eligibility and programs, and
   // for nothing else. Named under 'Tests changed' in its review pull request.
   "nssc.org",            // North Shore Senior Center, its own programs only
+  // skokie.org and nilestownshipgov.com added 2026-12-15 by the ESCG worker
+  // (ACQ-914) under the owner's rule of 15 Dec 2026: a government body's own
+  // official site for its own services, contacts and eligibility. Both are
+  // public bodies publishing their own programs, as cityofevanston.org is.
+  // Named under Tests changed in the review pull request.
+  "skokie.org",          // Village of Skokie programs
+  "nilestownshipgov.com", // Niles Township programs
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -2244,6 +2251,8 @@ check("CCP guide: both Senior HelpLine mentions are tap-to-call links",
     "ilga.gov": "Illinois statutes",
     "cityofevanston.org": "City of Evanston",
     "thehacc.org": "Housing Authority of Cook County",
+    "skokie.org": "Village of Skokie",
+    "nilestownshipgov.com": "Niles Township",
     "irs.gov": "Internal Revenue Service",
     "consumerfinance.gov": "Consumer Financial Protection Bureau",
     "hud.gov": "U.S. Department of Housing and Urban Development",
