@@ -35218,14 +35218,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavxY6ifUeVrEf2Bfh",
-   "utc": "2026-12-17T20:46Z",
+   "utc": "2026-12-17T20:48Z",
    "since_utc": "2026-12-17T20:41Z",
    "stock_ready_start": 146,
    "time_s": {
     "monitor": 181,
-    "stock: nothing found": 121
+    "stock: nothing found": 121,
+    "lab": 121
    },
-   "mark_utc": "2026-12-17T20:46:02Z"
+   "mark_utc": "2026-12-17T20:48:03Z",
+   "deliverables": [
+    "lab:search-demand built packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-17T20:44Z"
@@ -64995,10 +64999,10 @@
      "marker": null
     },
     "search-demand": {
-     "last_utc": "2026-12-16T19:33Z",
-     "run": "cse_014eaiSfFQuzFQiMASjyrWEE",
+     "last_utc": "2026-12-17T20:48Z",
+     "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
      "project": null,
-     "result": "Lens search-demand, 16 Dec 2026, on Make's Search Console read of 16 Dec (16 Nov-13 Dec: 5,405 impressions, 22 clicks, position 33.0; weekly impressions 1242, 1219, 1346, 1598). SOURCES READ TODAY: the read itself (queries and pages in the routine payload, row now on scoreboard.search_console); main's build-guides.py titles of 8 pages; results page 'memory care Evanston IL' (aplaceformom.com twice, seniorly.com, caring.com, alzheimers.net, cityofevanston.org Dementia Friendly Evanston Resources, memorycarefind.com, seniorhousingnet.com: directories that disagree on counts 8/48/86 and still li…",
+     "result": "Own question (taken instead of the offered competitors lens, which was looked at four times on 12-14 Dec): is the 16 Dec Make Search Console read complete enough to plan the search and demand lanes from? Read this session: the routine-fire payload of this session (read 2026-12-16T19:11Z, period 2026-11-16..2026-12-13), ops/research/gsc-2026-12-16-make.md, ops/research/gsc-2026-12-05.md, cloud.json scoreboard.search_console_queries/pages. Finding: the 170 query rows run in alphabetical order after the one clicked query and stop at \"nursing home abuse hotline illinois\"; no query begins o-z, whi…",
      "marker": "2026-12-16T19:11Z"
     },
     "local-intent": {
@@ -65132,6 +65136,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T20:48Z",
+     "run": "cse_014eaiSavxY6ifUeVrEf2Bfh",
+     "lens": "search-demand",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Own question (taken instead of the offered competitors lens, which was looked at four times on 12-14 Dec): is the 16 Dec Make Search Console read complete enough to plan the search and demand lanes from? Read this session: the routine-fire payload of this session (read 2026-12-16T19:11Z, period 2026-11-16..2026-12-13), ops/research/gsc-2026-12-16-make.md, ops/research/gsc-2026-12-05.md, cloud.json scoreboard.search_console_queries/pages. Finding: the 170 query rows run in alphabetical order after the one clicked query and stop at \"nursing home abuse hotline illinois\"; no query begins o-z, while the 88 page rows are complete. Pages whose searchers type o-z words have impressions but no query rows (va-caregiver-support-program 593; illinois-nursing-home-preadmission-screening 227 at position 10.7). Queries with 5+ impressions cover 1,896 of 5,405 impressions. Likely cause: API rowLimit reached in clicks-then-query order before Make's 3-impression filter. Built: proposal ops/improve/proposals/2026-12-17-gsc-query-rows-cut-at-n.md for the supervising session (the Make module is not the worker's to change): rowLimit 25000 or sort by impressions in Make; test by one run comparing the last query's first letter and row count; undo by restoring the old rowLimit. Candidates not taken: a project on the preadmission-screening page (position 10.7) - its queries are unseen, so a title change now would be a guess; better after a complete read. No project: the next step is a Make change outside the worker's limits."
+    },
     {
      "utc": "2026-12-17T20:15Z",
      "run": "cse_014eaiScf2dgJYu4HCzUs43K",
@@ -65869,20 +65886,6 @@
      "beyond_cadence": true,
      "minutes": 0,
      "result": "14 Dec 2026, retrospective lens (beyond cadence: built from what the lab already knows, no re-read of the record). What has worked in the record: lines that put a named step in front of readers who are already on a page (PJ05: 25 guides given the answer-next line in today's package #321). What has not: channels that need a reply first (PJ02 failed; most email projects waiting on replies). So the sprint widened the PJ05 test to the guides families actually visited today. Looked at today's evidence outside the repository: Netlify's 24-hour browser log on the live site. Candidates: (1) answer-next line on the seven visited guides without one: BUILT; (2) the same on Parkinson's/SHIP/levels-of-care: rejected, their first step already sits about 270 words down; (3) link the live camera guide from the complaint and resident-rights guides (PJ29): held by the 28-day rule, dated 28 Dec and 10 Jan; (4) the 404s for /pricing, /video, /models etc. in the log: scanner noise, not families; (5) a printable for the most-visited VA caregiver guide: no partner asking for it now, left in the idea bank. Built: branch claude/answer-next-visited-1215 (362bd9b), all suites pass; PR opens 15 Dec via ACQ-1051 (the day's six fix PRs were used)."
-    },
-    {
-     "utc": "2026-12-14T17:23Z",
-     "run": "cse_014eaiSda4GLCq6tLfT8XJ58",
-     "lens": "open-field",
-     "added": 0,
-     "project": null,
-     "built": [
-      "step:PJ17",
-      "packet:ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 0,
-     "result": "14 Dec 2026, open-field lens, empty sprint (nothing built). Looked outside today: how private schools fill open houses without advertising (web search: ISM on parent ambassadors, Finalsite on parent referrals, Gradelink on shared open-house invitations and reminders). Candidates: (1) current-family ambassadors -> needs Westminster Place to speak for it (outside limits); (2) a \"share this with your brother or sister\" step on the tour checklist -> already PJ21 (family meeting); (3) reminder before the visit -> PJ10 remind-me .ics exists; (4) one group visit day instead of single tour requests -> would speak for the community (outside limits); (5) winter help for a parent living alone (snow shoveling, meals) -> already on evanston-who-to-call (5 Dec). Every candidate is either outside ROLE AND LIMITS or already a project; none built. Better question for this lens: which booked-visit businesses near Evanston publish a visit-preparation sheet that partners hand out, and could one be co-built with a partner that already answered? Built instead from what the lab already knows: PJ17's pending asset, the rate-letter reader note (packet ops/proposals/pj17-rate-letter-reader-note-2026-12-14.md)."
     }
    ],
    "lenses": [
@@ -66022,7 +66025,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T20:15Z",
+    "last_utc": "2026-12-17T20:48Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
