@@ -12112,10 +12112,10 @@ GUIDES = [
                    "still the right level of care for them going forward."),
         "reviewed": "2026-12-13",
         "listed": "2026-11-29",
-        "title": "If Your Parent in a Nursing Home Goes to the Hospital",
+        "title": "Nursing Home Bed-Hold in Illinois: Your Parent Goes to the Hospital",
         "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
-        "desc": ("What federal nursing home rules and Illinois Medicaid policy say "
-                 "about holding a bed during a hospital stay, who pays, and your "
+        "desc": ("Nursing homes must give written notice of their bed-hold policy "
+                 "before and at a hospital transfer. Who pays in Illinois, and your "
                  "parent&rsquo;s right to come back."),
         "intent": "nursing home resident hospitalized — bed-hold and readmission rights",
         "answer": ("<strong>Federal rules require every nursing home certified "
