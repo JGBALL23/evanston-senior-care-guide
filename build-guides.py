@@ -23225,7 +23225,10 @@ GUIDES = [
                 "for a fast appeal. It says: &ldquo;If possible, it&rsquo;s best to "
                 "file an appeal while you&rsquo;re still in the hospital.&rdquo; It "
                 "adds that &ldquo;you still have appeal rights and can ask for an "
-                "appeal after you leave the hospital.&rdquo; In a "
+                "appeal after you leave the hospital.&rdquo; Medicare.gov says to "
+                "follow the instructions on the notice, and: &ldquo;If you can&rsquo;t "
+                "find the notice, contact your local BFCC-QIO to file an "
+                "appeal.&rdquo; In a "
                 "Medicare Advantage plan, ask the plan how to appeal. <a "
                 "href=\"/guides/rehab-hospital-or-nursing-home-rehab-medicare/\">The "
                 "rehab guide</a> explains the choices at discharge.</p>",
