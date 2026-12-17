@@ -35355,11 +35355,13 @@
    "time_s": {
     "planning": 116,
     "stock: nothing found": 66,
-    "projects": 75
+    "projects": 75,
+    "lab": 26
    },
-   "mark_utc": "2026-12-17T23:30:17Z",
+   "mark_utc": "2026-12-17T23:30:43Z",
    "deliverables": [
-    "project:PJ21 investigate"
+    "project:PJ21 investigate",
+    "lab:retrospective built packet:ops/research/retrospective-2026-12-17.md"
    ]
   },
   "monitor": {
@@ -65250,13 +65252,11 @@
      "marker": null
     },
     "retrospective": {
-     "last_utc": "2026-12-13T19:00Z",
-     "run": "cse_014eaiSbYQVP1qBpmxiGJoYR",
+     "last_utc": "2026-12-17T23:30Z",
+     "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
      "project": null,
-     "result": "Empty sprint, said plainly (lens retrospective, 14 Dec, late evening). Outside look today by a sub-agent. A web search tool and Bing were read; DuckDuckGo showed a CAPTCHA. Queries: site:evanstonseniorcareguide.com and seven family queries (assisted living Evanston IL, memory care Evanston, respite care Evanston, who to call elderly parent Evanston, senior living tour checklist, assisted living rate increase Illinois, parent noticed changes holiday visit). The guide appeared in none. Directories lead the local queries (seniorliving.org, caring.com, aplaceformom.com, seniorly.com). Home-care f…",
-     "marker": null,
-     "looked_utc": "2026-12-14T23:54Z",
-     "clock_set": "16 Dec 2026, supervising session: due 2026-12-20T19:00Z (last real look 2026-12-14T23:54Z)"
+     "result": "Lens retrospective, 17 Dec 2026. Sources opened this session: ops/cloud.json scoreboard 20 Nov-17 Dec and metrics.per_tag; loopctl outcomes --days 28; ops/research/attribution_read.py; ops/state.json replies_by_version, posting_cap, posts, actions; planner/projects (21 live); the Search Console read in this session's fire payload (read 16 Dec, period 16 Nov-13 Dec); the 13 and 14 Dec retrospectives; queue items ACQ-492, ACQ-620, ACQ-810. Numbers: 0 tour requests; 102 genuine visitors in 28 days (other 45, Facebook 34, search 13, referral 10); search impressions by week 1242, 1219, 1346, 1598 …",
+     "marker": null
     },
     "seekers": {
      "last_utc": "2026-12-17T17:16Z",
@@ -65292,6 +65292,19 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-17T23:30Z",
+     "run": "cse_014eaiSf8G3Qdkbp6vabeNmB",
+     "lens": "retrospective",
+     "added": 0,
+     "project": null,
+     "built": [
+      "packet:ops/research/retrospective-2026-12-17.md"
+     ],
+     "beyond_cadence": true,
+     "minutes": 0,
+     "result": "Lens retrospective, 17 Dec 2026. Sources opened this session: ops/cloud.json scoreboard 20 Nov-17 Dec and metrics.per_tag; loopctl outcomes --days 28; ops/research/attribution_read.py; ops/state.json replies_by_version, posting_cap, posts, actions; planner/projects (21 live); the Search Console read in this session's fire payload (read 16 Dec, period 16 Nov-13 Dec); the 13 and 14 Dec retrospectives; queue items ACQ-492, ACQ-620, ACQ-810. Numbers: 0 tour requests; 102 genuine visitors in 28 days (other 45, Facebook 34, search 13, referral 10); search impressions by week 1242, 1219, 1346, 1598 and clicks 2, 6, 5, 9, the only channel rising four weeks running; Facebook link posts since 10 Dec 0-1 visitor each at +48 h against about 4 in November; email pool near Evanston used up class by class (elder law added tonight, 27 classes on used_up). Shape: what stays in place and is found again (pages near page one, 2-1-1 and the representative's page, a printable) keeps sending families; one-off pushes fade. Ranking written in ops/research/retrospective-2026-12-17.md (PJ15, PJ30, PJ06, PJ23/PJ14 first; PJ21 last). Decision: parked PJ21 (21 live, the weakest above twenty); its post and page stay. No new project: the strongest candidate (titles of the two zero-click pages) is already in measurement (ACQ-492 from 28 Dec). Recommendations for the next month (not rules): slots to what stays found (PJ30, PJ14, PJ23) before new one-off classes; operator email slots shift from new first emails to follow-ups in answering threads and verify-our-line."
+    },
     {
      "utc": "2026-12-17T23:00Z",
      "run": "cse_014eaiSdsmswkK8VLdPoXVmF",
@@ -66027,19 +66040,6 @@
      "beyond_cadence": true,
      "minutes": 2,
      "result": "Lens competitors, 14 Dec 2026 (beyond cadence; earlier reads today of directories, placement advisers and regional guides not repeated). Two looks outside today by sub-agents. (1) Holiday first-visit practices near Evanston: chestnutsquare.info Dec 2026 calendar (a marketing open house, public access not stated), Patch Glenview open house (Dec 2025, by reservation), presbyterianliving.org events (none now), seniorlifestyle.com short-term stays, benchmarkseniorliving.com winter respite as a trial, sunriseseniorliving.com holiday-visit page, firstlighthomecare.com printable, Patch Skokie 1 Dec 2026 (no senior-living open houses). (2) What a family gets after the first click: Sunrise (Book a Tour, email share, reply in 24 hours), Brookdale (ungated visit checklist and decision worksheet), Belmont Village Glenview (quiz, downloads), Arbor (gated checklist), CarePatrol (10-sign self-check on screen), A Place for Mom Evanston (cost on screen, advisor). Our two holiday guides read live: noticed-changes has a sibling share line, the holiday-week touring guide has none (main SHARE_GUIDES checked). Candidates: printable holiday checklist (live, PJ15); tour-while-in-town page (live); respite as first try (linked; PJ20 parked); list of communities' holiday events (dropped: presents particular communities, events not public); 'what happens next' after a tour request (dropped: would promise for Westminster Place); cost on screen (ACQ-890 waits on a source decision); sibling share line on the touring guide (KEPT). Built: task ACQ-1055 (review PR against main, one SHARE_GUIDES line, from 15 Dec 13:15Z because today's six fix PRs are used) and research note ops/research/holiday-first-visit-practices-2026-12-14.md."
-    },
-    {
-     "utc": "2026-12-14T17:56Z",
-     "run": "cse_014eaiSdnjWzYjNzXYcWrqkP",
-     "lens": "assets",
-     "added": 0,
-     "project": null,
-     "built": [
-      "packet:ops/proposals/P-JAN-ALZ-2026-12-14.md"
-     ],
-     "beyond_cadence": true,
-     "minutes": 1,
-     "result": "Lens assets, 14 Dec 2026 (beyond cadence: built from what the lab knows). Took the better question proposed on 13 Dec (partner landings): looked outside the repository today at staterepkevinolickal.com/seniors-older-adults/ (200, credit present, links /guides/ untagged), the live /guides/ index (who-to-call line and printable in the first screen, nav '6 questions'), the 2-1-1 landing (home page, assessment first) and a full live crawl (109 sitemap URLs, 169 internal links 200). Candidates: (1) six-questions line atop /guides/: not a clear fault, PJ05 reads the answer-next lines to 28 Dec; (2) tagged link ask to the office: measurement only; (3) top-10 title fixes: PJ30 holds them (15 Dec); (4) closure page: exists, watch weekly; (5) a second hand-out: PJ08 read due 16 Dec; (6) the next asset of the 17:50Z calendar sprint, its candidate 3, an existing asset through a new route: BUILT. Built: banked post P-JAN-ALZ (ops/proposals/P-JAN-ALZ-2026-12-14.md; NEXT.md banked list; growth.json ready, not before 4 Jan, only once PR #322 is live): the Illinois coverage change for treatments that slow Alzheimer's from 1 Jan 2027 and the Medicare Part B rule, for families of a parent being checked for memory loss, landing dementia-evaluation-parent-illinois. Claims re-read today: Public Act 104-0001 Sec. 356z.80(a) on ftp.ilga.gov and the medicare.gov antibody page; disclosure_check PASS. Number it moves: tagged visitors, assessment starts and tour-form views at +48 h; stop rule 0 tagged genuine visitors: no second group."
     }
    ],
    "lenses": [
@@ -66179,7 +66179,7 @@
    "lab": {
     "empty_streak": 0,
     "empty_minutes": 0,
-    "last_utc": "2026-12-17T23:00Z",
+    "last_utc": "2026-12-17T23:30Z",
     "reset_utc": "2026-12-12T02:52Z",
     "reset_why": "the rest until 2026-12-12T13:40Z was brought on by ten empty records made inside two minutes (12 Dec 01:38Z to 01:40Z); the lab now rests after 180 minutes of sprints that built nothing (helper v4.9.1)"
    },
